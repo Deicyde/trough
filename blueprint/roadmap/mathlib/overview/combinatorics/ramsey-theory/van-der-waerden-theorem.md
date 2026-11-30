@@ -20,9 +20,9 @@ Combinatorics.exists_mono_homothetic_copy.{u_5, u_6} {M : Type u_5} {κ : Type u
 ## Sources
 
 - [Mathlib documentation: `Combinatorics.exists_mono_homothetic_copy`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/HalesJewett.html#Combinatorics.exists_mono_homothetic_copy)
-- [Source of `Combinatorics.exists_mono_homothetic_copy` in Mathlib/Combinatorics/HalesJewett.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Combinatorics/HalesJewett.lean#L457)
-- [Mathlib overview: Combinatorics › Ramsey theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L534)
-- [1000+ theorems list: Q764287](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L860)
+- [Source of `Combinatorics.exists_mono_homothetic_copy` in Mathlib/Combinatorics/HalesJewett.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Combinatorics/HalesJewett.lean#L457)
+- [Mathlib overview: Combinatorics › Ramsey theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L534)
+- [1000+ theorems list: Q764287](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L860)
 - [1000+ theorems project: Q764287](https://1000-plus.github.io/all.html?length=-1#Q764287)
 - [Wikipedia: Van der Waerden's theorem](https://en.wikipedia.org/wiki/Van_der_Waerden's_theorem)
 - [Wikidata: Q764287](https://www.wikidata.org/wiki/Q764287)

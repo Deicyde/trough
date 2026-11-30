@@ -27,8 +27,8 @@ ax_grothendieck_zeroLocus.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K] [I
 - [Characteristic of a ring](../../overview/general-algebra/field-theory/characteristic-of-a-ring.md)
 - [Characteristic p](../../overview/general-algebra/field-theory/characteristic-p.md)
 - [Definable set](../../overview/logic-and-computation/model-theory/definable-set.md)
+- [Euclidean domain](../../overview/general-algebra/divisibility-in-integral-domains/euclidean-domain.md)
 - [Existence of algebraic closure of a field](../../overview/general-algebra/field-theory/existence-of-algebraic-closure-of-a-field.md)
-- [Local ring](../../overview/general-algebra/rings/local-ring.md)
 - [Noetherian module](../../overview/linear-algebra/fundamentals/noetherian-module.md)
 - [Noetherian ring](../../overview/general-algebra/rings/noetherian-ring.md)
 - [Satisfiability](../../overview/logic-and-computation/model-theory/satisfiability.md)
@@ -37,8 +37,8 @@ ax_grothendieck_zeroLocus.{u_1, u_2} {K : Type u_1} {ι : Type u_2} [Field K] [I
 ## Sources
 
 - [Mathlib documentation: `ax_grothendieck_zeroLocus`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/AxGrothendieck.html#ax_grothendieck_zeroLocus)
-- [Source of `ax_grothendieck_zeroLocus` in Mathlib/FieldTheory/AxGrothendieck.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/FieldTheory/AxGrothendieck.lean#L218)
-- [1000+ theorems list: Q4830725](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L2851)
+- [Source of `ax_grothendieck_zeroLocus` in Mathlib/FieldTheory/AxGrothendieck.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/FieldTheory/AxGrothendieck.lean#L218)
+- [1000+ theorems list: Q4830725](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L2854)
 - [1000+ theorems project: Q4830725](https://1000-plus.github.io/all.html?length=-1#Q4830725)
 - [Wikipedia: Ax–Grothendieck theorem](https://en.wikipedia.org/wiki/Ax%E2%80%93Grothendieck_theorem)
 - [Wikidata: Q4830725](https://www.wikidata.org/wiki/Q4830725)

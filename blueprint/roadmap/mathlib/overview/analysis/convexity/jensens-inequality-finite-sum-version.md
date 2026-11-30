@@ -27,5 +27,5 @@ ConvexOn.map_sum_le.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {β : 
 ## Sources
 
 - [Mathlib documentation: `ConvexOn.map_sum_le`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Jensen.html#ConvexOn.map_sum_le)
-- [Source of `ConvexOn.map_sum_le` in Mathlib/Analysis/Convex/Jensen.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/Convex/Jensen.lean#L65)
-- [Mathlib overview: Analysis › Convexity](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L323)
+- [Source of `ConvexOn.map_sum_le` in Mathlib/Analysis/Convex/Jensen.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Convex/Jensen.lean#L65)
+- [Mathlib overview: Analysis › Convexity](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L323)

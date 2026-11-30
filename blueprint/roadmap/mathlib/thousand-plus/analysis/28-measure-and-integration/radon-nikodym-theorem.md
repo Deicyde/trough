@@ -21,8 +21,8 @@ MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq.{u_1} {α 
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.html#MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq)
-- [Source of `MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq` in Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean#L66)
-- [1000+ theorems list: Q1191319](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L1509)
+- [Source of `MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq` in Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.lean#L70)
+- [1000+ theorems list: Q1191319](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1509)
 - [1000+ theorems project: Q1191319](https://1000-plus.github.io/all.html?length=-1#Q1191319)
 - [Wikipedia: Radon–Nikodym theorem](https://en.wikipedia.org/wiki/Radon%E2%80%93Nikodym_theorem)
 - [Wikidata: Q1191319](https://www.wikidata.org/wiki/Q1191319)

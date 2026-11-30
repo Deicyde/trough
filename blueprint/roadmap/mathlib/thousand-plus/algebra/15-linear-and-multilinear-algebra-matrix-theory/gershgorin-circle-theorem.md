@@ -6,7 +6,7 @@ radius the sum of the norms `∑ j ≠ k, ‖A k j‖`.
 
 ```lean
 eigenvalue_mem_ball.{u_1, u_2} {K : Type u_1} {n : Type u_2} [NormedField K] [Fintype n]
-  [DecidableEq n] {A : Matrix n n K} {μ : K} (hμ : Module.End.HasEigenvalue (Matrix.toLin' A) μ) :
+  [DecidableEq n] {A : Matrix n n K} {μ : K} (hμ : Module.End.HasEigenvalue A.mulVecLin μ) :
   ∃ k, μ ∈ Metric.closedBall (A k k) (∑ j ∈ Finset.univ.erase k, ‖A k j‖)
 ```
 
@@ -28,8 +28,8 @@ eigenvalue_mem_ball.{u_1, u_2} {K : Type u_1} {n : Type u_2} [NormedField K] [Fi
 ## Sources
 
 - [Mathlib documentation: `eigenvalue_mem_ball`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Gershgorin.html#eigenvalue_mem_ball)
-- [Source of `eigenvalue_mem_ball` in Mathlib/LinearAlgebra/Matrix/Gershgorin.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/LinearAlgebra/Matrix/Gershgorin.lean#L27)
-- [1000+ theorems list: Q978688](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L1182)
+- [Source of `eigenvalue_mem_ball` in Mathlib/LinearAlgebra/Matrix/Gershgorin.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/LinearAlgebra/Matrix/Gershgorin.lean#L27)
+- [1000+ theorems list: Q978688](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1182)
 - [1000+ theorems project: Q978688](https://1000-plus.github.io/all.html?length=-1#Q978688)
 - [Wikipedia: Gershgorin circle theorem](https://en.wikipedia.org/wiki/Gershgorin_circle_theorem)
 - [Wikidata: Q978688](https://www.wikidata.org/wiki/Q978688)

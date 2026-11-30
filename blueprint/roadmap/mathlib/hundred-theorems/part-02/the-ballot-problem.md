@@ -27,9 +27,9 @@ Ballot.ballot_problem (q p : ℕ) :
 ## Sources
 
 - [Mathlib documentation: `Ballot.ballot_problem`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/BallotProblem.html#Ballot.ballot_problem)
-- [Source of `Ballot.ballot_problem` in Archive/Wiedijk100Theorems/BallotProblem.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Archive/Wiedijk100Theorems/BallotProblem.lean#L346)
-- [Freek Wiedijk's 100 theorems, no. 30](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/100.yaml#L150)
-- [1000+ theorems list: Q2253746](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L2130)
+- [Source of `Ballot.ballot_problem` in Archive/Wiedijk100Theorems/BallotProblem.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Archive/Wiedijk100Theorems/BallotProblem.lean#L348)
+- [Freek Wiedijk's 100 theorems, no. 30](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L150)
+- [1000+ theorems list: Q2253746](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L2133)
 - [1000+ theorems project: Q2253746](https://1000-plus.github.io/all.html?length=-1#Q2253746)
 - [Wikipedia: Bertrand's ballot theorem](https://en.wikipedia.org/wiki/Bertrand's_ballot_theorem)
 - [Wikidata: Q2253746](https://www.wikidata.org/wiki/Q2253746)

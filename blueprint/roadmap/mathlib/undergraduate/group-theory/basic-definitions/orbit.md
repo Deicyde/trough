@@ -133,5 +133,5 @@ from the multiplicative ones.
 ## Sources
 
 - [Mathlib documentation: `MulAction.orbit`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/GroupAction/Defs.html#MulAction.orbit)
-- [Source of `MulAction.orbit` in Mathlib/GroupTheory/GroupAction/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/GroupTheory/GroupAction/Defs.lean#L46)
-- [Mathlib undergraduate list: Group Theory › Basic definitions](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L89)
+- [Source of `MulAction.orbit` in Mathlib/GroupTheory/GroupAction/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/GroupTheory/GroupAction/Defs.lean#L46)
+- [Mathlib undergraduate list: Group Theory › Basic definitions](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L89)

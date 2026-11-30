@@ -3,8 +3,8 @@
 The linear span of the monomials `fourier n` is dense in `C(AddCircle T, ℂ)`.
 
 ```lean
-span_fourier_closure_eq_top {T : ℝ} [hT : Fact (0 < T)] :
-  (Submodule.span ℂ (Set.range fourier)).topologicalClosure = ⊤
+AddCircle.span_fourier_closure_eq_top {T : ℝ} [hT : Fact (0 < T)] :
+  (Submodule.span ℂ (Set.range AddCircle.fourier)).topologicalClosure = ⊤
 ```
 
 ## Depends on
@@ -24,6 +24,6 @@ span_fourier_closure_eq_top {T : ℝ} [hT : Fact (0 < T)] :
 
 ## Sources
 
-- [Mathlib documentation: `span_fourier_closure_eq_top`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#span_fourier_closure_eq_top)
-- [Source of `span_fourier_closure_eq_top` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/Fourier/AddCircle.lean#L242)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences and series of functions](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L357)
+- [Mathlib documentation: `AddCircle.span_fourier_closure_eq_top`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#AddCircle.span_fourier_closure_eq_top)
+- [Source of `AddCircle.span_fourier_closure_eq_top` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Fourier/AddCircle.lean#L248)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Sequences and series of functions](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L357)

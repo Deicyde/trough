@@ -28,5 +28,5 @@ PythagoreanTriple.classification {x y z : ℤ} :
 ## Sources
 
 - [Mathlib documentation: `PythagoreanTriple.classification`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/PythagoreanTriples.html#PythagoreanTriple.classification)
-- [Source of `PythagoreanTriple.classification` in Mathlib/NumberTheory/PythagoreanTriples.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/NumberTheory/PythagoreanTriples.lean#L604)
-- [Freek Wiedijk's 100 theorems, no. 23](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/100.yaml#L112)
+- [Source of `PythagoreanTriple.classification` in Mathlib/NumberTheory/PythagoreanTriples.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/NumberTheory/PythagoreanTriples.lean#L604)
+- [Freek Wiedijk's 100 theorems, no. 23](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L112)

@@ -35,7 +35,7 @@ the unit circle with one vertex at $1$.
 The main tool is the [complex exponential](../../single-variable-complex-analysis/complex-valued-series/complex-exponential.md) and the fact that
 [$e^w = 1$ exactly when $w$ is an integer multiple of $2\pi i$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/Complex/Log.html#Complex.exp_eq_one_iff).
 
-If $z = e^{2\pi i k/n}$, then, since [$e^{mw} = (e^w)^m$ for every natural number $m$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Complex.exp_nat_mul),
+If $z = e^{2\pi i k/n}$, then, since [$e^{mw} = (e^w)^m$ for every natural number $m$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Complex.exp_natCast_mul),
 $z^n = e^{2\pi i k} = 1$. Conversely, suppose $z^n = 1$. Taking absolute values gives
 $|z|^n = 1$, so [$|z| = 1$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Basic.html#Complex.norm_eq_one_of_pow_eq_one), and $z = e^{i\theta}$
 for some real $\theta$. Then $e^{in\theta} = 1$, so $n\theta = 2\pi m$ for an integer $m$.
@@ -116,5 +116,5 @@ domains, and the factorization into cyclotomic polynomials over any commutative 
 ## Sources
 
 - [Mathlib documentation: `Complex.mem_rootsOfUnity`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/RootsOfUnity/Complex.html#Complex.mem_rootsOfUnity)
-- [Source of `Complex.mem_rootsOfUnity` in Mathlib/RingTheory/RootsOfUnity/Complex.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/RingTheory/RootsOfUnity/Complex.lean#L110)
-- [Mathlib undergraduate list: Group Theory › Abelian group](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L96)
+- [Source of `Complex.mem_rootsOfUnity` in Mathlib/RingTheory/RootsOfUnity/Complex.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RingTheory/RootsOfUnity/Complex.lean#L113)
+- [Mathlib undergraduate list: Group Theory › Abelian group](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L96)

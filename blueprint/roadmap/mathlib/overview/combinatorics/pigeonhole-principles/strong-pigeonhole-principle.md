@@ -23,5 +23,5 @@ Fintype.exists_lt_card_fiber_of_mul_lt_card.{u, v} {α : Type u} {β : Type v} [
 ## Sources
 
 - [Mathlib documentation: `Fintype.exists_lt_card_fiber_of_mul_lt_card`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Pigeonhole.html#Fintype.exists_lt_card_fiber_of_mul_lt_card)
-- [Source of `Fintype.exists_lt_card_fiber_of_mul_lt_card` in Mathlib/Combinatorics/Pigeonhole.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Combinatorics/Pigeonhole.lean#L383)
-- [Mathlib overview: Combinatorics › Pigeonhole principles](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L500)
+- [Source of `Fintype.exists_lt_card_fiber_of_mul_lt_card` in Mathlib/Combinatorics/Pigeonhole.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Combinatorics/Pigeonhole.lean#L383)
+- [Mathlib overview: Combinatorics › Pigeonhole principles](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L500)

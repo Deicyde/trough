@@ -124,5 +124,5 @@ description of commutative algebras and their coproducts.
 ## Sources
 
 - [Mathlib documentation: `AlgCat`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Category/AlgCat/Basic.html#AlgCat)
-- [Source of `AlgCat` in Mathlib/Algebra/Category/AlgCat/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Algebra/Category/AlgCat/Basic.lean#L28)
-- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L111)
+- [Source of `AlgCat` in Mathlib/Algebra/Category/AlgCat/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/Category/AlgCat/Basic.lean#L31)
+- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L111)

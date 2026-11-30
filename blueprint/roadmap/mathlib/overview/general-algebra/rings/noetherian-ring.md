@@ -56,5 +56,5 @@ Mathlib defines the notion for any semiring, not only commutative rings, and mak
 ## Sources
 
 - [Mathlib documentation: `IsNoetherianRing`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Noetherian/Defs.html#IsNoetherianRing)
-- [Source of `IsNoetherianRing` in Mathlib/RingTheory/Noetherian/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/RingTheory/Noetherian/Defs.lean#L187)
-- [Mathlib overview: General algebra › Rings](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L71)
+- [Source of `IsNoetherianRing` in Mathlib/RingTheory/Noetherian/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RingTheory/Noetherian/Defs.lean#L187)
+- [Mathlib overview: General algebra › Rings](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L71)

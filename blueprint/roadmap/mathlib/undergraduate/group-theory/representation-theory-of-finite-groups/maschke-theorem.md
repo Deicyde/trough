@@ -127,9 +127,9 @@ the theorem.
 ## Sources
 
 - [Mathlib documentation: `MonoidAlgebra.Submodule.exists_isCompl`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RepresentationTheory/Maschke.html#MonoidAlgebra.Submodule.exists_isCompl)
-- [Source of `MonoidAlgebra.Submodule.exists_isCompl` in Mathlib/RepresentationTheory/Maschke.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/RepresentationTheory/Maschke.lean#L162)
-- [Mathlib undergraduate list: Group Theory › Representation theory of finite groups](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L114)
-- [1000+ theorems list: Q656198](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L694)
+- [Source of `MonoidAlgebra.Submodule.exists_isCompl` in Mathlib/RepresentationTheory/Maschke.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RepresentationTheory/Maschke.lean#L163)
+- [Mathlib undergraduate list: Group Theory › Representation theory of finite groups](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L114)
+- [1000+ theorems list: Q656198](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L694)
 - [1000+ theorems project: Q656198](https://1000-plus.github.io/all.html?length=-1#Q656198)
 - [Wikipedia: Maschke's theorem](https://en.wikipedia.org/wiki/Maschke's_theorem)
 - [Wikidata: Q656198](https://www.wikidata.org/wiki/Q656198)

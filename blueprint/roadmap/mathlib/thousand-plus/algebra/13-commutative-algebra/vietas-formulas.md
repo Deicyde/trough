@@ -18,8 +18,8 @@ Multiset.prod_X_add_C_eq_sum_esymm.{u_1} {R : Type u_1} [CommSemiring R] (s : Mu
 ## Sources
 
 - [Mathlib documentation: `Multiset.prod_X_add_C_eq_sum_esymm`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/Vieta.html#Multiset.prod_X_add_C_eq_sum_esymm)
-- [Source of `Multiset.prod_X_add_C_eq_sum_esymm` in Mathlib/RingTheory/Polynomial/Vieta.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/RingTheory/Polynomial/Vieta.lean#L37)
-- [1000+ theorems list: Q570779](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L569)
+- [Source of `Multiset.prod_X_add_C_eq_sum_esymm` in Mathlib/RingTheory/Polynomial/Vieta.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RingTheory/Polynomial/Vieta.lean#L40)
+- [1000+ theorems list: Q570779](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L569)
 - [1000+ theorems project: Q570779](https://1000-plus.github.io/all.html?length=-1#Q570779)
 - [Wikipedia: Vieta's formulas](https://en.wikipedia.org/wiki/Vieta's_formulas)
 - [Wikidata: Q570779](https://www.wikidata.org/wiki/Q570779)

@@ -18,5 +18,5 @@ MeasureTheory.hittingBtwn.{u_1, u_2, u_3} {Ω : Type u_1} {β : Type u_2} {ι : 
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.hittingBtwn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Process/HittingTime.html#MeasureTheory.hittingBtwn)
-- [Source of `MeasureTheory.hittingBtwn` in Mathlib/Probability/Process/HittingTime.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Probability/Process/HittingTime.lean#L51)
-- [Mathlib overview: Probability Theory › Stochastic Processes](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L426)
+- [Source of `MeasureTheory.hittingBtwn` in Mathlib/Probability/Process/HittingTime.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Probability/Process/HittingTime.lean#L51)
+- [Mathlib overview: Probability Theory › Stochastic Processes](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L426)

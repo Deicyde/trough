@@ -22,17 +22,17 @@ Submodule.isComplete_of_finiteDimensional.{u_1, u_2} {𝕜 : Type u_1} {E : Type
 - [Affine space](../../geometry/affine-and-euclidean-geometry/affine-space.md)
 - [Cardinal](../../logic-and-computation/set-theory/cardinals/cardinal.md)
 - [Closure](../../topology/general-topology/part-01/closure.md)
+- [Euclidean domain](../../general-algebra/divisibility-in-integral-domains/euclidean-domain.md)
 - [Existence of bases](../../../undergraduate/linear-algebra/fundamentals/existence-of-bases.md)
 - [Field $\R$ of real numbers](../../../undergraduate/ring-theory/field-theory/field-r-of-real-numbers.md)
 - [Induced topology](../../topology/general-topology/part-01/induced-topology.md)
 - [Isomorphism with $K^n$](../../linear-algebra/finite-dimensional-vector-spaces/isomorphism-with-k-n.md)
 - [Kernel of a linear map](../../../undergraduate/linear-algebra/fundamentals/kernel-of-a-linear-map.md)
-- [Local ring](../../general-algebra/rings/local-ring.md)
 - [Quotient space (Fundamentals)](../../linear-algebra/fundamentals/quotient-space.md)
 - [Topological ring](../../topology/topological-algebra/topological-ring.md)
 
 ## Sources
 
 - [Mathlib documentation: `Submodule.isComplete_of_finiteDimensional`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Module/FiniteDimension.html#Submodule.isComplete_of_finiteDimensional)
-- [Source of `Submodule.isComplete_of_finiteDimensional` in Mathlib/Topology/Algebra/Module/FiniteDimension.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Topology/Algebra/Module/FiniteDimension.lean#L550)
-- [Mathlib overview: Analysis › Normed vector spaces/Banach spaces](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L282)
+- [Source of `Submodule.isComplete_of_finiteDimensional` in Mathlib/Topology/Algebra/Module/FiniteDimension.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Topology/Algebra/Module/FiniteDimension.lean#L551)
+- [Mathlib overview: Analysis › Normed vector spaces/Banach spaces](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L282)

@@ -12,7 +12,7 @@ transpositions.
 ## Statement
 
 Let $X$ be a finite set. A
-[transposition of $X$ is a permutation that exchanges two distinct elements $a \neq b$ and fixes every other element](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Support.html#Equiv.Perm.IsSwap);
+[transposition of $X$ is a permutation that exchanges two distinct elements $a \neq b$ and fixes every other element](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/End.html#Equiv.Perm.IsSwap);
 it is written $(a\ b)$. Then
 [every permutation $\sigma$ of $X$ is a product of transpositions](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Sign.html#Equiv.Perm.truncSwapFactors):
 
@@ -116,5 +116,5 @@ is written as the complement of the set of fixed points.
 ## Sources
 
 - [Mathlib documentation: `Equiv.Perm.truncSwapFactors`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Sign.html#Equiv.Perm.truncSwapFactors)
-- [Source of `Equiv.Perm.truncSwapFactors` in Mathlib/GroupTheory/Perm/Sign.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/GroupTheory/Perm/Sign.lean#L92)
-- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L100)
+- [Source of `Equiv.Perm.truncSwapFactors` in Mathlib/GroupTheory/Perm/Sign.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/GroupTheory/Perm/Sign.lean#L92)
+- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L100)

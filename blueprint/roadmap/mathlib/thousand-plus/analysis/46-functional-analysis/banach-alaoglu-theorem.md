@@ -20,14 +20,14 @@ WeakDual.isCompact_polar.{u_1, u_3} (𝕜 : Type u_1) {E : Type u_3} [Nontrivial
 ## Proof depends on
 
 - [Closure](../../../overview/topology/general-topology/part-01/closure.md)
+- [Induced topology](../../../overview/topology/general-topology/part-01/induced-topology.md)
 - [Tychonoff's theorem](../../geometry-and-topology/54-general-topology/tychonoffs-theorem.md)
-- [Weak-* topology for dualities](../../../overview/analysis/topological-vector-spaces/weak-topology-for-dualities.md)
 
 ## Sources
 
 - [Mathlib documentation: `WeakDual.isCompact_polar`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Module/WeakDual.html#WeakDual.isCompact_polar)
-- [Source of `WeakDual.isCompact_polar` in Mathlib/Analysis/Normed/Module/WeakDual.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/Normed/Module/WeakDual.lean#L311)
-- [1000+ theorems list: Q537618](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L548)
+- [Source of `WeakDual.isCompact_polar` in Mathlib/Analysis/Normed/Module/WeakDual.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Normed/Module/WeakDual.lean#L313)
+- [1000+ theorems list: Q537618](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L548)
 - [1000+ theorems project: Q537618](https://1000-plus.github.io/all.html?length=-1#Q537618)
 - [Wikipedia: Banach–Alaoglu theorem](https://en.wikipedia.org/wiki/Banach%E2%80%93Alaoglu_theorem)
 - [Wikidata: Q537618](https://www.wikidata.org/wiki/Q537618)

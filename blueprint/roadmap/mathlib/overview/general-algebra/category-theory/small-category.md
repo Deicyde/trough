@@ -130,5 +130,5 @@ concludes this about the hom-sets rather than producing a preorder.
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.SmallCategory`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Category/Basic.html#CategoryTheory.SmallCategory)
-- [Source of `CategoryTheory.SmallCategory` in Mathlib/CategoryTheory/Category/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/CategoryTheory/Category/Basic.lean#L259)
-- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L4)
+- [Source of `CategoryTheory.SmallCategory` in Mathlib/CategoryTheory/Category/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/CategoryTheory/Category/Basic.lean#L259)
+- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L4)

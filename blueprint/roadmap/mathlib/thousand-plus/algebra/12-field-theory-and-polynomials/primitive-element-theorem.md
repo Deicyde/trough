@@ -20,14 +20,13 @@ Field.exists_primitive_element.{u_1, u_2} (F : Type u_1) (E : Type u_2) [Field F
 - [$K[X]$ is Euclidean](../../../overview/general-algebra/polynomials-and-power-series/k-x-is-euclidean.md)
 - [Cyclic group](../../../overview/general-algebra/group-theory/part-01/cyclic-group.md)
 - [Greatest Common Divisor Algorithm](../../../hundred-theorems/part-03/greatest-common-divisor-algorithm.md)
-- [Local ring](../../../overview/general-algebra/rings/local-ring.md)
 - [Splitting field](../../../overview/general-algebra/field-theory/splitting-field.md)
 
 ## Sources
 
 - [Mathlib documentation: `Field.exists_primitive_element`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/PrimitiveElement.html#Field.exists_primitive_element)
-- [Source of `Field.exists_primitive_element` in Mathlib/FieldTheory/PrimitiveElement.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/FieldTheory/PrimitiveElement.lean#L205)
-- [1000+ theorems list: Q2093886](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L2010)
+- [Source of `Field.exists_primitive_element` in Mathlib/FieldTheory/PrimitiveElement.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/FieldTheory/PrimitiveElement.lean#L205)
+- [1000+ theorems list: Q2093886](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L2013)
 - [1000+ theorems project: Q2093886](https://1000-plus.github.io/all.html?length=-1#Q2093886)
 - [Wikipedia: Primitive element theorem](https://en.wikipedia.org/wiki/Primitive_element_theorem)
 - [Wikidata: Q2093886](https://www.wikidata.org/wiki/Q2093886)

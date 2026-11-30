@@ -142,5 +142,5 @@ a field ordering, since numbers with different imaginary parts are incomparable.
 ## Sources
 
 - [Mathlib documentation: `Complex`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/Complex/Basic.html#Complex)
-- [Source of `Complex` in Mathlib/Basic/Complex/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Basic/Complex/Basic.lean#L33)
-- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L27)
+- [Source of `Complex` in Mathlib/Basic/Complex/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Basic/Complex/Basic.lean#L33)
+- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L27)

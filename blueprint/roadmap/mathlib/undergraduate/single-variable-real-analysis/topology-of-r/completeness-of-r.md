@@ -22,5 +22,5 @@ Real.instCompleteSpace : CompleteSpace ℝ
 ## Sources
 
 - [Mathlib documentation: `Real.instCompleteSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Real.html#Real.instCompleteSpace)
-- [Source of `Real.instCompleteSpace` in Mathlib/Topology/UniformSpace/Real.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Topology/UniformSpace/Real.lean#L27)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Topology of R](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L291)
+- [Source of `Real.instCompleteSpace` in Mathlib/Topology/UniformSpace/Real.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Topology/UniformSpace/Real.lean#L27)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Topology of R](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L291)

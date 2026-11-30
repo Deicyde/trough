@@ -31,9 +31,9 @@ Nat.infinite_setOfPred_prime_and_eq_mod {q : ℕ} [NeZero q] {a : ZMod q} (ha : 
 ## Sources
 
 - [Mathlib documentation: `Nat.infinite_setOfPred_prime_and_eq_mod`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/PrimesInAP.html#Nat.infinite_setOfPred_prime_and_eq_mod)
-- [Source of `Nat.infinite_setOfPred_prime_and_eq_mod` in Mathlib/NumberTheory/LSeries/PrimesInAP.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/NumberTheory/LSeries/PrimesInAP.lean#L428)
-- [Freek Wiedijk's 100 theorems, no. 48](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/100.yaml#L251)
-- [1000+ theorems list: Q550402](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L558)
+- [Source of `Nat.infinite_setOfPred_prime_and_eq_mod` in Mathlib/NumberTheory/LSeries/PrimesInAP.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/NumberTheory/LSeries/PrimesInAP.lean#L428)
+- [Freek Wiedijk's 100 theorems, no. 48](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L251)
+- [1000+ theorems list: Q550402](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L558)
 - [1000+ theorems project: Q550402](https://1000-plus.github.io/all.html?length=-1#Q550402)
 - [Wikipedia: Dirichlet's theorem on arithmetic progressions](https://en.wikipedia.org/wiki/Dirichlet's_theorem_on_arithmetic_progressions)
 - [Wikidata: Q550402](https://www.wikidata.org/wiki/Q550402)

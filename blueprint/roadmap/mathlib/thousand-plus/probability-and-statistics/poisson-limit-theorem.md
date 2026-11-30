@@ -31,8 +31,8 @@ ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop {p : ℕ → ℝ} 
 ## Sources
 
 - [Mathlib documentation: `ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Distributions/Poisson/PoissonLimitThm.html#ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop)
-- [Source of `ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop` in Mathlib/Probability/Distributions/Poisson/PoissonLimitThm.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Probability/Distributions/Poisson/PoissonLimitThm.lean#L66)
-- [1000+ theorems list: Q7208500](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L3674)
+- [Source of `ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop` in Mathlib/Probability/Distributions/Poisson/PoissonLimitThm.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Probability/Distributions/Poisson/PoissonLimitThm.lean#L66)
+- [1000+ theorems list: Q7208500](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L3677)
 - [1000+ theorems project: Q7208500](https://1000-plus.github.io/all.html?length=-1#Q7208500)
 - [Wikipedia: Poisson limit theorem](https://en.wikipedia.org/wiki/Poisson_limit_theorem)
 - [Wikidata: Q7208500](https://www.wikidata.org/wiki/Q7208500)

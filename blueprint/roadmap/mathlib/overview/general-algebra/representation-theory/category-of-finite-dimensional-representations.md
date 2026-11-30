@@ -121,5 +121,5 @@ structure, and the isomorphism between linear maps and $V^* \otimes W$ above is 
 ## Sources
 
 - [Mathlib documentation: `FDRep`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RepresentationTheory/FDRep.html#FDRep)
-- [Source of `FDRep` in Mathlib/RepresentationTheory/FDRep.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/RepresentationTheory/FDRep.lean#L58)
-- [Mathlib overview: General algebra › Representation theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L163)
+- [Source of `FDRep` in Mathlib/RepresentationTheory/FDRep.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RepresentationTheory/FDRep.lean#L60)
+- [Mathlib overview: General algebra › Representation theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L163)

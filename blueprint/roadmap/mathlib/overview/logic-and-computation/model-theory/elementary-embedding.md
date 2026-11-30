@@ -16,5 +16,5 @@ FirstOrder.Language.ElementaryEmbedding.{u_1, u_2, u_5, u_6} (L : FirstOrder.Lan
 ## Sources
 
 - [Mathlib documentation: `FirstOrder.Language.ElementaryEmbedding`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/ElementaryMaps.html#FirstOrder.Language.ElementaryEmbedding)
-- [Source of `FirstOrder.Language.ElementaryEmbedding` in Mathlib/ModelTheory/ElementaryMaps.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/ModelTheory/ElementaryMaps.lean#L42)
-- [Mathlib overview: Logic and computation › Model theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L641)
+- [Source of `FirstOrder.Language.ElementaryEmbedding` in Mathlib/ModelTheory/ElementaryMaps.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/ModelTheory/ElementaryMaps.lean#L42)
+- [Mathlib overview: Logic and computation › Model theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L641)

@@ -38,7 +38,7 @@ A ring with $\operatorname{char} R = p$ is said to have [characteristic $p$](cha
   [the ring $\mathbb{Z}/n\mathbb{Z}$ of integers modulo $n$ has characteristic $n$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/ZMod/Basic.html#ZMod.ringChar_zmod_n).
 - [A ring has characteristic $1$ exactly when it is the zero ring](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/CharP/Defs.html#ringChar.ringChar_eq_one),
   the ring in which $1 = 0$.
-- [A polynomial ring $R[X]$ has the same characteristic as $R$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/Coeff.html#Polynomial.charP)
+- A polynomial ring $R[X]$ has the same characteristic as $R$
   (see [polynomial](../polynomials-and-power-series/polynomial-in-one-indeterminate.md)). So for every integer $p \geq 2$,
   $(\mathbb{Z}/p\mathbb{Z})[X]$ is an infinite ring of characteristic $p$: positive characteristic does not force finiteness.
 - [The product $R \times S$ of a ring of characteristic $p$ and a ring of characteristic $q$ has characteristic $\operatorname{lcm}(p, q)$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/CharP/Basic.html#Nat.lcm.charP),
@@ -109,6 +109,6 @@ the statement about their characteristic covers $\mathbb{Z}$ as well.
 ## Sources
 
 - [Mathlib documentation: `ringChar`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/CharP/Defs.html#ringChar)
-- [Source of `ringChar` in Mathlib/Algebra/CharP/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Algebra/CharP/Defs.lean#L153)
-- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L122)
-- [Mathlib undergraduate list: Ring Theory › Field Theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L172)
+- [Source of `ringChar` in Mathlib/Algebra/CharP/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/CharP/Defs.lean#L154)
+- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L122)
+- [Mathlib undergraduate list: Ring Theory › Field Theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L172)

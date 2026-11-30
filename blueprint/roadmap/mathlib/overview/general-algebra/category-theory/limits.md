@@ -128,5 +128,5 @@ left to right.
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.Limits.IsLimit`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Limits/IsLimit.html#CategoryTheory.Limits.IsLimit)
-- [Source of `CategoryTheory.Limits.IsLimit` in Mathlib/CategoryTheory/Limits/IsLimit.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/CategoryTheory/Limits/IsLimit.lean#L45)
-- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L12)
+- [Source of `CategoryTheory.Limits.IsLimit` in Mathlib/CategoryTheory/Limits/IsLimit.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/CategoryTheory/Limits/IsLimit.lean#L46)
+- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L12)

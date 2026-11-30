@@ -25,10 +25,10 @@ EuclideanDomain.instIsPrincipalIdealRing.{u} {R : Type u} [EuclideanDomain R] :
 `UniqueFactorizationMonoid`: Unique factorization monoids are defined as cancellative `CommMonoidWithZero`s with well-founded
 strict divisibility relations, but this is equivalent to more familiar definitions:
 
-Each element (except zero) is uniquely represented as a multiset of irreducible factors.
+Each element \(except zero\) is uniquely represented as a multiset of irreducible factors.
 Uniqueness is only up to associated elements.
 
-Each element (except zero) is non-uniquely represented as a multiset
+Each element \(except zero\) is non-uniquely represented as a multiset
 of prime factors.
 
 To define a UFD using the definition in terms of multisets
@@ -68,17 +68,17 @@ The 1000+ list (Q670235): it also has a generalized version, by showing that eve
 ## Sources
 
 - [Mathlib documentation: `Nat.primeFactorsList_unique`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Factors.html#Nat.primeFactorsList_unique)
-- [Source of `Nat.primeFactorsList_unique` in Mathlib/Data/Nat/Factors.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Data/Nat/Factors.lean#L167)
+- [Source of `Nat.primeFactorsList_unique` in Mathlib/Data/Nat/Factors.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Data/Nat/Factors.lean#L168)
 - [Mathlib documentation: `Int.euclideanDomain`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/EuclideanDomain/Int.html#Int.euclideanDomain)
-- [Source of `Int.euclideanDomain` in Mathlib/Algebra/EuclideanDomain/Int.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Algebra/EuclideanDomain/Int.lean#L25)
+- [Source of `Int.euclideanDomain` in Mathlib/Algebra/EuclideanDomain/Int.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/EuclideanDomain/Int.lean#L25)
 - [Mathlib documentation: `EuclideanDomain.instIsPrincipalIdealRing`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/PrincipalIdealDomain.html#EuclideanDomain.instIsPrincipalIdealRing)
-- [Source of `EuclideanDomain.instIsPrincipalIdealRing` in Mathlib/RingTheory/PrincipalIdealDomain.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/RingTheory/PrincipalIdealDomain.lean#L286)
+- [Source of `EuclideanDomain.instIsPrincipalIdealRing` in Mathlib/RingTheory/PrincipalIdealDomain.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RingTheory/PrincipalIdealDomain.lean#L286)
 - [Mathlib documentation: `UniqueFactorizationMonoid`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.html#UniqueFactorizationMonoid)
-- [Source of `UniqueFactorizationMonoid` in Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean#L113)
+- [Source of `UniqueFactorizationMonoid` in Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean#L118)
 - [Mathlib documentation: `UniqueFactorizationMonoid.factors_unique`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/UniqueFactorizationDomain/Basic.html#UniqueFactorizationMonoid.factors_unique)
-- [Source of `UniqueFactorizationMonoid.factors_unique` in Mathlib/RingTheory/UniqueFactorizationDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/RingTheory/UniqueFactorizationDomain/Basic.lean#L109)
-- [Freek Wiedijk's 100 theorems, no. 80](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/100.yaml#L405)
-- [1000+ theorems list: Q670235](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L738)
+- [Source of `UniqueFactorizationMonoid.factors_unique` in Mathlib/RingTheory/UniqueFactorizationDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RingTheory/UniqueFactorizationDomain/Basic.lean#L113)
+- [Freek Wiedijk's 100 theorems, no. 80](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L405)
+- [1000+ theorems list: Q670235](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L738)
 - [1000+ theorems project: Q670235](https://1000-plus.github.io/all.html?length=-1#Q670235)
 - [Wikipedia: Fundamental theorem of arithmetic](https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic)
 - [Wikidata: Q670235](https://www.wikidata.org/wiki/Q670235)

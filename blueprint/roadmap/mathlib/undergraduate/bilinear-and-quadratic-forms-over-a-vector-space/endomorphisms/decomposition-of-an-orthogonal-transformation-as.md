@@ -24,5 +24,5 @@ LinearIsometryEquiv.reflections_generate.{u_3} {F : Type u_3} [NormedAddCommGrou
 ## Sources
 
 - [Mathlib documentation: `LinearIsometryEquiv.reflections_generate`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.html#LinearIsometryEquiv.reflections_generate)
-- [Source of `LinearIsometryEquiv.reflections_generate` in Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean#L233)
-- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Endomorphisms](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L232)
+- [Source of `LinearIsometryEquiv.reflections_generate` in Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean#L233)
+- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Endomorphisms](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L232)

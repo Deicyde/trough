@@ -16,7 +16,7 @@ Many authors reserve the phrase "characteristic $p$" for a prime $p$. For a prim
 - For every $n$, [the ring $\mathbb{Z}/n\mathbb{Z}$ of integers modulo $n$ has characteristic $n$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/ZMod/Basic.html#ZMod.charP). In particular the field $\mathbb{F}_p = \mathbb{Z}/p\mathbb{Z}$ has characteristic $p$ for each prime $p$.
 - The integers, the [rational numbers](../numbers/rational-number.md), the [real numbers](../numbers/real-number.md) and the [complex numbers](../numbers/complex-number.md) have characteristic $0$.
 - [A ring has characteristic $1$ exactly when it is the zero ring](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/CharP/Defs.html#ringChar.ringChar_eq_one), the ring in which $1 = 0$.
-- [The polynomial ring $R[X]$ has the same characteristic as $R$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/Coeff.html#Polynomial.charP) (see [polynomial](../polynomials-and-power-series/polynomial-in-one-indeterminate.md)). So $\mathbb{F}_p[X]$ is an infinite ring of characteristic $p$, and so is its field of rational functions, which contains it (see Homomorphisms below): positive characteristic does not force finiteness.
+- The polynomial ring $R[X]$ has the same characteristic as $R$ (see [polynomial](../polynomials-and-power-series/polynomial-in-one-indeterminate.md)). So $\mathbb{F}_p[X]$ is an infinite ring of characteristic $p$, and so is its field of rational functions, which contains it (see Homomorphisms below): positive characteristic does not force finiteness.
 - [If $R$ has characteristic $p$ and $S$ has characteristic $q$, then $R \times S$ has characteristic $\operatorname{lcm}(p, q)$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/CharP/Basic.html#Nat.lcm.charP). For example $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/3\mathbb{Z}$ has characteristic $6$.
 
 ## Properties
@@ -51,6 +51,6 @@ Mathlib states "$R$ has characteristic $p$" as a property of the pair $(R, p)$ r
 ## Sources
 
 - [Mathlib documentation: `CharP`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/CharP/Defs.html#CharP)
-- [Source of `CharP` in Mathlib/Algebra/CharP/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Algebra/CharP/Defs.lean#L36)
-- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L124)
-- [Mathlib undergraduate list: Ring Theory › Field Theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L174)
+- [Source of `CharP` in Mathlib/Algebra/CharP/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/CharP/Defs.lean#L37)
+- [Mathlib overview: General algebra › Field theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L124)
+- [Mathlib undergraduate list: Ring Theory › Field Theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L174)

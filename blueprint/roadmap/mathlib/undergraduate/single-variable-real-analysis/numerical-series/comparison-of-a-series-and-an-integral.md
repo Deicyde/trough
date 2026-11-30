@@ -28,5 +28,5 @@ AntitoneOn.tsum_le_integral {f : ℝ → ℝ} (anti : AntitoneOn f (Set.Ici 0))
 ## Sources
 
 - [Mathlib documentation: `AntitoneOn.tsum_le_integral`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SumIntegralComparisons.html#AntitoneOn.tsum_le_integral)
-- [Source of `AntitoneOn.tsum_le_integral` in Mathlib/Analysis/SumIntegralComparisons.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/SumIntegralComparisons.lean#L273)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Numerical series](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L301)
+- [Source of `AntitoneOn.tsum_le_integral` in Mathlib/Analysis/SumIntegralComparisons.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/SumIntegralComparisons.lean#L273)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Numerical series](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L301)

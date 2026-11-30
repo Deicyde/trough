@@ -143,10 +143,10 @@ $a$ and $b$ share a factor.
 ## Sources
 
 - [Mathlib documentation: `legendreSym.quadratic_reciprocity`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.html#legendreSym.quadratic_reciprocity)
-- [Source of `legendreSym.quadratic_reciprocity` in Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean#L105)
-- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L144)
-- [Freek Wiedijk's 100 theorems, no. 7](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/100.yaml#L38)
-- [1000+ theorems list: Q472883](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L479)
+- [Source of `legendreSym.quadratic_reciprocity` in Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean#L105)
+- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L144)
+- [Freek Wiedijk's 100 theorems, no. 7](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L38)
+- [1000+ theorems list: Q472883](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L479)
 - [1000+ theorems project: Q472883](https://1000-plus.github.io/all.html?length=-1#Q472883)
 - [Wikipedia: Quadratic reciprocity theorem](https://en.wikipedia.org/wiki/Quadratic_reciprocity_theorem)
 - [Wikidata: Q472883](https://www.wikidata.org/wiki/Q472883)

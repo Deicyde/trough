@@ -26,5 +26,5 @@ Real.tendsto_sum_range_one_div_nat_succ_atTop :
 ## Sources
 
 - [Mathlib documentation: `Real.tendsto_sum_range_one_div_nat_succ_atTop`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/PSeries.html#Real.tendsto_sum_range_one_div_nat_succ_atTop)
-- [Source of `Real.tendsto_sum_range_one_div_nat_succ_atTop` in Mathlib/Analysis/PSeries.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/PSeries.lean#L358)
-- [Freek Wiedijk's 100 theorems, no. 34](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/100.yaml#L179)
+- [Source of `Real.tendsto_sum_range_one_div_nat_succ_atTop` in Mathlib/Analysis/PSeries.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/PSeries.lean#L358)
+- [Freek Wiedijk's 100 theorems, no. 34](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L179)

@@ -5,6 +5,7 @@
 - [Ceva's theorem](../../../hundred-theorems/part-03/theorem-of-ceva.md)
 - [Commandino's theorem](commandinos-theorem.md)
 - [CPCTC](cpctc.md)
+- [Euler's quadrilateral theorem](eulers-quadrilateral-theorem.md)
 - [Exterior angle theorem](exterior-angle-theorem.md)
 - [Geometric mean theorem](geometric-mean-theorem.md)
 - [Heine–Cantor theorem](../../../overview/topology/uniform-notions/heine-cantor-theorem.md)
@@ -15,3 +16,4 @@
 - [Stewart's theorem](stewarts-theorem.md)
 - [Tangent-secant theorem](tangent-secant-theorem.md)
 - [Thales's theorem](thaless-theorem.md)
+- [Varignon's theorem](varignons-theorem.md)

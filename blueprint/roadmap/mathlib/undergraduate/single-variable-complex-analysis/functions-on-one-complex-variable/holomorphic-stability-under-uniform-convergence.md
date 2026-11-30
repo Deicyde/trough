@@ -1,8 +1,8 @@
 # Holomorphic stability under uniform convergence
 
 A locally uniform limit of holomorphic functions on an open domain of the complex plane is
-holomorphic (the derivatives converge locally uniformly to that of the limit, which is proved
-as `TendstoLocallyUniformlyOn.deriv`).
+holomorphic \(the derivatives converge locally uniformly to that of the limit, which is proved
+as `TendstoLocallyUniformlyOn.deriv`\).
 
 ```lean
 TendstoLocallyUniformlyOn.differentiableOn.{u_1, u_2} {E : Type u_1} {ι : Type u_2}
@@ -38,5 +38,5 @@ TendstoLocallyUniformlyOn.differentiableOn.{u_1, u_2} {E : Type u_1} {ι : Type 
 ## Sources
 
 - [Mathlib documentation: `TendstoLocallyUniformlyOn.differentiableOn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/LocallyUniformLimit.html#TendstoLocallyUniformlyOn.differentiableOn)
-- [Source of `TendstoLocallyUniformlyOn.differentiableOn` in Mathlib/Analysis/Complex/LocallyUniformLimit.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/Complex/LocallyUniformLimit.lean#L133)
-- [Mathlib undergraduate list: Single Variable Complex Analysis › Functions on one complex variable](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L400)
+- [Source of `TendstoLocallyUniformlyOn.differentiableOn` in Mathlib/Analysis/Complex/LocallyUniformLimit.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Complex/LocallyUniformLimit.lean#L136)
+- [Mathlib undergraduate list: Single Variable Complex Analysis › Functions on one complex variable](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L400)

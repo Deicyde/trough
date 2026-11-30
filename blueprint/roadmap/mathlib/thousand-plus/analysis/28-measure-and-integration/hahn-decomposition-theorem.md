@@ -33,8 +33,8 @@ MeasureTheory.SignedMeasure.exists_isCompl_positive_negative.{u_1} {α : Type u_
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.SignedMeasure.exists_isCompl_positive_negative`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.html#MeasureTheory.SignedMeasure.exists_isCompl_positive_negative)
-- [Source of `MeasureTheory.SignedMeasure.exists_isCompl_positive_negative` in Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean#L407)
-- [1000+ theorems list: Q1568811](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L1781)
+- [Source of `MeasureTheory.SignedMeasure.exists_isCompl_positive_negative` in Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.lean#L409)
+- [1000+ theorems list: Q1568811](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1781)
 - [1000+ theorems project: Q1568811](https://1000-plus.github.io/all.html?length=-1#Q1568811)
 - [Wikipedia: Hahn decomposition theorem](https://en.wikipedia.org/wiki/Hahn_decomposition_theorem)
 - [Wikidata: Q1568811](https://www.wikidata.org/wiki/Q1568811)

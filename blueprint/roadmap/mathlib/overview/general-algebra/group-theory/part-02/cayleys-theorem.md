@@ -123,9 +123,9 @@ finiteness hypothesis.
 ## Sources
 
 - [Mathlib documentation: `Equiv.Perm.subgroupOfMulAction`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Subgroup.html#Equiv.Perm.subgroupOfMulAction)
-- [Source of `Equiv.Perm.subgroupOfMulAction` in Mathlib/GroupTheory/Perm/Subgroup.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/GroupTheory/Perm/Subgroup.lean#L68)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L54)
-- [1000+ theorems list: Q179208](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L80)
+- [Source of `Equiv.Perm.subgroupOfMulAction` in Mathlib/GroupTheory/Perm/Subgroup.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/GroupTheory/Perm/Subgroup.lean#L68)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L54)
+- [1000+ theorems list: Q179208](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L80)
 - [1000+ theorems project: Q179208](https://1000-plus.github.io/all.html?length=-1#Q179208)
 - [Wikipedia: Cayley's theorem](https://en.wikipedia.org/wiki/Cayley's_theorem)
 - [Wikidata: Q179208](https://www.wikidata.org/wiki/Q179208)

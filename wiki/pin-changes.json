@@ -568,5 +568,29 @@
   "article_id": "af_c97d7348ab1cd7e8b028837b",
   "mathlib_rev": "9bac2d0692944a775113f7c130fd5e5b4608a854",
   "change": "trough:Abelianization is now trough:Group.Abelianization"
+ },
+ {
+  "file": "abelianization.md",
+  "article_id": "af_fa41078caa33967da7b2e81a",
+  "mathlib_rev": "e5c22707fb09aec4979c1180a35373a7ad3c365a",
+  "change": "lean:FreeAbelianGroup is deprecated: it now cites lean:FreeAddCommGroup"
+ },
+ {
+  "file": "characteristic-of-a-ring.md",
+  "article_id": "af_001686a4d244fd8b16827fd2",
+  "mathlib_rev": "e5c22707fb09aec4979c1180a35373a7ad3c365a",
+  "change": "lean:Polynomial.charP has no usable record at this pin: unlinked"
+ },
+ {
+  "file": "characteristic-p.md",
+  "article_id": "af_51ae08814d5821a27e42384a",
+  "mathlib_rev": "e5c22707fb09aec4979c1180a35373a7ad3c365a",
+  "change": "lean:Polynomial.charP has no usable record at this pin: unlinked"
+ },
+ {
+  "file": "complex-roots-of-unity.md",
+  "article_id": "af_222b23db214606a5c411f6a0",
+  "mathlib_rev": "e5c22707fb09aec4979c1180a35373a7ad3c365a",
+  "change": "lean:Complex.exp_nat_mul is deprecated: it now cites lean:Complex.exp_natCast_mul"
  }
 ]

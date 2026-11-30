@@ -21,5 +21,5 @@ IsMIntegralCurve.{u_1, u_2, u_3} {E : Type u_1} [NormedAddCommGroup E] [NormedSp
 ## Sources
 
 - [Mathlib documentation: `IsMIntegralCurve`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IntegralCurve/Basic.html#IsMIntegralCurve)
-- [Source of `IsMIntegralCurve` in Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean#L74)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L453)
+- [Source of `IsMIntegralCurve` in Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean#L74)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L453)

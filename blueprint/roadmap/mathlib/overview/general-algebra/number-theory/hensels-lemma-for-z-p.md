@@ -120,5 +120,5 @@ and that adically complete rings are Henselian, which covers $\mathbb{Z}_p$ as w
 ## Sources
 
 - [Mathlib documentation: `hensels_lemma`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Padics/Hensel.html#hensels_lemma)
-- [Source of `hensels_lemma` in Mathlib/NumberTheory/Padics/Hensel.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/NumberTheory/Padics/Hensel.lean#L460)
-- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L150)
+- [Source of `hensels_lemma` in Mathlib/NumberTheory/Padics/Hensel.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/NumberTheory/Padics/Hensel.lean#L460)
+- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L150)

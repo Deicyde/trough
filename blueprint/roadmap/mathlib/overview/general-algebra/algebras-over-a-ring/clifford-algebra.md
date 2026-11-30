@@ -121,5 +121,5 @@ proof that the algebra is nontrivial over a nontrivial ring, both assume that $2
 ## Sources
 
 - [Mathlib documentation: `CliffordAlgebra`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/CliffordAlgebra/Basic.html#CliffordAlgebra)
-- [Source of `CliffordAlgebra` in Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean#L68)
-- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L117)
+- [Source of `CliffordAlgebra` in Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean#L68)
+- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L117)

@@ -24,8 +24,8 @@ mk_eq_mk_of_basis.{u, v, w, w'} {R : Type u} {M : Type v} [Semiring R] [AddCommM
 ## Sources
 
 - [Mathlib documentation: `mk_eq_mk_of_basis`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Dimension/StrongRankCondition.html#mk_eq_mk_of_basis)
-- [Source of `mk_eq_mk_of_basis` in Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean#L62)
-- [1000+ theorems list: Q3527205](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L2536)
+- [Source of `mk_eq_mk_of_basis` in Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean#L62)
+- [1000+ theorems list: Q3527205](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L2539)
 - [1000+ theorems project: Q3527205](https://1000-plus.github.io/all.html?length=-1#Q3527205)
 - [Wikipedia: Dimension theorem for vector spaces](https://en.wikipedia.org/wiki/Dimension_theorem_for_vector_spaces)
 - [Wikidata: Q3527205](https://www.wikidata.org/wiki/Q3527205)

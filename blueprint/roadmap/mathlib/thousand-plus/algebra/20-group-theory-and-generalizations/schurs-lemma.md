@@ -21,13 +21,13 @@ CategoryTheory.finrank_endomorphism_simple_eq_one.{v_1, u_1, u_2} {C : Type u_1}
 ## Proof depends on
 
 - [Associative algebra over a commutative ring](../../../overview/general-algebra/algebras-over-a-ring/associative-algebra-over-a-commutative-ring.md)
-- [Local ring](../../../overview/general-algebra/rings/local-ring.md)
+- [Euclidean domain](../../../overview/general-algebra/divisibility-in-integral-domains/euclidean-domain.md)
 
 ## Sources
 
 - [Mathlib documentation: `CategoryTheory.finrank_endomorphism_simple_eq_one`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Preadditive/Schur.html#CategoryTheory.finrank_endomorphism_simple_eq_one)
-- [Source of `CategoryTheory.finrank_endomorphism_simple_eq_one` in Mathlib/CategoryTheory/Preadditive/Schur.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/CategoryTheory/Preadditive/Schur.lean#L127)
-- [1000+ theorems list: Q1816952](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L1912)
+- [Source of `CategoryTheory.finrank_endomorphism_simple_eq_one` in Mathlib/CategoryTheory/Preadditive/Schur.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/CategoryTheory/Preadditive/Schur.lean#L127)
+- [1000+ theorems list: Q1816952](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1912)
 - [1000+ theorems project: Q1816952](https://1000-plus.github.io/all.html?length=-1#Q1816952)
 - [Wikipedia: Schur's lemma](https://en.wikipedia.org/wiki/Schur's_lemma)
 - [Wikidata: Q1816952](https://www.wikidata.org/wiki/Q1816952)

@@ -52,7 +52,7 @@ $S_n$ for the permutation group of $\{1, \dots, n\}$, or of any set with $n$ ele
   $a \mapsto \sigma(a) \mapsto \sigma^2(a) \mapsto \dots \mapsto a$, and fixes every other point;
   it is nontrivial if it moves at least two points. Two permutations are disjoint when their
   supports are disjoint, that is, when no point is moved by both;
-  [disjoint permutations commute](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Support.html#Equiv.Perm.Disjoint.commute). Every permutation of a finite
+  [disjoint permutations commute](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Support/Disjoint.html#Equiv.Perm.Disjoint.commute). Every permutation of a finite
   set is a product of nontrivial cycles with disjoint supports
   (its [cycle decomposition](../../../../undergraduate/group-theory/permutation-group/decomposition-into-cycles-with-disjoint-support.md)), and the factors are
   [unique up to order](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Cycle/Factors.html#Equiv.Perm.cycleFactorsFinset_eq_finset). The lengths of these
@@ -96,6 +96,6 @@ type is finite and that equality of its elements is decidable.
 ## Sources
 
 - [Mathlib documentation: `Equiv.Perm`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Logic/Equiv/Defs.html#Equiv.Perm)
-- [Source of `Equiv.Perm` in Mathlib/Logic/Equiv/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Logic/Equiv/Defs.lean#L93)
-- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/overview.yaml#L53)
-- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L99)
+- [Source of `Equiv.Perm` in Mathlib/Logic/Equiv/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Logic/Equiv/Defs.lean#L93)
+- [Mathlib overview: General algebra › Group theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L53)
+- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L99)

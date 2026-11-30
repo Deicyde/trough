@@ -2,20 +2,20 @@
 
 Mathlib records this with 2 declarations.
 
-`fourierCoeff`: The `n`-th Fourier coefficient of a function `AddCircle T → E`, for `E` a complete normed
+`AddCircle.fourierCoeff`: The `n`-th Fourier coefficient of a function `AddCircle T → E`, for `E` a complete normed
 `ℂ`-vector space, defined as the integral over `AddCircle T` of `fourier (-n) t • f t`.
 
 ```lean
-fourierCoeff.{u_1} {T : ℝ} [hT : Fact (0 < T)] {E : Type u_1} [NormedAddCommGroup E]
+AddCircle.fourierCoeff.{u_1} {T : ℝ} [hT : Fact (0 < T)] {E : Type u_1} [NormedAddCommGroup E]
   [NormedSpace ℂ E] (f : AddCircle T → E) (n : ℤ) : E
 ```
 
-`hasSum_fourier_series_L2`: The Fourier series of an `L2` function `f` sums to `f`, in the `L²` space of `AddCircle T`.
+`AddCircle.hasSum_fourier_series_L2`: The Fourier series of an `L2` function `f` sums to `f`, in the `L²` space of `AddCircle T`.
 
 ```lean
-hasSum_fourier_series_L2 {T : ℝ} [hT : Fact (0 < T)]
+AddCircle.hasSum_fourier_series_L2 {T : ℝ} [hT : Fact (0 < T)]
   (f : ↥(MeasureTheory.Lp ℂ 2 AddCircle.haarAddCircle)) :
-  HasSum (fun i => fourierCoeff (↑↑f) i • fourierLp 2 i) f
+  HasSum (fun i => AddCircle.fourierCoeff (↑↑f) i • AddCircle.fourierLp 2 i) f
 ```
 
 ## Depends on
@@ -43,8 +43,8 @@ hasSum_fourier_series_L2 {T : ℝ} [hT : Fact (0 < T)]
 
 ## Sources
 
-- [Mathlib documentation: `fourierCoeff`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#fourierCoeff)
-- [Source of `fourierCoeff` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/Fourier/AddCircle.lean#L294)
-- [Mathlib documentation: `hasSum_fourier_series_L2`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#hasSum_fourier_series_L2)
-- [Source of `hasSum_fourier_series_L2` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/Fourier/AddCircle.lean#L430)
-- [Freek Wiedijk's 100 theorems, no. 76](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/100.yaml#L383)
+- [Mathlib documentation: `AddCircle.fourierCoeff`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#AddCircle.fourierCoeff)
+- [Source of `AddCircle.fourierCoeff` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Fourier/AddCircle.lean#L300)
+- [Mathlib documentation: `AddCircle.hasSum_fourier_series_L2`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#AddCircle.hasSum_fourier_series_L2)
+- [Source of `AddCircle.hasSum_fourier_series_L2` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Fourier/AddCircle.lean#L436)
+- [Freek Wiedijk's 100 theorems, no. 76](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L383)

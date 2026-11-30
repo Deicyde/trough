@@ -14,8 +14,8 @@ fixedPoints.completeLattice.{u} {α : Type u} [CompleteLattice α] (f : α →o 
 ## Sources
 
 - [Mathlib documentation: `fixedPoints.completeLattice`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/FixedPoints.html#fixedPoints.completeLattice)
-- [Source of `fixedPoints.completeLattice` in Mathlib/Order/FixedPoints.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Order/FixedPoints.lean#L252)
-- [1000+ theorems list: Q609612](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/1000.yaml#L623)
+- [Source of `fixedPoints.completeLattice` in Mathlib/Order/FixedPoints.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Order/FixedPoints.lean#L255)
+- [1000+ theorems list: Q609612](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L623)
 - [1000+ theorems project: Q609612](https://1000-plus.github.io/all.html?length=-1#Q609612)
 - [Wikipedia: Knaster–Tarski theorem](https://en.wikipedia.org/wiki/Knaster%E2%80%93Tarski_theorem)
 - [Wikidata: Q609612](https://www.wikidata.org/wiki/Q609612)

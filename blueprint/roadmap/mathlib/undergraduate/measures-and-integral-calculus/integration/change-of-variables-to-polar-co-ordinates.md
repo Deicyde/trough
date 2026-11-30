@@ -29,5 +29,5 @@ integral_comp_polarCoord_symm.{u_1} {E : Type u_1} [NormedAddCommGroup E] [Norme
 ## Sources
 
 - [Mathlib documentation: `integral_comp_polarCoord_symm`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/PolarCoord.html#integral_comp_polarCoord_symm)
-- [Source of `integral_comp_polarCoord_symm` in Mathlib/Analysis/SpecialFunctions/PolarCoord.lean](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/Mathlib/Analysis/SpecialFunctions/PolarCoord.lean#L138)
-- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml#L526)
+- [Source of `integral_comp_polarCoord_symm` in Mathlib/Analysis/SpecialFunctions/PolarCoord.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/SpecialFunctions/PolarCoord.lean#L141)
+- [Mathlib undergraduate list: Measures and integral calculus › Integration](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L526)

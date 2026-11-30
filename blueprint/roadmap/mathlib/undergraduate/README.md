@@ -1,6 +1,6 @@
 # Undergraduate mathematics
 
-The undergraduate curriculum Mathlib tracks ([docs/undergrad.yaml](https://github.com/leanprover-community/mathlib4/blob/15cf10d19dfd4cdee9602318e271fa3ce99c454d/docs/undergrad.yaml)). Mathlib does not have 167 of its 566 items; they have no article here.
+The undergraduate curriculum Mathlib tracks ([docs/undergrad.yaml](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml)). Mathlib does not have 167 of its 566 items; they have no article here.
 
 - [Linear algebra](linear-algebra/README.md)
 - [Group Theory](group-theory/README.md)
