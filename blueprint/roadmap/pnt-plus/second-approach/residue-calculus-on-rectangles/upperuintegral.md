@@ -19,4 +19,4 @@ Formalized as [`UpperUIntegral`](https://AlexKontorovich.github.io/PrimeNumberTh
 
 ## Sources
 
-- [PNT+ blueprint: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/b47896b36cc6e36559189281330930ecf25fae7a/PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean)
+- [PNT+ blueprint: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean)

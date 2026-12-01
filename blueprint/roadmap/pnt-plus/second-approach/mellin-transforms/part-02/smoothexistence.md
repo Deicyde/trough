@@ -28,4 +28,4 @@ Formalized as [`SmoothExistence`](https://AlexKontorovich.github.io/PrimeNumberT
 
 ## Sources
 
-- [PNT+ blueprint: PrimeNumberTheoremAnd/SmoothExistence.lean](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/b47896b36cc6e36559189281330930ecf25fae7a/PrimeNumberTheoremAnd/SmoothExistence.lean)
+- [PNT+ blueprint: PrimeNumberTheoremAnd/SmoothExistence.lean](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/PrimeNumberTheoremAnd/SmoothExistence.lean)
