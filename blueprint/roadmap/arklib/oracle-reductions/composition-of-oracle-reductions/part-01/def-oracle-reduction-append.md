@@ -21,4 +21,4 @@ Formalized as [`OracleReduction.append`](https://verified-zkevm.github.io/ArkLib
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/composition.tex, line 72](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/composition.tex#L72)
+- [ArkLib blueprint: oracle_reductions/composition.tex, line 72](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/composition.tex#L72)

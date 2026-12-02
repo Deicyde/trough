@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Cayley.Pack.pDomOK_sound, Cayley.Pack.pChartOK_sound, Cayley.Pack.pOrbitOK_sound
+lean: Cayley.pDomOK_sound, Cayley.pChartOK_sound, Cayley.pOrbitOK_sound
 statement: formalized
 proof: formalized
 ---
@@ -23,8 +23,8 @@ The disk and wedge tests are monotonicity arguments on the box. The chart and or
 
 ## Lean
 
-Formalized as [`Cayley.Pack.pDomOK_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.pDomOK_sound), [`Cayley.Pack.pChartOK_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.pChartOK_sound), [`Cayley.Pack.pOrbitOK_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.pOrbitOK_sound).
+Formalized as [`Cayley.pDomOK_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.pDomOK_sound), [`Cayley.pChartOK_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.pChartOK_sound), [`Cayley.pOrbitOK_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.pOrbitOK_sound).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 228](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/certificates.tex#L228)
+- [Noperthedron blueprint: chapters/certificates.tex, line 279](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L279)

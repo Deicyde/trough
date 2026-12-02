@@ -2,43 +2,20 @@
 
 In this section, we give the basic definitions of a public-coin interactive oracle reduction (henceforth called an oracle reduction or IOR). We will define its building blocks, and various security properties.
 
-## Format
+## Probability and Oracle Computations
 
-An **(interactive) oracle reduction (IOR)** is an interactive protocol between two parties, a *prover* $\mathcal{P}$ and a *verifier* $\mathcal{V}$. In ArkLib, IORs are defined in the following setting:
+We write $\mathsf{U}(A)$ for the uniform distribution on a nonempty finite set $A$, and $\Delta$ for event-supremum statistical distance, including for subprobability distributions. A probabilistic algorithm uses its own private coins. An oracle superscript specifies which oracles it may query.
 
-1. We work in an ambient dependent type theory (in our case, Lean).
+### Oracle Queries and Traces
 
-2. The protocol flow is fixed and defined by a given *type signature*, which describes in each round which party sends a message to the other, and the type of that message.
+Query and answer types. A query type $Q$ and answer types $A(q)$ specify the type of a function $f\in\prod_{q\in Q}A(q)$. An algorithm with query access to $f$ receives $f(q)$ when it submits $q$. In Lean, `OracleSpec` specifies only these types; it does not specify a probability distribution. In general, a random function may be sampled from independently chosen distributions $\mu_q$ on the answer types. The Lean random-oracle handler below uses uniform sampling.
 
-3. The prover and verifier has access to some inputs (called the *(oracle) context*) at the beginning of the protocol. These inputs are classified as follows:
+The query and answer types and their probability laws are fixed before an oracle experiment begins. In particular, an oracle's output size is part of its answer type. For parameterized NARG security, these data may depend on a public security parameter $\lambda\in\mathbb N$ and instance-size bound $n\in\mathbb N$; the experiment samples from $\mathcal{D}(\lambda,n)$. A concrete construction may fix these data and write simply $\mathcal{D}$. The oracle distribution never depends on the adversary's query budget.
 
-    - *Public inputs* (or *statement*) $\mathbb{x}$: available to both parties;
-    - *Private inputs* (or *witness*) $\mathbb{w}$: available only to the prover;
-    - *Oracle inputs* (or *oracle statement*) $\mathbb{ox}$: the underlying data is available to the prover, but it's only exposed as an oracle to the verifier. See [Oracle Interface](part-01/def-oracle-interface.md) for more information.
-    - *Shared oracle* $\mathcal{O}$: the oracle is available to both parties via an interface; in most cases, it is either empty, a probabilistic sampling oracle, a random oracle, or a group oracle (for the Algebraic Group Model). See [The VCVio Library](../../supporting-theories/the-vcvio-library/README.md) for more information on oracle computations.
+## [Lazy sampling table to Oracle Reduction Execution](part-01/README.md)
 
-4. The messages sent from the prover may either: 1) be seen directly by the verifier, or 2) only available to a verifier through an *oracle interface* (which specifies the type for the query and response, and the oracle's behavior given the underlying message).
-
-    Currently, in the oracle reduction setting, we *only* allow messages sent to be available through oracle interfaces. In the (non-oracle) reduction setting, all messages are available directly. Future extensions may allow for mixed visibility for prover's messages.
-
-5. $\mathcal{V}$ is assumed to be *public-coin*, meaning that its challenges are chosen uniformly at random from the finite type corresponding to that round, and it uses no randomness otherwise, except from those coming from the shared oracle.
-
-6. At the end of the protocol, the prover and verifier outputs a new (oracle) context, which consists of:
-
-    - The verifier takes in the input statement and the challenges, performs an *oracle* computation on the input oracle statements and the oracle messages, and outputs a new output statement.
-
-        The verifier also outputs the new oracle statements, in one of two representations. Either each output oracle is an embedded copy of an input oracle statement or an oracle message, or the output family is *virtual*: each query to it is answered by queries to the input oracle statements and oracle messages, and this answer is certified against an explicit map that materializes the output data. The virtual form covers derived outputs such as a linear combination of input polynomials.
-
-    - The prover takes in some final private state (maintained during protocol execution), and outputs a new output statement, new output oracle statement, and new output witness.
-
-**Remark (Literature Comparison).** In the literature, our definition corresponds to the notion of *functional* IORs. Historically, (vector) IOPs were the first notion to be introduced by (Ben-Sasson et al. 2016); these are IORs where the output statement is true/false, all oracle statements and messages are vectors over some alphabet $\Sigma$, and the oracle interfaces are for querying specific positions in the vector. More recent works have considered other oracle interfaces, e.g., polynomial oracles (Chiesa et al. 2020, Bünz et al. 2020), generalized proofs to reductions (Kothapalli and Parno 2023, Bünz et al. 2025, Bünz et al. 2024, Baweja et al. 2025), and considered general oracle interfaces (Arnon et al. 2025). Most of the IOP theory has been distilled in the textbook ([Chiesa and Yogev 2024](https://github.com/hash-based-snargs-book)).
-
-We have not seen any work that considers our most general setting, of IORs with arbitrary oracle interfaces.
-
-We now go into more details on these objects, and how they are represented in Lean. Our description will aim to be as close as possible to the Lean code, and hence may differ somewhat from “mainstream” mathematical & cryptographic notation.
-
-## [Oracle Interface to Straightline Extractor](part-01/README.md)
-
+- [Lazy sampling table](part-01/def-lazy-sampling-table.md)
+- [Oracle computation with trace](part-01/def-oracle-run.md)
 - [Oracle Interface](part-01/def-oracle-interface.md)
 - [Protocol Specification](part-01/def-protocol-spec.md)
 - [Protocol Specification Components](part-01/def-protocol-spec-components.md)
@@ -50,18 +27,19 @@ We now go into more details on these objects, and how they are represented in Le
 - [Oracle Verifier to Verifier Conversion](part-01/def-oracle-verifier-to-verifier.md)
 - [Interactive Reduction](part-01/def-reduction.md)
 - [Interactive Oracle Reduction](part-01/def-oracle-reduction.md)
+- [Public-coin IP structure (Chiesa and Yogev 2024, Definition 13.1.3)](part-01/def-public-coin-ip-structure.md)
 - [Prover Execution to Round](part-01/def-prover-run-to-round.md)
 - [Complete Prover Execution](part-01/def-prover-run.md)
 - [Verifier Execution](part-01/def-verifier-run.md)
 - [Oracle Verifier Execution](part-01/def-oracle-verifier-run.md)
 - [Interactive Reduction Execution](part-01/def-reduction-run.md)
 - [Oracle Reduction Execution](part-01/def-oracle-reduction-run.md)
-- [Completeness](part-01/def-completeness.md)
-- [Perfect Completeness](part-01/def-perfect-completeness.md)
-- [Straightline Extractor](part-01/def-straightline-extractor.md)
 
-## [Monotone Straightline Extractor to RBR Knowledge Soundness Implies…](part-02/README.md)
+## [Completeness to RBR Soundness Implies Soundness](part-02/README.md)
 
+- [Completeness](part-02/def-completeness.md)
+- [Perfect Completeness](part-02/def-perfect-completeness.md)
+- [Straightline Extractor](part-02/def-straightline-extractor.md)
 - [Monotone Straightline Extractor](part-02/def-monotone-straightline-extractor.md)
 - [Round-by-Round Extractor](part-02/def-rbr-extractor.md)
 - [Rewinding Extractor](part-02/def-rewinding-extractor.md)
@@ -79,13 +57,16 @@ We now go into more details on these objects, and how they are represented in Le
 - [Coordinate-Wise Special Soundness Generalizes Special Soundness](part-02/thm-cwss-of-special-sound-iff.md)
 - [Guarded Verifier](part-02/def-guarded-verifier.md)
 - [RBR Soundness Implies Soundness](part-02/thm-rbr-soundness-implies-soundness.md)
-- [RBR Knowledge Soundness Implies RBR Soundness](part-02/thm-rbr-knowledge-soundness-implies-rbr-soundnes.md)
-- [RBR Soundness and RBR Knowledge Soundness Coincide](part-02/thm-rbr-soundness-iff-rbr-knowledge-soundness.md)
-- [RBR Knowledge Soundness Implies Knowledge Soundness](part-02/thm-rbr-knowledge-soundness-implies-knowledge-so.md)
 
-## [Simulator to State-Restoration Knowledge…](part-03/README.md)
+## [RBR Knowledge Soundness Implies… to State-restoration prover…](part-03/README.md)
 
+- [RBR Knowledge Soundness Implies RBR Soundness](part-03/thm-rbr-knowledge-soundness-implies-rbr-soundnes.md)
+- [RBR Soundness and RBR Knowledge Soundness Coincide](part-03/thm-rbr-soundness-iff-rbr-knowledge-soundness.md)
+- [RBR Knowledge Soundness Implies Knowledge Soundness](part-03/thm-rbr-knowledge-soundness-implies-knowledge-so.md)
 - [Simulator](part-03/def-simulator.md)
+- [Honest-verifier view (public-coin case) (Chiesa and Orrù 2025, Definition 7.2) (Chiesa and Yogev 2024, Definition 13.1.6)](part-03/def-ip-verifier-view.md)
+- [Honest-verifier zero knowledge (public-coin case) (Chiesa and Orrù 2025, Definition 7.3) (Chiesa and Yogev 2024, Definition 13.1.7)](part-03/def-hvzk.md)
+- [Adaptive NARG zero knowledge (Chiesa and Orrù 2025, Definition 7.4) (Chiesa and Yogev 2024, Definition 7.1.8)](part-03/def-adaptive-zk.md)
 - [Oracle Reduction Completeness](part-03/def-oracle-reduction-completeness.md)
 - [Oracle Verifier Soundness](part-03/def-oracle-verifier-soundness.md)
 - [Oracle Verifier Knowledge Soundness](part-03/def-oracle-verifier-knowledge-soundness.md)
@@ -95,3 +76,13 @@ We now go into more details on these objects, and how they are represented in Le
 - [Round-by-Round Knowledge Certificate in the Interaction Layer](part-03/def-interaction-knowledge-certificate.md)
 - [State-Restoration Knowledge Soundness](part-03/thm-sr-knowledge-soundness.md)
 - [State-Restoration Knowledge Soundness with Per-Round Errors](part-03/thm-sr-knowledge-soundness-nonuniform.md)
+- [Counted prover queries](part-03/def-counted-queries.md)
+- [Adaptive NARG soundness (Chiesa and Orrù 2025, Definition 3.5) (Chiesa and Yogev 2024, Definition 7.1.4)](part-03/def-narg-adaptive-soundness.md)
+- [Adaptive NARG knowledge soundness (Chiesa and Yogev 2024, Definition 7.1.5), adapted from (Chiesa and Orrù 2025, Definition 3.6)](part-03/def-adaptive-narg-knowledge-soundness.md)
+- [State-restoration prover (Chiesa and Yogev 2024, Definition 13.2.1)](part-03/def-sr-prover.md)
+
+## [IP state-restoration game… to State-restoration knowledge…](part-04/README.md)
+
+- [IP state-restoration game (Chiesa and Orrù 2025, Definition 3.12) (Chiesa and Yogev 2024, Definition 13.2.1)](part-04/def-ip-state-restoration-game.md)
+- [State-restoration soundness (Chiesa and Orrù 2025, Definition 3.13) (Chiesa and Yogev 2024, Definition 13.2.2)](part-04/def-ip-state-restoration-soundness.md)
+- [State-restoration knowledge soundness (Chiesa and Yogev 2024, Definition 13.2.3), adapted from (Chiesa and Orrù 2025, Definition 3.14)](part-04/def-sr-knowledge-soundness.md)

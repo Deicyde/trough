@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Interaction.Oracle.Security.StateRestoration.stateRestoration_oracle_knowledge_soundness_nonuniform, Interaction.Oracle.Security.MeasuredKnowledgeCertificate.stateRestoration_oracle_knowledge_soundness_nonuniform
+lean: Interactive.StateRestoration.stateRestoration_oracle_knowledge_soundness_nonuniform, Interactive.MeasuredKnowledgeStateFunction.stateRestoration_oracle_knowledge_soundness_nonuniform
 statement: formalized
 proof: formalized
 ---
@@ -26,8 +26,8 @@ Charge each queried key the error of its round. The adversary's at most $Q$ quer
 
 ## Lean
 
-Formalized as [`Interaction.Oracle.Security.StateRestoration.stateRestoration_oracle_knowledge_soundness_nonuniform`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interaction.Oracle.Security.StateRestoration.stateRestoration_oracle_knowledge_soundness_nonuniform), [`Interaction.Oracle.Security.MeasuredKnowledgeCertificate.stateRestoration_oracle_knowledge_soundness_nonuniform`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interaction.Oracle.Security.MeasuredKnowledgeCertificate.stateRestoration_oracle_knowledge_soundness_nonuniform).
+Formalized as [`Interactive.StateRestoration.stateRestoration_oracle_knowledge_soundness_nonuniform`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interactive.StateRestoration.stateRestoration_oracle_knowledge_soundness_nonuniform), [`Interactive.MeasuredKnowledgeStateFunction.stateRestoration_oracle_knowledge_soundness_nonuniform`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interactive.MeasuredKnowledgeStateFunction.stateRestoration_oracle_knowledge_soundness_nonuniform).
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 995](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L995)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 1101](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L1101)

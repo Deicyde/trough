@@ -49,4 +49,4 @@ Formalized as [`Rep.iso_ind₁`](https://kbuzzard.github.io/ClassFieldTheory/doc
 
 ## Sources
 
-- [Class field theory blueprint: _3_local.tex, line 108](https://github.com/kbuzzard/ClassFieldTheory/blob/1e7f5dbe38358bd37a0643bb0db2dd3a436e6cb7/blueprint/src/_3_local.tex#L108)
+- [Class field theory blueprint: _3_local.tex, line 108](https://github.com/kbuzzard/ClassFieldTheory/blob/f11a56b6c915addc6bab9f831cfca67c286e017e/blueprint/src/_3_local.tex#L108)

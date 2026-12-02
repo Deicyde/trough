@@ -7,7 +7,7 @@ statement: formalized
 
 # Round-by-Round Knowledge Soundness of a Guarded Chain
 
-If every verifier of a finite chain is guarded and round-by-round knowledge sound for every fixed transcript prefix between consecutive relations, so is the chain. Each combined challenge keeps the error of the component challenge it corresponds to. The proof iterates Theorem [Round-by-Round Knowledge Soundness under a Guarded First Verifier](thm-rbr-knowledge-soundness-append-guarded.md).
+If every verifier of a finite chain is guarded and round-by-round knowledge sound for every fixed transcript prefix between consecutive relations, so is the chain. Each combined challenge keeps the error of the component challenge it corresponds to. The proof iterates [Round-by-Round Knowledge Soundness under a Guarded First Verifier](thm-rbr-knowledge-soundness-append-guarded.md).
 
 ## Depends on
 
@@ -22,4 +22,4 @@ Stated as [`Verifier.seqCompose_rbrKnowledgeSoundness_of_guarded`](https://verif
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/composition.tex, line 243](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/composition.tex#L243)
+- [ArkLib blueprint: oracle_reductions/composition.tex, line 243](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/composition.tex#L243)

@@ -29,4 +29,4 @@ Formalized as [`MeasureTheory.addEquivAddHaarChar_smul_integral_map`](https://Im
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/HaarCharacterProject.tex, line 123](https://github.com/ImperialCollegeLondon/FLT/blob/019805815d7da565ed1e9f427b6fbd0cbc9d00d3/blueprint/src/chapter/HaarCharacterProject.tex#L123)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/HaarCharacterProject.tex, line 123](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/HaarCharacterProject.tex#L123)

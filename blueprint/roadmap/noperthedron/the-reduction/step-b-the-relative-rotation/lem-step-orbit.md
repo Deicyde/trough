@@ -26,4 +26,4 @@ Formalized as [`Cayley.step_orbit`](https://jcreedcmu.github.io/Noperthedron/doc
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/reduction.tex, line 172](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/reduction.tex#L172)
+- [Noperthedron blueprint: chapters/reduction.tex, line 172](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/reduction.tex#L172)

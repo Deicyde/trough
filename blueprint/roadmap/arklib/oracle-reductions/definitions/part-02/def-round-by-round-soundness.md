@@ -7,17 +7,17 @@ statement: formalized
 
 # Round-by-Round Soundness
 
-A protocol with verifier $\mathcal{V}$ satisfies **round-by-round soundness** with respect to input language $L_{\text{in}}$, output language $L_{\text{out}}$, and error function $\epsilon: \text{ChallengeIdx} \to \mathbb{R}_{\geq 0}$ if:
+A protocol with verifier $\mathcal{V}$ satisfies **round-by-round soundness** with respect to input language $\mathcal{L}_{\mathrm{in}}$, output language $\mathcal{L}_{\mathrm{out}}$, and error function $\epsilon: \text{ChallengeIdx} \to \mathbb{R}_{\geq 0}$ if:
 
 - there exists a state function for the verifier and the input/output languages, such that
-- for all initial statements $x_{\text{in}} \notin L_{\text{in}}$,
+- for all initial statements $\mathbb{x}_{\text{in}} \notin \mathcal{L}_{\mathrm{in}}$,
 - for all challenge rounds $i$,
-- for all transcript prefixes $\tau$ up to round $i$,
+- for all transcript prefixes $T$ up to round $i$,
 
 the probability, over the next challenge $c$ chosen uniformly at random, that:
 
-- the state function is false at $\tau$, and
-- the state function is true at $\tau$ extended by $c$
+- the state function is false at $T$, and
+- the state function is true at $T$ extended by $c$
 
 is at most $\epsilon(i)$. This is the formulation of ([Canetti et al. 2019](https://doi.org/10.1145/3313276.3316380)) and ([Arnon et al. 2026](https://proximityprize.org/)).
 
@@ -32,4 +32,4 @@ Formalized as [`Verifier.rbrSoundness`](https://verified-zkevm.github.io/ArkLib/
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 671](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L671)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 776](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L776)

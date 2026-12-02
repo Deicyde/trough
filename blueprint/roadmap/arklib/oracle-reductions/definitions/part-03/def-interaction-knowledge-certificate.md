@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: Interaction.Oracle.Security.RoundExtractor, Interaction.Oracle.Security.RoundExtractor.IsProverPreserving, Interaction.Oracle.Security.RoundExtractor.IsLocallyBounded, Interaction.Oracle.Security.KnowledgeCertificate, Interaction.Oracle.Security.MeasuredKnowledgeCertificate
+lean: Interactive.KnowledgeStateFunction, Interactive.KnowledgeStateFunction.LocallyBounded, Interactive.rbrKnowledgeSoundness, Interactive.MeasuredKnowledgeStateFunction
 statement: formalized
 ---
 
@@ -15,8 +15,8 @@ For an input $z$, an **interaction-layer round-by-round extractor** assigns to e
 
 ## Lean
 
-Formalized as [`Interaction.Oracle.Security.RoundExtractor`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interaction.Oracle.Security.RoundExtractor), [`Interaction.Oracle.Security.RoundExtractor.IsProverPreserving`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interaction.Oracle.Security.RoundExtractor.IsProverPreserving), [`Interaction.Oracle.Security.RoundExtractor.IsLocallyBounded`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interaction.Oracle.Security.RoundExtractor.IsLocallyBounded), [`Interaction.Oracle.Security.KnowledgeCertificate`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interaction.Oracle.Security.KnowledgeCertificate), [`Interaction.Oracle.Security.MeasuredKnowledgeCertificate`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interaction.Oracle.Security.MeasuredKnowledgeCertificate).
+Formalized as [`Interactive.KnowledgeStateFunction`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interactive.KnowledgeStateFunction), [`Interactive.KnowledgeStateFunction.LocallyBounded`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interactive.KnowledgeStateFunction.LocallyBounded), [`Interactive.rbrKnowledgeSoundness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interactive.rbrKnowledgeSoundness), [`Interactive.MeasuredKnowledgeStateFunction`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Interactive.MeasuredKnowledgeStateFunction).
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 939](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L939)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 1046](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L1046)

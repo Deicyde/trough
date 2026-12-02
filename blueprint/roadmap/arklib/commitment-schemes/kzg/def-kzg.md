@@ -1,16 +1,16 @@
 ---
 declaration: definition
 origin: cited
-lean: KZG.CommitmentScheme.kzg, KZG.commit, KZG.generateOpening, KZG.verifyOpening
+lean: KZG.committerKey, KZG.verifierKey, KZG.keygen, KZG.commit, KZG.generateOpening, KZG.verifyOpening
 statement: formalized
 ---
 
 # KZG commitment scheme
 
-- **Key generation.** Sample a uniform nonzero $\tau\in\mathbb{Z}_p$. Both keys are the reference string $\bigl((g_1^{\tau^i})_{i\leq n},(g_2,g_2^{\tau})\bigr)$.
-- **Commitment.** $C=\prod_{i\leq n}(g_1^{\tau^i})^{a_i}=g_1^{f(\tau)}$.
-- **Opening.** To open at $z$ with value $v$, the prover sends one element $\pi\in G_1$, the commitment to the quotient $(f(X)-f(z))/(X-z)$.
-- **Verification.** Accept when $e(C\cdot g_1^{-v},g_2)=e(\pi,g_2^{\tau}\cdot g_2^{-z})$.
+- **Key generation.** Sample a uniform nonzero $\tau\in\mathbb{F}$. The committer key is $(\tau^i\cdot g_1)_{i\leq n}$ and the verifier key is $(g_2,\tau\cdot g_2)$.
+- **Commitment.** $C=\sum_{i\leq n}a_i\cdot(\tau^i\cdot g_1)=f(\tau)\cdot g_1$.
+- **Opening.** To open at $q$ with value $r$, the prover sends one element $\pi\in G_1$, the commitment to the quotient $(f(X)-f(q))/(X-q)$.
+- **Verification.** Accept when $e(C-r\cdot g_1,g_2)=e(\pi,\tau\cdot g_2-q\cdot g_2)$.
 
 ## Depends on
 
@@ -18,8 +18,8 @@ Its statement uses no other node of the blueprint.
 
 ## Lean
 
-Formalized as [`KZG.CommitmentScheme.kzg`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.CommitmentScheme.kzg), [`KZG.commit`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.commit), [`KZG.generateOpening`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.generateOpening), [`KZG.verifyOpening`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.verifyOpening).
+Formalized as [`KZG.committerKey`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.committerKey), [`KZG.verifierKey`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.verifierKey), [`KZG.keygen`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.keygen), [`KZG.commit`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.commit), [`KZG.generateOpening`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.generateOpening), [`KZG.verifyOpening`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.verifyOpening).
 
 ## Sources
 
-- [ArkLib blueprint: commitments/kzg.tex, line 14](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/commitments/kzg.tex#L14)
+- [ArkLib blueprint: commitments/kzg.tex, line 30](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/commitments/kzg.tex#L30)

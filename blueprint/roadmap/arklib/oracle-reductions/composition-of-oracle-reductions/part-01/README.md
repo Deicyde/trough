@@ -27,7 +27,7 @@ For composing an arbitrary number of reductions, we provide a general compositio
 
 Completeness composition requires control of the prover execution order and of the shared oracle state. Fix one stateful oracle implementation on a state space $\Sigma$ and an initial state distribution $\mu$. The second component receives the state left by the first component. A guarantee for the second component initialized separately from $\mu$ does not cover this state.
 
-The composition theorems below are proved under their stated hypotheses. Soundness and knowledge soundness require guarded verifiers (Definition [Guarded Verifier](../../definitions/part-02/def-guarded-verifier.md)): the first verifier for binary composition, and every verifier for finite chains. Bounds for later components must hold from every deterministic shared oracle state, and knowledge soundness composes extractors that are pure functions of the input statement, the output witness and the transcript.
+The composition theorems below are proved under their stated hypotheses. Soundness and knowledge soundness require guarded verifiers ([Guarded Verifier](../../definitions/part-02/def-guarded-verifier.md)): the first verifier for binary composition, and every verifier for finite chains. Bounds for later components must hold from every deterministic shared oracle state, and knowledge soundness composes extractors that are pure functions of the input statement, the output witness and the transcript.
 
 - [Completeness Preservation under Append](thm-completeness-append.md)
 - [Perfect Completeness Preservation under Append](thm-perfect-completeness-append.md)

@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Cayley.cTab_err, Cayley.vtxZ, Cayley.vertex_approx, Cayley.Pack.vt_eq, Cayley.Pack.vR_err
+lean: Cayley.cTab_err, Cayley.vtxZ, Cayley.vertex_approx, Cayley.vt_eq, Cayley.vR_err
 statement: formalized
 proof: formalized
 ---
@@ -21,8 +21,8 @@ The points $C_1, C_2, C_3$ are rational and are rounded to integers $\hat C_i$ o
 
 ## Lean
 
-Formalized as [`Cayley.cTab_err`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.cTab_err), [`Cayley.vtxZ`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.vtxZ), [`Cayley.vertex_approx`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.vertex_approx), [`Cayley.Pack.vt_eq`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.vt_eq), [`Cayley.Pack.vR_err`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.vR_err).
+Formalized as [`Cayley.cTab_err`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.cTab_err), [`Cayley.vtxZ`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.vtxZ), [`Cayley.vertex_approx`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.vertex_approx), [`Cayley.vt_eq`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.vt_eq), [`Cayley.vR_err`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.vR_err).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/data.tex, line 52](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/data.tex#L52)
+- [Noperthedron blueprint: chapters/data.tex, line 52](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/data.tex#L52)

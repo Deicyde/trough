@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: AlgebraicGeometry.Scheme.isDiagonalisable_iff_span_isGroupLikeElem_eq_top
+lean: AlgebraicGeometry.Scheme.isDiagonalizable_iff_span_isGroupLikeElem_eq_top
 statement: formalized
 ---
 
@@ -24,8 +24,8 @@ See Theorem 12.8 in (Milne 2017).
 
 ## Lean
 
-Stated as [`AlgebraicGeometry.Scheme.isDiagonalisable_iff_span_isGroupLikeElem_eq_top`](https://yaeldillies.github.io/toric/docs/find/#doc/AlgebraicGeometry.Scheme.isDiagonalisable_iff_span_isGroupLikeElem_eq_top); the blueprint marks no proof of it as formalized.
+Stated as [`AlgebraicGeometry.Scheme.isDiagonalizable_iff_span_isGroupLikeElem_eq_top`](https://yaeldillies.github.io/toric/docs/find/#doc/AlgebraicGeometry.Scheme.isDiagonalizable_iff_span_isGroupLikeElem_eq_top); the blueprint marks no proof of it as formalized.
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/4-2-diag.tex, line 43](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/4-2-diag.tex#L43)
+- [Toric varieties blueprint: chapters/4-2-diag.tex, line 43](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/4-2-diag.tex#L43)

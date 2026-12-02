@@ -36,4 +36,4 @@ Formalized as [`rho_PFR_conjecture`](https://teorth.github.io/pfr/docs/find/#doc
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 341](https://github.com/teorth/pfr/blob/1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4/blueprint/src/chapter/further_improvement.tex#L341)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 341](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/further_improvement.tex#L341)

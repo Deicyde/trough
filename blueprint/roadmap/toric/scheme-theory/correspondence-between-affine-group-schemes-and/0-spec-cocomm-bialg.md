@@ -24,4 +24,4 @@ Formalized as [`AlgebraicGeometry.isCommMonObj_spec_asOver_spec`](https://yaeldi
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/4-1-affine-group-schemes.tex, line 84](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/4-1-affine-group-schemes.tex#L84)
+- [Toric varieties blueprint: chapters/4-1-affine-group-schemes.tex, line 84](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/4-1-affine-group-schemes.tex#L84)

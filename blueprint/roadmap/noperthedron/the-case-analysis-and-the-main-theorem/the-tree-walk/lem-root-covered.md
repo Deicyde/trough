@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Cayley.Pack.root_covered, Cayley.K.holes
+lean: Cayley.root_covered, Cayley.Checker.holes
 statement: formalized
 proof: formalized
 ---
@@ -20,8 +20,8 @@ A bad point of the root box lies in a hole, by the same induction as Theorem [wa
 
 ## Lean
 
-Formalized as [`Cayley.Pack.root_covered`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.root_covered), [`Cayley.K.holes`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.holes).
+Formalized as [`Cayley.root_covered`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.root_covered), [`Cayley.Checker.holes`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.holes).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/main.tex, line 81](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/main.tex#L81)
+- [Noperthedron blueprint: chapters/main.tex, line 82](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/main.tex#L82)

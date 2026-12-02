@@ -12,7 +12,7 @@ Completeness of an oracle reduction is the same as for non-oracle reductions, bu
 ## Depends on
 
 - [Interactive Oracle Reduction](../part-01/def-oracle-reduction.md)
-- [Completeness](../part-01/def-completeness.md)
+- [Completeness](../part-02/def-completeness.md)
 - [Oracle Verifier to Verifier Conversion](../part-01/def-oracle-verifier-to-verifier.md)
 
 ## Lean
@@ -21,4 +21,4 @@ Formalized as [`OracleReduction.completeness`](https://verified-zkevm.github.io/
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 862](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L862)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 969](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L969)

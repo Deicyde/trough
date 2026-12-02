@@ -7,19 +7,19 @@ statement: formalized
 
 # Round-by-Round Knowledge Soundness
 
-A protocol with verifier $\mathcal{V}$ satisfies **round-by-round knowledge soundness** with respect to input relation $R_{\text{in}}$, output relation $R_{\text{out}}$, and error function $\epsilon: \text{ChallengeIdx} \to \mathbb{R}_{\geq 0}$ if:
+A protocol with verifier $\mathcal{V}$ satisfies **round-by-round knowledge soundness** with respect to input relation $\mathcal{R}_{\mathrm{in}}$, output relation $\mathcal{R}_{\mathrm{out}}$, and error function $\epsilon: \text{ChallengeIdx} \to \mathbb{R}_{\geq 0}$ if:
 
 - there exist a family of intermediate witness types, a round-by-round extractor, and a knowledge state function for the verifier and the input/output relations, such that
 - for all initial statements,
 - for all challenge rounds $i$,
-- for all transcript prefixes $\tau$ up to round $i$,
+- for all transcript prefixes $T$ up to round $i$,
 
-the probability, over the next challenge $c$ chosen uniformly at random, that some intermediate witness $w$ satisfies:
+the probability, over the next challenge $c$ chosen uniformly at random, that some intermediate witness $\mathbb{w}$ satisfies:
 
-- the knowledge state function is true for $w$ at $\tau$ extended by $c$, and
-- it is false at $\tau$ for the witness extracted back from $w$
+- the knowledge state function is true for $\mathbb{w}$ at $T$ extended by $c$, and
+- it is false at $T$ for the witness extracted back from $\mathbb{w}$
 
-is at most $\epsilon(i)$. As for round-by-round soundness, the bound holds at every fixed transcript prefix. As in [Extraction cost](../README.md), the extractor is unconstrained.
+is at most $\epsilon(i)$. As for round-by-round soundness, the bound holds at every fixed transcript prefix. As in rem:extraction_cost, the extractor is unconstrained.
 
 ## Depends on
 
@@ -33,4 +33,4 @@ Formalized as [`Verifier.rbrKnowledgeSoundness`](https://verified-zkevm.github.i
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 692](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L692)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 797](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L797)

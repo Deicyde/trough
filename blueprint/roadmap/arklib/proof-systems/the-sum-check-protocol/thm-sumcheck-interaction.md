@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Sumcheck.Interaction.Native.execute_perfectCompleteness, Sumcheck.Interaction.Native.execute_soundness
+lean: Sumcheck.intervalVerifier_perfectCompleteness, Sumcheck.intervalVerifier_soundness
 statement: formalized
 ---
 
@@ -15,8 +15,8 @@ Its statement uses no other node of the blueprint.
 
 ## Lean
 
-Stated as [`Sumcheck.Interaction.Native.execute_perfectCompleteness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Sumcheck.Interaction.Native.execute_perfectCompleteness), [`Sumcheck.Interaction.Native.execute_soundness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Sumcheck.Interaction.Native.execute_soundness); the blueprint marks no proof of it as formalized.
+Stated as [`Sumcheck.intervalVerifier_perfectCompleteness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Sumcheck.intervalVerifier_perfectCompleteness), [`Sumcheck.intervalVerifier_soundness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Sumcheck.intervalVerifier_soundness); the blueprint marks no proof of it as formalized.
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/sumcheck.tex, line 273](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/proof_systems/sumcheck.tex#L273)
+- [ArkLib blueprint: proof_systems/sumcheck.tex, line 273](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/sumcheck.tex#L273)

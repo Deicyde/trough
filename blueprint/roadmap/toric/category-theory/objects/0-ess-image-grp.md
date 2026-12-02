@@ -28,4 +28,4 @@ Formalized as [`CategoryTheory.Functor.essImage_mapGrp`](https://yaeldillies.git
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/1-2-obj.tex, line 45](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/1-2-obj.tex#L45)
+- [Toric varieties blueprint: chapters/1-2-obj.tex, line 45](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/1-2-obj.tex#L45)

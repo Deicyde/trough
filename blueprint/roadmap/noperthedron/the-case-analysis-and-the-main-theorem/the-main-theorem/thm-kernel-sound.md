@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Cayley.Pack.RootOK, Cayley.Pack.kernel_sound
+lean: Cayley.RootOK, Cayley.kernel_sound
 statement: formalized
 proof: formalized
 ---
@@ -22,8 +22,8 @@ If $\operatorname{\mathbf{P}}$ were Rupert, Theorem [Reduction](../../the-reduct
 
 ## Lean
 
-Formalized as [`Cayley.Pack.RootOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.RootOK), [`Cayley.Pack.kernel_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.kernel_sound).
+Formalized as [`Cayley.RootOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.RootOK), [`Cayley.kernel_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.kernel_sound).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/main.tex, line 98](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/main.tex#L98)
+- [Noperthedron blueprint: chapters/main.tex, line 99](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/main.tex#L99)

@@ -49,4 +49,4 @@ Formalized as [`E8Matrix`](https://thefundamentaltheor3m.github.io/Sphere-Packin
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 10](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/072d555d14b4265f3c996ad195925dc00f47f563/blueprint/src/subsections/E8-defs.tex#L10)
+- [Sphere packing in dimension 8 blueprint: subsections/E8-defs.tex, line 10](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/E8-defs.tex#L10)

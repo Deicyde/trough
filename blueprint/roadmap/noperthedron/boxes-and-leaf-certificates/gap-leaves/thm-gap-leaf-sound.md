@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Cayley.Pack.pGapOK_sound
+lean: Cayley.pGapOK_sound
 statement: formalized
 proof: formalized
 ---
@@ -29,8 +29,8 @@ Each test that succeeds gives the corresponding hypothesis of Theorem [Gap core]
 
 ## Lean
 
-Formalized as [`Cayley.Pack.pGapOK_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.pGapOK_sound).
+Formalized as [`Cayley.pGapOK_sound`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.pGapOK_sound).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 171](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/certificates.tex#L171)
+- [Noperthedron blueprint: chapters/certificates.tex, line 171](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L171)

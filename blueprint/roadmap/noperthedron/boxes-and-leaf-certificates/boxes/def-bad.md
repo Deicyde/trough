@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: Cayley.Bad, Cayley.PtOK, Cayley.Pack.Covered
+lean: Cayley.Bad, Cayley.PtOK, Cayley.Covered
 statement: formalized
 ---
 
@@ -16,8 +16,8 @@ A point $X$ of a box is *bad* if, with $r$ the Cayley vector of $X$ (Definition 
 
 ## Lean
 
-Formalized as [`Cayley.Bad`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Bad), [`Cayley.PtOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.PtOK), [`Cayley.Pack.Covered`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.Covered).
+Formalized as [`Cayley.Bad`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Bad), [`Cayley.PtOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.PtOK), [`Cayley.Covered`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Covered).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 21](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/certificates.tex#L21)
+- [Noperthedron blueprint: chapters/certificates.tex, line 21](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L21)

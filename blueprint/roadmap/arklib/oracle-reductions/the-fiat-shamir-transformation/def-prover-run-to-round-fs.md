@@ -19,4 +19,4 @@ Formalized as [`Prover.runToRoundFS`](https://verified-zkevm.github.io/ArkLib/do
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/fiat_shamir.tex, line 70](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/fiat_shamir.tex#L70)
+- [ArkLib blueprint: oracle_reductions/fiat_shamir.tex, line 71](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/fiat_shamir.tex#L71)

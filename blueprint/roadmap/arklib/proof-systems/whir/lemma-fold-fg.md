@@ -20,4 +20,4 @@ Stated as [`ProximityGap.iteratedFoldWord_eq_evalOnPoints_powAlgHom`](https://ve
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/whir.tex, line 245](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/proof_systems/whir.tex#L245)
+- [ArkLib blueprint: proof_systems/whir.tex, line 245](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/whir.tex#L245)

@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Cayley.Pack.quick_real, Cayley.Pack.quick_G1
+lean: Cayley.quick_real, Cayley.quick_G1
 statement: formalized
 proof: formalized
 ---
@@ -27,8 +27,8 @@ Linear arithmetic.
 
 ## Lean
 
-Formalized as [`Cayley.Pack.quick_real`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.quick_real), [`Cayley.Pack.quick_G1`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.quick_G1).
+Formalized as [`Cayley.quick_real`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.quick_real), [`Cayley.quick_G1`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.quick_G1).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 188](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/certificates.tex#L188)
+- [Noperthedron blueprint: chapters/certificates.tex, line 188](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L188)

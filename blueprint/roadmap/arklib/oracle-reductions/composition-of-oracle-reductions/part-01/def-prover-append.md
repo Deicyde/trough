@@ -19,7 +19,7 @@ The composed prover works by:
 - Using this intermediate context as input to $P_2$
 - Outputting the final context from $P_2$
 
-Equality with two separate prover runs requires an execution condition such as the one in Theorem [Completeness Preservation under Append](thm-completeness-append.md); output queries can otherwise cross an opening challenge.
+Equality with two separate prover runs requires an execution condition such as the one in [Completeness Preservation under Append](thm-completeness-append.md); output queries can otherwise cross an opening challenge.
 
 ## Depends on
 
@@ -32,4 +32,4 @@ Formalized as [`Prover.append`](https://verified-zkevm.github.io/ArkLib/docs/fin
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/composition.tex, line 34](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/composition.tex#L34)
+- [ArkLib blueprint: oracle_reductions/composition.tex, line 34](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/composition.tex#L34)

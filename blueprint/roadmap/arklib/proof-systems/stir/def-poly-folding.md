@@ -7,7 +7,7 @@ statement: formalized
 
 # poly_folding
 
-Given a polynomial $\hat{f}\in\mathbb{F}[X]$, a folding parameter $k\in\mathbb{N}$ with $k\ge1$ and $r\in\mathbb{F}$, we define a polynomial $\mathsf{PolyFold}(\hat{f},k,r)\in\mathbb{F}[X]$ as follows. Let $\hat{Q}[X,Y]$ be the bivariate polynomial derived from $\hat{f}$ using Fact [poly_folding](fact-poly-folding.md) with the non-constant polynomial $\hat{q}(X):=X^k$. Then $\mathsf{PolyFold}(\hat{f},k,r)(X):=\hat{Q}(X,r)$. Its degree is at most $\lfloor\mathsf{deg}(\hat{f})/k\rfloor$.
+Given a polynomial $\hat{f}\in\mathbb{F}[X]$, a folding parameter $k\in\mathbb{N}$ with $k\ge1$ and $r\in\mathbb{F}$, we define a polynomial $\mathsf{PolyFold}(\hat{f},k,r)\in\mathbb{F}[X]$ as follows. Let $\hat{Q}[X,Y]$ be the bivariate polynomial derived from $\hat{f}$ using [Lemma poly_folding](fact-poly-folding.md) with the non-constant polynomial $\hat{q}(X):=X^k$. Then $\mathsf{PolyFold}(\hat{f},k,r)(X):=\hat{Q}(X,r)$. Its degree is at most $\lfloor\mathsf{deg}(\hat{f})/k\rfloor$.
 
 ## Depends on
 
@@ -19,4 +19,4 @@ Formalized as [`Polynomial.FoldingPolynomial.polyFold`](https://verified-zkevm.g
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/stir.tex, line 153](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/proof_systems/stir.tex#L153)
+- [ArkLib blueprint: proof_systems/stir.tex, line 153](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/stir.tex#L153)

@@ -11,9 +11,9 @@ For a verifier with a guarded form, round-by-round knowledge soundness with erro
 
 ## Depends on
 
-- [Round-by-Round Knowledge Soundness](def-round-by-round-knowledge-soundness.md)
-- [Knowledge Soundness](def-knowledge-soundness.md)
-- [Guarded Verifier](def-guarded-verifier.md)
+- [Round-by-Round Knowledge Soundness](../part-02/def-round-by-round-knowledge-soundness.md)
+- [Knowledge Soundness](../part-02/def-knowledge-soundness.md)
+- [Guarded Verifier](../part-02/def-guarded-verifier.md)
 
 ## Lean
 
@@ -21,4 +21,4 @@ Stated as [`Verifier.GuardedForm.knowledgeSoundness_of_rbrKnowledgeSoundness`](h
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 825](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L825)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 930](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L930)

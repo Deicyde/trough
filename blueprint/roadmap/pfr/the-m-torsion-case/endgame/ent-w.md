@@ -22,7 +22,7 @@ Its statement uses no other node that has an article here.
 
 ## Proof
 
-Without loss of generality, we may take $X_1,\dots,X_m$ to be independent. Write $S = \sum_{i=1}^m X_i$. Note that for each $j \in \mathbb{Z}/m\mathbb{Z}$, the sum $Q_j$ from [Additional random variables](https://github.com/teorth/pfr/blob/1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4/blueprint/src/chapter/torsion.tex#L594) above has the same distribution as $S$. By [Kaimonovich–Vershik–Madiman inequality](../more-ruzsa-distance-estimates/klm-1.md) we have
+Without loss of generality, we may take $X_1,\dots,X_m$ to be independent. Write $S = \sum_{i=1}^m X_i$. Note that for each $j \in \mathbb{Z}/m\mathbb{Z}$, the sum $Q_j$ from [Additional random variables](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/torsion.tex#L594) above has the same distribution as $S$. By [Kaimonovich–Vershik–Madiman inequality](../more-ruzsa-distance-estimates/klm-1.md) we have
 
 $$
 \begin{aligned}
@@ -56,4 +56,4 @@ Formalized as [`entropy_of_W_le`](https://teorth.github.io/pfr/docs/find/#doc/en
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/torsion.tex, line 688](https://github.com/teorth/pfr/blob/1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4/blueprint/src/chapter/torsion.tex#L688)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/torsion.tex, line 688](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/torsion.tex#L688)

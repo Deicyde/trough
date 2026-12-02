@@ -22,4 +22,4 @@ Formalized as [`AddCancelCommMonoid`](https://yaeldillies.github.io/toric/docs/f
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/2-2-affine-monoids.tex, line 20](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/2-2-affine-monoids.tex#L20)
+- [Toric varieties blueprint: chapters/2-2-affine-monoids.tex, line 20](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/2-2-affine-monoids.tex#L20)

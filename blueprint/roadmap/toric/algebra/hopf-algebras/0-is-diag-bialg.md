@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: Bialgebra.IsDiagonalisable
+lean: Bialgebra.IsDiagonalizable
 statement: formalized
 ---
 
@@ -15,8 +15,8 @@ Its statement uses no other node of the blueprint.
 
 ## Lean
 
-Formalized as [`Bialgebra.IsDiagonalisable`](https://yaeldillies.github.io/toric/docs/find/#doc/Bialgebra.IsDiagonalisable).
+Formalized as [`Bialgebra.IsDiagonalizable`](https://yaeldillies.github.io/toric/docs/find/#doc/Bialgebra.IsDiagonalizable).
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/2-3-hopf-algebras.tex, line 455](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/2-3-hopf-algebras.tex#L455)
+- [Toric varieties blueprint: chapters/2-3-hopf-algebras.tex, line 455](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/2-3-hopf-algebras.tex#L455)

@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: Cayley.K.KBox, Cayley.K.KBox.pts, Cayley.kpt, Cayley.K.KBox.exists_kpt, Cayley.Pack.Inv
+lean: Cayley.Checker.Box, Cayley.Checker.Box.pts, Cayley.kpt, Cayley.Checker.Box.exists_kpt, Cayley.Inv
 statement: formalized
 ---
 
@@ -15,8 +15,8 @@ A *box* consists of a chart $j \in \{0, \dots, 4\}$, a face $f \in \{0, \dots, 5
 
 ## Lean
 
-Formalized as [`Cayley.K.KBox`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.KBox), [`Cayley.K.KBox.pts`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.KBox.pts), [`Cayley.kpt`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.kpt), [`Cayley.K.KBox.exists_kpt`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.KBox.exists_kpt), [`Cayley.Pack.Inv`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.Inv).
+Formalized as [`Cayley.Checker.Box`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.Box), [`Cayley.Checker.Box.pts`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.Box.pts), [`Cayley.kpt`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.kpt), [`Cayley.Checker.Box.exists_kpt`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.Box.exists_kpt), [`Cayley.Inv`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Inv).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 6](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/certificates.tex#L6)
+- [Noperthedron blueprint: chapters/certificates.tex, line 6](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L6)

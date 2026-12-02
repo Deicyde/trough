@@ -1,6 +1,6 @@
 # Proof of Theorem g
 
-Our proof of the Theorem [g](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/072d555d14b4265f3c996ad195925dc00f47f563/blueprint/src/subsections/cohn-elkies.tex#L53) relies on the following two inequalities for modular objects.
+Our proof of the Theorem [g](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/cohn-elkies.tex#L53) relies on the following two inequalities for modular objects.
 
 - [ineqA](prop-ineqa.md)
 - [ineqB](prop-ineqb.md)
@@ -10,17 +10,17 @@ Here we formalize the proof of the inequalities by Lee (7). First, we can rewrit
 - [FG-definition](def-fg-definition.md)
 - [F-G-phi-psi-identities](lemma-f-g-phi-psi-identities.md)
 
-Now, the first inequality [Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/072d555d14b4265f3c996ad195925dc00f47f563/blueprint/src/subsections/modform-ineq.tex#L50) follows from the positivity of each $F(it)$ and $G(it)$.
+Now, the first inequality [Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/modform-ineq.tex#L50) follows from the positivity of each $F(it)$ and $G(it)$.
 
 - [F-G-pos](lemma-f-g-pos.md)
 - [ineqAnew](cor-ineqanew.md)
 
-To prove the second inequality [Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/072d555d14b4265f3c996ad195925dc00f47f563/blueprint/src/subsections/modform-ineq.tex#L50), we need some identities satisfied by $F$ and $G$.
+To prove the second inequality [Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/modform-ineq.tex#L50), we need some identities satisfied by $F$ and $G$.
 
 - [FG-de](lemma-fg-de.md)
 - [MLDE-pos](cor-mlde-pos.md)
 
-The second inequality [Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/072d555d14b4265f3c996ad195925dc00f47f563/blueprint/src/subsections/modform-ineq.tex#L50) follows from the following two observations. Since $G(it) > 0$ for all $t > 0$, we can define the quotient
+The second inequality [Lemma ineqABnew-equiv](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/modform-ineq.tex#L50) follows from the following two observations. Since $G(it) > 0$ for all $t > 0$, we can define the quotient
 
 $$
 Q(t) := \frac{F(it)}{G(it)}\qquad\text{(13)}
@@ -33,7 +33,7 @@ as a function on $(0, \infty)$.
 - [Qdec](prop-qdec.md)
 - [ineqBnew](cor-ineqbnew.md)
 
-Finally, we are ready to prove Theorem [g](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/072d555d14b4265f3c996ad195925dc00f47f563/blueprint/src/subsections/cohn-elkies.tex#L53).
+Finally, we are ready to prove Theorem [g](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/cohn-elkies.tex#L53).
 
 - [g1](thm-g1.md)
 

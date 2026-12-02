@@ -11,7 +11,7 @@ If a reduction is complete with error $\epsilon$ and the context lens is complet
 
 ## Depends on
 
-- [Completeness](../../definitions/part-01/def-completeness.md)
+- [Completeness](../../definitions/part-02/def-completeness.md)
 - [Reduction Context Lifting](def-reduction-lift-context.md)
 - [Completeness-Preserving Context Lens](def-context-lens-is-complete.md)
 
@@ -21,4 +21,4 @@ Stated as [`Reduction.liftContext_completeness`](https://verified-zkevm.github.i
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/composition.tex, line 405](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/composition.tex#L405)
+- [ArkLib blueprint: oracle_reductions/composition.tex, line 405](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/composition.tex#L405)

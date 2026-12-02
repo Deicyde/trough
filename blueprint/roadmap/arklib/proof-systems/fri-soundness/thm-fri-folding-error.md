@@ -17,7 +17,7 @@ For every fixed word $f$, the probability of a bad uniform challenge is at most 
 
 ## Proof
 
-A bad challenge is an MCA failure for the coefficient words: if every coefficient word agreed on the same $T$, Lemma [fri-coefficient-lift](lem-fri-coefficient-lift.md) would lift the agreement. No union bound over subsets is needed. The generalized-Johnson specialization instantiates the existing powers-MCA bound from ([Bordage et al. 2025](https://eprint.iacr.org/2025/2051)), retaining all its field-size, slack, and radius assumptions.
+A bad challenge is an MCA failure for the coefficient words: if every coefficient word agreed on the same $T$, [Lemma fri-coefficient-lift](lem-fri-coefficient-lift.md) would lift the agreement. No union bound over subsets is needed. The generalized-Johnson specialization instantiates the existing powers-MCA bound from ([Bordage et al. 2025](https://eprint.iacr.org/2025/2051)), retaining all its field-size, slack, and radius assumptions.
 
 ## Lean
 
@@ -25,4 +25,4 @@ Formalized as [`Fri.foldingAgreementFailure_prob_le_powers`](https://verified-zk
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/fri.tex, line 40](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/proof_systems/fri.tex#L40)
+- [ArkLib blueprint: proof_systems/fri.tex, line 40](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/fri.tex#L40)

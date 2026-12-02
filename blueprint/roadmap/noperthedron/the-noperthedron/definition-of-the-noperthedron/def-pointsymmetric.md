@@ -19,4 +19,4 @@ Formalized as [`PointSym`](https://jcreedcmu.github.io/Noperthedron/docs/find/#d
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/noperthedron.tex, line 78](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/noperthedron.tex#L78)
+- [Noperthedron blueprint: chapters/noperthedron.tex, line 78](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/noperthedron.tex#L78)

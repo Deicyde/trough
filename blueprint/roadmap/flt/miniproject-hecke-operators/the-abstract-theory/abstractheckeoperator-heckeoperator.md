@@ -28,4 +28,4 @@ Formalized as [`AbstractHeckeOperator.heckeOperator`](https://ImperialCollegeLon
 
 ## Sources
 
-- [Fermat's Last Theorem (Imperial) blueprint: chapter/HeckeOperatorProject.tex, line 52](https://github.com/ImperialCollegeLondon/FLT/blob/019805815d7da565ed1e9f427b6fbd0cbc9d00d3/blueprint/src/chapter/HeckeOperatorProject.tex#L52)
+- [Fermat's Last Theorem (Imperial) blueprint: chapter/HeckeOperatorProject.tex, line 52](https://github.com/ImperialCollegeLondon/FLT/blob/9b206551518fab091d7c5170fece4e0f414646cc/blueprint/src/chapter/HeckeOperatorProject.tex#L52)

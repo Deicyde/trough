@@ -43,4 +43,4 @@ Formalized as [`LinearIndependent.tmul_of_isDomain`](https://yaeldillies.github.
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/2-1-tensor-product.tex, line 4](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/2-1-tensor-product.tex#L4)
+- [Toric varieties blueprint: chapters/2-1-tensor-product.tex, line 4](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/2-1-tensor-product.tex#L4)

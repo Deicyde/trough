@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: Cayley.K.pGapOK, Cayley.K.vtestG, Cayley.K.fullOK, Cayley.K.pairOK
+lean: Cayley.Checker.pGapOK, Cayley.Checker.pGapPt, Cayley.Checker.vtestG, Cayley.Checker.fullOK, Cayley.Checker.pairOK
 statement: formalized
 ---
 
@@ -20,8 +20,8 @@ A gap leaf names an inner vertex $S$ and a direction $(w_0, w_1) \ne 0$. It pass
 
 ## Lean
 
-Formalized as [`Cayley.K.pGapOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.pGapOK), [`Cayley.K.vtestG`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.vtestG), [`Cayley.K.fullOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.fullOK), [`Cayley.K.pairOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.pairOK).
+Formalized as [`Cayley.Checker.pGapOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.pGapOK), [`Cayley.Checker.pGapPt`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.pGapPt), [`Cayley.Checker.vtestG`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.vtestG), [`Cayley.Checker.fullOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.fullOK), [`Cayley.Checker.pairOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.pairOK).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 150](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/certificates.tex#L150)
+- [Noperthedron blueprint: chapters/certificates.tex, line 150](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L150)

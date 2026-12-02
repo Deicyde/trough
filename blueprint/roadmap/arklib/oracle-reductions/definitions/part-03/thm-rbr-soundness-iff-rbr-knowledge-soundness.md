@@ -11,8 +11,8 @@ If the input witness type is nonempty, round-by-round soundness of the induced l
 
 ## Depends on
 
-- [Round-by-Round Knowledge Soundness](def-round-by-round-knowledge-soundness.md)
-- [Round-by-Round Soundness](def-round-by-round-soundness.md)
+- [Round-by-Round Knowledge Soundness](../part-02/def-round-by-round-knowledge-soundness.md)
+- [Round-by-Round Soundness](../part-02/def-round-by-round-soundness.md)
 
 ## Lean
 
@@ -20,4 +20,4 @@ Stated as [`Verifier.rbrSoundness_iff_rbrKnowledgeSoundness`](https://verified-z
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 811](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L811)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 916](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L916)

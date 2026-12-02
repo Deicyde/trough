@@ -61,4 +61,4 @@ Formalized as [`Rep.trivialTateCohomology_coind₁`](https://kbuzzard.github.io/
 
 ## Sources
 
-- [Class field theory blueprint: _2_cohomology.tex, line 864](https://github.com/kbuzzard/ClassFieldTheory/blob/1e7f5dbe38358bd37a0643bb0db2dd3a436e6cb7/blueprint/src/_2_cohomology.tex#L864)
+- [Class field theory blueprint: _2_cohomology.tex, line 864](https://github.com/kbuzzard/ClassFieldTheory/blob/f11a56b6c915addc6bab9f831cfca67c286e017e/blueprint/src/_2_cohomology.tex#L864)

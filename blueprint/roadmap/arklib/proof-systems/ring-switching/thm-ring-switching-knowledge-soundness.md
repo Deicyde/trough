@@ -7,7 +7,7 @@ statement: formalized
 
 # Knowledge soundness
 
-Under the hypotheses of Theorem [Closing a contextual opening](thm-ring-switching-soundness.md) on $C$, the batching rule and oracle compatibility, the shared protocol is knowledge sound, from its input relation to the contextual evaluation relation, with error $\varepsilon_{\mathrm{batch}} + 2m/\lvert C\rvert$. If oracle compatibility is functional, the DP24 prefix protocol is knowledge sound with error
+Under the hypotheses of [Closing a contextual opening](thm-ring-switching-soundness.md) on $C$, the batching rule and oracle compatibility, the shared protocol is knowledge sound, from its input relation to the contextual evaluation relation, with error $\varepsilon_{\mathrm{batch}} + 2m/\lvert C\rvert$. If oracle compatibility is functional, the DP24 prefix protocol is knowledge sound with error
 
 $$
 \frac{\kappa}{\lvert L\rvert} + \frac{2\ell'}{\lvert L\rvert},
@@ -26,7 +26,7 @@ and the full reduction is also perfectly complete for exact encodings.
 
 - [Round-by-round knowledge soundness of the prefix protocol](thm-ring-switching-core-soundness.md)
 - [Binius with Binary Basefold](thm-binius-ring-switching-soundness.md)
-- [RBR Knowledge Soundness Implies Knowledge Soundness](../../oracle-reductions/definitions/part-02/thm-rbr-knowledge-soundness-implies-knowledge-so.md)
+- [RBR Knowledge Soundness Implies Knowledge Soundness](../../oracle-reductions/definitions/part-03/thm-rbr-knowledge-soundness-implies-knowledge-so.md)
 
 ## Lean
 
@@ -34,4 +34,4 @@ Stated as [`RingSwitching.Packing.RingSwitch.knowledgeSoundness`](https://verifi
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/ring_switching.tex, line 274](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/proof_systems/ring_switching.tex#L274)
+- [ArkLib blueprint: proof_systems/ring_switching.tex, line 274](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/ring_switching.tex#L274)

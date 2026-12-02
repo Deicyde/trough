@@ -7,13 +7,13 @@ statement: formalized
 
 # Soundness
 
-A reduction satisfies **soundness** with error $\epsilon \geq 0$ and with respect to input language $L_{\text{in}} \subseteq \text{Statement}_{\text{in}}$ and output language $L_{\text{out}} \subseteq \text{Statement}_{\text{out}}$ if:
+A reduction satisfies **soundness** with error $\epsilon \geq 0$ and with respect to input language $\mathcal{L}_{\mathrm{in}} \subseteq \text{Statement}_{\text{in}}$ and output language $\mathcal{L}_{\mathrm{out}} \subseteq \text{Statement}_{\text{out}}$ if:
 
 - for all (malicious) provers with arbitrary types for witness types,
 - for all arbitrary input witness,
-- for all input statement $x_{\text{in}} \notin L_{\text{in}}$,
+- for all input statement $\mathbb{x}_{\text{in}} \notin \mathcal{L}_{\mathrm{in}}$,
 
-the execution between the prover and the honest verifier will result in an output statement $x_{\text{out}} \in L_{\text{out}}$ with probability at most $\epsilon$.
+the execution between the prover and the honest verifier will result in an output statement $\mathbb{x}_{\text{out}} \in \mathcal{L}_{\mathrm{out}}$ with probability at most $\epsilon$.
 
 ## Depends on
 
@@ -26,4 +26,4 @@ Formalized as [`Verifier.soundness`](https://verified-zkevm.github.io/ArkLib/doc
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 564](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L564)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 669](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L669)

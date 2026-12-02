@@ -25,4 +25,4 @@ Formalized as [`SchwartzMap.fourierTransformCLM`](https://thefundamentaltheor3m.
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/fourier-analysis.tex, line 38](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/072d555d14b4265f3c996ad195925dc00f47f563/blueprint/src/subsections/fourier-analysis.tex#L38)
+- [Sphere packing in dimension 8 blueprint: subsections/fourier-analysis.tex, line 38](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/fourier-analysis.tex#L38)

@@ -24,4 +24,4 @@ Formalized as [`rho_continuous`](https://teorth.github.io/pfr/docs/find/#doc/rho
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 143](https://github.com/teorth/pfr/blob/1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4/blueprint/src/chapter/further_improvement.tex#L143)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 143](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/further_improvement.tex#L143)

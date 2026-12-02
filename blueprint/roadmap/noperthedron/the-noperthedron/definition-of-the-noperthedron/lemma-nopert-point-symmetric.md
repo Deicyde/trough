@@ -25,4 +25,4 @@ Formalized as [`Noperthedron.exactHull_pointSym`](https://jcreedcmu.github.io/No
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/noperthedron.tex, line 85](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/noperthedron.tex#L85)
+- [Noperthedron blueprint: chapters/noperthedron.tex, line 85](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/noperthedron.tex#L85)

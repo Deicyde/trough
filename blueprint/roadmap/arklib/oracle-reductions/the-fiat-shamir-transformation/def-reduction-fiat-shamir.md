@@ -10,7 +10,7 @@ statement: formalized
 Given an interactive reduction $R$ for $\mathsf{pSpec}$, its transform
 
 $$
-R.\mathsf{fiatShamir} : \mathsf{NonInteractiveReduction}\ (\forall i, \mathsf{pSpec}.\mathsf{Message}\ i)\ (\mathsf{oSpec} \mathrel{+} \mathsf{srChallengeOracle}\ \mathsf{StmtIn}\ \mathsf{pSpec})\ \mathsf{StmtIn}\ \mathsf{WitIn}\ \mathsf{StmtOut}\ \mathsf{WitOut}
+R.\mathsf{fiatShamir} : \mathsf{NonInteractiveReduction}\ (\forall i, \mathsf{pSpec}.\mathsf{Message}\ i)\ (\mathsf{oSpec} \mathrel{+} \mathsf{srVerifierMessageOracle}\ \mathsf{StmtIn}\ \mathsf{pSpec})\ \mathsf{StmtIn}\ \mathsf{WitIn}\ \mathsf{StmtOut}\ \mathsf{WitOut}
 $$
 
 applies the transformation to the prover and to the verifier of $R$.
@@ -26,4 +26,4 @@ Formalized as [`Reduction.fiatShamir`](https://verified-zkevm.github.io/ArkLib/d
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/fiat_shamir.tex, line 124](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/fiat_shamir.tex#L124)
+- [ArkLib blueprint: oracle_reductions/fiat_shamir.tex, line 125](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/fiat_shamir.tex#L125)

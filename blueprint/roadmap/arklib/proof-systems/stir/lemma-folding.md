@@ -13,7 +13,7 @@ $$
 \Pr_{r^{\mathsf{fold}}\gets\mathbb{F}}[\Delta(\mathsf{Fold}(f,2^k,r^{\mathsf{fold}}),\mathrm{RS}[\mathbb{F},{\mathcal{L}}^{2^k}, d/2^k])\le\delta]\le\mathsf{err}^*(d/2^k,\rho,\delta,2^k).
 $$
 
-Above, ${\mathsf{B}}^*$ and ${\mathsf{err}}^*$ are the proximity bound and error (respectively) described in Section [Random linear combination as a proximity generator](README.md).
+Above, ${\mathsf{B}}^*$ and ${\mathsf{err}}^*$ are the proximity bound and error (respectively) described in [Random linear combination as a proximity generator](README.md).
 
 ## Depends on
 
@@ -27,4 +27,4 @@ Stated as [`ProximityGap.folding_preserves_distance`](https://verified-zkevm.git
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/stir.tex, line 175](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/proof_systems/stir.tex#L175)
+- [ArkLib blueprint: proof_systems/stir.tex, line 175](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/stir.tex#L175)

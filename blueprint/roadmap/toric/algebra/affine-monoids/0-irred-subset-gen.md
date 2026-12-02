@@ -36,4 +36,4 @@ Formalized as [`addIrreducible_subset_of_addSubmonoidClosure_eq_top`](https://ya
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/2-2-affine-monoids.tex, line 75](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/2-2-affine-monoids.tex#L75)
+- [Toric varieties blueprint: chapters/2-2-affine-monoids.tex, line 75](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/2-2-affine-monoids.tex#L75)

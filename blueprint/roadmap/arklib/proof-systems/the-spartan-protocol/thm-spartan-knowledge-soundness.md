@@ -18,7 +18,7 @@ The Spartan verifier is knowledge sound for the original R1CS relation with erro
 ## Depends on
 
 - [Round-by-round knowledge soundness](thm-spartan-rbr.md)
-- [RBR Knowledge Soundness Implies Knowledge Soundness](../../oracle-reductions/definitions/part-02/thm-rbr-knowledge-soundness-implies-knowledge-so.md)
+- [RBR Knowledge Soundness Implies Knowledge Soundness](../../oracle-reductions/definitions/part-03/thm-rbr-knowledge-soundness-implies-knowledge-so.md)
 
 ## Lean
 
@@ -26,4 +26,4 @@ Stated as [`Spartan.totalError`](https://verified-zkevm.github.io/ArkLib/docs/fi
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/spartan.tex, line 113](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/proof_systems/spartan.tex#L113)
+- [ArkLib blueprint: proof_systems/spartan.tex, line 113](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/spartan.tex#L113)

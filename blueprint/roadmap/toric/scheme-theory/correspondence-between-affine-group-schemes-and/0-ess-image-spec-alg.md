@@ -28,4 +28,4 @@ Formalized as [`AlgebraicGeometry.essImage_algSpec`](https://yaeldillies.github.
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/4-1-affine-group-schemes.tex, line 135](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/4-1-affine-group-schemes.tex#L135)
+- [Toric varieties blueprint: chapters/4-1-affine-group-schemes.tex, line 135](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/4-1-affine-group-schemes.tex#L135)

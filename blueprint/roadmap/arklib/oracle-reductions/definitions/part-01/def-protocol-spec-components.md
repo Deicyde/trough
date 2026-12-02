@@ -26,4 +26,4 @@ Formalized as [`ProtocolSpec.dir`](https://verified-zkevm.github.io/ArkLib/docs/
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 118](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L118)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 175](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L175)

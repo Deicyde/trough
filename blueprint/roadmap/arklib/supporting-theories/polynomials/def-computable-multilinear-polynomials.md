@@ -19,4 +19,4 @@ Formalized as [`CompPoly.CMlPolynomial`](https://verified-zkevm.github.io/ArkLib
 
 ## Sources
 
-- [ArkLib blueprint: polynomials/defs.tex, line 49](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/polynomials/defs.tex#L49)
+- [ArkLib blueprint: polynomials/defs.tex, line 49](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/polynomials/defs.tex#L49)

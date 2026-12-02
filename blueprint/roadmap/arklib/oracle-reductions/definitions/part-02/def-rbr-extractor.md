@@ -7,7 +7,7 @@ statement: formalized
 
 # Round-by-Round Extractor
 
-Given intermediate witness types $W_0, \ldots, W_n$, a **round-by-round extractor** extracts the input witness backward from the output witness, one round at a time. It consists of three functions, each also given the input statement $x_{\text{in}}$:
+Given intermediate witness types $W_0, \ldots, W_n$, a **round-by-round extractor** extracts the input witness backward from the output witness, one round at a time. It consists of three functions, each also given the input statement $\mathbb{x}_{\text{in}}$:
 
 - $\mathsf{extractOut}$ maps a full transcript and an output witness to an intermediate witness in $W_n$;
 - $\mathsf{extractMid}$, for each round $m < n$, maps the transcript up to round $m+1$ and an intermediate witness in $W_{m+1}$ to one in $W_m$;
@@ -25,4 +25,4 @@ Formalized as [`Extractor.RoundByRound`](https://verified-zkevm.github.io/ArkLib
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 513](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L513)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 618](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L618)

@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: Cayley.K.rootK
+lean: Cayley.Checker.rootBox
 statement: formalized
 ---
 
@@ -19,8 +19,8 @@ There are 15 root boxes, all with $(u, v) \in [0, 1] \times [0, \frac12]$:
 
 ## Lean
 
-Formalized as [`Cayley.K.rootK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.rootK).
+Formalized as [`Cayley.Checker.rootBox`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.rootBox).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/main.tex, line 6](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/main.tex#L6)
+- [Noperthedron blueprint: chapters/main.tex, line 6](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/main.tex#L6)

@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: Cayley.Pack.bT, Cayley.K.bern3
+lean: Cayley.Pack.bT, Cayley.Checker.bern3
 statement: formalized
 ---
 
@@ -15,8 +15,8 @@ The *Bernstein coefficients* of a polynomial of degree at most $2$ in each of fi
 
 ## Lean
 
-Formalized as [`Cayley.Pack.bT`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.bT), [`Cayley.K.bern3`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.bern3).
+Formalized as [`Cayley.Pack.bT`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.bT), [`Cayley.Checker.bern3`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.bern3).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/polybounds.tex, line 57](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/polybounds.tex#L57)
+- [Noperthedron blueprint: chapters/polybounds.tex, line 57](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/polybounds.tex#L57)

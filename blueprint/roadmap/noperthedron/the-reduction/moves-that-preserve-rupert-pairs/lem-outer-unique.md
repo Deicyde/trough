@@ -24,4 +24,4 @@ Formalized as [`Cayley.rupPair_of_row2_eq`](https://jcreedcmu.github.io/Noperthe
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/reduction.tex, line 45](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/reduction.tex#L45)
+- [Noperthedron blueprint: chapters/reduction.tex, line 45](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/reduction.tex#L45)

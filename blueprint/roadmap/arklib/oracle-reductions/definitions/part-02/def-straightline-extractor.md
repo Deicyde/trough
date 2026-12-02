@@ -9,12 +9,12 @@ statement: formalized
 
 A **straightline extractor** takes in:
 
-- the initial statement $x_{\text{in}}$,
-- the output witness $w_{\text{out}}$,
-- the IOR transcript $\tau$,
+- the initial statement $\mathbb{x}_{\text{in}}$,
+- the output witness $\mathbb{w}_{\text{out}}$,
+- the IOR transcript $T$,
 - the query logs from the prover and verifier
 
-and returns a corresponding initial witness $w_{\text{in}}$. It runs once, after the execution, without rewinding the prover. It may query the shared oracle and may fail.
+and returns a corresponding initial witness $\mathbb{w}_{\text{in}}$. It runs once, after the execution, without rewinding the prover. It may query the shared oracle and may fail.
 
 Note that the extractor does not need to take in the output statement, since it can be derived via re-running the verifier on the initial statement, the transcript, and the verifier's query log.
 
@@ -22,7 +22,7 @@ The type bounds neither the running time nor the computability of the extractor.
 
 ## Depends on
 
-- [Protocol Transcript](def-transcript.md)
+- [Protocol Transcript](../part-01/def-transcript.md)
 
 ## Lean
 
@@ -30,4 +30,4 @@ Formalized as [`Extractor.Straightline`](https://verified-zkevm.github.io/ArkLib
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/defs.tex, line 480](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/defs.tex#L480)
+- [ArkLib blueprint: oracle_reductions/defs.tex, line 585](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/defs.tex#L585)

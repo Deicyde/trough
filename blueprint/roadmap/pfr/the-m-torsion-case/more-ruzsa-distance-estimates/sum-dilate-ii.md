@@ -59,4 +59,4 @@ Formalized as [`ent_sub_zsmul_sub_ent_le`](https://teorth.github.io/pfr/docs/fin
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/torsion.tex, line 147](https://github.com/teorth/pfr/blob/1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4/blueprint/src/chapter/torsion.tex#L147)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/torsion.tex, line 147](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/torsion.tex#L147)

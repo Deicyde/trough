@@ -23,4 +23,4 @@ Formalized as [`AlgebraicGeometry.ToricVariety`](https://yaeldillies.github.io/t
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/5-1-toric-variety.tex, line 7](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/5-1-toric-variety.tex#L7)
+- [Toric varieties blueprint: chapters/5-1-toric-variety.tex, line 7](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/5-1-toric-variety.tex#L7)

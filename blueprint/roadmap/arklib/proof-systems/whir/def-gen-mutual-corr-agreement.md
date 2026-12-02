@@ -32,4 +32,4 @@ Formalized as [`CoreDefinitions.IsMCA`](https://verified-zkevm.github.io/ArkLib/
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/whir.tex, line 46](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/proof_systems/whir.tex#L46)
+- [ArkLib blueprint: proof_systems/whir.tex, line 46](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/whir.tex#L46)

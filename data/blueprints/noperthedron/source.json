@@ -1,9 +1,9 @@
 {
  "repo": "jcreedcmu/Noperthedron",
- "rev": "0143f65be7f59b3ac09b99debb9c37944a0a2f4b",
- "date": "2026-11-24T01:04:14-05:00",
+ "rev": "5c4867547a043fb9485a9fa718d13e3d350508d9",
+ "date": "2026-11-25T13:00:31-05:00",
  "entry": "blueprint/src/web.tex",
  "license": "Apache-2.0",
  "text": true,
- "nodes": 67
+ "nodes": 70
 }

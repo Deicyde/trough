@@ -24,4 +24,4 @@ Formalized as [`hahn_banach`](https://teorth.github.io/pfr/docs/find/#doc/hahn_b
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/hom_pfr.tex, line 5](https://github.com/teorth/pfr/blob/1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4/blueprint/src/chapter/hom_pfr.tex#L5)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/hom_pfr.tex, line 5](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/hom_pfr.tex#L5)

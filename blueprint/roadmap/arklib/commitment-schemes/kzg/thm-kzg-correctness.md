@@ -1,13 +1,13 @@
 ---
 declaration: theorem
 origin: cited
-lean: KZG.CommitmentScheme.correctness
+lean: KZG.verifyOpening_generateOpening
 statement: formalized
 ---
 
 # KZG correctness
 
-If $|G_1|=p$, the KZG scheme is perfectly correct, with the random oracle started from an empty cache.
+For every trapdoor $\tau$, coefficient vector and point $q$, the verifier accepts the honest commitment, the value $f(q)$ and the honest opening proof.
 
 ## Depends on
 
@@ -15,8 +15,8 @@ If $|G_1|=p$, the KZG scheme is perfectly correct, with the random oracle starte
 
 ## Lean
 
-Stated as [`KZG.CommitmentScheme.correctness`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.CommitmentScheme.correctness); the blueprint marks no proof of it as formalized.
+Stated as [`KZG.verifyOpening_generateOpening`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.verifyOpening_generateOpening); the blueprint marks no proof of it as formalized.
 
 ## Sources
 
-- [ArkLib blueprint: commitments/kzg.tex, line 27](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/commitments/kzg.tex#L27)
+- [ArkLib blueprint: commitments/kzg.tex, line 44](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/commitments/kzg.tex#L44)

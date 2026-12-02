@@ -15,7 +15,7 @@ Its statement uses no other node that has an article here.
 
 ## Proof
 
-As $r \to 0$, the factor $\sin(\pi r^2/2)^2$ vanishes to order $r^4$; the only term inside the parentheses of [Proposition a-another-integral](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/072d555d14b4265f3c996ad195925dc00f47f563/blueprint/src/subsections/construct-a-b.tex#L444) that blows up at that order is $-\frac{8640}{\pi^3 r^4}$. Hence
+As $r \to 0$, the factor $\sin(\pi r^2/2)^2$ vanishes to order $r^4$; the only term inside the parentheses of [Proposition a-another-integral](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L444) that blows up at that order is $-\frac{8640}{\pi^3 r^4}$. Hence
 
 $$
 a(0) = \lim_{r \to 0} 4i\left(\frac{\pi r^2}{2}\right)^2 \cdot \left(-\frac{8640}{\pi^3 r^4}\right) = \frac{-8640\, i}{\pi}.
@@ -27,4 +27,4 @@ Stated as [`MagicFunction.a.SpecialValues.a_zero`](https://thefundamentaltheor3m
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 466](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/072d555d14b4265f3c996ad195925dc00f47f563/blueprint/src/subsections/construct-a-b.tex#L466)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 466](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L466)

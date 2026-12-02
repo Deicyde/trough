@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Cayley.num_sub_denom, Cayley.Pack.Lp_real
+lean: Cayley.num_sub_denom, Cayley.Lp_real
 statement: formalized
 proof: formalized
 ---
@@ -28,8 +28,8 @@ $Q_j(r) S - \sigma(S) = B_j(\mathrm{Cay}(r) S - S)$ in both charts (for chart 4,
 
 ## Lean
 
-Formalized as [`Cayley.num_sub_denom`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.num_sub_denom), [`Cayley.Pack.Lp_real`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.Lp_real).
+Formalized as [`Cayley.num_sub_denom`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.num_sub_denom), [`Cayley.Lp_real`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Lp_real).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 91](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/certificates.tex#L91)
+- [Noperthedron blueprint: chapters/certificates.tex, line 91](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L91)

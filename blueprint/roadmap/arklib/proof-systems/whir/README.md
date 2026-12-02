@@ -9,13 +9,13 @@
 - [Affine-line case](lemma-mca-affine-line-udr.md)
 - [mca_rs_udr](lemma-mca-rs-udr.md)
 
-**Remark.** ([Arnon et al. 2024](https://eprint.iacr.org/2024/1586)) states Lemma [mca_rs_udr](lemma-mca-rs-udr.md) for every $\mathsf{par}\ell$: the generator $\mathsf{Gen}(\mathsf{par}\ell; \alpha) = (1, \alpha, \ldots, \alpha^{\mathsf{par}\ell - 1})$ has mutual correlated agreement for $\mathrm{RS}[\mathbb{F}, \mathcal{L}, 2^m]$ with proximity bound ${\mathsf{B}}^\star(\mathcal{C}, \mathsf{par}\ell) := \frac{1 + \rho}{2}$ and error $\mathsf{err}^\star(\mathcal{C}, \mathsf{par}\ell, \delta) = \frac{(\mathsf{par}\ell - 1) \cdot 2^m}{\rho \cdot |\mathbb{F}|}$. Only the case $\mathsf{par}\ell=2$ is formalized; there the error is $2^m/(\rho|\mathbb{F}|)=|\mathcal{L}|/|\mathbb{F}|$.
+([Arnon et al. 2024](https://eprint.iacr.org/2024/1586)) states Lemma [mca_rs_udr](lemma-mca-rs-udr.md) for every $\mathsf{par}\ell$: the generator $\mathsf{Gen}(\mathsf{par}\ell; \alpha) = (1, \alpha, \ldots, \alpha^{\mathsf{par}\ell - 1})$ has mutual correlated agreement for $\mathrm{RS}[\mathbb{F}, \mathcal{L}, 2^m]$ with proximity bound ${\mathsf{B}}^\star(\mathcal{C}, \mathsf{par}\ell) := \frac{1 + \rho}{2}$ and error $\mathsf{err}^\star(\mathcal{C}, \mathsf{par}\ell, \delta) = \frac{(\mathsf{par}\ell - 1) \cdot 2^m}{\rho \cdot |\mathbb{F}|}$. Only the case $\mathsf{par}\ell=2$ is formalized; there the error is $2^m/(\rho|\mathbb{F}|)=|\mathcal{L}|/|\mathbb{F}|$.
 
 - [Mutual correlated agreement up to the Johnson bound](thm-mca-rs-johnson.md)
 - [Mutual correlated agreement up to capacity, for lines and affine spaces](thm-mca-rs-capacity.md)
 - [Power-batching agreement up to capacity](thm-power-batching-capacity.md)
 
-**Remark (Conjecture of (Arnon et al. 2024), not formalized).** The function $\mathsf{Gen}(\mathsf{par}\ell; \alpha) := (1, \alpha, \ldots, \alpha^{\mathsf{par}\ell - 1})$ is conjectured to be a proximity generator with mutual correlated agreement for every smooth Reed Solomon code $\mathcal{C} := \mathrm{RS}[\mathbb{F}, \mathcal{L}, 2^m]$ (with rate $\rho := 2^m / |\mathcal{L}|$), with the following parameters:
+[Conjecture of ([Arnon et al. 2024](https://eprint.iacr.org/2024/1586)), not formalized] The function $\mathsf{Gen}(\mathsf{par}\ell; \alpha) := (1, \alpha, \ldots, \alpha^{\mathsf{par}\ell - 1})$ is conjectured to be a proximity generator with mutual correlated agreement for every smooth Reed Solomon code $\mathcal{C} := \mathrm{RS}[\mathbb{F}, \mathcal{L}, 2^m]$ (with rate $\rho := 2^m / |\mathcal{L}|$), with the following parameters:
 
 1. *Up to the Johnson bound:* ${\mathsf{B}}^\star(\mathcal{C}, \mathsf{par}\ell) := \sqrt{\rho},$ *and*
 

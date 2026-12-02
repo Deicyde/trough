@@ -5,7 +5,7 @@
 
 \begin{definition}
 \label{def:box}
-\lean{Cayley.K.KBox, Cayley.K.KBox.pts, Cayley.kpt, Cayley.K.KBox.exists_kpt, Cayley.Pack.Inv}
+\lean{Cayley.Checker.Box, Cayley.Checker.Box.pts, Cayley.kpt, Cayley.Checker.Box.exists_kpt, Cayley.Inv}
 \leanok
 \uses{def:faces}
 A \emph{box} consists of a chart $j \in \{0, \dots, 4\}$, a face $f \in \{0, \dots, 5\}$
@@ -20,7 +20,7 @@ coordinates, so that every polynomial below is bounded on the same cube $[-1,1]^
 
 \begin{definition}
 \label{def:bad}
-\lean{Cayley.Bad, Cayley.PtOK, Cayley.Pack.Covered}
+\lean{Cayley.Bad, Cayley.PtOK, Cayley.Covered}
 \leanok
 \uses{def:box, def:reduced}
 A point $X$ of a box is \emph{bad} if, with $r$ the Cayley vector of $X$
@@ -32,7 +32,7 @@ charts 0 and 4, also $0 \le \rho \le 2$ and $|s_0|, |s_1| \le 1$. A box is
 \end{definition}
 
 The certificate is a binary tree for each root box. Each internal node halves the box
-along one coordinate; each leaf is either a \emph{gap leaf}, which shows that no
+along one coordinate; each leaf is either a \emph{gap leaf} (possibly \emph{blended}), which shows that no
 point of the box gives a Rupert pair, or a \emph{domain leaf}, which shows that no point
 of the box is reduced.
 
@@ -52,7 +52,7 @@ Definition~\ref{def:tau}, after scaling $C_3$ to integers) clears every denomina
 
 \begin{lemma}[Gap polynomial]
 \label{lem:gap_poly}
-\lean{Cayley.gap_identity, Cayley.Pack.Fp_real, Cayley.Pack.Fp_split}
+\lean{Cayley.gap_identity, Cayley.Fp_real, Cayley.Fp_split}
 \leanok
 \uses{def:box, def:cayley, def:outer_rot, def:charts, thm:separation}
 \[
@@ -90,7 +90,7 @@ $\rho = 0$, and no box touching $\rho = 0$ can have a positive lower bound for i
 
 \begin{lemma}[Blow-up identity]
 \label{lem:blowup_identity}
-\lean{Cayley.num_sub_denom, Cayley.Pack.Lp_real}
+\lean{Cayley.num_sub_denom, Cayley.Lp_real}
 \leanok
 \uses{lem:cayley_rodrigues, lem:gap_poly, lem:tau_pair}
 In charts 0 and 4, with $r = \rho\, c$,
@@ -149,7 +149,7 @@ applies with the inner vertex $S$ and direction $w$.
 
 \begin{definition}
 \label{def:gap_leaf}
-\lean{Cayley.K.pGapOK, Cayley.K.vtestG, Cayley.K.fullOK, Cayley.K.pairOK}
+\lean{Cayley.Checker.pGapOK, Cayley.Checker.pGapPt, Cayley.Checker.vtestG, Cayley.Checker.fullOK, Cayley.Checker.pairOK}
 \leanok
 \uses{lem:gap_poly, lem:blowup_identity}
 A gap leaf names an inner vertex $S$ and a direction $(w_0, w_1) \ne 0$. It passes if
@@ -170,7 +170,7 @@ following succeeds:
 
 \begin{theorem}
 \label{thm:gap_leaf_sound}
-\lean{Cayley.Pack.pGapOK_sound}
+\lean{Cayley.pGapOK_sound}
 \leanok
 \uses{def:gap_leaf, thm:gap_core, thm:coef_bound, thm:bern_bound, lem:packed_bounds, lem:norm_guard}
 If a gap leaf passes on a box, then no admissible point of the box gives a Rupert pair
@@ -187,7 +187,7 @@ and~\ref{thm:bern_bound}.
 
 \begin{lemma}[Quick test]
 \label{lem:quick_test}
-\lean{Cayley.Pack.quick_real, Cayley.Pack.quick_G1}
+\lean{Cayley.quick_real, Cayley.quick_G1}
 \leanok
 \uses{lem:gap_poly, thm:coef_bound}
 Suppose $A \ge c_0 - \mathrm{sl}$ and $|E_k - e_k| \le a_k$ on the box, where $c_0$, $e_k$
@@ -202,11 +202,62 @@ then $\mathrm{err} \le A - \sum_k T_k E_k$ on the box.
 Linear arithmetic.
 \end{proof}
 
+\section{Blended gap leaves}
+
+\begin{definition}
+\label{def:blend_leaf}
+\lean{Cayley.Checker.pBlendOK, Cayley.Checker.blendS}
+\leanok
+\uses{def:gap_leaf}
+A blended gap leaf names two inner vertices $S_a$, $S_c$, an integer $0 \le k \le 8$ and a
+direction $(w_0, w_1) \ne 0$. Its inner point is
+$\hat S = \lfloor ((8 - k) \hat S_a + k \hat S_c) / 8 \rfloor$, the tabulated point on the
+segment from $S_a$ to $S_c$, rounded down. The leaf passes if the test of
+Definition~\ref{def:gap_leaf} passes with $\hat S$ in place of the tabulated inner vertex
+and with no paired vertex: every outer vertex must pass the quick test or the full test.
+\end{definition}
+
+\begin{lemma}
+\label{lem:blend_core}
+\lean{Cayley.gap_pt_sep, Cayley.gap_core_blend, Cayley.blendS_err}
+\leanok
+\uses{thm:gap_core, thm:separation, lem:vertex_approx}
+Let $p = (1 - \lambda) S_a + \lambda S_c$ with $0 \le \lambda \le 1$, and let $\hat S$ be
+within $\tfrac54 \cdot 2^{-60}$ of $p$ in every coordinate. If the per-vertex inequality of
+Theorem~\ref{thm:gap_core} holds for $\hat S$ against every outer vertex, then $(s, s\,Q_j(r))$
+is not a Rupert pair.
+\end{lemma}
+\begin{proof}
+\leanok
+As in Theorem~\ref{thm:gap_core}, the inequality gives
+$\langle w, s T\rangle \le \langle w, s Q_j(r)\, p\rangle$ for every outer vertex $T$; the
+allowance $128$ leaves room for the larger error of $\hat S$. The right side is
+$(1 - \lambda) \langle w, s Q_j(r) S_a\rangle + \lambda \langle w, s Q_j(r) S_c\rangle$, so it
+is at most the larger of the two terms. Hence $S_a$ or $S_c$ lies beyond every outer vertex
+in the direction $w$, and Theorem~\ref{thm:separation} applies to it. The rounded blend of the
+tabulated vertices is within $2^{-60} + 2^{-160}$ of $p$.
+\end{proof}
+
+\begin{theorem}
+\label{thm:blend_leaf_sound}
+\lean{Cayley.pBlendOK_sound}
+\leanok
+\uses{def:blend_leaf, lem:blend_core, thm:coef_bound, thm:bern_bound, lem:packed_bounds, lem:norm_guard, lem:quick_test}
+If a blended gap leaf passes on a box, then no admissible point of the box gives a Rupert
+pair $(s, s\, Q_j(r))$.
+\end{theorem}
+\begin{proof}
+\leanok
+As for Theorem~\ref{thm:gap_leaf_sound}, with Lemma~\ref{lem:blend_core} in place of
+Theorem~\ref{thm:gap_core}. The rounded blend satisfies the same magnitude bound as a
+vertex, so Lemma~\ref{lem:norm_guard} applies.
+\end{proof}
+
 \section{Domain leaves}
 
 \begin{definition}
 \label{def:dom_leaf}
-\lean{Cayley.K.pDomOK}
+\lean{Cayley.Checker.pDomOK}
 \leanok
 \uses{def:reduced, def:box}
 A domain leaf names one condition of Definition~\ref{def:reduced} that fails on the whole
@@ -227,7 +278,7 @@ box:
 
 \begin{theorem}
 \label{thm:dom_leaf_sound}
-\lean{Cayley.Pack.pDomOK_sound, Cayley.Pack.pChartOK_sound, Cayley.Pack.pOrbitOK_sound}
+\lean{Cayley.pDomOK_sound, Cayley.pChartOK_sound, Cayley.pOrbitOK_sound}
 \leanok
 \uses{def:dom_leaf, thm:coef_bound, lem:packed_bounds, lem:group_approx}
 If a domain leaf passes on a box, then no admissible point of the box is reduced.

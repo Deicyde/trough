@@ -7,11 +7,11 @@ statement: formalized
 
 # Perfect Completeness Preservation under Append
 
-Under the pure-verifier and execution hypotheses of Theorem [Completeness Preservation under Append](thm-completeness-append.md), suppose $R_1$ is perfectly complete from $\mu$ and $R_2$ is perfectly complete from every deterministic shared state. Then $R_1.\mathsf{append}\ R_2$ is perfectly complete from $\mu$.
+Under the pure-verifier and execution hypotheses of [Completeness Preservation under Append](thm-completeness-append.md), suppose $R_1$ is perfectly complete from $\mu$ and $R_2$ is perfectly complete from every deterministic shared state. Then $R_1.\mathsf{append}\ R_2$ is perfectly complete from $\mu$.
 
 ## Depends on
 
-- [Perfect Completeness](../../definitions/part-01/def-perfect-completeness.md)
+- [Perfect Completeness](../../definitions/part-02/def-perfect-completeness.md)
 - [Reduction Append](def-reduction-append.md)
 - [Completeness Preservation under Append](thm-completeness-append.md)
 
@@ -21,4 +21,4 @@ Stated as [`Reduction.append_perfectCompleteness_of_pure_verifiers`](https://ver
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/composition.tex, line 146](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/composition.tex#L146)
+- [ArkLib blueprint: oracle_reductions/composition.tex, line 146](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/composition.tex#L146)

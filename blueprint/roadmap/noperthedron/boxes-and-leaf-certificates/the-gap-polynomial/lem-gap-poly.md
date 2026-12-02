@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Cayley.gap_identity, Cayley.Pack.Fp_real, Cayley.Pack.Fp_split
+lean: Cayley.gap_identity, Cayley.Fp_real, Cayley.Fp_split
 statement: formalized
 proof: formalized
 ---
@@ -29,8 +29,8 @@ $D_o\, s = N_o$ and $D_r \mathrm{Cay}(r) = N(r)$; the entries of $N_o$ have degr
 
 ## Lean
 
-Formalized as [`Cayley.gap_identity`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.gap_identity), [`Cayley.Pack.Fp_real`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.Fp_real), [`Cayley.Pack.Fp_split`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.Fp_split).
+Formalized as [`Cayley.gap_identity`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.gap_identity), [`Cayley.Fp_real`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Fp_real), [`Cayley.Fp_split`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Fp_split).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 53](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/certificates.tex#L53)
+- [Noperthedron blueprint: chapters/certificates.tex, line 53](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L53)

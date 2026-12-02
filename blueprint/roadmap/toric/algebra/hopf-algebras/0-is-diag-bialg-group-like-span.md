@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Bialgebra.span_isGroupLikeElem_eq_top_of_isDiagonalisable
+lean: Bialgebra.span_isGroupLikeElem_eq_top_of_isDiagonalizable
 statement: formalized
 proof: formalized
 ---
@@ -25,8 +25,8 @@ This is true for a group algebra by [0-grp-like-grp-alg-span](0-grp-like-grp-alg
 
 ## Lean
 
-Formalized as [`Bialgebra.span_isGroupLikeElem_eq_top_of_isDiagonalisable`](https://yaeldillies.github.io/toric/docs/find/#doc/Bialgebra.span_isGroupLikeElem_eq_top_of_isDiagonalisable).
+Formalized as [`Bialgebra.span_isGroupLikeElem_eq_top_of_isDiagonalizable`](https://yaeldillies.github.io/toric/docs/find/#doc/Bialgebra.span_isGroupLikeElem_eq_top_of_isDiagonalizable).
 
 ## Sources
 
-- [Toric varieties blueprint: chapters/2-3-hopf-algebras.tex, line 465](https://github.com/YaelDillies/toric/blob/97b1287db93f2eee84c8bb4e408058d9e721ce5b/blueprint/src/chapters/2-3-hopf-algebras.tex#L465)
+- [Toric varieties blueprint: chapters/2-3-hopf-algebras.tex, line 465](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/blueprint/src/chapters/2-3-hopf-algebras.tex#L465)

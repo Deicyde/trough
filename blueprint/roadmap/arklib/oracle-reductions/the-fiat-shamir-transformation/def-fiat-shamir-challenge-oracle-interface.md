@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: ProtocolSpec.challengeOracleInterfaceSR, ProtocolSpec.challengeOracleInterfaceFS
+lean: ProtocolSpec.challengeOracleInterfaceSR
 statement: formalized
 ---
 
@@ -13,7 +13,7 @@ For each challenge index $i : \mathsf{pSpec}.\mathsf{ChallengeIdx}$, the state-r
 - **Response type**: $\mathsf{pSpec}.\mathsf{Challenge}\ i$;
 - **Oracle behavior**: return the challenge itself.
 
-The Lean name is $\mathsf{challengeOracleInterfaceSR}$, with alias $\mathsf{challengeOracleInterfaceFS}$.
+The Lean name is $\mathsf{challengeOracleInterfaceSR}$.
 
 ## Depends on
 
@@ -21,8 +21,8 @@ Its statement uses no other node of the blueprint.
 
 ## Lean
 
-Formalized as [`ProtocolSpec.challengeOracleInterfaceSR`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/ProtocolSpec.challengeOracleInterfaceSR), [`ProtocolSpec.challengeOracleInterfaceFS`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/ProtocolSpec.challengeOracleInterfaceFS).
+Formalized as [`ProtocolSpec.challengeOracleInterfaceSR`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/ProtocolSpec.challengeOracleInterfaceSR).
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/fiat_shamir.tex, line 18](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/oracle_reductions/fiat_shamir.tex#L18)
+- [ArkLib blueprint: oracle_reductions/fiat_shamir.tex, line 20](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/fiat_shamir.tex#L20)

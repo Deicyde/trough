@@ -56,7 +56,7 @@ The $\beta_\kappa$ are nonnegative on $[-1, 1]$ and sum to $1$.
 
 \begin{definition}
 \label{def:bernstein}
-\lean{Cayley.Pack.bT, Cayley.K.bern3}
+\lean{Cayley.Pack.bT, Cayley.Checker.bern3}
 \leanok
 \uses{def:pe}
 The \emph{Bernstein coefficients} of a polynomial of degree at most $2$ in each of five
@@ -159,7 +159,7 @@ which leaves room for the Bernstein transform.
 
 \begin{lemma}[Norm guard]
 \label{lem:norm_guard}
-\lean{Cayley.Pack.gapNrm_mono, Cayley.Pack.gapNrmOK_worst, Cayley.Pack.gapNrmOK_box}
+\lean{Cayley.gapNrm_mono, Cayley.gapNrmOK_worst, Cayley.gapNrmOK_box}
 \leanok
 \uses{lem:packed_bounds}
 If a gap leaf's box has scale $2^K$ with $K \le 16$ and its direction has

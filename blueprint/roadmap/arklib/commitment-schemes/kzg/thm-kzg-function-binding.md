@@ -1,22 +1,24 @@
 ---
 declaration: theorem
 origin: cited
-lean: Groups.arsdhCondition, Groups.arsdhAssumption, KZG.CommitmentScheme.function_binding_reduces_to_arsdh, KZG.CommitmentScheme.function_binding
+lean: KZG.FunctionBinding.functionBindingReduction, KZG.FunctionBinding.functionBindingReduction_wins, ARSDH.experiment
 statement: formalized
 ---
 
-# KZG function binding
+# KZG function binding, pointwise
 
-An ARSDH adversary receives the same reference string and outputs a set $S\subseteq\mathbb{Z}_p$ and $h_1,h_2\in G_1$. With $Z_S(X)=\prod_{s\in S}(X-s)$, it wins when $|S|=n+1$, $Z_S(\tau)\neq 0$, $h_1\neq 1$ and $h_2=h_1^{1/Z_S(\tau)}$. A function-binding adversary outputs a commitment and $L$ query-value pairs, and wins when every opening is accepted but no polynomial of degree at most $n$ takes all $L$ values. Assume $n\geq 1$, $p\geq n+2$, $g_1\neq 1$ and $e(g_1,g_2)\neq 1_{G_T}$. Then every function-binding adversary wins with probability at most the ARSDH success probability of an explicit reduction, and at most $\varepsilon$ when ARSDH holds with error $\varepsilon$ over a class containing that reduction.
+An ARSDH adversary ([Chiesa et al. 2025](https://eprint.iacr.org/2025/902)) receives the keys and outputs a set $S\subseteq\mathbb{F}$ and $h_1,h_2\in G_1$. With $Z_S(X)=\prod_{s\in S}(X-s)$, it wins when $|S|=n+1$, $Z_S(\tau)\neq 0$, $h_1\neq 0$ and $h_2=Z_S(\tau)^{-1}\cdot h_1$. Assume $e(g_1,g_2)\neq 0$ and that $g_1$ generates $G_1$, and fix $n+2$ distinct points of $\mathbb{F}$. If every opening in a list is accepted for a commitment and no polynomial of degree at most $n$ takes all the opened values, then an explicit reduction computes a winning ARSDH answer with $O(n+L)$ group operations for $L$ openings.
 
 ## Depends on
 
 - [KZG commitment scheme](def-kzg.md)
+- [Opening equation](lem-kzg-opening-eq.md)
+- [KZG evaluation binding, pointwise](thm-kzg-binding.md)
 
 ## Lean
 
-Stated as [`Groups.arsdhCondition`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Groups.arsdhCondition), [`Groups.arsdhAssumption`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/Groups.arsdhAssumption), [`KZG.CommitmentScheme.function_binding_reduces_to_arsdh`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.CommitmentScheme.function_binding_reduces_to_arsdh), [`KZG.CommitmentScheme.function_binding`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.CommitmentScheme.function_binding); the blueprint marks no proof of it as formalized.
+Stated as [`KZG.FunctionBinding.functionBindingReduction`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.FunctionBinding.functionBindingReduction), [`KZG.FunctionBinding.functionBindingReduction_wins`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/KZG.FunctionBinding.functionBindingReduction_wins), [`ARSDH.experiment`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/ARSDH.experiment); the blueprint marks no proof of it as formalized.
 
 ## Sources
 
-- [ArkLib blueprint: commitments/kzg.tex, line 70](https://github.com/Verified-zkEVM/ArkLib/blob/e9bcc82d3d33a1814822b9b9e6b135bc80d614ee/blueprint/src/commitments/kzg.tex#L70)
+- [ArkLib blueprint: commitments/kzg.tex, line 85](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/commitments/kzg.tex#L85)

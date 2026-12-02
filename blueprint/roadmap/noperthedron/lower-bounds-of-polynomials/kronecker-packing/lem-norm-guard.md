@@ -1,7 +1,7 @@
 ---
 declaration: lemma
 origin: cited
-lean: Cayley.Pack.gapNrm_mono, Cayley.Pack.gapNrmOK_worst, Cayley.Pack.gapNrmOK_box
+lean: Cayley.gapNrm_mono, Cayley.gapNrmOK_worst, Cayley.gapNrmOK_box
 statement: formalized
 proof: formalized
 ---
@@ -20,8 +20,8 @@ The norm bounds are computed by the same formulas as the polynomials, with each 
 
 ## Lean
 
-Formalized as [`Cayley.Pack.gapNrm_mono`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.gapNrm_mono), [`Cayley.Pack.gapNrmOK_worst`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.gapNrmOK_worst), [`Cayley.Pack.gapNrmOK_box`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Pack.gapNrmOK_box).
+Formalized as [`Cayley.gapNrm_mono`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.gapNrm_mono), [`Cayley.gapNrmOK_worst`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.gapNrmOK_worst), [`Cayley.gapNrmOK_box`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.gapNrmOK_box).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/polybounds.tex, line 160](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/polybounds.tex#L160)
+- [Noperthedron blueprint: chapters/polybounds.tex, line 160](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/polybounds.tex#L160)

@@ -1,7 +1,7 @@
 ---
 declaration: definition
 origin: cited
-lean: Cayley.K.pDomOK
+lean: Cayley.Checker.pDomOK
 statement: formalized
 ---
 
@@ -21,8 +21,8 @@ A domain leaf names one condition of Definition [reduced](../../the-reduction/th
 
 ## Lean
 
-Formalized as [`Cayley.K.pDomOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.K.pDomOK).
+Formalized as [`Cayley.Checker.pDomOK`](https://jcreedcmu.github.io/Noperthedron/docs/find/#doc/Cayley.Checker.pDomOK).
 
 ## Sources
 
-- [Noperthedron blueprint: chapters/certificates.tex, line 207](https://github.com/jcreedcmu/Noperthedron/blob/0143f65be7f59b3ac09b99debb9c37944a0a2f4b/blueprint/src/chapters/certificates.tex#L207)
+- [Noperthedron blueprint: chapters/certificates.tex, line 258](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/blueprint/src/chapters/certificates.tex#L258)

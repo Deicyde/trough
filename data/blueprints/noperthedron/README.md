@@ -10,7 +10,7 @@ by Jakob Steininger & Sergey Yurkevich (`[SY25]`) does not
 </p>
 
 The proof is written in Lean 4 and depends only on the three standard axioms `[propext, Classical.choice, Quot.sound]`.
-Typechecking it takes about 5.5 minutes on a 16-core machine (1.3 CPU-hours).
+Typechecking it takes about 5 minutes on a 16-core machine (1.2 CPU-hours).
 
 Unlike the proof from [SY25], this one uses Cayley coordinates (closely related to quaternions)
 to parametrize rotations.
@@ -30,8 +30,8 @@ The final top-level proof lives in
 [CayleyKernel/Main.lean](CayleyKernel/Main.lean):
 
 ```lean
-theorem Cayley.KProof.noperthedron_not_rupert : ¬ IsRupert exactVerts
-theorem Cayley.KProof.exists_not_rupert : ExistsNonRupertPolyhedron
+theorem Cayley.Kernel.noperthedron_not_rupert : ¬ IsRupert exactVerts
+theorem Cayley.Kernel.exists_not_rupert : ExistsNonRupertPolyhedron
 ```
 
 ## Layout
@@ -39,29 +39,38 @@ theorem Cayley.KProof.exists_not_rupert : ExistsNonRupertPolyhedron
 | Path | Library | Contents |
 | --- | --- | --- |
 | `Noperthedron/` | `Noperthedron` | the statement, the exact vertices, and the reduction to rotation-only poses |
-| `Cayley/Checker/` | `CayleyChecker` (Mathlib-free) | the checker the kernel runs: Kronecker-packed polynomial bounds, gap and domain leaf tests, tree walk |
-| `Cayley/Soundness/` | `Cayley` | `Cayley.Pack.kernel_sound`: if the checker accepts a tree for each of the 15 root boxes, the Noperthedron is not Rupert |
+| `Cayley/Checker/` | `CayleyChecker` (Mathlib-free) | the checker the kernel runs |
+| `Cayley/Soundness/` | `Cayley` | `Cayley.kernel_sound`: if the checker accepts a tree for each of the 15 root boxes, the Noperthedron is not Rupert |
 | `CayleyKernel/` | `CayleyKernel` (not a default target) | the elaboration-time loader, the generated chunk modules, and the main theorem |
-| `cayley/search/` | Rust | the floating-point search that produces the certificate tree |
-| `cayleyCheck.lean` | executable | native validation of a tree, and generation of the kernel chunks |
+| `search/` | Rust | the floating-point search that produces the certificate tree |
+| `CayleyCert.lean` | executable `cayleyCert` | native check of a tree, and generation of the kernel chunks |
 
-Soundness, file by file:
+The checker, in `Cayley/Checker/`:
 
-* `Shadow`, `Moves`, `Reduction`, `Pose`, `CayleyMatrix`, `Rodrigues`: from
-  `IsRupert exactVerts` to a Rupert pair `(s(u,v), s(u,v)·B_j·Cay(r))` in the reduced domain
-  (a wedge of outer views, an orbit-maximal relative rotation, a 5-chart Cayley atlas).
-* `Trig`, `TrigTable`, `Approx`: the checker's tables of `cos/sin(2πk/15)`, the
-  vertices and the symmetries are within explicit errors of the true values.
-* `Pack`, `PackLayout`, `PackPoly`, `PackDecode`, `PackSound`, `PackBern`, `KVtx`: the packed
-  polynomial arithmetic and its lower bounds (coefficient bounds and quadratic Bernstein
-  bounds) are sound on `[-1,1]⁵`.
-* `KSem`, `KGapPoly`, `KGapSound`, `KDomPoly`, `KDomSound`: each leaf kind is sound (gap
-  separation, the blown-up paired test, disk, wedge, chart and orbit exclusions).
-* `KTreeSound`, `KMain`: the tree walk, the coverage of the reduced domain by the 15 root boxes,
-  and `kernel_sound`.
+* `Geometry`, `Data`: the integer tables (trigonometric constants, vertices, charts) and the
+  type `Box` of boxes in pose space. `EvalNat` is a small elaborator that computes the
+  packed vertex tables as numerals.
+* `Leaf`: Kronecker-packed polynomial bounds, and the gap, blended gap and domain leaf tests
+  built on them.
+* `Tree`: certificate trees, the 15 root boxes, and the tree walk `checkTree`.
 
-`Rodrigues.lean` and `CayleyMatrix.lean` are ported from
+Its soundness proof, in `Cayley/Soundness/`:
+
+* `Reduction/`: from `IsRupert exactVerts` to a Rupert pair `(s(u,v), s(u,v)·B_j·Cay(r))` in
+  the reduced domain (a wedge of outer views, an orbit-maximal relative rotation, a 5-chart
+  Cayley atlas).
+* `Tables/`: the checker's tables of `cos/sin(2πk/15)`, the vertices and the symmetries are
+  within explicit errors of the true values.
+* `Pack/`: the packed polynomial arithmetic and its lower bounds (coefficient bounds and
+  quadratic Bernstein bounds) are sound on `[-1,1]⁵`.
+* `Leaf/`: each leaf kind is sound (gap separation by a vertex or by a point on a segment
+  between two vertices, the blown-up paired test, disk, wedge, chart and orbit exclusions).
+* `Tree`, `Main`: the tree walk, the coverage of the reduced domain by the 15 root boxes, and
+  `kernel_sound`.
+
+`Cayley/Soundness/Reduction/CayleyMatrix.lean` is ported from
 [NopertTriakisTetrahedron](https://github.com/dwrensha/NopertTriakisTetrahedron) (Apache-2.0).
+[`Cayley/DESIGN.md`](Cayley/DESIGN.md) describes the mathematics.
 
 ## Building
 
@@ -73,19 +82,21 @@ lake exe cache get
 lake build
 ```
 
-The certificate tree (245,484 leaves, 3.5 MB) is not committed. To generate it (about
-8 minutes on 16 cores) and cut it into kernel chunks:
+The certificate tree (212,601 leaves, 3.2 MB) is not committed. To generate it (about
+15 minutes on 16 cores) and cut it into kernel chunks:
 
 ```
-cd cayley/search && cargo build --release
-LOOK=1 NL=5 QS=12 WIDE=1 NS=12 AMAX=0.12 NA=6 BERN=1 ./export_all.sh ../../.cayley-data/v4
-cd ../..
-lake build cayleyCheck
-.lake/build/bin/cayleyCheck kwalk .cayley-data/v4/cover.txt     # optional native check
-.lake/build/bin/cayleyCheck kgen .cayley-data/v4/cover.txt .cayley-data/kernel CayleyKernel/Gen 16 360
+cd search && cargo build --release
+LOOK=1 NL=5 QS=12 WIDE=1 NS=12 AMAX=0.12 NA=6 BERN=1 BLEND=6 ./export_all.sh ../.cayley-data/tree
+cd ..
+lake build cayleyCert
+.lake/build/bin/cayleyCert check .cayley-data/tree/cover.txt     # optional native check, about 2 minutes
+.lake/build/bin/cayleyCert gen .cayley-data/tree/cover.txt .cayley-data/kernel CayleyKernel/Gen 16 360
 ```
 
-The export is deterministic, so `kgen` reproduces the committed `CayleyKernel/Gen` modules.
+The export is deterministic, so `cayleyCert gen` reproduces the committed `CayleyKernel/Gen` modules.
+Each generated module records a hash of its data file, so a different tree changes the
+modules and Lake rebuilds them.
 Then run the kernel check:
 
 ```
@@ -95,32 +106,8 @@ lake build CayleyKernel.Main
 The build ends by printing the axioms the main theorem depends on:
 
 ```
-info: CayleyKernel/Main.lean:66:0: 'Cayley.KProof.exists_not_rupert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CayleyKernel/Main.lean:66:0: 'Cayley.Kernel.exists_not_rupert' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
-
-An optional optimizer searches for larger boxes that the existing checker can
-already certify. It first reuses witnesses from descendant leaves, then tries
-interpolating their separating directions. The exported certificate is an
-untrusted proposal; the following build checks every leaf in the kernel and
-audits the final theorem's axioms:
-
-```sh
-lake build nopertPrune
-.lake/build/bin/nopertPrune .cayley-data/v4/cover.txt .cayley-data/cover-pruned.txt 8 plain
-.lake/build/bin/nopertPrune .cayley-data/cover-pruned.txt .cayley-data/cover-optimized.txt 8 mix
-python3 scripts/cayley/build_certificate.py \
-  .cayley-data/cover-optimized.txt --directory /tmp/nopert-optimized-kernel \
-  --leaves 32 --chunks 180 --jobs 8
-```
-
-Use a fresh output directory for each build. The generated modules, arithmetic
-timings, and final axiom audit are saved there. This produces a 235,518-leaf
-certificate for the same polyhedron using the original mathematical checker.
-The generated `.olean` files measured 47.6 MB versus 67.2 MB for the standard
-build (about 29% smaller), with essentially unchanged kernel time: 68.3 versus
-68.0 CPU-minutes on the same machine. These measurements cover generated module
-checks with cached supporting proofs; they exclude proposal generation,
-supporting libraries, and Mathlib. The final axiom audit is unchanged.
 
 ## Blueprint
 
@@ -133,10 +120,3 @@ and run
 leanblueprint all      # HTML and PDF, and check that every \lean{} name exists
 leanblueprint serve    # serve the HTML locally
 ```
-
-## License Information
-
-Portions of this project use Apache License 2.0–licensed code from
-https://github.com/badly-drawn-wizards/noperthedron
-©2025 Reuben Steenekamp
-See LICENSE for details.

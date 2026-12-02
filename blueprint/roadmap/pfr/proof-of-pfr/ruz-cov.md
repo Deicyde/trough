@@ -24,4 +24,4 @@ Formalized as [`Finset.ruzsa_covering_add`](https://teorth.github.io/pfr/docs/fi
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/pfr.tex, line 3](https://github.com/teorth/pfr/blob/1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4/blueprint/src/chapter/pfr.tex#L3)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/pfr.tex, line 3](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/pfr.tex#L3)

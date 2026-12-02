@@ -28,4 +28,4 @@ Formalized as [`Real.sum_mul_log_div_eq_iff`](https://teorth.github.io/pfr/docs/
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/jensen.tex, line 24](https://github.com/teorth/pfr/blob/1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4/blueprint/src/chapter/jensen.tex#L24)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/jensen.tex, line 24](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/jensen.tex#L24)
