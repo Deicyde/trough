@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Conjectures associated with… to A108306: Expansion of…
+# Prime-th recurrence with… to Sum of squares of nonacci…
 
+- [Prime-th recurrence with reversal at each step](../../../../../oeis/part-06/prime-th-recurrence-with-reversal-at-each-step.md)
+- [Pentanacci $\pi$ sequence](../../../../../oeis/part-06/pentanacci-pi-sequence.md)
+- [Conjectures associated with A100800](../../../../../oeis/part-06/conjectures-associated-with-a100800.md)
+- [Conjectures associated with A101779](../../../../../oeis/part-06/conjectures-associated-with-a101779.md)
 - [Conjectures associated with A102371](../../../../../oeis/part-06/conjectures-associated-with-a102371.md)
 - [Floor of sum of $\{n/k\}$](../../../../../oeis/part-06/floor-of-sum-of-n-k.md)
 - [$a(0) = 1$, $a(n) = a(n-1)a(n-1) + 2$](../../../../../oeis/part-06/a-0-1-a-n-a-n-1-a-n-1-2.md)
@@ -19,8 +23,4 @@ navigation: transparent
 - [Triangular matchstick numbers in the class of prime numbers](../../../../../oeis/part-06/triangular-matchstick-numbers-in-the-class-of-pr.md)
 - [Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$](../../../../../oeis/part-06/imaginary-part-of-prod-k-0-n-1-k-cdot-i-i-sqrt-1.md)
 - [Fibonacci-Collatz sequence](../../../../../oeis/part-06/fibonacci-collatz-sequence.md)
-- [Sum of squares of nonacci numbers](../../../../../oeis/part-06/sum-of-squares-of-nonacci-numbers.md)
-- [Riesel Problem](../../../../../oeis/part-07/riesel-problem.md)
-- [$a(n) = 16n^2 + 1$](../../../../../oeis/part-07/a-n-16n-2-1.md)
-- [Digital sum of the Fermat number $2^{2^n} + 1$](../../../../../oeis/part-07/digital-sum-of-the-fermat-number-2-2-n-1.md)
-- [A108306: Expansion of $(3x+1)/(1-3x-3x^2)$](../../../../../oeis/part-07/a108306-expansion-of-3x-1-1-3x-3x-2.md)
+- [Sum of squares of nonacci numbers](../../../../../oeis/part-07/sum-of-squares-of-nonacci-numbers.md)

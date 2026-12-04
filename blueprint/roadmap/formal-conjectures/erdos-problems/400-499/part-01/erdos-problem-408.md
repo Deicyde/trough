@@ -25,16 +25,18 @@ statement: formalized
 > - [FKL10] Ford, K., Konyagin, S. V. and Luca, F., *Prime chains and Pratt trees*. Geom. Funct.
 >   Anal. 20 (2010), 1231-1258. [arXiv:0904.0473](https://arxiv.org/abs/0904.0473)
 >   [doi:10.1007/s00039-010-0089-0](https://doi.org/10.1007/s00039-010-0089-0)
+> - [Pl26] Plasma AI, *The normal order of iterated totient heights*.
+>   [plasma-ai/erdos-408](https://github.com/plasma-ai/erdos-408) (2026).
 
-*Quoted from [FormalConjectures/ErdosProblems/408.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/408.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/408.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/408.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/408](https://www.erdosproblems.com/408).
 
-The file states 4 research or textbook statements: 2 open and 2 solved. It also has 4 test statements, counted here but not shown.
+The file states 4 research or textbook statements: 4 solved. It also has 4 test statements, counted here but not shown.
 
 ## `Erdos408.erdos_408.parts.i`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000009).
 
 > Let $\phi(n)$ be the Euler totient function and $\phi_k(n)$ be the iterated $\phi$ function, so
 > that $\phi_1(n)=\phi(n)$ and $\phi_k(n)=\phi(\phi_{k-1}(n))$. Let
@@ -47,7 +49,8 @@ Open: stated without proof.
 > $F(+\infty) = 1$) such that, for every continuity point $c$ of $F$, the set
 > $\{n : f(n)/\log n \leq c\}$ has natural density $F(c)$. For $n \leq 1$ the quotient is $0$ in
 > Lean, which does not affect densities. Erdős, Granville, Pomerance and Spiro [EGPS90] proved
-> that the answer is yes, conditional on a form of the Elliott–Halberstam conjecture.
+> that the answer is yes, conditional on a form of the Elliott–Halberstam conjecture. The answer
+> is yes unconditionally [Pl26]: $F$ is the point mass at the constant of `erdos_408.parts.ii`.
 
 ```lean
 theorem erdos_408.parts.i :
@@ -56,11 +59,11 @@ theorem erdos_408.parts.i :
         {n : ℕ | (f n : ℝ) / Real.log n ≤ c}.HasDensity (F c)
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/408.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/408.lean#L118).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/408.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/408.lean#L122).
 
 ## `Erdos408.erdos_408.parts.ii`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000009).
 
 > Is $f(n)/\log n$ almost always constant?
 >
@@ -68,7 +71,8 @@ Open: stated without proof.
 > $n$ with $|f(n)/\log n - \alpha| < \epsilon$ has natural density $1$? Erdős, Granville,
 > Pomerance and Spiro [EGPS90] proved that, conditional on a form of the Elliott–Halberstam
 > conjecture, $f(n)$ has normal order $\alpha \log n$ for some constant $\alpha > 0$, so that the
-> answer is yes under this hypothesis.
+> answer is yes under this hypothesis. The answer is yes unconditionally [Pl26], with
+> $1 / \log 3 \leq \alpha \leq 1 / \log 2$.
 
 ```lean
 theorem erdos_408.parts.ii :
@@ -76,7 +80,7 @@ theorem erdos_408.parts.ii :
       {n : ℕ | |(f n : ℝ) / Real.log n - α| < ε}.HasDensity 1
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/408.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/408.lean#L134).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/408.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/408.lean#L140).
 
 ## `Erdos408.erdos_408.variants.pillai`
 
@@ -97,7 +101,7 @@ theorem erdos_408.variants.pillai (n : ℕ) (hn : 2 ≤ n) :
       f n ≤ ⌊Real.log n / Real.log 2⌋₊ + 1
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/408.lean, line 148](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/408.lean#L148).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/408.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/408.lean#L154).
 
 ## `Erdos408.erdos_408.variants.ford_konyagin_luca`
 
@@ -120,7 +124,7 @@ theorem erdos_408.variants.ford_konyagin_luca (ε δ : ℝ) (hε : 0 < ε) (hδ 
         ((Nat.totient^[k] n).maxPrimeFac : ℝ) ≤ x ^ δ).card
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/408.lean, line 165](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/408.lean#L165).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/408.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/408.lean#L171).
 
 ## Depends on
 
@@ -128,5 +132,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/408.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/408.lean)
+- [FormalConjectures/ErdosProblems/408.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/408.lean)
 - [erdosproblems.com/408](https://www.erdosproblems.com/408)

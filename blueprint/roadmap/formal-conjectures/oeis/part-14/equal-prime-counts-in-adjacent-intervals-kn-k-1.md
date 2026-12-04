@@ -14,9 +14,9 @@ statement: formalized
 > *References:*
 > - [A238281](https://oeis.org/A238281)
 
-*Quoted from [FormalConjectures/OEIS/238281.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/238281.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OEIS/238281.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/238281.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 3 research or textbook statements: 3 open. It also has 5 test statements, counted here but not shown.
+The file states 3 research or textbook statements: 2 open and 1 solved. It also has 5 test statements, counted here but not shown.
 
 ## `OeisA238281.conjecture_1`
 
@@ -28,11 +28,11 @@ Open: stated without proof.
 theorem conjecture_1 (n : ℕ) (hn : 1 < n) : 0 < a n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/238281.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/238281.lean#L61).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/238281.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/238281.lean#L61).
 
 ## `OeisA238281.conjecture_2`
 
-Open: stated without proof.
+Proved here.
 
 > Conjecture: Moreover, if $n > 1$ is not equal to $8$, then there is a positive integer $k < n$ with
 > $2k + 1$ prime such that the two intervals $((k-1)n, kn]$ and $(kn, (k+1)n]$ contain the same
@@ -42,15 +42,18 @@ Open: stated without proof.
 > interval $(0, 2)$ contains 0 primes while $(2, 4)$ contains 1 prime. Half-open intervals
 > $((k-1)n, kn]$ match Sun's Mathematica formula `PrimePi[k*n] - PrimePi[(k-1)*n]` and hold for
 > $n = 2$.
+>
+> This is false. For $n = 14$ no such $k$ exists. For $n = 286$ no such $k$ exists either.
 
 ```lean
-theorem conjecture_2 (n : ℕ) (hn : 1 < n) (h8 : n ≠ 8) :
-    ∃ k : ℕ, 0 < k ∧ k < n ∧ (2 * k + 1).Prime ∧
-      Nat.primeCounting (k * n) - Nat.primeCounting ((k - 1) * n) =
-      Nat.primeCounting ((k + 1) * n) - Nat.primeCounting (k * n)
+theorem conjecture_2 :
+    ¬ ∀ n : ℕ, 1 < n → n ≠ 8 →
+      ∃ k : ℕ, 0 < k ∧ k < n ∧ (2 * k + 1).Prime ∧
+        Nat.primeCounting (k * n) - Nat.primeCounting ((k - 1) * n) =
+        Nat.primeCounting ((k + 1) * n) - Nat.primeCounting (k * n)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/238281.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/238281.lean#L75).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/238281.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/238281.lean#L77).
 
 ## `OeisA238281.conjecture_3`
 
@@ -70,7 +73,7 @@ theorem conjecture_3 (n : ℕ) (hn : 4 < n) :
       Nat.primeCounting ((k + 3) * n) - Nat.primeCounting ((k + 2) * n)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/238281.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/238281.lean#L88).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/238281.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/238281.lean#L95).
 
 ## Depends on
 
@@ -78,5 +81,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OEIS/238281.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/238281.lean)
+- [FormalConjectures/OEIS/238281.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/238281.lean)
 - [A238281](https://oeis.org/A238281)

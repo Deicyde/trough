@@ -1,10 +1,10 @@
 # arXiv
 
-The 47 problem files in [FormalConjectures/Arxiv](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv) that state a research or textbook statement, at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), one article each.
+The 51 problem files in [FormalConjectures/Arxiv](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv) that state a research or textbook statement, at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
-## [Generic and maximal rank of… to The circulant Hadamard…](part-01/README.md)
+## [Generic and maximal rank of… to Primes of the form $F_n+L_{n+1}$](part-01/README.md)
 
 - [Generic and maximal rank of 3-tensors](part-01/generic-and-maximal-rank-of-3-tensors.md)
 - [Central Binomial Tail Bounds, Conjecture 6.3](part-01/central-binomial-tail-bounds-conjecture-6-3.md)
@@ -13,29 +13,33 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Cunningham chains — Jones's conjecture](part-01/cunningham-chains-joness-conjecture.md)
 - [Conway's subprime Fibonacci sequences](part-01/conways-subprime-fibonacci-sequences.md)
 - [Boxdot Conjecture](part-01/boxdot-conjecture.md)
+- [Disjoint Golomb rulers](part-01/disjoint-golomb-rulers.md)
 - [Unique Crystal Components](part-01/unique-crystal-components.md)
 - [The length of an $s$-increasing sequence of $r$-tuples](part-01/the-length-of-an-s-increasing-sequence-of-r-tupl.md)
 - [Pittel's second-moment conjecture for nearly balanced markets](part-01/pittels-second-moment-conjecture-for-nearly-bala.md)
 - [Ringel's Conjecture and Kotzig's Conjecture for large $n$](part-01/ringels-conjecture-and-kotzigs-conjecture-for-la.md)
 - [Barker sequences](part-01/barker-sequences.md)
+- [Stabilizer rank of magic-state tensor powers](part-01/stabilizer-rank-of-magic-state-tensor-powers.md)
 - [Independent Domination of Regular Graphs, Conjecture 1.6](part-01/independent-domination-of-regular-graphs-conject.md)
 - [Digit $2$ in base $3$ representation of $2^n$](part-01/digit-2-in-base-3-representation-of-2-n.md)
 - [Multiplicative persistence](part-01/multiplicative-persistence.md)
 - [Zariski Cancellation](part-01/zariski-cancellation.md)
 - [Spectral sets and weak tiling](part-01/spectral-sets-and-weak-tiling.md)
 - [Primes of the form $F_n+L_{n+1}$](part-01/primes-of-the-form-f-n-l-n-1.md)
-- [Furstenberg's \`times p, times q\` conjectures](part-01/furstenbergs-times-p-times-q-conjectures.md)
-- [The circulant Hadamard conjecture](part-01/the-circulant-hadamard-conjecture.md)
 
-## [Pittel's stable-matching… to The Balister–Győri–Schelp…](part-02/README.md)
+## [Furstenberg's \`times p, times… to The microscopic weighting on a…](part-02/README.md)
 
+- [Furstenberg's \`times p, times q\` conjectures](part-02/furstenbergs-times-p-times-q-conjectures.md)
+- [The circulant Hadamard conjecture](part-02/the-circulant-hadamard-conjecture.md)
 - [Pittel's stable-matching hyperbola threshold conjecture](part-02/pittels-stable-matching-hyperbola-threshold-conj.md)
+- [Periodic Golay pairs of length 106](part-02/periodic-golay-pairs-of-length-106.md)
 - [An Arithmetic Sum Associated with the Classical Theta Function](part-02/an-arithmetic-sum-associated-with-the-classical.md)
 - [A conjecture by Margulis on matrix groups](part-02/a-conjecture-by-margulis-on-matrix-groups.md)
 - [TxGraffiti Conjecture 1: independence, annihilation, and residue](part-02/txgraffiti-conjecture-1-independence-annihilatio.md)
 - [TxGraffiti Conjecture 2: zero forcing versus independence (cubic graphs)](part-02/txgraffiti-conjecture-2-zero-forcing-versus-inde.md)
 - [TxGraffiti Conjecture 3: independent domination versus saturation (regular)](part-02/txgraffiti-conjecture-3-independent-domination-v.md)
 - [TxGraffiti Conjecture 4: the saturation number versus the harmonic index](part-02/txgraffiti-conjecture-4-the-saturation-number-ve.md)
+- [Uniqueness of minimum-surface integral boxes](part-02/uniqueness-of-minimum-surface-integral-boxes.md)
 - [First Proof, Theorem 4](part-02/first-proof-theorem-4.md)
 - [First Proof, Theorem 6](part-02/first-proof-theorem-6.md)
 - [Group structure via subgroup counts](part-02/group-structure-via-subgroup-counts.md)
@@ -45,13 +49,13 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Bondy's conjecture on longest cycles in highly connected graphs](part-02/bondys-conjecture-on-longest-cycles-in-highly-co.md)
 - [Planar $L_p$-Rogers-Shephard, the equality case](part-02/planar-l-p-rogers-shephard-the-equality-case.md)
 - [The microscopic weighting on a metric space](part-02/the-microscopic-weighting-on-a-metric-space.md)
-- [Integer values of $\tan(\arctan 1 + \arctan 2 + \cdots + \arctan n)$](part-02/integer-values-of-tan-arctan-1-arctan-2-cdots-ar.md)
-- [The Alon-Tarsi short cycle cover conjecture](part-02/the-alon-tarsi-short-cycle-cover-conjecture.md)
-- [Minimum modulus for the unique multiset-sum problem](part-02/minimum-modulus-for-the-unique-multiset-sum-prob.md)
-- [The Balister–Győri–Schelp conjecture](part-02/the-balister-gyori-schelp-conjecture.md)
 
-## [The Maxwell conjecture to Algebraic consequences of the…](part-03/README.md)
+## [Integer values of $\tan(\arctan… to Algebraic consequences of the…](part-03/README.md)
 
+- [Integer values of $\tan(\arctan 1 + \arctan 2 + \cdots + \arctan n)$](part-03/integer-values-of-tan-arctan-1-arctan-2-cdots-ar.md)
+- [The Alon-Tarsi short cycle cover conjecture](part-03/the-alon-tarsi-short-cycle-cover-conjecture.md)
+- [Minimum modulus for the unique multiset-sum problem](part-03/minimum-modulus-for-the-unique-multiset-sum-prob.md)
+- [The Balister–Győri–Schelp conjecture](part-03/the-balister-gyori-schelp-conjecture.md)
 - [The Maxwell conjecture](part-03/the-maxwell-conjecture.md)
 - [Computing Bayes–Nash equilibria in Bayesian simple security games](part-03/computing-bayes-nash-equilibria-in-bayesian-simp.md)
 - [Banach-Mazur Rotation Problem](part-03/banach-mazur-rotation-problem.md)

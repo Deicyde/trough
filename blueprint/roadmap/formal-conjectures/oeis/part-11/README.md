@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Sequence $a(n) = n + \lfloor n… to Smallest deficient multiplier…
+# Number of ways to write $n = x… to Remainder of $2^{n+2}$ modulo…
 
+- [Number of ways to write $n = x + y$ ($0 < x < y < n$) with $6x \pm 1$ and $6y \pm 1$ prime](number-of-ways-to-write-n-x-y-0-x-y-n-with-6x-pm.md)
+- [Normalized convolution of $\binom{6k}{3k}\binom{3k}{k}$](normalized-convolution-of-binom-6k-3k-binom-3k-k.md)
+- [Primorial squared plus one](primorial-squared-plus-one.md)
 - [Sequence $a(n) = n + \lfloor n r / t \rfloor + \lfloor n s / t \rfloor$](sequence-a-n-n-lfloor-n-r-t-rfloor-lfloor-n-s-t.md)
 - [Linear recurrence $a(n) = 5a(n-1) - 8a(n-2)$ with $a(0)=0, a(1)=1$](linear-recurrence-a-n-5a-n-1-8a-n-2-with-a-0-0-a.md)
 - [Representations of $n = p + q + (n \bmod 2)q$ with Jacobi symbol constraints](representations-of-n-p-q-n-bmod-2-q-with-jacobi.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Balanced walks on a 4-dimensional cubic lattice with neighbor steps](balanced-walks-on-a-4-dimensional-cubic-lattice.md)
 - [Partial sums of $(-1)^{k - \Omega(k)}$](partial-sums-of-1-k-omega-k.md)
 - [Remainder of $2^{n+2}$ modulo $n$](remainder-of-2-n-2-modulo-n.md)
-- [Twin primes of the form $(3^n - k) 2^n \pm 1$](twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
-- [Number of $0$'s in the binary expansion of $n^2$](number-of-0-s-in-the-binary-expansion-of-n-2.md)
-- [Smallest deficient multiplier for non-deficiency](smallest-deficient-multiplier-for-non-deficiency.md)

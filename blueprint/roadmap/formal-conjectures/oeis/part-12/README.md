@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Number of primes between $n^3 -… to Square root of the absolute…
+# Twin primes of the form $(3^n -… to Eighth root of the generating…
 
+- [Twin primes of the form $(3^n - k) 2^n \pm 1$](twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
+- [Number of $0$'s in the binary expansion of $n^2$](number-of-0-s-in-the-binary-expansion-of-n-2.md)
+- [Smallest deficient multiplier for non-deficiency](smallest-deficient-multiplier-for-non-deficiency.md)
 - [Number of primes between $n^3 - n$ and $n^3$](number-of-primes-between-n-3-n-and-n-3.md)
 - [Number of primes between $n^2$ and $n^2 + (\log_2 n)^2$](number-of-primes-between-n-2-and-n-2-log-2-n-2.md)
 - [Recurrence $a(n+1) = 2n(n+1)a(n) - n^4 a(n-1)$ and associated polynomials](recurrence-a-n-1-2n-n-1-a-n-n-4-a-n-1-and-associ.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Representation of sequence terms by harmonic numbers $\lfloor \frac{1}{2H(n) - H(n^2+n-1) - \gamma} \rfloor$](representation-of-sequence-terms-by-harmonic-num.md)
 - [Representations using Sophie Germain primes and twin prime pairs](representations-using-sophie-germain-primes-and.md)
 - [Eighth root of the generating function of an Apéry-like sequence](eighth-root-of-the-generating-function-of-an-ape.md)
-- [Alternating sum of fourth powers of binomial coefficients](alternating-sum-of-fourth-powers-of-binomial-coe.md)
-- [Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime](partitions-of-n-into-x-y-with-x-x-1-2-y-2-prime.md)
-- [Square root of the absolute value of the determinant of the prime sum indicator matrix](square-root-of-the-absolute-value-of-the-determi.md)

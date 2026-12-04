@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Sequence related to NOR… to $a(n) = \sum_{j=1}^{n} (3^j +…
+# Integer part of… to Partial sums of…
 
+- [Integer part of $\mathrm{prime}(n)/\pi(n)$](integer-part-of-prime-n-pi-n.md)
+- [Number of refactorable numbers (A033950) $\le 10^n$](number-of-refactorable-numbers-a033950-le-10-n.md)
 - [Sequence related to NOR bracketings](sequence-related-to-nor-bracketings.md)
 - [A generalized Stern sequence](a-generalized-stern-sequence.md)
 - [Number of digits of n raised to the power of the sum of the digits of n](number-of-digits-of-n-raised-to-the-power-of-the.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Numerator of $\zeta(4n)/\zeta(2n)^2$ (with $a(0)=2$ instead of $-2$)](numerator-of-zeta-4n-zeta-2n-2-with-a-0-2-instea.md)
 - [Each term is previous term plus floor of harmonic mean of two previous terms.](each-term-is-previous-term-plus-floor-of-harmoni.md)
 - [Partial sums of $\binom{2n}{n}^2$](partial-sums-of-binom-2n-n-2.md)
-- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
-- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](a-n-sum-j-1-n-3-j-2-j.md)

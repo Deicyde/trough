@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Bounded Burnside problem to Cramér's Conjecture on Prime…
+# Bounded Burnside problem to Conway's 99-graph problem
 
 - [Bounded Burnside problem](bounded-burnside-problem.md)
 - [Brennan's Conjecture](brennans-conjecture.md)
@@ -20,7 +20,7 @@ navigation: transparent
 - [Cohen–Lenstra Heuristics for Quadratic Class Groups](cohen-lenstra-heuristics-for-quadratic-class-gro.md)
 - [Collatz conjecture](collatz-conjecture.md)
 - [Alaoglu–Erdős Conjectures on Colossally Abundant Numbers](alaoglu-erdos-conjectures-on-colossally-abundant.md)
+- [Relations between complexity classes](relations-between-complexity-classes.md)
 - [Congruent Number](congruent-number.md)
 - [The $\frac 1 3$–$\frac 2 3$ conjecture](the-frac-1-3-frac-2-3-conjecture.md)
 - [Conway's 99-graph problem](conways-99-graph-problem.md)
-- [Cramér's Conjecture on Prime Gaps](cramers-conjecture-on-prime-gaps.md)

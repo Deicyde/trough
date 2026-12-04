@@ -1,6 +1,6 @@
 # Commutative algebra
 
-The 17 problems with a statement whose `AMS` attribute names 13, Commutative algebra, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 18 problems with a statement whose `AMS` attribute names 13, Commutative algebra, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{n}$](../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-n.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{n+k-1}$](../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-n-k.md)
@@ -8,6 +8,7 @@ The 17 problems with a statement whose `AMS` attribute names 13, Commutative alg
 - [Hanna's exponential series for $\binom{n}{k}^{n+k+1}$](../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-n-k-1.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+1}$](../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-k-2.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+k}$](../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-k-2-2.md)
+- [E.g.f. $A(x)$ with $1 = \sum_{n \ge 0} ((1+x)^n - A(x))^n / n!$](../../../oeis/part-17/e-g-f-a-x-with-1-sum-n-ge-0-1-x-n-a-x-n-n.md)
 - [Jacobson Conjecture](../../../wikipedia/part-05/jacobson-conjecture.md)
 - [Local uniformization](../../../wikipedia/part-06/local-uniformization.md)
 - [Pierce–Birkhoff conjecture](../../../wikipedia/part-07/pierce-birkhoff-conjecture.md)

@@ -1,6 +1,6 @@
 # Wikipedia
 
-The 203 problem files in [FormalConjectures/Wikipedia](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia) that state a research or textbook statement, at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), one article each.
+The 206 problem files in [FormalConjectures/Wikipedia](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia) that state a research or textbook statement, at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
@@ -27,7 +27,7 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Bloch and Landau constants](part-01/bloch-and-landau-constants.md)
 - [Borsuk's conjecture](part-01/borsuks-conjecture.md)
 
-## [Bounded Burnside problem to Cramér's Conjecture on Prime…](part-02/README.md)
+## [Bounded Burnside problem to Conway's 99-graph problem](part-02/README.md)
 
 - [Bounded Burnside problem](part-02/bounded-burnside-problem.md)
 - [Brennan's Conjecture](part-02/brennans-conjecture.md)
@@ -45,13 +45,14 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Cohen–Lenstra Heuristics for Quadratic Class Groups](part-02/cohen-lenstra-heuristics-for-quadratic-class-gro.md)
 - [Collatz conjecture](part-02/collatz-conjecture.md)
 - [Alaoglu–Erdős Conjectures on Colossally Abundant Numbers](part-02/alaoglu-erdos-conjectures-on-colossally-abundant.md)
+- [Relations between complexity classes](part-02/relations-between-complexity-classes.md)
 - [Congruent Number](part-02/congruent-number.md)
 - [The $\frac 1 3$–$\frac 2 3$ conjecture](part-02/the-frac-1-3-frac-2-3-conjecture.md)
 - [Conway's 99-graph problem](part-02/conways-99-graph-problem.md)
-- [Cramér's Conjecture on Prime Gaps](part-02/cramers-conjecture-on-prime-gaps.md)
 
-## [Dedekind Numbers to Factorial primes](part-03/README.md)
+## [Cramér's Conjecture on Prime… to Exponentials conjectures and…](part-03/README.md)
 
+- [Cramér's Conjecture on Prime Gaps](part-03/cramers-conjecture-on-prime-gaps.md)
 - [Dedekind Numbers](part-03/dedekind-numbers.md)
 - [Density hypothesis for Riemann zeta zeros](part-03/density-hypothesis-for-riemann-zeta-zeros.md)
 - [Descartes Numbers](part-03/descartes-numbers.md)
@@ -71,10 +72,10 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Open questions regarding the existence of Euler bricks](part-03/open-questions-regarding-the-existence-of-euler.md)
 - [Euler's sum of powers conjecture](part-03/eulers-sum-of-powers-conjecture.md)
 - [Exponentials conjectures and theorems](part-03/exponentials-conjectures-and-theorems.md)
-- [Factorial primes](part-03/factorial-primes.md)
 
-## [Falconer's distance set… to Hadamard's conjecture](part-04/README.md)
+## [Factorial primes to Gromov's theorem on groups of…](part-04/README.md)
 
+- [Factorial primes](part-04/factorial-primes.md)
 - [Falconer's distance set conjecture](part-04/falconers-distance-set-conjecture.md)
 - [Feit-Thompson conjecture on primes](part-04/feit-thompson-conjecture-on-primes.md)
 - [Open questions about Fermat numbers](part-04/open-questions-about-fermat-numbers.md)
@@ -91,13 +92,14 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Goodman's conjecture on coefficients of $p$-valent functions](part-04/goodmans-conjecture-on-coefficients-of-p-valent.md)
 - [The Goormaghtigh conjecture](part-04/the-goormaghtigh-conjecture.md)
 - [Graceful Tree Conjecture (Ringel–Kotzig conjecture)](part-04/graceful-tree-conjecture-ringel-kotzig-conjectur.md)
+- [The graph isomorphism problem](part-04/the-graph-isomorphism-problem.md)
 - [Grimm's conjecture](part-04/grimms-conjecture.md)
 - [Gromov's theorem on groups of polynomial growth](part-04/gromovs-theorem-on-groups-of-polynomial-growth.md)
-- [The Gyárfás–Sumner conjecture](part-04/the-gyarfas-sumner-conjecture.md)
-- [Hadamard's conjecture](part-04/hadamards-conjecture.md)
 
-## [Hajós' conjecture (1961) —… to Komlós conjecture](part-05/README.md)
+## [The Gyárfás–Sumner conjecture to Keith numbers](part-05/README.md)
 
+- [The Gyárfás–Sumner conjecture](part-05/the-gyarfas-sumner-conjecture.md)
+- [Hadamard's conjecture](part-05/hadamards-conjecture.md)
 - [Hajós' conjecture (1961) — disproved](part-05/hajos-conjecture-1961-disproved.md)
 - [Hall's conjecture](part-05/halls-conjecture.md)
 - [First Hardy–Littlewood conjecture](part-05/first-hardy-littlewood-conjecture.md)
@@ -116,11 +118,11 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Kakeya problem](part-05/kakeya-problem.md)
 - [Kaplansky's Conjectures](part-05/kaplanskys-conjectures.md)
 - [Keith numbers](part-05/keith-numbers.md)
-- [Köthe conjecture](part-05/kothe-conjecture.md)
-- [Komlós conjecture](part-05/komlos-conjecture.md)
 
-## [Kummer–Vandiver conjecture to Conjectures about Mersenne…](part-06/README.md)
+## [Köthe conjecture to Shanks's asymptotic conjecture…](part-06/README.md)
 
+- [Köthe conjecture](part-06/kothe-conjecture.md)
+- [Komlós conjecture](part-06/komlos-conjecture.md)
 - [Kummer–Vandiver conjecture](part-06/kummer-vandiver-conjecture.md)
 - [Lander, Parkin, and Selfridge Conjecture](part-06/lander-parkin-and-selfridge-conjecture.md)
 - [Legendre's conjecture](part-06/legendres-conjecture.md)
@@ -139,11 +141,11 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Mahler's 3/2 Problem](part-06/mahlers-3-2-problem.md)
 - [Conjectures about the Mandelbrot and Multibrot sets](part-06/conjectures-about-the-mandelbrot-and-multibrot-s.md)
 - [Shanks's asymptotic conjecture for maximal prime gaps](part-06/shankss-asymptotic-conjecture-for-maximal-prime.md)
-- [Mean value problem](part-06/mean-value-problem.md)
-- [Conjectures about Mersenne primes](part-06/conjectures-about-mersenne-primes.md)
 
-## [Meyniel's conjecture on the cop… to The Pompeiu problem](part-07/README.md)
+## [Mean value problem to Pierce–Birkhoff conjecture](part-07/README.md)
 
+- [Mean value problem](part-07/mean-value-problem.md)
+- [Conjectures about Mersenne primes](part-07/conjectures-about-mersenne-primes.md)
 - [Meyniel's conjecture on the cop number](part-07/meyniels-conjecture-on-the-cop-number.md)
 - [Mills' Theorem](part-07/mills-theorem.md)
 - [Minimal primes in radix bases](part-07/minimal-primes-in-radix-bases.md)
@@ -156,17 +158,18 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Normality of mathematical constants](part-07/normality-of-mathematical-constants.md)
 - [Ohba's conjecture (2002; proved by Noel, Reed and Wu 2015)](part-07/ohbas-conjecture-2002-proved-by-noel-reed-and-wu.md)
 - [Oppermann's Conjecture](part-07/oppermanns-conjecture.md)
+- [Palindromic primes in base 10](part-07/palindromic-primes-in-base-10.md)
 - [Pebbling number conjecture](part-07/pebbling-number-conjecture.md)
 - [Infinitude of Pell number primes](part-07/infinitude-of-pell-number-primes.md)
 - [Perfect numbers](part-07/perfect-numbers.md)
 - [The Petersen colouring conjecture (Jaeger 1988)](part-07/the-petersen-colouring-conjecture-jaeger-1988.md)
 - [Pierce–Birkhoff conjecture](part-07/pierce-birkhoff-conjecture.md)
-- [Pierpont primes](part-07/pierpont-primes.md)
-- [Pollock's (tetrahedral numbers) conjecture](part-07/pollocks-tetrahedral-numbers-conjecture.md)
-- [The Pompeiu problem](part-07/the-pompeiu-problem.md)
 
-## [Asymptotic density of powerful… to Hypothesis H](part-08/README.md)
+## [Pierpont primes to Rudin's conjecture on squares…](part-08/README.md)
 
+- [Pierpont primes](part-08/pierpont-primes.md)
+- [Pollock's (tetrahedral numbers) conjecture](part-08/pollocks-tetrahedral-numbers-conjecture.md)
+- [The Pompeiu problem](part-08/the-pompeiu-problem.md)
 - [Asymptotic density of powerful numbers](part-08/asymptotic-density-of-powerful-numbers.md)
 - [Primes and perfect squares](part-08/primes-and-perfect-squares.md)
 - [Prime Triplet Conjecture](part-08/prime-triplet-conjecture.md)
@@ -184,12 +187,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Particular values of the Riemann zeta function](part-08/particular-values-of-the-riemann-zeta-function.md)
 - [Rowland's GCD prime-generating recurrence](part-08/rowlands-gcd-prime-generating-recurrence.md)
 - [Rudin's conjecture on squares in arithmetic progressions](part-08/rudins-conjecture-on-squares-in-arithmetic-progr.md)
-- [Sato–Tate conjecture](part-08/sato-tate-conjecture.md)
-- [Schanuel's Conjecture](part-08/schanuels-conjecture.md)
-- [Hypothesis H](part-08/hypothesis-h.md)
 
-## [Scholz conjecture on addition… to Sumner's universal tournament…](part-09/README.md)
+## [Sato–Tate conjecture to Polynomial-time computability…](part-09/README.md)
 
+- [Sato–Tate conjecture](part-09/sato-tate-conjecture.md)
+- [Schanuel's Conjecture](part-09/schanuels-conjecture.md)
+- [Hypothesis H](part-09/hypothesis-h.md)
 - [Scholz conjecture on addition chains](part-09/scholz-conjecture-on-addition-chains.md)
 - [Selfridge's conjectures](part-09/selfridges-conjectures.md)
 - [Sendov's conjecture](part-09/sendovs-conjecture.md)
@@ -207,12 +210,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Sparse Ruler](part-09/sparse-ruler.md)
 - [Packing](part-09/packing.md)
 - [Polynomial-time computability of comparisons of sums of square roots](part-09/polynomial-time-computability-of-comparisons-of.md)
-- [Steiner Systems](part-09/steiner-systems.md)
-- [Stern Primes](part-09/stern-primes.md)
-- [Sumner's universal tournament conjecture (1971)](part-09/sumners-universal-tournament-conjecture-1971.md)
 
-## [Sum of three cubes to Wilf's Conjecture on Numerical…](part-10/README.md)
+## [Steiner Systems to Weighing matrices and the…](part-10/README.md)
 
+- [Steiner Systems](part-10/steiner-systems.md)
+- [Stern Primes](part-10/stern-primes.md)
+- [Sumner's universal tournament conjecture (1971)](part-10/sumners-universal-tournament-conjecture-1971.md)
 - [Sum of three cubes](part-10/sum-of-three-cubes.md)
 - [(m,k)-perfect numbers](part-10/m-k-perfect-numbers.md)
 - [Gottschalk's surjunctivity conjecture](part-10/gottschalks-surjunctivity-conjecture.md)
@@ -230,14 +233,14 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Vizing's conjecture (1968)](part-10/vizings-conjecture-1968.md)
 - [Infinitude of Wall–Sun–Sun primes](part-10/infinitude-of-wall-sun-sun-primes.md)
 - [Weighing matrices and the Geramita–Seberry conjecture](part-10/weighing-matrices-and-the-geramita-seberry-conje.md)
-- [Can a prime $p$ satisfy $2^{p-1} \equiv 1 \pmod{p^2}$ and $3^{p-1} \equiv 1 \pmod{p^2}$?](part-10/can-a-prime-p-satisfy-2-p-1-equiv-1-pmod-p-2-and.md)
-- [Wieferich primes](part-10/wieferich-primes.md)
-- [Wilf's Conjecture on Numerical Semigroups](part-10/wilfs-conjecture-on-numerical-semigroups.md)
 
-## [Wilson primes to Woodall Primes](part-11/README.md)
+## [Can a prime $p$ satisfy… to Woodall Primes](part-11/README.md)
 
+- [Can a prime $p$ satisfy $2^{p-1} \equiv 1 \pmod{p^2}$ and $3^{p-1} \equiv 1 \pmod{p^2}$?](part-11/can-a-prime-p-satisfy-2-p-1-equiv-1-pmod-p-2-and.md)
+- [Wieferich primes](part-11/wieferich-primes.md)
+- [Wilf's Conjecture on Numerical Semigroups](part-11/wilfs-conjecture-on-numerical-semigroups.md)
 - [Wilson primes](part-11/wilson-primes.md)
 - [Wolstenholme Prime](part-11/wolstenholme-prime.md)
 - [Woodall Primes](part-11/woodall-primes.md)
 
-No article: 9 files here state no research or textbook statement: [Brocard's Problem](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/BrocardProblem.lean), [Erdős–Rado sunflower conjecture](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ErdosRadoSunflowerConjecture.lean), [The Hadwiger-Nelson Problem](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/HadwigerNelson.lean), [Happy Ending Problem](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/HappyEndingProblem.lean), [Herzog–Schönheim conjecture](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/HerzogSchonheimConjecture.lean), [Hilbert's Fifth Problem](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/HilbertFifthProblem.lean), [Minimum Overlap Problem](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MinimalOverlapProblem.lean), [No-three-in-line problem](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/NoThreeInLineProblem.lean), [Existence of Odd Weird Numbers](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/OddWeirdNumber.lean).
+No article: 9 files here state no research or textbook statement: [Brocard's Problem](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/BrocardProblem.lean), [Erdős–Rado sunflower conjecture](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ErdosRadoSunflowerConjecture.lean), [The Hadwiger-Nelson Problem](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/HadwigerNelson.lean), [Happy Ending Problem](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/HappyEndingProblem.lean), [Herzog–Schönheim conjecture](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/HerzogSchonheimConjecture.lean), [Hilbert's Fifth Problem](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/HilbertFifthProblem.lean), [Minimum Overlap Problem](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MinimalOverlapProblem.lean), [No-three-in-line problem](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/NoThreeInLineProblem.lean), [Existence of Odd Weird Numbers](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/OddWeirdNumber.lean).

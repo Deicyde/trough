@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 554 to Erdős Problem 578
+# Erdős Problem 552 to Erdős Problem 577
 
+- [Erdős Problem 552](erdos-problem-552.md)
 - [Erdős Problem 554](erdos-problem-554.md)
 - [Erdős Problem 555](erdos-problem-555.md)
 - [Erdős Problem 556](erdos-problem-556.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 572](erdos-problem-572.md)
 - [Erdős Problem 573](erdos-problem-573.md)
 - [Erdős Problem 577](erdos-problem-577.md)
-- [Erdős Problem 578](erdos-problem-578.md)

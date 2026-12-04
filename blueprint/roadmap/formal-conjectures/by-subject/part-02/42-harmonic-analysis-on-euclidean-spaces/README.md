@@ -11,7 +11,7 @@ The 16 problems with a statement whose `AMS` attribute names 42, Harmonic analys
 - [Falconer's distance set conjecture](../../../wikipedia/part-04/falconers-distance-set-conjecture.md)
 - [Fuglede's conjecture in dimensions 1 and 2](../../../wikipedia/part-04/fugledes-conjecture-in-dimensions-1-and-2.md)
 - [Kakeya problem](../../../wikipedia/part-05/kakeya-problem.md)
-- [The Pompeiu problem](../../../wikipedia/part-07/the-pompeiu-problem.md)
+- [The Pompeiu problem](../../../wikipedia/part-08/the-pompeiu-problem.md)
 - [Ben Green's Open Problem 7](../../../greens-open-problems/part-01/ben-greens-open-problem-7.md)
 - [Ben Green's Open Problem 35](../../../greens-open-problems/part-02/ben-greens-open-problem-35.md)
 - [Ben Green's Open Problem 82](../../../greens-open-problems/part-04/ben-greens-open-problem-82.md)

@@ -29,7 +29,7 @@ statement: formalized
 >   ([PDF page 15](https://arxiv.org/pdf/2604.08040v1#page=15))
 > * **OpenConjecture ID:** 1512
 
-*Quoted from [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 3 solved. It also has 5 test statements, counted here but not shown.
 
@@ -53,11 +53,11 @@ theorem solvable_of_cyc_lt :
       cyc G < 2 ^ (numPrimeFactors G + 2) → Group.IsSolvable G
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L81).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L81).
 
 ## `Arxiv.«2604.08040».nilpotent_of_cyc_lt`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000036](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000036).
 
 > **Theorem 3.1.** Below $5 \cdot 2^{t-2}$ cyclic subgroups, the group is nilpotent.
 
@@ -66,11 +66,11 @@ theorem nilpotent_of_cyc_lt (h : cyc G < 5 * 2 ^ (numPrimeFactors G - 2)) :
     Group.IsNilpotent G
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L90).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L91).
 
 ## `Arxiv.«2604.08040».solvable_of_cyc_lt_two_pow_succ`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000036](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000036).
 
 > **Theorem 4.2.** Below $2^{t+1}$ cyclic subgroups, the group is supersolvable.
 >
@@ -82,7 +82,7 @@ theorem solvable_of_cyc_lt_two_pow_succ (h : cyc G < 2 ^ (numPrimeFactors G + 1)
     Group.IsSolvable G
 ```
 
-Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L101).
+Category `research solved`; AMS [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L103).
 
 ## Depends on
 
@@ -90,5 +90,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean)
+- [FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean)
 - [arXiv:2604.08040v1](https://arxiv.org/abs/2604.08040v1)

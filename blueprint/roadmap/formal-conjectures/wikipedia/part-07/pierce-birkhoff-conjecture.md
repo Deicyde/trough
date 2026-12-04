@@ -7,7 +7,10 @@ statement: formalized
 
 # Pierce–Birkhoff conjecture
 
-> *Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Pierce%E2%80%93Birkhoff_conjecture)
+> *References:*
+> - [Wikipedia](https://en.wikipedia.org/wiki/Pierce%E2%80%93Birkhoff_conjecture)
+> - [LLR26] Zehua Lai, Lek-Heng Lim, and Junyu Ren, *Pierce-Birkhoff conjecture is false*,
+>   [arXiv:2609.10420](https://arxiv.org/abs/2609.10420) (2026).
 >
 > The Pierce-Birkhoff conjecture asserts that any piecewise-polynomial function can be expressed
 > as a maximum of finite minima of finite collections of polynomials. It was first stated in 1956
@@ -16,26 +19,29 @@ statement: formalized
 >
 > The conjecture has been proved for `n = 1` and `n = 2` by Louis Mahé.
 
-*Quoted from [FormalConjectures/Wikipedia/PierceBirkhoff.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/PierceBirkhoff.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/PierceBirkhoff.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PierceBirkhoff.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 3 research or textbook statements: 1 open and 2 solved.
+The file states 3 research or textbook statements: 3 solved.
 
 ## `PierceBirkhoff.pierce_birkhoff_conjecture`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000027](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000027).
 
-> The Pierce-Birkhoff conjecture states that for every real piecewise-polynomial function
+> The Pierce-Birkhoff conjecture asserted that for every real piecewise-polynomial function
 > `f : ℝⁿ → ℝ`, there exists a finite set of polynomials `gᵢⱼ ∈ ℝ[x₁, ..., xₙ]` such that
-> `f = supᵢ infⱼ(gᵢⱼ)`.
+> `f = supᵢ infⱼ(gᵢⱼ)`. This is false: Lai, Lim, and Ren [LLR26] constructed a 30-dimensional
+> piecewise-quadratic counterexample on `ℝ³⁰ ≃ S²(ℝ⁵) × S²(ℝ⁵)`, formalized directly against
+> `IsPiecewiseMvPolynomial` and the finite max-of-min normal form below.
 
 ```lean
-theorem pierce_birkhoff_conjecture {n : ℕ} (f : (Fin n → ℝ) → ℝ)
-    (hf : IsPiecewiseMvPolynomial f) :
-    ∃ (ι κ : Type) (g : ι → κ → MvPolynomial (Fin n) ℝ), Finite ι ∧ Finite κ ∧
-      ∀ x, f x = ⨆ i, ⨅ j, MvPolynomial.eval x (g i j)
+theorem pierce_birkhoff_conjecture :
+    ¬ ∀ {n : ℕ} (f : (Fin n → ℝ) → ℝ),
+      IsPiecewiseMvPolynomial f →
+      ∃ (ι κ : Type) (g : ι → κ → MvPolynomial (Fin n) ℝ), Finite ι ∧ Finite κ ∧
+        ∀ x, f x = ⨆ i, ⨅ j, MvPolynomial.eval x (g i j)
 ```
 
-Category `research open`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Wikipedia/PierceBirkhoff.lean, line 90](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L90).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Wikipedia/PierceBirkhoff.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L96).
 
 ## `PierceBirkhoff.pierce_birkhoff_conjecture_dim_one`
 
@@ -51,11 +57,11 @@ theorem pierce_birkhoff_conjecture_dim_one (f : ℝ → ℝ)
       ∀ x, f x = ⨆ i, ⨅ j, Polynomial.eval x (g i j)
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Wikipedia/PierceBirkhoff.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L101).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Wikipedia/PierceBirkhoff.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L108).
 
 ## `PierceBirkhoff.pierce_birkhoff_conjecture_dim_two`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000066&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000066&version=1).
 
 > The Pierce-Birkhoff conjecture holds for `n = 2`.
 > This was proved by Louis Mahé.
@@ -67,7 +73,7 @@ theorem pierce_birkhoff_conjecture_dim_two
       ∀ x, f x = ⨆ i, ⨅ j, MvPolynomial.eval x (g i j)
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Wikipedia/PierceBirkhoff.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L112).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md). Declared in [FormalConjectures/Wikipedia/PierceBirkhoff.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PierceBirkhoff.lean#L120).
 
 ## Depends on
 
@@ -75,5 +81,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/PierceBirkhoff.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/PierceBirkhoff.lean)
+- [FormalConjectures/Wikipedia/PierceBirkhoff.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PierceBirkhoff.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Pierce%E2%80%93Birkhoff_conjecture)

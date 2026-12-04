@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Scholz conjecture on addition… to Sumner's universal tournament…
+# Sato–Tate conjecture to Polynomial-time computability…
 
+- [Sato–Tate conjecture](sato-tate-conjecture.md)
+- [Schanuel's Conjecture](schanuels-conjecture.md)
+- [Hypothesis H](hypothesis-h.md)
 - [Scholz conjecture on addition chains](scholz-conjecture-on-addition-chains.md)
 - [Selfridge's conjectures](selfridges-conjectures.md)
 - [Sendov's conjecture](sendovs-conjecture.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Sparse Ruler](sparse-ruler.md)
 - [Packing](packing.md)
 - [Polynomial-time computability of comparisons of sums of square roots](polynomial-time-computability-of-comparisons-of.md)
-- [Steiner Systems](steiner-systems.md)
-- [Stern Primes](stern-primes.md)
-- [Sumner's universal tournament conjecture (1971)](sumners-universal-tournament-conjecture-1971.md)

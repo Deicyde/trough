@@ -28,7 +28,7 @@ statement: formalized
 > - [CL84] H. Cohen and H. W. Lenstra Jr. (1984), Lecture Notes in Math. **1068**, Springer, 33–62.
 > - [Co93] H. Cohen (1993), Grad. Texts in Math. **138**, Springer, §5.10.
 
-*Quoted from [FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open. It also has 2 test statements and 1 API statement, counted here but not shown.
 
@@ -53,7 +53,7 @@ theorem cohen_lenstra_imaginary_quadratic_p_sylow_conjecture (p : ℕ) [Fact p.P
       Filter.atTop (nhds (cohenLenstraWeight p 0 G))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L83).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L83).
 
 ## `CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture`
 
@@ -75,7 +75,7 @@ theorem cohen_lenstra_real_quadratic_p_sylow_conjecture (p : ℕ) [Fact p.Prime]
       Filter.atTop (nhds (cohenLenstraWeight p 1 G))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L99).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L99).
 
 ## Depends on
 
@@ -83,5 +83,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean)
+- [FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Class_number_problem#Real_quadratic_fields)

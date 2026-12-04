@@ -22,5 +22,5 @@ navigation: transparent
 - [96. `Idoneal.idoneal_numbers_completeness` (research solved), in Idoneal numbers completeness conjecture](../../../wikipedia/part-05/idoneal-numbers-completeness-conjecture.md)
 - [97. `Erdos583.erdos_583` (research open), in Erdős Problem 583](../../../erdos-problems/500-599/part-04/erdos-problem-583.md)
 - [98. `Erdos233.erdos_233` (research open), in Erdős Problem 233](../../../erdos-problems/200-299/part-02/erdos-problem-233.md)
-- [99. `Bloch.blochConstant_exact_value` (research open), in Bloch and Landau constants](../../../wikipedia/part-01/bloch-and-landau-constants.md)
+- [99. `Bloch.blochConstant_exact_value` (research solved), in Bloch and Landau constants](../../../wikipedia/part-01/bloch-and-landau-constants.md)
 - [100. `Erdos714.erdos_714` (research open), in Erdős Problem 714](../../../erdos-problems/700-799/part-01/erdos-problem-714.md)

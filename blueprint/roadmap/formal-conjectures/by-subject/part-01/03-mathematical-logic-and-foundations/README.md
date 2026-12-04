@@ -1,6 +1,6 @@
 # Mathematical logic and foundations
 
-The 31 problems with a statement whose `AMS` attribute names 03, Mathematical logic and foundations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 32 problems with a statement whose `AMS` attribute names 03, Mathematical logic and foundations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 70 to Erdős Problem 1176](part-01/README.md)
 
@@ -28,6 +28,7 @@ The 31 problems with a statement whose `AMS` attribute names 03, Mathematical lo
 ## [Erdős Problem 1177 to Tao's Optimization Constant 14…](part-02/README.md)
 
 - [Erdős Problem 1177](../../../erdos-problems/1100-1199/part-03/erdos-problem-1177.md)
+- [Erdős Problem 1218](../../../erdos-problems/1200-1299/erdos-problem-1218.md)
 - [Erdős Problem 1219](../../../erdos-problems/1200-1299/erdos-problem-1219.md)
 - [Busy Beaver](../../../wikipedia/part-02/busy-beaver.md)
 - [Tarski's exponential function problem](../../../wikipedia/part-10/tarskis-exponential-function-problem.md)

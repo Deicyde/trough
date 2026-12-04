@@ -12,11 +12,11 @@ statement: formalized
 > - [ErGr80] Erdős, P. and Graham, R., *Old and new problems and results in combinatorial
 >   number theory*, Monographies de L'Enseignement Mathématique (1980).
 
-*Quoted from [FormalConjectures/ErdosProblems/473.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/473.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/473.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/473.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/473](https://www.erdosproblems.com/473).
 
-The file states 2 research or textbook statements: 1 open and 1 solved.
+The file states 2 research or textbook statements: 2 solved.
 
 ## `Erdos473.erdos_473`
 
@@ -34,15 +34,17 @@ theorem erdos_473 :
     ∃ a : ℕ ≃ ℕ+, ∀ n : ℕ, ((a n : ℕ) + (a (n + 1) : ℕ)).Prime
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/473.lean, line 45](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/473.lean#L45).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/473.lean, line 45](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/473.lean#L45).
 
 ## `Erdos473.erdos_473.variants.finite`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000054&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000054&version=1).
 
 > Segal also asked whether for every $n \ge 2$ there is a permutation $a_1, \ldots, a_n$ of
-> $\{1, \ldots, n\}$ such that $a_k + a_{k+1}$ is prime for all $1 \le k < n$. This is conjectured to
-> be true, and has been verified for infinitely many $n$.
+> $\{1, \ldots, n\}$ such that $a_k + a_{k+1}$ is prime for all $1 \le k < n$.
+>
+> The answer is yes for every $n \ge 2$. Vaed Prasad (lead author) and Codex (OpenAI,
+> `gpt-6.2-astra`, AI research assistant) co-developed the solution and co-constructed its Lean proof.
 
 ```lean
 theorem erdos_473.variants.finite :
@@ -50,7 +52,7 @@ theorem erdos_473.variants.finite :
       ((a k).val + 1 + ((a ⟨k.val + 1, h⟩).val + 1)).Prime
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/473.lean, line 55](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/473.lean#L55).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/473.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/473.lean#L58).
 
 ## Depends on
 
@@ -58,5 +60,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/473.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/473.lean)
+- [FormalConjectures/ErdosProblems/473.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/473.lean)
 - [erdosproblems.com/473](https://www.erdosproblems.com/473)

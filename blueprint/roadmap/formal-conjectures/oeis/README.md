@@ -1,10 +1,10 @@
 # OEIS
 
-The 355 problem files in [FormalConjectures/OEIS](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS) that state a research or textbook statement, at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), one article each.
+The 364 problem files in [FormalConjectures/OEIS](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS) that state a research or textbook statement, at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
-## [Density of ones in the… to Primes congruent to $\{3, 5…](part-01/README.md)
+## [Density of ones in the… to A binomial coefficient summation](part-01/README.md)
 
 - [Density of ones in the Kolakoski sequence](part-01/density-of-ones-in-the-kolakoski-sequence.md)
 - [The prime numbers](part-01/the-prime-numbers.md)
@@ -23,12 +23,13 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Central trinomial coefficients](part-01/central-trinomial-coefficients.md)
 - [Central factorial numbers: $((2n)!!)^2$](part-01/central-factorial-numbers-2n-2.md)
 - [Coefficient of $(xyz)^n$ in $((x+y)(y+z)(z+x))^n$ equaling $\binom{2n}{n}^3$](part-01/coefficient-of-xyz-n-in-x-y-y-z-z-x-n-equaling-b.md)
+- [Optimal Golomb rulers (OEIS A003022)](part-01/optimal-golomb-rulers-oeis-a003022.md)
 - [A binomial coefficient sum](part-01/a-binomial-coefficient-sum.md)
 - [A binomial coefficient summation](part-01/a-binomial-coefficient-summation.md)
-- [Primes congruent to $\{3, 5, 6\} \pmod 7$](part-01/primes-congruent-to-3-5-6-pmod-7.md)
 
-## [Least positive multiple of $n$… to Number of primes $< n^2$](part-02/README.md)
+## [Primes congruent to $\{3, 5… to Number of primes $< n^3$](part-02/README.md)
 
+- [Primes congruent to $\{3, 5, 6\} \pmod 7$](part-02/primes-congruent-to-3-5-6-pmod-7.md)
 - [Least positive multiple of $n$ in base 10 with digits 0 and 1](part-02/least-positive-multiple-of-n-in-base-10-with-dig.md)
 - [Recamán's sequence](part-02/recamans-sequence.md)
 - [Practical numbers](part-02/practical-numbers.md)
@@ -48,10 +49,10 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Smallest prime $\equiv 1 \pmod n$](part-02/smallest-prime-equiv-1-pmod-n.md)
 - [Home primes (OEIS A037274)](part-02/home-primes-oeis-a037274.md)
 - [Number of primes $< n^3$](part-02/number-of-primes-n-3.md)
-- [Number of primes $< n^2$](part-02/number-of-primes-n-2.md)
 
-## [Conjectures associated with… to Decimal encoding of the prime…](part-03/README.md)
+## [Number of primes $< n^2$ to Numerator - denominator in…](part-03/README.md)
 
+- [Number of primes $< n^2$](part-03/number-of-primes-n-2.md)
 - [Conjectures associated with A038552](part-03/conjectures-associated-with-a038552.md)
 - [Smallest composite $c$ such that $\textrm{primorial}(n) + c$ is prime](part-03/smallest-composite-c-such-that-textrm-primorial.md)
 - [Denominators of coefficients in Stirling's expansion for $\log(\Gamma(z))$](part-03/denominators-of-coefficients-in-stirlings-expans.md)
@@ -63,6 +64,7 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [$a(n) = (\text{smallest prime} > n^2) - n^2$](part-03/a-n-smallest-prime-n-2-n-2.md)
 - [Concatenation of the next $n$ numbers](part-03/concatenation-of-the-next-n-numbers.md)
 - [Catalan-Larcombe-French sequence](part-03/catalan-larcombe-french-sequence.md)
+- [Periods of the Bell numbers modulo $n$](part-03/periods-of-the-bell-numbers-modulo-n.md)
 - [Least $m$ such that $\phi(m) = n!$](part-03/least-m-such-that-phi-m-n.md)
 - [Divisibility of $2^n + 1$ by $n$](part-03/divisibility-of-2-n-1-by-n.md)
 - [Numerator of $1/\det(M)$ for $M[i,j] = 1/\operatorname{lcm}(i,j)$](part-03/numerator-of-1-det-m-for-m-i-j-1-lcm-i-j.md)
@@ -70,11 +72,11 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Reversible multiples $a(3^n) = 10^{3^{n-2}} - 1$ for powers of $3$](part-03/reversible-multiples-a-3-n-10-3-n-2-1-for-powers.md)
 - [Conjectures associated with A063880](part-03/conjectures-associated-with-a063880.md)
 - [Numerator - denominator in $n$-th harmonic number](part-03/numerator-denominator-in-n-th-harmonic-number.md)
-- [Integer part of area of a regular polygon with $n$ sides each of length 1](part-03/integer-part-of-area-of-a-regular-polygon-with-n.md)
-- [Decimal encoding of the prime factorization of $n$](part-03/decimal-encoding-of-the-prime-factorization-of-n.md)
 
-## [Conjectures associated with… to Number of prime powers strictly…](part-04/README.md)
+## [Integer part of area of a… to Least $k > 0$ such that…](part-04/README.md)
 
+- [Integer part of area of a regular polygon with $n$ sides each of length 1](part-04/integer-part-of-area-of-a-regular-polygon-with-n.md)
+- [Decimal encoding of the prime factorization of $n$](part-04/decimal-encoding-of-the-prime-factorization-of-n.md)
 - [Conjectures associated with A067720](part-04/conjectures-associated-with-a067720.md)
 - [Euclid–Fortunate prime coverage](part-04/euclid-fortunate-prime-coverage.md)
 - [Sum of $a(k)/k!$ over divisors equals harmonic number](part-04/sum-of-a-k-k-over-divisors-equals-harmonic-numbe.md)
@@ -93,11 +95,11 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [$a(1)=1, a(2)=1, a(n)=(2^{a(n-1)} + 1)/a(n-2)$](part-04/a-1-1-a-2-1-a-n-2-a-n-1-1-a-n-2.md)
 - [Smallest $m > 0$ such that $n \cdot 2^m + 1$ is prime](part-04/smallest-m-0-such-that-n-cdot-2-m-1-is-prime.md)
 - [Least $k > 0$ such that $(k+1)(k+2)\cdots(k+n) + 1$ is prime](part-04/least-k-0-such-that-k-1-k-2-cdots-k-n-1-is-prime.md)
-- [$a(n) = \sum_{k=0}^n \binom{2k}{k}^3$](part-04/a-n-sum-k-0-n-binom-2k-k-3.md)
-- [Number of prime powers strictly between $n$-th prime and $(n+1)$-th prime](part-04/number-of-prime-powers-strictly-between-n-th-pri.md)
 
-## [Conjecture relating two… to Prime-th recurrence with…](part-05/README.md)
+## [$a(n) = \sum_{k=0}^n… to Expansion of g.f.…](part-05/README.md)
 
+- [$a(n) = \sum_{k=0}^n \binom{2k}{k}^3$](part-05/a-n-sum-k-0-n-binom-2k-k-3.md)
+- [Number of prime powers strictly between $n$-th prime and $(n+1)$-th prime](part-05/number-of-prime-powers-strictly-between-n-th-pri.md)
 - [Conjecture relating two characterizations of a set of integers.](part-05/conjecture-relating-two-characterizations-of-a-s.md)
 - [Denominator of $\sum_{k=1}^n k^{\mu(k)}$](part-05/denominator-of-sum-k-1-n-k-mu-k.md)
 - [Primes of the form 2^n + 2^i + 1](part-05/primes-of-the-form-2-n-2-i-1.md)
@@ -116,11 +118,11 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Recurrence $a(n) = (a(n-1) + a(n-2)) \pmod n$](part-05/recurrence-a-n-a-n-1-a-n-2-pmod-n.md)
 - [Coefficients in a simultaneous approximation to two polylogarithms](part-05/coefficients-in-a-simultaneous-approximation-to.md)
 - [Expansion of g.f. $(1+x)(3+x)/(1+6x^2+x^4)$](part-05/expansion-of-g-f-1-x-3-x-1-6x-2-x-4.md)
-- [Conjectures associated with A100474](part-05/conjectures-associated-with-a100474.md)
-- [Prime-th recurrence with reversal at each step](part-05/prime-th-recurrence-with-reversal-at-each-step.md)
 
-## [Pentanacci $\pi$ sequence to $a(n) = \sum_{i=0}^n…](part-06/README.md)
+## [Conjectures associated with… to Fibonacci-Collatz sequence](part-06/README.md)
 
+- [Conjectures associated with A100474](part-06/conjectures-associated-with-a100474.md)
+- [Prime-th recurrence with reversal at each step](part-06/prime-th-recurrence-with-reversal-at-each-step.md)
 - [Pentanacci $\pi$ sequence](part-06/pentanacci-pi-sequence.md)
 - [Conjectures associated with A100800](part-06/conjectures-associated-with-a100800.md)
 - [Conjectures associated with A101779](part-06/conjectures-associated-with-a101779.md)
@@ -139,11 +141,11 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Triangular matchstick numbers in the class of prime numbers](part-06/triangular-matchstick-numbers-in-the-class-of-pr.md)
 - [Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$](part-06/imaginary-part-of-prod-k-0-n-1-k-cdot-i-i-sqrt-1.md)
 - [Fibonacci-Collatz sequence](part-06/fibonacci-collatz-sequence.md)
-- [Sum of squares of nonacci numbers](part-06/sum-of-squares-of-nonacci-numbers.md)
-- [$a(n) = \sum_{i=0}^n \binom{2n-i}{n+i}$](part-06/a-n-sum-i-0-n-binom-2n-i-n-i.md)
 
-## [Riesel Problem to Number of refactorable numbers…](part-07/README.md)
+## [Sum of squares of nonacci… to Conjectures associated with…](part-07/README.md)
 
+- [Sum of squares of nonacci numbers](part-07/sum-of-squares-of-nonacci-numbers.md)
+- [$a(n) = \sum_{i=0}^n \binom{2n-i}{n+i}$](part-07/a-n-sum-i-0-n-binom-2n-i-n-i.md)
 - [Riesel Problem](part-07/riesel-problem.md)
 - [$a(n) = 16n^2 + 1$](part-07/a-n-16n-2-1.md)
 - [Digital sum of the Fermat number $2^{2^n} + 1$](part-07/digital-sum-of-the-fermat-number-2-2-n-1.md)
@@ -162,11 +164,11 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [$a(n) = \operatorname{lcm}\{1,2,\dots,n\}/\operatorname{denom}(H(n))$](part-07/a-n-lcm-1-2-dots-n-denom-h-n.md)
 - [Smallest $m > 0$ such that there are no primes between $nm$ and $n(m+1)$ inclusive.](part-07/smallest-m-0-such-that-there-are-no-primes-betwe.md)
 - [Conjectures associated with A110854](part-07/conjectures-associated-with-a110854.md)
-- [Integer part of $\mathrm{prime}(n)/\pi(n)$](part-07/integer-part-of-prime-n-pi-n.md)
-- [Number of refactorable numbers (A033950) $\le 10^n$](part-07/number-of-refactorable-numbers-a033950-le-10-n.md)
 
-## [Sequence related to NOR… to $a(n) = \sum_{j=1}^{n} (3^j +…](part-08/README.md)
+## [Integer part of… to Partial sums of…](part-08/README.md)
 
+- [Integer part of $\mathrm{prime}(n)/\pi(n)$](part-08/integer-part-of-prime-n-pi-n.md)
+- [Number of refactorable numbers (A033950) $\le 10^n$](part-08/number-of-refactorable-numbers-a033950-le-10-n.md)
 - [Sequence related to NOR bracketings](part-08/sequence-related-to-nor-bracketings.md)
 - [A generalized Stern sequence](part-08/a-generalized-stern-sequence.md)
 - [Number of digits of n raised to the power of the sum of the digits of n](part-08/number-of-digits-of-n-raised-to-the-power-of-the.md)
@@ -185,11 +187,11 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Numerator of $\zeta(4n)/\zeta(2n)^2$ (with $a(0)=2$ instead of $-2$)](part-08/numerator-of-zeta-4n-zeta-2n-2-with-a-0-2-instea.md)
 - [Each term is previous term plus floor of harmonic mean of two previous terms.](part-08/each-term-is-previous-term-plus-floor-of-harmoni.md)
 - [Partial sums of $\binom{2n}{n}^2$](part-08/partial-sums-of-binom-2n-n-2.md)
-- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](part-08/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
-- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](part-08/a-n-sum-j-1-n-3-j-2-j.md)
 
-## [Determinants of 2 X 2 matrices… to Smallest index $k > n$ such…](part-09/README.md)
+## [$a(n)$ = the number of values… to Number of ways to express $n$…](part-09/README.md)
 
+- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](part-09/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
+- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](part-09/a-n-sum-j-1-n-3-j-2-j.md)
 - [Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes](part-09/determinants-of-2-x-2-matrices-of-non-overlappin.md)
 - [Number of primes in $n$-th row of triangle $k^2 - k + p_n$](part-09/number-of-primes-in-n-th-row-of-triangle-k-2-k-p.md)
 - [Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime](part-09/least-k-such-that-cyclotomic-polynomial-phi-k-n.md)
@@ -198,6 +200,7 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Half-Fibonacci sequence](part-09/half-fibonacci-sequence.md)
 - [Ratio of product of GCDs to product of factorials of floor divisions](part-09/ratio-of-product-of-gcds-to-product-of-factorial.md)
 - [Odious primes minus evil primes among first $n$ primes](part-09/odious-primes-minus-evil-primes-among-first-n-pr.md)
+- [Number of Proth primes with a fixed exponent](part-09/number-of-proth-primes-with-a-fixed-exponent.md)
 - [Recurrence involving LCM: $a(n) = x(n+1)/x(n) - 2$](part-09/recurrence-involving-lcm-a-n-x-n-1-x-n-2.md)
 - [Number of Abelian cubes of length $3n$ over an alphabet of size 3](part-09/number-of-abelian-cubes-of-length-3n-over-an-alp.md)
 - [Factorial distance to nearest square](part-09/factorial-distance-to-nearest-square.md)
@@ -207,12 +210,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Exponentials of $\sum_{n \ge 1} q^{n^m} x^n / n$](part-09/exponentials-of-sum-n-ge-1-q-n-m-x-n-n.md)
 - [Smallest $m$ such that $n^3 + m^3 + 1$ is prime](part-09/smallest-m-such-that-n-3-m-3-1-is-prime.md)
 - [Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers](part-09/number-of-ways-to-express-n-as-sum-of-square-pen.md)
-- [Rowland-style prime-generating recurrence](part-09/rowland-style-prime-generating-recurrence.md)
-- [Chua's Euclidean prime sequence](part-09/chuas-euclidean-prime-sequence.md)
-- [Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\ge 2$](part-09/smallest-index-k-n-such-that-p-k-p-k-1-p-n-p-n-1.md)
 
-## [Denominators of $\sum_{k=1}^n… to Primorial squared plus one](part-10/README.md)
+## [Rowland-style prime-generating… to Coefficients of $\prod_{k>0} (1…](part-10/README.md)
 
+- [Rowland-style prime-generating recurrence](part-10/rowland-style-prime-generating-recurrence.md)
+- [Chua's Euclidean prime sequence](part-10/chuas-euclidean-prime-sequence.md)
+- [Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\ge 2$](part-10/smallest-index-k-n-such-that-p-k-p-k-1-p-n-p-n-1.md)
 - [Denominators of $\sum_{k=1}^n \frac{1}{k 2^k}$](part-10/denominators-of-sum-k-1-n-frac-1-k-2-k.md)
 - [Recurrence with fourth powers of binomial coefficients](part-10/recurrence-with-fourth-powers-of-binomial-coeffi.md)
 - [Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$](part-10/central-binomial-sum-a-n-sum-k-0-n-4-k-binom-n-k.md)
@@ -230,12 +233,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+k}$](part-10/hannas-exponential-series-for-binom-n-k-1-k-k-2-2.md)
 - [Number of odd primes between $n^2$ and $(n+1)^2$ with $(n/p) = 1$](part-10/number-of-odd-primes-between-n-2-and-n-1-2-with.md)
 - [Coefficients of $\prod_{k>0} (1 - x^k/k!)$](part-10/coefficients-of-prod-k-0-1-x-k-k.md)
-- [Number of ways to write $n = x + y$ ($0 < x < y < n$) with $6x \pm 1$ and $6y \pm 1$ prime](part-10/number-of-ways-to-write-n-x-y-0-x-y-n-with-6x-pm.md)
-- [Normalized convolution of $\binom{6k}{3k}\binom{3k}{k}$](part-10/normalized-convolution-of-binom-6k-3k-binom-3k-k.md)
-- [Primorial squared plus one](part-10/primorial-squared-plus-one.md)
 
-## [Sequence $a(n) = n + \lfloor n… to Smallest deficient multiplier…](part-11/README.md)
+## [Number of ways to write $n = x… to Remainder of $2^{n+2}$ modulo…](part-11/README.md)
 
+- [Number of ways to write $n = x + y$ ($0 < x < y < n$) with $6x \pm 1$ and $6y \pm 1$ prime](part-11/number-of-ways-to-write-n-x-y-0-x-y-n-with-6x-pm.md)
+- [Normalized convolution of $\binom{6k}{3k}\binom{3k}{k}$](part-11/normalized-convolution-of-binom-6k-3k-binom-3k-k.md)
+- [Primorial squared plus one](part-11/primorial-squared-plus-one.md)
 - [Sequence $a(n) = n + \lfloor n r / t \rfloor + \lfloor n s / t \rfloor$](part-11/sequence-a-n-n-lfloor-n-r-t-rfloor-lfloor-n-s-t.md)
 - [Linear recurrence $a(n) = 5a(n-1) - 8a(n-2)$ with $a(0)=0, a(1)=1$](part-11/linear-recurrence-a-n-5a-n-1-8a-n-2-with-a-0-0-a.md)
 - [Representations of $n = p + q + (n \bmod 2)q$ with Jacobi symbol constraints](part-11/representations-of-n-p-q-n-bmod-2-q-with-jacobi.md)
@@ -253,12 +256,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Balanced walks on a 4-dimensional cubic lattice with neighbor steps](part-11/balanced-walks-on-a-4-dimensional-cubic-lattice.md)
 - [Partial sums of $(-1)^{k - \Omega(k)}$](part-11/partial-sums-of-1-k-omega-k.md)
 - [Remainder of $2^{n+2}$ modulo $n$](part-11/remainder-of-2-n-2-modulo-n.md)
-- [Twin primes of the form $(3^n - k) 2^n \pm 1$](part-11/twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
-- [Number of $0$'s in the binary expansion of $n^2$](part-11/number-of-0-s-in-the-binary-expansion-of-n-2.md)
-- [Smallest deficient multiplier for non-deficiency](part-11/smallest-deficient-multiplier-for-non-deficiency.md)
 
-## [Number of primes between $n^3 -… to Square root of the absolute…](part-12/README.md)
+## [Twin primes of the form $(3^n -… to Eighth root of the generating…](part-12/README.md)
 
+- [Twin primes of the form $(3^n - k) 2^n \pm 1$](part-12/twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
+- [Number of $0$'s in the binary expansion of $n^2$](part-12/number-of-0-s-in-the-binary-expansion-of-n-2.md)
+- [Smallest deficient multiplier for non-deficiency](part-12/smallest-deficient-multiplier-for-non-deficiency.md)
 - [Number of primes between $n^3 - n$ and $n^3$](part-12/number-of-primes-between-n-3-n-and-n-3.md)
 - [Number of primes between $n^2$ and $n^2 + (\log_2 n)^2$](part-12/number-of-primes-between-n-2-and-n-2-log-2-n-2.md)
 - [Recurrence $a(n+1) = 2n(n+1)a(n) - n^4 a(n-1)$ and associated polynomials](part-12/recurrence-a-n-1-2n-n-1-a-n-n-4-a-n-1-and-associ.md)
@@ -276,12 +279,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Representation of sequence terms by harmonic numbers $\lfloor \frac{1}{2H(n) - H(n^2+n-1) - \gamma} \rfloor$](part-12/representation-of-sequence-terms-by-harmonic-num.md)
 - [Representations using Sophie Germain primes and twin prime pairs](part-12/representations-using-sophie-germain-primes-and.md)
 - [Eighth root of the generating function of an Apéry-like sequence](part-12/eighth-root-of-the-generating-function-of-an-ape.md)
-- [Alternating sum of fourth powers of binomial coefficients](part-12/alternating-sum-of-fourth-powers-of-binomial-coe.md)
-- [Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime](part-12/partitions-of-n-into-x-y-with-x-x-1-2-y-2-prime.md)
-- [Square root of the absolute value of the determinant of the prime sum indicator matrix](part-12/square-root-of-the-absolute-value-of-the-determi.md)
 
-## [Determinant of odd composite… to Number of integers $0 < k < n$…](part-13/README.md)
+## [Alternating sum of fourth… to Number of ways to write $n = p…](part-13/README.md)
 
+- [Alternating sum of fourth powers of binomial coefficients](part-13/alternating-sum-of-fourth-powers-of-binomial-coe.md)
+- [Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime](part-13/partitions-of-n-into-x-y-with-x-x-1-2-y-2-prime.md)
+- [Square root of the absolute value of the determinant of the prime sum indicator matrix](part-13/square-root-of-the-absolute-value-of-the-determi.md)
 - [Determinant of odd composite sum indicator matrix](part-13/determinant-of-odd-composite-sum-indicator-matri.md)
 - [Determinant of prime sum/difference matrix](part-13/determinant-of-prime-sum-difference-matrix.md)
 - [Determinant of square/cube sum matrix](part-13/determinant-of-square-cube-sum-matrix.md)
@@ -299,12 +302,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Least $m > 0$ such that $\{2^k - k : k = 1, \dots, m\}$ covers all residues modulo $n$](part-13/least-m-0-such-that-2-k-k-k-1-dots-m-covers-all.md)
 - [Representations $n = k^2 + m$ ($0 < k^2 \le m$) with $\sigma(k^2) + \phi(m)$ prime](part-13/representations-n-k-2-m-0-k-2-le-m-with-sigma-k.md)
 - [Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\phi(p)\phi(q))^4 + 1$ prime](part-13/number-of-ways-to-write-n-p-q-q-0-with-p-and-phi.md)
-- [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](part-13/number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
-- [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](part-13/values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)
-- [Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square](part-13/number-of-integers-0-k-n-such-that-k-phi-n-k-1-i.md)
 
-## [Number of integers $0 < k < n$… to Ways of writing $n$ as an…](part-14/README.md)
+## [Number of primes $p < n$ such… to Number of primes $p < n$ with…](part-14/README.md)
 
+- [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](part-14/number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
+- [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](part-14/values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)
+- [Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square](part-14/number-of-integers-0-k-n-such-that-k-phi-n-k-1-i.md)
 - [Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime](part-14/number-of-integers-0-k-n-such-that-k-1-phi-n-k-k.md)
 - [Smallest $x$ such that $x \bmod \phi(x) = n$, or $0$ if no such $x$ exists](part-14/smallest-x-such-that-x-bmod-phi-x-n-or-0-if-no-s.md)
 - [Integers $0 < k < n$ with $p = k + \mathrm{prime}(n - k)$ and $\mathrm{prime}(p) - p + 1$ prime](part-14/integers-0-k-n-with-p-k-prime-n-k-and-prime-p-p.md)
@@ -322,12 +325,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Equal prime counts in adjacent intervals $(kn, (k+1)n)$ and $((k+1)n, (k+2)n)$](part-14/equal-prime-counts-in-adjacent-intervals-kn-k-1.md)
 - [Number of positive integers $k < n$ such that $n^2 - \pi(k n)$ is prime](part-14/number-of-positive-integers-k-n-such-that-n-2-pi.md)
 - [Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime](part-14/number-of-primes-p-n-with-prime-p-2-prime-n-1-2.md)
-- [Number of integers $0 < k \le n$ such that $\pi(\pi(k n))$ is a square](part-14/number-of-integers-0-k-le-n-such-that-pi-pi-k-n.md)
-- [Primitive roots of the form k² + 1](part-14/primitive-roots-of-the-form-k2-1.md)
-- [Ways of writing $n$ as an ordered sum of a triangular, square, and pentagonal number](part-14/ways-of-writing-n-as-an-ordered-sum-of-a-triangu.md)
 
-## [Largest smallest-base in a… to A GCD-Driven Sequence with…](part-15/README.md)
+## [Number of integers $0 < k \le… to Ways to write $n$ as the sum of…](part-15/README.md)
 
+- [Number of integers $0 < k \le n$ such that $\pi(\pi(k n))$ is a square](part-15/number-of-integers-0-k-le-n-such-that-pi-pi-k-n.md)
+- [Primitive roots of the form k² + 1](part-15/primitive-roots-of-the-form-k2-1.md)
+- [Ways of writing $n$ as an ordered sum of a triangular, square, and pentagonal number](part-15/ways-of-writing-n-as-an-ordered-sum-of-a-triangu.md)
 - [Largest smallest-base in a decomposition of $n$ into at most four squares](part-15/largest-smallest-base-in-a-decomposition-of-n-in.md)
 - [Least primitive prime divisor of the Franel numbers of order $4$](part-15/least-primitive-prime-divisor-of-the-franel-numb.md)
 - [Smallest $k \ge 1$ such that the concatenation of $k$ threes and $\text{prime}(n)$ is prime](part-15/smallest-k-ge-1-such-that-the-concatenation-of-k.md)
@@ -345,12 +348,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers](part-15/representations-of-n-as-a-sum-of-generalized-hep.md)
 - [Partitions of $n$ into distinct non-squarefree parts for $n > 23$](part-15/partitions-of-n-into-distinct-non-squarefree-par.md)
 - [Ways to write $n$ as the sum of three elements of $\{\lfloor T(x)/3 \rfloor : x \ge 1\}$](part-15/ways-to-write-n-as-the-sum-of-three-elements-of.md)
-- [Asymptotics of an inner sum formula for $a(n)$](part-15/asymptotics-of-an-inner-sum-formula-for-a-n.md)
-- [Catalan numbers modulo $6$](part-15/catalan-numbers-modulo-6.md)
-- [A GCD-Driven Sequence with Universal Jumps](part-15/a-gcd-driven-sequence-with-universal-jumps.md)
 
-## [Prime values in recurrence… to Step difference bound $a(n+1) -…](part-16/README.md)
+## [Asymptotics of an inner sum… to Period of $p$-th powers modulo…](part-16/README.md)
 
+- [Asymptotics of an inner sum formula for $a(n)$](part-16/asymptotics-of-an-inner-sum-formula-for-a-n.md)
+- [Catalan numbers modulo $6$](part-16/catalan-numbers-modulo-6.md)
+- [A GCD-Driven Sequence with Universal Jumps](part-16/a-gcd-driven-sequence-with-universal-jumps.md)
 - [Prime values in recurrence $a(n+1) = |a(n) - \gcd(a(n), 7n+6)|$](part-16/prime-values-in-recurrence-a-n-1-a-n-gcd-a-n-7n.md)
 - [Primes $p$ such that $n - (p n' - 1)$ and $n + (p n' - 1)$ are both prime](part-16/primes-p-such-that-n-p-n-1-and-n-p-n-1-are-both.md)
 - [Sums of four binary palindromes](part-16/sums-of-four-binary-palindromes.md)
@@ -368,12 +371,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [The cup-of-coffee sequence](part-16/the-cup-of-coffee-sequence.md)
 - [Sum of four squares with square conditions](part-16/sum-of-four-squares-with-square-conditions.md)
 - [Period of $p$-th powers modulo $n$](part-16/period-of-p-th-powers-modulo-n.md)
-- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](part-16/sum-of-a-triangular-number-a-generalized-pentago.md)
-- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](part-16/symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)
-- [Step difference bound $a(n+1) - a(n) \in \{1, 2\}$ in mass-redistribution cellular automata](part-16/step-difference-bound-a-n-1-a-n-in-1-2-in-mass-r.md)
 
-## [Sum of two squares and two… to A generating function with…](part-17/README.md)
+## [Sum of a triangular number, a… to Numerator of a sum involving…](part-17/README.md)
 
+- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](part-17/sum-of-a-triangular-number-a-generalized-pentago.md)
+- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](part-17/symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)
+- [Step difference bound $a(n+1) - a(n) \in \{1, 2\}$ in mass-redistribution cellular automata](part-17/step-difference-bound-a-n-1-a-n-in-1-2-in-mass-r.md)
 - [Sum of two squares and two central-binomial-type terms](part-17/sum-of-two-squares-and-two-central-binomial-type.md)
 - [Sum of two squares, a power of 3, and a power of 5](part-17/sum-of-two-squares-a-power-of-3-and-a-power-of-5.md)
 - [Maximality of $k = 43$ with restricted digit counts in bases $3 \le b < k$](part-17/maximality-of-k-43-with-restricted-digit-counts.md)
@@ -384,20 +387,24 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Nonnegativity of the Dirichlet square root of A046644](part-17/nonnegativity-of-the-dirichlet-square-root-of-a0.md)
 - [Pronic indices for odd coefficients of $\sum_{n \ge 0} x^n \frac{(1+x^n)^n}{(1+x^{n+1})^{n+1}}$](part-17/pronic-indices-for-odd-coefficients-of-sum-n-ge.md)
 - [Pronic indices for odd coefficients of $\sum_{n \ge 0} x^n \frac{(1+x^n)^n}{(1-x^{n+1})^{n+1}}$](part-17/pronic-indices-for-odd-coefficients-of-sum-n-ge-2.md)
+- [E.g.f. $A(x)$ with $1 = \sum_{n \ge 0} ((1+x)^n - A(x))^n / n!$](part-17/e-g-f-a-x-with-1-sum-n-ge-0-1-x-n-a-x-n-n.md)
 - [Tripling until the seed's digits reappear](part-17/tripling-until-the-seeds-digits-reappear.md)
 - [Convergence of fraction numerators $a(n)/b(n)$ to $e$](part-17/convergence-of-fraction-numerators-a-n-b-n-to-e.md)
 - [Bounds on fractional parts $n r^2 - a(n)$ for $r = (2+\sqrt{5})/2$](part-17/bounds-on-fractional-parts-n-r-2-a-n-for-r-2-sqr.md)
+- [$\det[(i-j)^2 + \delta_{ij}]_{1 \le i,j \le n}$](part-17/det-i-j-2-delta-ij-1-le-i-j-le-n.md)
+- [$\det[(i-j)^3 + \delta_{ij}]_{1 \le i,j \le n}$](part-17/det-i-j-3-delta-ij-1-le-i-j-le-n.md)
 - [Numerator of a sum involving binomial coefficients](part-17/numerator-of-a-sum-involving-binomial-coefficien.md)
-- [Factor bounds for Fermat numbers](part-17/factor-bounds-for-fermat-numbers.md)
-- [A factorial ratio analogous to the Catalan numbers](part-17/a-factorial-ratio-analogous-to-the-catalan-numbe.md)
-- [Primality of continued fraction denominators $a(n)$ for $n \ge 3$](part-17/primality-of-continued-fraction-denominators-a-n.md)
-- [Realization of primes $p \equiv \pm 1 \pmod{10}$ by continued fraction denominators](part-17/realization-of-primes-p-equiv-pm-1-pmod-10-by-co.md)
-- [A generating function with powers two and three](part-17/a-generating-function-with-powers-two-and-three.md)
-- [A generating function with powers two and four](part-17/a-generating-function-with-powers-two-and-four.md)
 
-## [A generating function with… to Decimal concatenation of a…](part-18/README.md)
+## [Factor bounds for Fermat numbers to A differential generating…](part-18/README.md)
 
+- [Factor bounds for Fermat numbers](part-18/factor-bounds-for-fermat-numbers.md)
+- [A factorial ratio analogous to the Catalan numbers](part-18/a-factorial-ratio-analogous-to-the-catalan-numbe.md)
+- [Primality of continued fraction denominators $a(n)$ for $n \ge 3$](part-18/primality-of-continued-fraction-denominators-a-n.md)
+- [Realization of primes $p \equiv \pm 1 \pmod{10}$ by continued fraction denominators](part-18/realization-of-primes-p-equiv-pm-1-pmod-10-by-co.md)
+- [$\sum_{k=0}^{n} \binom{n+k-1}{k}^2 \binom{2n-2k}{n-k} \binom{2k}{k}$](part-18/sum-k-0-n-binom-n-k-1-k-2-binom-2n-2k-n-k-binom.md)
+- [A generating function with powers two and three](part-18/a-generating-function-with-powers-two-and-three.md)
 - [A generating function with powers two and four](part-18/a-generating-function-with-powers-two-and-four.md)
+- [A generating function with powers two and four](part-18/a-generating-function-with-powers-two-and-four-2.md)
 - [A self-compositional exponential generating function](part-18/a-self-compositional-exponential-generating-func.md)
 - [A quadratic generating function with sign substitution](part-18/a-quadratic-generating-function-with-sign-substi.md)
 - [A generating function with signed square terms](part-18/a-generating-function-with-signed-square-terms.md)
@@ -410,7 +417,12 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Lengths of the 2-dense sublists of divisors of $n$](part-18/lengths-of-the-2-dense-sublists-of-divisors-of-n.md)
 - [A compositional generating function](part-18/a-compositional-generating-function.md)
 - [A differential generating function](part-18/a-differential-generating-function.md)
-- [Maximum number of terms in a 2-dense sublist of divisors of $n$](part-18/maximum-number-of-terms-in-a-2-dense-sublist-of.md)
-- [Decimal concatenation of a cofactor and the largest prime factor](part-18/decimal-concatenation-of-a-cofactor-and-the-larg.md)
 
-No article: 2 files here state no research or textbook statement: [$a(n) = n$ if $n$ is prime, otherwise $a(n) = 1$](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/89026.lean), [Sloping binary numbers: read array of binary numbers (right-justified) along diagonals of slope $-1$](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/105033.lean).
+## [Weinstein's… to Decimal concatenation of a…](part-19/README.md)
+
+- [Weinstein's earlier-pair-counting sequence](part-19/weinsteins-earlier-pair-counting-sequence.md)
+- [Cestnik's nested recurrence](part-19/cestniks-nested-recurrence.md)
+- [Maximum number of terms in a 2-dense sublist of divisors of $n$](part-19/maximum-number-of-terms-in-a-2-dense-sublist-of.md)
+- [Decimal concatenation of a cofactor and the largest prime factor](part-19/decimal-concatenation-of-a-cofactor-and-the-larg.md)
+
+No article: 2 files here state no research or textbook statement: [$a(n) = n$ if $n$ is prime, otherwise $a(n) = 1$](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/89026.lean), [Sloping binary numbers: read array of binary numbers (right-justified) along diagonals of slope $-1$](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/105033.lean).

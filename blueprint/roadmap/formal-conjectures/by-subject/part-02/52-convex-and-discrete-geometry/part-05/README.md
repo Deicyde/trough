@@ -20,5 +20,6 @@ navigation: transparent
 - [Ben Green's Open Problem 88](../../../../greens-open-problems/part-04/ben-greens-open-problem-88.md)
 - [Euclidean Ramsey configurations on a circle](../../../../papers/part-01/euclidean-ramsey-configurations-on-a-circle.md)
 - [Is Every Convex Polyhedron Rupert?](../../../../papers/part-03/is-every-convex-polyhedron-rupert.md)
+- [Uniqueness of minimum-surface integral boxes](../../../../arxiv/part-02/uniqueness-of-minimum-surface-integral-boxes.md)
 - [Planar $L_p$-Rogers-Shephard, the equality case](../../../../arxiv/part-02/planar-l-p-rogers-shephard-the-equality-case.md)
 - [VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺²](../../../../other/vcn-dimension-of-convex-sets-in-rn-rn-1-rn-2.md)

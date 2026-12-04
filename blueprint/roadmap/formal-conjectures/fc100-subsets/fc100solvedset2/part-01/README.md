@@ -5,7 +5,7 @@ navigation: transparent
 # Entries 1 to 20
 
 - [1. `PoincareConjecture.poincare_conjecture.variants.smooth_known_cases` (research solved), in The Poincaré Conjecture](../../../millennium-problems/the-poincare-conjecture.md)
-- [2. `SatoTateConjecture.satoTate_conjecture` (research solved), in Sato–Tate conjecture](../../../wikipedia/part-08/sato-tate-conjecture.md)
+- [2. `SatoTateConjecture.satoTate_conjecture` (research solved), in Sato–Tate conjecture](../../../wikipedia/part-09/sato-tate-conjecture.md)
 - [3. `HasseWeil.exists_hasAnalyticContinuation_rat` (research solved), in The Hasse--Weil conjecture for elliptic curves](../../../wikipedia/part-05/the-hasse-weil-conjecture-for-elliptic-curves.md)
 - [4. `AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three` (research solved), in Resolution of singularities](../../../wikipedia/part-08/resolution-of-singularities.md)
 - [5. `RamanujanTau.ramanujan_petersson` (research solved), in Ramanujan τ-function](../../../wikipedia/part-08/ramanujan-function.md)

@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Erdős Problem 1194 to Density of ones in the…
+# Erdős Problem 1191 to Erdős Problem 1217
 
+- [Erdős Problem 1191](../../../../../erdos-problems/1100-1199/part-04/erdos-problem-1191.md)
+- [Erdős Problem 1193](../../../../../erdos-problems/1100-1199/part-04/erdos-problem-1193.md)
 - [Erdős Problem 1194](../../../../../erdos-problems/1100-1199/part-04/erdos-problem-1194.md)
 - [Erdős Problem 1195](../../../../../erdos-problems/1100-1199/part-04/erdos-problem-1195.md)
 - [Erdős Problem 1196](../../../../../erdos-problems/1100-1199/part-04/erdos-problem-1196.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Erdős Problem 1213](../../../../../erdos-problems/1200-1299/erdos-problem-1213.md)
 - [Erdős Problem 1214](../../../../../erdos-problems/1200-1299/erdos-problem-1214.md)
 - [Erdős Problem 1217](../../../../../erdos-problems/1200-1299/erdos-problem-1217.md)
-- [Erdős Problem 1221](../../../../../erdos-problems/1200-1299/erdos-problem-1221.md)
-- [Density of ones in the Kolakoski sequence](../../../../../oeis/part-01/density-of-ones-in-the-kolakoski-sequence.md)

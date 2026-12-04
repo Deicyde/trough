@@ -1,9 +1,10 @@
 # Kourovka
 
-The 8 problem files in [FormalConjectures/Kourovka](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Kourovka) that state a research or textbook statement, at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), one article each.
+The 9 problem files in [FormalConjectures/Kourovka](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka) that state a research or textbook statement, at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
+- [Problem 1.20 (Definability of normal subgroups)](problem-1-20-definability-of-normal-subgroups.md)
 - [Conjecture 1.35(c)](conjecture-1-35-c.md)
 - [Conjecture 1.40](conjecture-1-40.md)
 - [Conjecture 1.74 (Minimal topological groups)](conjecture-1-74-minimal-topological-groups.md)

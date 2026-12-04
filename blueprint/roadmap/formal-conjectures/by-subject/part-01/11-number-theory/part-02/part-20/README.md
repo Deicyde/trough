@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Size of smallest subset of… to Smallest integer $s > n$ such…
+# Primorial squared plus one to Number of $0$'s in the binary…
 
+- [Primorial squared plus one](../../../../../oeis/part-11/primorial-squared-plus-one.md)
+- [Sequence $a(n) = n + \lfloor n r / t \rfloor + \lfloor n s / t \rfloor$](../../../../../oeis/part-11/sequence-a-n-n-lfloor-n-r-t-rfloor-lfloor-n-s-t.md)
+- [Linear recurrence $a(n) = 5a(n-1) - 8a(n-2)$ with $a(0)=0, a(1)=1$](../../../../../oeis/part-11/linear-recurrence-a-n-5a-n-1-8a-n-2-with-a-0-0-a.md)
+- [Representations of $n = p + q + (n \bmod 2)q$ with Jacobi symbol constraints](../../../../../oeis/part-11/representations-of-n-p-q-n-bmod-2-q-with-jacobi.md)
+- [Number of distinct sums of distinct proper divisors of $n$](../../../../../oeis/part-11/number-of-distinct-sums-of-distinct-proper-divis.md)
 - [Size of smallest subset of $\{1, 2, \dots, n\}$ with distinct subset sums](../../../../../oeis/part-11/size-of-smallest-subset-of-1-2-dots-n-with-disti.md)
 - [Denominator of $B_{n+1}(x) - B_{n+1}$](../../../../../oeis/part-11/denominator-of-b-n-1-x-b-n-1.md)
 - [Number of primes of the form $2^n \pm 2^k \pm 1$ with $0 \le k < n$](../../../../../oeis/part-11/number-of-primes-of-the-form-2-n-pm-2-k-pm-1-wit.md)
@@ -17,10 +22,5 @@ navigation: transparent
 - [Balanced walks on a 4-dimensional cubic lattice with neighbor steps](../../../../../oeis/part-11/balanced-walks-on-a-4-dimensional-cubic-lattice.md)
 - [Partial sums of $(-1)^{k - \Omega(k)}$](../../../../../oeis/part-11/partial-sums-of-1-k-omega-k.md)
 - [Remainder of $2^{n+2}$ modulo $n$](../../../../../oeis/part-11/remainder-of-2-n-2-modulo-n.md)
-- [Twin primes of the form $(3^n - k) 2^n \pm 1$](../../../../../oeis/part-11/twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
-- [Number of $0$'s in the binary expansion of $n^2$](../../../../../oeis/part-11/number-of-0-s-in-the-binary-expansion-of-n-2.md)
-- [Smallest deficient multiplier for non-deficiency](../../../../../oeis/part-11/smallest-deficient-multiplier-for-non-deficiency.md)
-- [Number of primes between $n^3 - n$ and $n^3$](../../../../../oeis/part-12/number-of-primes-between-n-3-n-and-n-3.md)
-- [Number of primes between $n^2$ and $n^2 + (\log_2 n)^2$](../../../../../oeis/part-12/number-of-primes-between-n-2-and-n-2-log-2-n-2.md)
-- [Recurrence $a(n+1) = 2n(n+1)a(n) - n^4 a(n-1)$ and associated polynomials](../../../../../oeis/part-12/recurrence-a-n-1-2n-n-1-a-n-n-4-a-n-1-and-associ.md)
-- [Smallest integer $s > n$ such that $1 + 2s + 3s^2 + \dots + n s^{n-1}$ is prime](../../../../../oeis/part-12/smallest-integer-s-n-such-that-1-2s-3s-2-dots-n.md)
+- [Twin primes of the form $(3^n - k) 2^n \pm 1$](../../../../../oeis/part-12/twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
+- [Number of $0$'s in the binary expansion of $n^2$](../../../../../oeis/part-12/number-of-0-s-in-the-binary-expansion-of-n-2.md)

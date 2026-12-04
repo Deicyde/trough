@@ -15,7 +15,7 @@ statement: formalized
 > * prove two solved variants of the conjecture
 > * prove the conjecture is sharp
 
-*Quoted from [FormalConjectures/Wikipedia/UnionClosed.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/UnionClosed.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 8 research or textbook statements: 2 open and 6 solved. It also has 2 API statements, counted here but not shown.
 
@@ -34,11 +34,11 @@ theorem union_closed
     ∃ i : n, (1 / 2 : ℚ) * #A ≤ #{x ∈ A | i ∈ x}
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean#L59).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean#L59).
 
 ## `UnionClosed.union_closed.variants.yu`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000025&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000025&version=1).
 
 > Yu [Yu23] showed that the union-closed sets conjecture holds with a constant of approximately
 > 0.38234 instead of 1/2.
@@ -52,7 +52,7 @@ theorem union_closed.variants.yu
     ∃ i : n, (0.38234 : ℚ) * #A ≤ #{x ∈ A | i ∈ x}
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean#L72).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean#L74).
 
 ## `UnionClosed.union_closed.variants.univ_card`
 
@@ -71,7 +71,7 @@ theorem union_closed.variants.univ_card
     ∃ i : n, (1 / 2 : ℚ) * #A ≤ #{x ∈ A | i ∈ x}
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean#L85).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean#L87).
 
 ## `UnionClosed.union_closed.variants.family_card`
 
@@ -93,7 +93,7 @@ theorem union_closed.variants.family_card
     ∃ i : n, (1 / 2 : ℚ) * #A ≤ #{x ∈ A | i ∈ x}
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean#L102).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 104](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean#L104).
 
 ## `UnionClosed.union_closed.variants.univ_card_two`
 
@@ -109,7 +109,7 @@ theorem union_closed.variants.univ_card_two (A : Finset (Finset (Fin 2)))
     ∃ i, (1 / 2 : ℚ) * #A ≤ #{x ∈ A | i ∈ x}
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean#L115).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean#L117).
 
 ## `UnionClosed.union_closed.variants.singleton_mem`
 
@@ -125,7 +125,7 @@ theorem union_closed.variants.singleton_mem
     ∃ i, (1 / 2 : ℚ) * #A ≤ #{x ∈ A | i ∈ x}
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 126](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean#L126).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 128](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean#L128).
 
 ## `UnionClosed.union_closed.variants.sharpness`
 
@@ -140,7 +140,7 @@ theorem union_closed.variants.sharpness [Fintype n] (c : ℝ) (hc : 1 / 2 < c) :
         ∃ i : n, c * #A ≤ #{x ∈ A | i ∈ x})
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 155](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean#L155).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 157](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean#L157).
 
 ## `UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight`
 
@@ -166,7 +166,7 @@ theorem union_closed.variants.cardinality_even_of_union_closed_tight
     ∃ k, #A = 2 ^ k
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 216](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean#L216).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/UnionClosed.lean, line 218](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean#L218).
 
 ## Depends on
 
@@ -174,5 +174,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/UnionClosed.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/UnionClosed.lean)
+- [FormalConjectures/Wikipedia/UnionClosed.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/UnionClosed.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Union-closed_sets_conjecture)

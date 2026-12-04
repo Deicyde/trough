@@ -11,6 +11,7 @@ navigation: transparent
 - [Finite generation of the cohomology of finite-dimensional Hopf algebras](../../../../arxiv/part-03/finite-generation-of-the-cohomology-of-finite-di.md)
 - [Algebraic consequences of the Farrell–Jones conjecture](../../../../arxiv/part-03/algebraic-consequences-of-the-farrell-jones-conj.md)
 - [Residual finiteness of hyperbolic groups](../../../../other/residual-finiteness-of-hyperbolic-groups.md)
+- [Problem 1.20 (Definability of normal subgroups)](../../../../kourovka/problem-1-20-definability-of-normal-subgroups.md)
 - [Conjecture 1.35(c)](../../../../kourovka/conjecture-1-35-c.md)
 - [Conjecture 1.40](../../../../kourovka/conjecture-1-40.md)
 - [Conjecture 1.74 (Minimal topological groups)](../../../../kourovka/conjecture-1-74-minimal-topological-groups.md)

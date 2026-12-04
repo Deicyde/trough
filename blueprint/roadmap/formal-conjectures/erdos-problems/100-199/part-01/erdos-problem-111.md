@@ -16,6 +16,8 @@ statement: formalized
 > - [Er90] Erdős, P., Some of my favourite unsolved problems. (1990)
 > - [Er97d] Erdős, P., Some recent problems and results in graph theory. (1997)
 > - [Er97f] Erdős, P., Some unsolved problems. (1997)
+> - [Pl26] Plasma AI, Lean proof that $h_G(n)/n \to \infty$ for every graph that is not
+>   countably colourable. [plasma-ai/erdos-111](https://github.com/plasma-ai/erdos-111) (2026).
 >
 > See also Erdős Problem [74].
 >
@@ -30,15 +32,15 @@ statement: formalized
 >   formulation: "any subgraph of $G$ on $n$ vertices can be made bipartite after deleting at most
 >   $h_G(n)$ edges."
 
-*Quoted from [FormalConjectures/ErdosProblems/111.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/111.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/111.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/111.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/111](https://www.erdosproblems.com/111).
 
-The file states 4 research or textbook statements: 2 open and 2 solved.
+The file states 4 research or textbook statements: 4 solved.
 
 ## `Erdos111.erdos_111`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000007).
 
 > **Erdős Problem 111** (Erdős, Hajnal, Szemerédi [EHS82]):
 >
@@ -47,6 +49,9 @@ Open: stated without proof.
 > Formally: for every graph $G$ (on a type $V$) with chromatic cardinal $\aleph_1$, the ratio
 > $h_G(n)/n$ tends to infinity: for every constant $C$, all sufficiently large $n$ satisfy
 > $h_G(n) > C \cdot n$.
+>
+> The answer is yes [Pl26]: if every finite subgraph on $m$ vertices can be made bipartite by
+> deleting at most $Cm$ edges, then $G$ is countably colourable.
 
 ```lean
 theorem erdos_111 :
@@ -54,11 +59,11 @@ theorem erdos_111 :
       Filter.Tendsto (fun n : ℕ => (hG G n : ℝ) / n) Filter.atTop Filter.atTop
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/111.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/111.lean#L83).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/111.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/111.lean#L89).
 
 ## `Erdos111.erdos_111.variants.lower_bound`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000007).
 
 > **Linear lower bound (ZFC, [EHS82])**: Every graph $G$ with chromatic number $\aleph_1$ has
 > $h_G(n) \geq c \cdot n$ for some positive constant $c > 0$ and all sufficiently large $n$
@@ -71,8 +76,7 @@ Solved: stated here without proof.
 >
 > This is a *strictly weaker* statement than the headline `erdos_111`, which asks for
 > $h_G(n)/n \to \infty$ (i.e., $h_G(n)$ grows *super-linearly* — the constant `c` could be
-> taken arbitrarily large for a fixed graph $G$). Whether the linear lower bound can be
-> improved to super-linear remains the open question.
+> taken arbitrarily large for a fixed graph $G$). The super-linear bound was proved in [Pl26].
 
 ```lean
 theorem erdos_111.variants.lower_bound :
@@ -81,11 +85,11 @@ theorem erdos_111.variants.lower_bound :
         ∀ᶠ n : ℕ in Filter.atTop, c * n ≤ hG G n
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/111.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/111.lean#L106).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/111.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/111.lean#L112).
 
 ## `Erdos111.erdos_111.variants.upper_bound_existence`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000058](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000058).
 
 > **Upper bound existence (Erdős-Hajnal-Szemerédi [EHS82])**: There exists a graph $G$ with
 > chromatic number $\aleph_1$ such that $h_G(n) \ll n^{3/2}$, i.e., there is a constant $C > 0$
@@ -97,15 +101,20 @@ theorem erdos_111.variants.upper_bound_existence :
       (fun n : ℕ => (hG G n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ (3 / 2 : ℝ))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/111.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/111.lean#L118).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/111.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/111.lean#L125).
 
 ## `Erdos111.erdos_111.variants.erdos_conjecture`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000058](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000058).
 
 > Erdős conjectured [Er81] that for every $\varepsilon > 0$ there is a graph $G$ with
 > $\chi(G) = \aleph_1$ such that $h_G(n) \ll n^{1+\varepsilon}$.
 > The graph is chosen after $\varepsilon$.
+>
+> Proved in ZFC by Tanner Clary, with AI assistance, by establishing
+> $h_{\mathrm{Sh}_k(L)}(n) \le (2k - 1) n^{1 + 1/k}$ for every linear order $L$ and $k \ge 1$ via a
+> weighted inductive 2-coloring, and constructing a tree-of-colorings graph over $\mathrm{Sh}_k$ of
+> chromatic cardinal $\aleph_1$ that embeds injectively as a subgraph of $\mathrm{Sh}_k(\widetilde{L})$.
 
 ```lean
 theorem erdos_111.variants.erdos_conjecture :
@@ -114,7 +123,7 @@ theorem erdos_111.variants.erdos_conjecture :
         (fun n : ℕ => (hG G n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ (1 + ε))
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/111.lean, line 129](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/111.lean#L129).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/111.lean, line 142](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/111.lean#L142).
 
 ## Depends on
 
@@ -122,5 +131,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/111.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/111.lean)
+- [FormalConjectures/ErdosProblems/111.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/111.lean)
 - [erdosproblems.com/111](https://www.erdosproblems.com/111)

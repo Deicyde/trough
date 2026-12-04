@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Brocard.brocard_conjecture, Brocard.brocard_conjecture.ferreira_large_n
+lean: Brocard.brocard_conjecture, Brocard.brocard_conjecture.large_n
 statement: formalized
 ---
 
@@ -11,9 +11,9 @@ statement: formalized
 > - [Wikipedia](https://en.wikipedia.org/wiki/Brocard%27s_conjecture)
 > - [Luan Alberto Ferreira, *Real exponential sums over primes and prime gaps*](https://arxiv.org/abs/2307.08725)
 
-*Quoted from [FormalConjectures/Wikipedia/BrocardConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/BrocardConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/BrocardConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/BrocardConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 2 research or textbook statements: 1 open and 1 solved.
+The file states 2 research or textbook statements: 2 open.
 
 ## `Brocard.brocard_conjecture`
 
@@ -30,22 +30,26 @@ theorem brocard_conjecture (n : ℕ) (hn : 1 ≤ n) :
     4 ≤ ((Ioo (prev^2) (next^2)).filter Nat.Prime).card
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BrocardConjecture.lean, line 40](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/BrocardConjecture.lean#L40).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BrocardConjecture.lean, line 40](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/BrocardConjecture.lean#L40).
 
-## `Brocard.brocard_conjecture.ferreira_large_n`
+## `Brocard.brocard_conjecture.large_n`
 
-Solved: stated here without proof.
+Open: stated without proof.
 
-> Ferreira proved that Brocard's conjecture is true for sufficiently large n.
+> Brocard's conjecture holds for all sufficiently large $n$: between the squares of the $n$-th and
+> $(n + 1)$-th primes, there are at least four prime numbers.
+>
+> Ferreira claimed this in arXiv:2307.08725v4, but Proposition 2.18 fails at $\lambda = 1/2$, so
+> the asymptotic statement remains open.
 
 ```lean
-theorem brocard_conjecture.ferreira_large_n : ∀ᶠ n in atTop,
+theorem brocard_conjecture.large_n : ∀ᶠ n in atTop,
     letI prev := n.nth Nat.Prime;
     letI next := (n+1).nth Nat.Prime;
     4 ≤ ((Ioo (prev^2) (next^2)).filter Nat.Prime).card
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BrocardConjecture.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/BrocardConjecture.lean#L50).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/BrocardConjecture.lean, line 54](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/BrocardConjecture.lean#L54).
 
 ## Depends on
 
@@ -53,5 +57,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/BrocardConjecture.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/BrocardConjecture.lean)
+- [FormalConjectures/Wikipedia/BrocardConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/BrocardConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Brocard%27s_conjecture)

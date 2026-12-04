@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Kummer–Vandiver conjecture to Conjectures about Mersenne…
+# Köthe conjecture to Shanks's asymptotic conjecture…
 
+- [Köthe conjecture](kothe-conjecture.md)
+- [Komlós conjecture](komlos-conjecture.md)
 - [Kummer–Vandiver conjecture](kummer-vandiver-conjecture.md)
 - [Lander, Parkin, and Selfridge Conjecture](lander-parkin-and-selfridge-conjecture.md)
 - [Legendre's conjecture](legendres-conjecture.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Mahler's 3/2 Problem](mahlers-3-2-problem.md)
 - [Conjectures about the Mandelbrot and Multibrot sets](conjectures-about-the-mandelbrot-and-multibrot-s.md)
 - [Shanks's asymptotic conjecture for maximal prime gaps](shankss-asymptotic-conjecture-for-maximal-prime.md)
-- [Mean value problem](mean-value-problem.md)
-- [Conjectures about Mersenne primes](conjectures-about-mersenne-primes.md)

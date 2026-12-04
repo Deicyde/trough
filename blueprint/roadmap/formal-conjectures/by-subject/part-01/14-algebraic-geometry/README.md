@@ -11,7 +11,7 @@ The 23 problems with a statement whose `AMS` attribute names 14, Algebraic geome
 - [Local uniformization](../../../wikipedia/part-06/local-uniformization.md)
 - [Rational_variety](../../../wikipedia/part-07/rational-variety.md)
 - [Resolution of singularities](../../../wikipedia/part-08/resolution-of-singularities.md)
-- [Sato–Tate conjecture](../../../wikipedia/part-08/sato-tate-conjecture.md)
+- [Sato–Tate conjecture](../../../wikipedia/part-09/sato-tate-conjecture.md)
 - [Serre's multiplicity conjectures](../../../wikipedia/part-09/serres-multiplicity-conjectures.md)
 - [Ben Green's Open Problem 68](../../../greens-open-problems/part-03/ben-greens-open-problem-68.md)
 - [Ben Green's Open Problem 69](../../../greens-open-problems/part-03/ben-greens-open-problem-69.md)

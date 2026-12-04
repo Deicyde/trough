@@ -13,10 +13,12 @@ statement: formalized
 >
 > *References:*
 > - [A357513](https://oeis.org/A357513)
+> - O. Kutal, [A proof of the generalized conjecture, with Lean formalization](
+>   https://github.com/TheSil/A357513_conjecture), 2026.
 
-*Quoted from [FormalConjectures/OEIS/357513.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/357513.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OEIS/357513.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/357513.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 2 research or textbook statements: 1 open and 1 solved. It also has 7 test statements, counted here but not shown.
+The file states 2 research or textbook statements: 2 solved. It also has 7 test statements, counted here but not shown.
 
 ## `OeisA357513.a357513_supercongruence`
 
@@ -31,21 +33,25 @@ theorem a357513_supercongruence (p : ℕ) (hp : p.Prime) (h_ge3 : p ≥ 3) (h_ne
     (a (p - 1) : ℤ) ≡ 0 [ZMOD (p : ℤ) ^ 4]
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/357513.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/357513.lean#L81).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/357513.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/357513.lean#L83).
 
 ## `OeisA357513.general_supercongruence`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-21-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-21-000016).
 
-> We conjecture that $u(p-1) == 0 (mod p^4)$ for all primes $p$,
+> We conjecture that $u(p-1) \equiv 0 \pmod{p^4}$ for all primes $p$,
 > with a finite number of exceptions that depend on $m$.
+>
+> Ondrej Kutal proved this in 2026. He showed that the exceptional primes are exactly the primes $p$
+> with $(p - 1) \mid (2m + 4)$ and $p \nmid (2m + 7)$. The linked formal proof uses the exceptions
+> $p < 2m + 6$.
 
 ```lean
 theorem general_supercongruence (m : ℕ) : ∃ (exceptions : Finset ℕ), ∀ p, p.Prime →
     p ∉ exceptions → u m (p - 1) = (0 : ZMod (p ^ 4))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/357513.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/357513.lean#L100).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/357513.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/357513.lean#L107).
 
 ## Depends on
 
@@ -53,5 +59,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OEIS/357513.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/357513.lean)
+- [FormalConjectures/OEIS/357513.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/357513.lean)
 - [A357513](https://oeis.org/A357513)

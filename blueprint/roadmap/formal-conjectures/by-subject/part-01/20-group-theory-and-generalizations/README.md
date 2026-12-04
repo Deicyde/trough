@@ -1,6 +1,6 @@
 # Group theory and generalizations
 
-The 35 problems with a statement whose `AMS` attribute names 20, Group theory and generalizations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 36 problems with a statement whose `AMS` attribute names 20, Group theory and generalizations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 274 to Green's Open Problem 87](part-01/README.md)
 
@@ -17,7 +17,7 @@ The 35 problems with a statement whose `AMS` attribute names 20, Group theory an
 - [Kaplansky's Conjectures](../../../wikipedia/part-05/kaplanskys-conjectures.md)
 - [Leinster Groups](../../../wikipedia/part-06/leinster-groups.md)
 - [Gottschalk's surjunctivity conjecture](../../../wikipedia/part-10/gottschalks-surjunctivity-conjecture.md)
-- [Wilf's Conjecture on Numerical Semigroups](../../../wikipedia/part-10/wilfs-conjecture-on-numerical-semigroups.md)
+- [Wilf's Conjecture on Numerical Semigroups](../../../wikipedia/part-11/wilfs-conjecture-on-numerical-semigroups.md)
 - [Ben Green's Open Problem 4](../../../greens-open-problems/part-01/ben-greens-open-problem-4.md)
 - [Ben Green's Open Problem 5](../../../greens-open-problems/part-01/ben-greens-open-problem-5.md)
 - [Ben Green's Open Problem 18](../../../greens-open-problems/part-01/ben-greens-open-problem-18.md)
@@ -34,6 +34,7 @@ The 35 problems with a statement whose `AMS` attribute names 20, Group theory an
 - [Finite generation of the cohomology of finite-dimensional Hopf algebras](../../../arxiv/part-03/finite-generation-of-the-cohomology-of-finite-di.md)
 - [Algebraic consequences of the Farrell–Jones conjecture](../../../arxiv/part-03/algebraic-consequences-of-the-farrell-jones-conj.md)
 - [Residual finiteness of hyperbolic groups](../../../other/residual-finiteness-of-hyperbolic-groups.md)
+- [Problem 1.20 (Definability of normal subgroups)](../../../kourovka/problem-1-20-definability-of-normal-subgroups.md)
 - [Conjecture 1.35(c)](../../../kourovka/conjecture-1-35-c.md)
 - [Conjecture 1.40](../../../kourovka/conjecture-1-40.md)
 - [Conjecture 1.74 (Minimal topological groups)](../../../kourovka/conjecture-1-74-minimal-topological-groups.md)

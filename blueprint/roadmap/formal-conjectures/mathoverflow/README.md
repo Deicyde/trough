@@ -1,6 +1,6 @@
 # MathOverflow
 
-The 14 problem files in [FormalConjectures/Mathoverflow](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Mathoverflow) that state a research or textbook statement, at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), one article each.
+The 16 problem files in [FormalConjectures/Mathoverflow](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Mathoverflow) that state a research or textbook statement, at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
@@ -11,6 +11,7 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Mathoverflow 31809](mathoverflow-31809.md)
 - [Mathoverflow 34145](mathoverflow-34145.md)
 - [Mathoverflow 75792](mathoverflow-75792.md)
+- [Mathoverflow 210811](mathoverflow-210811.md)
 - [Mathoverflow 235893](mathoverflow-235893.md)
 - [Mathoverflow 339137](mathoverflow-339137.md)
 - [Mathoverflow 347178](mathoverflow-347178.md)
@@ -18,3 +19,4 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Mathoverflow 486451](mathoverflow-486451.md)
 - [Mathoverflow 507128](mathoverflow-507128.md)
 - [MathOverflow 508539](mathoverflow-508539.md)
+- [Is the trinomial closure of the real solvable numbers real closed?](is-the-trinomial-closure-of-the-real-solvable-nu.md)

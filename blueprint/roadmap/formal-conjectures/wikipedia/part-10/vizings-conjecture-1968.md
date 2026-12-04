@@ -19,7 +19,7 @@ statement: formalized
 >   and Rall, D. F. (2012). "Vizing's conjecture: a survey and recent results."
 >   *J. Graph Theory* 69, pp. 46--76.
 
-*Quoted from [FormalConjectures/Wikipedia/VizingConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/VizingConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/VizingConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/VizingConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open and 3 solved.
 
@@ -39,11 +39,11 @@ theorem vizing_conjecture :
       G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/VizingConjecture.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/VizingConjecture.lean#L49).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/VizingConjecture.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/VizingConjecture.lean#L49).
 
 ## `VizingConjecture.vizing_conjecture.variants.clark_suen`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000005).
 
 > **The Clark–Suen inequality (2000).**
 >
@@ -60,11 +60,11 @@ theorem vizing_conjecture.variants.clark_suen
     G.dominationNumber * H.dominationNumber ≤ 2 * (G □ H).dominationNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/VizingConjecture.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/VizingConjecture.lean#L65).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/VizingConjecture.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/VizingConjecture.lean#L66).
 
 ## `VizingConjecture.vizing_conjecture.variants.suen_tarr`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000005).
 
 > **The Suen–Tarr inequality (2012).**
 >
@@ -82,7 +82,7 @@ theorem vizing_conjecture.variants.suen_tarr
       2 * (G □ H).dominationNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/VizingConjecture.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/VizingConjecture.lean#L81).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/VizingConjecture.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/VizingConjecture.lean#L83).
 
 ## `VizingConjecture.vizing_conjecture.variants.dominationNumber_eq_one`
 
@@ -102,7 +102,7 @@ theorem vizing_conjecture.variants.dominationNumber_eq_one
     G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/VizingConjecture.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/VizingConjecture.lean#L97).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/VizingConjecture.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/VizingConjecture.lean#L99).
 
 ## Depends on
 
@@ -110,5 +110,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/VizingConjecture.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/VizingConjecture.lean)
+- [FormalConjectures/Wikipedia/VizingConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/VizingConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Vizing%27s_conjecture)

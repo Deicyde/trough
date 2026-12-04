@@ -2,8 +2,17 @@
 navigation: transparent
 ---
 
-# Ben Green's Open Problem 43 to Green's Open Problem 87
+# Green's Open Problem 27 to Ben Green's Open Problem 68
 
+- [Green's Open Problem 27](../../../../../greens-open-problems/part-02/greens-open-problem-27.md)
+- [Ben Green's Open Problem 31](../../../../../greens-open-problems/part-02/ben-greens-open-problem-31.md)
+- [Green's Open Problem 32](../../../../../greens-open-problems/part-02/greens-open-problem-32.md)
+- [Ben Green's Open Problem 33](../../../../../greens-open-problems/part-02/ben-greens-open-problem-33.md)
+- [Green's Open Problem 36](../../../../../greens-open-problems/part-02/greens-open-problem-36.md)
+- [Ben Green's Open Problem 37](../../../../../greens-open-problems/part-02/ben-greens-open-problem-37.md)
+- [Green's Open Problem 38](../../../../../greens-open-problems/part-02/greens-open-problem-38.md)
+- [Green's Open Problem 39](../../../../../greens-open-problems/part-02/greens-open-problem-39.md)
+- [Ben Green's Open Problem 40](../../../../../greens-open-problems/part-02/ben-greens-open-problem-40.md)
 - [Ben Green's Open Problem 43](../../../../../greens-open-problems/part-02/ben-greens-open-problem-43.md)
 - [Green's Open Problem 49](../../../../../greens-open-problems/part-02/greens-open-problem-49.md)
 - [Ben Green's Open Problem 50](../../../../../greens-open-problems/part-03/ben-greens-open-problem-50.md)
@@ -15,12 +24,3 @@ navigation: transparent
 - [Ben Green's Open Problem 58](../../../../../greens-open-problems/part-03/ben-greens-open-problem-58.md)
 - [Ben Green's Open Problem 65](../../../../../greens-open-problems/part-03/ben-greens-open-problem-65.md)
 - [Ben Green's Open Problem 68](../../../../../greens-open-problems/part-03/ben-greens-open-problem-68.md)
-- [Ben Green's Open Problem 69](../../../../../greens-open-problems/part-03/ben-greens-open-problem-69.md)
-- [Ben Green's Open Problem 70](../../../../../greens-open-problems/part-03/ben-greens-open-problem-70.md)
-- [Ben Green's Open Problem 72](../../../../../greens-open-problems/part-03/ben-greens-open-problem-72.md)
-- [Ben Green's Open Problem 74](../../../../../greens-open-problems/part-03/ben-greens-open-problem-74.md)
-- [Ben Green's Open Problem 75](../../../../../greens-open-problems/part-04/ben-greens-open-problem-75.md)
-- [Ben Green's Open Problem 76](../../../../../greens-open-problems/part-04/ben-greens-open-problem-76.md)
-- [Ben Green's Open Problem 77](../../../../../greens-open-problems/part-04/ben-greens-open-problem-77.md)
-- [Ben Green's Open Problem 84](../../../../../greens-open-problems/part-04/ben-greens-open-problem-84.md)
-- [Green's Open Problem 87](../../../../../greens-open-problems/part-04/greens-open-problem-87.md)

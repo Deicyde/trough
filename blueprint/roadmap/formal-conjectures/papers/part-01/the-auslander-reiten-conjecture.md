@@ -50,7 +50,7 @@ statement: formalized
 >   Release preprint (2026).
 >   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-explicit-counterexample-to-the-Auslander-Reiten-conjecture-September-23-2026/paper.pdf
 
-*Quoted from [FormalConjectures/Paper/AuslanderReiten.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/AuslanderReiten.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/AuslanderReiten.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/AuslanderReiten.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 2 open, 2 solved and 1 textbook result. It also has 1 test statement, counted here but not shown.
 
@@ -79,7 +79,7 @@ theorem auslander_reiten :
       Module.Projective Λ M
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/AuslanderReiten.lean#L109).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [16 Associative rings and algebras](../../by-subject/part-01/16-associative-rings-and-algebras/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/AuslanderReiten.lean#L109).
 
 ## `AuslanderReiten.auslander_reiten.variants.commutative`
 
@@ -96,7 +96,7 @@ theorem auslander_reiten.variants.commutative
     Module.Projective R M
 ```
 
-Category `research open`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 130](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/AuslanderReiten.lean#L130).
+Category `research open`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 130](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/AuslanderReiten.lean#L130).
 
 ## `AuslanderReiten.auslander_reiten.variants.local_free`
 
@@ -112,11 +112,11 @@ theorem auslander_reiten.variants.local_free [IsLocalRing R]
     Module.Free R M
 ```
 
-Category `research open`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/AuslanderReiten.lean#L141).
+Category `research open`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/AuslanderReiten.lean#L141).
 
 ## `AuslanderReiten.auslander_reiten.variants.normal`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000081&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000081&version=1).
 
 > The conjecture holds for normal rings [Ki23, Corollary 1.2]. Stated here for normal domains,
 > since Mathlib does not currently have a standalone class for normal rings, which are the rings
@@ -129,7 +129,7 @@ theorem auslander_reiten.variants.normal [IsDomain R] [IsIntegrallyClosed R]
     Module.Projective R M
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 153](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/AuslanderReiten.lean#L153).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/AuslanderReiten.lean#L154).
 
 ## `AuslanderReiten.auslander_reiten.variants.regular_local`
 
@@ -145,7 +145,7 @@ theorem auslander_reiten.variants.regular_local [IsRegularLocalRing R]
     Module.Free R M
 ```
 
-Category `textbook`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/AuslanderReiten.lean#L166).
+Category `textbook`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [18 Category theory; homological algebra](../../by-subject/part-01/18-category-theory-homological-algebra/README.md). Declared in [FormalConjectures/Paper/AuslanderReiten.lean, line 167](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/AuslanderReiten.lean#L167).
 
 ## Depends on
 
@@ -153,5 +153,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/AuslanderReiten.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/AuslanderReiten.lean)
+- [FormalConjectures/Paper/AuslanderReiten.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/AuslanderReiten.lean)
 - [PDF](https://www.ams.org/journals/proc/1975-052-01/S0002-9939-1975-0389977-6/S0002-9939-1975-0389977-6.pdf)

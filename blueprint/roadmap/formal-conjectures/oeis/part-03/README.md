@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Conjectures associated with… to Decimal encoding of the prime…
+# Number of primes $< n^2$ to Numerator - denominator in…
 
+- [Number of primes $< n^2$](number-of-primes-n-2.md)
 - [Conjectures associated with A038552](conjectures-associated-with-a038552.md)
 - [Smallest composite $c$ such that $\textrm{primorial}(n) + c$ is prime](smallest-composite-c-such-that-textrm-primorial.md)
 - [Denominators of coefficients in Stirling's expansion for $\log(\Gamma(z))$](denominators-of-coefficients-in-stirlings-expans.md)
@@ -15,6 +16,7 @@ navigation: transparent
 - [$a(n) = (\text{smallest prime} > n^2) - n^2$](a-n-smallest-prime-n-2-n-2.md)
 - [Concatenation of the next $n$ numbers](concatenation-of-the-next-n-numbers.md)
 - [Catalan-Larcombe-French sequence](catalan-larcombe-french-sequence.md)
+- [Periods of the Bell numbers modulo $n$](periods-of-the-bell-numbers-modulo-n.md)
 - [Least $m$ such that $\phi(m) = n!$](least-m-such-that-phi-m-n.md)
 - [Divisibility of $2^n + 1$ by $n$](divisibility-of-2-n-1-by-n.md)
 - [Numerator of $1/\det(M)$ for $M[i,j] = 1/\operatorname{lcm}(i,j)$](numerator-of-1-det-m-for-m-i-j-1-lcm-i-j.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Reversible multiples $a(3^n) = 10^{3^{n-2}} - 1$ for powers of $3$](reversible-multiples-a-3-n-10-3-n-2-1-for-powers.md)
 - [Conjectures associated with A063880](conjectures-associated-with-a063880.md)
 - [Numerator - denominator in $n$-th harmonic number](numerator-denominator-in-n-th-harmonic-number.md)
-- [Integer part of area of a regular polygon with $n$ sides each of length 1](integer-part-of-area-of-a-regular-polygon-with-n.md)
-- [Decimal encoding of the prime factorization of $n$](decimal-encoding-of-the-prime-factorization-of-n.md)

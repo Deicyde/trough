@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Bloch.blochConstant_lower_bound, Bloch.blochConstant_upper_bound, Bloch.blochConstant_exact_value, Bloch.univalentBlochConstant_lower_bound, Bloch.univalentBlochConstant_upper_bound, Bloch.landauConstant_lower_bound, Bloch.landauConstant_upper_bound, Bloch.landauConstant_exact_value
+lean: Bloch.blochConstant_lower_bound, Bloch.blochConstant_lower_bound_wikstrom, Bloch.blochConstant_upper_bound, Bloch.blochConstant_upper_bound_zhang, Bloch.blochConstant_exact_value, Bloch.univalentBlochConstant_lower_bound, Bloch.univalentBlochConstant_upper_bound, Bloch.landauConstant_lower_bound, Bloch.landauConstant_upper_bound, Bloch.landauConstant_exact_value
 statement: formalized
 ---
 
@@ -25,10 +25,14 @@ statement: formalized
 > - [Re2008] Rettinger, R. ["Bloch's constant is computable."](https://jucs.org/jucs_14_6/blochs_constant_is_computable/jucs_14_06_0896_0907_rettinger.pdf)
 >   Journal of Universal Computer Science 14 (2008), 896–907. In particular, a schlicht disk is the
 >   image of a subdomain under a biholomorphic restriction.
+> - [Wi2026] Wikström, F., *An improved lower bound for Bloch's constant*,
+>   [arXiv:2608.17660](https://arxiv.org/abs/2608.17660) (2026).
+> - [Zh2026] Zhang, T., *The Bloch constant is strictly smaller than the Ahlfors–Grunsky value*,
+>   [arXiv:2610.16808](https://arxiv.org/abs/2610.16808) (2026).
 
-*Quoted from [FormalConjectures/Wikipedia/Bloch.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/Bloch.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 8 research or textbook statements: 2 open and 6 solved. It also has 4 API statements, counted here but not shown.
+The file states 10 research or textbook statements: 1 open and 9 solved. It also has 4 API statements, counted here but not shown.
 
 ## `Bloch.blochConstant_lower_bound`
 
@@ -41,7 +45,20 @@ Solved: stated here without proof.
 theorem blochConstant_lower_bound : Real.sqrt 3 / 4 + 2 * 10 ^ (-4 : ℤ) ≤ blochConstant
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean#L136).
+Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L140).
+
+## `Bloch.blochConstant_lower_bound_wikstrom`
+
+Solved: stated here without proof.
+
+> It is proved by Wikström in [Wi2026] (Theorem 1.1) that the Bloch constant is bounded below
+> by $\sqrt{3}/4 + 0.0153$.
+
+```lean
+theorem blochConstant_lower_bound_wikstrom : Real.sqrt 3 / 4 + 0.0153 ≤ blochConstant
+```
+
+Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L146).
 
 ## `Bloch.blochConstant_upper_bound`
 
@@ -56,22 +73,39 @@ theorem blochConstant_upper_bound :
     (Real.Gamma (1 / 4) * Real.sqrt (1 + Real.sqrt 3))
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 142](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean#L142).
+Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L152).
+
+## `Bloch.blochConstant_upper_bound_zhang`
+
+Solved: stated here without proof.
+
+> It is proved by Zhang in [Zh2026] (Theorem 1.3; see also Proposition 8.4) that the Bloch
+> constant satisfies $B < A_{\mathrm{AG}} - 1.3 \times 10^{-9}$, where $A_{\mathrm{AG}}$ is the
+> Ahlfors–Grunsky upper bound.
+
+```lean
+theorem blochConstant_upper_bound_zhang :
+    blochConstant < Real.Gamma (1 / 3) * Real.Gamma (11 / 12) /
+    (Real.Gamma (1 / 4) * Real.sqrt (1 + Real.sqrt 3)) - 1.3 * 10 ^ (-9 : ℤ)
+```
+
+Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L161).
 
 ## `Bloch.blochConstant_exact_value`
 
-Open: stated without proof.
+Solved: stated here without proof.
 
-> Ahlfors and Grunsky also conjectured in [AG37] that this upper bound is the precise value of the
-> Bloch constant.
+> Ahlfors and Grunsky conjectured in [AG37] that this upper bound is the precise value of the
+> Bloch constant. Zhang disproved this conjecture in [Zh2026] (Corollary 1.2), showing that the
+> Bloch constant is strictly smaller than the Ahlfors–Grunsky value.
 
 ```lean
 theorem blochConstant_exact_value :
-    blochConstant = Real.Gamma (1 / 3) * Real.Gamma (11 / 12) /
+    blochConstant ≠ Real.Gamma (1 / 3) * Real.Gamma (11 / 12) /
     (Real.Gamma (1 / 4) * Real.sqrt (1 + Real.sqrt 3))
 ```
 
-Category `research open`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 150](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean#L150).
+Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 170](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L170).
 
 ## `Bloch.univalentBlochConstant_lower_bound`
 
@@ -83,7 +117,7 @@ Solved: stated here without proof.
 theorem univalentBlochConstant_lower_bound : 0.5708858 ≤ univalentBlochConstant
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean#L166).
+Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 186](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L186).
 
 ## `Bloch.univalentBlochConstant_upper_bound`
 
@@ -96,7 +130,7 @@ Proved here.
 theorem univalentBlochConstant_upper_bound : univalentBlochConstant ≤ 1
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 172](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean#L172).
+Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L192).
 
 ## `Bloch.landauConstant_lower_bound`
 
@@ -108,7 +142,7 @@ Solved: stated here without proof.
 theorem landauConstant_lower_bound : 0.5 + 10 ^ (-335 : ℤ) ≤ landauConstant
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 194](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean#L194).
+Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 214](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L214).
 
 ## `Bloch.landauConstant_upper_bound`
 
@@ -122,7 +156,7 @@ theorem landauConstant_upper_bound :
     landauConstant ≤ Real.Gamma (1 / 3) * Real.Gamma (5 / 6) / Real.Gamma (1 / 6)
 ```
 
-Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 200](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean#L200).
+Category `research solved`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 220](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L220).
 
 ## `Bloch.landauConstant_exact_value`
 
@@ -136,7 +170,7 @@ theorem landauConstant_exact_value :
     landauConstant = Real.Gamma (1 / 3) * Real.Gamma (5 / 6) / Real.Gamma (1 / 6)
 ```
 
-Category `research open`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 207](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean#L207).
+Category `research open`; AMS [30 Functions of a complex variable](../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/Wikipedia/Bloch.lean, line 227](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean#L227).
 
 ## Depends on
 
@@ -144,5 +178,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/Bloch.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Bloch.lean)
+- [FormalConjectures/Wikipedia/Bloch.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Bloch.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Bloch%27s_theorem_%28complex_analysis%29)

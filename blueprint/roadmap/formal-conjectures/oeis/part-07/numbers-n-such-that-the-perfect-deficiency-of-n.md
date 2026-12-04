@@ -15,23 +15,27 @@ statement: formalized
 > - [A108864](https://oeis.org/A108864)
 > - [A109883](https://oeis.org/A109883)
 
-*Quoted from [FormalConjectures/OEIS/108864.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/108864.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OEIS/108864.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/108864.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 1 research or textbook statement: 1 open. It also has 5 test statements, counted here but not shown.
+The file states 1 research or textbook statement: 1 solved. It also has 5 test statements, counted here but not shown.
 
 ## `OeisA108864.conjecture`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://github.com/Lxsoftroxs/formal-conjectures/blob/b9b84c2b680c2bbaf0af35c69a0f9e4c59646645/FormalConjectures/OEIS/108864.proof.lean#L87-L94](https://github.com/Lxsoftroxs/formal-conjectures/blob/b9b84c2b680c2bbaf0af35c69a0f9e4c59646645/FormalConjectures/OEIS/108864.proof.lean#L87-L94).
 
 > Is $1155$ the last odd number in this sequence?
 > ($1155$ is the $59$th term starting from $1$, corresponding to $a(58) = 1155$).
+>
+> Answer: No. $815634435 = 3 \cdot 5 \cdot 7 \cdot 11 \cdot 547 \cdot 1291$ satisfies
+> $\sigma(n) = 2n - 6$; the greedy procedure subtracts all of its proper divisors and leaves
+> $6$, so it is an odd term after $1155$ (cf. [A141548](https://oeis.org/A141548)).
 
 ```lean
 theorem conjecture :
-    ∀ n > 58, Even (a n)
+    ¬ ∀ n > 58, Even (a n)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/108864.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/108864.lean#L105).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/108864.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/108864.lean#L112).
 
 ## Depends on
 
@@ -39,5 +43,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OEIS/108864.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/108864.lean)
+- [FormalConjectures/OEIS/108864.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/108864.lean)
 - [A108864](https://oeis.org/A108864)

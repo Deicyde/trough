@@ -1,6 +1,6 @@
 # Convex and discrete geometry
 
-The 98 problems with a statement whose `AMS` attribute names 52, Convex and discrete geometry, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 99 problems with a statement whose `AMS` attribute names 52, Convex and discrete geometry, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 89 to Erdős Problem 209](part-01/README.md)
 
@@ -46,7 +46,7 @@ The 98 problems with a statement whose `AMS` attribute names 52, Convex and disc
 - [Erdős Problem 651](../../../erdos-problems/600-699/part-02/erdos-problem-651.md)
 - [Erdős Problem 652](../../../erdos-problems/600-699/part-02/erdos-problem-652.md)
 - [Erdős Problem 653](../../../erdos-problems/600-699/part-02/erdos-problem-653.md)
-- [Erdős Problem 654](../../../erdos-problems/600-699/part-02/erdos-problem-654.md)
+- [Erdős Problem 654](../../../erdos-problems/600-699/part-03/erdos-problem-654.md)
 
 ## [Erdős Problem 655 to Erdős Problem 957](part-03/README.md)
 
@@ -112,5 +112,6 @@ The 98 problems with a statement whose `AMS` attribute names 52, Convex and disc
 - [Ben Green's Open Problem 88](../../../greens-open-problems/part-04/ben-greens-open-problem-88.md)
 - [Euclidean Ramsey configurations on a circle](../../../papers/part-01/euclidean-ramsey-configurations-on-a-circle.md)
 - [Is Every Convex Polyhedron Rupert?](../../../papers/part-03/is-every-convex-polyhedron-rupert.md)
+- [Uniqueness of minimum-surface integral boxes](../../../arxiv/part-02/uniqueness-of-minimum-surface-integral-boxes.md)
 - [Planar $L_p$-Rogers-Shephard, the equality case](../../../arxiv/part-02/planar-l-p-rogers-shephard-the-equality-case.md)
 - [VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺²](../../../other/vcn-dimension-of-convex-sets-in-rn-rn-1-rn-2.md)

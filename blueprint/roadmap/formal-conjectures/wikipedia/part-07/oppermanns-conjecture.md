@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Oppermann.oppermann_conjecture.parts.i, Oppermann.oppermann_conjecture.parts.ii, Oppermann.oppermann_conjecture, Oppermann.oppermann_implies_brocard, Oppermann.oppermann_implies_legendre, Oppermann.oppermann_conjecture.ferreira_large_x
+lean: Oppermann.oppermann_conjecture.parts.i, Oppermann.oppermann_conjecture.parts.ii, Oppermann.oppermann_conjecture, Oppermann.oppermann_implies_brocard, Oppermann.oppermann_implies_legendre, Oppermann.oppermann_conjecture.large_x
 statement: formalized
 ---
 
@@ -11,9 +11,9 @@ statement: formalized
 > - [Wikipedia](https://en.wikipedia.org/wiki/Oppermann%27s_conjecture)
 > - [Luan Alberto Ferreira, *Real exponential sums over primes and prime gaps*](https://arxiv.org/abs/2307.08725)
 
-*Quoted from [FormalConjectures/Wikipedia/Oppermann.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Oppermann.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/Oppermann.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Oppermann.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 6 research or textbook statements: 3 open, 1 solved and 2 textbook results.
+The file states 6 research or textbook statements: 4 open and 2 textbook results.
 
 ## `Oppermann.oppermann_conjecture.parts.i`
 
@@ -26,7 +26,7 @@ theorem oppermann_conjecture.parts.i (x : ℕ) (hx : 2 ≤ x) :
     ∃ p ∈ Ioo (x * (x - 1)) (x^2), p.Prime
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 38](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Oppermann.lean#L38).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 38](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Oppermann.lean#L38).
 
 ## `Oppermann.oppermann_conjecture.parts.ii`
 
@@ -39,7 +39,7 @@ theorem oppermann_conjecture.parts.ii (x : ℕ) (hx : 2 ≤ x) :
     ∃ p ∈ Ioo (x^2) (x * (x + 1)), p.Prime
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 46](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Oppermann.lean#L46).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 46](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Oppermann.lean#L46).
 
 ## `Oppermann.oppermann_conjecture`
 
@@ -56,7 +56,7 @@ theorem oppermann_conjecture (x : ℕ) (hx : 2 ≤ x) :
     (∃ p ∈ Ioo (x^2) (x * (x + 1)), p.Prime)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Oppermann.lean#L57).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Oppermann.lean#L57).
 
 ## `Oppermann.oppermann_implies_brocard`
 
@@ -71,7 +71,7 @@ theorem oppermann_implies_brocard (n : ℕ) (hn : 1 ≤ n) (P : type_of% opperma
     4 ≤ ((Ioo (prev ^ 2) (next ^ 2)).filter Nat.Prime).card
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Oppermann.lean#L64).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Oppermann.lean#L64).
 
 ## `Oppermann.oppermann_implies_legendre`
 
@@ -84,21 +84,25 @@ theorem oppermann_implies_legendre (n : ℕ) (hn : 1 ≤ n) (P : type_of% opperm
     ∃ p ∈ Ioo (n ^ 2) ((n + 1) ^ 2), p.Prime
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Oppermann.lean#L106).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Oppermann.lean#L106).
 
-## `Oppermann.oppermann_conjecture.ferreira_large_x`
+## `Oppermann.oppermann_conjecture.large_x`
 
-Solved: stated here without proof.
+Open: stated without proof.
 
-> Ferreira proved that Oppermann's conjecture is true for sufficiently large x.
+> Oppermann's conjecture holds for all sufficiently large $x$: there is a prime between
+> $x(x - 1)$ and $x^2$, and a prime between $x^2$ and $x(x + 1)$.
+>
+> Ferreira claimed this in arXiv:2307.08725v4, but Proposition 2.18 fails at $\lambda = 1/2$, so
+> the asymptotic statement remains open.
 
 ```lean
-theorem oppermann_conjecture.ferreira_large_x : ∀ᶠ x in atTop,
+theorem oppermann_conjecture.large_x : ∀ᶠ x in atTop,
     (∃ p ∈ Ioo (x * (x - 1)) (x^2), p.Prime) ∧
     (∃ p ∈ Ioo (x^2) (x * (x + 1)), p.Prime)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Oppermann.lean#L117).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Oppermann.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Oppermann.lean#L121).
 
 ## Depends on
 
@@ -106,5 +110,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/Oppermann.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/Oppermann.lean)
+- [FormalConjectures/Wikipedia/Oppermann.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Oppermann.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Oppermann%27s_conjecture)

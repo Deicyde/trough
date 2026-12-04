@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Number of integers $0 < k < n$… to Ways of writing $n$ as an…
+# Number of primes $p < n$ such… to Number of primes $p < n$ with…
 
+- [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
+- [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)
+- [Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square](number-of-integers-0-k-n-such-that-k-phi-n-k-1-i.md)
 - [Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime](number-of-integers-0-k-n-such-that-k-1-phi-n-k-k.md)
 - [Smallest $x$ such that $x \bmod \phi(x) = n$, or $0$ if no such $x$ exists](smallest-x-such-that-x-bmod-phi-x-n-or-0-if-no-s.md)
 - [Integers $0 < k < n$ with $p = k + \mathrm{prime}(n - k)$ and $\mathrm{prime}(p) - p + 1$ prime](integers-0-k-n-with-p-k-prime-n-k-and-prime-p-p.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Equal prime counts in adjacent intervals $(kn, (k+1)n)$ and $((k+1)n, (k+2)n)$](equal-prime-counts-in-adjacent-intervals-kn-k-1.md)
 - [Number of positive integers $k < n$ such that $n^2 - \pi(k n)$ is prime](number-of-positive-integers-k-n-such-that-n-2-pi.md)
 - [Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime](number-of-primes-p-n-with-prime-p-2-prime-n-1-2.md)
-- [Number of integers $0 < k \le n$ such that $\pi(\pi(k n))$ is a square](number-of-integers-0-k-le-n-such-that-pi-pi-k-n.md)
-- [Primitive roots of the form k² + 1](primitive-roots-of-the-form-k2-1.md)
-- [Ways of writing $n$ as an ordered sum of a triangular, square, and pentagonal number](ways-of-writing-n-as-an-ordered-sum-of-a-triangu.md)

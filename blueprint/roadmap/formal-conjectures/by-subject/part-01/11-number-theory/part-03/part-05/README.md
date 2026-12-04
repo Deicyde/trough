@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Additive decompositions of… to The 2-4-6-8 Conjecture
+# A GCD-Driven Sequence with… to Symmetry of digit sum…
 
+- [A GCD-Driven Sequence with Universal Jumps](../../../../../oeis/part-16/a-gcd-driven-sequence-with-universal-jumps.md)
+- [Prime values in recurrence $a(n+1) = |a(n) - \gcd(a(n), 7n+6)|$](../../../../../oeis/part-16/prime-values-in-recurrence-a-n-1-a-n-gcd-a-n-7n.md)
+- [Primes $p$ such that $n - (p n' - 1)$ and $n + (p n' - 1)$ are both prime](../../../../../oeis/part-16/primes-p-such-that-n-p-n-1-and-n-p-n-1-are-both.md)
+- [Sums of four binary palindromes](../../../../../oeis/part-16/sums-of-four-binary-palindromes.md)
+- [Refining Lagrange's four-square theorem with $(5x^2 + 7y^2 + 9z^2)yz$ a square](../../../../../oeis/part-16/refining-lagranges-four-square-theorem-with-5x-2.md)
 - [Additive decompositions of $\pi(T(n))$](../../../../../oeis/part-16/additive-decompositions-of-pi-t-n.md)
 - [Additive decompositions of $\pi(\frac{n(n+1)}{2} + 1)$](../../../../../oeis/part-16/additive-decompositions-of-pi-frac-n-n-1-2-1.md)
 - [Representations of $n$ as $x^2 + \phi(y^2) + \phi(z^2)$](../../../../../oeis/part-16/representations-of-n-as-x-2-phi-y-2-phi-z-2.md)
@@ -17,10 +22,5 @@ navigation: transparent
 - [The cup-of-coffee sequence](../../../../../oeis/part-16/the-cup-of-coffee-sequence.md)
 - [Sum of four squares with square conditions](../../../../../oeis/part-16/sum-of-four-squares-with-square-conditions.md)
 - [Period of $p$-th powers modulo $n$](../../../../../oeis/part-16/period-of-p-th-powers-modulo-n.md)
-- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](../../../../../oeis/part-16/sum-of-a-triangular-number-a-generalized-pentago.md)
-- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](../../../../../oeis/part-16/symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)
-- [Step difference bound $a(n+1) - a(n) \in \{1, 2\}$ in mass-redistribution cellular automata](../../../../../oeis/part-16/step-difference-bound-a-n-1-a-n-in-1-2-in-mass-r.md)
-- [Sum of two squares and two central-binomial-type terms](../../../../../oeis/part-17/sum-of-two-squares-and-two-central-binomial-type.md)
-- [Sum of two squares, a power of 3, and a power of 5](../../../../../oeis/part-17/sum-of-two-squares-a-power-of-3-and-a-power-of-5.md)
-- [Maximality of $k = 43$ with restricted digit counts in bases $3 \le b < k$](../../../../../oeis/part-17/maximality-of-k-43-with-restricted-digit-counts.md)
-- [The 2-4-6-8 Conjecture](../../../../../oeis/part-17/the-2-4-6-8-conjecture.md)
+- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](../../../../../oeis/part-17/sum-of-a-triangular-number-a-generalized-pentago.md)
+- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](../../../../../oeis/part-17/symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)

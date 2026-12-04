@@ -3,7 +3,7 @@
 > A random subset of 100 open research problems, drawn uniformly at random
 > from all problems with the `category research open` tag.
 
-*Quoted from [FormalConjectures/Subsets/FC100OpenSet1.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Subsets/FC100OpenSet1.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0.*
+*Quoted from [FormalConjectures/Subsets/FC100OpenSet1.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Subsets/FC100OpenSet1.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0.*
 
 The 100 statements the list names, numbered as it lists them, each linked to its problem's article.
 
@@ -14,7 +14,7 @@ The 100 statements the list names, numbered as it lists them, each linked to its
 - [3. `Erdos200.erdos_200` (research open), in Erdős Problem 200](../../erdos-problems/200-299/part-01/erdos-problem-200.md)
 - [4. `Green31.green_31.variants.upper_eventually` (research open), in Ben Green's Open Problem 31](../../greens-open-problems/part-02/ben-greens-open-problem-31.md)
 - [5. `Equidistribution.isAccumulationPoint_three_halves_pow` (research open), in Equidistributed Sequences](../../books/equidistributed-sequences.md)
-- [6. `Koethe.KotherConjecture.variants.matrixOver_KotherRadical` (research open), in Köthe conjecture](../../wikipedia/part-05/kothe-conjecture.md)
+- [6. `Koethe.KotherConjecture.variants.matrixOver_KotherRadical` (research open), in Köthe conjecture](../../wikipedia/part-06/kothe-conjecture.md)
 - [7. `Erdos535.erdos_535.variants.first_open_case` (research open), in Erdős Problem 535](../../erdos-problems/500-599/part-02/erdos-problem-535.md)
 - [8. `LychrelNumbers.no_lychrel_numbers_base10` (research open), in Lychrel numbers in base 10](../../wikipedia/part-06/lychrel-numbers-in-base-10.md)
 - [9. `Erdos830.erdos_830.parts.ii` (research open), in Erdős Problem 830](../../erdos-problems/800-899/part-02/erdos-problem-830.md)
@@ -57,19 +57,19 @@ The 100 statements the list names, numbered as it lists them, each linked to its
 
 - [41. `Erdos409.erdos_409.parts.i.isBigO` (research open), in Erdős Problem 409](../../erdos-problems/400-499/part-01/erdos-problem-409.md)
 - [42. `Arxiv.«2501.03234».conjecture_4_1` (research open), in An Arithmetic Sum Associated with the Classical Theta Function](../../arxiv/part-02/an-arithmetic-sum-associated-with-the-classical.md)
-- [43. `MonochromaticQuantumGraph.eqSystem10_no_solution_d3` (research open), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
+- [43. `MonochromaticQuantumGraph.eqSystem10_no_solution_d3` (research solved), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
 - [44. `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four` (research open), in The Poincaré Conjecture](../../millennium-problems/the-poincare-conjecture.md)
 - [45. `Transcendental.pi_pow_sqrt_two_transcendental` (research open), in Open questions on transcendence of numbers](../../wikipedia/part-10/open-questions-on-transcendence-of-numbers.md)
 - [46. `OeisA303656.conjecture` (research open), in Sum of two squares, a power of 3, and a power of 5](../../oeis/part-17/sum-of-two-squares-a-power-of-3-and-a-power-of-5.md)
 - [47. `Erdos517.erdos_517` (research open), in Erdős Problem 517](../../erdos-problems/500-599/part-01/erdos-problem-517.md)
-- [48. `MonochromaticQuantumGraph.eqSystem16_no_solution_d3` (research open), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
+- [48. `MonochromaticQuantumGraph.eqSystem16_no_solution_d3` (research solved), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
 - [49. `Arxiv.«0912.2382».curling_number_conjecture` (research open), in The Curling Number Conjecture](../../arxiv/part-01/the-curling-number-conjecture.md)
 - [50. `Grimm.grimm_conjecture` (research open), in Grimm's conjecture](../../wikipedia/part-04/grimms-conjecture.md)
 - [51. `Erdos272.erdos_272.variants.szabo_strong` (research open), in Erdős Problem 272](../../erdos-problems/200-299/part-04/erdos-problem-272.md)
 - [52. `UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight` (research open), in Union-closed sets conjecture](../../wikipedia/part-10/union-closed-sets-conjecture.md)
-- [53. `MonochromaticQuantumGraph.eqSystem12_no_solution_d3` (research open), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
+- [53. `MonochromaticQuantumGraph.eqSystem12_no_solution_d3` (research solved), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
 - [54. `Erdos1097.erdos_1097` (research solved), in Erdős Problem 1097](../../erdos-problems/1000-1099/part-05/erdos-problem-1097.md)
-- [55. `MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real` (research open), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
+- [55. `MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real` (research solved), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
 - [56. `Erdos952.erdos_952` (research solved), in Erdős Problem 952](../../erdos-problems/900-999/part-03/erdos-problem-952.md)
 - [57. `Green58.green_58` (research open), in Ben Green's Open Problem 58](../../greens-open-problems/part-03/ben-greens-open-problem-58.md)
 - [58. `Erdos329.erdos_329.variants.converse_implication` (research open), in Erdős Problem 329: Maximum Density of Sidon Sets](../../erdos-problems/300-399/part-02/erdos-problem-329-maximum-density-of-sidon-sets.md)
@@ -114,7 +114,7 @@ The 100 statements the list names, numbered as it lists them, each linked to its
 - [91. `Erdos888.erdos_888` (research solved), in Erdős Problem 888](../../erdos-problems/800-899/part-04/erdos-problem-888.md)
 - [92. `Erdos260.erdos_260` (research solved), in Erdős Problem 260](../../erdos-problems/200-299/part-03/erdos-problem-260.md)
 - [93. `Erdos36.erdos_36.variants.lower` (research open), in Erdős Problem 36](../../erdos-problems/1-99/part-02/erdos-problem-36.md)
-- [94. `MonochromaticQuantumGraph.eqSystem10_no_solution_d4` (research open), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
+- [94. `MonochromaticQuantumGraph.eqSystem10_no_solution_d4` (research solved), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
 - [95. `Superperfect.twoFivePerfect` (research open), in (m,k)-perfect numbers](../../wikipedia/part-10/m-k-perfect-numbers.md)
 - [96. `Erdos307.erdos_307` (research open), in Erdős Problem 307](../../erdos-problems/300-399/part-01/erdos-problem-307.md)
 - [97. `MonochromaticQuantumGraph.eqSystem6_no_solution_d4` (research solved), in Monochromatic quantum graphs (inherited vertex colorings)](../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)

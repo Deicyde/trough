@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Numbers $n$ such that $\phi(n)… to Number of digits of n raised to…
+# Riesel Problem to Number of refactorable numbers…
 
+- [Riesel Problem](../../../../../oeis/part-07/riesel-problem.md)
+- [$a(n) = 16n^2 + 1$](../../../../../oeis/part-07/a-n-16n-2-1.md)
+- [Digital sum of the Fermat number $2^{2^n} + 1$](../../../../../oeis/part-07/digital-sum-of-the-fermat-number-2-2-n-1.md)
+- [A108306: Expansion of $(3x+1)/(1-3x-3x^2)$](../../../../../oeis/part-07/a108306-expansion-of-3x-1-1-3x-3x-2.md)
 - [Numbers $n$ such that $\phi(n) = \phi(n + \phi(n))$](../../../../../oeis/part-07/numbers-n-such-that-phi-n-phi-n-phi-n.md)
 - [Numbers $n$ such that the perfect deficiency of $n$ is $\le 10$.](../../../../../oeis/part-07/numbers-n-such-that-the-perfect-deficiency-of-n.md)
 - [Numerator of $\sum_{k=1}^n 2^k/k$.](../../../../../oeis/part-07/numerator-of-sum-k-1-n-2-k-k.md)
@@ -18,9 +22,5 @@ navigation: transparent
 - [$a(n) = \operatorname{lcm}\{1,2,\dots,n\}/\operatorname{denom}(H(n))$](../../../../../oeis/part-07/a-n-lcm-1-2-dots-n-denom-h-n.md)
 - [Smallest $m > 0$ such that there are no primes between $nm$ and $n(m+1)$ inclusive.](../../../../../oeis/part-07/smallest-m-0-such-that-there-are-no-primes-betwe.md)
 - [Conjectures associated with A110854](../../../../../oeis/part-07/conjectures-associated-with-a110854.md)
-- [Integer part of $\mathrm{prime}(n)/\pi(n)$](../../../../../oeis/part-07/integer-part-of-prime-n-pi-n.md)
-- [Number of refactorable numbers (A033950) $\le 10^n$](../../../../../oeis/part-07/number-of-refactorable-numbers-a033950-le-10-n.md)
-- [Sequence related to NOR bracketings](../../../../../oeis/part-08/sequence-related-to-nor-bracketings.md)
-- [A generalized Stern sequence](../../../../../oeis/part-08/a-generalized-stern-sequence.md)
-- [Number of digits of n raised to the power of the sum of the digits of n](../../../../../oeis/part-08/number-of-digits-of-n-raised-to-the-power-of-the.md)
-- [Number of digits of n raised to the power of the digital root of n](../../../../../oeis/part-08/number-of-digits-of-n-raised-to-the-power-of-the-2.md)
+- [Integer part of $\mathrm{prime}(n)/\pi(n)$](../../../../../oeis/part-08/integer-part-of-prime-n-pi-n.md)
+- [Number of refactorable numbers (A033950) $\le 10^n$](../../../../../oeis/part-08/number-of-refactorable-numbers-a033950-le-10-n.md)

@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Pentanacci $\pi$ sequence to $a(n) = \sum_{i=0}^n…
+# Conjectures associated with… to Fibonacci-Collatz sequence
 
+- [Conjectures associated with A100474](conjectures-associated-with-a100474.md)
+- [Prime-th recurrence with reversal at each step](prime-th-recurrence-with-reversal-at-each-step.md)
 - [Pentanacci $\pi$ sequence](pentanacci-pi-sequence.md)
 - [Conjectures associated with A100800](conjectures-associated-with-a100800.md)
 - [Conjectures associated with A101779](conjectures-associated-with-a101779.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Triangular matchstick numbers in the class of prime numbers](triangular-matchstick-numbers-in-the-class-of-pr.md)
 - [Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$](imaginary-part-of-prod-k-0-n-1-k-cdot-i-i-sqrt-1.md)
 - [Fibonacci-Collatz sequence](fibonacci-collatz-sequence.md)
-- [Sum of squares of nonacci numbers](sum-of-squares-of-nonacci-numbers.md)
-- [$a(n) = \sum_{i=0}^n \binom{2n-i}{n+i}$](a-n-sum-i-0-n-binom-2n-i-n-i.md)

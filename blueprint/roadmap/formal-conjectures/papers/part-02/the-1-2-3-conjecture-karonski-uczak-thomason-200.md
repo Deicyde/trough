@@ -18,7 +18,7 @@ statement: formalized
 >   *J. Combin. Theory Ser. B* 166, pp. 183--202.
 >   [arXiv:2303.02611](https://arxiv.org/abs/2303.02611)
 
-*Quoted from [FormalConjectures/Paper/OneTwoThreeConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/OneTwoThreeConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/OneTwoThreeConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/OneTwoThreeConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 5 solved.
 
@@ -39,7 +39,7 @@ theorem one_two_three_conjecture :
         IsVertexColouringWeighting G w
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L66).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L66).
 
 ## `OneTwoThreeConjecture.one_two_three_conjecture.variants.one_to_five`
 
@@ -57,7 +57,7 @@ theorem one_two_three_conjecture.variants.one_to_five
       IsVertexColouringWeighting G w
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L80).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L80).
 
 ## `OneTwoThreeConjecture.one_two_three_conjecture.variants.one_to_thirty`
 
@@ -75,7 +75,7 @@ theorem one_two_three_conjecture.variants.one_to_thirty
       IsVertexColouringWeighting G w
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L94).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L94).
 
 ## `OneTwoThreeConjecture.one_two_three_conjecture.variants.isolated_edge_necessary`
 
@@ -91,7 +91,7 @@ theorem one_two_three_conjecture.variants.isolated_edge_necessary :
     ¬ ∃ w : Sym2 (Fin 2) → ℕ, IsVertexColouringWeighting (completeGraph (Fin 2)) w
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L108).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L108).
 
 ## `OneTwoThreeConjecture.one_two_three_conjecture.variants.two_weights_insufficient`
 
@@ -109,7 +109,7 @@ theorem one_two_three_conjecture.variants.two_weights_insufficient :
       IsVertexColouringWeighting (completeGraph (Fin 3)) w
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L134).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/OneTwoThreeConjecture.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/OneTwoThreeConjecture.lean#L134).
 
 ## Depends on
 
@@ -117,5 +117,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/OneTwoThreeConjecture.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper/OneTwoThreeConjecture.lean)
+- [FormalConjectures/Paper/OneTwoThreeConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/OneTwoThreeConjecture.lean)
 - [arXiv:2303.02611](https://arxiv.org/abs/2303.02611)

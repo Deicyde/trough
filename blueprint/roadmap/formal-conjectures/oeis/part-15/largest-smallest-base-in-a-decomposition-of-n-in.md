@@ -16,9 +16,9 @@ statement: formalized
 > *References:*
 > - [A241898](https://oeis.org/A241898)
 
-*Quoted from [FormalConjectures/OEIS/241898.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/241898.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OEIS/241898.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/241898.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 2 research or textbook statements: 1 open and 1 solved. It also has 5 test statements, counted here but not shown.
+The file states 2 research or textbook statements: 2 solved. It also has 5 test statements, counted here but not shown.
 
 ## `OeisA241898.conjecture_1`
 
@@ -35,11 +35,11 @@ Proved here.
 theorem conjecture_1 : ¬ ∀ n : ℕ, 599 < n → 7 < a n
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/241898.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/241898.lean#L79).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/241898.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/241898.lean#L79).
 
 ## `OeisA241898.conjecture_2`
 
-Open: stated without proof.
+Solved: stated here without proof.
 
 > "By Lagrange's Theorem every number can be written as a sum of four squares. Can the same be
 > said of the set of $\{a^2 \mid a \text{ is any integer not equal to } 7\}$? If this could be
@@ -49,6 +49,12 @@ Open: stated without proof.
 >
 > Note that $0 \in \mathbb{N} \setminus \{7\}$ allows representations as a sum of at most four
 > positive squares none of which is $7^2$.
+>
+> Answered affirmatively by W. Chae, Y.-S. Ji, K. Kim, K. Kim, B.-K. Oh and J. Yoon,
+> *Sums of squares of integers except for a fixed one*,
+> [arXiv:2504.03467](https://arxiv.org/abs/2504.03467): their main theorem gives $M(7) = 4$,
+> i.e. every positive integer is a sum of at most four squares of nonnegative integers
+> different from $7$.
 
 ```lean
 theorem conjecture_2 :
@@ -56,7 +62,7 @@ theorem conjecture_2 :
       a ≠ 7 ∧ b ≠ 7 ∧ c ≠ 7 ∧ d ≠ 7 ∧ a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2 = n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/241898.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/241898.lean#L127).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/241898.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/241898.lean#L133).
 
 ## Depends on
 
@@ -64,5 +70,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OEIS/241898.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/241898.lean)
+- [FormalConjectures/OEIS/241898.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/241898.lean)
 - [A241898](https://oeis.org/A241898)

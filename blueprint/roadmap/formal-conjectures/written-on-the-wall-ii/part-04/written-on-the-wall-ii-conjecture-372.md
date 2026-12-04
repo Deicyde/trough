@@ -17,13 +17,13 @@ statement: formalized
 > cover number at least two; it is undefined on paths. The last declaration is
 > a separate, everywhere-defined formulation for trees of order at least two.
 
-*Quoted from [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 3 research or textbook statements: 3 open.
+The file states 3 research or textbook statements: 3 solved.
 
 ## `WrittenOnTheWallII.GraphConjecture372.conjecture372`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000034](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000034).
 
 > WOWII Conjecture 372 on its positive-denominator domain. If $T$ is a tree with
 > more than two vertices and path cover number $p(T) \ge 2$, then
@@ -37,11 +37,11 @@ theorem conjecture372 (hT : T.IsTree) (hn : 2 < Fintype.card α)
       T.totalDominationNumber
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean#L49).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean#L50).
 
 ## `WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000034](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000034).
 
 > The two-path variant: a tree $T$ of order at least two with $p(T) \le 2$
 > satisfies $\tau(T) \le \gamma_t(T)$.
@@ -52,11 +52,11 @@ theorem conjecture372.variants.two_paths (hT : T.IsTree)
     T.vertexCoverNum.toNat ≤ T.totalDominationNumber
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean, line 60](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean#L60).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean#L62).
 
 ## `WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000034](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000034).
 
 > A separate formulation with no division: every tree $T$ of order at least two
 > satisfies $\tau(T) \le \gamma_t(T)\max\{1,p(T)-1\}$. On paths the factor is one.
@@ -67,7 +67,7 @@ theorem conjecture372.variants.regularized (hT : T.IsTree)
     T.vertexCoverNum.toNat ≤ T.totalDominationNumber * max 1 (T.pathCoverNumber - 1)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean#L70).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean#L73).
 
 ## Depends on
 
@@ -75,5 +75,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean)
+- [FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean)
 - [E. DeLaViña, Written on the Wall II, Conjecture 372](http://cms.uhd.edu/faculty/delavinae/research/wowII/open.html)

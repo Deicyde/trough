@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos670.erdos_670, Erdos670.erdos_670.variants.dim_one, Erdos670.erdos_670.variants.choose_two, Erdos670.erdos_670.variants.ho, Erdos670.erdos_670.variants.uniform_in_dim
+lean: Erdos670.erdos_670, Erdos670.erdos_670.variants.dim_one, Erdos670.erdos_670.variants.choose_two, Erdos670.erdos_670.variants.ho, Erdos670.erdos_670.variants.tripodo, Erdos670.erdos_670.variants.uniform_in_dim
 statement: formalized
 ---
 
@@ -13,16 +13,18 @@ statement: formalized
 >   (Cambridge, 1993) (1997), 1-10.
 > - [Ho26] Ho, B. S., *Erdős's diameter conjecture for separated distances fails in high
 >   dimensions*. [arXiv:2604.15305](https://arxiv.org/abs/2604.15305) (2026).
+> - [Tr26] Tripodo, J., *Separated distances in fixed dimension*.
+>   [hexagon:2610.00254v2](https://hexagonmath.org/2610.00254v2) (2026).
 
-*Quoted from [FormalConjectures/ErdosProblems/670.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/670.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/670.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/670.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/670](https://www.erdosproblems.com/670).
 
-The file states 5 research or textbook statements: 1 open, 3 solved and 1 textbook result.
+The file states 6 research or textbook statements: 5 solved and 1 textbook result.
 
 ## `Erdos670.erdos_670`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000002).
 
 > Let $A\subseteq \mathbb{R}^d$ be a set of $n$ points such that all pairwise distances differ by
 > at least $1$. Is the diameter of $A$ at least $(1+o(1))n^2$?
@@ -30,16 +32,23 @@ Open: stated without proof.
 > The quantifiers in the source are ambiguous. Following the remarks on erdosproblems.com, this is
 > the regime where $d$ is fixed and the $o(1)$ term tends to $0$ as $n \to \infty$, at a rate
 > which may depend on $d$. The case $d = 1$ was proved by Erdős
-> (`Erdos670.erdos_670.variants.dim_one`), so the question is open for $d \geq 2$.
+> (`Erdos670.erdos_670.variants.dim_one`).
+>
+> The answer is no [Tr26]: there are infinitely many $n$ for which some set of $n$ points in
+> $\mathbb{R}^{29}$ has separated distances and diameter less than $\frac{499}{500}n^2$. This is
+> enough to refute the statement with $d = 29$ and $\varepsilon = 1/1000$. See
+> `Erdos670.erdos_670.variants.tripodo`. Since $\mathbb{R}^{29}$ embeds isometrically in
+> $\mathbb{R}^d$, the claim also fails for every $d \geq 29$. This does not settle
+> $2 \leq d \leq 28$.
 
 ```lean
 theorem erdos_670 :
-    ∀ d : ℕ, 1 ≤ d → ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop,
+    ¬ ∀ d : ℕ, 1 ≤ d → ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop,
       ∀ A : Finset (EuclideanSpace ℝ (Fin d)), A.card = n → HasSeparatedDistances A →
         (1 - ε) * (n : ℝ) ^ 2 ≤ Metric.diam (A : Set (EuclideanSpace ℝ (Fin d)))
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 54](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/670.lean#L54).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/670.lean#L64).
 
 ## `Erdos670.erdos_670.variants.dim_one`
 
@@ -56,7 +65,7 @@ theorem erdos_670.variants.dim_one :
         (1 - ε) * (n : ℝ) ^ 2 ≤ Metric.diam (A : Set (EuclideanSpace ℝ (Fin 1)))
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/670.lean#L66).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/670.lean#L76).
 
 ## `Erdos670.erdos_670.variants.choose_two`
 
@@ -76,7 +85,7 @@ theorem erdos_670.variants.choose_two (d : ℕ) (A : Finset (EuclideanSpace ℝ 
     (A.card.choose 2 : ℝ) ≤ Metric.diam (A : Set (EuclideanSpace ℝ (Fin d)))
 ```
 
-Category `textbook`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/670.lean#L83).
+Category `textbook`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/670.lean#L93).
 
 ## `Erdos670.erdos_670.variants.ho`
 
@@ -102,7 +111,23 @@ theorem erdos_670.variants.ho :
           (1 - 1 / Real.pi ^ 2 + ε) * (n : ℝ) ^ 2
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/670.lean#L101).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/670.lean#L111).
+
+## `Erdos670.erdos_670.variants.tripodo`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000002).
+
+> Tripodo [Tr26] showed that there are infinitely many $n$ for which some set of $n$ points in
+> $\mathbb{R}^{29}$ has separated distances and diameter less than $\frac{499}{500}n^2$.
+
+```lean
+theorem erdos_670.variants.tripodo :
+    ∃ᶠ n : ℕ in atTop, ∃ A : Finset (EuclideanSpace ℝ (Fin 29)), A.card = n ∧
+      HasSeparatedDistances A ∧
+      Metric.diam (A : Set (EuclideanSpace ℝ (Fin 29))) < (499 / 500 : ℝ) * (n : ℝ) ^ 2
+```
+
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/670.lean#L125).
 
 ## `Erdos670.erdos_670.variants.uniform_in_dim`
 
@@ -118,7 +143,7 @@ theorem erdos_670.variants.uniform_in_dim :
         (1 - ε) * (n : ℝ) ^ 2 ≤ Metric.diam (A : Set (EuclideanSpace ℝ (Fin d)))
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/670.lean#L114).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/670.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/670.lean#L136).
 
 ## Depends on
 
@@ -126,5 +151,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/670.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/670.lean)
+- [FormalConjectures/ErdosProblems/670.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/670.lean)
 - [erdosproblems.com/670](https://www.erdosproblems.com/670)

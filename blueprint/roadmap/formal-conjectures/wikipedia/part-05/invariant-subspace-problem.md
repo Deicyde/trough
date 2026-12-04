@@ -10,7 +10,7 @@ statement: formalized
 > *Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Invariant_subspace_problem),
 > [Chalendar-Partington](https://arxiv.org/abs/2507.21834)
 
-*Quoted from [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 1 open and 4 solved. It also has 1 API statement, counted here but not shown.
 
@@ -29,7 +29,7 @@ theorem Invariant_subspace_problem [InnerProductSpace ℂ H] [TopologicalSpace.S
     Nonempty (ClosedInvariantSubspace T)
 ```
 
-Category `research open`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 48](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L48).
+Category `research open`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 48](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L48).
 
 ## `InvariantSubspaceProblem.Invariant_subspace_problem_finite_dimensional`
 
@@ -47,7 +47,7 @@ theorem Invariant_subspace_problem_finite_dimensional [NormedSpace ℂ H] (h : F
     (hdim : 2 ≤ Module.rank ℂ H) (T : H →L[ℂ] H) : Nonempty (ClosedInvariantSubspace T)
 ```
 
-Category `research solved`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L61).
+Category `research solved`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L61).
 
 ## `InvariantSubspaceProblem.Invariant_subspace_problem_non_separable`
 
@@ -63,7 +63,7 @@ theorem Invariant_subspace_problem_non_separable [InnerProductSpace ℂ H] [Comp
     Nonempty (ClosedInvariantSubspace T)
 ```
 
-Category `research solved`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L100).
+Category `research solved`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L100).
 
 ## `InvariantSubspaceProblem.Invariant_subspace_problem_normal_operator`
 
@@ -79,7 +79,7 @@ theorem Invariant_subspace_problem_normal_operator [InnerProductSpace ℂ H] [Co
     Nonempty (ClosedInvariantSubspace T)
 ```
 
-Category `research solved`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L138).
+Category `research solved`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L138).
 
 ## `InvariantSubspaceProblem.Invariant_subspace_problem_l1`
 
@@ -96,7 +96,7 @@ theorem Invariant_subspace_problem_l1 :
     IsEmpty (ClosedInvariantSubspace T)
 ```
 
-Category `research solved`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 151](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L151).
+Category `research solved`; AMS [47 Operator theory](../../by-subject/part-02/47-operator-theory/README.md). Declared in [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, line 151](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L151).
 
 ## Depends on
 
@@ -104,5 +104,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean)
+- [FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Invariant_subspace_problem)

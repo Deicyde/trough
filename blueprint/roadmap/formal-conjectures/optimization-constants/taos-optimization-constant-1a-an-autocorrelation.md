@@ -18,9 +18,9 @@ statement: formalized
 >   for the Sidon autocorrelation constant $C_{1a}$," 2026,
 >   [GitHub](https://github.com/AndreiPiterbarg/sidon-autocorrelation)
 
-*Quoted from [FormalConjectures/OptimizationConstants/1a.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OptimizationConstants/1a.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OptimizationConstants/1a.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OptimizationConstants/1a.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 5 research or textbook statements: 3 open and 2 solved.
+The file states 5 research or textbook statements: 2 open and 3 solved.
 
 ## `Constant1a.c1a_lower_bound`
 
@@ -32,7 +32,7 @@ Solved: stated here without proof.
 theorem c1a_lower_bound : 1.2748 ≤ C1a
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OptimizationConstants/1a.lean#L58).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OptimizationConstants/1a.lean#L58).
 
 ## `Constant1a.c1a_upper_bound`
 
@@ -44,11 +44,11 @@ Solved: stated here without proof.
 theorem c1a_upper_bound : C1a ≤ 1.5029
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OptimizationConstants/1a.lean#L63).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OptimizationConstants/1a.lean#L63).
 
 ## `Constant1a.mem_Ico_c1a`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000041&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000041&version=1).
 
 > How can the best known upper bound $1.5028628587\ldots$ of [T2026] be improved?
 >
@@ -59,7 +59,7 @@ Open: stated without proof.
 theorem mem_Ico_c1a : mem_Ico_c1a.answer ∈ Set.Ico C1a 1.5028628587
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OptimizationConstants/1a.lean#L73).
+Category `research solved`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OptimizationConstants/1a.lean#L75).
 
 ## `Constant1a.mem_Ioc_c1a`
 
@@ -71,7 +71,7 @@ Open: stated without proof.
 theorem mem_Ioc_c1a : mem_Ioc_c1a.answer ∈ Set.Ioc 1.292 C1a
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OptimizationConstants/1a.lean#L80).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 82](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OptimizationConstants/1a.lean#L82).
 
 ## `Constant1a.c1a_eq`
 
@@ -83,7 +83,7 @@ Open: stated without proof.
 theorem c1a_eq : C1a = c1a_eq.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OptimizationConstants/1a.lean#L87).
+Category `research open`; AMS [05 Combinatorics](../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../by-subject/part-01/11-number-theory/README.md), [26 Real functions](../by-subject/part-01/26-real-functions/README.md). Declared in [FormalConjectures/OptimizationConstants/1a.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OptimizationConstants/1a.lean#L89).
 
 ## Depends on
 
@@ -91,5 +91,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OptimizationConstants/1a.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OptimizationConstants/1a.lean)
+- [FormalConjectures/OptimizationConstants/1a.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OptimizationConstants/1a.lean)
 - [Tao's optimization constant 1a](https://teorth.github.io/optimizationproblems/constants/1a.html)

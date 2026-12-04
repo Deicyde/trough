@@ -2,8 +2,17 @@
 navigation: transparent
 ---
 
-# Written on the Wall II -… to Latin Tableau Conjecture
+# Written on the Wall II -… to Chvátal's Conjecture
 
+- [Written on the Wall II - Conjecture 189](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-189.md)
+- [Written on the Wall II - Conjecture 194](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-194.md)
+- [Written on the Wall II - Conjecture 198a](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-198a.md)
+- [Written on the Wall II - Conjecture 199](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-199.md)
+- [Written on the Wall II - Conjecture 200](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-200.md)
+- [Written on the Wall II - Conjecture 217](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-217.md)
+- [Written on the Wall II - Conjecture 291](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-291.md)
+- [Written on the Wall II - Conjecture 309](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-309.md)
+- [Written on the Wall II - Conjecture 314](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-314.md)
 - [Written on the Wall II - Conjecture 315](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-315.md)
 - [Written on the Wall II - Conjecture 316](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-316.md)
 - [Written on the Wall II - Conjecture 322](../../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-322.md)
@@ -15,12 +24,3 @@ navigation: transparent
 - [The Bollobás–Eldridge–Catlin conjecture on graph packing (1978)](../../../../../papers/part-01/the-bollobas-eldridge-catlin-conjecture-on-graph.md)
 - [The burning number conjecture](../../../../../papers/part-01/the-burning-number-conjecture.md)
 - [Chvátal's Conjecture](../../../../../papers/part-01/chvatals-conjecture.md)
-- [Claude's Cycles](../../../../../papers/part-01/claudes-cycles.md)
-- [Degree sequences in triangle-free graphs](../../../../../papers/part-01/degree-sequences-in-triangle-free-graphs.md)
-- [Euclidean Ramsey configurations on a circle](../../../../../papers/part-01/euclidean-ramsey-configurations-on-a-circle.md)
-- [Main conjecture on fusible numbers](../../../../../papers/part-01/main-conjecture-on-fusible-numbers.md)
-- [The Hall ratio conjecture (Harris 2019) — disproved](../../../../../papers/part-02/the-hall-ratio-conjecture-harris-2019-disproved.md)
-- [The Irving–Leather conjecture on stable matchings](../../../../../papers/part-02/the-irving-leather-conjecture-on-stable-matching.md)
-- [Kotzig's Conjecture](../../../../../papers/part-02/kotzigs-conjecture.md)
-- [Conjectures about Latin Squares](../../../../../papers/part-02/conjectures-about-latin-squares.md)
-- [Latin Tableau Conjecture](../../../../../papers/part-02/latin-tableau-conjecture.md)

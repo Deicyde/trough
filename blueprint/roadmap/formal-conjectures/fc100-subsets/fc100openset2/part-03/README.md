@@ -5,7 +5,7 @@ navigation: transparent
 # Entries 41 to 60
 
 - [41. `Catalan.pillais_conjecture` (research open), in Catalan's conjecture and related Diophantine equations](../../../wikipedia/part-02/catalans-conjecture-and-related-diophantine-equa.md)
-- [42. `Hadamard.HadamardConjecture` (research open), in Hadamard's conjecture](../../../wikipedia/part-04/hadamards-conjecture.md)
+- [42. `Hadamard.HadamardConjecture` (research open), in Hadamard's conjecture](../../../wikipedia/part-05/hadamards-conjecture.md)
 - [43. `VaughtConjecture.vaught_conjecture` (research open), in Vaught conjecture](../../../wikipedia/part-10/vaught-conjecture.md)
 - [44. `AlgebraicNormality.irrational_algebraic_absolutely_normal` (research open), in Normality of Irrational Algebraic Numbers](../../../wikipedia/part-01/normality-of-irrational-algebraic-numbers.md)
 - [45. `LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem` (research open), in Lehmer's Mahler measure problem](../../../wikipedia/part-06/lehmers-mahler-measure-problem.md)

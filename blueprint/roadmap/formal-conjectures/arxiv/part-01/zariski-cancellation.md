@@ -15,7 +15,7 @@ statement: formalized
 >   OpenAI Math Release preprint (2026).
 >   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-explicit-failure-of-complex-affine-space-cancellation-September-23-2026/paper.pdf
 
-*Quoted from [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 5 solved.
 
@@ -36,7 +36,7 @@ theorem zariski_cancellation_problem :
       IsCancellative k (MvPolynomial ι k)
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L58).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L58).
 
 ## `Arxiv.«2208.14736».zariski_cancellation_problem.variants.false_complex_four`
 
@@ -52,7 +52,7 @@ theorem zariski_cancellation_problem.variants.false_complex_four :
     ¬ IsCancellative ℂ (MvPolynomial (Fin 4) ℂ)
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L72).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 72](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L72).
 
 ## `Arxiv.«2208.14736».zariski_cancellation_problem.variants.dim_one`
 
@@ -65,11 +65,11 @@ theorem zariski_cancellation_problem.variants.dim_one
     {k : Type*} [Field k] : IsCancellative k k[X]
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L80).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L80).
 
 ## `Arxiv.«2208.14736».zariski_cancellation_problem.variants.dim_two`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000065&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000065&version=1).
 
 > The two variable polynomial ring `k[X]` is cancellative in any characteristic
 
@@ -78,7 +78,7 @@ theorem zariski_cancellation_problem.variants.dim_two {k : Type*} [Field k] :
     IsCancellative k (MvPolynomial (Fin 2) k)
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L88).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L89).
 
 ## `Arxiv.«2208.14736».zariski_cancellation_problem.variants.false_pos_card`
 
@@ -92,7 +92,7 @@ theorem zariski_cancellation_problem.variants.false_pos_card
     ¬ IsCancellative (ZMod p) (MvPolynomial ι (ZMod p))
 ```
 
-Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L96).
+Category `research solved`; AMS [13 Commutative algebra](../../by-subject/part-01/13-commutative-algebra/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md). Declared in [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean#L97).
 
 ## Depends on
 
@@ -100,5 +100,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean)
+- [FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean)
 - [arxiv/2208.14736](https://arxiv.org/abs/2208.14736)

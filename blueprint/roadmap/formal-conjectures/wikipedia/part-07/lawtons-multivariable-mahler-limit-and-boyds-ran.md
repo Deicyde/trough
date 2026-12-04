@@ -30,7 +30,7 @@ statement: formalized
 > - W. M. Lawton (1983), J. Number Theory **16**, no. 3, 356–362,
 >   DOI: `10.1016/0022-314X(83)90063-X`.
 
-*Quoted from [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 2 open and 2 solved. It also has 3 test statements and 1 API statement, counted here but not shown.
 
@@ -50,7 +50,7 @@ theorem lawton_multivariable_mahler_measure_limit {n : ℕ} (P : MvPolynomial (F
       |univariateSpecLogMahler P r - logMahlerMeasure P| < ε
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L115).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L115).
 
 ## `MultivariableMahlerMeasure.smyth_three_variable_linear_mahler_measure`
 
@@ -66,7 +66,7 @@ theorem smyth_three_variable_linear_mahler_measure :
       7 / (2 * Real.pi ^ 2) * (riemannZeta 3).re
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L124).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L124).
 
 ## `MultivariableMahlerMeasure.boyd_mahler_measure_set_closed_conjecture`
 
@@ -81,7 +81,7 @@ theorem boyd_mahler_measure_set_closed_conjecture :
     IsClosed (⋃ n, intLogMahlerSet n)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L134).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L134).
 
 ## `MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture`
 
@@ -96,7 +96,7 @@ theorem boyd_mahler_measure_strict_hierarchy_conjecture {n : ℕ} (hn : 1 ≤ n)
     intLogMahlerSet n ⊂ intLogMahlerSet (n + 1)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean, line 142](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L142).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean, line 142](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L142).
 
 ## Depends on
 
@@ -104,5 +104,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean)
+- [FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean)
 - [Wikipedia: Mahler measure](https://en.wikipedia.org/wiki/Mahler_measure)

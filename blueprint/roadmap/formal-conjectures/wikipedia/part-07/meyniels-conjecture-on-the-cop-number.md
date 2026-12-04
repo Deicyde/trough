@@ -18,9 +18,9 @@ statement: formalized
 > * [BB12] Baird, W. and Bonato, A. (2012). "Meyniel's conjecture on the cop number: a survey."
 >   *J. Comb.* 3, pp. 225--238.
 
-*Quoted from [FormalConjectures/Wikipedia/MeynielConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MeynielConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/MeynielConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MeynielConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 4 research or textbook statements: 2 open and 2 solved. It also has 2 test statements and 4 API statements, counted here but not shown.
+The file states 4 research or textbook statements: 1 open and 3 solved. It also has 2 test statements and 4 API statements, counted here but not shown.
 
 ## `MeynielConjecture.meyniel_conjecture`
 
@@ -39,17 +39,16 @@ theorem meyniel_conjecture :
       (copNumber G : ℝ) ≤ C * Real.sqrt (Fintype.card V)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Wikipedia/MeynielConjecture.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MeynielConjecture.lean#L113).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Wikipedia/MeynielConjecture.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MeynielConjecture.lean#L113).
 
 ## `MeynielConjecture.meyniel_conjecture.variants.soft`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000031&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000031&version=1).
 
 > **The soft Meyniel conjecture.**
 >
 > There are constants `ε, C > 0` such that every connected graph on `n` vertices has cop number
-> at most `C n^(1 - ε)`. Even this weakening of Meyniel's conjecture is open; no bound of the
-> form `O(n^(1 - ε))` is known. See [BB12].
+> at most `C n^(1 - ε)`. Geneson's formalization proves the stronger bound `n^(2/3 + o(1))`.
 
 ```lean
 theorem meyniel_conjecture.variants.soft :
@@ -57,17 +56,17 @@ theorem meyniel_conjecture.variants.soft :
       (copNumber G : ℝ) ≤ C * (Fintype.card V : ℝ) ^ ((1 : ℝ) - ε)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Wikipedia/MeynielConjecture.lean, line 126](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MeynielConjecture.lean#L126).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Wikipedia/MeynielConjecture.lean, line 126](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MeynielConjecture.lean#L126).
 
 ## `MeynielConjecture.meyniel_conjecture.variants.scott_sudakov`
 
 Solved: stated here without proof.
 
-> **Scott–Sudakov (2011): the best known general bound.**
+> **Scott–Sudakov (2011).**
 >
-> Every connected graph on `n` vertices has cop number at most `n / 2^((1 - o(1)) √(log₂ n))`.
-> This (together with the same bound obtained independently by Lu–Peng and by Frieze, Krivelevich
-> and Loh) is the best known bound towards Meyniel's conjecture.
+> Scott and Sudakov proved the upper bound `n / 2^((1 - o(1)) √(log₂ n))` for the cop number
+> of a connected graph on `n` vertices. Lu and Peng obtained the same bound independently,
+> as did Frieze, Krivelevich and Loh.
 >
 > *Reference:* [SS11].
 
@@ -79,7 +78,7 @@ theorem meyniel_conjecture.variants.scott_sudakov :
           2 ^ ((1 - f (Fintype.card V)) * Real.sqrt (Real.logb 2 (Fintype.card V)))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Wikipedia/MeynielConjecture.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MeynielConjecture.lean#L141).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Wikipedia/MeynielConjecture.lean, line 141](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MeynielConjecture.lean#L141).
 
 ## `MeynielConjecture.meyniel_conjecture.variants.tree`
 
@@ -99,7 +98,7 @@ theorem meyniel_conjecture.variants.tree {V : Type} [Fintype V] [Nonempty V]
     copNumber G = 1
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Wikipedia/MeynielConjecture.lean, line 158](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MeynielConjecture.lean#L158).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Wikipedia/MeynielConjecture.lean, line 158](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MeynielConjecture.lean#L158).
 
 ## Depends on
 
@@ -107,5 +106,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/MeynielConjecture.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/MeynielConjecture.lean)
+- [FormalConjectures/Wikipedia/MeynielConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MeynielConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Cop_number)

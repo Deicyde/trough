@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Erdős Problem 810 to Erdős Problem 864
+# Erdős Problem 805 to Erdős Problem 857
 
+- [Erdős Problem 805](../../../../../erdos-problems/800-899/part-01/erdos-problem-805.md)
+- [Erdős Problem 808](../../../../../erdos-problems/800-899/part-01/erdos-problem-808.md)
 - [Erdős Problem 810](../../../../../erdos-problems/800-899/part-01/erdos-problem-810.md)
 - [Erdős Problem 812](../../../../../erdos-problems/800-899/part-01/erdos-problem-812.md)
 - [Erdős Problem 813](../../../../../erdos-problems/800-899/part-01/erdos-problem-813.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Erdős Problem 842](../../../../../erdos-problems/800-899/part-02/erdos-problem-842.md)
 - [Erdős Problem 844](../../../../../erdos-problems/800-899/part-02/erdos-problem-844.md)
 - [Erdős Problem 857](../../../../../erdos-problems/800-899/part-03/erdos-problem-857.md)
-- [Erdős Problem 862](../../../../../erdos-problems/800-899/part-03/erdos-problem-862.md)
-- [Erdős Problem 864](../../../../../erdos-problems/800-899/part-03/erdos-problem-864.md)

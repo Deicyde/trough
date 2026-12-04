@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Conjectures associated with… to Number of prime powers strictly…
+# Integer part of area of a… to Least $k > 0$ such that…
 
+- [Integer part of area of a regular polygon with $n$ sides each of length 1](integer-part-of-area-of-a-regular-polygon-with-n.md)
+- [Decimal encoding of the prime factorization of $n$](decimal-encoding-of-the-prime-factorization-of-n.md)
 - [Conjectures associated with A067720](conjectures-associated-with-a067720.md)
 - [Euclid–Fortunate prime coverage](euclid-fortunate-prime-coverage.md)
 - [Sum of $a(k)/k!$ over divisors equals harmonic number](sum-of-a-k-k-over-divisors-equals-harmonic-numbe.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [$a(1)=1, a(2)=1, a(n)=(2^{a(n-1)} + 1)/a(n-2)$](a-1-1-a-2-1-a-n-2-a-n-1-1-a-n-2.md)
 - [Smallest $m > 0$ such that $n \cdot 2^m + 1$ is prime](smallest-m-0-such-that-n-cdot-2-m-1-is-prime.md)
 - [Least $k > 0$ such that $(k+1)(k+2)\cdots(k+n) + 1$ is prime](least-k-0-such-that-k-1-k-2-cdots-k-n-1-is-prime.md)
-- [$a(n) = \sum_{k=0}^n \binom{2k}{k}^3$](a-n-sum-k-0-n-binom-2k-k-3.md)
-- [Number of prime powers strictly between $n$-th prime and $(n+1)$-th prime](number-of-prime-powers-strictly-between-n-th-pri.md)

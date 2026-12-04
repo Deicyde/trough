@@ -1,6 +1,6 @@
 # Field theory and polynomials
 
-The 30 problems with a statement whose `AMS` attribute names 12, Field theory and polynomials, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 31 problems with a statement whose `AMS` attribute names 12, Field theory and polynomials, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 228 to Tarski's exponential function…](part-01/README.md)
 
@@ -20,7 +20,7 @@ The 30 problems with a statement whose `AMS` attribute names 12, Field theory an
 - [Open questions regarding the existence of Euler bricks](../../../wikipedia/part-03/open-questions-regarding-the-existence-of-euler.md)
 - [Inverse Galois problem](../../../wikipedia/part-05/inverse-galois-problem.md)
 - [Local uniformization](../../../wikipedia/part-06/local-uniformization.md)
-- [Mean value problem](../../../wikipedia/part-06/mean-value-problem.md)
+- [Mean value problem](../../../wikipedia/part-07/mean-value-problem.md)
 - [Rational_variety](../../../wikipedia/part-07/rational-variety.md)
 - [Sendov's conjecture](../../../wikipedia/part-09/sendovs-conjecture.md)
 - [Tarski's exponential function problem](../../../wikipedia/part-10/tarskis-exponential-function-problem.md)
@@ -33,6 +33,7 @@ The 30 problems with a statement whose `AMS` attribute names 12, Field theory an
 - [Pfister's problem on the Pythagoras number of $\mathbb{R}(X_1, \dots, X_n)$](../../../papers/part-02/pfisters-problem-on-the-pythagoras-number-of-r-x.md)
 - [Mathoverflow 21003](../../../mathoverflow/mathoverflow-21003.md)
 - [Mathoverflow 339137](../../../mathoverflow/mathoverflow-339137.md)
+- [Is the trinomial closure of the real solvable numbers real closed?](../../../mathoverflow/is-the-trinomial-closure-of-the-real-solvable-nu.md)
 - [Schur's theorem on Galois groups of truncated exponential polynomials](../../../other/schurs-theorem-on-galois-groups-of-truncated-exp.md)
 - [The symbol length of $K^M_n(\mathbb{C}(x_1, \dots, x_m))/p$](../../../other/the-symbol-length-of-k-m-n-c-x-1-dots-x-m-p.md)
 - [Hilbert's 17th problem](../../../hilberts-problems/hilberts-17th-problem.md)

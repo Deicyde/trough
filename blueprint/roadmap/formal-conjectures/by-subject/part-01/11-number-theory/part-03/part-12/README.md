@@ -2,8 +2,20 @@
 navigation: transparent
 ---
 
-# Quasiperfect Numbers to Solitary Numbers
+# Normality of mathematical… to Rowland's GCD prime-generating…
 
+- [Normality of mathematical constants](../../../../../wikipedia/part-07/normality-of-mathematical-constants.md)
+- [Oppermann's Conjecture](../../../../../wikipedia/part-07/oppermanns-conjecture.md)
+- [Palindromic primes in base 10](../../../../../wikipedia/part-07/palindromic-primes-in-base-10.md)
+- [Infinitude of Pell number primes](../../../../../wikipedia/part-07/infinitude-of-pell-number-primes.md)
+- [Perfect numbers](../../../../../wikipedia/part-07/perfect-numbers.md)
+- [Pierpont primes](../../../../../wikipedia/part-08/pierpont-primes.md)
+- [Pollock's (tetrahedral numbers) conjecture](../../../../../wikipedia/part-08/pollocks-tetrahedral-numbers-conjecture.md)
+- [Asymptotic density of powerful numbers](../../../../../wikipedia/part-08/asymptotic-density-of-powerful-numbers.md)
+- [Primes and perfect squares](../../../../../wikipedia/part-08/primes-and-perfect-squares.md)
+- [Prime Triplet Conjecture](../../../../../wikipedia/part-08/prime-triplet-conjecture.md)
+- [Infinitude of primorial primes](../../../../../wikipedia/part-08/infinitude-of-primorial-primes.md)
+- [Proth primes](../../../../../wikipedia/part-08/proth-primes.md)
 - [Quasiperfect Numbers](../../../../../wikipedia/part-08/quasiperfect-numbers.md)
 - [Ramanujan τ-function](../../../../../wikipedia/part-08/ramanujan-function.md)
 - [Rational distance problem](../../../../../wikipedia/part-08/rational-distance-problem.md)
@@ -12,15 +24,3 @@ navigation: transparent
 - [Decimal Repunit Primes](../../../../../wikipedia/part-08/decimal-repunit-primes.md)
 - [Particular values of the Riemann zeta function](../../../../../wikipedia/part-08/particular-values-of-the-riemann-zeta-function.md)
 - [Rowland's GCD prime-generating recurrence](../../../../../wikipedia/part-08/rowlands-gcd-prime-generating-recurrence.md)
-- [Rudin's conjecture on squares in arithmetic progressions](../../../../../wikipedia/part-08/rudins-conjecture-on-squares-in-arithmetic-progr.md)
-- [Sato–Tate conjecture](../../../../../wikipedia/part-08/sato-tate-conjecture.md)
-- [Schanuel's Conjecture](../../../../../wikipedia/part-08/schanuels-conjecture.md)
-- [Hypothesis H](../../../../../wikipedia/part-08/hypothesis-h.md)
-- [Scholz conjecture on addition chains](../../../../../wikipedia/part-09/scholz-conjecture-on-addition-chains.md)
-- [Selfridge's conjectures](../../../../../wikipedia/part-09/selfridges-conjectures.md)
-- [Sierpiński's $5/n$ Egyptian Fraction Conjecture](../../../../../wikipedia/part-09/sierpinskis-5-n-egyptian-fraction-conjecture.md)
-- [Sierpiński number](../../../../../wikipedia/part-09/sierpinski-number.md)
-- [Singmaster's conjecture](../../../../../wikipedia/part-09/singmasters-conjecture.md)
-- [Skewes's Number and Sign Changes of $\pi(x) - \operatorname{li}(x)$](../../../../../wikipedia/part-09/skewess-number-and-sign-changes-of-pi-x-li-x.md)
-- [McDaniel's Theorem on Smith Numbers and the Smith Brothers Problem](../../../../../wikipedia/part-09/mcdaniels-theorem-on-smith-numbers-and-the-smith.md)
-- [Solitary Numbers](../../../../../wikipedia/part-09/solitary-numbers.md)

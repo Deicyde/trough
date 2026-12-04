@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Falconer's distance set… to Hadamard's conjecture
+# Factorial primes to Gromov's theorem on groups of…
 
+- [Factorial primes](factorial-primes.md)
 - [Falconer's distance set conjecture](falconers-distance-set-conjecture.md)
 - [Feit-Thompson conjecture on primes](feit-thompson-conjecture-on-primes.md)
 - [Open questions about Fermat numbers](open-questions-about-fermat-numbers.md)
@@ -20,7 +21,6 @@ navigation: transparent
 - [Goodman's conjecture on coefficients of $p$-valent functions](goodmans-conjecture-on-coefficients-of-p-valent.md)
 - [The Goormaghtigh conjecture](the-goormaghtigh-conjecture.md)
 - [Graceful Tree Conjecture (Ringel–Kotzig conjecture)](graceful-tree-conjecture-ringel-kotzig-conjectur.md)
+- [The graph isomorphism problem](the-graph-isomorphism-problem.md)
 - [Grimm's conjecture](grimms-conjecture.md)
 - [Gromov's theorem on groups of polynomial growth](gromovs-theorem-on-groups-of-polynomial-growth.md)
-- [The Gyárfás–Sumner conjecture](the-gyarfas-sumner-conjecture.md)
-- [Hadamard's conjecture](hadamards-conjecture.md)

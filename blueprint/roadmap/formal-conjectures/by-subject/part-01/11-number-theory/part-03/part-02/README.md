@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Undirected circular… to Number of integers $0 < k < n$…
+# Square root of the absolute… to Values $m = \sigma(k)$ ($0 < m…
 
+- [Square root of the absolute value of the determinant of the prime sum indicator matrix](../../../../../oeis/part-13/square-root-of-the-absolute-value-of-the-determi.md)
+- [Determinant of odd composite sum indicator matrix](../../../../../oeis/part-13/determinant-of-odd-composite-sum-indicator-matri.md)
+- [Determinant of prime sum/difference matrix](../../../../../oeis/part-13/determinant-of-prime-sum-difference-matrix.md)
+- [Determinant of square/cube sum matrix](../../../../../oeis/part-13/determinant-of-square-cube-sum-matrix.md)
+- [Numbers $n$ such that $n^2 + \pi(n)$ is prime](../../../../../oeis/part-13/numbers-n-such-that-n-2-pi-n-is-prime.md)
 - [Undirected circular permutations with adjacent products minus one all prime](../../../../../oeis/part-13/undirected-circular-permutations-with-adjacent-p.md)
 - [Ways to write $n = x + y + z$ with six linear and quadratic forms prime](../../../../../oeis/part-13/ways-to-write-n-x-y-z-with-six-linear-and-quadra.md)
 - [Partitions $n = p + q$ with $p$, $3p - 10$, and $(p - 1)q - 1$ prime](../../../../../oeis/part-13/partitions-n-p-q-with-p-3p-10-and-p-1-q-1-prime.md)
@@ -17,10 +22,5 @@ navigation: transparent
 - [Least $m > 0$ such that $\{2^k - k : k = 1, \dots, m\}$ covers all residues modulo $n$](../../../../../oeis/part-13/least-m-0-such-that-2-k-k-k-1-dots-m-covers-all.md)
 - [Representations $n = k^2 + m$ ($0 < k^2 \le m$) with $\sigma(k^2) + \phi(m)$ prime](../../../../../oeis/part-13/representations-n-k-2-m-0-k-2-le-m-with-sigma-k.md)
 - [Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\phi(p)\phi(q))^4 + 1$ prime](../../../../../oeis/part-13/number-of-ways-to-write-n-p-q-q-0-with-p-and-phi.md)
-- [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](../../../../../oeis/part-13/number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
-- [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](../../../../../oeis/part-13/values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)
-- [Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square](../../../../../oeis/part-13/number-of-integers-0-k-n-such-that-k-phi-n-k-1-i.md)
-- [Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime](../../../../../oeis/part-14/number-of-integers-0-k-n-such-that-k-1-phi-n-k-k.md)
-- [Smallest $x$ such that $x \bmod \phi(x) = n$, or $0$ if no such $x$ exists](../../../../../oeis/part-14/smallest-x-such-that-x-bmod-phi-x-n-or-0-if-no-s.md)
-- [Integers $0 < k < n$ with $p = k + \mathrm{prime}(n - k)$ and $\mathrm{prime}(p) - p + 1$ prime](../../../../../oeis/part-14/integers-0-k-n-with-p-k-prime-n-k-and-prime-p-p.md)
-- [Number of integers $0 < k < n$ such that $p = k + \phi(n - k)$ and $2(n - p) + 1$ are both prime](../../../../../oeis/part-14/number-of-integers-0-k-n-such-that-p-k-phi-n-k-a.md)
+- [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](../../../../../oeis/part-14/number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
+- [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](../../../../../oeis/part-14/values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)

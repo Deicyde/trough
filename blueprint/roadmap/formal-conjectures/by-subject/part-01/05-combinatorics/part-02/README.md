@@ -2,10 +2,12 @@
 navigation: transparent
 ---
 
-# Erdős Problem 1128 to Open Quantum Problem 35…
+# Erdős Problem 1110 to Open Quantum Problem 35…
 
-## [Erdős Problem 1128 to Erdős Problem 1186](part-01/README.md)
+## [Erdős Problem 1110 to Erdős Problem 1183](part-01/README.md)
 
+- [Erdős Problem 1110](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1110.md)
+- [Erdős Problem 1111](../../../../erdos-problems/1100-1199/part-01/erdos-problem-1111.md)
 - [Erdős Problem 1128](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1128.md)
 - [Erdős Problem 1145](../../../../erdos-problems/1100-1199/part-02/erdos-problem-1145.md)
 - [Erdős Problem 1157](../../../../erdos-problems/1100-1199/part-03/erdos-problem-1157.md)
@@ -24,11 +26,11 @@ navigation: transparent
 - [Erdős Problem 1179](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1179.md)
 - [Erdős Problem 1182](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1182.md)
 - [Erdős Problem 1183](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1183.md)
+
+## [Erdős Problem 1185 to Exponentials of $\sum_{n \ge 1}…](part-02/README.md)
+
 - [Erdős Problem 1185](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1185.md)
 - [Erdős Problem 1186](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1186.md)
-
-## [Erdős Problem 1187 to Hanna's exponential series for…](part-02/README.md)
-
 - [Erdős Problem 1187](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1187.md)
 - [Erdős Problem 1190](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1190.md)
 - [Erdős Problem 1191](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1191.md)
@@ -38,21 +40,27 @@ navigation: transparent
 - [Erdős Problem 1198](../../../../erdos-problems/1100-1199/part-04/erdos-problem-1198.md)
 - [Erdős Problem 1199](../../../../erdos-problems/1100-1199/part-05/erdos-problem-1199.md)
 - [Erdős Problem 1206](../../../../erdos-problems/1200-1299/erdos-problem-1206.md)
+- [Erdős Problem 1218](../../../../erdos-problems/1200-1299/erdos-problem-1218.md)
 - [Erdős Problem 1219](../../../../erdos-problems/1200-1299/erdos-problem-1219.md)
+- [Optimal Golomb rulers (OEIS A003022)](../../../../oeis/part-01/optimal-golomb-rulers-oeis-a003022.md)
 - [Expansion of g.f. $(1-\sqrt{1-4x-4x^2})/(2(1+x))$](../../../../oeis/part-03/expansion-of-g-f-1-sqrt-1-4x-4x-2-2-1-x.md)
+- [Periods of the Bell numbers modulo $n$](../../../../oeis/part-03/periods-of-the-bell-numbers-modulo-n.md)
 - [Number of different products of subsets of $\{1, 2, \dots, n\}$](../../../../oeis/part-03/number-of-different-products-of-subsets-of-1-2-d.md)
-- [$a(n) = \sum_{i=0}^n \binom{2n-i}{n+i}$](../../../../oeis/part-06/a-n-sum-i-0-n-binom-2n-i-n-i.md)
+- [$a(n) = \sum_{i=0}^n \binom{2n-i}{n+i}$](../../../../oeis/part-07/a-n-sum-i-0-n-binom-2n-i-n-i.md)
 - [Numerator of $\binom{6n-2}{2n} / \left(2 \binom{4n-1}{2n}\right)$](../../../../oeis/part-07/numerator-of-binom-6n-2-2n-left-2-binom-4n-1-2n.md)
 - [Exponentials of $\sum_{n \ge 1} q^{n^m} x^n / n$](../../../../oeis/part-09/exponentials-of-sum-n-ge-1-q-n-m-x-n-n.md)
+
+## [Hanna's exponential series for… to The Gyárfás–Sumner conjecture](part-03/README.md)
+
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{n}$](../../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-n.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{n+k-1}$](../../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-n-k.md)
 - [Hanna's exponential series for $\binom{n}{k}^{n+k}$](../../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-n-k.md)
 - [Hanna's exponential series for $\binom{n}{k}^{n+k+1}$](../../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-n-k-1.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+1}$](../../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-k-2.md)
-
-## [Hanna's exponential series for… to Ohba's conjecture (2002; proved…](part-03/README.md)
-
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+k}$](../../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-k-2-2.md)
+- [E.g.f. $A(x)$ with $1 = \sum_{n \ge 0} ((1+x)^n - A(x))^n / n!$](../../../../oeis/part-17/e-g-f-a-x-with-1-sum-n-ge-0-1-x-n-a-x-n-n.md)
+- [$\sum_{k=0}^{n} \binom{n+k-1}{k}^2 \binom{2n-2k}{n-k} \binom{2k}{k}$](../../../../oeis/part-18/sum-k-0-n-binom-n-k-1-k-2-binom-2n-2k-n-k-binom.md)
+- [Weinstein's earlier-pair-counting sequence](../../../../oeis/part-19/weinsteins-earlier-pair-counting-sequence.md)
 - [The Alon–Saks–Seymour conjecture (disproved)](../../../../wikipedia/part-01/the-alon-saks-seymour-conjecture-disproved.md)
 - [Alspach's conjecture on cycle decompositions of complete graphs (1981; proved 2014)](../../../../wikipedia/part-01/alspachs-conjecture-on-cycle-decompositions-of-c.md)
 - [Beck–Fiala theorem and conjecture](../../../../wikipedia/part-01/beck-fiala-theorem-and-conjecture.md)
@@ -62,19 +70,20 @@ navigation: transparent
 - [Dedekind Numbers](../../../../wikipedia/part-03/dedekind-numbers.md)
 - [Babai–Seress Conjectures on the Diameter of Finite Groups](../../../../wikipedia/part-03/babai-seress-conjectures-on-the-diameter-of-fini.md)
 - [Graceful Tree Conjecture (Ringel–Kotzig conjecture)](../../../../wikipedia/part-04/graceful-tree-conjecture-ringel-kotzig-conjectur.md)
-- [The Gyárfás–Sumner conjecture](../../../../wikipedia/part-04/the-gyarfas-sumner-conjecture.md)
+- [The graph isomorphism problem](../../../../wikipedia/part-04/the-graph-isomorphism-problem.md)
+- [The Gyárfás–Sumner conjecture](../../../../wikipedia/part-05/the-gyarfas-sumner-conjecture.md)
+
+## [Hajós' conjecture (1961) —… to The total colouring conjecture…](part-04/README.md)
+
 - [Hajós' conjecture (1961) — disproved](../../../../wikipedia/part-05/hajos-conjecture-1961-disproved.md)
 - [Hedetniemi's conjecture (1966)](../../../../wikipedia/part-05/hedetniemis-conjecture-1966.md)
-- [Komlós conjecture](../../../../wikipedia/part-05/komlos-conjecture.md)
+- [Komlós conjecture](../../../../wikipedia/part-06/komlos-conjecture.md)
 - [The linear arboricity conjecture](../../../../wikipedia/part-06/the-linear-arboricity-conjecture.md)
 - [Lovász's conjecture on Hamiltonian paths in vertex-transitive graphs (1970)](../../../../wikipedia/part-06/lovaszs-conjecture-on-hamiltonian-paths-in-verte.md)
 - [The Lovász–Plummer conjecture (proved 2011) and Sheehan's conjecture](../../../../wikipedia/part-06/the-lovasz-plummer-conjecture-proved-2011-and-sh.md)
 - [Magic Squares](../../../../wikipedia/part-06/magic-squares.md)
 - [Meyniel's conjecture on the cop number](../../../../wikipedia/part-07/meyniels-conjecture-on-the-cop-number.md)
 - [Ohba's conjecture (2002; proved by Noel, Reed and Wu 2015)](../../../../wikipedia/part-07/ohbas-conjecture-2002-proved-by-noel-reed-and-wu.md)
-
-## [Pebbling number conjecture to Ben Green's Open Problem 14](part-04/README.md)
-
 - [Pebbling number conjecture](../../../../wikipedia/part-07/pebbling-number-conjecture.md)
 - [The Petersen colouring conjecture (Jaeger 1988)](../../../../wikipedia/part-07/the-petersen-colouring-conjecture-jaeger-1988.md)
 - [Ramsey numbers](../../../../wikipedia/part-08/ramsey-numbers.md)
@@ -83,9 +92,12 @@ navigation: transparent
 - [Six standard deviations suffice (Spencer's theorem)](../../../../wikipedia/part-09/six-standard-deviations-suffice-spencers-theorem.md)
 - [Snake in the box](../../../../wikipedia/part-09/snake-in-the-box.md)
 - [Sparse Ruler](../../../../wikipedia/part-09/sparse-ruler.md)
-- [Steiner Systems](../../../../wikipedia/part-09/steiner-systems.md)
-- [Sumner's universal tournament conjecture (1971)](../../../../wikipedia/part-09/sumners-universal-tournament-conjecture-1971.md)
+- [Steiner Systems](../../../../wikipedia/part-10/steiner-systems.md)
+- [Sumner's universal tournament conjecture (1971)](../../../../wikipedia/part-10/sumners-universal-tournament-conjecture-1971.md)
 - [The total colouring conjecture (Behzad 1965, Vizing 1968)](../../../../wikipedia/part-10/the-total-colouring-conjecture-behzad-1965-vizin.md)
+
+## [Tuza's conjecture to Green's Open Problem 26](part-05/README.md)
+
 - [Tuza's conjecture](../../../../wikipedia/part-10/tuzas-conjecture.md)
 - [Union-closed sets conjecture](../../../../wikipedia/part-10/union-closed-sets-conjecture.md)
 - [Vizing's conjecture (1968)](../../../../wikipedia/part-10/vizings-conjecture-1968.md)
@@ -95,9 +107,6 @@ navigation: transparent
 - [Green's Open Problem 9](../../../../greens-open-problems/part-01/greens-open-problem-9.md)
 - [Green's Open Problem 12](../../../../greens-open-problems/part-01/greens-open-problem-12.md)
 - [Ben Green's Open Problem 14](../../../../greens-open-problems/part-01/ben-greens-open-problem-14.md)
-
-## [Green's Open Problem 15 to Ben Green's Open Problem 40](part-05/README.md)
-
 - [Green's Open Problem 15](../../../../greens-open-problems/part-01/greens-open-problem-15.md)
 - [Ben Green's Open Problem 16](../../../../greens-open-problems/part-01/ben-greens-open-problem-16.md)
 - [Ben Green's Open Problem 17](../../../../greens-open-problems/part-01/ben-greens-open-problem-17.md)
@@ -109,6 +118,9 @@ navigation: transparent
 - [Green's Open Problem 24](../../../../greens-open-problems/part-01/greens-open-problem-24.md)
 - [Green's Open Problem 25](../../../../greens-open-problems/part-01/greens-open-problem-25.md)
 - [Green's Open Problem 26](../../../../greens-open-problems/part-01/greens-open-problem-26.md)
+
+## [Green's Open Problem 27 to Ben Green's Open Problem 68](part-06/README.md)
+
 - [Green's Open Problem 27](../../../../greens-open-problems/part-02/greens-open-problem-27.md)
 - [Ben Green's Open Problem 31](../../../../greens-open-problems/part-02/ben-greens-open-problem-31.md)
 - [Green's Open Problem 32](../../../../greens-open-problems/part-02/greens-open-problem-32.md)
@@ -118,9 +130,6 @@ navigation: transparent
 - [Green's Open Problem 38](../../../../greens-open-problems/part-02/greens-open-problem-38.md)
 - [Green's Open Problem 39](../../../../greens-open-problems/part-02/greens-open-problem-39.md)
 - [Ben Green's Open Problem 40](../../../../greens-open-problems/part-02/ben-greens-open-problem-40.md)
-
-## [Ben Green's Open Problem 43 to Green's Open Problem 87](part-06/README.md)
-
 - [Ben Green's Open Problem 43](../../../../greens-open-problems/part-02/ben-greens-open-problem-43.md)
 - [Green's Open Problem 49](../../../../greens-open-problems/part-02/greens-open-problem-49.md)
 - [Ben Green's Open Problem 50](../../../../greens-open-problems/part-03/ben-greens-open-problem-50.md)
@@ -132,6 +141,9 @@ navigation: transparent
 - [Ben Green's Open Problem 58](../../../../greens-open-problems/part-03/ben-greens-open-problem-58.md)
 - [Ben Green's Open Problem 65](../../../../greens-open-problems/part-03/ben-greens-open-problem-65.md)
 - [Ben Green's Open Problem 68](../../../../greens-open-problems/part-03/ben-greens-open-problem-68.md)
+
+## [Ben Green's Open Problem 69 to Written on the Wall II -…](part-07/README.md)
+
 - [Ben Green's Open Problem 69](../../../../greens-open-problems/part-03/ben-greens-open-problem-69.md)
 - [Ben Green's Open Problem 70](../../../../greens-open-problems/part-03/ben-greens-open-problem-70.md)
 - [Ben Green's Open Problem 72](../../../../greens-open-problems/part-03/ben-greens-open-problem-72.md)
@@ -141,9 +153,6 @@ navigation: transparent
 - [Ben Green's Open Problem 77](../../../../greens-open-problems/part-04/ben-greens-open-problem-77.md)
 - [Ben Green's Open Problem 84](../../../../greens-open-problems/part-04/ben-greens-open-problem-84.md)
 - [Green's Open Problem 87](../../../../greens-open-problems/part-04/greens-open-problem-87.md)
-
-## [Ben Green's Open Problem 88 to Written on the Wall II -…](part-07/README.md)
-
 - [Ben Green's Open Problem 88](../../../../greens-open-problems/part-04/ben-greens-open-problem-88.md)
 - [Ben Green's Open Problem 91](../../../../greens-open-problems/part-04/ben-greens-open-problem-91.md)
 - [Ben Green's Open Problem 97](../../../../greens-open-problems/part-04/ben-greens-open-problem-97.md)
@@ -155,6 +164,9 @@ navigation: transparent
 - [Written on the Wall II - Conjecture 5](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-5.md)
 - [Written on the Wall II - Conjecture 6](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-6.md)
 - [Written on the Wall II - Conjecture 7](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-7.md)
+
+## [Written on the Wall II -… to Written on the Wall II -…](part-08/README.md)
+
 - [Written on the Wall II - Conjecture 13](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-13.md)
 - [Written on the Wall II - Conjecture 16](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-16.md)
 - [Written on the Wall II - Conjecture 17](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-17.md)
@@ -164,9 +176,6 @@ navigation: transparent
 - [Written on the Wall II - Conjecture 23](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-23.md)
 - [Written on the Wall II - Conjecture 24](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-24.md)
 - [Written on the Wall II - Conjecture 25](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-25.md)
-
-## [Written on the Wall II -… to Written on the Wall II -…](part-08/README.md)
-
 - [Written on the Wall II - Conjecture 31](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-31.md)
 - [Written on the Wall II - Conjecture 32](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-32.md)
 - [Written on the Wall II - Conjecture 33](../../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-33.md)
@@ -178,6 +187,9 @@ navigation: transparent
 - [Written on the Wall II - Conjecture 61](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-61.md)
 - [Written on the Wall II - Conjecture 63](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-63.md)
 - [Written on the Wall II - Conjecture 64](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-64.md)
+
+## [Written on the Wall II -… to Written on the Wall II -…](part-09/README.md)
+
 - [Written on the Wall II - Conjecture 65](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-65.md)
 - [Written on the Wall II - Conjecture 72](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-72.md)
 - [Written on the Wall II - Conjecture 84](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-84.md)
@@ -187,9 +199,6 @@ navigation: transparent
 - [Written on the Wall II - Conjecture 100](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-100.md)
 - [Written on the Wall II - Conjecture 101](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-101.md)
 - [Written on the Wall II - Conjecture 103](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-103.md)
-
-## [Written on the Wall II -… to Written on the Wall II -…](part-09/README.md)
-
 - [Written on the Wall II - Conjecture 109](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-109.md)
 - [Written on the Wall II - Conjecture 133](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-133.md)
 - [Written on the Wall II - Conjecture 141](../../../../written-on-the-wall-ii/part-02/written-on-the-wall-ii-conjecture-141.md)
@@ -201,6 +210,9 @@ navigation: transparent
 - [Written on the Wall II - Conjecture 172](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-172.md)
 - [Written on the Wall II - Conjecture 176](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-176.md)
 - [Written on the Wall II - Conjecture 181](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-181.md)
+
+## [Written on the Wall II -… to Chvátal's Conjecture](part-10/README.md)
+
 - [Written on the Wall II - Conjecture 189](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-189.md)
 - [Written on the Wall II - Conjecture 194](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-194.md)
 - [Written on the Wall II - Conjecture 198a](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-198a.md)
@@ -210,9 +222,6 @@ navigation: transparent
 - [Written on the Wall II - Conjecture 291](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-291.md)
 - [Written on the Wall II - Conjecture 309](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-309.md)
 - [Written on the Wall II - Conjecture 314](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-314.md)
-
-## [Written on the Wall II -… to Latin Tableau Conjecture](part-10/README.md)
-
 - [Written on the Wall II - Conjecture 315](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-315.md)
 - [Written on the Wall II - Conjecture 316](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-316.md)
 - [Written on the Wall II - Conjecture 322](../../../../written-on-the-wall-ii/part-03/written-on-the-wall-ii-conjecture-322.md)
@@ -224,6 +233,9 @@ navigation: transparent
 - [The Bollobás–Eldridge–Catlin conjecture on graph packing (1978)](../../../../papers/part-01/the-bollobas-eldridge-catlin-conjecture-on-graph.md)
 - [The burning number conjecture](../../../../papers/part-01/the-burning-number-conjecture.md)
 - [Chvátal's Conjecture](../../../../papers/part-01/chvatals-conjecture.md)
+
+## [Claude's Cycles to The length of an $s$-increasing…](part-11/README.md)
+
 - [Claude's Cycles](../../../../papers/part-01/claudes-cycles.md)
 - [Degree sequences in triangle-free graphs](../../../../papers/part-01/degree-sequences-in-triangle-free-graphs.md)
 - [Euclidean Ramsey configurations on a circle](../../../../papers/part-01/euclidean-ramsey-configurations-on-a-circle.md)
@@ -233,9 +245,6 @@ navigation: transparent
 - [Kotzig's Conjecture](../../../../papers/part-02/kotzigs-conjecture.md)
 - [Conjectures about Latin Squares](../../../../papers/part-02/conjectures-about-latin-squares.md)
 - [Latin Tableau Conjecture](../../../../papers/part-02/latin-tableau-conjecture.md)
-
-## [Lennon–Pittel conjecture on… to TxGraffiti Conjecture 4: the…](part-11/README.md)
-
 - [Lennon–Pittel conjecture on random stable matchings](../../../../papers/part-02/lennon-pittel-conjecture-on-random-stable-matchi.md)
 - [The Manickam–Miklós–Singhi conjecture (1988)](../../../../papers/part-02/the-manickam-miklos-singhi-conjecture-1988.md)
 - [Monochromatic quantum graphs (inherited vertex colorings)](../../../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
@@ -245,28 +254,34 @@ navigation: transparent
 - [Shelah-Spencer's Zero-One Law for Sparse Random Graphs](../../../../papers/part-03/shelah-spencers-zero-one-law-for-sparse-random-g.md)
 - [Size, Order, and Connected Domination](../../../../papers/part-03/size-order-and-connected-domination.md)
 - [Tu-Deng Conjecture](../../../../papers/part-03/tu-deng-conjecture.md)
+- [Disjoint Golomb rulers](../../../../arxiv/part-01/disjoint-golomb-rulers.md)
 - [The length of an $s$-increasing sequence of $r$-tuples](../../../../arxiv/part-01/the-length-of-an-s-increasing-sequence-of-r-tupl.md)
+
+## [Pittel's second-moment… to Beaver Math Olympiad (BMO)](part-12/README.md)
+
 - [Pittel's second-moment conjecture for nearly balanced markets](../../../../arxiv/part-01/pittels-second-moment-conjecture-for-nearly-bala.md)
 - [Ringel's Conjecture and Kotzig's Conjecture for large $n$](../../../../arxiv/part-01/ringels-conjecture-and-kotzigs-conjecture-for-la.md)
 - [Barker sequences](../../../../arxiv/part-01/barker-sequences.md)
 - [Independent Domination of Regular Graphs, Conjecture 1.6](../../../../arxiv/part-01/independent-domination-of-regular-graphs-conject.md)
 - [Digit $2$ in base $3$ representation of $2^n$](../../../../arxiv/part-01/digit-2-in-base-3-representation-of-2-n.md)
 - [Pittel's stable-matching hyperbola threshold conjecture](../../../../arxiv/part-02/pittels-stable-matching-hyperbola-threshold-conj.md)
+- [Periodic Golay pairs of length 106](../../../../arxiv/part-02/periodic-golay-pairs-of-length-106.md)
 - [TxGraffiti Conjecture 1: independence, annihilation, and residue](../../../../arxiv/part-02/txgraffiti-conjecture-1-independence-annihilatio.md)
 - [TxGraffiti Conjecture 2: zero forcing versus independence (cubic graphs)](../../../../arxiv/part-02/txgraffiti-conjecture-2-zero-forcing-versus-inde.md)
 - [TxGraffiti Conjecture 3: independent domination versus saturation (regular)](../../../../arxiv/part-02/txgraffiti-conjecture-3-independent-domination-v.md)
 - [TxGraffiti Conjecture 4: the saturation number versus the harmonic index](../../../../arxiv/part-02/txgraffiti-conjecture-4-the-saturation-number-ve.md)
-
-## [First Proof, Theorem 6 to Open Quantum Problem 35…](part-12/README.md)
-
 - [First Proof, Theorem 6](../../../../arxiv/part-02/first-proof-theorem-6.md)
 - [Dean's conjecture on cycles of length divisible by \`k\`](../../../../arxiv/part-02/deans-conjecture-on-cycles-of-length-divisible-b.md)
 - [Bondy's conjecture on longest cycles in highly connected graphs](../../../../arxiv/part-02/bondys-conjecture-on-longest-cycles-in-highly-co.md)
-- [The Alon-Tarsi short cycle cover conjecture](../../../../arxiv/part-02/the-alon-tarsi-short-cycle-cover-conjecture.md)
-- [The Balister–Győri–Schelp conjecture](../../../../arxiv/part-02/the-balister-gyori-schelp-conjecture.md)
+- [The Alon-Tarsi short cycle cover conjecture](../../../../arxiv/part-03/the-alon-tarsi-short-cycle-cover-conjecture.md)
+- [The Balister–Győri–Schelp conjecture](../../../../arxiv/part-03/the-balister-gyori-schelp-conjecture.md)
 - [Optimal monotone families for the discrete isoperimetric inequality](../../../../mathoverflow/optimal-monotone-families-for-the-discrete-isope.md)
+- [Mathoverflow 210811](../../../../mathoverflow/mathoverflow-210811.md)
 - [MathOverflow 508539](../../../../mathoverflow/mathoverflow-508539.md)
 - [Beaver Math Olympiad (BMO)](../../../../other/beaver-math-olympiad-bmo.md)
+
+## [Suffix-prefix avoidance bound to Open Quantum Problem 35…](part-13/README.md)
+
 - [Suffix-prefix avoidance bound](../../../../other/suffix-prefix-avoidance-bound.md)
 - [VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺²](../../../../other/vcn-dimension-of-convex-sets-in-rn-rn-1-rn-2.md)
 - [Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets](../../../../optimization-constants/taos-optimization-constant-1a-an-autocorrelation.md)

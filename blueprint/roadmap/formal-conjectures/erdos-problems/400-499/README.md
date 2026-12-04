@@ -48,9 +48,10 @@ The Erdős problems numbered 400 to 499 that Formal Conjectures states, one arti
 - [Erdős Problem 443](part-02/erdos-problem-443.md)
 - [Erdős Problem 444](part-02/erdos-problem-444.md)
 
-## [Erdős Problem 445 to Erdős Problem 470](part-03/README.md)
+## [Erdős Problem 445 to Erdős Problem 469](part-03/README.md)
 
 - [Erdős Problem 445](part-03/erdos-problem-445.md)
+- [Erdős Problem 446](part-03/erdos-problem-446.md)
 - [Erdős Problem 447](part-03/erdos-problem-447.md)
 - [Erdős Problem 448](part-03/erdos-problem-448.md)
 - [Erdős Problem 450](part-03/erdos-problem-450.md)
@@ -69,10 +70,10 @@ The Erdős problems numbered 400 to 499 that Formal Conjectures states, one arti
 - [Erdős Problem 466](part-03/erdos-problem-466.md)
 - [Erdős Problem 467](part-03/erdos-problem-467.md)
 - [Erdős Problem 469](part-03/erdos-problem-469.md)
-- [Erdős Problem 470](part-03/erdos-problem-470.md)
 
-## [Erdős Problem 472 to Erdős Problem 494](part-04/README.md)
+## [Erdős Problem 470 to Erdős Problem 493](part-04/README.md)
 
+- [Erdős Problem 470](part-04/erdos-problem-470.md)
 - [Erdős Problem 472](part-04/erdos-problem-472.md)
 - [Erdős Problem 473](part-04/erdos-problem-473.md)
 - [Erdős Problem 476](part-04/erdos-problem-476.md)
@@ -92,10 +93,10 @@ The Erdős problems numbered 400 to 499 that Formal Conjectures states, one arti
 - [Erdős Problem 490](part-04/erdos-problem-490.md)
 - [Erdős Problem 491](part-04/erdos-problem-491.md)
 - [Erdős Problem 493](part-04/erdos-problem-493.md)
-- [Erdős Problem 494](part-04/erdos-problem-494.md)
 
-## [Erdős Problem 495 to Erdős Problem 499](part-05/README.md)
+## [Erdős Problem 494 to Erdős Problem 499](part-05/README.md)
 
+- [Erdős Problem 494](part-05/erdos-problem-494.md)
 - [Erdős Problem 495](part-05/erdos-problem-495.md)
 - [Erdős Problem 497](part-05/erdos-problem-497.md)
 - [Erdős Problem 498](part-05/erdos-problem-498.md)

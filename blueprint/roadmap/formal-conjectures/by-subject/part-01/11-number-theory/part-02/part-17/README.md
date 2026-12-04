@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Smallest number $m$ such that… to Sum of Fermat number and…
+# Sequence related to NOR… to $a(n) = \sum_{j=1}^{n} (3^j +…
 
+- [Sequence related to NOR bracketings](../../../../../oeis/part-08/sequence-related-to-nor-bracketings.md)
+- [A generalized Stern sequence](../../../../../oeis/part-08/a-generalized-stern-sequence.md)
+- [Number of digits of n raised to the power of the sum of the digits of n](../../../../../oeis/part-08/number-of-digits-of-n-raised-to-the-power-of-the.md)
+- [Number of digits of n raised to the power of the digital root of n](../../../../../oeis/part-08/number-of-digits-of-n-raised-to-the-power-of-the-2.md)
 - [Smallest number $m$ such that $2^n - m$ and $2^n + m$ are primes](../../../../../oeis/part-08/smallest-number-m-such-that-2-n-m-and-2-n-m-are.md)
 - [Expansion of g.f. $-(1 - 48x^2 - 256x^3) / ((1 - 4x)(1 + 4x)(1 + 4x + 16x^2))$](../../../../../oeis/part-08/expansion-of-g-f-1-48x-2-256x-3-1-4x-1-4x-1-4x-1.md)
 - [Conjectures associated with A113252](../../../../../oeis/part-08/conjectures-associated-with-a113252.md)
@@ -18,9 +22,5 @@ navigation: transparent
 - [Numerator of $\zeta(4n)/\zeta(2n)^2$ (with $a(0)=2$ instead of $-2$)](../../../../../oeis/part-08/numerator-of-zeta-4n-zeta-2n-2-with-a-0-2-instea.md)
 - [Each term is previous term plus floor of harmonic mean of two previous terms.](../../../../../oeis/part-08/each-term-is-previous-term-plus-floor-of-harmoni.md)
 - [Partial sums of $\binom{2n}{n}^2$](../../../../../oeis/part-08/partial-sums-of-binom-2n-n-2.md)
-- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](../../../../../oeis/part-08/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
-- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](../../../../../oeis/part-08/a-n-sum-j-1-n-3-j-2-j.md)
-- [Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes](../../../../../oeis/part-09/determinants-of-2-x-2-matrices-of-non-overlappin.md)
-- [Number of primes in $n$-th row of triangle $k^2 - k + p_n$](../../../../../oeis/part-09/number-of-primes-in-n-th-row-of-triangle-k-2-k-p.md)
-- [Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime](../../../../../oeis/part-09/least-k-such-that-cyclotomic-polynomial-phi-k-n.md)
-- [Sum of Fermat number and Mersenne number minus 1: $2^{2^n} + 2^n - 1$](../../../../../oeis/part-09/sum-of-fermat-number-and-mersenne-number-minus-1.md)
+- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](../../../../../oeis/part-09/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
+- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](../../../../../oeis/part-09/a-n-sum-j-1-n-3-j-2-j.md)

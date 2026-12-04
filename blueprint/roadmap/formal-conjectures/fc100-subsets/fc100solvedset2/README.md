@@ -3,14 +3,14 @@
 > A curated subset of 100 hard-to-formalise solved research problems with verified
 > formal statements (`category research solved`) and no existing formal proof.
 
-*Quoted from [FormalConjectures/Subsets/FC100SolvedSet2.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Subsets/FC100SolvedSet2.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0.*
+*Quoted from [FormalConjectures/Subsets/FC100SolvedSet2.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Subsets/FC100SolvedSet2.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0.*
 
 The 100 statements the list names, numbered as it lists them, each linked to its problem's article.
 
 ## [Entries 1 to 20](part-01/README.md)
 
 - [1. `PoincareConjecture.poincare_conjecture.variants.smooth_known_cases` (research solved), in The Poincaré Conjecture](../../millennium-problems/the-poincare-conjecture.md)
-- [2. `SatoTateConjecture.satoTate_conjecture` (research solved), in Sato–Tate conjecture](../../wikipedia/part-08/sato-tate-conjecture.md)
+- [2. `SatoTateConjecture.satoTate_conjecture` (research solved), in Sato–Tate conjecture](../../wikipedia/part-09/sato-tate-conjecture.md)
 - [3. `HasseWeil.exists_hasAnalyticContinuation_rat` (research solved), in The Hasse--Weil conjecture for elliptic curves](../../wikipedia/part-05/the-hasse-weil-conjecture-for-elliptic-curves.md)
 - [4. `AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three` (research solved), in Resolution of singularities](../../wikipedia/part-08/resolution-of-singularities.md)
 - [5. `RamanujanTau.ramanujan_petersson` (research solved), in Ramanujan τ-function](../../wikipedia/part-08/ramanujan-function.md)

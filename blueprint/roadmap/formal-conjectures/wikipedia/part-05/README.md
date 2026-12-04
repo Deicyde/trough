@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Hajós' conjecture (1961) —… to Komlós conjecture
+# The Gyárfás–Sumner conjecture to Keith numbers
 
+- [The Gyárfás–Sumner conjecture](the-gyarfas-sumner-conjecture.md)
+- [Hadamard's conjecture](hadamards-conjecture.md)
 - [Hajós' conjecture (1961) — disproved](hajos-conjecture-1961-disproved.md)
 - [Hall's conjecture](halls-conjecture.md)
 - [First Hardy–Littlewood conjecture](first-hardy-littlewood-conjecture.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Kakeya problem](kakeya-problem.md)
 - [Kaplansky's Conjectures](kaplanskys-conjectures.md)
 - [Keith numbers](keith-numbers.md)
-- [Köthe conjecture](kothe-conjecture.md)
-- [Komlós conjecture](komlos-conjecture.md)

@@ -9,7 +9,7 @@ navigation: transparent
 - [3. `Erdos200.erdos_200` (research open), in Erdős Problem 200](../../../erdos-problems/200-299/part-01/erdos-problem-200.md)
 - [4. `Green31.green_31.variants.upper_eventually` (research open), in Ben Green's Open Problem 31](../../../greens-open-problems/part-02/ben-greens-open-problem-31.md)
 - [5. `Equidistribution.isAccumulationPoint_three_halves_pow` (research open), in Equidistributed Sequences](../../../books/equidistributed-sequences.md)
-- [6. `Koethe.KotherConjecture.variants.matrixOver_KotherRadical` (research open), in Köthe conjecture](../../../wikipedia/part-05/kothe-conjecture.md)
+- [6. `Koethe.KotherConjecture.variants.matrixOver_KotherRadical` (research open), in Köthe conjecture](../../../wikipedia/part-06/kothe-conjecture.md)
 - [7. `Erdos535.erdos_535.variants.first_open_case` (research open), in Erdős Problem 535](../../../erdos-problems/500-599/part-02/erdos-problem-535.md)
 - [8. `LychrelNumbers.no_lychrel_numbers_base10` (research open), in Lychrel numbers in base 10](../../../wikipedia/part-06/lychrel-numbers-in-base-10.md)
 - [9. `Erdos830.erdos_830.parts.ii` (research open), in Erdős Problem 830](../../../erdos-problems/800-899/part-02/erdos-problem-830.md)

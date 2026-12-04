@@ -17,7 +17,7 @@ navigation: transparent
 - [91. `Erdos888.erdos_888` (research solved), in Erdős Problem 888](../../../erdos-problems/800-899/part-04/erdos-problem-888.md)
 - [92. `Erdos260.erdos_260` (research solved), in Erdős Problem 260](../../../erdos-problems/200-299/part-03/erdos-problem-260.md)
 - [93. `Erdos36.erdos_36.variants.lower` (research open), in Erdős Problem 36](../../../erdos-problems/1-99/part-02/erdos-problem-36.md)
-- [94. `MonochromaticQuantumGraph.eqSystem10_no_solution_d4` (research open), in Monochromatic quantum graphs (inherited vertex colorings)](../../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
+- [94. `MonochromaticQuantumGraph.eqSystem10_no_solution_d4` (research solved), in Monochromatic quantum graphs (inherited vertex colorings)](../../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)
 - [95. `Superperfect.twoFivePerfect` (research open), in (m,k)-perfect numbers](../../../wikipedia/part-10/m-k-perfect-numbers.md)
 - [96. `Erdos307.erdos_307` (research open), in Erdős Problem 307](../../../erdos-problems/300-399/part-01/erdos-problem-307.md)
 - [97. `MonochromaticQuantumGraph.eqSystem6_no_solution_d4` (research solved), in Monochromatic quantum graphs (inherited vertex colorings)](../../../papers/part-02/monochromatic-quantum-graphs-inherited-vertex-co.md)

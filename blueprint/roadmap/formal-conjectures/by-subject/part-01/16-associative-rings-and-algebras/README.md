@@ -4,7 +4,7 @@ The 11 problems with a statement whose `AMS` attribute names 16, Associative rin
 
 - [Jacobson Conjecture](../../../wikipedia/part-05/jacobson-conjecture.md)
 - [Kaplansky's Conjectures](../../../wikipedia/part-05/kaplanskys-conjectures.md)
-- [Köthe conjecture](../../../wikipedia/part-05/kothe-conjecture.md)
+- [Köthe conjecture](../../../wikipedia/part-06/kothe-conjecture.md)
 - [The Auslander-Reiten conjecture](../../../papers/part-01/the-auslander-reiten-conjecture.md)
 - [Is a finite locally free group scheme killed by its order?](../../../papers/part-01/is-a-finite-locally-free-group-scheme-killed-by.md)
 - [Finite generation of the cohomology of finite-dimensional Hopf algebras](../../../arxiv/part-03/finite-generation-of-the-cohomology-of-finite-di.md)

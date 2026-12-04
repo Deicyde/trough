@@ -17,7 +17,7 @@ navigation: transparent
 - [Kaplansky's Conjectures](../../../../wikipedia/part-05/kaplanskys-conjectures.md)
 - [Leinster Groups](../../../../wikipedia/part-06/leinster-groups.md)
 - [Gottschalk's surjunctivity conjecture](../../../../wikipedia/part-10/gottschalks-surjunctivity-conjecture.md)
-- [Wilf's Conjecture on Numerical Semigroups](../../../../wikipedia/part-10/wilfs-conjecture-on-numerical-semigroups.md)
+- [Wilf's Conjecture on Numerical Semigroups](../../../../wikipedia/part-11/wilfs-conjecture-on-numerical-semigroups.md)
 - [Ben Green's Open Problem 4](../../../../greens-open-problems/part-01/ben-greens-open-problem-4.md)
 - [Ben Green's Open Problem 5](../../../../greens-open-problems/part-01/ben-greens-open-problem-5.md)
 - [Ben Green's Open Problem 18](../../../../greens-open-problems/part-01/ben-greens-open-problem-18.md)

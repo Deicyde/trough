@@ -1,6 +1,6 @@
 # Papers
 
-The 54 problem files in [FormalConjectures/Paper](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Paper) that state a research or textbook statement, at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), one article each.
+The 55 problem files in [FormalConjectures/Paper](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper) that state a research or textbook statement, at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
@@ -62,6 +62,7 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Size, Order, and Connected Domination](part-03/size-order-and-connected-domination.md)
 - [Strong Sensitivity Conjecture (\`bs(f) ≤ s(f)^2\`)](part-03/strong-sensitivity-conjecture-bs-f-s-f-2.md)
 - [Tu-Deng Conjecture](part-03/tu-deng-conjecture.md)
+- [Unitary-orbit distance under finite matrix amplification](part-03/unitary-orbit-distance-under-finite-matrix-ampli.md)
 - [Voronovskaja-type Formula for the Bezier Variant of the Bernstein Operators](part-03/voronovskaja-type-formula-for-the-bezier-variant.md)
 - [Conjectures about Weakly First Countable spaces](part-03/conjectures-about-weakly-first-countable-spaces.md)
 - [Weak tiling problems](part-03/weak-tiling-problems.md)

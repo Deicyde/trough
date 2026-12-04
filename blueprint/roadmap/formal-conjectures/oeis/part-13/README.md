@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Determinant of odd composite… to Number of integers $0 < k < n$…
+# Alternating sum of fourth… to Number of ways to write $n = p…
 
+- [Alternating sum of fourth powers of binomial coefficients](alternating-sum-of-fourth-powers-of-binomial-coe.md)
+- [Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime](partitions-of-n-into-x-y-with-x-x-1-2-y-2-prime.md)
+- [Square root of the absolute value of the determinant of the prime sum indicator matrix](square-root-of-the-absolute-value-of-the-determi.md)
 - [Determinant of odd composite sum indicator matrix](determinant-of-odd-composite-sum-indicator-matri.md)
 - [Determinant of prime sum/difference matrix](determinant-of-prime-sum-difference-matrix.md)
 - [Determinant of square/cube sum matrix](determinant-of-square-cube-sum-matrix.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Least $m > 0$ such that $\{2^k - k : k = 1, \dots, m\}$ covers all residues modulo $n$](least-m-0-such-that-2-k-k-k-1-dots-m-covers-all.md)
 - [Representations $n = k^2 + m$ ($0 < k^2 \le m$) with $\sigma(k^2) + \phi(m)$ prime](representations-n-k-2-m-0-k-2-le-m-with-sigma-k.md)
 - [Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\phi(p)\phi(q))^4 + 1$ prime](number-of-ways-to-write-n-p-q-q-0-with-p-and-phi.md)
-- [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
-- [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)
-- [Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square](number-of-integers-0-k-n-such-that-k-phi-n-k-1-i.md)

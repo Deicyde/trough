@@ -7,20 +7,28 @@ statement: formalized
 
 # Erdős Problem 906
 
-> *Reference:* [erdosproblems.com/906](https://www.erdosproblems.com/906)
+> *References:*
+> - [erdosproblems.com/906](https://www.erdosproblems.com/906)
+> - [Hou26] E. Hou, *Cofinite Zeros of High Derivatives* (2026),
+>   [arXiv:2607.20816](https://arxiv.org/abs/2607.20816).
 
-*Quoted from [FormalConjectures/ErdosProblems/906.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/906.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/906.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/906.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/906](https://www.erdosproblems.com/906).
 
-The file states 1 research or textbook statement: 1 open.
+The file states 1 research or textbook statement: 1 solved.
 
 ## `Erdos906.erdos_906`
 
-Open: stated without proof.
+Solved: stated here without proof.
 
-> Does there exists an entire non-zero transcendental function `f : ℂ → ℂ` such that for any
-> sequence `n₀ < n₁ < ...`, `{ z | ∃ k, iteratedDeriv (n k) f z = 0 }` is dense.
+> Does there exist an entire non-zero transcendental function `f : ℂ → ℂ` such that for any
+> sequence `n₀ < n₁ < ...`, `{ z | ∃ k, iteratedDeriv (n k) f z = 0 }` is dense?
+>
+> The answer is yes: Hou [Hou26] constructed a transcendental entire function of order two with
+> the stronger property that every nonempty open subset of ℂ contains a zero of $f^{(n)}$ for all
+> sufficiently large `n`; a strictly increasing sequence is unbounded, so this implies the
+> dense-set property for every strictly increasing sequence.
 
 ```lean
 theorem erdos_906 : ∃ f : ℂ → ℂ, Transcendental (Polynomial ℂ) f ∧
@@ -28,7 +36,7 @@ theorem erdos_906 : ∃ f : ℂ → ℂ, Transcendental (Polynomial ℂ) f ∧
     Dense { z | ∃ k, iteratedDeriv (n k) f z = 0 }
 ```
 
-Category `research open`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/906.lean, line 33](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/906.lean#L33).
+Category `research solved`; AMS [30 Functions of a complex variable](../../../by-subject/part-01/30-functions-of-a-complex-variable/README.md). Declared in [FormalConjectures/ErdosProblems/906.lean, line 43](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/906.lean#L43).
 
 ## Depends on
 
@@ -36,5 +44,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/906.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/906.lean)
+- [FormalConjectures/ErdosProblems/906.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/906.lean)
 - [erdosproblems.com/906](https://www.erdosproblems.com/906)

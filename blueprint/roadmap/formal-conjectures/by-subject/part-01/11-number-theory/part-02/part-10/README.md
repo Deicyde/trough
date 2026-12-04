@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# The prime numbers to Least positive multiple of $n$…
+# Erdős Problem 1221 to A binomial coefficient sum
 
+- [Erdős Problem 1221](../../../../../erdos-problems/1200-1299/erdos-problem-1221.md)
+- [Density of ones in the Kolakoski sequence](../../../../../oeis/part-01/density-of-ones-in-the-kolakoski-sequence.md)
 - [The prime numbers](../../../../../oeis/part-01/the-prime-numbers.md)
 - [No powers as partition numbers](../../../../../oeis/part-01/no-powers-as-partition-numbers.md)
 - [Fractional parts of sums of reciprocals of Catalan numbers $C(n)$](../../../../../oeis/part-01/fractional-parts-of-sums-of-reciprocals-of-catal.md)
@@ -20,7 +22,5 @@ navigation: transparent
 - [Central trinomial coefficients](../../../../../oeis/part-01/central-trinomial-coefficients.md)
 - [Central factorial numbers: $((2n)!!)^2$](../../../../../oeis/part-01/central-factorial-numbers-2n-2.md)
 - [Coefficient of $(xyz)^n$ in $((x+y)(y+z)(z+x))^n$ equaling $\binom{2n}{n}^3$](../../../../../oeis/part-01/coefficient-of-xyz-n-in-x-y-y-z-z-x-n-equaling-b.md)
+- [Optimal Golomb rulers (OEIS A003022)](../../../../../oeis/part-01/optimal-golomb-rulers-oeis-a003022.md)
 - [A binomial coefficient sum](../../../../../oeis/part-01/a-binomial-coefficient-sum.md)
-- [A binomial coefficient summation](../../../../../oeis/part-01/a-binomial-coefficient-summation.md)
-- [Primes congruent to $\{3, 5, 6\} \pmod 7$](../../../../../oeis/part-01/primes-congruent-to-3-5-6-pmod-7.md)
-- [Least positive multiple of $n$ in base 10 with digits 0 and 1](../../../../../oeis/part-02/least-positive-multiple-of-n-in-base-10-with-dig.md)

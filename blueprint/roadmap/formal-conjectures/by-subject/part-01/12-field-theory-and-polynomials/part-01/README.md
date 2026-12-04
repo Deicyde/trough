@@ -20,7 +20,7 @@ navigation: transparent
 - [Open questions regarding the existence of Euler bricks](../../../../wikipedia/part-03/open-questions-regarding-the-existence-of-euler.md)
 - [Inverse Galois problem](../../../../wikipedia/part-05/inverse-galois-problem.md)
 - [Local uniformization](../../../../wikipedia/part-06/local-uniformization.md)
-- [Mean value problem](../../../../wikipedia/part-06/mean-value-problem.md)
+- [Mean value problem](../../../../wikipedia/part-07/mean-value-problem.md)
 - [Rational_variety](../../../../wikipedia/part-07/rational-variety.md)
 - [Sendov's conjecture](../../../../wikipedia/part-09/sendovs-conjecture.md)
 - [Tarski's exponential function problem](../../../../wikipedia/part-10/tarskis-exponential-function-problem.md)

@@ -2,8 +2,17 @@
 navigation: transparent
 ---
 
-# Green's Open Problem 15 to Ben Green's Open Problem 40
+# Tuza's conjecture to Green's Open Problem 26
 
+- [Tuza's conjecture](../../../../../wikipedia/part-10/tuzas-conjecture.md)
+- [Union-closed sets conjecture](../../../../../wikipedia/part-10/union-closed-sets-conjecture.md)
+- [Vizing's conjecture (1968)](../../../../../wikipedia/part-10/vizings-conjecture-1968.md)
+- [Weighing matrices and the Geramita–Seberry conjecture](../../../../../wikipedia/part-10/weighing-matrices-and-the-geramita-seberry-conje.md)
+- [Ben Green's Open Problem 1](../../../../../greens-open-problems/part-01/ben-greens-open-problem-1.md)
+- [Ben Green's Open Problem 5](../../../../../greens-open-problems/part-01/ben-greens-open-problem-5.md)
+- [Green's Open Problem 9](../../../../../greens-open-problems/part-01/greens-open-problem-9.md)
+- [Green's Open Problem 12](../../../../../greens-open-problems/part-01/greens-open-problem-12.md)
+- [Ben Green's Open Problem 14](../../../../../greens-open-problems/part-01/ben-greens-open-problem-14.md)
 - [Green's Open Problem 15](../../../../../greens-open-problems/part-01/greens-open-problem-15.md)
 - [Ben Green's Open Problem 16](../../../../../greens-open-problems/part-01/ben-greens-open-problem-16.md)
 - [Ben Green's Open Problem 17](../../../../../greens-open-problems/part-01/ben-greens-open-problem-17.md)
@@ -15,12 +24,3 @@ navigation: transparent
 - [Green's Open Problem 24](../../../../../greens-open-problems/part-01/greens-open-problem-24.md)
 - [Green's Open Problem 25](../../../../../greens-open-problems/part-01/greens-open-problem-25.md)
 - [Green's Open Problem 26](../../../../../greens-open-problems/part-01/greens-open-problem-26.md)
-- [Green's Open Problem 27](../../../../../greens-open-problems/part-02/greens-open-problem-27.md)
-- [Ben Green's Open Problem 31](../../../../../greens-open-problems/part-02/ben-greens-open-problem-31.md)
-- [Green's Open Problem 32](../../../../../greens-open-problems/part-02/greens-open-problem-32.md)
-- [Ben Green's Open Problem 33](../../../../../greens-open-problems/part-02/ben-greens-open-problem-33.md)
-- [Green's Open Problem 36](../../../../../greens-open-problems/part-02/greens-open-problem-36.md)
-- [Ben Green's Open Problem 37](../../../../../greens-open-problems/part-02/ben-greens-open-problem-37.md)
-- [Green's Open Problem 38](../../../../../greens-open-problems/part-02/greens-open-problem-38.md)
-- [Green's Open Problem 39](../../../../../greens-open-problems/part-02/greens-open-problem-39.md)
-- [Ben Green's Open Problem 40](../../../../../greens-open-problems/part-02/ben-greens-open-problem-40.md)

@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Least index $i$ for which… to Refining Lagrange's four-square…
+# Ways of writing $n$ as an… to Catalan numbers modulo $6$
 
+- [Ways of writing $n$ as an ordered sum of a triangular, square, and pentagonal number](../../../../../oeis/part-15/ways-of-writing-n-as-an-ordered-sum-of-a-triangu.md)
+- [Largest smallest-base in a decomposition of $n$ into at most four squares](../../../../../oeis/part-15/largest-smallest-base-in-a-decomposition-of-n-in.md)
+- [Least primitive prime divisor of the Franel numbers of order $4$](../../../../../oeis/part-15/least-primitive-prime-divisor-of-the-franel-numb.md)
+- [Smallest $k \ge 1$ such that the concatenation of $k$ threes and $\text{prime}(n)$ is prime](../../../../../oeis/part-15/smallest-k-ge-1-such-that-the-concatenation-of-k.md)
+- [Signed digit sums in bases $b \ge 5$](../../../../../oeis/part-15/signed-digit-sums-in-bases-b-ge-5.md)
 - [Least index $i$ for which $\text{num}(\sigma_1(i)/i) - \text{den}(\sigma_1(i)/i) = n$](../../../../../oeis/part-15/least-index-i-for-which-num-sigma-1-i-i-den-sigm.md)
 - [Sum of $d \cdot \tau(d)$ over proper divisors $d$ of $n$](../../../../../oeis/part-15/sum-of-d-cdot-tau-d-over-proper-divisors-d-of-n.md)
 - [Difference between $n \tau(n)$ and $\sum_{d \mid n, d < n} d \tau(d)$](../../../../../oeis/part-15/difference-between-n-tau-n-and-sum-d-mid-n-d-n-d.md)
@@ -17,10 +22,5 @@ navigation: transparent
 - [Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers](../../../../../oeis/part-15/representations-of-n-as-a-sum-of-generalized-hep.md)
 - [Partitions of $n$ into distinct non-squarefree parts for $n > 23$](../../../../../oeis/part-15/partitions-of-n-into-distinct-non-squarefree-par.md)
 - [Ways to write $n$ as the sum of three elements of $\{\lfloor T(x)/3 \rfloor : x \ge 1\}$](../../../../../oeis/part-15/ways-to-write-n-as-the-sum-of-three-elements-of.md)
-- [Asymptotics of an inner sum formula for $a(n)$](../../../../../oeis/part-15/asymptotics-of-an-inner-sum-formula-for-a-n.md)
-- [Catalan numbers modulo $6$](../../../../../oeis/part-15/catalan-numbers-modulo-6.md)
-- [A GCD-Driven Sequence with Universal Jumps](../../../../../oeis/part-15/a-gcd-driven-sequence-with-universal-jumps.md)
-- [Prime values in recurrence $a(n+1) = |a(n) - \gcd(a(n), 7n+6)|$](../../../../../oeis/part-16/prime-values-in-recurrence-a-n-1-a-n-gcd-a-n-7n.md)
-- [Primes $p$ such that $n - (p n' - 1)$ and $n + (p n' - 1)$ are both prime](../../../../../oeis/part-16/primes-p-such-that-n-p-n-1-and-n-p-n-1-are-both.md)
-- [Sums of four binary palindromes](../../../../../oeis/part-16/sums-of-four-binary-palindromes.md)
-- [Refining Lagrange's four-square theorem with $(5x^2 + 7y^2 + 9z^2)yz$ a square](../../../../../oeis/part-16/refining-lagranges-four-square-theorem-with-5x-2.md)
+- [Asymptotics of an inner sum formula for $a(n)$](../../../../../oeis/part-16/asymptotics-of-an-inner-sum-formula-for-a-n.md)
+- [Catalan numbers modulo $6$](../../../../../oeis/part-16/catalan-numbers-modulo-6.md)

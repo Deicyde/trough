@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Largest smallest-base in a… to A GCD-Driven Sequence with…
+# Number of integers $0 < k \le… to Ways to write $n$ as the sum of…
 
+- [Number of integers $0 < k \le n$ such that $\pi(\pi(k n))$ is a square](number-of-integers-0-k-le-n-such-that-pi-pi-k-n.md)
+- [Primitive roots of the form k² + 1](primitive-roots-of-the-form-k2-1.md)
+- [Ways of writing $n$ as an ordered sum of a triangular, square, and pentagonal number](ways-of-writing-n-as-an-ordered-sum-of-a-triangu.md)
 - [Largest smallest-base in a decomposition of $n$ into at most four squares](largest-smallest-base-in-a-decomposition-of-n-in.md)
 - [Least primitive prime divisor of the Franel numbers of order $4$](least-primitive-prime-divisor-of-the-franel-numb.md)
 - [Smallest $k \ge 1$ such that the concatenation of $k$ threes and $\text{prime}(n)$ is prime](smallest-k-ge-1-such-that-the-concatenation-of-k.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers](representations-of-n-as-a-sum-of-generalized-hep.md)
 - [Partitions of $n$ into distinct non-squarefree parts for $n > 23$](partitions-of-n-into-distinct-non-squarefree-par.md)
 - [Ways to write $n$ as the sum of three elements of $\{\lfloor T(x)/3 \rfloor : x \ge 1\}$](ways-to-write-n-as-the-sum-of-three-elements-of.md)
-- [Asymptotics of an inner sum formula for $a(n)$](asymptotics-of-an-inner-sum-formula-for-a-n.md)
-- [Catalan numbers modulo $6$](catalan-numbers-modulo-6.md)
-- [A GCD-Driven Sequence with Universal Jumps](a-gcd-driven-sequence-with-universal-jumps.md)

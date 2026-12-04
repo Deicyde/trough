@@ -21,7 +21,7 @@ statement: formalized
 > * [Bo91] Bondy, J. A. (1991). "A graph reconstructor's manual." In *Surveys in Combinatorics*,
 >   LMS Lecture Note Series 166, Cambridge University Press, pp. 221--252.
 
-*Quoted from [FormalConjectures/Wikipedia/ReconstructionConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ReconstructionConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/ReconstructionConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ReconstructionConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 6 research or textbook statements: 2 open and 4 solved. It also has 1 test statement and 3 API statements, counted here but not shown.
 
@@ -41,11 +41,11 @@ theorem reconstruction_conjecture {V W : Type} [Fintype V] [Fintype W]
     (h : Hypomorphic G H) : Nonempty (G ≃g H)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L92).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L92).
 
 ## `ReconstructionConjecture.reconstruction_conjecture.variants.tree`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000053](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000053).
 
 > **Trees are reconstructible** (Kelly [Ke57]).
 >
@@ -58,7 +58,7 @@ theorem reconstruction_conjecture.variants.tree {V W : Type} [Fintype V] [Fintyp
     (hc : G.Connected) (ha : G.IsAcyclic) (h : Hypomorphic G H) : Nonempty (G ≃g H)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 104](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L104).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L105).
 
 ## `ReconstructionConjecture.reconstruction_conjecture.variants.disconnected`
 
@@ -75,7 +75,7 @@ theorem reconstruction_conjecture.variants.disconnected {V W : Type} [Fintype V]
     (hd : ¬G.Connected) (h : Hypomorphic G H) : Nonempty (G ≃g H)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L117).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L118).
 
 ## `ReconstructionConjecture.edge_reconstruction_conjecture`
 
@@ -92,7 +92,7 @@ theorem edge_reconstruction_conjecture {V : Type} [Fintype V] (G H : SimpleGraph
     (hE : 4 ≤ G.edgeSet.ncard) (h : EdgeHypomorphic G H) : Nonempty (G ≃g H)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 153](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L153).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 154](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L154).
 
 ## `ReconstructionConjecture.edge_reconstruction_conjecture.variants.lovasz`
 
@@ -111,7 +111,7 @@ theorem edge_reconstruction_conjecture.variants.lovasz {V : Type} [Fintype V]
     (h : EdgeHypomorphic G H) : Nonempty (G ≃g H)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 167](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L167).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L168).
 
 ## `ReconstructionConjecture.edge_reconstruction_conjecture.variants.mueller`
 
@@ -130,7 +130,7 @@ theorem edge_reconstruction_conjecture.variants.mueller {V : Type} [Fintype V]
     (h : EdgeHypomorphic G H) : Nonempty (G ≃g H)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 182](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L182).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/ReconstructionConjecture.lean, line 183](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L183).
 
 ## Depends on
 
@@ -138,5 +138,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/ReconstructionConjecture.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ReconstructionConjecture.lean)
+- [FormalConjectures/Wikipedia/ReconstructionConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ReconstructionConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Reconstruction_conjecture)

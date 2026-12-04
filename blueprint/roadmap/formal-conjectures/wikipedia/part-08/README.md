@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Asymptotic density of powerful… to Hypothesis H
+# Pierpont primes to Rudin's conjecture on squares…
 
+- [Pierpont primes](pierpont-primes.md)
+- [Pollock's (tetrahedral numbers) conjecture](pollocks-tetrahedral-numbers-conjecture.md)
+- [The Pompeiu problem](the-pompeiu-problem.md)
 - [Asymptotic density of powerful numbers](asymptotic-density-of-powerful-numbers.md)
 - [Primes and perfect squares](primes-and-perfect-squares.md)
 - [Prime Triplet Conjecture](prime-triplet-conjecture.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Particular values of the Riemann zeta function](particular-values-of-the-riemann-zeta-function.md)
 - [Rowland's GCD prime-generating recurrence](rowlands-gcd-prime-generating-recurrence.md)
 - [Rudin's conjecture on squares in arithmetic progressions](rudins-conjecture-on-squares-in-arithmetic-progr.md)
-- [Sato–Tate conjecture](sato-tate-conjecture.md)
-- [Schanuel's Conjecture](schanuels-conjecture.md)
-- [Hypothesis H](hypothesis-h.md)

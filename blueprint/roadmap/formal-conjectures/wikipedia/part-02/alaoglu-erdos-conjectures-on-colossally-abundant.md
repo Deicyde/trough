@@ -31,7 +31,7 @@ statement: formalized
 > - [Ra68] K. Ramachandra (1968), Acta Arith. **14**, 65–72, 73–88.
 > - [EN75] P. Erdős and J.-L. Nicolas (1975), Bull. Soc. Math. France **103**, 65–90.
 
-*Quoted from [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 2 open and 3 solved. It also has 2 test statements and 3 API statements, counted here but not shown.
 
@@ -48,7 +48,7 @@ theorem alaoglu_erdos_colossally_abundant_prime_ratio_conjecture (m n : ℕ)
     ∃ p : ℕ, p.Prime ∧ n = p * m
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 172](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L172).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 172](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L172).
 
 ## `ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture`
 
@@ -65,7 +65,7 @@ theorem alaoglu_erdos_prime_powers_rational_conjecture (p q : ℕ) (x : ℝ)
     ∃ k : ℤ, x = k
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 181](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L181).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 181](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L181).
 
 ## `ColossallyAbundantNumber.infinite_colossallyAbundant`
 
@@ -78,7 +78,7 @@ theorem infinite_colossallyAbundant :
     {n : ℕ | IsColossallyAbundant n}.Infinite
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 189](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L189).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 189](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L189).
 
 ## `ColossallyAbundantNumber.alaoglu_erdos_prime_or_semiprime_ratio`
 
@@ -99,7 +99,7 @@ theorem alaoglu_erdos_prime_or_semiprime_ratio (m n : ℕ)
       ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p ≠ q ∧ n = p * q * m
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 201](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L201).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 201](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L201).
 
 ## `ColossallyAbundantNumber.encard_colossallyAbundant_maximizers_le_four`
 
@@ -114,7 +114,7 @@ theorem encard_colossallyAbundant_maximizers_le_four (ε : ℝ) (hε : 0 < ε) :
       (σ 1 k : ℝ) / (k : ℝ) ^ (1 + ε) ≤ (σ 1 n : ℝ) / (n : ℝ) ^ (1 + ε)} ≤ 4
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 210](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L210).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, line 210](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L210).
 
 ## Depends on
 
@@ -122,5 +122,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean)
+- [FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Colossally_abundant_number)

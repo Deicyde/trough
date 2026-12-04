@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Number of times $n^2 + s^2$ is… to Primes of the form 2^n + 2^i + 1
+# Decimal encoding of the prime… to $a(n) = \sum_{k=0}^n…
 
+- [Decimal encoding of the prime factorization of $n$](../../../../../oeis/part-04/decimal-encoding-of-the-prime-factorization-of-n.md)
+- [Conjectures associated with A067720](../../../../../oeis/part-04/conjectures-associated-with-a067720.md)
+- [Euclid–Fortunate prime coverage](../../../../../oeis/part-04/euclid-fortunate-prime-coverage.md)
+- [Sum of $a(k)/k!$ over divisors equals harmonic number](../../../../../oeis/part-04/sum-of-a-k-k-over-divisors-equals-harmonic-numbe.md)
 - [Number of times $n^2 + s^2$ is prime for positive integers $s < n$](../../../../../oeis/part-04/number-of-times-n-2-s-2-is-prime-for-positive-in.md)
 - [Determinant of prime sum indicator matrix](../../../../../oeis/part-04/determinant-of-prime-sum-indicator-matrix.md)
 - [Number of primes $p$ such that $n^n \le p \le n^n + n^2$](../../../../../oeis/part-04/number-of-primes-p-such-that-n-n-le-p-le-n-n-n-2.md)
@@ -19,8 +23,4 @@ navigation: transparent
 - [$a(1)=1, a(2)=1, a(n)=(2^{a(n-1)} + 1)/a(n-2)$](../../../../../oeis/part-04/a-1-1-a-2-1-a-n-2-a-n-1-1-a-n-2.md)
 - [Smallest $m > 0$ such that $n \cdot 2^m + 1$ is prime](../../../../../oeis/part-04/smallest-m-0-such-that-n-cdot-2-m-1-is-prime.md)
 - [Least $k > 0$ such that $(k+1)(k+2)\cdots(k+n) + 1$ is prime](../../../../../oeis/part-04/least-k-0-such-that-k-1-k-2-cdots-k-n-1-is-prime.md)
-- [$a(n) = \sum_{k=0}^n \binom{2k}{k}^3$](../../../../../oeis/part-04/a-n-sum-k-0-n-binom-2k-k-3.md)
-- [Number of prime powers strictly between $n$-th prime and $(n+1)$-th prime](../../../../../oeis/part-04/number-of-prime-powers-strictly-between-n-th-pri.md)
-- [Conjecture relating two characterizations of a set of integers.](../../../../../oeis/part-05/conjecture-relating-two-characterizations-of-a-s.md)
-- [Denominator of $\sum_{k=1}^n k^{\mu(k)}$](../../../../../oeis/part-05/denominator-of-sum-k-1-n-k-mu-k.md)
-- [Primes of the form 2^n + 2^i + 1](../../../../../oeis/part-05/primes-of-the-form-2-n-2-i-1.md)
+- [$a(n) = \sum_{k=0}^n \binom{2k}{k}^3$](../../../../../oeis/part-05/a-n-sum-k-0-n-binom-2k-k-3.md)

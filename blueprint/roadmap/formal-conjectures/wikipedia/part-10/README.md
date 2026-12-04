@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Sum of three cubes to Wilf's Conjecture on Numerical…
+# Steiner Systems to Weighing matrices and the…
 
+- [Steiner Systems](steiner-systems.md)
+- [Stern Primes](stern-primes.md)
+- [Sumner's universal tournament conjecture (1971)](sumners-universal-tournament-conjecture-1971.md)
 - [Sum of three cubes](sum-of-three-cubes.md)
 - [(m,k)-perfect numbers](m-k-perfect-numbers.md)
 - [Gottschalk's surjunctivity conjecture](gottschalks-surjunctivity-conjecture.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Vizing's conjecture (1968)](vizings-conjecture-1968.md)
 - [Infinitude of Wall–Sun–Sun primes](infinitude-of-wall-sun-sun-primes.md)
 - [Weighing matrices and the Geramita–Seberry conjecture](weighing-matrices-and-the-geramita-seberry-conje.md)
-- [Can a prime $p$ satisfy $2^{p-1} \equiv 1 \pmod{p^2}$ and $3^{p-1} \equiv 1 \pmod{p^2}$?](can-a-prime-p-satisfy-2-p-1-equiv-1-pmod-p-2-and.md)
-- [Wieferich primes](wieferich-primes.md)
-- [Wilf's Conjecture on Numerical Semigroups](wilfs-conjecture-on-numerical-semigroups.md)

@@ -7,17 +7,22 @@ statement: formalized
 
 # Erdős Problem 1110
 
-> *Reference:* [Erdős Problem 1110](https://www.erdosproblems.com/1110)
+> *References:*
+> - [erdosproblems.com/1110](https://www.erdosproblems.com/1110)
+> - [Ap26] Apiros3, *Erdős Problem 1110* (2026). Lean formalisation,
+>   [github.com/Apiros3/erdos1110](https://github.com/Apiros3/erdos1110/tree/6d66854a3d940490c25a802b9aed54fe896ec8ec).
+> - [YuCh22] Yu, Wang-Xing and Chen, Yong-Gao, *On a conjecture of Erdős and Lewin*. J. Number
+>   Theory 238 (2022), 763--778.
 
-*Quoted from [FormalConjectures/ErdosProblems/1110.lean](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/1110.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [f606af16](https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1110.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1110.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1110](https://www.erdosproblems.com/1110).
 
-The file states 1 research or textbook statement: 1 open.
+The file states 1 research or textbook statement: 1 solved.
 
 ## `Erdos1110.erdos_1110`
 
-Open: stated without proof.
+Solved: stated here without proof.
 
 > Let $p>q\geq 2$ be two coprime integers. We call $n$ representable if it is the sum of
 > integers of the form $p^kq^l$, none of which divide each other.
@@ -25,6 +30,12 @@ Open: stated without proof.
 > If $\{p,q\}\neq \{2,3\}$ then what can be said about the density of non-representable
 > numbers? Are there infinitely many coprime non-representable numbers, that is, an infinite
 > family of pairwise coprime non-representable integers?
+>
+> We state the second question. The answer is yes. Yu and Chen [YuCh22] proved it for all pairs
+> except $(p, q) = (5, 2)$, $(9, 2)$ and $(5, 3)$. For these three pairs, take $c = 3$, $5$ and $2$
+> respectively. Then $p^a + c q^M$ is non-representable for all $a, M \geq 1$ with $p^a < q^M$ and
+> $c q^M < (p - 1) p^a$, and infinitely many of these numbers are pairwise coprime [Ap26].
+> [Ap26] is a Lean formalisation from 2026 without a published paper.
 
 ```lean
 theorem erdos_1110 :
@@ -34,7 +45,7 @@ theorem erdos_1110 :
         ∀ n ∈ A, ¬Representable p q n
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1110.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/1110.lean#L50).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1110.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1110.lean#L61).
 
 ## Depends on
 
@@ -42,5 +53,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1110.lean at f606af16](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/1110.lean)
+- [FormalConjectures/ErdosProblems/1110.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1110.lean)
 - [erdosproblems.com/1110](https://www.erdosproblems.com/1110)

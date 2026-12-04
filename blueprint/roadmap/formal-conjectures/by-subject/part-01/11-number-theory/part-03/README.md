@@ -2,10 +2,15 @@
 navigation: transparent
 ---
 
-# Partitions $n = x + y$ with… to Lam--Litt conjecture
+# Smallest deficient multiplier… to Lam--Litt conjecture
 
-## [Partitions $n = x + y$ with… to Numbers $n$ such that $n^2 +…](part-01/README.md)
+## [Smallest deficient multiplier… to Partitions of $n$ into $x + y$…](part-01/README.md)
 
+- [Smallest deficient multiplier for non-deficiency](../../../../oeis/part-12/smallest-deficient-multiplier-for-non-deficiency.md)
+- [Number of primes between $n^3 - n$ and $n^3$](../../../../oeis/part-12/number-of-primes-between-n-3-n-and-n-3.md)
+- [Number of primes between $n^2$ and $n^2 + (\log_2 n)^2$](../../../../oeis/part-12/number-of-primes-between-n-2-and-n-2-log-2-n-2.md)
+- [Recurrence $a(n+1) = 2n(n+1)a(n) - n^4 a(n-1)$ and associated polynomials](../../../../oeis/part-12/recurrence-a-n-1-2n-n-1-a-n-n-4-a-n-1-and-associ.md)
+- [Smallest integer $s > n$ such that $1 + 2s + 3s^2 + \dots + n s^{n-1}$ is prime](../../../../oeis/part-12/smallest-integer-s-n-such-that-1-2s-3s-2-dots-n.md)
 - [Partitions $n = x + y$ with $x^2 + xy + y^2$ prime](../../../../oeis/part-12/partitions-n-x-y-with-x-2-xy-y-2-prime.md)
 - [Partitions $2n + 1 = x + y$ with $x^4 + y^4$ prime](../../../../oeis/part-12/partitions-2n-1-x-y-with-x-4-y-4-prime.md)
 - [Primes $p < n$ with $n^2 - n + p$ and $n^2 + n - p$ prime](../../../../oeis/part-12/primes-p-n-with-n-2-n-p-and-n-2-n-p-prime.md)
@@ -19,16 +24,16 @@ navigation: transparent
 - [Representation of sequence terms by harmonic numbers $\lfloor \frac{1}{2H(n) - H(n^2+n-1) - \gamma} \rfloor$](../../../../oeis/part-12/representation-of-sequence-terms-by-harmonic-num.md)
 - [Representations using Sophie Germain primes and twin prime pairs](../../../../oeis/part-12/representations-using-sophie-germain-primes-and.md)
 - [Eighth root of the generating function of an Apéry-like sequence](../../../../oeis/part-12/eighth-root-of-the-generating-function-of-an-ape.md)
-- [Alternating sum of fourth powers of binomial coefficients](../../../../oeis/part-12/alternating-sum-of-fourth-powers-of-binomial-coe.md)
-- [Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime](../../../../oeis/part-12/partitions-of-n-into-x-y-with-x-x-1-2-y-2-prime.md)
-- [Square root of the absolute value of the determinant of the prime sum indicator matrix](../../../../oeis/part-12/square-root-of-the-absolute-value-of-the-determi.md)
+- [Alternating sum of fourth powers of binomial coefficients](../../../../oeis/part-13/alternating-sum-of-fourth-powers-of-binomial-coe.md)
+- [Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime](../../../../oeis/part-13/partitions-of-n-into-x-y-with-x-x-1-2-y-2-prime.md)
+
+## [Square root of the absolute… to Values $m = \sigma(k)$ ($0 < m…](part-02/README.md)
+
+- [Square root of the absolute value of the determinant of the prime sum indicator matrix](../../../../oeis/part-13/square-root-of-the-absolute-value-of-the-determi.md)
 - [Determinant of odd composite sum indicator matrix](../../../../oeis/part-13/determinant-of-odd-composite-sum-indicator-matri.md)
 - [Determinant of prime sum/difference matrix](../../../../oeis/part-13/determinant-of-prime-sum-difference-matrix.md)
 - [Determinant of square/cube sum matrix](../../../../oeis/part-13/determinant-of-square-cube-sum-matrix.md)
 - [Numbers $n$ such that $n^2 + \pi(n)$ is prime](../../../../oeis/part-13/numbers-n-such-that-n-2-pi-n-is-prime.md)
-
-## [Undirected circular… to Number of integers $0 < k < n$…](part-02/README.md)
-
 - [Undirected circular permutations with adjacent products minus one all prime](../../../../oeis/part-13/undirected-circular-permutations-with-adjacent-p.md)
 - [Ways to write $n = x + y + z$ with six linear and quadratic forms prime](../../../../oeis/part-13/ways-to-write-n-x-y-z-with-six-linear-and-quadra.md)
 - [Partitions $n = p + q$ with $p$, $3p - 10$, and $(p - 1)q - 1$ prime](../../../../oeis/part-13/partitions-n-p-q-with-p-3p-10-and-p-1-q-1-prime.md)
@@ -42,16 +47,16 @@ navigation: transparent
 - [Least $m > 0$ such that $\{2^k - k : k = 1, \dots, m\}$ covers all residues modulo $n$](../../../../oeis/part-13/least-m-0-such-that-2-k-k-k-1-dots-m-covers-all.md)
 - [Representations $n = k^2 + m$ ($0 < k^2 \le m$) with $\sigma(k^2) + \phi(m)$ prime](../../../../oeis/part-13/representations-n-k-2-m-0-k-2-le-m-with-sigma-k.md)
 - [Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\phi(p)\phi(q))^4 + 1$ prime](../../../../oeis/part-13/number-of-ways-to-write-n-p-q-q-0-with-p-and-phi.md)
-- [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](../../../../oeis/part-13/number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
-- [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](../../../../oeis/part-13/values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)
-- [Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square](../../../../oeis/part-13/number-of-integers-0-k-n-such-that-k-phi-n-k-1-i.md)
+- [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](../../../../oeis/part-14/number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
+- [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](../../../../oeis/part-14/values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)
+
+## [Number of integers $0 < k < n$… to Primitive roots of the form k²…](part-03/README.md)
+
+- [Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square](../../../../oeis/part-14/number-of-integers-0-k-n-such-that-k-phi-n-k-1-i.md)
 - [Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime](../../../../oeis/part-14/number-of-integers-0-k-n-such-that-k-1-phi-n-k-k.md)
 - [Smallest $x$ such that $x \bmod \phi(x) = n$, or $0$ if no such $x$ exists](../../../../oeis/part-14/smallest-x-such-that-x-bmod-phi-x-n-or-0-if-no-s.md)
 - [Integers $0 < k < n$ with $p = k + \mathrm{prime}(n - k)$ and $\mathrm{prime}(p) - p + 1$ prime](../../../../oeis/part-14/integers-0-k-n-with-p-k-prime-n-k-and-prime-p-p.md)
 - [Number of integers $0 < k < n$ such that $p = k + \phi(n - k)$ and $2(n - p) + 1$ are both prime](../../../../oeis/part-14/number-of-integers-0-k-n-such-that-p-k-phi-n-k-a.md)
-
-## [Number of $0 < k < n-2$ with $p… to Signed digit sums in bases $b…](part-03/README.md)
-
 - [Number of $0 < k < n-2$ with $p = \phi(k) + \phi(n-k)/2 + 1$ and $p_p - p \pm 1$ prime](../../../../oeis/part-14/number-of-0-k-n-2-with-p-phi-k-phi-n-k-2-1-and-p.md)
 - [Prime quadruplets generated by $p = 3\phi(k) + \phi(n-k) - 1$](../../../../oeis/part-14/prime-quadruplets-generated-by-p-3-phi-k-phi-n-k.md)
 - [Ordered ways to write $2n = p + q$ with $p, q$ and $p_{p+2} + 2$ all prime](../../../../oeis/part-14/ordered-ways-to-write-2n-p-q-with-p-q-and-p-p-2.md)
@@ -65,16 +70,16 @@ navigation: transparent
 - [Equal prime counts in adjacent intervals $(kn, (k+1)n)$ and $((k+1)n, (k+2)n)$](../../../../oeis/part-14/equal-prime-counts-in-adjacent-intervals-kn-k-1.md)
 - [Number of positive integers $k < n$ such that $n^2 - \pi(k n)$ is prime](../../../../oeis/part-14/number-of-positive-integers-k-n-such-that-n-2-pi.md)
 - [Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime](../../../../oeis/part-14/number-of-primes-p-n-with-prime-p-2-prime-n-1-2.md)
-- [Number of integers $0 < k \le n$ such that $\pi(\pi(k n))$ is a square](../../../../oeis/part-14/number-of-integers-0-k-le-n-such-that-pi-pi-k-n.md)
-- [Primitive roots of the form k² + 1](../../../../oeis/part-14/primitive-roots-of-the-form-k2-1.md)
-- [Ways of writing $n$ as an ordered sum of a triangular, square, and pentagonal number](../../../../oeis/part-14/ways-of-writing-n-as-an-ordered-sum-of-a-triangu.md)
+- [Number of integers $0 < k \le n$ such that $\pi(\pi(k n))$ is a square](../../../../oeis/part-15/number-of-integers-0-k-le-n-such-that-pi-pi-k-n.md)
+- [Primitive roots of the form k² + 1](../../../../oeis/part-15/primitive-roots-of-the-form-k2-1.md)
+
+## [Ways of writing $n$ as an… to Catalan numbers modulo $6$](part-04/README.md)
+
+- [Ways of writing $n$ as an ordered sum of a triangular, square, and pentagonal number](../../../../oeis/part-15/ways-of-writing-n-as-an-ordered-sum-of-a-triangu.md)
 - [Largest smallest-base in a decomposition of $n$ into at most four squares](../../../../oeis/part-15/largest-smallest-base-in-a-decomposition-of-n-in.md)
 - [Least primitive prime divisor of the Franel numbers of order $4$](../../../../oeis/part-15/least-primitive-prime-divisor-of-the-franel-numb.md)
 - [Smallest $k \ge 1$ such that the concatenation of $k$ threes and $\text{prime}(n)$ is prime](../../../../oeis/part-15/smallest-k-ge-1-such-that-the-concatenation-of-k.md)
 - [Signed digit sums in bases $b \ge 5$](../../../../oeis/part-15/signed-digit-sums-in-bases-b-ge-5.md)
-
-## [Least index $i$ for which… to Refining Lagrange's four-square…](part-04/README.md)
-
 - [Least index $i$ for which $\text{num}(\sigma_1(i)/i) - \text{den}(\sigma_1(i)/i) = n$](../../../../oeis/part-15/least-index-i-for-which-num-sigma-1-i-i-den-sigm.md)
 - [Sum of $d \cdot \tau(d)$ over proper divisors $d$ of $n$](../../../../oeis/part-15/sum-of-d-cdot-tau-d-over-proper-divisors-d-of-n.md)
 - [Difference between $n \tau(n)$ and $\sum_{d \mid n, d < n} d \tau(d)$](../../../../oeis/part-15/difference-between-n-tau-n-and-sum-d-mid-n-d-n-d.md)
@@ -88,16 +93,16 @@ navigation: transparent
 - [Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers](../../../../oeis/part-15/representations-of-n-as-a-sum-of-generalized-hep.md)
 - [Partitions of $n$ into distinct non-squarefree parts for $n > 23$](../../../../oeis/part-15/partitions-of-n-into-distinct-non-squarefree-par.md)
 - [Ways to write $n$ as the sum of three elements of $\{\lfloor T(x)/3 \rfloor : x \ge 1\}$](../../../../oeis/part-15/ways-to-write-n-as-the-sum-of-three-elements-of.md)
-- [Asymptotics of an inner sum formula for $a(n)$](../../../../oeis/part-15/asymptotics-of-an-inner-sum-formula-for-a-n.md)
-- [Catalan numbers modulo $6$](../../../../oeis/part-15/catalan-numbers-modulo-6.md)
-- [A GCD-Driven Sequence with Universal Jumps](../../../../oeis/part-15/a-gcd-driven-sequence-with-universal-jumps.md)
+- [Asymptotics of an inner sum formula for $a(n)$](../../../../oeis/part-16/asymptotics-of-an-inner-sum-formula-for-a-n.md)
+- [Catalan numbers modulo $6$](../../../../oeis/part-16/catalan-numbers-modulo-6.md)
+
+## [A GCD-Driven Sequence with… to Symmetry of digit sum…](part-05/README.md)
+
+- [A GCD-Driven Sequence with Universal Jumps](../../../../oeis/part-16/a-gcd-driven-sequence-with-universal-jumps.md)
 - [Prime values in recurrence $a(n+1) = |a(n) - \gcd(a(n), 7n+6)|$](../../../../oeis/part-16/prime-values-in-recurrence-a-n-1-a-n-gcd-a-n-7n.md)
 - [Primes $p$ such that $n - (p n' - 1)$ and $n + (p n' - 1)$ are both prime](../../../../oeis/part-16/primes-p-such-that-n-p-n-1-and-n-p-n-1-are-both.md)
 - [Sums of four binary palindromes](../../../../oeis/part-16/sums-of-four-binary-palindromes.md)
 - [Refining Lagrange's four-square theorem with $(5x^2 + 7y^2 + 9z^2)yz$ a square](../../../../oeis/part-16/refining-lagranges-four-square-theorem-with-5x-2.md)
-
-## [Additive decompositions of… to The 2-4-6-8 Conjecture](part-05/README.md)
-
 - [Additive decompositions of $\pi(T(n))$](../../../../oeis/part-16/additive-decompositions-of-pi-t-n.md)
 - [Additive decompositions of $\pi(\frac{n(n+1)}{2} + 1)$](../../../../oeis/part-16/additive-decompositions-of-pi-frac-n-n-1-2-1.md)
 - [Representations of $n$ as $x^2 + \phi(y^2) + \phi(z^2)$](../../../../oeis/part-16/representations-of-n-as-x-2-phi-y-2-phi-z-2.md)
@@ -111,39 +116,43 @@ navigation: transparent
 - [The cup-of-coffee sequence](../../../../oeis/part-16/the-cup-of-coffee-sequence.md)
 - [Sum of four squares with square conditions](../../../../oeis/part-16/sum-of-four-squares-with-square-conditions.md)
 - [Period of $p$-th powers modulo $n$](../../../../oeis/part-16/period-of-p-th-powers-modulo-n.md)
-- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](../../../../oeis/part-16/sum-of-a-triangular-number-a-generalized-pentago.md)
-- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](../../../../oeis/part-16/symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)
-- [Step difference bound $a(n+1) - a(n) \in \{1, 2\}$ in mass-redistribution cellular automata](../../../../oeis/part-16/step-difference-bound-a-n-1-a-n-in-1-2-in-mass-r.md)
+- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](../../../../oeis/part-17/sum-of-a-triangular-number-a-generalized-pentago.md)
+- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](../../../../oeis/part-17/symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)
+
+## [Step difference bound $a(n+1) -… to A factorial ratio analogous to…](part-06/README.md)
+
+- [Step difference bound $a(n+1) - a(n) \in \{1, 2\}$ in mass-redistribution cellular automata](../../../../oeis/part-17/step-difference-bound-a-n-1-a-n-in-1-2-in-mass-r.md)
 - [Sum of two squares and two central-binomial-type terms](../../../../oeis/part-17/sum-of-two-squares-and-two-central-binomial-type.md)
 - [Sum of two squares, a power of 3, and a power of 5](../../../../oeis/part-17/sum-of-two-squares-a-power-of-3-and-a-power-of-5.md)
 - [Maximality of $k = 43$ with restricted digit counts in bases $3 \le b < k$](../../../../oeis/part-17/maximality-of-k-43-with-restricted-digit-counts.md)
 - [The 2-4-6-8 Conjecture](../../../../oeis/part-17/the-2-4-6-8-conjecture.md)
-
-## [Vanishing of bases with $b^n… to A generating function with…](part-06/README.md)
-
 - [Vanishing of bases with $b^n \equiv -1 \pmod{2n+1}$ for absolute Euler pseudoprimes](../../../../oeis/part-17/vanishing-of-bases-with-b-n-equiv-1-pmod-2n-1-fo.md)
 - [Four-square conjecture with powers of 2, 3, and 5](../../../../oeis/part-17/four-square-conjecture-with-powers-of-2-3-and-5.md)
 - [Characterization of Carmichael numbers via squarefree denominators $a(n)$](../../../../oeis/part-17/characterization-of-carmichael-numbers-via-squar.md)
 - [Nonnegativity of the Dirichlet square root of A046644](../../../../oeis/part-17/nonnegativity-of-the-dirichlet-square-root-of-a0.md)
 - [Pronic indices for odd coefficients of $\sum_{n \ge 0} x^n \frac{(1+x^n)^n}{(1+x^{n+1})^{n+1}}$](../../../../oeis/part-17/pronic-indices-for-odd-coefficients-of-sum-n-ge.md)
 - [Pronic indices for odd coefficients of $\sum_{n \ge 0} x^n \frac{(1+x^n)^n}{(1-x^{n+1})^{n+1}}$](../../../../oeis/part-17/pronic-indices-for-odd-coefficients-of-sum-n-ge-2.md)
+- [E.g.f. $A(x)$ with $1 = \sum_{n \ge 0} ((1+x)^n - A(x))^n / n!$](../../../../oeis/part-17/e-g-f-a-x-with-1-sum-n-ge-0-1-x-n-a-x-n-n.md)
 - [Tripling until the seed's digits reappear](../../../../oeis/part-17/tripling-until-the-seeds-digits-reappear.md)
 - [Convergence of fraction numerators $a(n)/b(n)$ to $e$](../../../../oeis/part-17/convergence-of-fraction-numerators-a-n-b-n-to-e.md)
 - [Bounds on fractional parts $n r^2 - a(n)$ for $r = (2+\sqrt{5})/2$](../../../../oeis/part-17/bounds-on-fractional-parts-n-r-2-a-n-for-r-2-sqr.md)
+- [$\det[(i-j)^2 + \delta_{ij}]_{1 \le i,j \le n}$](../../../../oeis/part-17/det-i-j-2-delta-ij-1-le-i-j-le-n.md)
+- [$\det[(i-j)^3 + \delta_{ij}]_{1 \le i,j \le n}$](../../../../oeis/part-17/det-i-j-3-delta-ij-1-le-i-j-le-n.md)
 - [Numerator of a sum involving binomial coefficients](../../../../oeis/part-17/numerator-of-a-sum-involving-binomial-coefficien.md)
-- [Factor bounds for Fermat numbers](../../../../oeis/part-17/factor-bounds-for-fermat-numbers.md)
-- [A factorial ratio analogous to the Catalan numbers](../../../../oeis/part-17/a-factorial-ratio-analogous-to-the-catalan-numbe.md)
-- [Primality of continued fraction denominators $a(n)$ for $n \ge 3$](../../../../oeis/part-17/primality-of-continued-fraction-denominators-a-n.md)
-- [Realization of primes $p \equiv \pm 1 \pmod{10}$ by continued fraction denominators](../../../../oeis/part-17/realization-of-primes-p-equiv-pm-1-pmod-10-by-co.md)
-- [A generating function with powers two and three](../../../../oeis/part-17/a-generating-function-with-powers-two-and-three.md)
-- [A generating function with powers two and four](../../../../oeis/part-17/a-generating-function-with-powers-two-and-four.md)
+- [Factor bounds for Fermat numbers](../../../../oeis/part-18/factor-bounds-for-fermat-numbers.md)
+- [A factorial ratio analogous to the Catalan numbers](../../../../oeis/part-18/a-factorial-ratio-analogous-to-the-catalan-numbe.md)
+
+## [Primality of continued fraction… to Cestnik's nested recurrence](part-07/README.md)
+
+- [Primality of continued fraction denominators $a(n)$ for $n \ge 3$](../../../../oeis/part-18/primality-of-continued-fraction-denominators-a-n.md)
+- [Realization of primes $p \equiv \pm 1 \pmod{10}$ by continued fraction denominators](../../../../oeis/part-18/realization-of-primes-p-equiv-pm-1-pmod-10-by-co.md)
+- [$\sum_{k=0}^{n} \binom{n+k-1}{k}^2 \binom{2n-2k}{n-k} \binom{2k}{k}$](../../../../oeis/part-18/sum-k-0-n-binom-n-k-1-k-2-binom-2n-2k-n-k-binom.md)
+- [A generating function with powers two and three](../../../../oeis/part-18/a-generating-function-with-powers-two-and-three.md)
 - [A generating function with powers two and four](../../../../oeis/part-18/a-generating-function-with-powers-two-and-four.md)
+- [A generating function with powers two and four](../../../../oeis/part-18/a-generating-function-with-powers-two-and-four-2.md)
 - [A self-compositional exponential generating function](../../../../oeis/part-18/a-self-compositional-exponential-generating-func.md)
 - [A quadratic generating function with sign substitution](../../../../oeis/part-18/a-quadratic-generating-function-with-sign-substi.md)
 - [A generating function with signed square terms](../../../../oeis/part-18/a-generating-function-with-signed-square-terms.md)
-
-## [The generating function… to Balanced prime conjecture](part-07/README.md)
-
 - [The generating function $A(x)=1+3xA(x)^2-2xA(-x)^2$](../../../../oeis/part-18/the-generating-function-a-x-1-3xa-x-2-2xa-x-2.md)
 - [Integrality of the factorial ratio $\frac{(12n+6)! (6n+9)!}{108 (4n+2)! (2n+3)! ((6n+5)!)^2}$](../../../../oeis/part-18/integrality-of-the-factorial-ratio-frac-12n-6-6n.md)
 - [Unique realization of odd primes $p \notin \{3, 5\}$ by continued fraction values](../../../../oeis/part-18/unique-realization-of-odd-primes-p-notin-3-5-by.md)
@@ -153,8 +162,13 @@ navigation: transparent
 - [Lengths of the 2-dense sublists of divisors of $n$](../../../../oeis/part-18/lengths-of-the-2-dense-sublists-of-divisors-of-n.md)
 - [A compositional generating function](../../../../oeis/part-18/a-compositional-generating-function.md)
 - [A differential generating function](../../../../oeis/part-18/a-differential-generating-function.md)
-- [Maximum number of terms in a 2-dense sublist of divisors of $n$](../../../../oeis/part-18/maximum-number-of-terms-in-a-2-dense-sublist-of.md)
-- [Decimal concatenation of a cofactor and the largest prime factor](../../../../oeis/part-18/decimal-concatenation-of-a-cofactor-and-the-larg.md)
+- [Weinstein's earlier-pair-counting sequence](../../../../oeis/part-19/weinsteins-earlier-pair-counting-sequence.md)
+- [Cestnik's nested recurrence](../../../../oeis/part-19/cestniks-nested-recurrence.md)
+
+## [Maximum number of terms in a… to Chebyshev's bias](part-08/README.md)
+
+- [Maximum number of terms in a 2-dense sublist of divisors of $n$](../../../../oeis/part-19/maximum-number-of-terms-in-a-2-dense-sublist-of.md)
+- [Decimal concatenation of a cofactor and the largest prime factor](../../../../oeis/part-19/decimal-concatenation-of-a-cofactor-and-the-larg.md)
 - [\*abc\* conjecture](../../../../wikipedia/part-01/abc-conjecture.md)
 - [Agoh-Giuga conjecture](../../../../wikipedia/part-01/agoh-giuga-conjecture.md)
 - [Agrawal's conjecture](../../../../wikipedia/part-01/agrawals-conjecture.md)
@@ -164,9 +178,6 @@ navigation: transparent
 - [Andrica's conjecture](../../../../wikipedia/part-01/andricas-conjecture.md)
 - [Artin's conjecture on primitive roots](../../../../wikipedia/part-01/artins-conjecture-on-primitive-roots.md)
 - [Balanced prime conjecture](../../../../wikipedia/part-01/balanced-prime-conjecture.md)
-
-## [Bateman-Horn Conjecture to Diophantine $m$-tuples](part-08/README.md)
-
 - [Bateman-Horn Conjecture](../../../../wikipedia/part-01/bateman-horn-conjecture.md)
 - [Beal conjecture](../../../../wikipedia/part-01/beal-conjecture.md)
 - [Betrothed numbers](../../../../wikipedia/part-01/betrothed-numbers.md)
@@ -176,20 +187,20 @@ navigation: transparent
 - [Carmichael's totient function conjecture](../../../../wikipedia/part-02/carmichaels-totient-function-conjecture.md)
 - [Catalan's conjecture and related Diophantine equations](../../../../wikipedia/part-02/catalans-conjecture-and-related-diophantine-equa.md)
 - [Chebyshev's bias](../../../../wikipedia/part-02/chebyshevs-bias.md)
+
+## [Chowla's Conjecture on… to Open questions regarding the…](part-09/README.md)
+
 - [Chowla's Conjecture on Correlations of the Liouville Function](../../../../wikipedia/part-02/chowlas-conjecture-on-correlations-of-the-liouvi.md)
 - [Class number problem for real quadratic fields](../../../../wikipedia/part-02/class-number-problem-for-real-quadratic-fields.md)
 - [Cohen–Lenstra Heuristics for Quadratic Class Groups](../../../../wikipedia/part-02/cohen-lenstra-heuristics-for-quadratic-class-gro.md)
 - [Collatz conjecture](../../../../wikipedia/part-02/collatz-conjecture.md)
 - [Alaoglu–Erdős Conjectures on Colossally Abundant Numbers](../../../../wikipedia/part-02/alaoglu-erdos-conjectures-on-colossally-abundant.md)
 - [Congruent Number](../../../../wikipedia/part-02/congruent-number.md)
-- [Cramér's Conjecture on Prime Gaps](../../../../wikipedia/part-02/cramers-conjecture-on-prime-gaps.md)
+- [Cramér's Conjecture on Prime Gaps](../../../../wikipedia/part-03/cramers-conjecture-on-prime-gaps.md)
 - [Density hypothesis for Riemann zeta zeros](../../../../wikipedia/part-03/density-hypothesis-for-riemann-zeta-zeros.md)
 - [Descartes Numbers](../../../../wikipedia/part-03/descartes-numbers.md)
 - [Dickson's conjecture](../../../../wikipedia/part-03/dicksons-conjecture.md)
 - [Diophantine $m$-tuples](../../../../wikipedia/part-03/diophantine-m-tuples.md)
-
-## [Dirichlet divisor problem to Gilbreath's conjecture](part-09/README.md)
-
 - [Dirichlet divisor problem](../../../../wikipedia/part-03/dirichlet-divisor-problem.md)
 - [Elliott–Halberstam conjecture](../../../../wikipedia/part-03/elliott-halberstam-conjecture.md)
 - [Some conjectures about ranks of elliptic curves over ℚ](../../../../wikipedia/part-03/some-conjectures-about-ranks-of-elliptic-curves.md)
@@ -199,9 +210,12 @@ navigation: transparent
 - [Eswarathasan–Levine conjectures on harmonic numerators](../../../../wikipedia/part-03/eswarathasan-levine-conjectures-on-harmonic-nume.md)
 - [Euclid Numbers conjecture](../../../../wikipedia/part-03/euclid-numbers-conjecture.md)
 - [Open questions regarding the existence of Euler bricks](../../../../wikipedia/part-03/open-questions-regarding-the-existence-of-euler.md)
+
+## [Euler's sum of powers conjecture to Open questions on irrationality…](part-10/README.md)
+
 - [Euler's sum of powers conjecture](../../../../wikipedia/part-03/eulers-sum-of-powers-conjecture.md)
 - [Exponentials conjectures and theorems](../../../../wikipedia/part-03/exponentials-conjectures-and-theorems.md)
-- [Factorial primes](../../../../wikipedia/part-03/factorial-primes.md)
+- [Factorial primes](../../../../wikipedia/part-04/factorial-primes.md)
 - [Feit-Thompson conjecture on primes](../../../../wikipedia/part-04/feit-thompson-conjecture-on-primes.md)
 - [Open questions about Fermat numbers](../../../../wikipedia/part-04/open-questions-about-fermat-numbers.md)
 - [Fermat-Catalan conjecture](../../../../wikipedia/part-04/fermat-catalan-conjecture.md)
@@ -210,9 +224,6 @@ navigation: transparent
 - [Fortune's Conjecture](../../../../wikipedia/part-04/fortunes-conjecture.md)
 - [Gauss circle problem](../../../../wikipedia/part-04/gauss-circle-problem.md)
 - [Gilbreath's conjecture](../../../../wikipedia/part-04/gilbreaths-conjecture.md)
-
-## [Goldbach's conjecture to Lychrel numbers in base 10](part-10/README.md)
-
 - [Goldbach's conjecture](../../../../wikipedia/part-04/goldbachs-conjecture.md)
 - [The Goormaghtigh conjecture](../../../../wikipedia/part-04/the-goormaghtigh-conjecture.md)
 - [Grimm's conjecture](../../../../wikipedia/part-04/grimms-conjecture.md)
@@ -222,6 +233,9 @@ navigation: transparent
 - [Hyperperfect numbers](../../../../wikipedia/part-05/hyperperfect-numbers.md)
 - [Idoneal numbers completeness conjecture](../../../../wikipedia/part-05/idoneal-numbers-completeness-conjecture.md)
 - [Open questions on irrationality of numbers](../../../../wikipedia/part-05/open-questions-on-irrationality-of-numbers.md)
+
+## [Juggler conjecture to Lawton's Multivariable Mahler…](part-11/README.md)
+
 - [Juggler conjecture](../../../../wikipedia/part-05/juggler-conjecture.md)
 - [Keith numbers](../../../../wikipedia/part-05/keith-numbers.md)
 - [Kummer–Vandiver conjecture](../../../../wikipedia/part-06/kummer-vandiver-conjecture.md)
@@ -233,32 +247,30 @@ navigation: transparent
 - [Littlewood conjectures](../../../../wikipedia/part-06/littlewood-conjectures.md)
 - [Lonely runner conjecture](../../../../wikipedia/part-06/lonely-runner-conjecture.md)
 - [Lychrel numbers in base 10](../../../../wikipedia/part-06/lychrel-numbers-in-base-10.md)
-
-## [Magic Squares to Proth primes](part-11/README.md)
-
 - [Magic Squares](../../../../wikipedia/part-06/magic-squares.md)
 - [Mahler's 3/2 Problem](../../../../wikipedia/part-06/mahlers-3-2-problem.md)
 - [Shanks's asymptotic conjecture for maximal prime gaps](../../../../wikipedia/part-06/shankss-asymptotic-conjecture-for-maximal-prime.md)
-- [Conjectures about Mersenne primes](../../../../wikipedia/part-06/conjectures-about-mersenne-primes.md)
+- [Conjectures about Mersenne primes](../../../../wikipedia/part-07/conjectures-about-mersenne-primes.md)
 - [Mills' Theorem](../../../../wikipedia/part-07/mills-theorem.md)
 - [Minimal primes in radix bases](../../../../wikipedia/part-07/minimal-primes-in-radix-bases.md)
 - [Modularity conjecture](../../../../wikipedia/part-07/modularity-conjecture.md)
 - [Montgomery's GUE pair correlation conjecture for zeta zeros](../../../../wikipedia/part-07/montgomerys-gue-pair-correlation-conjecture-for.md)
 - [Lawton's Multivariable Mahler Limit and Boyd's Range Conjectures](../../../../wikipedia/part-07/lawtons-multivariable-mahler-limit-and-boyds-ran.md)
+
+## [Normality of mathematical… to Rowland's GCD prime-generating…](part-12/README.md)
+
 - [Normality of mathematical constants](../../../../wikipedia/part-07/normality-of-mathematical-constants.md)
 - [Oppermann's Conjecture](../../../../wikipedia/part-07/oppermanns-conjecture.md)
+- [Palindromic primes in base 10](../../../../wikipedia/part-07/palindromic-primes-in-base-10.md)
 - [Infinitude of Pell number primes](../../../../wikipedia/part-07/infinitude-of-pell-number-primes.md)
 - [Perfect numbers](../../../../wikipedia/part-07/perfect-numbers.md)
-- [Pierpont primes](../../../../wikipedia/part-07/pierpont-primes.md)
-- [Pollock's (tetrahedral numbers) conjecture](../../../../wikipedia/part-07/pollocks-tetrahedral-numbers-conjecture.md)
+- [Pierpont primes](../../../../wikipedia/part-08/pierpont-primes.md)
+- [Pollock's (tetrahedral numbers) conjecture](../../../../wikipedia/part-08/pollocks-tetrahedral-numbers-conjecture.md)
 - [Asymptotic density of powerful numbers](../../../../wikipedia/part-08/asymptotic-density-of-powerful-numbers.md)
 - [Primes and perfect squares](../../../../wikipedia/part-08/primes-and-perfect-squares.md)
 - [Prime Triplet Conjecture](../../../../wikipedia/part-08/prime-triplet-conjecture.md)
 - [Infinitude of primorial primes](../../../../wikipedia/part-08/infinitude-of-primorial-primes.md)
 - [Proth primes](../../../../wikipedia/part-08/proth-primes.md)
-
-## [Quasiperfect Numbers to Solitary Numbers](part-12/README.md)
-
 - [Quasiperfect Numbers](../../../../wikipedia/part-08/quasiperfect-numbers.md)
 - [Ramanujan τ-function](../../../../wikipedia/part-08/ramanujan-function.md)
 - [Rational distance problem](../../../../wikipedia/part-08/rational-distance-problem.md)
@@ -267,10 +279,13 @@ navigation: transparent
 - [Decimal Repunit Primes](../../../../wikipedia/part-08/decimal-repunit-primes.md)
 - [Particular values of the Riemann zeta function](../../../../wikipedia/part-08/particular-values-of-the-riemann-zeta-function.md)
 - [Rowland's GCD prime-generating recurrence](../../../../wikipedia/part-08/rowlands-gcd-prime-generating-recurrence.md)
+
+## [Rudin's conjecture on squares… to Twin prime conjecture](part-13/README.md)
+
 - [Rudin's conjecture on squares in arithmetic progressions](../../../../wikipedia/part-08/rudins-conjecture-on-squares-in-arithmetic-progr.md)
-- [Sato–Tate conjecture](../../../../wikipedia/part-08/sato-tate-conjecture.md)
-- [Schanuel's Conjecture](../../../../wikipedia/part-08/schanuels-conjecture.md)
-- [Hypothesis H](../../../../wikipedia/part-08/hypothesis-h.md)
+- [Sato–Tate conjecture](../../../../wikipedia/part-09/sato-tate-conjecture.md)
+- [Schanuel's Conjecture](../../../../wikipedia/part-09/schanuels-conjecture.md)
+- [Hypothesis H](../../../../wikipedia/part-09/hypothesis-h.md)
 - [Scholz conjecture on addition chains](../../../../wikipedia/part-09/scholz-conjecture-on-addition-chains.md)
 - [Selfridge's conjectures](../../../../wikipedia/part-09/selfridges-conjectures.md)
 - [Sierpiński's $5/n$ Egyptian Fraction Conjecture](../../../../wikipedia/part-09/sierpinskis-5-n-egyptian-fraction-conjecture.md)
@@ -279,10 +294,7 @@ navigation: transparent
 - [Skewes's Number and Sign Changes of $\pi(x) - \operatorname{li}(x)$](../../../../wikipedia/part-09/skewess-number-and-sign-changes-of-pi-x-li-x.md)
 - [McDaniel's Theorem on Smith Numbers and the Smith Brothers Problem](../../../../wikipedia/part-09/mcdaniels-theorem-on-smith-numbers-and-the-smith.md)
 - [Solitary Numbers](../../../../wikipedia/part-09/solitary-numbers.md)
-
-## [Stern Primes to Ben Green's Open Problem 7](part-13/README.md)
-
-- [Stern Primes](../../../../wikipedia/part-09/stern-primes.md)
+- [Stern Primes](../../../../wikipedia/part-10/stern-primes.md)
 - [Sum of three cubes](../../../../wikipedia/part-10/sum-of-three-cubes.md)
 - [(m,k)-perfect numbers](../../../../wikipedia/part-10/m-k-perfect-numbers.md)
 - [Tarski's exponential function problem](../../../../wikipedia/part-10/tarskis-exponential-function-problem.md)
@@ -290,11 +302,14 @@ navigation: transparent
 - [Thabit numbers and Thabit primes](../../../../wikipedia/part-10/thabit-numbers-and-thabit-primes.md)
 - [Open questions on transcendence of numbers](../../../../wikipedia/part-10/open-questions-on-transcendence-of-numbers.md)
 - [Twin prime conjecture](../../../../wikipedia/part-10/twin-prime-conjecture.md)
+
+## [Untouchable Numbers to Ben Green's Open Problem 21](part-14/README.md)
+
 - [Untouchable Numbers](../../../../wikipedia/part-10/untouchable-numbers.md)
 - [Infinitude of Wall–Sun–Sun primes](../../../../wikipedia/part-10/infinitude-of-wall-sun-sun-primes.md)
-- [Can a prime $p$ satisfy $2^{p-1} \equiv 1 \pmod{p^2}$ and $3^{p-1} \equiv 1 \pmod{p^2}$?](../../../../wikipedia/part-10/can-a-prime-p-satisfy-2-p-1-equiv-1-pmod-p-2-and.md)
-- [Wieferich primes](../../../../wikipedia/part-10/wieferich-primes.md)
-- [Wilf's Conjecture on Numerical Semigroups](../../../../wikipedia/part-10/wilfs-conjecture-on-numerical-semigroups.md)
+- [Can a prime $p$ satisfy $2^{p-1} \equiv 1 \pmod{p^2}$ and $3^{p-1} \equiv 1 \pmod{p^2}$?](../../../../wikipedia/part-11/can-a-prime-p-satisfy-2-p-1-equiv-1-pmod-p-2-and.md)
+- [Wieferich primes](../../../../wikipedia/part-11/wieferich-primes.md)
+- [Wilf's Conjecture on Numerical Semigroups](../../../../wikipedia/part-11/wilfs-conjecture-on-numerical-semigroups.md)
 - [Wilson primes](../../../../wikipedia/part-11/wilson-primes.md)
 - [Wolstenholme Prime](../../../../wikipedia/part-11/wolstenholme-prime.md)
 - [Woodall Primes](../../../../wikipedia/part-11/woodall-primes.md)
@@ -302,9 +317,6 @@ navigation: transparent
 - [Ben Green's Open Problem 2](../../../../greens-open-problems/part-01/ben-greens-open-problem-2.md)
 - [Ben Green's Open Problem 3](../../../../greens-open-problems/part-01/ben-greens-open-problem-3.md)
 - [Ben Green's Open Problem 7](../../../../greens-open-problems/part-01/ben-greens-open-problem-7.md)
-
-## [Green's Open Problem 12 to Ben Green's Open Problem 43](part-14/README.md)
-
 - [Green's Open Problem 12](../../../../greens-open-problems/part-01/greens-open-problem-12.md)
 - [Ben Green's Open Problem 14](../../../../greens-open-problems/part-01/ben-greens-open-problem-14.md)
 - [Green's Open Problem 15](../../../../greens-open-problems/part-01/greens-open-problem-15.md)
@@ -313,6 +325,9 @@ navigation: transparent
 - [Ben Green's Open Problem 18](../../../../greens-open-problems/part-01/ben-greens-open-problem-18.md)
 - [Ben Green's Open Problem 19](../../../../greens-open-problems/part-01/ben-greens-open-problem-19.md)
 - [Ben Green's Open Problem 21](../../../../greens-open-problems/part-01/ben-greens-open-problem-21.md)
+
+## [Green's Open Problem 22 to Green's Open Problem 52](part-15/README.md)
+
 - [Green's Open Problem 22](../../../../greens-open-problems/part-01/greens-open-problem-22.md)
 - [Green's Open Problem 23](../../../../greens-open-problems/part-01/greens-open-problem-23.md)
 - [Green's Open Problem 24](../../../../greens-open-problems/part-01/greens-open-problem-24.md)
@@ -325,9 +340,6 @@ navigation: transparent
 - [Ben Green's Open Problem 37](../../../../greens-open-problems/part-02/ben-greens-open-problem-37.md)
 - [Green's Open Problem 38](../../../../greens-open-problems/part-02/greens-open-problem-38.md)
 - [Ben Green's Open Problem 43](../../../../greens-open-problems/part-02/ben-greens-open-problem-43.md)
-
-## [Green's Open Problem 44 to Ben Green's Open Problem 82](part-15/README.md)
-
 - [Green's Open Problem 44](../../../../greens-open-problems/part-02/greens-open-problem-44.md)
 - [Ben Green's Open Problem 45](../../../../greens-open-problems/part-02/ben-greens-open-problem-45.md)
 - [Ben Green's Open Problem 46](../../../../greens-open-problems/part-02/ben-greens-open-problem-46.md)
@@ -336,6 +348,9 @@ navigation: transparent
 - [Ben Green's Open Problem 50](../../../../greens-open-problems/part-03/ben-greens-open-problem-50.md)
 - [Green's Open Problem 51](../../../../greens-open-problems/part-03/greens-open-problem-51.md)
 - [Green's Open Problem 52](../../../../greens-open-problems/part-03/greens-open-problem-52.md)
+
+## [Green's Open Problem 53 to Dubner's conjecture](part-16/README.md)
+
 - [Green's Open Problem 53](../../../../greens-open-problems/part-03/greens-open-problem-53.md)
 - [Ben Green's Open Problem 55](../../../../greens-open-problems/part-03/ben-greens-open-problem-55.md)
 - [Ben Green's Open Problem 57](../../../../greens-open-problems/part-03/ben-greens-open-problem-57.md)
@@ -348,16 +363,17 @@ navigation: transparent
 - [Ben Green's Open Problem 65](../../../../greens-open-problems/part-03/ben-greens-open-problem-65.md)
 - [Ben Green's Open Problem 66](../../../../greens-open-problems/part-03/ben-greens-open-problem-66.md)
 - [Ben Green's Open Problem 82](../../../../greens-open-problems/part-04/ben-greens-open-problem-82.md)
-
-## [Ben Green's Open Problem 84 to The Curling Number Conjecture](part-16/README.md)
-
 - [Ben Green's Open Problem 84](../../../../greens-open-problems/part-04/ben-greens-open-problem-84.md)
 - [Ben Green's Open Problem 86](../../../../greens-open-problems/part-04/ben-greens-open-problem-86.md)
 - [Ben Green's Open Problem 93](../../../../greens-open-problems/part-04/ben-greens-open-problem-93.md)
 - [Ben Green's Open Problem 95](../../../../greens-open-problems/part-04/ben-greens-open-problem-95.md)
+- [Ben Green's Open Problem 98](../../../../greens-open-problems/part-04/ben-greens-open-problem-98.md)
 - [Ben Green's Open Problem 100](../../../../greens-open-problems/part-04/ben-greens-open-problem-100.md)
 - [The Catch-Up game and conjecture](../../../../papers/part-01/the-catch-up-game-and-conjecture.md)
 - [Dubner's conjecture](../../../../papers/part-01/dubners-conjecture.md)
+
+## [Gourevitch's series identity to Multiplicative persistence](part-17/README.md)
+
 - [Gourevitch's series identity](../../../../papers/part-02/gourevitchs-series-identity.md)
 - [Kaplansky's problem on the values of the $u$-invariant](../../../../papers/part-02/kaplanskys-problem-on-the-values-of-the-u-invari.md)
 - [Kurepa's conjecture](../../../../papers/part-02/kurepas-conjecture.md)
@@ -371,35 +387,39 @@ navigation: transparent
 - [Tu-Deng Conjecture](../../../../papers/part-03/tu-deng-conjecture.md)
 - [Zagier's Conjecture on Multiple Zeta Values](../../../../papers/part-03/zagiers-conjecture-on-multiple-zeta-values.md)
 - [The Curling Number Conjecture](../../../../arxiv/part-01/the-curling-number-conjecture.md)
-
-## [Cunningham chains — Jones's… to Bugeaud Collection of…](part-17/README.md)
-
 - [Cunningham chains — Jones's conjecture](../../../../arxiv/part-01/cunningham-chains-joness-conjecture.md)
 - [Conway's subprime Fibonacci sequences](../../../../arxiv/part-01/conways-subprime-fibonacci-sequences.md)
+- [Disjoint Golomb rulers](../../../../arxiv/part-01/disjoint-golomb-rulers.md)
 - [Unique Crystal Components](../../../../arxiv/part-01/unique-crystal-components.md)
 - [Barker sequences](../../../../arxiv/part-01/barker-sequences.md)
 - [Digit $2$ in base $3$ representation of $2^n$](../../../../arxiv/part-01/digit-2-in-base-3-representation-of-2-n.md)
 - [Multiplicative persistence](../../../../arxiv/part-01/multiplicative-persistence.md)
+
+## [Primes of the form $F_n+L_{n+1}$ to Bugeaud Collection of…](part-18/README.md)
+
 - [Primes of the form $F_n+L_{n+1}$](../../../../arxiv/part-01/primes-of-the-form-f-n-l-n-1.md)
+- [Periodic Golay pairs of length 106](../../../../arxiv/part-02/periodic-golay-pairs-of-length-106.md)
 - [An Arithmetic Sum Associated with the Classical Theta Function](../../../../arxiv/part-02/an-arithmetic-sum-associated-with-the-classical.md)
 - [A conjecture by Margulis on matrix groups](../../../../arxiv/part-02/a-conjecture-by-margulis-on-matrix-groups.md)
-- [Integer values of $\tan(\arctan 1 + \arctan 2 + \cdots + \arctan n)$](../../../../arxiv/part-02/integer-values-of-tan-arctan-1-arctan-2-cdots-ar.md)
-- [Minimum modulus for the unique multiset-sum problem](../../../../arxiv/part-02/minimum-modulus-for-the-unique-multiset-sum-prob.md)
+- [Uniqueness of minimum-surface integral boxes](../../../../arxiv/part-02/uniqueness-of-minimum-surface-integral-boxes.md)
+- [Integer values of $\tan(\arctan 1 + \arctan 2 + \cdots + \arctan n)$](../../../../arxiv/part-03/integer-values-of-tan-arctan-1-arctan-2-cdots-ar.md)
+- [Minimum modulus for the unique multiset-sum problem](../../../../arxiv/part-03/minimum-modulus-for-the-unique-multiset-sum-prob.md)
 - [Mathoverflow 17560](../../../../mathoverflow/mathoverflow-17560.md)
 - [Mathoverflow 75792](../../../../mathoverflow/mathoverflow-75792.md)
 - [Are prime numbers among sums of prime numbers distributed as $\frac n{2\ln(n)}$?](../../../../mathoverflow/are-prime-numbers-among-sums-of-prime-numbers-di.md)
+- [Is the trinomial closure of the real solvable numbers real closed?](../../../../mathoverflow/is-the-trinomial-closure-of-the-real-solvable-nu.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Fractional Parts of Powers](../../../../books/bugeaud-collection-of-conjectures-and-open-quest.md)
 - [Normal and rich numbers and the sequence $(b^n \xi)$ modulo one](../../../../books/normal-and-rich-numbers-and-the-sequence-b-n-xi.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Spectrum of Sequence](../../../../books/bugeaud-collection-of-conjectures-and-open-quest-2.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Lacunary Sequences in Real Number Fields](../../../../books/bugeaud-collection-of-conjectures-and-open-quest-3.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Rapidly Increasing Sequences Dense Modulo One](../../../../books/bugeaud-collection-of-conjectures-and-open-quest-4.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Confined Powers of Non-Pisot Numbers](../../../../books/bugeaud-collection-of-conjectures-and-open-quest-5.md)
-
-## [Bugeaud Collection of… to Lam--Litt conjecture](part-18/README.md)
-
 - [Bugeaud Collection of Conjectures and Open Questions: $p$-adic Littlewood Conjecture](../../../../books/bugeaud-collection-of-conjectures-and-open-quest-6.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Mahler's Z-numbers](../../../../books/bugeaud-collection-of-conjectures-and-open-quest-7.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Automatic Expansions in Two Bases](../../../../books/bugeaud-collection-of-conjectures-and-open-quest-8.md)
+
+## [Bugeaud Collection of… to Lam--Litt conjecture](part-19/README.md)
+
 - [Bugeaud Collection of Conjectures and Open Questions: Simultaneously Small Entropies](../../../../books/bugeaud-collection-of-conjectures-and-open-quest-9.md)
 - [Bugeaud Collection of Conjectures and Open Questions: Pisot orbits on the Cantor set](../../../../books/bugeaud-collection-of-conjectures-and-open-quest-10.md)
 - [Equidistributed Sequences](../../../../books/equidistributed-sequences.md)

@@ -23,4 +23,4 @@ navigation: transparent
 - [Erdős Problem 651](../../../../erdos-problems/600-699/part-02/erdos-problem-651.md)
 - [Erdős Problem 652](../../../../erdos-problems/600-699/part-02/erdos-problem-652.md)
 - [Erdős Problem 653](../../../../erdos-problems/600-699/part-02/erdos-problem-653.md)
-- [Erdős Problem 654](../../../../erdos-problems/600-699/part-02/erdos-problem-654.md)
+- [Erdős Problem 654](../../../../erdos-problems/600-699/part-03/erdos-problem-654.md)

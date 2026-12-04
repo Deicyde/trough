@@ -23,7 +23,7 @@ The 30 problems with a statement whose `AMS` attribute names 51, Geometry, in th
 - [Erdős Problem 1088](../../../erdos-problems/1000-1099/part-04/erdos-problem-1088.md)
 - [Erdős Problem 1089](../../../erdos-problems/1000-1099/part-04/erdos-problem-1089.md)
 - [Erdős Problem 1159](../../../erdos-problems/1100-1199/part-03/erdos-problem-1159.md)
-- [Integer part of area of a regular polygon with $n$ sides each of length 1](../../../oeis/part-03/integer-part-of-area-of-a-regular-polygon-with-n.md)
+- [Integer part of area of a regular polygon with $n$ sides each of length 1](../../../oeis/part-04/integer-part-of-area-of-a-regular-polygon-with-n.md)
 
 ## [The Erdős–Ulam problem to Mathoverflow 34145](part-02/README.md)
 

@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Prime values in recurrence… to Step difference bound $a(n+1) -…
+# Asymptotics of an inner sum… to Period of $p$-th powers modulo…
 
+- [Asymptotics of an inner sum formula for $a(n)$](asymptotics-of-an-inner-sum-formula-for-a-n.md)
+- [Catalan numbers modulo $6$](catalan-numbers-modulo-6.md)
+- [A GCD-Driven Sequence with Universal Jumps](a-gcd-driven-sequence-with-universal-jumps.md)
 - [Prime values in recurrence $a(n+1) = |a(n) - \gcd(a(n), 7n+6)|$](prime-values-in-recurrence-a-n-1-a-n-gcd-a-n-7n.md)
 - [Primes $p$ such that $n - (p n' - 1)$ and $n + (p n' - 1)$ are both prime](primes-p-such-that-n-p-n-1-and-n-p-n-1-are-both.md)
 - [Sums of four binary palindromes](sums-of-four-binary-palindromes.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [The cup-of-coffee sequence](the-cup-of-coffee-sequence.md)
 - [Sum of four squares with square conditions](sum-of-four-squares-with-square-conditions.md)
 - [Period of $p$-th powers modulo $n$](period-of-p-th-powers-modulo-n.md)
-- [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](sum-of-a-triangular-number-a-generalized-pentago.md)
-- [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)
-- [Step difference bound $a(n+1) - a(n) \in \{1, 2\}$ in mass-redistribution cellular automata](step-difference-bound-a-n-1-a-n-in-1-2-in-mass-r.md)

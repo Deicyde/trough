@@ -13,7 +13,7 @@ navigation: transparent
 - [27. `Erdos61.erdos_61` (research open), in Erdős Problem 61 -- Erdős–Hajnal Conjecture](../../../erdos-problems/1-99/part-03/erdos-problem-61-erdos-hajnal-conjecture.md)
 - [28. `SerreUniformity.serre_uniformity` (research open), in Serre's uniformity conjecture over the rationals](../../../papers/part-03/serres-uniformity-conjecture-over-the-rationals.md)
 - [29. `ClassNumberProblem.class_number_problem` (research open), in Class number problem for real quadratic fields](../../../wikipedia/part-02/class-number-problem-for-real-quadratic-fields.md)
-- [30. `Arxiv.id2303_01089.conjecture_1_3` (research open), in Furstenberg's \`times p, times q\` conjectures](../../../arxiv/part-01/furstenbergs-times-p-times-q-conjectures.md)
+- [30. `Arxiv.id2303_01089.conjecture_1_3` (research open), in Furstenberg's \`times p, times q\` conjectures](../../../arxiv/part-02/furstenbergs-times-p-times-q-conjectures.md)
 - [31. `Irrational.algebraicIndependent_e_pi` (research open), in Open questions on irrationality of numbers](../../../wikipedia/part-05/open-questions-on-irrationality-of-numbers.md)
 - [32. `Bunyakovsky.bunyakovsky_conjecture` (research open), in Bunyakovsky conjecture](../../../wikipedia/part-02/bunyakovsky-conjecture.md)
 - [33. `Erdos52.erdos_52` (research open), in Erdős Problem 52](../../../erdos-problems/1-99/part-03/erdos-problem-52.md)
