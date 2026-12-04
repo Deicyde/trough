@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.21 Ample invertible sheaves and cohomology
 
-Section 69.21 of the Stacks Project, [Tag 0GF9](https://stacks.math.columbia.edu/tag/0GF9). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 69.21 of the Stacks Project, [Tag 0GF9](https://stacks.math.columbia.edu/tag/0GF9). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0GFA, a lemma
 
 [Tag 0GFA](https://stacks.math.columbia.edu/tag/0GFA) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.tfae_isAmple_of_isProper_toAffine`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleTwistVanishing.lean, line 302](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AmpleTwistVanishing.lean#L302).
+**`AlgebraicGeometry.Space.tfae_isAmple_of_isProper_toAffine`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleTwistVanishing.lean, line 312](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AmpleTwistVanishing.lean#L312).
 
 > **Stacks 0GFA.**  Let `X` be an algebraic space proper over a Noetherian ring `R` — here an
 > affine object `V` of the site with `Γ(V, 𝒪_V) = R` Noetherian and a proper `f : X ⟶ h_V` — and let
@@ -37,33 +37,34 @@ theorem tfae_isAmple_of_isProper_toAffine
     (V : BigFppfOver B S hS) [IsAffine ((BigFppfOver.toScheme B S hS).obj V)]
     [IsNoetherianRing Γ((BigFppfOver.toScheme B S hS).obj V, ⊤)]
     {X : AlgebraicSpaces B S hS} (f : X ⟶ schemeSpace V) (hf : IsProper B S hS f.hom)
-    (L : Modules.{u, u} B S hS X.1 X.2)
-    [hL : Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS X.1)
-      (Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O).property L] :
-    have := enoughInjectives_modules B S hS X.1 X.2
+    (L : Modules.{u, u} B S hS X.obj X.property)
+    [hL : Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS X.obj)
+      (Stacks.SheafOfModules.Tensor.ringSheaf
+          (smallEtaleRingedSite B S hS X.obj X.property).O).property L] :
+    have := enoughInjectives_modules B S hS X.obj X.property
     List.TFAE [
-      ∃ (U : BigFppfOver B S hS) (eX : yoneda.obj U ≅ X.1)
+      ∃ (U : BigFppfOver B S hS) (eX : yoneda.obj U ≅ X.obj)
         (_ : Stacks.Ample.IsInvertibleModule ((BigFppfOver.toScheme B S hS).obj U)
           (baseChangeModule B S hS L U eX.hom)),
         Stacks.Ample.IsAmple ((BigFppfOver.toScheme B S hS).obj U)
           (baseChangeModule B S hS L U eX.hom),
-      ∀ F : Modules.{u, u} B S hS X.1 X.2, IsCoherent B S hS X.1 X.2 F →
+      ∀ F : Modules.{u, u} B S hS X.obj X.property, IsCoherent B S hS X.obj X.property F →
         ∃ n₀ : ℕ, ∀ n : ℕ, n₀ ≤ n → ∀ p : ℕ, 0 < p →
           IsZero (((globalSectionsFunctor.{u + 1, u, u, u} (Stacks.SheafOfModules.Tensor.ringSheaf
-              (smallEtaleRingedSite B S hS X.1 X.2).O)).rightDerived p).obj
-              (twistStep B S hS X.1 X.2 L n F)),
-      ∀ F : Modules.{u, u} B S hS X.1 X.2, IsCoherent B S hS X.1 X.2 F →
+              (smallEtaleRingedSite B S hS X.obj X.property).O)).rightDerived p).obj
+              (twistStep B S hS X.obj X.property L n F)),
+      ∀ F : Modules.{u, u} B S hS X.obj X.property, IsCoherent B S hS X.obj X.property F →
         ∃ n : ℕ, 1 ≤ n ∧ IsZero (((globalSectionsFunctor.{u + 1, u, u, u}
             (Stacks.SheafOfModules.Tensor.ringSheaf
-              (smallEtaleRingedSite B S hS X.1 X.2).O)).rightDerived 1).obj
-            (twistStep B S hS X.1 X.2 L n F))]
+              (smallEtaleRingedSite B S hS X.obj X.property).O)).rightDerived 1).obj
+            (twistStep B S hS X.obj X.property L n F))]
 ```
 
 ## Tag 0GFB, a lemma
 
 [Tag 0GFB](https://stacks.math.columbia.edu/tag/0GFB) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAmple_iff_exists_isAmple_modulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleFiniteSurjective.lean, line 241](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AmpleFiniteSurjective.lean#L241).
+**`AlgebraicGeometry.Space.exists_isAmple_iff_exists_isAmple_modulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleFiniteSurjective.lean, line 257](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AmpleFiniteSurjective.lean#L257).
 
 > **Stacks 0GFB.**  Let `R` be a Noetherian ring, `X` an algebraic space proper over `R` — a
 > proper `pX : X ⟶ h_V` with `V` affine and `Γ(V, 𝒪_V) = R` — and `f : Y ⟶ X` a finite surjective
@@ -80,15 +81,16 @@ theorem exists_isAmple_iff_exists_isAmple_modulePullback
     [IsNoetherianRing Γ((BigFppfOver.toScheme B S hS).obj V, ⊤)]
     {X Y : AlgebraicSpaces B S hS} (pX : X ⟶ schemeSpace V) (hpX : IsProper B S hS pX.hom)
     (f : Y ⟶ X) (hf : IsFinite B S hS f.hom) (hfs : IsSurjective B S hS f.hom)
-    (L : Modules.{u, u} B S hS X.1 X.2)
-    [hL : Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS X.1)
-      (Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O).property L] :
-    (∃ (U : BigFppfOver B S hS) (eX : yoneda.obj U ≅ X.1)
+    (L : Modules.{u, u} B S hS X.obj X.property)
+    [hL : Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS X.obj)
+      (Stacks.SheafOfModules.Tensor.ringSheaf
+          (smallEtaleRingedSite B S hS X.obj X.property).O).property L] :
+    (∃ (U : BigFppfOver B S hS) (eX : yoneda.obj U ≅ X.obj)
       (_ : Stacks.Ample.IsInvertibleModule ((BigFppfOver.toScheme B S hS).obj U)
         (baseChangeModule B S hS L U eX.hom)),
       Stacks.Ample.IsAmple ((BigFppfOver.toScheme B S hS).obj U)
         (baseChangeModule B S hS L U eX.hom)) ↔
-    ∃ (U' : BigFppfOver B S hS) (eY : yoneda.obj U' ≅ Y.1)
+    ∃ (U' : BigFppfOver B S hS) (eY : yoneda.obj U' ≅ Y.obj)
       (_ : Stacks.Ample.IsInvertibleModule ((BigFppfOver.toScheme B S hS).obj U')
         (baseChangeModule B S hS ((modulePullback B S hS f).obj L) U' eY.hom)),
       Stacks.Ample.IsAmple ((BigFppfOver.toScheme B S hS).obj U')
@@ -102,4 +104,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.21, Tag 0GF9](https://stacks.math.columbia.edu/tag/0GF9)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

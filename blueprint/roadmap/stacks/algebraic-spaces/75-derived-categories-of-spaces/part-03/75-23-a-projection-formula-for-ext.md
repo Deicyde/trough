@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.23 A projection formula for Ext
 
-Section 75.23 of the Stacks Project, [Tag 08JM](https://stacks.math.columbia.edu/tag/08JM). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.23 of the Stacks Project, [Tag 08JM](https://stacks.math.columbia.edu/tag/08JM). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0A1M, a lemma
 
 [Tag 0A1M](https://stacks.math.columbia.edu/tag/0A1M) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_cohomologyTensorDirectImage_iso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyTensorPullbackComplex.lean, line 721](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyTensorPullbackComplex.lean#L721).
+**`AlgebraicGeometry.Space.exists_cohomologyTensorDirectImage_iso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyTensorPullbackComplex.lean, line 737](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyTensorPullbackComplex.lean#L737).
 
 > **Stacks 0A1M.** Let `Y` be a Noetherian algebraic space and `f : X ⟶ Y` a morphism locally of
 > finite type and quasi-separated. Let `E` be a perfect object of `D(𝒪_X)` and `𝒢^•` a bounded
@@ -35,11 +35,13 @@ theorem exists_cohomologyTensorDirectImage_iso :
         F.IsQuasicoherentOnSite → IsIso ((η i).app F)) ∧
       ∀ {T : ShortComplex (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS Y))}
         (hT : T.ShortExact) (i j : ℤ) (h : i + 1 = j),
-        (forget₂ (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS Y.1 Y.2))
+        (forget₂ (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS Y.obj Y.property))
               AddCommGrpCat.{u + 1}).map
             ((DerivedCategory.homologyFunctor
-              (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS Y.1 Y.2)) 0).homologySequenceδ
-              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS Y.1 Y.2).mapTriangle.obj
+              (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS Y.obj Y.property))
+                  0).homologySequenceδ
+              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS Y.obj
+                  Y.property).mapTriangle.obj
                 (((smallEtaleDerivedTensor B S hS Y).obj
                   (tensorDirectImageObj B S hS f E G)).mapTriangle.obj
                   (DerivedCategory.triangleOfSES
@@ -47,11 +49,13 @@ theorem exists_cohomologyTensorDirectImage_iso :
                       (ringedToposStructureRingSheaf B S hS Y)) (ComplexShape.up ℤ) 0)))))
               i j h) ≫ (η j).app T.X₁ =
           (η i).app T.X₃ ≫
-            (forget₂ (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.1 X.2))
+            (forget₂ (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.obj X.property))
               AddCommGrpCat.{u + 1}).map
             ((DerivedCategory.homologyFunctor
-              (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.1 X.2)) 0).homologySequenceδ
-              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).mapTriangle.obj
+              (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.obj X.property))
+                  0).homologySequenceδ
+              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj
+                  X.property).mapTriangle.obj
                 (((smallEtaleDerivedTensor B S hS X).obj E).mapTriangle.obj
                   (DerivedCategory.triangleOfSES (shortExact_tensorPullbackComplex_map_single
                     ((FlatProperSupportComplex.isFlatOverAtGeometricPoint B S hS hG))
@@ -63,7 +67,7 @@ theorem exists_cohomologyTensorDirectImage_iso :
 
 [Tag 08JN](https://stacks.math.columbia.edu/tag/08JN) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_extPerfectCohomologyIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtPerfectDirectImageCoefficient.lean, line 91](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtPerfectDirectImageCoefficient.lean#L91).
+**`AlgebraicGeometry.Space.exists_extPerfectCohomologyIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtPerfectDirectImageCoefficient.lean, line 96](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtPerfectDirectImageCoefficient.lean#L96).
 
 > **Stacks 08JN.**  Let `Y` be a Noetherian algebraic space and `f : X ⟶ Y` a morphism locally
 > of finite type and quasi-separated, let `E ∈ D(𝒪_X)` be perfect and `𝒢^•` a bounded complex of
@@ -87,9 +91,9 @@ theorem exists_cohomologyTensorDirectImage_iso :
 ```lean
 theorem exists_extPerfectCohomologyIso (hTop : B.Contains (⊤_ Scheme.{u})) (f : X ⟶ Y)
     (hf : IsLocallyOfFiniteType B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hY : IsNoetherian B S hS hTop Y.1)
+    (hY : IsNoetherian B S hS hTop Y.obj)
     (E : DerivedCategory (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)))
-    (hE : (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect E)
+    (hE : (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect E)
     (G : CochainComplex (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)) ℤ)
     (hG : FlatProperSupportComplex B S hS f hf G) :
     ∃ c : ∀ (F : SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS Y)),
@@ -97,10 +101,11 @@ theorem exists_extPerfectCohomologyIso (hTop : B.Contains (⊤_ Scheme.{u})) (f 
         extPerfectBaseCohomology B S hS f E G F i ≅ extPerfectExtGroup B S hS f E G F i,
       (∀ (F F' : SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS Y))
           (hF : F.IsQuasicoherentOnSite) (hF' : F'.IsQuasicoherentOnSite) (q : F ⟶ F') (i : ℤ),
-          (forget₂ (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS Y.1 Y.2))
+          (forget₂ (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS Y.obj Y.property))
               AddCommGrpCat.{u + 1}).map (((DerivedCategory.homologyFunctor
-                (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS Y.1 Y.2)) 0).shift i).map
-              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS Y.1 Y.2).map
+                (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS Y.obj Y.property))
+                    0).shift i).map
+              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS Y.obj Y.property).map
                 (((smallEtaleDerivedTensor B S hS Y).obj
                   (extPerfectDirectImageObj B S hS f E G)).map (extPerfectSingleMap B S hS q)))) ≫
             (c F' hF' i).hom =
@@ -121,7 +126,7 @@ theorem exists_extPerfectCohomologyIso (hTop : B.Contains (⊤_ Scheme.{u})) (f 
 
 [Tag 08JR](https://stacks.math.columbia.edu/tag/08JR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isPseudoCoherent_extAddEquiv_tensorPullbackComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtPerfectDualTowerData.lean, line 705](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtPerfectDualTowerData.lean#L705). The attribute's comment: “(B)”.
+**`AlgebraicGeometry.Space.exists_isPseudoCoherent_extAddEquiv_tensorPullbackComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtPerfectDualTowerData.lean, line 743](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtPerfectDualTowerData.lean#L743). The attribute's comment: “(B)”.
 
 > **Stacks 08JR, part (B).**  Let `S` be a scheme and `f : X ⟶ B` a morphism of algebraic spaces
 > over `S` with `B` Noetherian and `f` locally of finite type and quasi-separated.  Let
@@ -145,31 +150,35 @@ theorem exists_extPerfectCohomologyIso (hTop : B.Contains (⊤_ Scheme.{u})) (f 
 theorem exists_isPseudoCoherent_extAddEquiv_tensorPullbackComplex (hTop : B.Contains
     (⊤_ Scheme.{u}))
     (f : X ⟶ Y) (hf : IsLocallyOfFiniteType B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hY : IsNoetherian B S hS hTop Y.1) (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hEcoh : ∀ q : ℤ, IsCoherent B S hS X.1 X.2 ((DerivedCategory.homologyFunctor _ q).obj E))
+    (hY : IsNoetherian B S hS hTop Y.obj) (E : DerivedCategory
+        (Modules.{u, u} B S hS X.obj X.property))
+    (hEcoh : ∀ q : ℤ,
+        IsCoherent B S hS X.obj X.property ((DerivedCategory.homologyFunctor _ q).obj E))
     (hEb : DerivedCategoryB.IsBoundedAbove E)
     (G : CochainComplex (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)) ℤ)
     (hG : FlatProperSupportComplex B S hS f hf G) :
-    ∃ (L : DerivedCategory (Modules.{u, u} B S hS Y.1 Y.2))
-      (_ : (smallEtaleRingedSite B S hS Y.1 Y.2).IsPseudoCoherent L)
-      (Φ : ∀ (F : Modules.{u, u} B S hS Y.1 Y.2) (_ : F.IsQuasicoherentOnSite) (i : ℤ),
-        (L ⟶ ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.1 Y.2) 0).obj F)⟦i⟧) ≃+
+    ∃ (L : DerivedCategory (Modules.{u, u} B S hS Y.obj Y.property))
+      (_ : (smallEtaleRingedSite B S hS Y.obj Y.property).IsPseudoCoherent L)
+      (Φ : ∀ (F : Modules.{u, u} B S hS Y.obj Y.property) (_ : F.IsQuasicoherentOnSite) (i : ℤ),
+        (L ⟶ ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.obj Y.property) 0).obj
+            F)⟦i⟧) ≃+
           ShiftedHom E (tensorPullbackComplexDerived f G ((HomologicalComplex.single
             (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS Y))
             (ComplexShape.up ℤ) 0).obj F)) i),
-      (∀ {F F' : Modules.{u, u} B S hS Y.1 Y.2} (hF : F.IsQuasicoherentOnSite)
+      (∀ {F F' : Modules.{u, u} B S hS Y.obj Y.property} (hF : F.IsQuasicoherentOnSite)
         (hF' : F'.IsQuasicoherentOnSite) (q : F ⟶ F') (i : ℤ)
-        (e : L ⟶ ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.1 Y.2) 0).obj F)⟦i⟧),
+        (e : L ⟶
+            ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.obj Y.property) 0).obj F)⟦i⟧),
         Φ F' hF' i (e ≫ ((DerivedCategory.singleFunctor
-          (Modules.{u, u} B S hS Y.1 Y.2) 0).map q)⟦i⟧') =
+          (Modules.{u, u} B S hS Y.obj Y.property) 0).map q)⟦i⟧') =
           Φ F hF i e ≫ (DerivedCategory.Q.map ((tensorPullbackComplex f G).map
             ((HomologicalComplex.single (SheafOfModules.{u}
             (ringedToposStructureRingSheaf B S hS Y)) (ComplexShape.up ℤ) 0).map q)))⟦i⟧') ∧
-      (∀ (T : ShortComplex (Modules.{u, u} B S hS Y.1 Y.2)) (hT : T.ShortExact)
+      (∀ (T : ShortComplex (Modules.{u, u} B S hS Y.obj Y.property)) (hT : T.ShortExact)
         (h₁ : T.X₁.IsQuasicoherentOnSite), T.X₂.IsQuasicoherentOnSite →
         ∀ (h₃ : T.X₃.IsQuasicoherentOnSite) (i : ℤ)
         (e : ShiftedHom L ((DerivedCategory.singleFunctor
-          (Modules.{u, u} B S hS Y.1 Y.2) 0).obj T.X₃) i),
+          (Modules.{u, u} B S hS Y.obj Y.property) 0).obj T.X₃) i),
         Φ T.X₁ h₁ (i + 1) (e.comp hT.singleδ (add_comm 1 i)) =
           (Φ T.X₃ h₃ i e).comp (DerivedCategory.triangleOfSESδ
             (S := (ShortComplex.mk ((HomologicalComplex.single (SheafOfModules.{u}
@@ -182,7 +191,7 @@ theorem exists_isPseudoCoherent_extAddEquiv_tensorPullbackComplex (hTop : B.Cont
               (add_comm 1 i))
 ```
 
-**`AlgebraicGeometry.Space.exists_isPerfect_tensorPullbackExtGroup_smallEtaleTensorCohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtTensorPullbackPerfectApproximation.lean, line 527](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtTensorPullbackPerfectApproximation.lean#L527). The attribute's comment: “(A)”.
+**`AlgebraicGeometry.Space.exists_isPerfect_tensorPullbackExtGroup_smallEtaleTensorCohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtTensorPullbackPerfectApproximation.lean, line 541](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtTensorPullbackPerfectApproximation.lean#L541). The attribute's comment: “(A)”.
 
 > **Stacks 08JR, part (A).**  Let `S` be a scheme and `f : X ⟶ B` a morphism of algebraic spaces
 > over `S` with `B` Noetherian and `f` locally of finite type and quasi-separated.  Let
@@ -205,8 +214,10 @@ theorem exists_isPseudoCoherent_extAddEquiv_tensorPullbackComplex (hTop : B.Cont
 theorem exists_isPerfect_tensorPullbackExtGroup_smallEtaleTensorCohomology
     (hTop : B.Contains (⊤_ Scheme.{u}))
     (f : X ⟶ Y) (hf : IsLocallyOfFiniteType B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hY : IsNoetherian B S hS hTop Y.1) (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hEcoh : ∀ q : ℤ, IsCoherent B S hS X.1 X.2 ((DerivedCategory.homologyFunctor _ q).obj E))
+    (hY : IsNoetherian B S hS hTop Y.obj) (E : DerivedCategory
+        (Modules.{u, u} B S hS X.obj X.property))
+    (hEcoh : ∀ q : ℤ,
+        IsCoherent B S hS X.obj X.property ((DerivedCategory.homologyFunctor _ q).obj E))
     (hEb : DerivedCategoryB.IsBoundedAbove E)
     (G : CochainComplex (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)) ℤ)
     (hG : FlatProperSupportComplex B S hS f hf G) (m : ℤ) :
@@ -233,7 +244,7 @@ theorem exists_isPerfect_tensorPullbackExtGroup_smallEtaleTensorCohomology
 
 [Tag 0DKL](https://stacks.math.columbia.edu/tag/0DKL) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isPseudoCoherent_extAddEquiv_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRepresentingComplexBaseChange.lean, line 126](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRepresentingComplexBaseChange.lean#L126).
+**`AlgebraicGeometry.Space.exists_isPseudoCoherent_extAddEquiv_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRepresentingComplexBaseChange.lean, line 137](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRepresentingComplexBaseChange.lean#L137).
 
 > **Stacks 0DKL.** Let `Y` be a Noetherian algebraic space, `f : X ⟶ Y` locally of finite type
 > and quasi-separated, `E ∈ D^-_{Coh}(𝒪_X)` and `𝒢^•` a bounded complex of coherent `𝒪_X`-modules,
@@ -247,31 +258,37 @@ theorem exists_isPerfect_tensorPullbackExtGroup_smallEtaleTensorCohomology
 ```lean
 theorem exists_isPseudoCoherent_extAddEquiv_baseChange (hTop : B.Contains (⊤_ Scheme.{u}))
     (f : X ⟶ Y) (hf : IsLocallyOfFiniteType B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hY : IsNoetherian B S hS hTop Y.1) (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hEcoh : ∀ q : ℤ, IsCoherent B S hS X.1 X.2 ((DerivedCategory.homologyFunctor _ q).obj E))
+    (hY : IsNoetherian B S hS hTop Y.obj) (E : DerivedCategory
+        (Modules.{u, u} B S hS X.obj X.property))
+    (hEcoh : ∀ q : ℤ,
+        IsCoherent B S hS X.obj X.property ((DerivedCategory.homologyFunctor _ q).obj E))
     (hEb : DerivedCategoryB.IsBoundedAbove E)
     (G : CochainComplex (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)) ℤ)
     (hG : FlatProperSupportComplex B S hS f hf G) :
-    ∃ (L : DerivedCategory (Modules.{u, u} B S hS Y.1 Y.2))
-      (_ : (smallEtaleRingedSite B S hS Y.1 Y.2).IsPseudoCoherent L)
-      (Φ : ∀ (F : Modules.{u, u} B S hS Y.1 Y.2) (_ : F.IsQuasicoherentOnSite) (i : ℤ),
-        (L ⟶ ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.1 Y.2) 0).obj F)⟦i⟧) ≃+
+    ∃ (L : DerivedCategory (Modules.{u, u} B S hS Y.obj Y.property))
+      (_ : (smallEtaleRingedSite B S hS Y.obj Y.property).IsPseudoCoherent L)
+      (Φ : ∀ (F : Modules.{u, u} B S hS Y.obj Y.property) (_ : F.IsQuasicoherentOnSite) (i : ℤ),
+        (L ⟶ ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.obj Y.property) 0).obj
+            F)⟦i⟧) ≃+
           ShiftedHom E (tensorPullbackComplexDerived f G ((HomologicalComplex.single
             (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS Y)) (ComplexShape.up ℤ) 0).obj
               F)) i),
-      (∀ {F F' : Modules.{u, u} B S hS Y.1 Y.2} (hF : F.IsQuasicoherentOnSite)
+      (∀ {F F' : Modules.{u, u} B S hS Y.obj Y.property} (hF : F.IsQuasicoherentOnSite)
         (hF' : F'.IsQuasicoherentOnSite) (q : F ⟶ F') (i : ℤ)
-        (e : L ⟶ ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.1 Y.2) 0).obj F)⟦i⟧),
-        Φ F' hF' i (e ≫ ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.1 Y.2) 0).map
+        (e : L ⟶
+            ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.obj Y.property) 0).obj F)⟦i⟧),
+        Φ F' hF' i
+            (e ≫ ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.obj Y.property) 0).map
             q)⟦i⟧') =
           Φ F hF i e ≫ (DerivedCategory.Q.map ((tensorPullbackComplex f G).map
             ((HomologicalComplex.single
               (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS Y))
               (ComplexShape.up ℤ) 0).map q)))⟦i⟧') ∧
-      (∀ (T : ShortComplex (Modules.{u, u} B S hS Y.1 Y.2)) (hT : T.ShortExact)
+      (∀ (T : ShortComplex (Modules.{u, u} B S hS Y.obj Y.property)) (hT : T.ShortExact)
         (h₁ : T.X₁.IsQuasicoherentOnSite) (_h₂ : T.X₂.IsQuasicoherentOnSite)
         (h₃ : T.X₃.IsQuasicoherentOnSite) (i : ℤ)
-        (e : ShiftedHom L ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.1 Y.2) 0).obj
+        (e : ShiftedHom L
+            ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y.obj Y.property) 0).obj
           T.X₃) i),
         Φ T.X₁ h₁ (i + 1) (e.comp hT.singleδ (add_comm 1 i)) =
           (Φ T.X₃ h₃ i e).comp (DerivedCategory.triangleOfSESδ (S := (ShortComplex.mk
@@ -287,16 +304,19 @@ theorem exists_isPseudoCoherent_extAddEquiv_baseChange (hTop : B.Contains (⊤_ 
               (add_comm 1 i)) ∧
       ∀ {X' Y' : AlgebraicSpaces B S hS} {g : Y' ⟶ Y} {g' : X' ⟶ X} {f' : X' ⟶ Y'}
         (_ : IsPullback g' f' f g),
-        ∃ Ψ : ∀ (F' : Modules.{u, u} B S hS Y'.1 Y'.2) (_ : F'.IsQuasicoherentOnSite) (i : ℤ),
+        ∃ Ψ : ∀ (F' : Modules.{u, u} B S hS Y'.obj
+            Y'.property) (_ : F'.IsQuasicoherentOnSite) (i : ℤ),
             (asModulesObj Y' ((smallEtaleDerivedModulePullback B S hS g).obj L) ⟶
-              ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y'.1 Y'.2) 0).obj F')⟦i⟧) ≃+
+              ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y'.obj Y'.property) 0).obj
+                  F')⟦i⟧) ≃+
             (asModulesObj X' ((smallEtaleDerivedModulePullback B S hS g').obj E) ⟶
               (tensorPullbackComplexDerived f' ((pullbackComplexSmallEtale g').obj G)
                 ((CochainComplex.singleFunctor _ 0).obj F'))⟦i⟧),
-          ∀ {F' F'' : Modules.{u, u} B S hS Y'.1 Y'.2} (hF' : F'.IsQuasicoherentOnSite)
+          ∀ {F' F'' : Modules.{u, u} B S hS Y'.obj Y'.property} (hF' : F'.IsQuasicoherentOnSite)
             (hF'' : F''.IsQuasicoherentOnSite) (q : F' ⟶ F'') (i : ℤ)
             (e : asModulesObj Y' ((smallEtaleDerivedModulePullback B S hS g).obj L) ⟶
-              ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y'.1 Y'.2) 0).obj F')⟦i⟧),
+              ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS Y'.obj Y'.property)
+                  0).obj F')⟦i⟧),
             Ψ F'' hF'' i (e ≫ ((DerivedCategory.singleFunctor _ 0).map q)⟦i⟧') =
               Ψ F' hF' i e ≫ (DerivedCategory.Q.map ((tensorPullbackComplex f'
                 ((pullbackComplexSmallEtale g').obj G)).map
@@ -310,4 +330,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.23, Tag 08JM](https://stacks.math.columbia.edu/tag/08JM)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

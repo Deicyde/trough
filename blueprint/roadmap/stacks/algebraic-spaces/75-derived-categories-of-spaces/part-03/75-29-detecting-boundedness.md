@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.29 Detecting Boundedness
 
-Section 75.29 of the Stacks Project, [Tag 0GFE](https://stacks.math.columbia.edu/tag/0GFE). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.29 of the Stacks Project, [Tag 0GFE](https://stacks.math.columbia.edu/tag/0GFE). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0GFF, a lemma
 
 [Tag 0GFF](https://stacks.math.columbia.edu/tag/0GFF) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.eventually_subsingleton_hom_iff_truncGE_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DetectingBoundednessTruncGE.lean, line 162](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DetectingBoundednessTruncGE.lean#L162).
+**`AlgebraicGeometry.Space.eventually_subsingleton_hom_iff_truncGE_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DetectingBoundednessTruncGE.lean, line 169](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DetectingBoundednessTruncGE.lean#L169).
 
 > **[Stacks, Tag 0GFF].**  Let `S` be a scheme, let `X` be a quasi-compact and quasi-separated
 > algebraic space over `S`, let `P` be a perfect object of `D(𝒪_X)`, let `E` be an object of
@@ -57,7 +57,7 @@ theorem eventually_subsingleton_hom_iff_truncGE_of_isPerfect
 
 [Tag 0GFG](https://stacks.math.columbia.edu/tag/0GFG) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.eventually_subsingleton_hom_iff_truncLE_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DetectingBoundednessTruncLE.lean, line 111](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DetectingBoundednessTruncLE.lean#L111).
+**`AlgebraicGeometry.Space.eventually_subsingleton_hom_iff_truncLE_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DetectingBoundednessTruncLE.lean, line 116](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DetectingBoundednessTruncLE.lean#L116).
 
 > **[Stacks, Tag 0GFG].** Let `S` be a scheme, let `X` be a quasi-compact and quasi-separated
 > algebraic space over `S`, let `P` be a perfect object of `D(𝒪_X)`, let `E` be an object of
@@ -95,7 +95,7 @@ theorem eventually_subsingleton_hom_iff_truncLE_of_isPerfect
 
 [Tag 0GFH](https://stacks.math.columbia.edu/tag/0GFH) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.tfae_isLE_of_isPerfect_generator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BoundedAboveCriterion.lean, line 115](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BoundedAboveCriterion.lean#L115).
+**`AlgebraicGeometry.Space.tfae_isLE_of_isPerfect_generator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BoundedAboveCriterion.lean, line 121](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BoundedAboveCriterion.lean#L121).
 
 > **Stacks 0GFH.** Let `X` be a quasi-compact and quasi-separated algebraic space, `G` a perfect
 > object of `D(𝒪_X)` which generates `D_QCoh(𝒪_X)`, and `E` an object of `D_QCoh(𝒪_X)`. The
@@ -111,38 +111,38 @@ theorem eventually_subsingleton_hom_iff_truncLE_of_isPerfect
 
 ```lean
 theorem tfae_isLE_of_isPerfect_generator (X : AlgebraicSpaces B S hS)
-    (hqc : IsQuasiCompactSpace B S hS X.1)
-    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (G : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hG : (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect G)
-    (hgen : ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
+    (hqc : IsQuasiCompactSpace B S hS X.obj)
+    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (G : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hG : (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect G)
+    (hgen : ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
       (∀ n : ℤ, Subsingleton (G⟦n⟧ ⟶ E.obj)) → IsZero E.obj)
-    (E : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2) :
+    (E : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property) :
     List.TFAE [
       ∃ a : ℤ, E.obj.IsLE a,
       ∃ N : ℤ, ∀ i : ℤ, N ≤ i → Subsingleton (G⟦-i⟧ ⟶ E.obj),
       ∃ N : ℤ, ∀ i : ℤ, N ≤ i → Subsingleton (G ⟶ E.obj⟦i⟧),
-      ∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+      ∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
         (((smallEtaleDerivedSheafHom B S hS X).obj (op G)).obj E.obj)).IsLE a,
       ∃ N : ℤ, ∀ i : ℤ, N ≤ i → IsZero ((DerivedCategory.homologyFunctor
-        (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.1 X.2)) i).obj
-          ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+        (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.obj X.property)) i).obj
+          ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
             (((smallEtaleDerivedTensor B S hS X).obj
               (smallEtaleDerivedDual B S hS X G)).obj E.obj))),
-      ∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+      ∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
           (((smallEtaleDerivedTensor B S hS X).obj
             (smallEtaleDerivedDual B S hS X G)).obj E.obj)).IsLE a,
-      ∀ P : DerivedCategory (Modules.{u, u} B S hS X.1 X.2),
-        (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect P →
+      ∀ P : DerivedCategory (Modules.{u, u} B S hS X.obj X.property),
+        (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect P →
           (∃ N : ℤ, ∀ i : ℤ, N ≤ i → Subsingleton (P⟦-i⟧ ⟶ E.obj)) ∧
           (∃ N : ℤ, ∀ i : ℤ, N ≤ i → Subsingleton (P ⟶ E.obj⟦i⟧)) ∧
-          (∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+          (∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
             (((smallEtaleDerivedSheafHom B S hS X).obj (op P)).obj E.obj)).IsLE a) ∧
           (∃ N : ℤ, ∀ i : ℤ, N ≤ i → IsZero ((DerivedCategory.homologyFunctor
-            (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.1 X.2)) i).obj
-              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+            (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.obj X.property)) i).obj
+              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
                 (((smallEtaleDerivedTensor B S hS X).obj P).obj E.obj)))) ∧
-          (∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+          (∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
               (((smallEtaleDerivedTensor B S hS X).obj P).obj E.obj)).IsLE a)]
 ```
 
@@ -150,7 +150,7 @@ theorem tfae_isLE_of_isPerfect_generator (X : AlgebraicSpaces B S hS)
 
 [Tag 0GFI](https://stacks.math.columbia.edu/tag/0GFI) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.tfae_isGE_of_isPerfect_generator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BoundedBelowCriterion.lean, line 133](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BoundedBelowCriterion.lean#L133).
+**`AlgebraicGeometry.Space.tfae_isGE_of_isPerfect_generator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BoundedBelowCriterion.lean, line 138](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BoundedBelowCriterion.lean#L138).
 
 > **Stacks 0GFI.** Let `X` be a quasi-compact and quasi-separated algebraic space, `G` a perfect
 > object of `D(𝒪_X)` which generates `D_QCoh(𝒪_X)`, and `E` an object of `D_QCoh(𝒪_X)`. The
@@ -166,38 +166,38 @@ theorem tfae_isLE_of_isPerfect_generator (X : AlgebraicSpaces B S hS)
 
 ```lean
 theorem tfae_isGE_of_isPerfect_generator (X : AlgebraicSpaces B S hS)
-    (hqc : IsQuasiCompactSpace B S hS X.1)
-    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (G : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hG : (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect G)
-    (hgen : ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
+    (hqc : IsQuasiCompactSpace B S hS X.obj)
+    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (G : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hG : (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect G)
+    (hgen : ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
       (∀ n : ℤ, Subsingleton (G⟦n⟧ ⟶ E.obj)) → IsZero E.obj)
-    (E : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2) :
+    (E : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property) :
     List.TFAE [
       ∃ a : ℤ, E.obj.IsGE a,
       ∃ N : ℤ, ∀ i : ℤ, i ≤ N → Subsingleton (G⟦-i⟧ ⟶ E.obj),
       ∃ N : ℤ, ∀ i : ℤ, i ≤ N → Subsingleton (G ⟶ E.obj⟦i⟧),
-      ∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+      ∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
         (((smallEtaleDerivedSheafHom B S hS X).obj (op G)).obj E.obj)).IsGE a,
       ∃ N : ℤ, ∀ i : ℤ, i ≤ N → IsZero ((DerivedCategory.homologyFunctor
-        (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.1 X.2)) i).obj
-          ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+        (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.obj X.property)) i).obj
+          ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
             (((smallEtaleDerivedTensor B S hS X).obj
               (smallEtaleDerivedDual B S hS X G)).obj E.obj))),
-      ∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+      ∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
           (((smallEtaleDerivedTensor B S hS X).obj
             (smallEtaleDerivedDual B S hS X G)).obj E.obj)).IsGE a,
-      ∀ P : DerivedCategory (Modules.{u, u} B S hS X.1 X.2),
-        (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect P →
+      ∀ P : DerivedCategory (Modules.{u, u} B S hS X.obj X.property),
+        (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect P →
           (∃ N : ℤ, ∀ i : ℤ, i ≤ N → Subsingleton (P⟦-i⟧ ⟶ E.obj)) ∧
           (∃ N : ℤ, ∀ i : ℤ, i ≤ N → Subsingleton (P ⟶ E.obj⟦i⟧)) ∧
-          (∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+          (∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
             (((smallEtaleDerivedSheafHom B S hS X).obj (op P)).obj E.obj)).IsGE a) ∧
           (∃ N : ℤ, ∀ i : ℤ, i ≤ N → IsZero ((DerivedCategory.homologyFunctor
-            (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.1 X.2)) i).obj
-              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+            (ModuleCat.{u + 1} (globalSectionRingSmallEtale B S hS X.obj X.property)) i).obj
+              ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
                 (((smallEtaleDerivedTensor B S hS X).obj P).obj E.obj)))) ∧
-          (∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.1 X.2).obj
+          (∃ a : ℤ, ((derivedModuleGlobalSectionsSmallEtaleAtModel B S hS X.obj X.property).obj
               (((smallEtaleDerivedTensor B S hS X).obj P).obj E.obj)).IsGE a)]
 ```
 
@@ -208,4 +208,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.29, Tag 0GFE](https://stacks.math.columbia.edu/tag/0GFE)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

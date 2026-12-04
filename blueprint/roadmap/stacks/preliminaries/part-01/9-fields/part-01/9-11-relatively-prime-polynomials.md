@@ -8,13 +8,13 @@ proof: formalized
 
 # 9.11 Relatively prime polynomials
 
-Section 9.11 of the Stacks Project, [Tag 09GW](https://stacks.math.columbia.edu/tag/09GW). 2 tags here are carried by 1 declaration of the repository (in StacksCore) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 9.11 of the Stacks Project, [Tag 09GW](https://stacks.math.columbia.edu/tag/09GW). 2 tags here are carried by 1 declaration of the repository (in StacksCore) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 09GX, a definition
 
 [Tag 09GX](https://stacks.math.columbia.edu/tag/09GX) in the Stacks Project.
 
-**`coprime_iff_span_pair_eq_top`**, a theorem in StacksCore (human-reviewed), declared in [StacksCore/RingTheory/Ideal/Operations.lean, line 22](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksCore/RingTheory/Ideal/Operations.lean#L22). The attribute's comment: “generalization”.
+**`coprime_iff_span_pair_eq_top`**, a theorem in StacksCore (human-reviewed), declared in [StacksCore/RingTheory/Ideal/Operations.lean, line 22](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/RingTheory/Ideal/Operations.lean#L22). The attribute's comment: “generalization”.
 
 > **Stacks 09GX** (generalization).
 > Two elements `x y` of a commutative semiring are coprime if and only if the ideal they
@@ -31,7 +31,7 @@ theorem coprime_iff_span_pair_eq_top {R : Type*} [CommSemiring R] (x y : R) :
 
 Declarations registered for the tag:
 
-- [`isCoprime_iff_aeval_ne_zero_of_isAlgClosed`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=isCoprime_iff_aeval_ne_zero_of_isAlgClosed#doc) registered with `add_to_stacks` in [StacksCore/FieldTheory/IsAlgClosed/Basic.lean, line 17](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksCore/FieldTheory/IsAlgClosed/Basic.lean#L17) (StacksCore).
+- [`isCoprime_iff_aeval_ne_zero_of_isAlgClosed`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=isCoprime_iff_aeval_ne_zero_of_isAlgClosed#doc) registered with `add_to_stacks` in [StacksCore/FieldTheory/IsAlgClosed/Basic.lean, line 17](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksCore/FieldTheory/IsAlgClosed/Basic.lean#L17) (StacksCore).
 
 ## Depends on
 
@@ -40,4 +40,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 9.11, Tag 09GW](https://stacks.math.columbia.edu/tag/09GW)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

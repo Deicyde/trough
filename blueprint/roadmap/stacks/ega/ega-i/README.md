@@ -191,7 +191,7 @@ The items of EGA I that a declaration of an article carries, numbered as printed
 
 ### §7
 
-- (7.1.1): [29.50 Rational maps](../../schemes/29-morphisms-of-schemes/part-04/29-50-rational-maps.md), [67.47 Rational maps](../../algebraic-spaces/67-morphisms-of-algebraic-spaces/part-03/67-47-rational-maps.md) (“equivalence definition”; “is an equivalence rel.”)
+- (7.1.1): [67.47 Rational maps](../../algebraic-spaces/67-morphisms-of-algebraic-spaces/part-03/67-47-rational-maps.md) (“equivalence definition”; “is an equivalence rel.”)
 - (7.1.2): [29.50 Rational maps](../../schemes/29-morphisms-of-schemes/part-04/29-50-rational-maps.md), [67.47 Rational maps](../../algebraic-spaces/67-morphisms-of-algebraic-spaces/part-03/67-47-rational-maps.md) (“rational map”)
 - (7.1.3): [31.24 Meromorphic functions and sections](../../schemes/31-divisors/part-02/31-24-meromorphic-functions-and-sections.md) (“special case”), [31.26 Meromorphic functions and sections; reduced case](../../schemes/31-divisors/part-03/31-26-meromorphic-functions-and-sections-reduced.md) (“special case”)
 - (7.1.4): [5.15 Constructible sets](../../preliminaries/part-01/5-topology/part-01/5-15-constructible-sets.md) (“partial”)

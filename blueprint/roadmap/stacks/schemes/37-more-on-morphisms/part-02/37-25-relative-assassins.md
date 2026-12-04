@@ -8,13 +8,13 @@ proof: formalized
 
 # 37.25 Relative assassins
 
-Section 37.25 of the Stacks Project, [Tag 05KM](https://stacks.math.columbia.edu/tag/05KM). 5 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 37.25 of the Stacks Project, [Tag 05KM](https://stacks.math.columbia.edu/tag/05KM). 5 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 05F1, a lemma
 
 [Tag 05F1](https://stacks.math.columbia.edu/tag/05F1) in the Stacks Project.
 
-**`Stacks.RelativeAssassin.exists_open_closure_genericPoints_fibre_mem_relativeAssassin`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/GenericFibrePoints.lean, line 315](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/GenericFibrePoints.lean#L315).
+**`Stacks.RelativeAssassin.exists_open_closure_genericPoints_fibre_mem_relativeAssassin`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/GenericFibrePoints.lean, line 316](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/GenericFibrePoints.lean#L316).
 
 > **Stacks Project, Tag 05F1.** Let `f : X ⟶ S` be locally of finite type, let `F` be a
 > quasi-coherent `𝒪_X`-module of finite type and let `ξ` be a point of `Ass_{X/S}(F)`. There is a
@@ -29,14 +29,14 @@ public theorem exists_open_closure_genericPoints_fibre_mem_relativeAssassin
     ∃ V : Set (closure ({ξ} : Set X)), IsOpen V ∧ V.Nonempty ∧
       ∀ s ∈ f '' (Subtype.val '' V),
         ∀ η : genericPoints ((f.fiberι s) ⁻¹' (Subtype.val '' V) : Set (f.fiber s)),
-          f.fiberι s η.1.1 ∈ Stacks.Divisors.relativeAssassin f F
+          f.fiberι s η.val.val ∈ Stacks.Divisors.relativeAssassin f F
 ```
 
 ## Tag 05KN, a lemma
 
 [Tag 05KN](https://stacks.math.columbia.edu/tag/05KN) in the Stacks Project.
 
-**`Stacks.RelativeAssassin.exists_open_forall_not_associatedPoints_fibre_subset`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/GenericFibrePoints.lean, line 425](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/GenericFibrePoints.lean#L425). References: EGA IV (1.8.6), “second assertion”.
+**`Stacks.RelativeAssassin.exists_open_forall_not_associatedPoints_fibre_subset`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/GenericFibrePoints.lean, line 426](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/GenericFibrePoints.lean#L426). References: EGA IV (1.8.6), “second assertion”.
 
 > **Stacks Project, Tag 05KN.** Let `f : X ⟶ Y` be a finite type morphism, `F` a
 > quasi-coherent `𝒪_X`-module of finite type and `U ⊆ X` open, and let `Y` be irreducible with
@@ -60,7 +60,7 @@ public theorem exists_open_forall_not_associatedPoints_fibre_subset {X Y : Schem
 
 [Tag 05KP](https://stacks.math.columbia.edu/tag/05KP) in the Stacks Project.
 
-**`Stacks.Divisors.exists_open_associatedPoints_fiber_subset`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/FibrewiseContainment.lean, line 477](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/FibrewiseContainment.lean#L477).
+**`Stacks.Divisors.exists_open_associatedPoints_fiber_subset`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/FibrewiseContainment.lean, line 478](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/FibrewiseContainment.lean#L478).
 
 > **Stacks Project, Tag 05KP.** Let `f : X ⟶ Y` be a finite type morphism of schemes, `F` a
 > finite type quasi-coherent module on `X` and `U ⊆ X` open. If `Y` is irreducible with generic
@@ -88,7 +88,7 @@ theorem exists_open_associatedPoints_fiber_subset {X Y : Scheme.{u}} (f : X ⟶ 
 
 [Tag 05KQ](https://stacks.math.columbia.edu/tag/05KQ) in the Stacks Project.
 
-**`Stacks.RelativeAssassin.associatedPoints_fiber_subset_preimage_iff_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/FiberBaseChange.lean, line 70](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/FiberBaseChange.lean#L70).
+**`Stacks.RelativeAssassin.associatedPoints_fiber_subset_preimage_iff_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/FiberBaseChange.lean, line 70](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/FiberBaseChange.lean#L70).
 
 > **Stacks Project, Tag 05KQ.** After arbitrary base change, the associated points of the
 > pullback module on a fibre lie in the pulled-back open exactly when they did so on the original
@@ -113,7 +113,7 @@ theorem associatedPoints_fiber_subset_preimage_iff_baseChange
 
 [Tag 05KR](https://stacks.math.columbia.edu/tag/05KR) in the Stacks Project.
 
-**`Stacks.RelativeAssassin.isLocallyConstructible_fibrewiseContainment`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/ContainmentConstructible.lean, line 491](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/ContainmentConstructible.lean#L491).
+**`Stacks.RelativeAssassin.isLocallyConstructible_fibrewiseContainment`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/ContainmentConstructible.lean, line 491](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/RelativeAssassin/ContainmentConstructible.lean#L491).
 
 > **Stacks Project, Tag 05KR.** Let `f : X ⟶ Y` be a morphism of finite presentation, let `F`
 > be a quasi-coherent `𝒪_X`-module of finite presentation and let `U ⊆ X` be an open subscheme
@@ -134,4 +134,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 37.25, Tag 05KM](https://stacks.math.columbia.edu/tag/05KM)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -1,6 +1,6 @@
 # 13 Derived Categories
 
-Chapter 13 of the Stacks Project, *Derived Categories*, [Tag 05QI](https://stacks.math.columbia.edu/tag/05QI): the 40 sections of its 42 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 268 tags are carried by 397 declarations of the repository (all in StacksFrontier) and 70 registered declarations.
+Chapter 13 of the Stacks Project, *Derived Categories*, [Tag 05QI](https://stacks.math.columbia.edu/tag/05QI): the 40 sections of its 42 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 268 tags are carried by 395 declarations of the repository (all in StacksFrontier) and 72 registered declarations.
 
 ## [13.3 The definition of a… to 13.14 Derived functors in…](part-01/README.md)
 

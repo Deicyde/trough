@@ -8,13 +8,13 @@ proof: formalized
 
 # 86.4 Right adjoint of pushforward and base change, I
 
-Section 86.4 of the Stacks Project, [Tag 0E5A](https://stacks.math.columbia.edu/tag/0E5A). 6 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 86.4 of the Stacks Project, [Tag 0E5A](https://stacks.math.columbia.edu/tag/0E5A). 6 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0E5B, an equation
 
 [Tag 0E5B](https://stacks.math.columbia.edu/tag/0E5B) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.TorIndependentBaseChangeSquare`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChange.lean, line 71](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChange.lean#L71). The attribute's comment: “the Tor-independent cartesian square”.
+**`AlgebraicGeometry.Space.TorIndependentBaseChangeSquare`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChange.lean, line 71](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChange.lean#L71). The attribute's comment: “the Tor-independent cartesian square”.
 
 > A cartesian square of algebraic spaces over `S` whose upper right and
 > lower left corners are Tor independent over the lower right corner.
@@ -24,7 +24,7 @@ structure TorIndependentBaseChangeSquare (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S)
 ```
 
-**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChange`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityRightAdjointBaseChange.lean, line 178](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DualityRightAdjointBaseChange.lean#L178).
+**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChange`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityRightAdjointBaseChange.lean, line 183](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityRightAdjointBaseChange.lean#L183).
 
 > For a cartesian square of algebraic spaces with `X` and `Y'` quasi-compact and
 > quasi-separated and `Y` quasi-separated, the transformation `Rg'_* ∘ a' ⟶ a ∘ Rg_*` between the
@@ -37,13 +37,14 @@ def quasicoherentDerivedRightAdjointBaseChange :
           (isQuasiCompactSpace_of_isPullback hZ sq hXqc hYqs hY'qc)
           (isAbsolutelyQuasiSeparated_of_isPullback hZ sq hXqs hY'qs) hY'qs ⋙
         quasicoherentDerivedPushforward B S hS g'
-          (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ X.2 hXqs
+          (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ X.property hXqs
             (isQuasiCompactSpace_of_isPullback hZ sq hXqc hYqs hY'qc) g'.hom)
-          (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X'.2
+          (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X'.property
             (isAbsolutelyQuasiSeparated_of_isPullback hZ sq hXqs hY'qs) g'.hom) ⟶
       quasicoherentDerivedPushforward B S hS g
-          (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Y.2 hYqs hY'qc g.hom)
-          (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ Y'.2 hY'qs g.hom) ⋙
+          (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Y.property hYqs hY'qc g.hom)
+          (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ Y'.property
+              hY'qs g.hom) ⋙
         quasicoherentDerivedRightAdjoint hZ f hXqc hXqs hYqs
 ```
 
@@ -51,7 +52,7 @@ def quasicoherentDerivedRightAdjointBaseChange :
 
 [Tag 0E5C](https://stacks.math.columbia.edu/tag/0E5C) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_quasicoherentDerivedRightAdjointBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean, line 105](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean#L105).
+**`AlgebraicGeometry.Space.isIso_quasicoherentDerivedRightAdjointBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean, line 107](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean#L107).
 
 > **Stacks 0E5C.**  For a cartesian square of quasi-compact quasi-separated algebraic spaces
 > with `X` and `Y'` Tor independent over `Y`, the base change transformation
@@ -66,7 +67,7 @@ theorem isIso_quasicoherentDerivedRightAdjointBaseChange :
 
 [Tag 0E5D](https://stacks.math.columbia.edu/tag/0E5D) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.TorIndependentBaseChangeSquare.DualityData.twistedInverseImageBaseChange`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChange.lean, line 165](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChange.lean#L165).
+**`AlgebraicGeometry.Space.TorIndependentBaseChangeSquare.DualityData.twistedInverseImageBaseChange`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChange.lean, line 169](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChange.lean#L169).
 
 > The base change map `L(g')^* ∘ a ⟶ a' ∘ Lg^*` between twisted inverse
 > images, the composition of the unit of `Lg^* ⊣ Rg_*`, the inverse of the base change map
@@ -77,7 +78,7 @@ noncomputable def twistedInverseImageBaseChange (hbc : IsIso D.baseChange) :
     D.twistedInverseImage ⋙ D.pullbackG' ⟶ D.pullbackG ⋙ D.twistedInverseImage'
 ```
 
-**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChangeMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean, line 117](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean#L117).
+**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChangeMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean, line 119](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean#L119).
 
 > **The base change map `L(g')^* ∘ a ⟶ a' ∘ Lg^*`** (Stacks 0E5D) of a cartesian square of
 > quasi-compact quasi-separated algebraic spaces with `X` and `Y'` Tor independent over `Y`:
@@ -97,7 +98,7 @@ def quasicoherentDerivedRightAdjointBaseChangeMap :
 
 [Tag 0E5E](https://stacks.math.columbia.edu/tag/0E5E) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChangeMap_vertical`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean, line 214](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean#L214).
+**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChangeMap_vertical`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean, line 216](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean#L216).
 
 > **Stacks 0E5E.**  For two vertically stacked cartesian squares of quasi-compact
 > quasi-separated algebraic spaces, with `f` and `l` as well as `g` and `m` Tor independent, the
@@ -113,12 +114,14 @@ theorem quasicoherentDerivedRightAdjointBaseChangeMap_vertical (K) :
           ((RightAdjointBaseChange.rightAdjointCompIso (squareAdjF hZ hXqc hXqs hYqs)
             (squareAdjF hZ hYqc hYqs hZqs) (squareAdjF hZ hXqc hXqs hZqs)
             (quasicoherentDerivedPushforwardCompIso f g
-              (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Y.2 hYqs hXqc f.hom)
-              (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X.2 hXqs f.hom)
-              (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Z.2 hZqs hYqc g.hom)
-              (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ Y.2 hYqs g.hom)
-              (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Z.2 hZqs hXqc (f ≫ g).hom)
-              (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X.2 hXqs
+              (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Y.property hYqs hXqc f.hom)
+              (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X.property
+                  hXqs f.hom)
+              (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Z.property hZqs hYqc g.hom)
+              (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ Y.property
+                  hYqs g.hom)
+              (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Z.property hZqs hXqc (f ≫ g).hom)
+              (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X.property hXqs
                 (f ≫ g).hom))).inv.app K) ≫
         (quasicoherentDerivedRightAdjointBaseChangeMap hZ sqt hXqc hXqs hYqs hY'qc hY'qs
           hTt).app ((quasicoherentDerivedRightAdjoint hZ g hYqc hYqs hZqs).obj K) ≫
@@ -131,15 +134,16 @@ theorem quasicoherentDerivedRightAdjointBaseChangeMap_vertical (K) :
           (squareAdjF' hZ sqb hYqc hYqs hZqs hZ'qc hZ'qs)
           (squareAdjF' hZ (sqt.paste_vert sqb) hXqc hXqs hZqs hZ'qc hZ'qs)
           (quasicoherentDerivedPushforwardCompIso f' g'
-            (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Y'.2 hY'qs
+            (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Y'.property hY'qs
               (isQuasiCompactSpace_of_isPullback hZ sqt hXqc hYqs hY'qc) f'.hom)
-            (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X'.2
+            (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X'.property
               (isAbsolutelyQuasiSeparated_of_isPullback hZ sqt hXqs hY'qs) f'.hom)
-            (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Z'.2 hZ'qs hY'qc g'.hom)
-            (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ Y'.2 hY'qs g'.hom)
-            (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Z'.2 hZ'qs
+            (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Z'.property hZ'qs hY'qc g'.hom)
+            (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ Y'.property
+                hY'qs g'.hom)
+            (isQuasiCompact_of_isQuasiCompactSpace B S hS hZ Z'.property hZ'qs
               (isQuasiCompactSpace_of_isPullback hZ sqt hXqc hYqs hY'qc) (f' ≫ g').hom)
-            (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X'.2
+            (isQuasiSeparated_of_isAbsolutelyQuasiSeparated_source B S hS hZ X'.property
               (isAbsolutelyQuasiSeparated_of_isPullback hZ sqt hXqs hY'qs)
               (f' ≫ g').hom))).hom.app ((quasicoherentDerivedModulePullback m).obj K)
 ```
@@ -148,7 +152,7 @@ theorem quasicoherentDerivedRightAdjointBaseChangeMap_vertical (K) :
 
 [Tag 0E5F](https://stacks.math.columbia.edu/tag/0E5F) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChangeMap_horizontal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean, line 288](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean#L288).
+**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChangeMap_horizontal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean, line 293](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMap.lean#L293).
 
 > **Stacks 0E5F.**  For two horizontally composed cartesian squares of quasi-compact
 > quasi-separated algebraic spaces, with `f` and `h` as well as `f'` and `h'` Tor independent, the
@@ -176,7 +180,7 @@ theorem quasicoherentDerivedRightAdjointBaseChangeMap_horizontal (K) :
 
 [Tag 0E5G](https://stacks.math.columbia.edu/tag/0E5G) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChangeMap_grid`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMapGrid.lean, line 276](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMapGrid.lean#L276).
+**`AlgebraicGeometry.Space.quasicoherentDerivedRightAdjointBaseChangeMap_grid`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMapGrid.lean, line 279](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DualityBaseChangeMapGrid.lean#L279).
 
 > **Stacks 0E5G.**  Let `S` be a scheme and consider a commutative diagram
 >
@@ -231,4 +235,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 86.4, Tag 0E5A](https://stacks.math.columbia.edu/tag/0E5A)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

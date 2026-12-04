@@ -8,13 +8,13 @@ proof: formalized
 
 # 25.9 Homotopies
 
-Section 25.9 of the Stacks Project, [Tag 01GO](https://stacks.math.columbia.edu/tag/01GO). 2 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 25.9 of the Stacks Project, [Tag 01GO](https://stacks.math.columbia.edu/tag/01GO). 2 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 01GP, a lemma
 
 [Tag 01GP](https://stacks.math.columbia.edu/tag/01GP) in the Stacks Project.
 
-**`Stacks.CategoryTheory.Hypercovering.boundaryIntervalRepresentable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean, line 82](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean#L82). The attribute's comment: “the two endpoint copies”.
+**`Stacks.CategoryTheory.Hypercovering.boundaryIntervalRepresentable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean, line 82](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean#L82). The attribute's comment: “the two endpoint copies”.
 
 > Restriction to the two vertices of the interval is represented by the product of two copies
 > of a simplicial semi-representable object.
@@ -25,7 +25,7 @@ theorem boundaryIntervalRepresentable
     Nonempty (SimplicialObject.IsHomFromSSet (SSet.boundary.{max v w} 1) L (L ⨯ L))
 ```
 
-**`Stacks.CategoryTheory.Hypercovering.intervalEndpointMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean, line 90](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean#L90). The attribute's comment: “the ordered endpoint map”.
+**`Stacks.CategoryTheory.Hypercovering.intervalEndpointMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean, line 90](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean#L90). The attribute's comment: “the ordered endpoint map”.
 
 > The fixed endpoint-evaluation morphism `Hom(Δ[1], L) ⟶ L × L`. Its two components are, in
 > order, the restrictions of the universal interval map to the vertices zero and one.
@@ -45,7 +45,7 @@ noncomputable def intervalEndpointMap
             (SSet.stdSimplex.const 1 1 m)) }
 ```
 
-**`Stacks.CategoryTheory.Hypercovering.homotopyMatchingSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean, line 116](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean#L116).
+**`Stacks.CategoryTheory.Hypercovering.homotopyMatchingSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean, line 116](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/MatchingSquare.lean#L116).
 
 > **Stacks Project, Tag 01GP.** The four matching objects are represented by the corresponding
 > simplicial sets, and the `Hom` object of the union is their fibre product. All arrows in the
@@ -57,7 +57,7 @@ theorem homotopyMatchingSquare
     (H : SimplicialObject (FormalCoproduct.{w} (Over X)))
     (hH : SimplicialObject.IsHomFromSSet Δ[1] L H) :
     ∀ n : ℕ, ∃ Q : FormalCoproduct.{w} (Over X),
-      let e := (intervalEndpointMap X L H hH).1;
+      let e := (intervalEndpointMap X L H hH).val;
       let m := n + 1;
       let S := SSet.boundary.{max v w} 1;
       let T := SSet.boundary.{max v w} m;
@@ -101,7 +101,7 @@ theorem homotopyMatchingSquare
 
 [Tag 01GS](https://stacks.math.columbia.edu/tag/01GS) in the Stacks Project.
 
-**`Stacks.CategoryTheory.Hypercovering.exists_homotopy_after_hypercovering_refinement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/Homotopy.lean, line 367](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/Homotopy.lean#L367).
+**`Stacks.CategoryTheory.Hypercovering.exists_homotopy_after_hypercovering_refinement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/Homotopy.lean, line 367](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Hypercovering/CoveringAndHomotopies/Homotopy.lean#L367).
 
 > **Stacks Project, Tag 01GS.** Two morphisms between hypercoverings become simplicially
 > homotopic after precomposition with a morphism from a further hypercovering.
@@ -123,4 +123,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 25.9, Tag 01GO](https://stacks.math.columbia.edu/tag/01GO)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -19887,12 +19887,6 @@
    "order": 411,
    "kind": "definition"
   },
-  "00HW": {
-   "chapter": "algebra",
-   "section": 41,
-   "order": 413,
-   "kind": "lemma"
-  },
   "00HX": {
    "chapter": "algebra",
    "section": 41,
@@ -20365,12 +20359,6 @@
    "chapter": "algebra",
    "section": 40,
    "order": 405,
-   "kind": "lemma"
-  },
-  "00L3": {
-   "chapter": "algebra",
-   "section": 40,
-   "order": 409,
    "kind": "lemma"
   },
   "00L4": {
@@ -27747,12 +27735,6 @@
    "order": 208,
    "kind": "lemma"
   },
-  "01UA": {
-   "chapter": "morphisms",
-   "section": 26,
-   "order": 210,
-   "kind": "lemma"
-  },
   "01UC": {
    "chapter": "morphisms",
    "section": 31,
@@ -33482,12 +33464,6 @@
    "section": 27,
    "order": 165,
    "kind": "lemma"
-  },
-  "030O": {
-   "chapter": "algebra",
-   "section": 42,
-   "order": 424,
-   "kind": "definition"
   },
   "030P": {
    "chapter": "algebra",
@@ -48561,12 +48537,6 @@
    "order": 10,
    "kind": "lemma"
   },
-  "05N3": {
-   "chapter": "sets",
-   "section": 7,
-   "order": 11,
-   "kind": "proposition"
-  },
   "05N5": {
    "chapter": "algebra",
    "section": 126,
@@ -55040,12 +55010,6 @@
    "section": 134,
    "order": 1275,
    "kind": "equation"
-  },
-  "06RR": {
-   "chapter": "algebra",
-   "section": 153,
-   "order": 1456,
-   "kind": "lemma"
   },
   "06RS": {
    "chapter": "algebra",

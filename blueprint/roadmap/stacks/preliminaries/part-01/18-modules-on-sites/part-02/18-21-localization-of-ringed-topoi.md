@@ -8,13 +8,13 @@ proof: formalized
 
 # 18.21 Localization of ringed topoi
 
-Section 18.21 of the Stacks Project, [Tag 04ID](https://stacks.math.columbia.edu/tag/04ID). 5 tags here are carried by 58 declarations of the repository (all in StacksFrontier) and 3 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 18.21 of the Stacks Project, [Tag 04ID](https://stacks.math.columbia.edu/tag/04ID). 5 tags here are carried by 58 declarations of the repository (all in StacksFrontier) and 3 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 04IE, a lemma
 
 [Tag 04IE](https://stacks.math.columbia.edu/tag/04IE) in the Stacks Project.
 
-**`Stacks.Sheaves.LocalizedRingedTopos.sliceEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 160](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L160). The attribute's comment: “equivalence with the slice topos”. References: SGA 3 IV (4.5.4), “more general”; SGA 4 III (5.4), “special case”.
+**`Stacks.Sheaves.LocalizedRingedTopos.sliceEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 160](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L160). The attribute's comment: “equivalence with the slice topos”. References: SGA 3 IV (4.5.4), “more general”; SGA 4 III (5.4), “special case”.
 
 > **Stacks 04IE**, the equivalence with the slice topos: sheaves on the site of elements of `F`
 > are the same thing as sheaves on `C` over `F`. This is the sheaf-level restriction of the
@@ -26,7 +26,7 @@ noncomputable def sliceEquivalence (X : RingedTopos.{u}) (F : X.Topos) :
     (localizedRingedTopos X F).Topos ≌ Over F
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.shriekAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 170](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L170). The attribute's comment: “part (3): lower shriek on sets”. References: SGA 4 III (5.5), “Clause 3), special case”.
+**`Stacks.Sheaves.LocalizedRingedTopos.shriekAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 170](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L170). The attribute's comment: “part (3): lower shriek on sets”. References: SGA 4 III (5.5), “Clause 3), special case”.
 
 > **Stacks 04IE**, part (3): the lower shriek of the localization morphism on sheaves of sets is
 > the forgetful functor of the slice. Concretely, `Sh(C/F) ≌ Sh(C)/F` followed by `Over.forget F` is
@@ -39,7 +39,7 @@ noncomputable def shriekAdjunction (X : RingedTopos.{u}) (F : X.Topos) :
       (localizationToposMorphism X F).inverseImage
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.sliceEquivalenceFibers`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 181](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L181). The attribute's comment: “canonical identification with the slice topos”.
+**`Stacks.Sheaves.LocalizedRingedTopos.sliceEquivalenceFibers`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 181](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L181). The attribute's comment: “canonical identification with the slice topos”.
 
 > **Stacks 04IE**: the equivalence with the slice topos is the canonical fibre construction and
 > not merely an abstract equivalence. On underlying presheaves, the inverse of `sliceEquivalence`
@@ -53,7 +53,7 @@ noncomputable def sliceEquivalenceFibers (X : RingedTopos.{u}) (F : X.Topos) :
         (overEquivPresheafCostructuredArrow F.obj).functor
 ```
 
-**`AlgebraicGeometry.SmallEtale.localizedToposEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean, line 299](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean#L299). The attribute's comment: “for the small étale site: the topos of the small étale site of an object `U` of the small étale site of `S` is the topos of the localization of the small étale ringed topos of `S` at the sheaf represented by `U`. This form identifies the two topoi; the identification of the two RINGED topoi, structure sheaves included, is `AlgebraicGeometry.SmallEtale.localizedRingedToposHom`. It is the composite of three equivalences: the equivalence of sites between the small étale site of the scheme of `U` and the slice of the small étale site of `S` at `U`, read on sheaves; Stacks 00Y1 for the slice site; and the equivalence of the localization at a sheaf with the slice of the topos”.
+**`AlgebraicGeometry.SmallEtale.localizedToposEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean, line 299](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean#L299). The attribute's comment: “for the small étale site: the topos of the small étale site of an object `U` of the small étale site of `S` is the topos of the localization of the small étale ringed topos of `S` at the sheaf represented by `U`. This form identifies the two topoi; the identification of the two RINGED topoi, structure sheaves included, is `AlgebraicGeometry.SmallEtale.localizedRingedToposHom`. It is the composite of three equivalences: the equivalence of sites between the small étale site of the scheme of `U` and the slice of the small étale site of `S` at `U`, read on sheaves; Stacks 00Y1 for the slice site; and the equivalence of the localization at a sheaf with the slice of the topos”.
 
 > **Stacks 04IE for the small étale site: the small étale topos of an object `U` of the small
 > étale site of `S` is the localization of the small étale topos of `S` at the sheaf `h_U^#`.**
@@ -65,7 +65,7 @@ noncomputable def sliceEquivalenceFibers (X : RingedTopos.{u}) (F : X.Topos) :
 > site is the slice of the topos at the represented sheaf, which is Stacks 00Y1
 > (`CategoryTheory.OverShriek.sheafEquivalence`); and the slice of a topos at a sheaf is the
 > localization of the ringed topos at that sheaf, which is Stacks 04IE in the generality it is
-> formalized in (`AlgebraicGeometry.RingedTopos.localizationEquivalence`).
+> formalized in (`AlgebraicGeometry.RingedSite.localizationEquivalence`).
 >
 > What this is *not*: an identification of **ringed** topoi. It identifies the two topoi only.
 > Upgrading it needs the comparison of the two structure sheaves — the structure sheaf of the
@@ -76,12 +76,12 @@ noncomputable def sliceEquivalenceFibers (X : RingedTopos.{u}) (F : X.Topos) :
 ```lean
 noncomputable def localizedToposEquivalence :
     Sheaf (SmallEtale.topology B U.obj.left.obj U.obj.left.property) (Type u) ≌
-      (RingedTopos.localizedRingedTopos
+      (RingedSite.localizedRingedTopos
         (RingedSite.toRingedTopos (smallEtaleRingedSite B S hS))
         ((presheafToSheaf (SmallEtale.topology B S hS) (Type u)).obj (yoneda.obj U))).Topos
 ```
 
-**`AlgebraicGeometry.SmallEtale.openLocalizedToposEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean, line 333](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean#L333). The attribute's comment: “for an open subscheme: the topos of the small étale site of an open subscheme `V` of `S` is the topos of the localization of the small étale ringed topos of `S` at the sheaf represented by `V` regarded as étale over `S`. This is the composite of `AlgebraicGeometry.opensToBoundedEtale` with the identification of the small étale site of an object with the slice over it. The sheaf localized at is the one `V` represents in the small étale site; that it agrees with `AlgebraicGeometry.openRepresentable'` is `AlgebraicGeometry.SmallEtale.openRepresentableSheafIsoYoneda`, and the identification of the two RINGED topoi at that spelling is `AlgebraicGeometry.SmallEtale.openLocalizedRingedToposHom`”. References: SGA 4 VIII (6.2), “partial”.
+**`AlgebraicGeometry.SmallEtale.openLocalizedToposEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean, line 333](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean#L333). The attribute's comment: “for an open subscheme: the topos of the small étale site of an open subscheme `V` of `S` is the topos of the localization of the small étale ringed topos of `S` at the sheaf represented by `V` regarded as étale over `S`. This is the composite of `AlgebraicGeometry.opensToBoundedEtale` with the identification of the small étale site of an object with the slice over it. The sheaf localized at is the one `V` represents in the small étale site; that it agrees with `AlgebraicGeometry.openRepresentable'` is `AlgebraicGeometry.SmallEtale.openRepresentableSheafIsoYoneda`, and the identification of the two RINGED topoi at that spelling is `AlgebraicGeometry.SmallEtale.openLocalizedRingedToposHom`”. References: SGA 4 VIII (6.2), “partial”.
 
 > **Stacks 04IE for an open subscheme: the small étale topos of an open subscheme `V` of `S`
 > is the localization of the small étale topos of `S` at the sheaf represented by `V`.**
@@ -102,20 +102,20 @@ noncomputable def localizedToposEquivalence :
 noncomputable def openLocalizedToposEquivalence (V : S.Opens) :
     Sheaf (SmallEtale.topology B V.toScheme
         (Scheme.size_lt_of_isOpenImmersion V.ι hS)) (Type u) ≌
-      (RingedTopos.localizedRingedTopos
+      (RingedSite.localizedRingedTopos
         (RingedSite.toRingedTopos (smallEtaleRingedSite B S hS))
         ((presheafToSheaf (SmallEtale.topology B S hS) (Type u)).obj
           (yoneda.obj ((opensToBoundedEtale B S hS).obj V)))).Topos
 ```
 
-**`AlgebraicGeometry.SmallEtale.openRepresentableLocalizedToposEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean, line 389](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean#L389). The attribute's comment: “for an open subscheme `V` of `S`, with the sheaf localized at spelled as the sheafification of `AlgebraicGeometry.openRepresentable'`: the topos of the small étale site of `V` is the topos of the localization of the small étale ringed topos of `S` at that sheaf. This is `AlgebraicGeometry.SmallEtale.openLocalizedToposEquivalence` transported along the comparison of the two spellings of the represented sheaf; the identification of the two RINGED topoi at this spelling, structure sheaves included, is `AlgebraicGeometry.SmallEtale.openLocalizedRingedToposHom`”.
+**`AlgebraicGeometry.SmallEtale.openRepresentableLocalizedToposEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean, line 389](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean#L389). The attribute's comment: “for an open subscheme `V` of `S`, with the sheaf localized at spelled as the sheafification of `AlgebraicGeometry.openRepresentable'`: the topos of the small étale site of `V` is the topos of the localization of the small étale ringed topos of `S` at that sheaf. This is `AlgebraicGeometry.SmallEtale.openLocalizedToposEquivalence` transported along the comparison of the two spellings of the represented sheaf; the identification of the two RINGED topoi at this spelling, structure sheaves included, is `AlgebraicGeometry.SmallEtale.openLocalizedRingedToposHom`”.
 
 > **Stacks 04IE for an open subscheme, at the `AlgebraicGeometry.openRepresentable'`
 > spelling of the sheaf it localizes at.**
 >
 > This is `AlgebraicGeometry.SmallEtale.openLocalizedToposEquivalence` moved along
 > `AlgebraicGeometry.SmallEtale.openRepresentableSheafIsoYoneda` by
-> `AlgebraicGeometry.RingedTopos.localizedToposEquivalenceOfIso`, and it is the form in which
+> `AlgebraicGeometry.RingedSite.localizedToposEquivalenceOfIso`, and it is the form in which
 > Stacks 04IE meets Stacks 04IF: the target of `AlgebraicGeometry.localizedOverOpen` and the
 > source `AlgebraicGeometry.inverseImageOpenLocalizedToposEquivalence` produces are both
 > localizations at the sheafification of `AlgebraicGeometry.openRepresentable'`.
@@ -129,13 +129,13 @@ noncomputable def openLocalizedToposEquivalence (V : S.Opens) :
 noncomputable def openRepresentableLocalizedToposEquivalence (V : S.Opens) :
     Sheaf (SmallEtale.topology B V.toScheme
         (Scheme.size_lt_of_isOpenImmersion V.ι hS)) (Type u) ≌
-      (RingedTopos.localizedRingedTopos
+      (RingedSite.localizedRingedTopos
         (RingedSite.toRingedTopos (smallEtaleRingedSite B S hS))
         ((presheafToSheaf (SmallEtale.topology B S hS) (Type u)).obj
           (openRepresentable'.{u, u} B S hS V))).Topos
 ```
 
-**`AlgebraicGeometry.SmallEtale.openLocalizedRingedToposHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean, line 449](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean#L449). The attribute's comment: “for an open subscheme `V` of `S`, as a morphism of RINGED topoi and at the `AlgebraicGeometry.openRepresentable'` spelling of the sheaf: the small étale ringed topos of `V` IS the localization of the small étale ringed topos of `S` at the sheaf `V` represents, structure sheaves included. It is 04IE at the representable spelling (`AlgebraicGeometry.SmallEtale.localizedRingedToposHom`, whose identification of the topoi is a restriction along a functor of sites, which is what makes the structure sheaves comparable) followed by the transport of a localization along an isomorphism of sheaves (`AlgebraicGeometry.RingedTopos.localizedRingedToposHomOfIso`). This is the spelling Stacks 04IF's half of input (1) of the Zariski gluing of 04I7 localizes at, so with it that input is closed”.
+**`AlgebraicGeometry.SmallEtale.openLocalizedRingedToposHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean, line 449](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/OpenLocalization.lean#L449). The attribute's comment: “for an open subscheme `V` of `S`, as a morphism of RINGED topoi and at the `AlgebraicGeometry.openRepresentable'` spelling of the sheaf: the small étale ringed topos of `V` IS the localization of the small étale ringed topos of `S` at the sheaf `V` represents, structure sheaves included. It is 04IE at the representable spelling (`AlgebraicGeometry.SmallEtale.localizedRingedToposHom`, whose identification of the topoi is a restriction along a functor of sites, which is what makes the structure sheaves comparable) followed by the transport of a localization along an isomorphism of sheaves (`AlgebraicGeometry.RingedSite.localizedRingedToposHomOfIso`). This is the spelling Stacks 04IF's half of input (1) of the Zariski gluing of 04I7 localizes at, so with it that input is closed”.
 
 > **Stacks 04IE for an open subscheme, as a morphism of ringed topoi, at the
 > `AlgebraicGeometry.openRepresentable'` spelling.** The small étale ringed topos of an open
@@ -145,7 +145,7 @@ noncomputable def openRepresentableLocalizedToposEquivalence (V : S.Opens) :
 >
 > It is `AlgebraicGeometry.SmallEtale.localizedRingedToposHom`, which is Stacks 04IE at the
 > representable spelling, followed by
-> `AlgebraicGeometry.RingedTopos.localizedRingedToposHomOfIso` along
+> `AlgebraicGeometry.RingedSite.localizedRingedToposHomOfIso` along
 > `AlgebraicGeometry.SmallEtale.openRepresentableSheafIso`.  With it, the target of
 > `AlgebraicGeometry.localizedOverOpen` and the source
 > `AlgebraicGeometry.inverseImageOpenLocalizedToposEquivalence` produces are both identified with
@@ -162,13 +162,13 @@ noncomputable def openRepresentableLocalizedToposEquivalence (V : S.Opens) :
 def openLocalizedRingedToposHom (V : S.Opens) :
     RingedToposHom (RingedSite.toRingedTopos (smallEtaleRingedSite B V.toScheme
         (Scheme.size_lt_of_isOpenImmersion V.ι hS)))
-      (RingedTopos.localizedRingedTopos.{u, u + 1}
+      (RingedSite.localizedRingedTopos.{u, u + 1}
         (RingedSite.toRingedTopos (smallEtaleRingedSite B S hS))
         ((presheafToSheaf (SmallEtale.topology B S hS) (Type u)).obj
           (openRepresentable'.{u, u} B S hS V)))
 ```
 
-**`AlgebraicGeometry.SmallEtale.elementSiteSheafEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean, line 283](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean#L283). The attribute's comment: “for the small étale site of an object `U` of the small étale site of `S`, with the identification given as restriction along a functor of sites: the small étale topos of the scheme of `U` is the topos of the localization of the small étale ringed topos of `S` at the sheaf `U` represents. The functor of sites is the equivalence of the small étale site of the scheme of `U` with the slice at `U`, followed by the identification of that slice with the site of elements of the represented sheaf, which is available because the small étale topology is subcanonical; the comparison of the two topologies is `AlgebraicGeometry.SmallEtale.functorPushforward_mem_elementTopology_iff`”.
+**`AlgebraicGeometry.SmallEtale.elementSiteSheafEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean, line 292](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean#L292). The attribute's comment: “for the small étale site of an object `U` of the small étale site of `S`, with the identification given as restriction along a functor of sites: the small étale topos of the scheme of `U` is the topos of the localization of the small étale ringed topos of `S` at the sheaf `U` represents. The functor of sites is the equivalence of the small étale site of the scheme of `U` with the slice at `U`, followed by the identification of that slice with the site of elements of the represented sheaf, which is available because the small étale topology is subcanonical; the comparison of the two topologies is `AlgebraicGeometry.SmallEtale.functorPushforward_mem_elementTopology_iff`”.
 
 > **Stacks 04IE for the small étale site, on the topoi, by restriction along a functor of
 > sites.** The small étale topos of the scheme of `U` is the topos of the localization of the small
@@ -185,12 +185,12 @@ def openLocalizedRingedToposHom (V : S.Opens) :
 ```lean
 def elementSiteSheafEquivalence :
     Sheaf (SmallEtale.topology B U.obj.left.obj U.obj.left.property) (Type u) ≌
-      (RingedTopos.localizedRingedTopos.{u, u + 1}
+      (RingedSite.localizedRingedTopos.{u, u + 1}
         (RingedSite.toRingedTopos (smallEtaleRingedSite B S hS))
         (representableSheaf B S hS U)).Topos
 ```
 
-**`AlgebraicGeometry.SmallEtale.sheafPushforward_localizedRingedTopos_O`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean, line 312](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean#L312). The attribute's comment: “the comparison of the two structure sheaves, for the small étale site: the structure sheaf of the localization of the small étale ringed topos of `S` at the sheaf an object `U` represents, restricted along the functor of sites identifying the small étale site of the scheme of `U` with the site of elements, IS the structure sheaf of the small étale site of the scheme of `U`. An equality of sheaves of commutative rings, both being the restriction of the structure sheaf of `S` along post-composition with the structure morphism of `U`”.
+**`AlgebraicGeometry.SmallEtale.sheafPushforward_localizedRingedTopos_O`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean, line 321](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean#L321). The attribute's comment: “the comparison of the two structure sheaves, for the small étale site: the structure sheaf of the localization of the small étale ringed topos of `S` at the sheaf an object `U` represents, restricted along the functor of sites identifying the small étale site of the scheme of `U` with the site of elements, IS the structure sheaf of the small étale site of the scheme of `U`. An equality of sheaves of commutative rings, both being the restriction of the structure sheaf of `S` along post-composition with the structure morphism of `U`”.
 
 > **The structure sheaf of the localization, restricted to the small étale site of the scheme
 > of `U`, is its structure sheaf.** This is the cheap presheaf identity, and it is an *equality*:
@@ -208,16 +208,16 @@ def elementSiteSheafEquivalence :
 theorem sheafPushforward_localizedRingedTopos_O :
     ((toElementSite B S hS U).sheafPushforwardContinuous CommRingCat.{u}
         (SmallEtale.topology B U.obj.left.obj U.obj.left.property)
-        (RingedTopos.elementTopology.{u, u + 1}
+        (RingedSite.elementTopology.{u, u + 1}
           (RingedSite.toRingedTopos (smallEtaleRingedSite B S hS))
           (representableSheaf B S hS U))).obj
-      (RingedTopos.localizedRingedTopos.{u, u + 1}
+      (RingedSite.localizedRingedTopos.{u, u + 1}
         (RingedSite.toRingedTopos (smallEtaleRingedSite B S hS))
         (representableSheaf B S hS U)).O =
     SmallEtale.commRingStructureSheaf B U.obj.left.obj U.obj.left.property
 ```
 
-**`AlgebraicGeometry.SmallEtale.localizedRingedToposHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean, line 419](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean#L419). The attribute's comment: “for the small étale site, as a morphism of RINGED topoi: the small étale ringed topos of the scheme of an object `U` of the small étale site of `S` is the localization of the small étale ringed topos of `S` at the sheaf `U` represents, structure sheaves included. The morphism of topoi is restriction along the functor of sites identifying the small étale site of the scheme of `U` with the site of elements of that sheaf, and the structure map is the adjunct of the comparison of the two structure sheaves, which is an isomorphism because the comparison is — the two structure sheaves being equal, both the restriction of the structure sheaf of `S` along post-composition with the structure morphism of `U`”.
+**`AlgebraicGeometry.SmallEtale.localizedRingedToposHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean, line 407](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/RecoveringMorphisms/SmallEtaleElementSite.lean#L407). The attribute's comment: “for the small étale site, as a morphism of RINGED topoi: the small étale ringed topos of the scheme of an object `U` of the small étale site of `S` is the localization of the small étale ringed topos of `S` at the sheaf `U` represents, structure sheaves included. The morphism of topoi is restriction along the functor of sites identifying the small étale site of the scheme of `U` with the site of elements of that sheaf, and the structure map is the adjunct of the comparison of the two structure sheaves, which is an isomorphism because the comparison is — the two structure sheaves being equal, both the restriction of the structure sheaf of `S` along post-composition with the structure morphism of `U`”.
 
 > **Stacks 04IE for the small étale site, as a morphism of ringed topoi.** The small étale
 > ringed topos of the scheme of an object `U` of the small étale site of `S` is the localization of
@@ -231,12 +231,12 @@ theorem sheafPushforward_localizedRingedTopos_O :
 def localizedRingedToposHom :
     RingedToposHom (RingedSite.toRingedTopos
         (smallEtaleRingedSite B U.obj.left.obj U.obj.left.property))
-      (RingedTopos.localizedRingedTopos.{u, u + 1}
+      (RingedSite.localizedRingedTopos.{u, u + 1}
         (RingedSite.toRingedTopos (smallEtaleRingedSite B S hS))
         (representableSheaf B S hS U))
 ```
 
-**`AlgebraicGeometry.RingedTopos.extensionByZeroPresheafSectionIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean, line 384](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean#L384). The attribute's comment: “part (4): direct-sum formula”.
+**`AlgebraicGeometry.RingedSite.extensionByZeroPresheafSectionIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean, line 384](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean#L384). The attribute's comment: “part (4): direct-sum formula”.
 
 > **Stacks 04IE, part (4): the direct-sum formula.** The sections over `V` of the
 > presheaf-level lower shriek of `G` along the localization of `X` at `F` are the direct sum,
@@ -253,7 +253,7 @@ noncomputable def extensionByZeroPresheafSectionIso
       (∐ extensionByZeroSummands X F G V)
 ```
 
-**`AlgebraicGeometry.RingedTopos.extensionByZeroPresheafSectionIso_inv_ι`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean, line 398](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean#L398). The attribute's comment: “part (4): canonical comparison on summands”.
+**`AlgebraicGeometry.RingedSite.extensionByZeroPresheafSectionIso_inv_ι`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean, line 398](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean#L398). The attribute's comment: “part (4): canonical comparison on summands”.
 
 > **The direct-sum comparison is the canonical one.** On the summand indexed by a section `s`
 > of `F` over `V` it is the component, at the element `(V, s)`, of the unit of the adjunction
@@ -274,14 +274,15 @@ theorem extensionByZeroPresheafSectionIso_inv_ι
             (CostructuredArrow.mk (yonedaEquiv.symm s) : elementSite X F)))
 ```
 
-**`AlgebraicGeometry.RingedTopos.moduleRestriction_obj`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean, line 419](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean#L419). The attribute's comment: “part (2): module sections”.
+**`AlgebraicGeometry.RingedSite.sheafModuleRestriction_obj`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean, line 419](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ExtensionByZeroFormula.lean#L419). The attribute's comment: “part (2): module sections”.
 
 > **Stacks 04IE, part (2): module sections.** At an element `(V, s)` of `F`, the restriction
 > of a sheaf of `O`-modules to the site of elements has precisely the sections of the original
 > module over `V`.
 
 ```lean
-theorem moduleRestriction_obj (G : SheafOfModules.{u} (Stacks.SheafOfModules.Tensor.ringSheaf X.O))
+theorem sheafModuleRestriction_obj
+    (G : SheafOfModules.{u} (Stacks.SheafOfModules.Tensor.ringSheaf X.O))
     (V : (elementSite X F)ᵒᵖ) :
     (((SheafOfModules.pushforward (F := elementProjection X F)
       (J := elementTopology X F) (K := X.J)
@@ -289,7 +290,7 @@ theorem moduleRestriction_obj (G : SheafOfModules.{u} (Stacks.SheafOfModules.Ten
       (G.val.obj (Opposite.op ((elementProjection X F).obj V.unop)) : Type u)
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationModulePullbackIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 133](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L133). The attribute's comment: “part (2): inverse image on modules”.
+**`AlgebraicGeometry.RingedSite.localizationModulePullbackIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L143). The attribute's comment: “part (2): inverse image on modules”.
 
 > **Stacks 04IE, part (2): the inverse image on modules.** Pullback of sheaves of modules
 > along the localization morphism — the inverse image of Stacks 03D2 followed by extension of
@@ -297,12 +298,12 @@ theorem moduleRestriction_obj (G : SheafOfModules.{u} (Stacks.SheafOfModules.Ten
 
 ```lean
 noncomputable def localizationModulePullbackIso :
-    (localizationMorphism X F).toRingedToposModulesHom.pullbackModules ≅
+    (sheafLocalizationMorphism X F).toRingedToposModulesHom.pullbackModules ≅
       SheafOfModules.pushforward (F := elementProjection X F)
         (J := elementTopology X F) (K := X.J) (elementModuleRingHom X F)
 ```
 
-**`AlgebraicGeometry.RingedTopos.extensionByZeroModules_adjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 170](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L170). The attribute's comment: “part (2) and part (4): module adjunction”.
+**`AlgebraicGeometry.RingedSite.extensionByZeroModules_adjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 180](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L180). The attribute's comment: “part (2) and part (4): module adjunction”.
 
 > **Stacks 04IE, parts (2) and (4): the module adjunction.** On sheaves of modules the lower
 > shriek of the localization is left adjoint to pullback along the localization morphism.
@@ -312,10 +313,10 @@ noncomputable def extensionByZeroModules_adjunction :
     SheafOfModules.pullback.{u}
       (F := elementProjection X F) (J := elementTopology X F) (K := X.J)
       (elementModuleRingHom X F) ⊣
-      (localizationMorphism X F).toRingedToposModulesHom.pullbackModules
+      (sheafLocalizationMorphism X F).toRingedToposModulesHom.pullbackModules
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 122](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L122). The attribute's comment: “equivalence with the slice topos”.
+**`AlgebraicGeometry.RingedSite.localizationEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 122](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L122). The attribute's comment: “equivalence with the slice topos”.
 
 > The **canonical equivalence between the localization of `X` at `F` and the slice topos**
 > `Sh(C)/F`: the equivalence supplied by Stacks 0791, whose inverse is the fibre construction
@@ -325,7 +326,7 @@ noncomputable def extensionByZeroModules_adjunction :
 noncomputable def localizationEquivalence : (localizedRingedTopos X F).Topos ≌ Over F
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationEquivalence_fibers`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 129](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L129). The attribute's comment: “canonical identification with the slice topos”.
+**`AlgebraicGeometry.RingedSite.localizationEquivalence_fibers`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 129](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L129). The attribute's comment: “canonical identification with the slice topos”.
 
 > The equivalence with the slice topos is the canonical fibre construction: on underlying
 > presheaves its inverse sends an object `φ : G ⟶ F` of `Sh(C)/F` to the presheaf
@@ -339,7 +340,7 @@ noncomputable def localizationEquivalence_fibers :
         (overEquivPresheafCostructuredArrow F.obj).functor
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationShriekAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 143](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L143). The attribute's comment: “part (3): lower shriek on sets”. References: SGA 4 III (5.5), “Clause 3”.
+**`AlgebraicGeometry.RingedSite.localizationShriekAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L143). The attribute's comment: “part (3): lower shriek on sets”. References: SGA 4 III (5.5), “Clause 3”.
 
 > **The lower shriek of the localization on sheaves of sets is `Over.forget F`**: read
 > through the equivalence with the slice topos, the left adjoint of the inverse image of the
@@ -351,10 +352,10 @@ noncomputable def localizationEquivalence_fibers :
 ```lean
 noncomputable def localizationShriekAdjunction :
     (localizationEquivalence X F).functor ⋙ Over.forget F ⊣
-      (localizationMorphism X F).toToposHom.inverseImage
+      (sheafLocalizationMorphism X F).toToposHom.inverseImage
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 158](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L158). The attribute's comment: “part (1): inverse image”. References: SGA 4 IV (5.2).
+**`AlgebraicGeometry.RingedSite.localizationInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 158](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L158). The attribute's comment: “part (1): inverse image”. References: SGA 4 IV (5.2).
 
 > **The inverse image of the localization is product with `F`**: read through the
 > equivalence with the slice topos, the inverse image of the localization morphism is
@@ -362,11 +363,11 @@ noncomputable def localizationShriekAdjunction :
 
 ```lean
 noncomputable def localizationInverseImageIso :
-    (localizationMorphism X F).toToposHom.inverseImage ⋙
+    (sheafLocalizationMorphism X F).toToposHom.inverseImage ⋙
       (localizationEquivalence X F).functor ≅ toOver F
 ```
 
-**`AlgebraicGeometry.RingedTopos.forget_localizationInverseImageIso_hom_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 174](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L174). The attribute's comment: “part (1): the comparison is the one the lower shriek prescribes”.
+**`AlgebraicGeometry.RingedSite.forget_localizationInverseImageIso_hom_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 174](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L174). The attribute's comment: “part (1): the comparison is the one the lower shriek prescribes”.
 
 > **The comparison of the inverse image with `toOver F` is the one the lower shriek
 > prescribes**: the component of `localizationInverseImageIso` at a sheaf `G`, followed by the
@@ -384,7 +385,7 @@ theorem forget_localizationInverseImageIso_hom_app (G : X.Topos) :
       (localizationShriekAdjunction X F).counit.app G
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationInverseImageIso_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 204](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L204). The attribute's comment: “part (1): the comparison is unique”.
+**`AlgebraicGeometry.RingedSite.localizationInverseImageIso_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 204](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L204). The attribute's comment: “part (1): the comparison is unique”.
 
 > **The comparison of the inverse image with `toOver F` is unique**: an isomorphism of
 > `j⁻¹ ⋙ E.functor` with `toOver F` whose components are, after the projection `G × F ⟶ G`, the
@@ -398,14 +399,14 @@ theorem forget_localizationInverseImageIso_hom_app (G : X.Topos) :
 
 ```lean
 theorem localizationInverseImageIso_eq
-    (Ψ : (localizationMorphism X F).toToposHom.inverseImage ⋙
+    (Ψ : (sheafLocalizationMorphism X F).toToposHom.inverseImage ⋙
       (localizationEquivalence X F).functor ≅ toOver F)
     (h : ∀ G : X.Topos, (Over.forget F).map (Ψ.hom.app G) ≫ (forgetAdjToOver F).counit.app G =
       (localizationShriekAdjunction X F).counit.app G) :
     Ψ = localizationInverseImageIso X F
 ```
 
-**`AlgebraicGeometry.RingedTopos.fibreTranspose_shriek_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 327](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L327). The attribute's comment: “part (1): the fibre transpose of the lower shriek counit”.
+**`AlgebraicGeometry.RingedSite.fibreTranspose_shriek_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean, line 328](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/SliceEquivalence.lean#L328). The attribute's comment: “part (1): the fibre transpose of the lower shriek counit”.
 
 > **The fibre transpose of the lower shriek counit is the unit of the equivalence.** Both
 > morphisms `E⁻¹(E(j⁻¹G)) ⟶ j⁻¹G` agree on fibre sections, by
@@ -420,61 +421,61 @@ theorem localizationInverseImageIso_eq
 ```lean
 theorem fibreTranspose_shriek_counit (G : X.Topos) :
     fibreTranspose X F ((localizationEquivalence X F).functor.obj
-          ((X.localizationMorphism F).toToposHom.inverseImage.obj G)) G
+          ((X.sheafLocalizationMorphism F).toToposHom.inverseImage.obj G)) G
         ((X.localizationShriekAdjunction F).counit.app G) =
       (localizationEquivalence X F).unitInv.app
-        ((X.localizationMorphism F).toToposHom.inverseImage.obj G)
+        ((X.sheafLocalizationMorphism F).toToposHom.inverseImage.obj G)
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizedRingedTopos`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean, line 153](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean#L153). The attribute's comment: “the localized ringed topos”. References: SGA 4 IV (11.2.1), “(E/X, A|X)”.
+**`AlgebraicGeometry.RingedSite.localizedRingedTopos`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean, line 133](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean#L133). The attribute's comment: “the localized ringed topos”. References: SGA 4 IV (11.2.1), “(E/X, A|X)”.
 
 > The **localization of the ringed topos `X` at the sheaf `F`**: the site of elements of `F`,
 > with the restricted topology, and with the restriction of `O` along the projection as structure
 > sheaf.
 
 ```lean
-noncomputable abbrev localizedRingedTopos : RingedTopos.{v, max u v, v}
+noncomputable abbrev localizedRingedTopos : RingedSite.{max u v, v, v}
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationMorphism`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean, line 188](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean#L188). The attribute's comment: “canonical morphism of ringed topoi”. References: SGA 4 IV (11.2.1), “localization morphism”.
+**`AlgebraicGeometry.RingedSite.sheafLocalizationMorphism`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean, line 184](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean#L184). The attribute's comment: “canonical morphism of ringed topoi”. References: SGA 4 IV (11.2.1), “localization morphism”.
 
 > The localization as a morphism of ringed topoi: the morphism of topoi above, with the
 > identification of the inverse image of `O` with the localized structure sheaf as structure
 > map.
 
 ```lean
-noncomputable def localizationMorphism :
+noncomputable def sheafLocalizationMorphism :
     RingedToposHom (localizedRingedTopos X F) X
 ```
 
 Declarations registered for the tag:
 
-- [`SheafOfModules.pushforward`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=SheafOfModules.pushforward#doc) registered with `add_to_stacks` in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 180](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L180) (StacksFrontier): “part (2): restriction of modules”. References: EGA 0 (4.2.1), “more general”; EGA 0 (5.3.12); EGA II (1.1.1), “more general”; EGA II (1.1.2), “partial”; EGA IV (21.13.3); SGA 4 IV (11.2.2), “more general”; SGA 4 IV (13.2.1), “special case”; SGA 4 Vbis (1.3.6), “special case”.
-- [`SheafOfModules.pullback`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=SheafOfModules.pullback#doc) registered with `add_to_stacks` in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 189](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L189) (StacksFrontier): “part (4): lower shriek on modules”. References: EGA IV (11.9.16), “more general”; EGA IV (2.5.1), “partial”; EGA IV (4.8.2), “more general”; EGA IV (9.4.9); SGA 3 I (4.6.1), “more general”; SGA 3 III (0.1.4), “more general”; SGA 4 VI (8.7.1), “partial”; SGA 4 XVII (4.1); SGA 7 XIV (4.5), “more general”.
-- [`SheafOfModules.pullbackIso`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=SheafOfModules.pullbackIso#doc) registered with `add_to_stacks` in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 190](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L190) (StacksFrontier): “part (4): sheafification”.
+- [`SheafOfModules.pushforward`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=SheafOfModules.pushforward#doc) registered with `add_to_stacks` in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 190](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L190) (StacksFrontier): “part (2): restriction of modules”. References: EGA 0 (4.2.1), “more general”; EGA 0 (5.3.12); EGA II (1.1.1), “more general”; EGA II (1.1.2), “partial”; EGA IV (21.13.3); SGA 4 IV (11.2.2), “more general”; SGA 4 IV (13.2.1), “special case”; SGA 4 Vbis (1.3.6), “special case”.
+- [`SheafOfModules.pullback`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=SheafOfModules.pullback#doc) registered with `add_to_stacks` in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 199](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L199) (StacksFrontier): “part (4): lower shriek on modules”. References: EGA IV (11.9.16), “more general”; EGA IV (2.5.1), “partial”; EGA IV (4.8.2), “more general”; EGA IV (9.4.9); SGA 3 I (4.6.1), “more general”; SGA 3 III (0.1.4), “more general”; SGA 4 VI (8.7.1), “partial”; SGA 4 XVII (4.1); SGA 7 XIV (4.5), “more general”.
+- [`SheafOfModules.pullbackIso`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=SheafOfModules.pullbackIso#doc) registered with `add_to_stacks` in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean, line 200](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ModulePullback.lean#L200) (StacksFrontier): “part (4): sheafification”.
 
 ## Tag 04J2, a definition
 
 [Tag 04J2](https://stacks.math.columbia.edu/tag/04J2) in the Stacks Project.
 
-**`AlgebraicGeometry.RingedTopos.localizedRingedTopos`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean, line 153](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean#L153). The attribute's comment: “part (1): the localization of the ringed topos at F”. References: SGA 4 IV (11.2.1), “(E/X, A|X)”.
+**`AlgebraicGeometry.RingedSite.localizedRingedTopos`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean, line 133](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean#L133). The attribute's comment: “part (1): the localization of the ringed topos at F”. References: SGA 4 IV (11.2.1), “(E/X, A|X)”.
 
 > The **localization of the ringed topos `X` at the sheaf `F`**: the site of elements of `F`,
 > with the restricted topology, and with the restriction of `O` along the projection as structure
 > sheaf.
 
 ```lean
-noncomputable abbrev localizedRingedTopos : RingedTopos.{v, max u v, v}
+noncomputable abbrev localizedRingedTopos : RingedSite.{max u v, v, v}
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationMorphism`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean, line 188](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean#L188). The attribute's comment: “part (2): the localization morphism”. References: SGA 4 IV (11.2.1), “localization morphism”.
+**`AlgebraicGeometry.RingedSite.sheafLocalizationMorphism`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean, line 184](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/ToposLocalization.lean#L184). The attribute's comment: “part (2): the localization morphism”. References: SGA 4 IV (11.2.1), “localization morphism”.
 
 > The localization as a morphism of ringed topoi: the morphism of topoi above, with the
 > identification of the inverse image of `O` with the localized structure sheaf as structure
 > map.
 
 ```lean
-noncomputable def localizationMorphism :
+noncomputable def sheafLocalizationMorphism :
     RingedToposHom (localizedRingedTopos X F) X
 ```
 
@@ -482,7 +483,7 @@ noncomputable def localizationMorphism :
 
 [Tag 04J3](https://stacks.math.columbia.edu/tag/04J3) in the Stacks Project.
 
-**`AlgebraicGeometry.RingedSite.left_representableLocalizationForwardInverseImageIso_hom_app_comp_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 285](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L285). The attribute's comment: “part (2): the comparison of inverse images, read through the lower shriek”.
+**`AlgebraicGeometry.RingedSite.left_representableLocalizationForwardInverseImageIso_hom_app_comp_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 285](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L285). The attribute's comment: “part (2): the comparison of inverse images, read through the lower shriek”.
 
 > **Stacks 04J3's comparison of inverse images, read through the lower shriek.** The
 > comparison of the two inverse images in the direction of the slice topos, read through
@@ -500,7 +501,7 @@ noncomputable def localizationMorphism :
 > followed by the first projection is Stacks 00Y1's identification followed by the slice-site
 > counit (`CategoryTheory.OverShriek.left_overPullbackCompSheafFunctorToOverIso_hom_app_comp_fst`);
 > and Stacks 04IE's comparison carries the projection to the localization counit
-> (`RingedTopos.forget_localizationInverseImageIso_inv_app`), whose right-hand side is that first
+> (`RingedSite.forget_localizationInverseImageIso_inv_app`), whose right-hand side is that first
 > projection.
 >
 > The step that replaces a factor *inside* the composite is taken by `rw` rather than by an
@@ -520,7 +521,7 @@ theorem left_representableLocalizationForwardInverseImageIso_hom_app_comp_counit
         ((Over.forget U).sheafAdjunctionContinuous (Type u) (X.J.over U) X.J).counit.app A
 ```
 
-**`AlgebraicGeometry.RingedSite.representableLocalizationInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 313](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L313). The attribute's comment: “part (2): canonical comparison of inverse images”.
+**`AlgebraicGeometry.RingedSite.representableLocalizationInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 313](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L313). The attribute's comment: “part (2): canonical comparison of inverse images”.
 
 > **The canonical comparison of the two inverse images**: the inverse image of the
 > localization at `h_U^#`, read through the identification of the two localized topoi, is the
@@ -529,13 +530,13 @@ theorem left_representableLocalizationForwardInverseImageIso_hom_app_comp_counit
 
 ```lean
 noncomputable def representableLocalizationInverseImageIso :
-    (RingedTopos.localizationMorphism X.ringedTopos
+    (RingedSite.sheafLocalizationMorphism X.ringedTopos
           (representableSheaf X U)).toToposHom.inverseImage ⋙
         (representableLocalizationEquivalence X U).inverse ≅
       (X.localizationCommRingedToposHom U).toToposHom.inverseImage
 ```
 
-**`AlgebraicGeometry.RingedSite.shriek_representableLocalizationInverseImageIso_hom_app_comp_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 390](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L390). The attribute's comment: “part (2): the comparison of inverse images after the unit cancellation, read through the lower shriek”.
+**`AlgebraicGeometry.RingedSite.shriek_representableLocalizationInverseImageIso_hom_app_comp_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 390](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L390). The attribute's comment: “part (2): the comparison of inverse images after the unit cancellation, read through the lower shriek”.
 
 > **Stacks 04J3's comparison of inverse images, read through the lower shriek.** Applying
 > `j_{U!}` to the comparison and following it by the counit of `j_{U!} ⊣ j_U^{-1}` is Stacks 00Y1's
@@ -567,12 +568,12 @@ theorem shriek_representableLocalizationInverseImageIso_hom_app_comp_counit
         ((Over.forget U).sheafAdjunctionContinuous (Type u) (X.J.over U) X.J).counit.app A =
       (CategoryTheory.OverShriek.inverseCompShriekIso X.J).hom.app
           ((X.ringedTopos.localizationEquivalence (representableSheaf X U)).functor.obj
-            ((X.ringedTopos.localizationMorphism
+            ((X.ringedTopos.sheafLocalizationMorphism
               (representableSheaf X U)).toToposHom.inverseImage.obj A)) ≫
         (X.ringedTopos.localizationShriekAdjunction (representableSheaf X U)).counit.app A
 ```
 
-**`AlgebraicGeometry.RingedSite.representableLocalizationStructureSheafIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 485](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L485). The attribute's comment: “part (1): canonical structure-sheaf comparison”.
+**`AlgebraicGeometry.RingedSite.representableLocalizationStructureSheafIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 485](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L485). The attribute's comment: “part (1): canonical structure-sheaf comparison”.
 
 > **The canonical comparison of the two structure sheaves.** Read through the identification
 > of the two localized topoi, the structure sheaf of the localization at `h_U^#` is the structure
@@ -583,11 +584,11 @@ theorem shriek_representableLocalizationInverseImageIso_hom_app_comp_counit
 ```lean
 noncomputable def representableLocalizationStructureSheafIso :
     (inverseImageCommRingFunctor (representableLocalizationToposMorphism X U)).obj
-        (RingedTopos.localizedRingedTopos X.ringedTopos (representableSheaf X U)).O ≅
+        (RingedSite.localizedRingedTopos X.ringedTopos (representableSheaf X U)).O ≅
       (X.over U).ringedTopos.O
 ```
 
-**`AlgebraicGeometry.RingedSite.representableLocalizationRingInverseImageIso_existsUnique`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 540](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L540). The attribute's comment: “part (2): canonical comparison on ring sheaves”.
+**`AlgebraicGeometry.RingedSite.representableLocalizationRingInverseImageIso_existsUnique`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean, line 523](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableLocalization.lean#L523). The attribute's comment: “part (2): canonical comparison on ring sheaves”.
 
 > **The comparison of inverse images lifts uniquely to sheaves of commutative rings.** For
 > the composite of the localization at `h_U^#` with the identification of the two localized
@@ -598,7 +599,7 @@ noncomputable def representableLocalizationStructureSheafIso :
 ```lean
 theorem representableLocalizationRingInverseImageIso_existsUnique :
     ∃! β : inverseImageCommRingFunctor.{u, u, u, u, u, u}
-        ((RingedTopos.localizationMorphism X.ringedTopos (representableSheaf X U)).comp
+        ((RingedSite.sheafLocalizationMorphism X.ringedTopos (representableSheaf X U)).comp
           (representableLocalizationRingedMorphism X U)).toToposHom ≅
         inverseImageCommRingFunctor.{u, u, u, u, u, u}
           (X.localizationCommRingedToposHom U).toToposHom,
@@ -608,7 +609,7 @@ theorem representableLocalizationRingInverseImageIso_existsUnique :
             ((sheafCompose X.J (forget CommRingCat.{u})).obj R)
 ```
 
-**`AlgebraicGeometry.RingedSite.representableLocalizationMorphism_compare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/StructureSheafComparison.lean, line 298](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/StructureSheafComparison.lean#L298). The attribute's comment: “part (2): compatibility of localization structure maps”.
+**`AlgebraicGeometry.RingedSite.representableSheafLocalizationMorphism_compare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/StructureSheafComparison.lean, line 298](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/StructureSheafComparison.lean#L298). The attribute's comment: “part (2): compatibility of localization structure maps”.
 
 > **The two localizations have the same structure map**, under the canonical comparison of
 > their inverse images of sheaves of commutative rings. This is the last compatibility of Stacks
@@ -616,9 +617,9 @@ theorem representableLocalizationRingInverseImageIso_existsUnique :
 > maps, so it is an identification of localizations and not merely of topoi.
 
 ```lean
-theorem representableLocalizationMorphism_compare :
+theorem representableSheafLocalizationMorphism_compare :
     (representableLocalizationRingInverseImageIso X U).inv.app X.O ≫
-        ((RingedTopos.localizationMorphism X.ringedTopos (representableSheaf X U)).comp
+        ((RingedSite.sheafLocalizationMorphism X.ringedTopos (representableSheaf X U)).comp
           (representableLocalizationRingedMorphism X U)).fSharpInverseImage =
       (X.localizationCommRingedToposHom U).fSharpInverseImage
 ```
@@ -627,7 +628,7 @@ theorem representableLocalizationMorphism_compare :
 
 [Tag 04J4](https://stacks.math.columbia.edu/tag/04J4) in the Stacks Project.
 
-**`Stacks.Sheaves.LocalizedRingedTopos.OverSite.elementPostcomp_isCocontinuous`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean, line 595](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean#L595). The attribute's comment: “cocontinuity of postcomposition”.
+**`Stacks.Sheaves.LocalizedRingedTopos.OverSite.elementPostcomp_isCocontinuous`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean, line 595](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean#L595). The attribute's comment: “cocontinuity of postcomposition”.
 
 > **Stacks 04J4, cocontinuity of postcomposition.**
 
@@ -636,7 +637,7 @@ public theorem elementPostcomp_isCocontinuous (s : G ⟶ F) :
     (elementPostcomp s).IsCocontinuous (elementTopology G) (elementTopology F)
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.OverSite.elementPostcomp_isContinuous`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean, line 639](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean#L639). The attribute's comment: “continuity of postcomposition”.
+**`Stacks.Sheaves.LocalizedRingedTopos.OverSite.elementPostcomp_isContinuous`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean, line 639](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean#L639). The attribute's comment: “continuity of postcomposition”.
 
 > **Stacks 04J4, continuity of postcomposition.**
 
@@ -645,7 +646,7 @@ public theorem elementPostcomp_isContinuous (s : G ⟶ F) :
     (elementPostcomp s).IsContinuous (elementTopology G) (elementTopology F)
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.elementPostcomp_isCocontinuous`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean, line 730](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean#L730). The attribute's comment: “cocontinuity of postcomposition”.
+**`Stacks.Sheaves.LocalizedRingedTopos.elementPostcomp_isCocontinuous`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean, line 730](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean#L730). The attribute's comment: “cocontinuity of postcomposition”.
 
 > **Stacks 04J4, cocontinuity of postcomposition.** The tag is registered on
 > `OverSite.elementPostcomp_isCocontinuous`, which states the same thing over a bare site.
@@ -655,7 +656,7 @@ public theorem elementPostcomp_isCocontinuous (s : G ⟶ F) :
     (elementPostcomp s).IsCocontinuous (elementTopology X G) (elementTopology X F)
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.elementPostcomp_isContinuous`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean, line 747](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean#L747). The attribute's comment: “continuity of postcomposition”.
+**`Stacks.Sheaves.LocalizedRingedTopos.elementPostcomp_isContinuous`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean, line 747](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/PushforwardRightExact.lean#L747). The attribute's comment: “continuity of postcomposition”.
 
 > **Stacks 04J4, continuity of postcomposition.** The tag is registered on
 > `OverSite.elementPostcomp_isContinuous`, which states the same thing over a bare site.
@@ -665,7 +666,7 @@ public theorem elementPostcomp_isContinuous (s : G ⟶ F) :
     (elementPostcomp s).IsContinuous (elementTopology X G) (elementTopology X F)
 ```
 
-**`CategoryTheory.Functor.preservesFiniteLimits_sheafPushforwardContinuous`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/Relocalization.lean, line 90](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/Relocalization.lean#L90). The attribute's comment: “left exactness of relocalization”. References: SGA 4 III (1.8), “partial”; SGA 4½ Arcata (2.3.3), “more general”; SGA 7 VI (3.1(a)), “partial”.
+**`CategoryTheory.Functor.preservesFiniteLimits_sheafPushforwardContinuous`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/Relocalization.lean, line 90](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/Relocalization.lean#L90). The attribute's comment: “left exactness of relocalization”. References: SGA 4 III (1.8), “partial”; SGA 4½ Arcata (2.3.3), “more general”; SGA 7 VI (3.1(a)), “partial”.
 
 > **Stacks 04J4**, left exactness of relocalization: restriction of sheaves along a
 > continuous functor of sites is left exact. For the relocalization of a topos at a morphism of
@@ -677,7 +678,7 @@ noncomputable instance preservesFiniteLimits_sheafPushforwardContinuous [HasFini
     PreservesFiniteLimits (F.sheafPushforwardContinuous A J K)
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.relocalizationToposMorphism`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean, line 137](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean#L137). The attribute's comment: “the relocalization geometric morphism”.
+**`Stacks.Sheaves.LocalizedRingedTopos.relocalizationToposMorphism`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean, line 137](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean#L137). The attribute's comment: “the relocalization geometric morphism”.
 
 > **Stacks 04J4**, the geometric morphism of the relocalization. A morphism of sheaves
 > `s : G ⟶ F` postcomposes sections, giving a functor between the sites of elements which is
@@ -689,7 +690,7 @@ noncomputable def relocalizationToposMorphism (s : G ⟶ F) :
     MorphismOfTopoi (localizedRingedTopos X G).Topos (localizedRingedTopos X F).Topos
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.comp_inverseImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean, line 153](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean#L153). The attribute's comment: “the relocalization triangle of topoi, on inverse images”.
+**`Stacks.Sheaves.LocalizedRingedTopos.comp_inverseImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean, line 153](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean#L153). The attribute's comment: “the relocalization triangle of topoi, on inverse images”.
 
 > **Stacks 04J4**, the inverse-image half of the relocalization triangle: localizing at `F`
 > and then relocalizing along `s : G ⟶ F` has the same inverse image as localizing at `G`
@@ -703,7 +704,7 @@ theorem comp_inverseImage (s : G ⟶ F) :
       (localizationToposMorphism X G).inverseImage
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.relocalizationRingIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean, line 197](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean#L197). The attribute's comment: “identification of the localized structure sheaves”.
+**`Stacks.Sheaves.LocalizedRingedTopos.relocalizationRingIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean, line 197](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean#L197). The attribute's comment: “identification of the localized structure sheaves”.
 
 > **Stacks 04J4**, the identification of the localized structure sheaves: restricting the
 > structure sheaf of the localization at `F` along postcomposition with `s : G ⟶ F` gives the
@@ -717,7 +718,7 @@ noncomputable def relocalizationRingIso (s : G ⟶ F) :
       (localizedRingedTopos X G).O
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.relocalizationRingAdjunction_homEquiv_symm_fSharp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean, line 214](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean#L214). The attribute's comment: “canonical structure-sheaf map”.
+**`Stacks.Sheaves.LocalizedRingedTopos.relocalizationRingAdjunction_homEquiv_symm_fSharp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean, line 214](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationRingedTopos.lean#L214). The attribute's comment: “canonical structure-sheaf map”.
 
 > **Stacks 04J4**, the canonical structure-sheaf map: the structure map of the relocalization
 > morphism, read in its inverse-image form `f⁻¹O_F ⟶ O_G` through the ring-level adjunction, is
@@ -729,7 +730,7 @@ theorem relocalizationRingAdjunction_homEquiv_symm_fSharp (s : G ⟶ F) :
       (relocalizationRingIso s).hom
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.relocalization_inverseImage_unique`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 200](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L200). The attribute's comment: “uniqueness of the comparison with base change on slice topoi”.
+**`Stacks.Sheaves.LocalizedRingedTopos.relocalization_inverseImage_unique`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 200](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L200). The attribute's comment: “uniqueness of the comparison with base change on slice topoi”.
 
 > **Stacks 04J4**, the uniqueness half of the identification of the relocalization inverse image
 > with base change. Fix an identification `eF` of the localization of `X` at `F` with the slice topos
@@ -754,7 +755,7 @@ theorem relocalization_inverseImage_unique (s : G ⟶ F)
     γ = γ'
 ```
 
-**`Stacks.Sheaves.LocalizedRingedTopos.relocalization_inverseImage_unique_of_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 216](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L216). The attribute's comment: “the comparison with base change is pinned down by the localization comparisons”.
+**`Stacks.Sheaves.LocalizedRingedTopos.relocalization_inverseImage_unique_of_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean, line 216](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Category/ModuleCat/Sheaf/RelocalizationSliceComparison.lean#L216). The attribute's comment: “the comparison with base change is pinned down by the localization comparisons”.
 
 > **Stacks 04J4**, the uniqueness half in the shape of the source's `∃!`: a comparison of the
 > relocalization inverse image with base change is determined by a compatibility equation with the
@@ -775,7 +776,7 @@ theorem relocalization_inverseImage_unique_of_eq (s : G ⟶ F)
     γ = γ'
 ```
 
-**`AlgebraicGeometry.RingedTopos.relocalizationMorphism`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Recovery04IH/ToposRelocalization.lean, line 177](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Recovery04IH/ToposRelocalization.lean#L177). The attribute's comment: “the upper edge `(j, j♯)` of the relocalization triangle”.
+**`AlgebraicGeometry.RingedSite.sheafRelocalizationMorphism`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Recovery04IH/ToposRelocalization.lean, line 177](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Recovery04IH/ToposRelocalization.lean#L177). The attribute's comment: “the upper edge `(j, j♯)` of the relocalization triangle”.
 
 > **Stacks 04J4.** The relocalization morphism of ringed topoi attached to a morphism
 > `s : G ⟶ F` of sheaves on a ringed topos: the morphism of topoi is restriction along
@@ -784,11 +785,11 @@ theorem relocalization_inverseImage_unique_of_eq (s : G ⟶ F)
 > at `G`.
 
 ```lean
-noncomputable def relocalizationMorphism (s : G ⟶ F) :
+noncomputable def sheafRelocalizationMorphism (s : G ⟶ F) :
     RingedToposHom (localizedRingedTopos X G) (localizedRingedTopos X F)
 ```
 
-**`AlgebraicGeometry.RingedTopos.relocalizationInverseImageSliceIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationBaseChange.lean, line 390](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationBaseChange.lean#L390). The attribute's comment: “the inverse image of the relocalization is base change on slice topoi”.
+**`AlgebraicGeometry.RingedSite.relocalizationInverseImageSliceIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationBaseChange.lean, line 390](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationBaseChange.lean#L390). The attribute's comment: “the inverse image of the relocalization is base change on slice topoi”.
 
 > **Stacks 04J4.** The inverse image of the relocalization morphism along a morphism
 > `a : H ⟶ K` of sheaves of sets, read through Stacks 04IE's identifications of the localization
@@ -799,12 +800,12 @@ noncomputable def relocalizationMorphism (s : G ⟶ F) :
 
 ```lean
 noncomputable def relocalizationInverseImageSliceIso (a : H ⟶ K) :
-    (X.relocalizationMorphism a).toToposHom.inverseImage ⋙
+    (X.sheafRelocalizationMorphism a).toToposHom.inverseImage ⋙
         (localizationEquivalence X H).functor ≅
       (localizationEquivalence X K).functor ⋙ Over.pullback a
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationInverseImageIso_eq_relocalization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationBaseChange.lean, line 538](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationBaseChange.lean#L538). The attribute's comment: “the comparison with base change is the one the localization comparisons of 04IE prescribe”.
+**`AlgebraicGeometry.RingedSite.localizationInverseImageIso_eq_relocalization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationBaseChange.lean, line 538](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationBaseChange.lean#L538). The attribute's comment: “the comparison with base change is the one the localization comparisons of 04IE prescribe”.
 
 > **Stacks 04J4: the comparison with base change is the one the localization comparisons
 > prescribe.** Stacks 04IE identifies the inverse image of the localization at `H` with
@@ -824,13 +825,13 @@ noncomputable def relocalizationInverseImageSliceIso (a : H ⟶ K) :
 ```lean
 theorem localizationInverseImageIso_eq_relocalization (a : H ⟶ K) :
     localizationInverseImageIso X H =
-      Functor.isoWhiskerLeft (X.localizationMorphism K).toToposHom.inverseImage
+      Functor.isoWhiskerLeft (X.sheafLocalizationMorphism K).toToposHom.inverseImage
           (X.relocalizationInverseImageSliceIso a) ≪≫
         Functor.isoWhiskerRight (localizationInverseImageIso X K) (Over.pullback a) ≪≫
           toOverCompPullbackIso a
 ```
 
-**`AlgebraicGeometry.RingedTopos.localizationAtRelocalizationObjectInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean, line 141](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean#L141). The attribute's comment: “the localization at `G/F` has base change along `s` as its inverse image”. References: SGA 4 IV (5.2).
+**`AlgebraicGeometry.RingedSite.localizationAtRelocalizationObjectInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean, line 141](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean#L141). The attribute's comment: “the localization at `G/F` has base change along `s` as its inverse image”. References: SGA 4 IV (5.2).
 
 > **The inverse image of the localization at `G/F`.** Read through the identification of
 > Stacks 04IE of the localization of `X` at `F` with `Sh(C)/F`, and through the identification of
@@ -843,7 +844,7 @@ theorem localizationInverseImageIso_eq_relocalization (a : H ⟶ K) :
 
 ```lean
 noncomputable def localizationAtRelocalizationObjectInverseImageIso (s : G ⟶ F) :
-    (localizationMorphism (X.localizedRingedTopos F)
+    (sheafLocalizationMorphism (X.localizedRingedTopos F)
             (X.relocalizationObject s)).toToposHom.inverseImage ⋙
         ((localizationEquivalence (X.localizedRingedTopos F)
             (X.relocalizationObject s)).functor ⋙
@@ -851,7 +852,7 @@ noncomputable def localizationAtRelocalizationObjectInverseImageIso (s : G ⟶ F
       (localizationEquivalence X F).functor ⋙ Over.pullback s
 ```
 
-**`AlgebraicGeometry.RingedTopos.relocalizationObjectTriangleInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean, line 173](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean#L173). The attribute's comment: “the triangle whose upper edge is the localization at `G/F` commutes on inverse images”.
+**`AlgebraicGeometry.RingedSite.relocalizationObjectTriangleInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean, line 173](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean#L173). The attribute's comment: “the triangle whose upper edge is the localization at `G/F` commutes on inverse images”.
 
 > The relocalization triangle with the localization at `G/F` as its upper edge, on inverse
 > images: the composite of the localization of `(Sh(C)/F, O_F)` at the object
@@ -864,14 +865,14 @@ noncomputable def localizationAtRelocalizationObjectInverseImageIso (s : G ⟶ F
 
 ```lean
 noncomputable def relocalizationObjectTriangleInverseImageIso (s : G ⟶ F) :
-    ((X.localizationMorphism F).comp
-          (localizationMorphism (X.localizedRingedTopos F)
+    ((X.sheafLocalizationMorphism F).comp
+          (sheafLocalizationMorphism (X.localizedRingedTopos F)
             (X.relocalizationObject s))).toToposHom.inverseImage ⋙
         (X.relocalizationObjectEquivalence s).functor ≅
-      (X.localizationMorphism G).toToposHom.inverseImage
+      (X.sheafLocalizationMorphism G).toToposHom.inverseImage
 ```
 
-**`AlgebraicGeometry.RingedTopos.relocalizationObjectTriangle_fSharpInverseImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean, line 199](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean#L199). The attribute's comment: “the triangle commutes on structure maps, both of them being the identity”.
+**`AlgebraicGeometry.RingedSite.relocalizationObjectTriangle_fSharpInverseImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean, line 199](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean#L199). The attribute's comment: “the triangle commutes on structure maps, both of them being the identity”.
 
 > The relocalization triangle with the localization at `G/F` as its upper edge, on structure
 > maps: both edges from the localization at `G/F` to `X` have the identity as
@@ -886,16 +887,16 @@ noncomputable def relocalizationObjectTriangleInverseImageIso (s : G ⟶ F) :
 theorem relocalizationObjectTriangle_fSharpInverseImage (s : G ⟶ F) :
     ((X.localizedRingedTopos F).localizedRingedTopos
           (X.relocalizationObject s)).forgetRing.map
-        ((X.localizationMorphism F).comp (localizationMorphism (X.localizedRingedTopos F)
+        ((X.sheafLocalizationMorphism F).comp (sheafLocalizationMorphism (X.localizedRingedTopos F)
           (X.relocalizationObject s))).fSharpInverseImage =
       𝟙 (((X.localizedRingedTopos F).localizedRingedTopos
             (X.relocalizationObject s)).forgetRing.obj
           ((X.localizedRingedTopos F).localizedRingedTopos (X.relocalizationObject s)).O) ∧
-      (X.localizedRingedTopos G).forgetRing.map (X.localizationMorphism G).fSharpInverseImage =
+      (X.localizedRingedTopos G).forgetRing.map (X.sheafLocalizationMorphism G).fSharpInverseImage =
         𝟙 ((X.localizedRingedTopos G).forgetRing.obj (X.localizedRingedTopos G).O)
 ```
 
-**`AlgebraicGeometry.RingedTopos.relocalizationObjectInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean, line 237](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean#L237). The attribute's comment: “the localization at `G/F` and the relocalization have the same inverse image”.
+**`AlgebraicGeometry.RingedSite.relocalizationObjectInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean, line 237](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizationObject.lean#L237). The attribute's comment: “the localization at `G/F` and the relocalization have the same inverse image”.
 
 > **The two relocalizations have the same inverse image.** Read through
 > `relocalizationObjectEquivalence`, the inverse image of the localization of `(Sh(C)/F, O_F)` at
@@ -908,13 +909,13 @@ theorem relocalizationObjectTriangle_fSharpInverseImage (s : G ⟶ F) :
 
 ```lean
 noncomputable def relocalizationObjectInverseImageIso (s : G ⟶ F) :
-    (localizationMorphism (X.localizedRingedTopos F)
+    (sheafLocalizationMorphism (X.localizedRingedTopos F)
           (X.relocalizationObject s)).toToposHom.inverseImage ⋙
         (X.relocalizationObjectEquivalence s).functor ≅
-      (X.relocalizationMorphism s).toToposHom.inverseImage
+      (X.sheafRelocalizationMorphism s).toToposHom.inverseImage
 ```
 
-**`AlgebraicGeometry.RingedToposHom.toposRelocalizationTriangle`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedMorphismComparison.lean, line 463](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedMorphismComparison.lean#L463). The attribute's comment: “the relocalization triangle commutes as a triangle of ringed topoi”.
+**`AlgebraicGeometry.RingedToposHom.toposRelocalizationTriangle`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedMorphismComparison.lean, line 463](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedMorphismComparison.lean#L463). The attribute's comment: “the relocalization triangle commutes as a triangle of ringed topoi”.
 
 > **Stacks 04J4**, commutativity of the relocalization triangle as a triangle of ringed topoi:
 > `(j_G, j_G♯)` is `(j_F, j_F♯)` composed with the relocalization `(j, j♯)` along `s`.
@@ -925,52 +926,53 @@ noncomputable def relocalizationObjectInverseImageIso (s : G ⟶ F) :
 > underlying sheaves of sets, so there is nothing left to check.
 
 ```lean
-noncomputable def toposRelocalizationTriangle (W : RingedTopos.{u, u, u}) {H K : W.Topos}
+noncomputable def toposRelocalizationTriangle (W : RingedSite.{u, u, u}) {H K : W.Topos}
     (a : H ⟶ K) :
     TwoIso (A := W.localizedRingedTopos H) (B := W)
-      (W.localizationMorphism H)
+      (W.sheafLocalizationMorphism H)
       (comp (X := W.localizedRingedTopos H) (Y := W.localizedRingedTopos K) (Z := W)
-        (W.localizationMorphism K) (W.relocalizationMorphism a))
+        (W.sheafLocalizationMorphism K) (W.sheafRelocalizationMorphism a))
 ```
 
-**`AlgebraicGeometry.RingedToposHom.relocalizationCompTwoIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedNaturalitySquare.lean, line 105](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedNaturalitySquare.lean#L105). The attribute's comment: “the relocalization morphisms of ringed topoi compose”.
+**`AlgebraicGeometry.RingedToposHom.relocalizationCompTwoIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedNaturalitySquare.lean, line 105](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedNaturalitySquare.lean#L105). The attribute's comment: “the relocalization morphisms of ringed topoi compose”.
 
 > **Stacks 04J4: the relocalization morphisms of ringed topoi compose.** Relocalizing along
 > `s : F ⟶ H` after relocalizing along `a : F' ⟶ F` is relocalizing along `a ≫ s`.
 
 ```lean
-noncomputable def relocalizationCompTwoIso (W : RingedTopos.{u, u, u}) {F' F H : W.Topos}
+noncomputable def relocalizationCompTwoIso (W : RingedSite.{u, u, u}) {F' F H : W.Topos}
     (a : F' ⟶ F) (s : F ⟶ H) :
     TwoIso (A := W.localizedRingedTopos F') (B := W.localizedRingedTopos H)
       (comp (X := W.localizedRingedTopos F') (Y := W.localizedRingedTopos F)
-        (Z := W.localizedRingedTopos H) (W.relocalizationMorphism s) (W.relocalizationMorphism a))
-      (W.relocalizationMorphism (a ≫ s))
+        (Z := W.localizedRingedTopos H) (W.sheafRelocalizationMorphism s)
+        (W.sheafRelocalizationMorphism a))
+      (W.sheafRelocalizationMorphism (a ≫ s))
 ```
 
-**`AlgebraicGeometry.RingedToposHom.relocalizationSquareTwoIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedNaturalitySquare.lean, line 139](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedNaturalitySquare.lean#L139). The attribute's comment: “a commuting square of sheaves gives a commuting square of relocalization morphisms of ringed topoi”.
+**`AlgebraicGeometry.RingedToposHom.relocalizationSquareTwoIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedNaturalitySquare.lean, line 140](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RelocalizedNaturalitySquare.lean#L140). The attribute's comment: “a commuting square of sheaves gives a commuting square of relocalization morphisms of ringed topoi”.
 
 > **Stacks 04J4: a commuting square of sheaves gives a commuting square of relocalizations.** For
 > `a ≫ s = s' ≫ c`, relocalizing along `s'` and then along `c` agrees with relocalizing along `a` and
 > then along `s`, as morphisms of ringed topoi.
 
 ```lean
-noncomputable def relocalizationSquareTwoIso (W : RingedTopos.{u, u, u})
+noncomputable def relocalizationSquareTwoIso (W : RingedSite.{u, u, u})
     {F' F H' H : W.Topos} (a : F' ⟶ F) (s : F ⟶ H) (s' : F' ⟶ H') (c : H' ⟶ H)
     (h : a ≫ s = s' ≫ c) :
     TwoIso (A := W.localizedRingedTopos F') (B := W.localizedRingedTopos H)
       (comp (X := W.localizedRingedTopos F') (Y := W.localizedRingedTopos H')
-        (Z := W.localizedRingedTopos H) (W.relocalizationMorphism c)
-        (W.relocalizationMorphism s'))
+        (Z := W.localizedRingedTopos H) (W.sheafRelocalizationMorphism c)
+        (W.sheafRelocalizationMorphism s'))
       (comp (X := W.localizedRingedTopos F') (Y := W.localizedRingedTopos F)
-        (Z := W.localizedRingedTopos H) (W.relocalizationMorphism s)
-        (W.relocalizationMorphism a))
+        (Z := W.localizedRingedTopos H) (W.sheafRelocalizationMorphism s)
+        (W.sheafRelocalizationMorphism a))
 ```
 
 ## Tag 04J5, a lemma
 
 [Tag 04J5](https://stacks.math.columbia.edu/tag/04J5) in the Stacks Project.
 
-**`AlgebraicGeometry.RingedSite.representableRelocalizationInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean, line 194](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean#L194). The attribute's comment: “the two relocalizations have the same inverse image, via the identifications of 04J3”.
+**`AlgebraicGeometry.RingedSite.representableRelocalizationInverseImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean, line 194](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean#L194). The attribute's comment: “the two relocalizations have the same inverse image, via the identifications of 04J3”.
 
 > **Stacks 04J5**, on inverse images. Read through the identification of Stacks 04J3 of
 > `Sh(C/U)` with the localization of the ringed topos at `h_U^#`, and through the identification
@@ -981,14 +983,14 @@ noncomputable def relocalizationSquareTwoIso (W : RingedTopos.{u, u, u})
 ```lean
 noncomputable def representableRelocalizationInverseImageIso {U V : X.C} (f : V ⟶ U) :
     (X.representableLocalizationEquivalence U).functor ⋙
-        (RingedTopos.localizationMorphism
-            (RingedTopos.localizedRingedTopos X.ringedTopos (representableSheaf X U))
+        (RingedSite.sheafLocalizationMorphism
+            (RingedSite.localizedRingedTopos X.ringedTopos (representableSheaf X U))
             (representableRelocalizationObject X f)).toToposHom.inverseImage ⋙
           (representableRelocalizationEquivalence X f).functor ≅
       (X.relocalizationRingedToposHom f).toToposHom.inverseImage
 ```
 
-**`AlgebraicGeometry.RingedSite.representableRelocalizationPushforwardIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean, line 217](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean#L217). The attribute's comment: “the two relocalizations have the same direct image”.
+**`AlgebraicGeometry.RingedSite.representableRelocalizationPushforwardIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean, line 217](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean#L217). The attribute's comment: “the two relocalizations have the same direct image”.
 
 > **Stacks 04J5**, on direct images. Read through the same two identifications, the direct
 > image of the localization of `(Sh(C)/h_U^#, O_{h_U^#})` at `h_V^#/h_U^#` is the direct image of
@@ -998,14 +1000,14 @@ noncomputable def representableRelocalizationInverseImageIso {U V : X.C} (f : V 
 ```lean
 noncomputable def representableRelocalizationPushforwardIso {U V : X.C} (f : V ⟶ U) :
     ((representableRelocalizationEquivalence X f).inverse ⋙
-          (RingedTopos.localizationMorphism
-            (RingedTopos.localizedRingedTopos X.ringedTopos (representableSheaf X U))
+          (RingedSite.sheafLocalizationMorphism
+            (RingedSite.localizedRingedTopos X.ringedTopos (representableSheaf X U))
             (representableRelocalizationObject X f)).toToposHom.pushforward) ⋙
         (X.representableLocalizationEquivalence U).inverse ≅
       (X.relocalizationRingedToposHom f).toToposHom.pushforward
 ```
 
-**`AlgebraicGeometry.RingedSite.representableRelocalization_fSharpSet`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean, line 240](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean#L240). The attribute's comment: “the two maps j^sharp agree, both being the identity”.
+**`AlgebraicGeometry.RingedSite.representableRelocalization_fSharpSet`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean, line 240](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalization.lean#L240). The attribute's comment: “the two maps j^sharp agree, both being the identity”.
 
 > **Stacks 04J5**, on structure maps: the two relocalizations have the same structure map
 > `j^♯`, both being the identity on underlying sheaves of sets. For the localization of the ringed
@@ -1017,21 +1019,21 @@ noncomputable def representableRelocalizationPushforwardIso {U V : X.C} (f : V �
 ```lean
 theorem representableRelocalization_fSharpSet {U V : X.C} (f : V ⟶ U) :
     RingedToposHom.fSharpSet
-          (RingedTopos.localizationMorphism
-            (RingedTopos.localizedRingedTopos X.ringedTopos (representableSheaf X U))
+          (RingedSite.sheafLocalizationMorphism
+            (RingedSite.localizedRingedTopos X.ringedTopos (representableSheaf X U))
             (representableRelocalizationObject X f)) =
-        𝟙 ((RingedTopos.localizationMorphism
-              (RingedTopos.localizedRingedTopos X.ringedTopos (representableSheaf X U))
+        𝟙 ((RingedSite.sheafLocalizationMorphism
+              (RingedSite.localizedRingedTopos X.ringedTopos (representableSheaf X U))
               (representableRelocalizationObject X f)).toToposHom.inverseImage.obj
-            ((RingedTopos.localizedRingedTopos X.ringedTopos
+            ((RingedSite.localizedRingedTopos X.ringedTopos
               (representableSheaf X U)).forgetRing.obj
-                (RingedTopos.localizedRingedTopos X.ringedTopos (representableSheaf X U)).O)) ∧
+                (RingedSite.localizedRingedTopos X.ringedTopos (representableSheaf X U)).O)) ∧
       RingedToposHom.fSharpSet (X.relocalizationRingedToposHom f) =
         𝟙 ((X.relocalizationRingedToposHom f).toToposHom.inverseImage.obj
           ((ringedTopos (X.over U)).forgetRing.obj (X.over U).O))
 ```
 
-**`AlgebraicGeometry.RingedSite.representableRelocalizationTwoIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalizationRinged.lean, line 462](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalizationRinged.lean#L462). The attribute's comment: “the diagrams of 04IY and 04J4 agree via the identifications of 04J3, as a 2-isomorphism of morphisms of ringed topoi”.
+**`AlgebraicGeometry.RingedSite.representableRelocalizationTwoIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalizationRinged.lean, line 438](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalizationRinged.lean#L438). The attribute's comment: “the diagrams of 04IY and 04J4 agree via the identifications of 04J3, as a 2-isomorphism of morphisms of ringed topoi”.
 
 > **The two upper edges agree**, as a 2-isomorphism of morphisms of ringed topoi: the
 > localization of `(Sh(C)/h_U^#, O_{h_U^#})` at the object `h_V^#/h_U^#`, read through the
@@ -1044,7 +1046,7 @@ noncomputable def representableRelocalizationTwoIso :
       (AlgebraicGeometry.RingedToposHom.comp (X := ringedTopos (X.over V))
         (Y := representableRelocalizedRingedTopos X f)
         (Z := representableLocalizedRingedTopos X U)
-        (RingedTopos.localizationMorphism (representableLocalizedRingedTopos X U)
+        (RingedSite.sheafLocalizationMorphism (representableLocalizedRingedTopos X U)
           (representableRelocalizationObject X f))
         (representableRelocalizationRingedMorphism X f))
       (AlgebraicGeometry.RingedToposHom.comp (X := ringedTopos (X.over V))
@@ -1052,7 +1054,7 @@ noncomputable def representableRelocalizationTwoIso :
         (representableLocalizationRingedMorphism X U) (X.relocalizationRingedToposHom f))
 ```
 
-**`AlgebraicGeometry.RingedSite.representableRelocalizationTriangleCompare`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalizationRinged.lean, line 497](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalizationRinged.lean#L497). The attribute's comment: “the triangle of 04J4 at a representable is the triangle of 04IY, via the identifications of 04J3”.
+**`AlgebraicGeometry.RingedSite.representableRelocalizationTriangleCompare`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalizationRinged.lean, line 473](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/Modules/Localization/RepresentableRelocalizationRinged.lean#L473). The attribute's comment: “the triangle of 04J4 at a representable is the triangle of 04IY, via the identifications of 04J3”.
 
 > **The two relocalization triangles agree**: the relocalization triangle of Stacks 04J4 at the
 > morphism `h_f^# : h_V^# ⟶ h_U^#` of representable sheaves, read through the identifications of
@@ -1064,11 +1066,11 @@ noncomputable def representableRelocalizationTriangleCompare :
     TwoIso (A := ringedTopos (X.over V)) (B := ringedTopos X)
       (AlgebraicGeometry.RingedToposHom.comp (X := ringedTopos (X.over V))
         (Y := representableLocalizedRingedTopos X U) (Z := ringedTopos X)
-        (RingedTopos.localizationMorphism X.ringedTopos (representableSheaf X U))
+        (RingedSite.sheafLocalizationMorphism X.ringedTopos (representableSheaf X U))
         (AlgebraicGeometry.RingedToposHom.comp (X := ringedTopos (X.over V))
           (Y := representableRelocalizedRingedTopos X f)
           (Z := representableLocalizedRingedTopos X U)
-          (RingedTopos.localizationMorphism (representableLocalizedRingedTopos X U)
+          (RingedSite.sheafLocalizationMorphism (representableLocalizedRingedTopos X U)
             (representableRelocalizationObject X f))
           (representableRelocalizationRingedMorphism X f)))
       (X.localizationRingedToposHom V)
@@ -1081,4 +1083,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 18.21, Tag 04ID](https://stacks.math.columbia.edu/tag/04ID)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

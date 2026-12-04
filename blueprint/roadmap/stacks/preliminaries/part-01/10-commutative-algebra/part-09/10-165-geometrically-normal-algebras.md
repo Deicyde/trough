@@ -1,20 +1,20 @@
 ---
 declaration: section
 origin: cited
-lean: Algebra.isNormalRing_tensorProduct_tfae, Algebra.IsGeometricallyNormal, Algebra.IsGeometricallyNormal.of_isLocalization, Algebra.IsGeometricallyNormal.of_isSeparableExtension, Algebra.IsGeometricallyNormal.isNormalRing_tensorProduct_of_isNormalRing, Algebra.isGeometricallyNormal_iff_of_isSeparable
+lean: Algebra.isNormalRing_tensorProduct_tfae, Algebra.IsGeometricallyNormal, Algebra.IsGeometricallyNormal.of_isLocalization, Algebra.IsGeometricallyNormal.of_isTranscendentalSeparable, Algebra.IsGeometricallyNormal.isNormalRing_tensorProduct_of_isNormalRing, Algebra.isGeometricallyNormal_iff_of_isSeparable
 statement: formalized
 proof: formalized
 ---
 
 # 10.165 Geometrically normal algebras
 
-Section 10.165 of the Stacks Project, [Tag 037Y](https://stacks.math.columbia.edu/tag/037Y). 6 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 10.165 of the Stacks Project, [Tag 037Y](https://stacks.math.columbia.edu/tag/037Y). 6 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 037Z, a lemma
 
 [Tag 037Z](https://stacks.math.columbia.edu/tag/037Z) in the Stacks Project.
 
-**`Algebra.isNormalRing_tensorProduct_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/TFAE.lean, line 610](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/GeometricallyNormal/TFAE.lean#L610). The attribute's comment: “The source's four conditions in its order, with a normal ring spelled by the library's `IsNormalRing` (Definition 00GV), a finitely generated field extension by `Algebra.EssFiniteType`, and the perfect closure taken abstractly, as `IsPerfectClosure`.”.
+**`Algebra.isNormalRing_tensorProduct_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/TFAE.lean, line 611](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyNormal/TFAE.lean#L611). The attribute's comment: “The source's four conditions in its order, with a normal ring spelled by the library's `IsNormalRing` (Definition 00GV), a finitely generated field extension by `Algebra.EssFiniteType`, and the perfect closure taken abstractly, as `IsPerfectClosure`.”.
 
 > **Stacks 037Z.** Let `k` be a field of exponential characteristic `p` and let `A` be a
 > commutative `k`-algebra. The following are equivalent:
@@ -40,7 +40,7 @@ public theorem isNormalRing_tensorProduct_tfae
 
 [Tag 0380](https://stacks.math.columbia.edu/tag/0380) in the Stacks Project.
 
-**`Algebra.IsGeometricallyNormal`**, a class in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/Defs.lean, line 111](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/GeometricallyNormal/Defs.lean#L111). The attribute's comment: “The first of the four equivalent conditions of Lemma 037Z, a normal ring being spelled by the library's `IsNormalRing` (Definition 00GV); the other three are criteria for it, through `Algebra.isNormalRing_tensorProduct_tfae`.”. References: EGA IV (6.7.6).
+**`Algebra.IsGeometricallyNormal`**, a class in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/Defs.lean, line 111](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyNormal/Defs.lean#L111). The attribute's comment: “The first of the four equivalent conditions of Lemma 037Z, a normal ring being spelled by the library's `IsNormalRing` (Definition 00GV); the other three are criteria for it, through `Algebra.isNormalRing_tensorProduct_tfae`.”. References: EGA IV (6.7.6).
 
 > A commutative algebra `A` over a field `k` is *geometrically normal* over `k` if the base
 > change `k' ⊗[k] A` is a normal ring for every field extension `k'/k`. By Lemma 037Z it is enough
@@ -56,7 +56,7 @@ public class IsGeometricallyNormal (k : Type u) (A : Type v) [Field k] [CommRing
 
 [Tag 06DE](https://stacks.math.columbia.edu/tag/06DE) in the Stacks Project.
 
-**`Algebra.IsGeometricallyNormal.of_isLocalization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/Localization.lean, line 81](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/GeometricallyNormal/Localization.lean#L81). The attribute's comment: “The source's `S⁻¹A` is spelled abstractly as an `A`-algebra `A'` with `IsLocalization S A'` and `IsScalarTower k A A'`, so that the fraction field of a domain and the localizations at primes are instances of the statement rather than transports of it.”.
+**`Algebra.IsGeometricallyNormal.of_isLocalization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/Localization.lean, line 81](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyNormal/Localization.lean#L81). The attribute's comment: “The source's `S⁻¹A` is spelled abstractly as an `A`-algebra `A'` with `IsLocalization S A'` and `IsScalarTower k A A'`, so that the fraction field of a domain and the localizations at primes are instances of the statement rather than transports of it.”.
 
 > A localization of a geometrically normal algebra over a field is geometrically normal: if `A`
 > is geometrically normal over the field `k` and `A'` is the localization of `A` at a submonoid
@@ -73,22 +73,22 @@ public theorem IsGeometricallyNormal.of_isLocalization {k : Type u} {A : Type v}
 
 [Tag 0C30](https://stacks.math.columbia.edu/tag/0C30) in the Stacks Project.
 
-**`Algebra.IsGeometricallyNormal.of_isSeparableExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/Separable.lean, line 216](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/GeometricallyNormal/Separable.lean#L216). The attribute's comment: “Separability is the source's Definition 030O (2), `Algebra.IsSeparableExtension`, which does not require `K/k` algebraic, and not Mathlib's `Algebra.IsSeparable`; the converse implication is Proposition 0322 and is not part of this tag.”. References: EGA IV (6.7.6), “separable ⇒ geom normal”.
+**`Algebra.IsGeometricallyNormal.of_isTranscendentalSeparable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/Separable.lean, line 216](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyNormal/Separable.lean#L216). The attribute's comment: “Separability is the source's Definition 030O (2), `Algebra.IsTranscendentalSeparable`, which does not require `K/k` algebraic, and not Mathlib's `Algebra.IsSeparable`; the converse implication is Proposition 0322 and is not part of this tag.”. References: EGA IV (6.7.6), “separable ⇒ geom normal”.
 
 > A separable field extension is geometrically normal: if `K/k` is a field extension all of whose
 > finitely generated subextensions are separably generated (Definition 030O (2)), then `k' ⊗[k] K` is
 > a normal ring for every field extension `k'/k`.
 
 ```lean
-public theorem IsGeometricallyNormal.of_isSeparableExtension {k K : Type*} [Field k] [Field K]
-    [Algebra k K] [IsSeparableExtension k K] : IsGeometricallyNormal k K
+public theorem IsGeometricallyNormal.of_isTranscendentalSeparable {k K : Type*} [Field k] [Field K]
+    [Algebra k K] [IsTranscendentalSeparable k K] : IsGeometricallyNormal k K
 ```
 
 ## Tag 06DF, a lemma
 
 [Tag 06DF](https://stacks.math.columbia.edu/tag/06DF) in the Stacks Project.
 
-**`Algebra.IsGeometricallyNormal.isNormalRing_tensorProduct_of_isNormalRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/TensorProduct.lean, line 468](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/GeometricallyNormal/TensorProduct.lean#L468). References: EGA IV (21.14.4), “special case”.
+**`Algebra.IsGeometricallyNormal.isNormalRing_tensorProduct_of_isNormalRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/TensorProduct.lean, line 469](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyNormal/TensorProduct.lean#L469). References: EGA IV (21.14.4), “special case”.
 
 > **Stacks 06DF.** The tensor product over a field `k` of a geometrically normal `k`-algebra and
 > a normal `k`-algebra is a normal ring.
@@ -103,7 +103,7 @@ theorem Algebra.IsGeometricallyNormal.isNormalRing_tensorProduct_of_isNormalRing
 
 [Tag 0C31](https://stacks.math.columbia.edu/tag/0C31) in the Stacks Project.
 
-**`Algebra.isGeometricallyNormal_iff_of_isSeparable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/Separable.lean, line 228](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/GeometricallyNormal/Separable.lean#L228). The attribute's comment: “Separable algebraic is Mathlib's `Algebra.IsSeparable k k'`, which includes algebraicity; the `k`-algebra structure of `A` is the restriction of its `k'`-algebra structure.”.
+**`Algebra.isGeometricallyNormal_iff_of_isSeparable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/GeometricallyNormal/Separable.lean, line 228](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/GeometricallyNormal/Separable.lean#L228). The attribute's comment: “Separable algebraic is Mathlib's `Algebra.IsSeparable k k'`, which includes algebraicity; the `k`-algebra structure of `A` is the restriction of its `k'`-algebra structure.”.
 
 > **Stacks 0C31.** For a separable algebraic field extension `k'/k`, a `k'`-algebra `A` is
 > geometrically normal over `k` if and only if it is geometrically normal over `k'`. Both directions
@@ -124,4 +124,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 10.165, Tag 037Y](https://stacks.math.columbia.edu/tag/037Y)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

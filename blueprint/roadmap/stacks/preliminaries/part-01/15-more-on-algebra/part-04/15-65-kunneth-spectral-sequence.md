@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.65 Künneth spectral sequence
 
-Section 15.65 of the Stacks Project, [Tag 0H7V](https://stacks.math.columbia.edu/tag/0H7V). 5 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 15.65 of the Stacks Project, [Tag 0H7V](https://stacks.math.columbia.edu/tag/0H7V). 5 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0H7W, a lemma
 
 [Tag 0H7W](https://stacks.math.columbia.edu/tag/0H7W) in the Stacks Project.
 
-**`CochainComplex.Kunneth.exists_kunneth_convolution_spectral_sequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/Kunneth.lean, line 2171](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Homology/SpectralSequence/Kunneth.lean#L2171).
+**`CochainComplex.Kunneth.exists_kunneth_convolution_spectral_sequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/Kunneth.lean, line 2147](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/SpectralSequence/Kunneth.lean#L2147).
 
 > For decreasingly filtered complexes `K` and `L` satisfying the flatness and K-flatness
 > assumptions of the Künneth construction, there is a convolution-filtered tensor product `T` and an
@@ -44,8 +44,8 @@ public theorem exists_kunneth_convolution_spectral_sequence
       (∀ p n : ℤ, ∀ Q : Subobject (T.X.X n),
         Subobject.mk ((T.filtration.ι.app (op p)).f n) ≤ Q ↔
           ∀ ij : {ij : ℤ × ℤ // ij.1 + ij.2 = p},
-            imageSubobject ((((K.filtration.ι.app (op ij.1.1)) ⊗ₘ
-              (L.filtration.ι.app (op ij.1.2))) ≫ eT.hom).f n) ≤ Q) ∧
+            imageSubobject ((((K.filtration.ι.app (op ij.val.1)) ⊗ₘ
+              (L.filtration.ι.app (op ij.val.2))) ≫ eT.hom).f n) ≤ Q) ∧
       ∃ (F : ∀ (_p n : ℤ), Subobject (T.X.X n))
         (Z : ∀ (_r _p n : ℤ), Subobject (T.X.X n))
         (D : ∀ (_r _p n : ℤ), Subobject (T.X.X n))
@@ -62,8 +62,8 @@ public theorem exists_kunneth_convolution_spectral_sequence
         imageSubobject (HomologicalComplex.homologyMap (T.filtration.ι.app (op p)) n)) ∧
       (∀ p q : ℤ, Nonempty ((E.page 1 (by omega)).X (p, q) ≅
         ∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = p} ↦
-          (((FilteredObject.gr ij.1.1).obj K) ⊗
-            ((FilteredObject.gr ij.1.2).obj L)).homology (p + q))) ∧
+          (((FilteredObject.gr ij.val.1).obj K) ⊗
+            ((FilteredObject.gr ij.val.2).obj L)).homology (p + q))) ∧
       (((K.filtration.IsFinite ∧ L.filtration.IsFinite) ∨
           ∃ a b : ℤ, a < b ∧
             (∀ i : ℤ, b < i → (K.filtration.obj (op i)).Acyclic) ∧
@@ -108,7 +108,7 @@ public theorem exists_kunneth_convolution_spectral_sequence
 
 [Tag 0H7X](https://stacks.math.columbia.edu/tag/0H7X) in the Stacks Project.
 
-**`CochainComplex.KFlat.exists_free_kFlat_filtered_resolution`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/KFlat/FilteredResolution.lean, line 1383](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Homology/KFlat/FilteredResolution.lean#L1383).
+**`CochainComplex.KFlat.exists_free_kFlat_filtered_resolution`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/KFlat/FilteredResolution.lean, line 1383](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Homology/KFlat/FilteredResolution.lean#L1383).
 
 > A filtered complex of modules admits a filtered morphism from a complex whose underlying
 > terms, filtration steps, and associated graded pieces are free and K-flat, and this morphism is
@@ -136,7 +136,7 @@ public theorem exists_free_kFlat_filtered_resolution
 
 [Tag 0H7Y](https://stacks.math.columbia.edu/tag/0H7Y) in the Stacks Project.
 
-**`CochainComplex.Kunneth.exists_kunneth_filtered_complex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/Kunneth.lean, line 2318](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Homology/SpectralSequence/Kunneth.lean#L2318).
+**`CochainComplex.Kunneth.exists_kunneth_filtered_complex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/Kunneth.lean, line 2294](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/SpectralSequence/Kunneth.lean#L2294).
 
 > Two filtered complexes of modules have a filtered K-flat tensor representative whose
 > associated spectral sequence has the expected Künneth first page. If the filtration steps of both
@@ -174,8 +174,8 @@ public theorem exists_kunneth_filtered_complex
       (∀ p n : ℤ, ∀ U : Subobject (T.X.X n),
         Subobject.mk ((T.filtration.ι.app (op p)).f n) ≤ U ↔
           ∀ ij : {ij : ℤ × ℤ // ij.1 + ij.2 = p},
-            imageSubobject ((((P.filtration.ι.app (op ij.1.1)) ⊗ₘ
-              (Q.filtration.ι.app (op ij.1.2))) ≫ eT.hom).f n) ≤ U) ∧
+            imageSubobject ((((P.filtration.ι.app (op ij.val.1)) ⊗ₘ
+              (Q.filtration.ι.app (op ij.val.2))) ≫ eT.hom).f n) ≤ U) ∧
       ∃ (F : ∀ (_p n : ℤ), Subobject (T.X.X n))
         (Z : ∀ (_r _p n : ℤ), Subobject (T.X.X n))
         (D : ∀ (_r _p n : ℤ), Subobject (T.X.X n))
@@ -193,8 +193,8 @@ public theorem exists_kunneth_filtered_complex
           imageSubobject (HomologicalComplex.homologyMap (T.filtration.ι.app (op p)) n)) ∧
         (∀ p q : ℤ, Nonempty ((E.page 1 (by omega)).X (p, q) ≅
           ∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = p} ↦
-            (((FilteredObject.gr ij.1.1).obj P) ⊗
-              ((FilteredObject.gr ij.1.2).obj Q)).homology (p + q))) ∧
+            (((FilteredObject.gr ij.val.1).obj P) ⊗
+              ((FilteredObject.gr ij.val.2).obj Q)).homology (p + q))) ∧
         (((∃ b : ℤ, ∀ i : ℤ, b < i → (K.filtration.obj (op i)).Acyclic) ∧
           (∃ a : ℤ, ∀ i : ℤ, i < a → QuasiIso (K.filtration.ι.app (op i))) ∧
           (∃ b : ℤ, ∀ j : ℤ, b < j → (L.filtration.obj (op j)).Acyclic) ∧
@@ -240,7 +240,7 @@ public theorem exists_kunneth_filtered_complex
 
 [Tag 0H7Z](https://stacks.math.columbia.edu/tag/0H7Z) in the Stacks Project.
 
-**`CochainComplex.Kunneth.exists_kunneth_spectral_sequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/KunnethTor.lean, line 989](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Homology/SpectralSequence/KunnethTor.lean#L989). References: EGA III (6.3.2), “(6.3.2.2)”; EGA III (6.5.4), “(6.5.4.2)”; EGA III (6.8.2), “m=2, modules over a ring”.
+**`CochainComplex.Kunneth.exists_kunneth_spectral_sequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/KunnethTor.lean, line 989](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/SpectralSequence/KunnethTor.lean#L989). References: EGA III (6.3.2), “(6.3.2.2)”; EGA III (6.5.4), “(6.5.4.2)”; EGA III (6.8.2), “m=2, modules over a ring”.
 
 > **Künneth spectral sequence.** For bounded complexes `K` and `L` of modules over a
 > commutative ring, there is a bounded cohomological spectral sequence with
@@ -284,8 +284,8 @@ public theorem exists_kunneth_spectral_sequence
       (∀ p q : ℤ, p ≤ 0 →
         Nonempty ((E.page 2).X (p, q) ≅
           ∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = q} ↦
-            ((Tor' (ModuleCat S) (-p).toNat).obj (K'.homology ij.1.1)).obj
-              (L'.homology ij.1.2))) ∧
+            ((Tor' (ModuleCat S) (-p).toNat).obj (K'.homology ij.val.1)).obj
+              (L'.homology ij.val.2))) ∧
       (∀ p q : ℤ, 0 < p → IsZero ((E.page 2).X (p, q))) ∧
       (∀ n : ℤ, {p : ℤ | ¬ IsZero ((E.page 2).X (p, n - p))}.Finite) ∧
       (∀ n : ℤ, ∃ a b : ℤ, a ≤ b ∧ FH n a = ⊤ ∧ FH n b = ⊥) ∧
@@ -325,7 +325,7 @@ public theorem exists_kunneth_spectral_sequence
 
 [Tag 0H80](https://stacks.math.columbia.edu/tag/0H80) in the Stacks Project.
 
-**`CochainComplex.Kunneth.tor_isZero_and_exists_kunneth_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/KunnethTor.lean, line 1327](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Homology/SpectralSequence/KunnethTor.lean#L1327). References: EGA III (7.6.4), “(i) short exact sequence”.
+**`CochainComplex.Kunneth.tor_isZero_and_exists_kunneth_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/KunnethTor.lean, line 1327](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/SpectralSequence/KunnethTor.lean#L1327). References: EGA III (7.6.4), “(i) short exact sequence”.
 
 > **Künneth short exact sequence over a Dedekind domain.** Higher Tor modules vanish over a
 > Dedekind domain. Thus the bounded Künneth spectral sequence degenerates at `E₂`, and its edge
@@ -362,8 +362,8 @@ public theorem tor_isZero_and_exists_kunneth_shortExact
               Z (r - 1) (-q) (p + q))))
         (e₂ : ∀ (p q : ℤ) (_hp : p ≤ 0), (E.page 2).X (p, q) ≅
           ∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = q} ↦
-            ((Tor' (ModuleCat S) (-p).toNat).obj (K'.homology ij.1.1)).obj
-              (L'.homology ij.1.2)),
+            ((Tor' (ModuleCat S) (-p).toNat).obj (K'.homology ij.val.1)).obj
+              (L'.homology ij.val.2)),
         (∀ p n : ℤ, F p n = Subobject.mk ((T.filtration.ι.app (op p)).f n)) ∧
         (∀ r p n : ℤ, Z r p n =
           F p n ⊓ (Subobject.pullback (T.X.d n (n + 1))).obj (F (p + r) (n + 1))) ∧
@@ -411,31 +411,31 @@ public theorem tor_isZero_and_exists_kunneth_shortExact
           ∃ (torZeroTensor :
               (∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = n} ↦
                 ((Tor' (ModuleCat S) (-0 : ℤ).toNat).obj
-                  (K'.homology ij.1.1)).obj (L'.homology ij.1.2)) ≅
+                  (K'.homology ij.val.1)).obj (L'.homology ij.val.2)) ≅
               ∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = n} ↦
-                K'.homology ij.1.1 ⊗ L'.homology ij.1.2)
+                K'.homology ij.val.1 ⊗ L'.homology ij.val.2)
             (torOne :
               (∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = n + 1} ↦
                 ((Tor' (ModuleCat S) (-(-1 : ℤ)).toNat).obj
-                  (K'.homology ij.1.1)).obj (L'.homology ij.1.2)) ≅
+                  (K'.homology ij.val.1)).obj (L'.homology ij.val.2)) ≅
               ∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = n + 1} ↦
-                ((Tor' (ModuleCat S) 1).obj (K'.homology ij.1.1)).obj
-                  (L'.homology ij.1.2))
+                ((Tor' (ModuleCat S) 1).obj (K'.homology ij.val.1)).obj
+                  (L'.homology ij.val.2))
             (eTensor : (E.page 2).X (0, n) ≅
               ∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = n} ↦
-                K'.homology ij.1.1 ⊗ L'.homology ij.1.2)
+                K'.homology ij.val.1 ⊗ L'.homology ij.val.2)
             (eTor : (E.page 2).X (-1, n + 1) ≅
               ∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = n + 1} ↦
-                ((Tor' (ModuleCat S) 1).obj (K'.homology ij.1.1)).obj
-                  (L'.homology ij.1.2))
+                ((Tor' (ModuleCat S) 1).obj (K'.homology ij.val.1)).obj
+                  (L'.homology ij.val.2))
             (e₀ : (E.page 2).X (0, n) ≅ (FH n (-n) : ModuleCat S))
             (e₁ : (E.page 2).X (-1, n + 1) ≅ cokernel (FH n (-n)).arrow)
             (ι : (∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = n} ↦
-                K'.homology ij.1.1 ⊗ L'.homology ij.1.2) ⟶ (P ⊗ Q).homology n)
+                K'.homology ij.val.1 ⊗ L'.homology ij.val.2) ⟶ (P ⊗ Q).homology n)
             (π : (P ⊗ Q).homology n ⟶
               ∐ fun ij : {ij : ℤ × ℤ // ij.1 + ij.2 = n + 1} ↦
-                ((Tor' (ModuleCat S) 1).obj (K'.homology ij.1.1)).obj
-                  (L'.homology ij.1.2))
+                ((Tor' (ModuleCat S) 1).obj (K'.homology ij.val.1)).obj
+                  (L'.homology ij.val.2))
             (h : ι ≫ π = 0),
             eTensor = (e₂ 0 n (by omega)).trans torZeroTensor ∧
             eTor = (e₂ (-1) (n + 1) (by omega)).trans torOne ∧
@@ -453,4 +453,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.65, Tag 0H7V](https://stacks.math.columbia.edu/tag/0H7V)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.9 Induction principle
 
-Section 75.9 of the Stacks Project, [Tag 08GL](https://stacks.math.columbia.edu/tag/08GL). 6 tags here are carried by 27 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.9 of the Stacks Project, [Tag 08GL](https://stacks.math.columbia.edu/tag/08GL). 6 tags here are carried by 27 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 08GM, a definition
 
 [Tag 08GM](https://stacks.math.columbia.edu/tag/08GM) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsElementaryDistinguishedSquare`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 100](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L100).
+**`AlgebraicGeometry.Space.IsElementaryDistinguishedSquare`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 100](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L100).
 
 > **Stacks 08GM.** An open subspace `U` of an algebraic space `W` together with an étale
 > morphism `f : V ⟶ W` which is an isomorphism over the reduced closed subspace on the
@@ -26,7 +26,7 @@ structure IsElementaryDistinguishedSquare (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hW : IsAlgebraicSpace B S hS W) (U : Subfunctor W) (f : V ⟶ W) : Prop
 ```
 
-**`AlgebraicGeometry.Space.isElementaryDistinguishedSquare_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 121](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L121). The attribute's comment: “characterization”.
+**`AlgebraicGeometry.Space.isElementaryDistinguishedSquare_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 121](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L121). The attribute's comment: “characterization”.
 
 > An elementary distinguished square is exactly an open subspace together with an étale
 > morphism which is an isomorphism over the reduced closed complement of that subspace.
@@ -46,7 +46,7 @@ theorem isElementaryDistinguishedSquare_iff (B : BigFppfSite.{u}) (S : Scheme.{u
 
 [Tag 08GN](https://stacks.math.columbia.edu/tag/08GN) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isElementaryDistinguishedSquare_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 165](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L165). The attribute's comment: “base\_change”.
+**`AlgebraicGeometry.Space.isElementaryDistinguishedSquare_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 165](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L165). The attribute's comment: “base\_change”.
 
 > **Stacks 08GN, part (2).** An elementary distinguished square stays elementary
 > distinguished after base change along any morphism of algebraic spaces: the open subspace is
@@ -61,7 +61,7 @@ theorem isElementaryDistinguishedSquare_preimage (B : BigFppfSite.{u}) (S : Sche
     IsElementaryDistinguishedSquare B S hS hW' (U.preimage p) (Limits.pullback.snd f p)
 ```
 
-**`AlgebraicGeometry.Space.isElementaryDistinguishedSquare_openRestriction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 267](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L267). The attribute's comment: “open\_restriction”.
+**`AlgebraicGeometry.Space.isElementaryDistinguishedSquare_openRestriction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 267](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L267). The attribute's comment: “open\_restriction”.
 
 > **Stacks 08GN, restriction to open subspaces.** Let `U ⊆ U'` be open subspaces of `W` and
 > let `V'` be an open subspace of `V`. The union of the point set of `U'` with the image of the
@@ -91,7 +91,7 @@ theorem isElementaryDistinguishedSquare_openRestriction (B : BigFppfSite.{u})
         (Subfunctor.range (Subfunctor.homOfLe hU'W')) f'
 ```
 
-**`AlgebraicGeometry.Space.isElementaryDistinguishedSquare_relocalizeRestrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 701](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L701). The attribute's comment: “scheme\_change”.
+**`AlgebraicGeometry.Space.isElementaryDistinguishedSquare_relocalizeRestrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean, line 701](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ElementaryDistinguishedSquare.lean#L701). The attribute's comment: “scheme\_change”.
 
 > **Stacks 08GN, change of base scheme.** An elementary distinguished square over `S` stays
 > elementary distinguished after restriction along a morphism `g : S' ⟶ S` of the site: the open
@@ -114,7 +114,7 @@ theorem isElementaryDistinguishedSquare_relocalizeRestrict (B : BigFppfSite.{u})
 
 [Tag 08GP](https://stacks.math.columbia.edu/tag/08GP) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.qcqs_induction_on`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean, line 332](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean#L332). The attribute's comment: “every quasi-compact quasi-separated étale object”.
+**`AlgebraicGeometry.Space.qcqs_induction_on`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean, line 332](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean#L332). The attribute's comment: “every quasi-compact quasi-separated étale object”.
 
 > **Stacks 08GP.** Induction on the quasi-compact quasi-separated objects of the
 > spaces-étale site of a quasi-compact quasi-separated algebraic space `X`: a property of
@@ -127,31 +127,31 @@ public theorem qcqs_induction_on
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
     (P : (Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) →
-      (Y ⟶ X.1) → Prop)
+      (Y ⟶ X.obj) → Prop)
     (haff : ∀ V : SpacesEtale B S hS X,
-      IsAffineSpace B S hS V.1.left.1 →
-        P V.1.left.1 V.1.hom.hom)
+      IsAffineSpace B S hS V.obj.left.obj →
+        P V.obj.left.obj V.obj.hom.hom)
     (hstep : ∀ (W V : SpacesEtale B S hS X)
-      (U : Subfunctor W.1.left.1)
-      (f : V.1.left.1 ⟶ W.1.left.1),
-      (f ≫ W.1.hom.hom = V.1.hom.hom) →
-      IsElementaryDistinguishedSquare B S hS W.1.left.property U f →
-      IsQuasiCompactSpace B S hS W.1.left.1 →
-      IsAbsolutelyQuasiSeparated B S hS hZ W.1.left.1 →
+      (U : Subfunctor W.obj.left.obj)
+      (f : V.obj.left.obj ⟶ W.obj.left.obj),
+      (f ≫ W.obj.hom.hom = V.obj.hom.hom) →
+      IsElementaryDistinguishedSquare B S hS W.obj.left.property U f →
+      IsQuasiCompactSpace B S hS W.obj.left.obj →
+      IsAbsolutelyQuasiSeparated B S hS hZ W.obj.left.obj →
       IsQuasiCompactSpace B S hS U.toFunctor →
-      IsAffineSpace B S hS V.1.left.1 →
-      P U.toFunctor (U.ι ≫ W.1.hom.hom) →
-      P V.1.left.1 V.1.hom.hom →
+      IsAffineSpace B S hS V.obj.left.obj →
+      P U.toFunctor (U.ι ≫ W.obj.hom.hom) →
+      P V.obj.left.obj V.obj.hom.hom →
       P (pullback U.ι f)
-        (pullback.fst U.ι f ≫ U.ι ≫ W.1.hom.hom) →
-      P W.1.left.1 W.1.hom.hom) :
+        (pullback.fst U.ι f ≫ U.ι ≫ W.obj.hom.hom) →
+      P W.obj.left.obj W.obj.hom.hom) :
     ∀ Y : SpacesEtale B S hS X,
-      IsQuasiCompactSpace B S hS Y.1.left.1 →
-      IsAbsolutelyQuasiSeparated B S hS hZ Y.1.left.1 →
-      P Y.1.left.1 Y.1.hom.hom
+      IsQuasiCompactSpace B S hS Y.obj.left.obj →
+      IsAbsolutelyQuasiSeparated B S hS hZ Y.obj.left.obj →
+      P Y.obj.left.obj Y.obj.hom.hom
 ```
 
-**`AlgebraicGeometry.Space.qcqs_induction_on_self`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean, line 451](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean#L451). The attribute's comment: “the base space”.
+**`AlgebraicGeometry.Space.qcqs_induction_on_self`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean, line 451](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean#L451). The attribute's comment: “the base space”.
 
 > **Stacks 08GP** for the base space: a property of algebraic spaces étale over a
 > quasi-compact quasi-separated algebraic space `X` which holds on the affine ones and is
@@ -163,35 +163,35 @@ public theorem qcqs_induction_on_self
     (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
+    (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
     (P : (Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) →
-      (Y ⟶ X.1) → Prop)
+      (Y ⟶ X.obj) → Prop)
     (haff : ∀ V : SpacesEtale B S hS X,
-      IsAffineSpace B S hS V.1.left.1 →
-        P V.1.left.1 V.1.hom.hom)
+      IsAffineSpace B S hS V.obj.left.obj →
+        P V.obj.left.obj V.obj.hom.hom)
     (hstep : ∀ (W V : SpacesEtale B S hS X)
-      (U : Subfunctor W.1.left.1)
-      (f : V.1.left.1 ⟶ W.1.left.1),
-      (f ≫ W.1.hom.hom = V.1.hom.hom) →
-      IsElementaryDistinguishedSquare B S hS W.1.left.property U f →
-      IsQuasiCompactSpace B S hS W.1.left.1 →
-      IsAbsolutelyQuasiSeparated B S hS hZ W.1.left.1 →
+      (U : Subfunctor W.obj.left.obj)
+      (f : V.obj.left.obj ⟶ W.obj.left.obj),
+      (f ≫ W.obj.hom.hom = V.obj.hom.hom) →
+      IsElementaryDistinguishedSquare B S hS W.obj.left.property U f →
+      IsQuasiCompactSpace B S hS W.obj.left.obj →
+      IsAbsolutelyQuasiSeparated B S hS hZ W.obj.left.obj →
       IsQuasiCompactSpace B S hS U.toFunctor →
-      IsAffineSpace B S hS V.1.left.1 →
-      P U.toFunctor (U.ι ≫ W.1.hom.hom) →
-      P V.1.left.1 V.1.hom.hom →
+      IsAffineSpace B S hS V.obj.left.obj →
+      P U.toFunctor (U.ι ≫ W.obj.hom.hom) →
+      P V.obj.left.obj V.obj.hom.hom →
       P (pullback U.ι f)
-        (pullback.fst U.ι f ≫ U.ι ≫ W.1.hom.hom) →
-      P W.1.left.1 W.1.hom.hom) :
-    P X.1 (𝟙 X.1)
+        (pullback.fst U.ι f ≫ U.ι ≫ W.obj.hom.hom) →
+      P W.obj.left.obj W.obj.hom.hom) :
+    P X.obj (𝟙 X.obj)
 ```
 
 ## Tag 08GQ, a lemma
 
 [Tag 08GQ](https://stacks.math.columbia.edu/tag/08GQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.qcqs_induction_on_collection`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean, line 488](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean#L488).
+**`AlgebraicGeometry.Space.qcqs_induction_on_collection`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean, line 488](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/QcqsInduction.lean#L488).
 
 > **Stacks 08GQ.** Induction inside a collection `𝓑` of objects of the spaces-étale site of
 > a quasi-compact quasi-separated algebraic space `X`: a property of the members of `𝓑` holds
@@ -206,47 +206,47 @@ public theorem qcqs_induction_on_collection
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
     (𝓑 P : (Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) →
-      (Y ⟶ X.1) → Prop)
+      (Y ⟶ X.obj) → Prop)
     (hBqcqs : ∀ W : SpacesEtale B S hS X,
-      𝓑 W.1.left.1 W.1.hom.hom →
-      IsQuasiCompactSpace B S hS W.1.left.1 ∧
-        IsAbsolutelyQuasiSeparated B S hS hZ W.1.left.1)
+      𝓑 W.obj.left.obj W.obj.hom.hom →
+      IsQuasiCompactSpace B S hS W.obj.left.obj ∧
+        IsAbsolutelyQuasiSeparated B S hS hZ W.obj.left.obj)
     (hBopen : ∀ (W : SpacesEtale B S hS X)
-      (U : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (i : U ⟶ W.1.left.1),
-      𝓑 W.1.left.1 W.1.hom.hom →
+      (U : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (i : U ⟶ W.obj.left.obj),
+      𝓑 W.obj.left.obj W.obj.hom.hom →
       IsAlgebraicSpace B S hS U →
       IsOpenImmersion B S hS i →
       IsQuasiCompactSpace B S hS U →
-      𝓑 U (i ≫ W.1.hom.hom))
+      𝓑 U (i ≫ W.obj.hom.hom))
     (hBaff : ∀ V : SpacesEtale B S hS X,
-      IsAffineSpace B S hS V.1.left.1 →
-        𝓑 V.1.left.1 V.1.hom.hom)
+      IsAffineSpace B S hS V.obj.left.obj →
+        𝓑 V.obj.left.obj V.obj.hom.hom)
     (hPaff : ∀ V : SpacesEtale B S hS X,
-      IsAffineSpace B S hS V.1.left.1 →
-        P V.1.left.1 V.1.hom.hom)
+      IsAffineSpace B S hS V.obj.left.obj →
+        P V.obj.left.obj V.obj.hom.hom)
     (hstep : ∀ (W V : SpacesEtale B S hS X)
-      (U : Subfunctor W.1.left.1)
-      (f : V.1.left.1 ⟶ W.1.left.1),
-      (f ≫ W.1.hom.hom = V.1.hom.hom) →
-      IsElementaryDistinguishedSquare B S hS W.1.left.property U f →
-      𝓑 W.1.left.1 W.1.hom.hom →
+      (U : Subfunctor W.obj.left.obj)
+      (f : V.obj.left.obj ⟶ W.obj.left.obj),
+      (f ≫ W.obj.hom.hom = V.obj.hom.hom) →
+      IsElementaryDistinguishedSquare B S hS W.obj.left.property U f →
+      𝓑 W.obj.left.obj W.obj.hom.hom →
       IsQuasiCompactSpace B S hS U.toFunctor →
-      IsAffineSpace B S hS V.1.left.1 →
-      P U.toFunctor (U.ι ≫ W.1.hom.hom) →
-      P V.1.left.1 V.1.hom.hom →
+      IsAffineSpace B S hS V.obj.left.obj →
+      P U.toFunctor (U.ι ≫ W.obj.hom.hom) →
+      P V.obj.left.obj V.obj.hom.hom →
       P (pullback U.ι f)
-        (pullback.fst U.ι f ≫ U.ι ≫ W.1.hom.hom) →
-      P W.1.left.1 W.1.hom.hom) :
+        (pullback.fst U.ι f ≫ U.ι ≫ W.obj.hom.hom) →
+      P W.obj.left.obj W.obj.hom.hom) :
     ∀ W : SpacesEtale B S hS X,
-      𝓑 W.1.left.1 W.1.hom.hom →
-      P W.1.left.1 W.1.hom.hom
+      𝓑 W.obj.left.obj W.obj.hom.hom →
+      P W.obj.left.obj W.obj.hom.hom
 ```
 
 ## Tag 08GR, a remark
 
 [Tag 08GR](https://stacks.math.columbia.edu/tag/08GR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsQuasiCompactSeparated`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 232](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L232). The attribute's comment: “separated\_objects”.
+**`AlgebraicGeometry.Space.IsQuasiCompactSeparated`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 224](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L224). The attribute's comment: “separated\_objects”.
 
 > The quasi-compact separated algebraic spaces in the spaces-étale site.
 
@@ -257,7 +257,7 @@ public abbrev IsQuasiCompactSeparated
     (Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) : Prop
 ```
 
-**`AlgebraicGeometry.Space.isQuasiCompactSeparated_base`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 241](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L241). The attribute's comment: “separated\_objects”.
+**`AlgebraicGeometry.Space.isQuasiCompactSeparated_base`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 233](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L233). The attribute's comment: “separated\_objects”.
 
 > The base algebraic space belongs to the collection.
 
@@ -266,12 +266,12 @@ public theorem isQuasiCompactSeparated_base
     (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXsep : IsAbsolutelySeparated B S hS hZ X.1) :
-    IsQuasiCompactSeparated B S hS hZ X.1
+    (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXsep : IsAbsolutelySeparated B S hS hZ X.obj) :
+    IsQuasiCompactSeparated B S hS hZ X.obj
 ```
 
-**`AlgebraicGeometry.Space.IsQuasiCompactSeparated.isAbsolutelyQuasiSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 251](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L251). The attribute's comment: “separated\_objects”.
+**`AlgebraicGeometry.Space.IsQuasiCompactSeparated.isAbsolutelyQuasiSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 243](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L243). The attribute's comment: “separated\_objects”.
 
 > Every member of the collection is quasi-separated.
 
@@ -284,7 +284,7 @@ public theorem IsQuasiCompactSeparated.isAbsolutelyQuasiSeparated
     IsAbsolutelyQuasiSeparated B S hS hZ Y
 ```
 
-**`AlgebraicGeometry.Space.IsQuasiCompactSeparated.of_openImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 261](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L261). The attribute's comment: “separated\_objects”.
+**`AlgebraicGeometry.Space.IsQuasiCompactSeparated.of_openImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 253](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L253). The attribute's comment: “separated\_objects”.
 
 > A quasi-compact open subspace of a member is again a member.
 
@@ -295,15 +295,15 @@ public theorem IsQuasiCompactSeparated.of_openImmersion
     (X : AlgebraicSpaces B S hS)
     (W : SpacesEtale B S hS X)
     (U : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u)
-    (i : U ⟶ W.1.left.1)
-    (hW : IsQuasiCompactSeparated B S hS hZ W.1.left.1)
+    (i : U ⟶ W.obj.left.obj)
+    (hW : IsQuasiCompactSeparated B S hS hZ W.obj.left.obj)
     (hUspace : IsAlgebraicSpace B S hS U)
     (hi : IsOpenImmersion B S hS i)
     (hUqc : IsQuasiCompactSpace B S hS U) :
     IsQuasiCompactSeparated B S hS hZ U
 ```
 
-**`AlgebraicGeometry.Space.isQuasiCompactSeparated_of_isAffineSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 288](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L288). The attribute's comment: “separated\_objects”.
+**`AlgebraicGeometry.Space.isQuasiCompactSeparated_of_isAffineSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 280](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L280). The attribute's comment: “separated\_objects”.
 
 > Every affine object of the spaces-étale site belongs to the collection.
 
@@ -313,11 +313,11 @@ public theorem isQuasiCompactSeparated_of_isAffineSpace
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
     (V : SpacesEtale B S hS X)
-    (hV : IsAffineSpace B S hS V.1.left.1) :
-    IsQuasiCompactSeparated B S hS hZ V.1.left.1
+    (hV : IsAffineSpace B S hS V.obj.left.obj) :
+    IsQuasiCompactSeparated B S hS hZ V.obj.left.obj
 ```
 
-**`AlgebraicGeometry.Space.qcqs_induction_on_quasiCompactSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 300](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L300). The attribute's comment: “separated\_objects”.
+**`AlgebraicGeometry.Space.qcqs_induction_on_quasiCompactSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 292](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L292). The attribute's comment: “separated\_objects”.
 
 > Induction on quasi-compact separated objects of the spaces-étale site.
 
@@ -327,29 +327,29 @@ public theorem qcqs_induction_on_quasiCompactSeparated
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
     (P : (Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) →
-      (Y ⟶ X.1) → Prop)
+      (Y ⟶ X.obj) → Prop)
     (hPaff : ∀ V : SpacesEtale B S hS X,
-      IsAffineSpace B S hS V.1.left.1 →
-        P V.1.left.1 V.1.hom.hom)
+      IsAffineSpace B S hS V.obj.left.obj →
+        P V.obj.left.obj V.obj.hom.hom)
     (hstep : ∀ (W V : SpacesEtale B S hS X)
-      (U : Subfunctor W.1.left.1)
-      (f : V.1.left.1 ⟶ W.1.left.1),
-      (f ≫ W.1.hom.hom = V.1.hom.hom) →
-      IsElementaryDistinguishedSquare B S hS W.1.left.property U f →
-      IsQuasiCompactSeparated B S hS hZ W.1.left.1 →
+      (U : Subfunctor W.obj.left.obj)
+      (f : V.obj.left.obj ⟶ W.obj.left.obj),
+      (f ≫ W.obj.hom.hom = V.obj.hom.hom) →
+      IsElementaryDistinguishedSquare B S hS W.obj.left.property U f →
+      IsQuasiCompactSeparated B S hS hZ W.obj.left.obj →
       IsQuasiCompactSpace B S hS U.toFunctor →
-      IsAffineSpace B S hS V.1.left.1 →
-      P U.toFunctor (U.ι ≫ W.1.hom.hom) →
-      P V.1.left.1 V.1.hom.hom →
+      IsAffineSpace B S hS V.obj.left.obj →
+      P U.toFunctor (U.ι ≫ W.obj.hom.hom) →
+      P V.obj.left.obj V.obj.hom.hom →
       P (pullback U.ι f)
-        (pullback.fst U.ι f ≫ U.ι ≫ W.1.hom.hom) →
-      P W.1.left.1 W.1.hom.hom) :
+        (pullback.fst U.ι f ≫ U.ι ≫ W.obj.hom.hom) →
+      P W.obj.left.obj W.obj.hom.hom) :
     ∀ W : SpacesEtale B S hS X,
-      IsQuasiCompactSeparated B S hS hZ W.1.left.1 →
-        P W.1.left.1 W.1.hom.hom
+      IsQuasiCompactSeparated B S hS hZ W.obj.left.obj →
+        P W.obj.left.obj W.obj.hom.hom
 ```
 
-**`AlgebraicGeometry.Space.IsQuasiCompactWithAffineDiagonal`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 408](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L408). The attribute's comment: “affine\_diagonal\_objects”.
+**`AlgebraicGeometry.Space.IsQuasiCompactWithAffineDiagonal`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 399](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L399). The attribute's comment: “affine\_diagonal\_objects”.
 
 > A quasi-compact algebraic space with affine absolute diagonal.
 
@@ -360,7 +360,7 @@ public abbrev IsQuasiCompactWithAffineDiagonal
     (Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) : Prop
 ```
 
-**`AlgebraicGeometry.Space.isQuasiCompactWithAffineDiagonal_base`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 420](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L420). The attribute's comment: “affine\_diagonal\_objects”.
+**`AlgebraicGeometry.Space.isQuasiCompactWithAffineDiagonal_base`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 409](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L409). The attribute's comment: “affine\_diagonal\_objects”.
 
 > The base algebraic space belongs to the collection.
 
@@ -369,13 +369,13 @@ public theorem isQuasiCompactWithAffineDiagonal_base
     (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1)
+    (hXqc : IsQuasiCompactSpace B S hS X.obj)
     (hXdiag : IsAffineHom B (⊤_ Scheme.{u}) hZ
-      (diag (viewOverIntegers B S hS hZ X.1))) :
-    IsQuasiCompactWithAffineDiagonal B S hS hZ X.1
+      (diag (viewOverIntegers B S hS hZ X.obj))) :
+    IsQuasiCompactWithAffineDiagonal B S hS hZ X.obj
 ```
 
-**`AlgebraicGeometry.Space.IsQuasiCompactWithAffineDiagonal.isAbsolutelyQuasiSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 431](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L431). The attribute's comment: “affine\_diagonal\_objects”.
+**`AlgebraicGeometry.Space.IsQuasiCompactWithAffineDiagonal.isAbsolutelyQuasiSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 420](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L420). The attribute's comment: “affine\_diagonal\_objects”.
 
 > Every member of the collection is quasi-separated.
 
@@ -385,11 +385,11 @@ public theorem IsQuasiCompactWithAffineDiagonal.isAbsolutelyQuasiSeparated
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
     (W : SpacesEtale B S hS X)
-    (hW : IsQuasiCompactWithAffineDiagonal B S hS hZ W.1.left.1) :
-    IsAbsolutelyQuasiSeparated B S hS hZ W.1.left.1
+    (hW : IsQuasiCompactWithAffineDiagonal B S hS hZ W.obj.left.obj) :
+    IsAbsolutelyQuasiSeparated B S hS hZ W.obj.left.obj
 ```
 
-**`AlgebraicGeometry.Space.IsQuasiCompactWithAffineDiagonal.of_openImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 451](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L451). The attribute's comment: “affine\_diagonal\_objects”.
+**`AlgebraicGeometry.Space.IsQuasiCompactWithAffineDiagonal.of_openImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 440](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L440). The attribute's comment: “affine\_diagonal\_objects”.
 
 > A quasi-compact open subspace of a member is again a member.
 
@@ -400,15 +400,15 @@ public theorem IsQuasiCompactWithAffineDiagonal.of_openImmersion
     (X : AlgebraicSpaces B S hS)
     (W : SpacesEtale B S hS X)
     (U : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u)
-    (i : U ⟶ W.1.left.1)
-    (hW : IsQuasiCompactWithAffineDiagonal B S hS hZ W.1.left.1)
+    (i : U ⟶ W.obj.left.obj)
+    (hW : IsQuasiCompactWithAffineDiagonal B S hS hZ W.obj.left.obj)
     (_hUspace : IsAlgebraicSpace B S hS U)
     (hi : IsOpenImmersion B S hS i)
     (hUqc : IsQuasiCompactSpace B S hS U) :
     IsQuasiCompactWithAffineDiagonal B S hS hZ U
 ```
 
-**`AlgebraicGeometry.Space.isQuasiCompactWithAffineDiagonal_of_isAffineSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 472](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L472). The attribute's comment: “affine\_diagonal\_objects”.
+**`AlgebraicGeometry.Space.isQuasiCompactWithAffineDiagonal_of_isAffineSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 461](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L461). The attribute's comment: “affine\_diagonal\_objects”.
 
 > Every affine object of the spaces-étale site belongs to the collection.
 
@@ -418,11 +418,11 @@ public theorem isQuasiCompactWithAffineDiagonal_of_isAffineSpace
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
     (V : SpacesEtale B S hS X)
-    (hV : IsAffineSpace B S hS V.1.left.1) :
-    IsQuasiCompactWithAffineDiagonal B S hS hZ V.1.left.1
+    (hV : IsAffineSpace B S hS V.obj.left.obj) :
+    IsQuasiCompactWithAffineDiagonal B S hS hZ V.obj.left.obj
 ```
 
-**`AlgebraicGeometry.Space.IsBasicEtaleObject`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 513](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L513). The attribute's comment: “smallest\_collection”.
+**`AlgebraicGeometry.Space.IsBasicEtaleObject`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 502](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L502). The attribute's comment: “smallest\_collection”.
 
 > A quasi-compact open subspace of `X` or of an affine étale object over `X`.
 
@@ -431,10 +431,10 @@ public def IsBasicEtaleObject
     (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S) (X : AlgebraicSpaces B S hS)
     (Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u)
-    (g : Y ⟶ X.1) : Prop
+    (g : Y ⟶ X.obj) : Prop
 ```
 
-**`AlgebraicGeometry.Space.isBasicEtaleObject_base`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 553](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L553). The attribute's comment: “smallest\_collection”.
+**`AlgebraicGeometry.Space.isBasicEtaleObject_base`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 542](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L542). The attribute's comment: “smallest\_collection”.
 
 > The base belongs to the basic collection.
 
@@ -442,11 +442,11 @@ public def IsBasicEtaleObject
 public theorem isBasicEtaleObject_base
     (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S) (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1) :
-    IsBasicEtaleObject B S hS X X.1 (𝟙 X.1)
+    (hXqc : IsQuasiCompactSpace B S hS X.obj) :
+    IsBasicEtaleObject B S hS X X.obj (𝟙 X.obj)
 ```
 
-**`AlgebraicGeometry.Space.IsBasicEtaleObject.isQuasiCompactSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 562](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L562). The attribute's comment: “smallest\_collection”.
+**`AlgebraicGeometry.Space.IsBasicEtaleObject.isQuasiCompactSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 551](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L551). The attribute's comment: “smallest\_collection”.
 
 > A basic étale object is quasi-compact.
 
@@ -455,11 +455,11 @@ public theorem IsBasicEtaleObject.isQuasiCompactSpace
     (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S) (X : AlgebraicSpaces B S hS)
     (W : SpacesEtale B S hS X)
-    (hW : IsBasicEtaleObject B S hS X W.1.left.1 W.1.hom.hom) :
-    IsQuasiCompactSpace B S hS W.1.left.1
+    (hW : IsBasicEtaleObject B S hS X W.obj.left.obj W.obj.hom.hom) :
+    IsQuasiCompactSpace B S hS W.obj.left.obj
 ```
 
-**`AlgebraicGeometry.Space.IsBasicEtaleObject.isAbsolutelyQuasiSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 571](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L571). The attribute's comment: “smallest\_collection”.
+**`AlgebraicGeometry.Space.IsBasicEtaleObject.isAbsolutelyQuasiSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 560](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L560). The attribute's comment: “smallest\_collection”.
 
 > A basic étale object is quasi-separated when `X` is.
 
@@ -468,13 +468,13 @@ public theorem IsBasicEtaleObject.isAbsolutelyQuasiSeparated
     (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
     (W : SpacesEtale B S hS X)
-    (hW : IsBasicEtaleObject B S hS X W.1.left.1 W.1.hom.hom) :
-    IsAbsolutelyQuasiSeparated B S hS hZ W.1.left.1
+    (hW : IsBasicEtaleObject B S hS X W.obj.left.obj W.obj.hom.hom) :
+    IsAbsolutelyQuasiSeparated B S hS hZ W.obj.left.obj
 ```
 
-**`AlgebraicGeometry.Space.IsBasicEtaleObject.of_openImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 588](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L588). The attribute's comment: “smallest\_collection”.
+**`AlgebraicGeometry.Space.IsBasicEtaleObject.of_openImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 577](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L577). The attribute's comment: “smallest\_collection”.
 
 > Quasi-compact open subspaces of basic objects are basic.
 
@@ -484,14 +484,14 @@ public theorem IsBasicEtaleObject.of_openImmersion
     (hS : B.Contains S) (X : AlgebraicSpaces B S hS)
     (W : SpacesEtale B S hS X)
     (U : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u)
-    (i : U ⟶ W.1.left.1)
-    (hW : IsBasicEtaleObject B S hS X W.1.left.1 W.1.hom.hom)
+    (i : U ⟶ W.obj.left.obj)
+    (hW : IsBasicEtaleObject B S hS X W.obj.left.obj W.obj.hom.hom)
     (hi : IsOpenImmersion B S hS i)
     (hUqc : IsQuasiCompactSpace B S hS U) :
-    IsBasicEtaleObject B S hS X U (i ≫ W.1.hom.hom)
+    IsBasicEtaleObject B S hS X U (i ≫ W.obj.hom.hom)
 ```
 
-**`AlgebraicGeometry.Space.isBasicEtaleObject_of_isAffineSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 607](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L607). The attribute's comment: “smallest\_collection”.
+**`AlgebraicGeometry.Space.isBasicEtaleObject_of_isAffineSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 596](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L596). The attribute's comment: “smallest\_collection”.
 
 > Every affine object of the étale site is basic.
 
@@ -500,11 +500,11 @@ public theorem isBasicEtaleObject_of_isAffineSpace
     (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S) (X : AlgebraicSpaces B S hS)
     (V : SpacesEtale B S hS X)
-    (hV : IsAffineSpace B S hS V.1.left.1) :
-    IsBasicEtaleObject B S hS X V.1.left.1 V.1.hom.hom
+    (hV : IsAffineSpace B S hS V.obj.left.obj) :
+    IsBasicEtaleObject B S hS X V.obj.left.obj V.obj.hom.hom
 ```
 
-**`AlgebraicGeometry.Space.IsAdmissibleCollection.mem_of_isBasicEtaleObject`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 631](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L631). The attribute's comment: “smallest\_collection”.
+**`AlgebraicGeometry.Space.IsAdmissibleCollection.mem_of_isBasicEtaleObject`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean, line 620](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionCollections.lean#L620). The attribute's comment: “smallest\_collection”.
 
 > Every admissible collection contains all basic objects.
 
@@ -514,18 +514,18 @@ public theorem IsAdmissibleCollection.mem_of_isBasicEtaleObject
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
     (C : (Y : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) →
-      (Y ⟶ X.1) → Prop)
+      (Y ⟶ X.obj) → Prop)
     (hC : IsAdmissibleCollection B S hS hZ X C)
     (W : SpacesEtale B S hS X)
-    (hW : IsBasicEtaleObject B S hS X W.1.left.1 W.1.hom.hom) :
-    C W.1.left.1 W.1.hom.hom
+    (hW : IsBasicEtaleObject B S hS X W.obj.left.obj W.obj.hom.hom) :
+    C W.obj.left.obj W.obj.hom.hom
 ```
 
 ## Tag 09IT, a lemma
 
 [Tag 09IT](https://stacks.math.columbia.edu/tag/09IT) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.qcqs_induction_on_enlargement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/EnlargementInduction.lean, line 34](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/EnlargementInduction.lean#L34).
+**`AlgebraicGeometry.Space.qcqs_induction_on_enlargement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/EnlargementInduction.lean, line 34](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/InductionPrinciple/EnlargementInduction.lean#L34).
 
 > **Stacks 09IT.** Let `X` be a quasi-compact quasi-separated algebraic space and let
 > `W ⊆ X` be a quasi-compact open subspace. A property `P` of the quasi-compact open subspaces
@@ -538,12 +538,12 @@ public theorem qcqs_induction_on_enlargement
     (B : BigFppfSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)
     (hZ : B.Contains (⊤_ Scheme.{u}))
     (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
-    (W : Subfunctor X.1) (hWopen : IsOpenSubspace B S hS W)
+    (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
+    (W : Subfunctor X.obj) (hWopen : IsOpenSubspace B S hS W)
     (hWqc : IsQuasiCompactSpace B S hS W.toFunctor)
-    (P : Subfunctor X.1 → Prop) (hPW : P W)
-    (hstep : ∀ (W₁ W₂ : Subfunctor X.1), IsOpenSubspace B S hS W₁ →
+    (P : Subfunctor X.obj → Prop) (hPW : P W)
+    (hstep : ∀ (W₁ W₂ : Subfunctor X.obj), IsOpenSubspace B S hS W₁ →
       ∀ (hW₂ : IsOpenSubspace B S hS W₂),
       IsQuasiCompactSpace B S hS W₁.toFunctor →
       IsQuasiCompactSpace B S hS W₂.toFunctor →
@@ -553,7 +553,7 @@ public theorem qcqs_induction_on_enlargement
         IsElementaryDistinguishedSquare B S hS hW₂.1
           (Subfunctor.range (Subfunctor.homOfLe hle)) f →
         P W₁ → P W₂) :
-    P (⊤ : Subfunctor X.1)
+    P (⊤ : Subfunctor X.obj)
 ```
 
 ## Depends on
@@ -563,4 +563,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.9, Tag 08GL](https://stacks.math.columbia.edu/tag/08GL)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

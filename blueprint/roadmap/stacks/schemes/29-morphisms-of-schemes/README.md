@@ -1,6 +1,6 @@
 # 29 Morphisms of Schemes
 
-Chapter 29 of the Stacks Project, *Morphisms of Schemes*, [Tag 01QL](https://stacks.math.columbia.edu/tag/01QL): the 58 sections of its 59 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 508 tags are carried by 934 declarations of the repository (all in StacksFrontier) and 201 registered declarations.
+Chapter 29 of the Stacks Project, *Morphisms of Schemes*, [Tag 01QL](https://stacks.math.columbia.edu/tag/01QL): the 58 sections of its 59 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 507 tags are carried by 927 declarations of the repository (all in StacksFrontier) and 197 registered declarations.
 
 ## [29.2 Closed immersions to 29.21 Quasi-finite morphisms](part-01/README.md)
 

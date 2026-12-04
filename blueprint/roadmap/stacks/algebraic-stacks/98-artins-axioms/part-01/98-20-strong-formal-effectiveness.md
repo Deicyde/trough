@@ -8,13 +8,13 @@ proof: formalized
 
 # 98.20 Strong formal effectiveness
 
-Section 98.20 of the Stacks Project, [Tag 0CXR](https://stacks.math.columbia.edu/tag/0CXR). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 98.20 of the Stacks Project, [Tag 0CXR](https://stacks.math.columbia.edu/tag/0CXR). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0G2S, a lemma
 
 [Tag 0G2S](https://stacks.math.columbia.edu/tag/0G2S) in the Stacks Project.
 
-**`Deformation.Artin.exists_sequence_firstOrderThickenings_without_localRetraction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Versality/NonversalThickeningSequence.lean, line 1354](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/Versality/NonversalThickeningSequence.lean#L1354).
+**`Deformation.Artin.exists_sequence_firstOrderThickenings_without_localRetraction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Versality/NonversalThickeningSequence.lean, line 1354](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/Versality/NonversalThickeningSequence.lean#L1354).
 
 > **Stacks Project, Tag 0G2S.** Let `𝒳` be a category fibred in groupoids over the big
 > fppf site of a locally Noetherian scheme `S`, satisfying (RS*), and let `x` be an object of
@@ -74,7 +74,7 @@ public theorem exists_sequence_firstOrderThickenings_without_localRetraction
 
 [Tag 0CXT](https://stacks.math.columbia.edu/tag/0CXT) in the Stacks Project.
 
-**`Deformation.Artin.IsEffectiveSystem`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/FormalObject/Effectiveness.lean, line 63](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/FormalObject/Effectiveness.lean#L63). The attribute's comment: “effectivity\_of\_a\_system\_of\_objects”.
+**`Deformation.Artin.IsEffectiveSystem`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/FormalObject/Effectiveness.lean, line 63](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/FormalObject/Effectiveness.lean#L63). The attribute's comment: “effectivity\_of\_a\_system\_of\_objects”.
 
 > A diagram in a category over a base is effective over a specified base cocone when
 > that cocone comes from a cocone of the objects. In a category fibred in groupoids, the
@@ -86,7 +86,7 @@ public abbrev IsEffectiveSystem {J : Type u₁} [Category.{v₁} J] {X : Type u�
     (c : Cocone (ξ ⋙ p)) : Prop
 ```
 
-**`Deformation.Artin.IsStronglyFormallyEffective`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/FormalObject/Effectiveness.lean, line 81](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/FormalObject/Effectiveness.lean#L81). The attribute's comment: “strong\_formal\_effectiveness”.
+**`Deformation.Artin.IsStronglyFormallyEffective`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/FormalObject/Effectiveness.lean, line 81](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/FormalObject/Effectiveness.lean#L81). The attribute's comment: “strong\_formal\_effectiveness”.
 
 > Strong formal effectiveness for a category fibred in groupoids over the big
 > fppf site of a locally Noetherian scheme.
@@ -103,7 +103,7 @@ public abbrev IsStronglyFormallyEffective
 
 [Tag 0CXU](https://stacks.math.columbia.edu/tag/0CXU) in the Stacks Project.
 
-**`Deformation.Artin.isOpenVersality_of_isSquareZeroEffective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Versality/OpennessOfVersality.lean, line 443](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/Versality/OpennessOfVersality.lean#L443).
+**`Deformation.Artin.isOpenVersality_of_isSquareZeroEffective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Versality/OpennessOfVersality.lean, line 445](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/Versality/OpennessOfVersality.lean#L445).
 
 > **Stacks 0CXU.** Let `S` be a locally Noetherian scheme and `𝒳` a category fibred in
 > groupoids over the big fppf site of `S` such that
@@ -131,8 +131,8 @@ public theorem isOpenVersality_of_isSquareZeroEffective [IsLocallyNoetherian S]
     (hx : (𝒳.val.p ⋙ Over.post B.inclusion).obj x = U) (u₀ : U.left)
     (hu₀ : AlgebraicGeometry.IsFiniteTypePoint u₀)
     (hversal : IsVersalAt U (𝒳.val.p ⋙ Over.post B.inclusion) u₀ x hx) :
-    ∃ V : U.left.Opens, u₀ ∈ V.1 ∧
-      ∀ u ∈ V.1, AlgebraicGeometry.IsFiniteTypePoint u →
+    ∃ V : U.left.Opens, u₀ ∈ V.carrier ∧
+      ∀ u ∈ V.carrier, AlgebraicGeometry.IsFiniteTypePoint u →
         IsVersalAt U (𝒳.val.p ⋙ Over.post B.inclusion) u x hx
 ```
 
@@ -140,7 +140,7 @@ public theorem isOpenVersality_of_isSquareZeroEffective [IsLocallyNoetherian S]
 
 [Tag 0CXV](https://stacks.math.columbia.edu/tag/0CXV) in the Stacks Project.
 
-**`Deformation.Artin.isOpenVersality_diagonal_of_isFullyFaithfulOnSquareZeroTowers`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Versality/DiagonalOpenness.lean, line 81](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/Versality/DiagonalOpenness.lean#L81).
+**`Deformation.Artin.isOpenVersality_diagonal_of_isFullyFaithfulOnSquareZeroTowers`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Versality/DiagonalOpenness.lean, line 81](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/Versality/DiagonalOpenness.lean#L81).
 
 > Let `S` be a locally Noetherian scheme and `𝒳` a category fibred in groupoids over the big fppf
 > site of `S` whose second diagonal is representable by algebraic spaces, which satisfies (RS*),
@@ -165,22 +165,22 @@ theorem isOpenVersality_diagonal_of_isFullyFaithfulOnSquareZeroTowers
     (h3 : IsLimitPreserving.{u, u, u, u + 1, u} B S hS 𝒳)
     (h4 : IsFullyFaithfulOnSquareZeroTowers B S hS 𝒳.val.p) :
     ∀ (V : AlgebraicGeometry.BigFppfOver B S hS), LocallyOfFiniteType (B.inclusion.map V.hom) →
-      ∀ (y : AlgebraicGeometry.BigFppfOver B V.left.1 V.left.2 ⥤
+      ∀ (y : AlgebraicGeometry.BigFppfOver B V.left.obj V.left.property ⥤
           (CatFiberedInGroupoids.product 𝒳 𝒳).val.obj),
         y ⋙ (CatFiberedInGroupoids.product 𝒳 𝒳).val.p = Over.map V.hom →
         let q := TwoFibreProductOver.fst (Over.map V.hom) 𝒳.val.p
           (CatFiberedInGroupoids.product 𝒳 𝒳).val.p y
           (AlgebraicGeometry.Stack.diagonalBasedFunctor B S hS 𝒳).toFunctor ⋙
             Over.post B.inclusion
-        ∀ (U : Over V.left.1), LocallyOfFiniteType U.hom →
+        ∀ (U : Over V.left.obj), LocallyOfFiniteType U.hom →
           ∀ (x : TwoFibreProductOver (Over.map V.hom) 𝒳.val.p
               (CatFiberedInGroupoids.product 𝒳 𝒳).val.p y
               (AlgebraicGeometry.Stack.diagonalBasedFunctor B S hS 𝒳).toFunctor)
             (hx : q.obj x = U) (u₀ : U.left),
             IsFiniteTypePoint u₀ →
             IsVersalAt U q u₀ x hx →
-            ∃ W : U.left.Opens, u₀ ∈ W.1 ∧
-              ∀ u ∈ W.1, IsFiniteTypePoint u → IsVersalAt U q u x hx
+            ∃ W : U.left.Opens, u₀ ∈ W.carrier ∧
+              ∀ u ∈ W.carrier, IsFiniteTypePoint u → IsVersalAt U q u x hx
 ```
 
 ## Depends on
@@ -190,4 +190,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 98.20, Tag 0CXR](https://stacks.math.columbia.edu/tag/0CXR)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

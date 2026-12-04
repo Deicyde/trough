@@ -8,13 +8,13 @@ proof: formalized
 
 # 36.20 An example equivalence
 
-Section 36.20 of the Stacks Project, [Tag 0CS7](https://stacks.math.columbia.edu/tag/0CS7). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 36.20 of the Stacks Project, [Tag 0CS7](https://stacks.math.columbia.edu/tag/0CS7). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0CS8, an equation
 
 [Tag 0CS8](https://stacks.math.columbia.edu/tag/0CS8) in the Stacks Project.
 
-**`Stacks.AlgebraicGeometry.ProjectiveGenerator.twistSum`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/ProjectiveGeneratorAlgebra.lean, line 136](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Perfect/ProjectiveGeneratorAlgebra.lean#L136).
+**`Stacks.AlgebraicGeometry.ProjectiveGenerator.twistSum`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/ProjectiveGeneratorAlgebra.lean, line 136](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Perfect/ProjectiveGeneratorAlgebra.lean#L136).
 
 > The direct sum `𝒪_X ⊕ 𝒪_X(-1) ⊕ ⋯ ⊕ 𝒪_X(-n)` of the `n + 1` nonpositive twists of the
 > structure sheaf of `X = ℙⁿ_A`.
@@ -27,13 +27,17 @@ public def twistSum : (projectiveSpaceOverRing n (.of A)).Modules
 
 [Tag 0CS9](https://stacks.math.columbia.edu/tag/0CS9) in the Stacks Project.
 
-**`Stacks.AlgebraicGeometry.ProjectiveGenerator.matrixRingEquivEnd`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/ProjectiveGeneratorHomGroups.lean, line 683](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Perfect/ProjectiveGeneratorHomGroups.lean#L683).
+**`Stacks.AlgebraicGeometry.ProjectiveGenerator.matrixRingEquivEnd`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Perfect/ProjectiveGeneratorHomGroups.lean, line 685](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Perfect/ProjectiveGeneratorHomGroups.lean#L685).
 
 > **[Stacks, Tag 0CS9]: `R = Hom_{𝒪_X}(P, P)`.** On `X = ℙⁿ_A = Proj A[X₀, …, Xₙ]`, the ring
 > of upper triangular `(n + 1) × (n + 1)` matrices whose `(i, j)` entry is homogeneous of degree
 > `j - i` — `S₀` on the diagonal, `S₁` above it, and so on — is the endomorphism ring of
 > `P = 𝒪_X ⊕ 𝒪_X(-1) ⊕ ⋯ ⊕ 𝒪_X(-n)`, the `(i, j)` entry acting as the component
 > `𝒪_X(-j) ⟶ 𝒪_X(-i)` by multiplication.
+>
+> It is `RingEquiv.ofBijective (matrixToEnd A n) (bijective_matrixToEnd A n)`, written out field
+> by field: through `RingEquiv.ofBijective` the kernel does not finish comparing the semiring
+> structures on the two sides.
 
 ```lean
 public def matrixRingEquivEnd : endomorphismMatrices A n ≃+* End (projTwistSum A n)
@@ -43,7 +47,7 @@ public def matrixRingEquivEnd : endomorphismMatrices A n ≃+* End (projTwistSum
 
 [Tag 0BQU](https://stacks.math.columbia.edu/tag/0BQU) in the Stacks Project.
 
-**`Stacks.AlgebraicGeometry.Beilinson.beilinson_equivalence_matrixAlgebra`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProjectiveSpace/ExampleGenerator/BeilinsonMatrixAlgebra.lean, line 67](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/ProjectiveSpace/ExampleGenerator/BeilinsonMatrixAlgebra.lean#L67). The attribute's comment: “Beilinson's equivalence - ⊗\_R^L P : D(R) → D\_QCoh(O\_X) on X = P^n\_A, with P = O\_X ⊕ O\_X(-1) ⊕ ... ⊕ O\_X(-n) of Tag 0CS8 and R = Hom\_\{O\_X}(P, P) of Tag 0CS9 read as the differential graded algebra Hom^dg(P, P) with zero differential: an equivalence, exact, A-linear, sending R to P, with the ring of R identified with the upper triangular matrix algebra of Tag 0CS9 by endAlgebraRingEquivMatrices”.
+**`Stacks.AlgebraicGeometry.Beilinson.beilinson_equivalence_matrixAlgebra`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProjectiveSpace/ExampleGenerator/BeilinsonMatrixAlgebra.lean, line 69](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProjectiveSpace/ExampleGenerator/BeilinsonMatrixAlgebra.lean#L69). The attribute's comment: “Beilinson's equivalence - ⊗\_R^L P : D(R) → D\_QCoh(O\_X) on X = P^n\_A, with P = O\_X ⊕ O\_X(-1) ⊕ ... ⊕ O\_X(-n) of Tag 0CS8 and R = Hom\_\{O\_X}(P, P) of Tag 0CS9 read as the differential graded algebra Hom^dg(P, P) with zero differential: an equivalence, exact, A-linear, sending R to P, with the ring of R identified with the upper triangular matrix algebra of Tag 0CS9 by endAlgebraRingEquivMatrices”.
 
 > **[Stacks, Tag 0BQU] (Beilinson).** Let `A` be a ring, `X = P^n_A = Proj A[X₀, …, Xₙ]`,
 > `P = 𝒪_X ⊕ 𝒪_X(-1) ⊕ ⋯ ⊕ 𝒪_X(-n)` as in Tag 0CS8, and `R = Hom_{𝒪_X}(P, P)` as in Tag 0CS9,
@@ -70,4 +74,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 36.20, Tag 0CS7](https://stacks.math.columbia.edu/tag/0CS7)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

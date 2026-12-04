@@ -8,13 +8,13 @@ proof: formalized
 
 # 98.8 Tangent spaces
 
-Section 98.8 of the Stacks Project, [Tag 07WY](https://stacks.math.columbia.edu/tag/07WY). 5 tags here are carried by 10 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 98.8 of the Stacks Project, [Tag 07WY](https://stacks.math.columbia.edu/tag/07WY). 5 tags here are carried by 10 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 07WY, the section
 
 [Tag 07WY](https://stacks.math.columbia.edu/tag/07WY) in the Stacks Project.
 
-**`Deformation.Artin.tangentSpaceModuleOfSatisfiesRS`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 99](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L99). The attribute's comment: “if X satisfies (RS), TF\_\{X,k,x\_0} has a natural k-vector space structure (Lemma 06IH, assumptions by Lemma 07WU and Remark 07WV)”.
+**`Deformation.Artin.tangentSpaceModuleOfSatisfiesRS`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 99](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L99). The attribute's comment: “if X satisfies (RS), TF\_\{X,k,x\_0} has a natural k-vector space structure (Lemma 06IH, assumptions by Lemma 07WU and Remark 07WV)”.
 
 > **The tangent space as a vector space.** For `𝒳` satisfying (RS), the tangent space
 > `T𝓕_{𝒳,k,x₀}` of the predeformation category, with the natural `k`-vector space structure of
@@ -24,7 +24,7 @@ Section 98.8 of the Stacks Project, [Tag 07WY](https://stacks.math.columbia.edu/
 def tangentSpaceModuleOfSatisfiesRS : ModuleCat.{max (u + 1) v w} k
 ```
 
-**`Deformation.Artin.tangentSpaceModuleOfSatisfiesRS_carrier`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 116](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L116). The attribute's comment: “the underlying set of the k-vector space TF\_\{X,k,x\_0} is the set of isomorphism classes of objects of F\_\{X,k,x\_0} over k[ε]”.
+**`Deformation.Artin.tangentSpaceModuleOfSatisfiesRS_carrier`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 116](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L116). The attribute's comment: “the underlying set of the k-vector space TF\_\{X,k,x\_0} is the set of isomorphism classes of objects of F\_\{X,k,x\_0} over k[ε]”.
 
 > The underlying set of the `k`-vector space `tangentSpaceModuleOfSatisfiesRS` is the tangent
 > space `T𝓕_{𝒳,k,x₀}`: the set of isomorphism classes of the fibre of `𝓕_{𝒳,k,x₀}` over the dual
@@ -40,7 +40,7 @@ theorem tangentSpaceModuleOfSatisfiesRS_carrier :
         (D.projection.Fiber (artinianDualNumbers.{u, u, u} Λ k)))
 ```
 
-**`Deformation.Artin.infinitesimalAutomorphismModuleOfSatisfiesRS`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 133](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L133). The attribute's comment: “Inf(F\_\{X,k,x\_0}) has a natural k-vector space structure (Lemma 06JX)”.
+**`Deformation.Artin.infinitesimalAutomorphismModuleOfSatisfiesRS`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 133](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L133). The attribute's comment: “Inf(F\_\{X,k,x\_0}) has a natural k-vector space structure (Lemma 06JX)”.
 
 > **Infinitesimal automorphisms as a vector space.** For `𝒳` satisfying (RS), the
 > infinitesimal automorphisms `Inf(𝓕_{𝒳,k,x₀})` at an object `x` of `𝓕_{𝒳,k,x₀}` over `k` and a
@@ -54,11 +54,11 @@ def infinitesimalAutomorphismModuleOfSatisfiesRS
         (residueFieldObject.{u, u, u} Λ k)))
     (P : letI := (predeformationCategory iΛ (p ⋙ Over.post B.inclusion) x₀ hx₀).category
       ChosenPushforwardsAt (predeformationCategory iΛ (p ⋙ Over.post B.inclusion) x₀ hx₀).projection
-        x.1) :
+        x.val) :
     ModuleCat.{max u w} k
 ```
 
-**`Deformation.Artin.infinitesimalAutomorphismModuleOfSatisfiesRS_carrier`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 154](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L154). The attribute's comment: “the k-vector space structure on Inf(F\_\{X,k,x\_0}) is such that addition agrees with composition of automorphisms”.
+**`Deformation.Artin.infinitesimalAutomorphismModuleOfSatisfiesRS_carrier`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 154](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L154). The attribute's comment: “the k-vector space structure on Inf(F\_\{X,k,x\_0}) is such that addition agrees with composition of automorphisms”.
 
 > **Addition on `Inf` is composition.** The underlying set of
 > `infinitesimalAutomorphismModuleOfSatisfiesRS` is the kernel of the restriction homomorphism
@@ -73,22 +73,22 @@ theorem infinitesimalAutomorphismModuleOfSatisfiesRS_carrier
         (residueFieldObject.{u, u, u} Λ k)))
     (P : letI := (predeformationCategory iΛ (p ⋙ Over.post B.inclusion) x₀ hx₀).category
       ChosenPushforwardsAt (predeformationCategory iΛ (p ⋙ Over.post B.inclusion) x₀ hx₀).projection
-        x.1) :
+        x.val) :
     letI := (predeformationCategory iΛ (p ⋙ Over.post B.inclusion) x₀ hx₀).category
     ∃ h : ((infinitesimalAutomorphismModuleOfSatisfiesRS B S hS p hp hRS iΛ x₀ hx₀ hfinite hqc
         x P : ModuleCat k) : Type _) =
         infinitesimalAutomorphismKernel P
           (squareZeroUnderRed (predeformationCategory iΛ (p ⋙ Over.post B.inclusion) x₀
-            hx₀).projection x.1 (FGModuleCat.of k (ULift.{u} k))),
+            hx₀).projection x.val (FGModuleCat.of k (ULift.{u} k))),
       (∀ a b, cast h (a + b) = cast h a * cast h b) ∧
-        ∀ (c : k) a, (cast h (c • a)).1 =
+        ∀ (c : k) a, (cast h (c • a)).val =
           P.transportAutHom (squareZeroUnderMap
-            (predeformationCategory iΛ (p ⋙ Over.post B.inclusion) x₀ hx₀).projection x.1
+            (predeformationCategory iΛ (p ⋙ Over.post B.inclusion) x₀ hx₀).projection x.val
             (FGModuleCat.ofHom (c • LinearMap.id : ULift.{u} k →ₗ[k] ULift.{u} k)))
-            (cast h a).1
+            (cast h a).val
 ```
 
-**`Deformation.Artin.isFiniteDimensionalDeformationCategory_predeformationCategory_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 198](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L198). The attribute's comment: “the natural condition: the vector spaces TF\_\{X,k,x\_0} and Inf(F\_\{X,k,x\_0}) have finite dimension”.
+**`Deformation.Artin.isFiniteDimensionalDeformationCategory_predeformationCategory_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean, line 198](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/TangentSpaceVectorStructure.lean#L198). The attribute's comment: “the natural condition: the vector spaces TF\_\{X,k,x\_0} and Inf(F\_\{X,k,x\_0}) have finite dimension”.
 
 > **The finite-dimensionality condition.** For `𝒳` satisfying (RS), the condition
 > `Deformation.IsFiniteDimensionalDeformationCategory` on `𝓕_{𝒳,k,x₀}` holds exactly when the two
@@ -111,7 +111,7 @@ theorem isFiniteDimensionalDeformationCategory_predeformationCategory_iff :
 
 [Tag 07WZ](https://stacks.math.columbia.edu/tag/07WZ) in the Stacks Project.
 
-**`Deformation.Artin.squareZeroLiftClasses`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Infinitesimal/TangentFunctor.lean, line 923](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/Infinitesimal/TangentFunctor.lean#L923). The attribute's comment: “lift classes at the dual numbers”.
+**`Deformation.Artin.squareZeroLiftClasses`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Infinitesimal/TangentFunctor.lean, line 926](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/Infinitesimal/TangentFunctor.lean#L926). The attribute's comment: “lift classes at the dual numbers”.
 
 > Isomorphism classes of lifts of `x` to `Spec A[M]`, together with their identification
 > with `x` after restriction to `Spec A`.
@@ -124,7 +124,7 @@ public abbrev squareZeroLiftClasses (M : SiteModule A B) : Type _
 
 [Tag 07X0](https://stacks.math.columbia.edu/tag/07X0) in the Stacks Project.
 
-**`Deformation.Artin.infinitesimalAutomorphisms_equiv_restrictionKernel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpace.lean, line 403](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/TangentSpace.lean#L403).
+**`Deformation.Artin.infinitesimalAutomorphisms_equiv_restrictionKernel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/TangentSpace.lean, line 403](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/TangentSpace.lean#L403).
 
 > **Infinitesimal automorphisms of `𝓕_{𝓧,k,x₀}`.** Let `𝓧` be fibred in groupoids over the
 > big fppf site of `S` and let `x₀` lie over `Spec k`. For a pushforward `z₀ ⟶ zε` of a point of
@@ -149,11 +149,11 @@ public theorem infinitesimalAutomorphisms_equiv_restrictionKernel
       {z₀ : D.projection.Fiber A₀} {zε : D.projection.Fiber Aε}
       (g : A₀ ⟶ Aε) (e : Aε ⟶ A₀)
       (hpair : IsCanonicalDualNumberPair g e)
-      (i : z₀.1 ⟶ zε.1) (hi : D.projection.IsHomLift g i),
-      let y := (D.objects zε.1).point
+      (i : z₀.val ⟶ zε.val) (hi : D.projection.IsHomLift g i),
+      let y := (D.objects zε.val).point
       let xε' : p.op.Fiber (Opposite.op (p.obj y)) := ⟨Opposite.op y, rfl⟩
       let x₀' : p.op.Fiber (Opposite.op (p.obj x₀)) := ⟨Opposite.op x₀, rfl⟩
-      let r := (D.objects zε.1).arrow
+      let r := (D.objects zε.val).arrow
       let restriction : Aut xε' →* Aut x₀' :=
         pushforwardAutomorphismHom
           (p := p.op) (x' := xε') (x := x₀')
@@ -163,14 +163,14 @@ public theorem infinitesimalAutomorphisms_equiv_restrictionKernel
           (predeformationCategory_isPredeformationCategory B contains iΛ p x₀ hx₀
             fibered).cofibered g e hpair i hi) ≃* ↥(MonoidHom.ker restriction),
         ∀ a, (E a).val.asIso.hom.val.unop =
-          (D.morphisms zε.1 zε.1 a.val.asIso.hom.val).arrow
+          (D.morphisms zε.val zε.val a.val.asIso.hom.val).arrow
 ```
 
 ## Tag 07X1, a lemma
 
 [Tag 07X1](https://stacks.math.columbia.edu/tag/07X1) in the Stacks Project.
 
-**`Deformation.Artin.isFiniteDimensionalDeformationCategory_of_isAlgebraicStack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/AlgebraicStackFiniteDimensional.lean, line 351](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/AlgebraicStackFiniteDimensional.lean#L351).
+**`Deformation.Artin.isFiniteDimensionalDeformationCategory_of_isAlgebraicStack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/AlgebraicStackFiniteDimensional.lean, line 351](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/AlgebraicStackFiniteDimensional.lean#L351).
 
 > **Stacks Project, Tag 07X1.** Let `S` be a locally Noetherian scheme, `𝒳` an algebraic
 > stack over `S`, `U` a scheme locally of finite type over `S`, and `(Sch/U) ⟶ 𝒳` a smooth
@@ -197,7 +197,7 @@ theorem isFiniteDimensionalDeformationCategory_of_isAlgebraicStack [IsLocallyNoe
     IsFiniteDimensionalDeformationCategory D.projection
 ```
 
-**`Deformation.Artin.isFiniteDimensionalDeformationCategory_of_algebraicStack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/FiniteDimensional/AlgebraicStack.lean, line 53](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/FiniteDimensional/AlgebraicStack.lean#L53).
+**`Deformation.Artin.isFiniteDimensionalDeformationCategory_of_algebraicStack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/FiniteDimensional/AlgebraicStack.lean, line 53](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/FiniteDimensional/AlgebraicStack.lean#L53).
 
 > Let `S` be a locally Noetherian scheme, `𝒳` an algebraic stack over `S`, `U` a scheme locally
 > of finite type over `S` and `f : (Sch/U)_{fppf} ⟶ 𝒳` a smooth surjective 1-morphism. Then for every
@@ -213,16 +213,16 @@ theorem isFiniteDimensionalDeformationCategory_of_algebraicStack [IsLocallyNoeth
     (f : Stack.schemeFibredCategory B S hS U ⟶ 𝒳.val)
     (hf : Stack.IsRepresentableByAlgebraicSpaces B S hS f.hom)
     (hsmoothsurj : ∀ (W : BigFppfOver B S hS)
-      (yv : BigFppfOver B W.left.1 W.left.2 ⥤ 𝒳.val.val.obj)
+      (yv : BigFppfOver B W.left.obj W.left.property ⥤ 𝒳.val.val.obj)
       (_hyv : yv ⋙ 𝒳.val.val.p = Over.map W.hom)
-      (F : (BigFppfOver B W.left.1 W.left.2)ᵒᵖ ⥤ Type u)
-      (hF : IsAlgebraicSpace B W.left.1 W.left.2 F),
+      (F : (BigFppfOver B W.left.obj W.left.property)ᵒᵖ ⥤ Type u)
+      (hF : IsAlgebraicSpace B W.left.obj W.left.property F),
       Nonempty (StacksRepresentableCFG.EquivalenceOver
         (TwoFibreProductOver.fst (Over.map W.hom) (Stack.schemeFibredCategory B S hS U).val.p
           𝒳.val.val.p yv (CatFiberedInGroupoids.homFunctor f))
         (presheafOfCategories (F ⋙ typeToCat)).p) →
       (let h := (algebraicSpaceMap B S hS W
-        ((spacesOverSmallerBaseFunctor B W.left.1 S W.left.2 hS W.hom).obj ⟨F, hF⟩)).hom
+        ((spacesOverSmallerBaseFunctor B W.left.obj S W.left.property hS W.hom).obj ⟨F, hF⟩)).hom
        Space.IsSurjective B S hS h ∧ Space.IsSmooth B S hS h))
     {Λ k : Type u} [CommRing Λ] [Field k] [Algebra Λ k] [Module.Finite Λ k]
     (iΛ : Spec (.of Λ) ⟶ S) (hiΛ : IsOpenImmersion iΛ) (x₀ : 𝒳.val.val.obj)
@@ -239,7 +239,7 @@ theorem isFiniteDimensionalDeformationCategory_of_algebraicStack [IsLocallyNoeth
 
 [Tag 07X2](https://stacks.math.columbia.edu/tag/07X2) in the Stacks Project.
 
-**`Deformation.Artin.sixTermExact_twoFibreProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/ArtinCriteria/TangentSpace/SixTermExact.lean, line 202](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/ArtinCriteria/TangentSpace/SixTermExact.lean#L202).
+**`Deformation.Artin.sixTermExact_twoFibreProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/ArtinCriteria/TangentSpace/SixTermExact.lean, line 202](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/ArtinCriteria/TangentSpace/SixTermExact.lean#L202).
 
 > **Stacks Project, Tag 07X2**, the full six-term exact sequence.
 >
@@ -356,20 +356,20 @@ public theorem sixTermExact_twoFibreProduct
     letI := hlift'
     let w₀' : D𝒲.projection.Fiber (Deformation.residueFieldObject Λ k) :=
       (Classical.choice hD𝒲.predeformation.specialFiber).inverse.obj ⟨PUnit.unit⟩
-    let hw₀ : (mF.toFunctor ⋙ D𝒴.projection).obj (mA.toFunctor.obj w₀'.1) =
+    let hw₀ : (mF.toFunctor ⋙ D𝒴.projection).obj (mA.toFunctor.obj w₀'.val) =
         Deformation.residueFieldObject Λ k :=
-      (Functor.congr_obj mF.projection_comm (mA.toFunctor.obj w₀'.1)).trans
-        ((Functor.congr_obj mA.projection_comm w₀'.1).trans w₀'.2)
+      (Functor.congr_obj mF.projection_comm (mA.toFunctor.obj w₀'.val)).trans
+        ((Functor.congr_obj mA.projection_comm w₀'.val).trans w₀'.property)
     let PW := Deformation.chosenPushforwardsAtOfCofiberedInGroupoids
-      hD𝒲.predeformation.cofibered w₀'.1
+      hD𝒲.predeformation.cofibered w₀'.val
     let QH := Deformation.chosenPushforwardsAtOfCofiberedInGroupoids
-      hH'.predeformation.cofibered (mA.toFunctor.obj w₀'.1)
+      hH'.predeformation.cofibered (mA.toFunctor.obj w₀'.val)
     let QG := Deformation.chosenPushforwardsAtOfCofiberedInGroupoids
-      hG'.predeformation.cofibered (mB.toFunctor.obj w₀'.1)
+      hG'.predeformation.cofibered (mB.toFunctor.obj w₀'.val)
     let PF := Deformation.chosenPushforwardsAtOfCofiberedInGroupoids
-      hD𝒴.predeformation.cofibered (mF.toFunctor.obj (mA.toFunctor.obj w₀'.1))
+      hD𝒴.predeformation.cofibered (mF.toFunctor.obj (mA.toFunctor.obj w₀'.val))
     let PF' := Deformation.chosenPushforwardsAtOfCofiberedInGroupoids
-      hD𝒴.predeformation.cofibered (data.rightFunctor.obj (mB.toFunctor.obj w₀'.1))
+      hD𝒴.predeformation.cofibered (data.rightFunctor.obj (mB.toFunctor.obj w₀'.val))
     letI := Deformation.naturalLocalizedTangentAddCommGroup PW hD𝒲.satisfiesRS
     letI := Deformation.naturalLocalizedTangentModule PW hD𝒲.satisfiesRS
     letI := Deformation.naturalLocalizedTangentAddCommGroup QH hH'.satisfiesRS
@@ -392,9 +392,9 @@ public theorem sixTermExact_twoFibreProduct
           hG'.satisfiesRS PW QG))
       (Deformation.infLegDiff D𝒴.projection mF.toFunctor data.rightFunctor hH' hG' hD𝒴
         (w₀ :=
-          (⟨D𝒲.projection.obj w₀'.1, mA.toFunctor.obj w₀'.1, mB.toFunctor.obj w₀'.1,
-              Functor.congr_obj hA' w₀'.1, Functor.congr_obj hB' w₀'.1,
-              data.filler.app w₀'.1, data.filler_vertical w₀'.1⟩ :
+          (⟨D𝒲.projection.obj w₀'.val, mA.toFunctor.obj w₀'.val, mB.toFunctor.obj w₀'.val,
+              Functor.congr_obj hA' w₀'.val, Functor.congr_obj hB' w₀'.val,
+              data.filler.app w₀'.val, data.filler_vertical w₀'.val⟩ :
             TwoFibreProductOver (mF.toFunctor ⋙ D𝒴.projection)
               (data.rightFunctor ⋙ D𝒴.projection) D𝒴.projection mF.toFunctor
               data.rightFunctor))
@@ -402,9 +402,9 @@ public theorem sixTermExact_twoFibreProduct
     Function.Exact
       (Deformation.infLegDiff D𝒴.projection mF.toFunctor data.rightFunctor hH' hG' hD𝒴
         (w₀ :=
-          (⟨D𝒲.projection.obj w₀'.1, mA.toFunctor.obj w₀'.1, mB.toFunctor.obj w₀'.1,
-              Functor.congr_obj hA' w₀'.1, Functor.congr_obj hB' w₀'.1,
-              data.filler.app w₀'.1, data.filler_vertical w₀'.1⟩ :
+          (⟨D𝒲.projection.obj w₀'.val, mA.toFunctor.obj w₀'.val, mB.toFunctor.obj w₀'.val,
+              Functor.congr_obj hA' w₀'.val, Functor.congr_obj hB' w₀'.val,
+              data.filler.app w₀'.val, data.filler_vertical w₀'.val⟩ :
             TwoFibreProductOver (mF.toFunctor ⋙ D𝒴.projection)
               (data.rightFunctor ⋙ D𝒴.projection) D𝒴.projection mF.toFunctor
               data.rightFunctor))
@@ -472,4 +472,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 98.8, Tag 07WY](https://stacks.math.columbia.edu/tag/07WY)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

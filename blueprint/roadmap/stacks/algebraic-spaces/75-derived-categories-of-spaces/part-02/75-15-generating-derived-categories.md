@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.15 Generating derived categories
 
-Section 75.15 of the Stacks Project, [Tag 09IU](https://stacks.math.columbia.edu/tag/09IU). 6 tags here are carried by 12 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.15 of the Stacks Project, [Tag 09IU](https://stacks.math.columbia.edu/tag/09IU). 6 tags here are carried by 12 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 09IV, a lemma
 
 [Tag 09IV](https://stacks.math.columbia.edu/tag/09IV) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isPerfect_retract_restrict_of_supported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtension.lean, line 673](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtension.lean#L673).
+**`AlgebraicGeometry.Space.exists_isPerfect_retract_restrict_of_supported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtension.lean, line 680](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtension.lean#L680).
 
 > **Stacks 09IV.** Let `S` be a scheme, `X` a quasi-compact and quasi-separated algebraic space
 > over `S`, `W ⊆ X` a quasi-compact open subspace and `T ⊆ |X|` a closed subset such that
@@ -27,24 +27,24 @@ Section 75.15 of the Stacks Project, [Tag 09IU](https://stacks.math.columbia.edu
 ```lean
 theorem exists_isPerfect_retract_restrict_of_supported
     (hZ : B.Contains (⊤_ Scheme.{u})) (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1) (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
-    (W : Subfunctor X.1) (hW : IsOpenSubspace B S hS W)
-    (hWqc : IsQuasiCompactSpace B S hS W.toFunctor) (T : Set (points B S hS X.1))
+    (hXqc : IsQuasiCompactSpace B S hS X.obj) (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
+    (W : Subfunctor X.obj) (hW : IsOpenSubspace B S hS W)
+    (hWqc : IsQuasiCompactSpace B S hS W.toFunctor) (T : Set (points B S hS X.obj))
     (hT : IsClosed T)
     (hTqc : IsQuasiCompact B S hS
-      ((openSubspacesOrderIso B S hS X.1 X.2).symm ⟨Tᶜ, hT.isOpen_compl⟩).1.ι)
-    (E : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2)
-    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2))
-    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2).IsPerfect P)
-    (hPT : CohomologySupportedOn B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2 (pointsMap B S hS W.toFunctor W.ι ⁻¹' T) P)
+      ((openSubspacesOrderIso B S hS X.obj X.property).symm ⟨Tᶜ, hT.isOpen_compl⟩).val.ι)
+    (E : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property)
+    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property))
+    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property).IsPerfect P)
+    (hPT : CohomologySupportedOn B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property (pointsMap B S hS W.toFunctor W.ι ⁻¹' T) P)
     (α : P ⟶ (etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
       (isEtale_openSubspaceHom B S hS W hW)).mapDerivedCategory.obj E.obj) :
-    ∃ (R : DerivedCategory (Modules.{u, u} B S hS X.1 X.2)) (β : R ⟶ E.obj),
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect R ∧
-      CohomologySupportedOn B S hS X.1 X.2 T R ∧
+    ∃ (R : DerivedCategory (Modules.{u, u} B S hS X.obj X.property)) (β : R ⟶ E.obj),
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect R ∧
+      CohomologySupportedOn B S hS X.obj X.property T R ∧
       ∃ (s : P ⟶ (etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
           (isEtale_openSubspaceHom B S hS W hW)).mapDerivedCategory.obj R)
         (r : (etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
@@ -58,7 +58,7 @@ theorem exists_isPerfect_retract_restrict_of_supported
 
 [Tag 09IW](https://stacks.math.columbia.edu/tag/09IW) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isPerfect_restrict_iso_biprod_isIso_homologyFunctor_map_inl`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtensionCohomology.lean, line 757](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtensionCohomology.lean#L757). The attribute's comment: “first and second assertions: the shape of the restriction, and its top cohomology”.
+**`AlgebraicGeometry.Space.exists_isPerfect_restrict_iso_biprod_isIso_homologyFunctor_map_inl`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtensionCohomology.lean, line 777](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtensionCohomology.lean#L777). The attribute's comment: “first and second assertions: the shape of the restriction, and its top cohomology”.
 
 > **Stacks 09IW, first two assertions.** Let `S` be a scheme, `X` a quasi-compact and
 > quasi-separated algebraic space over `S`, `W ⊆ X` a quasi-compact open subspace, `T ⊆ |X|` a
@@ -77,37 +77,38 @@ theorem exists_isPerfect_retract_restrict_of_supported
 
 ```lean
 theorem exists_isPerfect_restrict_iso_biprod_isIso_homologyFunctor_map_inl
-    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (W : Subfunctor X.1) (hW : IsOpenSubspace B S hS W)
-    (hWqc : IsQuasiCompactSpace B S hS W.toFunctor) (T : Set (points B S hS X.1))
+    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (W : Subfunctor X.obj) (hW : IsOpenSubspace B S hS W)
+    (hWqc : IsQuasiCompactSpace B S hS W.toFunctor) (T : Set (points B S hS X.obj))
     (hT : IsClosed T)
     (hTqc : IsQuasiCompact B S hS
-      ((openSubspacesOrderIso B S hS X.1 X.2).symm ⟨Tᶜ, hT.isOpen_compl⟩).1.ι)
-    [hDX : HasDerivedCategory.{w} (Modules.{u, u} B S hS X.1 X.2)]
-    [hDW : HasDerivedCategory.{w'} (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2)]
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
+      ((openSubspacesOrderIso B S hS X.obj X.property).symm ⟨Tᶜ, hT.isOpen_compl⟩).val.ι)
+    [hDX : HasDerivedCategory.{w} (Modules.{u, u} B S hS X.obj X.property)]
+    [hDW : HasDerivedCategory.{w'} (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property)]
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
     (hE : DerivedCategoryB.derivedCategoryB (SheafOfModules.isQuasicoherentOnSite.{u + 1, u, u, u}
-      (Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O)) E)
-    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2))
-    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2).IsPerfect P)
-    (hPT : ∀ i : ℤ, supportOfSheaf B S hS (openSubspaceSpace B S hS W hW).1
+      (Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.obj X.property).O)) E)
+    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property))
+    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property).IsPerfect P)
+    (hPT : ∀ i : ℤ, supportOfSheaf B S hS (openSubspaceSpace B S hS W hW).obj
       ((SheafOfModules.toSheaf.{u} _).obj ((DerivedCategory.homologyFunctor
-        (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-          (openSubspaceSpace B S hS W hW).2) i).obj P)) ⊆
+        (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+          (openSubspaceSpace B S hS W hW).property) i).obj P)) ⊆
         pointsMap B S hS W.toFunctor W.ι ⁻¹' T)
     (α : P ⟶ (etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
       (isEtale_openSubspaceHom B S hS W hW)).mapDerivedCategory.obj E) :
-    ∃ (R : DerivedCategory (Modules.{u, u} B S hS X.1 X.2)) (β : R ⟶ E),
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect R ∧
-      (∀ i : ℤ, supportOfSheaf B S hS X.1
+    ∃ (R : DerivedCategory (Modules.{u, u} B S hS X.obj X.property)) (β : R ⟶ E),
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect R ∧
+      (∀ i : ℤ, supportOfSheaf B S hS X.obj
         ((SheafOfModules.toSheaf.{u} _).obj
-          ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.1 X.2) i).obj R)) ⊆ T) ∧
-      ∃ (C : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-          (openSubspaceSpace B S hS W hW).2))
+          ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) i).obj
+              R)) ⊆ T) ∧
+      ∃ (C : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+          (openSubspaceSpace B S hS W hW).property))
         (e : (etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
           (isEtale_openSubspaceHom B S hS W hW)).mapDerivedCategory.obj R ≅ P ⊞ C),
         IsFiniteSumOfPositiveShifts P C ∧
@@ -115,14 +116,14 @@ theorem exists_isPerfect_restrict_iso_biprod_isIso_homologyFunctor_map_inl
           (isEtale_openSubspaceHom B S hS W hW)).mapDerivedCategory.map β =
           e.hom ≫ biprod.fst ≫ α ∧
         ∀ d : ℤ, (∀ i : ℤ, d < i → IsZero ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS
-            (openSubspaceSpace B S hS W hW).1
-          (openSubspaceSpace B S hS W hW).2) i).obj P)) →
+            (openSubspaceSpace B S hS W hW).obj
+          (openSubspaceSpace B S hS W hW).property) i).obj P)) →
           ∀ i : ℤ, d ≤ i → IsIso ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS
-              (openSubspaceSpace B S hS W hW).1
-          (openSubspaceSpace B S hS W hW).2) i).map (biprod.inl ≫ e.inv))
+              (openSubspaceSpace B S hS W hW).obj
+          (openSubspaceSpace B S hS W hW).property) i).map (biprod.inl ≫ e.inv))
 ```
 
-**`AlgebraicGeometry.Space.exists_isPerfect_retract_restrict_isIso_homologyFunctor_map`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtensionCohomology.lean, line 821](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtensionCohomology.lean#L821). The attribute's comment: “third assertion: equality of cohomology sheaves above any given degree”.
+**`AlgebraicGeometry.Space.exists_isPerfect_retract_restrict_isIso_homologyFunctor_map`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtensionCohomology.lean, line 842](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectSupportedExtensionCohomology.lean#L842). The attribute's comment: “third assertion: equality of cohomology sheaves above any given degree”.
 
 > **Stacks 09IW, third assertion.** In the situation of Stacks 09IV — `S` a scheme, `X` a
 > quasi-compact and quasi-separated algebraic space over `S`, `W ⊆ X` a quasi-compact open subspace,
@@ -137,35 +138,36 @@ theorem exists_isPerfect_restrict_iso_biprod_isIso_homologyFunctor_map_inl
 
 ```lean
 theorem exists_isPerfect_retract_restrict_isIso_homologyFunctor_map
-    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (W : Subfunctor X.1) (hW : IsOpenSubspace B S hS W)
-    (hWqc : IsQuasiCompactSpace B S hS W.toFunctor) (T : Set (points B S hS X.1))
+    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (W : Subfunctor X.obj) (hW : IsOpenSubspace B S hS W)
+    (hWqc : IsQuasiCompactSpace B S hS W.toFunctor) (T : Set (points B S hS X.obj))
     (hT : IsClosed T)
     (hTqc : IsQuasiCompact B S hS
-      ((openSubspacesOrderIso B S hS X.1 X.2).symm ⟨Tᶜ, hT.isOpen_compl⟩).1.ι)
-    [hDX : HasDerivedCategory.{w} (Modules.{u, u} B S hS X.1 X.2)]
-    [hDW : HasDerivedCategory.{w'} (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2)]
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
+      ((openSubspacesOrderIso B S hS X.obj X.property).symm ⟨Tᶜ, hT.isOpen_compl⟩).val.ι)
+    [hDX : HasDerivedCategory.{w} (Modules.{u, u} B S hS X.obj X.property)]
+    [hDW : HasDerivedCategory.{w'} (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property)]
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
     (hE : DerivedCategoryB.derivedCategoryB (SheafOfModules.isQuasicoherentOnSite.{u + 1, u, u, u}
-      (Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O)) E)
-    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2))
-    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2).IsPerfect P)
-    (hPT : ∀ i : ℤ, supportOfSheaf B S hS (openSubspaceSpace B S hS W hW).1
+      (Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.obj X.property).O)) E)
+    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property))
+    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property).IsPerfect P)
+    (hPT : ∀ i : ℤ, supportOfSheaf B S hS (openSubspaceSpace B S hS W hW).obj
       ((SheafOfModules.toSheaf.{u} _).obj ((DerivedCategory.homologyFunctor
-        (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-          (openSubspaceSpace B S hS W hW).2) i).obj P)) ⊆
+        (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+          (openSubspaceSpace B S hS W hW).property) i).obj P)) ⊆
         pointsMap B S hS W.toFunctor W.ι ⁻¹' T)
     (α : P ⟶ (etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
       (isEtale_openSubspaceHom B S hS W hW)).mapDerivedCategory.obj E) (N : ℤ) :
-    ∃ (R : DerivedCategory (Modules.{u, u} B S hS X.1 X.2)) (β : R ⟶ E),
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect R ∧
-      (∀ i : ℤ, supportOfSheaf B S hS X.1
+    ∃ (R : DerivedCategory (Modules.{u, u} B S hS X.obj X.property)) (β : R ⟶ E),
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect R ∧
+      (∀ i : ℤ, supportOfSheaf B S hS X.obj
         ((SheafOfModules.toSheaf.{u} _).obj
-          ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.1 X.2) i).obj R)) ⊆ T) ∧
+          ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) i).obj
+              R)) ⊆ T) ∧
       ∃ (s : P ⟶ (etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
           (isEtale_openSubspaceHom B S hS W hW)).mapDerivedCategory.obj R)
         (r : (etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
@@ -176,15 +178,15 @@ theorem exists_isPerfect_retract_restrict_isIso_homologyFunctor_map
         (etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
           (isEtale_openSubspaceHom B S hS W hW)).mapDerivedCategory.map β = r ≫ α ∧
         ∀ i : ℤ, N ≤ i → IsIso ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS
-            (openSubspaceSpace B S hS W hW).1
-          (openSubspaceSpace B S hS W hW).2) i).map s)
+            (openSubspaceSpace B S hS W hW).obj
+          (openSubspaceSpace B S hS W hW).property) i).map s)
 ```
 
 ## Tag 09IX, a lemma
 
 [Tag 09IX](https://stacks.math.columbia.edu/tag/09IX) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isPerfect_retract_restrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectSummandExtension.lean, line 187](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectSummandExtension.lean#L187).
+**`AlgebraicGeometry.Space.exists_isPerfect_retract_restrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectSummandExtension.lean, line 194](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectSummandExtension.lean#L194).
 
 > **Stacks 09IX.** Let `S` be a scheme, `X` a quasi-compact and quasi-separated algebraic space
 > over `S`, `W` a quasi-compact open subspace of `X` and `P` a perfect object of `D(𝒪_W)`. Then `P`
@@ -196,15 +198,15 @@ theorem exists_isPerfect_retract_restrict_isIso_homologyFunctor_map
 
 ```lean
 theorem exists_isPerfect_retract_restrict (hZ : B.Contains (⊤_ Scheme.{u}))
-    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1) (W : Subfunctor X.1)
+    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj) (W : Subfunctor X.obj)
     (hW : IsOpenSubspace B S hS W) (hWqc : IsQuasiCompactSpace B S hS W.toFunctor)
-    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2))
-    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2).IsPerfect P) :
-    ∃ Q : DerivedCategory (Modules.{u, u} B S hS X.1 X.2),
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect Q ∧
+    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property))
+    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property).IsPerfect P) :
+    ∃ Q : DerivedCategory (Modules.{u, u} B S hS X.obj X.property),
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect Q ∧
       ∃ (s : P ⟶ (etaleModulePullback.{u, u} B S hS
           (ObjectProperty.homMk W.ι : openSubspaceSpace B S hS W hW ⟶ X)
           (isEtale_of_isOpenImmersion B S hS hW.2)).mapDerivedCategory.obj Q)
@@ -214,7 +216,7 @@ theorem exists_isPerfect_retract_restrict (hZ : B.Contains (⊤_ Scheme.{u}))
         s ≫ r = 𝟙 P
 ```
 
-**`AlgebraicGeometry.Space.exists_isPerfect_restrict_iso_biprod_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectSummandRestriction.lean, line 72](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectSummandRestriction.lean#L72).
+**`AlgebraicGeometry.Space.exists_isPerfect_restrict_iso_biprod_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectSummandRestriction.lean, line 77](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectSummandRestriction.lean#L77).
 
 > **Stacks 09IX.** Let `S` be a scheme, `X` a quasi-compact and quasi-separated algebraic space
 > over `S` and `W ⊆ X` a quasi-compact open subspace. Let `P` be a perfect object of `D(𝒪_W)`.
@@ -225,21 +227,21 @@ theorem exists_isPerfect_retract_restrict (hZ : B.Contains (⊤_ Scheme.{u}))
 
 ```lean
 theorem exists_isPerfect_restrict_iso_biprod_of_isPerfect
-    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (W : Subfunctor X.1) (hW : IsOpenSubspace B S hS W)
+    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (W : Subfunctor X.obj) (hW : IsOpenSubspace B S hS W)
     (hWqc : IsQuasiCompactSpace B S hS W.toFunctor)
-    [hDX : HasDerivedCategory.{w} (Modules.{u, u} B S hS X.1 X.2)]
-    [hDW : HasDerivedCategory.{w'} (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2)]
-    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2))
-    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).1
-      (openSubspaceSpace B S hS W hW).2).IsPerfect P) :
-    ∃ R : DerivedCategory (Modules.{u, u} B S hS X.1 X.2),
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect R ∧
-      ∃ C : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).1
-          (openSubspaceSpace B S hS W hW).2),
+    [hDX : HasDerivedCategory.{w} (Modules.{u, u} B S hS X.obj X.property)]
+    [hDW : HasDerivedCategory.{w'} (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property)]
+    (P : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property))
+    (hP : (smallEtaleRingedSite B S hS (openSubspaceSpace B S hS W hW).obj
+      (openSubspaceSpace B S hS W hW).property).IsPerfect P) :
+    ∃ R : DerivedCategory (Modules.{u, u} B S hS X.obj X.property),
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect R ∧
+      ∃ C : DerivedCategory (Modules.{u, u} B S hS (openSubspaceSpace B S hS W hW).obj
+          (openSubspaceSpace B S hS W hW).property),
         Nonempty ((etaleModulePullback.{u, u} B S hS (openSubspaceHom B S hS W hW)
           (isEtale_openSubspaceHom B S hS W hW)).mapDerivedCategory.obj R ≅ P ⊞ C)
 ```
@@ -248,7 +250,7 @@ theorem exists_isPerfect_restrict_iso_biprod_of_isPerfect
 
 [Tag 09IY](https://stacks.math.columbia.edu/tag/09IY) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isPerfect_generator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectCompactQcqs.lean, line 171](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectCompactQcqs.lean#L171).
+**`AlgebraicGeometry.Space.exists_isPerfect_generator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectCompactQcqs.lean, line 177](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectCompactQcqs.lean#L177).
 
 > **Stacks 09IY.** Let `X` be a quasi-compact and quasi-separated algebraic space over `S`.
 > There is a perfect object `P` of `D(𝒪_X)` such that an object `E` of `D_QCoh(𝒪_X)` is zero if and
@@ -260,15 +262,15 @@ theorem exists_isPerfect_restrict_iso_biprod_of_isPerfect
 
 ```lean
 theorem exists_isPerfect_generator (X : AlgebraicSpaces B S hS)
-    (hqc : IsQuasiCompactSpace B S hS X.1)
-    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1) :
-    ∃ P : DerivedCategory (Modules.{u, u} B S hS X.1 X.2),
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect P ∧
-        ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
+    (hqc : IsQuasiCompactSpace B S hS X.obj)
+    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj) :
+    ∃ P : DerivedCategory (Modules.{u, u} B S hS X.obj X.property),
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect P ∧
+        ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
           IsZero E.obj ↔ ∀ n : ℤ, Subsingleton (P⟦n⟧ ⟶ E.obj)
 ```
 
-**`AlgebraicGeometry.Space.exists_isPerfect_isZero_iff_forall_hom_shift_eq_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/QcqsPerfectGenerator.lean, line 48](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/QcqsPerfectGenerator.lean#L48).
+**`AlgebraicGeometry.Space.exists_isPerfect_isZero_iff_forall_hom_shift_eq_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/QcqsPerfectGenerator.lean, line 54](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/QcqsPerfectGenerator.lean#L54).
 
 > **Stacks 09IY.** Let `S` be a scheme and `X` a quasi-compact and quasi-separated algebraic
 > space over `S`. The category `D_QCoh(𝒪_X)` is generated by a single perfect object: there is a
@@ -278,9 +280,9 @@ theorem exists_isPerfect_generator (X : AlgebraicSpaces B S hS)
 ```lean
 theorem exists_isPerfect_isZero_iff_forall_hom_shift_eq_zero (B : BigFppfSite.{u}) (S : Scheme.{u})
     (hS : B.Contains S) (hZ : B.Contains (⊤_ Scheme.{u})) (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1) (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1) :
-    ∃ P : DerivedCategory (Modules.{u, u} B S hS X.1 X.2),
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect P ∧
+    (hXqc : IsQuasiCompactSpace B S hS X.obj) (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj) :
+    ∃ P : DerivedCategory (Modules.{u, u} B S hS X.obj X.property),
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect P ∧
       ∀ E, qcohDerivedProp B S hS X E → (IsZero E ↔ ∀ (n : ℤ) (g : P⟦n⟧ ⟶ E), g = 0)
 ```
 
@@ -288,7 +290,7 @@ theorem exists_isPerfect_isZero_iff_forall_hom_shift_eq_zero (B : BigFppfSite.{u
 
 [Tag 0E4R](https://stacks.math.columbia.edu/tag/0E4R) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.tfae_reflectsIsomorphisms_quasicoherentDerivedPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean, line 59](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean#L59). The attribute's comment: “the equivalence of (1), (2) and (3)”.
+**`AlgebraicGeometry.Space.tfae_reflectsIsomorphisms_quasicoherentDerivedPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean, line 65](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean#L65). The attribute's comment: “the equivalence of (1), (2) and (3)”.
 
 > **Stacks 0E4R.** Let `f : X ⟶ Y` be a quasi-compact and quasi-separated morphism of algebraic
 > spaces and `E` a generator of `D_QCoh(𝒪_Y)`. The following are equivalent:
@@ -299,17 +301,17 @@ theorem exists_isPerfect_isZero_iff_forall_hom_shift_eq_zero (B : BigFppfSite.{u
 ```lean
 theorem tfae_reflectsIsomorphisms_quasicoherentDerivedPushforward (f : X ⟶ Y)
     (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (E : QuasicoherentDerivedCategory.{u, u} B S hS Y.1 Y.2)
-    (hE : ∀ K : QuasicoherentDerivedCategory.{u, u} B S hS Y.1 Y.2,
+    (E : QuasicoherentDerivedCategory.{u, u} B S hS Y.obj Y.property)
+    (hE : ∀ K : QuasicoherentDerivedCategory.{u, u} B S hS Y.obj Y.property,
       IsZero K ↔ ∀ n : ℤ, Subsingleton (E⟦n⟧ ⟶ K)) :
-    List.TFAE [∀ K : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
+    List.TFAE [∀ K : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
         IsZero ((quasicoherentDerivedPushforward B S hS f hfqc hfqs).obj K) ↔ IsZero K,
       (quasicoherentDerivedPushforward B S hS f hfqc hfqs).ReflectsIsomorphisms,
-      ∀ K : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
+      ∀ K : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
         IsZero K ↔ ∀ n : ℤ, Subsingleton (((quasicoherentDerivedModulePullback f).obj E)⟦n⟧ ⟶ K)]
 ```
 
-**`AlgebraicGeometry.Space.isZero_quasicoherentDerivedPushforward_obj_iff_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean, line 75](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean#L75). The attribute's comment: “the conditions hold if f is affine”.
+**`AlgebraicGeometry.Space.isZero_quasicoherentDerivedPushforward_obj_iff_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean, line 81](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean#L81). The attribute's comment: “the conditions hold if f is affine”.
 
 > **Stacks 0E4R, the case of an affine morphism.** For `f` affine, `Rf_*K = 0` if and only if
 > `K = 0`, for `K` in `D_QCoh(𝒪_X)`.
@@ -317,11 +319,12 @@ theorem tfae_reflectsIsomorphisms_quasicoherentDerivedPushforward (f : X ⟶ Y)
 ```lean
 theorem isZero_quasicoherentDerivedPushforward_obj_iff_of_isAffineHom (f : X ⟶ Y)
     (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hf : IsAffineHom B S hS f.hom) (K : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2) :
+    (hf : IsAffineHom B S hS f.hom) (K : QuasicoherentDerivedCategory.{u, u} B S hS X.obj
+        X.property) :
     IsZero ((quasicoherentDerivedPushforward B S hS f hfqc hfqs).obj K) ↔ IsZero K
 ```
 
-**`AlgebraicGeometry.Space.isZero_quasicoherentDerivedPushforward_obj_iff_of_isOpenImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean, line 86](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean#L86). The attribute's comment: “the conditions hold if f is an open immersion”.
+**`AlgebraicGeometry.Space.isZero_quasicoherentDerivedPushforward_obj_iff_of_isOpenImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean, line 93](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean#L93). The attribute's comment: “the conditions hold if f is an open immersion”.
 
 > **Stacks 0E4R, the case of an open immersion.** For an open immersion `j`, `Rj_*K = 0` if and
 > only if `K = 0`: the restriction of `Rj_*K` to the open is `K`.
@@ -330,11 +333,11 @@ theorem isZero_quasicoherentDerivedPushforward_obj_iff_of_isAffineHom (f : X ⟶
 theorem isZero_quasicoherentDerivedPushforward_obj_iff_of_isOpenImmersion (f : X ⟶ Y)
     (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
     (hf : IsOpenImmersion B S hS f.hom)
-    (K : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2) :
+    (K : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property) :
     IsZero ((quasicoherentDerivedPushforward B S hS f hfqc hfqs).obj K) ↔ IsZero K
 ```
 
-**`AlgebraicGeometry.Space.isZero_quasicoherentDerivedPushforward_obj_iff_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean, line 103](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean#L103). The attribute's comment: “the conditions are stable under composition”.
+**`AlgebraicGeometry.Space.isZero_quasicoherentDerivedPushforward_obj_iff_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean, line 110](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/QuasicoherentDerivedPushforwardGenerator.lean#L110). The attribute's comment: “the conditions are stable under composition”.
 
 > **Stacks 0E4R, compositions.** If `Rf_*` and `Rg_*` detect zero objects of `D_QCoh`, then
 > so does `R(f ≫ g)_*`.
@@ -344,11 +347,11 @@ theorem isZero_quasicoherentDerivedPushforward_obj_iff_comp (f : X ⟶ Y) (g : Y
     (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
     (hgqc : IsQuasiCompact B S hS g.hom) (hgqs : IsQuasiSeparated B S hS g.hom)
     (hfgqc : IsQuasiCompact B S hS (f ≫ g).hom) (hfgqs : IsQuasiSeparated B S hS (f ≫ g).hom)
-    (hf : ∀ K : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
+    (hf : ∀ K : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
       IsZero ((quasicoherentDerivedPushforward B S hS f hfqc hfqs).obj K) ↔ IsZero K)
-    (hg : ∀ K : QuasicoherentDerivedCategory.{u, u} B S hS Y.1 Y.2,
+    (hg : ∀ K : QuasicoherentDerivedCategory.{u, u} B S hS Y.obj Y.property,
       IsZero ((quasicoherentDerivedPushforward B S hS g hgqc hgqs).obj K) ↔ IsZero K)
-    (K : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2) :
+    (K : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property) :
     IsZero ((quasicoherentDerivedPushforward B S hS (f ≫ g) hfgqc hfgqs).obj K) ↔ IsZero K
 ```
 
@@ -356,7 +359,7 @@ theorem isZero_quasicoherentDerivedPushforward_obj_iff_comp (f : X ⟶ Y) (g : Y
 
 [Tag 0AEC](https://stacks.math.columbia.edu/tag/0AEC) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isPerfect_generator_of_supported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectGenerator.lean, line 393](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectGenerator.lean#L393).
+**`AlgebraicGeometry.Space.exists_isPerfect_generator_of_supported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectGenerator.lean, line 408](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectGenerator.lean#L408).
 
 > **Stacks 0AEC.** Let `S` be a scheme, `X` a quasi-compact and quasi-separated algebraic space
 > over `S`, and `T ⊆ |X|` a closed subset such that `|X| ∖ T` is quasi-compact. Then
@@ -371,17 +374,18 @@ theorem isZero_quasicoherentDerivedPushforward_obj_iff_comp (f : X ⟶ Y) (g : Y
 
 ```lean
 theorem exists_isPerfect_generator_of_supported (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (T : Set (points B S hS X.1)) (hT : IsClosed T) (hTc : IsCompact Tᶜ) :
-    ∃ P : DerivedCategory (Modules.{u, u} B S hS X.1 X.2),
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect P ∧
+    (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (T : Set (points B S hS X.obj)) (hT : IsClosed T) (hTc : IsCompact Tᶜ) :
+    ∃ P : DerivedCategory (Modules.{u, u} B S hS X.obj X.property),
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect P ∧
       DerivedCategoryB.derivedCategoryB
         (SheafOfModules.isQuasicoherentOnSite.{u + 1, u, u, u}
-          ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O))) P ∧
-      CohomologySupportedOn B S hS X.1 X.2 T P ∧
-      ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
-        CohomologySupportedOn B S hS X.1 X.2 T E.obj →
+          ((Stacks.SheafOfModules.Tensor.ringSheaf
+              (smallEtaleRingedSite B S hS X.obj X.property).O))) P ∧
+      CohomologySupportedOn B S hS X.obj X.property T P ∧
+      ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
+        CohomologySupportedOn B S hS X.obj X.property T E.obj →
           (IsZero E.obj ↔ ∀ (n : ℤ) (g : P⟦n⟧ ⟶ E.obj), g = 0)
 ```
 
@@ -392,4 +396,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.15, Tag 09IU](https://stacks.math.columbia.edu/tag/09IU)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 71.16 Closed subspaces of relative proj
 
-Section 71.16 of the Stacks Project, [Tag 085K](https://stacks.math.columbia.edu/tag/085K). 4 tags here are carried by 14 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 71.16 of the Stacks Project, [Tag 085K](https://stacks.math.columbia.edu/tag/085K). 4 tags here are carried by 14 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 085L, a lemma
 
 [Tag 085L](https://stacks.math.columbia.edu/tag/085L) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.closedSubspaceSectionMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean, line 250](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean#L250). The attribute's comment: “the canonical map 𝒜 ⟶ ⨁ π\_*((i\_*𝒪\_Z)(d)), degreewise; at the twists of Tag 084D it is the source's map”.
+**`AlgebraicGeometry.Space.closedSubspaceSectionMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean, line 250](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean#L250). The attribute's comment: “the canonical map 𝒜 ⟶ ⨁ π\_*((i\_*𝒪\_Z)(d)), degreewise; at the twists of Tag 084D it is the source's map”.
 
 > **The canonical map `𝒜_d ⟶ π_*((i_*𝒪_Z)(d))` of Stacks 085L**, in degree `d`: the
 > homogeneous section map `𝒜_d ⟶ π_*(𝒪_P(d))` of Stacks 01MP followed by the direct image of the
@@ -30,7 +30,7 @@ def closedSubspaceSectionMap (T : ClosedSubspaceTwistSections s P π) (i : Z ⟶
     s.algebra.piece (d : ℤ) ⟶ twistedStructureDirectImage T i d
 ```
 
-**`AlgebraicGeometry.Space.closedSubspaceGradedIdeal`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean, line 262](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean#L262). The attribute's comment: “the graded ideal ℐ ⊆ 𝒜, degreewise, as the kernel of that canonical map”.
+**`AlgebraicGeometry.Space.closedSubspaceGradedIdeal`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean, line 262](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean#L262). The attribute's comment: “the graded ideal ℐ ⊆ 𝒜, degreewise, as the kernel of that canonical map”.
 
 > **The graded ideal `ℐ ⊆ 𝒜` of Stacks 085L**, in degree `d`: the sectionwise kernel of the
 > canonical map, as a submodule of the degree-`d` piece of `𝒜`.
@@ -44,7 +44,7 @@ def closedSubspaceGradedIdeal (T : ClosedSubspaceTwistSections s P π) (i : Z �
     (s.algebra.piece (d : ℤ)).Submodule
 ```
 
-**`AlgebraicGeometry.Space.isQuasicoherentOnSite_closedSubspaceGradedIdealObj`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean, line 310](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean#L310). The attribute's comment: “ℐ is a quasi-coherent 𝒪\_X-module, degreewise, for π quasi-compact and i a closed immersion, for any quasi-coherent twists on Proj\_X(𝒜), those of Tag 084D included”.
+**`AlgebraicGeometry.Space.isQuasicoherentOnSite_closedSubspaceGradedIdealObj`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean, line 310](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceIdeal.lean#L310). The attribute's comment: “ℐ is a quasi-coherent 𝒪\_X-module, degreewise, for π quasi-compact and i a closed immersion, for any quasi-coherent twists on Proj\_X(𝒜), those of Tag 084D included”.
 
 > **Stacks 085L, the quasi-coherence of `ℐ`.**  Let `π : P = Proj_X(𝒜) ⟶ X` be quasi-compact
 > and `i : Z ⟶ P` a closed immersion.  Then for any quasi-coherent twists `𝒪_P(d)` with homogeneous
@@ -71,7 +71,7 @@ theorem isQuasicoherentOnSite_closedSubspaceGradedIdealObj {s : RelativeProjSitu
     (closedSubspaceGradedIdealObj T i d).IsQuasicoherentOnSite
 ```
 
-**`AlgebraicGeometry.Space.C1359Bridge.exists_iso_quotientProjHom_psiKernelGradedIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceKernelProj.lean, line 55](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceKernelProj.lean#L55). The attribute's comment: “Z ≅ Proj\_X(𝒜/ℐ) over P for π quasi-compact, ℐ the kernel of 𝒜 ⟶ ⨁\_\{d ≥ 0} π\_*((i\_*𝒪\_Z)(d))”.
+**`AlgebraicGeometry.Space.C1359Bridge.exists_iso_quotientProjHom_psiKernelGradedIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceKernelProj.lean, line 55](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceKernelProj.lean#L55). The attribute's comment: “Z ≅ Proj\_X(𝒜/ℐ) over P for π quasi-compact, ℐ the kernel of 𝒜 ⟶ ⨁\_\{d ≥ 0} π\_*((i\_*𝒪\_Z)(d))”.
 
 > **Stacks 085L.**  Let `π : P = Proj_X(𝒜) ⟶ X` be the relative Proj of a quasi-coherent graded
 > `𝒪_X`-algebra on an algebraic space `X` (twists `𝒪_P(d)` and `ψ` built from a presentation of
@@ -85,7 +85,7 @@ theorem isQuasicoherentOnSite_closedSubspaceGradedIdealObj {s : RelativeProjSitu
 theorem exists_iso_quotientProjHom_psiKernelGradedIdeal
     (hi : IsClosedImmersion s.site s.base s.containsBase i.hom)
     (hπ : IsQuasiCompact s.site s.base s.containsBase s.π.hom) :
-    (∀ (d : ℕ) (V : (SmallEtale s.site s.base s.containsBase s.space.1)ᵒᵖ)
+    (∀ (d : ℕ) (V : (SmallEtale s.site s.base s.containsBase s.space.obj)ᵒᵖ)
         (x : (s.algebra.piece (d : ℤ)).val.obj V),
         x ∈ ((psiKernelGradedIdeal s Px i hi hπ).piece (d : ℤ)).obj V ↔
           (psiKernelMap s Px i d (s.psiTwistHom Px d)).val.app V x = 0) ∧
@@ -97,7 +97,7 @@ theorem exists_iso_quotientProjHom_psiKernelGradedIdeal
 
 [Tag 085M](https://stacks.math.columbia.edu/tag/085M) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_finiteType_chartDegreeSubmodule`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjChartSituation.lean, line 402](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjChartSituation.lean#L402). The attribute's comment: “the chart half: over an affine étale chart V of X there are d > 0 and a quasi-coherent finite type submodule ℱ of the module restriction (𝒜\_d)|\_V cutting out a closed subscheme of finite presentation of Proj\_V(𝒜|\_V), with no hypothesis beyond the tag's own, exactly as the scheme case Tag 0802. The globalization of ℱ to a submodule of 𝒜\_d on X — the colimit clause of Tag 0829, still resting on Tag 07V9 — and the descent of the presentation to X are NOT claimed, so the existence assertion of Tag 085M on X is not delivered here”.
+**`AlgebraicGeometry.Space.exists_finiteType_chartDegreeSubmodule`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjChartSituation.lean, line 402](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjChartSituation.lean#L402). The attribute's comment: “the chart half: over an affine étale chart V of X there are d > 0 and a quasi-coherent finite type submodule ℱ of the module restriction (𝒜\_d)|\_V cutting out a closed subscheme of finite presentation of Proj\_V(𝒜|\_V), with no hypothesis beyond the tag's own, exactly as the scheme case Tag 0802. The globalization of ℱ to a submodule of 𝒜\_d on X — the colimit clause of Tag 0829, still resting on Tag 07V9 — and the descent of the presentation to X are NOT claimed, so the existence assertion of Tag 085M on X is not delivered here”.
 
 > **Stacks 085M on an affine étale chart.**
 >
@@ -126,7 +126,7 @@ theorem exists_finiteType_chartDegreeSubmodule
       (relativeProj (relativeProjChartSheafAlgebra s V)).toBase]
     (hi : _root_.AlgebraicGeometry.FinitePresentation i) :
     ∃ d : ℕ, 0 < d ∧
-      ∃ ℱ : (restrictToChartScheme s.site s.base s.containsBase s.space.1 s.space.2
+      ∃ ℱ : (restrictToChartScheme s.site s.base s.containsBase s.space.obj s.space.property
           (s.algebra.piece (d : ℤ)) V).Submodule,
         ℱ.toSheafOfModules.IsQuasicoherent ∧
           SheafOfModules.IsFiniteType.{u, u, u} ℱ.toSheafOfModules ∧
@@ -134,7 +134,7 @@ theorem exists_finiteType_chartDegreeSubmodule
               (relativeProjChartSheafAlgebra s V) i ℱ)
 ```
 
-**`AlgebraicGeometry.Space.closedSubspaceDegreeProducts_le_ker`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceFiniteType.lean, line 221](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceFiniteType.lean#L221). The attribute's comment: “the containment Z ⊆ Proj\_X(𝒜/ℱ𝒜) in graded-ideal form: the graded ideal ℱ𝒜 generated by ℱ ⊆ 𝒜\_d is killed by every degreewise, bidegree-(d,e)-multiplicative map of graded algebras killing ℱ. The existence of d > 0 and of the finite type quasi-coherent ℱ is not claimed”.
+**`AlgebraicGeometry.Space.closedSubspaceDegreeProducts_le_ker`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceFiniteType.lean, line 221](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceFiniteType.lean#L221). The attribute's comment: “the containment Z ⊆ Proj\_X(𝒜/ℱ𝒜) in graded-ideal form: the graded ideal ℱ𝒜 generated by ℱ ⊆ 𝒜\_d is killed by every degreewise, bidegree-(d,e)-multiplicative map of graded algebras killing ℱ. The existence of d > 0 and of the finite type quasi-coherent ℱ is not claimed”.
 
 > **Stacks 085M, the containment `Z ⊆ Proj_X(𝒜/ℱ𝒜)`, in graded-ideal form.**
 >
@@ -157,7 +157,7 @@ theorem closedSubspaceDegreeProducts_le_ker
     {ℬ : SheafOfModules.GradedAlgebra.{u, u, u, u + 1}
       (structureRingSheaf s.site s.base s.containsBase s.space)}
     (ψ : ∀ n : ℤ, s.algebra.piece n ⟶ ℬ.piece n)
-    (hmul : ∀ (U : (SmallEtale s.site s.base s.containsBase s.space.1)ᵒᵖ)
+    (hmul : ∀ (U : (SmallEtale s.site s.base s.containsBase s.space.obj)ᵒᵖ)
       (a : (s.algebra.piece d).val.obj U) (b : (s.algebra.piece e).val.obj U),
       (ψ (d + e)).val.app U ((s.algebra.mul d e).app U a b) =
         (ℬ.mul d e).app U ((ψ d).val.app U a) ((ψ e).val.app U b))
@@ -167,7 +167,7 @@ theorem closedSubspaceDegreeProducts_le_ker
       Stacks.SheafOfModules.kerSubmodule (ψ (d + e))
 ```
 
-**`AlgebraicGeometry.Space.RelativeProjSituation.exists_finiteType_iso_quotientProjHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceFiniteTypeIdealOfZ.lean, line 50](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceFiniteTypeIdealOfZ.lean#L50).
+**`AlgebraicGeometry.Space.RelativeProjSituation.exists_finiteType_iso_quotientProjHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceFiniteTypeIdealOfZ.lean, line 50](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceFiniteTypeIdealOfZ.lean#L50).
 
 > Let `X` be a quasi-compact and quasi-separated algebraic space, `𝒜` a quasi-coherent graded
 > `𝒪_X`-algebra whose relative Proj `π : Proj_X(𝒜) ⟶ X` is quasi-compact, and
@@ -177,9 +177,9 @@ theorem closedSubspaceDegreeProducts_le_ker
 
 ```lean
 theorem exists_finiteType_iso_quotientProjHom (s : RelativeProjSituation.{u, u})
-    (hXqc : IsQuasiCompactSpace s.site s.base s.containsBase s.space.1)
+    (hXqc : IsQuasiCompactSpace s.site s.base s.containsBase s.space.obj)
     (hXqs : IsAbsolutelyQuasiSeparated s.site s.base s.containsBase
-      (BigFppfSite.contains_terminal s.site) s.space.1)
+      (BigFppfSite.contains_terminal s.site) s.space.obj)
     (hπ : IsQuasiCompact s.site s.base s.containsBase s.π.hom)
     {Z : AlgebraicSpaces s.site s.base s.containsBase} (i : Z ⟶ s.Proj)
     (hi : IsClosedImmersion s.site s.base s.containsBase i.hom)
@@ -194,7 +194,7 @@ theorem exists_finiteType_iso_quotientProjHom (s : RelativeProjSituation.{u, u})
 
 [Tag 085N](https://stacks.math.columbia.edu/tag/085N) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.RelativeProjSituation.exists_finiteType_degreeSubmodule_range_eq_quotientProj`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceQuotientPresentation.lean, line 235](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceQuotientPresentation.lean#L235). The attribute's comment: “the relative Proj P = Proj\_X(𝒜) of Stacks 084A-084B; clause (a) is the equality of the ranges of i : Z ⟶ P and of the closed immersion Proj\_X(𝒜/ℱ𝒜) ⟶ P, clause (b) the disjointness from U of the support of 𝒜\_d/ℱ; the closed subspace written i : Z → X in the source is i : Z ⟶ P, which condition (3) and clause (a) require”.
+**`AlgebraicGeometry.Space.RelativeProjSituation.exists_finiteType_degreeSubmodule_range_eq_quotientProj`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceQuotientPresentation.lean, line 231](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceQuotientPresentation.lean#L231). The attribute's comment: “the relative Proj P = Proj\_X(𝒜) of Stacks 084A-084B; clause (a) is the equality of the ranges of i : Z ⟶ P and of the closed immersion Proj\_X(𝒜/ℱ𝒜) ⟶ P, clause (b) the disjointness from U of the support of 𝒜\_d/ℱ; the closed subspace written i : Z → X in the source is i : Z ⟶ P, which condition (3) and clause (a) require”.
 
 > **Stacks 085N.**  Let `X` be a quasi-compact and quasi-separated algebraic space over `S`,
 > `𝒜` a quasi-coherent graded `𝒪_X`-algebra and `π : P = Proj_X(𝒜) ⟶ X` its relative Proj
@@ -214,17 +214,17 @@ theorem exists_finiteType_iso_quotientProjHom (s : RelativeProjSituation.{u, u})
 
 ```lean
 theorem exists_finiteType_degreeSubmodule_range_eq_quotientProj
-    (hX : IsQuasiCompactSpace s.site s.base s.containsBase s.space.1)
+    (hX : IsQuasiCompactSpace s.site s.base s.containsBase s.space.obj)
     (hXqs : IsAbsolutelyQuasiSeparated s.site s.base s.containsBase s.site.contains_terminal
-      s.space.1)
-    {Z : AlgebraicSpaces s.site s.base s.containsBase} (i : Z.1 ⟶ s.relativeProjFunctor)
+      s.space.obj)
+    {Z : AlgebraicSpaces s.site s.base s.containsBase} (i : Z.obj ⟶ s.relativeProjFunctor)
     (hi : IsClosedImmersion s.site s.base s.containsBase i)
     (hπ : IsQuasiCompact s.site s.base s.containsBase s.relativeProjπ)
     (hfp : IsFinitePresentation s.site s.base s.containsBase i)
-    {U : Set (points s.site s.base s.containsBase s.space.1)}
+    {U : Set (points s.site s.base s.containsBase s.space.obj)}
     (hZU : Disjoint U (Set.range fun z ↦
       pointsMap s.site s.base s.containsBase s.relativeProjFunctor s.relativeProjπ
-        (pointsMap s.site s.base s.containsBase Z.1 i z)))
+        (pointsMap s.site s.base s.containsBase Z.obj i z)))
     (hU : IsOpen U) (hUc : IsCompact U)
     (hA : ∀ n : ℤ, SheafOfModules.IsFiniteType (s.algebra.piece n)) :
     ∃ (d : ℕ) (_ : 0 < d) (ℱ : (s.algebra.piece (d : ℤ)).Submodule)
@@ -232,12 +232,12 @@ theorem exists_finiteType_degreeSubmodule_range_eq_quotientProj
       SheafOfModules.IsFiniteType ℱ.toSheafOfModules ∧
         Subfunctor.range i = Subfunctor.range (s.quotientProjHom (s.degreeIdeal ℱ)
           (s.isQuasicoherentOnSite_degreeIdeal_piece ℱ hℱ)) ∧
-        Disjoint (supportOfSheaf s.site s.base s.containsBase s.space.1
+        Disjoint (supportOfSheaf s.site s.base s.containsBase s.space.obj
           ((SheafOfModules.toSheaf (structureRingSheaf s.site s.base s.containsBase
             s.space)).obj (cokernel ℱ.ι))) U
 ```
 
-**`AlgebraicGeometry.Space.exists_finiteType_degreeSubmodule_disjoint_support`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceSupport.lean, line 223](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceSupport.lean#L223). The attribute's comment: “the relative Proj P = Proj\_X(𝒜) of Stacks 084A-084B; clause (a) as the data ClosedSubspaceDegreeQuotientPresentation (Z identified over P with Proj\_X(𝒜/ℱ𝒜) and its closed immersion into P), clause (b) the disjointness from U of the support of 𝒜\_d/ℱ; the closed subspace written i : Z → X in the source is i : Z ⟶ P, which condition (3) and clause (a) require”.
+**`AlgebraicGeometry.Space.exists_finiteType_degreeSubmodule_disjoint_support`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceSupport.lean, line 218](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeProjClosedSubspaceSupport.lean#L218). The attribute's comment: “the relative Proj P = Proj\_X(𝒜) of Stacks 084A-084B; clause (a) as the data ClosedSubspaceDegreeQuotientPresentation (Z identified over P with Proj\_X(𝒜/ℱ𝒜) and its closed immersion into P), clause (b) the disjointness from U of the support of 𝒜\_d/ℱ; the closed subspace written i : Z → X in the source is i : Z ⟶ P, which condition (3) and clause (a) require”.
 
 > **Stacks 085N.**  Let `S` be a scheme, `X` a quasi-compact and quasi-separated algebraic
 > space over `S` and `𝒜` a quasi-coherent graded `𝒪_X`-algebra; let `π : P = Proj_X(𝒜) ⟶ X` be the
@@ -256,26 +256,26 @@ theorem exists_finiteType_degreeSubmodule_range_eq_quotientProj
 
 ```lean
 theorem exists_finiteType_degreeSubmodule_disjoint_support
-    (hX : IsQuasiCompactSpace s.site s.base s.containsBase s.space.1)
+    (hX : IsQuasiCompactSpace s.site s.base s.containsBase s.space.obj)
     (hXqs : IsAbsolutelyQuasiSeparated s.site s.base s.containsBase s.site.contains_terminal
-      s.space.1)
+      s.space.obj)
     {Z : AlgebraicSpaces s.site s.base s.containsBase}
     (i : Z ⟶ (⟨s.relativeProjFunctor, s.isAlgebraicSpace_relativeProjFunctor⟩ :
       AlgebraicSpaces s.site s.base s.containsBase))
     (hi : IsClosedImmersion s.site s.base s.containsBase i.hom)
     (hπ : IsQuasiCompact s.site s.base s.containsBase s.relativeProjπ)
     (hfp : IsFinitePresentation s.site s.base s.containsBase i.hom)
-    {U : Set (points s.site s.base s.containsBase s.space.1)}
+    {U : Set (points s.site s.base s.containsBase s.space.obj)}
     (hZU : Disjoint U (Set.range fun z ↦
       pointsMap s.site s.base s.containsBase s.relativeProjFunctor s.relativeProjπ
-        (pointsMap s.site s.base s.containsBase Z.1 i.hom z)))
+        (pointsMap s.site s.base s.containsBase Z.obj i.hom z)))
     (hU : IsOpen U) (hUc : IsCompact U)
     (hA : ∀ n : ℤ, SheafOfModules.IsFiniteType (s.algebra.piece n)) :
     ∃ (d : ℕ) (hd : 0 < d) (ℱ : (s.algebra.piece (d : ℤ)).Submodule),
       ℱ.toSheafOfModules.IsQuasicoherentOnSite ∧
         SheafOfModules.IsFiniteType ℱ.toSheafOfModules ∧
           Nonempty (ClosedSubspaceDegreeQuotientPresentation i hd ℱ) ∧
-            Disjoint (supportOfSheaf s.site s.base s.containsBase s.space.1
+            Disjoint (supportOfSheaf s.site s.base s.containsBase s.space.obj
               ((SheafOfModules.toSheaf (structureRingSheaf s.site s.base s.containsBase
                 s.space)).obj (cokernel ℱ.ι))) U
 ```
@@ -284,7 +284,7 @@ theorem exists_finiteType_degreeSubmodule_disjoint_support
 
 [Tag 0B4I](https://stacks.math.columbia.edu/tag/0B4I) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.projectiveBundleSectionsEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsClassification.lean, line 71](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsClassification.lean#L71). The attribute's comment: “the bijection between sections of P(E) -> X and invertible quotients of E”.
+**`AlgebraicGeometry.Space.projectiveBundleSectionsEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsClassification.lean, line 71](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsClassification.lean#L71). The attribute's comment: “the bijection between sections of P(E) -> X and invertible quotients of E”.
 
 > **The bijection of Stacks 0B4I** between the sections of `π : 𝐏(ℰ) ⟶ X` and the isomorphism
 > classes of invertible quotients of `ℰ`, characterized in
@@ -296,7 +296,7 @@ def projectiveBundleSectionsEquiv :
       InvertibleQuotientClass X E
 ```
 
-**`AlgebraicGeometry.Space.projectiveBundle_sections_invertibleQuotients`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsClassification.lean, line 124](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsClassification.lean#L124). The attribute's comment: “the bijection between sections of P(E) -> X and invertible quotients of E, its characterization at scheme points, sections are closed immersions, and compatibility with base change”.
+**`AlgebraicGeometry.Space.projectiveBundle_sections_invertibleQuotients`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsClassification.lean, line 124](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsClassification.lean#L124). The attribute's comment: “the bijection between sections of P(E) -> X and invertible quotients of E, its characterization at scheme points, sections are closed immersions, and compatibility with base change”.
 
 > **Stacks 0B4I: sections of `𝐏(ℰ) ⟶ X`, invertible quotients of `ℰ`, and base change.**
 >
@@ -326,10 +326,10 @@ theorem projectiveBundle_sections_invertibleQuotients :
           σ ≫ projectiveBundleπ X E hE hb = 𝟙 X})
         (c : InvertibleQuotientClass X E),
       projectiveBundleSectionsEquiv X E hE hb σ = c ↔
-        ∀ (T : BigFppfOver B S hS) (x : yoneda.obj T ⟶ X.1),
-          pointsEquivInvertibleQuotientClass X E hE hb T x ⟨x ≫ σ.1.hom,
+        ∀ (T : BigFppfOver B S hS) (x : yoneda.obj T ⟶ X.obj),
+          pointsEquivInvertibleQuotientClass X E hE hb T x ⟨x ≫ σ.val.hom,
             comp_section_comp (projectiveBundleπ X E hE hb).hom x
-              (congrArg InducedCategory.Hom.hom σ.2)⟩ = pointRestrictClass X E T x c) ∧
+              (congrArg InducedCategory.Hom.hom σ.property)⟩ = pointRestrictClass X E T x c) ∧
     (∀ σ : X ⟶ relativeProjSymmetricAlgebra X E hE hb, σ ≫ projectiveBundleπ X E hE hb = 𝟙 X →
       IsClosedImmersion B S hS σ.hom) ∧
     (∀ (X' : AlgebraicSpaces B S hS) (g : X' ⟶ X)
@@ -343,13 +343,13 @@ theorem projectiveBundle_sections_invertibleQuotients :
           (σ' : {σ' : X' ⟶ relativeProjSymmetricAlgebra X' ((modulePullback B S hS g).obj E)
               (isQuasicoherentOnSite_modulePullback_projectiveBundle X E hE g) hb' //
             σ' ≫ projectiveBundleπ X' _ _ hb' = 𝟙 X'}),
-          σ'.1 ≫ projectiveBundleBaseChange X E hE hb g hb' = g ≫ σ.1 →
+          σ'.val ≫ projectiveBundleBaseChange X E hE hb g hb' = g ≫ σ.val →
             projectiveBundleSectionsEquiv X' _ _ hb' σ' =
               invertibleQuotientBaseChangeClass g (Iso.refl _)
                 (projectiveBundleSectionsEquiv X E hE hb σ))
 ```
 
-**`AlgebraicGeometry.Space.projectiveBundle_sectionConormalIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsConormalClassification.lean, line 68](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsConormalClassification.lean#L68). The attribute's comment: “the canonical isomorphism Ker(E -> L) tensor L^\{-1} = conormal sheaf of sigma(X) in P(E), and its compatibility with base change”.
+**`AlgebraicGeometry.Space.projectiveBundle_sectionConormalIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsConormalClassification.lean, line 68](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveBundle/SectionsConormalClassification.lean#L68). The attribute's comment: “the canonical isomorphism Ker(E -> L) tensor L^\{-1} = conormal sheaf of sigma(X) in P(E), and its compatibility with base change”.
 
 > **Stacks 0B4I, the conormal isomorphism and its base change.**  For a section `σ` of
 > `𝐏(ℰ) ⟶ X` corresponding to `q : ℰ ⟶ ℒ` there is a unique `Ker(q) ⊗ ℒ^{⊗ -1} ≅ 𝒞_{σ(X)/𝐏(ℰ)}`
@@ -362,16 +362,17 @@ theorem projectiveBundle_sectionConormalIso :
         (Q : InvertibleQuotient X E)
         (hQ : projectiveBundleSectionsEquiv X E hE hb ⟨σ, hσ⟩ = Quotient.mk _ Q),
       ∃! φ : sectionConormalSource X E Q ≅ sectionConormalTarget X E hE hb σ hσ,
-        ∀ U : SmallEtale B S hS X.1, (chartModuleRestriction B S hS X U).map φ.hom =
+        ∀ U : SmallEtale B S hS X.obj, (chartModuleRestriction B S hS X U).map φ.hom =
           (sectionConormalChartFamilyOf X E hE Q hb σ hσ
-            (fun (T : BigFppfOver B S hS) (x : yoneda.obj T ⟶ X.1) =>
+            (fun (T : BigFppfOver B S hS) (x : yoneda.obj T ⟶ X.obj) =>
         haveI : IsInvertible (structureCommRings B S hS X) (structureRingSheaf B S hS X).property
             Q.L := Q.invertible.toAlgebraicGeometry
         (CategoryTheory.Functor.compBifunctorMap (𝒞 := ((BigFppfOver.toScheme B S hS).obj
             T).Modules) (iC := Scheme.Modules.instCategory)
         (Stacks.SheafOfModules.Tensor.sheafTensor ⟨((BigFppfOver.toScheme B S hS).obj T).presheaf,
           Presheaf.isSheaf_of_isSheaf_comp _ ((BigFppfOver.toScheme B S hS).obj T).presheaf
-            (forget₂ CommRingCat RingCat) ((BigFppfOver.toScheme B S hS).obj T).ringCatSheaf.2⟩)
+            (forget₂ CommRingCat RingCat)
+            ((BigFppfOver.toScheme B S hS).obj T).ringCatSheaf.property⟩)
         ((zariskiReadingFunctor T).map (modulePullbackTensorIso B S hS (pointHom x) (kernel Q.q)
             (Stacks.SheafOfModules.Invertible.tensorPower (structureCommRings B S hS X)
             (structureRingSheaf B S hS X).property Q.L (-1))).hom ≫ ((zariskiReadingTensorObjIso T
@@ -403,16 +404,17 @@ theorem projectiveBundle_sectionConormalIso :
         (Q : InvertibleQuotient X E)
         (hQ : projectiveBundleSectionsEquiv X E hE hb ⟨σ, hσ⟩ = Quotient.mk _ Q)
         (φ : sectionConormalSource X E Q ≅ sectionConormalTarget X E hE hb σ hσ),
-        (∀ U : SmallEtale B S hS X.1, (chartModuleRestriction B S hS X U).map φ.hom =
+        (∀ U : SmallEtale B S hS X.obj, (chartModuleRestriction B S hS X U).map φ.hom =
             (sectionConormalChartFamilyOf X E hE Q hb σ hσ
-            (fun (T : BigFppfOver B S hS) (x : yoneda.obj T ⟶ X.1) =>
+            (fun (T : BigFppfOver B S hS) (x : yoneda.obj T ⟶ X.obj) =>
           (haveI : IsInvertible (structureCommRings B S hS X) (structureRingSheaf B S hS X).property
               Q.L := Q.invertible.toAlgebraicGeometry
           (CategoryTheory.Functor.compBifunctorMap (𝒞 := ((BigFppfOver.toScheme B S hS).obj
               T).Modules) (iC := Scheme.Modules.instCategory)
           (Stacks.SheafOfModules.Tensor.sheafTensor ⟨((BigFppfOver.toScheme B S hS).obj T).presheaf,
             Presheaf.isSheaf_of_isSheaf_comp _ ((BigFppfOver.toScheme B S hS).obj T).presheaf
-              (forget₂ CommRingCat RingCat) ((BigFppfOver.toScheme B S hS).obj T).ringCatSheaf.2⟩)
+              (forget₂ CommRingCat RingCat)
+              ((BigFppfOver.toScheme B S hS).obj T).ringCatSheaf.property⟩)
           ((zariskiReadingFunctor T).map (modulePullbackTensorIso B S hS (pointHom x) (kernel Q.q)
               (Stacks.SheafOfModules.Invertible.tensorPower (structureCommRings B S hS X)
               (structureRingSheaf B S hS X).property Q.L (-1))).hom ≫ ((zariskiReadingTensorObjIso T
@@ -436,11 +438,11 @@ theorem projectiveBundle_sectionConormalIso :
         ∀ (φ' : sectionConormalSource X' ((modulePullback B S hS g).obj E) (Q.baseChange g (Iso.refl
             _)) ≅ sectionConormalTarget X' ((modulePullback B S hS g).obj E)
             (isQuasicoherentOnSite_modulePullback_projectiveBundle X E hE g) hb' σ' hσ'),
-        (∀ V : SmallEtale B S hS X'.1, (chartModuleRestriction B S hS X' V).map φ'.hom =
+        (∀ V : SmallEtale B S hS X'.obj, (chartModuleRestriction B S hS X' V).map φ'.hom =
             (sectionConormalChartFamilyOf X' ((modulePullback B S hS g).obj E)
                 (isQuasicoherentOnSite_modulePullback_projectiveBundle X E hE g) (Q.baseChange g
                 (Iso.refl _)) hb' σ' hσ'
-            (fun (T : BigFppfOver B S hS) (x : yoneda.obj T ⟶ X'.1) =>
+            (fun (T : BigFppfOver B S hS) (x : yoneda.obj T ⟶ X'.obj) =>
           (haveI : IsInvertible (structureCommRings B S hS X') (structureRingSheaf B S hS
               X').property (Q.baseChange g (Iso.refl _)).L := (Q.baseChange g (Iso.refl
               _)).invertible.toAlgebraicGeometry
@@ -448,7 +450,8 @@ theorem projectiveBundle_sectionConormalIso :
               T).Modules) (iC := Scheme.Modules.instCategory)
           (Stacks.SheafOfModules.Tensor.sheafTensor ⟨((BigFppfOver.toScheme B S hS).obj T).presheaf,
             Presheaf.isSheaf_of_isSheaf_comp _ ((BigFppfOver.toScheme B S hS).obj T).presheaf
-              (forget₂ CommRingCat RingCat) ((BigFppfOver.toScheme B S hS).obj T).ringCatSheaf.2⟩)
+              (forget₂ CommRingCat RingCat)
+              ((BigFppfOver.toScheme B S hS).obj T).ringCatSheaf.property⟩)
           ((zariskiReadingFunctor T).map (modulePullbackTensorIso B S hS (pointHom x) (kernel
               (Q.baseChange g (Iso.refl _)).q) (Stacks.SheafOfModules.Invertible.tensorPower
               (structureCommRings B S hS X') (structureRingSheaf B S hS X').property (Q.baseChange g
@@ -481,25 +484,26 @@ theorem projectiveBundle_sectionConormalIso :
       (@CategoryStruct.comp _ _ ((modulePullback B S hS g).obj
           (haveI : IsInvertible (structureCommRings B S hS X) (structureRingSheaf B S hS X).property
               Q.L := Q.invertible.toAlgebraicGeometry; (MonoidalCategory.tensorObj (C := Modules.{u,
-              u} B S hS X.1 X.2) (kernel Q.q) (Stacks.SheafOfModules.Invertible.tensorPower
+              u} B S hS X.obj X.property) (kernel Q.q) (Stacks.SheafOfModules.Invertible.tensorPower
               (structureCommRings B S hS X) (structureRingSheaf B S hS X).property Q.L (-1)))))
               ((modulePullback B S hS g).obj (conormalModuleOfImmersion B S hS
-              (relativeProjSymmetricAlgebra X E hE hb).2 X.2 σ.hom
+              (relativeProjSymmetricAlgebra X E hE hb).property X.property σ.hom
           (isImmersion_of_isClosedImmersion B S hS
             (isClosedImmersion_of_section_projectiveBundleπ X E hE hb σ hσ))))
                 (conormalModuleOfImmersion B S hS (relativeProjSymmetricAlgebra X' ((modulePullback
                 B S hS g).obj E) (isQuasicoherentOnSite_modulePullback_projectiveBundle X E hE g)
-                hb').2 X'.2 σ'.hom
+                hb').property X'.property σ'.hom
           (isImmersion_of_isClosedImmersion B S hS
             (isClosedImmersion_of_section_projectiveBundleπ X' ((modulePullback B S hS g).obj E)
                 (isQuasicoherentOnSite_modulePullback_projectiveBundle X E hE g) hb' σ' hσ')))
                 ((modulePullback B S hS g).map (X :=
                 (haveI : IsInvertible (structureCommRings B S hS X) (structureRingSheaf B S hS
                     X).property Q.L := Q.invertible.toAlgebraicGeometry; (MonoidalCategory.tensorObj
-                    (C := Modules.{u, u} B S hS X.1 X.2) (kernel Q.q)
+                    (C := Modules.{u, u} B S hS X.obj X.property) (kernel Q.q)
                     (Stacks.SheafOfModules.Invertible.tensorPower (structureCommRings B S hS X)
                     (structureRingSheaf B S hS X).property Q.L (-1))))) (Y :=
-                    (conormalModuleOfImmersion B S hS (relativeProjSymmetricAlgebra X E hE hb).2 X.2
+                    (conormalModuleOfImmersion B S hS
+                        (relativeProjSymmetricAlgebra X E hE hb).property X.property
                     σ.hom
           (isImmersion_of_isClosedImmersion B S hS
             (isClosedImmersion_of_section_projectiveBundleπ X E hE hb σ hσ)))) φ.hom)
@@ -507,18 +511,20 @@ theorem projectiveBundle_sectionConormalIso :
                 (@CategoryStruct.comp _ _ ((modulePullback B S hS g).obj
                 (haveI : IsInvertible (structureCommRings B S hS X) (structureRingSheaf B S hS
                     X).property Q.L := Q.invertible.toAlgebraicGeometry; (MonoidalCategory.tensorObj
-                    (C := Modules.{u, u} B S hS X.1 X.2) (kernel Q.q)
+                    (C := Modules.{u, u} B S hS X.obj X.property) (kernel Q.q)
                     (Stacks.SheafOfModules.Invertible.tensorPower (structureCommRings B S hS X)
                     (structureRingSheaf B S hS X).property Q.L (-1)))))
                 (haveI : IsInvertible (structureCommRings B S hS X') (structureRingSheaf B S hS
                     X').property (Q.baseChange g (Iso.refl _)).L := (Q.baseChange g (Iso.refl
                     _)).invertible.toAlgebraicGeometry; (MonoidalCategory.tensorObj (C :=
-                    Modules.{u, u} B S hS X'.1 X'.2) (kernel (Q.baseChange g (Iso.refl _)).q)
+                    Modules.{u, u} B S hS X'.obj X'.property)
+                    (kernel (Q.baseChange g (Iso.refl _)).q)
                     (Stacks.SheafOfModules.Invertible.tensorPower (structureCommRings B S hS X')
                     (structureRingSheaf B S hS X').property (Q.baseChange g (Iso.refl _)).L (-1))))
                     (conormalModuleOfImmersion B S hS (relativeProjSymmetricAlgebra X'
                     ((modulePullback B S hS g).obj E)
-                    (isQuasicoherentOnSite_modulePullback_projectiveBundle X E hE g) hb').2 X'.2
+                    (isQuasicoherentOnSite_modulePullback_projectiveBundle X E hE g) hb').property
+                        X'.property
                     σ'.hom
           (isImmersion_of_isClosedImmersion B S hS
             (isClosedImmersion_of_section_projectiveBundleπ X' ((modulePullback B S hS g).obj E)
@@ -527,12 +533,14 @@ theorem projectiveBundle_sectionConormalIso :
                 (haveI : IsInvertible (structureCommRings B S hS X') (structureRingSheaf B S hS
                     X').property (Q.baseChange g (Iso.refl _)).L := (Q.baseChange g (Iso.refl
                     _)).invertible.toAlgebraicGeometry; (MonoidalCategory.tensorObj (C :=
-                    Modules.{u, u} B S hS X'.1 X'.2) (kernel (Q.baseChange g (Iso.refl _)).q)
+                    Modules.{u, u} B S hS X'.obj X'.property)
+                    (kernel (Q.baseChange g (Iso.refl _)).q)
                     (Stacks.SheafOfModules.Invertible.tensorPower (structureCommRings B S hS X')
                     (structureRingSheaf B S hS X').property (Q.baseChange g (Iso.refl _)).L (-1)))))
                     (Y := (conormalModuleOfImmersion B S hS (relativeProjSymmetricAlgebra X'
                     ((modulePullback B S hS g).obj E)
-                    (isQuasicoherentOnSite_modulePullback_projectiveBundle X E hE g) hb').2 X'.2
+                    (isQuasicoherentOnSite_modulePullback_projectiveBundle X E hE g) hb').property
+                        X'.property
                     σ'.hom
           (isImmersion_of_isClosedImmersion B S hS
             (isClosedImmersion_of_section_projectiveBundleπ X' ((modulePullback B S hS g).obj E)
@@ -540,7 +548,7 @@ theorem projectiveBundle_sectionConormalIso :
                 φ')))
 ```
 
-**`AlgebraicGeometry.Space.TautologicalDatum.pullbackQuotient`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SectionsInvertibleQuotients.lean, line 204](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SectionsInvertibleQuotients.lean#L204). The attribute's comment: “the invertible quotient attached to a section, given the 03LU unit law”.
+**`AlgebraicGeometry.Space.TautologicalDatum.pullbackQuotient`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SectionsInvertibleQuotients.lean, line 202](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SectionsInvertibleQuotients.lean#L202). The attribute's comment: “the invertible quotient attached to a section, given the 03LU unit law”.
 
 > The invertible quotient of `E` classified by a section of `π`.
 
@@ -549,7 +557,7 @@ def pullbackQuotient (D : TautologicalDatum π E) {σ : X ⟶ P} (hσ : σ ≫ �
     InvertibleQuotient X E
 ```
 
-**`AlgebraicGeometry.Space.TautologicalDatum.sectionsEquivInvertibleQuotients`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SectionsInvertibleQuotients.lean, line 284](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SectionsInvertibleQuotients.lean#L284). The attribute's comment: “the bijection, for a universal tautological datum, given the 03LU unit law”.
+**`AlgebraicGeometry.Space.TautologicalDatum.sectionsEquivInvertibleQuotients`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SectionsInvertibleQuotients.lean, line 283](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SectionsInvertibleQuotients.lean#L283). The attribute's comment: “the bijection, for a universal tautological datum, given the 03LU unit law”.
 
 > The bijection between the sections of `π` and the invertible quotients of `E` up to
 > isomorphism, for a universal tautological datum, sending a section to the quotient it pulls
@@ -567,4 +575,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 71.16, Tag 085K](https://stacks.math.columbia.edu/tag/085K)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 61.22 Cohomology of a point
 
-Section 61.22 of the Stacks Project, [Tag 09B3](https://stacks.math.columbia.edu/tag/09B3). 1 tag here is carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 61.22 of the Stacks Project, [Tag 09B3](https://stacks.math.columbia.edu/tag/09B3). 1 tag here is carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 09B4, a lemma
 
 [Tag 09B4](https://stacks.math.columbia.edu/tag/09B4) in the Stacks Project.
 
-**`AlgebraicGeometry.GaloisSheaf.profiniteSheaf`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompletedGaloisSheaf.lean, line 207](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/ProEtale/CompletedGaloisSheaf.lean#L207). The attribute's comment: “case (1): the canonical sheaf of a profinite abelian group”.
+**`AlgebraicGeometry.GaloisSheaf.profiniteSheaf`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompletedGaloisSheaf.lean, line 203](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/CompletedGaloisSheaf.lean#L203). The attribute's comment: “case (1): the canonical sheaf of a profinite abelian group”.
 
 > The canonical pro-étale sheaf `M^∧` attached to a profinite abelian group `M` with continuous
 > action of the absolute Galois group of a field: the inverse limit of the pro-étale pullbacks of the
@@ -29,7 +29,7 @@ def profiniteSheaf (K : Type u) [Field K] (M : Type w) [AddCommGroup M] [Topolog
     Sheaf (Scheme.ProEt.topology (base K)) (ModuleCat.{max (u + 1) w} ℤ)
 ```
 
-**`AlgebraicGeometry.GaloisSheaf.adicSheaf`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompletedGaloisSheaf.lean, line 237](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/ProEtale/CompletedGaloisSheaf.lean#L237). The attribute's comment: “case (2): the canonical sheaf of an adically complete module”.
+**`AlgebraicGeometry.GaloisSheaf.adicSheaf`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/CompletedGaloisSheaf.lean, line 233](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/CompletedGaloisSheaf.lean#L233). The attribute's comment: “case (2): the canonical sheaf of an adically complete module”.
 
 > The canonical pro-étale sheaf `M^∧` attached to an `I`-adically complete module `M` over a
 > Noetherian ring, with continuous action of the absolute Galois group of a field for the `I`-adic
@@ -45,7 +45,7 @@ def adicSheaf (K : Type u) [Field K] [IsNoetherianRing Λ] (I : Ideal Λ) (M : T
     Sheaf (Scheme.ProEt.topology (base K)) (ModuleCat.{max (u + 1) r w} Λ)
 ```
 
-**`AlgebraicGeometry.GaloisSheaf.rightDerivedAdicSheafIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomology.lean, line 317](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomology.lean#L317). The attribute's comment: “case (2), the cohomology comparison”.
+**`AlgebraicGeometry.GaloisSheaf.rightDerivedAdicSheafIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomology.lean, line 318](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomology.lean#L318). The attribute's comment: “case (2), the cohomology comparison”.
 
 > Let `K` be a field with absolute Galois group `G`, let `Λ` be a Noetherian ring with an ideal
 > `I`, and let `M` be an `I`-adically complete `Λ`-module with a continuous action of `G` for the
@@ -65,17 +65,17 @@ def rightDerivedAdicSheafIso
       Continuous fun p : galoisGroup K × M ↦ ρ p.1 p.2) (i : ℕ) :
     letI : TopologicalSpace Λ := I.adicTopology
     letI := I.adicModuleTopology M
-    letI := hasSheafify_galois.{u, r, w} K
-    letI := enoughInjectives_galois.{u, r, w} K
+    letI := hasSheafify_galois.{u, max r w} K
+    letI := enoughInjectives_galois.{u, max r w} K
     letI := Stacks.Cohomology.GlobalSections.additive_Γ.{max r w, u, u + 1}
       (Scheme.ProEt.topology (base K))
     ((Sheaf.Γ (Scheme.ProEt.topology (base K)) AddCommGrpCat.{max (u + 1) r w}).rightDerived i).obj
       ((sheafCompose _ (forget₂ (ModuleCat.{max (u + 1) r w} Λ) AddCommGrpCat)).obj
         (adicSheaf Λ K I M ρ hρ)) ≅
-      (underlyingAb.{u, r, w} Λ).obj (continuousCohomology i (uliftRep.{u} ρ hρ))
+      (underlyingAb.{u, r, max u w} Λ).obj (continuousCohomology i (uliftRep.{u} ρ hρ))
 ```
 
-**`AlgebraicGeometry.GaloisSheaf.rightDerivedProfiniteSheafIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomology.lean, line 432](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomology.lean#L432). The attribute's comment: “case (1), the cohomology comparison”.
+**`AlgebraicGeometry.GaloisSheaf.rightDerivedProfiniteSheafIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomology.lean, line 435](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomology.lean#L435). The attribute's comment: “case (1), the cohomology comparison”.
 
 > Let `K` be a field with absolute Galois group `G` and let `M` be a profinite abelian group
 > with a continuous action of `G`. Then the pro-étale cohomology of `Spec K` with coefficients in
@@ -90,17 +90,17 @@ def rightDerivedAdicSheafIso
 
 ```lean
 def rightDerivedProfiniteSheafIso (i : ℕ) :
-    letI := hasSheafify_galois.{u, 0, w} K
-    letI := enoughInjectives_galois.{u, 0, w} K
+    letI := hasSheafify_galois.{u, w} K
+    letI := enoughInjectives_galois.{u, w} K
     letI := Stacks.Cohomology.GlobalSections.additive_Γ.{max 0 w, u, u + 1}
       (Scheme.ProEt.topology (base K))
     ((Sheaf.Γ (Scheme.ProEt.topology (base K)) AddCommGrpCat.{max (u + 1) w}).rightDerived i).obj
       ((sheafCompose _ (forget₂ (ModuleCat.{max (u + 1) w} ℤ) AddCommGrpCat)).obj
         (profiniteSheaf K M ρ hρ)) ≅
-      (underlyingAb.{u, 0, w} ℤ).obj (continuousCohomology i (uliftRep.{u} ρ hρ))
+      (underlyingAb.{u, 0, max u w} ℤ).obj (continuousCohomology i (uliftRep.{u} ρ hρ))
 ```
 
-**`AlgebraicGeometry.GaloisSheaf.rightDerivedAdicSheafLinearEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomologyLinear.lean, line 371](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomologyLinear.lean#L371). The attribute's comment: “case (2), as Λ-modules”.
+**`AlgebraicGeometry.GaloisSheaf.rightDerivedAdicSheafLinearEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomologyLinear.lean, line 373](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProEtale/ContinuousGaloisCohomologyLinear.lean#L373). The attribute's comment: “case (2), as Λ-modules”.
 
 > **Stacks Project, Tag 09B4, case (2), as `Λ`-modules.** In the situation of
 > `rightDerivedAdicSheafIso`, the pro-étale cohomology `Hⁱ(Spec(K)_proét, M^∧)`, a `Λ`-module
@@ -125,4 +125,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 61.22, Tag 09B3](https://stacks.math.columbia.edu/tag/09B3)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

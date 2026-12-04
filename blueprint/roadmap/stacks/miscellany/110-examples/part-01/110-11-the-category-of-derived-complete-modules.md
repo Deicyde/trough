@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.11 The category of derived complete modules
 
-Section 110.11 of the Stacks Project, [Tag 0ARC](https://stacks.math.columbia.edu/tag/0ARC). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 110.11 of the Stacks Project, [Tag 0ARC](https://stacks.math.columbia.edu/tag/0ARC). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0ARD, a lemma
 
 [Tag 0ARD](https://stacks.math.columbia.edu/tag/0ARD) in the Stacks Project.
 
-**`Stacks.Examples.derivedCompleteModules_abelian_exact_colimits_not_grothendieck`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Completion/DerivedCompleteModules.lean, line 325](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Examples/Completion/DerivedCompleteModules.lean#L325).
+**`Stacks.Examples.derivedCompleteModules_abelian_exact_colimits_not_grothendieck`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Completion/DerivedCompleteModules.lean, line 325](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Examples/Completion/DerivedCompleteModules.lean#L325).
 
 > **Stacks 0ARD.** Let `A` be a ring and `I ⊂ A` an ideal. The category `C` of derived complete
 > `A`-modules is abelian, and the inclusion `F : C ⥤ ModuleCat A` is exact and preserves all limits.
@@ -55,4 +55,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.11, Tag 0ARC](https://stacks.math.columbia.edu/tag/0ARC)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

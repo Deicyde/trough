@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.11 Cohomology and base change, I
 
-Section 69.11 of the Stacks Project, [Tag 073I](https://stacks.math.columbia.edu/tag/073I). 4 tags here are carried by 14 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 69.11 of the Stacks Project, [Tag 073I](https://stacks.math.columbia.edu/tag/073I). 4 tags here are carried by 14 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 073J, an equation
 
 [Tag 073J](https://stacks.math.columbia.edu/tag/073J) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.BaseChangeDiagram`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean, line 168](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean#L168). The attribute's comment: “the cartesian square and its coefficient”.
+**`AlgebraicGeometry.Space.BaseChangeDiagram`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean, line 175](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean#L175). The attribute's comment: “the cartesian square and its coefficient”.
 
 > The base-change diagram for cohomology of algebraic spaces: a cartesian square of algebraic
 > spaces over `S`, together with a quasi-coherent `𝒪_X`-module `𝓕` on the source `X` of the
@@ -24,35 +24,35 @@ Section 69.11 of the Stacks Project, [Tag 073I](https://stacks.math.columbia.edu
 structure BaseChangeDiagram
 ```
 
-**`AlgebraicGeometry.Space.BaseChangeDiagram.pulledBack`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean, line 199](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean#L199). The attribute's comment: “the pulled-back coefficient”.
+**`AlgebraicGeometry.Space.BaseChangeDiagram.pulledBack`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean, line 206](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean#L206). The attribute's comment: “the pulled-back coefficient”.
 
 > The coefficient `𝓕' = (g')^*𝓕` on the base-changed source.
 
 ```lean
-abbrev pulledBack : Modules.{u, u} B S hS D.X'.1 D.X'.2
+abbrev pulledBack : Modules.{u, u} B S hS D.X'.obj D.X'.property
 ```
 
-**`AlgebraicGeometry.Space.BaseChangeDiagram.derivedPushforward`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean, line 204](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean#L204). The attribute's comment: “the lower-right derived direct image”.
+**`AlgebraicGeometry.Space.BaseChangeDiagram.derivedPushforward`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean, line 211](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean#L211). The attribute's comment: “the lower-right derived direct image”.
 
 > The total derived direct image `Rf_*𝓕` on the lower-right corner.
 
 ```lean
-abbrev derivedPushforward : DerivedCategory.Plus (Modules.{u, u} B S hS D.Y.1 D.Y.2)
+abbrev derivedPushforward : DerivedCategory.Plus (Modules.{u, u} B S hS D.Y.obj D.Y.property)
 ```
 
-**`AlgebraicGeometry.Space.BaseChangeDiagram.derivedPushforward'`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean, line 211](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean#L211). The attribute's comment: “the lower-left derived direct image”.
+**`AlgebraicGeometry.Space.BaseChangeDiagram.derivedPushforward'`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean, line 218](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyBaseChange.lean#L218). The attribute's comment: “the lower-left derived direct image”.
 
 > The total derived direct image `Rf'_*𝓕'` on the lower-left corner.
 
 ```lean
-abbrev derivedPushforward' : DerivedCategory.Plus (Modules.{u, u} B S hS D.Y'.1 D.Y'.2)
+abbrev derivedPushforward' : DerivedCategory.Plus (Modules.{u, u} B S hS D.Y'.obj D.Y'.property)
 ```
 
 ## Tag 07U8, a lemma
 
 [Tag 07U8](https://stacks.math.columbia.edu/tag/07U8) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_rightDerivedFunctorPlusUnit_app_modulePushforward_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineDirectImageDerivedComparison.lean, line 122](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineDirectImageDerivedComparison.lean#L122). The attribute's comment: “f\_*F ≅ Rf\_*F: the canonical map from the direct image to the derived direct image is an isomorphism”.
+**`AlgebraicGeometry.Space.isIso_rightDerivedFunctorPlusUnit_app_modulePushforward_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineDirectImageDerivedComparison.lean, line 123](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineDirectImageDerivedComparison.lean#L123). The attribute's comment: “f\_*F ≅ Rf\_*F: the canonical map from the direct image to the derived direct image is an isomorphism”.
 
 > **Stacks 07U8, `f_*F ≅ Rf_*F`.** Let `f : X ⟶ Y` be an affine morphism of algebraic spaces
 > over `S` and let `F` be a quasi-coherent `𝒪_X`-module. Then the canonical map from the direct
@@ -68,15 +68,15 @@ abbrev derivedPushforward' : DerivedCategory.Plus (Modules.{u, u} B S hS D.Y'.1 
 
 ```lean
 theorem isIso_rightDerivedFunctorPlusUnit_app_modulePushforward_isAffineHom
-    [HasDerivedCategory.{w} (Modules.{u, u} B S hS X.1 X.2)]
-    [HasDerivedCategory.{w'} (Modules.{u, u} B S hS Y.1 Y.2)]
-    (f : X ⟶ Y) (hf : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    [HasDerivedCategory.{w} (Modules.{u, u} B S hS X.obj X.property)]
+    [HasDerivedCategory.{w'} (Modules.{u, u} B S hS Y.obj Y.property)]
+    (f : X ⟶ Y) (hf : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     (hF : F.IsQuasicoherentOnSite) :
     IsIso ((modulePushforward B S hS f).rightDerivedFunctorPlusUnith.app
-      ((HomotopyCategory.Plus.singleFunctor (Modules.{u, u} B S hS X.1 X.2) 0).obj F))
+      ((HomotopyCategory.Plus.singleFunctor (Modules.{u, u} B S hS X.obj X.property) 0).obj F))
 ```
 
-**`AlgebraicGeometry.Space.isQuasicoherentOnSite_modulePushforward_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineDirectImageQuasicoherent.lean, line 105](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineDirectImageQuasicoherent.lean#L105). The attribute's comment: “quasi-coherence of the direct image, reduced chartwise to the case of a target represented by a scheme of the site, which is the hypothesis h”.
+**`AlgebraicGeometry.Space.isQuasicoherentOnSite_modulePushforward_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineDirectImageQuasicoherent.lean, line 105](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineDirectImageQuasicoherent.lean#L105). The attribute's comment: “quasi-coherence of the direct image, reduced chartwise to the case of a target represented by a scheme of the site, which is the hypothesis h”.
 
 > **Stacks 07U8, the quasi-coherence of the direct image.** Let `f : X ⟶ Y` be an affine
 > morphism of algebraic spaces over `S` and let `F` be a quasi-coherent `𝒪_X`-module. Then the
@@ -91,11 +91,11 @@ theorem isIso_rightDerivedFunctorPlusUnit_app_modulePushforward_isAffineHom
 theorem isQuasicoherentOnSite_modulePushforward_of_isAffineHom
     (h : SchemeTargetAffinePushforwardQuasicoherent B S hS)
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (hf : IsAffineHom B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : F.IsQuasicoherentOnSite) :
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : F.IsQuasicoherentOnSite) :
     ((modulePushforward B S hS f).obj F).IsQuasicoherentOnSite
 ```
 
-**`AlgebraicGeometry.Space.isQuasicoherentOnSite_modulePushforward_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffinePushforwardQuasicoherentUnconditional.lean, line 176](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffinePushforwardQuasicoherentUnconditional.lean#L176). The attribute's comment: “quasi-coherence of the direct image”.
+**`AlgebraicGeometry.Space.isQuasicoherentOnSite_modulePushforward_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffinePushforwardQuasicoherentUnconditional.lean, line 176](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffinePushforwardQuasicoherentUnconditional.lean#L176). The attribute's comment: “quasi-coherence of the direct image”.
 
 > **Stacks 07U8, the quasi-coherence of the direct image, with no hypothesis.**  Let
 > `f : X ⟶ Y` be an affine morphism of algebraic spaces over `S` and let `F` be a quasi-coherent
@@ -107,12 +107,12 @@ theorem isQuasicoherentOnSite_modulePushforward_of_isAffineHom
 
 ```lean
 theorem isQuasicoherentOnSite_modulePushforward_isAffineHom {X Y : AlgebraicSpaces B S hS}
-    (f : X ⟶ Y) (hf : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    (f : X ⟶ Y) (hf : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     (hF : F.IsQuasicoherentOnSite) :
     ((modulePushforward B S hS f).obj F).IsQuasicoherentOnSite
 ```
 
-**`AlgebraicGeometry.Space.isIso_moduleBaseChangeMap_app_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModuleAffineBaseChange.lean, line 228](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ModuleAffineBaseChange.lean#L228). The attribute's comment: “base change: g^*f\_*F = f'\_*(g')^*F for f affine and F quasi-coherent”.
+**`AlgebraicGeometry.Space.isIso_moduleBaseChangeMap_app_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModuleAffineBaseChange.lean, line 231](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ModuleAffineBaseChange.lean#L231). The attribute's comment: “base change: g^*f\_*F = f'\_*(g')^*F for f affine and F quasi-coherent”.
 
 > **Affine base change for the direct image of a quasi-coherent module** (the base change
 > clause of Stacks 07U8; Stacks 02KG for schemes).  For a cartesian square of algebraic spaces
@@ -122,7 +122,7 @@ theorem isQuasicoherentOnSite_modulePushforward_isAffineHom {X Y : AlgebraicSpac
 
 ```lean
 theorem isIso_moduleBaseChangeMap_app_of_isAffineHom (sq : IsPullback g' f' f g)
-    (hf : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    (hf : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     (hF : F.IsQuasicoherentOnSite) :
     IsIso ((moduleBaseChangeMap f g f' g' sq.w).app F)
 ```
@@ -131,7 +131,7 @@ theorem isIso_moduleBaseChangeMap_app_of_isAffineHom (sq : IsPullback g' f' f g)
 
 [Tag 073K](https://stacks.math.columbia.edu/tag/073K) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.cohomologyFlatBaseChangeEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyAffineFlatBaseChange.lean, line 288](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyAffineFlatBaseChange.lean#L288). The attribute's comment: “part (2)”.
+**`AlgebraicGeometry.Space.cohomologyFlatBaseChangeEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyAffineFlatBaseChange.lean, line 292](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyAffineFlatBaseChange.lean#L292). The attribute's comment: “part (2)”.
 
 > Flat base change of cohomology over an affine base.
 >
@@ -157,7 +157,7 @@ def cohomologyFlatBaseChangeEquiv [Flat ((BigFppfOver.toScheme B S hS).map q)]
         ((modulePullback B S hS (pullback.snd (schemeSpaceMap q) p)).obj F)
 ```
 
-**`AlgebraicGeometry.Space.BaseChangeDiagram.baseChangeMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyFlatBaseChange.lean, line 200](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyFlatBaseChange.lean#L200). The attribute's comment: “the base change map of Tag 0736 for the cartesian square, whose invertibility is what part (1) asserts. The map is CONSTRUCTED and characterized; neither part (1) nor part (2) of the tag is proved here”.
+**`AlgebraicGeometry.Space.BaseChangeDiagram.baseChangeMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyFlatBaseChange.lean, line 207](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyFlatBaseChange.lean#L207). The attribute's comment: “the base change map of Tag 0736 for the cartesian square, whose invertibility is what part (1) asserts. The map is CONSTRUCTED and characterized; neither part (1) nor part (2) of the tag is proved here”.
 
 > **The base change map `g^*Rf_* ⟶ Rf'_*(g')^*`** of **Stacks 0736**, for the cartesian
 > square of small étale ringed topoi attached to a cartesian square of algebraic spaces whose
@@ -180,7 +180,7 @@ def baseChangeMap (hg : IsFlat B S hS D.g.hom) :
           (smallEtaleRingedToposHom B S hS D.f').toRingedToposModulesHom).rightDerivedFunctorPlus
 ```
 
-**`AlgebraicGeometry.Space.BaseChangeDiagram.baseChangeMap_fac`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyFlatBaseChange.lean, line 222](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyFlatBaseChange.lean#L222). The attribute's comment: “canonical characterization of the base change map of Tag 0736 for the cartesian square: it is determined by its agreement, after the derived-functor unit of Rf\_*, with the degreewise comparison. Neither part (1) nor part (2) of the tag is proved here”.
+**`AlgebraicGeometry.Space.BaseChangeDiagram.baseChangeMap_fac`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CohomologyFlatBaseChange.lean, line 229](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CohomologyFlatBaseChange.lean#L229). The attribute's comment: “canonical characterization of the base change map of Tag 0736 for the cartesian square: it is determined by its agreement, after the derived-functor unit of Rf\_*, with the degreewise comparison. Neither part (1) nor part (2) of the tag is proved here”.
 
 > **The base change map of the square is the canonical one.**  Composed with the
 > derived-functor unit of `Rf_*`, it is the degreewise comparison on the bounded below homotopy
@@ -204,7 +204,7 @@ theorem baseChangeMap_fac (hg : IsFlat B S hS D.g.hom) :
           (D.isFlat_smallEtaleRingedToposHom_source hg)
 ```
 
-**`AlgebraicGeometry.Space.BaseChangeDiagram.affineCohomologyBaseChangeIsoBase`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatAffineCohomologyBaseChangeBLinear.lean, line 742](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatAffineCohomologyBaseChangeBLinear.lean#L742). The attribute's comment: “part (2), the affine case: H^i(X,F) ⊗\_A B = H^i(X',F') as B-modules”.
+**`AlgebraicGeometry.Space.BaseChangeDiagram.affineCohomologyBaseChangeIsoBase`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatAffineCohomologyBaseChangeBLinear.lean, line 747](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatAffineCohomologyBaseChangeBLinear.lean#L747). The attribute's comment: “part (2), the affine case: H^i(X,F) ⊗\_A B = H^i(X',F') as B-modules”.
 
 > **Flat base change of cohomology over affine bases: `H^i(X, 𝓕) ⊗_A B = H^i(X', 𝓕')` as
 > `B`-modules.** For the cartesian square of **Stacks 073J** with `𝓕` quasi-coherent, `g` flat, `f`
@@ -220,9 +220,9 @@ def affineCohomologyBaseChangeIsoBase (hZ : B.Contains (⊤_ Scheme.{u}))
     (hg : IsFlat B S hS D.g.hom) (hqc : IsQuasiCompact B S hS D.f.hom)
     (hqs : IsQuasiSeparated B S hS D.f.hom)
     [IsAffine (chartScheme V₀)] [IsAffine (chartScheme V₀')] (i : ℕ) :
-    have := hasInjectiveResolutions_modules B S hS D.X.1 D.X.2
-    have := hasInjectiveResolutions_modules B S hS D.X'.1 D.X'.2
-    have := enoughInjectives_modules B S hS D.X.1 D.X.2
+    have := hasInjectiveResolutions_modules B S hS D.X.obj D.X.property
+    have := hasInjectiveResolutions_modules B S hS D.X'.obj D.X'.property
+    have := enoughInjectives_modules B S hS D.X.obj D.X.property
     letI := baseChartAlgebra B S hS D.g V₀ V₀'
     ModuleCat.of (baseChartRing B S hS D.Y' V₀')
         (baseChartRing B S hS D.Y' V₀' ⊗[baseChartRing B S hS D.Y V₀]
@@ -231,7 +231,7 @@ def affineCohomologyBaseChangeIsoBase (hZ : B.Contains (⊤_ Scheme.{u}))
         (D.affineCohomologyTarget i)
 ```
 
-**`AlgebraicGeometry.Space.isIso_higherDirectImageBaseChangeMap_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageFlatBaseChange.lean, line 246](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageFlatBaseChange.lean#L246). The attribute's comment: “part (1): for a cartesian square of algebraic spaces with g flat and f quasi-compact and quasi-separated, the base change map g^*R^if\_*F ⟶ R^if'\_*F' of Tag 0736 is an isomorphism for every quasi-coherent F and every i ≥ 0”.
+**`AlgebraicGeometry.Space.isIso_higherDirectImageBaseChangeMap_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageFlatBaseChange.lean, line 255](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageFlatBaseChange.lean#L255). The attribute's comment: “part (1): for a cartesian square of algebraic spaces with g flat and f quasi-compact and quasi-separated, the base change map g^*R^if\_*F ⟶ R^if'\_*F' of Tag 0736 is an isomorphism for every quasi-coherent F and every i ≥ 0”.
 
 > **Stacks 073K, part (1): flat base change for higher direct images.**  Let
 >
@@ -258,7 +258,7 @@ def affineCohomologyBaseChangeIsoBase (hZ : B.Contains (⊤_ Scheme.{u}))
 theorem isIso_higherDirectImageBaseChangeMap_of_isFlat {f : X ⟶ Y} {g : Y' ⟶ Y}
     {f' : X' ⟶ Y'} {g' : X' ⟶ X} (sq : IsPullback g' f' f g) (hg : IsFlat B S hS g.hom)
     (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : F.IsQuasicoherentOnSite) (i : ℕ) :
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : F.IsQuasicoherentOnSite) (i : ℕ) :
     have := preservesFiniteLimits_modulePullback_of_isFlat_hom B S hS g hg
     have := preservesFiniteColimits_modulePullback_smallEtale B S hS g
     have := preservesFiniteLimits_modulePullback_of_isFlat_hom B S hS g'
@@ -271,7 +271,7 @@ theorem isIso_higherDirectImageBaseChangeMap_of_isFlat {f : X ⟶ Y} {g : Y' ⟶
 
 [Tag 0HAP](https://stacks.math.columbia.edu/tag/0HAP) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.counitSplitEpiOfSeparatedEtale`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SeparatedEtaleDiagonalSplitEpi.lean, line 257](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SeparatedEtaleDiagonalSplitEpi.lean#L257).
+**`AlgebraicGeometry.Space.counitSplitEpiOfSeparatedEtale`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SeparatedEtaleDiagonalSplitEpi.lean, line 257](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SeparatedEtaleDiagonalSplitEpi.lean#L257).
 
 > **Stacks 0HAP.**  Let `f : X ⟶ Y` be a separated étale morphism of algebraic spaces over a
 > scheme `S` contained in a big fppf site `B`, and let `ℱ` be an `𝒪_X`-module.  Then the counit
@@ -286,7 +286,7 @@ theorem isIso_higherDirectImageBaseChangeMap_of_isFlat {f : X ⟶ Y} {g : Y' ⟶
 > see the implementation notes.
 
 ```lean
-noncomputable def counitSplitEpiOfSeparatedEtale (F : Modules.{u, u} B S hS X.1 X.2) :
+noncomputable def counitSplitEpiOfSeparatedEtale (F : Modules.{u, u} B S hS X.obj X.property) :
     SplitEpi ((modulePullbackAdjunction B S hS f).counit.app F)
 ```
 
@@ -297,4 +297,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.11, Tag 073I](https://stacks.math.columbia.edu/tag/073I)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

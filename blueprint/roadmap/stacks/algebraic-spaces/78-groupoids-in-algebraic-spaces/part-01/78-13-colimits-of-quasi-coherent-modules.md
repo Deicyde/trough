@@ -8,13 +8,13 @@ proof: formalized
 
 # 78.13 Colimits of quasi-coherent modules
 
-Section 78.13 of the Stacks Project, [Tag 0GPN](https://stacks.math.columbia.edu/tag/0GPN). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 78.13 of the Stacks Project, [Tag 0GPN](https://stacks.math.columbia.edu/tag/0GPN). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0GPP, a lemma
 
 [Tag 0GPP](https://stacks.math.columbia.edu/tag/0GPP) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.QuasicoherentModule.forgetAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuasicoherentCofree.lean, line 507](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuasicoherentCofree.lean#L507).
+**`AlgebraicGeometry.Space.QuasicoherentModule.forgetAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuasicoherentCofree.lean, line 510](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuasicoherentCofree.lean#L510).
 
 > **Stacks 0GPP.**  Let `(U, R, s, t, c)` be a groupoid in algebraic spaces with `s` (and hence
 > `t = s ∘ i`) flat, quasi-compact and quasi-separated.  For a quasi-coherent `𝒪_U`-module `𝒢` the
@@ -31,7 +31,7 @@ def forgetAdjunction : forgetQuasicoherent G ⊣ cofree G hsflat hsqc hsqs
 
 [Tag 0GPQ](https://stacks.math.columbia.edu/tag/0GPQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.QuasicoherentModule.forgetAdjunction_unit_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuasicoherentCofreeUnit.lean, line 58](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuasicoherentCofreeUnit.lean#L58).
+**`AlgebraicGeometry.Space.QuasicoherentModule.forgetAdjunction_unit_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuasicoherentCofreeUnit.lean, line 58](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuasicoherentCofreeUnit.lean#L58).
 
 > **Stacks 0GPQ.**  Let `(U, R, s, t, c)` be a groupoid in algebraic spaces with `s` flat,
 > quasi-compact and quasi-separated (then so is `t = s ∘ i`), and let
@@ -55,7 +55,7 @@ theorem forgetAdjunction_unit_app (M : QuasicoherentModule B S hS G) :
 
 [Tag 0GPR](https://stacks.math.columbia.edu/tag/0GPR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCoherent_intersectionPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentIntersectionPushforwardCoherence.lean, line 149](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentIntersectionPushforwardCoherence.lean#L149).
+**`AlgebraicGeometry.Space.isCoherent_intersectionPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentIntersectionPushforwardCoherence.lean, line 151](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentIntersectionPushforwardCoherence.lean#L151).
 
 > **Stacks 0GPR.**  Let `f : Y ⟶ X` be a morphism of algebraic spaces over a scheme `S`, let
 > `F` be a quasi-coherent `𝒪_X`-module, let `G` be an `𝒪_Y`-module and let `φ : G ⟶ f^*F` be a map
@@ -71,24 +71,24 @@ theorem forgetAdjunction_unit_app (M : QuasicoherentModule B S hS G) :
 
 ```lean
 theorem isCoherent_intersectionPushforward (f : Y ⟶ X)
-    (F : Modules.{u, u} B S hS X.1 X.2) (G : Modules.{u, u} B S hS Y.1 Y.2)
+    (F : Modules.{u, u} B S hS X.obj X.property) (G : Modules.{u, u} B S hS Y.obj Y.property)
     (φ : G ⟶ (modulePullback B S hS f).obj F) (mono : Mono φ)
     (quasiCompact : IsQuasiCompact B S hS f.hom)
     (quasiSeparated : IsQuasiSeparated B S hS f.hom)
     (flat : IsFlat B S hS f.hom) (surjective : IsSurjective B S hS f.hom)
-    (X_noetherian : HasEtaleLocalProperty B S hS X.1
+    (X_noetherian : HasEtaleLocalProperty B S hS X.obj
       (fun V : Scheme.{u} => IsLocallyNoetherian V))
-    (Y_noetherian : HasEtaleLocalProperty B S hS Y.1
+    (Y_noetherian : HasEtaleLocalProperty B S hS Y.obj
       (fun V : Scheme.{u} => IsLocallyNoetherian V))
-    (F_qcoh : F.IsQuasicoherentOnSite) (G_coherent : IsCoherent B S hS Y.1 Y.2 G) :
-    IsCoherent B S hS X.1 X.2 (intersectionPushforward B S hS f φ)
+    (F_qcoh : F.IsQuasicoherentOnSite) (G_coherent : IsCoherent B S hS Y.obj Y.property G) :
+    IsCoherent B S hS X.obj X.property (intersectionPushforward B S hS f φ)
 ```
 
 ## Tag 0GPS, a lemma
 
 [Tag 0GPS](https://stacks.math.columbia.edu/tag/0GPS) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.QuasicoherentModule.exists_filtered_diagram_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/CoherentColimit.lean, line 669](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/CoherentColimit.lean#L669).
+**`AlgebraicGeometry.Space.QuasicoherentModule.exists_filtered_diagram_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/CoherentColimit.lean, line 628](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/CoherentColimit.lean#L628).
 
 > **Stacks 0GPS.**  Let `(U, R, s, t, c)` be a groupoid in algebraic spaces over `B` such that
 > `U` and `R` are Noetherian and `s` and `t` are flat, quasi-compact and quasi-separated.  Then every
@@ -103,8 +103,8 @@ theorem isCoherent_intersectionPushforward (f : Y ⟶ X)
 
 ```lean
 theorem exists_filtered_diagram_isCoherent (terminal_mem : B.Contains (⊤_ Scheme.{u}))
-    (objects_noetherian : IsNoetherian B S hS terminal_mem G.objects.1)
-    (arrows_noetherian : IsNoetherian B S hS terminal_mem G.arrows.1)
+    (objects_noetherian : IsNoetherian B S hS terminal_mem G.objects.obj)
+    (arrows_noetherian : IsNoetherian B S hS terminal_mem G.arrows.obj)
     (source_flat : IsFlat B S hS G.source.hom)
     (source_quasiCompact : IsQuasiCompact B S hS G.source.hom)
     (source_quasiSeparated : IsQuasiSeparated B S hS G.source.hom)
@@ -114,7 +114,7 @@ theorem exists_filtered_diagram_isCoherent (terminal_mem : B.Contains (⊤_ Sche
     (M : QuasicoherentModule B S hS G) :
     ∃ (I : Type (u + 1)) (_ : SmallCategory I) (_ : IsFiltered I)
       (D : I ⥤ QuasicoherentModule B S hS G) (φ : D ⟶ (Functor.const I).obj M),
-      (∀ i, IsCoherent B S hS G.objects.1 G.objects.2 (D.obj i).F.obj) ∧
+      (∀ i, IsCoherent B S hS G.objects.obj G.objects.property (D.obj i).F.obj) ∧
         Nonempty (IsColimit (Cocone.mk M φ))
 ```
 
@@ -125,4 +125,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 78.13, Tag 0GPN](https://stacks.math.columbia.edu/tag/0GPN)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

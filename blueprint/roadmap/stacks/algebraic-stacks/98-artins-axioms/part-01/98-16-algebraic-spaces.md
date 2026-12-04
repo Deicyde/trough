@@ -8,13 +8,13 @@ proof: formalized
 
 # 98.16 Algebraic spaces
 
-Section 98.16 of the Stacks Project, [Tag 07Y0](https://stacks.math.columbia.edu/tag/07Y0). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 98.16 of the Stacks Project, [Tag 07Y0](https://stacks.math.columbia.edu/tag/07Y0). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 07Y1, a proposition
 
 [Tag 07Y1](https://stacks.math.columbia.edu/tag/07Y1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isAlgebraicSpace_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ArtinAxiomsAlgebraicSpace.lean, line 442](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ArtinAxiomsAlgebraicSpace.lean#L442).
+**`AlgebraicGeometry.Space.isAlgebraicSpace_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ArtinAxiomsAlgebraicSpace.lean, line 443](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ArtinAxiomsAlgebraicSpace.lean#L443).
 
 > **Stacks 07Y1 (Artin's axioms for algebraic spaces).** Let `S` be a locally Noetherian scheme
 > and `F` a set-valued functor on the big fppf site of `S`. Assume that
@@ -44,8 +44,8 @@ theorem isAlgebraicSpace_of_artinAxioms [IsLocallyNoetherian S]
     (hdiag : IsRepresentableByAlgebraicSpaces B S hS (diag F))
     (hsize : ∃ T : BigFppfOver B S hS,
       ∀ (U : BigFppfOver B S hS) (k : Type u) [Field k],
-        U.left.1 = Spec (.of k) → Deformation.Artin.IsFiniteTypeOver B S hS U →
-          Cardinal.mk (F.obj (op U)) ≤ T.left.1.size)
+        U.left.obj = Spec (.of k) → Deformation.Artin.IsFiniteTypeOver B S hS U →
+          Cardinal.mk (F.obj (op U)) ≤ T.left.obj.size)
     (hF : Presheaf.IsSheaf ((AlgebraicGeometry.etaleTopology B).over (B.obj hS)) F)
     (hlimit : AlgebraicGeometry.LimitPreserving.{u, u, u, u} (BigFppfOver.toScheme B S hS) F)
     (hRS : Deformation.Artin.SatisfiesRS B S hS (fibredCategory B S hS F).val.p
@@ -61,8 +61,8 @@ theorem isAlgebraicSpace_of_artinAxioms [IsLocallyNoetherian S]
         AlgebraicGeometry.IsFiniteTypePoint u →
         Deformation.Artin.IsVersalAt U ((fibredCategory B S hS F).val.p ⋙ Over.post B.inclusion)
           u y hy →
-        ∃ V : U.left.Opens, u ∈ V.1 ∧
-          ∀ u' : U.left, u' ∈ V.1 →
+        ∃ V : U.left.Opens, u ∈ V.carrier ∧
+          ∀ u' : U.left, u' ∈ V.carrier →
             AlgebraicGeometry.IsFiniteTypePoint u' →
             Deformation.Artin.IsVersalAt U
               ((fibredCategory B S hS F).val.p ⋙ Over.post B.inclusion) u' y hy)
@@ -74,7 +74,7 @@ theorem isAlgebraicSpace_of_artinAxioms [IsLocallyNoetherian S]
 
 [Tag 07Y2](https://stacks.math.columbia.edu/tag/07Y2) in the Stacks Project.
 
-**`Deformation.Artin.isAlgebraicSpace_of_injective_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/AlgebraicSpaceCriterionInjective.lean, line 358](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/AlgebraicSpaceCriterionInjective.lean#L358).
+**`Deformation.Artin.isAlgebraicSpace_of_injective_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/AlgebraicSpaceCriterionInjective.lean, line 358](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/AlgebraicSpaceCriterionInjective.lean#L358).
 
 > **Stacks 07Y2.** Let `S` be a locally Noetherian scheme and `a : F ⟶ G` a transformation of
 > functors `(Sch/S)_{fppf}^{opp} ⟶ Sets`. Assume that
@@ -109,7 +109,7 @@ theorem isAlgebraicSpace_of_injective_of_artinAxioms [IsLocallyNoetherian S]
         (hx : ((Stack.fibredCategory B S hS F).val.p ⋙ Over.post B.inclusion).obj x = U)
         (u₀ : U.left), IsFiniteTypePoint u₀ →
         IsVersalAt U ((Stack.fibredCategory B S hS F).val.p ⋙ Over.post B.inclusion) u₀ x hx →
-        ∃ W : U.left.Opens, u₀ ∈ W.1 ∧ ∀ u : U.left, u ∈ W.1 → IsFiniteTypePoint u →
+        ∃ W : U.left.Opens, u₀ ∈ W.carrier ∧ ∀ u : U.left, u ∈ W.carrier → IsFiniteTypePoint u →
           IsVersalAt U ((Stack.fibredCategory B S hS F).val.p ⋙ Over.post B.inclusion) u x hx)
     (hGring : ∀ s : S, IsFiniteTypePoint s → IsGRing (S.presheaf.stalk s))
     (hG : IsAlgebraicSpace B S hS G)
@@ -124,4 +124,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 98.16, Tag 07Y0](https://stacks.math.columbia.edu/tag/07Y0)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

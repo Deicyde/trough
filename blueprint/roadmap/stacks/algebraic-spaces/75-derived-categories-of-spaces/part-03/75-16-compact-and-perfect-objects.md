@@ -8,30 +8,30 @@ proof: formalized
 
 # 75.16 Compact and perfect objects
 
-Section 75.16 of the Stacks Project, [Tag 09M7](https://stacks.math.columbia.edu/tag/09M7). 5 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.16 of the Stacks Project, [Tag 09M7](https://stacks.math.columbia.edu/tag/09M7). 5 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 09M8, a proposition
 
 [Tag 09M8](https://stacks.math.columbia.edu/tag/09M8) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCompactObject_iff_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectCompactQcqs.lean, line 156](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectCompactQcqs.lean#L156).
+**`AlgebraicGeometry.Space.isCompactObject_iff_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectCompactQcqs.lean, line 162](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectCompactQcqs.lean#L162).
 
 > **Stacks 09M8.** Let `X` be a quasi-compact and quasi-separated algebraic space over `S`. An
 > object of `D_QCoh(𝒪_X)` is compact if and only if it is perfect.
 
 ```lean
 theorem isCompactObject_iff_isPerfect (X : AlgebraicSpaces B S hS)
-    (hqc : IsQuasiCompactSpace B S hS X.1)
-    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (E : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2) :
-    IsCompactObject.{u} E ↔ (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect E.obj
+    (hqc : IsQuasiCompactSpace B S hS X.obj)
+    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (E : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property) :
+    IsCompactObject.{u} E ↔ (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect E.obj
 ```
 
 ## Tag 0GFC, a remark
 
 [Tag 0GFC](https://stacks.math.columbia.edu/tag/0GFC) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.triangEnvelope_eq_isPerfect_of_isWeakTriangulatedGenerator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectClassicalGenerator.lean, line 87](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectClassicalGenerator.lean#L87).
+**`AlgebraicGeometry.Space.triangEnvelope_eq_isPerfect_of_isWeakTriangulatedGenerator`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectClassicalGenerator.lean, line 90](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectClassicalGenerator.lean#L90).
 
 > **Stacks 0GFC.** Let `X` be a quasi-compact and quasi-separated algebraic space over `S`, and
 > let `G` be a perfect object of `D(𝒪_X)` which is a generator of `D_QCoh(𝒪_X)`. Then `G` is a
@@ -46,16 +46,16 @@ theorem isCompactObject_iff_isPerfect (X : AlgebraicSpaces B S hS)
 
 ```lean
 theorem triangEnvelope_eq_isPerfect_of_isWeakTriangulatedGenerator (X : AlgebraicSpaces B S hS)
-    (hqc : IsQuasiCompactSpace B S hS X.1)
-    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (G : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2)
-    (hG : (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect G.obj)
+    (hqc : IsQuasiCompactSpace B S hS X.obj)
+    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (G : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property)
+    (hG : (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect G.obj)
     (hgen : (ObjectProperty.singleton G).IsWeakTriangulatedGenerator) :
     (ObjectProperty.singleton G).triangEnvelope =
-      fun E => (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect E.obj
+      fun E => (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect E.obj
 ```
 
-**`AlgebraicGeometry.Space.exists_isPerfect_isWeakTriangulatedGenerator_triangEnvelope_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectClassicalGenerator.lean, line 109](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectClassicalGenerator.lean#L109). The attribute's comment: “the existence of a perfect generator G of D\_QCoh(O\_X), by 09IY”.
+**`AlgebraicGeometry.Space.exists_isPerfect_isWeakTriangulatedGenerator_triangEnvelope_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectClassicalGenerator.lean, line 112](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectClassicalGenerator.lean#L112). The attribute's comment: “the existence of a perfect generator G of D\_QCoh(O\_X), by 09IY”.
 
 > **Stacks 0GFC, the existence clause.** On a quasi-compact and quasi-separated algebraic space
 > `X` over `S` there is a perfect object `G` of `D(𝒪_X)` which is a generator of `D_QCoh(𝒪_X)`
@@ -66,20 +66,20 @@ theorem triangEnvelope_eq_isPerfect_of_isWeakTriangulatedGenerator (X : Algebrai
 
 ```lean
 theorem exists_isPerfect_isWeakTriangulatedGenerator_triangEnvelope_eq
-    (X : AlgebraicSpaces B S hS) (hqc : IsQuasiCompactSpace B S hS X.1)
-    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1) :
-    ∃ G : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect G.obj ∧
+    (X : AlgebraicSpaces B S hS) (hqc : IsQuasiCompactSpace B S hS X.obj)
+    (hqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj) :
+    ∃ G : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect G.obj ∧
         (ObjectProperty.singleton G).IsWeakTriangulatedGenerator ∧
           (ObjectProperty.singleton G).triangEnvelope =
-            fun E => (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect E.obj
+            fun E => (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect E.obj
 ```
 
 ## Tag 0AED, a lemma
 
 [Tag 0AED](https://stacks.math.columbia.edu/tag/0AED) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCompactObject_iff_isPerfect_of_supported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedCompactPerfect.lean, line 77](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedCompactPerfect.lean#L77).
+**`AlgebraicGeometry.Space.isCompactObject_iff_isPerfect_of_supported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedCompactPerfect.lean, line 84](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedCompactPerfect.lean#L84).
 
 > **Stacks 0AED.** Let `S` be a scheme, `X` a quasi-compact and quasi-separated algebraic space
 > over `S`, and `T ⊆ |X|` a closed subset such that `|X| ∖ T` is quasi-compact. An object of
@@ -93,18 +93,18 @@ theorem exists_isPerfect_isWeakTriangulatedGenerator_triangEnvelope_eq
 
 ```lean
 theorem isCompactObject_iff_isPerfect_of_supported (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (T : Set (points B S hS X.1)) (hT : IsClosed T) (hTc : IsCompact Tᶜ)
+    (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (T : Set (points B S hS X.obj)) (hT : IsClosed T) (hTc : IsCompact Tᶜ)
     (E : (quasicoherentDerivedSupportedOn X T).FullSubcategory) :
-    IsCompactObject.{u} E ↔ (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect E.obj.obj
+    IsCompactObject.{u} E ↔ (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect E.obj.obj
 ```
 
 ## Tag 0GFD, a remark
 
 [Tag 0GFD](https://stacks.math.columbia.edu/tag/0GFD) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.triangEnvelope_singleton_eq_isPerfect_of_supported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectClassicalGenerator.lean, line 71](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectClassicalGenerator.lean#L71).
+**`AlgebraicGeometry.Space.triangEnvelope_singleton_eq_isPerfect_of_supported`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectClassicalGenerator.lean, line 78](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectClassicalGenerator.lean#L78).
 
 > Let `S` be a scheme, `X` a quasi-compact and quasi-separated algebraic space over `S`, and
 > `T ⊆ |X|` a closed subset such that `|X| ∖ T` is quasi-compact. Let `G` be a perfect object of
@@ -117,28 +117,29 @@ theorem isCompactObject_iff_isPerfect_of_supported (X : AlgebraicSpaces B S hS)
 
 ```lean
 theorem triangEnvelope_singleton_eq_isPerfect_of_supported (X : AlgebraicSpaces B S hS)
-    (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (T : Set (points B S hS X.1)) (hT : IsClosed T) (hTc : IsCompact Tᶜ)
-    (G : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hG : (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect G)
+    (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (T : Set (points B S hS X.obj)) (hT : IsClosed T) (hTc : IsCompact Tᶜ)
+    (G : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hG : (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect G)
     (hGq : DerivedCategoryB.derivedCategoryB
       (SheafOfModules.isQuasicoherentOnSite.{u + 1, u, u, u}
-        ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O))) G)
-    (hGs : CohomologySupportedOn B S hS X.1 X.2 T G)
-    (hgen : ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
-      CohomologySupportedOn B S hS X.1 X.2 T E.obj →
+        ((Stacks.SheafOfModules.Tensor.ringSheaf
+            (smallEtaleRingedSite B S hS X.obj X.property).O))) G)
+    (hGs : CohomologySupportedOn B S hS X.obj X.property T G)
+    (hgen : ∀ E : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
+      CohomologySupportedOn B S hS X.obj X.property T E.obj →
         (∀ (n : ℤ) (g : G⟦n⟧ ⟶ E.obj), g = 0) → IsZero E.obj) :
     (ObjectProperty.singleton
         (⟨⟨G, hGq⟩, hGs⟩ : (quasicoherentDerivedSupportedOn X T).FullSubcategory)).triangEnvelope =
-      fun K => (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect K.obj.obj
+      fun K => (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect K.obj.obj
 ```
 
 ## Tag 0AEE, a lemma
 
 [Tag 0AEE](https://stacks.math.columbia.edu/tag/0AEE) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isPerfect_comp_tensor_eq_zero_of_cohomologySupportedOn`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectAnnihilator.lean, line 182](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectAnnihilator.lean#L182).
+**`AlgebraicGeometry.Space.exists_isPerfect_comp_tensor_eq_zero_of_cohomologySupportedOn`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectAnnihilator.lean, line 192](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SupportedPerfectAnnihilator.lean#L192).
 
 > **Stacks 0AEE.** Let `S` be a scheme, `X` a quasi-compact and quasi-separated algebraic space
 > over `S`, and `T ⊆ |X|` a closed subset whose complement `U` is quasi-compact. Let `α : P ⟶ E` be a
@@ -154,21 +155,21 @@ theorem triangEnvelope_singleton_eq_isPerfect_of_supported (X : AlgebraicSpaces 
 
 ```lean
 theorem exists_isPerfect_comp_tensor_eq_zero_of_cohomologySupportedOn
-    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.1)
-    (T : Set (points B S hS X.1)) (hT : IsClosed T) (hTc : IsCompact Tᶜ)
-    {P E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2)}
+    (X : AlgebraicSpaces B S hS) (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal X.obj)
+    (T : Set (points B S hS X.obj)) (hT : IsClosed T) (hTc : IsCompact Tᶜ)
+    {P E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property)}
     (hPq : QcohDerived B S hS X P) (hEq : QcohDerived B S hS X E) (α : P ⟶ E)
-    (hEs : CohomologySupportedOn B S hS X.1 X.2 T E)
-    (h : (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect P ∨
-      ((smallEtaleRingedSite B S hS X.1 X.2).IsPseudoCoherent P ∧
+    (hEs : CohomologySupportedOn B S hS X.obj X.property T E)
+    (h : (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect P ∨
+      ((smallEtaleRingedSite B S hS X.obj X.property).IsPseudoCoherent P ∧
         DerivedCategoryB.IsBoundedBelow E)) :
-    ∃ (I : DerivedCategory (Modules.{u, u} B S hS X.1 X.2)) (u : I ⟶ unitDerived X),
-      (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect I ∧
+    ∃ (I : DerivedCategory (Modules.{u, u} B S hS X.obj X.property)) (u : I ⟶ unitDerived X),
+      (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect I ∧
       IsIso ((etaleModulePullback.{u, u} B S hS
           (openSubspaceHom B S hS
-            ((openSubspacesOrderIso B S hS X.1 X.2).symm ⟨Tᶜ, hT.isOpen_compl⟩).1
-            ((openSubspacesOrderIso B S hS X.1 X.2).symm ⟨Tᶜ, hT.isOpen_compl⟩).2)
+            ((openSubspacesOrderIso B S hS X.obj X.property).symm ⟨Tᶜ, hT.isOpen_compl⟩).val
+            ((openSubspacesOrderIso B S hS X.obj X.property).symm ⟨Tᶜ, hT.isOpen_compl⟩).property)
           (isEtale_openSubspaceHom B S hS _ _)).mapDerivedCategory.map u) ∧
       ((smallEtaleDerivedTensorProduct B S hS X).tensor.map u).app P ≫
         (smallEtaleDerivedTensorUnitLeftIso B S hS X P).hom ≫ α = 0
@@ -181,4 +182,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.16, Tag 09M7](https://stacks.math.columbia.edu/tag/09M7)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

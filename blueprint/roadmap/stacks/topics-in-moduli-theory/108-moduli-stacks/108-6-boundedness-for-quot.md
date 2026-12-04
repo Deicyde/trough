@@ -8,13 +8,13 @@ proof: formalized
 
 # 108.6 Boundedness for Quot
 
-Section 108.6 of the Stacks Project, [Tag 0DP9](https://stacks.math.columbia.edu/tag/0DP9). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 108.6 of the Stacks Project, [Tag 0DP9](https://stacks.math.columbia.edu/tag/0DP9). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0DPA, a lemma
 
 [Tag 0DPA](https://stacks.math.columbia.edu/tag/0DPA) in the Stacks Project.
 
-**`AlgebraicGeometry.ProjectiveQuot.isProperAlgebraicSpaceOver_hilbertSubfunctor_quotSituation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/ProjectiveQuot/SiteQuotProper.lean, line 140](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/ProjectiveQuot/SiteQuotProper.lean#L140).
+**`AlgebraicGeometry.ProjectiveQuot.isProperAlgebraicSpaceOver_hilbertSubfunctor_quotSituation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/ProjectiveQuot/SiteQuotProper.lean, line 140](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/ProjectiveQuot/SiteQuotProper.lean#L140).
 
 > Let `n ≥ 0`, `r ≥ 1` and `P ∈ ℚ[t]`.  The algebraic space `Quot^P_{𝒪^{⊕ r}_{ℙⁿ_ℤ}/ℙⁿ_ℤ/ℤ}`
 > parametrizing quotients of `𝒪^{⊕ r}_{ℙⁿ_ℤ}` with Hilbert polynomial `P` is proper over `Spec ℤ`:
@@ -33,7 +33,7 @@ theorem isProperAlgebraicSpaceOver_hilbertSubfunctor_quotSituation (hr : 1 ≤ r
 
 [Tag 0DPB](https://stacks.math.columbia.edu/tag/0DPB) in the Stacks Project.
 
-**`AlgebraicGeometry.ProjectiveQuotOverSpace.isProperAlgebraicSpaceOver_hilbertPolynomialQuot_productSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/ProjectiveQuotOverSpace/QuotProper.lean, line 45](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/ProjectiveQuotOverSpace/QuotProper.lean#L45).
+**`AlgebraicGeometry.ProjectiveQuotOverSpace.isProperAlgebraicSpaceOver_hilbertPolynomialQuot_productSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/ProjectiveQuotOverSpace/QuotProper.lean, line 43](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/ProjectiveQuotOverSpace/QuotProper.lean#L43).
 
 > Let `Y` be an algebraic space, `X = Y × ℙⁿ_ℤ`, `𝓛` the pullback of `𝒪_{ℙⁿ}(1)` to `X` and `F`
 > an `𝒪_X`-module of finite presentation.  For a numerical polynomial `P : ℤ → ℤ` (the function of a
@@ -43,8 +43,8 @@ theorem isProperAlgebraicSpaceOver_hilbertSubfunctor_quotSituation (hr : 1 ≤ r
 ```lean
 theorem isProperAlgebraicSpaceOver_hilbertPolynomialQuot_productSpace
     (Y : AlgebraicSpaces B integerBase B.contains_integerBase)
-    (F : Space.Modules.{u, u} B integerBase B.contains_integerBase (productSpace n Y).1
-      (productSpace n Y).2) (hF : SheafOfModules.IsFinitePresentationOnSite F)
+    (F : Space.Modules.{u, u} B integerBase B.contains_integerBase (productSpace n Y).obj
+      (productSpace n Y).property) (hF : SheafOfModules.IsFinitePresentationOnSite F)
     {P : ℤ → ℤ} {p : Polynomial ℚ} (hP : ∀ m : ℤ, p.eval (m : ℚ) = (P m : ℚ)) :
     (situation n Y F (@SheafOfModules.isQuasicoherentOnSite_of_isFinitePresentationOnSite
         _ _ _ _ F hF)).IsProperAlgebraicSpaceOver
@@ -60,7 +60,7 @@ theorem isProperAlgebraicSpaceOver_hilbertPolynomialQuot_productSpace
 
 [Tag 0DPC](https://stacks.math.columbia.edu/tag/0DPC) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.QuotSituation.isProperAlgebraicSpaceOver_hilbertPolynomialQuot_of_isRelativelyAmple`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/QuotHilbertPolynomialRelativelyAmpleProper.lean, line 59](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/QuotHilbertPolynomialRelativelyAmpleProper.lean#L59).
+**`AlgebraicGeometry.Space.QuotSituation.isProperAlgebraicSpaceOver_hilbertPolynomialQuot_of_isRelativelyAmple`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/QuotHilbertPolynomialRelativelyAmpleProper.lean, line 59](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/QuotHilbertPolynomialRelativelyAmpleProper.lean#L59).
 
 > **Stacks 0DPC.**  Let `f : X ⟶ B` be a proper morphism of finite presentation of algebraic
 > spaces (over `Spec ℤ`), `F` a finitely presented `𝒪_X`-module, `L` an invertible `𝒪_X`-module
@@ -73,11 +73,12 @@ theorem isProperAlgebraicSpaceOver_hilbertPolynomialQuot_of_isRelativelyAmple
     (D : QuotSituation B integerBase B.contains_integerBase)
     (hf : IsProper B integerBase B.contains_integerBase D.f.hom)
     (hF : SheafOfModules.IsFinitePresentationOnSite D.F)
-    (L : Modules.{u, u} B integerBase B.contains_integerBase D.X.1 D.X.2)
+    (L : Modules.{u, u} B integerBase B.contains_integerBase D.X.obj D.X.property)
     [hL : Stacks.SheafOfModules.IsInvertible (structurePresheaf B integerBase
-      B.contains_integerBase D.X.1)
+      B.contains_integerBase D.X.obj)
       ((Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B integerBase B.contains_integerBase D.X.1 D.X.2).O)).property L]
+        (smallEtaleRingedSite B integerBase B.contains_integerBase D.X.obj
+            D.X.property).O)).property L]
     (hamp : IsRelativelyAmple B integerBase B.contains_integerBase D.f L)
     {P : ℤ → ℤ} {p : Polynomial ℚ} (hP : ∀ m : ℤ, p.eval (m : ℚ) = (P m : ℚ)) :
     D.IsProperAlgebraicSpaceOver (D.hilbertPolynomialQuot L P)
@@ -87,7 +88,7 @@ theorem isProperAlgebraicSpaceOver_hilbertPolynomialQuot_of_isRelativelyAmple
 
 [Tag 0DPD](https://stacks.math.columbia.edu/tag/0DPD) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.QuotSituation.exists_model_isSeparated_isFinitePresentation_hilbertPolynomialQuot`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/QuotHilbertPolynomialSeparatedFinitePresentation.lean, line 51](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/QuotHilbertPolynomialSeparatedFinitePresentation.lean#L51).
+**`AlgebraicGeometry.Space.QuotSituation.exists_model_isSeparated_isFinitePresentation_hilbertPolynomialQuot`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/QuotHilbertPolynomialSeparatedFinitePresentation.lean, line 49](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/QuotHilbertPolynomialSeparatedFinitePresentation.lean#L49).
 
 > Let `F/X/B` be a Quot situation over `Spec ℤ` (Stacks 09TR): `f : X ⟶ B` a morphism of finite
 > presentation of algebraic spaces and `F` a quasi-coherent `𝒪_X`-module.  If `f` is separated, `F`
@@ -101,11 +102,12 @@ theorem exists_model_isSeparated_isFinitePresentation_hilbertPolynomialQuot
     (D : QuotSituation B integerBase B.contains_integerBase)
     (hsep : IsSeparated B integerBase B.contains_integerBase D.f.hom)
     (hF : SheafOfModules.IsFinitePresentationOnSite D.F)
-    (L : Modules.{u, u} B integerBase B.contains_integerBase D.X.1 D.X.2)
+    (L : Modules.{u, u} B integerBase B.contains_integerBase D.X.obj D.X.property)
     [hL : Stacks.SheafOfModules.IsInvertible
-      (structurePresheaf B integerBase B.contains_integerBase D.X.1)
+      (structurePresheaf B integerBase B.contains_integerBase D.X.obj)
       ((Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B integerBase B.contains_integerBase D.X.1 D.X.2).O)).property L]
+        (smallEtaleRingedSite B integerBase B.contains_integerBase D.X.obj
+            D.X.property).O)).property L]
     (hamp : IsRelativelyAmple B integerBase B.contains_integerBase D.f L)
     {P : ℤ → ℤ} {p : Polynomial ℚ} (hP : ∀ m : ℤ, p.eval (m : ℚ) = (P m : ℚ)) :
     ∃ M : D.SubfunctorModel (D.hilbertPolynomialQuot L P),
@@ -121,4 +123,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 108.6, Tag 0DP9](https://stacks.math.columbia.edu/tag/0DP9)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

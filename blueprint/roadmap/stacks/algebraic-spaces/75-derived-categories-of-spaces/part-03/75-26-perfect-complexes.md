@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.26 Perfect complexes
 
-Section 75.26 of the Stacks Project, [Tag 0D1X](https://stacks.math.columbia.edu/tag/0D1X). 8 tags here are carried by 20 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.26 of the Stacks Project, [Tag 0D1X](https://stacks.math.columbia.edu/tag/0D1X). 8 tags here are carried by 20 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0D1Y, a lemma
 
 [Tag 0D1Y](https://stacks.math.columbia.edu/tag/0D1Y) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEtaleLocallyConstructible_setOf_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPoints.lean, line 120](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPoints.lean#L120). The attribute's comment: “constructible levels, for a Betti-number function given as data”.
+**`AlgebraicGeometry.Space.isEtaleLocallyConstructible_setOf_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPoints.lean, line 120](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPoints.lean#L120). The attribute's comment: “constructible levels, for a Betti-number function given as data”.
 
 > **Stacks 0D1Y, the level sets of a Betti-number function are étale locally
 > constructible.** The Betti-number function is data, characterised by `hβ`: the function of
@@ -33,7 +33,7 @@ theorem isEtaleLocallyConstructible_setOf_eq
     IsEtaleLocallyConstructible B S hS X {x | β x = n}
 ```
 
-**`AlgebraicGeometry.Space.upperSemicontinuous_of_isEtaleLocallyDerivedFibreBetti`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPoints.lean, line 148](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPoints.lean#L148). The attribute's comment: “upper semicontinuity, for a Betti-number function given as data”.
+**`AlgebraicGeometry.Space.upperSemicontinuous_of_isEtaleLocallyDerivedFibreBetti`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPoints.lean, line 148](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPoints.lean#L148). The attribute's comment: “upper semicontinuity, for a Betti-number function given as data”.
 
 > **Stacks 0D1Y, upper semicontinuity of a Betti-number function.** The Betti-number
 > function is data, characterised by `hβ`: the function of Stacks 0D1Y is built, but nothing
@@ -52,7 +52,7 @@ theorem upperSemicontinuous_of_isEtaleLocallyDerivedFibreBetti
     UpperSemicontinuous β
 ```
 
-**`AlgebraicGeometry.Space.upperSemicontinuous_geometricFibreBettiFunction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPointsPseudoCoherent.lean, line 215](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPointsPseudoCoherent.lean#L215). The attribute's comment: “clause (2)”.
+**`AlgebraicGeometry.Space.upperSemicontinuous_geometricFibreBettiFunction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPointsPseudoCoherent.lean, line 226](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPointsPseudoCoherent.lean#L226). The attribute's comment: “clause (2)”.
 
 > **Stacks 0D1Y, clause (2): the functions `β_i` are upper semi-continuous.**  For a
 > pseudo-coherent object `E` of `D(𝒪_X)` on an algebraic space `X` over `S`, the `i`-th
@@ -64,11 +64,11 @@ theorem upperSemicontinuous_of_isEtaleLocallyDerivedFibreBetti
 ```lean
 theorem upperSemicontinuous_geometricFibreBettiFunction
     (E : DerivedCategory (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)))
-    (hE : (smallEtaleRingedSite B S hS X.1 X.2).IsPseudoCoherent E) (i : ℤ) :
+    (hE : (smallEtaleRingedSite B S hS X.obj X.property).IsPseudoCoherent E) (i : ℤ) :
     UpperSemicontinuous (geometricFibreBettiFunction B S hS E i)
 ```
 
-**`AlgebraicGeometry.Space.isEtaleLocallyConstructible_setOf_geometricFibreBettiFunction_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPointsPseudoCoherent.lean, line 231](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPointsPseudoCoherent.lean#L231). The attribute's comment: “clause (3)”.
+**`AlgebraicGeometry.Space.isEtaleLocallyConstructible_setOf_geometricFibreBettiFunction_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPointsPseudoCoherent.lean, line 242](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BettiNumbersOnPointsPseudoCoherent.lean#L242). The attribute's comment: “clause (3)”.
 
 > **Stacks 0D1Y, clause (3): the level sets of `β_i` are étale locally constructible.**  For a
 > pseudo-coherent object `E` of `D(𝒪_X)` on an algebraic space `X` over `S` and a natural number
@@ -81,11 +81,11 @@ theorem upperSemicontinuous_geometricFibreBettiFunction
 ```lean
 theorem isEtaleLocallyConstructible_setOf_geometricFibreBettiFunction_eq
     (E : DerivedCategory (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)))
-    (hE : (smallEtaleRingedSite B S hS X.1 X.2).IsPseudoCoherent E) (i : ℤ) (n : ℕ) :
-    IsEtaleLocallyConstructible B S hS X.1 {x | geometricFibreBettiFunction B S hS E i x = n}
+    (hE : (smallEtaleRingedSite B S hS X.obj X.property).IsPseudoCoherent E) (i : ℤ) (n : ℕ) :
+    IsEtaleLocallyConstructible B S hS X.obj {x | geometricFibreBettiFunction B S hS E i x = n}
 ```
 
-**`AlgebraicGeometry.Space.geometricFibreBettiFunction_derivedPullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedFibreBettiFunction.lean, line 179](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedFibreBettiFunction.lean#L179). The attribute's comment: “clause (1)”.
+**`AlgebraicGeometry.Space.geometricFibreBettiFunction_derivedPullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedFibreBettiFunction.lean, line 183](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedFibreBettiFunction.lean#L183). The attribute's comment: “clause (1)”.
 
 > **Stacks 0D1Y, clause (1): formation of `β_i` commutes with arbitrary base change.** For a
 > morphism `g : Y ⟶ X` of algebraic spaces the Betti-number function of `Lg^*E` is the Betti-number
@@ -96,17 +96,17 @@ theorem geometricFibreBettiFunction_derivedPullback {Y : AlgebraicSpaces B S hS}
     (E : @DerivedCategory (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)) _ _
       (HasDerivedCategory.standard _))
     (_hE : @AlgebraicGeometry.RingedSite.IsPseudoCoherent
-      (smallEtaleRingedSite B S hS X.1 X.2) _ _ _ _ _ _ (HasDerivedCategory.standard _) E)
+      (smallEtaleRingedSite B S hS X.obj X.property) _ _ _ _ _ _ (HasDerivedCategory.standard _) E)
     (i : ℤ) :
     geometricFibreBettiFunction B S hS ((smallEtaleDerivedModulePullback B S hS g).obj E) i =
-      geometricFibreBettiFunction B S hS E i ∘ pointsMap B S hS Y.1 g.hom
+      geometricFibreBettiFunction B S hS E i ∘ pointsMap B S hS Y.obj g.hom
 ```
 
 ## Tag 0E0R, a lemma
 
 [Tag 0E0R](https://stacks.math.columbia.edu/tag/0E0R) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.fibreBetti_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean, line 115](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean#L115). The attribute's comment: “(1)”.
+**`AlgebraicGeometry.Space.fibreBetti_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean, line 120](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean#L120). The attribute's comment: “(1)”.
 
 > **Stacks 0E0R, part (1): the formation of `β_i` commutes with arbitrary base change.** For
 > `f : X ⟶ Y` proper and of finite presentation, `𝓕` of finite presentation and flat over `Y`,
@@ -115,15 +115,15 @@ theorem geometricFibreBettiFunction_derivedPullback {Y : AlgebraicSpaces B S hS}
 
 ```lean
 theorem fibreBetti_baseChange (hf : IsProper B S hS f.hom)
-    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
-    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.2 f.hom F)
+    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
+    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.property f.hom F)
     {U' : BigFppfOver B S hS} (g : U' ⟶ U) (i : ℤ) :
     fibreBetti (pullback.snd f (representedSpaceMap B S hS g))
         ((modulePullback B S hS (pullback.fst f (representedSpaceMap B S hS g))).obj F) i =
       fibreBetti f F i ∘ ((BigFppfOver.toScheme B S hS).map g).base
 ```
 
-**`AlgebraicGeometry.Space.upperSemicontinuous_fibreBetti`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean, line 268](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean#L268). The attribute's comment: “(2)”.
+**`AlgebraicGeometry.Space.upperSemicontinuous_fibreBetti`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean, line 273](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean#L273). The attribute's comment: “(2)”.
 
 > **Stacks 0E0R, part (2): the Betti numbers of the fibres are upper semicontinuous.** For
 > `f : X ⟶ Y` proper and of finite presentation and `𝓕` of finite presentation and flat over `Y`,
@@ -131,12 +131,12 @@ theorem fibreBetti_baseChange (hf : IsProper B S hS f.hom)
 
 ```lean
 theorem upperSemicontinuous_fibreBetti (hf : IsProper B S hS f.hom)
-    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
-    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.2 f.hom F) (i : ℤ) :
+    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
+    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.property f.hom F) (i : ℤ) :
     UpperSemicontinuous (fibreBetti f F i)
 ```
 
-**`AlgebraicGeometry.Space.isLocallyConstructible_fibreBetti_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean, line 286](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean#L286). The attribute's comment: “(3)”.
+**`AlgebraicGeometry.Space.isLocallyConstructible_fibreBetti_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean, line 291](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FibreBettiNumbers.lean#L291). The attribute's comment: “(3)”.
 
 > **Stacks 0E0R, part (3): the level sets of the Betti numbers of the fibres are locally
 > constructible.** For `f : X ⟶ Y` proper and of finite presentation and `𝓕` of finite
@@ -145,12 +145,12 @@ theorem upperSemicontinuous_fibreBetti (hf : IsProper B S hS f.hom)
 
 ```lean
 theorem isLocallyConstructible_fibreBetti_preimage (hf : IsProper B S hS f.hom)
-    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
-    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.2 f.hom F) (i : ℤ) (n : ℕ) :
+    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
+    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.property f.hom F) (i : ℤ) (n : ℕ) :
     Topology.IsLocallyConstructible (fibreBetti f F i ⁻¹' {n})
 ```
 
-**`AlgebraicGeometry.Space.ProperFlatStein.isLocallyConstructible_fibreBetti_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiLevelSets.lean, line 46](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiLevelSets.lean#L46). The attribute's comment: “(3)”.
+**`AlgebraicGeometry.Space.ProperFlatStein.isLocallyConstructible_fibreBetti_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiLevelSets.lean, line 49](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiLevelSets.lean#L49). The attribute's comment: “(3)”.
 
 > **Stacks 0E0R, part (3): the level sets of the Betti numbers of the fibres are locally
 > constructible.** For `f : X ⟶ Y` proper and of finite presentation and `𝓕` of finite
@@ -159,12 +159,12 @@ theorem isLocallyConstructible_fibreBetti_preimage (hf : IsProper B S hS f.hom)
 
 ```lean
 theorem isLocallyConstructible_fibreBetti_preimage (hf : IsProper B S hS f.hom)
-    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
-    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.2 f.hom F) (i : ℤ) (n : ℕ) :
+    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
+    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.property f.hom F) (i : ℤ) (n : ℕ) :
     Topology.IsLocallyConstructible (fibreBettiFunction f F i ⁻¹' {n})
 ```
 
-**`AlgebraicGeometry.Space.ProperFlatStein.fibreBetti_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiNumbers.lean, line 243](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiNumbers.lean#L243). The attribute's comment: “(1)”.
+**`AlgebraicGeometry.Space.ProperFlatStein.fibreBetti_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiNumbers.lean, line 248](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiNumbers.lean#L248). The attribute's comment: “(1)”.
 
 > **Stacks 0E0R, part (1): the formation of `β_i` commutes with arbitrary base change.** For
 > `f : X ⟶ Y` proper and of finite presentation, `𝓕` of finite presentation and flat over `Y`,
@@ -173,15 +173,15 @@ theorem isLocallyConstructible_fibreBetti_preimage (hf : IsProper B S hS f.hom)
 
 ```lean
 theorem fibreBetti_baseChange (hf : IsProper B S hS f.hom)
-    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
-    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.2 f.hom F)
+    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
+    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.property f.hom F)
     {U' : BigFppfOver B S hS} (g : U' ⟶ U) (i : ℤ) :
     fibreBettiFunction (pullback.snd f (representedSpaceMap B S hS g))
         ((modulePullback B S hS (pullback.fst f (representedSpaceMap B S hS g))).obj F) i =
       fibreBettiFunction f F i ∘ ((BigFppfOver.toScheme B S hS).map g).base
 ```
 
-**`AlgebraicGeometry.Space.ProperFlatStein.upperSemicontinuous_fibreBetti`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiNumbers.lean, line 469](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiNumbers.lean#L469). The attribute's comment: “(2)”.
+**`AlgebraicGeometry.Space.ProperFlatStein.upperSemicontinuous_fibreBetti`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiNumbers.lean, line 474](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStein/FibreBettiNumbers.lean#L474). The attribute's comment: “(2)”.
 
 > **Stacks 0E0R, part (2): the Betti numbers of the fibres are upper semicontinuous.** For
 > `f : X ⟶ Y` proper and of finite presentation and `𝓕` of finite presentation and flat over `Y`,
@@ -189,8 +189,8 @@ theorem fibreBetti_baseChange (hf : IsProper B S hS f.hom)
 
 ```lean
 theorem upperSemicontinuous_fibreBetti (hf : IsProper B S hS f.hom)
-    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
-    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.2 f.hom F) (i : ℤ) :
+    (hfp : IsFinitePresentation B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
+    (hFfp : F.IsFinitePresentation) (hF : IsFlatOver B S hS X.property f.hom F) (i : ℤ) :
     UpperSemicontinuous (fibreBettiFunction f F i)
 ```
 
@@ -198,7 +198,7 @@ theorem upperSemicontinuous_fibreBetti (hf : IsProper B S hS f.hom)
 
 [Tag 0D1Z](https://stacks.math.columbia.edu/tag/0D1Z) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isLocallyConstant_derivedFibreEuler`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedFibreEulerLocallyConstant.lean, line 294](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedFibreEulerLocallyConstant.lean#L294). References: SGA 6 III (5.5), “(i), special case”.
+**`AlgebraicGeometry.Space.isLocallyConstant_derivedFibreEuler`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedFibreEulerLocallyConstant.lean, line 309](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedFibreEulerLocallyConstant.lean#L309). References: SGA 6 III (5.5), “(i), special case”.
 
 > **Stacks 0D1Z.**  Let `Y` be an algebraic space and `K` a perfect object of `D(𝒪_Y)`.  The
 > derived-fibre Euler characteristic `y ↦ ∑ (-1)^n dim_k H^n(K ⊗^𝐋 k)` is locally constant on
@@ -211,11 +211,11 @@ theorem upperSemicontinuous_fibreBetti (hf : IsProper B S hS f.hom)
 ```lean
 theorem isLocallyConstant_derivedFibreEuler (Y : AlgebraicSpaces B S hS)
     (K : DerivedCategory (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS Y)))
-    (hK : (smallEtaleRingedSite B S hS Y.1 Y.2).IsPerfect K) :
+    (hK : (smallEtaleRingedSite B S hS Y.obj Y.property).IsPerfect K) :
     IsLocallyConstant (derivedFibreEuler Y K)
 ```
 
-**`AlgebraicGeometry.Space.isLocallyConstant_of_isEtaleLocallyDerivedFibreChi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/EulerCharacteristicOnPoints.lean, line 93](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/EulerCharacteristicOnPoints.lean#L93). The attribute's comment: “for a derived-fibre Euler characteristic given as data”.
+**`AlgebraicGeometry.Space.isLocallyConstant_of_isEtaleLocallyDerivedFibreChi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/EulerCharacteristicOnPoints.lean, line 93](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/EulerCharacteristicOnPoints.lean#L93). The attribute's comment: “for a derived-fibre Euler characteristic given as data”.
 
 > **Stacks 0D1Z.**  The derived-fibre Euler characteristic of a perfect object of `D(𝒪_X)`
 > on an algebraic space `X` is locally constant on `|X|`.
@@ -234,7 +234,7 @@ theorem isLocallyConstant_of_isEtaleLocallyDerivedFibreChi
 
 [Tag 0D20](https://stacks.math.columbia.edu/tag/0D20) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFiniteLocallyFreeOfIntRankInDegree_of_isSingleDegreeRankLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspace.lean, line 209](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspace.lean#L209). The attribute's comment: “clause (1), for an open subspace with the characterising universal property of clause (2); existence of such an open subspace is not proved”.
+**`AlgebraicGeometry.Space.isFiniteLocallyFreeOfIntRankInDegree_of_isSingleDegreeRankLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspace.lean, line 209](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspace.lean#L209). The attribute's comment: “clause (1), for an open subspace with the characterising universal property of clause (2); existence of such an open subspace is not proved”.
 
 > **Clause (1) of Stacks 0D20.**  On an open subspace with the universal property of clause
 > (2), the object `E` is a finite locally free module of rank `r` placed in degree `i`: the
@@ -243,7 +243,7 @@ theorem isLocallyConstant_of_isEtaleLocallyDerivedFibreChi
 
 ```lean
 theorem isFiniteLocallyFreeOfIntRankInDegree_of_isSingleDegreeRankLocus
-    (U : OpenSubspaces B S hS X.1)
+    (U : OpenSubspaces B S hS X.obj)
     [(smallEtaleModulePullbackOnHomotopy B S hS
         (openSubspaceImmersion B S hS U)).HasLeftDerivedFunctor
       (smallEtaleModuleQuasiIso B S hS X)]
@@ -252,7 +252,7 @@ theorem isFiniteLocallyFreeOfIntRankInDegree_of_isSingleDegreeRankLocus
       ((smallEtaleDerivedModulePullback B S hS (openSubspaceImmersion B S hS U)).obj E) i r
 ```
 
-**`AlgebraicGeometry.Space.eq_of_isSingleDegreeRankLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspace.lean, line 241](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspace.lean#L241). The attribute's comment: “uniqueness of an open subspace with the characterising universal property of clause (2); existence of such an open subspace is not proved”.
+**`AlgebraicGeometry.Space.eq_of_isSingleDegreeRankLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspace.lean, line 241](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspace.lean#L241). The attribute's comment: “uniqueness of an open subspace with the characterising universal property of clause (2); existence of such an open subspace is not proved”.
 
 > **The uniqueness half of "there exists an open subspace characterised by" in Stacks
 > 0D20.**  At most one open subspace of `X` has the universal property of clause (2).
@@ -263,7 +263,7 @@ theorem isFiniteLocallyFreeOfIntRankInDegree_of_isSingleDegreeRankLocus
 > factors contains it.
 
 ```lean
-theorem eq_of_isSingleDegreeRankLocus (U U' : OpenSubspaces B S hS X.1)
+theorem eq_of_isSingleDegreeRankLocus (U U' : OpenSubspaces B S hS X.obj)
     [(smallEtaleModulePullbackOnHomotopy B S hS
         (openSubspaceImmersion B S hS U)).HasLeftDerivedFunctor
       (smallEtaleModuleQuasiIso B S hS X)]
@@ -275,7 +275,7 @@ theorem eq_of_isSingleDegreeRankLocus (U U' : OpenSubspaces B S hS X.1)
     U = U'
 ```
 
-**`AlgebraicGeometry.Space.exists_isSingleDegreeRankLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspaceExistence.lean, line 103](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspaceExistence.lean#L103).
+**`AlgebraicGeometry.Space.exists_isSingleDegreeRankLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspaceExistence.lean, line 109](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SingleDegreeRankOpenSubspaceExistence.lean#L109).
 
 > **Stacks 0D20.** Let `X` be an algebraic space over `S`, let `E` be a perfect object of
 > `D(𝒪_X)` and let `i, r ∈ ℤ`. There is an open subspace `U ⊆ X`, and only one, characterised by:
@@ -285,12 +285,12 @@ theorem eq_of_isSingleDegreeRankLocus (U U' : OpenSubspaces B S hS X.1)
 
 ```lean
 theorem exists_isSingleDegreeRankLocus
-    (hE : RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.1 X.2) E) :
-    ∃ U : OpenSubspaces B S hS X.1,
+    (hE : RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.obj X.property) E) :
+    ∃ U : OpenSubspaces B S hS X.obj,
       IsFiniteLocallyFreeOfIntRankInDegree B S hS (openSubspaceAsSpace B S hS U)
         ((smallEtaleDerivedModulePullback B S hS (openSubspaceImmersion B S hS U)).obj E) i r ∧
       IsSingleDegreeRankLocus B S hS X E i r U ∧
-      ∀ U' : OpenSubspaces B S hS X.1, IsSingleDegreeRankLocus B S hS X E i r U' → U' = U
+      ∀ U' : OpenSubspaces B S hS X.obj, IsSingleDegreeRankLocus B S hS X E i r U' → U' = U
 ```
 
 ## Tag 0E6A, a lemma
@@ -299,13 +299,13 @@ theorem exists_isSingleDegreeRankLocus
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.exists_openSubspace_iff_isFiniteLocallyFreeOfIntRankInDegree_of_isProper`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyBaseChangeProper.lean#L132), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyBaseChangeProperTags.lean, line 34](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyBaseChangeProperTags.lean#L34) (StacksFrontier).
+- [`AlgebraicGeometry.Space.exists_openSubspace_iff_isFiniteLocallyFreeOfIntRankInDegree_of_isProper`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyBaseChangeProper.lean#L136), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyBaseChangeProperTags.lean, line 34](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CohomologyBaseChangeProperTags.lean#L34) (StacksFrontier).
 
 ## Tag 0D21, a lemma
 
 [Tag 0D21](https://stacks.math.columbia.edu/tag/0D21) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.BottomRankLocus.exists_isBottomRankStratum_isFinitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BottomRankStratumExistence.lean, line 582](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BottomRankStratumExistence.lean#L582).
+**`AlgebraicGeometry.Space.BottomRankLocus.exists_isBottomRankStratum_isFinitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BottomRankStratumExistence.lean, line 592](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/BottomRankStratumExistence.lean#L592).
 
 > **Stacks 0D21.** Let `E` be a perfect object of `D(𝒪_X)` of Tor amplitude in `[a, b]` and
 > `r ≥ 0`. There is an immersion `j : Z ⟶ X` of algebraic spaces, of finite presentation, such that
@@ -323,14 +323,14 @@ Declarations registered for the tag:
 
 ```lean
 theorem exists_isBottomRankStratum_isFinitePresentation
-    (T : DerivedTensorProduct (smallEtaleRingedSite B S hS X.1 X.2))
-    (hE : RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.1 X.2) E) (b : ℤ)
+    (T : DerivedTensorProduct (smallEtaleRingedSite B S hS X.obj X.property))
+    (hE : RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.obj X.property) E) (b : ℤ)
     (hT : DerivedTensorProduct.HasTorAmplitude T E a b) (r : ℕ) :
     ∃ (Z : AlgebraicSpaces B S hS) (j : Z ⟶ X),
       IsBottomRankStratum E a r j ∧ IsFinitePresentation B S hS j.hom ∧
         (∀ (Y : AlgebraicSpaces B S hS) (g : Y ⟶ Z),
           Nonempty (pullbackHomology E a (g ≫ j) ≅ (pb g).obj (pullbackHomology E a j))) ∧
-        ((∀ p : GeometricPoint B S hS X.1, bettiAt E a p.val.siteObject p.val.value ≤ r) →
+        ((∀ p : GeometricPoint B S hS X.obj, bettiAt E a p.val.siteObject p.val.value ≤ r) →
           IsClosedImmersion B S hS j.hom ∧ (∀ (Y : AlgebraicSpaces B S hS) (f : Y ⟶ X),
             ((∃ g : Y ⟶ Z, g ≫ j = f) ↔
               SheafOfModules.IsFiniteLocallyFreeOfIntRank (pullbackHomology E a f) (r : ℤ))) ∧
@@ -343,7 +343,7 @@ theorem exists_isBottomRankStratum_isFinitePresentation
 
 [Tag 0E6B](https://stacks.math.columbia.edu/tag/0E6B) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_presieve_isPerfect_hasTorAmplitudeGE_iso_etaleRestrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatDerivedPushforwardFibreSurjective.lean, line 457](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatDerivedPushforwardFibreSurjective.lean#L457). The attribute's comment: “(b)”.
+**`AlgebraicGeometry.Space.exists_presieve_isPerfect_hasTorAmplitudeGE_iso_etaleRestrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatDerivedPushforwardFibreSurjective.lean, line 474](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatDerivedPushforwardFibreSurjective.lean#L474). The attribute's comment: “(b)”.
 
 > **Stacks 0E6B, part (b).** Let `f : X ⟶ Y` be proper, flat and of finite presentation, such
 > that `k = H⁰(X_k, 𝒪_{X_k})` for every morphism `Spec k ⟶ Y` from the spectrum of a field. Then
@@ -355,16 +355,16 @@ theorem exists_isBottomRankStratum_isFinitePresentation
 theorem exists_presieve_isPerfect_hasTorAmplitudeGE_iso_etaleRestrict (f : X ⟶ Y)
     (hf : IsProper B S hS f.hom) (hfl : IsFlat B S hS f.hom)
     (hfp : IsFinitePresentation B S hS f.hom)
-    (h : ∀ p : FieldValuedPoint B S hS Y.1, Function.Bijective (algebraMap p.carrier
+    (h : ∀ p : FieldValuedPoint B S hS Y.obj, Function.Bijective (algebraMap p.carrier
       (globalFunctions B (Spec (.of p.carrier)) p.contained
         (fibreOverFieldValuedPoint B S hS f.hom p))))
-    (U : SmallEtale B S hS Y.1) :
-    ∃ R : Presieve U, Sieve.generate R ∈ SmallEtale.topology B S hS Y.1 U ∧
-      ∀ ⦃V : SmallEtale B S hS Y.1⦄ (g : V ⟶ U), R g →
-        ∃ P : DerivedCategory (Modules.{u, u} B S hS (chartSpace B S hS Y V).1
-            (chartSpace B S hS Y V).2),
-          (smallEtaleRingedSite B S hS (chartSpace B S hS Y V).1
-            (chartSpace B S hS Y V).2).IsPerfect P ∧
+    (U : SmallEtale B S hS Y.obj) :
+    ∃ R : Presieve U, Sieve.generate R ∈ SmallEtale.topology B S hS Y.obj U ∧
+      ∀ ⦃V : SmallEtale B S hS Y.obj⦄ (g : V ⟶ U), R g →
+        ∃ P : DerivedCategory (Modules.{u, u} B S hS (chartSpace B S hS Y V).obj
+            (chartSpace B S hS Y V).property),
+          (smallEtaleRingedSite B S hS (chartSpace B S hS Y V).obj
+            (chartSpace B S hS Y V).property).IsPerfect P ∧
           Stacks.SheafOfModules.DerivedTensorProduct.HasTorAmplitudeGE
             (smallEtaleDerivedTensorProduct B S hS (chartSpace B S hS Y V)) P 1 ∧
           Nonempty ((etaleModulePullback.{u, u} B S hS (chartToSpace B S hS Y V)
@@ -376,7 +376,7 @@ theorem exists_presieve_isPerfect_hasTorAmplitudeGE_iso_etaleRestrict (f : X ⟶
               ((DerivedCategory.singleFunctor _ 0).obj (structureModule Y)) ⊞ P)
 ```
 
-**`AlgebraicGeometry.Space.isIso_structureSharp_and_baseChange_of_bijective_algebraMap_fibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStructureSheafPushforward.lean, line 73](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStructureSheafPushforward.lean#L73). The attribute's comment: “(a)”.
+**`AlgebraicGeometry.Space.isIso_structureSharp_and_baseChange_of_bijective_algebraMap_fibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStructureSheafPushforward.lean, line 73](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStructureSheafPushforward.lean#L73). The attribute's comment: “(a)”.
 
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces which is proper, flat and of finite
 > presentation, such that `k = H⁰(X_k, 𝒪_{X_k})` for every morphism `Spec k ⟶ Y` with `k` a field.
@@ -387,7 +387,7 @@ theorem exists_presieve_isPerfect_hasTorAmplitudeGE_iso_etaleRestrict (f : X ⟶
 theorem isIso_structureSharp_and_baseChange_of_bijective_algebraMap_fibre (f : X ⟶ Y)
     (hf : IsProper B S hS f.hom) (hfl : IsFlat B S hS f.hom)
     (hfp : IsFinitePresentation B S hS f.hom)
-    (h : ∀ p : FieldValuedPoint B S hS Y.1, Function.Bijective (algebraMap p.carrier
+    (h : ∀ p : FieldValuedPoint B S hS Y.obj, Function.Bijective (algebraMap p.carrier
       (globalFunctions B (Spec (.of p.carrier)) p.contained
         (fibreOverFieldValuedPoint B S hS f.hom p)))) :
     IsIso (structureSharp B S hS f) ∧
@@ -399,7 +399,7 @@ theorem isIso_structureSharp_and_baseChange_of_bijective_algebraMap_fibre (f : X
 
 [Tag 0E0S](https://stacks.math.columbia.edu/tag/0E0S) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_structureSharp_and_baseChange_of_geometricFibres`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStructureSheafPushforward.lean, line 103](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStructureSheafPushforward.lean#L103).
+**`AlgebraicGeometry.Space.isIso_structureSharp_and_baseChange_of_geometricFibres`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStructureSheafPushforward.lean, line 103](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperFlatStructureSheafPushforward.lean#L103).
 
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces which is proper, flat and of finite
 > presentation, and whose geometric fibres are reduced and connected. Then `f_*𝒪_X = 𝒪_Y` — the
@@ -410,13 +410,13 @@ theorem isIso_structureSharp_and_baseChange_of_bijective_algebraMap_fibre (f : X
 theorem isIso_structureSharp_and_baseChange_of_geometricFibres (f : X ⟶ Y)
     (hf : IsProper B S hS f.hom) (hfl : IsFlat B S hS f.hom)
     (hfp : IsFinitePresentation B S hS f.hom)
-    (hred : ∀ y : GeometricPoint B S hS Y.1,
-      HasEtaleLocalProperty B (Spec (.of y.1.carrier)) y.1.contained
-        (fibreOverFieldValuedPoint B S hS f.hom y.1)
+    (hred : ∀ y : GeometricPoint B S hS Y.obj,
+      HasEtaleLocalProperty B (Spec (.of y.val.carrier)) y.val.contained
+        (fibreOverFieldValuedPoint B S hS f.hom y.val)
         (fun T : Scheme.{u} => _root_.AlgebraicGeometry.IsReduced T))
-    (hconn : ∀ y : GeometricPoint B S hS Y.1,
-      ConnectedPoints B (Spec (.of y.1.carrier)) y.1.contained
-        (fibreOverFieldValuedPoint B S hS f.hom y.1)) :
+    (hconn : ∀ y : GeometricPoint B S hS Y.obj,
+      ConnectedPoints B (Spec (.of y.val.carrier)) y.val.contained
+        (fibreOverFieldValuedPoint B S hS f.hom y.val)) :
     IsIso (structureSharp B S hS f) ∧
       ∀ (Y' : AlgebraicSpaces B S hS) (g : Y' ⟶ Y),
         IsIso (structureSharp B S hS (pullback.snd f g))
@@ -429,4 +429,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.26, Tag 0D1X](https://stacks.math.columbia.edu/tag/0D1X)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

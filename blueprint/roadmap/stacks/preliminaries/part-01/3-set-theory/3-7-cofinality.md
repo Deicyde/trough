@@ -1,20 +1,20 @@
 ---
 declaration: section
 origin: cited
-lean: Ordinal.exists_factorization_of_mk_lt_cof, Cardinal.exists_ordinal_cof_gt
+lean: Ordinal.exists_factorization_of_mk_lt_cof
 statement: formalized
 proof: formalized
 ---
 
 # 3.7 Cofinality
 
-Section 3.7 of the Stacks Project, [Tag 000E](https://stacks.math.columbia.edu/tag/000E). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 3.7 of the Stacks Project, [Tag 000E](https://stacks.math.columbia.edu/tag/000E). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 05N2, a lemma
 
 [Tag 05N2](https://stacks.math.columbia.edu/tag/05N2) in the Stacks Project.
 
-**`Ordinal.exists_factorization_of_mk_lt_cof`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/SetTheory/Cardinal/Cofinality.lean, line 78](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/SetTheory/Cardinal/Cofinality.lean#L78).
+**`Ordinal.exists_factorization_of_mk_lt_cof`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/SetTheory/Cardinal/Cofinality.lean, line 54](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/SetTheory/Cardinal/Cofinality.lean#L54).
 
 > **Stacks 05N2.** Let `β` be an ordinal and `(F_α)_{α < β}` an ordinal-indexed direct
 > system with colimit `DirectLimit F f` and canonical maps `ι_α : F_α → DirectLimit F f`,
@@ -35,20 +35,6 @@ theorem exists_factorization_of_mk_lt_cof {β : Ordinal.{u}}
       (fun s => (⟦⟨i, φi s⟩⟧ : DirectLimit F f)) = φ
 ```
 
-## Tag 05N3, a proposition
-
-[Tag 05N3](https://stacks.math.columbia.edu/tag/05N3) in the Stacks Project.
-
-**`Cardinal.exists_ordinal_cof_gt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/SetTheory/Cardinal/Cofinality.lean, line 61](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/SetTheory/Cardinal/Cofinality.lean#L61).
-
-> **Stacks 05N3.** For every cardinal `κ` there is an ordinal `α` with `κ < cf(α)`:
-> the successor of the infinite cardinal `κ ⊔ ℵ₀` is regular, so the ordinal it indexes has
-> cofinality `(κ ⊔ ℵ₀)⁺`, which is strictly greater than `κ`.
-
-```lean
-theorem exists_ordinal_cof_gt (κ : Cardinal) : ∃ α : Ordinal, κ < α.cof
-```
-
 ## Depends on
 
 No dependencies are recorded: this chapter reads the repository's source text without running Lean, which edges between declarations need.
@@ -56,4 +42,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 3.7, Tag 000E](https://stacks.math.columbia.edu/tag/000E)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

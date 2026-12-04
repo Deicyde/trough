@@ -1,6 +1,6 @@
 # 37 More on Morphisms
 
-Chapter 37 of the Stacks Project, *More on Morphisms*, [Tag 02GX](https://stacks.math.columbia.edu/tag/02GX): the 79 sections of its 81 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 516 tags are carried by 1,255 declarations of the repository (all in StacksFrontier) and 45 registered declarations.
+Chapter 37 of the Stacks Project, *More on Morphisms*, [Tag 02GX](https://stacks.math.columbia.edu/tag/02GX): the 79 sections of its 81 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 516 tags are carried by 1,253 declarations of the repository (all in StacksFrontier) and 47 registered declarations.
 
 ## [37.2 Thickenings to 37.11 Formally smooth morphisms](part-01/README.md)
 

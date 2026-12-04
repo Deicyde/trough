@@ -8,13 +8,13 @@ proof: formalized
 
 # 59.66 Méthode de la trace
 
-Section 59.66 of the Stacks Project, [Tag 03SH](https://stacks.math.columbia.edu/tag/03SH). 5 tags here are carried by 12 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 59.66 of the Stacks Project, [Tag 03SH](https://stacks.math.columbia.edu/tag/03SH). 5 tags here are carried by 12 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 03SH, the section
 
 [Tag 03SH](https://stacks.math.columbia.edu/tag/03SH) in the Stacks Project.
 
-**`Stacks.EtaleCohomology.mono_etaleModuleCohomology_map_unit_of_finiteEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceCohomology.lean, line 78](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceCohomology.lean#L78). The attribute's comment: “the méthode de la trace: H^n(X, F) → H^n(Y, f⁻¹F) is injective when multiplication by the degree is an isomorphism of F”. References: SGA 5 IIIB (3.2), “partial”.
+**`Stacks.EtaleCohomology.mono_etaleModuleCohomology_map_unit_of_finiteEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceCohomology.lean, line 78](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceCohomology.lean#L78). The attribute's comment: “the méthode de la trace: H^n(X, F) → H^n(Y, f⁻¹F) is injective when multiplication by the degree is an isomorphism of F”. References: SGA 5 IIIB (3.2), “partial”.
 
 > **Stacks 03SH, the méthode de la trace.** For `f : T ⟶ S` finite étale of degree `d` and a
 > sheaf of `Λ`-modules `F` on which multiplication by `d` is an isomorphism, the map
@@ -30,7 +30,7 @@ theorem mono_etaleModuleCohomology_map_unit_of_finiteEtale [IsIso (d • 𝟙 F)
         ((etaleModuleInverseImage.{u, r} Λ f).obj F)).hom)
 ```
 
-**`Stacks.EtaleCohomology.isZero_etaleModuleCohomology_of_finiteEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceCohomology.lean, line 96](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceCohomology.lean#L96). The attribute's comment: “if H^q(Y, f⁻¹F) = 0 then H^q(X, F) = 0, when multiplication by the degree is an isomorphism of F”.
+**`Stacks.EtaleCohomology.isZero_etaleModuleCohomology_of_finiteEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceCohomology.lean, line 96](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceCohomology.lean#L96). The attribute's comment: “if H^q(Y, f⁻¹F) = 0 then H^q(X, F) = 0, when multiplication by the degree is an isomorphism of F”.
 
 > **Stacks 03SH, the vanishing consequence of the méthode de la trace.** For `f : T ⟶ S` finite
 > étale of degree `d` and a sheaf of `Λ`-modules `F` on which multiplication by `d` is an
@@ -43,7 +43,7 @@ theorem isZero_etaleModuleCohomology_of_finiteEtale [IsIso (d • 𝟙 F)] (q : 
     IsZero (((etaleModuleGlobalSections.{u, r} Λ S).rightDerived q).obj F)
 ```
 
-**`AlgebraicGeometry.moduleTrace_app_eq_sum_of_cover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean, line 142](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean#L142). The attribute's comment: “if Y is a disjoint union of copies of the base, the trace is the sum map, for sheaves of Λ-modules”.
+**`AlgebraicGeometry.moduleTrace_app_eq_sum_of_cover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean, line 142](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean#L142). The attribute's comment: “if Y is a disjoint union of copies of the base, the trace is the sum map, for sheaves of Λ-modules”.
 
 > **Stacks 03SH, the trace on a split cover is the sum map.** If over the étale object `Q` of
 > `T` the morphism `f` is described by the pairwise disjoint morphisms `φ i : Q ⟶ T'` whose graphs
@@ -52,24 +52,24 @@ theorem isZero_etaleModuleCohomology_of_finiteEtale [IsIso (d • 𝟙 F)] (q : 
 
 ```lean
 theorem moduleTrace_app_eq_sum_of_cover
-    (F : Sheaf (SmallEtale.topology B T.1 T.property) (ModuleCat.{max (u + 1) v} Λ))
-    (Q : SmallEtale B T.1 T.property) {ι : Type u} [Fintype ι]
+    (F : Sheaf (SmallEtale.topology B T.obj T.property) (ModuleCat.{max (u + 1) v} Λ))
+    (Q : SmallEtale B T.obj T.property) {ι : Type u} [Fintype ι]
     (φ : ι → (Q ⟶ SmallEtale.ofEtaleHom B f))
-    (hcov : ∀ z : ((smallEtaleBaseChange B (SmallEtale.ofEtaleHom B f).obj.hom).obj Q).obj.left.1,
+    (hcov : ∀ z : ((smallEtaleBaseChange B (SmallEtale.ofEtaleHom B f).obj.hom).obj Q).obj.left.obj,
       ∃ i, z ∈ Set.range (B.inclusion.map
-        (smallEtaleLiftGraph B T.1 T.property (SmallEtale.ofEtaleHom B f) Q (φ i)).hom.left))
-    (hd : Pairwise (fun i j => smallEtaleArrowsDisjoint B T.1 T.property
+        (smallEtaleLiftGraph B T.obj T.property (SmallEtale.ofEtaleHom B f) Q (φ i)).hom.left))
+    (hd : Pairwise (fun i j => smallEtaleArrowsDisjoint B T.obj T.property
       (SmallEtale.ofEtaleHom B f) Q (φ i) (φ j)))
-    (s : F.obj.obj (op ((smallEtalePostcompose B T.1 T.property (SmallEtale.ofEtaleHom B f)).obj
+    (s : F.obj.obj (op ((smallEtalePostcompose B T.obj T.property (SmallEtale.ofEtaleHom B f)).obj
       ((smallEtaleBaseChange B (SmallEtale.ofEtaleHom B f).obj.hom).obj Q)))) :
-    ((moduleTrace B T.1 T.property (SmallEtale.ofEtaleHom B f) Λ).app F).hom.app (op Q) s =
-      ∑ i, F.obj.map (smallEtaleLiftPostIso B T.1 T.property (SmallEtale.ofEtaleHom B f) Q
+    ((moduleTrace B T.obj T.property (SmallEtale.ofEtaleHom B f) Λ).app F).hom.app (op Q) s =
+      ∑ i, F.obj.map (smallEtaleLiftPostIso B T.obj T.property (SmallEtale.ofEtaleHom B f) Q
         (φ i)).inv.op
-        (((moduleRestriction B T.1 T.property (SmallEtale.ofEtaleHom B f) Λ).obj F).obj.map
-          (smallEtaleLiftGraph B T.1 T.property (SmallEtale.ofEtaleHom B f) Q (φ i)).op s)
+        (((moduleRestriction B T.obj T.property (SmallEtale.ofEtaleHom B f) Λ).obj F).obj.map
+          (smallEtaleLiftGraph B T.obj T.property (SmallEtale.ofEtaleHom B f) Q (φ i)).op s)
 ```
 
-**`AlgebraicGeometry.eq_moduleTrace_app_of_sum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean, line 210](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean#L210). The attribute's comment: “the trace is characterized by being the sum map étale locally on the base, for sheaves of Λ-modules”.
+**`AlgebraicGeometry.eq_moduleTrace_app_of_sum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean, line 210](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean#L210). The attribute's comment: “the trace is characterized by being the sum map étale locally on the base, for sheaves of Λ-modules”.
 
 > **Stacks 03SH, the trace is characterized by the sum formula.** A morphism
 > `τ : f_* f^{-1} ℱ ⟶ ℱ` which, over every étale neighbourhood `Q` on which `f` is a disjoint union
@@ -79,27 +79,28 @@ theorem moduleTrace_app_eq_sum_of_cover
 
 ```lean
 theorem eq_moduleTrace_app_of_sum
-    (F : Sheaf (SmallEtale.topology B T.1 T.property) (ModuleCat.{max (u + 1) v} Λ))
+    (F : Sheaf (SmallEtale.topology B T.obj T.property) (ModuleCat.{max (u + 1) v} Λ))
     (τ : (B.smallPushforward f (ModuleCat.{max (u + 1) v} Λ)).obj
-      ((moduleRestriction B T.1 T.property (SmallEtale.ofEtaleHom B f) Λ).obj F) ⟶ F)
-    (hτ : ∀ (Q : SmallEtale B T.1 T.property) {ι : Type u} [Fintype ι]
+      ((moduleRestriction B T.obj T.property (SmallEtale.ofEtaleHom B f) Λ).obj F) ⟶ F)
+    (hτ : ∀ (Q : SmallEtale B T.obj T.property) {ι : Type u} [Fintype ι]
       (φ : ι → (Q ⟶ SmallEtale.ofEtaleHom B f)),
-      (∀ z : ((smallEtaleBaseChange B (SmallEtale.ofEtaleHom B f).obj.hom).obj Q).obj.left.1,
+      (∀ z : ((smallEtaleBaseChange B (SmallEtale.ofEtaleHom B f).obj.hom).obj Q).obj.left.obj,
         ∃ i, z ∈ Set.range (B.inclusion.map
-          (smallEtaleLiftGraph B T.1 T.property (SmallEtale.ofEtaleHom B f) Q (φ i)).hom.left)) →
-      Pairwise (fun i j => smallEtaleArrowsDisjoint B T.1 T.property
+          (smallEtaleLiftGraph B T.obj T.property (SmallEtale.ofEtaleHom B f) Q (φ i)).hom.left)) →
+      Pairwise (fun i j => smallEtaleArrowsDisjoint B T.obj T.property
         (SmallEtale.ofEtaleHom B f) Q (φ i) (φ j)) →
-      ∀ s : F.obj.obj (op ((smallEtalePostcompose B T.1 T.property (SmallEtale.ofEtaleHom B f)).obj
+      ∀ s : F.obj.obj
+          (op ((smallEtalePostcompose B T.obj T.property (SmallEtale.ofEtaleHom B f)).obj
         ((smallEtaleBaseChange B (SmallEtale.ofEtaleHom B f).obj.hom).obj Q))),
       τ.hom.app (op Q) s =
-        ∑ i, F.obj.map (smallEtaleLiftPostIso B T.1 T.property (SmallEtale.ofEtaleHom B f) Q
+        ∑ i, F.obj.map (smallEtaleLiftPostIso B T.obj T.property (SmallEtale.ofEtaleHom B f) Q
           (φ i)).inv.op
-          (((moduleRestriction B T.1 T.property (SmallEtale.ofEtaleHom B f) Λ).obj F).obj.map
-            (smallEtaleLiftGraph B T.1 T.property (SmallEtale.ofEtaleHom B f) Q (φ i)).op s)) :
-    τ = (moduleTrace B T.1 T.property (SmallEtale.ofEtaleHom B f) Λ).app F
+          (((moduleRestriction B T.obj T.property (SmallEtale.ofEtaleHom B f) Λ).obj F).obj.map
+            (smallEtaleLiftGraph B T.obj T.property (SmallEtale.ofEtaleHom B f) Q (φ i)).op s)) :
+    τ = (moduleTrace B T.obj T.property (SmallEtale.ofEtaleHom B f) Λ).app F
 ```
 
-**`AlgebraicGeometry.unit_comp_moduleTrace_eq_nsmul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean, line 257](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean#L257). The attribute's comment: “restriction followed by the trace is multiplication by the degree, for sheaves of Λ-modules”. References: SGA 4 XVII (6.2.3), “Var 4 (normalization)”; SGA 4 XVIII (2.9), “Var 4 (I)”.
+**`AlgebraicGeometry.unit_comp_moduleTrace_eq_nsmul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean, line 258](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/ModuleTraceDegree.lean#L258). The attribute's comment: “restriction followed by the trace is multiplication by the degree, for sheaves of Λ-modules”. References: SGA 4 XVII (6.2.3), “Var 4 (normalization)”; SGA 4 XVIII (2.9), “Var 4 (I)”.
 
 > **Stacks 03SH, the trace of a finite étale morphism of degree `d` on sheaves of modules.**
 > For `f` finite étale and finite locally free of rank `d`, the restriction map `ℱ ⟶ f_* f^{-1} ℱ`
@@ -109,17 +110,17 @@ theorem eq_moduleTrace_app_of_sum
 ```lean
 theorem unit_comp_moduleTrace_eq_nsmul (d : ℕ)
     [Stacks.Morphisms.IsFiniteLocallyFreeOfRank (B.inclusion.map f) d]
-    (F : Sheaf (SmallEtale.topology B T.1 T.property) (ModuleCat.{max (u + 1) v} Λ)) :
+    (F : Sheaf (SmallEtale.topology B T.obj T.property) (ModuleCat.{max (u + 1) v} Λ)) :
     (smallEtalePostcomposePushforwardAdjunction B f
         (ModuleCat.{max (u + 1) v} Λ)).unit.app F ≫
-        (moduleTrace B T.1 T.property (SmallEtale.ofEtaleHom B f) Λ).app F = d • 𝟙 F
+        (moduleTrace B T.obj T.property (SmallEtale.ofEtaleHom B f) Λ).app F = d • 𝟙 F
 ```
 
 ## Tag 03SE, a definition
 
 [Tag 03SE](https://stacks.math.columbia.edu/tag/03SE) in the Stacks Project.
 
-**`AlgebraicGeometry.abelianTrace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/Trace.lean, line 114](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/Trace.lean#L114). The attribute's comment: “abelian sheaves”.
+**`AlgebraicGeometry.abelianTrace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/Trace.lean, line 114](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/Trace.lean#L114). The attribute's comment: “abelian sheaves”.
 
 > **Stacks 03SE.** The trace map of the finite étale morphism `U ⟶ X` on abelian étale
 > sheaves: the counit `j_!j^{-1} ⟶ id` of the extension-by-zero adjunction, read as a map
@@ -132,11 +133,11 @@ public def abelianTrace :
         (smallEtaleBaseChange B U.obj.hom).sheafPushforwardContinuous
           AddCommGrpCat.{u + 1}
           (SmallEtale.topology B X hX)
-          (SmallEtale.topology B U.obj.left.1 U.obj.left.property) ⟶
+          (SmallEtale.topology B U.obj.left.obj U.obj.left.property) ⟶
       𝟭 (Sheaf (SmallEtale.topology B X hX) AddCommGrpCat.{u + 1})
 ```
 
-**`AlgebraicGeometry.moduleTrace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/Trace.lean, line 216](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/Trace.lean#L216). The attribute's comment: “sheaves of modules”.
+**`AlgebraicGeometry.moduleTrace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/Trace.lean, line 216](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/ExtensionByZeroBaseChange/Trace.lean#L216). The attribute's comment: “sheaves of modules”.
 
 > **Stacks 03SE.** The trace map of the finite étale morphism `U ⟶ X` on étale sheaves of
 > `Λ`-modules, constructed exactly as in the abelian case.
@@ -148,7 +149,7 @@ public def moduleTrace :
         (smallEtaleBaseChange B U.obj.hom).sheafPushforwardContinuous
           (ModuleCat.{max (u + 1) v} Λ)
           (SmallEtale.topology B X hX)
-          (SmallEtale.topology B U.obj.left.1 U.obj.left.property) ⟶
+          (SmallEtale.topology B U.obj.left.obj U.obj.left.property) ⟶
       𝟭 (Sheaf (SmallEtale.topology B X hX) (ModuleCat.{max (u + 1) v} Λ))
 ```
 
@@ -156,7 +157,7 @@ public def moduleTrace :
 
 [Tag 0A3R](https://stacks.math.columbia.edu/tag/0A3R) in the Stacks Project.
 
-**`Stacks.EtaleCohomology.exists_primeToEll_finiteEtale_constantFiltration_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PrimeToEllCover.lean, line 806](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PrimeToEllCover.lean#L806).
+**`Stacks.EtaleCohomology.exists_primeToEll_finiteEtale_constantFiltration_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PrimeToEllCover.lean, line 807](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PrimeToEllCover.lean#L807).
 
 > **Stacks Project, Tag 0A3R.** Let `S` be a connected scheme, let `ℓ` be a prime number and
 > let `F` be a finite type locally constant sheaf of `F_ℓ`-vector spaces on `S_étale`. Then there
@@ -185,7 +186,7 @@ theorem exists_primeToEll_finiteEtale_constantFiltration_unconditional {ℓ : �
         IsZero (Subobject.underlying.obj X.head) ∧ IsIso X.last.arrow
 ```
 
-**`Stacks.EtaleCohomology.exists_primeToEll_finiteEtale_relSeries_constantRankOneStep`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PrimeToEllFiltration.lean, line 389](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PrimeToEllFiltration.lean#L389).
+**`Stacks.EtaleCohomology.exists_primeToEll_finiteEtale_relSeries_constantRankOneStep`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PrimeToEllFiltration.lean, line 390](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PrimeToEllFiltration.lean#L390).
 
 > **Stacks Project, Tag 0A3R.** Let `S` be a connected scheme, `ℓ` a prime number and `F` a
 > finite type locally constant sheaf of `F_ℓ`-vector spaces on `S_étale`. Then there is a finite
@@ -210,7 +211,7 @@ theorem exists_primeToEll_finiteEtale_relSeries_constantRankOneStep {ℓ : ℕ} 
 
 [Tag 0GIZ](https://stacks.math.columbia.edu/tag/0GIZ) in the Stacks Project.
 
-**`Module.exists_relSeries_trivial_action_subquotient`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PGroupFiltration.lean, line 384](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PGroupFiltration.lean#L384). References: SGA 5 I (App.1.3.1), “trivial action quotients”.
+**`Module.exists_relSeries_trivial_action_subquotient`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PGroupFiltration.lean, line 384](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/PGroupFiltration.lean#L384). References: SGA 5 I (App.1.3.1), “trivial action quotients”.
 
 > A module over the group ring of a finite `ℓ`-group, annihilated by a power of `ℓ`,
 > has a finite filtration by group-ring submodules with trivial group action on every successive
@@ -233,7 +234,7 @@ theorem Module.exists_relSeries_trivial_action_subquotient
 
 [Tag 0GJ0](https://stacks.math.columbia.edu/tag/0GJ0) in the Stacks Project.
 
-**`Stacks.EtaleCohomology.exists_primeToEll_finiteEtale_finiteModuleFiltration_general`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/ConstantModuleFiltrationUnconditional.lean, line 242](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/ConstantModuleFiltrationUnconditional.lean#L242).
+**`Stacks.EtaleCohomology.exists_primeToEll_finiteEtale_finiteModuleFiltration_general`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/ConstantModuleFiltrationUnconditional.lean, line 242](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/ConstantModuleFiltrationUnconditional.lean#L242).
 
 > **Stacks Project, Tag 0GJ0.** Let `S` be an irreducible, geometrically unibranch scheme, let
 > `ℓ` be a prime number, let `n ≥ 1`, let `Λ` be a Noetherian ring and let `F` be a finite type
@@ -268,7 +269,7 @@ theorem exists_primeToEll_finiteEtale_finiteModuleFiltration_general {ℓ n : �
         IsZero (Subobject.underlying.obj X.head) ∧ IsIso X.last.arrow
 ```
 
-**`Stacks.EtaleCohomology.exists_finiteEtale_primeToEll_constantModuleFiltration`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/UnibranchConstantModuleFiltration.lean, line 276](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/UnibranchConstantModuleFiltration.lean#L276). The attribute's comment: “the filtration after a finite étale cover of degree prime to ℓ, for S irreducible and geometrically unibranch”.
+**`Stacks.EtaleCohomology.exists_finiteEtale_primeToEll_constantModuleFiltration`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/UnibranchConstantModuleFiltration.lean, line 276](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/EtaleCohomology/MethodeDeLa/UnibranchConstantModuleFiltration.lean#L276). The attribute's comment: “the filtration after a finite étale cover of degree prime to ℓ, for S irreducible and geometrically unibranch”.
 
 > **Stacks, Tag 0GJ0.** Let `S` be an irreducible, geometrically unibranch scheme, let `ℓ` be a
 > prime number and `n ≥ 1`, let `Λ` be a Noetherian ring and let `F` be a finite type, locally
@@ -316,4 +317,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 59.66, Tag 03SH](https://stacks.math.columbia.edu/tag/03SH)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

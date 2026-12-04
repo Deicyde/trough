@@ -8,13 +8,13 @@ proof: formalized
 
 # 71.8 Effective Cartier divisors on Noetherian spaces
 
-Section 71.8 of the Stacks Project, [Tag 0CPH](https://stacks.math.columbia.edu/tag/0CPH). 5 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 71.8 of the Stacks Project, [Tag 0CPH](https://stacks.math.columbia.edu/tag/0CPH). 5 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0B4G, a lemma
 
 [Tag 0B4G](https://stacks.math.columbia.edu/tag/0B4G) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEffectiveCartierDivisor_hasPropertySk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDivisorSerreCondition.lean, line 228](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDivisorSerreCondition.lean#L228).
+**`AlgebraicGeometry.Space.isEffectiveCartierDivisor_hasPropertySk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDivisorSerreCondition.lean, line 229](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDivisorSerreCondition.lean#L229).
 
 > **Stacks 0B4G.** Let `X` be a locally Noetherian algebraic space over a scheme `S`
 > satisfying Serre's condition `(S_k)`, and let `D ⊆ X` be an effective Cartier divisor.  Then
@@ -33,11 +33,11 @@ Section 71.8 of the Stacks Project, [Tag 0CPH](https://stacks.math.columbia.edu/
 
 ```lean
 theorem isEffectiveCartierDivisor_hasPropertySk
-    (X : AlgebraicSpaces B S hS) (D : ClosedSubspaces B S hS X.1)
+    (X : AlgebraicSpaces B S hS) (D : ClosedSubspaces B S hS X.obj)
     (hD : IsEffectiveCartierDivisor B S hS X D) (k : ℕ)
-    (hX : HasEtaleLocalProperty B S hS X.1
+    (hX : HasEtaleLocalProperty B S hS X.obj
       (fun T : Scheme.{u} => ∃ h : IsLocallyNoetherian T, @HasPropertySk T h k)) :
-    HasEtaleLocalProperty B S hS D.1.toFunctor
+    HasEtaleLocalProperty B S hS D.val.toFunctor
       (fun T : Scheme.{u} => ∃ h : IsLocallyNoetherian T, @HasPropertySk T h (k - 1))
 ```
 
@@ -45,7 +45,7 @@ theorem isEffectiveCartierDivisor_hasPropertySk
 
 [Tag 0B4H](https://stacks.math.columbia.edu/tag/0B4H) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isNormal_effectiveCartierDivisor_hasPropertySk_one`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDivisorSerreCondition.lean, line 260](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDivisorSerreCondition.lean#L260).
+**`AlgebraicGeometry.Space.isNormal_effectiveCartierDivisor_hasPropertySk_one`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDivisorSerreCondition.lean, line 261](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDivisorSerreCondition.lean#L261).
 
 > **Stacks 0B4H.** Let `X` be a locally Noetherian normal algebraic space over a scheme `S`
 > and let `D ⊆ X` be an effective Cartier divisor.  Then `D` satisfies Serre's condition
@@ -62,10 +62,10 @@ theorem isEffectiveCartierDivisor_hasPropertySk
 ```lean
 theorem isNormal_effectiveCartierDivisor_hasPropertySk_one
     (X : AlgebraicSpaces B S hS)
-    (hXnoeth : HasEtaleLocalProperty B S hS X.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (hXnormal : IsNormal B S hS X.1) (D : ClosedSubspaces B S hS X.1)
+    (hXnoeth : HasEtaleLocalProperty B S hS X.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (hXnormal : IsNormal B S hS X.obj) (D : ClosedSubspaces B S hS X.obj)
     (hD : IsEffectiveCartierDivisor B S hS X D) :
-    HasEtaleLocalProperty B S hS D.1.toFunctor
+    HasEtaleLocalProperty B S hS D.val.toFunctor
       (fun T : Scheme.{u} => ∃ h : IsLocallyNoetherian T, @HasPropertySk T h 1)
 ```
 
@@ -73,7 +73,7 @@ theorem isNormal_effectiveCartierDivisor_hasPropertySk_one
 
 [Tag 0DML](https://stacks.math.columbia.edu/tag/0DML) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isEffectiveCartierDivisor_compl_denseAffineOpen'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDenseAffineOpen.lean, line 401](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDenseAffineOpen.lean#L401).
+**`AlgebraicGeometry.Space.exists_isEffectiveCartierDivisor_compl_denseAffineOpen'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDenseAffineOpen.lean, line 402](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierDenseAffineOpen.lean#L402).
 
 > **Stacks Project, Tag 0DML.** Let `S` be a scheme and let `X` be a regular Noetherian
 > separated algebraic space over `S`.  Let `U ⊆ X` be a dense affine open subspace, presented by
@@ -89,16 +89,16 @@ theorem isNormal_effectiveCartierDivisor_hasPropertySk_one
 ```lean
 theorem exists_isEffectiveCartierDivisor_compl_denseAffineOpen'
     (X : AlgebraicSpaces B S hS)
-    (hsep : IsAbsolutelySeparated B S hS hZ X.1)
-    (hnoeth : IsNoetherian B S hS hZ X.1)
-    (hreg : HasEtaleLocalProperty B S hS X.1
+    (hsep : IsAbsolutelySeparated B S hS hZ X.obj)
+    (hnoeth : IsNoetherian B S hS hZ X.obj)
+    (hreg : HasEtaleLocalProperty B S hS X.obj
       (fun T : Scheme.{u} => _root_.AlgebraicGeometry.IsRegular T))
     (W : BigFppfOver B S hS) (hWaff : IsAffine ((BigFppfOver.toScheme B S hS).obj W))
-    (u : yoneda.obj W ⟶ X.1) (hu : IsOpenImmersion B S hS u)
+    (u : yoneda.obj W ⟶ X.obj) (hu : IsOpenImmersion B S hS u)
     (hudense : Dense (Set.range (pointsMap B S hS (yoneda.obj W) u))) :
-    ∃ D : ClosedSubspaces B S hS X.1,
+    ∃ D : ClosedSubspaces B S hS X.obj,
       IsEffectiveCartierDivisor B S hS X D ∧
-        Set.range (pointsMap B S hS D.1.toFunctor D.1.ι) =
+        Set.range (pointsMap B S hS D.val.toFunctor D.val.ι) =
           (Set.range (pointsMap B S hS (yoneda.obj W) u))ᶜ
 ```
 
@@ -106,7 +106,7 @@ theorem exists_isEffectiveCartierDivisor_compl_denseAffineOpen'
 
 [Tag 0DMM](https://stacks.math.columbia.edu/tag/0DMM) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isEffectiveCartierDivisor_iso_differenceDivisorSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/InvertibleDivisorDifference.lean, line 408](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/InvertibleDivisorDifference.lean#L408).
+**`AlgebraicGeometry.Space.exists_isEffectiveCartierDivisor_iso_differenceDivisorSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/InvertibleDivisorDifference.lean, line 412](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/InvertibleDivisorDifference.lean#L412).
 
 > **Stacks Project, Tag 0DMM.**  Let `S` be a scheme and let `X` be a regular Noetherian
 > separated algebraic space over `S`.  Then every invertible `𝒪_X`-module `L` is isomorphic to
@@ -124,14 +124,14 @@ theorem exists_isEffectiveCartierDivisor_compl_denseAffineOpen'
 ```lean
 theorem exists_isEffectiveCartierDivisor_iso_differenceDivisorSheaf
     (X : AlgebraicSpaces B S hS)
-    (separated : IsAbsolutelySeparated B S hS hZ X.1)
-    (noetherian : IsNoetherian B S hS hZ X.1)
-    (regular : HasEtaleLocalProperty B S hS X.1
+    (separated : IsAbsolutelySeparated B S hS hZ X.obj)
+    (noetherian : IsNoetherian B S hS hZ X.obj)
+    (regular : HasEtaleLocalProperty B S hS X.obj
       (fun T : Scheme.{u} => _root_.AlgebraicGeometry.IsRegular T))
     (L : SheafOfModules.{u} (structureRingSheaf B S hS X))
     (invertible : AlgebraicGeometry.SheafOfModules.IsInvertible (structureCommRings B S hS X)
       (structureRingSheaf B S hS X).property L) :
-    ∃ (D D' : ClosedSubspaces B S hS X.1) (cD : IsEffectiveCartierDivisor B S hS X D)
+    ∃ (D D' : ClosedSubspaces B S hS X.obj) (cD : IsEffectiveCartierDivisor B S hS X D)
       (cD' : IsEffectiveCartierDivisor B S hS X D'),
       Nonempty (L ≅ differenceDivisorSheaf B S hS X D D' cD cD')
 ```
@@ -140,7 +140,7 @@ theorem exists_isEffectiveCartierDivisor_iso_differenceDivisorSheaf
 
 [Tag 0DMC](https://stacks.math.columbia.edu/tag/0DMC) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isEffectiveCartierDivisor_genericFibre_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierGenericFibreExtension.lean, line 960](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierGenericFibreExtension.lean#L960).
+**`AlgebraicGeometry.Space.exists_isEffectiveCartierDivisor_genericFibre_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierGenericFibreExtension.lean, line 961](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EffectiveCartierGenericFibreExtension.lean#L961).
 
 > Let `R` be a valuation ring with fraction field `K`, and let `X` be an algebraic space over
 > `R` whose structure morphism `X → Spec R` is smooth. For every effective Cartier divisor
@@ -157,17 +157,17 @@ theorem _root_.AlgebraicGeometry.Space.exists_isEffectiveCartierDivisor_genericF
     {K : Type u} [Field K] [Algebra R K] [IsFractionRing R K]
     (B : BigFppfSite.{u}) (hR : B.Contains (Spec (.of R))) (hK : B.Contains (Spec (.of K)))
     (X : AlgebraicSpaces B (Spec (.of R)) hR)
-    (hX : Space.IsSmooth B (Spec (.of R)) hR (Space.toBaseSiteMap B (Spec (.of R)) hR X.1))
+    (hX : Space.IsSmooth B (Spec (.of R)) hR (Space.toBaseSiteMap B (Spec (.of R)) hR X.obj))
     (D : Space.ClosedSubspaces B (Spec (.of K)) hK
-      ((OverShriek.relocalizeRestrict (Space.specAlgebraMapHom B R K hR hK)).obj X.1))
+      ((OverShriek.relocalizeRestrict (Space.specAlgebraMapHom B R K hR hK)).obj X.obj))
     (hD : Space.IsEffectiveCartierDivisor B (Spec (.of K)) hK
-      ⟨(OverShriek.relocalizeRestrict (Space.specAlgebraMapHom B R K hR hK)).obj X.1,
+      ⟨(OverShriek.relocalizeRestrict (Space.specAlgebraMapHom B R K hR hK)).obj X.obj,
         isAlgebraicSpace_relocalizeRestrict B (Spec (.of K)) (Spec (.of R)) hK hR
-          (Space.specAlgebraMapHom B R K hR hK) X.1 X.2⟩ D) :
-    ∃ D' : Space.ClosedSubspaces B (Spec (.of R)) hR X.1,
+          (Space.specAlgebraMapHom B R K hR hK) X.obj X.property⟩ D) :
+    ∃ D' : Space.ClosedSubspaces B (Spec (.of R)) hR X.obj,
       Space.IsEffectiveCartierDivisor B (Spec (.of R)) hR X D' ∧
-        OverShriek.relocalizeRestrictSubfunctor (Space.specAlgebraMapHom B R K hR hK) D'.1 =
-          D.1
+        OverShriek.relocalizeRestrictSubfunctor (Space.specAlgebraMapHom B R K hR hK) D'.val =
+          D.val
 ```
 
 ## Depends on
@@ -177,4 +177,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 71.8, Tag 0CPH](https://stacks.math.columbia.edu/tag/0CPH)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 97.16 Bootstrapping algebraic stacks
 
-Section 97.16 of the Stacks Project, [Tag 06DB](https://stacks.math.columbia.edu/tag/06DB). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 97.16 of the Stacks Project, [Tag 06DB](https://stacks.math.columbia.edu/tag/06DB). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 06DC, a theorem
 
 [Tag 06DC](https://stacks.math.columbia.edu/tag/06DC) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isAlgebraicStack_of_flatCover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/FlatCoverAlgebraic.lean, line 97](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/FlatCoverAlgebraic.lean#L97). The attribute's comment: “a 1-morphism `F : 𝒳 ⟶ 𝒴` of categories fibred in groupoids over the big fppf site of `S` with `𝒴` a stack; `𝒳` is a stack because it is representable by an algebraic space, and `𝒴` is a stack in groupoids by Stacks 02ZJ; clause (2) is read on every base change to an algebraic space; the diagonal of `𝒴` (Stacks 05XW) and the smooth surjective cover by the lci loci of the relative finite Hilbert stacks are proved, not assumed”.
+**`AlgebraicGeometry.Stack.isAlgebraicStack_of_flatCover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/FlatCoverAlgebraic.lean, line 97](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/FlatCoverAlgebraic.lean#L97). The attribute's comment: “a 1-morphism `F : 𝒳 ⟶ 𝒴` of categories fibred in groupoids over the big fppf site of `S` with `𝒴` a stack; `𝒳` is a stack because it is representable by an algebraic space, and `𝒴` is a stack in groupoids by Stacks 02ZJ; clause (2) is read on every base change to an algebraic space; the diagonal of `𝒴` (Stacks 05XW) and the smooth surjective cover by the lci loci of the relative finite Hilbert stacks are proved, not assumed”.
 
 > **Artin's theorem on representability of flat groupoids.** Let `F : 𝒳 ⟶ 𝒴` be a 1-morphism
 > of categories fibred in groupoids over the big fppf site of `S`, with `𝒴` a stack. If `𝒳` is
@@ -33,16 +33,16 @@ theorem isAlgebraicStack_of_flatCover
     (h𝒳 : IsRepresentableByAlgebraicSpace B S hS 𝒳)
     (hF : IsRepresentableByAlgebraicSpaces B S hS F.hom)
     (hFprops : ∀ (V : BigFppfOver B S hS)
-      (y : BigFppfOver B V.left.1 V.left.2 ⥤ 𝒴.val.obj)
+      (y : BigFppfOver B V.left.obj V.left.property ⥤ 𝒴.val.obj)
       (_hy : y ⋙ 𝒴.val.p = Over.map V.hom)
-      (G : (BigFppfOver B V.left.1 V.left.2)ᵒᵖ ⥤ Type u)
-      (hG : IsAlgebraicSpace B V.left.1 V.left.2 G),
+      (G : (BigFppfOver B V.left.obj V.left.property)ᵒᵖ ⥤ Type u)
+      (hG : IsAlgebraicSpace B V.left.obj V.left.property G),
       Nonempty (StacksRepresentableCFG.EquivalenceOver
         (TwoFibreProductOver.fst (Over.map V.hom) 𝒳.val.p 𝒴.val.p y
           (CatFiberedInGroupoids.homFunctor F))
         (presheafOfCategories (G ⋙ typeToCat)).p) →
       (let g := (algebraicSpaceMap B S hS V
-        ((spacesOverSmallerBaseFunctor B V.left.1 S V.left.2 hS V.hom).obj ⟨G, hG⟩)).hom
+        ((spacesOverSmallerBaseFunctor B V.left.obj S V.left.property hS V.hom).obj ⟨G, hG⟩)).hom
        Space.IsSurjective B S hS g ∧ Space.IsFlat B S hS g ∧
          Space.IsLocallyOfFinitePresentation B S hS g)) :
     IsAlgebraicStack.{u, w} B S hS 𝒴.val
@@ -55,4 +55,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 97.16, Tag 06DB](https://stacks.math.columbia.edu/tag/06DB)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

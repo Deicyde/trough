@@ -8,13 +8,13 @@ proof: formalized
 
 # 81.14 Compactifications
 
-Section 81.14 of the Stacks Project, [Tag 0F44](https://stacks.math.columbia.edu/tag/0F44). 9 tags here are carried by 11 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 81.14 of the Stacks Project, [Tag 0F44](https://stacks.math.columbia.edu/tag/0F44). 9 tags here are carried by 11 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0F45, a lemma
 
 [Tag 0F45](https://stacks.math.columbia.edu/tag/0F45) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isSeparated_of_elementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SeparatedFromElementarySquare.lean, line 1231](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SeparatedFromElementarySquare.lean#L1231). The attribute's comment: “with the additional hypothesis that V ×\_X V ⟶ V ×\_Y V is closed; the source's hypothesis list is insufficient, see the counterexample in the module docstring”.
+**`AlgebraicGeometry.Space.isSeparated_of_elementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SeparatedFromElementarySquare.lean, line 1231](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SeparatedFromElementarySquare.lean#L1231). The attribute's comment: “with the additional hypothesis that V ×\_X V ⟶ V ×\_Y V is closed; the source's hypothesis list is insufficient, see the counterexample in the module docstring”.
 
 > **Stacks 0F45.** A morphism of algebraic spaces `g : X ⟶ Y` over `S` is separated once an
 > elementary distinguished square `(U ⊆ X, f : V ⟶ X)` has `U ⟶ Y` and `V ⟶ Y` separated and
@@ -41,7 +41,7 @@ public theorem isSeparated_of_elementaryDistinguishedSquare
     AlgebraicGeometry.Space.IsSeparated B S hS g
 ```
 
-**`AlgebraicGeometry.Space.not_forall_isSeparated_of_isElementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SeparatedFromElementarySquareCounterexample.lean, line 553](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SeparatedFromElementarySquareCounterexample.lean#L553). The attribute's comment: “counterexample: the statement as published is false; the corrected statement, with V ×\_X V ⟶ V ×\_Y V also closed, is isSeparated\_of\_elementaryDistinguishedSquare”.
+**`AlgebraicGeometry.Space.not_forall_isSeparated_of_isElementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SeparatedFromElementarySquareCounterexample.lean, line 553](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/SeparatedFromElementarySquareCounterexample.lean#L553). The attribute's comment: “counterexample: the statement as published is false; the corrected statement, with V ×\_X V ⟶ V ×\_Y V also closed, is isSeparated\_of\_elementaryDistinguishedSquare”.
 
 > **Stacks 0F45 as published is false.** It is not true that a morphism `g : X ⟶ Y` of
 > algebraic spaces over `S` is separated as soon as an elementary distinguished square
@@ -65,7 +65,7 @@ theorem not_forall_isSeparated_of_isElementaryDistinguishedSquare :
 
 [Tag 0F46](https://stacks.math.columbia.edu/tag/0F46) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_separating_strictTransforms_and_closures`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupStrictTransformSeparationQcqs.lean, line 62](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupStrictTransformSeparationQcqs.lean#L62).
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_separating_strictTransforms_and_closures`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupStrictTransformSeparationQcqs.lean, line 62](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupStrictTransformSeparationQcqs.lean#L62).
 
 > **Stacks 0F46.**  Let `S` be a scheme, let `X` be a quasi-compact and quasi-separated
 > algebraic space over `S` and let `U ⊆ X` be a quasi-compact open subspace.
@@ -82,32 +82,32 @@ theorem not_forall_isSeparated_of_isElementaryDistinguishedSquare :
 ```lean
 theorem exists_isAdmissibleBlowup_separating_strictTransforms_and_closures
     (hZ : B.Contains (⊤_ Scheme.{u})) {X : AlgebraicSpaces B S hS}
-    (hXqc : IsQuasiCompactSpace B S hS X.1) (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
-    (U : OpenSubspaces B S hS X.1) (hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor) :
-    (∀ Z₁ Z₂ : ClosedSubspaces B S hS X.1,
-      IsFinitePresentation B S hS Z₁.1.ι → IsFinitePresentation B S hS Z₂.1.ι →
-        Disjoint (subspacePointSet B S hS X.1 U.1 ∩ subspacePointSet B S hS X.1 Z₁.1)
-          (subspacePointSet B S hS X.1 Z₂.1) →
-        ∃ (X' : AlgebraicSpaces B S hS) (b : X' ⟶ X) (Y : ClosedSubspaces B S hS X.1),
-          IsAdmissibleBlowup B S hS U b ∧ IsFinitePresentation B S hS Y.1.ι ∧
-            Disjoint (subspacePointSet B S hS X.1 U.1) (subspacePointSet B S hS X.1 Y.1) ∧
+    (hXqc : IsQuasiCompactSpace B S hS X.obj) (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
+    (U : OpenSubspaces B S hS X.obj) (hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor) :
+    (∀ Z₁ Z₂ : ClosedSubspaces B S hS X.obj,
+      IsFinitePresentation B S hS Z₁.val.ι → IsFinitePresentation B S hS Z₂.val.ι →
+        Disjoint (subspacePointSet B S hS X.obj U.val ∩ subspacePointSet B S hS X.obj Z₁.val)
+          (subspacePointSet B S hS X.obj Z₂.val) →
+        ∃ (X' : AlgebraicSpaces B S hS) (b : X' ⟶ X) (Y : ClosedSubspaces B S hS X.obj),
+          IsAdmissibleBlowup B S hS U b ∧ IsFinitePresentation B S hS Y.val.ι ∧
+            Disjoint (subspacePointSet B S hS X.obj U.val) (subspacePointSet B S hS X.obj Y.val) ∧
               IsBlowupAlong B S hS Y b ∧
                 Disjoint (strictTransformPointSet (closedSubspaceSpaceι X Z₁) b
-                    (preimageClosedSubspace b Y).1)
+                    (preimageClosedSubspace b Y).val)
                   (strictTransformPointSet (closedSubspaceSpaceι X Z₂) b
-                    (preimageClosedSubspace b Y).1)) ∧
-      ∀ T₁ T₂ : Set (points B S hS U.1.toFunctor), IsClosed T₁ → IsClosed T₂ →
+                    (preimageClosedSubspace b Y).val)) ∧
+      ∀ T₁ T₂ : Set (points B S hS U.val.toFunctor), IsClosed T₁ → IsClosed T₂ →
         Topology.IsConstructible T₁ → Topology.IsConstructible T₂ → Disjoint T₁ T₂ →
         ∃ (X' : AlgebraicSpaces B S hS) (b : X' ⟶ X), IsAdmissibleBlowup B S hS U b ∧
-          Disjoint (closure (pointsMap B S hS _ b.hom ⁻¹' (pointsMap B S hS _ U.1.ι '' T₁)))
-            (closure (pointsMap B S hS _ b.hom ⁻¹' (pointsMap B S hS _ U.1.ι '' T₂)))
+          Disjoint (closure (pointsMap B S hS _ b.hom ⁻¹' (pointsMap B S hS _ U.val.ι '' T₁)))
+            (closure (pointsMap B S hS _ b.hom ⁻¹' (pointsMap B S hS _ U.val.ι '' T₂)))
 ```
 
 ## Tag 0F47, a lemma
 
 [Tag 0F47](https://stacks.math.columbia.edu/tag/0F47) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isBlowupAlong_isIso_strictTransformSpaceToBlowUp_over_closure`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupIsoNearClosure.lean, line 84](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupIsoNearClosure.lean#L84).
+**`AlgebraicGeometry.Space.exists_isBlowupAlong_isIso_strictTransformSpaceToBlowUp_over_closure`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupIsoNearClosure.lean, line 84](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupIsoNearClosure.lean#L84).
 
 > **Stacks 0F47.**  Let `S` be a scheme, let `f : X ⟶ Y` be a proper morphism of algebraic
 > spaces over `S` with `Y` quasi-compact and quasi-separated, let `V ⊆ Y` be a quasi-compact open
@@ -128,31 +128,31 @@ theorem exists_isAdmissibleBlowup_separating_strictTransforms_and_closures
 ```lean
 theorem exists_isBlowupAlong_isIso_strictTransformSpaceToBlowUp_over_closure
     {X Y : AlgebraicSpaces B S hS}
-    (hYqc : IsQuasiCompactSpace B S hS Y.1)
-    (hYqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal Y.1)
+    (hYqc : IsQuasiCompactSpace B S hS Y.obj)
+    (hYqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal Y.obj)
     (f : X ⟶ Y) (hf : IsProper B S hS f.hom)
-    (V : OpenSubspaces B S hS Y.1) (hVqc : IsQuasiCompactSpace B S hS V.1.toFunctor)
-    (T : Set (points B S hS V.1.toFunctor)) (hT : IsClosed T)
-    (W : OpenSubspaces B S hS Y.1) (hWV : W.1 ≤ V.1)
-    (hTW : pointsMap B S hS _ V.1.ι '' T ⊆ subspacePointSet B S hS Y.1 W.1)
-    (hWiso : IsIso (pullback.snd f.hom W.1.ι)) :
-    ∃ (Y' : AlgebraicSpaces B S hS) (b : Y' ⟶ Y) (Yc : ClosedSubspaces B S hS Y.1),
-      IsFinitePresentation B S hS Yc.1.ι ∧
-        Disjoint (subspacePointSet B S hS Y.1 V.1) (subspacePointSet B S hS Y.1 Yc.1) ∧
+    (V : OpenSubspaces B S hS Y.obj) (hVqc : IsQuasiCompactSpace B S hS V.val.toFunctor)
+    (T : Set (points B S hS V.val.toFunctor)) (hT : IsClosed T)
+    (W : OpenSubspaces B S hS Y.obj) (hWV : W.val ≤ V.val)
+    (hTW : pointsMap B S hS _ V.val.ι '' T ⊆ subspacePointSet B S hS Y.obj W.val)
+    (hWiso : IsIso (pullback.snd f.hom W.val.ι)) :
+    ∃ (Y' : AlgebraicSpaces B S hS) (b : Y' ⟶ Y) (Yc : ClosedSubspaces B S hS Y.obj),
+      IsFinitePresentation B S hS Yc.val.ι ∧
+        Disjoint (subspacePointSet B S hS Y.obj V.val) (subspacePointSet B S hS Y.obj Yc.val) ∧
           IsBlowupAlong B S hS Yc b ∧
-            ∃ W' : OpenSubspaces B S hS Y'.1,
-              closure (pointsMap B S hS _ b.hom ⁻¹' (pointsMap B S hS _ V.1.ι '' T)) ⊆
-                  subspacePointSet B S hS Y'.1 W'.1 ∧
+            ∃ W' : OpenSubspaces B S hS Y'.obj,
+              closure (pointsMap B S hS _ b.hom ⁻¹' (pointsMap B S hS _ V.val.ι '' T)) ⊆
+                  subspacePointSet B S hS Y'.obj W'.val ∧
                 IsIso (pullback.snd
-                  (strictTransformSpaceToBlowUp B S hS f b (Yc.1.preimage b.hom)).hom
-                  W'.1.ι)
+                  (strictTransformSpaceToBlowUp B S hS f b (Yc.val.preimage b.hom)).hom
+                  W'.val.ι)
 ```
 
 ## Tag 0F48, a lemma
 
 [Tag 0F48](https://stacks.math.columbia.edu/tag/0F48) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_surjective_finite_flat_etaleLocalRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/StrictTransformFiniteFlatNearClosure.lean, line 781](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/StrictTransformFiniteFlatNearClosure.lean#L781).
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_surjective_finite_flat_etaleLocalRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/StrictTransformFiniteFlatNearClosure.lean, line 798](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/StrictTransformFiniteFlatNearClosure.lean#L798).
 
 > **Stacks 0F48.**  Let `S` be a scheme, let `f : X ⟶ Y` be a proper morphism of quasi-compact
 > and quasi-separated algebraic spaces over `S`, let `V ⊆ Y` be a quasi-compact open subspace with
@@ -176,36 +176,36 @@ theorem exists_isBlowupAlong_isIso_strictTransformSpaceToBlowUp_over_closure
 ```lean
 theorem exists_isAdmissibleBlowup_surjective_finite_flat_etaleLocalRing
     (hZ : B.Contains (⊤_ Scheme.{u})) {X Y : AlgebraicSpaces B S hS}
-    (hXqc : IsQuasiCompactSpace B S hS X.1) (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
-    (hYqc : IsQuasiCompactSpace B S hS Y.1) (hYqs : IsAbsolutelyQuasiSeparated B S hS hZ Y.1)
+    (hXqc : IsQuasiCompactSpace B S hS X.obj) (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
+    (hYqc : IsQuasiCompactSpace B S hS Y.obj) (hYqs : IsAbsolutelyQuasiSeparated B S hS hZ Y.obj)
     (f : X ⟶ Y) (hf : IsProper B S hS f.hom)
-    (V : OpenSubspaces B S hS Y.1) (hVqc : IsQuasiCompactSpace B S hS V.1.toFunctor)
-    (A : ClosedSubspaces B S hS (V.1.preimage f.hom).toFunctor)
-    (Bc : ClosedSubspaces B S hS V.1.toFunctor) (e : A.1.toFunctor ≅ Bc.1.toFunctor)
-    (he : e.hom ≫ Bc.1.ι = A.1.ι ≫ V.1.fromPreimage f.hom)
-    (het : ∀ a : points B S hS A.1.toFunctor,
-      IsEtaleAt B S hS f.hom (pointsMap B S hS _ (A.1.ι ≫ (V.1.preimage f.hom).ι) a)) :
-    ∃ (Y' : AlgebraicSpaces B S hS) (b : Y' ⟶ Y) (Yc : ClosedSubspaces B S hS Y.1),
-      IsAdmissibleBlowup B S hS V b ∧ IsFinitePresentation B S hS Yc.1.ι ∧
-        Disjoint (subspacePointSet B S hS Y.1 V.1) (subspacePointSet B S hS Y.1 Yc.1) ∧
+    (V : OpenSubspaces B S hS Y.obj) (hVqc : IsQuasiCompactSpace B S hS V.val.toFunctor)
+    (A : ClosedSubspaces B S hS (V.val.preimage f.hom).toFunctor)
+    (Bc : ClosedSubspaces B S hS V.val.toFunctor) (e : A.val.toFunctor ≅ Bc.val.toFunctor)
+    (he : e.hom ≫ Bc.val.ι = A.val.ι ≫ V.val.fromPreimage f.hom)
+    (het : ∀ a : points B S hS A.val.toFunctor,
+      IsEtaleAt B S hS f.hom (pointsMap B S hS _ (A.val.ι ≫ (V.val.preimage f.hom).ι) a)) :
+    ∃ (Y' : AlgebraicSpaces B S hS) (b : Y' ⟶ Y) (Yc : ClosedSubspaces B S hS Y.obj),
+      IsAdmissibleBlowup B S hS V b ∧ IsFinitePresentation B S hS Yc.val.ι ∧
+        Disjoint (subspacePointSet B S hS Y.obj V.val) (subspacePointSet B S hS Y.obj Yc.val) ∧
           IsBlowupAlong B S hS Yc b ∧
             ∀ abar : GeometricPoint B S hS
-                (strictTransformSpace B S hS f b (Yc.1.preimage b.hom)).1,
+                (strictTransformSpace B S hS f b (Yc.val.preimage b.hom)).obj,
               abar.image ∈ closure (pointsMap B S hS _
-                  (strictTransformSpaceι B S hS f b (Yc.1.preimage b.hom) ≫
+                  (strictTransformSpaceι B S hS f b (Yc.val.preimage b.hom) ≫
                     strictTransformPullbackToSource B S hS f b).hom ⁻¹'
-                  Set.range (pointsMap B S hS _ (A.1.ι ≫ (V.1.preimage f.hom).ι))) →
+                  Set.range (pointsMap B S hS _ (A.val.ι ≫ (V.val.preimage f.hom).ι))) →
               ∃ (O : CommRingCat.{u + 1})
                 (φ : etaleLocalRing B S hS
-                  (strictTransformSpace B S hS f b (Yc.1.preimage b.hom)).1 abar →+* O),
+                  (strictTransformSpace B S hS f b (Yc.val.preimage b.hom)).obj abar →+* O),
                 IsLocalRing O ∧ Function.Surjective φ ∧
                   (φ.comp (etaleLocalRingMap
-                    (strictTransformSpace B S hS f b (Yc.1.preimage b.hom)).2
-                    (strictTransformSpaceToBlowUp B S hS f b (Yc.1.preimage b.hom)).hom
+                    (strictTransformSpace B S hS f b (Yc.val.preimage b.hom)).property
+                    (strictTransformSpaceToBlowUp B S hS f b (Yc.val.preimage b.hom)).hom
                     abar)).Finite ∧
                   (φ.comp (etaleLocalRingMap
-                    (strictTransformSpace B S hS f b (Yc.1.preimage b.hom)).2
-                    (strictTransformSpaceToBlowUp B S hS f b (Yc.1.preimage b.hom)).hom
+                    (strictTransformSpace B S hS f b (Yc.val.preimage b.hom)).property
+                    (strictTransformSpaceToBlowUp B S hS f b (Yc.val.preimage b.hom)).hom
                     abar)).Flat
 ```
 
@@ -213,7 +213,7 @@ theorem exists_isAdmissibleBlowup_surjective_finite_flat_etaleLocalRing
 
 [Tag 0F49](https://stacks.math.columbia.edu/tag/0F49) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.schemeTheoreticImageSubfunctor_le_strictTransformInAmbient`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/BlowupPropernessAndStrictTransformImage.lean, line 339](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/BlowupPropernessAndStrictTransformImage.lean#L339). The attribute's comment: “the inclusion of the scheme-theoretic image in the strict transform”.
+**`AlgebraicGeometry.Space.schemeTheoreticImageSubfunctor_le_strictTransformInAmbient`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/BlowupPropernessAndStrictTransformImage.lean, line 339](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/BlowupPropernessAndStrictTransformImage.lean#L339). The attribute's comment: “the inclusion of the scheme-theoretic image in the strict transform”.
 
 > **One inclusion of Stacks 0F49, with Stacks 085T and 0863 as explicit hypotheses.**  Let
 > `X ⟶ T` and `Y ⟶ T` be morphisms of algebraic spaces over `S`, let `U ⊆ X` be an open subspace,
@@ -249,16 +249,16 @@ theorem exists_isAdmissibleBlowup_surjective_finite_flat_etaleLocalRing
 
 ```lean
 theorem schemeTheoreticImageSubfunctor_le_strictTransformInAmbient (p : X ⟶ T) (q : Y ⟶ T)
-    (U : OpenSubspaces B S hS X.1) (Zc : ClosedSubspaces B S hS X.1) (b : X' ⟶ X)
-    (hfp : IsFinitePresentation B S hS Zc.1.ι)
-    (hdisj : Disjoint (subspacePointSet B S hS X.1 U.1)
-      (subspacePointSet B S hS X.1 Zc.1))
+    (U : OpenSubspaces B S hS X.obj) (Zc : ClosedSubspaces B S hS X.obj) (b : X' ⟶ X)
+    (hfp : IsFinitePresentation B S hS Zc.val.ι)
+    (hdisj : Disjoint (subspacePointSet B S hS X.obj U.val)
+      (subspacePointSet B S hS X.obj Zc.val))
     (hbl : IsBlowupAlong B S hS Zc b)
     (v : V ⟶ AlgebraicSpaces.fiberProduct B S hS p q)
-    (v' : V.1 ⟶ (strictTransformPullback B S hS (fiberProductFirst B S hS p q) b).1)
-    (hvU : Subfunctor.range (v.hom ≫ (fiberProductFirst B S hS p q).hom) ≤ U.1)
+    (v' : V.obj ⟶ (strictTransformPullback B S hS (fiberProductFirst B S hS p q) b).obj)
+    (hvU : Subfunctor.range (v.hom ≫ (fiberProductFirst B S hS p q).hom) ≤ U.val)
     (hfac : IsAdmissibleBlowup B S hS U b →
-      Subfunctor.range (v.hom ≫ (fiberProductFirst B S hS p q).hom) ≤ U.1 →
+      Subfunctor.range (v.hom ≫ (fiberProductFirst B S hS p q).hom) ≤ U.val →
       Subfunctor.range v' ≤ strictTransformInAmbient B S hS p q b Zc
         (schemeTheoreticImage B S hS v.hom
           (AlgebraicSpaces.fiberProduct B S hS p q).property))
@@ -271,7 +271,7 @@ theorem schemeTheoreticImageSubfunctor_le_strictTransformInAmbient (p : X ⟶ T)
           (AlgebraicSpaces.fiberProduct B S hS p q).property)
 ```
 
-**`AlgebraicGeometry.Space.schemeTheoreticImageSubfunctor_eq_strictTransformInAmbient_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/BlowupPropernessAndStrictTransformImageUnconditional.lean, line 1029](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/BlowupPropernessAndStrictTransformImageUnconditional.lean#L1029). The attribute's comment: “the equality of the scheme-theoretic image of the lift with the strict transform, at the source's hypotheses and with NO side condition and no part of the conclusion assumed. The properness of the admissible blowup, Stacks 085Z, is proved rather than assumed, by AlgebraicGeometry.Space.isProper\_of\_isBlowupAlong\_of\_isFinitePresentation, which itself carries no side condition”.
+**`AlgebraicGeometry.Space.schemeTheoreticImageSubfunctor_eq_strictTransformInAmbient_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/BlowupPropernessAndStrictTransformImageUnconditional.lean, line 1033](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/BlowupPropernessAndStrictTransformImageUnconditional.lean#L1033). The attribute's comment: “the equality of the scheme-theoretic image of the lift with the strict transform, at the source's hypotheses and with NO side condition and no part of the conclusion assumed. The properness of the admissible blowup, Stacks 085Z, is proved rather than assumed, by AlgebraicGeometry.Space.isProper\_of\_isBlowupAlong\_of\_isFinitePresentation, which itself carries no side condition”.
 
 > **Stacks 0F49.**  Let
 > `X ⟶ T` and `Y ⟶ T` be
@@ -306,16 +306,16 @@ theorem schemeTheoreticImageSubfunctor_le_strictTransformInAmbient (p : X ⟶ T)
 ```lean
 theorem schemeTheoreticImageSubfunctor_eq_strictTransformInAmbient_unconditional
     [HasSheafify (BigFppfOver.topology B S hS) (Type u)] (p : X ⟶ T) (q : Y ⟶ T)
-    (U : OpenSubspaces B S hS X.1) (Zc : ClosedSubspaces B S hS X.1) (b : X' ⟶ X)
-    (hfp : IsFinitePresentation B S hS Zc.1.ι)
-    (hdisj : Disjoint (subspacePointSet B S hS X.1 U.1)
-      (subspacePointSet B S hS X.1 Zc.1))
+    (U : OpenSubspaces B S hS X.obj) (Zc : ClosedSubspaces B S hS X.obj) (b : X' ⟶ X)
+    (hfp : IsFinitePresentation B S hS Zc.val.ι)
+    (hdisj : Disjoint (subspacePointSet B S hS X.obj U.val)
+      (subspacePointSet B S hS X.obj Zc.val))
     (hbl : IsBlowupAlong B S hS Zc b)
     (v : V ⟶ AlgebraicSpaces.fiberProduct B S hS p q)
     (hv : IsQuasiCompact B S hS v.hom)
-    (v' : V.1 ⟶ (strictTransformPullback B S hS (fiberProductFirst B S hS p q) b).1)
+    (v' : V.obj ⟶ (strictTransformPullback B S hS (fiberProductFirst B S hS p q) b).obj)
     (hv' : v' ≫ pullback.fst (fiberProductFirst B S hS p q).hom b.hom = v.hom)
-    (hvU : Subfunctor.range (v.hom ≫ (fiberProductFirst B S hS p q).hom) ≤ U.1) :
+    (hvU : Subfunctor.range (v.hom ≫ (fiberProductFirst B S hS p q).hom) ≤ U.val) :
     schemeTheoreticImageSubfunctor B S hS v' =
       strictTransformInAmbient B S hS p q b Zc
         (schemeTheoreticImage B S hS v.hom
@@ -326,7 +326,7 @@ theorem schemeTheoreticImageSubfunctor_eq_strictTransformInAmbient_unconditional
 
 [Tag 0F4A](https://stacks.math.columbia.edu/tag/0F4A) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_isProper_extension_of_isEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleCompactificationProperExtension.lean, line 138](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleCompactificationProperExtension.lean#L138).
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_isProper_extension_of_isEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleCompactificationProperExtension.lean, line 139](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleCompactificationProperExtension.lean#L139).
 
 > Let `T` be a quasi-compact and quasi-separated algebraic space over `S`, let `g : U ⟶ T` be
 > separated and of finite type, and let `f : V ⟶ U` be étale. Suppose `V` has a compactification
@@ -339,25 +339,26 @@ theorem schemeTheoreticImageSubfunctor_eq_strictTransformInAmbient_unconditional
 ```lean
 theorem exists_isAdmissibleBlowup_isProper_extension_of_isEtale
     (hZ : B.Contains (⊤_ Scheme.{u})) {T U V Y : AlgebraicSpaces B S hS}
-    (hTqc : IsQuasiCompactSpace B S hS T.1) (hTqs : IsAbsolutelyQuasiSeparated B S hS hZ T.1)
-    (g : U.1 ⟶ T.1) (hgft : IsFiniteType B S hS g) (hgsep : IsSeparated B S hS g)
-    (f : V.1 ⟶ U.1) (_hf : IsEtale B S hS f)
-    (j : V.1 ⟶ Y.1) (p : Y.1 ⟶ T.1) (hj : IsOpenImmersion B S hS j)
+    (hTqc : IsQuasiCompactSpace B S hS T.obj) (hTqs : IsAbsolutelyQuasiSeparated B S hS hZ T.obj)
+    (g : U.obj ⟶ T.obj) (hgft : IsFiniteType B S hS g) (hgsep : IsSeparated B S hS g)
+    (f : V.obj ⟶ U.obj) (_hf : IsEtale B S hS f)
+    (j : V.obj ⟶ Y.obj) (p : Y.obj ⟶ T.obj) (hj : IsOpenImmersion B S hS j)
     (hjqc : IsQuasiCompact B S hS j) (hp : IsProper B S hS p) (hcomm : j ≫ p = f ≫ g) :
     ∃ (Y' : AlgebraicSpaces B S hS) (b : Y' ⟶ Y),
       IsAdmissibleBlowup B S hS
-        ⟨Subfunctor.range j, isOpenSubspace_subfunctorRange B S hS V.2 hj⟩ b ∧
-      ∃ (V' : OpenSubspaces B S hS Y'.1) (e : V.1 ⟶ V'.1.toFunctor) (q : V'.1.toFunctor ⟶ U.1),
-        Subfunctor.range (e ≫ V'.1.ι) = (Subfunctor.range j).preimage b.hom ∧
-          e ≫ V'.1.ι ≫ b.hom = j ∧ IsProper B S hS q ∧ e ≫ q = f ∧
-            q ≫ g = V'.1.ι ≫ b.hom ≫ p
+        ⟨Subfunctor.range j, isOpenSubspace_subfunctorRange B S hS V.property hj⟩ b ∧
+      ∃ (V' : OpenSubspaces B S hS Y'.obj) (e : V.obj ⟶
+          V'.val.toFunctor) (q : V'.val.toFunctor ⟶ U.obj),
+        Subfunctor.range (e ≫ V'.val.ι) = (Subfunctor.range j).preimage b.hom ∧
+          e ≫ V'.val.ι ≫ b.hom = j ∧ IsProper B S hS q ∧ e ≫ q = f ∧
+            q ≫ g = V'.val.ι ≫ b.hom ≫ p
 ```
 
 ## Tag 0F4B, a lemma
 
 [Tag 0F4B](https://stacks.math.columbia.edu/tag/0F4B) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.hasCompactification_of_isElementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NagataCompactification/EtaleSquareCompactification.lean, line 278](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/NagataCompactification/EtaleSquareCompactification.lean#L278). The attribute's comment: “proof corrected: the source's W₁ = U ⊔\_\{U₁} (X₁ ∖ (Z̄₁₂ ∪ T̄)) need not be separated; X₁ is modified by three more admissible blowups (0F46 twice, and a blowup in I + J^M from the Nullstellensatz on the closure of the off-diagonal of U₁ ×\_U U₁), and W₁ is glued from the chart N = X₁ ∖ (closure (V₁ ∖ U₁) ∪ closure (∂ ∖ Q))”.
+**`AlgebraicGeometry.Space.hasCompactification_of_isElementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NagataCompactification/EtaleSquareCompactification.lean, line 286](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NagataCompactification/EtaleSquareCompactification.lean#L286). The attribute's comment: “proof corrected: the source's W₁ = U ⊔\_\{U₁} (X₁ ∖ (Z̄₁₂ ∪ T̄)) need not be separated; X₁ is modified by three more admissible blowups (0F46 twice, and a blowup in I + J^M from the Nullstellensatz on the closure of the off-diagonal of U₁ ×\_U U₁), and W₁ is glued from the chart N = X₁ ∖ (closure (V₁ ∖ U₁) ∪ closure (∂ ∖ Q))”.
 
 > **Compactifications glue across an elementary distinguished square** (Stacks 0F4B). Over a
 > quasi-compact, quasi-separated algebraic space `Y` of finite type over `Spec ℤ`, let `U` be
@@ -378,7 +379,7 @@ theorem hasCompactification_of_isElementaryDistinguishedSquare (hZ : B.Contains 
 
 [Tag 0F4C](https://stacks.math.columbia.edu/tag/0F4C) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_affine_etale_isElementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineEtaleEnlargementOfOpen/Enlargement.lean, line 464](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineEtaleEnlargementOfOpen/Enlargement.lean#L464).
+**`AlgebraicGeometry.Space.exists_affine_etale_isElementaryDistinguishedSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineEtaleEnlargementOfOpen/Enlargement.lean, line 465](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineEtaleEnlargementOfOpen/Enlargement.lean#L465).
 
 > **Stacks 0F4C.** Let `U` be a dense open subspace of a Noetherian algebraic space `X`
 > over `S` with `U ≠ X`. There is an affine scheme `V` and an étale morphism `V ⟶ X` such that
@@ -420,7 +421,7 @@ theorem exists_affine_etale_isElementaryDistinguishedSquare
 
 [Tag 0F4D](https://stacks.math.columbia.edu/tag/0F4D) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.hasCompactification_of_isSeparated_of_isFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NagataCompactification/Nagata.lean, line 63](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/NagataCompactification/Nagata.lean#L63).
+**`AlgebraicGeometry.Space.hasCompactification_of_isSeparated_of_isFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NagataCompactification/Nagata.lean, line 63](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NagataCompactification/Nagata.lean#L63).
 
 > **Nagata's compactification theorem for algebraic spaces.** Let `Y` be a quasi-compact and
 > quasi-separated algebraic space over `S`, and let `f : X ⟶ Y` be a separated morphism of finite
@@ -441,4 +442,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 81.14, Tag 0F44](https://stacks.math.columbia.edu/tag/0F44)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

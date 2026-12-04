@@ -8,13 +8,13 @@ proof: formalized
 
 # 110.53 Stack with quasi-compact flat covering which is not algebraic
 
-Section 110.53 of the Stacks Project, [Tag 04AG](https://stacks.math.columbia.edu/tag/04AG). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 110.53 of the Stacks Project, [Tag 04AG](https://stacks.math.columbia.edu/tag/04AG). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 04AH, a lemma
 
 [Tag 04AH](https://stacks.math.columbia.edu/tag/04AH) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isFiniteType_classifyingStack_of_smoothSchemeCovering`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Stacks/ClassifyingStackFiniteType.lean, line 69](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Examples/Stacks/ClassifyingStackFiniteType.lean#L69).
+**`AlgebraicGeometry.Stack.isFiniteType_classifyingStack_of_smoothSchemeCovering`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Examples/Stacks/ClassifyingStackFiniteType.lean, line 69](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Examples/Stacks/ClassifyingStackFiniteType.lean#L69).
 
 > **Stacks 04AH.** Let `k` be a field and let `G` be an affine group scheme over `k`. If the
 > classifying stack `[Spec(k)/G]` has a smooth surjective covering by a scheme, then `G` is of
@@ -37,17 +37,17 @@ theorem isFiniteType_classifyingStack_of_smoothSchemeCovering
           (classifyingStack C hk G).val),
         IsRepresentableByAlgebraicSpaces C (Spec (.of k)) hk f ∧
           ∀ (V : BigFppfOver C (Spec (.of k)) hk)
-            (y : BigFppfOver C V.left.1 V.left.2 ⥤ (classifyingStack C hk G).val.obj)
+            (y : BigFppfOver C V.left.obj V.left.property ⥤ (classifyingStack C hk G).val.obj)
             (_hy : y ⋙ (classifyingStack C hk G).val.p = Over.map V.hom)
-            (F : (BigFppfOver C V.left.1 V.left.2)ᵒᵖ ⥤ Type u)
-            (hF : IsAlgebraicSpace C V.left.1 V.left.2 F),
+            (F : (BigFppfOver C V.left.obj V.left.property)ᵒᵖ ⥤ Type u)
+            (hF : IsAlgebraicSpace C V.left.obj V.left.property F),
             Nonempty (StacksRepresentableCFG.EquivalenceOver
               (TwoFibreProductOver.fst (Over.map V.hom)
                 (schemeFibredCategory C (Spec (.of k)) hk U).val.p
                 (classifyingStack C hk G).val.p y f.toFunctor)
               (presheafOfCategories (F ⋙ typeToCat)).p) →
               (let g := (algebraicSpaceMap C (Spec (.of k)) hk V
-                ((spacesOverSmallerBaseFunctor C V.left.1 (Spec (.of k)) V.left.2 hk
+                ((spacesOverSmallerBaseFunctor C V.left.obj (Spec (.of k)) V.left.property hk
                   V.hom).obj ⟨F, hF⟩)).hom
                Space.IsSurjective C (Spec (.of k)) hk g ∧
                  Space.IsSmooth C (Spec (.of k)) hk g)) :
@@ -61,4 +61,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 110.53, Tag 04AG](https://stacks.math.columbia.edu/tag/04AG)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

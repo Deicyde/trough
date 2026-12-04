@@ -8,13 +8,13 @@ proof: formalized
 
 # 42.41 Degrees of zero cycles
 
-Section 42.41 of the Stacks Project, [Tag 0AZ0](https://stacks.math.columbia.edu/tag/0AZ0). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 42.41 of the Stacks Project, [Tag 0AZ0](https://stacks.math.columbia.edu/tag/0AZ0). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0AZ1, a definition
 
 [Tag 0AZ1](https://stacks.math.columbia.edu/tag/0AZ1) in the Stacks Project.
 
-**`Stacks.Chow.chowDegree`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/Degrees/DegreeHomomorphism.lean, line 67](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Chow/Degrees/DegreeHomomorphism.lean#L67). The attribute's comment: “the degree homomorphism”.
+**`Stacks.Chow.chowDegree`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/Degrees/DegreeHomomorphism.lean, line 67](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Chow/Degrees/DegreeHomomorphism.lean#L67). The attribute's comment: “the degree homomorphism”.
 
 > **Stacks Project, Tag 0AZ1.** The degree homomorphism `A_0(X) ⟶ ℤ` on the zeroth Chow group
 > of a scheme `X` proper over a one-point base with vanishing dimension function — the spectrum of a
@@ -30,7 +30,7 @@ Section 42.41 of the Stacks Project, [Tag 0AZ0](https://stacks.math.columbia.edu
 def chowDegree (s : C.S) : chowGroup C p 0 →+ ℤ
 ```
 
-**`Stacks.Chow.chowGroupBaseEquivInt`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/Degrees/ZeroCycleDegree.lean, line 213](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Chow/Degrees/ZeroCycleDegree.lean#L213). The attribute's comment: “the identification of the Chow group of the base with the integers”.
+**`Stacks.Chow.chowGroupBaseEquivInt`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/Degrees/ZeroCycleDegree.lean, line 215](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Chow/Degrees/ZeroCycleDegree.lean#L215). The attribute's comment: “the identification of the Chow group of the base with the integers”.
 
 > For a one-point base with vanishing dimension function — the spectrum of a field — the
 > degree of a zero cycle is an isomorphism `A_0(S) ≅ ℤ`, sending the fundamental cycle to `1`.
@@ -43,19 +43,21 @@ def chowGroupBaseEquivInt (s : C.S) : chowGroup C (𝟙 C.S) 0 ≃+ ℤ
 
 [Tag 0AZ2](https://stacks.math.columbia.edu/tag/0AZ2) in the Stacks Project.
 
-**`Stacks.Chow.cycleDegree_eq_sum_finrank`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/Degrees/ZeroCycleDegreeFormula.lean, line 170](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Chow/Degrees/ZeroCycleDegreeFormula.lean#L170).
+**`Stacks.Chow.cycleDegree_eq_sum_finrank`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/Degrees/ZeroCycleDegreeFormula.lean, line 172](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Chow/Degrees/ZeroCycleDegreeFormula.lean#L172).
 
 > The degree `Stacks.Chow.cycleDegree` of a zero cycle on a scheme proper over a field,
 > presented as a finite sum `α = ∑ n_i [Z_i]` over integral closed subschemes of delta-dimension
 > zero, is `∑ n_i dim_k Γ(Z_i, 𝒪_{Z_i})`, where `dim_k Γ(Z_i, 𝒪_{Z_i})` is the degree of
-> `Z_i → Spec(k)`.
+> `Z_i → Spec(k)`. By `Stacks.Chow.cycleDegree_eq_degree` the degree is Mathlib's
+> `AlgebraicGeometry.AlgebraicCycle.degree`, the sum of the coefficients weighted by residue
+> degrees, and the residue degree at the generic point of `Z_i` is `dim_k Γ(Z_i, 𝒪_{Z_i})`.
 
 ```lean
 theorem cycleDegree_eq_sum_finrank [IsProper p] (s : (fieldChowSituation k).S)
     (α : CycleGroup (fieldChowSituation k) p 0) {J : Type*} [Fintype J]
     (W : J → X.IdealSheafData) (hW : ∀ i, IsIntegral (W i).subscheme) (n : J → ℤ)
     (hDim : ∀ i, schemeDeltaDimension (fieldChowSituation k) ((W i).subschemeι ≫ p) = (0 : EInt))
-    (hα : α.1 = ∑ i, @Function.locallyFinsuppWithin.single X _ ℤ (Classical.decEq X) _
+    (hα : α.val = ∑ i, @Function.locallyFinsuppWithin.single X _ ℤ (Classical.decEq X) _
       (genericPointOf (W i) (hW i)) (n i)) :
     cycleDegree (fieldChowSituation k) p s α =
       ∑ i : J, n i *
@@ -68,7 +70,7 @@ theorem cycleDegree_eq_sum_finrank [IsProper p] (s : (fieldChowSituation k).S)
 
 [Tag 0AZ3](https://stacks.math.columbia.edu/tag/0AZ3) in the Stacks Project.
 
-**`AlgebraicGeometry.curveDegree_eq_chowDegree_firstChernCapOnCycles_fundamental`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/Curve/RiemannRochGenuine.lean, line 305](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Variety/Curve/RiemannRochGenuine.lean#L305).
+**`AlgebraicGeometry.curveDegree_eq_chowDegree_firstChernCapOnCycles_fundamental`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/Curve/RiemannRochGenuine.lean, line 305](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Variety/Curve/RiemannRochGenuine.lean#L305).
 
 > **Equation [Stacks, Tag 0BRY]**, in the orientation of the source:
 > `deg(ℰ) = deg(c₁(ℰ) ∩ [X]_1)` for `ℰ` finite locally free of constant rank on a proper scheme of
@@ -99,7 +101,7 @@ theorem curveDegree_eq_chowDegree_firstChernCapOnCycles_fundamental
 
 [Tag 0BFI](https://stacks.math.columbia.edu/tag/0BFI) in the Stacks Project.
 
-**`AlgebraicGeometry.intersectionNumber_eq_chowDegree_iteratedFirstChernCap_and_ample`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/NumericalIntersections/ChowDegree.lean, line 1155](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Variety/NumericalIntersections/ChowDegree.lean#L1155).
+**`AlgebraicGeometry.intersectionNumber_eq_chowDegree_iteratedFirstChernCap_and_ample`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/NumericalIntersections/ChowDegree.lean, line 1159](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Variety/NumericalIntersections/ChowDegree.lean#L1159).
 
 > Let `k` be a field, let `X` be a proper scheme over `k` and let `Z ⊆ X` be a closed
 > subscheme of dimension `d`. For invertible `𝒪_X`-modules `𝓛_1, …, 𝓛_d`,
@@ -118,14 +120,15 @@ theorem curveDegree_eq_chowDegree_firstChernCapOnCycles_fundamental
 theorem intersectionNumber_eq_chowDegree_iteratedFirstChernCap_and_ample {X Z : Scheme.{u}}
     (f : X ⟶ Spec (.of k)) [IsProper f] (i : Z ⟶ X) [IsClosedImmersion i] (d : ℕ)
     (dimZ : topologicalKrullDim Z = d) :
-    (∀ (L : Fin d → X.Modules) [∀ j, SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.2 (L j)],
+    (∀ (L : Fin d → X.Modules)
+        [∀ j, SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property (L j)],
       intersectionNumber k f i d dimZ.le L =
         chowDegree (fieldChowSituation k) (fieldChowSituation_dimensionFunction_eq_zero k) f
           (IsLocalRing.closedPoint k)
           (iteratedFirstChernCap k f L
             (QuotientAddGroup.mk' (rationalEquivalences (fieldChowSituation k) f d)
               (cycleAssociatedToClosedSubscheme (fieldChowSituation k) f i d)))) ∧
-    (∀ (L : X.Modules) [SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.2 L]
+    (∀ (L : X.Modules) [SheafOfModules.IsInvertible X.presheaf X.ringCatSheaf.property L]
       (ample : Scheme.Modules.IsAmple X L),
       degreeWithRespectTo k f i d dimZ L ample =
         chowDegree (fieldChowSituation k) (fieldChowSituation_dimensionFunction_eq_zero k) f
@@ -142,4 +145,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 42.41, Tag 0AZ0](https://stacks.math.columbia.edu/tag/0AZ0)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

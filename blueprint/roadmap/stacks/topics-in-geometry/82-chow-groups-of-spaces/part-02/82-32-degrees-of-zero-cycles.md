@@ -8,13 +8,13 @@ proof: formalized
 
 # 82.32 Degrees of zero cycles
 
-Section 82.32 of the Stacks Project, [Tag 0ESF](https://stacks.math.columbia.edu/tag/0ESF). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 82.32 of the Stacks Project, [Tag 0ESF](https://stacks.math.columbia.edu/tag/0ESF). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0ESG, a definition
 
 [Tag 0ESG](https://stacks.math.columbia.edu/tag/0ESG) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.chowGroupZeroDegree`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ChowGroupZeroDegree.lean, line 102](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ChowGroupZeroDegree.lean#L102).
+**`AlgebraicGeometry.Space.chowGroupZeroDegree`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ChowGroupZeroDegree.lean, line 102](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ChowGroupZeroDegree.lean#L102).
 
 > Let `p : X ⟶ Y` be a proper morphism of good algebraic spaces over the base,
 > where `Y` plays the role of `Spec(k)`: its space of points is a single point, the dimension
@@ -41,7 +41,7 @@ def chowGroupZeroDegree (sX : X ⟶ D.space) (hX : D.IsGood sX) (sY : Y ⟶ D.sp
 
 [Tag 0ESH](https://stacks.math.columbia.edu/tag/0ESH) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.cycleDegree_eq_finsum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegree.lean, line 195](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegree.lean#L195). The attribute's comment: “deg(Z) read as the degree [R(Z) : k] of the extension of function fields, which is the weight of Stacks 0EP0, rather than as dim\_k Γ(Z, 𝒪\_Z): the two are identified on a scheme by Stacks.Chow.isIso\_Γevaluation\_of\_isIntegral\_of\_subsingleton, and for an algebraic space there is no evaluation of a global function in a residue field. Spec(k) is modelled as a good algebraic space over the base with one point and vanishing dimension function. The degree is the cycle-level degree, not the one on CH\_0 of Stacks 0ESG, which needs Stacks 0EQC”.
+**`AlgebraicGeometry.Space.cycleDegree_eq_finsum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegree.lean, line 195](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegree.lean#L195). The attribute's comment: “deg(Z) read as the degree [R(Z) : k] of the extension of function fields, which is the weight of Stacks 0EP0, rather than as dim\_k Γ(Z, 𝒪\_Z): the two are identified on a scheme by Stacks.Chow.isIso\_Γevaluation\_of\_isIntegral\_of\_subsingleton, and for an algebraic space there is no evaluation of a global function in a residue field. Spec(k) is modelled as a good algebraic space over the base with one point and vanishing dimension function. The degree is the cycle-level degree, not the one on CH\_0 of Stacks 0ESG, which needs Stacks 0EQC”.
 
 > **Stacks 0ESH, in the shape in which this library presents a cycle.** Let `p : X ⟶ Y` be a
 > proper morphism of good algebraic spaces over the base with `|Y|` a single point and with the
@@ -70,12 +70,12 @@ theorem cycleDegree_eq_finsum (sX : X ⟶ D.space) (hX : D.IsGood sX) (sY : Y �
     (hδ : ∀ y : points D.site D.base D.base_mem Y, D.deltaValue sY y = 0)
     (W : IntegralClosedSubspace D.site D.base D.base_mem Y) (α : CycleGroup D sX 0) :
     cycleDegree D sX hX sY hY hbase hp W α =
-      ∑ᶠ Z : IntegralClosedSubspace D.site D.base D.base_mem X, α.1 Z *
+      ∑ᶠ Z : IntegralClosedSubspace D.site D.base D.base_mem X, α.val Z *
         (cycleResidueDegree D sX hX sY hY p
           (Z.ambientGenericPoint D.site D.base D.base_mem) : ℤ)
 ```
 
-**`AlgebraicGeometry.Space.cycleDegree_eq_sum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegree.lean, line 234](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegree.lean#L234). The attribute's comment: “the same restriction on deg(Z\_i) as on AlgebraicGeometry.Space.cycleDegree\_eq\_finsum; this is its restatement for a cycle given as a finite sum over pairwise distinct integral closed subspaces”.
+**`AlgebraicGeometry.Space.cycleDegree_eq_sum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegree.lean, line 234](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegree.lean#L234). The attribute's comment: “the same restriction on deg(Z\_i) as on AlgebraicGeometry.Space.cycleDegree\_eq\_finsum; this is its restatement for a cycle given as a finite sum over pairwise distinct integral closed subspaces”.
 
 > **Stacks 0ESH, in the source's shape.** In the situation of
 > `AlgebraicGeometry.Space.cycleDegree_eq_finsum`, let the zero cycle `α` be presented as a finite
@@ -99,15 +99,15 @@ theorem cycleDegree_eq_sum (sX : X ⟶ D.space) (hX : D.IsGood sX) (sY : Y ⟶ D
     (hδ : ∀ y : points D.site D.base D.base_mem Y, D.deltaValue sY y = 0)
     (W : IntegralClosedSubspace D.site D.base D.base_mem Y) (α : CycleGroup D sX 0)
     {J : Type v} [Fintype J] (Z : J → IntegralClosedSubspace D.site D.base D.base_mem X)
-    (hZ : Function.Injective Z) (n : J → ℤ) (hn : ∀ i, α.1 (Z i) = n i)
+    (hZ : Function.Injective Z) (n : J → ℤ) (hn : ∀ i, α.val (Z i) = n i)
     (hsupp : ∀ T : IntegralClosedSubspace D.site D.base D.base_mem X,
-      (∀ i, Z i ≠ T) → α.1 T = 0) :
+      (∀ i, Z i ≠ T) → α.val T = 0) :
     cycleDegree D sX hX sY hY hbase hp W α =
       ∑ i : J, n i * (cycleResidueDegree D sX hX sY hY p
         ((Z i).ambientGenericPoint D.site D.base D.base_mem) : ℤ)
 ```
 
-**`AlgebraicGeometry.Space.cycleDegree_eq_finsum_finrank`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegreeGlobalFunctions.lean, line 192](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegreeGlobalFunctions.lean#L192). The attribute's comment: “deg(Z) is dim\_k Γ(Z, 𝒪\_Z), as in the source. Spec(k) is modelled as a reduced good algebraic space over the base with one point and vanishing dimension function (which by Stacks 047Z is the spectrum of the field k = Γ(Y, 𝒪\_Y)); the cycle is the coefficient family on the integral closed subspaces, so the sum runs over all of them”.
+**`AlgebraicGeometry.Space.cycleDegree_eq_finsum_finrank`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegreeGlobalFunctions.lean, line 192](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegreeGlobalFunctions.lean#L192). The attribute's comment: “deg(Z) is dim\_k Γ(Z, 𝒪\_Z), as in the source. Spec(k) is modelled as a reduced good algebraic space over the base with one point and vanishing dimension function (which by Stacks 047Z is the spectrum of the field k = Γ(Y, 𝒪\_Y)); the cycle is the coefficient family on the integral closed subspaces, so the sum runs over all of them”.
 
 > **Stacks 0ESH, in the shape in which this library presents a cycle.** Let `p : X ⟶ Y` be a
 > proper morphism of good algebraic spaces over the base, with `Y` reduced, with a single point
@@ -128,7 +128,7 @@ theorem cycleDegree_eq_finsum_finrank (sX : X ⟶ D.space) (hX : D.IsGood sX) (s
     (hδ : ∀ y : points D.site D.base D.base_mem Y, D.deltaValue sY y = 0)
     (W : IntegralClosedSubspace D.site D.base D.base_mem Y) (α : CycleGroup D sX 0) :
     cycleDegree D sX hX sY hY hbase hp W α =
-      ∑ᶠ Z : IntegralClosedSubspace D.site D.base D.base_mem X, α.1 Z *
+      ∑ᶠ Z : IntegralClosedSubspace D.site D.base D.base_mem X, α.val Z *
         (letI : Algebra (globalFunctions' D.site D.base D.base_mem Y)
               (globalFunctions' D.site D.base D.base_mem Z.subspace.toFunctor) :=
             (globalFunctionsMap D.site D.base D.base_mem
@@ -139,7 +139,7 @@ theorem cycleDegree_eq_finsum_finrank (sX : X ⟶ D.space) (hX : D.IsGood sX) (s
           (globalFunctions' D.site D.base D.base_mem Z.subspace.toFunctor) : ℤ))
 ```
 
-**`AlgebraicGeometry.Space.cycleDegree_eq_sum_finrank`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegreeGlobalFunctions.lean, line 225](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegreeGlobalFunctions.lean#L225). The attribute's comment: “the same modelling of Spec(k) as in AlgebraicGeometry.Space.cycleDegree\_eq\_finsum\_finrank; this is its restatement for a cycle given as a finite sum over pairwise distinct integral closed subspaces”.
+**`AlgebraicGeometry.Space.cycleDegree_eq_sum_finrank`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegreeGlobalFunctions.lean, line 226](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/ZeroCycleDegreeGlobalFunctions.lean#L226). The attribute's comment: “the same modelling of Spec(k) as in AlgebraicGeometry.Space.cycleDegree\_eq\_finsum\_finrank; this is its restatement for a cycle given as a finite sum over pairwise distinct integral closed subspaces”.
 
 > **Stacks 0ESH, in the source's shape.** In the situation of
 > `AlgebraicGeometry.Space.cycleDegree_eq_finsum_finrank`, let the zero cycle `α` be presented as
@@ -159,9 +159,9 @@ theorem cycleDegree_eq_sum_finrank (sX : X ⟶ D.space) (hX : D.IsGood sX) (sY :
     (hδ : ∀ y : points D.site D.base D.base_mem Y, D.deltaValue sY y = 0)
     (W : IntegralClosedSubspace D.site D.base D.base_mem Y) (α : CycleGroup D sX 0)
     {J : Type v} [Fintype J] (Z : J → IntegralClosedSubspace D.site D.base D.base_mem X)
-    (hZ : Function.Injective Z) (n : J → ℤ) (hn : ∀ i, α.1 (Z i) = n i)
+    (hZ : Function.Injective Z) (n : J → ℤ) (hn : ∀ i, α.val (Z i) = n i)
     (hsupp : ∀ T : IntegralClosedSubspace D.site D.base D.base_mem X,
-      (∀ i, Z i ≠ T) → α.1 T = 0) :
+      (∀ i, Z i ≠ T) → α.val T = 0) :
     cycleDegree D sX hX sY hY hbase hp W α =
       ∑ i : J, n i *
         (letI : Algebra (globalFunctions' D.site D.base D.base_mem Y)
@@ -178,7 +178,7 @@ theorem cycleDegree_eq_sum_finrank (sX : X ⟶ D.space) (hX : D.IsGood sX) (sY :
 
 [Tag 0ESI](https://stacks.math.columbia.edu/tag/0ESI) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.intersectionNumber_eq_chowGroupZeroDegree_iteratedFirstChernCapCycle`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/IntersectionNumberChowDegree.lean, line 57](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Chow/IntersectionNumberChowDegree.lean#L57).
+**`AlgebraicGeometry.Space.intersectionNumber_eq_chowGroupZeroDegree_iteratedFirstChernCapCycle`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Chow/IntersectionNumberChowDegree.lean, line 57](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Chow/IntersectionNumberChowDegree.lean#L57).
 
 > **Stacks 0ESI.** Let `k` be a field, `X` a proper algebraic space over `k`, `Z ⊆ X` a closed
 > subspace of dimension `d` and `ℒ₁, …, ℒ_d` invertible `𝒪_X`-modules. Then
@@ -191,15 +191,15 @@ theorem cycleDegree_eq_sum_finrank (sX : X ⟶ D.space) (hX : D.IsGood sX) (sY :
 
 ```lean
 theorem intersectionNumber_eq_chowGroupZeroDegree_iteratedFirstChernCapCycle
-    (X : AlgebraicSpaces B (Spec (.of k)) hk) (f : X.1 ⟶ yoneda.obj (baseObject k B hk))
-    (hf : IsProper B (Spec (.of k)) hk f) (Z : ClosedSubspaces B (Spec (.of k)) hk X.1) (d : ℕ)
-    (hd : dimension B (Spec (.of k)) hk Z.1.toFunctor Z.2.1 = d)
-    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [hL : ∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (X : AlgebraicSpaces B (Spec (.of k)) hk) (f : X.obj ⟶ yoneda.obj (baseObject k B hk))
+    (hf : IsProper B (Spec (.of k)) hk f) (Z : ClosedSubspaces B (Spec (.of k)) hk X.obj) (d : ℕ)
+    (hd : dimension B (Spec (.of k)) hk Z.val.toFunctor Z.property.1 = d)
+    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [hL : ∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property (L j)] :
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property (L j)] :
     intersectionNumber.{u, w} k B hk X (closedSubspaceToSpace B (Spec (.of k)) hk X Z) d f hf
-        (closedSubspaceInclusion B (Spec (.of k)) hk X Z) Z.2.2 hd L =
+        (closedSubspaceInclusion B (Spec (.of k)) hk X Z) Z.property.2 hd L =
       chowGroupZeroDegree.{v} (fieldSpaceSituation k B hk) f
         (isGood_fieldSpaceSituation_of_isProper k B hk X hf) (𝟙 _)
         (isGood_fieldSpaceSituation_id k B hk) (Category.comp_id f) hf inferInstance
@@ -210,7 +210,7 @@ theorem intersectionNumber_eq_chowGroupZeroDegree_iteratedFirstChernCapCycle
             (isGood_fieldSpaceSituation_of_isProper k B hk X hf) d L hL 0
             (cycleGroupCast (fieldSpaceSituation k B hk) f (zero_add _).symm
               (closedSubspaceCycle (fieldSpaceSituation k B hk) f
-                (isGood_fieldSpaceSituation_of_isProper k B hk X hf) Z.1 Z.2 d
+                (isGood_fieldSpaceSituation_of_isProper k B hk X hf) Z.val Z.property d
                 (deltaDimensionSubspace_le_of_dimension_eq k B hk X hf Z hd)))))
 ```
 
@@ -221,4 +221,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 82.32, Tag 0ESF](https://stacks.math.columbia.edu/tag/0ESF)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

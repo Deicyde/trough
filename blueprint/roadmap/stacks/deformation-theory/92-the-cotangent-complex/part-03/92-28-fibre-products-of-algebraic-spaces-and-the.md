@@ -8,13 +8,13 @@ proof: formalized
 
 # 92.28 Fibre products of algebraic spaces and the cotangent complex
 
-Section 92.28 of the Stacks Project, [Tag 09DJ](https://stacks.math.columbia.edu/tag/09DJ). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 92.28 of the Stacks Project, [Tag 09DJ](https://stacks.math.columbia.edu/tag/09DJ). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 09DK, an equation
 
 [Tag 09DK](https://stacks.math.columbia.edu/tag/09DK) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.fibreProductCotangentCorner`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductCorner.lean, line 156](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Cotangent/Spaces/FibreProductCorner.lean#L156). The attribute's comment: “the diagram for a commutative square, in particular for the two projections of a fibre product; `E` is the cone of the map out of the direct sum”.
+**`AlgebraicGeometry.Space.fibreProductCotangentCorner`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductCorner.lean, line 159](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/Spaces/FibreProductCorner.lean#L159). The attribute's comment: “the diagram for a commutative square, in particular for the two projections of a fibre product; `E` is the cone of the map out of the direct sum”.
 
 > **Stacks 09DK.** Let `p : W ⟶ X` and `q : W ⟶ Y` be morphisms of algebraic spaces over `S`
 > with `p ≫ f = q ≫ g` for morphisms `f : X ⟶ Z` and `g : Y ⟶ Z`, for instance the two projections
@@ -55,7 +55,7 @@ noncomputable def fibreProductCotangentCorner (h : p ≫ f = q ≫ g) :
           distTriang (DerivedCategory (smallEtaleModulesULift B S hS W)) }
 ```
 
-**`AlgebraicGeometry.Space.fiberProductCotangentCorner`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductCorner.lean, line 192](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Cotangent/Spaces/FibreProductCorner.lean#L192). The attribute's comment: “the diagram for the fibre product `X ×_Z Y` and its two projections; `E` is the cone of the map out of the direct sum”.
+**`AlgebraicGeometry.Space.fiberProductCotangentCorner`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductCorner.lean, line 195](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/Spaces/FibreProductCorner.lean#L195). The attribute's comment: “the diagram for the fibre product `X ×_Z Y` and its two projections; `E` is the cone of the map out of the direct sum”.
 
 > **Stacks 09DK**, for the fibre product `X ×_Z Y` of algebraic spaces (Stacks 02X2) with its
 > projections `p` and `q`: the diagram of
@@ -71,7 +71,7 @@ noncomputable def fiberProductCotangentCorner
 
 [Tag 09DL](https://stacks.math.columbia.edu/tag/09DL) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.fiberProduct_cotangentComplex_of_torIndependent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductTorIndependent.lean, line 331](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Cotangent/Spaces/FibreProductTorIndependent.lean#L331).
+**`AlgebraicGeometry.Space.fiberProduct_cotangentComplex_of_torIndependent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductTorIndependent.lean, line 332](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/Spaces/FibreProductTorIndependent.lean#L332).
 
 > **Stacks 09DL.** Let `X ⟶ Z` and `Y ⟶ Z` be morphisms of algebraic spaces over `S`, and let
 > `W = X ×_Z Y` with projections `p` and `q`. If `X` and `Y` are Tor independent over `Z`, then the
@@ -81,7 +81,7 @@ noncomputable def fiberProductCotangentCorner
 
 ```lean
 theorem fiberProduct_cotangentComplex_of_torIndependent (f : X ⟶ Z) (g : Y ⟶ Z)
-    (hTor : TorIndependent X.2 Y.2 Z.2 f.hom g.hom) :
+    (hTor : TorIndependent X.property Y.property Z.property f.hom g.hom) :
     (∀ E : Triangulated.UpperRightCorner (transitivityUnit (ObjectProperty.homMk (pullback.fst
         f.hom g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ X) f) (transitivityCounit
             (ObjectProperty.homMk (pullback.fst f.hom g.hom) : (AlgebraicSpaces.fiberProduct B S hS
@@ -96,7 +96,7 @@ theorem fiberProduct_cotangentComplex_of_torIndependent (f : X ⟶ Z) (g : Y ⟶
 
 [Tag 09DM](https://stacks.math.columbia.edu/tag/09DM) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.upperRightCorner_homology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductCornerCohomology.lean, line 303](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Cotangent/Spaces/FibreProductCornerCohomology.lean#L303). The attribute's comment: “for every cartesian square of algebraic spaces, in particular for the fibre product with its two projections (`fiberProduct_upperRightCorner_homology`), and every object E fitting into the upper right corner of the diagram of 09DK”.
+**`AlgebraicGeometry.Space.upperRightCorner_homology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductCornerCohomology.lean, line 307](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/Spaces/FibreProductCornerCohomology.lean#L307). The attribute's comment: “for every cartesian square of algebraic spaces, in particular for the fibre product with its two projections (`fiberProduct_upperRightCorner_homology`), and every object E fitting into the upper right corner of the diagram of 09DK”.
 
 > **Stacks 09DM, for a cartesian square.** Let `p : W ⟶ X`, `q : W ⟶ Y`, `f : X ⟶ Z`,
 > `g : Y ⟶ Z` be a cartesian square of algebraic spaces over `S` and let `E` be an object fitting
@@ -114,20 +114,23 @@ theorem upperRightCorner_homology (hpb : IsPullback p q f g)
       (fibreProductColumnUnit hpb.w) (fibreProductColumnCounit hpb.w)) :
     IsZero ((DerivedCategory.homologyFunctor (smallEtaleModulesULift B S hS W) 0).obj E.obj) ∧
     IsZero ((DerivedCategory.homologyFunctor (smallEtaleModulesULift B S hS W) (-1)).obj E.obj) ∧
-    ∀ w : GeometricPoint B S hS W.1,
-    letI : Algebra (etaleLocalRing B S hS Z.1 (geometricPointMap f.hom (geometricPointMap p.hom w)))
-        (etaleLocalRing B S hS X.1 (geometricPointMap p.hom w)) :=
-      (etaleLocalRingMap X.2 f.hom (geometricPointMap p.hom w)).toAlgebra
-    letI : Algebra (etaleLocalRing B S hS Z.1 (geometricPointMap f.hom (geometricPointMap p.hom w)))
-        (etaleLocalRing B S hS Y.1 (geometricPointMap q.hom w)) :=
-      ((eqToHom (congrArg (etaleLocalRing B S hS Z.1)
+    ∀ w : GeometricPoint B S hS W.obj,
+    letI : Algebra (etaleLocalRing B S hS Z.obj
+        (geometricPointMap f.hom (geometricPointMap p.hom w)))
+        (etaleLocalRing B S hS X.obj (geometricPointMap p.hom w)) :=
+      (etaleLocalRingMap X.property f.hom (geometricPointMap p.hom w)).toAlgebra
+    letI : Algebra (etaleLocalRing B S hS Z.obj
+        (geometricPointMap f.hom (geometricPointMap p.hom w)))
+        (etaleLocalRing B S hS Y.obj (geometricPointMap q.hom w)) :=
+      ((eqToHom (congrArg (etaleLocalRing B S hS Z.obj)
           (congrArg (fun k : W ⟶ Z => geometricPointMap k.hom w) hpb.w)) ≫
-        CommRingCat.ofHom (etaleLocalRingMap Y.2 g.hom (geometricPointMap q.hom w))).hom).toAlgebra
-    ∃ χ : etaleLocalRing B S hS X.1 (geometricPointMap p.hom w) ⊗[etaleLocalRing B S hS Z.1
+        CommRingCat.ofHom
+            (etaleLocalRingMap Y.property g.hom (geometricPointMap q.hom w))).hom).toAlgebra
+    ∃ χ : etaleLocalRing B S hS X.obj (geometricPointMap p.hom w) ⊗[etaleLocalRing B S hS Z.obj
         (geometricPointMap f.hom (geometricPointMap p.hom w))]
-        etaleLocalRing B S hS Y.1 (geometricPointMap q.hom w) →+* etaleLocalRing B S hS W.1 w,
-      χ.comp Algebra.TensorProduct.includeLeftRingHom = etaleLocalRingMap W.2 p.hom w ∧
-      χ.comp Algebra.TensorProduct.includeRight.toRingHom = etaleLocalRingMap W.2 q.hom w ∧
+        etaleLocalRing B S hS Y.obj (geometricPointMap q.hom w) →+* etaleLocalRing B S hS W.obj w,
+      χ.comp Algebra.TensorProduct.includeLeftRingHom = etaleLocalRingMap W.property p.hom w ∧
+      χ.comp Algebra.TensorProduct.includeRight.toRingHom = etaleLocalRingMap W.property q.hom w ∧
       Nonempty ((ModuleCat.extendScalars.{u + 1, u + 1, u + 1}
           (smallEtaleStructureSheafULiftStalkEquiv B S hS W w).toRingHom).obj
           ((Stacks.sheafModuleFiberOfCommRing (geometricSitePoint B S hS W w)
@@ -137,7 +140,7 @@ theorem upperRightCorner_homology (hpb : IsPullback p q f g)
           (CommAlgCat.torOneTensorProductModule _ _ _))
 ```
 
-**`AlgebraicGeometry.Space.fiberProduct_upperRightCorner_homology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductCornerCohomology.lean, line 346](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Cotangent/Spaces/FibreProductCornerCohomology.lean#L346). The attribute's comment: “for the fibre product X ×\_Z Y with its two projections and every object E fitting into the upper right corner of the diagram of 09DK: H^0(E) = H^\{-1}(E) = 0, and H^\{-2}(E)\_w ≅ Tor\_1^R(A, B) ⊗\_\{A ⊗\_R B} C as C-modules for the etale local rings R, A, B, C”.
+**`AlgebraicGeometry.Space.fiberProduct_upperRightCorner_homology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Cotangent/Spaces/FibreProductCornerCohomology.lean, line 353](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Cotangent/Spaces/FibreProductCornerCohomology.lean#L353). The attribute's comment: “for the fibre product X ×\_Z Y with its two projections and every object E fitting into the upper right corner of the diagram of 09DK: H^0(E) = H^\{-1}(E) = 0, and H^\{-2}(E)\_w ≅ Tor\_1^R(A, B) ⊗\_\{A ⊗\_R B} C as C-modules for the etale local rings R, A, B, C”.
 
 > **Stacks 09DM.** Let `X ⟶ Z` and `Y ⟶ Z` be morphisms of algebraic spaces over `S`, let
 > `W = X ×_Z Y` with projections `p` and `q`, and let `E` be the object of Stacks 09DK, i.e. any
@@ -160,37 +163,42 @@ theorem fiberProduct_upperRightCorner_homology (f : X ⟶ Z) (g : Y ⟶ Z) :
           (AlgebraicSpaces.fiberProduct B S hS f g)) 0).obj E.obj) ∧
       IsZero ((DerivedCategory.homologyFunctor (smallEtaleModulesULift B S hS
           (AlgebraicSpaces.fiberProduct B S hS f g)) (-1)).obj E.obj) ∧
-      ∀ w : GeometricPoint B S hS (AlgebraicSpaces.fiberProduct B S hS f g).1,
-      letI : Algebra (etaleLocalRing B S hS Z.1 (geometricPointMap f.hom (geometricPointMap
+      ∀ w : GeometricPoint B S hS (AlgebraicSpaces.fiberProduct B S hS f g).obj,
+      letI : Algebra (etaleLocalRing B S hS Z.obj (geometricPointMap f.hom (geometricPointMap
           (ObjectProperty.homMk (pullback.fst f.hom g.hom) : (AlgebraicSpaces.fiberProduct B S hS f
               g) ⟶ X).hom w)))
-          (etaleLocalRing B S hS X.1 (geometricPointMap (ObjectProperty.homMk (pullback.fst f.hom
+          (etaleLocalRing B S hS X.obj (geometricPointMap (ObjectProperty.homMk (pullback.fst f.hom
               g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ X).hom w)) :=
-        (etaleLocalRingMap X.2 f.hom (geometricPointMap (ObjectProperty.homMk (pullback.fst f.hom
+        (etaleLocalRingMap X.property f.hom
+            (geometricPointMap (ObjectProperty.homMk (pullback.fst f.hom
             g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ X).hom w)).toAlgebra
-      letI : Algebra (etaleLocalRing B S hS Z.1 (geometricPointMap f.hom (geometricPointMap
+      letI : Algebra (etaleLocalRing B S hS Z.obj (geometricPointMap f.hom (geometricPointMap
           (ObjectProperty.homMk (pullback.fst f.hom g.hom) : (AlgebraicSpaces.fiberProduct B S hS f
               g) ⟶ X).hom w)))
-          (etaleLocalRing B S hS Y.1 (geometricPointMap (ObjectProperty.homMk (pullback.snd f.hom
+          (etaleLocalRing B S hS Y.obj (geometricPointMap (ObjectProperty.homMk (pullback.snd f.hom
               g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ Y).hom w)) :=
-        ((eqToHom (congrArg (etaleLocalRing B S hS Z.1)
+        ((eqToHom (congrArg (etaleLocalRing B S hS Z.obj)
             (congrArg (fun k : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ Z => geometricPointMap
                 k.hom w) (AlgebraicSpaces.isPullback_fiberProduct B S hS f g).w)) ≫
-          CommRingCat.ofHom (etaleLocalRingMap Y.2 g.hom (geometricPointMap (ObjectProperty.homMk
+          CommRingCat.ofHom
+              (etaleLocalRingMap Y.property g.hom (geometricPointMap (ObjectProperty.homMk
               (pullback.snd f.hom g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ Y).hom
                   w))).hom).toAlgebra
-      ∃ χ : etaleLocalRing B S hS X.1 (geometricPointMap (ObjectProperty.homMk (pullback.fst f.hom
-          g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ X).hom w) ⊗[etaleLocalRing B S hS Z.1
+      ∃ χ : etaleLocalRing B S hS X.obj (geometricPointMap (ObjectProperty.homMk (pullback.fst f.hom
+          g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ X).hom w) ⊗[etaleLocalRing B
+              S hS Z.obj
           (geometricPointMap f.hom (geometricPointMap (ObjectProperty.homMk (pullback.fst f.hom
               g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ X).hom w))]
-          etaleLocalRing B S hS Y.1 (geometricPointMap (ObjectProperty.homMk (pullback.snd f.hom
+          etaleLocalRing B S hS Y.obj (geometricPointMap (ObjectProperty.homMk (pullback.snd f.hom
               g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ Y).hom w) →+* etaleLocalRing B S
-                  hS (AlgebraicSpaces.fiberProduct B S hS f g).1 w,
+                  hS (AlgebraicSpaces.fiberProduct B S hS f g).obj w,
         χ.comp Algebra.TensorProduct.includeLeftRingHom = etaleLocalRingMap
-            (AlgebraicSpaces.fiberProduct B S hS f g).2 (ObjectProperty.homMk (pullback.fst f.hom
+            (AlgebraicSpaces.fiberProduct B S hS f g).property (ObjectProperty.homMk
+                (pullback.fst f.hom
                 g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ X).hom w ∧
         χ.comp Algebra.TensorProduct.includeRight.toRingHom = etaleLocalRingMap
-            (AlgebraicSpaces.fiberProduct B S hS f g).2 (ObjectProperty.homMk (pullback.snd f.hom
+            (AlgebraicSpaces.fiberProduct B S hS f g).property (ObjectProperty.homMk
+                (pullback.snd f.hom
                 g.hom) : (AlgebraicSpaces.fiberProduct B S hS f g) ⟶ Y).hom w ∧
         Nonempty ((ModuleCat.extendScalars.{u + 1, u + 1, u + 1}
             (smallEtaleStructureSheafULiftStalkEquiv B S hS (AlgebraicSpaces.fiberProduct B S hS f
@@ -211,4 +219,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 92.28, Tag 09DJ](https://stacks.math.columbia.edu/tag/09DJ)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

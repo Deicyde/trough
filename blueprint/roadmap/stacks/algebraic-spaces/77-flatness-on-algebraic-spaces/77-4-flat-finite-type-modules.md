@@ -8,13 +8,13 @@ proof: formalized
 
 # 77.4 Flat finite type modules
 
-Section 77.4 of the Stacks Project, [Tag 0CVJ](https://stacks.math.columbia.edu/tag/0CVJ). 8 tags here are carried by 18 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 77.4 of the Stacks Project, [Tag 0CVJ](https://stacks.math.columbia.edu/tag/0CVJ). 8 tags here are carried by 18 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0CWJ, a lemma
 
 [Tag 0CWJ](https://stacks.math.columbia.edu/tag/0CWJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_affine_etale_completeDevissage_cover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/CompleteDevissageEtaleCover.lean, line 318](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/CompleteDevissageEtaleCover.lean#L318). The attribute's comment: “the full statement, proved from the source's hypotheses; nothing is assumed”.
+**`AlgebraicGeometry.Space.exists_affine_etale_completeDevissage_cover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/CompleteDevissageEtaleCover.lean, line 318](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/CompleteDevissageEtaleCover.lean#L318). The attribute's comment: “the full statement, proved from the source's hypotheses; nothing is assumed”.
 
 > **Stacks Project, Tag 0CWJ.** Let `X ⟶ Y` be a finite type morphism of algebraic spaces over
 > `S`, let `F` be a finite type quasi-coherent `𝒪_X`-module and let `y` be a point of `Y`. There
@@ -51,7 +51,7 @@ theorem exists_affine_etale_completeDevissage_cover (B : BigFppfSite.{u}) (S : S
               pointsMap B S hS _ (h i) z = x
 ```
 
-**`AlgebraicGeometry.Space.exists_affineChart_hasCompleteDevissageCover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceCompleteDevissage.lean, line 183](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceCompleteDevissage.lean#L183). The attribute's comment: “the elementary étale neighbourhood of the point, the covering family and its dévissages are delivered for the affine étale chart of the base change rather than for the base change as an algebraic space: the sources of the covering étale morphisms carry no size bound, so they are not objects of the big fppf site”.
+**`AlgebraicGeometry.Space.exists_affineChart_hasCompleteDevissageCover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceCompleteDevissage.lean, line 183](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceCompleteDevissage.lean#L183). The attribute's comment: “the elementary étale neighbourhood of the point, the covering family and its dévissages are delivered for the affine étale chart of the base change rather than for the base change as an algebraic space: the sources of the covering étale morphisms carry no size bound, so they are not objects of the big fppf site”.
 
 > **Stacks Project, Tag 0CWJ**, delivered at an affine étale chart of the base change.
 >
@@ -100,7 +100,7 @@ theorem exists_affineChart_hasCompleteDevissageCover (B : BigFppfSite.{u}) (S : 
 
 [Tag 0CWK](https://stacks.math.columbia.edu/tag/0CWK) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isOpen_flatLocus_setFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleFibre.lean, line 456](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleFibre.lean#L456). The attribute's comment: “the statement in full, at the Stacks erratum: the point y of the target has a quasi-compact field-valued representative, condition (5) of Stacks 03JV, which holds at every point of a decent algebraic space. The tag as published asks nothing of y and is false that way, refuted by the theorem Stacks.Examples.NonOpenFlatLocusSpace.not\_isOpen\_flatLocus\_setFibre\_of\_free\_shift of StacksFrontier/Examples/Flatness/NonOpenFlatLocusSpace.lean”.
+**`AlgebraicGeometry.Space.isOpen_flatLocus_setFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleFibre.lean, line 458](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleFibre.lean#L458). The attribute's comment: “the statement in full, at the Stacks erratum: the point y of the target has a quasi-compact field-valued representative, condition (5) of Stacks 03JV, which holds at every point of a decent algebraic space. The tag as published asks nothing of y and is false that way, refuted by the theorem Stacks.Examples.NonOpenFlatLocusSpace.not\_isOpen\_flatLocus\_setFibre\_of\_free\_shift of StacksFrontier/Examples/Flatness/NonOpenFlatLocusSpace.lean”.
 
 > **Stacks 0CWK.** Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S` which is
 > locally of finite type, let `F` be a quasi-coherent `𝒪_X`-module of finite type and let `y` be
@@ -129,19 +129,19 @@ theorem exists_affineChart_hasCompleteDevissageCover (B : BigFppfSite.{u}) (S : 
 
 ```lean
 theorem isOpen_flatLocus_setFibre (f : X ⟶ Y)
-    (Fm : Modules.{u, u} B S hS X.1 X.2) [Fm.IsQuasicoherentOnSite]
+    (Fm : Modules.{u, u} B S hS X.obj X.property) [Fm.IsQuasicoherentOnSite]
     (hf : IsLocallyOfFiniteType B S hS f.hom)
-    (hft : IsFiniteTypeOnCharts B S hS X.2 Fm)
-    (y : points B S hS Y.1) (hy : HasQuasiCompactFieldRepresentative B S hS Y.1 y) :
-    IsOpen {x : (pointsMap B S hS X.1 f.hom ⁻¹' {y} : Set (points B S hS X.1)) |
-      (x : points B S hS X.1) ∈ flatLocus B S hS X.2 f.hom Fm}
+    (hft : IsFiniteTypeOnCharts B S hS X.property Fm)
+    (y : points B S hS Y.obj) (hy : HasQuasiCompactFieldRepresentative B S hS Y.obj y) :
+    IsOpen {x : (pointsMap B S hS X.obj f.hom ⁻¹' {y} : Set (points B S hS X.obj)) |
+      (x : points B S hS X.obj) ∈ flatLocus B S hS X.property f.hom Fm}
 ```
 
 ## Tag 0CVK, a lemma
 
 [Tag 0CVK](https://stacks.math.columbia.edu/tag/0CVK) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_tensor_modulePullback_iff_of_finiteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/BourbakiFiniteTypePointwise.lean, line 144](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/BourbakiFiniteTypePointwise.lean#L144).
+**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_tensor_modulePullback_iff_of_finiteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/BourbakiFiniteTypePointwise.lean, line 148](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/BourbakiFiniteTypePointwise.lean#L148).
 
 > Let `S` be a scheme, let `f : X ⟶ Y` be a morphism of algebraic spaces over `S` which is
 > locally of finite type, let `x` be a point of `|X|`, let `𝓕` be a finite type quasi-coherent
@@ -169,12 +169,12 @@ theorem isOpen_flatLocus_setFibre (f : X ⟶ Y)
 ```lean
 theorem isWeaklyAssociatedPoint_tensor_modulePullback_iff_of_finiteType (f : X ⟶ Y)
     (hf : IsLocallyOfFiniteType B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) (G : Modules.{u, u} B S hS Y.1 Y.2)
+    (F : Modules.{u, u} B S hS X.obj X.property) (G : Modules.{u, u} B S hS Y.obj Y.property)
     [F.IsQuasicoherentOnSite] [F.IsFiniteType] [G.IsQuasicoherentOnSite]
-    (x : points B S hS X.1)
-    (hflat : IsFlatOverAtPoint B S hS X.2 f.hom F x) :
+    (x : points B S hS X.obj)
+    (hflat : IsFlatOverAtPoint B S hS X.property f.hom F x) :
     IsWeaklyAssociatedPoint B S hS X (F ⊗ (modulePullback B S hS f).obj G) x ↔
-      (IsWeaklyAssociatedPoint B S hS Y G (pointsMap B S hS X.1 f.hom x) ∧
+      (IsWeaklyAssociatedPoint B S hS Y G (pointsMap B S hS X.obj f.hom x) ∧
         x ∈ relativeWeaklyAssociatedPoints B S hS f F)
 ```
 
@@ -182,7 +182,7 @@ theorem isWeaklyAssociatedPoint_tensor_modulePullback_iff_of_finiteType (f : X �
 
 [Tag 0CVL](https://stacks.math.columbia.edu/tag/0CVL) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.weaklyAssociatedPoints_tensor_modulePullback_eq_inter_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/WeaklyAssociatedTensorPullbackFiniteType.lean, line 209](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/WeaklyAssociatedTensorPullbackFiniteType.lean#L209). The attribute's comment: “the full set equality, in the intersection-with-a-preimage form the tag writes, under the tag's own assumptions and with the source's own proof: the statement is an immediate consequence of its pointwise form, Stacks 0CVK, proved in its own generality as Space.isWeaklyAssociatedPoint\_tensor\_modulePullback\_iff\_of\_finiteType and is applied here through Space.isBourbakiFormulaAtFlatPoints\_of\_finiteType, the two differing by and\_comm. The sets are Space.relativeWeaklyAssociatedPoints of Stacks 0CV0, the Ass\_\{X/Y}(F) of the tag once the fibres of f are locally Noetherian as they are here by Stacks 0CUY, and Space.weaklyAssociatedPoints of Stacks 0CTX. The tag's flatness assumption hF is used, through Space.isFlatOverAtPoint\_forall\_of\_isFlatOver, to discharge the pointwise flatness side condition of Stacks 0CVK at every point. Nothing beyond the tag's own assumptions is used: every binder of this theorem is one of them, namely f locally of finite type, F quasi-coherent of finite type, G quasi-coherent, and F flat over Y”.
+**`AlgebraicGeometry.Space.weaklyAssociatedPoints_tensor_modulePullback_eq_inter_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/WeaklyAssociatedTensorPullbackFiniteType.lean, line 213](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/WeaklyAssociatedTensorPullbackFiniteType.lean#L213). The attribute's comment: “the full set equality, in the intersection-with-a-preimage form the tag writes, under the tag's own assumptions and with the source's own proof: the statement is an immediate consequence of its pointwise form, Stacks 0CVK, proved in its own generality as Space.isWeaklyAssociatedPoint\_tensor\_modulePullback\_iff\_of\_finiteType and is applied here through Space.isBourbakiFormulaAtFlatPoints\_of\_finiteType, the two differing by and\_comm. The sets are Space.relativeWeaklyAssociatedPoints of Stacks 0CV0, the Ass\_\{X/Y}(F) of the tag once the fibres of f are locally Noetherian as they are here by Stacks 0CUY, and Space.weaklyAssociatedPoints of Stacks 0CTX. The tag's flatness assumption hF is used, through Space.isFlatOverAtPoint\_forall\_of\_isFlatOver, to discharge the pointwise flatness side condition of Stacks 0CVK at every point. Nothing beyond the tag's own assumptions is used: every binder of this theorem is one of them, namely f locally of finite type, F quasi-coherent of finite type, G quasi-coherent, and F flat over Y”.
 
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces over a scheme `S` which is locally of
 > finite type, let `F` be a finite type quasi-coherent `𝒪_X`-module which is flat over `Y`, and let
@@ -198,19 +198,19 @@ theorem isWeaklyAssociatedPoint_tensor_modulePullback_iff_of_finiteType (f : X �
 ```lean
 theorem weaklyAssociatedPoints_tensor_modulePullback_eq_inter_preimage (f : X ⟶ Y)
     (hf : IsLocallyOfFiniteType B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) (G : Modules.{u, u} B S hS Y.1 Y.2)
+    (F : Modules.{u, u} B S hS X.obj X.property) (G : Modules.{u, u} B S hS Y.obj Y.property)
     [F.IsQuasicoherentOnSite] [F.IsFiniteType] [G.IsQuasicoherentOnSite]
-    (hF : IsFlatOver B S hS X.2 f.hom F) :
+    (hF : IsFlatOver B S hS X.property f.hom F) :
     weaklyAssociatedPoints B S hS X (F ⊗ (modulePullback B S hS f).obj G) =
       relativeWeaklyAssociatedPoints B S hS f F ∩
-        pointsMap B S hS X.1 f.hom ⁻¹' weaklyAssociatedPoints B S hS Y G
+        pointsMap B S hS X.obj f.hom ⁻¹' weaklyAssociatedPoints B S hS Y G
 ```
 
 ## Tag 0DLR, a theorem
 
 [Tag 0DLR](https://stacks.math.columbia.edu/tag/0DLR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isOpen_flatLocus_of_isSurjectiveChart`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChartRestrictionFromSite.lean, line 160](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ChartRestrictionFromSite.lean#L160). The attribute's comment: “openness of the locus U, at the Stacks erratum: condition (3) of the source, local finiteness of the weakly associated points of Y in |Y|, is replaced by local finiteness of the weakly associated points of the scheme of one surjective etale chart of Y, which is how the source's proof reads it and which implies (3). The tag as published, with (3) on |Y|, is false, refuted (with a target which is not decent) by the theorem Stacks.Examples.NonOpenFlatLocusWeaklyAssociated.exists\_not\_isOpen\_flatLocus of StacksFrontier/Examples/Flatness/NonOpenFlatLocusWeaklyAssociated.lean. Conditions (1) and (2) are the source's: f locally of finite presentation, the module quasi-coherent of finite type on the small etale site”.
+**`AlgebraicGeometry.Space.isOpen_flatLocus_of_isSurjectiveChart`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChartRestrictionFromSite.lean, line 162](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ChartRestrictionFromSite.lean#L162). The attribute's comment: “openness of the locus U, at the Stacks erratum: condition (3) of the source, local finiteness of the weakly associated points of Y in |Y|, is replaced by local finiteness of the weakly associated points of the scheme of one surjective etale chart of Y, which is how the source's proof reads it and which implies (3). The tag as published, with (3) on |Y|, is false, refuted (with a target which is not decent) by the theorem Stacks.Examples.NonOpenFlatLocusWeaklyAssociated.exists\_not\_isOpen\_flatLocus of StacksFrontier/Examples/Flatness/NonOpenFlatLocusWeaklyAssociated.lean. Conditions (1) and (2) are the source's: f locally of finite presentation, the module quasi-coherent of finite type on the small etale site”.
 
 > For a morphism `f : X ⟶ Y` of algebraic spaces locally of finite presentation and a module
 > which is quasi-coherent and of finite type on the small étale site of `X`, the relative flat locus
@@ -225,18 +225,18 @@ theorem weaklyAssociatedPoints_tensor_modulePullback_eq_inter_preimage (f : X �
 > chart reading is therefore the correction of the statement, recorded in `errata.md`.
 
 ```lean
-theorem isOpen_flatLocus_of_isSurjectiveChart (f : X.1 ⟶ Y)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hf : IsLocallyOfFinitePresentation B S hS f)
+theorem isOpen_flatLocus_of_isSurjectiveChart (f : X.obj ⟶ Y)
+    (F : Modules.{u, u} B S hS X.obj X.property) (hf : IsLocallyOfFinitePresentation B S hS f)
     (hqc : F.IsQuasicoherentOnSite) (hft : SheafOfModules.IsFiniteTypeOnSite F)
     (V₀ : SmallEtale B S hS Y) (hV₀ : IsSurjectiveChart B S hS V₀)
     (h₀ : ∀ v : etaleChartScheme B S hS V₀,
       ∃ W : (etaleChartScheme B S hS V₀).Opens, v ∈ W ∧
         (Stacks.Divisors.schemeWeaklyAssociatedPoints (etaleChartScheme B S hS V₀) ∩
           (W : Set (etaleChartScheme B S hS V₀))).Finite) :
-    IsOpen (flatLocus B S hS X.2 f F)
+    IsOpen (flatLocus B S hS X.property f F)
 ```
 
-**`AlgebraicGeometry.Space.isOpenSubspace_flatLocusOpenSubspace_of_isSurjectiveChart`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChartRestrictionFromSite.lean, line 191](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ChartRestrictionFromSite.lean#L191). The attribute's comment: “the locus U cuts out an open subspace of X in the sense of Tag 03BZ, at the Stacks erratum: condition (3) of the source, local finiteness of the weakly associated points of Y in |Y|, is replaced by local finiteness of the weakly associated points of the scheme of one surjective etale chart of Y, which is how the source's proof reads it and which implies (3). The tag as published, with (3) on |Y|, is false, refuted (with a target which is not decent) by the theorem Stacks.Examples.NonOpenFlatLocusWeaklyAssociated.exists\_not\_isOpen\_flatLocus of StacksFrontier/Examples/Flatness/NonOpenFlatLocusWeaklyAssociated.lean”.
+**`AlgebraicGeometry.Space.isOpenSubspace_flatLocusOpenSubspace_of_isSurjectiveChart`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChartRestrictionFromSite.lean, line 193](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ChartRestrictionFromSite.lean#L193). The attribute's comment: “the locus U cuts out an open subspace of X in the sense of Tag 03BZ, at the Stacks erratum: condition (3) of the source, local finiteness of the weakly associated points of Y in |Y|, is replaced by local finiteness of the weakly associated points of the scheme of one surjective etale chart of Y, which is how the source's proof reads it and which implies (3). The tag as published, with (3) on |Y|, is false, refuted (with a target which is not decent) by the theorem Stacks.Examples.NonOpenFlatLocusWeaklyAssociated.exists\_not\_isOpen\_flatLocus of StacksFrontier/Examples/Flatness/NonOpenFlatLocusWeaklyAssociated.lean”.
 
 > For a morphism `f : X ⟶ Y` of algebraic spaces locally of finite presentation and a module
 > which is quasi-coherent and of finite type on the small étale site of `X`, the relative flat locus
@@ -251,18 +251,18 @@ theorem isOpen_flatLocus_of_isSurjectiveChart (f : X.1 ⟶ Y)
 > chart reading is therefore the correction of the statement, recorded in `errata.md`.
 
 ```lean
-theorem isOpenSubspace_flatLocusOpenSubspace_of_isSurjectiveChart (f : X.1 ⟶ Y)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hf : IsLocallyOfFinitePresentation B S hS f)
+theorem isOpenSubspace_flatLocusOpenSubspace_of_isSurjectiveChart (f : X.obj ⟶ Y)
+    (F : Modules.{u, u} B S hS X.obj X.property) (hf : IsLocallyOfFinitePresentation B S hS f)
     (hqc : F.IsQuasicoherentOnSite) (hft : SheafOfModules.IsFiniteTypeOnSite F)
     (V₀ : SmallEtale B S hS Y) (hV₀ : IsSurjectiveChart B S hS V₀)
     (h₀ : ∀ v : etaleChartScheme B S hS V₀,
       ∃ W : (etaleChartScheme B S hS V₀).Opens, v ∈ W ∧
         (Stacks.Divisors.schemeWeaklyAssociatedPoints (etaleChartScheme B S hS V₀) ∩
           (W : Set (etaleChartScheme B S hS V₀))).Finite) :
-    IsOpenSubspace B S hS (flatLocusOpenSubspace B S hS X.2 f F)
+    IsOpenSubspace B S hS (flatLocusOpenSubspace B S hS X.property f F)
 ```
 
-**`AlgebraicGeometry.Space.flatLocus`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleLocus.lean, line 209](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleLocus.lean#L209). The attribute's comment: “the locus U of the statement: the points of the source at which the module is flat over the target, which is Tag 05VV (1), i.e. clause (1) of Tag 05VU”.
+**`AlgebraicGeometry.Space.flatLocus`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleLocus.lean, line 209](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleLocus.lean#L209). The attribute's comment: “the locus U of the statement: the points of the source at which the module is flat over the target, which is Tag 05VV (1), i.e. clause (1) of Tag 05VU”.
 
 > The relative flat locus of a module on an algebraic space: the set of points `x` of the
 > source such that some commuting square of étale scheme charts through `x` witnesses flatness of
@@ -273,7 +273,7 @@ noncomputable def flatLocus (hX : IsAlgebraicSpace B S hS X) (f : X ⟶ Y)
     (F : Modules.{u, u} B S hS X hX) : Set (points B S hS X)
 ```
 
-**`AlgebraicGeometry.Space.isFinitePresentationOnCharts_flatLocusRestrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleOnFlatLocus.lean, line 323](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleOnFlatLocus.lean#L323). The attribute's comment: “F|\_U is an O\_U-module of finite presentation, for U the open subspace cut out by the flat locus, at the Stacks erratum: condition (3) of the source, local finiteness of the weakly associated points of Y in |Y|, is replaced by local finiteness of the weakly associated points of the scheme of one surjective etale chart of Y, which is how the source's proof reads it and which implies (3). The tag as published, with (3) on |Y|, is false, refuted (with a target which is not decent) by the theorem Stacks.Examples.NonOpenFlatLocusWeaklyAssociated.exists\_not\_isOpen\_flatLocus of StacksFrontier/Examples/Flatness/NonOpenFlatLocusWeaklyAssociated.lean. The module is quasi-coherent of finite type on the small etale site; the conclusion is read on the etale scheme charts of U, as every property of a module on an algebraic space is in this development”.
+**`AlgebraicGeometry.Space.isFinitePresentationOnCharts_flatLocusRestrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleOnFlatLocus.lean, line 323](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleOnFlatLocus.lean#L323). The attribute's comment: “F|\_U is an O\_U-module of finite presentation, for U the open subspace cut out by the flat locus, at the Stacks erratum: condition (3) of the source, local finiteness of the weakly associated points of Y in |Y|, is replaced by local finiteness of the weakly associated points of the scheme of one surjective etale chart of Y, which is how the source's proof reads it and which implies (3). The tag as published, with (3) on |Y|, is false, refuted (with a target which is not decent) by the theorem Stacks.Examples.NonOpenFlatLocusWeaklyAssociated.exists\_not\_isOpen\_flatLocus of StacksFrontier/Examples/Flatness/NonOpenFlatLocusWeaklyAssociated.lean. The module is quasi-coherent of finite type on the small etale site; the conclusion is read on the etale scheme charts of U, as every property of a module on an algebraic space is in this development”.
 
 > **Stacks 0DLR: `F|_U` is an `𝒪_U`-module of finite presentation.**  For a morphism of
 > algebraic spaces locally of finite presentation, a module quasi-coherent of finite type on the
@@ -298,9 +298,9 @@ noncomputable def flatLocus (hX : IsAlgebraicSpace B S hS X) (f : X ⟶ Y)
 
 ```lean
 theorem isFinitePresentationOnCharts_flatLocusRestrict (f : Xs ⟶ Ys)
-    (F : Modules.{u, u} B S hS Xs.1 Xs.2) [hqc : F.IsQuasicoherentOnSite]
+    (F : Modules.{u, u} B S hS Xs.obj Xs.property) [hqc : F.IsQuasicoherentOnSite]
     (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hft : SheafOfModules.IsFiniteTypeOnSite F) (V₀ : SmallEtale B S hS Ys.1)
+    (hft : SheafOfModules.IsFiniteTypeOnSite F) (V₀ : SmallEtale B S hS Ys.obj)
     (hV₀ : IsSurjectiveChart B S hS V₀)
     (h₀ : ∀ v : etaleChartScheme B S hS V₀,
       ∃ W : (etaleChartScheme B S hS V₀).Opens, v ∈ W ∧
@@ -309,13 +309,13 @@ theorem isFinitePresentationOnCharts_flatLocusRestrict (f : Xs ⟶ Ys)
     IsFinitePresentationOnCharts B S hS
       (flatLocusSpace B S hS f F
         (isOpenSubspace_flatLocusOpenSubspace_of_isSurjectiveChart B S hS Xs f.hom F hf hqc hft
-          V₀ hV₀ h₀)).2
+          V₀ hV₀ h₀)).property
       (flatLocusRestrict B S hS f F
         (isOpenSubspace_flatLocusOpenSubspace_of_isSurjectiveChart B S hS Xs f.hom F hf hqc hft
           V₀ hV₀ h₀))
 ```
 
-**`AlgebraicGeometry.Space.isFlatOver_flatLocusRestrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleOnFlatLocus.lean, line 396](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleOnFlatLocus.lean#L396). The attribute's comment: “F|\_U is flat over Y along the composite U -> X -> Y, for U the open subspace cut out by the flat locus, at the Stacks erratum: condition (3) of the source, local finiteness of the weakly associated points of Y in |Y|, is replaced by local finiteness of the weakly associated points of the scheme of one surjective etale chart of Y, which is how the source's proof reads it and which implies (3). The tag as published, with (3) on |Y|, is false, refuted (with a target which is not decent) by the theorem Stacks.Examples.NonOpenFlatLocusWeaklyAssociated.exists\_not\_isOpen\_flatLocus of StacksFrontier/Examples/Flatness/NonOpenFlatLocusWeaklyAssociated.lean. Flatness of a module on an algebraic space over the target is Tag 05VV, read on the commuting squares of etale scheme charts”.
+**`AlgebraicGeometry.Space.isFlatOver_flatLocusRestrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleOnFlatLocus.lean, line 397](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatFiniteTypeModuleOnFlatLocus.lean#L397). The attribute's comment: “F|\_U is flat over Y along the composite U -> X -> Y, for U the open subspace cut out by the flat locus, at the Stacks erratum: condition (3) of the source, local finiteness of the weakly associated points of Y in |Y|, is replaced by local finiteness of the weakly associated points of the scheme of one surjective etale chart of Y, which is how the source's proof reads it and which implies (3). The tag as published, with (3) on |Y|, is false, refuted (with a target which is not decent) by the theorem Stacks.Examples.NonOpenFlatLocusWeaklyAssociated.exists\_not\_isOpen\_flatLocus of StacksFrontier/Examples/Flatness/NonOpenFlatLocusWeaklyAssociated.lean. Flatness of a module on an algebraic space over the target is Tag 05VV, read on the commuting squares of etale scheme charts”.
 
 > **Stacks 0DLR: `F|_U` is flat over `Y`.**  For a morphism of algebraic spaces locally of
 > finite presentation, a module quasi-coherent of finite type on the small étale site and a target
@@ -334,9 +334,9 @@ theorem isFinitePresentationOnCharts_flatLocusRestrict (f : Xs ⟶ Ys)
 > Stacks 05VU.
 
 ```lean
-theorem isFlatOver_flatLocusRestrict (f : Xs ⟶ Ys) (F : Modules.{u, u} B S hS Xs.1 Xs.2)
+theorem isFlatOver_flatLocusRestrict (f : Xs ⟶ Ys) (F : Modules.{u, u} B S hS Xs.obj Xs.property)
     [hqc : F.IsQuasicoherentOnSite] (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hft : SheafOfModules.IsFiniteTypeOnSite F) (V₀ : SmallEtale B S hS Ys.1)
+    (hft : SheafOfModules.IsFiniteTypeOnSite F) (V₀ : SmallEtale B S hS Ys.obj)
     (hV₀ : IsSurjectiveChart B S hS V₀)
     (h₀ : ∀ v : etaleChartScheme B S hS V₀,
       ∃ W : (etaleChartScheme B S hS V₀).Opens, v ∈ W ∧
@@ -345,7 +345,7 @@ theorem isFlatOver_flatLocusRestrict (f : Xs ⟶ Ys) (F : Modules.{u, u} B S hS 
     IsFlatOver B S hS
       (flatLocusSpace B S hS f F
         (isOpenSubspace_flatLocusOpenSubspace_of_isSurjectiveChart B S hS Xs f.hom F hf hqc hft
-          V₀ hV₀ h₀)).2
+          V₀ hV₀ h₀)).property
       ((flatLocusSpaceι B S hS f F
         (isOpenSubspace_flatLocusOpenSubspace_of_isSurjectiveChart B S hS Xs f.hom F hf hqc hft
           V₀ hV₀ h₀)).hom ≫ f.hom)
@@ -358,7 +358,7 @@ theorem isFlatOver_flatLocusRestrict (f : Xs ⟶ Ys) (F : Modules.{u, u} B S hS 
 
 [Tag 0CVW](https://stacks.math.columbia.edu/tag/0CVW) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_affineChart_hasFreeSectionsAlongFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceFreeSectionsAlongFibre.lean, line 205](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceFreeSectionsAlongFibre.lean#L205). The attribute's comment: “the etale neighbourhood, the affine scheme and its free sections are delivered; reduced to the affine etale chart of the target”.
+**`AlgebraicGeometry.Space.exists_affineChart_hasFreeSectionsAlongFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceFreeSectionsAlongFibre.lean, line 205](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceFreeSectionsAlongFibre.lean#L205). The attribute's comment: “the etale neighbourhood, the affine scheme and its free sections are delivered; reduced to the affine etale chart of the target”.
 
 > **Stacks Project, Tag 0CVW**, reduced to the affine étale chart of the target at the
 > prescribed point.
@@ -389,12 +389,12 @@ theorem isFlatOver_flatLocusRestrict (f : Xs ⟶ Ys) (F : Modules.{u, u} B S hS 
 
 ```lean
 theorem exists_affineChart_hasFreeSectionsAlongFibre {X Y : AlgebraicSpaces B S hS}
-    (f : X ⟶ Y) (hf : IsFiniteType B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    (f : X ⟶ Y) (hf : IsFiniteType B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] (hFt : SheafOfModules.IsFiniteTypeOnSite F)
-    (y : points B S hS Y.1)
-    (hflat : ∀ x : points B S hS X.1, pointsMap B S hS X.1 f.hom x = y →
-      x ∈ flatLocus B S hS X.2 f.hom F) :
-    ∃ (Y₁ : BigFppfOver B S hS) (q : yoneda.obj Y₁ ⟶ Y.1) (U : SmallEtale B S hS X.1)
+    (y : points B S hS Y.obj)
+    (hflat : ∀ x : points B S hS X.obj, pointsMap B S hS X.obj f.hom x = y →
+      x ∈ flatLocus B S hS X.property f.hom F) :
+    ∃ (Y₁ : BigFppfOver B S hS) (q : yoneda.obj Y₁ ⟶ Y.obj) (U : SmallEtale B S hS X.obj)
       (ĝ : U.obj.left ⟶ Y₁) (hsq : yoneda.map ĝ ≫ q = U.obj.hom ≫ f.hom)
       (w : points B S hS (yoneda.obj Y₁)),
       IsAffine ((BigFppfOver.toScheme B S hS).obj Y₁) ∧
@@ -406,11 +406,11 @@ theorem exists_affineChart_hasFreeSectionsAlongFibre {X Y : AlgebraicSpaces B S 
       LocallyOfFiniteType ((BigFppfOver.toScheme B S hS).map ĝ) ∧
       QuasiCompact ((BigFppfOver.toScheme B S hS).map ĝ) ∧
       HasFreeSectionsAlongFibreOver ((BigFppfOver.toScheme B S hS).map ĝ)
-        (chartModule B S hS X.2 F U) (pointsToScheme B S hS Y₁ w)
-        (pointOfEtaleChart B S hS U) (pointsMap B S hS X.1 f.hom ⁻¹' {y})
+        (chartModule B S hS X.property F U) (pointsToScheme B S hS Y₁ w)
+        (pointOfEtaleChart B S hS U) (pointsMap B S hS X.obj f.hom ⁻¹' {y})
 ```
 
-**`AlgebraicGeometry.Space.exists_affineChart_hasFreeSectionsAlongFibre_of_isFiniteTypeOnSite`**, an alias in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceFreeSectionsAlongFibreOnSite.lean, line 48](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceFreeSectionsAlongFibreOnSite.lean#L48). The attribute's comment: “the etale neighbourhood, the affine scheme and its free sections are delivered, reduced to the affine etale chart of the target. At the source's own hypotheses: `F` of finite type on the small etale site of `X`, from which the finite type of each chart restriction follows by isFiniteTypeOnCharts\_of\_isFiniteTypeOnSite, which is proved”.
+**`AlgebraicGeometry.Space.exists_affineChart_hasFreeSectionsAlongFibre_of_isFiniteTypeOnSite`**, an alias in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceFreeSectionsAlongFibreOnSite.lean, line 48](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/ExistenceFreeSectionsAlongFibreOnSite.lean#L48). The attribute's comment: “the etale neighbourhood, the affine scheme and its free sections are delivered, reduced to the affine etale chart of the target. At the source's own hypotheses: `F` of finite type on the small etale site of `X`, from which the finite type of each chart restriction follows by isFiniteTypeOnCharts\_of\_isFiniteTypeOnSite, which is proved”.
 
 > **Stacks 0CVW**, at the source's own hypotheses.  Let `f : X ⟶ Y` be a finite type morphism
 > of algebraic spaces over `S`, let `F` be a finite type quasi-coherent `𝒪_X`-module and let `y`
@@ -426,7 +426,7 @@ theorem exists_affineChart_hasFreeSectionsAlongFibre {X Y : AlgebraicSpaces B S 
 alias exists_affineChart_hasFreeSectionsAlongFibre_of_isFiniteTypeOnSite
 ```
 
-**`AlgebraicGeometry.Space.exists_etale_affine_free_sections_along_fibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FreeSectionsAlongFibreDiagram.lean, line 271](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FreeSectionsAlongFibreDiagram.lean#L271).
+**`AlgebraicGeometry.Space.exists_etale_affine_free_sections_along_fibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FreeSectionsAlongFibreDiagram.lean, line 270](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FreeSectionsAlongFibreDiagram.lean#L270).
 
 > **Stacks Project, Tag 0CVW.** Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S`, let
 > `𝓕` be a quasi-coherent `𝒪_X`-module and let `y ∈ |Y|`, with fibre `F = f^{-1}({y}) ⊆ |X|`.
@@ -450,20 +450,20 @@ alias exists_affineChart_hasFreeSectionsAlongFibre_of_isFiniteTypeOnSite
 
 ```lean
 theorem exists_etale_affine_free_sections_along_fibre {X Y : AlgebraicSpaces B S hS}
-    (f : X ⟶ Y) (hf : IsFiniteType B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    (f : X ⟶ Y) (hf : IsFiniteType B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] (hFt : SheafOfModules.IsFiniteTypeOnSite F)
-    (y : points B S hS Y.1)
-    (hflat : ∀ x : points B S hS X.1, pointsMap B S hS X.1 f.hom x = y →
-      x ∈ flatLocus B S hS X.2 f.hom F) :
+    (y : points B S hS Y.obj)
+    (hflat : ∀ x : points B S hS X.obj, pointsMap B S hS X.obj f.hom x = y →
+      x ∈ flatLocus B S hS X.property f.hom F) :
     ∃ (Y' : BigFppfOver B S hS) (y' : (BigFppfOver.toScheme B S hS).obj Y')
-      (e : yoneda.obj Y' ⟶ Y.1) (X' : BigFppfOver B S hS) (g : yoneda.obj X' ⟶ X.1)
+      (e : yoneda.obj Y' ⟶ Y.obj) (X' : BigFppfOver B S hS) (g : yoneda.obj X' ⟶ X.obj)
       (k : X' ⟶ BigFppfOver.specStalk B S hS Y' y')
       (hcomm : yoneda.map k ≫ yoneda.map (BigFppfOver.specStalkTo B S hS Y' y') ≫ e =
         g ≫ f.hom),
       IsEtale B S hS e ∧
       pointsMap B S hS (yoneda.obj Y') e ((pointsEquivScheme B S hS Y').symm y') = y ∧
       IsEtale B S hS (pullback.lift (yoneda.map k) g hcomm) ∧
-      pointsMap B S hS X.1 f.hom ⁻¹' {y} =
+      pointsMap B S hS X.obj f.hom ⁻¹' {y} =
         pointsMap B S hS (yoneda.obj X') g ''
           (pointsMap B S hS (yoneda.obj X') (yoneda.map k) ⁻¹'
             {BigFppfOver.specStalkClosedPoint B S hS Y' y'}) ∧
@@ -481,7 +481,7 @@ theorem exists_etale_affine_free_sections_along_fibre {X Y : AlgebraicSpaces B S
 
 [Tag 0CWL](https://stacks.math.columbia.edu/tag/0CWL) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFlatOverAtPoint_of_forall_isRelativeWeaklyAssociatedPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessAtRelativeAssassin.lean, line 161](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessAtRelativeAssassin.lean#L161). The attribute's comment: “the implication (2) => (1), which the tag asserts holds with no decency hypothesis: for f locally of finite type and F a finite type quasi-coherent module, flatness of F over Y at every point of the fibre over y which lies in Ass\_\{X/Y}(F) and specializes to x gives flatness of F over Y at x. UNCONDITIONAL -- nothing is carried: the case of schemes is More on Flatness Theorem 05UA (2) => (1), proved in this library as AlgebraicGeometry.isFlatOverAt\_of\_forall\_mem\_relativeAssassin\_specializes, and the reduction to a commuting square of etale scheme charts is proved here”.
+**`AlgebraicGeometry.Space.isFlatOverAtPoint_of_forall_isRelativeWeaklyAssociatedPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessAtRelativeAssassin.lean, line 161](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessAtRelativeAssassin.lean#L161). The attribute's comment: “the implication (2) => (1), which the tag asserts holds with no decency hypothesis: for f locally of finite type and F a finite type quasi-coherent module, flatness of F over Y at every point of the fibre over y which lies in Ass\_\{X/Y}(F) and specializes to x gives flatness of F over Y at x. UNCONDITIONAL -- nothing is carried: the case of schemes is More on Flatness Theorem 05UA (2) => (1), proved in this library as AlgebraicGeometry.isFlatOverAt\_of\_forall\_mem\_relativeAssassin\_specializes, and the reduction to a commuting square of etale scheme charts is proved here”.
 
 > **Stacks 0CWL, the implication (2) ⟹ (1).** Let `f : X ⟶ Y` be a morphism of algebraic
 > spaces over `S` which is locally of finite type, let `𝓕` be a quasi-coherent `𝒪_X`-module of
@@ -497,17 +497,17 @@ theorem exists_etale_affine_free_sections_along_fibre {X Y : AlgebraicSpaces B S
 
 ```lean
 theorem isFlatOverAtPoint_of_forall_isRelativeWeaklyAssociatedPoint (f : X ⟶ Y)
-    (hf : IsLocallyOfFiniteType B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    (hf : IsLocallyOfFiniteType B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     (hF : F.IsQuasicoherentOnSite) (hFft : SheafOfModules.IsFiniteTypeOnSite F)
-    (x : points B S hS X.1)
-    (h2 : ∀ x' : points B S hS X.1,
-      pointsMap B S hS X.1 f.hom x' = pointsMap B S hS X.1 f.hom x →
+    (x : points B S hS X.obj)
+    (h2 : ∀ x' : points B S hS X.obj,
+      pointsMap B S hS X.obj f.hom x' = pointsMap B S hS X.obj f.hom x →
       IsRelativeWeaklyAssociatedPoint B S hS f F x' → x' ⤳ x →
-        IsFlatOverAtPoint B S hS X.2 f.hom F x') :
-    IsFlatOverAtPoint B S hS X.2 f.hom F x
+        IsFlatOverAtPoint B S hS X.property f.hom F x') :
+    IsFlatOverAtPoint B S hS X.property f.hom F x
 ```
 
-**`AlgebraicGeometry.Space.isFlatOverAtPoint_of_specializes_of_isDecentSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessAtRelativeAssassin.lean, line 217](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessAtRelativeAssassin.lean#L217). The attribute's comment: “the implication (1) => (2) for decent X, UNCONDITIONALLY -- nothing is carried: flatness of F over Y at x gives flatness of F over Y at every point of |X| which specializes to x. This is stronger than the tag's clause (2) in four ways: the point is not required to lie in Ass\_\{X/Y}(F), it is not required to lie in the set-theoretic fibre through x, decency of Y is not needed, and f locally of finite type and F of finite type are not needed and are not hypotheses; quasi-coherence of F and decency of X are”.
+**`AlgebraicGeometry.Space.isFlatOverAtPoint_of_specializes_of_isDecentSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessAtRelativeAssassin.lean, line 217](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessAtRelativeAssassin.lean#L217). The attribute's comment: “the implication (1) => (2) for decent X, UNCONDITIONALLY -- nothing is carried: flatness of F over Y at x gives flatness of F over Y at every point of |X| which specializes to x. This is stronger than the tag's clause (2) in four ways: the point is not required to lie in Ass\_\{X/Y}(F), it is not required to lie in the set-theoretic fibre through x, decency of Y is not needed, and f locally of finite type and F of finite type are not needed and are not hypotheses; quasi-coherence of F and decency of X are”.
 
 > **Stacks 0CWL, the implication (1) ⟹ (2), for decent `X`.** Let `f : X ⟶ Y` be a morphism
 > of algebraic spaces over `S` with `X` decent and let `𝓕` be a quasi-coherent `𝒪_X`-module which
@@ -525,18 +525,18 @@ theorem isFlatOverAtPoint_of_forall_isRelativeWeaklyAssociatedPoint (f : X ⟶ Y
 
 ```lean
 theorem isFlatOverAtPoint_of_specializes_of_isDecentSpace (f : X ⟶ Y)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : F.IsQuasicoherentOnSite)
-    (hXdec : IsDecentSpace B S hS X.1)
-    {x x' : points B S hS X.1} (hflat : IsFlatOverAtPoint B S hS X.2 f.hom F x)
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : F.IsQuasicoherentOnSite)
+    (hXdec : IsDecentSpace B S hS X.obj)
+    {x x' : points B S hS X.obj} (hflat : IsFlatOverAtPoint B S hS X.property f.hom F x)
     (hspec : x' ⤳ x) :
-    IsFlatOverAtPoint B S hS X.2 f.hom F x'
+    IsFlatOverAtPoint B S hS X.property f.hom F x'
 ```
 
 ## Tag 0CWM, a lemma
 
 [Tag 0CWM](https://stacks.math.columbia.edu/tag/0CWM) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFlatOver_of_forall_specializes_closedFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBase.lean, line 353](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBase.lean#L353). The attribute's comment: “the statement of the lemma: over a local scheme S with closed point s, for f locally of finite type and F a finite type quasi-coherent module, hypotheses (1) every point of Ass\_\{X/S}(F) specializes to a point of X\_s and (2) F is flat over S at every point of X\_s give flatness of F over S. Proved with no decency of X: the step of the source's proof, Stacks 0CWL (2) => (1), is isFlatOverAtPoint\_of\_forall\_isRelativeWeaklyAssociatedPoint, and the passage of flatness from a point of X\_s to a point of Ass\_\{X/S}(F) specializing to it is isFlatOverAtPoint\_of\_specializes\_of\_isRelativeWeaklyAssociatedPoint, which uses that the local base is a decent space. The two examples of the footnote are isFlatOver\_of\_isPureAbove\_of\_isAffineLocalAt and exists\_specializes\_closedFibre\_of\_isProper”.
+**`AlgebraicGeometry.Space.isFlatOver_of_forall_specializes_closedFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBase.lean, line 353](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBase.lean#L353). The attribute's comment: “the statement of the lemma: over a local scheme S with closed point s, for f locally of finite type and F a finite type quasi-coherent module, hypotheses (1) every point of Ass\_\{X/S}(F) specializes to a point of X\_s and (2) F is flat over S at every point of X\_s give flatness of F over S. Proved with no decency of X: the step of the source's proof, Stacks 0CWL (2) => (1), is isFlatOverAtPoint\_of\_forall\_isRelativeWeaklyAssociatedPoint, and the passage of flatness from a point of X\_s to a point of Ass\_\{X/S}(F) specializing to it is isFlatOverAtPoint\_of\_specializes\_of\_isRelativeWeaklyAssociatedPoint, which uses that the local base is a decent space. The two examples of the footnote are isFlatOver\_of\_isPureAbove\_of\_isAffineLocalAt and exists\_specializes\_closedFibre\_of\_isProper”.
 
 > **Stacks Project, Tag 0CWM.** Let `S` be a local scheme with closed point `s`, read as the
 > target `Y` of a morphism of algebraic spaces: the target is represented by a scheme of the site
@@ -557,20 +557,20 @@ theorem isFlatOverAtPoint_of_specializes_of_isDecentSpace (f : X ⟶ Y)
 
 ```lean
 theorem isFlatOver_of_forall_specializes_closedFibre {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y)
-    (F : Modules.{u, u} B S hS X.1 X.2) (s : points B S hS Y.1)
+    (F : Modules.{u, u} B S hS X.obj X.property) (s : points B S hS Y.obj)
     (hlocal : ∃ (T : BigFppfOver B S hS) (A : CommRingCat.{u}), IsLocalRing A ∧
-      Nonempty (Spec A ≅ (BigFppfOver.toScheme B S hS).obj T) ∧ Nonempty (yoneda.obj T ≅ Y.1))
-    (_hs : IsClosed ({s} : Set (points B S hS Y.1)))
+      Nonempty (Spec A ≅ (BigFppfOver.toScheme B S hS).obj T) ∧ Nonempty (yoneda.obj T ≅ Y.obj))
+    (_hs : IsClosed ({s} : Set (points B S hS Y.obj)))
     (hlft : IsLocallyOfFiniteType B S hS f.hom) (hqc : F.IsQuasicoherentOnSite)
     (hft : SheafOfModules.IsFiniteTypeOnSite F)
     (hass : ∀ x' ∈ relativeWeaklyAssociatedPoints B S hS f F,
-      ∃ θ : points B S hS X.1, x' ⤳ θ ∧ pointsMap B S hS X.1 f.hom θ = s)
-    (hflat : ∀ θ : points B S hS X.1, pointsMap B S hS X.1 f.hom θ = s →
-      IsFlatOverAtPoint B S hS X.2 f.hom F θ) :
-    IsFlatOver B S hS X.2 f.hom F
+      ∃ θ : points B S hS X.obj, x' ⤳ θ ∧ pointsMap B S hS X.obj f.hom θ = s)
+    (hflat : ∀ θ : points B S hS X.obj, pointsMap B S hS X.obj f.hom θ = s →
+      IsFlatOverAtPoint B S hS X.property f.hom F θ) :
+    IsFlatOver B S hS X.property f.hom F
 ```
 
-**`AlgebraicGeometry.Space.isFlatOver_of_isPureAbove_of_isAffineLocalAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBase.lean, line 384](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBase.lean#L384). The attribute's comment: “first example of the footnote: for f of finite type (and decent, as in the situation 0CV6 where purity is defined) and F pure along X\_s over the local base, hypothesis (1) holds, so hypothesis (2) gives flatness of F over S”.
+**`AlgebraicGeometry.Space.isFlatOver_of_isPureAbove_of_isAffineLocalAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBase.lean, line 384](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBase.lean#L384). The attribute's comment: “first example of the footnote: for f of finite type (and decent, as in the situation 0CV6 where purity is defined) and F pure along X\_s over the local base, hypothesis (1) holds, so hypothesis (2) gives flatness of F over S”.
 
 > **The first example of the footnote of Stacks 0CWM.** In a pre-pure situation — `f` of
 > finite type and decent, `ℱ` finite type and quasi-coherent — over a base which is affine local
@@ -591,7 +591,7 @@ theorem isFlatOver_of_isPureAbove_of_isAffineLocalAt (P : PrePureSituation.{u, u
     IsFlatOver B S hS P.hX P.f P.F
 ```
 
-**`AlgebraicGeometry.Space.exists_specializes_closedFibre_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBaseProper.lean, line 86](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBaseProper.lean#L86). The attribute's comment: “second example of the footnote: for f proper over the local base, every point of |X|, so every point of Ass\_\{X/S}(F), specializes to a point of the closed fibre X\_s”.
+**`AlgebraicGeometry.Space.exists_specializes_closedFibre_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBaseProper.lean, line 86](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/FlatnessOverLocalBaseProper.lean#L86). The attribute's comment: “second example of the footnote: for f proper over the local base, every point of |X|, so every point of Ass\_\{X/S}(F), specializes to a point of the closed fibre X\_s”.
 
 > **The second example of the footnote of Stacks 0CWM: for `f` proper, hypothesis (1)
 > holds.** Let `Y` be a local scheme with closed point `s`, read as in
@@ -607,12 +607,12 @@ theorem isFlatOver_of_isPureAbove_of_isAffineLocalAt (P : PrePureSituation.{u, u
 
 ```lean
 theorem exists_specializes_closedFibre_of_isProper {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y)
-    (s : points B S hS Y.1)
+    (s : points B S hS Y.obj)
     (hlocal : ∃ (T : BigFppfOver B S hS) (A : CommRingCat.{u}), IsLocalRing A ∧
-      Nonempty (Spec A ≅ (BigFppfOver.toScheme B S hS).obj T) ∧ Nonempty (yoneda.obj T ≅ Y.1))
-    (hs : IsClosed ({s} : Set (points B S hS Y.1))) (hprop : IsProper B S hS f.hom)
-    (x' : points B S hS X.1) :
-    ∃ θ : points B S hS X.1, x' ⤳ θ ∧ pointsMap B S hS X.1 f.hom θ = s
+      Nonempty (Spec A ≅ (BigFppfOver.toScheme B S hS).obj T) ∧ Nonempty (yoneda.obj T ≅ Y.obj))
+    (hs : IsClosed ({s} : Set (points B S hS Y.obj))) (hprop : IsProper B S hS f.hom)
+    (x' : points B S hS X.obj) :
+    ∃ θ : points B S hS X.obj, x' ⤳ θ ∧ pointsMap B S hS X.obj f.hom θ = s
 ```
 
 ## Depends on
@@ -622,4 +622,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 77.4, Tag 0CVJ](https://stacks.math.columbia.edu/tag/0CVJ)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

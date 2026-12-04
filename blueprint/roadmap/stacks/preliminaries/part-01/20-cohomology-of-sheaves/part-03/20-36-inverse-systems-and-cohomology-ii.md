@@ -8,13 +8,13 @@ proof: formalized
 
 # 20.36 Inverse systems and cohomology, II
 
-Section 20.36 of the Stacks Project, [Tag 0H38](https://stacks.math.columbia.edu/tag/0H38). 5 tags here are carried by 11 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 20.36 of the Stacks Project, [Tag 0H38](https://stacks.math.columbia.edu/tag/0H38). 5 tags here are carried by 11 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0H39, a lemma
 
 [Tag 0H39](https://stacks.math.columbia.edu/tag/0H39) in the Stacks Project.
 
-**`Stacks.Cohomology.InverseSystems.TorsionFreeDivisible.stacks0H39_one_iff_two`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean, line 1419](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean#L1419). The attribute's comment: “(1)⇔(2)”.
+**`Stacks.Cohomology.InverseSystems.TorsionFreeDivisible.stacks0H39_one_iff_two`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean, line 1426](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean#L1426). The attribute's comment: “(1)⇔(2)”.
 
 > Conditions (1) and (2) on an inverse system are equivalent.
 
@@ -25,7 +25,7 @@ theorem stacks0H39_one_iff_two
     Condition1 f obj map ↔ Condition2 f obj map
 ```
 
-**`Stacks.Cohomology.InverseSystems.TorsionFreeDivisible.stacks0H39_two_iff_three`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean, line 1427](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean#L1427). The attribute's comment: “(2)⇔(3)”.
+**`Stacks.Cohomology.InverseSystems.TorsionFreeDivisible.stacks0H39_two_iff_three`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean, line 1434](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean#L1434). The attribute's comment: “(2)⇔(3)”.
 
 > Conditions (2) and (3) on an inverse system are equivalent.
 
@@ -36,7 +36,7 @@ theorem stacks0H39_two_iff_three
     Condition2 f obj map ↔ Condition3 f obj map
 ```
 
-**`Stacks.Cohomology.InverseSystems.TorsionFreeDivisible.stacks0H39_four_imp_three`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean, line 1435](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean#L1435). The attribute's comment: “(4)⇒(3)”.
+**`Stacks.Cohomology.InverseSystems.TorsionFreeDivisible.stacks0H39_four_imp_three`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean, line 1442](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/TorsionFreeAndDivisibleSystems.lean#L1442). The attribute's comment: “(4)⇒(3)”.
 
 > Condition (4) on an inverse system implies condition (3).
 
@@ -51,7 +51,7 @@ theorem stacks0H39_four_imp_three
 
 [Tag 0EHA](https://stacks.math.columbia.edu/tag/0EHA) in the Stacks Project.
 
-**`Stacks.Cohomology.InverseSystems.range_pow_eq_ker_limitProjection`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/AdicTopologyOnLimitCohomology.lean, line 355](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/AdicTopologyOnLimitCohomology.lean#L355).
+**`Stacks.Cohomology.InverseSystems.range_pow_eq_ker_limitProjection`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/AdicTopologyOnLimitCohomology.lean, line 355](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/AdicTopologyOnLimitCohomology.lean#L355).
 
 > Let `f` be a global section of `O` and let `… → 𝓕₂ → 𝓕₁` be an inverse system of `O`-modules
 > satisfying condition (1) of Stacks 0H39 for multiplication by `f`. For every `c = n + 1 ≥ 1` the
@@ -61,7 +61,8 @@ theorem stacks0H39_four_imp_three
 ```lean
 theorem range_pow_eq_ker_limitProjection (f : ↥(GlobalSectionRing O))
     (obj : ℕ → SheafOfModules.{max u v} O) (map : ∀ n, obj (n + 1) ⟶ obj n)
-    (h : Condition1 (Stacks.SheafOfModules.globalSectionToEnd O ⟨f.1, f.2⟩) obj map) (p n : ℕ) :
+    (h : Condition1 (Stacks.SheafOfModules.globalSectionToEnd O ⟨f.val, f.property⟩) obj
+        map) (p n : ℕ) :
     LinearMap.range (LinearMap.lsmul ↥(GlobalSectionRing O)
         (limit (Functor.ofOpSequence map ⋙ globalModuleCohomology.{u, v, max u v, max u v} O p) :
           ModuleCat.{max u v} ↥(GlobalSectionRing O)) (f ^ (n + 1))) =
@@ -69,7 +70,7 @@ theorem range_pow_eq_ker_limitProjection (f : ↥(GlobalSectionRing O))
         globalModuleCohomology.{u, v, max u v, max u v} O p) (op n)).hom
 ```
 
-**`Stacks.Cohomology.InverseSystems.range_pow_eq_ker_limitProjection_and_limitTopology_eq_adic`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/AdicTopologyOnLimitCohomology.lean, line 396](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/AdicTopologyOnLimitCohomology.lean#L396). The attribute's comment: “both conclusions: `f^c Hᵖ` is the kernel of `Hᵖ → Hᵖ(X, 𝓕_c)` for all `c ≥ 1`, and the limit topology on `Hᵖ` is the `f`-adic topology”.
+**`Stacks.Cohomology.InverseSystems.range_pow_eq_ker_limitProjection_and_limitTopology_eq_adic`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/AdicTopologyOnLimitCohomology.lean, line 398](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/AdicTopologyOnLimitCohomology.lean#L398). The attribute's comment: “both conclusions: `f^c Hᵖ` is the kernel of `Hᵖ → Hᵖ(X, 𝓕_c)` for all `c ≥ 1`, and the limit topology on `Hᵖ` is the `f`-adic topology”.
 
 > Let `f` be a global section of `O` and let `… → 𝓕₂ → 𝓕₁` be an inverse system of `O`-modules
 > satisfying condition (1) of Stacks 0H39 for multiplication by `f`, and let `p ≥ 0`. Put
@@ -81,7 +82,8 @@ theorem range_pow_eq_ker_limitProjection (f : ↥(GlobalSectionRing O))
 theorem range_pow_eq_ker_limitProjection_and_limitTopology_eq_adic
     (f : ↥(GlobalSectionRing O))
     (obj : ℕ → SheafOfModules.{max u v} O) (map : ∀ n, obj (n + 1) ⟶ obj n)
-    (h : Condition1 (Stacks.SheafOfModules.globalSectionToEnd O ⟨f.1, f.2⟩) obj map) (p : ℕ) :
+    (h : Condition1 (Stacks.SheafOfModules.globalSectionToEnd O ⟨f.val, f.property⟩) obj
+        map) (p : ℕ) :
     (∀ n : ℕ, LinearMap.range (LinearMap.lsmul ↥(GlobalSectionRing O)
         (limit (Functor.ofOpSequence map ⋙ globalModuleCohomology.{u, v, max u v, max u v} O p) :
           ModuleCat.{max u v} ↥(GlobalSectionRing O)) (f ^ (n + 1))) =
@@ -102,7 +104,7 @@ theorem range_pow_eq_ker_limitProjection_and_limitTopology_eq_adic
 
 [Tag 0BLB](https://stacks.math.columbia.edu/tag/0BLB) in the Stacks Project.
 
-**`Stacks.Modules.PrincipalAdicInverseSystem.isSMulRegular_limit`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/MayerVietorisAndLimits/PrincipalAdicNonzerodivisor.lean, line 39](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Cohomology/MayerVietorisAndLimits/PrincipalAdicNonzerodivisor.lean#L39). The attribute's comment: “nonzerodivisor”.
+**`Stacks.Modules.PrincipalAdicInverseSystem.isSMulRegular_limit`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/MayerVietorisAndLimits/PrincipalAdicNonzerodivisor.lean, line 40](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/MayerVietorisAndLimits/PrincipalAdicNonzerodivisor.lean#L40). The attribute's comment: “nonzerodivisor”.
 
 > The distinguished element of a principal-adic inverse system is a nonzerodivisor on the
 > limit of its global sections.
@@ -112,7 +114,7 @@ lemma isSMulRegular_limit (S : PrincipalAdicInverseSystem.{u, w}) :
     IsSMulRegular S.M S.f
 ```
 
-**`Stacks.Modules.PrincipalAdicInverseSystem.finite_limitGlobalSections`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitFinite.lean, line 38](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitFinite.lean#L38). The attribute's comment: “finite”.
+**`Stacks.Modules.PrincipalAdicInverseSystem.finite_limitGlobalSections`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitFinite.lean, line 38](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitFinite.lean#L38). The attribute's comment: “finite”.
 
 > The limit of global sections of a principal-adic inverse system is finite over its base
 > ring.
@@ -122,7 +124,7 @@ lemma finite_limitGlobalSections (S : PrincipalAdicInverseSystem.{u, w}) :
     Module.Finite S.A S.M
 ```
 
-**`Stacks.Modules.PrincipalAdicInverseSystem.quotientEquivRange_firstProjection`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitImage.lean, line 64](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitImage.lean#L64). The attribute's comment: “image”.
+**`Stacks.Modules.PrincipalAdicInverseSystem.quotientEquivRange_firstProjection`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitImage.lean, line 64](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitImage.lean#L64). The attribute's comment: “image”.
 
 > The quotient of the inverse limit by `f` maps isomorphically onto its image in the first
 > term, by the map induced by the first projection.
@@ -133,7 +135,7 @@ def quotientEquivRange_firstProjection (S : PrincipalAdicInverseSystem.{u, w}) :
       LinearMap.range ((limit.π S.globalSectionsSystem (op 0)).hom)
 ```
 
-**`Stacks.Modules.PrincipalAdicInverseSystem.quotientEquivRange_firstProjection_mk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitImage.lean, line 73](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitImage.lean#L73). The attribute's comment: “image”.
+**`Stacks.Modules.PrincipalAdicInverseSystem.quotientEquivRange_firstProjection_mk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitImage.lean, line 73](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Modules/PrincipalAdicLimitImage.lean#L73). The attribute's comment: “image”.
 
 > The canonical equivalence sends a class to the first projection of a representative.
 
@@ -149,7 +151,7 @@ theorem quotientEquivRange_firstProjection_mk (S : PrincipalAdicInverseSystem.{u
 
 [Tag 0BLC](https://stacks.math.columbia.edu/tag/0BLC) in the Stacks Project.
 
-**`Stacks.Cohomology.InverseSystems.isMittagLefflerCategorical_of_finite_cohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/MittagLefflerCriteria.lean, line 461](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/MittagLefflerCriteria.lean#L461).
+**`Stacks.Cohomology.InverseSystems.isMittagLefflerCategorical_of_finite_cohomology`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/MittagLefflerCriteria.lean, line 453](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/MittagLefflerCriteria.lean#L453).
 
 > **Stacks 0BLC.** Let `A` be a ring, `f ∈ A`, `X` a topological space and `… → ℱ₂ → ℱ₁` an
 > inverse system of sheaves of `A`-modules satisfying condition (1) of Stacks 0H39. If
@@ -183,7 +185,7 @@ theorem isMittagLefflerCategorical_of_finite_cohomology
 
 [Tag 0DXG](https://stacks.math.columbia.edu/tag/0DXG) in the Stacks Project.
 
-**`Stacks.Cohomology.InverseSystems.isMittagLefflerCategorical_of_finite_cohomology_image`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/MittagLefflerCriteria.lean, line 786](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/MittagLefflerCriteria.lean#L786).
+**`Stacks.Cohomology.InverseSystems.isMittagLefflerCategorical_of_finite_cohomology_image`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/MittagLefflerCriteria.lean, line 775](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Topology/Sheaves/Cohomology/InverseSystems/MittagLefflerCriteria.lean#L775).
 
 > **Stacks 0DXG.** Let `A` be a ring, `f ∈ A`, `X` a topological space and `… → ℱ₂ → ℱ₁` an
 > inverse system of sheaves of `A`-modules satisfying condition (1) of Stacks 0H39. If for some
@@ -231,4 +233,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 20.36, Tag 0H38](https://stacks.math.columbia.edu/tag/0H38)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -8,7 +8,7 @@ proof: formalized
 
 # 76.39 Applications
 
-Section 76.39 of the Stacks Project, [Tag 087D](https://stacks.math.columbia.edu/tag/087D). 6 tags here are carried by 5 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.39 of the Stacks Project, [Tag 087D](https://stacks.math.columbia.edu/tag/087D). 6 tags here are carried by 5 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 087E, a lemma
 
@@ -16,13 +16,13 @@ Section 76.39 of the Stacks Project, [Tag 087D](https://stacks.math.columbia.edu
 
 Declarations registered for the tag:
 
-- [`exists_isBlowupAlong_isFlat_isFinitePresentation_strictTransformSpaceToBlowUp_of_isFiniteType`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=exists_isBlowupAlong_isFlat_isFinitePresentation_strictTransformSpaceToBlowUp_of_isFiniteType#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/FlatteningFiniteTypeMorphismByBlowupTag.lean, line 37](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatteningFiniteTypeMorphismByBlowupTag.lean#L37) (StacksFrontier).
+- [`exists_isBlowupAlong_isFlat_isFinitePresentation_strictTransformSpaceToBlowUp_of_isFiniteType`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=exists_isBlowupAlong_isFlat_isFinitePresentation_strictTransformSpaceToBlowUp_of_isFiniteType#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/FlatteningFiniteTypeMorphismByBlowupTag.lean, line 37](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatteningFiniteTypeMorphismByBlowupTag.lean#L37) (StacksFrontier).
 
 ## Tag 0B4K, a lemma
 
 [Tag 0B4K](https://stacks.math.columbia.edu/tag/0B4K) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_admissibleBlowup_isFiniteLocallyFree_strictTransform`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFiniteLocallyFreeAdmissibleBlowup.lean, line 63](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperFiniteLocallyFreeAdmissibleBlowup.lean#L63).
+**`AlgebraicGeometry.Space.exists_admissibleBlowup_isFiniteLocallyFree_strictTransform`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperFiniteLocallyFreeAdmissibleBlowup.lean, line 63](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperFiniteLocallyFreeAdmissibleBlowup.lean#L63).
 
 > Let `f : X ⟶ A` be a morphism of algebraic spaces over `S` and let `U ⊆ A` be an open
 > subspace.  Assume that
@@ -37,24 +37,24 @@ Declarations registered for the tag:
 
 ```lean
 theorem exists_admissibleBlowup_isFiniteLocallyFree_strictTransform
-    {A X : AlgebraicSpaces B S hS} (f : X ⟶ A) (U : OpenSubspaces B S hS A.1)
-    (hAqc : IsQuasiCompactSpace B S hS A.1)
-    (hAqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal A.1)
-    (hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor)
+    {A X : AlgebraicSpaces B S hS} (f : X ⟶ A) (U : OpenSubspaces B S hS A.obj)
+    (hAqc : IsQuasiCompactSpace B S hS A.obj)
+    (hAqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal A.obj)
+    (hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor)
     (hf : IsProper B S hS f.hom) (hflf : IsFiniteLocallyFree B S hS (restrictOverHom f U)) :
-    ∃ (A' : AlgebraicSpaces B S hS) (b : A' ⟶ A) (Z : ClosedSubspaces B S hS A.1),
-      IsFinitePresentation B S hS Z.1.ι ∧
-        Disjoint (subspacePointSet B S hS A.1 U.1) (subspacePointSet B S hS A.1 Z.1) ∧
+    ∃ (A' : AlgebraicSpaces B S hS) (b : A' ⟶ A) (Z : ClosedSubspaces B S hS A.obj),
+      IsFinitePresentation B S hS Z.val.ι ∧
+        Disjoint (subspacePointSet B S hS A.obj U.val) (subspacePointSet B S hS A.obj Z.val) ∧
           IsBlowupAlong B S hS Z b ∧
             IsFiniteLocallyFree B S hS
-              (strictTransformSpaceToBlowUp B S hS f b (Z.1.preimage b.hom))
+              (strictTransformSpaceToBlowUp B S hS f b (Z.val.preimage b.hom))
 ```
 
 ## Tag 0GUW, a lemma
 
 [Tag 0GUW](https://stacks.math.columbia.edu/tag/0GUW) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isBlowupAlong_isIso_strictTransformSpaceToBlowUp_of_isProper_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperIsomorphismOverOpenBlowupUnconditional.lean, line 52](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperIsomorphismOverOpenBlowupUnconditional.lean#L52).
+**`AlgebraicGeometry.Space.exists_isBlowupAlong_isIso_strictTransformSpaceToBlowUp_of_isProper_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperIsomorphismOverOpenBlowupUnconditional.lean, line 52](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperIsomorphismOverOpenBlowupUnconditional.lean#L52).
 
 > Let `f : X ⟶ A` be a morphism of algebraic spaces over `S` and let `U ⊆ A` be an open subspace.
 > Assume that `A` is quasi-compact and quasi-separated, that `U` is quasi-compact, that `f` is proper
@@ -65,23 +65,23 @@ theorem exists_admissibleBlowup_isFiniteLocallyFree_strictTransform
 
 ```lean
 theorem exists_isBlowupAlong_isIso_strictTransformSpaceToBlowUp_of_isProper_unconditional
-    {A X : AlgebraicSpaces B S hS} (f : X ⟶ A) (U : OpenSubspaces B S hS A.1)
-    (hAqc : IsQuasiCompactSpace B S hS A.1)
-    (hAqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal A.1)
-    (hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor)
-    (hf : IsProper B S hS f.hom) (hiso : IsIso (pullback.snd f.hom U.1.ι)) :
-    ∃ (A' : AlgebraicSpaces B S hS) (b : A' ⟶ A) (Z : ClosedSubspaces B S hS A.1),
-      IsFinitePresentation B S hS Z.1.ι ∧
-        Disjoint (subspacePointSet B S hS A.1 U.1) (subspacePointSet B S hS A.1 Z.1) ∧
+    {A X : AlgebraicSpaces B S hS} (f : X ⟶ A) (U : OpenSubspaces B S hS A.obj)
+    (hAqc : IsQuasiCompactSpace B S hS A.obj)
+    (hAqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal A.obj)
+    (hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor)
+    (hf : IsProper B S hS f.hom) (hiso : IsIso (pullback.snd f.hom U.val.ι)) :
+    ∃ (A' : AlgebraicSpaces B S hS) (b : A' ⟶ A) (Z : ClosedSubspaces B S hS A.obj),
+      IsFinitePresentation B S hS Z.val.ι ∧
+        Disjoint (subspacePointSet B S hS A.obj U.val) (subspacePointSet B S hS A.obj Z.val) ∧
           IsBlowupAlong B S hS Z b ∧
-            IsIso (strictTransformSpaceToBlowUp B S hS f b (Z.1.preimage b.hom)).hom
+            IsIso (strictTransformSpaceToBlowUp B S hS f b (Z.val.preimage b.hom)).hom
 ```
 
 ## Tag 087F, a lemma
 
 [Tag 087F](https://stacks.math.columbia.edu/tag/087F) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isBlowupAlong_isOpenImmersion_strictTransformSpaceToBlowUp_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/OpenImmersionAfterAdmissibleBlowupUnconditional.lean, line 68](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/OpenImmersionAfterAdmissibleBlowupUnconditional.lean#L68). The attribute's comment: “corrected: f separated; as published the statement is false (the affine line with doubled origin over 𝐀¹, with U = 𝐀¹ minus the origin)”.
+**`AlgebraicGeometry.Space.exists_isBlowupAlong_isOpenImmersion_strictTransformSpaceToBlowUp_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/OpenImmersionAfterAdmissibleBlowupUnconditional.lean, line 68](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/OpenImmersionAfterAdmissibleBlowupUnconditional.lean#L68). The attribute's comment: “corrected: f separated; as published the statement is false (the affine line with doubled origin over 𝐀¹, with U = 𝐀¹ minus the origin)”.
 
 > **Stacks 087F, corrected.**  Let `f : X ⟶ A` be a morphism of algebraic spaces over `S` and
 > let `U ⊆ A` be an open subspace.  Assume that `A` is quasi-compact and quasi-separated, that `U`
@@ -95,25 +95,25 @@ theorem exists_isBlowupAlong_isIso_strictTransformSpaceToBlowUp_of_isProper_unco
 ```lean
 theorem exists_isBlowupAlong_isOpenImmersion_strictTransformSpaceToBlowUp_unconditional
     (hZ : B.Contains (⊤_ Scheme.{u})) {A X : AlgebraicSpaces B S hS} (f : X ⟶ A)
-    (U : OpenSubspaces B S hS A.1)
-    (hAqc : IsQuasiCompactSpace B S hS A.1) (hAqs : IsAbsolutelyQuasiSeparated B S hS hZ A.1)
-    (hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor)
+    (U : OpenSubspaces B S hS A.obj)
+    (hAqc : IsQuasiCompactSpace B S hS A.obj) (hAqs : IsAbsolutelyQuasiSeparated B S hS hZ A.obj)
+    (hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor)
     (hft : IsFiniteType B S hS f.hom) (hsep : IsSeparated B S hS f.hom)
-    (hiso : IsIso (pullback.snd f.hom U.1.ι)) :
-    ∃ (A' : AlgebraicSpaces B S hS) (b : A' ⟶ A) (Z : ClosedSubspaces B S hS A.1),
-      IsFinitePresentation B S hS Z.1.ι ∧
-        Disjoint (subspacePointSet B S hS A.1 U.1) (subspacePointSet B S hS A.1 Z.1) ∧
+    (hiso : IsIso (pullback.snd f.hom U.val.ι)) :
+    ∃ (A' : AlgebraicSpaces B S hS) (b : A' ⟶ A) (Z : ClosedSubspaces B S hS A.obj),
+      IsFinitePresentation B S hS Z.val.ι ∧
+        Disjoint (subspacePointSet B S hS A.obj U.val) (subspacePointSet B S hS A.obj Z.val) ∧
           IsBlowupAlong B S hS Z b ∧
-            IsSchemeTheoreticallyDense B S hS (U.1.preimage b.hom) ∧
+            IsSchemeTheoreticallyDense B S hS (U.val.preimage b.hom) ∧
               IsOpenImmersion B S hS
-                (strictTransformSpaceToBlowUp B S hS f b (Z.1.preimage b.hom)).hom
+                (strictTransformSpaceToBlowUp B S hS f b (Z.val.preimage b.hom)).hom
 ```
 
 ## Tag 087G, a lemma
 
 [Tag 087G](https://stacks.math.columbia.edu/tag/087G) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_dominating_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModificationDomination/QcqsBase.lean, line 92](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ModificationDomination/QcqsBase.lean#L92).
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_dominating_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModificationDomination/QcqsBase.lean, line 92](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ModificationDomination/QcqsBase.lean#L92).
 
 > **Stacks 087G.** Let `S` be a scheme, let `f : X ⟶ Y` be a morphism of algebraic spaces over
 > `S` and let `U ⊆ Y` be an open subspace. Assume that `Y` is quasi-compact and quasi-separated,
@@ -127,10 +127,10 @@ theorem exists_isBlowupAlong_isOpenImmersion_strictTransformSpaceToBlowUp_uncond
 
 ```lean
 theorem exists_isAdmissibleBlowup_dominating_of_isProper {X Y : AlgebraicSpaces B S hS}
-    (f : X ⟶ Y) (hYqc : IsQuasiCompactSpace B S hS Y.1)
-    (hYqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal Y.1)
-    (U : OpenSubspaces B S hS Y.1) (hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor)
-    (hf : IsProper B S hS f.hom) (hfU : IsIso (pullback.snd f.hom U.1.ι)) :
+    (f : X ⟶ Y) (hYqc : IsQuasiCompactSpace B S hS Y.obj)
+    (hYqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal Y.obj)
+    (U : OpenSubspaces B S hS Y.obj) (hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor)
+    (hf : IsProper B S hS f.hom) (hfU : IsIso (pullback.snd f.hom U.val.ι)) :
     ∃ (Y' : AlgebraicSpaces B S hS) (b : Y' ⟶ Y), IsAdmissibleBlowup B S hS U b ∧
       ∃ g : Y' ⟶ X, g ≫ f = b
 ```
@@ -139,7 +139,7 @@ theorem exists_isAdmissibleBlowup_dominating_of_isProper {X Y : AlgebraicSpaces 
 
 [Tag 0CPI](https://stacks.math.columbia.edu/tag/0CPI) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_extending_section_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModificationDomination/SectionExtension.lean, line 112](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ModificationDomination/SectionExtension.lean#L112).
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_extending_section_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModificationDomination/SectionExtension.lean, line 114](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ModificationDomination/SectionExtension.lean#L114).
 
 > **Stacks 0CPI.** Let `S` be a scheme, let `X`, `Y` be algebraic spaces over `S`, let
 > `U ⊆ W ⊆ Y` be open subspaces, and let `f : X ⟶ W` and `s : U ⟶ X` be morphisms with
@@ -156,17 +156,17 @@ theorem exists_isAdmissibleBlowup_dominating_of_isProper {X Y : AlgebraicSpaces 
 
 ```lean
 theorem exists_isAdmissibleBlowup_extending_section_of_isProper {X Y : AlgebraicSpaces B S hS}
-    (hYqc : IsQuasiCompactSpace B S hS Y.1)
-    (hYqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal Y.1)
-    (U W : OpenSubspaces B S hS Y.1) (hUW : U.1 ≤ W.1)
-    (hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor)
-    (hWqc : IsQuasiCompactSpace B S hS W.1.toFunctor)
+    (hYqc : IsQuasiCompactSpace B S hS Y.obj)
+    (hYqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal Y.obj)
+    (U W : OpenSubspaces B S hS Y.obj) (hUW : U.val ≤ W.val)
+    (hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor)
+    (hWqc : IsQuasiCompactSpace B S hS W.val.toFunctor)
     (f : X ⟶ openSubspace B S hS Y W) (hf : IsProper B S hS f.hom)
-    (s : U.1.toFunctor ⟶ X.1) (hs : s ≫ f.hom = Subfunctor.homOfLe hUW) :
+    (s : U.val.toFunctor ⟶ X.obj) (hs : s ≫ f.hom = Subfunctor.homOfLe hUW) :
     ∃ (Y' : AlgebraicSpaces B S hS) (b : Y' ⟶ Y), IsAdmissibleBlowup B S hS U b ∧
-      ∃ s' : (W.1.preimage b.hom).toFunctor ⟶ X.1, s' ≫ f.hom = W.1.fromPreimage b.hom ∧
+      ∃ s' : (W.val.preimage b.hom).toFunctor ⟶ X.obj, s' ≫ f.hom = W.val.fromPreimage b.hom ∧
         Subfunctor.homOfLe (fun T _ hx => hUW T hx :
-          U.1.preimage b.hom ≤ W.1.preimage b.hom) ≫ s' = U.1.fromPreimage b.hom ≫ s
+          U.val.preimage b.hom ≤ W.val.preimage b.hom) ≫ s' = U.val.fromPreimage b.hom ≫ s
 ```
 
 ## Depends on
@@ -176,4 +176,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.39, Tag 087D](https://stacks.math.columbia.edu/tag/087D)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

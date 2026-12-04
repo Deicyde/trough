@@ -8,13 +8,13 @@ proof: formalized
 
 # 98.17 Algebraic stacks
 
-Section 98.17 of the Stacks Project, [Tag 07Y3](https://stacks.math.columbia.edu/tag/07Y3). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 98.17 of the Stacks Project, [Tag 07Y3](https://stacks.math.columbia.edu/tag/07Y3). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 07Y4, a lemma
 
 [Tag 07Y4](https://stacks.math.columbia.edu/tag/07Y4) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isAlgebraicStack_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ArtinCriterion/Algebraicity.lean, line 429](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/ArtinCriterion/Algebraicity.lean#L429).
+**`AlgebraicGeometry.Stack.isAlgebraicStack_of_artinAxioms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ArtinCriterion/Algebraicity.lean, line 429](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/ArtinCriterion/Algebraicity.lean#L429).
 
 > **Stacks 07Y4 (Artin's criterion).** Let `S` be a locally Noetherian scheme and let `𝒳` be a
 > category fibred in groupoids over the big fppf site of `S`. Assume that
@@ -57,8 +57,8 @@ public theorem isAlgebraicStack_of_artinAxioms [IsLocallyNoetherian S]
       ∀ (y : 𝒳.val.obj) (hy : (𝒳.val.p ⋙ Over.post B.inclusion).obj y = U) (u : U.left),
         AlgebraicGeometry.IsFiniteTypePoint u →
         Deformation.Artin.IsVersalAt U (𝒳.val.p ⋙ Over.post B.inclusion) u y hy →
-        ∃ V : U.left.Opens, u ∈ V.1 ∧
-          ∀ u' : U.left, u' ∈ V.1 →
+        ∃ V : U.left.Opens, u ∈ V.carrier ∧
+          ∀ u' : U.left, u' ∈ V.carrier →
             AlgebraicGeometry.IsFiniteTypePoint u' →
             Deformation.Artin.IsVersalAt U (𝒳.val.p ⋙ Over.post B.inclusion) u' y hy)
     (hG : ∀ s : S, AlgebraicGeometry.IsFiniteTypePoint s → IsGRing (S.presheaf.stalk s)) :
@@ -69,7 +69,7 @@ public theorem isAlgebraicStack_of_artinAxioms [IsLocallyNoetherian S]
 
 [Tag 07Y5](https://stacks.math.columbia.edu/tag/07Y5) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isAlgebraicStack_of_artinAxioms_of_secondDiagonal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ArtinAxiomsSecondDiagonal.lean, line 396](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/ArtinAxiomsSecondDiagonal.lean#L396).
+**`AlgebraicGeometry.Stack.isAlgebraicStack_of_artinAxioms_of_secondDiagonal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ArtinAxiomsSecondDiagonal.lean, line 397](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/ArtinAxiomsSecondDiagonal.lean#L397).
 
 > **Stacks 07Y5 (Artin's axioms, second diagonal form).** Let `S` be a locally Noetherian
 > scheme and `𝒳` a category fibred in groupoids over the big fppf site of `S`. Assume that
@@ -107,12 +107,12 @@ theorem isAlgebraicStack_of_artinAxioms_of_secondDiagonal [IsLocallyNoetherian S
         (diagonalBasedFunctor B S hS 𝒳)))
     (hsize : ∃ T : BigFppfOver B S hS,
       ∀ (U : BigFppfOver B S hS) (k : Type u) [Field k],
-        U.left.1 = Spec (.of k) → Deformation.Artin.IsFiniteTypeOver B S hS U →
+        U.left.obj = Spec (.of k) → Deformation.Artin.IsFiniteTypeOver B S hS U →
         Cardinal.lift.{u, u + 1}
             (Cardinal.mk (Quotient (isIsomorphicSetoid (𝒳.val.p.Fiber U)))) ≤
-          Cardinal.lift.{u + 1, u} T.left.1.size ∧
+          Cardinal.lift.{u + 1, u} T.left.obj.size ∧
         Cardinal.lift.{u, u + 1} (Cardinal.mk (Σ a b : 𝒳.val.p.Fiber U, a ⟶ b)) ≤
-          Cardinal.lift.{u + 1, u} T.left.1.size)
+          Cardinal.lift.{u + 1, u} T.left.obj.size)
     (hstack : 𝒳.val.p.IsStackInGroupoids.{u + 1}
       ((AlgebraicGeometry.etaleTopology B).over (B.obj hS)))
     (hlimit : Deformation.Artin.IsLimitPreserving.{u, u, u, u + 1, u} B S hS 𝒳)
@@ -122,7 +122,8 @@ theorem isAlgebraicStack_of_artinAxioms_of_secondDiagonal [IsLocallyNoetherian S
     (happrox : (Deformation.Artin.approximationFunctor B S hS 𝒳.val.p 𝒳.property).IsEquivalence)
     (hopen : Deformation.Artin.HasOpenVersality (𝒳.val.p ⋙ Over.post B.inclusion))
     (hopenΔ : ∀ V : BigFppfOver B S hS, LocallyOfFiniteType (B.inclusion.map V.hom) →
-      ∀ (y : BigFppfOver B V.left.1 V.left.2 ⥤ (CatFiberedInGroupoids.product 𝒳 𝒳).val.obj),
+      ∀ (y : BigFppfOver B V.left.obj V.left.property ⥤
+          (CatFiberedInGroupoids.product 𝒳 𝒳).val.obj),
         y ⋙ (CatFiberedInGroupoids.product 𝒳 𝒳).val.p = Over.map V.hom →
         Deformation.Artin.HasOpenVersality
           (TwoFibreProductOver.fst (Over.map V.hom) 𝒳.val.p
@@ -139,4 +140,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 98.17, Tag 07Y3](https://stacks.math.columbia.edu/tag/07Y3)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

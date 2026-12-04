@@ -8,13 +8,13 @@ proof: formalized
 
 # 81.10 Formal glueing of quasi-coherent modules
 
-Section 81.10 of the Stacks Project, [Tag 0AEP](https://stacks.math.columbia.edu/tag/0AEP). 13 tags here are carried by 30 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 81.10 of the Stacks Project, [Tag 0AEP](https://stacks.math.columbia.edu/tag/0AEP). 13 tags here are carried by 30 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0AEQ, a lemma
 
 [Tag 0AEQ](https://stacks.math.columbia.edu/tag/0AEQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.stalkDerivedPushforwardIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexDerivedStalk.lean, line 293](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexDerivedStalk.lean#L293). The attribute's comment: “the comparison isomorphism, for a commutative (not necessarily cartesian) square and a geometric point of Y lifted to the closed subspace, on the two carried inputs 0AEH part (1) and 015N bundled as DerivedPushforwardSquareData”.
+**`AlgebraicGeometry.Space.stalkDerivedPushforwardIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexDerivedStalk.lean, line 293](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexDerivedStalk.lean#L293). The attribute's comment: “the comparison isomorphism, for a commutative (not necessarily cartesian) square and a geometric point of Y lifted to the closed subspace, on the two carried inputs 0AEH part (1) and 015N bundled as DerivedPushforwardSquareData”.
 
 > **Stacks 0AEQ.** Let `f : Y ⟶ X` be a morphism of algebraic spaces over a scheme `S`, let
 > `i : Z ⟶ X` and `i' : W ⟶ Y` be closed immersions and let `f' : W ⟶ Z` be an integral
@@ -28,15 +28,15 @@ def stalkDerivedPushforwardIso
     [RF.IsRightDerivedFunctor unit
       (HomotopyCategory.quasiIso (abelianSheaves.{u + 1} B S hS Y) (ComplexShape.up ℤ))]
     (d : DerivedPushforwardSquareData B S hS i hi i' hi' f' hf' hf'int hf'inj RF)
-    (y : GeometricPoint B S hS Y.1) (w : GeometricPoint B S hS W.1)
+    (y : GeometricPoint B S hS Y.obj) (w : GeometricPoint B S hS W.obj)
     (hw : geometricPointMap i'.hom w = y) (Q : smallEtaleDerivedCategory.{u + 1} B S hS Y)
     (hQ : cohomologySupportedOn.{u + 1} B S hS Y
-      (Set.range (pointsMap B S hS W.1 i'.hom)) Q) :
+      (Set.range (pointsMap B S hS W.obj i'.hom)) Q) :
     (smallEtaleDerivedAbelianStalk B S hS (geometricPointMap f.hom y)).obj (RF.obj Q) ≅
       (smallEtaleDerivedAbelianStalk B S hS y).obj Q
 ```
 
-**`AlgebraicGeometry.Space.stalkDerivedPushforwardIso_naturality`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexDerivedStalk.lean, line 309](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexDerivedStalk.lean#L309). The attribute's comment: “naturality of the comparison isomorphism in the supported complex”.
+**`AlgebraicGeometry.Space.stalkDerivedPushforwardIso_naturality`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexDerivedStalk.lean, line 309](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexDerivedStalk.lean#L309). The attribute's comment: “naturality of the comparison isomorphism in the supported complex”.
 
 > **Stacks 0AEQ: the comparison is natural.** The identification
 > `(Rf_*Q)_{x̄} ≅ Q_ȳ` is natural in the complex `Q` supported on `|W|`.
@@ -46,13 +46,13 @@ theorem stalkDerivedPushforwardIso_naturality
     [RF.IsRightDerivedFunctor unit
       (HomotopyCategory.quasiIso (abelianSheaves.{u + 1} B S hS Y) (ComplexShape.up ℤ))]
     (d : DerivedPushforwardSquareData B S hS i hi i' hi' f' hf' hf'int hf'inj RF)
-    (y : GeometricPoint B S hS Y.1) (w : GeometricPoint B S hS W.1)
+    (y : GeometricPoint B S hS Y.obj) (w : GeometricPoint B S hS W.obj)
     (hw : geometricPointMap i'.hom w = y)
     {Q Q' : smallEtaleDerivedCategory.{u + 1} B S hS Y}
     (hQ : cohomologySupportedOn.{u + 1} B S hS Y
-      (Set.range (pointsMap B S hS W.1 i'.hom)) Q)
+      (Set.range (pointsMap B S hS W.obj i'.hom)) Q)
     (hQ' : cohomologySupportedOn.{u + 1} B S hS Y
-      (Set.range (pointsMap B S hS W.1 i'.hom)) Q') (g : Q ⟶ Q') :
+      (Set.range (pointsMap B S hS W.obj i'.hom)) Q') (g : Q ⟶ Q') :
     (smallEtaleDerivedAbelianStalk B S hS (geometricPointMap f.hom y)).map (RF.map g) ≫
         (stalkDerivedPushforwardIso B S hS f hfr i hi i' hi' f' hf' hf'int hf'inj hsq RF unit d
           y w hw Q' hQ').hom =
@@ -61,7 +61,7 @@ theorem stalkDerivedPushforwardIso_naturality
         (smallEtaleDerivedAbelianStalk B S hS y).map g
 ```
 
-**`AlgebraicGeometry.Space.stalkRightDerivedDirectImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexRightDerivedStalk.lean, line 358](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexRightDerivedStalk.lean#L358).
+**`AlgebraicGeometry.Space.stalkRightDerivedDirectImageIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexRightDerivedStalk.lean, line 358](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexRightDerivedStalk.lean#L358).
 
 > **Stacks 0AEQ.** Let `f : Y ⟶ X` be a morphism of algebraic spaces over a scheme `S`, let
 > `i : Z ⟶ X` be a closed immersion and let `f^{-1}Z` be its inverse image, a cartesian square
@@ -81,17 +81,17 @@ def stalkRightDerivedDirectImageIso (f : Y ⟶ X) (i : Z ⟶ X) (hi : IsClosedIm
       DerivedCategory.Qh ⟶ DerivedCategory.Qh ⋙ RF)
     [RF.IsRightDerivedFunctor α
       (HomotopyCategory.quasiIso (abelianSheaves.{u + 1} B S hS Y) (ComplexShape.up ℤ))]
-    (y : GeometricPoint B S hS Y.1)
+    (y : GeometricPoint B S hS Y.obj)
     (Q : DerivedCategory (abelianSheaves.{u + 1} B S hS Y))
-    (hQ : ∀ n : ℤ, supportOfSheaf B S hS Y.1
+    (hQ : ∀ n : ℤ, supportOfSheaf B S hS Y.obj
       ((DerivedCategory.homologyFunctor (abelianSheaves.{u + 1} B S hS Y) n).obj Q) ⊆
-        Set.range (pointsMap B S hS W.1 i'.hom)) :
+        Set.range (pointsMap B S hS W.obj i'.hom)) :
     (smallEtaleAbelianStalk B S hS (geometricPointMap f.hom y)).mapDerivedCategory.obj
         (RF.obj Q) ≅
       (smallEtaleAbelianStalk B S hS y).mapDerivedCategory.obj Q
 ```
 
-**`AlgebraicGeometry.Space.stalkRightDerivedDirectImageIso_naturality`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexRightDerivedStalk.lean, line 381](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexRightDerivedStalk.lean#L381). The attribute's comment: “naturality of the comparison in the supported complex”.
+**`AlgebraicGeometry.Space.stalkRightDerivedDirectImageIso_naturality`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexRightDerivedStalk.lean, line 381](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SupportedComplexRightDerivedStalk.lean#L381). The attribute's comment: “naturality of the comparison in the supported complex”.
 
 > **Stacks 0AEQ: the comparison is natural** in the complex `Q` supported on `|f^{-1}Z|`,
 > being the value at `Q` of an isomorphism of functors.
@@ -107,14 +107,14 @@ theorem stalkRightDerivedDirectImageIso_naturality (f : Y ⟶ X) (i : Z ⟶ X)
       DerivedCategory.Qh ⟶ DerivedCategory.Qh ⋙ RF)
     [RF.IsRightDerivedFunctor α
       (HomotopyCategory.quasiIso (abelianSheaves.{u + 1} B S hS Y) (ComplexShape.up ℤ))]
-    (y : GeometricPoint B S hS Y.1)
+    (y : GeometricPoint B S hS Y.obj)
     {Q Q' : DerivedCategory (abelianSheaves.{u + 1} B S hS Y)}
-    (hQ : ∀ n : ℤ, supportOfSheaf B S hS Y.1
+    (hQ : ∀ n : ℤ, supportOfSheaf B S hS Y.obj
       ((DerivedCategory.homologyFunctor (abelianSheaves.{u + 1} B S hS Y) n).obj Q) ⊆
-        Set.range (pointsMap B S hS W.1 i'.hom))
-    (hQ' : ∀ n : ℤ, supportOfSheaf B S hS Y.1
+        Set.range (pointsMap B S hS W.obj i'.hom))
+    (hQ' : ∀ n : ℤ, supportOfSheaf B S hS Y.obj
       ((DerivedCategory.homologyFunctor (abelianSheaves.{u + 1} B S hS Y) n).obj Q') ⊆
-        Set.range (pointsMap B S hS W.1 i'.hom)) (g : Q ⟶ Q') :
+        Set.range (pointsMap B S hS W.obj i'.hom)) (g : Q ⟶ Q') :
     (smallEtaleAbelianStalk B S hS (geometricPointMap f.hom y)).mapDerivedCategory.map
         (RF.map g) ≫
         (stalkRightDerivedDirectImageIso B S hS f i hi i' f' sq hf'int hf'inj RF α y Q' hQ').hom =
@@ -126,7 +126,7 @@ theorem stalkRightDerivedDirectImageIso_naturality (f : Y ⟶ X) (i : Z ⟶ X)
 
 [Tag 0AER](https://stacks.math.columbia.edu/tag/0AER) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_kernelMap_and_mono_cokernelMap_directImageStalkMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FormalGlueingTwoTermStalkComplexGeneral.lean, line 199](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FormalGlueingTwoTermStalkComplexGeneral.lean#L199). The attribute's comment: “isomorphism on kernels and injection on cokernels of the two-term stalk complexes, for an arbitrary morphism of algebraic spaces”.
+**`AlgebraicGeometry.Space.isIso_kernelMap_and_mono_cokernelMap_directImageStalkMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FormalGlueingTwoTermStalkComplexGeneral.lean, line 199](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FormalGlueingTwoTermStalkComplexGeneral.lean#L199). The attribute's comment: “isomorphism on kernels and injection on cokernels of the two-term stalk complexes, for an arbitrary morphism of algebraic spaces”.
 
 > **Stacks 0AER.** Let `f : Y ⟶ X` be a morphism of algebraic spaces over a scheme `S` and
 > let `Z ⊆ X` be a closed subspace such that `f^{-1}Z ⟶ Z` is integral and universally
@@ -142,10 +142,10 @@ theorem stalkRightDerivedDirectImageIso_naturality (f : Y ⟶ X) (i : Z ⟶ X)
 
 ```lean
 theorem isIso_kernelMap_and_mono_cokernelMap_directImageStalkMap (f : Y ⟶ X)
-    (Z : ClosedSubspaces B S hS X.1)
-    (hint : IsIntegralHom B S hS (Z.1.fromPreimage f.hom))
-    (hinj : UniversallyInjective B S hS (Z.1.fromPreimage f.hom))
-    (y : GeometricPoint B S hS Y.1) (G : abelianSheaves.{u + 1} B S hS Y) :
+    (Z : ClosedSubspaces B S hS X.obj)
+    (hint : IsIntegralHom B S hS (Z.val.fromPreimage f.hom))
+    (hinj : UniversallyInjective B S hS (Z.val.fromPreimage f.hom))
+    (y : GeometricPoint B S hS Y.obj) (G : abelianSheaves.{u + 1} B S hS Y) :
     IsIso (kernel.map
         ((smallEtaleAbelianDirectImage B S hS f ⋙
             smallEtaleAbelianStalk B S hS (geometricPointMap f.hom y)).map
@@ -167,14 +167,14 @@ theorem isIso_kernelMap_and_mono_cokernelMap_directImageStalkMap (f : Y ⟶ X)
         ((smallEtaleAbelianDirectImageStalkMap B S hS f y).app
           (smallEtaleAbelianRestrictionPushforward B S hS f Z G))
         ((smallEtaleAbelianDirectImageStalkMap B S hS f y).naturality
-          (smallEtaleAbelianRestrictionUnit B S hS f Z G)))
+          (smallEtaleAbelianRestrictionUnit B S hS f Z G)).symm)
 ```
 
 ## Tag 0AES, a lemma
 
 [Tag 0AES](https://stacks.math.columbia.edu/tag/0AES) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_geometricModuleStalkGerm_modulePushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DirectImageGeometricStalk.lean, line 232](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DirectImageGeometricStalk.lean#L232). The attribute's comment: “generation half, for the geometric point stalk expressed as the filtered colimit over the etale neighbourhoods of x-bar, with the sections on Y times\_X V read chartwise; the canonical morphism Spec(O\_\{X, x-bar}) -> X is not constructed, since the etale local ring lives one universe up and its spectrum is not an object of the site, so neither the source's formula nor its quasi-compact, quasi-separated and quasi-coherent hypotheses appear”.
+**`AlgebraicGeometry.Space.exists_geometricModuleStalkGerm_modulePushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DirectImageGeometricStalk.lean, line 233](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DirectImageGeometricStalk.lean#L233). The attribute's comment: “generation half, for the geometric point stalk expressed as the filtered colimit over the etale neighbourhoods of x-bar, with the sections on Y times\_X V read chartwise; the canonical morphism Spec(O\_\{X, x-bar}) -> X is not constructed, since the etale local ring lives one universe up and its spectrum is not an object of the site, so neither the source's formula nor its quasi-compact, quasi-separated and quasi-coherent hypotheses appear”.
 
 > **Stacks 0AES, the generation half of the colimit form.**  Every element of the geometric
 > stalk `(f_*G)_{x̄}` is the germ at `x̄` of a section of `p_V^*G` on `Y ×_X V`, for some small
@@ -189,7 +189,7 @@ theorem exists_geometricModuleStalkGerm_modulePushforward (f : Y ⟶ X)
         ((directImageChartSectionsEquiv B S hS f G N.chart).symm a) = z
 ```
 
-**`AlgebraicGeometry.Space.geometricModuleStalkGerm_modulePushforward_eq_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DirectImageGeometricStalk.lean, line 253](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DirectImageGeometricStalk.lean#L253). The attribute's comment: “separation half, for the geometric point stalk expressed as the filtered colimit over the etale neighbourhoods of x-bar, with the sections on Y times\_X V read chartwise; the canonical morphism Spec(O\_\{X, x-bar}) -> X is not constructed, since the etale local ring lives one universe up and its spectrum is not an object of the site, so neither the source's formula nor its quasi-compact, quasi-separated and quasi-coherent hypotheses appear”.
+**`AlgebraicGeometry.Space.geometricModuleStalkGerm_modulePushforward_eq_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DirectImageGeometricStalk.lean, line 254](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DirectImageGeometricStalk.lean#L254). The attribute's comment: “separation half, for the geometric point stalk expressed as the filtered colimit over the etale neighbourhoods of x-bar, with the sections on Y times\_X V read chartwise; the canonical morphism Spec(O\_\{X, x-bar}) -> X is not constructed, since the etale local ring lives one universe up and its spectrum is not an object of the site, so neither the source's formula nor its quasi-compact, quasi-separated and quasi-coherent hypotheses appear”.
 
 > **Stacks 0AES, the separation half of the colimit form.**  Two sections of the direct image
 > `f_*G` over the chart of a small étale neighbourhood `N` of `x̄` have the same germ in the
@@ -210,7 +210,7 @@ theorem geometricModuleStalkGerm_modulePushforward_eq_iff (f : Y ⟶ X)
             (((modulePushforward B S hS f).obj G).val.map g.hom.op t)
 ```
 
-**`AlgebraicGeometry.Space.directImageGeometricStalkAddEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DirectImageStalkStrictHenselization.lean, line 162](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DirectImageStalkStrictHenselization.lean#L162). The attribute's comment: “(f\_*G)\_xbar = Γ(Y ×\_X Spec(O\_\{X,xbar}), p^*G) for f quasi-compact and quasi-separated and G quasi-coherent, as an isomorphism of abelian groups; the source's p^*F is a misprint for p^*G”.
+**`AlgebraicGeometry.Space.directImageGeometricStalkAddEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DirectImageStalkStrictHenselization.lean, line 166](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DirectImageStalkStrictHenselization.lean#L166). The attribute's comment: “(f\_*G)\_xbar = Γ(Y ×\_X Spec(O\_\{X,xbar}), p^*G) for f quasi-compact and quasi-separated and G quasi-coherent, as an isomorphism of abelian groups; the source's p^*F is a misprint for p^*G”.
 
 > **The stalk of a direct image at a geometric point, over the strict henselization.**  Let `X`
 > be an algebraic space over `S`, `f : Y ⟶ X` a quasi-compact and quasi-separated morphism, `x̄` a
@@ -240,7 +240,7 @@ def directImageGeometricStalkAddEquiv :
 
 [Tag 0AET](https://stacks.math.columbia.edu/tag/0AET) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.closedSubspaceStalkIdeal`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/StalkTorsionOfSupportedComplex.lean, line 355](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/StalkTorsionOfSupportedComplex.lean#L355). The attribute's comment: “the stalk I\_x̄ of the ideal sheaf of Z”.
+**`AlgebraicGeometry.Space.closedSubspaceStalkIdeal`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/StalkTorsionOfSupportedComplex.lean, line 356](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/StalkTorsionOfSupportedComplex.lean#L356). The attribute's comment: “the stalk I\_x̄ of the ideal sheaf of Z”.
 
 > **Stacks 0AET.** The stalk `I_x̄ ⊆ 𝒪_{X, x̄}` at a geometric point of the ideal sheaf of a
 > closed subspace: the ideal of the étale local ring generated by the germs of the local sections
@@ -248,11 +248,11 @@ def directImageGeometricStalkAddEquiv :
 
 ```lean
 noncomputable def closedSubspaceStalkIdeal (X : AlgebraicSpaces B S hS)
-    (Z : ClosedSubspaces B S hS X.1) (x : GeometricPoint B S hS X.1) :
-    Ideal (etaleLocalRing B S hS X.1 x)
+    (Z : ClosedSubspaces B S hS X.obj) (x : GeometricPoint B S hS X.obj) :
+    Ideal (etaleLocalRing B S hS X.obj x)
 ```
 
-**`AlgebraicGeometry.Space.isIPowerTorsion_geometricModuleStalk_homology_of_cohomologySupportedOn`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/StalkTorsionOfSupportedComplex.lean, line 423](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/StalkTorsionOfSupportedComplex.lean#L423). The attribute's comment: “asserted for the stalk Hⁿ(Q)\_x̄ of the cohomology sheaf rather than for the cohomology Hⁿ(Q\_x̄) of the stalk of Q in D(Ab); the two agree by exactness of the stalk functor at a geometric point, which this development does not have. Stated at module universe m = u”.
+**`AlgebraicGeometry.Space.isIPowerTorsion_geometricModuleStalk_homology_of_cohomologySupportedOn`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/StalkTorsionOfSupportedComplex.lean, line 424](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/StalkTorsionOfSupportedComplex.lean#L424). The attribute's comment: “asserted for the stalk Hⁿ(Q)\_x̄ of the cohomology sheaf rather than for the cohomology Hⁿ(Q\_x̄) of the stalk of Q in D(Ab); the two agree by exactness of the stalk functor at a geometric point, which this development does not have. Stated at module universe m = u”.
 
 > **Stacks 0AET.** Let `X` be an algebraic space over `S`, let `Z ⊆ X` be a closed subspace
 > whose inclusion is of finite presentation and let `Q ∈ D_QCoh(𝒪_X)` have all its cohomology
@@ -262,16 +262,16 @@ noncomputable def closedSubspaceStalkIdeal (X : AlgebraicSpaces B S hS)
 ```lean
 theorem isIPowerTorsion_geometricModuleStalk_homology_of_cohomologySupportedOn
     (X : AlgebraicSpaces B S hS)
-    [HasSheafify (smallEtaleRingedSite B S hS X.1 X.2).J AddCommGrpCat.{u}]
-    [(smallEtaleRingedSite B S hS X.1 X.2).J.WEqualsLocallyBijective AddCommGrpCat.{u}]
-    (Z : ClosedSubspaces B S hS X.1) (hZ : IsFinitePresentation B S hS Z.1.ι)
-    (Q : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2)
-    (hQ : CohomologySupportedOn B S hS X.1 X.2
-      (Set.range (pointsMap B S hS Z.1.toFunctor Z.1.ι)) Q.1)
-    (x : GeometricPoint B S hS X.1) (n : ℤ) :
-    IsIPowerTorsion (etaleLocalRing B S hS X.1 x)
+    [HasSheafify (smallEtaleRingedSite B S hS X.obj X.property).J AddCommGrpCat.{u}]
+    [(smallEtaleRingedSite B S hS X.obj X.property).J.WEqualsLocallyBijective AddCommGrpCat.{u}]
+    (Z : ClosedSubspaces B S hS X.obj) (hZ : IsFinitePresentation B S hS Z.val.ι)
+    (Q : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property)
+    (hQ : CohomologySupportedOn B S hS X.obj X.property
+      (Set.range (pointsMap B S hS Z.val.toFunctor Z.val.ι)) Q.obj)
+    (x : GeometricPoint B S hS X.obj) (n : ℤ) :
+    IsIPowerTorsion (etaleLocalRing B S hS X.obj x)
       (geometricModuleStalk B S hS X x
-        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.1 X.2) n).obj Q.1))
+        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) n).obj Q.obj))
       (closedSubspaceStalkIdeal B S hS X Z x)
 ```
 
@@ -279,7 +279,7 @@ theorem isIPowerTorsion_geometricModuleStalk_homology_of_cohomologySupportedOn
 
 [Tag 0AEU](https://stacks.math.columbia.edu/tag/0AEU) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_derivedAdjunction_counit_app_of_cohomologySupportedOn`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingDerivedEquivalence.lean, line 169](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingDerivedEquivalence.lean#L169). The attribute's comment: “corrected statement: the printed one omits that `Z ⟶ X` is of finite presentation, which the source's proof uses and without which it is false (see `errata.md`)”.
+**`AlgebraicGeometry.Space.isIso_derivedAdjunction_counit_app_of_cohomologySupportedOn`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingDerivedEquivalence.lean, line 173](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingDerivedEquivalence.lean#L173). The attribute's comment: “corrected statement: the printed one omits that `Z ⟶ X` is of finite presentation, which the source's proof uses and without which it is false (see `errata.md`)”.
 
 > **Stacks 0AEU** (corrected). Let `f : Y ⟶ X` be a morphism of algebraic spaces over `S` and
 > `Z ⊆ X` a closed subspace of finite presentation such that `f⁻¹Z ⟶ Z` is an isomorphism and `f` is
@@ -299,23 +299,23 @@ theorem isIPowerTorsion_geometricModuleStalk_homology_of_cohomologySupportedOn
 
 ```lean
 theorem isIso_derivedAdjunction_counit_app_of_cohomologySupportedOn
-    {Y X : AlgebraicSpaces B S hS} (f : Y ⟶ X) (Z : Subfunctor X.1)
+    {Y X : AlgebraicSpaces B S hS} (f : Y ⟶ X) (Z : Subfunctor X.obj)
     (hZ : IsClosedSubspace B S hS Z) (hZfp : IsFinitePresentation B S hS Z.ι)
     (hfZ : IsIso (Z.fromPreimage f.hom))
     (hflat : ∀ y : points B S hS (Z.preimage f.hom).toFunctor,
       IsFlatAt B S hS f.hom
         (pointsMap B S hS (Z.preimage f.hom).toFunctor (Z.preimage f.hom).ι y))
-    (Q : QuasicoherentDerivedCategory.{u, u} B S hS Y.1 Y.2)
-    (hQ : CohomologySupportedOn B S hS Y.1 Y.2
-      (Set.range (pointsMap B S hS (Z.preimage f.hom).toFunctor (Z.preimage f.hom).ι)) Q.1) :
-    IsIso ((derivedAdjunction (smallEtaleRingedToposHom B S hS f)).counit.app Q.1)
+    (Q : QuasicoherentDerivedCategory.{u, u} B S hS Y.obj Y.property)
+    (hQ : CohomologySupportedOn B S hS Y.obj Y.property
+      (Set.range (pointsMap B S hS (Z.preimage f.hom).toFunctor (Z.preimage f.hom).ι)) Q.obj) :
+    IsIso ((derivedAdjunction (smallEtaleRingedToposHom B S hS f)).counit.app Q.obj)
 ```
 
 ## Tag 0AEV, a situation
 
 [Tag 0AEV](https://stacks.math.columbia.edu/tag/0AEV) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean, line 59](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean#L59). The attribute's comment: “standing data and hypotheses”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean, line 59](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean#L59). The attribute's comment: “standing data and hypotheses”.
 
 > **Stacks 0AEV.** The standing situation for formal glueing of quasi-coherent modules: a
 > quasi-compact, quasi-separated morphism `f : Y ⟶ X` of algebraic spaces over `S`, a finitely
@@ -327,7 +327,7 @@ structure FormalGlueingSituation
     (B : BigFppfSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.V_eq_openComplement_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean, line 105](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean#L105). The attribute's comment: “V = Y minus the inverse image of Z”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.V_eq_openComplement_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean, line 105](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean#L105). The attribute's comment: “V = Y minus the inverse image of Z”.
 
 > **Stacks 0AEV.** The inverse image of the open complement of `Z` is the open complement
 > of the inverse image of `Z`.
@@ -337,7 +337,7 @@ theorem V_eq_openComplement_preimage (D : FormalGlueingSituation B S hS) :
     D.V = openComplement B S hS (D.Z.preimage D.f)
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.isOpenSubspace_U`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean, line 115](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean#L115). The attribute's comment: “openness of U”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.isOpenSubspace_U`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean, line 115](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean#L115). The attribute's comment: “openness of U”.
 
 > **Stacks 0AEV.** The complement of `Z` is an open subspace of `X`.
 
@@ -346,7 +346,7 @@ theorem isOpenSubspace_U (D : FormalGlueingSituation B S hS) :
     IsOpenSubspace B S hS D.U
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.isOpenSubspace_V`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean, line 121](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean#L121). The attribute's comment: “openness of V”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.isOpenSubspace_V`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean, line 121](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModules.lean#L121). The attribute's comment: “openness of V”.
 
 > **Stacks 0AEV.** The complement of the inverse image of `Z` is an open subspace of `Y`.
 
@@ -359,7 +359,7 @@ theorem isOpenSubspace_V (D : FormalGlueingSituation B S hS) :
 
 [Tag 0AEW](https://stacks.math.columbia.edu/tag/0AEW) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.overlapPullbackComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctor.lean, line 244](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctor.lean#L244). The attribute's comment: “the comparison over the overlap”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.overlapPullbackComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctor.lean, line 244](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctor.lean#L244). The attribute's comment: “the comparison over the overlap”.
 
 > The canonical identification `(f|_V)^* ∘ j^* ≅ (j')^* ∘ f^*` of the two ways of
 > transporting an `𝒪_X`-module to the overlap `V`: both are the inverse image along the common
@@ -371,7 +371,7 @@ def overlapPullbackComparison :
       modulePullback B S hS D.ambientMorphism ⋙ modulePullback B S hS D.openImmersionOver
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.moduleGlueingData`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctor.lean, line 262](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctor.lean#L262). The attribute's comment: “the category of glueing data”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.moduleGlueingData`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctor.lean, line 262](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctor.lean#L262). The attribute's comment: “the category of glueing data”.
 
 > **The category `QCoh(Y → X, Z)` of formal glueing data for quasi-coherent modules**: the
 > triples `(H, G, φ)` of a quasi-coherent `𝒪_U`-module `H`, a quasi-coherent `𝒪_Y`-module `G` and
@@ -385,7 +385,7 @@ def overlapPullbackComparison :
 abbrev moduleGlueingData
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingModulesUnconditional`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctorUnconditional.lean, line 67](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctorUnconditional.lean#L67).
+**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingModulesUnconditional`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctorUnconditional.lean, line 67](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFunctorUnconditional.lean#L67).
 
 > The functor `QCoh(𝒪_X) ⥤ QCoh(Y → X, Z)` of formal glueing: a quasi-coherent `𝒪_X`-module
 > goes to its restriction to the open complement `U`, its pullback to `Y`, and the canonical
@@ -393,24 +393,24 @@ abbrev moduleGlueingData
 
 ```lean
 def glueingModulesUnconditional :
-    QuasicoherentSheaves.{u, u} B S hS D.spaceX.1 D.spaceX.2 ⥤ D.moduleGlueingData
+    QuasicoherentSheaves.{u, u} B S hS D.spaceX.obj D.spaceX.property ⥤ D.moduleGlueingData
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingModulesFunctor`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean, line 55](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean#L55). The attribute's comment: “the functor, with no hypothesis”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingModulesFunctor`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean, line 58](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean#L58). The attribute's comment: “the functor, with no hypothesis”.
 
 > The functor `QCoh(𝒪_X) ⥤ QCoh(Y → X, Z)` of formal glueing: a quasi-coherent `𝒪_X`-module
 > `F` goes to `(F|_U, f^*F, can)`.
 
 ```lean
 def glueingModulesFunctor :
-    QuasicoherentSheaves.{u, u} B S hS D.spaceX.1 D.spaceX.2 ⥤ D.moduleGlueingData
+    QuasicoherentSheaves.{u, u} B S hS D.spaceX.obj D.spaceX.property ⥤ D.moduleGlueingData
 ```
 
 ## Tag 0AEX, an equation
 
 [Tag 0AEX](https://stacks.math.columbia.edu/tag/0AEX) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingKernelMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesKernel.lean, line 287](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesKernel.lean#L287). The attribute's comment: “the map out of the direct sum”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingKernelMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesKernel.lean, line 290](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesKernel.lean#L290). The attribute's comment: “the map out of the direct sum”.
 
 > **The map `j_*H ⊕ f_*G ⟶ (f ∘ j')_*(G|_V)` of Stacks 0AEX**: the difference of the two
 > canonical maps to the direct image from the overlap, so that a pair of sections lies in its
@@ -421,7 +421,7 @@ def glueingKernelMap :
     D.restrictionDirectImage ⊞ D.ambientDirectImage ⟶ D.overlapDirectImage
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingKernelDiagram`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesKernel.lean, line 301](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesKernel.lean#L301). The attribute's comment: “the kernel module, as a functor of the glueing triple”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingKernelDiagram`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesKernel.lean, line 304](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesKernel.lean#L304). The attribute's comment: “the kernel module, as a functor of the glueing triple”.
 
 > **The `𝒪_X`-module `Ker(j_*H ⊕ f_*G ⟶ (f ∘ j')_*(G|_V))` of Stacks 0AEX**, as a functor of
 > the glueing triple.  It is the kernel in the category of functors to the `𝒪_X`-modules, so no
@@ -429,24 +429,24 @@ def glueingKernelMap :
 
 ```lean
 def glueingKernelDiagram :
-    D.moduleGlueingComma ⥤ Modules.{u, u} B S hS D.spaceX.1 D.spaceX.2
+    D.moduleGlueingComma ⥤ Modules.{u, u} B S hS D.spaceX.obj D.spaceX.property
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingKernelFunctor`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean, line 97](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean#L97). The attribute's comment: “the functor, with no hypothesis”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingKernelFunctor`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean, line 100](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean#L100). The attribute's comment: “the functor, with no hypothesis”.
 
 > The functor `QCoh(Y → X, Z) ⥤ QCoh(𝒪_X)`,
 > `(H, G, φ) ↦ Ker(j_*H ⊕ f_*G ⟶ (f ∘ j')_*(G|_V))`.
 
 ```lean
 def glueingKernelFunctor :
-    D.moduleGlueingData ⥤ QuasicoherentSheaves.{u, u} B S hS D.spaceX.1 D.spaceX.2
+    D.moduleGlueingData ⥤ QuasicoherentSheaves.{u, u} B S hS D.spaceX.obj D.spaceX.property
 ```
 
 ## Tag 0AEY, a lemma
 
 [Tag 0AEY](https://stacks.math.columbia.edu/tag/0AEY) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean, line 118](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean#L118). The attribute's comment: “with no hypothesis”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean, line 121](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesUnconditional.lean#L121). The attribute's comment: “with no hypothesis”.
 
 > The functor `glueingModulesFunctor` is left adjoint to the functor
 > `glueingKernelFunctor`.
@@ -459,7 +459,7 @@ def glueingAdjunction : D.glueingModulesFunctor ⊣ D.glueingKernelFunctor
 
 [Tag 0AEZ](https://stacks.math.columbia.edu/tag/0AEZ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.FlatBaseChange.glueingModulesFunctorPullbackIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean, line 473](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean#L473). The attribute's comment: “compatibility with the functor of Tag 0AEW”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.FlatBaseChange.glueingModulesFunctorPullbackIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean, line 473](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean#L473). The attribute's comment: “compatibility with the functor of Tag 0AEW”.
 
 > **Stacks 0AEZ, compatibility with the functor of Stacks 0AEW.**  For the base change of the
 > formal glueing situation along a flat morphism `g : X' ⟶ X`, the pullback
@@ -473,7 +473,7 @@ def glueingModulesFunctorPullbackIso :
       quasicoherentPullbackFunctor B S hS c.g ⋙ D'.glueingModulesFunctor
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.FlatBaseChange.glueingKernelFunctorPullbackIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean, line 500](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean#L500). The attribute's comment: “compatibility with the functor of Tag 0AEX”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.FlatBaseChange.glueingKernelFunctorPullbackIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean, line 500](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean#L500). The attribute's comment: “compatibility with the functor of Tag 0AEX”.
 
 > **Stacks 0AEZ, compatibility with the functor of Stacks 0AEX.**  For the base change of the
 > formal glueing situation along a flat morphism `g : X' ⟶ X`, the pullback
@@ -492,7 +492,7 @@ def glueingKernelFunctorPullbackIso :
       c.glueingDataPullback ⋙ D'.glueingKernelFunctor
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingModulesFunctorBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean, line 519](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean#L519). The attribute's comment: “compatibility with the functor of Tag 0AEW, for the constructed base change along a flat morphism”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingModulesFunctorBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean, line 519](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean#L519). The attribute's comment: “compatibility with the functor of Tag 0AEW, for the constructed base change along a flat morphism”.
 
 > **Stacks 0AEZ, compatibility with the functor of Stacks 0AEW**, for the base change of the
 > situation along a flat morphism `k : X' ⟶ X`, with `Z' = X' ×_X Z` and `Y' = X' ×_X Y`.
@@ -503,7 +503,7 @@ def glueingModulesFunctorBaseChangeIso :
       quasicoherentPullbackFunctor B S hS k ⋙ (D.baseChange k).glueingModulesFunctor
 ```
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingKernelFunctorBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean, line 528](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean#L528). The attribute's comment: “compatibility with the functor of Tag 0AEX, for the constructed base change along a flat morphism”.
+**`AlgebraicGeometry.Space.FormalGlueingSituation.glueingKernelFunctorBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean, line 528](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesFlatBaseChangeUnconditional.lean#L528). The attribute's comment: “compatibility with the functor of Tag 0AEX, for the constructed base change along a flat morphism”.
 
 > **Stacks 0AEZ, compatibility with the functor of Stacks 0AEX**, for the base change of the
 > situation along a flat morphism `k : X' ⟶ X`, with `Z' = X' ×_X Z` and `Y' = X' ×_X Y`.
@@ -518,7 +518,7 @@ def glueingKernelFunctorBaseChangeIso :
 
 [Tag 0AF0](https://stacks.math.columbia.edu/tag/0AF0) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.isIso_glueingAdjunction_unit_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesQCohEquivalence.lean, line 83](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesQCohEquivalence.lean#L83).
+**`AlgebraicGeometry.Space.FormalGlueingSituation.isIso_glueingAdjunction_unit_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesQCohEquivalence.lean, line 83](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingModulesQCohEquivalence.lean#L83).
 
 > **Stacks 0AF0.**  In Situation 0AEV the functor `QCoh(𝒪_X) ⥤ QCoh(Y → X, Z)` of Stacks 0AEW is
 > an equivalence with quasi-inverse the functor of Stacks 0AEX: the unit and the counit of the
@@ -533,7 +533,7 @@ theorem isIso_glueingAdjunction_unit_counit :
 
 [Tag 0AFJ](https://stacks.math.columbia.edu/tag/0AFJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.FormalGlueingSituation.exists_supportedQuasicoherentDerived_equivalence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingDerivedEquivalence.lean, line 200](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingDerivedEquivalence.lean#L200).
+**`AlgebraicGeometry.Space.FormalGlueingSituation.exists_supportedQuasicoherentDerived_equivalence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingDerivedEquivalence.lean, line 204](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingDerivedEquivalence.lean#L204).
 
 > **Stacks 0AFJ.** In Situation 0AEV (`AlgebraicGeometry.Space.FormalGlueingSituation`), the
 > derived direct image `Rf_*` of the morphism of small étale ringed topoi of `f` induces an
@@ -544,8 +544,8 @@ theorem isIso_glueingAdjunction_unit_counit :
 ```lean
 theorem FormalGlueingSituation.exists_supportedQuasicoherentDerived_equivalence
     (D : FormalGlueingSituation B S hS) :
-    letI := HasDerivedCategory.standard (Modules.{u, u} B S hS D.spaceX.1 D.spaceX.2)
-    letI := HasDerivedCategory.standard (Modules.{u, u} B S hS D.spaceY.1 D.spaceY.2)
+    letI := HasDerivedCategory.standard (Modules.{u, u} B S hS D.spaceX.obj D.spaceX.property)
+    letI := HasDerivedCategory.standard (Modules.{u, u} B S hS D.spaceY.obj D.spaceY.property)
     ∃ e : (supportedQuasicoherentDerived B S hS D.spaceY
         (subspacePointSet B S hS D.Y (D.Z.preimage D.f))).FullSubcategory ≌
       (supportedQuasicoherentDerived B S hS D.spaceX
@@ -568,7 +568,7 @@ theorem FormalGlueingSituation.exists_supportedQuasicoherentDerived_equivalence
 
 [Tag 0AF1](https://stacks.math.columbia.edu/tag/0AF1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_fpqcCovering_refining_openComplement_and_source`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingCovering.lean, line 950](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingCovering.lean#L950).
+**`AlgebraicGeometry.Space.exists_fpqcCovering_refining_openComplement_and_source`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingCovering.lean, line 950](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/FormalGlueingCovering.lean#L950).
 
 > The open complement and the formal-glueing morphism admit an fpqc
 > covering refinement.
@@ -593,4 +593,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 81.10, Tag 0AEP](https://stacks.math.columbia.edu/tag/0AEP)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

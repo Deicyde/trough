@@ -8,13 +8,13 @@ proof: formalized
 
 # 66.31 Locally projective modules
 
-Section 66.31 of the Stacks Project, [Tag 060P](https://stacks.math.columbia.edu/tag/060P). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 66.31 of the Stacks Project, [Tag 060P](https://stacks.math.columbia.edu/tag/060P). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 060Q, a lemma
 
 [Tag 060Q](https://stacks.math.columbia.edu/tag/060Q) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_surjective_isLocallyProjective_iff_forall`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectiveEtaleChart.lean, line 253](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectiveEtaleChart.lean#L253).
+**`AlgebraicGeometry.Space.exists_surjective_isLocallyProjective_iff_forall`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectiveEtaleChart.lean, line 253](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectiveEtaleChart.lean#L253).
 
 > **Stacks Project, Tag 060Q.** The restriction of an `𝒪_F`-module to the Zariski site of an
 > étale chart scheme is locally projective for *some* chart whose structure morphism is surjective
@@ -29,7 +29,7 @@ Section 66.31 of the Stacks Project, [Tag 060P](https://stacks.math.columbia.edu
 theorem exists_surjective_isLocallyProjective_iff_forall
     (hF : IsAlgebraicSpace B S hS F) (M : Modules.{u, u} B S hS F hF)
     (hM : M.IsQuasicoherentOnSite) :
-    (∃ U : SmallEtale B S hS F, IsSurjective B S hS U.1.hom ∧
+    (∃ U : SmallEtale B S hS F, IsSurjective B S hS U.obj.hom ∧
         Scheme.Modules.IsLocallyProjective (restrictToChartScheme B S hS F hF M U)) ↔
       ∀ U : SmallEtale B S hS F,
         Scheme.Modules.IsLocallyProjective (restrictToChartScheme B S hS F hF M U)
@@ -39,7 +39,7 @@ theorem exists_surjective_isLocallyProjective_iff_forall
 
 [Tag 060R](https://stacks.math.columbia.edu/tag/060R) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsLocallyProjective`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjective.lean, line 49](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjective.lean#L49).
+**`AlgebraicGeometry.Space.IsLocallyProjective`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjective.lean, line 49](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjective.lean#L49).
 
 > **Stacks 060R.** A quasi-coherent module on an algebraic space is locally projective if its
 > restriction to every étale scheme chart is locally projective.
@@ -55,7 +55,7 @@ noncomputable abbrev IsLocallyProjective (B : BigFppfSite.{u}) (S : Scheme.{u})
 
 [Tag 060S](https://stacks.math.columbia.edu/tag/060S) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isLocallyProjective_restrictToChartScheme_modulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectiveEtaleChart.lean, line 279](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectiveEtaleChart.lean#L279).
+**`AlgebraicGeometry.Space.isLocallyProjective_restrictToChartScheme_modulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectiveEtaleChart.lean, line 279](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectiveEtaleChart.lean#L279).
 
 > **Stacks Project, Tag 060S.** The pullback of a locally projective `𝒪_Y`-module along a
 > morphism `f : X ⟶ Y` of algebraic spaces is locally projective.
@@ -72,23 +72,23 @@ noncomputable abbrev IsLocallyProjective (B : BigFppfSite.{u}) (S : Scheme.{u})
 
 ```lean
 theorem isLocallyProjective_restrictToChartScheme_modulePullback
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (G : Modules.{u, u} B S hS Y.1 Y.2)
-    (hqcY : ∀ V : SmallEtale B S hS Y.1,
-      (restrictToChartScheme B S hS Y.1 Y.2 G V).IsQuasicoherent)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (G : Modules.{u, u} B S hS Y.obj Y.property)
+    (hqcY : ∀ V : SmallEtale B S hS Y.obj,
+      (restrictToChartScheme B S hS Y.obj Y.property G V).IsQuasicoherent)
     (hqcX : ((modulePullback B S hS f).obj G).IsQuasicoherentOnSite)
-    (hsquare : ∀ (U : SmallEtale B S hS X.1) (V : SmallEtale B S hS Y.1)
-        (ψ : U.1.left ⟶ V.1.left), U.1.hom ≫ f.hom = yoneda.map ψ ≫ V.1.hom →
-      (restrictToChartScheme B S hS X.1 X.2 ((modulePullback B S hS f).obj G) U ≅
+    (hsquare : ∀ (U : SmallEtale B S hS X.obj) (V : SmallEtale B S hS Y.obj)
+        (ψ : U.obj.left ⟶ V.obj.left), U.obj.hom ≫ f.hom = yoneda.map ψ ≫ V.obj.hom →
+      (restrictToChartScheme B S hS X.obj X.property ((modulePullback B S hS f).obj G) U ≅
         (Scheme.Modules.pullback ((BigFppfOver.toScheme B S hS).map ψ)).obj
-          (restrictToChartScheme B S hS Y.1 Y.2 G V)))
-    (hG : ∀ V : SmallEtale B S hS Y.1,
-      Scheme.Modules.IsLocallyProjective (restrictToChartScheme B S hS Y.1 Y.2 G V))
-    (U : SmallEtale B S hS X.1) :
+          (restrictToChartScheme B S hS Y.obj Y.property G V)))
+    (hG : ∀ V : SmallEtale B S hS Y.obj,
+      Scheme.Modules.IsLocallyProjective (restrictToChartScheme B S hS Y.obj Y.property G V))
+    (U : SmallEtale B S hS X.obj) :
     Scheme.Modules.IsLocallyProjective
-      (restrictToChartScheme B S hS X.1 X.2 ((modulePullback B S hS f).obj G) U)
+      (restrictToChartScheme B S hS X.obj X.property ((modulePullback B S hS f).obj G) U)
 ```
 
-**`AlgebraicGeometry.Space.isLocallyProjective_restrictToChartScheme_modulePullback_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectivePullbackSpaces.lean, line 133](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectivePullbackSpaces.lean#L133).
+**`AlgebraicGeometry.Space.isLocallyProjective_restrictToChartScheme_modulePullback_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectivePullbackSpaces.lean, line 133](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/LocallyProjectivePullbackSpaces.lean#L133).
 
 > **Stacks Project, Tag 060S.**  The inverse image of Stacks 03LU of a quasi-coherent
 > `𝒪_Y`-module whose chart restrictions are locally projective has locally projective chart
@@ -103,13 +103,13 @@ theorem isLocallyProjective_restrictToChartScheme_modulePullback
 
 ```lean
 theorem isLocallyProjective_restrictToChartScheme_modulePullback_of_isQuasicoherentOnSite
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (G : Modules.{u, u} B S hS Y.1 Y.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (G : Modules.{u, u} B S hS Y.obj Y.property)
     (hG : G.IsQuasicoherentOnSite)
-    (hproj : ∀ V : SmallEtale B S hS Y.1,
-      Scheme.Modules.IsLocallyProjective (restrictToChartScheme B S hS Y.1 Y.2 G V))
-    (U : SmallEtale B S hS X.1) :
+    (hproj : ∀ V : SmallEtale B S hS Y.obj,
+      Scheme.Modules.IsLocallyProjective (restrictToChartScheme B S hS Y.obj Y.property G V))
+    (U : SmallEtale B S hS X.obj) :
     Scheme.Modules.IsLocallyProjective
-      (restrictToChartScheme B S hS X.1 X.2 ((modulePullback B S hS f).obj G) U)
+      (restrictToChartScheme B S hS X.obj X.property ((modulePullback B S hS f).obj G) U)
 ```
 
 ## Depends on
@@ -119,4 +119,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 66.31, Tag 060P](https://stacks.math.columbia.edu/tag/060P)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

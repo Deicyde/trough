@@ -8,13 +8,13 @@ proof: formalized
 
 # 97.4 Morphisms of stacks in groupoids
 
-Section 97.4 of the Stacks Project, [Tag 05XJ](https://stacks.math.columbia.edu/tag/05XJ). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 97.4 of the Stacks Project, [Tag 05XJ](https://stacks.math.columbia.edu/tag/05XJ). 4 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 05XK, a lemma
 
 [Tag 05XK](https://stacks.math.columbia.edu/tag/05XK) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_of_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/EtalePermanence.lean, line 94](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/EtalePermanence.lean#L94). The attribute's comment: “representability”.
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_of_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/EtalePermanence.lean, line 95](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/EtalePermanence.lean#L95). The attribute's comment: “representability”.
 
 > **Stacks 05XK.** Let `f : 𝒳 ⟶ 𝒴` and `g : 𝒴 ⟶ 𝒵` be 1-morphisms of categories fibred in
 > groupoids over the big fppf site of `S`. If `f ≫ g` and `g` are representable by algebraic
@@ -34,7 +34,7 @@ theorem isRepresentableByAlgebraicSpaces_of_comp
     IsRepresentableByAlgebraicSpaces B S hS f.hom
 ```
 
-**`AlgebraicGeometry.Stack.isEtale_algebraicSpaceMap_of_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/EtalePermanence.lean, line 115](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/EtalePermanence.lean#L115). The attribute's comment: “étaleness”.
+**`AlgebraicGeometry.Stack.isEtale_algebraicSpaceMap_of_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/EtalePermanence.lean, line 116](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/EtalePermanence.lean#L116). The attribute's comment: “étaleness”.
 
 > **Stacks 05XK.** Let `f : 𝒳 ⟶ 𝒴` and `g : 𝒴 ⟶ 𝒵` be 1-morphisms of categories fibred in
 > groupoids over the big fppf site of `S`, with `f ≫ g` and `g` representable by algebraic spaces.
@@ -55,45 +55,46 @@ theorem isEtale_algebraicSpaceMap_of_comp
     (hfg : IsRepresentableByAlgebraicSpaces B S hS (f ≫ g).hom)
     (hg : IsRepresentableByAlgebraicSpaces B S hS g.hom)
     (hEfg : ∀ (U : BigFppfOver B S hS)
-      (z : BigFppfOver B U.left.1 U.left.2 ⥤ 𝒵.val.obj)
+      (z : BigFppfOver B U.left.obj U.left.property ⥤ 𝒵.val.obj)
       (_hz : z ⋙ 𝒵.val.p = Over.map U.hom)
-      (F : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ ⥤ Type u)
-      (hF : IsAlgebraicSpace B U.left.1 U.left.2 F),
+      (F : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ ⥤ Type u)
+      (hF : IsAlgebraicSpace B U.left.obj U.left.property F),
       Nonempty (StacksRepresentableCFG.EquivalenceOver
         (TwoFibreProductOver.fst (Over.map U.hom) 𝒳.val.p 𝒵.val.p z
           (CatFiberedInGroupoids.homFunctor (f ≫ g)))
         (presheafOfCategories (F ⋙ typeToCat)).p) →
       Space.IsEtale B S hS (algebraicSpaceMap B S hS U
-        ((spacesOverSmallerBaseFunctor B U.left.1 S U.left.2 hS U.hom).obj ⟨F, hF⟩)).hom)
+        ((spacesOverSmallerBaseFunctor B U.left.obj S U.left.property hS U.hom).obj ⟨F, hF⟩)).hom)
     (hEg : ∀ (U : BigFppfOver B S hS)
-      (z : BigFppfOver B U.left.1 U.left.2 ⥤ 𝒵.val.obj)
+      (z : BigFppfOver B U.left.obj U.left.property ⥤ 𝒵.val.obj)
       (_hz : z ⋙ 𝒵.val.p = Over.map U.hom)
-      (F : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ ⥤ Type u)
-      (hF : IsAlgebraicSpace B U.left.1 U.left.2 F),
+      (F : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ ⥤ Type u)
+      (hF : IsAlgebraicSpace B U.left.obj U.left.property F),
       Nonempty (StacksRepresentableCFG.EquivalenceOver
         (TwoFibreProductOver.fst (Over.map U.hom) 𝒴.val.p 𝒵.val.p z
           (CatFiberedInGroupoids.homFunctor g))
         (presheafOfCategories (F ⋙ typeToCat)).p) →
       Space.IsEtale B S hS (algebraicSpaceMap B S hS U
-        ((spacesOverSmallerBaseFunctor B U.left.1 S U.left.2 hS U.hom).obj ⟨F, hF⟩)).hom) :
+        ((spacesOverSmallerBaseFunctor B U.left.obj S U.left.property hS U.hom).obj ⟨F, hF⟩)).hom) :
     ∀ (U : BigFppfOver B S hS)
-      (y : BigFppfOver B U.left.1 U.left.2 ⥤ 𝒴.val.obj)
+      (y : BigFppfOver B U.left.obj U.left.property ⥤ 𝒴.val.obj)
       (_hy : y ⋙ 𝒴.val.p = Over.map U.hom)
-      (F : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ ⥤ Type u)
-      (hF : IsAlgebraicSpace B U.left.1 U.left.2 F),
+      (F : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ ⥤ Type u)
+      (hF : IsAlgebraicSpace B U.left.obj U.left.property F),
       Nonempty (StacksRepresentableCFG.EquivalenceOver
         (TwoFibreProductOver.fst (Over.map U.hom) 𝒳.val.p 𝒴.val.p y
           (CatFiberedInGroupoids.homFunctor f))
         (presheafOfCategories (F ⋙ typeToCat)).p) →
       Space.IsEtale B S hS (algebraicSpaceMap B S hS U
-        ((spacesOverSmallerBaseFunctor B U.left.1 S U.left.2 hS U.hom).obj ⟨F, hF⟩)).hom
+        ((spacesOverSmallerBaseFunctor B U.left.obj S U.left.property hS U.hom).obj
+            ⟨F, hF⟩)).hom
 ```
 
 ## Tag 05XL, a lemma
 
 [Tag 05XL](https://stacks.math.columbia.edu/tag/05XL) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isStackInSetoids_of_fppf_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/StackInSetoidsDescent.lean, line 202](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/StackInSetoidsDescent.lean#L202).
+**`AlgebraicGeometry.Stack.isStackInSetoids_of_fppf_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Criteria/StackInSetoidsDescent.lean, line 202](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Criteria/StackInSetoidsDescent.lean#L202).
 
 > **Stacks 05XL.** Let `𝒳 ⟶ 𝒵` and `𝒴 ⟶ 𝒵` be 1-morphisms of categories fibred in groupoids over
 > the big fppf site of `S`, with `𝒳` a stack. If `𝒴` and `𝒵` are represented by algebraic spaces `Y`
@@ -129,7 +130,7 @@ theorem isStackInSetoids_of_fppf_baseChange
 
 [Tag 05XW](https://stacks.math.columbia.edu/tag/05XW) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.hasRepresentableDiagonal_of_flatPresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/FlatPresentationRepresentableDiagonal.lean, line 174](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/FlatPresentationRepresentableDiagonal.lean#L174).
+**`AlgebraicGeometry.Stack.hasRepresentableDiagonal_of_flatPresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/FlatPresentationRepresentableDiagonal.lean, line 174](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/FlatPresentationRepresentableDiagonal.lean#L174).
 
 > Let `u : 𝒰 ⟶ 𝒳` be a 1-morphism of categories fibred in groupoids over the
 > big fppf site of `S` with `𝒳` a stack, `𝒰` representable by an algebraic space and `u`
@@ -158,7 +159,7 @@ theorem hasRepresentableDiagonal_of_flatPresentation (u : 𝒰 ⟶ 𝒳)
 
 [Tag 07WG](https://stacks.math.columbia.edu/tag/07WG) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_secondDiagonal_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/SecondDiagonalCriterion.lean, line 724](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/SecondDiagonalCriterion.lean#L724).
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_secondDiagonal_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/SecondDiagonalCriterion.lean, line 724](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/SecondDiagonalCriterion.lean#L724).
 
 > **Stacks 07WG.** The second diagonal of a category fibred in groupoids `𝒳` over the big fppf
 > site of `S` — the relative diagonal of its diagonal — is representable by algebraic spaces if and
@@ -187,4 +188,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 97.4, Tag 05XJ](https://stacks.math.columbia.edu/tag/05XJ)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

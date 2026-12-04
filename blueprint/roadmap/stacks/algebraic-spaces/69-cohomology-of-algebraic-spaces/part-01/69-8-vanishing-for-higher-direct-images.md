@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.8 Vanishing for higher direct images
 
-Section 69.8 of the Stacks Project, [Tag 073F](https://stacks.math.columbia.edu/tag/073F). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 69.8 of the Stacks Project, [Tag 073F](https://stacks.math.columbia.edu/tag/073F). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 073G, a lemma
 
 [Tag 073G](https://stacks.math.columbia.edu/tag/073G) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_forall_isZero_rightDerived_modulePushforward_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageUniformBound.lean, line 505](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageUniformBound.lean#L505). The attribute's comment: “n(X -> Y) is a natural number, chosen before the base change, the module and the degree; X' is any algebraic space completing a cartesian square over f”.
+**`AlgebraicGeometry.Space.exists_forall_isZero_rightDerived_modulePushforward_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageUniformBound.lean, line 515](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageUniformBound.lean#L515). The attribute's comment: “n(X -> Y) is a natural number, chosen before the base change, the module and the degree; X' is any algebraic space completing a cartesian square over f”.
 
 > **[Stacks, Tag 073G].**  Let `f : X ⟶ Y` be a quasi-compact and quasi-separated morphism of
 > algebraic spaces over `S`, with `Y` quasi-compact.  There is a single degree `n(X → Y)` such that
@@ -25,10 +25,10 @@ Section 69.8 of the Stacks Project, [Tag 073F](https://stacks.math.columbia.edu/
 ```lean
 theorem exists_forall_isZero_rightDerived_modulePushforward_of_qcqs {X Y : AlgebraicSpaces B S hS}
     (f : X ⟶ Y) (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hYqc : IsQuasiCompactSpace B S hS Y.1) :
+    (hYqc : IsQuasiCompactSpace B S hS Y.obj) :
     ∃ N : ℕ, ∀ (Y' X' : AlgebraicSpaces B S hS) (g : Y' ⟶ Y) (i' : X' ⟶ X) (f' : X' ⟶ Y'),
       IsPullback i' f' f g →
-      ∀ F' : Modules.{u, u} B S hS X'.1 X'.2, F'.IsQuasicoherentOnSite → ∀ q : ℕ, N ≤ q →
+      ∀ F' : Modules.{u, u} B S hS X'.obj X'.property, F'.IsQuasicoherentOnSite → ∀ q : ℕ, N ≤ q →
         IsZero (((modulePushforward B S hS f').rightDerived q).obj F')
 ```
 
@@ -36,7 +36,7 @@ theorem exists_forall_isZero_rightDerived_modulePushforward_of_qcqs {X Y : Algeb
 
 [Tag 073H](https://stacks.math.columbia.edu/tag/073H) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineHigherPushforwardUnconditional.lean, line 44](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineHigherPushforwardUnconditional.lean#L44).
+**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineHigherPushforwardUnconditional.lean, line 46](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineHigherPushforwardUnconditional.lean#L46).
 
 > For an affine morphism `f : X ⟶ Y` of algebraic spaces over `S`, a quasi-coherent
 > `𝒪_X`-module `𝓕` and `n > 0`, the higher direct image vanishes: `R^n f_* 𝓕 = 0`.
@@ -44,12 +44,13 @@ theorem exists_forall_isZero_rightDerived_modulePushforward_of_qcqs {X Y : Algeb
 ```lean
 theorem isZero_rightDerived_modulePushforward_of_isQuasicoherentOnSite
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (haff : IsAffineHom B S hS f.hom)
-    (G : Modules.{u, u} B S hS X.1 X.2) (hG : G.IsQuasicoherentOnSite) (n : ℕ) (hn : 0 < n) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
+    (G : Modules.{u, u} B S hS X.obj
+        X.property) (hG : G.IsQuasicoherentOnSite) (n : ℕ) (hn : 0 < n) :
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
     IsZero (((modulePushforward B S hS f).rightDerived n).obj G)
 ```
 
-**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineHigherPushforwardVanishingUnconditional.lean, line 140](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineHigherPushforwardVanishingUnconditional.lean#L140). The attribute's comment: “the full statement, for the direct image `Space.modulePushforward`”.
+**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineHigherPushforwardVanishingUnconditional.lean, line 145](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineHigherPushforwardVanishingUnconditional.lean#L145). The attribute's comment: “the full statement, for the direct image `Space.modulePushforward`”.
 
 > Let `f : X ⟶ Y` be an affine morphism of algebraic spaces over a scheme `S` contained in a
 > big fppf site `B`, and let `𝓕` be a quasi-coherent `𝒪_X`-module. Then the higher direct images
@@ -58,12 +59,12 @@ theorem isZero_rightDerived_modulePushforward_of_isQuasicoherentOnSite
 
 ```lean
 theorem isZero_rightDerived_modulePushforward_isAffineHom (f : X ⟶ Y)
-    (haff : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    (haff : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     (hF : F.IsQuasicoherentOnSite) (p : ℕ) (hp : 0 < p) :
     IsZero (((modulePushforward B S hS f).rightDerived p).obj F)
 ```
 
-**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_of_isAffineHom_of_isQuasicoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismHigherDirectImageVanishing.lean, line 99](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismHigherDirectImageVanishing.lean#L99).
+**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_of_isAffineHom_of_isQuasicoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismHigherDirectImageVanishing.lean, line 99](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismHigherDirectImageVanishing.lean#L99).
 
 > **Stacks 073H.** Let `f : X ⟶ Y` be an affine morphism of algebraic spaces over `S` and let
 > `𝓕` be a quasi-coherent `𝒪_X`-module.  Then `R^n f_*𝓕 = 0` for every `n > 0`.
@@ -77,9 +78,9 @@ theorem isZero_rightDerived_modulePushforward_isAffineHom (f : X ⟶ Y)
 
 ```lean
 theorem isZero_rightDerived_modulePushforward_of_isAffineHom_of_isQuasicoherent (f : X ⟶ Y)
-    (hf : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    (hf : IsAffineHom B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     (hF : F.IsQuasicoherentOnSite) (n : ℕ) (hn : 0 < n) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
     IsZero (((modulePushforward B S hS f).rightDerived n).obj F)
 ```
 
@@ -87,7 +88,7 @@ theorem isZero_rightDerived_modulePushforward_of_isAffineHom_of_isQuasicoherent 
 
 [Tag 0D2U](https://stacks.math.columbia.edu/tag/0D2U) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.cohomologyCollapseIsoOfIsAffineHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyCollapse.lean, line 74](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyCollapse.lean#L74). The attribute's comment: “the Leray collapse R^i Γ(Y, f\_* -)(F) ≅ H^i(Y, f\_*F), as modules over the global sections of Y, every degree”.
+**`AlgebraicGeometry.Space.cohomologyCollapseIsoOfIsAffineHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyCollapse.lean, line 76](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyCollapse.lean#L76). The attribute's comment: “the Leray collapse R^i Γ(Y, f\_* -)(F) ≅ H^i(Y, f\_*F), as modules over the global sections of Y, every degree”.
 
 > **Stacks 0D2U.**  Let `f : X ⟶ Y` be an affine morphism of algebraic spaces over `S` and `𝓕`
 > a quasi-coherent `𝒪_X`-module.  Then for every `i ≥ 0` the cohomology of `𝓕` on `X`, as the
@@ -95,19 +96,19 @@ theorem isZero_rightDerived_modulePushforward_of_isAffineHom_of_isQuasicoherent 
 
 ```lean
 def cohomologyCollapseIsoOfIsAffineHom (f : X ⟶ Y) (hf : IsAffineHom B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : F.IsQuasicoherentOnSite) (i : ℕ) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
-    have := enoughInjectives_modules B S hS Y.1 Y.2
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : F.IsQuasicoherentOnSite) (i : ℕ) :
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
+    have := enoughInjectives_modules B S hS Y.obj Y.property
     (((modulePushforward B S hS f ⋙ globalSectionsFunctor.{u + 1, u, u, u}
           ((Stacks.SheafOfModules.Tensor.ringSheaf
-            (smallEtaleRingedSite B S hS Y.1 Y.2).O))).rightDerived i).obj F ≅
+            (smallEtaleRingedSite B S hS Y.obj Y.property).O))).rightDerived i).obj F ≅
       ((globalSectionsFunctor.{u + 1, u, u, u}
           ((Stacks.SheafOfModules.Tensor.ringSheaf
-            (smallEtaleRingedSite B S hS Y.1 Y.2).O))).rightDerived i).obj
+            (smallEtaleRingedSite B S hS Y.obj Y.property).O))).rightDerived i).obj
         ((modulePushforward B S hS f).obj F))
 ```
 
-**`AlgebraicGeometry.Space.cohomologyUliftIsoOfIsAffineHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyOverRing.lean, line 359](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyOverRing.lean#L359).
+**`AlgebraicGeometry.Space.cohomologyUliftIsoOfIsAffineHom`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyOverRing.lean, line 371](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyOverRing.lean#L371).
 
 > **Stacks 0D2U.** Let `f : X ⟶ Y` be an affine morphism of algebraic spaces over `S` and `𝓕`
 > a quasi-coherent `𝒪_X`-module. Then `Hⁱ(X, 𝓕) = Hⁱ(Y, f_*𝓕)` for every `i ≥ 0`.
@@ -120,21 +121,23 @@ def cohomologyCollapseIsoOfIsAffineHom (f : X ⟶ Y) (hf : IsAffineHom B S hS f.
 
 ```lean
 def cohomologyUliftIsoOfIsAffineHom.{w} (haff : IsAffineHom B S hS f.hom)
-    (G : Modules.{u, u} B S hS X.1 X.2) (hG : G.IsQuasicoherentOnSite) (q : ℕ) :
+    (G : Modules.{u, u} B S hS X.obj X.property) (hG : G.IsQuasicoherentOnSite) (q : ℕ) :
     (forget₂ _ AddCommGrpCat.{max (u + 1) w}).obj
         ((globalModuleCohomology.{u + 1, u, u, w}
-          ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O)) q).obj
+          ((Stacks.SheafOfModules.Tensor.ringSheaf
+              (smallEtaleRingedSite B S hS X.obj X.property).O)) q).obj
           (SheafOfModules.uliftForPresentation.{u + 1, u, u, u, max (u + 1) w} G)) ≅
       (forget₂ _ AddCommGrpCat.{max (u + 1) w}).obj
         ((globalModuleCohomology.{u + 1, u, u, w}
-          ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS Y.1 Y.2).O)) q).obj
+          ((Stacks.SheafOfModules.Tensor.ringSheaf
+              (smallEtaleRingedSite B S hS Y.obj Y.property).O)) q).obj
           (SheafOfModules.uliftForPresentation.{u + 1, u, u, u, max (u + 1) w}
             ((modulePushforward B S hS f).obj G)))
 ```
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.cohomologyIsoOfIsAffineHom`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyIso.lean#L230), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyCollapseUnconditional.lean, line 124](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyCollapseUnconditional.lean#L124) (StacksFrontier).
+- [`AlgebraicGeometry.Space.cohomologyIsoOfIsAffineHom`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyIso.lean#L233), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyCollapseUnconditional.lean, line 127](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffineMorphismCohomologyCollapseUnconditional.lean#L127) (StacksFrontier).
 
 ## Depends on
 
@@ -143,4 +146,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.8, Tag 073F](https://stacks.math.columbia.edu/tag/073F)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

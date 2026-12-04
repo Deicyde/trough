@@ -8,13 +8,13 @@ proof: formalized
 
 # 71.3 Morphisms and weakly associated points
 
-Section 71.3 of the Stacks Project, [Tag 0CU1](https://stacks.math.columbia.edu/tag/0CU1). 7 tags here are carried by 11 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 71.3 of the Stacks Project, [Tag 0CU1](https://stacks.math.columbia.edu/tag/0CU1). 7 tags here are carried by 11 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0CU2, a lemma
 
 [Tag 0CU2](https://stacks.math.columbia.edu/tag/0CU2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.weaklyAssociatedPoints_modulePushforward_subset_image_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffineDirectImage.lean, line 148](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffineDirectImage.lean#L148).
+**`AlgebraicGeometry.Space.weaklyAssociatedPoints_modulePushforward_subset_image_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffineDirectImage.lean, line 148](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffineDirectImage.lean#L148).
 
 > Let `f : X ⟶ Y` be an affine morphism of algebraic spaces over `S` and let `F` be a
 > quasi-coherent `𝒪_X`-module. Then every weakly associated point of `f_*F` is the image of a
@@ -23,12 +23,12 @@ Section 71.3 of the Stacks Project, [Tag 0CU1](https://stacks.math.columbia.edu/
 ```lean
 theorem weaklyAssociatedPoints_modulePushforward_subset_image_of_isAffineHom
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (hf : IsAffineHom B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : F.IsQuasicoherentOnSite) :
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : F.IsQuasicoherentOnSite) :
     weaklyAssociatedPoints B S hS Y ((modulePushforward B S hS f).obj F) ⊆
-      pointsMap B S hS X.1 f.hom '' weaklyAssociatedPoints B S hS X F
+      pointsMap B S hS X.obj f.hom '' weaklyAssociatedPoints B S hS X F
 ```
 
-**`AlgebraicGeometry.Space.affinePushforwardWeaklyAssociatedImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffinePushforward.lean, line 62](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffinePushforward.lean#L62). The attribute's comment: “the reduction to a target represented by an affine scheme of the site, which is the hypothesis h; that case needs the comparison of the Zariski and small-étale modules of a represented algebraic space, absent here”.
+**`AlgebraicGeometry.Space.affinePushforwardWeaklyAssociatedImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffinePushforward.lean, line 62](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffinePushforward.lean#L62). The attribute's comment: “the reduction to a target represented by an affine scheme of the site, which is the hypothesis h; that case needs the comparison of the Zariski and small-étale modules of a represented algebraic space, absent here”.
 
 > Let `f : X ⟶ Y` be an affine morphism of algebraic spaces over `S` and let `F` be a
 > quasi-coherent `𝒪_X`-module. Granted the hypothesis `h`, the same inclusion for a target
@@ -45,7 +45,7 @@ theorem affinePushforwardWeaklyAssociatedImage
 
 [Tag 0CU8](https://stacks.math.columbia.edu/tag/0CU8) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.weaklyAssociatedPoints_modulePushforward_eq_image_of_isAffineHom_locallyNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffineDirectImageLocallyNoetherian.lean, line 59](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffineDirectImageLocallyNoetherian.lean#L59). The attribute's comment: “WeakAss(f\_*F) = f(WeakAss F) for f affine, X locally Noetherian, F quasi-coherent”.
+**`AlgebraicGeometry.Space.weaklyAssociatedPoints_modulePushforward_eq_image_of_isAffineHom_locallyNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffineDirectImageLocallyNoetherian.lean, line 57](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceAffineDirectImageLocallyNoetherian.lean#L57). The attribute's comment: “WeakAss(f\_*F) = f(WeakAss F) for f affine, X locally Noetherian, F quasi-coherent”.
 
 > Let `f : X ⟶ Y` be an affine morphism of algebraic spaces over `S` and let `F` be a
 > quasi-coherent `𝒪_X`-module. If `X` is locally Noetherian, then the weakly associated points of
@@ -54,18 +54,18 @@ theorem affinePushforwardWeaklyAssociatedImage
 ```lean
 theorem weaklyAssociatedPoints_modulePushforward_eq_image_of_isAffineHom_locallyNoetherian
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (hf : IsAffineHom B S hS f.hom)
-    (hX : HasEtaleLocalProperty B S hS X.1
+    (hX : HasEtaleLocalProperty B S hS X.obj
       (fun T : Scheme.{u} => _root_.AlgebraicGeometry.IsLocallyNoetherian T))
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : F.IsQuasicoherentOnSite) :
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : F.IsQuasicoherentOnSite) :
     weaklyAssociatedPoints B S hS Y ((modulePushforward B S hS f).obj F) =
-      pointsMap B S hS X.1 f.hom '' weaklyAssociatedPoints B S hS X F
+      pointsMap B S hS X.obj f.hom '' weaklyAssociatedPoints B S hS X F
 ```
 
 ## Tag 0CU9, a lemma
 
 [Tag 0CU9](https://stacks.math.columbia.edu/tag/0CU9) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.weaklyAssociatedPoints_modulePushforward_eq_image_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFiniteDirectImage.lean, line 165](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFiniteDirectImage.lean#L165).
+**`AlgebraicGeometry.Space.weaklyAssociatedPoints_modulePushforward_eq_image_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFiniteDirectImage.lean, line 163](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFiniteDirectImage.lean#L163).
 
 > **Weakly associated points of a finite direct image.** Let `f : X ⟶ Y` be a finite morphism
 > of algebraic spaces over a scheme `S` and let `F` be a quasi-coherent `𝒪_X`-module. Then
@@ -74,17 +74,17 @@ theorem weaklyAssociatedPoints_modulePushforward_eq_image_of_isAffineHom_locally
 ```lean
 theorem weaklyAssociatedPoints_modulePushforward_eq_image_of_isFinite
     {X Y : AlgebraicSpaces B S hS}
-    (f : X ⟶ Y) (hf : IsFinite B S hS f.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    (f : X ⟶ Y) (hf : IsFinite B S hS f.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     (hF : F.IsQuasicoherentOnSite) :
     weaklyAssociatedPoints B S hS Y ((modulePushforward B S hS f).obj F) =
-      pointsMap B S hS X.1 f.hom '' weaklyAssociatedPoints B S hS X F
+      pointsMap B S hS X.obj f.hom '' weaklyAssociatedPoints B S hS X F
 ```
 
 ## Tag 0CUA, a lemma
 
 [Tag 0CUA](https://stacks.math.columbia.edu/tag/0CUA) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_modulePullback_of_hasFiberLocalRingDimension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpacePullbackFibreDimension.lean, line 159](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpacePullbackFibreDimension.lean#L159). The attribute's comment: “for an arbitrary 𝒪\_Y-module G; the source takes G quasi-coherent”.
+**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_modulePullback_of_hasFiberLocalRingDimension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpacePullbackFibreDimension.lean, line 159](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpacePullbackFibreDimension.lean#L159). The attribute's comment: “for an arbitrary 𝒪\_Y-module G; the source takes G quasi-coherent”.
 
 > **Stacks 0CUA.** Let `f : X ⟶ Y` be a morphism of algebraic spaces over a scheme `S`, let
 > `G` be an `𝒪_Y`-module and let `x ∈ |X|` with image `y = f(x) ∈ |Y|`. If `y` is weakly
@@ -93,10 +93,10 @@ theorem weaklyAssociatedPoints_modulePushforward_eq_image_of_isFinite
 
 ```lean
 theorem isWeaklyAssociatedPoint_modulePullback_of_hasFiberLocalRingDimension (f : X ⟶ Y)
-    (G : Modules.{u, u} B S hS Y.1 Y.2) (x : points B S hS X.1)
-    (hG : IsWeaklyAssociatedPoint B S hS Y G (pointsMap B S hS X.1 f.hom x))
+    (G : Modules.{u, u} B S hS Y.obj Y.property) (x : points B S hS X.obj)
+    (hG : IsWeaklyAssociatedPoint B S hS Y G (pointsMap B S hS X.obj f.hom x))
     (hflat : IsFlatAt B S hS f.hom x)
-    (hdim : HasFiberLocalRingDimension 0 B S hS X.2 Y.2 f.hom x) :
+    (hdim : HasFiberLocalRingDimension 0 B S hS X.property Y.property f.hom x) :
     IsWeaklyAssociatedPoint B S hS X ((modulePullback B S hS f).obj G) x
 ```
 
@@ -104,7 +104,7 @@ theorem isWeaklyAssociatedPoint_modulePullback_of_hasFiberLocalRingDimension (f 
 
 [Tag 0CUS](https://stacks.math.columbia.edu/tag/0CUS) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_fibre_of_refines`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFibreEtaleRefinement.lean, line 163](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFibreEtaleRefinement.lean#L163). The attribute's comment: “at a refinement of field-valued points of the target, read on the comparison of the two fibres”.
+**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_fibre_of_refines`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFibreEtaleRefinement.lean, line 163](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFibreEtaleRefinement.lean#L163). The attribute's comment: “at a refinement of field-valued points of the target, read on the comparison of the two fibres”.
 
 > **Weak association descends along a refinement of field-valued points.** Let `f : X ⟶ Y`
 > be a morphism of algebraic spaces over `S`, let `F` be a quasi-coherent `𝒪_X`-module, let `q`
@@ -117,22 +117,22 @@ theorem isWeaklyAssociatedPoint_modulePullback_of_hasFiberLocalRingDimension (f 
 
 ```lean
 theorem isWeaklyAssociatedPoint_fibre_of_refines (f : X ⟶ Y)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : F.IsQuasicoherentOnSite)
-    {p q : FieldValuedPoint B S hS Y.1} (κ : q.siteObject ⟶ p.siteObject)
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : F.IsQuasicoherentOnSite)
+    {p q : FieldValuedPoint B S hS Y.obj} (κ : q.siteObject ⟶ p.siteObject)
     {π : fibreAtFieldValuedPoint B S hS f q ⟶ fibreAtFieldValuedPoint B S hS f p}
     (hπ : π ≫ fibreAtFieldValuedPointProjection B S hS f p =
       fibreAtFieldValuedPointProjection B S hS f q)
-    (sq : IsPullback π.hom (pullback.snd f.hom (fieldMorphism B S hS Y.1 q))
-      (pullback.snd f.hom (fieldMorphism B S hS Y.1 p)) (yoneda.map κ))
-    {ζ : points B S hS (fibreAtFieldValuedPoint B S hS f q).1}
+    (sq : IsPullback π.hom (pullback.snd f.hom (fieldMorphism B S hS Y.obj q))
+      (pullback.snd f.hom (fieldMorphism B S hS Y.obj p)) (yoneda.map κ))
+    {ζ : points B S hS (fibreAtFieldValuedPoint B S hS f q).obj}
     (h : IsWeaklyAssociatedPoint B S hS (fibreAtFieldValuedPoint B S hS f q)
       ((modulePullback B S hS (fibreAtFieldValuedPointProjection B S hS f q)).obj F) ζ) :
     IsWeaklyAssociatedPoint B S hS (fibreAtFieldValuedPoint B S hS f p)
       ((modulePullback B S hS (fibreAtFieldValuedPointProjection B S hS f p)).obj F)
-      (pointsMap B S hS (fibreAtFieldValuedPoint B S hS f q).1 π.hom ζ)
+      (pointsMap B S hS (fibreAtFieldValuedPoint B S hS f q).obj π.hom ζ)
 ```
 
-**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_of_fieldBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFieldBaseChange.lean, line 62](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFieldBaseChange.lean#L62).
+**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_of_fieldBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFieldBaseChange.lean, line 60](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFieldBaseChange.lean#L60).
 
 > **Weak association descends along a field extension.** Let `K/k` be a field extension,
 > presented by objects `Tk` and `Tk'` of the site with underlying schemes `Spec k` and `Spec K` and
@@ -149,19 +149,19 @@ theorem isWeaklyAssociatedPoint_of_fieldBaseChange (k K : Type u) [Field k] [Fie
     (eK : (BigFppfOver.toScheme B S hS).obj Tk' ≅ Spec (CommRingCat.of K))
     (hgk : (BigFppfOver.toScheme B S hS).map gk =
       eK.hom ≫ Spec.map (CommRingCat.ofHom (algebraMap k K)) ≫ ek.inv)
-    (eY : Y.1 ≅ yoneda.obj Tk) (eY' : Y'.1 ≅ yoneda.obj Tk')
+    (eY : Y.obj ≅ yoneda.obj Tk) (eY' : Y'.obj ≅ yoneda.obj Tk')
     (hg : g.hom ≫ eY.hom = eY'.hom ≫ yoneda.map gk)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
-    (y : points B S hS X'.1)
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
+    (y : points B S hS X'.obj)
     (hy : IsWeaklyAssociatedPoint B S hS X' ((modulePullback B S hS π).obj F) y) :
-    IsWeaklyAssociatedPoint B S hS X F (pointsMap B S hS X'.1 π.hom y)
+    IsWeaklyAssociatedPoint B S hS X F (pointsMap B S hS X'.obj π.hom y)
 ```
 
 ## Tag 0CUT, a lemma
 
 [Tag 0CUT](https://stacks.math.columbia.edu/tag/0CUT) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_modulePullback_iff_of_isFinite_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFiniteFlatPullback.lean, line 60](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFiniteFlatPullback.lean#L60).
+**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_modulePullback_iff_of_isFinite_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFiniteFlatPullback.lean, line 60](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFiniteFlatPullback.lean#L60).
 
 > **Stacks 0CUT.** Let `f : X ⟶ Y` be a finite flat morphism of algebraic spaces over a
 > scheme `S`, let `G` be an `𝒪_Y`-module and let `x ∈ |X|` be a point with image `y ∈ |Y|`.
@@ -172,12 +172,12 @@ theorem isWeaklyAssociatedPoint_of_fieldBaseChange (k K : Type u) [Field k] [Fie
 ```lean
 theorem isWeaklyAssociatedPoint_modulePullback_iff_of_isFinite_of_isFlat (f : X ⟶ Y)
     (hfinite : IsFinite B S hS f.hom) (hflat : IsFlat B S hS f.hom)
-    (G : Modules.{u, u} B S hS Y.1 Y.2) (x : points B S hS X.1) :
+    (G : Modules.{u, u} B S hS Y.obj Y.property) (x : points B S hS X.obj) :
     IsWeaklyAssociatedPoint B S hS X ((modulePullback B S hS f).obj G) x ↔
-      IsWeaklyAssociatedPoint B S hS Y G (pointsMap B S hS X.1 f.hom x)
+      IsWeaklyAssociatedPoint B S hS Y G (pointsMap B S hS X.obj f.hom x)
 ```
 
-**`AlgebraicGeometry.Space.isWeaklyAssociatedPrime_geometricModuleStalk_modulePullback_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpacePullback.lean, line 276](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpacePullback.lean#L276). The attribute's comment: “at the étale local ring, for the geometric stalk of the pullback module”.
+**`AlgebraicGeometry.Space.isWeaklyAssociatedPrime_geometricModuleStalk_modulePullback_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpacePullback.lean, line 276](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpacePullback.lean#L276). The attribute's comment: “at the étale local ring, for the geometric stalk of the pullback module”.
 
 > **Stacks 0CUT** at the étale local ring, for the geometric stalk of the pullback module.
 > Let `f : X ⟶ Y` be a finite flat morphism of algebraic spaces and let `x̄` be a geometric point
@@ -188,31 +188,31 @@ theorem isWeaklyAssociatedPoint_modulePullback_iff_of_isFinite_of_isFlat (f : X 
 ```lean
 theorem isWeaklyAssociatedPrime_geometricModuleStalk_modulePullback_iff (f : X ⟶ Y)
     (hfinite : IsFinite B S hS f.hom) (hflat : IsFlat B S hS f.hom)
-    (xbar : GeometricPoint B S hS X.1)
-    (G : Modules.{u, u} B S hS Y.1 Y.2) :
-    letI : IsLocalRing (etaleLocalRing B S hS Y.1 (geometricPointMap f.hom xbar)) :=
-      isLocalRing_etaleLocalRing B S hS Y.1 Y.2 (geometricPointMap f.hom xbar)
-    letI : IsLocalRing (etaleLocalRing B S hS X.1 xbar) :=
-      isLocalRing_etaleLocalRing B S hS X.1 X.2 xbar
-    letI : Module (etaleLocalRing B S hS Y.1 (geometricPointMap f.hom xbar))
+    (xbar : GeometricPoint B S hS X.obj)
+    (G : Modules.{u, u} B S hS Y.obj Y.property) :
+    letI : IsLocalRing (etaleLocalRing B S hS Y.obj (geometricPointMap f.hom xbar)) :=
+      isLocalRing_etaleLocalRing B S hS Y.obj Y.property (geometricPointMap f.hom xbar)
+    letI : IsLocalRing (etaleLocalRing B S hS X.obj xbar) :=
+      isLocalRing_etaleLocalRing B S hS X.obj X.property xbar
+    letI : Module (etaleLocalRing B S hS Y.obj (geometricPointMap f.hom xbar))
         (geometricModuleStalk B S hS Y (geometricPointMap f.hom xbar) G) :=
       (geometricModuleStalk B S hS Y (geometricPointMap f.hom xbar) G).isModule
-    letI : Module (etaleLocalRing B S hS X.1 xbar)
+    letI : Module (etaleLocalRing B S hS X.obj xbar)
         (geometricModuleStalk B S hS X xbar ((modulePullback B S hS f).obj G)) :=
       (geometricModuleStalk B S hS X xbar ((modulePullback B S hS f).obj G)).isModule
-    (IsWeaklyAssociatedPrime (etaleLocalRing B S hS Y.1 (geometricPointMap f.hom xbar))
+    (IsWeaklyAssociatedPrime (etaleLocalRing B S hS Y.obj (geometricPointMap f.hom xbar))
           (geometricModuleStalk B S hS Y (geometricPointMap f.hom xbar) G)
-          (maximalIdeal (etaleLocalRing B S hS Y.1 (geometricPointMap f.hom xbar))) ↔
-      IsWeaklyAssociatedPrime (etaleLocalRing B S hS X.1 xbar)
+          (maximalIdeal (etaleLocalRing B S hS Y.obj (geometricPointMap f.hom xbar))) ↔
+      IsWeaklyAssociatedPrime (etaleLocalRing B S hS X.obj xbar)
         (geometricModuleStalk B S hS X xbar ((modulePullback B S hS f).obj G))
-        (maximalIdeal (etaleLocalRing B S hS X.1 xbar)))
+        (maximalIdeal (etaleLocalRing B S hS X.obj xbar)))
 ```
 
 ## Tag 0CUU, a lemma
 
 [Tag 0CUU](https://stacks.math.columbia.edu/tag/0CUU) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_modulePullback_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceEtalePullback.lean, line 551](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceEtalePullback.lean#L551).
+**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_modulePullback_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceEtalePullback.lean, line 556](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceEtalePullback.lean#L556).
 
 > **Weak association along an étale pullback.** Let `f : X ⟶ Y` be an étale morphism of
 > algebraic spaces over a scheme `S`, let `G` be an `𝒪_Y`-module and let `x` be a point of `X` with
@@ -221,12 +221,12 @@ theorem isWeaklyAssociatedPrime_geometricModuleStalk_modulePullback_iff (f : X �
 
 ```lean
 theorem isWeaklyAssociatedPoint_modulePullback_iff (f : X ⟶ Y) (hf : IsEtale B S hS f.hom)
-    (G : Modules.{u, u} B S hS Y.1 Y.2) (x : points B S hS X.1) :
+    (G : Modules.{u, u} B S hS Y.obj Y.property) (x : points B S hS X.obj) :
     IsWeaklyAssociatedPoint B S hS X ((modulePullback B S hS f).obj G) x ↔
-      IsWeaklyAssociatedPoint B S hS Y G (pointsMap B S hS X.1 f.hom x)
+      IsWeaklyAssociatedPoint B S hS Y G (pointsMap B S hS X.obj f.hom x)
 ```
 
-**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_fibre_refines_iff_of_isEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFibreEtaleRefinement.lean, line 206](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFibreEtaleRefinement.lean#L206). The attribute's comment: “at an etale refinement of field-valued points of the target, read on the comparison of the two fibres”.
+**`AlgebraicGeometry.Space.isWeaklyAssociatedPoint_fibre_refines_iff_of_isEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFibreEtaleRefinement.lean, line 206](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceFibreEtaleRefinement.lean#L206). The attribute's comment: “at an etale refinement of field-valued points of the target, read on the comparison of the two fibres”.
 
 > **Weak association transfers along an étale refinement of field-valued points.** In the
 > situation of `AlgebraicGeometry.Space.isWeaklyAssociatedPoint_fibre_of_refines`, with `F` an
@@ -236,20 +236,20 @@ theorem isWeaklyAssociatedPoint_modulePullback_iff (f : X ⟶ Y) (hf : IsEtale B
 
 ```lean
 theorem isWeaklyAssociatedPoint_fibre_refines_iff_of_isEtale (f : X ⟶ Y)
-    (F : Modules.{u, u} B S hS X.1 X.2)
-    {p q : FieldValuedPoint B S hS Y.1} (κ : q.siteObject ⟶ p.siteObject)
+    (F : Modules.{u, u} B S hS X.obj X.property)
+    {p q : FieldValuedPoint B S hS Y.obj} (κ : q.siteObject ⟶ p.siteObject)
     (hκ : IsEtale B S hS (yoneda.map κ))
     {π : fibreAtFieldValuedPoint B S hS f q ⟶ fibreAtFieldValuedPoint B S hS f p}
     (hπ : π ≫ fibreAtFieldValuedPointProjection B S hS f p =
       fibreAtFieldValuedPointProjection B S hS f q)
-    (sq : IsPullback π.hom (pullback.snd f.hom (fieldMorphism B S hS Y.1 q))
-      (pullback.snd f.hom (fieldMorphism B S hS Y.1 p)) (yoneda.map κ))
-    (ζ : points B S hS (fibreAtFieldValuedPoint B S hS f q).1) :
+    (sq : IsPullback π.hom (pullback.snd f.hom (fieldMorphism B S hS Y.obj q))
+      (pullback.snd f.hom (fieldMorphism B S hS Y.obj p)) (yoneda.map κ))
+    (ζ : points B S hS (fibreAtFieldValuedPoint B S hS f q).obj) :
     IsWeaklyAssociatedPoint B S hS (fibreAtFieldValuedPoint B S hS f q)
         ((modulePullback B S hS (fibreAtFieldValuedPointProjection B S hS f q)).obj F) ζ ↔
       IsWeaklyAssociatedPoint B S hS (fibreAtFieldValuedPoint B S hS f p)
         ((modulePullback B S hS (fibreAtFieldValuedPointProjection B S hS f p)).obj F)
-        (pointsMap B S hS (fibreAtFieldValuedPoint B S hS f q).1 π.hom ζ)
+        (pointsMap B S hS (fibreAtFieldValuedPoint B S hS f q).obj π.hom ζ)
 ```
 
 ## Depends on
@@ -259,4 +259,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 71.3, Tag 0CU1](https://stacks.math.columbia.edu/tag/0CU1)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

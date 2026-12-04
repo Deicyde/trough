@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.12 The coherator for Noetherian spaces
 
-Section 75.12 of the Stacks Project, [Tag 09TH](https://stacks.math.columbia.edu/tag/09TH). 6 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.12 of the Stacks Project, [Tag 09TH](https://stacks.math.columbia.edu/tag/09TH). 6 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 09TI, a lemma
 
 [Tag 09TI](https://stacks.math.columbia.edu/tag/09TI) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_filtered_colimit_pushforwards_artinian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/ArtinianPushforwardColimit.lean, line 735](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/ArtinianPushforwardColimit.lean#L735).
+**`AlgebraicGeometry.exists_filtered_colimit_pushforwards_artinian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/ArtinianPushforwardColimit.lean, line 736](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/ArtinianPushforwardColimit.lean#L736).
 
 > **Stacks Project, Tag 09TI.** An injective quasi-coherent module on a
 > Noetherian affine scheme is a filtered colimit of pushforwards of coherent
@@ -42,7 +42,7 @@ public theorem exists_filtered_colimit_pushforwards_artinian
 
 [Tag 09TJ](https://stacks.math.columbia.edu/tag/09TJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_filtered_colimit_artinian_pushforwards_retract_of_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/UnconditionalArtinianPresentation.lean, line 114](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/UnconditionalArtinianPresentation.lean#L114). The attribute's comment: “Over an arbitrary base scheme `S`, which generalizes the affine base of the source. The containment `hZ` of the terminal scheme in the big fppf site is the site condition under which the absolute quasi-separatedness in `IsNoetherian` is phrased. Direct summand is `CategoryTheory.Retract`, and the colimit is a cocone with a colimit proof.”.
+**`AlgebraicGeometry.Space.exists_filtered_colimit_artinian_pushforwards_retract_of_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/UnconditionalArtinianPresentation.lean, line 112](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/UnconditionalArtinianPresentation.lean#L112). The attribute's comment: “Over an arbitrary base scheme `S`, which generalizes the affine base of the source. The containment `hZ` of the terminal scheme in the big fppf site is the site condition under which the absolute quasi-separatedness in `IsNoetherian` is phrased. Direct summand is `CategoryTheory.Retract`, and the colimit is a cocone with a colimit proof.”.
 
 > **Stacks 09TJ.**  Let `X` be a Noetherian algebraic space over a scheme `S` of a big fppf
 > site.  Every injective object `J` of the category `QCoh(𝒪_X)` of quasi-coherent modules on the
@@ -65,11 +65,11 @@ public theorem exists_filtered_colimit_pushforwards_artinian
 ```lean
 theorem exists_filtered_colimit_artinian_pushforwards_retract_of_isNoetherian
     (hZ : B.Contains (⊤_ Scheme.{u})) (X : AlgebraicSpaces B S hS)
-    (hX : IsNoetherian B S hS hZ X.1)
-    (J : QuasicoherentSheaves.{u, u} B S hS X.1 X.2) [Injective J] :
+    (hX : IsNoetherian B S hS hZ X.obj)
+    (J : QuasicoherentSheaves.{u, u} B S hS X.obj X.property) [Injective J] :
     ∃ (I : Type u) (inst : SmallCategory I),
       letI := inst
-      ∃ (_ : IsFiltered I) (D : I ⥤ QuasicoherentSheaves.{u, u} B S hS X.1 X.2)
+      ∃ (_ : IsFiltered I) (D : I ⥤ QuasicoherentSheaves.{u, u} B S hS X.obj X.property)
         (c : Cocone D),
         (∀ i, IsArtinianPushforward B S hS X (D.obj i).obj) ∧
           Nonempty (IsColimit c) ∧ Nonempty (Retract J c.pt)
@@ -79,7 +79,7 @@ theorem exists_filtered_colimit_artinian_pushforwards_retract_of_isNoetherian
 
 [Tag 09TK](https://stacks.math.columbia.edu/tag/09TK) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.injective_quasicoherentPushforward_obj_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/InjectiveQuasicoherentPushforwardOfFlat.lean, line 112](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/InjectiveQuasicoherentPushforwardOfFlat.lean#L112).
+**`AlgebraicGeometry.Space.injective_quasicoherentPushforward_obj_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/InjectiveQuasicoherentPushforwardOfFlat.lean, line 112](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/InjectiveQuasicoherentPushforwardOfFlat.lean#L112).
 
 > **Stacks 09TK.**  Let `f : X ⟶ Y` be a flat, quasi-compact and quasi-separated morphism of
 > algebraic spaces over `S`.  If `J` is an injective object of `QCoh(𝒪_X)`, then `f_*J` is an
@@ -93,7 +93,7 @@ theorem exists_filtered_colimit_artinian_pushforwards_retract_of_isNoetherian
 theorem injective_quasicoherentPushforward_obj_of_isFlat (f : X ⟶ Y)
     (hf : IsFlat B S hS f.hom) (hfqc : IsQuasiCompact B S hS f.hom)
     (hfqs : IsQuasiSeparated B S hS f.hom)
-    (J : QuasicoherentSheaves.{u, u} B S hS X.1 X.2) [Injective J] :
+    (J : QuasicoherentSheaves.{u, u} B S hS X.obj X.property) [Injective J] :
     Injective ((quasicoherentPushforward B S hS f
       (pushforwardPreservesQuasicoherence_of_qcqs B S hS f hfqc hfqs)).obj J)
 ```
@@ -102,7 +102,7 @@ theorem injective_quasicoherentPushforward_obj_of_isFlat (f : X ⟶ Y)
 
 [Tag 09TL](https://stacks.math.columbia.edu/tag/09TL) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_injective_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/ChartLocalHigherDirectImage.lean, line 343](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/ChartLocalHigherDirectImage.lean#L343). The attribute's comment: “part (2)”.
+**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_injective_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/ChartLocalHigherDirectImage.lean, line 346](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/ChartLocalHigherDirectImage.lean#L346). The attribute's comment: “part (2)”.
 
 > **Stacks 09TL, part (2).**  Let `X` be a Noetherian algebraic space over a scheme `S`, let
 > `𝒥` be an injective object of `QCoh(𝒪_X)` and let `f : X ⟶ Y` be a morphism of algebraic spaces
@@ -116,14 +116,14 @@ theorem injective_quasicoherentPushforward_obj_of_isFlat (f : X ⟶ Y)
 ```lean
 theorem isZero_rightDerived_modulePushforward_injective_isNoetherian
     (hZ : B.Contains (⊤_ Scheme.{u})) {X Y : AlgebraicSpaces B S hS}
-    (hX : IsNoetherian B S hS hZ X.1)
-    (hYqs : IsAbsolutelyQuasiSeparated B S hS hZ Y.1)
-    (J : QuasicoherentSheaves.{u, u} B S hS X.1 X.2) [Injective J]
+    (hX : IsNoetherian B S hS hZ X.obj)
+    (hYqs : IsAbsolutelyQuasiSeparated B S hS hZ Y.obj)
+    (J : QuasicoherentSheaves.{u, u} B S hS X.obj X.property) [Injective J]
     (f : X ⟶ Y) (p : ℕ) (hp : 0 < p) :
     IsZero (((modulePushforward B S hS f).rightDerived p).obj J.obj)
 ```
 
-**`AlgebraicGeometry.Space.isZero_etaleRestrictionCohomology_of_injective_of_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/UnconditionalArtinianPresentation.lean, line 137](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/UnconditionalArtinianPresentation.lean#L137). The attribute's comment: “part (1)”.
+**`AlgebraicGeometry.Space.isZero_etaleRestrictionCohomology_of_injective_of_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/UnconditionalArtinianPresentation.lean, line 135](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Cohomology/InjectiveQcoh/UnconditionalArtinianPresentation.lean#L135). The attribute's comment: “part (1)”.
 
 > **Stacks 09TL, part (1).**  Let `X` be a Noetherian algebraic space over a scheme `S` of a
 > big fppf site and let `𝒥` be an injective object of `QCoh(𝒪_X)`.  Then `H^p(U, 𝒥|_U) = 0` for
@@ -132,11 +132,11 @@ theorem isZero_rightDerived_modulePushforward_injective_isNoetherian
 ```lean
 theorem isZero_etaleRestrictionCohomology_of_injective_of_isNoetherian
     (hZ : B.Contains (⊤_ Scheme.{u})) {X U : AlgebraicSpaces B S hS}
-    (hX : IsNoetherian B S hS hZ X.1)
-    (J : QuasicoherentSheaves.{u, u} B S hS X.1 X.2) [Injective J]
+    (hX : IsNoetherian B S hS hZ X.obj)
+    (J : QuasicoherentSheaves.{u, u} B S hS X.obj X.property) [Injective J]
     (g : U ⟶ X) (hg : IsEtale B S hS g.hom)
-    (hUqc : IsQuasiCompactSpace B S hS U.1)
-    (hUqs : IsAbsolutelyQuasiSeparated B S hS hZ U.1)
+    (hUqc : IsQuasiCompactSpace B S hS U.obj)
+    (hUqs : IsAbsolutelyQuasiSeparated B S hS hZ U.obj)
     (p : ℕ) (hp : 0 < p) :
     IsZero ((etaleRestrictionCohomology B S hS g hg p).obj J)
 ```
@@ -145,7 +145,7 @@ theorem isZero_etaleRestrictionCohomology_of_injective_of_isNoetherian
 
 [Tag 09TM](https://stacks.math.columbia.edu/tag/09TM) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_quasicoherentPushforwardExtension_comparison`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NoetherianCoherator/NoetherianExtension.lean, line 122](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/NoetherianCoherator/NoetherianExtension.lean#L122).
+**`AlgebraicGeometry.Space.exists_quasicoherentPushforwardExtension_comparison`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NoetherianCoherator/NoetherianExtension.lean, line 132](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NoetherianCoherator/NoetherianExtension.lean#L132).
 
 > **Stacks 09TM.**  Let `f : X ⟶ Y` be a morphism of Noetherian algebraic spaces over `S`.
 > Then `f_*` on quasi-coherent modules has a right derived extension
@@ -158,37 +158,38 @@ theorem isZero_etaleRestrictionCohomology_of_injective_of_isNoetherian
 
 ```lean
 theorem exists_quasicoherentPushforwardExtension_comparison (hZ : B.Contains (⊤_ Scheme.{u}))
-    {X Y : AlgebraicSpaces B S hS} (hX : IsNoetherian B S hS hZ X.1)
-    (hY : IsNoetherian B S hS hZ Y.1) (f : X ⟶ Y) :
+    {X Y : AlgebraicSpaces B S hS} (hX : IsNoetherian B S hS hZ X.obj)
+    (hY : IsNoetherian B S hS hZ Y.obj) (f : X ⟶ Y) :
     ∃ hpush : PushforwardPreservesQuasicoherence B S hS f,
       (quasicoherentPushforwardExtension B S hS f hpush).IsRightDerivedFunctor
           (quasicoherentPushforwardExtensionUnit B S hS f hpush)
-          (HomotopyCategory.quasiIso (QuasicoherentSheaves.{u, u} B S hS X.1 X.2)
+          (HomotopyCategory.quasiIso (QuasicoherentSheaves.{u, u} B S hS X.obj X.property)
             (ComplexShape.up ℤ)) ∧
-        ∀ (RF : DerivedCategory (Modules.{u, u} B S hS X.1 X.2) ⥤
-            DerivedCategory (Modules.{u, u} B S hS Y.1 Y.2))
+        ∀ (RF : DerivedCategory (Modules.{u, u} B S hS X.obj X.property) ⥤
+            DerivedCategory (Modules.{u, u} B S hS Y.obj Y.property))
           (α : (modulePushforward B S hS f).mapHomotopyCategory (ComplexShape.up ℤ) ⋙
             DerivedCategory.Qh ⟶ DerivedCategory.Qh ⋙ RF),
           RF.IsRightDerivedFunctor α
-              (HomotopyCategory.quasiIso (Modules.{u, u} B S hS X.1 X.2) (ComplexShape.up ℤ)) →
-            Nonempty (quasicoherentDerivedComparisonSchemeUniverse B S hS X.1 X.2 ⋙
+              (HomotopyCategory.quasiIso (Modules.{u, u} B S hS X.obj X.property)
+                  (ComplexShape.up ℤ)) →
+            Nonempty (quasicoherentDerivedComparisonSchemeUniverse B S hS X.obj X.property ⋙
                 (DerivedCategoryB.derivedCategoryB
                   (SheafOfModules.isQuasicoherentOnSite.{u + 1, u, u, u}
                     (Stacks.SheafOfModules.Tensor.ringSheaf
-                      (smallEtaleRingedSite B S hS X.1 X.2).O))).ι ⋙ RF ≅
+                      (smallEtaleRingedSite B S hS X.obj X.property).O))).ι ⋙ RF ≅
               quasicoherentPushforwardExtension B S hS f hpush ⋙
-                quasicoherentDerivedComparisonSchemeUniverse B S hS Y.1 Y.2 ⋙
+                quasicoherentDerivedComparisonSchemeUniverse B S hS Y.obj Y.property ⋙
                   (DerivedCategoryB.derivedCategoryB
                     (SheafOfModules.isQuasicoherentOnSite.{u + 1, u, u, u}
                       (Stacks.SheafOfModules.Tensor.ringSheaf
-                        (smallEtaleRingedSite B S hS Y.1 Y.2).O))).ι)
+                        (smallEtaleRingedSite B S hS Y.obj Y.property).O))).ι)
 ```
 
 ## Tag 09TN, a proposition
 
 [Tag 09TN](https://stacks.math.columbia.edu/tag/09TN) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.quasicoherentDerivedComparison_isEquivalence_of_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/NoetherianDerivedCoheratorEquivalence.lean, line 116](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/NoetherianDerivedCoheratorEquivalence.lean#L116). The attribute's comment: “equivalence”.
+**`AlgebraicGeometry.Space.quasicoherentDerivedComparison_isEquivalence_of_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/NoetherianDerivedCoheratorEquivalence.lean, line 123](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/NoetherianDerivedCoheratorEquivalence.lean#L123). The attribute's comment: “equivalence”.
 
 > **[Stacks, Tag 09TN], the equivalence.**  Let `X` be a Noetherian algebraic space over `S`.
 > Then the comparison functor `i_X : D(QCoh(𝒪_X)) ⥤ D_QCoh(𝒪_X)` of Stacks 08F1 is an
@@ -196,10 +197,10 @@ theorem exists_quasicoherentPushforwardExtension_comparison (hZ : B.Contains (�
 
 ```lean
 theorem quasicoherentDerivedComparison_isEquivalence_of_isNoetherian :
-    (quasicoherentDerivedComparison B S hS X.1 X.2).IsEquivalence
+    (quasicoherentDerivedComparison B S hS X.obj X.property).IsEquivalence
 ```
 
-**`AlgebraicGeometry.Space.exists_equivalence_functor_eq_and_inverse_eq_derivedCoherator_of_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/NoetherianDerivedCoheratorEquivalence.lean, line 202](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/NoetherianDerivedCoheratorEquivalence.lean#L202). The attribute's comment: “equivalence with quasi-inverse RQ\_X”.
+**`AlgebraicGeometry.Space.exists_equivalence_functor_eq_and_inverse_eq_derivedCoherator_of_isNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/NoetherianDerivedCoheratorEquivalence.lean, line 215](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/NoetherianDerivedCoheratorEquivalence.lean#L215). The attribute's comment: “equivalence with quasi-inverse RQ\_X”.
 
 > **[Stacks, Tag 09TN].**  Let `X` be a Noetherian algebraic space over `S`, `C_X` a coherator
 > of `X` and `RQ_X` a total right derived functor of it.  Then the comparison functor
@@ -209,27 +210,30 @@ theorem quasicoherentDerivedComparison_isEquivalence_of_isNoetherian :
 
 ```lean
 theorem exists_equivalence_functor_eq_and_inverse_eq_derivedCoherator_of_isNoetherian
-    (X : AlgebraicSpaces B S hS) (hN : IsNoetherian B S hS hZ X.1)
-    (CF : Modules.{u, u} B S hS X.1 X.2 ⥤ QuasicoherentSheaves.{u, u} B S hS X.1 X.2)
+    (X : AlgebraicSpaces B S hS) (hN : IsNoetherian B S hS hZ X.obj)
+    (CF : Modules.{u, u} B S hS X.obj X.property ⥤ QuasicoherentSheaves.{u, u} B S hS X.obj
+        X.property)
     (adjF : (SheafOfModules.isQuasicoherentOnSite.{u + 1, u, u, u}
-      ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O))).ι ⊣ CF)
-    (RQ : DerivedCategory (Modules.{u, u} B S hS X.1 X.2) ⥤
-      DerivedCategory (QuasicoherentSheaves.{u, u} B S hS X.1 X.2))
+      ((Stacks.SheafOfModules.Tensor.ringSheaf
+          (smallEtaleRingedSite B S hS X.obj X.property).O))).ι ⊣ CF)
+    (RQ : DerivedCategory (Modules.{u, u} B S hS X.obj X.property) ⥤
+      DerivedCategory (QuasicoherentSheaves.{u, u} B S hS X.obj X.property))
     (RQUnit : letI := adjF.right_adjoint_additive
       CF.mapHomologicalComplex (ComplexShape.up ℤ) ⋙
-        DerivedCategory.Q (C := QuasicoherentSheaves.{u, u} B S hS X.1 X.2) ⟶
-      DerivedCategory.Q (C := Modules.{u, u} B S hS X.1 X.2) ⋙ RQ)
+        DerivedCategory.Q (C := QuasicoherentSheaves.{u, u} B S hS X.obj X.property) ⟶
+      DerivedCategory.Q (C := Modules.{u, u} B S hS X.obj X.property) ⋙ RQ)
     (hRQ : letI := adjF.right_adjoint_additive
       RQ.IsRightDerivedFunctor RQUnit
-        (HomologicalComplex.quasiIso (Modules.{u, u} B S hS X.1 X.2) (ComplexShape.up ℤ))) :
-    ∃ e : DerivedCategory (QuasicoherentSheaves.{u, u} B S hS X.1 X.2) ≌
-        QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2,
-      e.functor = quasicoherentDerivedComparison B S hS X.1 X.2 ∧
+        (HomologicalComplex.quasiIso (Modules.{u, u} B S hS X.obj X.property)
+            (ComplexShape.up ℤ))) :
+    ∃ e : DerivedCategory (QuasicoherentSheaves.{u, u} B S hS X.obj X.property) ≌
+        QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property,
+      e.functor = quasicoherentDerivedComparison B S hS X.obj X.property ∧
         e.inverse =
           (DerivedCategoryB.derivedCategoryB
             (SheafOfModules.isQuasicoherentOnSite.{u + 1, u, u, u}
               ((Stacks.SheafOfModules.Tensor.ringSheaf
-                (smallEtaleRingedSite B S hS X.1 X.2).O)))).ι ⋙ RQ
+                (smallEtaleRingedSite B S hS X.obj X.property).O)))).ι ⋙ RQ
 ```
 
 ## Depends on
@@ -239,4 +243,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.12, Tag 09TH](https://stacks.math.columbia.edu/tag/09TH)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

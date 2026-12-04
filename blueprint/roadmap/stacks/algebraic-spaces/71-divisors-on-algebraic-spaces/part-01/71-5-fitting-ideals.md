@@ -8,13 +8,13 @@ proof: formalized
 
 # 71.5 Fitting ideals
 
-Section 71.5 of the Stacks Project, [Tag 0CZ3](https://stacks.math.columbia.edu/tag/0CZ3). 8 tags here are carried by 20 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 71.5 of the Stacks Project, [Tag 0CZ3](https://stacks.math.columbia.edu/tag/0CZ3). 8 tags here are carried by 20 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0CZ3, the section
 
 [Tag 0CZ3](https://stacks.math.columbia.edu/tag/0CZ3) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.fittingIdealInt`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 275](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L275). The attribute's comment: “the chain Fit\_k, k : ℤ”.
+**`AlgebraicGeometry.Space.fittingIdealInt`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 275](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L275). The attribute's comment: “the chain Fit\_k, k : ℤ”.
 
 > **The `k`-th Fitting ideal sheaf of an `𝒪_F`-module, for `k : ℤ`**: the smallest sheaf of
 > ideals of `𝒪_F` whose sections over every affine étale chart contain the module-theoretic `k`-th
@@ -29,7 +29,7 @@ noncomputable def fittingIdealInt (G : Modules.{u, m} B S hS F hF) (k : ℤ) :
         (smallEtaleRingedSite B S hS F hF).O))).Submodule
 ```
 
-**`AlgebraicGeometry.Space.fittingIdealInt_obj_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 350](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L350). The attribute's comment: “the chartwise characterisation of the sections”.
+**`AlgebraicGeometry.Space.fittingIdealInt_obj_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 350](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L350). The attribute's comment: “the chartwise characterisation of the sections”.
 
 > **Stacks 0CZ3: over an affine étale chart the sections of `Fit_k(G)` are exactly the
 > module-theoretic `k`-th Fitting ideal of the sections of `G` over the chart ring.**
@@ -50,7 +50,7 @@ theorem fittingIdealInt_obj_eq (G : Modules.{u, m} B S hS F hF)
       @_root_.fittingIdeal (chartRing B S hS F hF U) _ (G.val.obj (op U)) _ _ (hfin U hU) k
 ```
 
-**`AlgebraicGeometry.Space.fittingIdeal_obj_eq_fittingIdealOnChart`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 371](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L371). The attribute's comment: “the chartwise characterisation, in nonnegative degree”.
+**`AlgebraicGeometry.Space.fittingIdeal_obj_eq_fittingIdealOnChart`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 371](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L371). The attribute's comment: “the chartwise characterisation, in nonnegative degree”.
 
 > **Stacks 0CZ3 for the `ℕ`-indexed Fitting ideal sheaf**: over an affine étale chart the
 > sections of `AlgebraicGeometry.Space.fittingIdeal` are exactly the chartwise Fitting ideal of
@@ -68,7 +68,7 @@ theorem fittingIdeal_obj_eq_fittingIdealOnChart (G : Modules.{u, m} B S hS F hF)
       @fittingIdealOnChart B S hS F hF G r U (hfin U hU)
 ```
 
-**`AlgebraicGeometry.Space.fittingIdealInt_eq_bot_of_lt_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 404](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L404). The attribute's comment: “Fit\_\{-1} = 0”.
+**`AlgebraicGeometry.Space.fittingIdealInt_eq_bot_of_lt_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 404](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L404). The attribute's comment: “Fit\_\{-1} = 0”.
 
 > **`Fit₋₁(G) = 0`, and more generally the Fitting ideal sheaves vanish in negative degree**: in
 > negative degree the chartwise Fitting ideal is zero, so every sheaf of ideals belongs to the
@@ -79,7 +79,7 @@ theorem fittingIdealInt_eq_bot_of_lt_zero (G : Modules.{u, m} B S hS F hF) {k : 
     fittingIdealInt B S hS F hF G k = ⊥
 ```
 
-**`AlgebraicGeometry.Space.monotone_fittingIdealInt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 440](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L440). The attribute's comment: “the chain increases”.
+**`AlgebraicGeometry.Space.monotone_fittingIdealInt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 440](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L440). The attribute's comment: “the chain increases”.
 
 > **The chain of Fitting ideal sheaves increases.**  A sheaf of ideals whose sections over every
 > affine étale chart contain the chartwise `Fit_l` contains the chartwise `Fit_k` there too, for
@@ -90,7 +90,7 @@ theorem monotone_fittingIdealInt (G : Modules.{u, m} B S hS F hF) :
     Monotone fun k : ℤ => fittingIdealInt B S hS F hF G k
 ```
 
-**`AlgebraicGeometry.Space.fittingIdealInt_chain`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 459](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L459).
+**`AlgebraicGeometry.Space.fittingIdealInt_chain`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean, line 459](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealChain.lean#L459).
 
 > **Stacks 0CZ3.**  For a finite type quasi-coherent `𝒪_X`-module `G` on an algebraic space `X`
 > the Fitting ideals form an increasing chain `0 = Fit₋₁(G) ⊆ Fit₀(G) ⊆ … ⊆ 𝒪_X` of sheaves of
@@ -101,18 +101,19 @@ theorem monotone_fittingIdealInt (G : Modules.{u, m} B S hS F hF) :
 > used by the conventions of Stacks 0CZ3, under which the Fitting ideals are defined chartwise.
 
 ```lean
-theorem fittingIdealInt_chain (X : AlgebraicSpaces B S hS) (G : Modules.{u, u} B S hS X.1 X.2)
+theorem fittingIdealInt_chain (X : AlgebraicSpaces B S hS) (G : Modules.{u, u} B S hS X.obj
+    X.property)
     (hG : G.IsQuasicoherentOnSite)
-    (hfin : ∀ W : SmallEtale B S hS X.1,
-      IsAffine ((SmallEtale.toOver B S hS X.1 ⋙ BigFppfOver.toScheme B S hS).obj W) →
-        Module.Finite (chartRing B S hS X.1 X.2 W) (G.val.obj (op W))) :
-    fittingIdealInt B S hS X.1 X.2 G (-1) = ⊥ ∧
-      Monotone (fun k : ℤ => fittingIdealInt B S hS X.1 X.2 G k) ∧
-      (∀ k : ℤ, fittingIdealInt B S hS X.1 X.2 G k ≤ ⊤) ∧
-      ∀ (k : ℤ) (U : SmallEtale B S hS X.1)
-        (hU : IsAffine ((SmallEtale.toOver B S hS X.1 ⋙ BigFppfOver.toScheme B S hS).obj U)),
-        (fittingIdealInt B S hS X.1 X.2 G k).toSubmodule.obj (op U) =
-          @_root_.fittingIdeal (chartRing B S hS X.1 X.2 U) _ (G.val.obj (op U)) _ _
+    (hfin : ∀ W : SmallEtale B S hS X.obj,
+      IsAffine ((SmallEtale.toOver B S hS X.obj ⋙ BigFppfOver.toScheme B S hS).obj W) →
+        Module.Finite (chartRing B S hS X.obj X.property W) (G.val.obj (op W))) :
+    fittingIdealInt B S hS X.obj X.property G (-1) = ⊥ ∧
+      Monotone (fun k : ℤ => fittingIdealInt B S hS X.obj X.property G k) ∧
+      (∀ k : ℤ, fittingIdealInt B S hS X.obj X.property G k ≤ ⊤) ∧
+      ∀ (k : ℤ) (U : SmallEtale B S hS X.obj)
+        (hU : IsAffine ((SmallEtale.toOver B S hS X.obj ⋙ BigFppfOver.toScheme B S hS).obj U)),
+        (fittingIdealInt B S hS X.obj X.property G k).toSubmodule.obj (op U) =
+          @_root_.fittingIdeal (chartRing B S hS X.obj X.property U) _ (G.val.obj (op U)) _ _
             (hfin U hU) k
 ```
 
@@ -120,7 +121,7 @@ theorem fittingIdealInt_chain (X : AlgebraicSpaces B S hS) (G : Modules.{u, u} B
 
 [Tag 0CZ4](https://stacks.math.columbia.edu/tag/0CZ4) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.fittingIdealPullback_eq_fittingIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealPullbackFiniteType.lean, line 65](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealPullbackFiniteType.lean#L65).
+**`AlgebraicGeometry.Space.fittingIdealPullback_eq_fittingIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealPullbackFiniteType.lean, line 65](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealPullbackFiniteType.lean#L65).
 
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces and let `G` be a finite type
 > quasi-coherent `𝒪_Y`-module.  Then the ideal sheaf on `X` generated by the inverse image of the
@@ -128,35 +129,36 @@ theorem fittingIdealInt_chain (X : AlgebraicSpaces B S hS) (G : Modules.{u, u} B
 > `f^{-1}Fit_r(G) · 𝒪_X = Fit_r(f^*G)`.
 
 ```lean
-theorem fittingIdealPullback_eq_fittingIdeal {f : X ⟶ Y} {G : Modules.{u, u} B S hS Y.1 Y.2}
+theorem fittingIdealPullback_eq_fittingIdeal {f : X ⟶ Y}
+    {G : Modules.{u, u} B S hS Y.obj Y.property}
     (hqc : G.IsQuasicoherentOnSite)
-    (hft : PresheafOfModules.IsFiniteType (smallEtaleRingedSite B S hS Y.1 Y.2).J G.val)
+    (hft : PresheafOfModules.IsFiniteType (smallEtaleRingedSite B S hS Y.obj Y.property).J G.val)
     (r : ℕ) :
     fittingIdealPullback B S hS f G r =
-      fittingIdeal B S hS X.1 X.2 ((modulePullback B S hS f).obj G) r
+      fittingIdeal B S hS X.obj X.property ((modulePullback B S hS f).obj G) r
 ```
 
 ## Tag 0CZ5, a lemma
 
 [Tag 0CZ5](https://stacks.math.columbia.edu/tag/0CZ5) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFiniteTypeQuasicoherentIdeal_fittingIdeal_of_isFinitePresentationOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealFiniteType.lean, line 286](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealFiniteType.lean#L286).
+**`AlgebraicGeometry.Space.isFiniteTypeQuasicoherentIdeal_fittingIdeal_of_isFinitePresentationOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealFiniteType.lean, line 289](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealFiniteType.lean#L289).
 
 > For a finitely presented quasi-coherent `𝒪_X`-module `ℱ` on an algebraic space `X`, the `r`-th
 > Fitting ideal `Fit_r(ℱ)` is a quasi-coherent ideal of finite type.
 
 ```lean
 theorem isFiniteTypeQuasicoherentIdeal_fittingIdeal_of_isFinitePresentationOnSite
-    (X : AlgebraicSpaces B S hS) (G : Modules.{u, u} B S hS X.1 X.2)
+    (X : AlgebraicSpaces B S hS) (G : Modules.{u, u} B S hS X.obj X.property)
     (hG : G.IsQuasicoherentOnSite) (hfp : SheafOfModules.IsFinitePresentationOnSite G) (r : ℕ) :
-    IsFiniteTypeQuasicoherentIdeal B S hS X (fittingIdeal B S hS X.1 X.2 G r)
+    IsFiniteTypeQuasicoherentIdeal B S hS X (fittingIdeal B S hS X.obj X.property G r)
 ```
 
 ## Tag 0CZ6, a lemma
 
 [Tag 0CZ6](https://stacks.math.columbia.edu/tag/0CZ6) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.schemeTheoreticSupport_le_fittingClosedSubspace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean, line 108](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean#L108). The attribute's comment: “part (1)”.
+**`AlgebraicGeometry.Space.schemeTheoreticSupport_le_fittingClosedSubspace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean, line 108](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean#L108). The attribute's comment: “part (1)”.
 
 > **Stacks 0CZ6, part (1).**  Let `G` be a finite type, quasi-coherent `𝒪_X`-module, let `Z₀`
 > be the closed subspace of `X` cut out by `Fit_0(G)` and let `Z` be the scheme-theoretic support
@@ -169,14 +171,14 @@ theorem isFiniteTypeQuasicoherentIdeal_fittingIdeal_of_isFinitePresentationOnSit
 
 ```lean
 theorem schemeTheoreticSupport_le_fittingClosedSubspace
-    (G : Modules.{u, u} B S hS X.1 X.2) [G.IsQuasicoherentOnSite]
-    [SheafOfModules.IsFiniteTypeOnSite G] (Z₀ : ClosedSubspaces B S hS X.1)
-    (cutOut : definingIdealSheaf B S hS X Z₀ = fittingIdeal B S hS X.1 X.2 G 0) :
+    (G : Modules.{u, u} B S hS X.obj X.property) [G.IsQuasicoherentOnSite]
+    [SheafOfModules.IsFiniteTypeOnSite G] (Z₀ : ClosedSubspaces B S hS X.obj)
+    (cutOut : definingIdealSheaf B S hS X Z₀ = fittingIdeal B S hS X.obj X.property G 0) :
     IsClosedSubspace B S hS (schemeTheoreticSupport B S hS X G) ∧
-      schemeTheoreticSupport B S hS X G ≤ Z₀.1
+      schemeTheoreticSupport B S hS X G ≤ Z₀.val
 ```
 
-**`AlgebraicGeometry.Space.range_pointsMap_schemeTheoreticSupport_eq_supportOfSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean, line 133](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean#L133). The attribute's comment: “part (2)”. References: SGA 7 VI (5.1), “more general”.
+**`AlgebraicGeometry.Space.range_pointsMap_schemeTheoreticSupport_eq_supportOfSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean, line 134](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean#L134). The attribute's comment: “part (2)”. References: SGA 7 VI (5.1), “more general”.
 
 > **Stacks 0CZ6, part (2).**  Let `G` be a finite type, quasi-coherent `𝒪_X`-module, let `Z₀`
 > be the closed subspace of `X` cut out by `Fit_0(G)` and let `Z` be the scheme-theoretic support
@@ -192,18 +194,18 @@ theorem schemeTheoreticSupport_le_fittingClosedSubspace
 
 ```lean
 theorem range_pointsMap_schemeTheoreticSupport_eq_supportOfSheaf
-    (G : Modules.{u, u} B S hS X.1 X.2) [G.IsQuasicoherentOnSite]
-    [SheafOfModules.IsFiniteTypeOnSite G] (Z₀ : ClosedSubspaces B S hS X.1)
-    (cutOut : definingIdealSheaf B S hS X Z₀ = fittingIdeal B S hS X.1 X.2 G 0) :
+    (G : Modules.{u, u} B S hS X.obj X.property) [G.IsQuasicoherentOnSite]
+    [SheafOfModules.IsFiniteTypeOnSite G] (Z₀ : ClosedSubspaces B S hS X.obj)
+    (cutOut : definingIdealSheaf B S hS X Z₀ = fittingIdeal B S hS X.obj X.property G 0) :
     Set.range (pointsMap B S hS (schemeTheoreticSupport B S hS X G).toFunctor
         (schemeTheoreticSupport B S hS X G).ι) =
-        Set.range (pointsMap B S hS Z₀.1.toFunctor Z₀.1.ι) ∧
-      Set.range (pointsMap B S hS Z₀.1.toFunctor Z₀.1.ι) =
-        supportOfSheaf B S hS X.1 ((SheafOfModules.toSheaf _).obj G) ∧
-      IsClosed (supportOfSheaf B S hS X.1 ((SheafOfModules.toSheaf _).obj G))
+        Set.range (pointsMap B S hS Z₀.val.toFunctor Z₀.val.ι) ∧
+      Set.range (pointsMap B S hS Z₀.val.toFunctor Z₀.val.ι) =
+        supportOfSheaf B S hS X.obj ((SheafOfModules.toSheaf _).obj G) ∧
+      IsClosed (supportOfSheaf B S hS X.obj ((SheafOfModules.toSheaf _).obj G))
 ```
 
-**`AlgebraicGeometry.Space.exists_module_on_fittingClosedSubspace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean, line 174](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean#L174). The attribute's comment: “part (3)”.
+**`AlgebraicGeometry.Space.exists_module_on_fittingClosedSubspace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean, line 176](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealZerothSchemeTheoreticSupport.lean#L176). The attribute's comment: “part (3)”.
 
 > **Stacks 0CZ6, part (3).**  Let `G` be a finite type, quasi-coherent `𝒪_X`-module and let
 > `Z₀` be the closed subspace of `X` cut out by `Fit_0(G)`.  Then there is a finite type,
@@ -216,11 +218,11 @@ theorem range_pointsMap_schemeTheoreticSupport_eq_supportOfSheaf
 
 ```lean
 theorem exists_module_on_fittingClosedSubspace
-    (G : Modules.{u, u} B S hS X.1 X.2) [G.IsQuasicoherentOnSite]
-    [SheafOfModules.IsFiniteTypeOnSite G] (Z₀ : ClosedSubspaces B S hS X.1)
-    (cutOut : definingIdealSheaf B S hS X Z₀ = fittingIdeal B S hS X.1 X.2 G 0) :
-    ∃ G₀ : Modules.{u, u} B S hS (closedSubspaceToSpace B S hS X Z₀).1
-        (closedSubspaceToSpace B S hS X Z₀).2,
+    (G : Modules.{u, u} B S hS X.obj X.property) [G.IsQuasicoherentOnSite]
+    [SheafOfModules.IsFiniteTypeOnSite G] (Z₀ : ClosedSubspaces B S hS X.obj)
+    (cutOut : definingIdealSheaf B S hS X Z₀ = fittingIdeal B S hS X.obj X.property G 0) :
+    ∃ G₀ : Modules.{u, u} B S hS (closedSubspaceToSpace B S hS X Z₀).obj
+        (closedSubspaceToSpace B S hS X Z₀).property,
       G₀.IsQuasicoherentOnSite ∧ SheafOfModules.IsFiniteTypeOnSite G₀ ∧
         Nonempty ((modulePushforward B S hS (closedSubspaceInclusion B S hS X Z₀)).obj G₀ ≅
           G)
@@ -230,7 +232,7 @@ theorem exists_module_on_fittingClosedSubspace
 
 [Tag 0CZ7](https://stacks.math.columbia.edu/tag/0CZ7) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_fin_span_iff_fittingIdealGeometricStalk_eq_top`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealGeometricStalk.lean, line 384](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealGeometricStalk.lean#L384).
+**`AlgebraicGeometry.Space.exists_fin_span_iff_fittingIdealGeometricStalk_eq_top`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealGeometricStalk.lean, line 386](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingIdealGeometricStalk.lean#L386).
 
 > **Stacks 0CZ7.**  Let `G` be a finite type quasi-coherent `𝒪_X`-module on an algebraic space
 > `X` and let `x̄` be a geometric point of `X`.  Then `G` can be generated by `r` elements on an
@@ -260,7 +262,7 @@ theorem exists_fin_span_iff_fittingIdealGeometricStalk_eq_top
 
 [Tag 0CZ8](https://stacks.math.columbia.edu/tag/0CZ8) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFiniteLocallyFreeOfRank_tfae_fittingIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingLocallyFreeRank.lean, line 446](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingLocallyFreeRank.lean#L446).
+**`AlgebraicGeometry.Space.isFiniteLocallyFreeOfRank_tfae_fittingIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingLocallyFreeRank.lean, line 446](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingLocallyFreeRank.lean#L446).
 
 > **Stacks Project, Tag 0CZ8.**  Let `F` be an algebraic space and let `G` be a quasi-coherent
 > `𝒪_F`-module on its small étale site.  For every `r`, the following are equivalent: `G` is
@@ -287,7 +289,7 @@ theorem isFiniteLocallyFreeOfRank_tfae_fittingIdeal
 
 [Tag 0CZ9](https://stacks.math.columbia.edu/tag/0CZ9) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_fittingClosedSubspaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingClosedSubspaces.lean, line 226](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingClosedSubspaces.lean#L226). The attribute's comment: “the decreasing chain of closed subspaces cut out by the Fitting ideals”.
+**`AlgebraicGeometry.Space.exists_fittingClosedSubspaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingClosedSubspaces.lean, line 226](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingClosedSubspaces.lean#L226). The attribute's comment: “the decreasing chain of closed subspaces cut out by the Fitting ideals”.
 
 > **The closed subspaces cut out by the Fitting ideals of an `𝒪_X`-module.**  If every Fitting
 > ideal sheaf of `G` is quasi-coherent, there is a decreasing chain of closed subspaces of `X` whose
@@ -300,15 +302,15 @@ theorem isFiniteLocallyFreeOfRank_tfae_fittingIdeal
 > inclusions.
 
 ```lean
-theorem exists_fittingClosedSubspaces (G : Modules.{u, u} B S hS X.1 X.2)
+theorem exists_fittingClosedSubspaces (G : Modules.{u, u} B S hS X.obj X.property)
     (hqc : ∀ r : ℕ,
-      (fittingIdeal B S hS X.1 X.2 G r).toSheafOfModules.IsQuasicoherentOnSite) :
-    ∃ Z : ℕ → ClosedSubspaces B S hS X.1,
-      (∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.1 X.2 G r) ∧
-        Antitone fun r ↦ (Z r).1
+      (fittingIdeal B S hS X.obj X.property G r).toSheafOfModules.IsQuasicoherentOnSite) :
+    ∃ Z : ℕ → ClosedSubspaces B S hS X.obj,
+      (∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.obj X.property G r) ∧
+        Antitone fun r ↦ (Z r).val
 ```
 
-**`AlgebraicGeometry.Space.iInf_fittingClosedSubspace_eq_sheafify_bot`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingClosedSubspaces.lean, line 286](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingClosedSubspaces.lean#L286). The attribute's comment: “(1) the intersection is empty; (2), (3) and finite presentation not covered”.
+**`AlgebraicGeometry.Space.iInf_fittingClosedSubspace_eq_sheafify_bot`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingClosedSubspaces.lean, line 286](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingClosedSubspaces.lean#L286). The attribute's comment: “(1) the intersection is empty; (2), (3) and finite presentation not covered”.
 
 > **Clause (1) of Stacks 0CZ9: the intersection of the Fitting closed subspaces is the empty
 > algebraic space.**  For a chain of closed subspaces of `X` whose defining ideal sheaves are the
@@ -322,15 +324,15 @@ theorem exists_fittingClosedSubspaces (G : Modules.{u, u} B S hS X.1 X.2)
 
 ```lean
 theorem iInf_fittingClosedSubspace_eq_sheafify_bot
-    (G : Modules.{u, u} B S hS X.1 X.2) (Z : ℕ → ClosedSubspaces B S hS X.1)
-    (hZ : ∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.1 X.2 G r)
-    (hfin : ∀ W : SmallEtale B S hS X.1,
-      IsAffine ((SmallEtale.toOver B S hS X.1 ⋙ BigFppfOver.toScheme B S hS).obj W) →
-        Module.Finite (chartRing B S hS X.1 X.2 W) (G.val.obj (op W))) :
-    (⨅ r : ℕ, (Z r).1) = (⊥ : Subfunctor X.1).sheafify (BigFppfOver.topology B S hS)
+    (G : Modules.{u, u} B S hS X.obj X.property) (Z : ℕ → ClosedSubspaces B S hS X.obj)
+    (hZ : ∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.obj X.property G r)
+    (hfin : ∀ W : SmallEtale B S hS X.obj,
+      IsAffine ((SmallEtale.toOver B S hS X.obj ⋙ BigFppfOver.toScheme B S hS).obj W) →
+        Module.Finite (chartRing B S hS X.obj X.property W) (G.val.obj (op W))) :
+    (⨅ r : ℕ, (Z r).val) = (⊥ : Subfunctor X.obj).sheafify (BigFppfOver.topology B S hS)
 ```
 
-**`AlgebraicGeometry.Space.exists_fittingClosedSubspaces_spec`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingStratumFinitePresentation.lean, line 194](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingStratumFinitePresentation.lean#L194). References: EGA IV (1.4.5), “the closed subspaces”.
+**`AlgebraicGeometry.Space.exists_fittingClosedSubspaces_spec`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingStratumFinitePresentation.lean, line 196](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingStratumFinitePresentation.lean#L196). References: EGA IV (1.4.5), “the closed subspaces”.
 
 > **Stacks 0CZ9.**  Let `X` be an algebraic space over a scheme `S` contained in a big fppf
 > site `B` and let `G` be a quasi-coherent `𝒪_X`-module of finite type.  The Fitting ideal sheaves
@@ -353,27 +355,27 @@ theorem iInf_fittingClosedSubspace_eq_sheafify_bot
 ```lean
 theorem exists_fittingClosedSubspaces_spec (hGqc : G.IsQuasicoherentOnSite)
     (hGft : SheafOfModules.IsFiniteTypeOnSite G) :
-    ∃ Z : ℕ → ClosedSubspaces B S hS X.1,
-      (∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.1 X.2 G r) ∧
-      (Antitone fun r ↦ (Z r).1) ∧
-      (⨅ r : ℕ, (Z r).1) = (⊥ : Subfunctor X.1).sheafify (BigFppfOver.topology B S hS) ∧
+    ∃ Z : ℕ → ClosedSubspaces B S hS X.obj,
+      (∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.obj X.property G r) ∧
+      (Antitone fun r ↦ (Z r).val) ∧
+      (⨅ r : ℕ, (Z r).val) = (⊥ : Subfunctor X.obj).sheafify (BigFppfOver.topology B S hS) ∧
       (∀ (T : AlgebraicSpaces B S hS) (r : ℕ) (f : T ⟶ X),
-        (∀ x : points B S hS T.1, ∃ (U : SmallEtale B S hS T.1)
+        (∀ x : points B S hS T.obj, ∃ (U : SmallEtale B S hS T.obj)
             (s : Fin r → ((modulePullback B S hS f).obj G).val.obj (op U)),
-            IsAffine ((SmallEtale.toOver B S hS T.1 ⋙ BigFppfOver.toScheme B S hS).obj U) ∧
-              Submodule.span (chartRing B S hS T.1 T.2 U) (Set.range s) = ⊤ ∧
+            IsAffine ((SmallEtale.toOver B S hS T.obj ⋙ BigFppfOver.toScheme B S hS).obj U) ∧
+              Submodule.span (chartRing B S hS T.obj T.property U) (Set.range s) = ⊤ ∧
                 x ∈ Set.range (pointsMap B S hS
-                  (yoneda.obj ((SmallEtale.toOver B S hS T.1).obj U)) U.1.hom)) ↔
-          ∃! g : T.1 ⟶ (openComplement B S hS (Z r).1).toFunctor,
-            g ≫ (openComplement B S hS (Z r).1).ι = f.hom) ∧
+                  (yoneda.obj ((SmallEtale.toOver B S hS T.obj).obj U)) U.obj.hom)) ↔
+          ∃! g : T.obj ⟶ (openComplement B S hS (Z r).val).toFunctor,
+            g ≫ (openComplement B S hS (Z r).val).ι = f.hom) ∧
       (∀ (T : AlgebraicSpaces B S hS) (r : ℕ) (f : T ⟶ X),
-        RingedSite.IsFiniteLocallyFreeOfRank (smallEtaleRingedSite B S hS T.1 T.2)
+        RingedSite.IsFiniteLocallyFreeOfRank (smallEtaleRingedSite B S hS T.obj T.property)
             ((modulePullback B S hS f).obj G) r ↔
-          ∃! g : T.1 ⟶ (fittingRankStratum B S hS X Z r).toFunctor,
+          ∃! g : T.obj ⟶ (fittingRankStratum B S hS X Z r).toFunctor,
             g ≫ (fittingRankStratum B S hS X Z r).ι = f.hom) ∧
       (SheafOfModules.IsFinitePresentationOnSite G → ∀ r : ℕ,
         IsFinitePresentation B S hS (subspaceInclusion B S hS X (Z r)).hom ∧
-          IsFinitePresentation B S hS (openComplement B S hS (Z r).1).ι ∧
+          IsFinitePresentation B S hS (openComplement B S hS (Z r).val).ι ∧
             IsFinitePresentation B S hS (fittingRankStratum B S hS X Z r).ι)
 ```
 
@@ -381,7 +383,7 @@ theorem exists_fittingClosedSubspaces_spec (hGqc : G.IsQuasicoherentOnSite)
 
 [Tag 0CZA](https://stacks.math.columbia.edu/tag/0CZA) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isLocallyClosedSubspace_and_disjoint_fittingRankStratum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean, line 339](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean#L339). The attribute's comment: “the strata X\_r = Z\_\{r-1} \ Z\_r are disjoint locally closed subspaces”.
+**`AlgebraicGeometry.Space.isLocallyClosedSubspace_and_disjoint_fittingRankStratum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean, line 340](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean#L340). The attribute's comment: “the strata X\_r = Z\_\{r-1} \ Z\_r are disjoint locally closed subspaces”.
 
 > **Stacks 0CZA, the Fitting rank strata.**  Let `G` be an `𝒪_X`-module and let
 > `X ⊇ Z_0 ⊇ Z_1 ⊇ …` be closed subspaces of `X` whose defining ideal sheaves are the Fitting
@@ -390,15 +392,15 @@ theorem exists_fittingClosedSubspaces_spec (hGqc : G.IsQuasicoherentOnSite)
 
 ```lean
 theorem isLocallyClosedSubspace_and_disjoint_fittingRankStratum
-    (G : Modules.{u, u} B S hS X.1 X.2) (Z : ℕ → ClosedSubspaces B S hS X.1)
-    (hZ : ∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.1 X.2 G r) :
+    (G : Modules.{u, u} B S hS X.obj X.property) (Z : ℕ → ClosedSubspaces B S hS X.obj)
+    (hZ : ∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.obj X.property G r) :
     (∀ r : ℕ, IsLocallyClosedSubspace B S hS (fittingRankStratum B S hS X Z r)) ∧
       ∀ r s : ℕ, r ≠ s →
         fittingRankStratum B S hS X Z r ⊓ fittingRankStratum B S hS X Z s ≤
-          (⊥ : Subfunctor X.1).sheafify (BigFppfOver.topology B S hS)
+          (⊥ : Subfunctor X.obj).sheafify (BigFppfOver.topology B S hS)
 ```
 
-**`AlgebraicGeometry.Space.existsUnique_fittingRankStratum_index`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean, line 359](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean#L359). The attribute's comment: “every point of X lies in exactly one stratum X\_r = Z\_\{r-1} \ Z\_r”.
+**`AlgebraicGeometry.Space.existsUnique_fittingRankStratum_index`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean, line 360](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean#L360). The attribute's comment: “every point of X lies in exactly one stratum X\_r = Z\_\{r-1} \ Z\_r”.
 
 > **Stacks 0CZA, the Fitting rank strata cover `X`.**  Every point of `X` lies in exactly one
 > Fitting rank stratum `X_r = Z_{r-1} \ Z_r`: there is a unique `r` with the point outside `Z_r`
@@ -410,18 +412,18 @@ theorem isLocallyClosedSubspace_and_disjoint_fittingRankStratum
 > and it does so at a unique index because the chain decreases.
 
 ```lean
-theorem existsUnique_fittingRankStratum_index (G : Modules.{u, u} B S hS X.1 X.2)
-    (Z : ℕ → ClosedSubspaces B S hS X.1)
-    (hZ : ∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.1 X.2 G r)
-    (hfin : ∀ W : SmallEtale B S hS X.1,
-      IsAffine ((SmallEtale.toOver B S hS X.1 ⋙ BigFppfOver.toScheme B S hS).obj W) →
-        Module.Finite (chartRing B S hS X.1 X.2 W) (G.val.obj (op W)))
-    (x : points B S hS X.1) :
-    ∃! r : ℕ, x ∉ Set.range (pointsMap B S hS (Z r).1.toFunctor (Z r).1.ι) ∧
-      ∀ k < r, x ∈ Set.range (pointsMap B S hS (Z k).1.toFunctor (Z k).1.ι)
+theorem existsUnique_fittingRankStratum_index (G : Modules.{u, u} B S hS X.obj X.property)
+    (Z : ℕ → ClosedSubspaces B S hS X.obj)
+    (hZ : ∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.obj X.property G r)
+    (hfin : ∀ W : SmallEtale B S hS X.obj,
+      IsAffine ((SmallEtale.toOver B S hS X.obj ⋙ BigFppfOver.toScheme B S hS).obj W) →
+        Module.Finite (chartRing B S hS X.obj X.property W) (G.val.obj (op W)))
+    (x : points B S hS X.obj) :
+    ∃! r : ℕ, x ∉ Set.range (pointsMap B S hS (Z r).val.toFunctor (Z r).val.ι) ∧
+      ∀ k < r, x ∈ Set.range (pointsMap B S hS (Z k).val.toFunctor (Z k).val.ι)
 ```
 
-**`AlgebraicGeometry.Space.isAlgebraicSpace_fittingRankStratification`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean, line 400](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean#L400). The attribute's comment: “X' = ∐\_\{r ≥ 0} X\_r is an algebraic space, with its morphism to X”.
+**`AlgebraicGeometry.Space.isAlgebraicSpace_fittingRankStratification`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean, line 401](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingRankStrata.lean#L401). The attribute's comment: “X' = ∐\_\{r ≥ 0} X\_r is an algebraic space, with its morphism to X”.
 
 > **Stacks 0CZA, the disjoint union of the Fitting rank strata.**  The disjoint union
 > `X' = ∐_{r ≥ 0} X_r` of the strata `X_r = Z_{r-1} \ Z_r` of a chain `X ⊇ Z_0 ⊇ Z_1 ⊇ …` of closed
@@ -429,13 +431,13 @@ theorem existsUnique_fittingRankStratum_index (G : Modules.{u, u} B S hS X.1 X.2
 > `r`-th summand to the inclusion of `X_r` in `X`.
 
 ```lean
-theorem isAlgebraicSpace_fittingRankStratification (Z : ℕ → ClosedSubspaces B S hS X.1) :
+theorem isAlgebraicSpace_fittingRankStratification (Z : ℕ → ClosedSubspaces B S hS X.obj) :
     IsAlgebraicSpace B S hS (fittingRankStratification B S hS X Z).obj ∧
       ∀ r : ℕ, Sigma.ι (fun k : ℕ ↦ fittingRankStratumSpace B S hS X Z k) r ≫
           fittingRankStratificationHom B S hS X Z = fittingRankStratumHom B S hS X Z r
 ```
 
-**`AlgebraicGeometry.Space.exists_fittingRankStratification_flat_spec`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingStratumAssembly.lean, line 443](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FittingStratumAssembly.lean#L443).
+**`AlgebraicGeometry.Space.exists_fittingRankStratification_flat_spec`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FittingStratumAssembly.lean, line 443](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FittingStratumAssembly.lean#L443).
 
 > **Stacks 0CZA.**  Let `X` be an algebraic space over a scheme `S` contained in a big fppf
 > site `B` and let `G` be a quasi-coherent `𝒪_X`-module of finite presentation.  Then the Fitting
@@ -456,29 +458,29 @@ theorem isAlgebraicSpace_fittingRankStratification (Z : ℕ → ClosedSubspaces 
 ```lean
 theorem exists_fittingRankStratification_flat_spec (hGqc : G.IsQuasicoherentOnSite)
     (hGfp : SheafOfModules.IsFinitePresentationOnSite G) :
-    ∃ Z : ℕ → ClosedSubspaces B S hS X.1,
-      (∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.1 X.2 G r) ∧
-      (Antitone fun r ↦ (Z r).1) ∧
-      (⨅ r : ℕ, (Z r).1) = (⊥ : Subfunctor X.1).sheafify (BigFppfOver.topology B S hS) ∧
+    ∃ Z : ℕ → ClosedSubspaces B S hS X.obj,
+      (∀ r, definingIdealSheaf B S hS X (Z r) = fittingIdeal B S hS X.obj X.property G r) ∧
+      (Antitone fun r ↦ (Z r).val) ∧
+      (⨅ r : ℕ, (Z r).val) = (⊥ : Subfunctor X.obj).sheafify (BigFppfOver.topology B S hS) ∧
       (∀ r : ℕ, IsLocallyClosedSubspace B S hS (fittingRankStratum B S hS X Z r)) ∧
       (∀ r s : ℕ, r ≠ s →
         fittingRankStratum B S hS X Z r ⊓ fittingRankStratum B S hS X Z s ≤
-          (⊥ : Subfunctor X.1).sheafify (BigFppfOver.topology B S hS)) ∧
-      (∀ x : points B S hS X.1, ∃! r : ℕ,
-        x ∉ Set.range (pointsMap B S hS (Z r).1.toFunctor (Z r).1.ι) ∧
-          ∀ k < r, x ∈ Set.range (pointsMap B S hS (Z k).1.toFunctor (Z k).1.ι)) ∧
+          (⊥ : Subfunctor X.obj).sheafify (BigFppfOver.topology B S hS)) ∧
+      (∀ x : points B S hS X.obj, ∃! r : ℕ,
+        x ∉ Set.range (pointsMap B S hS (Z r).val.toFunctor (Z r).val.ι) ∧
+          ∀ k < r, x ∈ Set.range (pointsMap B S hS (Z k).val.toFunctor (Z k).val.ι)) ∧
       IsAlgebraicSpace B S hS (fittingRankStratification B S hS X Z).obj ∧
       (∀ r : ℕ, Sigma.ι (fun k : ℕ ↦ fittingRankStratumSpace B S hS X Z k) r ≫
           fittingRankStratificationHom B S hS X Z = fittingRankStratumHom B S hS X Z r) ∧
       (∀ (T : BigFppfOver B S hS) (f : schemeSpace T ⟶ X),
-        IsFlatOver B S hS (schemeSpace T).2
+        IsFlatOver B S hS (schemeSpace T).property
             (𝟙 (schemeSpace T) : schemeSpace T ⟶ schemeSpace T).hom
             ((modulePullback B S hS f).obj G) ↔
-          ∃! h : yoneda.obj T ⟶ (fittingRankStratification B S hS X Z).1,
+          ∃! h : yoneda.obj T ⟶ (fittingRankStratification B S hS X Z).obj,
             h ≫ (fittingRankStratificationHom B S hS X Z).hom = f.hom) ∧
       (∀ r : ℕ, RingedSite.IsFiniteLocallyFreeOfRank
-        (smallEtaleRingedSite B S hS (fittingRankStratumSpace B S hS X Z r).1
-          (fittingRankStratumSpace B S hS X Z r).2)
+        (smallEtaleRingedSite B S hS (fittingRankStratumSpace B S hS X Z r).obj
+          (fittingRankStratumSpace B S hS X Z r).property)
         ((modulePullback B S hS (fittingRankStratumHom B S hS X Z r)).obj G) r) ∧
       (∀ r : ℕ, IsFinitePresentation B S hS (fittingRankStratum B S hS X Z r).ι) ∧
       IsFinitePresentation B S hS (fittingRankStratificationHom B S hS X Z).hom
@@ -491,4 +493,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 71.5, Tag 0CZ3](https://stacks.math.columbia.edu/tag/0CZ3)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

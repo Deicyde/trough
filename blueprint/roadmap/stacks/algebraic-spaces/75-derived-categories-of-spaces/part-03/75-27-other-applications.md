@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.27 Other applications
 
-Section 75.27 of the Stacks Project, [Tag 0CRT](https://stacks.math.columbia.edu/tag/0CRT). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.27 of the Stacks Project, [Tag 0CRT](https://stacks.math.columbia.edu/tag/0CRT). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0CRU, a lemma
 
 [Tag 0CRU](https://stacks.math.columbia.edu/tag/0CRU) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.countable_cohomology_derivedTensor_and_ext_of_qcqs_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableCohomologyAndExtQcqsEtale.lean, line 76](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableCohomologyAndExtQcqsEtale.lean#L76).
+**`AlgebraicGeometry.Space.countable_cohomology_derivedTensor_and_ext_of_qcqs_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableCohomologyAndExtQcqsEtale.lean, line 81](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableCohomologyAndExtQcqsEtale.lean#L81).
 
 > **Stacks 0CRU.** Let `X` be a quasi-compact quasi-separated algebraic space over `S`, let `K`
 > be an object of `D_QCoh(𝒪_X)` such that the cohomology sheaves `H^q(K)` have countable sets of
@@ -37,27 +37,28 @@ Section 75.27 of the Stacks Project, [Tag 0CRT](https://stacks.math.columbia.edu
 ```lean
 theorem countable_cohomology_derivedTensor_and_ext_of_qcqs_etale
     (X : AlgebraicSpaces B S hS)
-    (K : QuasicoherentDerivedCategory.{u, u} B S hS X.1 X.2) :
-    letI := HasDerivedCategory.standard (Modules.{u, u} B S hS X.1 X.2)
-    (∀ v : SmallEtale B S hS X.1, IsAffineChart B S hS X.1 v → ∀ q : ℤ,
+    (K : QuasicoherentDerivedCategory.{u, u} B S hS X.obj X.property) :
+    letI := HasDerivedCategory.standard (Modules.{u, u} B S hS X.obj X.property)
+    (∀ v : SmallEtale B S hS X.obj, IsAffineChart B S hS X.obj v → ∀ q : ℤ,
       Countable (((DerivedCategory.homologyFunctor
-        (Modules.{u, u} B S hS X.1 X.2) q).obj K.obj).val.obj (op v))) →
-    ∀ E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2),
-      RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.1 X.2) E →
-    ∀ U : SpacesEtale B S hS X, IsQuasiCompactSpace B S hS U.1.left.1 →
-      IsAbsolutelyQuasiSeparated B S hS B.contains_terminal U.1.left.1 → ∀ i : ℤ,
-      letI := HasDerivedCategory.standard (Modules.{u, u} B S hS U.1.left.1 U.1.left.2)
+        (Modules.{u, u} B S hS X.obj X.property) q).obj K.obj).val.obj (op v))) →
+    ∀ E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property),
+      RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.obj X.property) E →
+    ∀ U : SpacesEtale B S hS X, IsQuasiCompactSpace B S hS U.obj.left.obj →
+      IsAbsolutelyQuasiSeparated B S hS B.contains_terminal U.obj.left.obj → ∀ i : ℤ,
+      letI := HasDerivedCategory.standard (Modules.{u, u} B S hS U.obj.left.obj U.obj.left.property)
       letI := HasDerivedCategory.standard AddCommGrpCat.{u + 1}
       Countable ((DerivedCategory.homologyFunctor AddCommGrpCat.{u + 1} i).obj
-          ((derivedGlobalSectionsAb B S hS U.1.left).obj
-            ((etaleModulePullback.{u, u} B S hS U.1.hom U.2).mapDerivedCategory.obj
+          ((derivedGlobalSectionsAb B S hS U.obj.left).obj
+            ((etaleModulePullback.{u, u} B S hS U.obj.hom U.property).mapDerivedCategory.obj
               (((smallEtaleDerivedTensor B S hS X).obj K.obj).obj E)))) ∧
         Countable (DerivedCategory.Ext
-          ((etaleModulePullback.{u, u} B S hS U.1.hom U.2).mapDerivedCategory.obj E)
-          ((etaleModulePullback.{u, u} B S hS U.1.hom U.2).mapDerivedCategory.obj K.obj) i)
+          ((etaleModulePullback.{u, u} B S hS U.obj.hom U.property).mapDerivedCategory.obj E)
+          ((etaleModulePullback.{u, u} B S hS U.obj.hom U.property).mapDerivedCategory.obj
+              K.obj) i)
 ```
 
-**`AlgebraicGeometry.Space.hasCountableCohomology_derivedTensor_restrict_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsDerivedTensorPerfect.lean, line 405](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsDerivedTensorPerfect.lean#L405). The attribute's comment: “the sets H^i(U, K ⊗^𝐋 E)”.
+**`AlgebraicGeometry.Space.hasCountableCohomology_derivedTensor_restrict_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsDerivedTensorPerfect.lean, line 426](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsDerivedTensorPerfect.lean#L426). The attribute's comment: “the sets H^i(U, K ⊗^𝐋 E)”.
 
 > Let `X` be a quasi-compact quasi-separated algebraic space over `S`, let `K` be an object of
 > `D_QCoh(𝒪_X)` whose cohomology sheaves have countable sets of sections over the affine schemes
@@ -68,23 +69,23 @@ theorem countable_cohomology_derivedTensor_and_ext_of_qcqs_etale
 theorem hasCountableCohomology_derivedTensor_restrict_of_isPerfect
     (hZ : B.Contains (⊤_ Scheme.{u}))
     (T : Stacks.SheafOfModules.DerivedTensorProduct.{u + 1, u, u, u + 1}
-      (smallEtaleRingedSite B S hS X.1 X.2))
-    (K : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
+      (smallEtaleRingedSite B S hS X.obj X.property))
+    (K : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
     (hqcK : ∀ q : ℤ, ((DerivedCategory.homologyFunctor
-      (Modules.{u, u} B S hS X.1 X.2) q).obj K).IsQuasicoherentOnSite)
-    (hcountK : ∀ v : SmallEtale B S hS X.1, IsAffineChart B S hS X.1 v → ∀ q : ℤ,
+      (Modules.{u, u} B S hS X.obj X.property) q).obj K).IsQuasicoherentOnSite)
+    (hcountK : ∀ v : SmallEtale B S hS X.obj, IsAffineChart B S hS X.obj v → ∀ q : ℤ,
       Countable (((DerivedCategory.homologyFunctor
-        (Modules.{u, u} B S hS X.1 X.2) q).obj K).val.obj (op v)))
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hE : (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect.{u + 1, u, u, u, u + 1} E)
-    (U : SpacesEtale B S hS X) (hUqc : IsQuasiCompactSpace B S hS U.1.left.1)
-    (hUqs : IsAbsolutelyQuasiSeparated B S hS hZ U.1.left.1) :
-    HasCountableCohomology ((derivedGlobalSectionsAb B S hS U.1.left).obj
-      ((etaleModulePullback.{u, u} B S hS U.1.hom U.2).mapDerivedCategory.obj
+        (Modules.{u, u} B S hS X.obj X.property) q).obj K).val.obj (op v)))
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hE : (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect.{u + 1, u, u, u, u + 1} E)
+    (U : SpacesEtale B S hS X) (hUqc : IsQuasiCompactSpace B S hS U.obj.left.obj)
+    (hUqs : IsAbsolutelyQuasiSeparated B S hS hZ U.obj.left.obj) :
+    HasCountableCohomology ((derivedGlobalSectionsAb B S hS U.obj.left).obj
+      ((etaleModulePullback.{u, u} B S hS U.obj.hom U.property).mapDerivedCategory.obj
         ((T.tensor.obj K).obj E)))
 ```
 
-**`AlgebraicGeometry.Space.countable_ext_of_qcqs_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsEtale.lean, line 159](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsEtale.lean#L159). The attribute's comment: “the sets Ext^i(E|\_U, K|\_U)”.
+**`AlgebraicGeometry.Space.countable_ext_of_qcqs_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsEtale.lean, line 164](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableSectionsEtale.lean#L164). The attribute's comment: “the sets Ext^i(E|\_U, K|\_U)”.
 
 > **Stacks 0CRU, the clause on `Ext^i(E|_U, K|_U)`.** Let `X` be a quasi-compact
 > quasi-separated algebraic space over `S`, let `K` be an object of `D_QCoh(𝒪_X)` and let `E` be a
@@ -150,7 +151,7 @@ theorem countable_ext_of_qcqs_etale (hZ : B.Contains (⊤_ Scheme.{u}))
       i)
 ```
 
-**`AlgebraicGeometry.Space.countable_ext_etaleRestrict_of_countable_sections_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRestrictCountableSectionsPerfect.lean, line 152](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRestrictCountableSectionsPerfect.lean#L152). The attribute's comment: “the sets Ext^i(E|\_U, K|\_U), at the tag's own hypotheses; the H^i(U, K ⊗^𝐋 E) clause is `AlgebraicGeometry.Space.hasCountableCohomology_derivedTensor_restrict_of_isPerfect`”.
+**`AlgebraicGeometry.Space.countable_ext_etaleRestrict_of_countable_sections_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRestrictCountableSectionsPerfect.lean, line 161](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ExtRestrictCountableSectionsPerfect.lean#L161). The attribute's comment: “the sets Ext^i(E|\_U, K|\_U), at the tag's own hypotheses; the H^i(U, K ⊗^𝐋 E) clause is `AlgebraicGeometry.Space.hasCountableCohomology_derivedTensor_restrict_of_isPerfect`”.
 
 > **The `Ext` clause of [Stacks, Tag 0CRU].**  Let `X` be a quasi-compact absolutely
 > quasi-separated algebraic space over `S`, let `K` be an object of `D_QCoh(𝒪_X)` whose cohomology
@@ -170,19 +171,20 @@ theorem countable_ext_of_qcqs_etale (hZ : B.Contains (⊤_ Scheme.{u}))
 ```lean
 theorem countable_ext_etaleRestrict_of_countable_sections_of_isPerfect
     (X : AlgebraicSpaces B S hS) (hZ : B.Contains (⊤_ Scheme.{u}))
-    (K : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hqcK : ∀ q : ℤ, ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.1 X.2) q).obj
+    (K : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hqcK : ∀ q : ℤ,
+        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) q).obj
       K).IsQuasicoherentOnSite)
-    (hcountK : ∀ v : SmallEtale B S hS X.1, IsAffineChart B S hS X.1 v → ∀ q : ℤ,
-      Countable (((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.1 X.2) q).obj
+    (hcountK : ∀ v : SmallEtale B S hS X.obj, IsAffineChart B S hS X.obj v → ∀ q : ℤ,
+      Countable (((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) q).obj
         K).val.obj (op v)))
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hE : RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.1 X.2) E)
-    (U : SpacesEtale B S hS X) (hUqc : IsQuasiCompactSpace B S hS U.1.left.1)
-    (hUqs : IsAbsolutelyQuasiSeparated B S hS hZ U.1.left.1) (i : ℤ) :
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hE : RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.obj X.property) E)
+    (U : SpacesEtale B S hS X) (hUqc : IsQuasiCompactSpace B S hS U.obj.left.obj)
+    (hUqs : IsAbsolutelyQuasiSeparated B S hS hZ U.obj.left.obj) (i : ℤ) :
     Countable (DerivedCategory.Ext
-      ((etaleModulePullback.{u, u} B S hS U.1.hom U.2).mapDerivedCategory.obj E)
-      ((etaleModulePullback.{u, u} B S hS U.1.hom U.2).mapDerivedCategory.obj K) i)
+      ((etaleModulePullback.{u, u} B S hS U.obj.hom U.property).mapDerivedCategory.obj E)
+      ((etaleModulePullback.{u, u} B S hS U.obj.hom U.property).mapDerivedCategory.obj K) i)
 ```
 
 ## Tag 0CRV, a lemma
@@ -191,13 +193,13 @@ theorem countable_ext_etaleRestrict_of_countable_sections_of_isPerfect
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.exists_isHomotopyColimit_isPerfect_iff_countable`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableHomotopyColimit.lean#L379), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountablePseudoCoherentDualityTags.lean, line 34](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountablePseudoCoherentDualityTags.lean#L34) (StacksFrontier).
+- [`AlgebraicGeometry.Space.exists_isHomotopyColimit_isPerfect_iff_countable`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountableHomotopyColimit.lean#L389), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountablePseudoCoherentDualityTags.lean, line 34](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/CountablePseudoCoherentDualityTags.lean#L34) (StacksFrontier).
 
 ## Tag 0CRW, a lemma
 
 [Tag 0CRW](https://stacks.math.columbia.edu/tag/0CRW) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isHomotopyColimitCocone_derivedSections_tensor_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean, line 77](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean#L77). The attribute's comment: “part (2)”.
+**`AlgebraicGeometry.Space.exists_isHomotopyColimitCocone_derivedSections_tensor_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean, line 84](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean#L84). The attribute's comment: “part (2)”.
 
 > **Stacks 0CRW (2).** Let `A` be a ring and `f : U ⟶ X` a flat morphism of algebraic spaces
 > of finite presentation over `A`. There is a system `(Eₙ)` of perfect objects of `D(𝒪_X)` with
@@ -210,8 +212,8 @@ theorem exists_isHomotopyColimitCocone_derivedSections_tensor_of_isFlat
     (hX : IsFinitePresentation B (Spec (.of A)) hA (toBase B (Spec (.of A)) hA X).hom)
     (hU : IsFinitePresentation B (Spec (.of A)) hA (toBase B (Spec (.of A)) hA U).hom)
     (hf : IsFlat B (Spec (.of A)) hA f.hom) :
-    ∃ E : ℕ ⥤ DerivedCategory (Modules.{u, u} B (Spec (.of A)) hA X.1 X.2),
-      (∀ n, (smallEtaleRingedSite B (Spec (.of A)) hA X.1 X.2).IsPerfect (E.obj n)) ∧
+    ∃ E : ℕ ⥤ DerivedCategory (Modules.{u, u} B (Spec (.of A)) hA X.obj X.property),
+      (∀ n, (smallEtaleRingedSite B (Spec (.of A)) hA X.obj X.property).IsPerfect (E.obj n)) ∧
       ∃ ι : ∀ n, (smallEtaleDerivedTensor B (Spec (.of A)) hA X).obj (E.obj n) ⋙
           derivedModulePushforward B (Spec (.of A)) hA (toBase B (Spec (.of A)) hA X) ⋙
             representedAffineDerivedSections B (Spec (.of A)) hA
@@ -229,7 +231,7 @@ theorem exists_isHomotopyColimitCocone_derivedSections_tensor_of_isFlat
             fun n ↦ (ι n).app K
 ```
 
-**`AlgebraicGeometry.Space.exists_isHomotopyColimitCocone_derivedHom_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean, line 114](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean#L114). The attribute's comment: “part (1)”.
+**`AlgebraicGeometry.Space.exists_isHomotopyColimitCocone_derivedHom_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean, line 121](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/FlatPullbackSectionsHomotopyColimit.lean#L121). The attribute's comment: “part (1)”.
 
 > **Stacks 0CRW (1).** Let `A` be a ring and `f : U ⟶ X` a flat morphism of algebraic spaces
 > of finite presentation over `A`. There is an inverse system `(Lₙ)` of perfect objects of
@@ -243,8 +245,8 @@ theorem exists_isHomotopyColimitCocone_derivedHom_of_isFlat
     (hX : IsFinitePresentation B (Spec (.of A)) hA (toBase B (Spec (.of A)) hA X).hom)
     (hU : IsFinitePresentation B (Spec (.of A)) hA (toBase B (Spec (.of A)) hA U).hom)
     (hf : IsFlat B (Spec (.of A)) hA f.hom) :
-    ∃ L : ℕᵒᵖ ⥤ DerivedCategory (Modules.{u, u} B (Spec (.of A)) hA X.1 X.2),
-      (∀ n, (smallEtaleRingedSite B (Spec (.of A)) hA X.1 X.2).IsPerfect (L.obj n)) ∧
+    ∃ L : ℕᵒᵖ ⥤ DerivedCategory (Modules.{u, u} B (Spec (.of A)) hA X.obj X.property),
+      (∀ n, (smallEtaleRingedSite B (Spec (.of A)) hA X.obj X.property).IsPerfect (L.obj n)) ∧
       ∃ ι : ∀ n, (smallEtaleDerivedSheafHom B (Spec (.of A)) hA X).obj (op (L.obj (op n))) ⋙
           derivedModulePushforward B (Spec (.of A)) hA (toBase B (Spec (.of A)) hA X) ⋙
             representedAffineDerivedSections B (Spec (.of A)) hA
@@ -269,4 +271,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.27, Tag 0CRT](https://stacks.math.columbia.edu/tag/0CRT)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

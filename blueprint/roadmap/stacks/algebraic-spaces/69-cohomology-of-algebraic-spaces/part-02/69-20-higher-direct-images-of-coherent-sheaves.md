@@ -8,23 +8,23 @@ proof: formalized
 
 # 69.20 Higher direct images of coherent sheaves
 
-Section 69.20 of the Stacks Project, [Tag 08AP](https://stacks.math.columbia.edu/tag/08AP). 4 tags here are carried by 7 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 69.20 of the Stacks Project, [Tag 08AP](https://stacks.math.columbia.edu/tag/08AP). 4 tags here are carried by 7 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 08AQ, a lemma
 
 [Tag 08AQ](https://stacks.math.columbia.edu/tag/08AQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.ProjectiveSpaceImmersion.twist`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveTwistHigherDirectImageVanishing.lean, line 207](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveTwistHigherDirectImageVanishing.lean#L207). The attribute's comment: “the twist L = i^* O\_\{P^n\_Y}(1) of the statement”.
+**`AlgebraicGeometry.Space.ProjectiveSpaceImmersion.twist`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveTwistHigherDirectImageVanishing.lean, line 209](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveTwistHigherDirectImageVanishing.lean#L209). The attribute's comment: “the twist L = i^* O\_\{P^n\_Y}(1) of the statement”.
 
 > **The twist `L = i^* O_{P^n_Y}(1)` of Stacks 08AQ**: the inverse image of the hyperplane
 > sheaf of `P^n_S` along `X ⟶ P^n_Y ⟶ P^n_S`.
 
 ```lean
 noncomputable def twist (D : ProjectiveSpaceImmersion B S hS n hP X Y) :
-    Modules.{u, u} B S hS X.1 X.2
+    Modules.{u, u} B S hS X.obj X.property
 ```
 
-**`AlgebraicGeometry.Space.exists_twistBound_isZero_rightDerived_modulePushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveTwistHigherDirectImageVanishingNoetherian.lean, line 450](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveTwistHigherDirectImageVanishingNoetherian.lean#L450). The attribute's comment: “the complete statement, for Y Noetherian and F coherent”.
+**`AlgebraicGeometry.Space.exists_twistBound_isZero_rightDerived_modulePushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveTwistHigherDirectImageVanishingNoetherian.lean, line 456](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProjectiveTwistHigherDirectImageVanishingNoetherian.lean#L456). The attribute's comment: “the complete statement, for Y Noetherian and F coherent”.
 
 > **Stacks 08AQ.** Let `i : X ⟶ P^n_Y` be a closed immersion of algebraic spaces over `S` with
 > `Y` Noetherian, let `f : X ⟶ Y` be the composite with the projection and let
@@ -41,9 +41,9 @@ theorem exists_twistBound_isZero_rightDerived_modulePushforward
     (hZ : B.Contains (⊤_ Scheme.{u})) (n : ℕ)
     (hP : B.Contains (projectiveSpaceOver n S)) {X Y : AlgebraicSpaces B S hS}
     (D : ProjectiveSpaceImmersion B S hS n hP X Y)
-    (hY : IsNoetherian B S hS hZ Y.1) (F : Modules.{u, u} B S hS X.1 X.2)
-    (hF : IsCoherent B S hS X.1 X.2 F) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
+    (hY : IsNoetherian B S hS hZ Y.obj) (F : Modules.{u, u} B S hS X.obj X.property)
+    (hF : IsCoherent B S hS X.obj X.property F) :
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
     ∃ d₀ : ℕ, ∀ d : ℕ, d₀ ≤ d → ∀ p : ℕ, 0 < p →
       IsZero (((modulePushforward B S hS D.hom).rightDerived p).obj
         (F ⊗ tensorPow B S hS D.twist d))
@@ -53,7 +53,7 @@ theorem exists_twistBound_isZero_rightDerived_modulePushforward
 
 [Tag 08AR](https://stacks.math.columbia.edu/tag/08AR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCoherent_rightDerived_modulePushforward_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperHigherDirectImageCoherence.lean, line 330](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperHigherDirectImageCoherence.lean#L330).
+**`AlgebraicGeometry.Space.isCoherent_rightDerived_modulePushforward_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperHigherDirectImageCoherence.lean, line 334](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperHigherDirectImageCoherence.lean#L334).
 
 > **Stacks 08AR.**  Let `f : X ⟶ Y` be a proper morphism of algebraic spaces over `S` with `Y`
 > locally Noetherian, and let `𝓕` be a coherent `𝒪_X`-module.  Then `R^i f_*𝓕` is a coherent
@@ -69,13 +69,14 @@ theorem exists_twistBound_isZero_rightDerived_modulePushforward
 ```lean
 theorem isCoherent_rightDerived_modulePushforward_of_isProper (f : X ⟶ Y)
     (hf : IsProper B S hS f.hom)
-    (hY : HasEtaleLocalProperty B S hS Y.1 (fun V : Scheme.{u} ↦ IsLocallyNoetherian V))
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : IsCoherent B S hS X.1 X.2 F) (i : ℕ) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
-    IsCoherent B S hS Y.1 Y.2 (((modulePushforward B S hS f).rightDerived i).obj F)
+    (hY : HasEtaleLocalProperty B S hS Y.obj (fun V : Scheme.{u} ↦ IsLocallyNoetherian V))
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : IsCoherent B S hS X.obj X.property
+        F) (i : ℕ) :
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
+    IsCoherent B S hS Y.obj Y.property (((modulePushforward B S hS f).rightDerived i).obj F)
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_higherDirectImage_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperHigherDirectImageCoherent.lean, line 87](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperHigherDirectImageCoherent.lean#L87). References: EGA III (3.2.1), “more general”.
+**`AlgebraicGeometry.Space.isCoherent_higherDirectImage_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperHigherDirectImageCoherent.lean, line 89](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperHigherDirectImageCoherent.lean#L89). References: EGA III (3.2.1), “more general”.
 
 > **Stacks 08AR.**  Let `f : X ⟶ Y` be a proper morphism of algebraic spaces over `S` with `Y`
 > locally Noetherian, and let `𝓕` be a coherent `𝒪_X`-module.  Then `R^i f_*𝓕` is a coherent
@@ -93,17 +94,18 @@ theorem isCoherent_rightDerived_modulePushforward_of_isProper (f : X ⟶ Y)
 ```lean
 theorem isCoherent_higherDirectImage_of_isProper {X Y : AlgebraicSpaces B S hS}
     (f : X ⟶ Y) (hf : IsProper B S hS f.hom)
-    (hY : HasEtaleLocalProperty B S hS Y.1 (fun V : Scheme.{u} ↦ IsLocallyNoetherian V))
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : IsCoherent B S hS X.1 X.2 F) (i : ℕ) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
-    IsCoherent B S hS Y.1 Y.2 (((modulePushforward B S hS f).rightDerived i).obj F)
+    (hY : HasEtaleLocalProperty B S hS Y.obj (fun V : Scheme.{u} ↦ IsLocallyNoetherian V))
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : IsCoherent B S hS X.obj X.property
+        F) (i : ℕ) :
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
+    IsCoherent B S hS Y.obj Y.property (((modulePushforward B S hS f).rightDerived i).obj F)
 ```
 
 ## Tag 08AS, a lemma
 
 [Tag 08AS](https://stacks.math.columbia.edu/tag/08AS) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.moduleFinite_cohomologyOverBase_of_isProper_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperCohomologyOverBaseFinite.lean, line 66](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperCohomologyOverBaseFinite.lean#L66). The attribute's comment: “H^i(X, F) as cohomologyOverBase, at every module universe max (u + 1) w”.
+**`AlgebraicGeometry.Space.moduleFinite_cohomologyOverBase_of_isProper_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperCohomologyOverBaseFinite.lean, line 69](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperCohomologyOverBaseFinite.lean#L69). The attribute's comment: “H^i(X, F) as cohomologyOverBase, at every module universe max (u + 1) w”.
 
 > **Stacks 08AS.**  Let `A` be a Noetherian ring, `f : X ⟶ Spec A` a proper morphism of
 > algebraic spaces and `F` a coherent `𝒪_X`-module.  Then `Hⁱ(X, F)` is a finite `A`-module for
@@ -127,7 +129,7 @@ theorem moduleFinite_cohomologyOverBase_of_isProper_of_isCoherent
     Module.Finite A (cohomologyOverBase.{u, w} A B hA X hX F i)
 ```
 
-**`AlgebraicGeometry.Space.moduleFinite_cohomology_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperModuleCohomologyFinite.lean, line 298](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperModuleCohomologyFinite.lean#L298).
+**`AlgebraicGeometry.Space.moduleFinite_cohomology_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperModuleCohomologyFinite.lean, line 296](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperModuleCohomologyFinite.lean#L296).
 
 > **Stacks 08AS.**  Let `A` be a Noetherian ring, `f : X ⟶ Spec A` a proper morphism of
 > algebraic spaces and `F` a coherent `𝒪_X`-module.  Then `Hⁱ(X, F)` is a finite `A`-module for
@@ -157,7 +159,7 @@ theorem moduleFinite_cohomology_of_isProper [IsNoetherianRing A]
 
 [Tag 08AT](https://stacks.math.columbia.edu/tag/08AT) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.moduleFinite_cohomology_of_isProper_of_algebra`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperCohomologyFiniteAlgebra.lean, line 374](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperCohomologyFiniteAlgebra.lean#L374). The attribute's comment: “ungraded, which is more general: the grading is never used by the proof”.
+**`AlgebraicGeometry.Space.moduleFinite_cohomology_of_isProper_of_algebra`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperCohomologyFiniteAlgebra.lean, line 375](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperCohomologyFiniteAlgebra.lean#L375). The attribute's comment: “ungraded, which is more general: the grading is never used by the proof”.
 
 > **Stacks 08AT.**  Let `A` be a Noetherian ring, `R` a finitely generated `A`-algebra and
 > `f : X ⟶ Spec A` a proper morphism of algebraic spaces.  Let `F` be a quasi-coherent
@@ -173,13 +175,16 @@ theorem moduleFinite_cohomology_of_isProper [IsNoetherianRing A]
 ```lean
 theorem moduleFinite_cohomology_of_isProper_of_algebra [IsNoetherianRing A]
     {X : AlgebraicSpaces B (Spec (.of A)) hA} (f : X ⟶ schemeSpace (baseObject A B hA))
-    (hf : IsProper B (Spec (.of A)) hA f.hom) (F : Modules.{u, u} B (Spec (.of A)) hA X.1 X.2)
+    (hf : IsProper B (Spec (.of A)) hA f.hom) (F : Modules.{u, u} B (Spec (.of A)) hA X.obj
+        X.property)
     (hF : F.IsQuasicoherentOnSite) (ρ : R →+* End F)
-    (hρ : ∀ a, (ρ (algebraMap A R a)).asHom = globalSmul _ (baseRingHom A B hA X.1 X.2 a) F)
-    (hfin : ∀ U : SmallEtale B (Spec (.of A)) hA X.1,
-      IsAffine ((SmallEtale.toOver B (Spec (.of A)) hA X.1 ⋙
+    (hρ : ∀ a,
+        (ρ (algebraMap A R a)).asHom = globalSmul _ (baseRingHom A B hA X.obj X.property a) F)
+    (hfin : ∀ U : SmallEtale B (Spec (.of A)) hA X.obj,
+      IsAffine ((SmallEtale.toOver B (Spec (.of A)) hA X.obj ⋙
         BigFppfOver.toScheme B (Spec (.of A)) hA).obj U) →
-      ∃ g : Finset (F.val.obj (op U)), Submodule.span (chartRing B (Spec (.of A)) hA X.1 X.2 U)
+      ∃ g : Finset (F.val.obj (op U)),
+          Submodule.span (chartRing B (Spec (.of A)) hA X.obj X.property U)
         {x | ∃ r, ∃ y ∈ g, x = (ρ r).asHom.val.app (op U) y} = ⊤)
     (i : ℕ) :
     letI := (spaceCohomology B (Spec (.of A)) hA X i).endActionModule ρ
@@ -193,4 +198,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.20, Tag 08AP](https://stacks.math.columbia.edu/tag/08AP)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

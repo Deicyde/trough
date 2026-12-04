@@ -8,13 +8,13 @@ proof: formalized
 
 # 101.3 Properties of diagonals
 
-Section 101.3 of the Stacks Project, [Tag 04XQ](https://stacks.math.columbia.edu/tag/04XQ). 7 tags here are carried by 19 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 101.3 of the Stacks Project, [Tag 04XQ](https://stacks.math.columbia.edu/tag/04XQ). 7 tags here are carried by 19 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 04XR, a lemma
 
 [Tag 04XR](https://stacks.math.columbia.edu/tag/04XR) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isLocallyOfFiniteType_isomPresheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomPresheafFiniteType.lean, line 318](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/IsomPresheafFiniteType.lean#L318).
+**`AlgebraicGeometry.Stack.isLocallyOfFiniteType_isomPresheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomPresheafFiniteType.lean, line 319](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/IsomPresheafFiniteType.lean#L319).
 
 > Let `𝒳` be an algebraic stack over `S`, let `T` be an object of the big fppf site of `S` and
 > let `x`, `y` be two objects of the fibre of `𝒳` over `T`. Then the structural morphism of the
@@ -28,7 +28,7 @@ theorem isLocallyOfFiniteType_isomPresheaf
     (T : BigFppfOver B S hS) :
     letI : 𝒳.val.p.IsFibered := 𝒳.isFiberedInGroupoids.isFibered
     ∀ x y : 𝒳.val.p.Fiber T,
-      Space.IsLocallyOfFiniteType B T.left.1 T.left.2
+      Space.IsLocallyOfFiniteType B T.left.obj T.left.property
         (terminal.from ((Over.iteratedSliceBackward T).op ⋙ 𝒳.val.p.isomPresheaf x y))
 ```
 
@@ -36,7 +36,7 @@ theorem isLocallyOfFiniteType_isomPresheaf
 
 [Tag 04YP](https://stacks.math.columbia.edu/tag/04YP) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isomSpaceOver_isGroupAlgebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupAlgebraicSpace.lean, line 49](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupAlgebraicSpace.lean#L49). The attribute's comment: “part (1): Isom(y, y) is a group algebraic space over T”.
+**`AlgebraicGeometry.Stack.isomSpaceOver_isGroupAlgebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupAlgebraicSpace.lean, line 49](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupAlgebraicSpace.lean#L49). The attribute's comment: “part (1): Isom(y, y) is a group algebraic space over T”.
 
 > **Stacks 04YP, part (1).** For an object `y` of the fibre category of an algebraic stack `𝒳`
 > over a scheme `T` of the big fppf site of `S`, `Isom_𝒳(y, y)` is a group algebraic space over
@@ -53,18 +53,18 @@ theorem isomSpaceOver_isGroupAlgebraicSpace (B : BigFppfSite.{u})
     (h𝒳 : IsAlgebraicStack.{u, w} B S hS 𝒳.val)
     (U : BigFppfOver B S hS) (y : 𝒳.val.p.Fiber U) :
     letI : GrpObj (isomSpaceOver B S hS 𝒳 U y y) := isomSpaceOverGrpObj B S hS 𝒳 U y
-    (∃ G : Space.GroupAlgebraicSpace B U.left.1 U.left.2 (siteTerminalSpace B S hS U)
-        (isAlgebraicSpace_yoneda B U.left.1 U.left.2
-          (⊤_ (BigFppfOver B U.left.1 U.left.2))),
+    (∃ G : Space.GroupAlgebraicSpace B U.left.obj U.left.property (siteTerminalSpace B S hS U)
+        (isAlgebraicSpace_yoneda B U.left.obj U.left.property
+          (⊤_ (BigFppfOver B U.left.obj U.left.property))),
         G.obj = Grp.mk (isomSpaceOver B S hS 𝒳 U y y)) ∧
       ∀ (Q : Over (siteTerminalSpace B S hS U)) (a b : Q ⟶ isomSpaceOver B S hS 𝒳 U y y)
-        (V : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ) (t : Q.left.obj V),
+        (V : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ) (t : Q.left.obj V),
         ((CartesianMonoidalCategory.lift a b ≫
           MonObj.mul (X := isomSpaceOver B S hS 𝒳 U y y)).left.app V) t =
           isomSpaceComp B S hS 𝒳 U y V ((a.left.app V) t) ((b.left.app V) t)
 ```
 
-**`AlgebraicGeometry.Stack.isomSpaceOverGrpObj_mul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 692](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L692). The attribute's comment: “part (1): the group law is composition of automorphisms”.
+**`AlgebraicGeometry.Stack.isomSpaceOverGrpObj_mul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 692](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L692). The attribute's comment: “part (1): the group law is composition of automorphisms”.
 
 > **The group law of `Isom_𝒳(y, y)` is composition of local automorphisms.** On a pair of
 > sections of `Isom_𝒳(y, y)` over a test object `Q`, the multiplication of
@@ -80,7 +80,7 @@ theorem isomSpaceOverGrpObj_mul (B : BigFppfSite.{u})
     (y : 𝒳.val.p.Fiber U)
     (Q : Over (siteTerminalSpace B S hS U))
     (a b : Q ⟶ isomSpaceOver B S hS 𝒳 U y y)
-    (V : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ) (t : Q.left.obj V) :
+    (V : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ) (t : Q.left.obj V) :
     (letI : GrpObj (isomSpaceOver B S hS 𝒳 U y y) :=
       isomSpaceOverGrpObj B S hS 𝒳 U y;
       ((CartesianMonoidalCategory.lift a b ≫
@@ -90,7 +90,7 @@ theorem isomSpaceOverGrpObj_mul (B : BigFppfSite.{u})
         ((b.left.app V) t))
 ```
 
-**`AlgebraicGeometry.Stack.isomSpaceOverModObj`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 719](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L719). The attribute's comment: “part (2): the action by postcomposition”.
+**`AlgebraicGeometry.Stack.isomSpaceOverModObj`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 719](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L719). The attribute's comment: “part (2): the action by postcomposition”.
 
 > **Stacks 04YP, part (2): the action.** `Isom_𝒳(y, y)` acts on `Isom_𝒳(x, y)` over
 > `AlgebraicGeometry.Stack.siteTerminalSpace`, by postcomposition.
@@ -108,7 +108,7 @@ noncomputable def isomSpaceOverModObj
     ModObj G P
 ```
 
-**`AlgebraicGeometry.Stack.isomSpaceOverModObj_smul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 752](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L752). The attribute's comment: “part (2): the action is postcomposition”.
+**`AlgebraicGeometry.Stack.isomSpaceOverModObj_smul`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 752](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L752). The attribute's comment: “part (2): the action is postcomposition”.
 
 > **The action of `Isom_𝒳(y, y)` on `Isom_𝒳(x, y)` is postcomposition.** On a section of
 > `Isom_𝒳(y, y)` and a section of `Isom_𝒳(x, y)` over a test object `Q`, the action of
@@ -125,7 +125,7 @@ theorem isomSpaceOverModObj_smul
     (Q : Over (siteTerminalSpace B S hS U))
     (g : Q ⟶ isomSpaceOver B S hS 𝒳 U y y)
     (p : Q ⟶ isomSpaceOver B S hS 𝒳 U x y)
-    (V : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ) (t : Q.left.obj V) :
+    (V : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ) (t : Q.left.obj V) :
     (letI : GrpObj (isomSpaceOver B S hS 𝒳 U y y) :=
       isomSpaceOverGrpObj B S hS 𝒳 U y;
       letI : ModObj (isomSpaceOver B S hS 𝒳 U y y)
@@ -137,7 +137,7 @@ theorem isomSpaceOverModObj_smul
       isomSpaceSmul B S hS 𝒳 U x y V ((p.left.app V) t) ((g.left.app V) t)
 ```
 
-**`AlgebraicGeometry.Stack.isomSpaceOver_isPseudoTorsor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 810](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L810). The attribute's comment: “part (2): isomorphism pseudo-torsor”.
+**`AlgebraicGeometry.Stack.isomSpaceOver_isPseudoTorsor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 810](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L810). The attribute's comment: “part (2): isomorphism pseudo-torsor”.
 
 > **Stacks 04YP, part (2).** `Isom_𝒳(x, y)` is a pseudo-torsor under `Isom_𝒳(y, y)` over `U`:
 > the shear map `(g, p) ↦ (p ≫ g, p)` is an isomorphism, because for two local isomorphisms
@@ -156,7 +156,7 @@ theorem isomSpaceOver_isPseudoTorsor
     IsPseudoTorsor G P
 ```
 
-**`AlgebraicGeometry.Stack.automorphismGroupSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 868](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L868). The attribute's comment: “part (1): automorphism group algebraic space”.
+**`AlgebraicGeometry.Stack.automorphismGroupSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean, line 868](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/IsomGroupSpace.lean#L868). The attribute's comment: “part (1): automorphism group algebraic space”.
 
 > **Stacks 04YP, part (1).** For an object `y` of the fibre category of an algebraic stack `𝒳`
 > over a scheme `T` of the big fppf site of `S`, the automorphisms of `y` form a group algebraic
@@ -171,16 +171,16 @@ def automorphismGroupSpace (B : BigFppfSite.{u})
     (𝒳 : CatFiberedInGroupoids.{u, u, u + 1, u + 1} (BigFppfOver B S hS))
     (h𝒳 : IsAlgebraicStack.{u, w} B S hS 𝒳.val)
     (U : BigFppfOver B S hS) (y : 𝒳.val.p.Fiber U) :
-    Space.GroupAlgebraicSpace B U.left.1 U.left.2 (siteTerminalSpace B S hS U)
-      (isAlgebraicSpace_yoneda B U.left.1 U.left.2
-        (⊤_ (BigFppfOver B U.left.1 U.left.2)))
+    Space.GroupAlgebraicSpace B U.left.obj U.left.property (siteTerminalSpace B S hS U)
+      (isAlgebraicSpace_yoneda B U.left.obj U.left.property
+        (⊤_ (BigFppfOver B U.left.obj U.left.property)))
 ```
 
 ## Tag 04XS, a lemma
 
 [Tag 04XS](https://stacks.math.columbia.edu/tag/04XS) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isLocallyOfFiniteType_relativeDiagonal_of_isAlgebraicStack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalFiniteType.lean, line 266](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalFiniteType.lean#L266). The attribute's comment: “diagonal\_locally\_finite\_type”.
+**`AlgebraicGeometry.Stack.isLocallyOfFiniteType_relativeDiagonal_of_isAlgebraicStack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalFiniteType.lean, line 266](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalFiniteType.lean#L266). The attribute's comment: “diagonal\_locally\_finite\_type”.
 
 > **Stacks 04XS, part (2).** The relative diagonal of a 1-morphism `f : 𝒳 ⟶ 𝒴` of algebraic
 > stacks over the big fppf site of `S` is locally of finite type: it is representable by algebraic
@@ -197,22 +197,23 @@ theorem isLocallyOfFiniteType_relativeDiagonal_of_isAlgebraicStack
     ∃ _hΔ : IsRepresentableByAlgebraicSpaces B S hS
         (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom),
       ∀ (U : BigFppfOver B S hS)
-        (y : BigFppfOver B U.left.1 U.left.2 ⥤
+        (y : BigFppfOver B U.left.obj U.left.property ⥤
           (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.obj)
         (_hy : y ⋙ (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p
           = Over.map U.hom)
-        (F : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ ⥤ Type u)
-        (hF : IsAlgebraicSpace B U.left.1 U.left.2 F),
+        (F : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ ⥤ Type u)
+        (hF : IsAlgebraicSpace B U.left.obj U.left.property F),
         Nonempty (StacksRepresentableCFG.EquivalenceOver
           (TwoFibreProductOver.fst (Over.map U.hom) 𝒳.val.val.p
             (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p y
             (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom).toFunctor)
           (presheafOfCategories (F ⋙ typeToCat)).p) →
         Space.IsLocallyOfFiniteType B S hS (algebraicSpaceMap B S hS U
-          ((spacesOverSmallerBaseFunctor B U.left.1 S U.left.2 hS U.hom).obj ⟨F, hF⟩)).hom
+          ((spacesOverSmallerBaseFunctor B U.left.obj S U.left.property hS U.hom).obj
+              ⟨F, hF⟩)).hom
 ```
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_relativeDiagonal_of_isAlgebraicStack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalRepresentable.lean, line 103](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalRepresentable.lean#L103). The attribute's comment: “diagonal\_representable”.
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_relativeDiagonal_of_isAlgebraicStack`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalRepresentable.lean, line 103](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalRepresentable.lean#L103). The attribute's comment: “diagonal\_representable”.
 
 > **Stacks 04XS, part (1).** The relative diagonal `Δ_f : 𝒳 ⟶ 𝒳 ×_{f, 𝒴, f} 𝒳` of a
 > 1-morphism `f : 𝒳 ⟶ 𝒴` of algebraic stacks over the big fppf site of `S` is representable by
@@ -237,7 +238,7 @@ theorem isRepresentableByAlgebraicSpaces_relativeDiagonal_of_isAlgebraicStack
 
 [Tag 04YQ](https://stacks.math.columbia.edu/tag/04YQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.mono_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalMonomorphism.lean, line 261](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalMonomorphism.lean#L261). The attribute's comment: “part (3): monomorphism”.
+**`AlgebraicGeometry.Stack.mono_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalMonomorphism.lean, line 263](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalMonomorphism.lean#L263). The attribute's comment: “part (3): monomorphism”.
 
 > **Stacks 04YQ, part (3).** The relative diagonal of a 1-morphism of algebraic stacks over
 > the big fppf site of `S` which is representable by algebraic spaces is a monomorphism: it is
@@ -251,22 +252,23 @@ theorem mono_relativeDiagonal_of_isRepresentableByAlgebraicSpaces
     ∃ _hΔ : IsRepresentableByAlgebraicSpaces B S hS
         (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom),
       ∀ (U : BigFppfOver B S hS)
-        (y : BigFppfOver B U.left.1 U.left.2 ⥤
+        (y : BigFppfOver B U.left.obj U.left.property ⥤
           (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.obj)
         (_hy : y ⋙ (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p
           = Over.map U.hom)
-        (F : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ ⥤ Type u)
-        (hF : IsAlgebraicSpace B U.left.1 U.left.2 F),
+        (F : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ ⥤ Type u)
+        (hF : IsAlgebraicSpace B U.left.obj U.left.property F),
         Nonempty (StacksRepresentableCFG.EquivalenceOver
           (TwoFibreProductOver.fst (Over.map U.hom) 𝒳.val.val.p
             (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p y
             (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom).toFunctor)
           (presheafOfCategories (F ⋙ typeToCat)).p) →
         Mono (algebraicSpaceMap B S hS U
-          ((spacesOverSmallerBaseFunctor B U.left.1 S U.left.2 hS U.hom).obj ⟨F, hF⟩))
+          ((spacesOverSmallerBaseFunctor B U.left.obj S U.left.property hS U.hom).obj
+              ⟨F, hF⟩))
 ```
 
-**`AlgebraicGeometry.Stack.isSeparated_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalMonomorphism.lean, line 293](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalMonomorphism.lean#L293). The attribute's comment: “part (4): separated”.
+**`AlgebraicGeometry.Stack.isSeparated_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalMonomorphism.lean, line 296](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalMonomorphism.lean#L296). The attribute's comment: “part (4): separated”.
 
 > **Stacks 04YQ, part (4).** The relative diagonal of a 1-morphism of algebraic stacks over
 > the big fppf site of `S` which is representable by algebraic spaces is separated: it is
@@ -283,22 +285,23 @@ theorem isSeparated_relativeDiagonal_of_isRepresentableByAlgebraicSpaces
     ∃ _hΔ : IsRepresentableByAlgebraicSpaces B S hS
         (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom),
       ∀ (U : BigFppfOver B S hS)
-        (y : BigFppfOver B U.left.1 U.left.2 ⥤
+        (y : BigFppfOver B U.left.obj U.left.property ⥤
           (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.obj)
         (_hy : y ⋙ (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p
           = Over.map U.hom)
-        (F : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ ⥤ Type u)
-        (hF : IsAlgebraicSpace B U.left.1 U.left.2 F),
+        (F : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ ⥤ Type u)
+        (hF : IsAlgebraicSpace B U.left.obj U.left.property F),
         Nonempty (StacksRepresentableCFG.EquivalenceOver
           (TwoFibreProductOver.fst (Over.map U.hom) 𝒳.val.val.p
             (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p y
             (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom).toFunctor)
           (presheafOfCategories (F ⋙ typeToCat)).p) →
         Space.IsSeparated B S hS (algebraicSpaceMap B S hS U
-          ((spacesOverSmallerBaseFunctor B U.left.1 S U.left.2 hS U.hom).obj ⟨F, hF⟩)).hom
+          ((spacesOverSmallerBaseFunctor B U.left.obj S U.left.property hS U.hom).obj
+              ⟨F, hF⟩)).hom
 ```
 
-**`AlgebraicGeometry.Stack.isLocallyQuasiFinite_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalQuasiFinite.lean, line 195](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalQuasiFinite.lean#L195). The attribute's comment: “part (5): locally quasi-finite”.
+**`AlgebraicGeometry.Stack.isLocallyQuasiFinite_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalQuasiFinite.lean, line 195](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalQuasiFinite.lean#L195). The attribute's comment: “part (5): locally quasi-finite”.
 
 > **Stacks 04YQ, part (5).** The relative diagonal of a 1-morphism of algebraic stacks over
 > the big fppf site of `S` which is representable by algebraic spaces is locally quasi-finite: it
@@ -316,22 +319,23 @@ theorem isLocallyQuasiFinite_relativeDiagonal_of_isRepresentableByAlgebraicSpace
     ∃ _hΔ : IsRepresentableByAlgebraicSpaces B S hS
         (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom),
       ∀ (U : BigFppfOver B S hS)
-        (y : BigFppfOver B U.left.1 U.left.2 ⥤
+        (y : BigFppfOver B U.left.obj U.left.property ⥤
           (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.obj)
         (_hy : y ⋙ (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p
           = Over.map U.hom)
-        (F : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ ⥤ Type u)
-        (hF : IsAlgebraicSpace B U.left.1 U.left.2 F),
+        (F : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ ⥤ Type u)
+        (hF : IsAlgebraicSpace B U.left.obj U.left.property F),
         Nonempty (StacksRepresentableCFG.EquivalenceOver
           (TwoFibreProductOver.fst (Over.map U.hom) 𝒳.val.val.p
             (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p y
             (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom).toFunctor)
           (presheafOfCategories (F ⋙ typeToCat)).p) →
         Space.IsLocallyQuasiFinite B S hS (algebraicSpaceMap B S hS U
-          ((spacesOverSmallerBaseFunctor B U.left.1 S U.left.2 hS U.hom).obj ⟨F, hF⟩)).hom
+          ((spacesOverSmallerBaseFunctor B U.left.obj S U.left.property hS U.hom).obj
+              ⟨F, hF⟩)).hom
 ```
 
-**`AlgebraicGeometry.Stack.isLocallyOfFiniteType_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalQuasiFinite.lean, line 236](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalQuasiFinite.lean#L236). The attribute's comment: “part (2): locally of finite type”.
+**`AlgebraicGeometry.Stack.isLocallyOfFiniteType_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalQuasiFinite.lean, line 237](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalQuasiFinite.lean#L237). The attribute's comment: “part (2): locally of finite type”.
 
 > **Stacks 04YQ, part (2).** The relative diagonal of a 1-morphism of algebraic stacks over
 > the big fppf site of `S` which is representable by algebraic spaces is locally of finite type:
@@ -353,22 +357,23 @@ theorem isLocallyOfFiniteType_relativeDiagonal_of_isRepresentableByAlgebraicSpac
     ∃ _hΔ : IsRepresentableByAlgebraicSpaces B S hS
         (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom),
       ∀ (U : BigFppfOver B S hS)
-        (y : BigFppfOver B U.left.1 U.left.2 ⥤
+        (y : BigFppfOver B U.left.obj U.left.property ⥤
           (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.obj)
         (_hy : y ⋙ (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p
           = Over.map U.hom)
-        (F : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ ⥤ Type u)
-        (hF : IsAlgebraicSpace B U.left.1 U.left.2 F),
+        (F : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ ⥤ Type u)
+        (hF : IsAlgebraicSpace B U.left.obj U.left.property F),
         Nonempty (StacksRepresentableCFG.EquivalenceOver
           (TwoFibreProductOver.fst (Over.map U.hom) 𝒳.val.val.p
             (twoFibreProduct B S hS 𝒴.val 𝒳.val 𝒳.val f.hom.hom f.hom.hom).val.p y
             (relativeDiagonalBasedFunctor B S hS 𝒳.val 𝒴.val f.hom.hom).toFunctor)
           (presheafOfCategories (F ⋙ typeToCat)).p) →
         Space.IsLocallyOfFiniteType B S hS (algebraicSpaceMap B S hS U
-          ((spacesOverSmallerBaseFunctor B U.left.1 S U.left.2 hS U.hom).obj ⟨F, hF⟩)).hom
+          ((spacesOverSmallerBaseFunctor B U.left.obj S U.left.property hS U.hom).obj
+              ⟨F, hF⟩)).hom
 ```
 
-**`AlgebraicGeometry.Stack.isRepresentableMorphism_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalRepresentableBySchemes.lean, line 316](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalRepresentableBySchemes.lean#L316). The attribute's comment: “part (1): representable by schemes”.
+**`AlgebraicGeometry.Stack.isRepresentableMorphism_relativeDiagonal_of_isRepresentableByAlgebraicSpaces`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalRepresentableBySchemes.lean, line 316](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RelativeDiagonalRepresentableBySchemes.lean#L316). The attribute's comment: “part (1): representable by schemes”.
 
 > The relative diagonal `Δ_f : 𝒳 ⟶ 𝒳 ×_{f, 𝒴, f} 𝒳` of a 1-morphism `f` of algebraic stacks
 > over the big fppf site of `S` which is representable by algebraic spaces is a *representable*
@@ -388,7 +393,7 @@ theorem isRepresentableMorphism_relativeDiagonal_of_isRepresentableByAlgebraicSp
 
 [Tag 04YS](https://stacks.math.columbia.edu/tag/04YS) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isSeparated_relativeDiagonal_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/SeparatedDiagonalTFAE.lean, line 690](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/SeparatedDiagonalTFAE.lean#L690).
+**`AlgebraicGeometry.Stack.isSeparated_relativeDiagonal_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/SeparatedDiagonalTFAE.lean, line 692](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/SeparatedDiagonalTFAE.lean#L692).
 
 > **Stacks 04YS.** Let `f : 𝒳 ⟶ 𝒴` be a 1-morphism of algebraic stacks over `S` which is
 > representable by algebraic spaces and write `Δ_f : 𝒳 ⟶ 𝒳 ×_{f, 𝒴, f} 𝒳` for its relative
@@ -416,7 +421,7 @@ theorem isSeparated_relativeDiagonal_tfae :
 
 [Tag 04YT](https://stacks.math.columbia.edu/tag/04YT) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.AlgebraicStacks.isQuasiCompact_relativeDiagonal_of_isFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonal.lean, line 136](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonal.lean#L136). The attribute's comment: “the implication (3) => (2)”.
+**`AlgebraicGeometry.Stack.AlgebraicStacks.isQuasiCompact_relativeDiagonal_of_isFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonal.lean, line 136](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonal.lean#L136). The attribute's comment: “the implication (3) => (2)”.
 
 > If the relative diagonal `Δ_f` of a 1-morphism of algebraic stacks over `S` is of finite
 > type, then it is quasi-compact.
@@ -429,7 +434,7 @@ theorem isQuasiCompact_relativeDiagonal_of_isFiniteType (f : 𝒵 ⟶ 𝒯)
       (Stack.relativeDiagonal.{u, u, u + 1} B S hS 𝒵.val 𝒯.val f.hom)
 ```
 
-**`AlgebraicGeometry.Stack.AlgebraicStacks.isFiniteType_relativeDiagonal_of_isQuasiCompact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonal.lean, line 146](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonal.lean#L146). The attribute's comment: “the implication (2) => (3)”.
+**`AlgebraicGeometry.Stack.AlgebraicStacks.isFiniteType_relativeDiagonal_of_isQuasiCompact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonal.lean, line 146](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonal.lean#L146). The attribute's comment: “the implication (2) => (3)”.
 
 > If the relative diagonal `Δ_f` of a 1-morphism of algebraic stacks over `S` which is
 > representable by algebraic spaces is quasi-compact, then it is of finite type.
@@ -443,7 +448,7 @@ theorem isFiniteType_relativeDiagonal_of_isQuasiCompact (f : 𝒵 ⟶ 𝒯)
       (Stack.relativeDiagonal.{u, u, u + 1} B S hS 𝒵.val 𝒯.val f.hom)
 ```
 
-**`AlgebraicGeometry.Stack.AlgebraicStacks.isQuasiSeparated_relativeDiagonal_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonalTFAE.lean, line 66](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonalTFAE.lean#L66).
+**`AlgebraicGeometry.Stack.AlgebraicStacks.isQuasiSeparated_relativeDiagonal_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonalTFAE.lean, line 66](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/QuasiSeparatedDiagonalTFAE.lean#L66).
 
 > **Stacks 04YT.** Let `f : 𝒳 ⟶ 𝒴` be a 1-morphism of algebraic stacks over `S` which is
 > representable by algebraic spaces and write `Δ_f : 𝒳 ⟶ 𝒳 ×_{f, 𝒴, f} 𝒳` for its relative
@@ -471,7 +476,7 @@ theorem isQuasiSeparated_relativeDiagonal_tfae (f : 𝒵 ⟶ 𝒯)
 
 [Tag 04YU](https://stacks.math.columbia.edu/tag/04YU) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isLocallySeparated_iff_isImmersion_relativeDiagonalAlgebraicStacks`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/LocallySeparatedDiagonal.lean, line 233](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/LocallySeparatedDiagonal.lean#L233).
+**`AlgebraicGeometry.Stack.isLocallySeparated_iff_isImmersion_relativeDiagonalAlgebraicStacks`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/LocallySeparatedDiagonal.lean, line 234](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/LocallySeparatedDiagonal.lean#L234).
 
 > **Stacks 04YU.** Let `f : 𝒳 ⟶ 𝒴` be a 1-morphism of algebraic stacks over `S` which is
 > representable by algebraic spaces. Then `f` is locally separated, in the relative sense of
@@ -497,4 +502,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 101.3, Tag 04XQ](https://stacks.math.columbia.edu/tag/04XQ)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

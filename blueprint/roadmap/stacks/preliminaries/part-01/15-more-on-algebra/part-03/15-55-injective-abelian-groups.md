@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.55 Injective abelian groups
 
-Section 15.55 of the Stacks Project, [Tag 01D6](https://stacks.math.columbia.edu/tag/01D6). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 15.55 of the Stacks Project, [Tag 01D6](https://stacks.math.columbia.edu/tag/01D6). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 01D7, a lemma
 
 [Tag 01D7](https://stacks.math.columbia.edu/tag/01D7) in the Stacks Project.
 
-**`AddCommGrpCat.injective_iff_divisible`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Injective/Criteria.lean, line 114](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Module/Injective/Criteria.lean#L114).
+**`AddCommGrpCat.injective_iff_divisible`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Module/Injective/Criteria.lean, line 114](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Module/Injective/Criteria.lean#L114).
 
 > **Stacks 01D7.** An abelian group is an injective object in the category of abelian groups
 > if and only if it is divisible.
@@ -35,4 +35,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.55, Tag 01D6](https://stacks.math.columbia.edu/tag/01D6)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

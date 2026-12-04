@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.51 Characterizing pseudo-coherent complexes, II
 
-Section 76.51 of the Stacks Project, [Tag 0CTP](https://stacks.math.columbia.edu/tag/0CTP). 5 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.51 of the Stacks Project, [Tag 0CTP](https://stacks.math.columbia.edu/tag/0CTP). 5 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0CTQ, a lemma
 
 [Tag 0CTQ](https://stacks.math.columbia.edu/tag/0CTQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.torIndependent_baseChange_product_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceFlatBaseChange.lean, line 512](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceFlatBaseChange.lean#L512).
+**`AlgebraicGeometry.Space.torIndependent_baseChange_product_of_isFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceFlatBaseChange.lean, line 512](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceFlatBaseChange.lean#L512).
 
 > Let `S` be a scheme, let
 > ```
@@ -38,14 +38,14 @@ public theorem torIndependent_baseChange_product_of_isFlat
     (pp' : P ⟶ P') (hpp'X : pp' ≫ p'X = pXb ≫ xX') (hpp'Y : pp' ≫ p'Y = pYb ≫ yY')
     (zp' : Z' ⟶ P') (hzp'X : zp' ≫ p'X = zx) (hzp'Y : zp' ≫ p'Y = zy)
     (hy : IsFlat B S hS y.hom) (hzx : IsFlat B S hS zx.hom) :
-    TorIndependent P.2 Z'.2 P'.2 pp'.hom zp'.hom
+    TorIndependent P.property Z'.property P'.property pp'.hom zp'.hom
 ```
 
 ## Tag 0CTR, a lemma
 
 [Tag 0CTR](https://stacks.math.columbia.edu/tag/0CTR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.nonempty_derivedChowDatum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/General.lean, line 576](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/General.lean#L576).
+**`AlgebraicGeometry.Space.nonempty_derivedChowDatum`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/General.lean, line 581](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/General.lean#L581).
 
 > **Stacks 0CTR (derived Chow lemma).** Let `A` be a ring and `X` an algebraic space separated
 > and of finite presentation over `A`. Every point `x ∈ |X|` carries a datum of the derived Chow
@@ -57,7 +57,7 @@ public theorem torIndependent_baseChange_product_of_isFlat
 theorem nonempty_derivedChowDatum (X : AlgebraicSpaces B (Spec (.of A)) hA)
     (hsep : IsSeparated B (Spec (.of A)) hA (toBase B (Spec (.of A)) hA X).hom)
     (hfp : IsFinitePresentation B (Spec (.of A)) hA (toBase B (Spec (.of A)) hA X).hom)
-    (x : points B (Spec (.of A)) hA X.1) :
+    (x : points B (Spec (.of A)) hA X.obj) :
     Nonempty (DerivedChowDatum X x)
 ```
 
@@ -65,7 +65,7 @@ theorem nonempty_derivedChowDatum (X : AlgebraicSpaces B (Spec (.of A)) hA)
 
 [Tag 0CTS](https://stacks.math.columbia.edu/tag/0CTS) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.DerivedChowDatum.isFinitePresentation_overOpenToOpen`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/Restriction.lean, line 179](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/Restriction.lean#L179). The attribute's comment: “the closed immersion c|\_W : W ⟶ V of the statement is of finite presentation”.
+**`AlgebraicGeometry.Space.DerivedChowDatum.isFinitePresentation_overOpenToOpen`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/Restriction.lean, line 180](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/Restriction.lean#L180). The attribute's comment: “the closed immersion c|\_W : W ⟶ V of the statement is of finite presentation”.
 
 > **Stacks 0CTS, first assertion.** For `X` of finite presentation over `S`, the closed
 > immersion `c|_W : W ⟶ V` is of finite presentation.
@@ -76,7 +76,7 @@ theorem isFinitePresentation_overOpenToOpen
     IsFinitePresentation B S hS (overOpenToOpen D.i D.v).hom
 ```
 
-**`AlgebraicGeometry.Space.DerivedChowDatum.nonempty_restrict_derivedPushforward_tensor_iso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/Restriction.lean, line 196](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/Restriction.lean#L196).
+**`AlgebraicGeometry.Space.DerivedChowDatum.nonempty_restrict_derivedPushforward_tensor_iso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/Restriction.lean, line 197](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/Restriction.lean#L197).
 
 > **Stacks 0CTS.** For a datum `(n, Z, z, V, E)` of the derived Chow lemma on `X` and
 > `K ∈ D_QCoh(𝒪_X)`, `Rq_*(Lp^*K ⊗^𝐋 E)|_V ≅ R(c|_W)_* K|_W`, where `p` and `q` are the two
@@ -101,7 +101,7 @@ theorem nonempty_restrict_derivedPushforward_tensor_iso
 
 [Tag 0CTT](https://stacks.math.columbia.edu/tag/0CTT) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isRelativelyPseudoCoherent_of_isPseudoCoherent_derivedSections_tensor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/RelativePseudoCoherent.lean, line 73](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/RelativePseudoCoherent.lean#L73).
+**`AlgebraicGeometry.Space.isRelativelyPseudoCoherent_of_isPseudoCoherent_derivedSections_tensor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/RelativePseudoCoherent.lean, line 78](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/RelativePseudoCoherent.lean#L78).
 
 > **Stacks 0CTT.** Let `X` be an algebraic space separated and of finite presentation over `A`
 > and `K ∈ D_QCoh(𝒪_X)` with `RΓ(X, E ⊗^𝐋 K)` pseudo-coherent over `A` for every pseudo-coherent
@@ -112,14 +112,14 @@ theorem isRelativelyPseudoCoherent_of_isPseudoCoherent_derivedSections_tensor
     {X : AlgebraicSpaces B (Spec (CommRingCat.of A)) hA}
     (hsep : IsSeparated B _ hA (toBase B _ hA X).hom)
     (hfp : IsFinitePresentation B _ hA (toBase B _ hA X).hom)
-    (K : DerivedCategory (Modules.{u, u} B _ hA X.1 X.2)) (hK : QcohDerived B _ hA X K)
-    (h : ∀ E : DerivedCategory (Modules.{u, u} B _ hA X.1 X.2),
-      (smallEtaleRingedSite B _ hA X.1 X.2).IsPseudoCoherent E →
+    (K : DerivedCategory (Modules.{u, u} B _ hA X.obj X.property)) (hK : QcohDerived B _ hA X K)
+    (h : ∀ E : DerivedCategory (Modules.{u, u} B _ hA X.obj X.property),
+      (smallEtaleRingedSite B _ hA X.obj X.property).IsPseudoCoherent E →
         StacksDraft.PseudoCoherence.IsPseudoCoherent
           ((representedAffineDerivedSections B _ hA (baseSiteObj B _ hA)).obj
             ((derivedModulePushforward B _ hA (toBase B _ hA X)).obj
               (((smallEtaleDerivedTensor B _ hA X).obj E).obj K)))) :
-    IsRelativelyPseudoCoherent B _ hA X.1 X.2 (toBase B _ hA X).hom
+    IsRelativelyPseudoCoherent B _ hA X.obj X.property (toBase B _ hA X).hom
       (isLocallyOfFiniteType_of_isLocallyOfFinitePresentation B _ hA hfp.1) ⟨K, hK⟩
 ```
 
@@ -127,7 +127,7 @@ theorem isRelativelyPseudoCoherent_of_isPseudoCoherent_derivedSections_tensor
 
 [Tag 0GFJ](https://stacks.math.columbia.edu/tag/0GFJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isRelativelyPseudoCoherent_of_isPseudoCoherent_derivedSections_tensor_perfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/RelativePseudoCoherentPerfect.lean, line 53](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/RelativePseudoCoherentPerfect.lean#L53).
+**`AlgebraicGeometry.Space.isRelativelyPseudoCoherent_of_isPseudoCoherent_derivedSections_tensor_perfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/RelativePseudoCoherentPerfect.lean, line 59](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DerivedChow/RelativePseudoCoherentPerfect.lean#L59).
 
 > Let `X` be an algebraic space separated and of finite presentation over `A` and
 > `K ∈ D_QCoh(𝒪_X)` with `RΓ(X, E ⊗^𝐋 K)` pseudo-coherent over `A` for every perfect `E`. Then `K`
@@ -138,14 +138,14 @@ theorem isRelativelyPseudoCoherent_of_isPseudoCoherent_derivedSections_tensor_pe
     {X : AlgebraicSpaces B (Spec (CommRingCat.of A)) hA}
     (hsep : IsSeparated B _ hA (toBase B _ hA X).hom)
     (hfp : IsFinitePresentation B _ hA (toBase B _ hA X).hom)
-    (K : DerivedCategory (Modules.{u, u} B _ hA X.1 X.2)) (hK : QcohDerived B _ hA X K)
-    (h : ∀ E : DerivedCategory (Modules.{u, u} B _ hA X.1 X.2),
-      (smallEtaleRingedSite B _ hA X.1 X.2).IsPerfect E →
+    (K : DerivedCategory (Modules.{u, u} B _ hA X.obj X.property)) (hK : QcohDerived B _ hA X K)
+    (h : ∀ E : DerivedCategory (Modules.{u, u} B _ hA X.obj X.property),
+      (smallEtaleRingedSite B _ hA X.obj X.property).IsPerfect E →
         StacksDraft.PseudoCoherence.IsPseudoCoherent
           ((representedAffineDerivedSections B _ hA (baseSiteObj B _ hA)).obj
             ((derivedModulePushforward B _ hA (toBase B _ hA X)).obj
               (((smallEtaleDerivedTensor B _ hA X).obj E).obj K)))) :
-    IsRelativelyPseudoCoherent B _ hA X.1 X.2 (toBase B _ hA X).hom
+    IsRelativelyPseudoCoherent B _ hA X.obj X.property (toBase B _ hA X).hom
       (isLocallyOfFiniteType_of_isLocallyOfFinitePresentation B _ hA hfp.1) ⟨K, hK⟩
 ```
 
@@ -156,4 +156,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.51, Tag 0CTP](https://stacks.math.columbia.edu/tag/0CTP)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

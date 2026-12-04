@@ -8,13 +8,13 @@ proof: formalized
 
 # 37.23 Slicing Cohen-Macaulay morphisms
 
-Section 37.23 of the Stacks Project, [Tag 056X](https://stacks.math.columbia.edu/tag/056X). 6 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 37.23 of the Stacks Project, [Tag 056X](https://stacks.math.columbia.edu/tag/056X). 6 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 056Y, a lemma
 
 [Tag 056Y](https://stacks.math.columbia.edu/tag/056Y) in the Stacks Project.
 
-**`Stacks.AlgebraicGeometry.exists_affineOpen_effectiveCartierDivisor_of_isRegular_fiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/EffectiveCartierSlice.lean, line 214](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/EffectiveCartierSlice.lean#L214).
+**`Stacks.AlgebraicGeometry.exists_affineOpen_effectiveCartierDivisor_of_isRegular_fiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/EffectiveCartierSlice.lean, line 214](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/EffectiveCartierSlice.lean#L214).
 
 > Let `f : X ⟶ S` be locally of finite presentation and flat at `x : X`, and let `h` be an
 > element of the maximal ideal of `𝒪_{X, x}` whose image in the local ring of the fibre `X_{f x}`
@@ -29,23 +29,23 @@ theorem exists_affineOpen_effectiveCartierDivisor_of_isRegular_fiber (f : X ⟶ 
     (hflat : IsFlatAt f.toLRSHom.toShHom x)
     (hregular : IsRegular (((f.fiberι (f x)).stalkMap (f.asFiber x)).hom
       ((f.fiberι_asFiber x).symm ▸ h))) :
-    ∃ (U : X.affineOpens) (hx : x ∈ U.1) (a : Γ(U.1.toScheme, ⊤)),
-      let y : U.1.toScheme := ⟨x, hx⟩
-      let I : U.1.toScheme.IdealSheafData :=
+    ∃ (U : X.affineOpens) (hx : x ∈ U.val) (a : Γ(U.val.toScheme, ⊤)),
+      let y : U.val.toScheme := ⟨x, hx⟩
+      let I : U.val.toScheme.IdealSheafData :=
         Scheme.IdealSheafData.ofIdealTop (Ideal.span {a})
-      (U.1.ι.stalkMap y).hom ((show U.1.ι y = x by rfl).symm ▸ h) =
-          U.1.toScheme.presheaf.germ ⊤ y (by trivial) a ∧
+      (U.val.ι.stalkMap y).hom ((show U.val.ι y = x by rfl).symm ▸ h) =
+          U.val.toScheme.presheaf.germ ⊤ y (by trivial) a ∧
         y ∈ I.support ∧
         Stacks.Divisors.IsEffectiveCartierDivisor I ∧
-        Flat (I.subschemeι ≫ U.1.ι ≫ f) ∧
-        LocallyOfFinitePresentation (I.subschemeι ≫ U.1.ι ≫ f)
+        Flat (I.subschemeι ≫ U.val.ι ≫ f) ∧
+        LocallyOfFinitePresentation (I.subschemeι ≫ U.val.ι ≫ f)
 ```
 
 ## Tag 06LI, a lemma
 
 [Tag 06LI](https://stacks.math.columbia.edu/tag/06LI) in the Stacks Project.
 
-**`Stacks.AlgebraicGeometry.exists_affineOpen_regularImmersion_flat_of_isRegular_fiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/RegularSliceThroughPoint.lean, line 74](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/RegularSliceThroughPoint.lean#L74). References: EGA IV (11.3.8), “c) ⇒ b') for F = O\_X”.
+**`Stacks.AlgebraicGeometry.exists_affineOpen_regularImmersion_flat_of_isRegular_fiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/RegularSliceThroughPoint.lean, line 74](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/RegularSliceThroughPoint.lean#L74). References: EGA IV (11.3.8), “c) ⇒ b') for F = O\_X”.
 
 > **Stacks Project, Lemma 37.23.2 (Tag 06LI).**  Let `f : X ⟶ S` be locally of finite
 > presentation and flat at `x : X`, and let `h : Fin r → 𝒪_{X, x}` be a family whose image in the
@@ -64,25 +64,25 @@ theorem exists_affineOpen_regularImmersion_flat_of_isRegular_fiber
       ((f.fiber (f x)).presheaf.stalk (f.asFiber x))
       (List.ofFn fun i : Fin r =>
         ((f.fiberι (f x)).stalkMap (f.asFiber x)).hom ((f.fiberι_asFiber x).symm ▸ h i))) :
-    ∃ (U : X.affineOpens) (hx : x ∈ U.1) (a : Fin r → Γ(U.1.toScheme, ⊤)),
-      let y : U.1.toScheme := ⟨x, hx⟩
-      let I : U.1.toScheme.IdealSheafData :=
+    ∃ (U : X.affineOpens) (hx : x ∈ U.val) (a : Fin r → Γ(U.val.toScheme, ⊤)),
+      let y : U.val.toScheme := ⟨x, hx⟩
+      let I : U.val.toScheme.IdealSheafData :=
         Scheme.IdealSheafData.ofIdealTop (Ideal.ofList (List.ofFn a))
-      (∀ i : Fin r, (U.1.ι.stalkMap y).hom ((show U.1.ι y = x by rfl).symm ▸ h i) =
-          U.1.toScheme.presheaf.germ ⊤ y (by trivial) (a i)) ∧
+      (∀ i : Fin r, (U.val.ι.stalkMap y).hom ((show U.val.ι y = x by rfl).symm ▸ h i) =
+          U.val.toScheme.presheaf.germ ⊤ y (by trivial) (a i)) ∧
       y ∈ I.support ∧
       IsRegularImmersion I.subschemeι ∧
-      Flat (I.subschemeι ≫ U.1.ι ≫ f) ∧
-      LocallyOfFinitePresentation (I.subschemeι ≫ U.1.ι ≫ f) ∧
+      Flat (I.subschemeι ≫ U.val.ι ≫ f) ∧
+      LocallyOfFinitePresentation (I.subschemeι ≫ U.val.ι ≫ f) ∧
       ∀ (S' : Scheme.{u}) (g : S' ⟶ S),
-        IsRegularImmersion (pullback.snd I.subschemeι (pullback.fst (U.1.ι ≫ f) g))
+        IsRegularImmersion (pullback.snd I.subschemeι (pullback.fst (U.val.ι ≫ f) g))
 ```
 
 ## Tag 056Z, a lemma
 
 [Tag 056Z](https://stacks.math.columbia.edu/tag/056Z) in the Stacks Project.
 
-**`Stacks.AlgebraicGeometry.exists_affineOpen_effectiveCartierDivisor_of_one_le_depth`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/EffectiveCartierSlice.lean, line 367](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/EffectiveCartierSlice.lean#L367). References: EGA IV (19.9.6), “n = 1, F = O\_X”.
+**`Stacks.AlgebraicGeometry.exists_affineOpen_effectiveCartierDivisor_of_one_le_depth`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/EffectiveCartierSlice.lean, line 367](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/EffectiveCartierSlice.lean#L367). References: EGA IV (19.9.6), “n = 1, F = O\_X”.
 
 > Let `f : X ⟶ S` be locally of finite presentation and flat at `x : X`, and assume the local
 > ring of the fibre `X_{f x}` at `x` has depth at least one.  Then some affine open neighbourhood
@@ -96,18 +96,18 @@ theorem exists_affineOpen_effectiveCartierDivisor_of_one_le_depth (f : X ⟶ S)
       Module.depth ((f.fiber (f x)).presheaf.stalk (f.asFiber x))
         (IsLocalRing.maximalIdeal ((f.fiber (f x)).presheaf.stalk (f.asFiber x)))
         ((f.fiber (f x)).presheaf.stalk (f.asFiber x))) :
-    ∃ (U : X.affineOpens) (I : U.1.toScheme.IdealSheafData),
-      x ∈ Set.range (I.subschemeι ≫ U.1.ι) ∧
+    ∃ (U : X.affineOpens) (I : U.val.toScheme.IdealSheafData),
+      x ∈ Set.range (I.subschemeι ≫ U.val.ι) ∧
         Stacks.Divisors.IsEffectiveCartierDivisor I ∧
-        Flat (I.subschemeι ≫ U.1.ι ≫ f) ∧
-        LocallyOfFinitePresentation (I.subschemeι ≫ U.1.ι ≫ f)
+        Flat (I.subschemeι ≫ U.val.ι ≫ f) ∧
+        LocallyOfFinitePresentation (I.subschemeι ≫ U.val.ι ≫ f)
 ```
 
 ## Tag 0570, a lemma
 
 [Tag 0570](https://stacks.math.columbia.edu/tag/0570) in the Stacks Project.
 
-**`Stacks.AlgebraicGeometry.exists_regularImmersion_flat_locallyQuasiFinite_singleton_fiber_of_isCohenMacaulayAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/RegularSliceThroughPoint.lean, line 110](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/RegularSliceThroughPoint.lean#L110). References: EGA IV (19.2.9), “x closed in fibre”; EGA IV (17.16.1).
+**`Stacks.AlgebraicGeometry.exists_regularImmersion_flat_locallyQuasiFinite_singleton_fiber_of_isCohenMacaulayAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/RegularSliceThroughPoint.lean, line 110](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/CohenMacaulaySlice/RegularSliceThroughPoint.lean#L110). References: EGA IV (19.2.9), “x closed in fibre”; EGA IV (17.16.1).
 
 > **Stacks Project, Lemma 37.23.4 (Tag 0570).**  Let `f : X ⟶ S` be locally of finite
 > presentation, let `x : X` be a point at which `f` is Cohen–Macaulay, and assume `x` is closed in
@@ -133,7 +133,7 @@ theorem exists_regularImmersion_flat_locallyQuasiFinite_singleton_fiber_of_isCoh
 
 [Tag 0571](https://stacks.math.columbia.edu/tag/0571) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_flat_locallyQuasiFinite_factorization_through`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/QuasiFiniteSlices.lean, line 559](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/QuasiFiniteSlices.lean#L559).
+**`AlgebraicGeometry.exists_flat_locallyQuasiFinite_factorization_through`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/QuasiFiniteSlices.lean, line 560](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/QuasiFiniteSlices.lean#L560).
 
 > A point in the image of a flat morphism `f : X ⟶ S` locally of
 > finite presentation lies in the image of some `g : S' ⟶ S` which factors as `h ≫ f` through `f`
@@ -152,7 +152,7 @@ theorem exists_flat_locallyQuasiFinite_factorization_through
 
 [Tag 0572](https://stacks.math.columbia.edu/tag/0572) in the Stacks Project.
 
-**`AlgebraicGeometry.hasLocallyQuasiFiniteRefinement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Topologies/Fppf/LocallyQuasiFiniteRefinement.lean, line 126](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Topologies/Fppf/LocallyQuasiFiniteRefinement.lean#L126).
+**`AlgebraicGeometry.hasLocallyQuasiFiniteRefinement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Topologies/Fppf/LocallyQuasiFiniteRefinement.lean, line 126](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Topologies/Fppf/LocallyQuasiFiniteRefinement.lean#L126).
 
 > **Stacks Project, Tag 0572.** An fppf covering `𝒰` of a scheme `S` is refined by an fppf
 > covering `{T_j ⟶ S}`, indexed by the points of `S`, each member of which is locally
@@ -171,4 +171,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 37.23, Tag 056X](https://stacks.math.columbia.edu/tag/056X)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

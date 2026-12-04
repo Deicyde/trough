@@ -8,13 +8,13 @@ proof: formalized
 
 # 91.14 Deformations of algebraic spaces
 
-Section 91.14 of the Stacks Project, [Tag 0D15](https://stacks.math.columbia.edu/tag/0D15). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 91.14 of the Stacks Project, [Tag 0D15](https://stacks.math.columbia.edu/tag/0D15). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0D16, a lemma
 
 [Tag 0D16](https://stacks.math.columbia.edu/tag/0D16) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isThickeningHom_iff_isThickening_smallEtaleRingedToposHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Thickenings/SmallEtaleRingedToposThickeningIff.lean, line 143](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Thickenings/SmallEtaleRingedToposThickeningIff.lean#L143).
+**`AlgebraicGeometry.Space.isThickeningHom_iff_isThickening_smallEtaleRingedToposHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Thickenings/SmallEtaleRingedToposThickeningIff.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Thickenings/SmallEtaleRingedToposThickeningIff.lean#L143).
 
 > **Stacks 0D16.**  Let `S` be a scheme and `i : Z ⟶ Z'` a morphism of algebraic spaces over
 > `S`.  Then `i` is a thickening of algebraic spaces (Stacks 05ZJ, Definition 05ZK: a closed
@@ -36,7 +36,7 @@ theorem isThickeningHom_iff_isThickening_smallEtaleRingedToposHom
 
 [Tag 0D17](https://stacks.math.columbia.edu/tag/0D17) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.FlatThickeningDeformation.classes_naturalAddTorsor_and_autMulEquiv`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatThickeningDeformation/NaturalClassification.lean, line 128](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatThickeningDeformation/NaturalClassification.lean#L128). The attribute's comment: “both parts, with the action on isomorphism classes characterised by the obstruction class of 08UG as in 08UK, and the isomorphism Aut = Ext^0 given explicitly through the automorphism (phi^#)^(-1) of the solution and 08UG”.
+**`AlgebraicGeometry.Space.FlatThickeningDeformation.classes_naturalAddTorsor_and_autMulEquiv`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatThickeningDeformation/NaturalClassification.lean, line 131](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatThickeningDeformation/NaturalClassification.lean#L131). The attribute's comment: “both parts, with the action on isomorphism classes characterised by the obstruction class of 08UG as in 08UK, and the isomorphism Aut = Ext^0 given explicitly through the automorphism (phi^#)^(-1) of the solution and 08UG”.
 
 > **[Stacks Project, Tag 0D17]**, with its natural structures. Let `S` be a scheme, `Y ⊂ Y'` a
 > first order thickening of algebraic spaces over `S` (`hZ`) and `f : X ⟶ Y` a flat morphism of
@@ -80,7 +80,7 @@ theorem classes_naturalAddTorsor_and_autMulEquiv (hf : IsFlat B S hS f.hom)
 
 [Tag 0D3P](https://stacks.math.columbia.edu/tag/0D3P) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEquivalence_of_isPushoutFunctor_of_isIso_coherator_map_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AlgebraExtensionPushoutQcqs.lean, line 296](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AlgebraExtensionPushoutQcqs.lean#L296).
+**`AlgebraicGeometry.Space.isEquivalence_of_isPushoutFunctor_of_isIso_coherator_map_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AlgebraExtensionPushoutQcqs.lean, line 322](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AlgebraExtensionPushoutQcqs.lean#L322).
 
 > **[Stacks Project, Tag 0D3P].** Let `f : X ⟶ Y` be a morphism of algebraic spaces with `X`
 > quasi-compact and quasi-separated, let `φ : ℱ ⟶ 𝒢` be a morphism of `𝒪_X`-modules such that
@@ -97,16 +97,17 @@ theorem classes_naturalAddTorsor_and_autMulEquiv (hf : IsFlat B S hS f.hom)
 ```lean
 theorem isEquivalence_of_isPushoutFunctor_of_isIso_coherator_map_of_qcqs
     (hZ : B.Contains (⊤_ Scheme.{u}))
-    (hXc : IsQuasiCompactSpace B S hS X.1) (hXs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
-    {M N : SheafOfModules.{u} ((sheafCompose (SmallEtale.topology B S hS X.1)
-      (forget₂ CommRingCat.{u} RingCat.{u})).obj (structureSheaf B S hS X.1 X.2))}
+    (hXc : IsQuasiCompactSpace B S hS X.obj) (hXs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
+    {M N : SheafOfModules.{u} ((sheafCompose (SmallEtale.topology B S hS X.obj)
+      (forget₂ CommRingCat.{u} RingCat.{u})).obj (structureSheaf B S hS X.obj X.property))}
     (φ : M ⟶ N)
-    {F : AlgebraExtension (J := SmallEtale.topology B S hS X.1) (inverseImageBaseMap B S hS f) M ⥤
-      AlgebraExtension (J := SmallEtale.topology B S hS X.1) (inverseImageBaseMap B S hS f) N}
+    {F : AlgebraExtension (J := SmallEtale.topology B S hS X.obj) (inverseImageBaseMap B S hS f) M ⥤
+      AlgebraExtension (J := SmallEtale.topology B S hS X.obj) (inverseImageBaseMap B S hS f) N}
     (hF : IsPushoutFunctor.{u, u + 1, u} (a := inverseImageBaseMap B S hS f) φ F)
-    (hDQ : letI := quasicoherentDerivedInclusion_isLeftAdjoint_of_qcqs B S hS hZ X.1 X.2 hXc hXs
+    (hDQ : letI :=
+        quasicoherentDerivedInclusion_isLeftAdjoint_of_qcqs B S hS hZ X.obj X.property hXc hXs
       IsIso ((qcohDerivedProp B S hS X).ι.rightAdjoint.map
-        ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS X.1 X.2) 0).map φ))) :
+        ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS X.obj X.property) 0).map φ))) :
     F.IsEquivalence
 ```
 
@@ -114,7 +115,7 @@ theorem isEquivalence_of_isPushoutFunctor_of_isIso_coherator_map_of_qcqs
 
 [Tag 0D3Q](https://stacks.math.columbia.edu/tag/0D3Q) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEquivalence_of_isKernelPushoutFunctor_of_isIso_coherator_map_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ThickenedBasePushoutEquivalence.lean, line 66](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ThickenedBasePushoutEquivalence.lean#L66).
+**`AlgebraicGeometry.Space.isEquivalence_of_isKernelPushoutFunctor_of_isIso_coherator_map_of_qcqs`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ThickenedBasePushoutEquivalence.lean, line 67](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ThickenedBasePushoutEquivalence.lean#L67).
 
 > **[Stacks Project, Tag 0D3Q].** Let `f : X ⟶ D` be a morphism of algebraic spaces with `X`
 > quasi-compact and quasi-separated, and `i : D ⟶ D'` a closed immersion (for instance a first order
@@ -132,7 +133,7 @@ theorem isEquivalence_of_isPushoutFunctor_of_isIso_coherator_map_of_qcqs
 ```lean
 theorem isEquivalence_of_isKernelPushoutFunctor_of_isIso_coherator_map_of_qcqs
     (hZ : B.Contains (⊤_ Scheme.{u}))
-    (hXc : IsQuasiCompactSpace B S hS X.1) (hXs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
+    (hXc : IsQuasiCompactSpace B S hS X.obj) (hXs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
     (f : X ⟶ D) (i : D ⟶ D') (hi : IsClosedImmersion B S hS i.hom)
     (P : RingedToposExtensionProblem (smallEtaleRingedTopos B S hS X)
       (smallEtaleRingedTopos B S hS D))
@@ -141,16 +142,17 @@ theorem isEquivalence_of_isKernelPushoutFunctor_of_isIso_coherator_map_of_qcqs
       (smallEtaleInverseImageRing B S hS i).obj (smallEtaleRingedTopos B S hS D').O)
     (heBase : eBase.hom ≫ (smallEtaleRingedToposHom B S hS i).fSharpInverseImage =
       P.baseReduction)
-    {N : SheafOfModules.{u} ((sheafCompose (SmallEtale.topology B S hS X.1)
-      (forget₂ CommRingCat.{u} RingCat.{u})).obj (structureSheaf B S hS X.1 X.2))}
+    {N : SheafOfModules.{u} ((sheafCompose (SmallEtale.topology B S hS X.obj)
+      (forget₂ CommRingCat.{u} RingCat.{u})).obj (structureSheaf B S hS X.obj X.property))}
     (φ : P.G ⟶ N)
     {FT : P.CompatibleFirstOrderThickening ⥤
       (RingedToposExtensionProblem.changeKernel P φ).CompatibleFirstOrderThickening}
     (hFT : RingedToposExtensionProblem.IsKernelPushoutFunctor.{u, u + 1, u, u, u + 1, u}
       (S := P) φ FT)
-    (hDQ : letI := quasicoherentDerivedInclusion_isLeftAdjoint_of_qcqs B S hS hZ X.1 X.2 hXc hXs
+    (hDQ : letI := quasicoherentDerivedInclusion_isLeftAdjoint_of_qcqs B S hS hZ X.obj
+             X.property hXc hXs
       IsIso ((qcohDerivedProp B S hS X).ι.rightAdjoint.map
-        ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS X.1 X.2) 0).map φ))) :
+        ((DerivedCategory.singleFunctor (Modules.{u, u} B S hS X.obj X.property) 0).map φ))) :
     FT.IsEquivalence
 ```
 
@@ -161,4 +163,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 91.14, Tag 0D15](https://stacks.math.columbia.edu/tag/0D15)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

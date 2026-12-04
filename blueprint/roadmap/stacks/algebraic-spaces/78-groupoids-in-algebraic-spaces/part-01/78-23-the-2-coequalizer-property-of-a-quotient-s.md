@@ -8,13 +8,13 @@ proof: formalized
 
 # 78.23 The 2-coequalizer property of a quotient stack
 
-Section 78.23 of the Stacks Project, [Tag 04MA](https://stacks.math.columbia.edu/tag/04MA). 2 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 78.23 of the Stacks Project, [Tag 04MA](https://stacks.math.columbia.edu/tag/04MA). 2 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 044T, a lemma
 
 [Tag 044T](https://stacks.math.columbia.edu/tag/044T) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.quotientStackTwoArrow_source_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 429](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L429). The attribute's comment: “source endpoint equality”.
+**`AlgebraicGeometry.Stack.quotientStackTwoArrow_source_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 427](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L427). The attribute's comment: “source endpoint equality”.
 
 > **Stacks 044T.** The composite arrow and the second arrow of a composable pair have the same
 > source in the quotient stack.
@@ -23,15 +23,15 @@ Section 78.23 of the Stacks Project, [Tag 04MA](https://stacks.math.columbia.edu
 theorem quotientStackTwoArrow_source_comp_eq
     (G : GroupoidInAlgebraicSpaces C S hS B) :
     let a₁ := (associatedMap C S hS
-      (pullback.snd G.source.hom G.target.hom)).1.hom
-    let ac := (associatedMap C S hS G.comp.hom).1.hom
+      (pullback.snd G.source.hom G.target.hom)).val.hom
+    let ac := (associatedMap C S hS G.comp.hom).val.hom
     let Fs := BasedFunctor.comp
-      (associatedMap C S hS G.source.hom).1.hom
+      (associatedMap C S hS G.source.hom).val.hom
       (quotientStackProjection G)
   BasedFunctor.comp ac Fs = BasedFunctor.comp a₁ Fs
 ```
 
-**`AlgebraicGeometry.Stack.quotientStackTwoArrow_middle_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 443](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L443). The attribute's comment: “middle endpoint equality”.
+**`AlgebraicGeometry.Stack.quotientStackTwoArrow_middle_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 441](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L441). The attribute's comment: “middle endpoint equality”.
 
 > **Stacks 044T.** The target of the second arrow is the source of the first arrow of a
 > composable pair, as 1-morphisms to the quotient stack.
@@ -40,19 +40,19 @@ theorem quotientStackTwoArrow_source_comp_eq
 theorem quotientStackTwoArrow_middle_comp_eq
     (G : GroupoidInAlgebraicSpaces C S hS B) :
     let a₀ := (associatedMap C S hS
-      (pullback.fst G.source.hom G.target.hom)).1.hom
+      (pullback.fst G.source.hom G.target.hom)).val.hom
     let a₁ := (associatedMap C S hS
-      (pullback.snd G.source.hom G.target.hom)).1.hom
+      (pullback.snd G.source.hom G.target.hom)).val.hom
     let Fs := BasedFunctor.comp
-      (associatedMap C S hS G.source.hom).1.hom
+      (associatedMap C S hS G.source.hom).val.hom
       (quotientStackProjection G)
     let Ft := BasedFunctor.comp
-      (associatedMap C S hS G.target.hom).1.hom
+      (associatedMap C S hS G.target.hom).val.hom
       (quotientStackProjection G)
   BasedFunctor.comp a₁ Ft = BasedFunctor.comp a₀ Fs
 ```
 
-**`AlgebraicGeometry.Stack.quotientStackTwoArrow_target_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 461](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L461). The attribute's comment: “target endpoint equality”.
+**`AlgebraicGeometry.Stack.quotientStackTwoArrow_target_comp_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 459](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L459). The attribute's comment: “target endpoint equality”.
 
 > **Stacks 044T.** The first arrow of a composable pair and the composite arrow have the same
 > target in the quotient stack.
@@ -61,15 +61,15 @@ theorem quotientStackTwoArrow_middle_comp_eq
 theorem quotientStackTwoArrow_target_comp_eq
     (G : GroupoidInAlgebraicSpaces C S hS B) :
     let a₀ := (associatedMap C S hS
-      (pullback.fst G.source.hom G.target.hom)).1.hom
-    let ac := (associatedMap C S hS G.comp.hom).1.hom
+      (pullback.fst G.source.hom G.target.hom)).val.hom
+    let ac := (associatedMap C S hS G.comp.hom).val.hom
     let Ft := BasedFunctor.comp
-      (associatedMap C S hS G.target.hom).1.hom
+      (associatedMap C S hS G.target.hom).val.hom
       (quotientStackProjection G)
   BasedFunctor.comp a₀ Ft = BasedFunctor.comp ac Ft
 ```
 
-**`AlgebraicGeometry.Stack.quotientStackTwoArrow_cocycle`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 707](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L707). The attribute's comment: “vertical-composition identity”.
+**`AlgebraicGeometry.Stack.quotientStackTwoArrow_cocycle`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean, line 705](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoArrowCocycle.lean#L705). The attribute's comment: “vertical-composition identity”.
 
 > **Stacks 044T.** The canonical 2-morphism of a quotient stack sends composition of groupoid
 > arrows to vertical composition of 2-morphisms.
@@ -78,10 +78,10 @@ theorem quotientStackTwoArrow_target_comp_eq
 theorem quotientStackTwoArrow_cocycle
     (G : GroupoidInAlgebraicSpaces C S hS B) :
     let a₀ := (associatedMap C S hS
-      (pullback.fst G.source.hom G.target.hom)).1.hom
+      (pullback.fst G.source.hom G.target.hom)).val.hom
     let a₁ := (associatedMap C S hS
-      (pullback.snd G.source.hom G.target.hom)).1.hom
-    let ac := (associatedMap C S hS G.comp.hom).1.hom
+      (pullback.snd G.source.hom G.target.hom)).val.hom
+    let ac := (associatedMap C S hS G.comp.hom).val.hom
     let α := quotientStackTwoArrow G
     BasedCategory.whiskerLeft ac α =
       eqToHom (quotientStackTwoArrow_source_comp_eq G) ≫
@@ -95,7 +95,7 @@ theorem quotientStackTwoArrow_cocycle
 
 [Tag 044U](https://stacks.math.columbia.edu/tag/044U) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.quotientStack_desc`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/Descent.lean, line 917](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/Descent.lean#L917).
+**`AlgebraicGeometry.Stack.quotientStack_desc`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/Descent.lean, line 918](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/Descent.lean#L918).
 
 > **Stacks 044U.** The quotient stack is a 2-coequalizer of the 2-commutative square of
 > Stacks 044S in the 2-category of stacks in groupoids over the big fppf site: given a stack in
@@ -115,16 +115,16 @@ public theorem quotientStack_desc
     (hX : X.p.IsStackInGroupoids.{u + 1} (BigFppfOver.topology C S hS))
     (f : BasedFunctor (fibredCategory C S hS G.objects.obj).val X)
     (β : BasedFunctor.comp
-      (associatedMap C S hS G.source.hom).1.hom f ⟶
-      BasedFunctor.comp (associatedMap C S hS G.target.hom).1.hom f)
+      (associatedMap C S hS G.source.hom).val.hom f ⟶
+      BasedFunctor.comp (associatedMap C S hS G.target.hom).val.hom f)
     (hβ : IsCocycle G X f β) :
     ∃ (g : BasedFunctor (quotientStack G) X)
       (α : BasedFunctor.comp (quotientStackProjection G) g ≅ f),
       BasedCategory.whiskerLeft
-          (associatedMap C S hS G.source.hom).1.hom α.hom ≫ β =
+          (associatedMap C S hS G.source.hom).val.hom α.hom ≫ β =
         BasedCategory.whiskerRight (quotientStackTwoArrow G) g ≫
           BasedCategory.whiskerLeft
-            (associatedMap C S hS G.target.hom).1.hom α.hom
+            (associatedMap C S hS G.target.hom).val.hom α.hom
 ```
 
 ## Depends on
@@ -134,4 +134,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 78.23, Tag 04MA](https://stacks.math.columbia.edu/tag/04MA)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

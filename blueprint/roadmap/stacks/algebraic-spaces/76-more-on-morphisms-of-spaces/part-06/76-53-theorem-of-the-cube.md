@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.53 Theorem of the cube
 
-Section 76.53 of the Stacks Project, [Tag 0D22](https://stacks.math.columbia.edu/tag/0D22). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.53 of the Stacks Project, [Tag 0D22](https://stacks.math.columbia.edu/tag/0D22). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0D23, a lemma
 
 [Tag 0D23](https://stacks.math.columbia.edu/tag/0D23) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isImmersion_isFinitePresentation_factorsThrough_iff_hasDescentAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DescentLocus/Theorem.lean, line 294](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/DescentLocus/Theorem.lean#L294).
+**`AlgebraicGeometry.Space.exists_isImmersion_isFinitePresentation_factorsThrough_iff_hasDescentAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/DescentLocus/Theorem.lean, line 296](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/DescentLocus/Theorem.lean#L296).
 
 > Let `f : X ⟶ Y` be a flat, proper morphism of finite presentation of algebraic spaces over
 > `S`, and `E` a finite locally free `𝒪_X`-module. Assume that for every `g : Y' ⟶ Y`, with base
@@ -28,7 +28,7 @@ Section 76.53 of the Stacks Project, [Tag 0D22](https://stacks.math.columbia.edu
 theorem exists_isImmersion_isFinitePresentation_factorsThrough_iff_hasDescentAt
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (hfl : IsFlat B S hS f.hom)
     (hP : IsProper B S hS f.hom) (hfp : IsFinitePresentation B S hS f.hom)
-    (E : Modules.{u, u} B S hS X.1 X.2) (hE : SheafOfModules.IsFiniteLocallyFree E)
+    (E : Modules.{u, u} B S hS X.obj X.property) (hE : SheafOfModules.IsFiniteLocallyFree E)
     (hiso : ∀ {Y' : AlgebraicSpaces B S hS} (g : Y' ⟶ Y),
       IsIso (structureSharp B S hS (pullback.snd f g))) :
     ∃ (Z : AlgebraicSpaces B S hS) (j : Z ⟶ Y),
@@ -44,4 +44,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.53, Tag 0D22](https://stacks.math.columbia.edu/tag/0D22)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

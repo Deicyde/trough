@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.20 Cohomology and base change, IV
 
-Section 75.20 of the Stacks Project, [Tag 08IM](https://stacks.math.columbia.edu/tag/08IM). 7 tags here are carried by 14 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.20 of the Stacks Project, [Tag 08IM](https://stacks.math.columbia.edu/tag/08IM). 7 tags here are carried by 14 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 08IN, a lemma
 
 [Tag 08IN](https://stacks.math.columbia.edu/tag/08IN) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_smallEtaleProjectionFormulaMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleProjectionFormulaIso.lean, line 126](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleProjectionFormulaIso.lean#L126).
+**`AlgebraicGeometry.Space.isIso_smallEtaleProjectionFormulaMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleProjectionFormulaIso.lean, line 124](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleProjectionFormulaIso.lean#L124).
 
 > **Stacks 08IN.**  Let `f : X ⟶ Y` be a quasi-compact and quasi-separated morphism of
 > algebraic spaces, `E ∈ D_QCoh(𝒪_X)` and `K ∈ D_QCoh(𝒪_Y)`.  Then the projection formula map
@@ -34,7 +34,7 @@ theorem isIso_smallEtaleProjectionFormulaMap (hfqc : IsQuasiCompact B S hS f.hom
 
 [Tag 08IP](https://stacks.math.columbia.edu/tag/08IP) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.TorIndependent`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependence.lean, line 58](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependence.lean#L58).
+**`AlgebraicGeometry.Space.TorIndependent`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependence.lean, line 58](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependence.lean#L58).
 
 > **Stacks 08IP.** Two algebraic spaces are Tor independent over a base when the geometric
 > étale local rings at every compatible pair of points are Tor independent
@@ -52,7 +52,7 @@ public def TorIndependent {B : BigFppfSite.{u}} {S : Scheme.{u}}
 
 [Tag 08IQ](https://stacks.math.columbia.edu/tag/08IQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.torIndependent_iff_forall_etale_diagram`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean, line 382](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean#L382). The attribute's comment: “(1) <=> (2)”.
+**`AlgebraicGeometry.Space.torIndependent_iff_forall_etale_diagram`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean, line 382](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean#L382). The attribute's comment: “(1) <=> (2)”.
 
 > **Stacks 08IQ, (1) ⟺ (2).**  Let `X` and `Y` be algebraic spaces over an algebraic space
 > `B`.  Then `X` and `Y` are Tor independent over `B` if and only if for every commutative
@@ -81,14 +81,15 @@ public def TorIndependent {B : BigFppfSite.{u}} {S : Scheme.{u}}
 ```lean
 public theorem torIndependent_iff_forall_etale_diagram {Bs X Y : AlgebraicSpaces B S hS}
     (fX : X ⟶ Bs) (gY : Y ⟶ Bs) :
-    TorIndependent X.2 Y.2 Bs.2 fX.hom gY.hom ↔
+    TorIndependent X.property Y.property Bs.property fX.hom gY.hom ↔
       ∀ (U V W : AlgebraicSpaces B S hS) (a : U ⟶ X) (b : V ⟶ Y) (c : W ⟶ Bs)
         (uw : U ⟶ W) (vw : V ⟶ W), IsEtale B S hS a.hom → IsEtale B S hS b.hom →
         IsEtale B S hS c.hom → uw.hom ≫ c.hom = a.hom ≫ fX.hom →
-        vw.hom ≫ c.hom = b.hom ≫ gY.hom → TorIndependent U.2 V.2 W.2 uw.hom vw.hom
+        vw.hom ≫ c.hom = b.hom ≫ gY.hom →
+        TorIndependent U.property V.property W.property uw.hom vw.hom
 ```
 
-**`AlgebraicGeometry.Space.torIndependent_of_isEtale_surjective_diagram`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean, line 524](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean#L524). The attribute's comment: “(3) => (1)”.
+**`AlgebraicGeometry.Space.torIndependent_of_isEtale_surjective_diagram`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean, line 525](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean#L525). The attribute's comment: “(3) => (1)”.
 
 > **Stacks 08IQ, (3) ⟹ (1).**  Let `X` and `Y` be algebraic spaces over an algebraic space
 > `Bs`.  Suppose given one commutative diagram
@@ -119,11 +120,11 @@ public theorem torIndependent_of_isEtale_surjective_diagram
     (haEtale : IsEtale B S hS a.hom) (hbEtale : IsEtale B S hS b.hom)
     (huEtale : IsEtale B S hS u'.hom) (huSurj : IsSurjective B S hS u'.hom)
     (hvEtale : IsEtale B S hS v'.hom) (hvSurj : IsSurjective B S hS v'.hom)
-    (h : TorIndependent U.2 V.2 W.2 uw.hom vw.hom) :
-    TorIndependent X.2 Y.2 Bs.2 fX.hom gY.hom
+    (h : TorIndependent U.property V.property W.property uw.hom vw.hom) :
+    TorIndependent X.property Y.property Bs.property fX.hom gY.hom
 ```
 
-**`AlgebraicGeometry.Space.exists_isEtale_surjective_diagram_of_torIndependent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean, line 655](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean#L655). The attribute's comment: “(1) => (3)”.
+**`AlgebraicGeometry.Space.exists_isEtale_surjective_diagram_of_torIndependent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean, line 659](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceEtaleLocal.lean#L659). The attribute's comment: “(1) => (3)”.
 
 > **Stacks 08IQ, (1) ⟹ (3).**  Let `X` and `Y` be algebraic spaces over an algebraic space
 > `Bs` which are Tor independent over `Bs`.  Then there is a commutative diagram
@@ -144,7 +145,7 @@ public theorem torIndependent_of_isEtale_surjective_diagram
 ```lean
 public theorem exists_isEtale_surjective_diagram_of_torIndependent
     {Bs X Y : AlgebraicSpaces B S hS} (fX : X ⟶ Bs) (gY : Y ⟶ Bs)
-    (h : TorIndependent X.2 Y.2 Bs.2 fX.hom gY.hom) :
+    (h : TorIndependent X.property Y.property Bs.property fX.hom gY.hom) :
     ∃ (U V W PX PY : AlgebraicSpaces B S hS) (c : W ⟶ Bs) (a : U ⟶ X) (uw : U ⟶ W)
       (b : V ⟶ Y) (vw : V ⟶ W) (pX : PX ⟶ X) (pW : PX ⟶ W) (qY : PY ⟶ Y) (qW : PY ⟶ W)
       (u' : U ⟶ PX) (v' : V ⟶ PY),
@@ -154,10 +155,10 @@ public theorem exists_isEtale_surjective_diagram_of_torIndependent
         IsEtale B S hS a.hom ∧ IsEtale B S hS b.hom ∧
         IsEtale B S hS u'.hom ∧ IsSurjective B S hS u'.hom ∧
         IsEtale B S hS v'.hom ∧ IsSurjective B S hS v'.hom ∧
-        TorIndependent U.2 V.2 W.2 uw.hom vw.hom
+        TorIndependent U.property V.property W.property uw.hom vw.hom
 ```
 
-**`AlgebraicGeometry.Space.torIndependent_of_torIndependent_scheme_diagram`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceSchemeComparison.lean, line 594](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceSchemeComparison.lean#L594). The attribute's comment: “(4) => (1)”.
+**`AlgebraicGeometry.Space.torIndependent_of_torIndependent_scheme_diagram`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceSchemeComparison.lean, line 594](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceSchemeComparison.lean#L594). The attribute's comment: “(4) => (1)”.
 
 > **Stacks 08IQ, (4) ⟹ (1).**  Let `X` and `Y` be algebraic spaces over an algebraic space
 > `Bs`.  Suppose given one commutative diagram
@@ -183,10 +184,10 @@ public theorem exists_isEtale_surjective_diagram_of_torIndependent
 theorem torIndependent_of_torIndependent_scheme_diagram
     {Bs X Y PX PY : AlgebraicSpaces B S hS} (fX : X ⟶ Bs) (gY : Y ⟶ Bs)
     {U₀ V₀ W₀ : BigFppfOver B S hS}
-    (c : yoneda.obj W₀ ⟶ Bs.1) (a : yoneda.obj U₀ ⟶ X.1) (uw : U₀ ⟶ W₀)
-    (b : yoneda.obj V₀ ⟶ Y.1) (vw : V₀ ⟶ W₀)
-    (pX : PX ⟶ X) (pW : PX.1 ⟶ yoneda.obj W₀) (qY : PY ⟶ Y) (qW : PY.1 ⟶ yoneda.obj W₀)
-    (u' : yoneda.obj U₀ ⟶ PX.1) (v' : yoneda.obj V₀ ⟶ PY.1)
+    (c : yoneda.obj W₀ ⟶ Bs.obj) (a : yoneda.obj U₀ ⟶ X.obj) (uw : U₀ ⟶ W₀)
+    (b : yoneda.obj V₀ ⟶ Y.obj) (vw : V₀ ⟶ W₀)
+    (pX : PX ⟶ X) (pW : PX.obj ⟶ yoneda.obj W₀) (qY : PY ⟶ Y) (qW : PY.obj ⟶ yoneda.obj W₀)
+    (u' : yoneda.obj U₀ ⟶ PX.obj) (v' : yoneda.obj V₀ ⟶ PY.obj)
     (sqX : IsPullback pX.hom pW fX.hom c) (sqY : IsPullback qY.hom qW gY.hom c)
     (hu'X : u' ≫ pX.hom = a) (hu'W : u' ≫ pW = yoneda.map uw)
     (hv'Y : v' ≫ qY.hom = b) (hv'W : v' ≫ qW = yoneda.map vw)
@@ -196,10 +197,10 @@ theorem torIndependent_of_torIndependent_scheme_diagram
     (hvEtale : IsEtale B S hS v') (hvSurj : IsSurjective B S hS v')
     (h : AlgebraicGeometry.TorIndependent ((BigFppfOver.toScheme B S hS).map uw)
       ((BigFppfOver.toScheme B S hS).map vw)) :
-    TorIndependent X.2 Y.2 Bs.2 fX.hom gY.hom
+    TorIndependent X.property Y.property Bs.property fX.hom gY.hom
 ```
 
-**`AlgebraicGeometry.Space.exists_torIndependent_scheme_diagram_of_torIndependent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceSchemeConverse.lean, line 601](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceSchemeConverse.lean#L601). The attribute's comment: “(1) => (4)”.
+**`AlgebraicGeometry.Space.exists_torIndependent_scheme_diagram_of_torIndependent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceSchemeConverse.lean, line 601](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TorIndependenceSchemeConverse.lean#L601). The attribute's comment: “(1) => (4)”.
 
 > **Stacks 08IQ, (1) ⟹ (4).**  Let `X` and `Y` be algebraic spaces over an algebraic space
 > `Bs` which are Tor independent over `Bs`.  Then there is a commutative diagram
@@ -223,12 +224,12 @@ theorem torIndependent_of_torIndependent_scheme_diagram
 ```lean
 theorem exists_torIndependent_scheme_diagram_of_torIndependent
     {Bs X Y : AlgebraicSpaces B S hS} (fX : X ⟶ Bs) (gY : Y ⟶ Bs)
-    (h : TorIndependent X.2 Y.2 Bs.2 fX.hom gY.hom) :
+    (h : TorIndependent X.property Y.property Bs.property fX.hom gY.hom) :
     ∃ (U₀ V₀ W₀ : BigFppfOver B S hS) (PX PY : AlgebraicSpaces B S hS)
-      (c : yoneda.obj W₀ ⟶ Bs.1) (a : yoneda.obj U₀ ⟶ X.1) (uw : U₀ ⟶ W₀)
-      (b : yoneda.obj V₀ ⟶ Y.1) (vw : V₀ ⟶ W₀)
-      (pX : PX ⟶ X) (pW : PX.1 ⟶ yoneda.obj W₀) (qY : PY ⟶ Y) (qW : PY.1 ⟶ yoneda.obj W₀)
-      (u' : yoneda.obj U₀ ⟶ PX.1) (v' : yoneda.obj V₀ ⟶ PY.1),
+      (c : yoneda.obj W₀ ⟶ Bs.obj) (a : yoneda.obj U₀ ⟶ X.obj) (uw : U₀ ⟶ W₀)
+      (b : yoneda.obj V₀ ⟶ Y.obj) (vw : V₀ ⟶ W₀)
+      (pX : PX ⟶ X) (pW : PX.obj ⟶ yoneda.obj W₀) (qY : PY ⟶ Y) (qW : PY.obj ⟶ yoneda.obj W₀)
+      (u' : yoneda.obj U₀ ⟶ PX.obj) (v' : yoneda.obj V₀ ⟶ PY.obj),
       IsPullback pX.hom pW fX.hom c ∧ IsPullback qY.hom qW gY.hom c ∧
         u' ≫ pX.hom = a ∧ u' ≫ pW = yoneda.map uw ∧ v' ≫ qY.hom = b ∧
         v' ≫ qW = yoneda.map vw ∧
@@ -244,7 +245,7 @@ theorem exists_torIndependent_scheme_diagram_of_torIndependent
 
 [Tag 08IR](https://stacks.math.columbia.edu/tag/08IR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_smallEtaleDerivedBaseChangeMap_of_torIndependent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleDerivedTorIndependentBaseChange.lean, line 249](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleDerivedTorIndependentBaseChange.lean#L249).
+**`AlgebraicGeometry.Space.isIso_smallEtaleDerivedBaseChangeMap_of_torIndependent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleDerivedTorIndependentBaseChange.lean, line 249](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleDerivedTorIndependentBaseChange.lean#L249).
 
 > **Stacks 08IR.**  Let `g : Y' ⟶ Y` be a morphism of algebraic spaces and `f : X ⟶ Y` a
 > quasi-compact and quasi-separated one, with base change `f' : X' ⟶ Y'`, `g' : X' ⟶ X`.  If `X`
@@ -254,7 +255,7 @@ theorem exists_torIndependent_scheme_diagram_of_torIndependent
 ```lean
 theorem isIso_smallEtaleDerivedBaseChangeMap_of_torIndependent (sq : IsPullback g' f' f g)
     (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hTor : TorIndependent X.2 Y'.2 Y.2 f.hom g.hom)
+    (hTor : TorIndependent X.property Y'.property Y.property f.hom g.hom)
     (E : DerivedCategory (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)))
     (hE : QcohDerived B S hS X E) :
     IsIso (smallEtaleDerivedModuleBaseChangeMap B S hS f g f' g' sq.w E)
@@ -264,7 +265,7 @@ theorem isIso_smallEtaleDerivedBaseChangeMap_of_torIndependent (sq : IsPullback 
 
 [Tag 0E4S](https://stacks.math.columbia.edu/tag/0E4S) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_globalDerivedHomBaseChangeMap_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChangeIso.lean, line 93](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChangeIso.lean#L93). The attribute's comment: “case (1): M perfect, K in D\_QCoh”.
+**`AlgebraicGeometry.Space.isIso_globalDerivedHomBaseChangeMap_of_isPerfect`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChangeIso.lean, line 99](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChangeIso.lean#L99). The attribute's comment: “case (1): M perfect, K in D\_QCoh”.
 
 > **Stacks 0E4S, case (1).** Let `g : S' ⟶ S` be a morphism of affine schemes, `R = Γ(S, 𝒪)`,
 > `R' = Γ(S', 𝒪)`, and let `X' = X ×_S S'` for `f : X ⟶ S` quasi-compact and quasi-separated with
@@ -275,15 +276,15 @@ theorem isIso_smallEtaleDerivedBaseChangeMap_of_torIndependent (sq : IsPullback 
 theorem isIso_globalDerivedHomBaseChangeMap_of_isPerfect
     (sq : IsPullback g' f' f (representedSpaceMap B S hS g))
     (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hTor : TorIndependent X.2 (isAlgebraicSpace_yoneda B S hS U')
+    (hTor : TorIndependent X.property (isAlgebraicSpace_yoneda B S hS U')
       (isAlgebraicSpace_yoneda B S hS U) f.hom (representedSpaceMap B S hS g).hom)
     (M K : DerivedCategory (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)))
-    (hM : RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.1 X.2) M)
+    (hM : RingedSite.IsPerfect (smallEtaleRingedSite B S hS X.obj X.property) M)
     (hK : QcohDerived B S hS X K) :
     IsIso (globalDerivedHomBaseChangeMap B S hS g f f' g' sq.w M K)
 ```
 
-**`AlgebraicGeometry.Space.isIso_globalDerivedHomBaseChangeMap_of_isPseudoCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChangeIso.lean, line 118](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChangeIso.lean#L118). The attribute's comment: “case (2): M pseudo-coherent, K in D^+\_QCoh, R' of finite tor dimension over R”.
+**`AlgebraicGeometry.Space.isIso_globalDerivedHomBaseChangeMap_of_isPseudoCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChangeIso.lean, line 124](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChangeIso.lean#L124). The attribute's comment: “case (2): M pseudo-coherent, K in D^+\_QCoh, R' of finite tor dimension over R”.
 
 > **Stacks 0E4S, case (2).** Let `g : S' ⟶ S` be a morphism of affine schemes, `R = Γ(S, 𝒪)`,
 > `R' = Γ(S', 𝒪)`, and let `X' = X ×_S S'` for `f : X ⟶ S` quasi-compact and quasi-separated with
@@ -295,16 +296,17 @@ theorem isIso_globalDerivedHomBaseChangeMap_of_isPerfect
 theorem isIso_globalDerivedHomBaseChangeMap_of_isPseudoCoherent
     (sq : IsPullback g' f' f (representedSpaceMap B S hS g))
     (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hTor : TorIndependent X.2 (isAlgebraicSpace_yoneda B S hS U')
+    (hTor : TorIndependent X.property (isAlgebraicSpace_yoneda B S hS U')
       (isAlgebraicSpace_yoneda B S hS U) f.hom (representedSpaceMap B S hS g).hom)
     (hR' : AlgebraicGeometry.HasFiniteTorDimensionRingHom
       (representedAffineCommRingCatHom B S hS g).hom)
     (M K : DerivedCategory (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)))
-    (hM : RingedSite.IsPseudoCoherent (smallEtaleRingedSite B S hS X.1 X.2) M)
+    (hM : RingedSite.IsPseudoCoherent (smallEtaleRingedSite B S hS X.obj X.property) M)
     (hK : DerivedCategoryB.derivedCategoryBPlus
           (A := SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X))
           (SheafOfModules.isQuasicoherentOnSite.{u + 1, u, u, u}
-            ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O))) K) :
+            ((Stacks.SheafOfModules.Tensor.ringSheaf
+                (smallEtaleRingedSite B S hS X.obj X.property).O))) K) :
     IsIso (globalDerivedHomBaseChangeMap B S hS g f f' g' sq.w M K)
 ```
 
@@ -312,7 +314,7 @@ theorem isIso_globalDerivedHomBaseChangeMap_of_isPseudoCoherent
 
 [Tag 0E4T](https://stacks.math.columbia.edu/tag/0E4T) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.globalDerivedHomBaseChangeMap_comp_map_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChange.lean, line 236](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChange.lean#L236).
+**`AlgebraicGeometry.Space.globalDerivedHomBaseChangeMap_comp_map_counit`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChange.lean, line 238](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/GlobalDerivedHomBaseChange.lean#L238).
 
 > For `M ∈ D(𝒪_X)` and `L ∈ D(𝒪_{X'})`, the canonical map of Stacks 0E4S at `(M, Rg'_*L)`
 > followed by `RΓ(X', -)` of `R𝓗om(L(g')^*M, -)` of the counit `L(g')^*Rg'_*L ⟶ L` is the
@@ -343,7 +345,7 @@ theorem globalDerivedHomBaseChangeMap_comp_map_counit
 
 [Tag 0DKD](https://stacks.math.columbia.edu/tag/0DKD) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.hasTorAmplitude_derivedScalarRestriction_smallEtaleDerivedModulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullback.lean, line 608](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullback.lean#L608). The attribute's comment: “part (1)”.
+**`AlgebraicGeometry.Space.hasTorAmplitude_derivedScalarRestriction_smallEtaleDerivedModulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullback.lean, line 620](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullback.lean#L620). The attribute's comment: “part (1)”.
 
 > **Stacks 0DKD (1).** Let `X' → X`, `Y' → Y` be a cartesian square of algebraic spaces over
 > `S` with `X` and `Y'` Tor independent over `Y`. If `E ∈ D(𝒪_X)` has Tor amplitude in `[a, b]`
@@ -352,16 +354,16 @@ theorem globalDerivedHomBaseChangeMap_comp_map_counit
 
 ```lean
 theorem hasTorAmplitude_derivedScalarRestriction_smallEtaleDerivedModulePullback
-    (htor : TorIndependent X.2 Y'.2 Y.2 f.hom g.hom)
+    (htor : TorIndependent X.property Y'.property Y.property f.hom g.hom)
     (T : Stacks.SheafOfModules.DerivedTensorProduct (inverseImageRingedSite B S hS f))
     (T' : Stacks.SheafOfModules.DerivedTensorProduct (inverseImageRingedSite B S hS f'))
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2)) (a b : ℤ)
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property)) (a b : ℤ)
     (hE : HasTorAmplitude T ((derivedScalarRestriction B S hS f).obj E) a b) :
     HasTorAmplitude T' ((derivedScalarRestriction B S hS f').obj
       ((smallEtaleDerivedModulePullback B S hS g').obj E)) a b
 ```
 
-**`AlgebraicGeometry.Space.isIso_smallEtaleDerivedModulePullbackComparison_of_isFlatOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullback.lean, line 764](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullback.lean#L764). The attribute's comment: “part (2)”.
+**`AlgebraicGeometry.Space.isIso_smallEtaleDerivedModulePullbackComparison_of_isFlatOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullback.lean, line 777](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullback.lean#L777). The attribute's comment: “part (2)”.
 
 > **Stacks 0DKD (2).** For a cartesian square of algebraic spaces with `X` and `Y'` Tor
 > independent over `Y`, and a quasi-coherent `𝒪_X`-module `𝒢` flat over `Y` (Stacks 05VV), the
@@ -369,15 +371,16 @@ theorem hasTorAmplitude_derivedScalarRestriction_smallEtaleDerivedModulePullback
 
 ```lean
 theorem isIso_smallEtaleDerivedModulePullbackComparison_of_isFlatOver
-    (htor : TorIndependent X.2 Y'.2 Y.2 f.hom g.hom) (G : Modules.{u, u} B S hS X.1 X.2)
-    [G.IsQuasicoherentOnSite] (hG : IsFlatOver B S hS X.2 f.hom G) :
+    (htor : TorIndependent X.property Y'.property Y.property f.hom g.hom) (G : Modules.{u, u} B S hS
+        X.obj X.property)
+    [G.IsQuasicoherentOnSite] (hG : IsFlatOver B S hS X.property f.hom G) :
     IsIso ((smallEtaleDerivedModulePullbackComparison B S hS g').app
       ((HomotopyCategory.quotient _ (ComplexShape.up ℤ)).obj
         ((CochainComplex.singleFunctor
           (SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X)) 0).obj G)))
 ```
 
-**`AlgebraicGeometry.Space.isIso_smallEtaleDerivedModulePullbackComparison_of_ringedToposHom_isFlatOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullbackRingedFlat.lean, line 149](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullbackRingedFlat.lean#L149). The attribute's comment: “part (2)”.
+**`AlgebraicGeometry.Space.isIso_smallEtaleDerivedModulePullbackComparison_of_ringedToposHom_isFlatOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullbackRingedFlat.lean, line 145](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/TorIndependentDerivedPullbackRingedFlat.lean#L145). The attribute's comment: “part (2)”.
 
 > For a cartesian square of algebraic spaces with `X` and `Y'` Tor independent over `Y`, and an
 > `𝒪_X`-module `𝒢` flat over `Y` — flat as an `f⁻¹𝒪_Y`-module, Stacks 08M5 — the canonical
@@ -385,7 +388,7 @@ theorem isIso_smallEtaleDerivedModulePullbackComparison_of_isFlatOver
 
 ```lean
 theorem isIso_smallEtaleDerivedModulePullbackComparison_of_ringedToposHom_isFlatOver
-    (htor : TorIndependent X.2 Y'.2 Y.2 f.hom g.hom)
+    (htor : TorIndependent X.property Y'.property Y.property f.hom g.hom)
     (G : SheafOfModules.{u} (ringedToposStructureRingSheaf B S hS X))
     (hG : RingedToposHom.IsFlatOver (X := smallEtaleRingedTopos B S hS X)
       (Y := smallEtaleRingedTopos B S hS Y) (smallEtaleRingedToposHom B S hS f) G) :
@@ -402,4 +405,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.20, Tag 08IM](https://stacks.math.columbia.edu/tag/08IM)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

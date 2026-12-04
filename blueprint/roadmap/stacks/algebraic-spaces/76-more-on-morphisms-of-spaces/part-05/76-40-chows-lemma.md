@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.40 Chow's lemma
 
-Section 76.40 of the Stacks Project, [Tag 088P](https://stacks.math.columbia.edu/tag/088P). 5 tags here are carried by 4 declarations of the repository (all in StacksFrontier) and 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.40 of the Stacks Project, [Tag 088P](https://stacks.math.columbia.edu/tag/088P). 5 tags here are carried by 4 declarations of the repository (all in StacksFrontier) and 2 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 088Q, a lemma
 
 [Tag 088Q](https://stacks.math.columbia.edu/tag/088Q) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_isOpenImmersion_of_isOpenImmersion_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CommonAdmissibleBlowupUnconditional.lean, line 55](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CommonAdmissibleBlowupUnconditional.lean#L55).
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_isOpenImmersion_of_isOpenImmersion_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CommonAdmissibleBlowupUnconditional.lean, line 55](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CommonAdmissibleBlowupUnconditional.lean#L55).
 
 > **Stacks 088Q.** Let `Y` be a quasi-compact and quasi-separated algebraic space over `S` and
 > let `j₁ : U ⟶ X₁`, `j₂ : U ⟶ X₂` be open immersions of algebraic spaces over `Y`, with `U`,
@@ -28,8 +28,8 @@ Section 76.40 of the Stacks Project, [Tag 088P](https://stacks.math.columbia.edu
 theorem exists_isAdmissibleBlowup_isOpenImmersion_of_isOpenImmersion_unconditional
     {Y U X₁ X₂ : AlgebraicSpaces B S hS}
     (f₁ : X₁ ⟶ Y) (f₂ : X₂ ⟶ Y) (j₁ : U ⟶ X₁) (j₂ : U ⟶ X₂)
-    (hYqc : IsQuasiCompactSpace B S hS Y.1)
-    (hYqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal Y.1)
+    (hYqc : IsQuasiCompactSpace B S hS Y.obj)
+    (hYqs : IsAbsolutelyQuasiSeparated B S hS B.contains_terminal Y.obj)
     (hj₁ : IsOpenImmersion B S hS j₁.hom) (hj₂ : IsOpenImmersion B S hS j₂.hom)
     (hj : j₁ ≫ f₁ = j₂ ≫ f₂)
     (hUft : IsFiniteType B S hS (j₁ ≫ f₁).hom)
@@ -38,9 +38,9 @@ theorem exists_isAdmissibleBlowup_isOpenImmersion_of_isOpenImmersion_uncondition
     ∃ (X₁' X₂' X : AlgebraicSpaces B S hS) (b₁ : X₁' ⟶ X₁) (b₂ : X₂' ⟶ X₂)
       (i₁ : X₁' ⟶ X) (i₂ : X₂' ⟶ X) (g : X ⟶ Y) (u₁ : U ⟶ X₁') (u₂ : U ⟶ X₂'),
       IsAdmissibleBlowup B S hS ⟨Subfunctor.range j₁.hom, @isOpenSubspace_range_of_open B S hS
-        _ _ j₁.hom (mono_of_isOpenImmersion B S hS _ hj₁) U.2 hj₁⟩ b₁ ∧
+        _ _ j₁.hom (mono_of_isOpenImmersion B S hS _ hj₁) U.property hj₁⟩ b₁ ∧
       IsAdmissibleBlowup B S hS ⟨Subfunctor.range j₂.hom, @isOpenSubspace_range_of_open B S hS
-        _ _ j₂.hom (mono_of_isOpenImmersion B S hS _ hj₂) U.2 hj₂⟩ b₂ ∧
+        _ _ j₂.hom (mono_of_isOpenImmersion B S hS _ hj₂) U.property hj₂⟩ b₂ ∧
       IsOpenImmersion B S hS i₁.hom ∧ IsOpenImmersion B S hS i₂.hom ∧
       IsSeparated B S hS g.hom ∧ IsFiniteType B S hS g.hom ∧
       i₁ ≫ g = b₁ ≫ f₁ ∧ i₂ ≫ g = b₂ ≫ f₂ ∧
@@ -52,7 +52,7 @@ theorem exists_isAdmissibleBlowup_isOpenImmersion_of_isOpenImmersion_uncondition
 
 [Tag 088R](https://stacks.math.columbia.edu/tag/088R) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.hasChowBlowupDiagram_of_isFiniteType_of_isSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChowBlowupDiagramExistence.lean, line 88](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ChowBlowupDiagramExistence.lean#L88).
+**`AlgebraicGeometry.Space.hasChowBlowupDiagram_of_isFiniteType_of_isSeparated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChowBlowupDiagramExistence.lean, line 88](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ChowBlowupDiagramExistence.lean#L88).
 
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S` and let `U ⊆ X` be an open
 > subspace. Assume that `U` is quasi-compact, that `Y` is quasi-compact and quasi-separated, that
@@ -88,7 +88,7 @@ theorem hasChowBlowupDiagram_of_isFiniteType_of_isSeparated
 
 [Tag 088S](https://stacks.math.columbia.edu/tag/088S) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_denseOpen_hasChowBlowupDiagram`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChowBlowupDiagramNoetherian.lean, line 62](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ChowBlowupDiagramNoetherian.lean#L62).
+**`AlgebraicGeometry.Space.exists_denseOpen_hasChowBlowupDiagram`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ChowBlowupDiagramNoetherian.lean, line 62](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ChowBlowupDiagramNoetherian.lean#L62).
 
 > **Stacks 088S.**  Let `f : X ⟶ Y` be a separated morphism of finite type of algebraic spaces
 > over `S`, with `Y` Noetherian.  Then there are a dense open subspace `U ⊆ X`, an integer `n` and
@@ -116,7 +116,7 @@ theorem exists_denseOpen_hasChowBlowupDiagram (hTop : B.Contains (⊤_ Scheme.{u
 
 [Tag 088T](https://stacks.math.columbia.edu/tag/088T) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isRelativelyAmple_of_isAdmissibleBlowup_of_projectiveSpaceImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupProjectiveRelativeAmple.lean, line 69](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupProjectiveRelativeAmple.lean#L69).
+**`AlgebraicGeometry.Space.exists_isRelativelyAmple_of_isAdmissibleBlowup_of_projectiveSpaceImmersion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupProjectiveRelativeAmple.lean, line 69](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupProjectiveRelativeAmple.lean#L69).
 
 > **Stacks 088T.** Let `Y` be a quasi-compact algebraic space, `i : Z ⟶ ℙⁿ_Y` a closed
 > immersion, `U ⊆ Z` an open subspace and `b : Z' ⟶ Z` a `U`-admissible blowup, as in Lemmas 088R
@@ -129,25 +129,25 @@ theorem exists_denseOpen_hasChowBlowupDiagram (hTop : B.Contains (⊤_ Scheme.{u
 
 ```lean
 theorem exists_isRelativelyAmple_of_isAdmissibleBlowup_of_projectiveSpaceImmersion
-    {Y Z Z' : AlgebraicSpaces B S hS} (hY : IsQuasiCompactSpace B S hS Y.1) {n : ℕ}
+    {Y Z Z' : AlgebraicSpaces B S hS} (hY : IsQuasiCompactSpace B S hS Y.obj) {n : ℕ}
     {hP : B.Contains (projectiveSpaceOver n S)} (D : ProjectiveSpaceImmersion B S hS n hP Z Y)
-    (U : OpenSubspaces B S hS Z.1) {b : Z' ⟶ Z} (hb : IsAdmissibleBlowup B S hS U b) :
+    (U : OpenSubspaces B S hS Z.obj) {b : Z' ⟶ Z} (hb : IsAdmissibleBlowup B S hS U b) :
     (IsProper B S hS b.hom ∧ yoneda.relativelyRepresentable b.hom ∧
-        ∃ L : Modules.{u, u} B S hS Z'.1 Z'.2,
-          Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS Z'.1)
+        ∃ L : Modules.{u, u} B S hS Z'.obj Z'.property,
+          Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS Z'.obj)
             ((Stacks.SheafOfModules.Tensor.ringSheaf
-              (smallEtaleRingedSite B S hS Z'.1 Z'.2).O)).property L ∧
+              (smallEtaleRingedSite B S hS Z'.obj Z'.property).O)).property L ∧
           IsRelativelyAmple B S hS b L) ∧
       (IsProper B S hS D.hom.hom ∧ yoneda.relativelyRepresentable D.hom.hom ∧
-        ∃ M : Modules.{u, u} B S hS Z.1 Z.2,
-          Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS Z.1)
+        ∃ M : Modules.{u, u} B S hS Z.obj Z.property,
+          Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS Z.obj)
             ((Stacks.SheafOfModules.Tensor.ringSheaf
-              (smallEtaleRingedSite B S hS Z.1 Z.2).O)).property M ∧
+              (smallEtaleRingedSite B S hS Z.obj Z.property).O)).property M ∧
           IsRelativelyAmple B S hS D.hom M) ∧
-      ∃ L : Modules.{u, u} B S hS Z'.1 Z'.2,
-        Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS Z'.1)
+      ∃ L : Modules.{u, u} B S hS Z'.obj Z'.property,
+        Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS Z'.obj)
           ((Stacks.SheafOfModules.Tensor.ringSheaf
-            (smallEtaleRingedSite B S hS Z'.1 Z'.2).O)).property L ∧
+            (smallEtaleRingedSite B S hS Z'.obj Z'.property).O)).property L ∧
         IsRelativelyAmple B S hS (b ≫ D.hom) L
 ```
 
@@ -157,8 +157,8 @@ theorem exists_isRelativelyAmple_of_isAdmissibleBlowup_of_projectiveSpaceImmersi
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.C1573.exists_isAdmissibleBlowup_isImmersion_projectiveSpace`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/EquivalencePort/ChowLemma/Main.lean#L82), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/ChowLemma/Main.lean, line 38](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ChowLemma/Main.lean#L38) (StacksFrontier).
-- [`AlgebraicGeometry.Space.C1573.exists_isAdmissibleBlowup_isImmersion_projectiveSpace`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/EquivalencePort/ChowLemma/Main.lean#L82), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/ChowLemmaTag.lean, line 25](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ChowLemmaTag.lean#L25) (StacksFrontier).
+- [`AlgebraicGeometry.Space.C1573.exists_isAdmissibleBlowup_isImmersion_projectiveSpace`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/EquivalencePort/ChowLemma/Main.lean#L82), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/ChowLemma/Main.lean, line 38](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ChowLemma/Main.lean#L38) (StacksFrontier).
+- [`AlgebraicGeometry.Space.C1573.exists_isAdmissibleBlowup_isImmersion_projectiveSpace`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/EquivalencePort/ChowLemma/Main.lean#L82), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/ChowLemmaTag.lean, line 25](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ChowLemmaTag.lean#L25) (StacksFrontier).
 
 ## Depends on
 
@@ -167,4 +167,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.40, Tag 088P](https://stacks.math.columbia.edu/tag/088P)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

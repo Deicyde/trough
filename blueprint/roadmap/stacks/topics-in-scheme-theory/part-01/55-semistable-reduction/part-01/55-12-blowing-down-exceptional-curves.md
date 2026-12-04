@@ -8,13 +8,13 @@ proof: formalized
 
 # 55.12 Blowing down exceptional curves
 
-Section 55.12 of the Stacks Project, [Tag 0CEF](https://stacks.math.columbia.edu/tag/0CEF). 4 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 55.12 of the Stacks Project, [Tag 0CEF](https://stacks.math.columbia.edu/tag/0CEF). 4 tags here are carried by 8 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0C6C, a lemma
 
 [Tag 0C6C](https://stacks.math.columbia.edu/tag/0C6C) in the Stacks Project.
 
-**`Stacks.Models.RegularProperModelSituation.contractedSituation`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponent.lean, line 392](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponent.lean#L392). The attribute's comment: “X' is as in Situation 0C61: a regular proper model of the same curve”.
+**`Stacks.Models.RegularProperModelSituation.contractedSituation`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponent.lean, line 392](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponent.lean#L392). The attribute's comment: “X' is as in Situation 0C61: a regular proper model of the same curve”.
 
 > **Stacks Project, Tag 0C6C, the contracted model.** Let `f : X ⟶ X'` contract an
 > irreducible component `C_n` of the special fibre of a regular proper model `X` of `C`. Then `X'`,
@@ -28,7 +28,7 @@ public abbrev contractedSituation
     RegularProperModelSituation.{u}
 ```
 
-**`Stacks.Models.RegularProperModelSituation.exists_isContractionOfExceptionalCurve_specialFiberComponentIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentExists.lean, line 40](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentExists.lean#L40). The attribute's comment: “the contraction f : X -> X' of the exceptional component C\_n exists”.
+**`Stacks.Models.RegularProperModelSituation.exists_isContractionOfExceptionalCurve_specialFiberComponentIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentExists.lean, line 40](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentExists.lean#L40). The attribute's comment: “the contraction f : X -> X' of the exceptional component C\_n exists”.
 
 > **Stacks Project, Tag 0C6C, the contraction.** In Situation 0C61, an irreducible component
 > `C_n` of the special fibre which is an exceptional curve of the first kind can be contracted:
@@ -43,7 +43,7 @@ theorem exists_isContractionOfExceptionalCurve_specialFiberComponentIdeal
       IsContractionOfExceptionalCurve (S.specialFiberComponentIdeal N) f
 ```
 
-**`Stacks.Models.RegularProperModelSituation.exists_contractedComponentEquiv`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentFibre.lean, line 419](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentFibre.lean#L419). The attribute's comment: “the components C'\_i = f(C\_i), i < n, of X'\_k and their multiplicities m'\_i = m\_i”.
+**`Stacks.Models.RegularProperModelSituation.exists_contractedComponentEquiv`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentFibre.lean, line 420](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentFibre.lean#L420). The attribute's comment: “the components C'\_i = f(C\_i), i < n, of X'\_k and their multiplicities m'\_i = m\_i”.
 
 > **The components and multiplicities of the contracted model.** Let
 > `f : X ⟶ X'` contract the component `C_n` of the special fibre of a regular proper model `X`,
@@ -66,13 +66,13 @@ public theorem exists_contractedComponentEquiv
       ∃ σ : {Z : irreducibleComponents S.specialFiber // Z ≠ N} ≃
           irreducibleComponents (S.contractedSituation hf).specialFiber,
         ∀ Z, (S.contractedSituation hf).specialFiberι.base ''
-              ((σ Z).1 : Set (S.contractedSituation hf).specialFiber) =
-            f.base '' (S.specialFiberι.base '' (Z.1.1 : Set S.specialFiber)) ∧
+              ((σ Z).val : Set (S.contractedSituation hf).specialFiber) =
+            f.base '' (S.specialFiberι.base '' (Z.val.val : Set S.specialFiber)) ∧
           (S.contractedSituation hf).specialFiberMultiplicity (σ Z) =
-            S.specialFiberMultiplicity Z.1
+            S.specialFiberMultiplicity Z.val
 ```
 
-**`Stacks.Models.RegularProperModelSituation.exists_contractedComponentMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentFibre.lean, line 501](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentFibre.lean#L501). The attribute's comment: “part (2): maps κ\_i ← κ'\_i → κ\_n when C\_i meets C\_n”.
+**`Stacks.Models.RegularProperModelSituation.exists_contractedComponentMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentFibre.lean, line 502](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentFibre.lean#L502). The attribute's comment: “part (2): maps κ\_i ← κ'\_i → κ\_n when C\_i meets C\_n”.
 
 > **The maps `κ_i ← κ'_i → κ_n`.** If `C_i` meets `C_n`, there are morphisms `C_i ⟶ C'_i` and
 > `C_n ⟶ C'_i` compatible with the contraction and with the closed immersions into `X` and `X'`,
@@ -83,14 +83,14 @@ public theorem exists_contractedComponentEquiv
 public theorem exists_contractedComponentMap
     (hf : IsContractionOfExceptionalCurve (S.specialFiberComponentIdeal N) f)
     (Z : {Z : irreducibleComponents S.specialFiber // Z ≠ N})
-    (hmeet : ((Z.1.1 : Set S.specialFiber) ∩ N.1).Nonempty) :
+    (hmeet : ((Z.val.val : Set S.specialFiber) ∩ N.val).Nonempty) :
     ∃ (φ : Γ(((S.contractedSituation hf).specialFiberComponentIdeal
           (S.contractedComponentEquiv hf Z)).subscheme, ⊤) ⟶
-          Γ((S.specialFiberComponentIdeal Z.1).subscheme, ⊤))
+          Γ((S.specialFiberComponentIdeal Z.val).subscheme, ⊤))
       (ψ : Γ(((S.contractedSituation hf).specialFiberComponentIdeal
           (S.contractedComponentEquiv hf Z)).subscheme, ⊤) ⟶
           Γ((S.specialFiberComponentIdeal N).subscheme, ⊤))
-      (g : (S.specialFiberComponentIdeal Z.1).subscheme ⟶
+      (g : (S.specialFiberComponentIdeal Z.val).subscheme ⟶
         ((S.contractedSituation hf).specialFiberComponentIdeal
           (S.contractedComponentEquiv hf Z)).subscheme)
       (h : (S.specialFiberComponentIdeal N).subscheme ⟶
@@ -98,14 +98,14 @@ public theorem exists_contractedComponentMap
           (S.contractedComponentEquiv hf Z)).subscheme),
       g ≫ ((S.contractedSituation hf).specialFiberComponentIdeal
           (S.contractedComponentEquiv hf Z)).subschemeι =
-          (S.specialFiberComponentIdeal Z.1).subschemeι ≫ f ∧
+          (S.specialFiberComponentIdeal Z.val).subschemeι ≫ f ∧
         h ≫ ((S.contractedSituation hf).specialFiberComponentIdeal
           (S.contractedComponentEquiv hf Z)).subschemeι =
           (S.specialFiberComponentIdeal N).subschemeι ≫ f ∧
         g.appTop = φ ∧ h.appTop = ψ
 ```
 
-**`Stacks.Models.RegularProperModelSituation.contractedSpecialFiberIntersectionMatrix`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentIntersection.lean, line 453](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentIntersection.lean#L453). The attribute's comment: “part (1): (C'\_i · C'\_j) = (C\_i · C\_j) - (C\_i · C\_n)(C\_j · C\_n)/(C\_n · C\_n)”.
+**`Stacks.Models.RegularProperModelSituation.contractedSpecialFiberIntersectionMatrix`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentIntersection.lean, line 455](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentIntersection.lean#L455). The attribute's comment: “part (1): (C'\_i · C'\_j) = (C\_i · C\_j) - (C\_i · C\_n)(C\_j · C\_n)/(C\_n · C\_n)”.
 
 > **Stacks Project, Tag 0C6C, part (1).** Let `f : X ⟶ X'` contract the component `C_n` of the
 > special fibre of a regular proper model, and let `C'_i = f(C_i)`, `i < n`, be the components of
@@ -121,8 +121,8 @@ public theorem contractedSpecialFiberIntersectionMatrix
     (Z W : {Z : irreducibleComponents S.specialFiber // Z ≠ N}) :
     ((S.contractedSituation hf).specialFiberIntersectionMatrix (S.contractedComponentEquiv hf Z)
         (S.contractedComponentEquiv hf W) : ℚ) =
-      S.specialFiberIntersectionMatrix Z.1 W.1 -
-        S.specialFiberIntersectionMatrix Z.1 N * S.specialFiberIntersectionMatrix W.1 N /
+      S.specialFiberIntersectionMatrix Z.val W.val -
+        S.specialFiberIntersectionMatrix Z.val N * S.specialFiberIntersectionMatrix W.val N /
           S.specialFiberIntersectionMatrix N N
 ```
 
@@ -130,7 +130,7 @@ public theorem contractedSpecialFiberIntersectionMatrix
 
 [Tag 0CA8](https://stacks.math.columbia.edu/tag/0CA8) in the Stacks Project.
 
-**`Stacks.Models.RegularProperModelSituation.cast_specialFiberComponentGenus_contractedComponentEquiv`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentGenus.lean, line 446](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentGenus.lean#L446). The attribute's comment: “g'\_i = (w\_i/w'\_i)(g\_i - 1) + 1 + ((C\_i · C\_n)^2 - w\_n(C\_i · C\_n))/(2 w'\_i w\_n)”.
+**`Stacks.Models.RegularProperModelSituation.cast_specialFiberComponentGenus_contractedComponentEquiv`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentGenus.lean, line 447](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentGenus.lean#L447). The attribute's comment: “g'\_i = (w\_i/w'\_i)(g\_i - 1) + 1 + ((C\_i · C\_n)^2 - w\_n(C\_i · C\_n))/(2 w'\_i w\_n)”.
 
 > **The genus of a component after contracting an exceptional curve** ([Stacks, Remark 0CA8]).
 > In the situation of [Stacks, Tag 0C6C] — `X` a regular proper model of `C` over a discrete
@@ -154,12 +154,12 @@ theorem cast_specialFiberComponentGenus_contractedComponentEquiv
     (hE : (S.specialFiberComponentIdeal N).IsExceptionalCurveOfFirstKind κ ε)
     (Z : {Z : irreducibleComponents S.specialFiber // Z ≠ N}) :
     ((S.contractedSituation hf).specialFiberComponentGenus (S.contractedComponentEquiv hf Z) : ℚ) =
-      (S.specialFiberComponentWeight Z.1 : ℚ) /
+      (S.specialFiberComponentWeight Z.val : ℚ) /
           ((S.contractedSituation hf).specialFiberComponentWeight
             (S.contractedComponentEquiv hf Z) : ℚ) *
-          ((S.specialFiberComponentGenus Z.1 : ℚ) - 1) + 1 +
-        ((S.specialFiberIntersectionMatrix Z.1 N : ℚ) ^ 2 -
-            (S.specialFiberComponentWeight N : ℚ) * S.specialFiberIntersectionMatrix Z.1 N) /
+          ((S.specialFiberComponentGenus Z.val : ℚ) - 1) + 1 +
+        ((S.specialFiberIntersectionMatrix Z.val N : ℚ) ^ 2 -
+            (S.specialFiberComponentWeight N : ℚ) * S.specialFiberIntersectionMatrix Z.val N) /
           (2 * ((S.contractedSituation hf).specialFiberComponentWeight
             (S.contractedComponentEquiv hf Z) : ℚ) * (S.specialFiberComponentWeight N : ℚ))
 ```
@@ -168,7 +168,7 @@ theorem cast_specialFiberComponentGenus_contractedComponentEquiv
 
 [Tag 0CA9](https://stacks.math.columbia.edu/tag/0CA9) in the Stacks Project.
 
-**`Stacks.Models.RegularProperModelSituation.associatedNumericalType_contraction_comparison`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentNumericalType.lean, line 68](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentNumericalType.lean#L68). The attribute's comment: “corrected: w'\_i | w\_n is stated for the components C\_i meeting C\_n, where 0C6C (2) gives the maps; a component missing C\_n keeps w'\_i = w\_i, which need not divide w\_n”.
+**`Stacks.Models.RegularProperModelSituation.associatedNumericalType_contraction_comparison`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentNumericalType.lean, line 68](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/Models/ContractExceptionalComponentNumericalType.lean#L68). The attribute's comment: “corrected: w'\_i | w\_n is stated for the components C\_i meeting C\_n, where 0C6C (2) gives the maps; a component missing C\_n keeps w'\_i = w\_i, which need not divide w\_n”.
 
 > **Stacks Project, Tag 0CA9.** Let `f : X ⟶ X'` contract a component `C_n` of the special
 > fibre of a regular proper model which is an exceptional curve of the first kind. Enumerate the
@@ -200,7 +200,7 @@ public theorem associatedNumericalType_contraction_comparison
     (n : ℕ) (e : Fin n ≃ irreducibleComponents S.specialFiber)
     (e' : Fin (n - 1) ≃ irreducibleComponents (S.contractedSituation hf).specialFiber)
     (hN : e (lastIndex (S.associatedNumericalType n e)) = N)
-    (he' : ∀ i, ((S.contractedComponentEquiv hf).symm (e' i)).1 =
+    (he' : ∀ i, ((S.contractedComponentEquiv hf).symm (e' i)).val =
       e (remainingIndex (S.associatedNumericalType n e) i)) :
     let T := S.associatedNumericalType n e
     let T' := (S.contractedSituation hf).associatedNumericalType (n - 1) e'
@@ -241,7 +241,7 @@ public theorem associatedNumericalType_contraction_comparison
 
 [Tag 0CDA](https://stacks.math.columbia.edu/tag/0CDA) in the Stacks Project.
 
-**`Stacks.Models.isProjectiveLineSpecialFiber_of_isMinimalModel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/MinimalModelGenusZero.lean, line 619](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/Models/MinimalModelGenusZero.lean#L619).
+**`Stacks.Models.isProjectiveLineSpecialFiber_of_isMinimalModel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Models/MinimalModelGenusZero.lean, line 619](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/Models/MinimalModelGenusZero.lean#L619).
 
 > **Stacks Project, Tag 0CDA.** Let `C` be a smooth projective curve over `K` with
 > `H⁰(C, 𝒪_C) = K` and genus `0`. If there is more than one minimal model for `C` — two minimal
@@ -271,4 +271,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 55.12, Tag 0CEF](https://stacks.math.columbia.edu/tag/0CEF)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

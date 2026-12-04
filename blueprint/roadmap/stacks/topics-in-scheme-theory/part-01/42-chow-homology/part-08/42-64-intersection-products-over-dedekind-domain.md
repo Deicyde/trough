@@ -8,13 +8,13 @@ proof: formalized
 
 # 42.64 Intersection products over Dedekind domains
 
-Section 42.64 of the Stacks Project, [Tag 0FC9](https://stacks.math.columbia.edu/tag/0FC9). 2 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 42.64 of the Stacks Project, [Tag 0FC9](https://stacks.math.columbia.edu/tag/0FC9). 2 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0FCA, a lemma
 
 [Tag 0FCA](https://stacks.math.columbia.edu/tag/0FCA) in the Stacks Project.
 
-**`Stacks.Chow.IsDedekindChowBase.intersectionProduct_assoc`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/IntersectionProductDedekindAssociativity.lean, line 635](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Chow/IntersectionProductDedekindAssociativity.lean#L635). The attribute's comment: “the whole statement (α·β)·γ = α·(β·γ) in CH\_*(Y ×\_X Z ×\_X W) for X smooth over a base as in section 42.63 (zero-dimensional components allowed), of arbitrary relative dimension, Y, Z, W locally of finite type over X and arbitrary α, β, γ; the product is Δ^!(α × β) with Δ^! the Gysin class of the diagonal of Stacks 0FBR and × the exterior product of Stacks 0FC4, formed on the open and closed parts of X of constant relative dimension as in section 42.64, bivariant classes those of `Stacks.Chow.gysinSystemOfInvertible`”.
+**`Stacks.Chow.IsDedekindChowBase.intersectionProduct_assoc`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/IntersectionProductDedekindAssociativity.lean, line 635](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Chow/IntersectionProductDedekindAssociativity.lean#L635). The attribute's comment: “the whole statement (α·β)·γ = α·(β·γ) in CH\_*(Y ×\_X Z ×\_X W) for X smooth over a base as in section 42.63 (zero-dimensional components allowed), of arbitrary relative dimension, Y, Z, W locally of finite type over X and arbitrary α, β, γ; the product is Δ^!(α × β) with Δ^! the Gysin class of the diagonal of Stacks 0FBR and × the exterior product of Stacks 0FC4, formed on the open and closed parts of X of constant relative dimension as in section 42.64, bivariant classes those of `Stacks.Chow.gysinSystemOfInvertible`”.
 
 > **Stacks 0FCA.** Let `(S, δ)` be as in section 42.63: `S` locally Noetherian with an open
 > covering by spectra of Dedekind domains, `δ = 0` at closed points and `δ = 1` elsewhere. Let `X`
@@ -65,7 +65,7 @@ theorem IsDedekindChowBase.intersectionProduct_assoc [Smooth sX] (n m l : ℤ)
 
 [Tag 0FCB](https://stacks.math.columbia.edu/tag/0FCB) in the Stacks Project.
 
-**`Stacks.Chow.IsDedekindChowBase.chowCohomologyCapFundamentalClass_bijective_of_smooth_of_equidimensional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekind.lean, line 161](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekind.lean#L161). The attribute's comment: “first clause, in full: S as in section 42.63 with field components allowed, X smooth over S and equidimensional of dimension d (every irreducible component of δ-dimension d); bivariant classes are those of the Gysin system of invertible modules, `Stacks.Chow.gysinSystemOfInvertible`”.
+**`Stacks.Chow.IsDedekindChowBase.chowCohomologyCapFundamentalClass_bijective_of_smooth_of_equidimensional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekind.lean, line 163](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekind.lean#L163). The attribute's comment: “first clause, in full: S as in section 42.63 with field components allowed, X smooth over S and equidimensional of dimension d (every irreducible component of δ-dimension d); bivariant classes are those of the Gysin system of invertible modules, `Stacks.Chow.gysinSystemOfInvertible`”.
 
 > **Stacks 0FCB, first clause.** Let `(S, δ)` be a base as in section 42.63 of the Stacks Project
 > (locally the spectrum of a Dedekind domain, fields allowed; `δ = 0` at closed points and `1`
@@ -79,13 +79,13 @@ theorem IsDedekindChowBase.intersectionProduct_assoc [Smooth sX] (n m l : ℤ)
 ```lean
 theorem chowCohomologyCapFundamentalClass_bijective_of_smooth_of_equidimensional (d : ℕ)
     (hd : ∀ V : irreducibleComponents X,
-      deltaDimension C sX ⟨V, V.2.1, isClosed_of_mem_irreducibleComponents _ V.2⟩ = d)
+      deltaDimension C sX ⟨V, V.property.1, isClosed_of_mem_irreducibleComponents _ V.property⟩ = d)
     (p : ℤ) :
     Function.Bijective
       (chowCohomologyCapFundamentalClass C (gysinSystemOfInvertible C) sX d p)
 ```
 
-**`Stacks.Chow.IsDedekindChowBase.chowGroupRestrict_chowCohomologyCapFundamentalClass_mulId`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekind.lean, line 238](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekind.lean#L238). The attribute's comment: “second clause, corrected form: Θ(a · b) = Θ(a) · Θ(b) on the part X₁ of X over the one-dimensional part of S (all of X when S has no zero-dimensional component), with the intersection product of section 42.64 formed with the Gysin class Δ^! of the diagonal; over a zero-dimensional component the clause is false as stated, see `Stacks.Chow.not_chowCohomologyCapFundamentalClass_mulId_fieldChowSituation`; S as in section 42.63 with field components allowed, X smooth and equidimensional of dimension e + 1”.
+**`Stacks.Chow.IsDedekindChowBase.chowGroupRestrict_chowCohomologyCapFundamentalClass_mulId`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekind.lean, line 240](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekind.lean#L240). The attribute's comment: “second clause, corrected form: Θ(a · b) = Θ(a) · Θ(b) on the part X₁ of X over the one-dimensional part of S (all of X when S has no zero-dimensional component), with the intersection product of section 42.64 formed with the Gysin class Δ^! of the diagonal; over a zero-dimensional component the clause is false as stated, see `Stacks.Chow.not_chowCohomologyCapFundamentalClass_mulId_fieldChowSituation`; S as in section 42.63 with field components allowed, X smooth and equidimensional of dimension e + 1”.
 
 > **Stacks 0FCB, second clause**, corrected form: over the one-dimensional part of the base. Let
 > `(S, δ)` be a base as in section 42.63 (field components allowed), and let `X` be smooth over `S`
@@ -104,7 +104,8 @@ theorem chowCohomologyCapFundamentalClass_bijective_of_smooth_of_equidimensional
 ```lean
 theorem chowGroupRestrict_chowCohomologyCapFundamentalClass_mulId (e : ℕ)
     (hd : ∀ V : irreducibleComponents X,
-      deltaDimension C sX ⟨V, V.2.1, isClosed_of_mem_irreducibleComponents _ V.2⟩ = e + 1)
+      deltaDimension C sX
+          ⟨V, V.property.1, isClosed_of_mem_irreducibleComponents _ V.property⟩ = e + 1)
     (p q : ℤ) (a : chowCohomologyComponent C (gysinSystemOfInvertible C) sX p)
     (b : chowCohomologyComponent C (gysinSystemOfInvertible C) sX q) :
     chowGroupRestrict C sX ((hS.oneDimensionalPartPreimage sX).ι ≫ sX)
@@ -135,7 +136,7 @@ theorem chowGroupRestrict_chowCohomologyCapFundamentalClass_mulId (e : ℕ)
                     b)))))
 ```
 
-**`Stacks.Chow.IsDedekindChowBase.chowCohomologyCapFundamentalClass_bijective_and_mulId`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekindStatement.lean, line 70](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekindStatement.lean#L70). The attribute's comment: “the whole tag: Θ is bijective in every degree, for S as in section 42.63 (a field is a Dedekind domain, so field components are part of the source's hypothesis) and X smooth and equidimensional of dimension d (δ-dimension of every irreducible component); the second clause in corrected form, Θ(a · b) = Θ(a) · Θ(b) on the part X₁ of X over the one-dimensional part of S (all of X when S has no zero-dimensional component), with the product Δ^!(α × β) of section 42.64; and the formal counterexample to the second clause as printed, S = X = Spec k, where the exterior product of section 42.63 vanishes, also stated as `Stacks.Chow.not_chowCohomologyCapFundamentalClass_mulId_fieldChowSituation`”.
+**`Stacks.Chow.IsDedekindChowBase.chowCohomologyCapFundamentalClass_bijective_and_mulId`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekindStatement.lean, line 70](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Chow/SmoothChowCohomologyDedekindStatement.lean#L70). The attribute's comment: “the whole tag: Θ is bijective in every degree, for S as in section 42.63 (a field is a Dedekind domain, so field components are part of the source's hypothesis) and X smooth and equidimensional of dimension d (δ-dimension of every irreducible component); the second clause in corrected form, Θ(a · b) = Θ(a) · Θ(b) on the part X₁ of X over the one-dimensional part of S (all of X when S has no zero-dimensional component), with the product Δ^!(α × β) of section 42.64; and the formal counterexample to the second clause as printed, S = X = Spec k, where the exterior product of section 42.63 vanishes, also stated as `Stacks.Chow.not_chowCohomologyCapFundamentalClass_mulId_fieldChowSituation`”.
 
 > **Stacks 0FCB.** Let `(S, δ)` be a base as in section 42.63 of the Stacks Project (locally the
 > spectrum of a Dedekind domain, a field being one; `δ = 0` at closed points and `1` elsewhere), and
@@ -154,7 +155,8 @@ theorem chowGroupRestrict_chowCohomologyCapFundamentalClass_mulId (e : ℕ)
 ```lean
 theorem chowCohomologyCapFundamentalClass_bijective_and_mulId (d : ℕ)
     (hd : ∀ V : irreducibleComponents X,
-      deltaDimension C sX ⟨V, V.2.1, isClosed_of_mem_irreducibleComponents _ V.2⟩ = d) :
+      deltaDimension C sX
+          ⟨V, V.property.1, isClosed_of_mem_irreducibleComponents _ V.property⟩ = d) :
     (∀ p : ℤ, Function.Bijective
       (chowCohomologyCapFundamentalClass C (gysinSystemOfInvertible C) sX d p)) ∧
     (∀ (e : ℕ) (hde : d = e + 1) (p q : ℤ)
@@ -218,4 +220,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 42.64, Tag 0FC9](https://stacks.math.columbia.edu/tag/0FC9)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

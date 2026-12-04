@@ -8,13 +8,13 @@ proof: formalized
 
 # 98.10 Approximation
 
-Section 98.10 of the Stacks Project, [Tag 07XA](https://stacks.math.columbia.edu/tag/07XA). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 98.10 of the Stacks Project, [Tag 07XA](https://stacks.math.columbia.edu/tag/07XA). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 07XB, a lemma
 
 [Tag 07XB](https://stacks.math.columbia.edu/tag/07XB) in the Stacks Project.
 
-**`Deformation.Artin.Approximation.exists_finiteType_approximation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Approximation/FiniteType.lean, line 84](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Deformation/Artin/Approximation/FiniteType.lean#L84). The attribute's comment: “clauses (1)-(6): the finite type algebra, its maximal ideal, the object, the isomorphism of Nth neighbourhoods, the compatible isomorphism of the restricted objects, and the isomorphism of graded k-algebras. Stacks 07QZ, the source's one external input here, is proved: `Stacks.Smoothing.exists_localEtaleSolution_of_isGRing`”.
+**`Deformation.Artin.Approximation.exists_finiteType_approximation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Deformation/Artin/Approximation/FiniteType.lean, line 84](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Deformation/Artin/Approximation/FiniteType.lean#L84). The attribute's comment: “clauses (1)-(6): the finite type algebra, its maximal ideal, the object, the isomorphism of Nth neighbourhoods, the compatible isomorphism of the restricted objects, and the isomorphism of graded k-algebras. Stacks 07QZ, the source's one external input here, is proved: `Stacks.Smoothing.exists_localEtaleSolution_of_isGRing`”.
 
 > **Stacks Project, Tag 07XB.** Approximation of a fibred object over a Noetherian
 > complete local ring by an object over a finite type `S`-algebra.
@@ -85,8 +85,8 @@ public theorem exists_finiteType_approximation
                 (Ideal.Quotient.mk ((maximalIdeal R) ^ N))) ≫ fR)))
           (xAN : 𝒳.val.p.Fiber (siteObject B S hS hAN
               (Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk (mA ^ N))) ≫ fA)))
-          (r : xRN.1 ⟶ x.1) (a : xAN.1 ⟶ xA.1)
-          (e : xRN.1 ⟶ xAN.1),
+          (r : xRN.val ⟶ x.val) (a : xAN.val ⟶ xA.val)
+          (e : xRN.val ⟶ xAN.val),
           (AlgebraicGeometry.BigFppfOver.toScheme B S hS).map iR =
               Spec.map (CommRingCat.ofHom
                 (Ideal.Quotient.mk ((maximalIdeal R) ^ N))) ∧
@@ -118,7 +118,7 @@ public theorem exists_finiteType_approximation
 
 [Tag 07XC](https://stacks.math.columbia.edu/tag/07XC) in the Stacks Project.
 
-**`AdicCompletion.exists_surjective_adicCompletionMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AdicCompletion/PolynomialSurjection.lean, line 68](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/AdicCompletion/PolynomialSurjection.lean#L68).
+**`AdicCompletion.exists_surjective_adicCompletionMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/AdicCompletion/PolynomialSurjection.lean, line 68](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/AdicCompletion/PolynomialSurjection.lean#L68).
 
 > **Stacks Project, Tag 07XC.** A map from a polynomial ring to a Noetherian
 > complete local ring which is surjective modulo the square of the maximal ideal
@@ -156,4 +156,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 98.10, Tag 07XA](https://stacks.math.columbia.edu/tag/07XA)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

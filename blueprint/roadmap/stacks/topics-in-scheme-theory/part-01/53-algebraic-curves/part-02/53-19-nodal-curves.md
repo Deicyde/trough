@@ -1,20 +1,20 @@
 ---
 declaration: section
 origin: cited
-lean: Stacks.Curves.IsNode, Stacks.Curves.HasAtWorstNodalSingularities, IsRegularLocalRing.eq_bot_or_eq_maximalIdeal_or_eq_span_singleton_of_quotient_isReduced, IsRegularLocalRing.exists_ne_zero_mem_maximalIdeal_and_eq_span_singleton_of_quotient_depth_eq_one, Stacks.Curves.isNodalAlgebra_tfae, Stacks.Curves.encard_maximalSpectrum_integralClosure_fractionRing_eq_one_or_two, Stacks.Curves.isNodalAlgebra_iff_deltaInvariant_eq_one_and_two_geometricBranches, Stacks.Curves.isSeparableExtension_residueField_integralClosure_fractionRing
+lean: Stacks.Curves.IsNode, Stacks.Curves.HasAtWorstNodalSingularities, IsRegularLocalRing.eq_bot_or_eq_maximalIdeal_or_eq_span_singleton_of_quotient_isReduced, IsRegularLocalRing.exists_ne_zero_mem_maximalIdeal_and_eq_span_singleton_of_quotient_depth_eq_one, Stacks.Curves.isNodalAlgebra_tfae, Stacks.Curves.encard_maximalSpectrum_integralClosure_fractionRing_eq_one_or_two, Stacks.Curves.isNodalAlgebra_iff_deltaInvariant_eq_one_and_two_geometricBranches, Stacks.Curves.isTranscendentalSeparable_residueField_integralClosure_fractionRing
 statement: formalized
 proof: formalized
 ---
 
 # 53.19 Nodal curves
 
-Section 53.19 of the Stacks Project, [Tag 0C46](https://stacks.math.columbia.edu/tag/0C46). 17 tags here are carried by 48 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 53.19 of the Stacks Project, [Tag 0C46](https://stacks.math.columbia.edu/tag/0C46). 17 tags here are carried by 48 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0C47, a definition
 
 [Tag 0C47](https://stacks.math.columbia.edu/tag/0C47) in the Stacks Project.
 
-**`Stacks.Curves.IsNode`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/IsNode.lean, line 194](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/IsNode.lean#L194). The attribute's comment: “part (1)”.
+**`Stacks.Curves.IsNode`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/IsNode.lean, line 194](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/IsNode.lean#L194). The attribute's comment: “part (1)”.
 
 > **Stacks 0C47.** A point of a scheme over `k` is a node if it is closed and an ordinary
 > double point lies above it after base change to an algebraic closure of `k`.
@@ -23,7 +23,7 @@ Section 53.19 of the Stacks Project, [Tag 0C46](https://stacks.math.columbia.edu
 def IsNode (k : Type u) [Field k] (X : Scheme.{u}) [X.Over (Spec (.of k))] (x : X) : Prop
 ```
 
-**`Stacks.Curves.HasAtWorstNodalSingularities`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/IsNode.lean, line 206](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/IsNode.lean#L206). The attribute's comment: “part (2)”.
+**`Stacks.Curves.HasAtWorstNodalSingularities`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/IsNode.lean, line 206](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/IsNode.lean#L206). The attribute's comment: “part (2)”.
 
 > **Stacks 0C47.** A scheme over `k` has at-worst-nodal singularities if each of its closed
 > points is smooth over `k` or is a node.
@@ -37,7 +37,7 @@ def HasAtWorstNodalSingularities (k : Type u) [Field k] (X : Scheme.{u})
 
 [Tag 0C48](https://stacks.math.columbia.edu/tag/0C48) in the Stacks Project.
 
-**`IsRegularLocalRing.eq_bot_or_eq_maximalIdeal_or_eq_span_singleton_of_quotient_isReduced`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/CompleteLocalRing/QuotientNodal.lean, line 132](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/CompleteLocalRing/QuotientNodal.lean#L132). The attribute's comment: “reduced\_quotient”.
+**`IsRegularLocalRing.eq_bot_or_eq_maximalIdeal_or_eq_span_singleton_of_quotient_isReduced`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/CompleteLocalRing/QuotientNodal.lean, line 132](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/CompleteLocalRing/QuotientNodal.lean#L132). The attribute's comment: “reduced\_quotient”.
 
 > An ideal with reduced quotient in a two-dimensional regular local ring is
 > zero, maximal, or generated by a nonzero element of the maximal ideal.
@@ -50,7 +50,7 @@ public theorem eq_bot_or_eq_maximalIdeal_or_eq_span_singleton_of_quotient_isRedu
       ∃ f : A, f ≠ 0 ∧ f ∈ IsLocalRing.maximalIdeal A ∧ I = Ideal.span {f}
 ```
 
-**`IsRegularLocalRing.exists_ne_zero_mem_maximalIdeal_and_eq_span_singleton_of_quotient_depth_eq_one`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/CompleteLocalRing/QuotientNodal.lean, line 157](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/CompleteLocalRing/QuotientNodal.lean#L157). The attribute's comment: “depth\_one\_quotient”.
+**`IsRegularLocalRing.exists_ne_zero_mem_maximalIdeal_and_eq_span_singleton_of_quotient_depth_eq_one`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/CompleteLocalRing/QuotientNodal.lean, line 157](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/CompleteLocalRing/QuotientNodal.lean#L157). The attribute's comment: “depth\_one\_quotient”.
 
 > An ideal in a two-dimensional regular local ring whose quotient has
 > depth one is generated by a nonzero element of the maximal ideal.
@@ -67,7 +67,7 @@ public theorem exists_ne_zero_mem_maximalIdeal_and_eq_span_singleton_of_quotient
 
 [Tag 0C49](https://stacks.math.columbia.edu/tag/0C49) in the Stacks Project.
 
-**`Stacks.Curves.isNodalAlgebra_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Node/Algebra.lean, line 1762](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/Node/Algebra.lean#L1762).
+**`Stacks.Curves.isNodalAlgebra_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/Node/Algebra.lean, line 1764](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/Node/Algebra.lean#L1764).
 
 > For a Noetherian local algebra over a field, the following are equivalent: it is reduced with
 > a nondegenerate quadratic relation on its two-dimensional cotangent space; it has depth one with
@@ -80,16 +80,16 @@ public theorem isNodalAlgebra_tfae (k : Type u) (A : Type v) [Field k] [CommRing
     [IsLocalRing A] [IsNoetherianRing A] [Algebra k A] :
     List.TFAE [
       IsNodalAlgebra k A,
-      Algebra.IsSeparableExtension k (ResidueField A) ∧
+      Algebra.IsTranscendentalSeparable k (ResidueField A) ∧
         Module.depth A (maximalIdeal A) A = 1 ∧ HasNodalQuadraticRelation A,
-      Algebra.IsSeparableExtension k (ResidueField A) ∧ HasNodalCompletion k A]
+      Algebra.IsTranscendentalSeparable k (ResidueField A) ∧ HasNodalCompletion k A]
 ```
 
 ## Tag 0C4A, a lemma
 
 [Tag 0C4A](https://stacks.math.columbia.edu/tag/0C4A) in the Stacks Project.
 
-**`Stacks.Curves.encard_maximalSpectrum_integralClosure_fractionRing_eq_one_or_two`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/MaximalIdeals.lean, line 58](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/MaximalIdeals.lean#L58). The attribute's comment: “number of maximal ideals”.
+**`Stacks.Curves.encard_maximalSpectrum_integralClosure_fractionRing_eq_one_or_two`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/MaximalIdeals.lean, line 58](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/MaximalIdeals.lean#L58). The attribute's comment: “number of maximal ideals”.
 
 > **The normalization of a nodal Nagata local algebra in its total ring of fractions has one
 > or two maximal ideals.**
@@ -103,7 +103,7 @@ public theorem encard_maximalSpectrum_integralClosure_fractionRing_eq_one_or_two
         (Set.univ : Set (MaximalSpectrum ↥(integralClosure A (FractionRing A)))) = 2
 ```
 
-**`Stacks.Curves.isNodalAlgebra_iff_deltaInvariant_eq_one_and_two_geometricBranches`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/NodalCharacterization.lean, line 96](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/NodalCharacterization.lean#L96). The attribute's comment: “equivalence”. References: SGA 7 X (2.24), “more general”.
+**`Stacks.Curves.isNodalAlgebra_iff_deltaInvariant_eq_one_and_two_geometricBranches`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/NodalCharacterization.lean, line 97](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/NodalCharacterization.lean#L97). The attribute's comment: “equivalence”. References: SGA 7 X (2.24), “more general”.
 
 > A Nagata local algebra over a field is nodal if and only if it is reduced
 > and one-dimensional, its residue field is separable, its delta invariant is one, and it has two
@@ -114,31 +114,31 @@ public theorem isNodalAlgebra_iff_deltaInvariant_eq_one_and_two_geometricBranche
     (k : Type u) (A : Type v) [Field k] [CommRing A] [IsLocalRing A] [Algebra k A]
     (hA : IsNagataRing A) :
     IsNodalAlgebra k A ↔
-      Algebra.IsSeparableExtension k (ResidueField A) ∧
+      Algebra.IsTranscendentalSeparable k (ResidueField A) ∧
         IsReduced A ∧
         ringKrullDim A = 1 ∧
         Ring.deltaInvariant A = 1 ∧
         numberOfGeometricBranchesOfLocalRing A = 2
 ```
 
-**`Stacks.Curves.isSeparableExtension_residueField_integralClosure_fractionRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/ResidueFields.lean, line 113](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/ResidueFields.lean#L113). The attribute's comment: “residue field extensions”.
+**`Stacks.Curves.isTranscendentalSeparable_residueField_integralClosure_fractionRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/ResidueFields.lean, line 103](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/ResidueFields.lean#L103). The attribute's comment: “residue field extensions”.
 
 > **The residue field at every maximal ideal of the normalization of a nodal Nagata local
 > algebra is separable over the ground field.**
 
 ```lean
-public theorem isSeparableExtension_residueField_integralClosure_fractionRing
+public theorem isTranscendentalSeparable_residueField_integralClosure_fractionRing
     (k : Type u) (A : Type v) [Field k] [CommRing A] [IsLocalRing A] [Algebra k A]
     (hA : IsNagataRing A) (hNodal : IsNodalAlgebra k A)
     (m : MaximalSpectrum ↥(integralClosure A (FractionRing A))) :
-    Algebra.IsSeparableExtension k m.asIdeal.ResidueField
+    Algebra.IsTranscendentalSeparable k m.asIdeal.ResidueField
 ```
 
 ## Tag 0C4B, a lemma
 
 [Tag 0C4B](https://stacks.math.columbia.edu/tag/0C4B) in the Stacks Project.
 
-**`Stacks.Curves.jacobianMinorIdealModulo_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/JacobianMinorIdeal.lean, line 338](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/JacobianMinorIdeal.lean#L338).
+**`Stacks.Curves.jacobianMinorIdealModulo_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/JacobianMinorIdeal.lean, line 338](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/JacobianMinorIdeal.lean#L338).
 
 > The ideal of Jacobian minors in a quotient of a finite-variable formal power-series
 > ring is independent of both the finite family generating the defining ideal and the
@@ -158,7 +158,7 @@ theorem jacobianMinorIdealModulo_eq {n m l : ℕ}
 
 [Tag 0C4C](https://stacks.math.columbia.edu/tag/0C4C) in the Stacks Project.
 
-**`Stacks.Curves.isNodalAlgebra_jacobianMinorIdeal_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/JacobianCriterionReduction.lean, line 619](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/JacobianCriterionReduction.lean#L619).
+**`Stacks.Curves.isNodalAlgebra_jacobianMinorIdeal_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/JacobianCriterionReduction.lean, line 619](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/JacobianCriterionReduction.lean#L619).
 
 > **The Jacobian criterion for a node.** A quotient of a finite-variable formal power-series
 > ring by equations in its maximal ideal is nodal if and only if it is reduced (equivalently, has
@@ -198,7 +198,7 @@ theorem isNodalAlgebra_jacobianMinorIdeal_tfae (k : Type u) [Field k] {n m : ℕ
 
 [Tag 0C4D](https://stacks.math.columbia.edu/tag/0C4D) in the Stacks Project.
 
-**`Stacks.Curves.isNode_tfae_of_isClosed`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealClosedPoint.lean, line 481](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealClosedPoint.lean#L481).
+**`Stacks.Curves.isNode_tfae_of_isClosed`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealClosedPoint.lean, line 483](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealClosedPoint.lean#L483).
 
 > **Stacks Project, Tag 0C4D.** Let `k` be a field, let `X` be a one-dimensional scheme
 > locally of finite type over `k` and let `x` be a closed point of `X`. The following are
@@ -215,9 +215,9 @@ theorem isNodalAlgebra_jacobianMinorIdeal_tfae (k : Type u) [Field k] {n m : ℕ
 >
 > Each of the six conditions implies that `κ(x)/k` is separable: conditions (2), (4), (5) and (6)
 > say so outright, and conditions (1) and (3) by
-> `Stacks.Curves.isSeparableExtension_residueField_of_isNode`. Under that separability the six are
-> equivalent by
-> `Stacks.Curves.isNode_iff_and_isNode_of_depth_of_isSeparableExtension`, which supplies the two
+> `Stacks.Curves.isTranscendentalSeparable_residueField_of_isNode`. Under that separability the six
+> are equivalent by
+> `Stacks.Curves.isNode_iff_and_isNode_of_depth_of_isTranscendentalSeparable`, which supplies the two
 > Fitting-ideal equivalences that
 > `Stacks.Curves.isNode_tfae_of_fittingIdeal_equivalence` leaves open; so the cycle of
 > implications `1 → 2 → 3 → 4 → 5 → 6 → 1` may be run with the separability of its source clause
@@ -247,22 +247,22 @@ theorem isNode_tfae_of_isClosed
        letI : Y.Over (Spec (.of K)) := ⟨q⟩
        ∀ xbar : Y, p.base xbar = x → IsOrdinaryDoublePoint K Y xbar)
     let c₄ : Prop :=
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         _root_.IsReduced (X.presheaf.stalk x) ∧ fittingCondition
     let c₅ : Prop :=
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         Module.depth (X.presheaf.stalk x) (maximalIdeal (X.presheaf.stalk x))
             (X.presheaf.stalk x) = 1 ∧
           fittingCondition
     let c₆ : Prop :=
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         _root_.IsReduced (X.presheaf.stalk x) ∧
           Ring.deltaInvariant (X.presheaf.stalk x) = 1 ∧
             AlgebraicGeometry.numberOfGeometricBranches X x = 2
     List.TFAE [c₁, c₂, c₃, c₄, c₅, c₆]
 ```
 
-**`Stacks.Curves.isNodalAlgebra_stalk_iff_isReduced_and_stalk_fittingIdeal_eq_maximalIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealCriterion.lean, line 136](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealCriterion.lean#L136). The attribute's comment: “clauses (2) and (4), at a closed point of an affine chart admitting a presentation centred there”.
+**`Stacks.Curves.isNodalAlgebra_stalk_iff_isReduced_and_stalk_fittingIdeal_eq_maximalIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealCriterion.lean, line 137](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealCriterion.lean#L137). The attribute's comment: “clauses (2) and (4), at a closed point of an affine chart admitting a presentation centred there”.
 
 > **Conditions (2) and (4) of Tag 0C4D are equivalent.** The local ring at a closed point `x`
 > is a nodal algebra over a base field `k` exactly when its residue field is separable over `k`, it
@@ -278,21 +278,21 @@ theorem isNode_tfae_of_isClosed
 ```lean
 theorem isNodalAlgebra_stalk_iff_isReduced_and_stalk_fittingIdeal_eq_maximalIdeal
     {X S : Scheme.{u}} (f : X ⟶ S) [LocallyOfFiniteType f] (x : X)
-    (U : X.affineOpens) (hxU : x ∈ U.1) (hx : IsClosed ({x} : Set X))
+    (U : X.affineOpens) (hxU : x ∈ U.val) (hx : IsClosed ({x} : Set X))
     {V : S.Opens} (hV : IsAffineOpen V) (hUV : (U : X.Opens) ≤ f ⁻¹ᵁ V)
     [IsNoetherianRing Γ(S, V)] (K : Type u) [Field K] (e : Γ(S, V) ≃+* K)
     (k : Type u) [Field k] [Algebra k (X.presheaf.stalk x)] :
     letI := Stacks.Smooth.algebraAppLE f hUV
-    ∀ {n m : ℕ} (P : Algebra.Presentation Γ(S, V) Γ(X, U.1) (Fin n) (Fin m))
-      (_hv : ∀ i, P.val i ∈ (U.2.primeIdealOf ⟨x, hxU⟩).asIdeal),
+    ∀ {n m : ℕ} (P : Algebra.Presentation Γ(S, V) Γ(X, U.val) (Fin n) (Fin m))
+      (_hv : ∀ i, P.val i ∈ (U.property.primeIdealOf ⟨x, hxU⟩).asIdeal),
       (IsNodalAlgebra k (X.presheaf.stalk x) ↔
-        Algebra.IsSeparableExtension k (ResidueField (X.presheaf.stalk x)) ∧
+        Algebra.IsTranscendentalSeparable k (ResidueField (X.presheaf.stalk x)) ∧
           IsReduced (X.presheaf.stalk x) ∧
             IdealSheafData.stalk (fittingIdeal (Scheme.Hom.relativeDifferentials f) (1 : ℤ)) x =
               maximalIdeal (X.presheaf.stalk x))
 ```
 
-**`Stacks.Curves.isNode_tfae_of_rational`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealRationalPoint.lean, line 184](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealRationalPoint.lean#L184). The attribute's comment: “all six clauses, at a closed point whose residue field is the base field”.
+**`Stacks.Curves.isNode_tfae_of_rational`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealRationalPoint.lean, line 184](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeFittingIdealRationalPoint.lean#L184). The attribute's comment: “all six clauses, at a closed point whose residue field is the base field”.
 
 > **All six conditions of Stacks Tag 0C4D are equivalent at a rational closed point.**
 >
@@ -313,7 +313,7 @@ theorem isNodalAlgebra_stalk_iff_isReduced_and_stalk_fittingIdeal_eq_maximalIdea
 > `x` generate `κ(x)` over `k` by zero.
 >
 > A general closed point has `κ(x) / k` finite and, by
-> `Stacks.Curves.isSeparableExtension_residueField_of_isNode` and the separability clause of
+> `Stacks.Curves.isTranscendentalSeparable_residueField_of_isNode` and the separability clause of
 > conditions (2), (4), (5) and (6), separable in every case that matters.  Reducing it to the
 > rational case asks only for the Fitting-ideal condition to descend along the base change to the
 > algebraic closure: Tag 0C3I
@@ -357,22 +357,22 @@ theorem isNode_tfae_of_rational
        letI : Y.Over (AlgebraicGeometry.Spec (.of K)) := ⟨q⟩
        ∀ xbar : Y, p.base xbar = x → IsOrdinaryDoublePoint K Y xbar)
     let c₄ : Prop :=
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         _root_.IsReduced (X.presheaf.stalk x) ∧ fittingCondition
     let c₅ : Prop :=
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         Module.depth (X.presheaf.stalk x) (maximalIdeal (X.presheaf.stalk x))
             (X.presheaf.stalk x) = 1 ∧
           fittingCondition
     let c₆ : Prop :=
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         _root_.IsReduced (X.presheaf.stalk x) ∧
           Ring.deltaInvariant (X.presheaf.stalk x) = 1 ∧
             AlgebraicGeometry.numberOfGeometricBranches X x = 2
     List.TFAE [c₁, c₂, c₃, c₄, c₅, c₆]
 ```
 
-**`Stacks.Curves.ringKrullDim_stalk_eq_one_and_depth_eq_one_of_isNode`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeLocalRingDepth.lean, line 64](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeLocalRingDepth.lean#L64). The attribute's comment: “the dimension and the depth of the local ring at a node, over an arbitrary base field: the depth clause of condition (5), from condition (1)”.
+**`Stacks.Curves.ringKrullDim_stalk_eq_one_and_depth_eq_one_of_isNode`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeLocalRingDepth.lean, line 64](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeLocalRingDepth.lean#L64). The attribute's comment: “the dimension and the depth of the local ring at a node, over an arbitrary base field: the depth clause of condition (5), from condition (1)”.
 
 > **The local ring at a node of a one-dimensional scheme locally of finite type over an
 > arbitrary field is one-dimensional of depth one.**
@@ -391,7 +391,7 @@ theorem ringKrullDim_stalk_eq_one_and_depth_eq_one_of_isNode
         (X.presheaf.stalk x) = 1
 ```
 
-**`Stacks.Curves.isNodalAlgebra_stalk_iff_isSeparableExtension_of_isNode`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeLocalRingDepth.lean, line 93](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeLocalRingDepth.lean#L93). The attribute's comment: “conditions (1) and (2) over an arbitrary base field, at a point already known to be a node: the nodal-algebra condition on the local ring is exactly separability of the residue field extension”.
+**`Stacks.Curves.isNodalAlgebra_stalk_iff_isTranscendentalSeparable_of_isNode`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeLocalRingDepth.lean, line 93](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeLocalRingDepth.lean#L93). The attribute's comment: “conditions (1) and (2) over an arbitrary base field, at a point already known to be a node: the nodal-algebra condition on the local ring is exactly separability of the residue field extension”.
 
 > **At a node of a one-dimensional scheme locally of finite type over an arbitrary field, the
 > local ring is a nodal `k`-algebra exactly when the residue field extension is separable.**
@@ -401,7 +401,7 @@ theorem ringKrullDim_stalk_eq_one_and_depth_eq_one_of_isNode
 > is itself one of the clauses of (2).
 
 ```lean
-theorem isNodalAlgebra_stalk_iff_isSeparableExtension_of_isNode
+theorem isNodalAlgebra_stalk_iff_isTranscendentalSeparable_of_isNode
     (k : Type u) [Field k] (X : Scheme.{u}) [X.Over (AlgebraicGeometry.Spec (.of k))]
     [LocallyOfFiniteType (X ↘ AlgebraicGeometry.Spec (.of k))]
     (hX : topologicalKrullDim X = 1) (x : X) (hnode : IsNode k X x) :
@@ -411,10 +411,10 @@ theorem isNodalAlgebra_stalk_iff_isSeparableExtension_of_isNode
     letI : Algebra k (X.presheaf.stalk x) := kToStalk.toAlgebra
     letI : Algebra k (X.residueField x) := ((X.residue x).hom.comp kToStalk).toAlgebra
     (IsNodalAlgebra k (X.presheaf.stalk x) ↔
-      Algebra.IsSeparableExtension k (X.residueField x))
+      Algebra.IsTranscendentalSeparable k (X.residueField x))
 ```
 
-**`Stacks.Curves.isNode_of_isNodalAlgebra_stalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean, line 88](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean#L88). The attribute's comment: “clause (2) implies clause (1), over an arbitrary base field”.
+**`Stacks.Curves.isNode_of_isNodalAlgebra_stalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean, line 88](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean#L88). The attribute's comment: “clause (2) implies clause (1), over an arbitrary base field”.
 
 > **Condition (2) of Stacks Tag 0C4D implies condition (1), over an arbitrary field.**
 >
@@ -432,20 +432,20 @@ theorem isNode_of_isNodalAlgebra_stalk
     IsNodalAlgebra k (X.presheaf.stalk x) → IsNode k X x
 ```
 
-**`Stacks.Curves.isNode_iff_isNodalAlgebra_stalk_of_isSeparableExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean, line 160](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean#L160). The attribute's comment: “clauses (1) and (2), at a point whose residue field is separable over the base field”.
+**`Stacks.Curves.isNode_iff_isNodalAlgebra_stalk_of_isTranscendentalSeparable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean, line 161](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean#L161). The attribute's comment: “clauses (1) and (2), at a point whose residue field is separable over the base field”.
 
 > **Conditions (1) and (2) of Stacks Tag 0C4D agree at a point whose residue field is
 > separable over the base field.**
 >
 > Separability of `κ(x)/k` is a clause of condition (2); it is assumed here, and discharged in
-> `Stacks.Curves.isSeparableExtension_residueField_of_isNode`, which makes
+> `Stacks.Curves.isTranscendentalSeparable_residueField_of_isNode`, which makes
 > `Stacks.Curves.isNode_iff_isNodalAlgebra_stalk` the unconditional equivalence.  Everything else
 > is proved: condition (1) with separability gives condition (2) by
-> `Stacks.Curves.isNodalAlgebra_stalk_of_isNode_of_isSeparableExtension`, and condition (2) gives
+> `Stacks.Curves.isNodalAlgebra_stalk_of_isNode_of_isTranscendentalSeparable`, and condition (2) gives
 > condition (1) by `Stacks.Curves.isNode_of_isNodalAlgebra_stalk`, over an arbitrary field.
 
 ```lean
-theorem isNode_iff_isNodalAlgebra_stalk_of_isSeparableExtension
+theorem isNode_iff_isNodalAlgebra_stalk_of_isTranscendentalSeparable
     (k : Type u) [Field k] (X : Scheme.{u}) [X.Over (AlgebraicGeometry.Spec (.of k))]
     [LocallyOfFiniteType (X ↘ AlgebraicGeometry.Spec (.of k))]
     (hX : topologicalKrullDim X = 1) (x : X) :
@@ -454,25 +454,25 @@ theorem isNode_iff_isNodalAlgebra_stalk_of_isSeparableExtension
         X.presheaf.germ ⊤ x trivial).hom
     letI : Algebra k (X.presheaf.stalk x) := kToStalk.toAlgebra
     letI : Algebra k (X.residueField x) := ((X.residue x).hom.comp kToStalk).toAlgebra
-    Algebra.IsSeparableExtension k (X.residueField x) →
+    Algebra.IsTranscendentalSeparable k (X.residueField x) →
       (IsNode k X x ↔ IsNodalAlgebra k (X.presheaf.stalk x))
 ```
 
-**`Stacks.Curves.isNode_tfae_of_isSeparableExtension_residueField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean, line 187](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean#L187). The attribute's comment: “clauses (1), (2), (3) and (6), at a point whose residue field is separable over the base field”.
+**`Stacks.Curves.isNode_tfae_of_isTranscendentalSeparable_residueField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean, line 188](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeNodalAlgebraAscent.lean#L188). The attribute's comment: “clauses (1), (2), (3) and (6), at a point whose residue field is separable over the base field”.
 
 > **The four conditions of Stacks Tag 0C4D that do not mention the Fitting ideal are
 > equivalent, over an arbitrary field, at a point whose residue field is separable over the base
 > field.**
 >
 > Conditions (1), (2), (3) and (6) of the tag.  The hypothesis `c₂ → c₁` of
-> `Stacks.Curves.isNode_tfae_of_isSeparableExtension` is discharged by
+> `Stacks.Curves.isNode_tfae_of_isTranscendentalSeparable` is discharged by
 > `Stacks.Curves.isNode_of_isNodalAlgebra_stalk`; what remains assumed is separability of
 > `κ(x)/k`, which is a clause of conditions (2), (4), (5) and (6).  That hypothesis is discharged
 > in `Stacks.Curves.isNode_tfae`, the same equivalence with no hypothesis beyond closedness of the
 > point.
 
 ```lean
-theorem isNode_tfae_of_isSeparableExtension_residueField
+theorem isNode_tfae_of_isTranscendentalSeparable_residueField
     (k : Type u) [Field k] (X : Scheme.{u}) [X.Over (AlgebraicGeometry.Spec (.of k))]
     [LocallyOfFiniteType (X ↘ AlgebraicGeometry.Spec (.of k))]
     (hX : topologicalKrullDim X = 1) (x : X) (hx : IsClosed ({x} : Set X)) :
@@ -493,14 +493,14 @@ theorem isNode_tfae_of_isSeparableExtension_residueField
        letI : Y.Over (AlgebraicGeometry.Spec (.of K)) := ⟨q⟩
        ∀ xbar : Y, p.base xbar = x → IsOrdinaryDoublePoint K Y xbar)
     let c₆ : Prop :=
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         _root_.IsReduced (X.presheaf.stalk x) ∧
           Ring.deltaInvariant (X.presheaf.stalk x) = 1 ∧
             AlgebraicGeometry.numberOfGeometricBranches X x = 2
-    Algebra.IsSeparableExtension k (X.residueField x) → List.TFAE [c₁, c₂, c₃, c₆]
+    Algebra.IsTranscendentalSeparable k (X.residueField x) → List.TFAE [c₁, c₂, c₃, c₆]
 ```
 
-**`Stacks.Curves.isSeparableExtension_residueField_of_isNode`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean, line 134](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean#L134). The attribute's comment: “the separability of the residue field extension, from condition (1), over an arbitrary base field”.
+**`Stacks.Curves.isTranscendentalSeparable_residueField_of_isNode`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean, line 134](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean#L134). The attribute's comment: “the separability of the residue field extension, from condition (1), over an arbitrary base field”.
 
 > **The residue field at a node is separable over the base field.**
 >
@@ -518,7 +518,7 @@ theorem isNode_tfae_of_isSeparableExtension_residueField
 > Tag 030W.
 
 ```lean
-theorem isSeparableExtension_residueField_of_isNode
+theorem isTranscendentalSeparable_residueField_of_isNode
     (k : Type u) [Field k] (X : Scheme.{u}) [X.Over (AlgebraicGeometry.Spec (.of k))]
     [LocallyOfFiniteType (X ↘ AlgebraicGeometry.Spec (.of k))]
     (hX : topologicalKrullDim X = 1) (x : X) :
@@ -527,17 +527,17 @@ theorem isSeparableExtension_residueField_of_isNode
         X.presheaf.germ ⊤ x (by simp)).hom
     letI : Algebra k (X.presheaf.stalk x) := kToStalk.toAlgebra
     letI : Algebra k (X.residueField x) := ((X.residue x).hom.comp kToStalk).toAlgebra
-    IsNode k X x → Algebra.IsSeparableExtension k (X.residueField x)
+    IsNode k X x → Algebra.IsTranscendentalSeparable k (X.residueField x)
 ```
 
-**`Stacks.Curves.isNode_iff_isNodalAlgebra_stalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean, line 180](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean#L180). The attribute's comment: “clauses (1) and (2), over an arbitrary base field”.
+**`Stacks.Curves.isNode_iff_isNodalAlgebra_stalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean, line 180](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean#L180). The attribute's comment: “clauses (1) and (2), over an arbitrary base field”.
 
 > **Conditions (1) and (2) of Stacks Tag 0C4D agree over an arbitrary field.**
 >
 > A point of a one-dimensional scheme locally of finite type over `k` is a node exactly when its
 > local ring is a nodal `k`-algebra.  Separability of `κ(x)/k`, the one clause of condition (2)
 > that condition (1) does not display, is supplied by
-> `Stacks.Curves.isSeparableExtension_residueField_of_isNode`.
+> `Stacks.Curves.isTranscendentalSeparable_residueField_of_isNode`.
 
 ```lean
 theorem isNode_iff_isNodalAlgebra_stalk
@@ -552,7 +552,7 @@ theorem isNode_iff_isNodalAlgebra_stalk
     (IsNode k X x ↔ IsNodalAlgebra k (X.presheaf.stalk x))
 ```
 
-**`Stacks.Curves.isNode_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean, line 205](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean#L205). The attribute's comment: “clauses (1), (2), (3) and (6), over an arbitrary base field”.
+**`Stacks.Curves.isNode_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean, line 205](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeResidueFieldSeparable.lean#L205). The attribute's comment: “clauses (1), (2), (3) and (6), over an arbitrary base field”.
 
 > **The four conditions of Stacks Tag 0C4D that do not mention the first Fitting ideal are
 > equivalent over an arbitrary field.**
@@ -561,7 +561,7 @@ theorem isNode_iff_isNodalAlgebra_stalk
 > locally of finite type over an arbitrary field, with no hypothesis beyond closedness of the
 > point.  Each of the four implies that `κ(x)/k` is separable — conditions (2) and (6) say so
 > outright, and conditions (1) and (3) by
-> `Stacks.Curves.isSeparableExtension_residueField_of_isNode` — and under that separability the
+> `Stacks.Curves.isTranscendentalSeparable_residueField_of_isNode` — and under that separability the
 > four are already known to be equivalent.
 
 ```lean
@@ -586,14 +586,14 @@ theorem isNode_tfae
        letI : Y.Over (AlgebraicGeometry.Spec (.of K)) := ⟨q⟩
        ∀ xbar : Y, p.base xbar = x → IsOrdinaryDoublePoint K Y xbar)
     let c₆ : Prop :=
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         _root_.IsReduced (X.presheaf.stalk x) ∧
           Ring.deltaInvariant (X.presheaf.stalk x) = 1 ∧
             AlgebraicGeometry.numberOfGeometricBranches X x = 2
     List.TFAE [c₁, c₂, c₃, c₆]
 ```
 
-**`Stacks.Curves.isNodalAlgebra_stalk_iff_deltaInvariant_eq_one_and_two_geometricBranches`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeStalkCharacterization.lean, line 160](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeStalkCharacterization.lean#L160). The attribute's comment: “clauses (2) and (6)”.
+**`Stacks.Curves.isNodalAlgebra_stalk_iff_deltaInvariant_eq_one_and_two_geometricBranches`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeStalkCharacterization.lean, line 160](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeStalkCharacterization.lean#L160). The attribute's comment: “clauses (2) and (6)”.
 
 > **The local ring at a point of a one-dimensional scheme locally of finite type over a field is
 > a nodal algebra if and only if the residue field is separable, the local ring is reduced, its
@@ -616,13 +616,13 @@ theorem isNodalAlgebra_stalk_iff_deltaInvariant_eq_one_and_two_geometricBranches
     letI : Algebra k (X.presheaf.stalk x) := kToStalk.toAlgebra
     letI : Algebra k (X.residueField x) := ((X.residue x).hom.comp kToStalk).toAlgebra
     (IsNodalAlgebra k (X.presheaf.stalk x) ↔
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         IsReduced (X.presheaf.stalk x) ∧
           Ring.deltaInvariant (X.presheaf.stalk x) = 1 ∧
             numberOfGeometricBranches X x = 2)
 ```
 
-**`Stacks.Curves.isNode_iff_forall_isOrdinaryDoublePoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeTFAE.lean, line 114](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeTFAE.lean#L114). The attribute's comment: “clauses (1) and (3)”.
+**`Stacks.Curves.isNode_iff_forall_isOrdinaryDoublePoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeTFAE.lean, line 114](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeTFAE.lean#L114). The attribute's comment: “clauses (1) and (3)”.
 
 > **A closed point of a scheme locally of finite type over an arbitrary field is a node
 > exactly when every point of the base change to the algebraic closure above it is an ordinary
@@ -650,7 +650,7 @@ theorem isNode_iff_forall_isOrdinaryDoublePoint
        ∀ xbar : Y, p.base xbar = x → IsOrdinaryDoublePoint K Y xbar))
 ```
 
-**`Stacks.Curves.isNode_tfae_of_isAlgClosed`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeTFAE.lean, line 189](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeTFAE.lean#L189). The attribute's comment: “clauses (1), (2), (3) and (6), for an algebraically closed base field”.
+**`Stacks.Curves.isNode_tfae_of_isAlgClosed`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeTFAE.lean, line 189](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeTFAE.lean#L189). The attribute's comment: “clauses (1), (2), (3) and (6), for an algebraically closed base field”.
 
 > **The four conditions of Stacks Tag 0C4D that do not mention the Fitting ideal are
 > equivalent over an algebraically closed field.**
@@ -684,7 +684,7 @@ theorem isNode_tfae_of_isAlgClosed
        let q : Y ⟶ AlgebraicGeometry.Spec (.of K) := pullback.snd f g
        letI : Y.Over (AlgebraicGeometry.Spec (.of K)) := ⟨q⟩
        ∀ xbar : Y, p.base xbar = x → IsOrdinaryDoublePoint K Y xbar),
-      Algebra.IsSeparableExtension k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x) ∧
         IsReduced (X.presheaf.stalk x) ∧
           Ring.deltaInvariant (X.presheaf.stalk x) = 1 ∧
             AlgebraicGeometry.numberOfGeometricBranches X x = 2]
@@ -694,7 +694,7 @@ theorem isNode_tfae_of_isAlgClosed
 
 [Tag 0CBT](https://stacks.math.columbia.edu/tag/0CBT) in the Stacks Project.
 
-**`Stacks.Curves.quadraticAlgebra_equiv_adjoinRoot`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/AdjoinRoot.lean, line 570](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/AdjoinRoot.lean#L570). The attribute's comment: “three\_descriptions”.
+**`Stacks.Curves.quadraticAlgebra_equiv_adjoinRoot`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/AdjoinRoot.lean, line 570](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/AdjoinRoot.lean#L570). The attribute's comment: “three\_descriptions”.
 
 > The quadratic algebra of a node is isomorphic over the residue field `κ` to
 > `κ[X]/(a X² + b X + c)`, where `a`, `b`, `c` are the residues of the coefficients of a quadratic
@@ -710,13 +710,13 @@ public theorem quadraticAlgebra_equiv_adjoinRoot (k : Type u) (A : Type v) [Fiel
     (hy : e ⟨1⟩ = (maximalIdeal A).toCotangent y)
     (a b c : A) (ha : residue A a ≠ 0)
     (hdisc : residue A (4 * a * c - b ^ 2) ≠ 0)
-    (hrelation : a * x.1 ^ 2 + b * x.1 * y.1 + c * y.1 ^ 2 ∈ (maximalIdeal A) ^ 3) :
+    (hrelation : a * x.val ^ 2 + b * x.val * y.val + c * y.val ^ 2 ∈ (maximalIdeal A) ^ 3) :
     Nonempty (quadraticAlgebra A ≃ₐ[ResidueField A]
       AdjoinRoot (Polynomial.C (residue A a) * Polynomial.X ^ 2 +
         Polynomial.C (residue A b) * Polynomial.X + Polynomial.C (residue A c)))
 ```
 
-**`Stacks.Curves.quadraticAlgebra`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/Defs.lean, line 40](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/Defs.lean#L40). The attribute's comment: “quadratic\_algebra\_associated\_to\_a\_node”.
+**`Stacks.Curves.quadraticAlgebra`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/Defs.lean, line 40](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/Defs.lean#L40). The attribute's comment: “quadratic\_algebra\_associated\_to\_a\_node”.
 
 > The quadratic algebra associated to a local ring: the closed fibre of its normalization
 > inside its total ring of fractions.
@@ -725,7 +725,7 @@ public theorem quadraticAlgebra_equiv_adjoinRoot (k : Type u) (A : Type v) [Fiel
 public abbrev quadraticAlgebra (A : Type u) [CommRing A] [IsLocalRing A]
 ```
 
-**`Stacks.Curves.isSeparable_quadraticAlgebra_of_isNodalAlgebra`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/DegreeSeparable.lean, line 133](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/DegreeSeparable.lean#L133). The attribute's comment: “degree\_separable”.
+**`Stacks.Curves.isSeparable_quadraticAlgebra_of_isNodalAlgebra`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/DegreeSeparable.lean, line 134](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/DegreeSeparable.lean#L134). The attribute's comment: “degree\_separable”.
 
 > The quadratic algebra of a nodal local ring is separable over its residue field.
 
@@ -734,7 +734,7 @@ public theorem isSeparable_quadraticAlgebra_of_isNodalAlgebra (hA : IsNodalAlgeb
     Algebra.IsSeparable (ResidueField A) (quadraticAlgebra A)
 ```
 
-**`Stacks.Curves.finrank_quadraticAlgebra_of_isNodalAlgebra`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/DegreeSeparable.lean, line 151](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/DegreeSeparable.lean#L151). The attribute's comment: “degree\_separable”.
+**`Stacks.Curves.finrank_quadraticAlgebra_of_isNodalAlgebra`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/DegreeSeparable.lean, line 152](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/DegreeSeparable.lean#L152). The attribute's comment: “degree\_separable”.
 
 > The quadratic algebra of a nodal local ring has degree two over its residue field.
 
@@ -743,7 +743,7 @@ public theorem finrank_quadraticAlgebra_of_isNodalAlgebra (hA : IsNodalAlgebra k
     Module.finrank (ResidueField A) (quadraticAlgebra A) = 2
 ```
 
-**`Stacks.Curves.quadraticAlgebraSpecIsoNormalizationFiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/NormalizationFibre.lean, line 101](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/NormalizationFibre.lean#L101). The attribute's comment: “normalization\_fibre”.
+**`Stacks.Curves.quadraticAlgebraSpecIsoNormalizationFiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/NormalizationFibre.lean, line 101](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/NormalizationFibre.lean#L101). The attribute's comment: “normalization\_fibre”.
 
 > The spectrum of the quadratic algebra associated to a node is the fibre of the
 > normalization over that node.
@@ -792,7 +792,7 @@ public theorem quadraticAlgebraSpecIsoNormalizationFiber
           (X.fromSpecResidueField x)))
 ```
 
-**`Stacks.Curves.proj_associatedGraded_iso_quadraticAlgebraSpec`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/ProjTangentCone.lean, line 570](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/ProjTangentCone.lean#L570). The attribute's comment: “three\_descriptions”.
+**`Stacks.Curves.proj_associatedGraded_iso_quadraticAlgebraSpec`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/ProjTangentCone.lean, line 570](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/ProjTangentCone.lean#L570). The attribute's comment: “three\_descriptions”.
 
 > The projectivized associated graded ring at a node is the spectrum of its normalization
 > fibre. The grading is the one by the powers of the maximal ideal.
@@ -812,7 +812,7 @@ public theorem proj_associatedGraded_iso_quadraticAlgebraSpec
 
 [Tag 0CBU](https://stacks.math.columbia.edu/tag/0CBU) in the Stacks Project.
 
-**`Stacks.Curves.isSplitNode_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/SplitNode.lean, line 522](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/SplitNode.lean#L522). The attribute's comment: “conditions (1)-(4)”.
+**`Stacks.Curves.isSplitNode_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/SplitNode.lean, line 522](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/SplitNode.lean#L522). The attribute's comment: “conditions (1)-(4)”.
 
 > Let `A` be a nodal local algebra over a field `k`, with residue field `κ`, and let
 > `κ' = Stacks.Curves.quadraticAlgebra A` be the associated separable `κ`-algebra of degree two.
@@ -841,7 +841,7 @@ public theorem isSplitNode_tfae
         (Set.univ : Set (MaximalSpectrum ↥(integralClosure A (FractionRing A)))) = 2]
 ```
 
-**`Stacks.Curves.nonempty_algEquiv_adicCompletion_quotient_X_mul_X_iff_numberOfBranches_eq_two`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/SplitNodeCompletion.lean, line 283](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/SplitNodeCompletion.lean#L283). The attribute's comment: “condition (5), the completion condition”.
+**`Stacks.Curves.nonempty_algEquiv_adicCompletion_quotient_X_mul_X_iff_numberOfBranches_eq_two`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/SplitNodeCompletion.lean, line 283](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeQuadraticAlgebra/SplitNodeCompletion.lean#L283). The attribute's comment: “condition (5), the completion condition”.
 
 > **The completion condition for a split node.** Let `A` be a nodal local algebra over a field
 > `k`, with residue field `κ`. Then the completion of `A` at its maximal ideal is `κ[[x, y]]/(x y)`
@@ -859,7 +859,7 @@ public theorem nonempty_algEquiv_adicCompletion_quotient_X_mul_X_iff_numberOfBra
       numberOfBranchesOfLocalRing A = 2
 ```
 
-**`Stacks.Curves.nonempty_quadraticAlgebra_algEquiv_prod_iff_normalizationFiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/SplitNodeNormalizationFibreNoetherian.lean, line 137](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/SplitNodeNormalizationFibreNoetherian.lean#L137). The attribute's comment: “closing assertion: on a locally Noetherian k-scheme the conditions mean exactly two points of the normalization over x, with residue fields κ(x)”.
+**`Stacks.Curves.nonempty_quadraticAlgebra_algEquiv_prod_iff_normalizationFiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/SplitNodeNormalizationFibreNoetherian.lean, line 137](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/SplitNodeNormalizationFibreNoetherian.lean#L137). The attribute's comment: “closing assertion: on a locally Noetherian k-scheme the conditions mean exactly two points of the normalization over x, with residue fields κ(x)”.
 
 > **A node is split exactly when the normalization has two points above it, each with the
 > same residue field.** Let `k` be a field, `X` a locally Noetherian `k`-scheme and `x ∈ X` a point
@@ -892,7 +892,7 @@ public theorem nonempty_quadraticAlgebra_algEquiv_prod_iff_normalizationFiber
 
 [Tag 0CBV](https://stacks.math.columbia.edu/tag/0CBV) in the Stacks Project.
 
-**`Stacks.Curves.IsSplitNode`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/IsSplitNode.lean, line 41](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/IsSplitNode.lean#L41).
+**`Stacks.Curves.IsSplitNode`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/IsSplitNode.lean, line 41](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/IsSplitNode.lean#L41).
 
 > A point of a scheme over `k` is a split node if it is a node, the structure map `k → κ(x)`
 > is bijective, and the quadratic algebra of `𝒪_{X, x}` is the trivial quadratic extension
@@ -906,7 +906,7 @@ def IsSplitNode (k : Type u) [Field k] (X : Scheme.{u}) [X.Over (Spec (.of k))] 
 
 [Tag 0CBW](https://stacks.math.columbia.edu/tag/0CBW) in the Stacks Project.
 
-**`Stacks.Curves.isSplitNode_tfae_normalizationFibre_adicCompletion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalSingularitiesCharacterization.lean, line 358](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodalSingularitiesCharacterization.lean#L358).
+**`Stacks.Curves.isSplitNode_tfae_normalizationFibre_adicCompletion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalSingularitiesCharacterization.lean, line 358](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodalSingularitiesCharacterization.lean#L358).
 
 > **Stacks 0CBW.** Let `k` be a field, let `X` be a one-dimensional algebraic `k`-scheme and
 > let `x ∈ X` be a closed point. The following are equivalent:
@@ -952,7 +952,7 @@ public theorem isSplitNode_tfae_normalizationFibre_adicCompletion
 
 [Tag 0C56](https://stacks.math.columbia.edu/tag/0C56) in the Stacks Project.
 
-**`Stacks.Curves.isNode_iff_of_fieldExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFieldExtension.lean, line 482](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeFieldExtension.lean#L482).
+**`Stacks.Curves.isNode_iff_of_fieldExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFieldExtension.lean, line 482](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeFieldExtension.lean#L482).
 
 > **Stacks Project, Tag 0C56.**  Let `K / k` be an extension of fields and let `X` be a
 > one-dimensional scheme locally of finite type over `k`.  A point of the base change `X_K` is a
@@ -983,7 +983,7 @@ theorem isNode_iff_of_fieldExtension
 
 [Tag 0C57](https://stacks.math.columbia.edu/tag/0C57) in the Stacks Project.
 
-**`Stacks.Curves.isNode_iff_of_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeEtaleLocal.lean, line 247](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeEtaleLocal.lean#L247).
+**`Stacks.Curves.isNode_iff_of_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeEtaleLocal.lean, line 247](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeEtaleLocal.lean#L247).
 
 > **Stacks Project, Tag 0C57.** For an étale morphism `g : Y ⟶ X` of schemes over a field with
 > `X` of dimension one and locally of finite type, a point of `Y` is a node exactly when its image
@@ -1004,7 +1004,7 @@ theorem isNode_iff_of_etale
 
 [Tag 0CD6](https://stacks.math.columbia.edu/tag/0CD6) in the Stacks Project.
 
-**`Stacks.Curves.isNode_iff_of_finiteSeparable_baseField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFieldExtension.lean, line 614](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodeFieldExtension.lean#L614). References: SGA 7 XV (1.2.5), “ordinary case”.
+**`Stacks.Curves.isNode_iff_of_finiteSeparable_baseField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodeFieldExtension.lean, line 614](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodeFieldExtension.lean#L614). References: SGA 7 XV (1.2.5), “ordinary case”.
 
 > **Stacks Project, Tag 0CD6.**  Let `k' / k` be a finite separable field extension and let `X`
 > be a one-dimensional scheme locally of finite type over `k'`.  A point of `X` is a node over `k'`
@@ -1033,7 +1033,7 @@ theorem isNode_iff_of_finiteSeparable_baseField
 
 [Tag 0C4E](https://stacks.math.columbia.edu/tag/0C4E) in the Stacks Project.
 
-**`Stacks.Curves.hasAtWorstNodalSingularities_iff_lci_and_unramified_relativeSingularIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalLciUnramifiedCriterion.lean, line 319](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodalLciUnramifiedCriterion.lean#L319).
+**`Stacks.Curves.hasAtWorstNodalSingularities_iff_lci_and_unramified_relativeSingularIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalLciUnramifiedCriterion.lean, line 319](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodalLciUnramifiedCriterion.lean#L319).
 
 > **Stacks Project, Tag 0C4E.**
 
@@ -1049,7 +1049,7 @@ theorem hasAtWorstNodalSingularities_iff_lci_and_unramified_relativeSingularIdea
           (X ↘ AlgebraicGeometry.Spec (.of k))))
 ```
 
-**`Stacks.Curves.smoothAt_or_isSeparable_and_depth_eq_one_and_fittingIdeal_eq_maximalIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalUnramifiedSingularSubscheme.lean, line 280](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodalUnramifiedSingularSubscheme.lean#L280). The attribute's comment: “the implication (2) ⟹ (1), via condition (5) of Tag 0C4D at every closed point”.
+**`Stacks.Curves.smoothAt_or_isSeparable_and_depth_eq_one_and_fittingIdeal_eq_maximalIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalUnramifiedSingularSubscheme.lean, line 280](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodalUnramifiedSingularSubscheme.lean#L280). The attribute's comment: “the implication (2) ⟹ (1), via condition (5) of Tag 0C4D at every closed point”.
 
 > **Condition (2) of Tag 0C4E gives condition (5) of Tag 0C4D at every closed point.**  Let
 > `k` be a field and `X` a locally algebraic `k`-scheme, equidimensional of dimension one.  Assume
@@ -1109,7 +1109,7 @@ theorem smoothAt_or_isSeparable_and_depth_eq_one_and_fittingIdeal_eq_maximalIdea
 
 [Tag 0E37](https://stacks.math.columbia.edu/tag/0E37) in the Stacks Project.
 
-**`Stacks.Curves.isGorenstein_of_hasAtWorstNodalSingularities`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalGorensteinReduced.lean, line 297](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodalGorensteinReduced.lean#L297). The attribute's comment: “nodal\_curve\_gorenstein”.
+**`Stacks.Curves.isGorenstein_of_hasAtWorstNodalSingularities`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalGorensteinReduced.lean, line 297](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodalGorensteinReduced.lean#L297). The attribute's comment: “nodal\_curve\_gorenstein”.
 
 > **Stacks Project, Tag 0E37.** A locally algebraic scheme over a field, equidimensional of
 > dimension one and with at-worst-nodal singularities, is Gorenstein.
@@ -1123,7 +1123,7 @@ theorem isGorenstein_of_hasAtWorstNodalSingularities (k : Type u) [Field k] (X :
     AlgebraicGeometry.IsGorenstein X
 ```
 
-**`Stacks.Curves.geometricallyReduced_of_hasAtWorstNodalSingularities`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalGorensteinReduced.lean, line 316](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/NodalGorensteinReduced.lean#L316). The attribute's comment: “nodal\_curve\_geometrically\_reduced”.
+**`Stacks.Curves.geometricallyReduced_of_hasAtWorstNodalSingularities`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/NodalGorensteinReduced.lean, line 316](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/NodalGorensteinReduced.lean#L316). The attribute's comment: “nodal\_curve\_geometrically\_reduced”.
 
 > **Stacks Project, Tag 0E37.** A locally algebraic scheme over a field, equidimensional of
 > dimension one and with at-worst-nodal singularities, is geometrically reduced.
@@ -1141,7 +1141,7 @@ theorem geometricallyReduced_of_hasAtWorstNodalSingularities (k : Type u) [Field
 
 [Tag 0E38](https://stacks.math.columbia.edu/tag/0E38) in the Stacks Project.
 
-**`Stacks.Curves.exists_iso_sigma_spec_intersectionWithComplementaryCurve`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionComponentStalks.lean, line 399](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionComponentStalks.lean#L399). The attribute's comment: “intersection\_is\_disjoint\_union\_of\_spectra\_of\_finite\_separable\_extensions”.
+**`Stacks.Curves.exists_iso_sigma_spec_intersectionWithComplementaryCurve`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionComponentStalks.lean, line 400](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionComponentStalks.lean#L400). The attribute's comment: “intersection\_is\_disjoint\_union\_of\_spectra\_of\_finite\_separable\_extensions”.
 
 > **Stacks Project, Tag 0E38, clause (2)(a).** Let `X` be a one-dimensional equidimensional
 > curve locally of finite type over a field `k` with at worst nodal singularities, let `Y ⊆ X` be a
@@ -1176,7 +1176,7 @@ theorem exists_iso_sigma_spec_intersectionWithComplementaryCurve
           Spec.map (CommRingCat.ofHom (algebraMap k (K i)))
 ```
 
-**`Stacks.Curves.isFiniteSeparable_residueField_of_mem_intersection_complementaryCurve`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean, line 225](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean#L225). The attribute's comment: “part (2)(a), the residue fields of the intersection are finite separable over k”.
+**`Stacks.Curves.isFiniteSeparable_residueField_of_mem_intersection_complementaryCurve`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean, line 225](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean#L225). The attribute's comment: “part (2)(a), the residue fields of the intersection are finite separable over k”.
 
 > **Stacks 0E38, part (2)(a): the residue field at a point where a reduced closed subcurve meets
 > the closure of its complement is a finite separable extension of the base field.** Such a point is
@@ -1200,10 +1200,11 @@ theorem isFiniteSeparable_residueField_of_mem_intersection_complementaryCurve
         X.presheaf.germ ⊤ x (by simp)).hom
     letI : Algebra k (X.presheaf.stalk x) := kToStalk.toAlgebra
     letI : Algebra k (X.residueField x) := ((X.residue x).hom.comp kToStalk).toAlgebra
-    Module.Finite k (X.residueField x) ∧ Algebra.IsSeparableExtension k (X.residueField x)
+    Module.Finite k (X.residueField x) ∧
+      Algebra.IsTranscendentalSeparable k (X.residueField x)
 ```
 
-**`Stacks.Curves.smoothAt_of_mem_support_complementaryCurveIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean, line 303](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean#L303). The attribute's comment: “part (2)(c)”.
+**`Stacks.Curves.smoothAt_of_mem_support_complementaryCurveIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean, line 304](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean#L304). The attribute's comment: “part (2)(c)”.
 
 > **Stacks 0E38, part (2)(c): a reduced closed subcurve of a one-dimensional equidimensional
 > at-worst-nodal curve is smooth over the base field at every point where it meets the closure of
@@ -1227,7 +1228,7 @@ theorem smoothAt_of_mem_support_complementaryCurveIdeal
     InfinitesimalLifting.SmoothAt (I.subschemeι ≫ (X ↘ Spec (.of k))) y
 ```
 
-**`Stacks.Curves.isDiscrete_and_residueField_intersectionWithComplementaryCurve`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean, line 466](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean#L466). The attribute's comment: “part (2)(a)”.
+**`Stacks.Curves.isDiscrete_and_residueField_intersectionWithComplementaryCurve`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean, line 467](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean#L467). The attribute's comment: “part (2)(a)”.
 
 > **Stacks 0E38, part (2)(a): the scheme-theoretic intersection of a reduced closed subcurve with
 > the closure of its complement is the disjoint union of the spectra of finite separable extensions
@@ -1257,10 +1258,10 @@ theorem isDiscrete_and_residueField_intersectionWithComplementaryCurve
         IdealSheafData.stalk (intersectionWithComplementaryCurveIdeal I) x =
             IsLocalRing.maximalIdeal (X.presheaf.stalk x) ∧
           Module.Finite k (X.residueField x) ∧
-            Algebra.IsSeparableExtension k (X.residueField x)
+            Algebra.IsTranscendentalSeparable k (X.residueField x)
 ```
 
-**`Stacks.Curves.hasAtWorstNodalSingularities_subscheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean, line 556](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean#L556). The attribute's comment: “part (1)”.
+**`Stacks.Curves.hasAtWorstNodalSingularities_subscheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean, line 557](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionLocalStructure.lean#L557). The attribute's comment: “part (1)”.
 
 > **Stacks 0E38, part (1): a reduced closed subscheme, equidimensional of dimension one, of a
 > one-dimensional equidimensional locally algebraic curve with at-worst-nodal singularities again has
@@ -1283,7 +1284,7 @@ theorem hasAtWorstNodalSingularities_subscheme
     HasAtWorstNodalSingularities k I.subscheme
 ```
 
-**`Stacks.Curves.isNode_of_mem_intersection_complementaryCurve`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionNodes.lean, line 231](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionNodes.lean#L231). The attribute's comment: “intersection\_points\_are\_nodes”.
+**`Stacks.Curves.isNode_of_mem_intersection_complementaryCurve`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionNodes.lean, line 232](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Curves/ComplementaryCurve/IntersectionNodes.lean#L232). The attribute's comment: “intersection\_points\_are\_nodes”.
 
 > **Stacks Project, Tag 0E38.** Every point where a reduced equidimensional closed subcurve
 > meets the scheme-theoretic closure of its complement, in a one-dimensional equidimensional curve
@@ -1310,4 +1311,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 53.19, Tag 0C46](https://stacks.math.columbia.edu/tag/0C46)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

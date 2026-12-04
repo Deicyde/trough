@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.42 Grothendieck's existence theorem
 
-Section 76.42 of the Stacks Project, [Tag 089N](https://stacks.math.columbia.edu/tag/089N). 14 tags here are carried by 33 declarations of the repository (all in StacksFrontier) and 5 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.42 of the Stacks Project, [Tag 089N](https://stacks.math.columbia.edu/tag/089N). 14 tags here are carried by 33 declarations of the repository (all in StacksFrontier) and 5 registered declarations, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 089P, a lemma
 
 [Tag 089P](https://stacks.math.columbia.edu/tag/089P) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.abelian_coherentAdicSystems`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicAbelian.lean, line 424](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicAbelian.lean#L424). The attribute's comment: “the category is abelian”.
+**`AlgebraicGeometry.Space.abelian_coherentAdicSystems`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicAbelian.lean, line 432](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicAbelian.lean#L432). The attribute's comment: “the category is abelian”.
 
 > **The category `Coh(F, 𝓘)` of coherent adic systems on a Noetherian algebraic space is
 > abelian.**
@@ -26,7 +26,7 @@ Section 76.42 of the Stacks Project, [Tag 089N](https://stacks.math.columbia.edu
 def abelian_coherentAdicSystems : Abelian (CoherentAdicSystems B S hS F hF 𝓘)
 ```
 
-**`AlgebraicGeometry.Space.coherentAdicInverseImage_exact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean, line 110](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean#L110). The attribute's comment: “part (3): the inverse image along a flat morphism of Noetherian algebraic spaces is exact”.
+**`AlgebraicGeometry.Space.coherentAdicInverseImage_exact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean, line 111](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean#L111). The attribute's comment: “part (3): the inverse image along a flat morphism of Noetherian algebraic spaces is exact”.
 
 > **Part (3) of Stacks 089P: the inverse image along a flat morphism of Noetherian algebraic
 > spaces is exact.**  For a flat morphism `f : X' ⟶ X` of Noetherian algebraic spaces and a
@@ -35,12 +35,12 @@ def abelian_coherentAdicSystems : Abelian (CoherentAdicSystems B S hS F hF 𝓘)
 
 ```lean
 theorem coherentAdicInverseImage_exact (hf : IsFlat B S hS f.hom) :
-    exactFunctor (CoherentAdicSystems B S hS X.1 X.2 𝓘)
-      (CoherentAdicSystems B S hS X'.1 X'.2 (pullbackIdealImage B S hS f 𝓘))
+    exactFunctor (CoherentAdicSystems B S hS X.obj X.property 𝓘)
+      (CoherentAdicSystems B S hS X'.obj X'.property (pullbackIdealImage B S hS f 𝓘))
       (coherentAdicInverseImage B S hS f 𝓘 hN'.2.2)
 ```
 
-**`AlgebraicGeometry.Space.exact_iff_forall_exact_coherentAdicChartRestriction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean, line 149](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean#L149). The attribute's comment: “part (2): exactness can be checked on an étale covering by affine charts”.
+**`AlgebraicGeometry.Space.exact_iff_forall_exact_coherentAdicChartRestriction`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean, line 151](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean#L151). The attribute's comment: “part (2): exactness can be checked on an étale covering by affine charts”.
 
 > **Part (2) of Stacks 089P: exactness in `Coh(X, 𝓘)` can be checked étale locally.**  For a
 > Noetherian algebraic space `X`, a quasi-coherent sheaf of ideals `𝓘 ⊆ 𝒪_X` and an étale covering
@@ -50,17 +50,17 @@ theorem coherentAdicInverseImage_exact (hf : IsFlat B S hS f.hom) :
 
 ```lean
 theorem exact_iff_forall_exact_coherentAdicChartRestriction {I : Type v}
-    (U : I → SmallEtale B S hS X.1) (hU : ∀ i, IsAffine (chartScheme (U i)))
-    (hcov : IsEtaleCovering B S hS (fun i => (chartSpace B S hS X (U i)).1)
+    (U : I → SmallEtale B S hS X.obj) (hU : ∀ i, IsAffine (chartScheme (U i)))
+    (hcov : IsEtaleCovering B S hS (fun i => (chartSpace B S hS X (U i)).obj)
       (fun i => (chartToSpace B S hS X (U i)).hom))
-    (T : ShortComplex (CoherentAdicSystems B S hS X.1 X.2 𝓘)) :
+    (T : ShortComplex (CoherentAdicSystems B S hS X.obj X.property 𝓘)) :
     T.Exact ↔ ∀ i, (coherentAdicRestrictToChartShortComplex B S hS X 𝓘 hZ hN (U i)
       (pullbackIdealImage B S hS (chartToSpace B S hS X (U i)) 𝓘) (hU i)
       (idealPowerMultipleCompatible_pullbackIdealImage B S hS (chartToSpace B S hS X (U i)) 𝓘)
       T).Exact
 ```
 
-**`AlgebraicGeometry.Space.coherentAdicSystems_abelian_and_exact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean, line 178](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean#L178).
+**`AlgebraicGeometry.Space.coherentAdicSystems_abelian_and_exact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean, line 180](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInverseImageIdeal.lean#L180).
 
 > **Stacks 089P.**  Let `X` be a Noetherian algebraic space over a scheme `S` and `𝓘 ⊆ 𝒪_X` a
 > quasi-coherent sheaf of ideals.
@@ -74,19 +74,19 @@ theorem exact_iff_forall_exact_coherentAdicChartRestriction {I : Type v}
 
 ```lean
 theorem coherentAdicSystems_abelian_and_exact :
-    Nonempty (Abelian (CoherentAdicSystems B S hS X.1 X.2 𝓘)) ∧
-    (∀ {I : Type v} (U : I → SmallEtale B S hS X.1) (hU : ∀ i, IsAffine (chartScheme (U i))),
-      IsEtaleCovering B S hS (fun i => (chartSpace B S hS X (U i)).1)
+    Nonempty (Abelian (CoherentAdicSystems B S hS X.obj X.property 𝓘)) ∧
+    (∀ {I : Type v} (U : I → SmallEtale B S hS X.obj) (hU : ∀ i, IsAffine (chartScheme (U i))),
+      IsEtaleCovering B S hS (fun i => (chartSpace B S hS X (U i)).obj)
           (fun i => (chartToSpace B S hS X (U i)).hom) →
-        ∀ T : ShortComplex (CoherentAdicSystems B S hS X.1 X.2 𝓘),
+        ∀ T : ShortComplex (CoherentAdicSystems B S hS X.obj X.property 𝓘),
           T.Exact ↔ ∀ i, (coherentAdicRestrictToChartShortComplex B S hS X 𝓘 hZ hN (U i)
             (pullbackIdealImage B S hS (chartToSpace B S hS X (U i)) 𝓘) (hU i)
             (idealPowerMultipleCompatible_pullbackIdealImage B S hS
               (chartToSpace B S hS X (U i)) 𝓘) T).Exact) ∧
-    (∀ {X' : AlgebraicSpaces B S hS} (f : X' ⟶ X) (hN' : IsNoetherian B S hS hZ X'.1),
+    (∀ {X' : AlgebraicSpaces B S hS} (f : X' ⟶ X) (hN' : IsNoetherian B S hS hZ X'.obj),
       IsFlat B S hS f.hom →
-        exactFunctor (CoherentAdicSystems B S hS X.1 X.2 𝓘)
-          (CoherentAdicSystems B S hS X'.1 X'.2 (pullbackIdealImage B S hS f 𝓘))
+        exactFunctor (CoherentAdicSystems B S hS X.obj X.property 𝓘)
+          (CoherentAdicSystems B S hS X'.obj X'.property (pullbackIdealImage B S hS f 𝓘))
           (coherentAdicInverseImage B S hS f 𝓘 hN'.2.2))
 ```
 
@@ -94,7 +94,7 @@ theorem coherentAdicSystems_abelian_and_exact :
 
 [Tag 08B3](https://stacks.math.columbia.edu/tag/08B3) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.epi_iff_epi_app_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicSystem.lean, line 487](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicSystem.lean#L487).
+**`AlgebraicGeometry.Space.epi_iff_epi_app_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicSystem.lean, line 488](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicSystem.lean#L488).
 
 > A map of coherent adic systems on an algebraic space is surjective in `Coh(F, 𝓘)` exactly when
 > its component at the lowest level is surjective.
@@ -108,7 +108,7 @@ theorem epi_iff_epi_app_zero {E E' : CoherentAdicSystems B S hS F hF 𝓘} (f : 
 
 [Tag 08B4](https://stacks.math.columbia.edu/tag/08B4) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.completionFunctor`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionFunctor.lean, line 326](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionFunctor.lean#L326).
+**`AlgebraicGeometry.Space.completionFunctor`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionFunctor.lean, line 329](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionFunctor.lean#L329).
 
 > The completion functor `Coh(𝒪_F) ⟶ Coh(F, 𝓘)` on a locally Noetherian algebraic space, for a
 > quasi-coherent sheaf of ideals `𝓘`, sending a coherent `𝒪_F`-module `𝓖` to the coherent `𝓘`-adic
@@ -125,7 +125,7 @@ def completionFunctor
 
 [Tag 08B5](https://stacks.math.columbia.edu/tag/08B5) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.preservesFiniteColimits_completionFunctor`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean, line 340](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean#L340). The attribute's comment: “right exactness: preservation of finite colimits”.
+**`AlgebraicGeometry.Space.preservesFiniteColimits_completionFunctor`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean, line 354](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean#L354). The attribute's comment: “right exactness: preservation of finite colimits”.
 
 > **Stacks 08B5, right exactness.**  The completion functor `Coh(𝒪_F) ⥤ Coh(F, 𝓘)` preserves
 > finite colimits.
@@ -139,7 +139,7 @@ instance preservesFiniteColimits_completionFunctor :
     PreservesFiniteColimits (completionFunctor B S hS F hF 𝓘 hI)
 ```
 
-**`AlgebraicGeometry.Space.preservesMonomorphisms_completionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean, line 432](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean#L432). The attribute's comment: “preservation of monomorphisms”.
+**`AlgebraicGeometry.Space.preservesMonomorphisms_completionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean, line 446](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean#L446). The attribute's comment: “preservation of monomorphisms”.
 
 > **Stacks 08B5, preservation of monomorphisms.**  On a Noetherian algebraic space the
 > completion functor `Coh(𝒪_F) ⥤ Coh(F, 𝓘)` carries a monomorphism to a monomorphism.
@@ -157,7 +157,7 @@ theorem preservesMonomorphisms_completionFunctor (hZ : B.Contains (⊤_ Scheme.{
     (completionFunctor B S hS F hF 𝓘 hI).PreservesMonomorphisms
 ```
 
-**`AlgebraicGeometry.Space.preservesFiniteLimits_completionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean, line 531](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean#L531). The attribute's comment: “left exactness: the completion functor preserves finite limits”.
+**`AlgebraicGeometry.Space.preservesFiniteLimits_completionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean, line 545](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean#L545). The attribute's comment: “left exactness: the completion functor preserves finite limits”.
 
 > **Stacks 08B5, left exactness.**  On a Noetherian algebraic space the completion functor
 > `Coh(𝒪_F) ⥤ Coh(F, 𝓘)` of Stacks 08B4 preserves finite limits.
@@ -177,7 +177,7 @@ theorem preservesFiniteLimits_completionFunctor (hZ : B.Contains (⊤_ Scheme.{u
     PreservesFiniteLimits (completionFunctor B S hS F hF 𝓘 hI)
 ```
 
-**`AlgebraicGeometry.Space.exactFunctor_completionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean, line 547](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean#L547). The attribute's comment: “exactness: the completion functor is exact”.
+**`AlgebraicGeometry.Space.exactFunctor_completionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean, line 561](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionExact.lean#L561). The attribute's comment: “exactness: the completion functor is exact”.
 
 > **Stacks 08B5.**  On a Noetherian algebraic space the completion functor
 > `Coh(𝒪_F) ⥤ Coh(F, 𝓘)` of Stacks 08B4 is exact.
@@ -193,7 +193,7 @@ theorem exactFunctor_completionFunctor (hZ : B.Contains (⊤_ Scheme.{u}))
       (completionFunctor B S hS F hF 𝓘 hI)
 ```
 
-**`AlgebraicGeometry.Space.preservesFiniteLimits_completionFunctor_of_isNoetherian`**, an alias in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionLeftExact.lean, line 102](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionLeftExact.lean#L102). The attribute's comment: “left exactness: the completion functor preserves finite limits, over the source's own hypotheses that the algebraic space is Noetherian and the sheaf of ideals quasi-coherent”.
+**`AlgebraicGeometry.Space.preservesFiniteLimits_completionFunctor_of_isNoetherian`**, an alias in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionLeftExact.lean, line 102](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionLeftExact.lean#L102). The attribute's comment: “left exactness: the completion functor preserves finite limits, over the source's own hypotheses that the algebraic space is Noetherian and the sheaf of ideals quasi-coherent”.
 
 > **Stacks 08B5, left exactness.**  On a Noetherian algebraic space the completion functor
 > `Coh(𝒪_F) ⥤ Coh(F, 𝓘)` of Stacks 08B4 preserves finite limits.
@@ -204,7 +204,7 @@ theorem exactFunctor_completionFunctor (hZ : B.Contains (⊤_ Scheme.{u}))
 alias preservesFiniteLimits_completionFunctor_of_isNoetherian
 ```
 
-**`AlgebraicGeometry.Space.exactFunctor_completionFunctor_of_isNoetherian`**, an alias in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionLeftExact.lean, line 111](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionLeftExact.lean#L111). The attribute's comment: “exactness of the completion functor over the source's own hypotheses that the algebraic space is Noetherian and the sheaf of ideals quasi-coherent”.
+**`AlgebraicGeometry.Space.exactFunctor_completionFunctor_of_isNoetherian`**, an alias in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionLeftExact.lean, line 111](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionLeftExact.lean#L111). The attribute's comment: “exactness of the completion functor over the source's own hypotheses that the algebraic space is Noetherian and the sheaf of ideals quasi-coherent”.
 
 > **Stacks 08B5.**  On a Noetherian algebraic space the completion functor
 > `Coh(𝒪_F) ⥤ Coh(F, 𝓘)` of Stacks 08B4 is exact.
@@ -219,7 +219,7 @@ alias exactFunctor_completionFunctor_of_isNoetherian
 
 [Tag 08B6](https://stacks.math.columbia.edu/tag/08B6) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.smallEtaleInternalHomSmallAdicEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomAffine.lean, line 80](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomAffine.lean#L80).
+**`AlgebraicGeometry.Space.smallEtaleInternalHomSmallAdicEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomAffine.lean, line 80](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomAffine.lean#L80).
 
 > **Stacks 08B6.**  Let `F` be a locally Noetherian algebraic space over a scheme `S`, let
 > `𝓘 ⊆ 𝒪_F` be a quasi-coherent sheaf of ideals and let `M`, `N` be coherent `𝒪_F`-modules.  Put
@@ -246,7 +246,7 @@ def smallEtaleInternalHomSmallAdicEquiv :
         smallEtaleAdicQuotientSystem B S hS F hF 𝓘 N)
 ```
 
-**`AlgebraicGeometry.Space.bijective_adicSectionsMap_of_isSeqProIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomProIso.lean, line 391](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomProIso.lean#L391). The attribute's comment: “the pro-isomorphism step: pro-isomorphic inverse systems of `𝒪_F`-modules have the same inverse limit of global sections, which is what identifies the tag's two limits `lim H⁰(𝓗 / 𝓘 ^ n 𝓗)` and `lim H⁰(𝓗om(M, N / 𝓘 ^ n N))` from a pro-isomorphism of the comparison”.
+**`AlgebraicGeometry.Space.bijective_adicSectionsMap_of_isSeqProIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomProIso.lean, line 394](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomProIso.lean#L394). The attribute's comment: “the pro-isomorphism step: pro-isomorphic inverse systems of `𝒪_F`-modules have the same inverse limit of global sections, which is what identifies the tag's two limits `lim H⁰(𝓗 / 𝓘 ^ n 𝓗)` and `lim H⁰(𝓗om(M, N / 𝓘 ^ n N))` from a pro-isomorphism of the comparison”.
 
 > **A pro-isomorphism of inverse systems of `𝒪_F`-modules induces a bijection on the inverse
 > limits of their global sections.**  Pro-isomorphic systems therefore have the same
@@ -268,7 +268,7 @@ theorem bijective_adicSectionsMap_of_isSeqProIso
     Function.Bijective (adicSectionsMap B S hS F hF X Y trX trY β hβ)
 ```
 
-**`AlgebraicGeometry.Space.smallEtaleInternalHomAdicEquivOfNoetherian`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleInternalHomAdicNoetherian.lean, line 139](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleInternalHomAdicNoetherian.lean#L139).
+**`AlgebraicGeometry.Space.smallEtaleInternalHomAdicEquivOfNoetherian`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleInternalHomAdicNoetherian.lean, line 172](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/SmallEtaleInternalHomAdicNoetherian.lean#L172).
 
 > **Stacks 08B6.**  Let `X` be a Noetherian algebraic space over a scheme `S`, let `𝓘 ⊆ 𝒪_X` be
 > a quasi-coherent sheaf of ideals and let `M`, `N` be coherent `𝒪_X`-modules.  Put
@@ -292,27 +292,27 @@ theorem bijective_adicSectionsMap_of_isSeqProIso
 
 ```lean
 def smallEtaleInternalHomAdicEquivOfNoetherian
-    (hZ : B.Contains (⊤_ Scheme.{u})) (hFN : IsNoetherian B S hS hZ X.1)
+    (hZ : B.Contains (⊤_ Scheme.{u})) (hFN : IsNoetherian B S hS hZ X.obj)
     (hI : 𝓘.toSheafOfModules.IsQuasicoherentOnSite)
-    (hM : IsCoherent B S hS X.1 X.2 M) (hN : IsCoherent B S hS X.1 X.2 N) :
-    adicSections B S hS X.1 X.2
-        (fun n => smallEtaleAdicQuotient B S hS X.1 X.2 𝓘 (n + 1)
-          (smallEtaleInternalHom B S hS X.1 X.2 M N))
-        (fun n => smallEtaleAdicQuotientTransition B S hS X.1 X.2 𝓘 (n + 1)
-          (smallEtaleInternalHom B S hS X.1 X.2 M N)) ≃
-      (smallEtaleAdicQuotientSystem B S hS X.1 X.2 𝓘 M ⟶
-        smallEtaleAdicQuotientSystem B S hS X.1 X.2 𝓘 N)
+    (hM : IsCoherent B S hS X.obj X.property M) (hN : IsCoherent B S hS X.obj X.property N) :
+    adicSections B S hS X.obj X.property
+        (fun n => smallEtaleAdicQuotient B S hS X.obj X.property 𝓘 (n + 1)
+          (smallEtaleInternalHom B S hS X.obj X.property M N))
+        (fun n => smallEtaleAdicQuotientTransition B S hS X.obj X.property 𝓘 (n + 1)
+          (smallEtaleInternalHom B S hS X.obj X.property M N)) ≃
+      (smallEtaleAdicQuotientSystem B S hS X.obj X.property 𝓘 M ⟶
+        smallEtaleAdicQuotientSystem B S hS X.obj X.property 𝓘 N)
 ```
 
 Declarations registered for the tag:
 
-- [`bijective_smallEtaleInternalHomAdicSection`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=bijective_smallEtaleInternalHomAdicSection#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomProIso.lean, line 442](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomProIso.lean#L442) (StacksFrontier): “the morphism step of the identity: morphisms of the inverse systems of ideal-power quotients are exactly the compatible families of global sections of the internal homs into those quotients, so that `Mor((M / 𝓘 ^ n M), (N / 𝓘 ^ n N))` is `lim_n H⁰(F, 𝓗om(M, N / 𝓘 ^ n N))`”.
+- [`bijective_smallEtaleInternalHomAdicSection`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=bijective_smallEtaleInternalHomAdicSection#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomProIso.lean, line 445](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicInternalHomProIso.lean#L445) (StacksFrontier): “the morphism step of the identity: morphisms of the inverse systems of ideal-power quotients are exactly the compatible families of global sections of the internal homs into those quotients, so that `Mor((M / 𝓘 ^ n M), (N / 𝓘 ^ n N))` is `lim_n H⁰(F, 𝓗om(M, N / 𝓘 ^ n N))`”.
 
 ## Tag 08B7, a situation
 
 [Tag 08B7](https://stacks.math.columbia.edu/tag/08B7) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.ExistenceSituation`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/GrothendieckExistence.lean, line 63](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/GrothendieckExistence.lean#L63).
+**`AlgebraicGeometry.Space.ExistenceSituation`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/GrothendieckExistence.lean, line 63](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/PseudoCoherent/GrothendieckExistence.lean#L63).
 
 > **Stacks 08B7.** The standing data of Grothendieck's existence theorem: a Noetherian
 > ring `A` complete with respect to an ideal `I`, together with a separated algebraic space
@@ -326,7 +326,7 @@ structure ExistenceSituation
 
 [Tag 08B8](https://stacks.math.columbia.edu/tag/08B8) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.hasProperSupport_idealPowerQuotient`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicSystemProperSupport.lean, line 132](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicSystemProperSupport.lean#L132). The attribute's comment: “the support condition, by which equation 76.42.2.1 restricts to the two full subcategories constructed below: the completion M / 𝓘 ^ n M of a coherent module with support proper over the base again has support proper over the base. The arrow itself is the completion functor of Stacks 08B4, which is `AlgebraicGeometry.Space.completionFunctor`”.
+**`AlgebraicGeometry.Space.hasProperSupport_idealPowerQuotient`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicSystemProperSupport.lean, line 138](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicSystemProperSupport.lean#L138). The attribute's comment: “the support condition, by which equation 76.42.2.1 restricts to the two full subcategories constructed below: the completion M / 𝓘 ^ n M of a coherent module with support proper over the base again has support proper over the base. The arrow itself is the completion functor of Stacks 08B4, which is `AlgebraicGeometry.Space.completionFunctor`”.
 
 > **Stacks 08B8, the support condition.** The terms `M / 𝓘 ^ n M` of the completion of a
 > coherent `𝒪_X`-module `M` whose support is proper over `Y` again have support proper over `Y`.
@@ -345,7 +345,7 @@ theorem hasProperSupport_idealPowerQuotient (hX : IsAlgebraicSpace B S hS X)
       ((SheafOfModules.toSheaf _).obj (idealPowerQuotient B S hS X hX 𝓘 n M))
 ```
 
-**`AlgebraicGeometry.Space.completionFunctorProperOver`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionProperSupport.lean, line 84](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionProperSupport.lean#L84). The attribute's comment: “the arrow, restricting the completion functor of Stacks 08B4 to the two full subcategories of objects with support proper over the base”.
+**`AlgebraicGeometry.Space.completionFunctorProperOver`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionProperSupport.lean, line 86](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionProperSupport.lean#L86). The attribute's comment: “the arrow, restricting the completion functor of Stacks 08B4 to the two full subcategories of objects with support proper over the base”.
 
 > **Stacks 08B8, the arrow.**  The completion functor
 > `Coh_{support proper over Y}(𝒪_X) ⟶ Coh_{support proper over Y}(X, 𝓘)` of
@@ -368,7 +368,7 @@ def completionFunctorProperOver
 
 [Tag 08B9](https://stacks.math.columbia.edu/tag/08B9) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.bijective_completionFunctor_map_of_isProperOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupport.lean, line 82](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupport.lean#L82). The attribute's comment: “the bijection on morphisms; the source's Situation 08B7 asks X separated of finite type over Spec A, of which only local finite type is used”.
+**`AlgebraicGeometry.Space.bijective_completionFunctor_map_of_isProperOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupport.lean, line 78](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupport.lean#L78). The attribute's comment: “the bijection on morphisms; the source's Situation 08B7 asks X separated of finite type over Spec A, of which only local finite type is used”.
 
 > **Stacks 08B9, the bijection on morphisms.**  Let `A` be a Noetherian ring complete with
 > respect to an ideal `I`, let `X` be an algebraic space with a morphism
@@ -387,18 +387,20 @@ def completionFunctorProperOver
 theorem bijective_completionFunctor_map_of_isProperOver [IsNoetherianRing A] [IsAdicComplete I A]
     (f : X ⟶ schemeSpace (baseObject A B hA))
     (hf : IsLocallyOfFiniteType B (Spec (.of A)) hA f.hom)
-    (F G : CoherentModules.{u, u} B (Spec (.of A)) hA X.1 X.2)
-    (hcl : IsClosed (supportOfSheaf B (Spec (.of A)) hA X.1 ((SheafOfModules.toSheaf _).obj F.obj) ∩
-      supportOfSheaf B (Spec (.of A)) hA X.1 ((SheafOfModules.toSheaf _).obj G.obj)))
-    (hp : IsProperOver B (Spec (.of A)) hA X.2 (schemeSpace (baseObject A B hA)).2 f.hom hf _ hcl) :
+    (F G : CoherentModules.{u, u} B (Spec (.of A)) hA X.obj X.property)
+    (hcl : IsClosed
+        (supportOfSheaf B (Spec (.of A)) hA X.obj ((SheafOfModules.toSheaf _).obj F.obj) ∩
+      supportOfSheaf B (Spec (.of A)) hA X.obj ((SheafOfModules.toSheaf _).obj G.obj)))
+    (hp : IsProperOver B (Spec (.of A)) hA X.property (schemeSpace (baseObject A B hA)).property
+        f.hom hf _ hcl) :
     letI := C1573.fact_isLocallyNoetherian_of_baseObject X f hf
-    Function.Bijective ((completionFunctor B (Spec (.of A)) hA X.1 X.2
-      (C1573.baseIdealSubmodule X.1 X.2 I)
-      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.1) (hX := X.2) I)).map
+    Function.Bijective ((completionFunctor B (Spec (.of A)) hA X.obj X.property
+      (C1573.baseIdealSubmodule X.obj X.property I)
+      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.obj) (hX := X.property) I)).map
         (X := F) (Y := G))
 ```
 
-**`AlgebraicGeometry.Space.completionFunctorProperOverFullyFaithful`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupport.lean, line 101](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupport.lean#L101). The attribute's comment: “in particular, the completion functor of 08B8 is fully faithful”.
+**`AlgebraicGeometry.Space.completionFunctorProperOverFullyFaithful`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupport.lean, line 99](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupport.lean#L99). The attribute's comment: “in particular, the completion functor of 08B8 is fully faithful”.
 
 > **Stacks 08B9, full faithfulness.**  In the situation of
 > `AlgebraicGeometry.Space.bijective_completionFunctor_map_of_isProperOver`, the completion functor
@@ -410,13 +412,15 @@ def completionFunctorProperOverFullyFaithful [IsNoetherianRing A] [IsAdicComplet
     (f : X ⟶ schemeSpace (baseObject A B hA))
     (hf : IsLocallyOfFiniteType B (Spec (.of A)) hA f.hom) :
     letI := C1573.fact_isLocallyNoetherian_of_baseObject X f hf
-    (completionFunctorProperOver B (Spec (.of A)) hA X.1
-      (schemeSpace (baseObject A B hA)).1 X.2 (schemeSpace (baseObject A B hA)).2 f.hom hf
-      (C1573.baseIdealSubmodule X.1 X.2 I)
-      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.1) (hX := X.2) I)).FullyFaithful
+    (completionFunctorProperOver B (Spec (.of A)) hA X.obj
+      (schemeSpace (baseObject A B hA)).obj X.property
+          (schemeSpace (baseObject A B hA)).property f.hom hf
+      (C1573.baseIdealSubmodule X.obj X.property I)
+      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.obj) (hX := X.property)
+          I)).FullyFaithful
 ```
 
-**`AlgebraicGeometry.Space.bijective_completionFunctor_map_and_fullyFaithful_of_isProperOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean, line 72](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean#L72).
+**`AlgebraicGeometry.Space.bijective_completionFunctor_map_and_fullyFaithful_of_isProperOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean, line 68](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean#L68).
 
 > **Stacks 08B9.**  Let `A` be a Noetherian ring complete with respect to an ideal `I` and let
 > `X` be an algebraic space with a morphism `f : X ⟶ Spec A` locally of finite type.
@@ -441,31 +445,34 @@ theorem bijective_completionFunctor_map_and_fullyFaithful_of_isProperOver
     (f : X ⟶ schemeSpace (baseObject A B hA))
     (hf : IsLocallyOfFiniteType B (Spec (.of A)) hA f.hom) :
     letI := C1573.fact_isLocallyNoetherian_of_baseObject X f hf
-    (∀ (F G : CoherentModules.{u, u} B (Spec (.of A)) hA X.1 X.2)
+    (∀ (F G : CoherentModules.{u, u} B (Spec (.of A)) hA X.obj X.property)
       (hcl : IsClosed
-        (supportOfSheaf B (Spec (.of A)) hA X.1 ((SheafOfModules.toSheaf _).obj F.obj) ∩
-          supportOfSheaf B (Spec (.of A)) hA X.1 ((SheafOfModules.toSheaf _).obj G.obj))),
-      IsProperOver B (Spec (.of A)) hA X.2 (schemeSpace (baseObject A B hA)).2 f.hom hf _ hcl →
-      Function.Bijective ((completionFunctor B (Spec (.of A)) hA X.1 X.2
-        (C1573.baseIdealSubmodule X.1 X.2 I)
-        (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.1) (hX := X.2) I)).map
+        (supportOfSheaf B (Spec (.of A)) hA X.obj ((SheafOfModules.toSheaf _).obj F.obj) ∩
+          supportOfSheaf B (Spec (.of A)) hA X.obj ((SheafOfModules.toSheaf _).obj G.obj))),
+      IsProperOver B (Spec (.of A)) hA X.property (schemeSpace (baseObject A B hA)).property f.hom
+          hf _ hcl →
+      Function.Bijective ((completionFunctor B (Spec (.of A)) hA X.obj X.property
+        (C1573.baseIdealSubmodule X.obj X.property I)
+        (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.obj) (hX := X.property) I)).map
           (X := F) (Y := G))) ∧
-    Nonempty (completionFunctorProperOver B (Spec (.of A)) hA X.1
-      (schemeSpace (baseObject A B hA)).1 X.2 (schemeSpace (baseObject A B hA)).2 f.hom hf
-      (C1573.baseIdealSubmodule X.1 X.2 I)
-      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.1) (hX := X.2) I)).FullyFaithful
+    Nonempty (completionFunctorProperOver B (Spec (.of A)) hA X.obj
+      (schemeSpace (baseObject A B hA)).obj X.property
+          (schemeSpace (baseObject A B hA)).property f.hom hf
+      (C1573.baseIdealSubmodule X.obj X.property I)
+      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.obj) (hX := X.property)
+          I)).FullyFaithful
 ```
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.C1573.bijective_completionFunctor_map_of_isProperOver`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/HomBijection/CompletionFullyFaithfulProperSupport.lean#L262), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean, line 93](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean#L93) (StacksFrontier): “the bijection on morphisms; the source's Situation 08B7 asks X separated of finite type over Spec A, of which only local finite type is used”.
-- [`AlgebraicGeometry.Space.C1573.completionFunctorProperOverFullyFaithful`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/HomBijection/CompletionFullyFaithfulProperSupport.lean#L338), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean, line 97](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean#L97) (StacksFrontier): “in particular, the completion functor of 08B8 is fully faithful”.
+- [`AlgebraicGeometry.Space.C1573.bijective_completionFunctor_map_of_isProperOver`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/HomBijection/CompletionFullyFaithfulProperSupport.lean#L272), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean, line 92](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean#L92) (StacksFrontier): “the bijection on morphisms; the source's Situation 08B7 asks X separated of finite type over Spec A, of which only local finite type is used”.
+- [`AlgebraicGeometry.Space.C1573.completionFunctorProperOverFullyFaithful`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/HomBijection/CompletionFullyFaithfulProperSupport.lean#L359), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean, line 96](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CompletionFullyFaithfulProperSupportTag.lean#L96) (StacksFrontier): “in particular, the completion functor of 08B8 is fully faithful”.
 
 ## Tag 08BA, a remark
 
 [Tag 08BA](https://stacks.math.columbia.edu/tag/08BA) in the Stacks Project.
 
-**`Ideal.exists_pow_le_annihilator_ker_and_coker_mapQ_pow_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/Coherent/Annihilator.lean, line 341](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Cohomology/Coherent/Annihilator.lean#L341). The attribute's comment: “equivalence of the annihilation conditions”.
+**`Ideal.exists_pow_le_annihilator_ker_and_coker_mapQ_pow_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Cohomology/Coherent/Annihilator.lean, line 341](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Cohomology/Coherent/Annihilator.lean#L341). The attribute's comment: “equivalence of the annihilation conditions”.
 
 > **Stacks Project, Tag 08BA.** For a linear map `φ : M → N` of `I`-adically complete
 > modules, one positive power of `K` annihilates the kernels and the cokernels of all the
@@ -488,7 +495,7 @@ theorem exists_pow_le_annihilator_ker_and_coker_mapQ_pow_iff (I K : Ideal A)
         K ^ t ≤ Module.annihilator A (N ⧸ LinearMap.range φ)
 ```
 
-**`AlgebraicGeometry.Space.IsKernelCokernelAnnihilatedByPower`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicKernelCokernelAnnihilated.lean, line 195](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicKernelCokernelAnnihilated.lean#L195). The attribute's comment: “the notion named by the remark: condition (1), one power of K annihilating every levelwise kernel and cokernel”.
+**`AlgebraicGeometry.Space.IsKernelCokernelAnnihilatedByPower`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicKernelCokernelAnnihilated.lean, line 199](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicKernelCokernelAnnihilated.lean#L199). The attribute's comment: “the notion named by the remark: condition (1), one power of K annihilating every levelwise kernel and cokernel”.
 
 > **Stacks 08BA, the notion.** A map `α : (F_n) ⟶ (G_n)` of inverse systems of `𝒪_X`-modules
 > on an algebraic space is a *map whose kernel and cokernel are annihilated by a power of `𝓚`* if
@@ -507,7 +514,7 @@ def IsKernelCokernelAnnihilatedByPower
     {E E' : ℕᵒᵖ ⥤ Modules.{u, u} B S hS F hF} (α : E ⟶ E') : Prop
 ```
 
-**`AlgebraicGeometry.Space.isKernelCokernelAnnihilatedByPower_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicKernelCokernelAnnihilated.lean, line 371](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicKernelCokernelAnnihilated.lean#L371). The attribute's comment: “the equivalence of (1) with (2) for any, and for some, surjective etale affine chart U = Spec(A), with alpha\_U the map of 087W”.
+**`AlgebraicGeometry.Space.isKernelCokernelAnnihilatedByPower_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicKernelCokernelAnnihilated.lean, line 375](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicKernelCokernelAnnihilated.lean#L375). The attribute's comment: “the equivalence of (1) with (2) for any, and for some, surjective etale affine chart U = Spec(A), with alpha\_U the map of 087W”.
 
 > **Stacks Project, Tag 08BA.** Let `X` be a Noetherian algebraic space over a scheme `S`, let
 > `𝓘, 𝓚 ⊆ 𝒪_X` be quasi-coherent sheaves of ideals and let `α : (F_n) ⟶ (G_n)` be a morphism of
@@ -538,11 +545,11 @@ theorem isKernelCokernelAnnihilatedByPower_tfae
       [IsKernelCokernelAnnihilatedByPower B S hS F hF 𝓚 α.hom,
         ∀ U : SmallEtale B S hS F, IsAffine (chartScheme U) →
           (MorphismProperty.inverseImage (@Surjective.{u} : MorphismProperty Scheme.{u})
-            (BigFppfOver.toScheme B S hS)).presheaf U.1.hom →
+            (BigFppfOver.toScheme B S hS)).presheaf U.obj.hom →
           IsChartKernelCokernelAnnihilated B S hS F hF 𝓘 𝓚 α.hom U,
         ∃ U : SmallEtale B S hS F, IsAffine (chartScheme U) ∧
           (MorphismProperty.inverseImage (@Surjective.{u} : MorphismProperty Scheme.{u})
-            (BigFppfOver.toScheme B S hS)).presheaf U.1.hom ∧
+            (BigFppfOver.toScheme B S hS)).presheaf U.obj.hom ∧
           IsChartKernelCokernelAnnihilated B S hS F hF 𝓘 𝓚 α.hom U]
 ```
 
@@ -550,7 +557,7 @@ theorem isKernelCokernelAnnihilatedByPower_tfae
 
 [Tag 08BB](https://stacks.math.columbia.edu/tag/08BB) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_algebraization_and_existsUnique_iso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionAlgebraizationTag.lean, line 69](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionAlgebraizationTag.lean#L69).
+**`AlgebraicGeometry.Space.exists_algebraization_and_existsUnique_iso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionAlgebraizationTag.lean, line 66](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentCompletionAlgebraizationTag.lean#L66).
 
 > **Stacks 08BB.**  Let `F` be a Noetherian algebraic space over `S` and `𝓘 ⊆ 𝒪_F` a
 > quasi-coherent sheaf of ideals.  Let `G` be a coherent `𝒪_F`-module, `E` an object of
@@ -592,7 +599,7 @@ theorem exists_algebraization_and_existsUnique_iso
 
 [Tag 08BC](https://stacks.math.columbia.edu/tag/08BC) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.essImage_completionFunctorProperOver_of_auxiliaryIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AuxiliaryIdealClosedSubspace.lean, line 138](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AuxiliaryIdealClosedSubspace.lean#L138).
+**`AlgebraicGeometry.Space.essImage_completionFunctorProperOver_of_auxiliaryIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AuxiliaryIdealClosedSubspace.lean, line 134](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AuxiliaryIdealClosedSubspace.lean#L134).
 
 > **Stacks 08BC.**  In Situation 08B7 — `A` Noetherian and `I`-adically complete,
 > `f : X ⟶ Spec A` of finite type and separated, `𝓘 = I 𝒪_X` — let `𝓚 ⊆ 𝒪_X` be a
@@ -625,43 +632,51 @@ theorem essImage_completionFunctorProperOver_of_auxiliaryIdeal [IsNoetherianRing
     (f : X ⟶ schemeSpace (baseObject A B hA)) (hf : IsFiniteType B (Spec (.of A)) hA f.hom)
     (hsep : IsSeparated B (Spec (.of A)) hA f.hom)
     (K : (SheafOfModules.unit
-      ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B (Spec (.of A)) hA X.1
-        X.2).O))).Submodule) (hK : K.toSheafOfModules.IsQuasicoherentOnSite)
+      ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B (Spec (.of A)) hA X.obj
+        X.property).O))).Submodule) (hK : K.toSheafOfModules.IsQuasicoherentOnSite)
     (h1 : ∀ e : ℕ, 0 < e → ∃ (Z : AlgebraicSpaces B (Spec (.of A)) hA) (i : Z ⟶ X)
       (hi : IsClosedImmersion B (Spec (.of A)) hA i.hom),
       SheafOfModules.kerIdeal (structureSharp B (Spec (.of A)) hA i) =
-        idealPowerMultiple B (Spec (.of A)) hA X.1 X.2 K e (SheafOfModules.unit _) ∧
+        idealPowerMultiple B (Spec (.of A)) hA X.obj X.property K e (SheafOfModules.unit _) ∧
       letI := C1573.fact_isLocallyNoetherian_of_baseObject Z (i ≫ f)
         (C1573.isLocallyOfFiniteType_closedImmersion_comp i hi f hf.1)
-      (completionFunctorProperOver B (Spec (.of A)) hA Z.1 (schemeSpace (baseObject A B hA)).1
-        Z.2 (schemeSpace (baseObject A B hA)).2 (i ≫ f).hom
+      (completionFunctorProperOver B (Spec (.of A)) hA Z.obj (schemeSpace (baseObject A B hA)).obj
+        Z.property (schemeSpace (baseObject A B hA)).property (i ≫ f).hom
         (C1573.isLocallyOfFiniteType_closedImmersion_comp i hi f hf.1)
-        (C1573.baseIdealSubmodule Z.1 Z.2 I)
-        (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := Z.1) (hX := Z.2) I)).IsEquivalence)
-    (E : CoherentAdicSystemsProperOver B (Spec (.of A)) hA X.2 (schemeSpace (baseObject A B hA)).2
-      f.hom hf.1 (C1573.baseIdealSubmodule X.1 X.2 I))
-    (H : CoherentModulesProperOver B (Spec (.of A)) hA X.2 (schemeSpace (baseObject A B hA)).2
+        (C1573.baseIdealSubmodule Z.obj Z.property I)
+        (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := Z.obj)
+          (hX := Z.property) I)).IsEquivalence)
+    (E : CoherentAdicSystemsProperOver B (Spec (.of A)) hA X.property
+        (schemeSpace (baseObject A B hA)).property
+      f.hom hf.1 (C1573.baseIdealSubmodule X.obj X.property I))
+    (H : CoherentModulesProperOver B (Spec (.of A)) hA X.property
+        (schemeSpace (baseObject A B hA)).property
       f.hom hf.1)
     (α : E ⟶ letI := C1573.fact_isLocallyNoetherian_of_baseObject X f hf.1
-      (completionFunctorProperOver B (Spec (.of A)) hA X.1 (schemeSpace (baseObject A B hA)).1 X.2
-        (schemeSpace (baseObject A B hA)).2 f.hom hf.1 (C1573.baseIdealSubmodule X.1 X.2 I)
-        (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.1) (hX := X.2) I)).obj H)
-    (hα : IsSystemKernelCokernelAnnihilatedByPower B (Spec (.of A)) hA X.1 X.2 K α.hom.hom) :
+      (completionFunctorProperOver B (Spec (.of A)) hA X.obj (schemeSpace (baseObject A B hA)).obj
+        X.property (schemeSpace (baseObject A B hA)).property f.hom hf.1
+        (C1573.baseIdealSubmodule X.obj X.property I)
+        (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.obj) (hX := X.property) I)).obj H)
+    (hα : IsSystemKernelCokernelAnnihilatedByPower B (Spec (.of A)) hA X.obj X.property K
+        α.hom.hom) :
     letI := C1573.fact_isLocallyNoetherian_of_baseObject X f hf.1
-    (completionFunctorProperOver B (Spec (.of A)) hA X.1 (schemeSpace (baseObject A B hA)).1 X.2
-      (schemeSpace (baseObject A B hA)).2 f.hom hf.1 (C1573.baseIdealSubmodule X.1 X.2 I)
-      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.1) (hX := X.2) I)).essImage E
+    (completionFunctorProperOver B (Spec (.of A)) hA X.obj (schemeSpace (baseObject A B hA)).obj
+        X.property
+      (schemeSpace (baseObject A B hA)).property f.hom hf.1
+          (C1573.baseIdealSubmodule X.obj X.property I)
+      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.obj) (hX := X.property)
+          I)).essImage E
 ```
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.C1573.essImage_completionFunctorProperOver_of_auxiliaryIdeal`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/EquivalencePort/AuxiliaryIdealClosedSubspace.lean#L553), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceTags.lean, line 33](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceTags.lean#L33) (StacksFrontier).
+- [`AlgebraicGeometry.Space.C1573.essImage_completionFunctorProperOver_of_auxiliaryIdeal`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/EquivalencePort/AuxiliaryIdealClosedSubspace.lean#L592), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceTags.lean, line 33](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceTags.lean#L33) (StacksFrontier).
 
 ## Tag 08BD, a lemma
 
 [Tag 08BD](https://stacks.math.columbia.edu/tag/08BD) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_completionMap_kernel_cokernel_annihilated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicCompletionMap.lean, line 221](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicCompletionMap.lean#L221). The attribute's comment: “the full statement: for a representable proper morphism of Noetherian algebraic spaces which is an isomorphism over Y minus V(K), a map alpha from (G\_n) to the completion of f\_*F in Coh(Y, J) whose levelwise kernels and cokernels are all annihilated by one positive power of K”.
+**`AlgebraicGeometry.Space.exists_completionMap_kernel_cokernel_annihilated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicCompletionMap.lean, line 229](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicCompletionMap.lean#L229). The attribute's comment: “the full statement: for a representable proper morphism of Noetherian algebraic spaces which is an isomorphism over Y minus V(K), a map alpha from (G\_n) to the completion of f\_*F in Coh(Y, J) whose levelwise kernels and cokernels are all annihilated by one positive power of K”.
 
 > **Stacks 08BD.** Let `f : X ⟶ Y` be a representable proper morphism of Noetherian algebraic
 > spaces over `S`, let `𝓙, 𝓚 ⊆ 𝒪_Y` be quasi-coherent sheaves of ideals, and assume `f` is an
@@ -679,28 +694,31 @@ Declarations registered for the tag:
 ```lean
 theorem exists_completionMap_kernel_cokernel_annihilated (hZ : B.Contains (⊤_ Scheme.{u}))
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (hf : yoneda.relativelyRepresentable f.hom)
-    (hfp : IsProper B S hS f.hom) (hX : IsNoetherian B S hS hZ X.1)
-    (hY : IsNoetherian B S hS hZ Y.1)
+    (hfp : IsProper B S hS f.hom) (hX : IsNoetherian B S hS hZ X.obj)
+    (hY : IsNoetherian B S hS hZ Y.obj)
     (J K : (SheafOfModules.unit.{u}
-      ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS Y.1 Y.2).O))).Submodule)
+      ((Stacks.SheafOfModules.Tensor.ringSheaf
+          (smallEtaleRingedSite B S hS Y.obj Y.property).O))).Submodule)
     (hJ : J.toSheafOfModules.IsQuasicoherentOnSite) (hK : K.toSheafOfModules.IsQuasicoherentOnSite)
     (hiso : IsIso ((idealComplementSubfunctor B S hS Y K).fromPreimage f.hom))
-    (G : CoherentAdicSystems B S hS Y.1 Y.2 J) (F : Modules.{u, u} B S hS X.1 X.2)
-    (hF : IsCoherent B S hS X.1 X.2 F) :
-    letI : Fact (HasEtaleLocalProperty B S hS X.1 (fun V : Scheme.{u} => IsLocallyNoetherian V)) :=
+    (G : CoherentAdicSystems B S hS Y.obj Y.property J) (F : Modules.{u, u} B S hS X.obj X.property)
+    (hF : IsCoherent B S hS X.obj X.property F) :
+    letI : Fact (HasEtaleLocalProperty B S hS X.obj
+        (fun V : Scheme.{u} => IsLocallyNoetherian V)) :=
       ⟨hX.2.2⟩
-    letI : Fact (HasEtaleLocalProperty B S hS Y.1 (fun V : Scheme.{u} => IsLocallyNoetherian V)) :=
+    letI : Fact (HasEtaleLocalProperty B S hS Y.obj
+        (fun V : Scheme.{u} => IsLocallyNoetherian V)) :=
       ⟨hY.2.2⟩
     ∀ _β : G.obj ⋙ modulePullback B S hS f ≅
-        ((completionFunctor B S hS X.1 X.2 (pullbackIdealSubsheaf B S hS f hf J)
+        ((completionFunctor B S hS X.obj X.property (pullbackIdealSubsheaf B S hS f hf J)
           (isQuasicoherentOnSite_pullbackIdealSubsheaf B S hS f hf J hJ)).obj ⟨F, hF⟩).obj,
-      ∃ α : G ⟶ (completionFunctor B S hS Y.1 Y.2 J hJ).obj
+      ∃ α : G ⟶ (completionFunctor B S hS Y.obj Y.property J hJ).obj
           ⟨(modulePushforward B S hS f).obj F,
             isCoherent_modulePushforward_of_isProper B S hS f hf hfp hY.2.2 F hF⟩,
-        IsKernelCokernelAnnihilatedByPower B S hS Y.1 Y.2 K α.hom
+        IsKernelCokernelAnnihilatedByPower B S hS Y.obj Y.property K α.hom
 ```
 
-**`AlgebraicGeometry.Space.directImageComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicDirectImageComparison.lean, line 164](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicDirectImageComparison.lean#L164). The attribute's comment: “the maps gamma\_n of the proof: the adjunction map followed by f\_*beta\_n. The map alpha into (f\_*F)^ is a different declaration and is not constructed in this library”.
+**`AlgebraicGeometry.Space.directImageComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicDirectImageComparison.lean, line 170](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicDirectImageComparison.lean#L170). The attribute's comment: “the maps gamma\_n of the proof: the adjunction map followed by f\_*beta\_n. The map alpha into (f\_*F)^ is a different declaration and is not constructed in this library”.
 
 > **The maps `γ_n : 𝓖_n ⟶ f_*f^*𝓖_n ⟶ f_*(𝓕/𝓘 ⁿ⁺¹𝓕)` of the proof of Stacks 08BD**, as a
 > morphism of inverse systems of `𝒪_Y`-modules on an algebraic space: the adjunction map followed
@@ -708,10 +726,11 @@ theorem exists_completionMap_kernel_cokernel_annihilated (hZ : B.Contains (⊤_ 
 
 ```lean
 def directImageComparison :
-    G.obj ⟶ ((completionFunctor B S hS X.1 X.2 𝓘 hI).obj F).obj ⋙ modulePushforward B S hS f
+    G.obj ⟶ ((completionFunctor B S hS X.obj X.property 𝓘 hI).obj
+        F).obj ⋙ modulePushforward B S hS f
 ```
 
-**`AlgebraicGeometry.Space.exists_pos_idealPowerMultiple_kernel_cokernel_directImageComparison_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicDirectImageComparison.lean, line 211](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicDirectImageComparison.lean#L211). The attribute's comment: “the reduction of the lemma's kernel-cokernel condition from gamma to the adjunction maps. The map alpha into (f\_*F)^ is not constructed in this library, which proves neither 08AR for a representable proper morphism nor the uniform Artin-Rees bounds 02OB behind the scheme case 088B”.
+**`AlgebraicGeometry.Space.exists_pos_idealPowerMultiple_kernel_cokernel_directImageComparison_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicDirectImageComparison.lean, line 218](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAdicDirectImageComparison.lean#L218). The attribute's comment: “the reduction of the lemma's kernel-cokernel condition from gamma to the adjunction maps. The map alpha into (f\_*F)^ is not constructed in this library, which proves neither 08AR for a representable proper morphism nor the uniform Artin-Rees bounds 02OB behind the scheme case 088B”.
 
 > **The reduction of the kernel–cokernel condition of Stacks 08BD to the adjunction maps.**
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces over a scheme `S`, let `𝓙, 𝓚 ⊆ 𝒪_Y` and
@@ -733,20 +752,20 @@ def directImageComparison :
 theorem exists_pos_idealPowerMultiple_kernel_cokernel_directImageComparison_iff
     (𝓚 : (SheafOfModules.unit
       ((Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B S hS Y.1 Y.2).O))).Submodule) :
+        (smallEtaleRingedSite B S hS Y.obj Y.property).O))).Submodule) :
     (∃ t : ℕ, 0 < t ∧ ∀ k : ℕ,
-        idealPowerMultiple B S hS Y.1 Y.2 𝓚 t
+        idealPowerMultiple B S hS Y.obj Y.property 𝓚 t
             (kernel ((directImageComparison B S hS f 𝓙 𝓘 hI G F β).app (op k))) = ⊥ ∧
-          idealPowerMultiple B S hS Y.1 Y.2 𝓚 t
+          idealPowerMultiple B S hS Y.obj Y.property 𝓚 t
             (cokernel ((directImageComparison B S hS f 𝓙 𝓘 hI G F β).app (op k))) = ⊥) ↔
       ∃ t : ℕ, 0 < t ∧ ∀ k : ℕ,
-        idealPowerMultiple B S hS Y.1 Y.2 𝓚 t
+        idealPowerMultiple B S hS Y.obj Y.property 𝓚 t
             (kernel ((pullbackPushforwardUnitSystem B S hS f G.obj).app (op k))) = ⊥ ∧
-          idealPowerMultiple B S hS Y.1 Y.2 𝓚 t
+          idealPowerMultiple B S hS Y.obj Y.property 𝓚 t
             (cokernel ((pullbackPushforwardUnitSystem B S hS f G.obj).app (op k))) = ⊥
 ```
 
-**`AlgebraicGeometry.Space.exists_hom_completion_modulePushforward_annihilated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperDirectImageCompletionMap.lean, line 71](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperDirectImageCompletionMap.lean#L71).
+**`AlgebraicGeometry.Space.exists_hom_completion_modulePushforward_annihilated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperDirectImageCompletionMap.lean, line 68](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperDirectImageCompletionMap.lean#L68).
 
 > **Stacks 08BD.**  For a representable proper morphism `f : X ⟶ Y` of Noetherian algebraic
 > spaces which is an isomorphism over the complement of the closed subspace `Z = V(𝒦)`, a coherent
@@ -758,30 +777,31 @@ theorem exists_pos_idealPowerMultiple_kernel_cokernel_directImageComparison_iff
 ```lean
 theorem exists_hom_completion_modulePushforward_annihilated
     (hZ0 : B.Contains (⊤_ Scheme.{u})) {X Y : AlgebraicSpaces B S hS}
-    (hX : IsNoetherian B S hS hZ0 X.1) (hY : IsNoetherian B S hS hZ0 Y.1)
+    (hX : IsNoetherian B S hS hZ0 X.obj) (hY : IsNoetherian B S hS hZ0 Y.obj)
     (f : X ⟶ Y) (hf : yoneda.relativelyRepresentable f.hom) (hfp : IsProper B S hS f.hom)
     (J K : (SheafOfModules.unit
-      ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS Y.1 Y.2).O))).Submodule)
+      ((Stacks.SheafOfModules.Tensor.ringSheaf
+          (smallEtaleRingedSite B S hS Y.obj Y.property).O))).Submodule)
     (hJ : J.toSheafOfModules.IsQuasicoherentOnSite)
-    (Z : ClosedSubspaces B S hS Y.1) (hZ : definingIdealSheaf B S hS Y Z = K)
-    (hiso : IsIso ((openComplement B S hS Z.1).fromPreimage f.hom))
-    (G : CoherentAdicSystems B S hS Y.1 Y.2 J)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : IsCoherent B S hS X.1 X.2 F)
+    (Z : ClosedSubspaces B S hS Y.obj) (hZ : definingIdealSheaf B S hS Y Z = K)
+    (hiso : IsIso ((openComplement B S hS Z.val).fromPreimage f.hom))
+    (G : CoherentAdicSystems B S hS Y.obj Y.property J)
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : IsCoherent B S hS X.obj X.property F)
     (β : G.obj ⋙ modulePullback B S hS f ≅
-      adicQuotientSystem B S hS X.1 X.2 (C1573.inverseImageIdeal B S hS f hf J) F) :
-    haveI : Fact (HasEtaleLocalProperty B S hS Y.1
+      adicQuotientSystem B S hS X.obj X.property (C1573.inverseImageIdeal B S hS f hf J) F) :
+    haveI : Fact (HasEtaleLocalProperty B S hS Y.obj
         (fun T : Scheme.{u} => IsLocallyNoetherian T)) := ⟨hY.2.2⟩
-    ∃ hP : IsCoherent B S hS Y.1 Y.2 ((modulePushforward B S hS f).obj F),
-      ∃ α : G ⟶ (completionFunctor B S hS Y.1 Y.2 J hJ).obj
+    ∃ hP : IsCoherent B S hS Y.obj Y.property ((modulePushforward B S hS f).obj F),
+      ∃ α : G ⟶ (completionFunctor B S hS Y.obj Y.property J hJ).obj
           ⟨(modulePushforward B S hS f).obj F, hP⟩,
-        IsSystemKernelCokernelAnnihilatedByPower B S hS Y.1 Y.2 K α.hom
+        IsSystemKernelCokernelAnnihilatedByPower B S hS Y.obj Y.property K α.hom
 ```
 
 ## Tag 08BE, a theorem
 
 [Tag 08BE](https://stacks.math.columbia.edu/tag/08BE) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEquivalence_completionFunctorProperOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceSpaces.lean, line 53](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceSpaces.lean#L53).
+**`AlgebraicGeometry.Space.isEquivalence_completionFunctorProperOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceSpaces.lean, line 53](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceSpaces.lean#L53).
 
 > **Stacks 08BE, Grothendieck's existence theorem for algebraic spaces.**  Let `A` be a
 > Noetherian ring complete with respect to an ideal `I`, and let `f : X ⟶ Spec A` be a separated
@@ -798,20 +818,23 @@ theorem isEquivalence_completionFunctorProperOver [IsNoetherianRing A] (I : Idea
     (f : X ⟶ schemeSpace (baseObject A B hA)) (hf : IsFiniteType B (Spec (.of A)) hA f.hom)
     (hsep : IsSeparated B (Spec (.of A)) hA f.hom) :
     letI := C1573.fact_isLocallyNoetherian_of_baseObject X f hf.1
-    (completionFunctorProperOver B (Spec (.of A)) hA X.1 (schemeSpace (baseObject A B hA)).1 X.2
-      (schemeSpace (baseObject A B hA)).2 f.hom hf.1 (C1573.baseIdealSubmodule X.1 X.2 I)
-      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.1) (hX := X.2) I)).IsEquivalence
+    (completionFunctorProperOver B (Spec (.of A)) hA X.obj (schemeSpace (baseObject A B hA)).obj
+        X.property
+      (schemeSpace (baseObject A B hA)).property f.hom hf.1
+          (C1573.baseIdealSubmodule X.obj X.property I)
+      (C1573.isQuasicoherentOnSite_baseIdealSubmodule (X := X.obj) (hX := X.property)
+          I)).IsEquivalence
 ```
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.C1573.isEquivalence_completionFunctorProperOver`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/EquivalencePort/GrothendieckExistenceSpaces.lean#L153), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceTags.lean, line 36](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceTags.lean#L36) (StacksFrontier).
+- [`AlgebraicGeometry.Space.C1573.isEquivalence_completionFunctorProperOver`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistence/EquivalencePort/GrothendieckExistenceSpaces.lean#L157), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceTags.lean, line 36](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GrothendieckExistenceTags.lean#L36) (StacksFrontier).
 
 ## Tag 08BF, a remark
 
 [Tag 08BF](https://stacks.math.columbia.edu/tag/08BF) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEquivalence_adicFibreRestrictionProperOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdicFibreSystem.lean, line 410](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdicFibreSystem.lean#L410).
+**`AlgebraicGeometry.Space.isEquivalence_adicFibreRestrictionProperOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdicFibreSystem.lean, line 421](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdicFibreSystem.lean#L421).
 
 > **Stacks 08BF.**  Let `A` be a Noetherian ring complete with respect to an ideal `I`, write
 > `S = Spec A` and `Sₙ = Spec(A/Iⁿ)`, and let `X ⟶ S` be a separated morphism of algebraic spaces of
@@ -828,7 +851,7 @@ theorem isEquivalence_adicFibreRestrictionProperOver [IsNoetherianRing A] [IsAdi
     (adicFibreRestrictionProperOver I X f hf.1).IsEquivalence
 ```
 
-**`AlgebraicGeometry.Space.isEquivalence_adicFibreRestriction_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdicFibreSystem.lean, line 434](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdicFibreSystem.lean#L434). The attribute's comment: “the special case of X proper over A, where the conditions on the supports are omitted”.
+**`AlgebraicGeometry.Space.isEquivalence_adicFibreRestriction_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdicFibreSystem.lean, line 445](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdicFibreSystem.lean#L445). The attribute's comment: “the special case of X proper over A, where the conditions on the supports are omitted”.
 
 > **Stacks 08BF, the case of `X` proper over `A`.**  If `X ⟶ S = Spec A` is proper, the
 > completion functor `𝓕 ↦ (𝓕|_{Xₙ})ₙ` from all coherent `𝒪_X`-modules to all systems `(𝓕ₙ, φₙ)` of
@@ -848,4 +871,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.42, Tag 089N](https://stacks.math.columbia.edu/tag/089N)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

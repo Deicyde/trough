@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.33 Étale localization of morphisms
 
-Section 76.33 of the Stacks Project, [Tag 082G](https://stacks.math.columbia.edu/tag/082G). 2 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.33 of the Stacks Project, [Tag 082G](https://stacks.math.columbia.edu/tag/082G). 2 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 082H, a lemma
 
 [Tag 082H](https://stacks.math.columbia.edu/tag/082H) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_etale_decomposition_isFinite_of_isQuasiFiniteAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleSplitQuasiFinitePart.lean, line 338](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleSplitQuasiFinitePart.lean#L338).
+**`AlgebraicGeometry.Space.exists_etale_decomposition_isFinite_of_isQuasiFiniteAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleSplitQuasiFinitePart.lean, line 338](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleSplitQuasiFinitePart.lean#L338).
 
 > **Stacks Project, Tag 082H.** Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S`,
 > let `y` be a point of `|Y|` and let `x₁, …, x_n` be points of `|X|` mapping to `y`. Assume that
@@ -63,7 +63,7 @@ theorem exists_etale_decomposition_isFinite_of_isQuasiFiniteAt
 
 [Tag 0ADU](https://stacks.math.columbia.edu/tag/0ADU) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_etale_finite_clopen_part`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleQuasiFinitePart.lean, line 383](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleQuasiFinitePart.lean#L383).
+**`AlgebraicGeometry.Space.exists_etale_finite_clopen_part`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleQuasiFinitePart.lean, line 383](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleQuasiFinitePart.lean#L383).
 
 > **Stacks 0ADU.** An étale neighbourhood of the image of `x` splits the pullback into two
 > open-and-closed parts, one of them finite over the neighbourhood and containing a point above
@@ -73,15 +73,15 @@ theorem exists_etale_decomposition_isFinite_of_isQuasiFiniteAt
 public theorem exists_etale_finite_clopen_part
     (B : BigFppfSite.{u}) (S : Scheme.{u}) (hS : B.Contains S)
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y)
-    (x : points B S hS X.1)
+    (x : points B S hS X.obj)
     (hft : IsLocallyOfFiniteType B S hS f.hom)
     (hsep : IsSeparated B S hS f.hom)
     (hqf : IsQuasiFiniteAt B S hS f.hom x) :
     ∃ (U : AlgebraicSpaces B S hS) (g : U ⟶ Y)
-      (u : points B S hS U.1)
+      (u : points B S hS U.obj)
       (W V : Subfunctor (pullback g.hom f.hom)),
       IsEtale B S hS g.hom ∧
-      pointsMap B S hS U.1 g.hom u = pointsMap B S hS X.1 f.hom x ∧
+      pointsMap B S hS U.obj g.hom u = pointsMap B S hS X.obj f.hom x ∧
       IsOpenSubspace B S hS W ∧
       IsClosedSubspace B S hS W ∧
       IsOpenSubspace B S hS V ∧
@@ -95,7 +95,7 @@ public theorem exists_etale_finite_clopen_part
         pointsMap B S hS V.toFunctor (V.ι ≫ pullback.fst g.hom f.hom) v = u
 ```
 
-**`AlgebraicGeometry.Space.exists_etale_decomposition_isFinite_point_of_isQuasiFiniteAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleSplitQuasiFinitePoint.lean, line 202](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleSplitQuasiFinitePoint.lean#L202).
+**`AlgebraicGeometry.Space.exists_etale_decomposition_isFinite_point_of_isQuasiFiniteAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleSplitQuasiFinitePoint.lean, line 200](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleSplitQuasiFinitePoint.lean#L200).
 
 > **Stacks Project, Tag 0ADU.** Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S`,
 > let `x` be a point of `|X|` and let `y` be its image in `|Y|`. Assume that `f` is locally of
@@ -141,4 +141,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.33, Tag 082G](https://stacks.math.columbia.edu/tag/082G)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

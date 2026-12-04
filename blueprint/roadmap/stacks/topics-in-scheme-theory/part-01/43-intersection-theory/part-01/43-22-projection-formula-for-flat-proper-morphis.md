@@ -8,13 +8,13 @@ proof: formalized
 
 # 43.22 Projection formula for flat proper morphisms
 
-Section 43.22 of the Stacks Project, [Tag 0B0C](https://stacks.math.columbia.edu/tag/0B0C). 2 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 43.22 of the Stacks Project, [Tag 0B0C](https://stacks.math.columbia.edu/tag/0B0C). 2 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0B10, a lemma
 
 [Tag 0B10](https://stacks.math.columbia.edu/tag/0B10) in the Stacks Project.
 
-**`Stacks.Intersection.ProjectionFormula.intersectProperly_coherentSheafCycle_pushforward_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Basic.lean, line 385](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Basic.lean#L385). The attribute's comment: “the properness clause for `α = [ℱ]_r` and `β = [𝒢]_s`”.
+**`Stacks.Intersection.ProjectionFormula.intersectProperly_coherentSheafCycle_pushforward_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Basic.lean, line 385](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Basic.lean#L385). The attribute's comment: “the properness clause for `α = [ℱ]_r` and `β = [𝒢]_s`”.
 
 > Let `f : X ⟶ Y` be a flat proper morphism of varieties over a field with `dim X = dim Y + e`,
 > let `ℱ` be a coherent `𝒪_X`-module whose support has dimension at most `r` and `𝒢` a coherent
@@ -45,7 +45,7 @@ theorem intersectProperly_coherentSheafCycle_pushforward_unconditional (K : Type
       (coherentSheafCycle (fieldChowSituation K) sY G (s : ℤ) hGs)
 ```
 
-**`Stacks.Intersection.ProjectionFormula.properPushforward_intersectionProductCycleGroup_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Basic.lean, line 419](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Basic.lean#L419). The attribute's comment: “the identity `f_*(α) · β = f_*(α · f^*β)` for `α = [ℱ]_r` and `β = [𝒢]_s`, both products read by the Tor formula `∑ᵢ (-1)ⁱ [Torᵢ]_n` of Stacks 0AZR”.
+**`Stacks.Intersection.ProjectionFormula.properPushforward_intersectionProductCycleGroup_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Basic.lean, line 419](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Basic.lean#L419). The attribute's comment: “the identity `f_*(α) · β = f_*(α · f^*β)` for `α = [ℱ]_r` and `β = [𝒢]_s`, both products read by the Tor formula `∑ᵢ (-1)ⁱ [Torᵢ]_n` of Stacks 0AZR”.
 
 > Let `f : X ⟶ Y` be a flat proper morphism of nonsingular varieties over a field. For a
 > coherent `𝒪_X`-module `ℱ` and a coherent `𝒪_Y`-module `𝒢`, proper pushforward carries the
@@ -84,7 +84,7 @@ theorem properPushforward_intersectionProductCycleGroup_unconditional (K : Type 
           hbase F hF G hG n hFn)
 ```
 
-**`Stacks.Intersection.ProjectionFormula.properPushforward_torFormulaCycleIntersectionProduct_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Cycles.lean, line 527](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Cycles.lean#L527). The attribute's comment: “the whole lemma: both that `f_*α` and `β` intersect properly and the identity `f_*(α) · β = f_*(α · f^*β)`, for arbitrary cycles `α ∈ Z_r(X)` and `β ∈ Z_s(Y)` and every `r`, `s`, under the source's assumption that `α` and `f^*β` intersect properly, for a flat proper morphism of nonsingular varieties over an algebraically closed field — the chapter's own convention, Tag 0AZ8 — with `dim X = dim Y + e`. The products are the Section 43.17 product of cycles of Tag 0B08 in dimension `n = r + s - dim Y`, an integer.”.
+**`Stacks.Intersection.ProjectionFormula.properPushforward_torFormulaCycleIntersectionProduct_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Cycles.lean, line 527](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/Cycles.lean#L527). The attribute's comment: “the whole lemma: both that `f_*α` and `β` intersect properly and the identity `f_*(α) · β = f_*(α · f^*β)`, for arbitrary cycles `α ∈ Z_r(X)` and `β ∈ Z_s(Y)` and every `r`, `s`, under the source's assumption that `α` and `f^*β` intersect properly, for a flat proper morphism of nonsingular varieties over an algebraically closed field — the chapter's own convention, Tag 0AZ8 — with `dim X = dim Y + e`. The products are the Section 43.17 product of cycles of Tag 0B08 in dimension `n = r + s - dim Y`, an integer.”.
 
 > **Stacks Project, Tag 0B10.** Let `f : X ⟶ Y` be a flat proper morphism of nonsingular
 > varieties over an algebraically closed field `K` — the chapter's convention, Tag 0AZ8 — with
@@ -110,29 +110,29 @@ theorem properPushforward_torFormulaCycleIntersectionProduct_eq (K : Type u) [Fi
     (α : CycleGroup (fieldChowSituation K) sX (r : ℤ))
     (β : CycleGroup (fieldChowSituation K) sY (s : ℤ))
     (hαβ : haveI : LocallyOfFiniteType f := locallyOfFiniteType_of_isVariety_comp K sX sY f hbase
-      AlgebraicCycle.IntersectProperly α.1
+      AlgebraicCycle.IntersectProperly α.val
         (flatPullback (fieldChowSituation K) sX sY f hbase e
-          (relativeDimension_of_flat_of_isVariety K sX sY f hbase e he) (s : ℤ) β).1) :
+          (relativeDimension_of_flat_of_isVariety K sX sY f hbase e he) (s : ℤ) β).val) :
     letI : LocallyOfFiniteType f := locallyOfFiniteType_of_isVariety_comp K sX sY f hbase
     letI : IsLocallyNoetherian Y := LocallyOfFiniteType.isLocallyNoetherian sY
     letI : IsLocallyNoetherian X := LocallyOfFiniteType.isLocallyNoetherian sX
     AlgebraicCycle.IntersectProperly
-        (properPushforward (fieldChowSituation K) sX sY f hbase (r : ℤ) α).1 β.1 ∧
+        (properPushforward (fieldChowSituation K) sX sY f hbase (r : ℤ) α).val β.val ∧
       (properPushforward (fieldChowSituation K) sX sY f hbase n
-          ⟨torFormulaCycleIntersectionProduct (fieldChowSituation K) sX hX n α.1
+          ⟨torFormulaCycleIntersectionProduct (fieldChowSituation K) sX hX n α.val
               (flatPullback (fieldChowSituation K) sX sY f hbase e
-                (relativeDimension_of_flat_of_isVariety K sX sY f hbase e he) (s : ℤ) β).1,
+                (relativeDimension_of_flat_of_isVariety K sX sY f hbase e he) (s : ℤ) β).val,
             torFormulaCycleIntersectionProduct_mem_cyclesOfDimension (fieldChowSituation K) sX hX
-              n _ _⟩).1 =
+              n _ _⟩).val =
         torFormulaCycleIntersectionProduct (fieldChowSituation K) sY hY n
-          (properPushforward (fieldChowSituation K) sX sY f hbase (r : ℤ) α).1 β.1
+          (properPushforward (fieldChowSituation K) sX sY f hbase (r : ℤ) α).val β.val
 ```
 
 ## Tag 0B1M, a lemma
 
 [Tag 0B1M](https://stacks.math.columbia.edu/tag/0B1M) in the Stacks Project.
 
-**`Stacks.Intersection.intersectionProduct_zeroFibre_eq_properPushforward_zeroSection`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/ZeroFibreDegeneration/ZeroFibreIntersection.lean, line 502](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/ZeroFibreDegeneration/ZeroFibreIntersection.lean#L502). The attribute's comment: “the whole lemma, for a closed immersion of nonsingular varieties over an algebraically closed field and a closed subvariety `C'` of `P × 𝐏¹` presented as an integral closed subscheme: clause (1) is the dimension of the scheme-theoretic zero fibre, clause (2) the Tag 0AZQ inequality for `C'` and `X × 𝐏¹`, clause (3) proper intersection of the cycles `[C]_r` and `[X]`. The conclusion states that the two products are pushforwards of cycles `α` on `X` and `β` on `X × 𝐏¹`, that `β` and `X × 0` intersect properly, and that `α = pr_{X,*}(β · X × 0)` for every such `α` and `β`.”.
+**`Stacks.Intersection.intersectionProduct_zeroFibre_eq_properPushforward_zeroSection`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/ZeroFibreDegeneration/ZeroFibreIntersection.lean, line 502](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Intersection/ProjectionFormulaFlat/ZeroFibreDegeneration/ZeroFibreIntersection.lean#L502). The attribute's comment: “the whole lemma, for a closed immersion of nonsingular varieties over an algebraically closed field and a closed subvariety `C'` of `P × 𝐏¹` presented as an integral closed subscheme: clause (1) is the dimension of the scheme-theoretic zero fibre, clause (2) the Tag 0AZQ inequality for `C'` and `X × 𝐏¹`, clause (3) proper intersection of the cycles `[C]_r` and `[X]`. The conclusion states that the two products are pushforwards of cycles `α` on `X` and `β` on `X × 𝐏¹`, that `β` and `X × 0` intersect properly, and that `α = pr_{X,*}(β · X × 0)` for every such `α` and `β`.”.
 
 > **Stacks Project, Tag 0B1M.** Let `X ⟶ P` be a closed immersion of nonsingular varieties over
 > an algebraically closed field `K`, of dimensions `d` and `p`, and let `C' ⊆ P × 𝐏¹` be a closed
@@ -168,7 +168,7 @@ theorem intersectionProduct_zeroFibre_eq_properPushforward_zeroSection
         topologicalKrullDim (Set.range (familyBaseChange sP ι).base))
     (h3 : AlgebraicCycle.IntersectProperly
       (cycleAssociatedToClosedSubscheme (fieldChowSituation K) sP
-        (zeroFiber sP C').subschemeι (r : ℤ)).1
+        (zeroFiber sP C').subschemeι (r : ℤ)).val
       (Function.locallyFinsuppWithin.single (ι.base (genericPoint X)) (1 : ℤ))) :
     letI : IsLocallyNoetherian P := isLocallyNoetherian_of_isRegular hP
     letI : IsLocallyNoetherian (projectiveLineProduct sP) :=
@@ -176,17 +176,17 @@ theorem intersectionProduct_zeroFibre_eq_properPushforward_zeroSection
     letI : IsLocallyNoetherian (projectiveLineProduct (ι ≫ sP)) :=
       isLocallyNoetherian_of_isRegular (isRegular_projectiveLineProduct (ι ≫ sP) hX)
     (∃ α : CycleGroup (fieldChowSituation K) (ι ≫ sP) ((r : ℤ) + d - p),
-        (properPushforward (fieldChowSituation K) (ι ≫ sP) sP ι rfl _ α).1 =
+        (properPushforward (fieldChowSituation K) (ι ≫ sP) sP ι rfl _ α).val =
           torFormulaCycleIntersectionProduct (fieldChowSituation K) sP hP ((r : ℤ) + d - p)
             (cycleAssociatedToClosedSubscheme (fieldChowSituation K) sP
-              (zeroFiber sP C').subschemeι (r : ℤ)).1
+              (zeroFiber sP C').subschemeι (r : ℤ)).val
             (Function.locallyFinsuppWithin.single (ι.base (genericPoint X)) 1)) ∧
       (∃ β : CycleGroup (fieldChowSituation K)
           (pullback.fst (ι ≫ sP) (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ ι ≫ sP)
           ((r : ℤ) + d - p + 1),
         (properPushforward (fieldChowSituation K) _
             (pullback.fst sP (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ sP)
-            (familyBaseChange sP ι) (familyBaseChange_comp_structure K sP ι) _ β).1 =
+            (familyBaseChange sP ι) (familyBaseChange_comp_structure K sP ι) _ β).val =
           torFormulaCycleIntersectionProduct (fieldChowSituation K)
             (pullback.fst sP (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ sP)
             (isRegular_projectiveLineProduct sP hP) ((r : ℤ) + d - p + 1)
@@ -199,14 +199,14 @@ theorem intersectionProduct_zeroFibre_eq_properPushforward_zeroSection
         (β : CycleGroup (fieldChowSituation K)
           (pullback.fst (ι ≫ sP) (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ ι ≫ sP)
           ((r : ℤ) + d - p + 1)),
-        (properPushforward (fieldChowSituation K) (ι ≫ sP) sP ι rfl _ α).1 =
+        (properPushforward (fieldChowSituation K) (ι ≫ sP) sP ι rfl _ α).val =
           torFormulaCycleIntersectionProduct (fieldChowSituation K) sP hP ((r : ℤ) + d - p)
             (cycleAssociatedToClosedSubscheme (fieldChowSituation K) sP
-              (zeroFiber sP C').subschemeι (r : ℤ)).1
+              (zeroFiber sP C').subschemeι (r : ℤ)).val
             (Function.locallyFinsuppWithin.single (ι.base (genericPoint X)) 1) →
         (properPushforward (fieldChowSituation K) _
             (pullback.fst sP (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ sP)
-            (familyBaseChange sP ι) (familyBaseChange_comp_structure K sP ι) _ β).1 =
+            (familyBaseChange sP ι) (familyBaseChange_comp_structure K sP ι) _ β).val =
           torFormulaCycleIntersectionProduct (fieldChowSituation K)
             (pullback.fst sP (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫ sP)
             (isRegular_projectiveLineProduct sP hP) ((r : ℤ) + d - p + 1)
@@ -214,7 +214,7 @@ theorem intersectionProduct_zeroFibre_eq_properPushforward_zeroSection
               (C'.subschemeι.base (genericPoint C'.subscheme)) 1)
             (Function.locallyFinsuppWithin.single
               ((familyBaseChange sP ι).base (genericPoint (projectiveLineProduct (ι ≫ sP)))) 1) →
-        AlgebraicCycle.IntersectProperly β.1
+        AlgebraicCycle.IntersectProperly β.val
             (Function.locallyFinsuppWithin.single
               ((zeroSection (ι ≫ sP)).base (genericPoint X)) 1) ∧
           α = properPushforward (fieldChowSituation K)
@@ -224,7 +224,7 @@ theorem intersectionProduct_zeroFibre_eq_properPushforward_zeroSection
             ⟨torFormulaCycleIntersectionProduct (fieldChowSituation K)
                 (pullback.fst (ι ≫ sP) (relativeProjectiveLine (Spec (.of K)) ↘ Spec (.of K)) ≫
                   ι ≫ sP)
-                (isRegular_projectiveLineProduct (ι ≫ sP) hX) ((r : ℤ) + d - p) β.1
+                (isRegular_projectiveLineProduct (ι ≫ sP) hX) ((r : ℤ) + d - p) β.val
                 (Function.locallyFinsuppWithin.single
                   ((zeroSection (ι ≫ sP)).base (genericPoint X)) 1),
               torFormulaCycleIntersectionProduct_mem_cyclesOfDimension _ _ _ _ _ _⟩
@@ -237,4 +237,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 43.22, Tag 0B0C](https://stacks.math.columbia.edu/tag/0B0C)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

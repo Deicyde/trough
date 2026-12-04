@@ -1,20 +1,20 @@
 ---
 declaration: section
 origin: cited
-lean: AlgebraicGeometry.exists_no_quotient_mvPowerSeries_algEquiv_completedLocalRing, AlgebraicGeometry.exists_quotient_mvPowerSeries_algEquiv_adicCompletion, AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion, AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion_of_isSeparableExtension, AlgebraicGeometry.exists_baseChanged_powerSeries_quotient_algEquiv_adicCompletion
+lean: AlgebraicGeometry.exists_no_quotient_mvPowerSeries_algEquiv_completedLocalRing, AlgebraicGeometry.exists_quotient_mvPowerSeries_algEquiv_adicCompletion, AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion, AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion_of_isTranscendentalSeparable, AlgebraicGeometry.exists_baseChanged_powerSeries_quotient_algEquiv_adicCompletion
 statement: formalized
 proof: formalized
 ---
 
 # 33.21 Complete local rings
 
-Section 33.21 of the Stacks Project, [Tag 0C51](https://stacks.math.columbia.edu/tag/0C51). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 33.21 of the Stacks Project, [Tag 0C51](https://stacks.math.columbia.edu/tag/0C51). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0C52, a lemma
 
 [Tag 0C52](https://stacks.math.columbia.edu/tag/0C52) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_no_quotient_mvPowerSeries_algEquiv_completedLocalRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/NoBasePresentation.lean, line 487](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/NoBasePresentation.lean#L487). The attribute's comment: “presentation\_not\_always\_over\_base\_field”. References: EGA IV (18.11.6), “counterexample”; EGA 0 (19.6.5.2), “not k-iso to K[[T]]”.
+**`AlgebraicGeometry.exists_no_quotient_mvPowerSeries_algEquiv_completedLocalRing`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/NoBasePresentation.lean, line 487](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/NoBasePresentation.lean#L487). The attribute's comment: “presentation\_not\_always\_over\_base\_field”. References: EGA IV (18.11.6), “counterexample”; EGA 0 (19.6.5.2), “not k-iso to K[[T]]”.
 
 > A completed local ring can admit no presentation over its residue field compatible with
 > the ground field, even when the scheme is locally Noetherian.
@@ -32,7 +32,7 @@ public theorem exists_no_quotient_mvPowerSeries_algEquiv_completedLocalRing :
             Scheme.completedLocalRing X x)
 ```
 
-**`AlgebraicGeometry.exists_quotient_mvPowerSeries_algEquiv_adicCompletion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/SeparablePresentation.lean, line 56](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/SeparablePresentation.lean#L56). The attribute's comment: “separable\_completed\_local\_ring\_presentation”. References: EGA 0 (19.6.3), “(a) ⇒ (c), special case”; EGA 0 (19.8.8), “(i), special case”.
+**`AlgebraicGeometry.exists_quotient_mvPowerSeries_algEquiv_adicCompletion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/SeparablePresentation.lean, line 56](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/SeparablePresentation.lean#L56). The attribute's comment: “separable\_completed\_local\_ring\_presentation”. References: EGA 0 (19.6.3), “(a) ⇒ (c), special case”; EGA 0 (19.8.8), “(i), special case”.
 
 > If the residue field at a point of a locally Noetherian scheme over `k` is separable over
 > `k`, then the completed local ring is a quotient of a formal power series ring over the residue
@@ -48,7 +48,7 @@ public theorem exists_quotient_mvPowerSeries_algEquiv_adicCompletion
       ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop ≫ X.presheaf.germ ⊤ x (by simp)).hom.toAlgebra
     letI : Algebra k κ :=
       ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop ≫ X.Γevaluation x).hom.toAlgebra
-    Algebra.IsSeparableExtension k κ →
+    Algebra.IsTranscendentalSeparable k κ →
       ∃ (n : ℕ) (I : Ideal (MvPowerSeries (Fin n) κ))
         (hI : I ≤ RingHom.ker
           (MvPowerSeries.constantCoeff : MvPowerSeries (Fin n) κ →+* κ)),
@@ -62,13 +62,13 @@ public theorem exists_quotient_mvPowerSeries_algEquiv_adicCompletion
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean#L149), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean, line 320](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean#L320) (StacksFrontier): “completed\_local\_ring\_presentation”.
+- [`AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean#L149), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean, line 321](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean#L321) (StacksFrontier): “completed\_local\_ring\_presentation”.
 
 ## Tag 0C53, an equation
 
 [Tag 0C53](https://stacks.math.columbia.edu/tag/0C53) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean, line 149](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean#L149). The attribute's comment: “power-series presentation”.
+**`AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean, line 149](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean#L149). The attribute's comment: “power-series presentation”.
 
 > The completed local ring at a point of a locally Noetherian scheme is a quotient of a
 > formal power series ring over its residue field, with the presentation inducing the canonical
@@ -91,15 +91,15 @@ theorem exists_powerSeries_quotient_ringEquiv_adicCompletion
                 (X.presheaf.stalk x))) a
 ```
 
-**`AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion_of_isSeparableExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean, line 197](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean#L197). The attribute's comment: “separable ground-field compatibility: separability is Stacks 030O (`Algebra.IsSeparableExtension`), and the `k`-algebra compatibility is stated as equality on elements of `k`”.
+**`AlgebraicGeometry.exists_powerSeries_quotient_ringEquiv_adicCompletion_of_isTranscendentalSeparable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean, line 197](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Variety/CompleteLocal/PowerSeriesPresentation.lean#L197). The attribute's comment: “separable ground-field compatibility: separability is Stacks 030O (`Algebra.IsTranscendentalSeparable`), and the `k`-algebra compatibility is stated as equality on elements of `k`”.
 
 > If the residue field at the point is separable over the ground field, in the sense of
-> Stacks 030O (`Algebra.IsSeparableExtension`, which allows transcendental extensions), the
+> Stacks 030O (`Algebra.IsTranscendentalSeparable`, which allows transcendental extensions), the
 > power-series presentation of the completed local ring can be chosen to respect the ground-field
 > maps, that is, to be an isomorphism of `k`-algebras inducing the identity on residue fields.
 
 ```lean
-theorem exists_powerSeries_quotient_ringEquiv_adicCompletion_of_isSeparableExtension
+theorem exists_powerSeries_quotient_ringEquiv_adicCompletion_of_isTranscendentalSeparable
     (k : Type u) [Field k] (X : Scheme.{u}) (f : X ⟶ Spec (.of k))
     [IsLocallyNoetherian X] (x : X)
     (hsep :
@@ -107,7 +107,7 @@ theorem exists_powerSeries_quotient_ringEquiv_adicCompletion_of_isSeparableExten
         ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop ≫ X.presheaf.germ ⊤ x trivial).hom
       letI : Algebra k (X.residueField x) :=
         ((X.residue x).hom.comp kToStalk).toAlgebra
-      Algebra.IsSeparableExtension k (X.residueField x)) :
+      Algebra.IsTranscendentalSeparable k (X.residueField x)) :
     let kToStalk : k →+* X.presheaf.stalk x :=
       ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop ≫ X.presheaf.germ ⊤ x trivial).hom
     let kToResidue : k →+* X.residueField x := (X.residue x).hom.comp kToStalk
@@ -133,7 +133,7 @@ theorem exists_powerSeries_quotient_ringEquiv_adicCompletion_of_isSeparableExten
 
 [Tag 0C54](https://stacks.math.columbia.edu/tag/0C54) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_baseChanged_powerSeries_quotient_algEquiv_adicCompletion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/SmoothOverField/CompletedLocalRingFieldChange.lean, line 525](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Variety/SmoothOverField/CompletedLocalRingFieldChange.lean#L525).
+**`AlgebraicGeometry.exists_baseChanged_powerSeries_quotient_algEquiv_adicCompletion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Variety/SmoothOverField/CompletedLocalRingFieldChange.lean, line 525](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Variety/SmoothOverField/CompletedLocalRingFieldChange.lean#L525).
 
 > A power-series presentation of a completed local ring over `k` gives, after extending
 > scalars to `K`, the presentation by the same equations over the residue field upstairs.
@@ -154,7 +154,7 @@ theorem exists_baseChanged_powerSeries_quotient_algEquiv_adicCompletion
         (pullback.fst f (Spec.map (CommRingCat.ofHom (algebraMap k K)))).base y
       letI : Algebra k (X.residueField x) :=
         ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop ≫ X.Γevaluation x).hom.toAlgebra
-      Algebra.IsSeparableExtension k (X.residueField x))
+      Algebra.IsTranscendentalSeparable k (X.residueField x))
     (n : ℕ)
     (I : Ideal
       (MvPowerSeries (Fin n)
@@ -220,4 +220,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 33.21, Tag 0C51](https://stacks.math.columbia.edu/tag/0C51)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

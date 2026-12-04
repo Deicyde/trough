@@ -8,13 +8,13 @@ proof: formalized
 
 # 72.17 Euler characteristics
 
-Section 72.17 of the Stacks Project, [Tag 0DN0](https://stacks.math.columbia.edu/tag/0DN0). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 72.17 of the Stacks Project, [Tag 0DN0](https://stacks.math.columbia.edu/tag/0DN0). 3 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0DN1, a definition
 
 [Tag 0DN1](https://stacks.math.columbia.edu/tag/0DN1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.eulerCharacteristic`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean, line 296](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean#L296).
+**`AlgebraicGeometry.Space.eulerCharacteristic`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean, line 296](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean#L296).
 
 > **Stacks 0DN1.** The Euler characteristic of a coherent module `F` on a proper algebraic
 > space `X` over a field `k`: the alternating sum `∑ᵢ (-1)ⁱ dim_k Hⁱ(X, F)` of the dimensions over
@@ -31,7 +31,7 @@ def eulerCharacteristic (f : X ⟶ yoneda.obj (baseObject k B hk))
 
 [Tag 0DN2](https://stacks.math.columbia.edu/tag/0DN2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.eulerCharacteristic_add_of_shortExact_of_outer`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean, line 430](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean#L430).
+**`AlgebraicGeometry.Space.eulerCharacteristic_add_of_shortExact_of_outer`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean, line 430](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristic.lean#L430).
 
 > **Stacks 0DN2.** Let `k` be a field, `X` a proper algebraic space over `k` and
 > `0 ⟶ F₁ ⟶ F₂ ⟶ F₃ ⟶ 0` a short exact sequence of coherent `𝒪_X`-modules. Then
@@ -54,7 +54,7 @@ theorem eulerCharacteristic_add_of_shortExact_of_outer
         eulerCharacteristic.{u, w} k B hk X hX f hf S.X₃
 ```
 
-**`AlgebraicGeometry.Space.eulerCharacteristic_add_of_shortExact_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicAdditivity.lean, line 65](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicAdditivity.lean#L65).
+**`AlgebraicGeometry.Space.eulerCharacteristic_add_of_shortExact_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicAdditivity.lean, line 68](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicAdditivity.lean#L68).
 
 > **Stacks 0DN2.**  Let `k` be a field, `X` a proper algebraic space over `k` and
 > `0 ⟶ F₁ ⟶ F₂ ⟶ F₃ ⟶ 0` a short exact sequence of coherent `𝒪_X`-modules.  Then
@@ -81,7 +81,7 @@ theorem eulerCharacteristic_add_of_shortExact_of_isProper
 
 [Tag 0EDD](https://stacks.math.columbia.edu/tag/0EDD) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean, line 140](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean#L140).
+**`AlgebraicGeometry.Space.eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean, line 146](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean#L146).
 
 > Let `k` be a field, `f : Y ⟶ X` a morphism of algebraic spaces proper over
 > `k` and `𝓖` a coherent `𝒪_Y`-module. Then only finitely many of the higher direct images
@@ -93,21 +93,21 @@ theorem eulerCharacteristic_add_of_shortExact_of_isProper
 
 ```lean
 theorem eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage (f : Y ⟶ X)
-    (πX : X.1 ⟶ yoneda.obj (baseObject k B hk)) (hπX : IsProper B (Spec (.of k)) hk πX)
-    (πY : Y.1 ⟶ yoneda.obj (baseObject k B hk)) (hπY : IsProper B (Spec (.of k)) hk πY)
-    (G : Modules.{u, u} B (Spec (.of k)) hk Y.1 Y.2)
-    [hG : IsCoherent B (Spec (.of k)) hk Y.1 Y.2 G] :
-    have := hasInjectiveResolutions_modules B (Spec (.of k)) hk Y.1 Y.2
+    (πX : X.obj ⟶ yoneda.obj (baseObject k B hk)) (hπX : IsProper B (Spec (.of k)) hk πX)
+    (πY : Y.obj ⟶ yoneda.obj (baseObject k B hk)) (hπY : IsProper B (Spec (.of k)) hk πY)
+    (G : Modules.{u, u} B (Spec (.of k)) hk Y.obj Y.property)
+    [hG : IsCoherent B (Spec (.of k)) hk Y.obj Y.property G] :
+    have := hasInjectiveResolutions_modules B (Spec (.of k)) hk Y.obj Y.property
     have := isCoherent_higherDirectImage_of_isProper_toBase k B hk f πX hπX πY hπY G
     {i : ℕ | ¬ IsZero (((modulePushforward B (Spec (.of k)) hk f).rightDerived i).obj G)}.Finite ∧
-      eulerCharacteristic.{u, w} k B hk Y.1 Y.2 πY hπY
+      eulerCharacteristic.{u, w} k B hk Y.obj Y.property πY hπY
           (SheafOfModules.uliftForPresentation.{u + 1, u, u, u, max (u + 1) w} G) =
-        ∑ᶠ i : ℕ, (-1 : ℤ) ^ i * eulerCharacteristic.{u, w} k B hk X.1 X.2 πX hπX
+        ∑ᶠ i : ℕ, (-1 : ℤ) ^ i * eulerCharacteristic.{u, w} k B hk X.obj X.property πX hπX
           (SheafOfModules.uliftForPresentation.{u + 1, u, u, u, max (u + 1) w}
             (((modulePushforward B (Spec (.of k)) hk f).rightDerived i).obj G))
 ```
 
-**`AlgebraicGeometry.Space.exists_eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean, line 250](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean#L250). The attribute's comment: “for a coherent module in the universe of the Euler characteristic, the higher direct images being taken of its descent to the universe of the structure sheaf”.
+**`AlgebraicGeometry.Space.exists_eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean, line 261](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EulerCharacteristicHigherDirectImage.lean#L261). The attribute's comment: “for a coherent module in the universe of the Euler characteristic, the higher direct images being taken of its descent to the universe of the structure sheaf”.
 
 > For a coherent module `𝓖'` with sections in the universe of the Euler characteristic: `𝓖'` is
 > the universe lift of a coherent module `𝓖` with sections in the universe of the structure sheaf,
@@ -115,18 +115,18 @@ theorem eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage (f :
 
 ```lean
 theorem exists_eulerCharacteristic_eq_finsum_eulerCharacteristic_higherDirectImage (f : Y ⟶ X)
-    (πX : X.1 ⟶ yoneda.obj (baseObject k B hk)) (hπX : IsProper B (Spec (.of k)) hk πX)
-    (πY : Y.1 ⟶ yoneda.obj (baseObject k B hk)) (hπY : IsProper B (Spec (.of k)) hk πY)
-    (G' : Modules.{u, max (u + 1) w} B (Spec (.of k)) hk Y.1 Y.2)
-    [IsCoherent B (Spec (.of k)) hk Y.1 Y.2 G'] :
-    ∃ (G : Modules.{u, u} B (Spec (.of k)) hk Y.1 Y.2)
-      (_ : IsCoherent B (Spec (.of k)) hk Y.1 Y.2 G)
+    (πX : X.obj ⟶ yoneda.obj (baseObject k B hk)) (hπX : IsProper B (Spec (.of k)) hk πX)
+    (πY : Y.obj ⟶ yoneda.obj (baseObject k B hk)) (hπY : IsProper B (Spec (.of k)) hk πY)
+    (G' : Modules.{u, max (u + 1) w} B (Spec (.of k)) hk Y.obj Y.property)
+    [IsCoherent B (Spec (.of k)) hk Y.obj Y.property G'] :
+    ∃ (G : Modules.{u, u} B (Spec (.of k)) hk Y.obj Y.property)
+      (_ : IsCoherent B (Spec (.of k)) hk Y.obj Y.property G)
       (_ : SheafOfModules.uliftForPresentation.{u + 1, u, u, u, max (u + 1) w} G ≅ G'),
-      have := hasInjectiveResolutions_modules B (Spec (.of k)) hk Y.1 Y.2
+      have := hasInjectiveResolutions_modules B (Spec (.of k)) hk Y.obj Y.property
       have := isCoherent_higherDirectImage_of_isProper_toBase k B hk f πX hπX πY hπY G
       {i : ℕ | ¬ IsZero (((modulePushforward B (Spec (.of k)) hk f).rightDerived i).obj G)}.Finite ∧
-        eulerCharacteristic.{u, w} k B hk Y.1 Y.2 πY hπY G' =
-          ∑ᶠ i : ℕ, (-1 : ℤ) ^ i * eulerCharacteristic.{u, w} k B hk X.1 X.2 πX hπX
+        eulerCharacteristic.{u, w} k B hk Y.obj Y.property πY hπY G' =
+          ∑ᶠ i : ℕ, (-1 : ℤ) ^ i * eulerCharacteristic.{u, w} k B hk X.obj X.property πX hπX
             (SheafOfModules.uliftForPresentation.{u + 1, u, u, u, max (u + 1) w}
               (((modulePushforward B (Spec (.of k)) hk f).rightDerived i).obj G))
 ```
@@ -138,4 +138,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 72.17, Tag 0DN0](https://stacks.math.columbia.edu/tag/0DN0)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

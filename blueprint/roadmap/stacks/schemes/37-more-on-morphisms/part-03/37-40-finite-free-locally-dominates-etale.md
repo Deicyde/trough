@@ -8,13 +8,13 @@ proof: formalized
 
 # 37.40 Finite free locally dominates étale
 
-Section 37.40 of the Stacks Project, [Tag 04HE](https://stacks.math.columbia.edu/tag/04HE). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 37.40 of the Stacks Project, [Tag 04HE](https://stacks.math.columbia.edu/tag/04HE). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 02LG, a lemma
 
 [Tag 02LG](https://stacks.math.columbia.edu/tag/02LG) in the Stacks Project.
 
-**`Stacks.Topologies.Etale.exists_isFiniteLocallyFree_surjective_locally_lift_etaleNeighborhood`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDominationNeighborhood.lean, line 238](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDominationNeighborhood.lean#L238).
+**`Stacks.Topologies.Etale.exists_isFiniteLocallyFree_surjective_locally_lift_etaleNeighborhood`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDominationNeighborhood.lean, line 238](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDominationNeighborhood.lean#L238).
 
 > **Stacks Project, Tag 02LG.** After restricting the base to an affine open neighbourhood of
 > the point, an étale neighbourhood is locally dominated, at every point above the distinguished
@@ -23,18 +23,18 @@ Section 37.40 of the Stacks Project, [Tag 04HE](https://stacks.math.columbia.edu
 ```lean
 theorem exists_isFiniteLocallyFree_surjective_locally_lift_etaleNeighborhood
     {S : Scheme.{u}} {s : S} (U : EtaleNeighborhood S s) :
-    ∃ (V : S.affineOpens) (hs : s ∈ V.1) (T : Scheme.{u}) (π : T ⟶ V.1)
+    ∃ (V : S.affineOpens) (hs : s ∈ V.val) (T : Scheme.{u}) (π : T ⟶ V.val)
       (_ : Surjective π) (_ : Stacks.Morphisms.IsFiniteLocallyFree π),
       ∀ (t : T) (_ : π t = ⟨s, hs⟩),
         ∃ (W : T.Opens) (ht : t ∈ W) (h : (W : Scheme.{u}) ⟶ U.scheme),
-          W.ι ≫ π ≫ V.1.ι = h ≫ U.toBase ∧ h ⟨t, ht⟩ = U.point
+          W.ι ≫ π ≫ V.val.ι = h ≫ U.toBase ∧ h ⟨t, ht⟩ = U.point
 ```
 
 ## Tag 02LH, a lemma
 
 [Tag 02LH](https://stacks.math.columbia.edu/tag/02LH) in the Stacks Project.
 
-**`Stacks.Topologies.Etale.exists_isFiniteLocallyFree_surjective_finite_openCover_lift`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDominationAffine.lean, line 103](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDominationAffine.lean#L103).
+**`Stacks.Topologies.Etale.exists_isFiniteLocallyFree_surjective_finite_openCover_lift`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDominationAffine.lean, line 104](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDominationAffine.lean#L104).
 
 > **Stacks Project, Tag 02LH.** A surjective étale morphism of affine schemes is dominated
 > by a surjective finite locally free morphism whose source has a finite open covering lifting
@@ -53,7 +53,7 @@ theorem exists_isFiniteLocallyFree_surjective_finite_openCover_lift
 
 [Tag 02LI](https://stacks.math.columbia.edu/tag/02LI) in the Stacks Project.
 
-**`Stacks.Topologies.Etale.exists_zariski_finiteLocallyFree_refinement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDomination.lean, line 168](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDomination.lean#L168).
+**`Stacks.Topologies.Etale.exists_zariski_finiteLocallyFree_refinement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDomination.lean, line 168](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Topologies/Etale/FiniteFreeDomination.lean#L168).
 
 > An étale covering is refined, after a Zariski covering of the base, by Zariski coverings of
 > schemes which are finite locally free and surjective over the corresponding members of the base
@@ -78,4 +78,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 37.40, Tag 04HE](https://stacks.math.columbia.edu/tag/04HE)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

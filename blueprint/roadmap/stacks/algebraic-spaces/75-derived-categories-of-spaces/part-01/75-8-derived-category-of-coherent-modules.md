@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.8 Derived category of coherent modules
 
-Section 75.8 of the Stacks Project, [Tag 08GI](https://stacks.math.columbia.edu/tag/08GI). 5 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.8 of the Stacks Project, [Tag 08GI](https://stacks.math.columbia.edu/tag/08GI). 5 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 08GJ, an equation
 
 [Tag 08GJ](https://stacks.math.columbia.edu/tag/08GJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.coherentDerivedComparison_mem`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean, line 210](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean#L210). The attribute's comment: “well-definedness”.
+**`AlgebraicGeometry.Space.coherentDerivedComparison_mem`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean, line 230](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean#L230). The attribute's comment: “well-definedness”.
 
 > **Stacks 08GJ, well-definedness.**  The derived functor of the inclusion of the coherent
 > `𝒪_F`-modules has coherent cohomology in every degree: the inclusion is exact, so it commutes
@@ -26,7 +26,7 @@ theorem coherentDerivedComparison_mem (K : DerivedCategory (CoherentModules.{u, 
       ((isCoherent.{u, u} B S hS F hF).ι.mapDerivedCategory.obj K)
 ```
 
-**`AlgebraicGeometry.Space.coherentDerivedComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean, line 226](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean#L226).
+**`AlgebraicGeometry.Space.coherentDerivedComparison`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean, line 246](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean#L246).
 
 > **Stacks 08GJ.**  The canonical functor from the derived category of the coherent
 > `𝒪_F`-modules to the derived category of all `𝒪_F`-modules with coherent cohomology,
@@ -42,7 +42,7 @@ noncomputable def coherentDerivedComparison :
       CoherentDerivedCategory.{u} B S hS F hF
 ```
 
-**`AlgebraicGeometry.Space.coherentDerivedComparisonCompιIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean, line 237](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean#L237). The attribute's comment: “canonical comparison”.
+**`AlgebraicGeometry.Space.coherentDerivedComparisonCompιIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean, line 257](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedComparison.lean#L257). The attribute's comment: “canonical comparison”.
 
 > **Stacks 08GJ, the canonical comparison.**  The functor `D(Coh(𝒪_F)) ⥤ D_Coh(𝒪_F)` followed
 > by the inclusion of `D_Coh(𝒪_F)` into `D(𝒪_F)` is the derived functor of the inclusion
@@ -59,7 +59,7 @@ noncomputable def coherentDerivedComparisonCompιIso :
 
 [Tag 08GK](https://stacks.math.columbia.edu/tag/08GK) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.derivedCategoryBBounded_derivedModulePushforward_of_hasProperSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardCoherentProperSupport.lean, line 154](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardCoherentProperSupport.lean#L154).
+**`AlgebraicGeometry.Space.derivedCategoryBBounded_derivedModulePushforward_of_hasProperSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardCoherentProperSupport.lean, line 172](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardCoherentProperSupport.lean#L172).
 
 > Let `S` be a scheme and `f : X ⟶ Y` a morphism of algebraic spaces over `S` which is locally
 > of finite type, with `Y` Noetherian.  Let `E ∈ D^b_{Coh}(𝒪_X)` be such that the support of
@@ -68,13 +68,13 @@ noncomputable def coherentDerivedComparisonCompιIso :
 ```lean
 theorem derivedCategoryBBounded_derivedModulePushforward_of_hasProperSupport
     (hTop : B.Contains (⊤_ Scheme.{u})) (f : X ⟶ Y) (hf : IsLocallyOfFiniteType B S hS f.hom)
-    (hY : IsNoetherian B S hS hTop Y.1)
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hE : derivedCategoryBBounded (isCoherent.{u, u} B S hS X.1 X.2) E)
-    (hsupp : ∀ i : ℤ, HasProperSupport B S hS X.2 Y.2 f.hom hf
+    (hY : IsNoetherian B S hS hTop Y.obj)
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hE : derivedCategoryBBounded (isCoherent.{u, u} B S hS X.obj X.property) E)
+    (hsupp : ∀ i : ℤ, HasProperSupport B S hS X.property Y.property f.hom hf
       ((SheafOfModules.toSheaf _).obj
-        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.1 X.2) i).obj E))) :
-    derivedCategoryBBounded (isCoherent.{u, u} B S hS Y.1 Y.2)
+        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) i).obj E))) :
+    derivedCategoryBBounded (isCoherent.{u, u} B S hS Y.obj Y.property)
       ((Stacks.DerivedFunctor.totalRightDerived (modulePushforward B S hS f)).obj E)
 ```
 
@@ -82,7 +82,7 @@ theorem derivedCategoryBBounded_derivedModulePushforward_of_hasProperSupport
 
 [Tag 0D0R](https://stacks.math.columbia.edu/tag/0D0R) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.derivedCategoryBPlus_derivedModulePushforward_of_hasProperSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardCoherentProperSupport.lean, line 182](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardCoherentProperSupport.lean#L182). The attribute's comment: “with the support of each H^i(E) proper over Y: proper over S, as printed, the statement fails (the open immersion of one chart P^1 into the projective line with doubled origin over a field, with E = O\_X), and Y is what the source's proof, through 08GK, uses”.
+**`AlgebraicGeometry.Space.derivedCategoryBPlus_derivedModulePushforward_of_hasProperSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardCoherentProperSupport.lean, line 200](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/DerivedPushforwardCoherentProperSupport.lean#L200). The attribute's comment: “with the support of each H^i(E) proper over Y: proper over S, as printed, the statement fails (the open immersion of one chart P^1 into the projective line with doubled origin over a field, with E = O\_X), and Y is what the source's proof, through 08GK, uses”.
 
 > Let `S` be a scheme and `f : X ⟶ Y` a morphism of algebraic spaces over `S` which is locally
 > of finite type, with `Y` Noetherian.  Let `E ∈ D^+_{Coh}(𝒪_X)` be such that the support of
@@ -92,13 +92,13 @@ theorem derivedCategoryBBounded_derivedModulePushforward_of_hasProperSupport
 ```lean
 theorem derivedCategoryBPlus_derivedModulePushforward_of_hasProperSupport
     (hTop : B.Contains (⊤_ Scheme.{u})) (f : X ⟶ Y) (hf : IsLocallyOfFiniteType B S hS f.hom)
-    (hY : IsNoetherian B S hS hTop Y.1)
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hE : derivedCategoryBPlus (isCoherent.{u, u} B S hS X.1 X.2) E)
-    (hsupp : ∀ i : ℤ, HasProperSupport B S hS X.2 Y.2 f.hom hf
+    (hY : IsNoetherian B S hS hTop Y.obj)
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hE : derivedCategoryBPlus (isCoherent.{u, u} B S hS X.obj X.property) E)
+    (hsupp : ∀ i : ℤ, HasProperSupport B S hS X.property Y.property f.hom hf
       ((SheafOfModules.toSheaf _).obj
-        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.1 X.2) i).obj E))) :
-    derivedCategoryBPlus (isCoherent.{u, u} B S hS Y.1 Y.2)
+        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) i).obj E))) :
+    derivedCategoryBPlus (isCoherent.{u, u} B S hS Y.obj Y.property)
       ((Stacks.DerivedFunctor.totalRightDerived (modulePushforward B S hS f)).obj E)
 ```
 
@@ -106,7 +106,7 @@ theorem derivedCategoryBPlus_derivedModulePushforward_of_hasProperSupport
 
 [Tag 0D0S](https://stacks.math.columbia.edu/tag/0D0S) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isBoundedBelow_sheafHomComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHom.lean, line 269](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHom.lean#L269). The attribute's comment: “the bounded-below clause, on a pair of models and with no Noetherian or coherence hypothesis”.
+**`AlgebraicGeometry.Space.isBoundedBelow_sheafHomComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHom.lean, line 269](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHom.lean#L269). The attribute's comment: “the bounded-below clause, on a pair of models and with no Noetherian or coherence hypothesis”.
 
 > **Stacks 0D0S, the bounded-below clause, on a pair of models.** If `A` is concentrated in
 > degrees `≤ d` and `J` in degrees `≥ b`, the class of the internal Hom complex `SheafHom(A, J)`
@@ -125,7 +125,7 @@ public theorem isBoundedBelow_sheafHomComplex
         (sheafHomComplex (smallEtaleRingedSite B S hS F hF) A J).obj)
 ```
 
-**`AlgebraicGeometry.Space.isBoundedBelow_derivedSheafHomOnSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHom.lean, line 319](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHom.lean#L319). The attribute's comment: “the bounded-below clause, for K and L themselves and with no Noetherian hypothesis”.
+**`AlgebraicGeometry.Space.isBoundedBelow_derivedSheafHomOnSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHom.lean, line 319](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHom.lean#L319). The attribute's comment: “the bounded-below clause, for K and L themselves and with no Noetherian hypothesis”.
 
 > **Stacks 0D0S, the bounded-below clause.** Let `X` be an algebraic space over `S`. If `K` is
 > in `D⁻_Coh(𝒪_X)` and `L` is in `D⁺_Coh(𝒪_X)`, then `RSheafHom(K, L)` is cohomologically bounded
@@ -156,7 +156,7 @@ public theorem isBoundedBelow_derivedSheafHomOnSpace
             (sheafHomComplex (smallEtaleRingedSite B S hS F hF) A J).obj)
 ```
 
-**`AlgebraicGeometry.Space.derivedCategoryBPlus_isCoherentOnSite_sheafHomComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHomCoherentCohomology.lean, line 151](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHomCoherentCohomology.lean#L151). The attribute's comment: “read on a model of K and a K-injective model of L”.
+**`AlgebraicGeometry.Space.derivedCategoryBPlus_isCoherentOnSite_sheafHomComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHomCoherentCohomology.lean, line 165](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentDerivedInternalHomCoherentCohomology.lean#L165). The attribute's comment: “read on a model of K and a K-injective model of L”.
 
 > **Stacks 0D0S.** On a locally Noetherian algebraic space, `RSheafHom(K, L)` lies in
 > `D⁺_Coh(𝒪_X)` for `K` in `D⁻_Coh(𝒪_X)` and `L` in `D⁺_Coh(𝒪_X)`, read on a model `A` of `K` and
@@ -164,24 +164,24 @@ public theorem isBoundedBelow_derivedSheafHomOnSpace
 
 ```lean
 theorem derivedCategoryBPlus_isCoherentOnSite_sheafHomComplex
-    [HasDerivedCategory.{t} (Modules.{u, u + 1} B S hS X.1 X.2)]
-    (hN : HasEtaleLocalProperty B S hS X.1 (fun V : Scheme.{u} ↦ IsLocallyNoetherian V))
-    (d b : ℤ) (A J : CochainComplex (Modules.{u, u} B S hS X.1 X.2) ℤ)
+    [HasDerivedCategory.{t} (Modules.{u, u + 1} B S hS X.obj X.property)]
+    (hN : HasEtaleLocalProperty B S hS X.obj (fun V : Scheme.{u} ↦ IsLocallyNoetherian V))
+    (d b : ℤ) (A J : CochainComplex (Modules.{u, u} B S hS X.obj X.property) ℤ)
     [CochainComplex.IsStrictlyLE A d] [CochainComplex.IsKInjective J]
     [CochainComplex.IsStrictlyGE J b]
     (hA : ∀ i, SheafOfModules.IsCoherentOnSite (A.homology i))
     (hJ : ∀ i, SheafOfModules.IsCoherentOnSite (J.homology i)) :
     DerivedCategoryB.derivedCategoryBPlus
-      (fun N : Modules.{u, u + 1} B S hS X.1 X.2 => SheafOfModules.IsCoherentOnSite N)
+      (fun N : Modules.{u, u + 1} B S hS X.obj X.property => SheafOfModules.IsCoherentOnSite N)
       (DerivedCategory.Q.obj
-        (sheafHomComplex (smallEtaleRingedSite B S hS X.1 X.2) A J).obj)
+        (sheafHomComplex (smallEtaleRingedSite B S hS X.obj X.property) A J).obj)
 ```
 
 ## Tag 0D0T, a lemma
 
 [Tag 0D0T](https://stacks.math.columbia.edu/tag/0D0T) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.moduleFinite_hom_shift_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperExtFiniteComplexes.lean, line 223](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperExtFiniteComplexes.lean#L223).
+**`AlgebraicGeometry.Space.moduleFinite_hom_shift_of_isProper`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperExtFiniteComplexes.lean, line 230](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperExtFiniteComplexes.lean#L230).
 
 > **Stacks 0D0T.**  Let `A` be a Noetherian ring and `X` an algebraic space over `A` proper over
 > `A`.  Let `K ∈ D⁻_Coh(𝒪_X)` and `L ∈ D⁺_Coh(𝒪_X)`.  Then `Ext^n_X(K, L) = Hom_{D(𝒪_X)}(K, L[n])`
@@ -203,4 +203,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.8, Tag 08GI](https://stacks.math.columbia.edu/tag/08GI)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

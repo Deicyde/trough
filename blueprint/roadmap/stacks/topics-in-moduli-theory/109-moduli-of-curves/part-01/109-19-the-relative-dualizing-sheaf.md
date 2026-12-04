@@ -8,13 +8,13 @@ proof: formalized
 
 # 109.19 The relative dualizing sheaf
 
-Section 109.19 of the Stacks Project, [Tag 0E6N](https://stacks.math.columbia.edu/tag/0E6N). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 109.19 of the Stacks Project, [Tag 0E6N](https://stacks.math.columbia.edu/tag/0E6N). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0E6P, a lemma
 
 [Tag 0E6P](https://stacks.math.columbia.edu/tag/0E6P) in the Stacks Project.
 
-**`AlgebraicGeometry.CurveFamily.exists_iso_shift_relativeDualizingComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean, line 155](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean#L155).
+**`AlgebraicGeometry.CurveFamily.exists_iso_shift_relativeDualizingComplex`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean, line 160](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean#L160).
 
 > Let `f : X ⟶ S` be a family of curves with Cohen–Macaulay fibres equidimensional of
 > dimension one (Stacks 0E1F: `f` is Cohen–Macaulay in the sense of Stacks 0E0V and has relative
@@ -32,11 +32,11 @@ theorem CurveFamily.exists_iso_shift_relativeDualizingComplex (X : CurveFamily B
     (hdim : Space.HasRelativeDimension 1 B integerBase hZ X.toBase.hom)
     (D : RelativeDualizingComplex B.contains_terminal X.toBase X.proper X.flat
       X.finitePresentation) :
-    ∃ F : Space.Modules.{u, u} B integerBase hZ X.total.1 X.total.2,
+    ∃ F : Space.Modules.{u, u} B integerBase hZ X.total.obj X.total.property,
       Nonempty (D.ω ≅ ((DerivedCategory.singleFunctor _ 0).obj F)⟦(1 : ℤ)⟧) ∧
-      (Space.smallEtaleRingedSite B integerBase hZ X.total.1 X.total.2).IsPseudoCoherent
+      (Space.smallEtaleRingedSite B integerBase hZ X.total.obj X.total.property).IsPseudoCoherent
         ((DerivedCategory.singleFunctor _ 0).obj F) ∧
-      Space.IsFlatOver B integerBase hZ X.total.2 X.toBase.hom F ∧
+      Space.IsFlatOver B integerBase hZ X.total.property X.toBase.hom F ∧
       ∀ {X' : CurveFamily B hZ} (φ : X' ⟶ X)
         (D' : RelativeDualizingComplex B.contains_terminal X'.toBase X'.proper X'.flat
           X'.finitePresentation),
@@ -55,7 +55,7 @@ theorem CurveFamily.exists_iso_shift_relativeDualizingComplex (X : CurveFamily B
 
 [Tag 0E6Q](https://stacks.math.columbia.edu/tag/0E6Q) in the Stacks Project.
 
-**`AlgebraicGeometry.CurveFamily.relativeDualizingSheaf`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean, line 131](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean#L131).
+**`AlgebraicGeometry.CurveFamily.relativeDualizingSheaf`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean, line 136](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheaf.lean#L136).
 
 > Let `f : X ⟶ S` be a family of curves and `(ω^•_{X/S}, τ)` its relative dualizing complex
 > (Stacks 0E5X). The *relative dualizing sheaf* of `f` is the `𝒪_X`-module
@@ -67,14 +67,14 @@ theorem CurveFamily.exists_iso_shift_relativeDualizingComplex (X : CurveFamily B
 def CurveFamily.relativeDualizingSheaf (X : CurveFamily B hZ)
     (D : RelativeDualizingComplex B.contains_terminal X.toBase X.proper X.flat
       X.finitePresentation) :
-    Space.Modules.{u, u} B integerBase hZ X.total.1 X.total.2
+    Space.Modules.{u, u} B integerBase hZ X.total.obj X.total.property
 ```
 
 ## Tag 0E6R, a lemma
 
 [Tag 0E6R](https://stacks.math.columbia.edu/tag/0E6R) in the Stacks Project.
 
-**`AlgebraicGeometry.CurveFamily.isInvertibleModule_relativeDualizingSheaf_and_baseChangeIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheafBaseChange.lean, line 235](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheafBaseChange.lean#L235).
+**`AlgebraicGeometry.CurveFamily.isInvertibleModule_relativeDualizingSheaf_and_baseChangeIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheafBaseChange.lean, line 238](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/RelativeDualizingSheafBaseChange.lean#L238).
 
 > Let `f : X ⟶ S` be a family of curves with Gorenstein fibres equidimensional of dimension
 > one (`Curves^{Gorenstein, 1}` of Stacks 0E6M), and `(ω^•_{X/S}, τ)` a relative dualizing complex
@@ -122,4 +122,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 109.19, Tag 0E6N](https://stacks.math.columbia.edu/tag/0E6N)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

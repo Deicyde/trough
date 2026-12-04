@@ -8,13 +8,13 @@ proof: formalized
 
 # 49.4 Traces for flat quasi-finite ring maps
 
-Section 49.4 of the Stacks Project, [Tag 0BSY](https://stacks.math.columbia.edu/tag/0BSY). 8 tags here are carried by 16 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 49.4 of the Stacks Project, [Tag 0BSY](https://stacks.math.columbia.edu/tag/0BSY). 8 tags here are carried by 16 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0BT6, a definition
 
 [Tag 0BT6](https://stacks.math.columbia.edu/tag/0BT6) in the Stacks Project.
 
-**`Stacks.Discriminant.finiteFactorRestriction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceCondition.lean, line 158](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Discriminant/TraceCondition.lean#L158). The attribute's comment: “the restriction of a dualizing element to a finite direct factor”.
+**`Stacks.Discriminant.finiteFactorRestriction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceCondition.lean, line 158](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Discriminant/TraceCondition.lean#L158). The attribute's comment: “the restriction of a dualizing element to a finite direct factor”.
 
 > The canonical restriction of a relative dualizing element to a finite direct factor
 > after base change, together with the pure-tensor formula that characterizes it. The formula
@@ -52,7 +52,7 @@ def finiteFactorRestriction
             (Algebra.lmul F₁.middle C ((e b).1 * c))) }
 ```
 
-**`Stacks.Discriminant.IsTraceElement`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceCondition.lean, line 196](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Discriminant/TraceCondition.lean#L196). The attribute's comment: “trace\_element\_property”.
+**`Stacks.Discriminant.IsTraceElement`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceCondition.lean, line 196](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Discriminant/TraceCondition.lean#L196). The attribute's comment: “trace\_element\_property”.
 
 > **Stacks Project, Tag 0BT6.** A trace element is an element of the relative dualizing
 > module whose image in every finite direct factor, after an arbitrary Noetherian base change,
@@ -68,7 +68,7 @@ def IsTraceElement
     (τ : dualizingModule F) : Prop
 ```
 
-**`Stacks.Discriminant.isTraceElement_congr`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/Independence.lean, line 221](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/TraceElement/Independence.lean#L221). The attribute's comment: “trace\_element\_property; independence of factorization”.
+**`Stacks.Discriminant.isTraceElement_congr`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/Independence.lean, line 222](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/TraceElement/Independence.lean#L222). The attribute's comment: “trace\_element\_property; independence of factorization”.
 
 > **Stacks Project, Tag 0BT6.** The trace-element condition does not depend on the
 > finite-open factorization chosen to represent the relative dualizing module. The three test
@@ -89,7 +89,7 @@ theorem isTraceElement_congr
 
 [Tag 0BT7](https://stacks.math.columbia.edu/tag/0BT7) in the Stacks Project.
 
-**`Stacks.Discriminant.isTraceElement_unique`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceElementUnique.lean, line 52](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Discriminant/TraceElementUnique.lean#L52).
+**`Stacks.Discriminant.isTraceElement_unique`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceElementUnique.lean, line 52](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Discriminant/TraceElementUnique.lean#L52).
 
 > **Stacks Project, Tag 0BT7.** A flat quasi-finite algebra of Noetherian rings has at most
 > one trace element.
@@ -111,7 +111,7 @@ theorem isTraceElement_unique
 
 [Tag 0BT8](https://stacks.math.columbia.edu/tag/0BT8) in the Stacks Project.
 
-**`Stacks.Discriminant.isTraceElement_finiteFlatTraceElement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/FiniteFlat.lean, line 104](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/TraceElement/FiniteFlat.lean#L104).
+**`Stacks.Discriminant.isTraceElement_finiteFlatTraceElement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/FiniteFlat.lean, line 104](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/TraceElement/FiniteFlat.lean#L104).
 
 > **Stacks Project, Tag 0BT8.** For a finite flat map of Noetherian rings, the ordinary
 > trace of the finite projective algebra is a trace element of the relative dualizing module.
@@ -127,7 +127,7 @@ theorem isTraceElement_finiteFlatTraceElement (A : Type u) (B : Type v)
 
 [Tag 0BT9](https://stacks.math.columbia.edu/tag/0BT9) in the Stacks Project.
 
-**`Stacks.Discriminant.isTraceElement_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/BaseChange.lean, line 45](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/TraceElement/BaseChange.lean#L45). The attribute's comment: “trace\_base\_change”.
+**`Stacks.Discriminant.isTraceElement_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/BaseChange.lean, line 45](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/TraceElement/BaseChange.lean#L45). The attribute's comment: “trace\_base\_change”.
 
 > **Stacks Project, Tag 0BT9.** The image of a trace element under the base-change map of
 > the relative dualizing module is a trace element over the new base.
@@ -145,7 +145,7 @@ theorem isTraceElement_baseChange
       (FiniteOpenFactorization.baseChange F A₁) (dualizingModule.baseChange F A₁ τ)
 ```
 
-**`Stacks.Discriminant.isTraceElement_of_isLocalization_away`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/BaseLocalization.lean, line 175](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/TraceElement/BaseLocalization.lean#L175). The attribute's comment: “trace\_base\_localization”.
+**`Stacks.Discriminant.isTraceElement_of_isLocalization_away`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/BaseLocalization.lean, line 175](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/TraceElement/BaseLocalization.lean#L175). The attribute's comment: “trace\_base\_localization”.
 
 > **Stacks Project, Tag 0BT9.** A trace element of the relative dualizing module over a
 > localization of the base remains a trace element over the original base, under the
@@ -177,7 +177,7 @@ theorem isTraceElement_of_isLocalization_away
       ((dualizingModule_equiv_of_isLocalization_away f FR FA).symm τ)
 ```
 
-**`Stacks.Discriminant.isTraceElement_fst`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/ProductFactors.lean, line 95](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/TraceElement/ProductFactors.lean#L95). The attribute's comment: “trace\_product\_factors”.
+**`Stacks.Discriminant.isTraceElement_fst`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/ProductFactors.lean, line 95](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/TraceElement/ProductFactors.lean#L95). The attribute's comment: “trace\_product\_factors”.
 
 > **Stacks Project, Tag 0BT9.** A trace element of the relative dualizing module of a
 > product restricts to a trace element on the first factor.
@@ -192,7 +192,7 @@ theorem isTraceElement_fst [Module.Flat A B]
     IsTraceElement.{u, v, y, s, t, r} FB ((dualizingModuleProdEquiv F FB FC τ).1)
 ```
 
-**`Stacks.Discriminant.isTraceElement_snd`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/ProductFactors.lean, line 222](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/TraceElement/ProductFactors.lean#L222). The attribute's comment: “trace\_product\_factors”.
+**`Stacks.Discriminant.isTraceElement_snd`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/ProductFactors.lean, line 222](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/TraceElement/ProductFactors.lean#L222). The attribute's comment: “trace\_product\_factors”.
 
 > **Stacks Project, Tag 0BT9.** A trace element of the relative dualizing module of a
 > product restricts to a trace element on the second factor.
@@ -207,7 +207,7 @@ theorem isTraceElement_snd [Module.Flat A C]
     IsTraceElement.{u, w, z, s, t, r} FC ((dualizingModuleProdEquiv F FB FC τ).2)
 ```
 
-**`Stacks.Discriminant.isTraceElement_localization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/TargetLocalization.lean, line 260](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/TraceElement/TargetLocalization.lean#L260). The attribute's comment: “trace\_algebra\_localization”.
+**`Stacks.Discriminant.isTraceElement_localization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/TargetLocalization.lean, line 260](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/TraceElement/TargetLocalization.lean#L260). The attribute's comment: “trace\_algebra\_localization”.
 
 > **Stacks Project, Tag 0BT9.** A trace element of the relative dualizing module of a flat
 > quasi-finite map of Noetherian rings remains a trace element after an away localization of the
@@ -242,7 +242,7 @@ theorem isTraceElement_localization
 
 [Tag 0BTA](https://stacks.math.columbia.edu/tag/0BTA) in the Stacks Project.
 
-**`Stacks.Discriminant.isTraceElement_of_localization_cover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/LocalizationCover.lean, line 769](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/TraceElement/LocalizationCover.lean#L769).
+**`Stacks.Discriminant.isTraceElement_of_localization_cover`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/LocalizationCover.lean, line 769](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/TraceElement/LocalizationCover.lean#L769).
 
 > **Stacks Project, Tag 0BTA.** A section of the relative dualizing module of a flat
 > quasi-finite map of Noetherian rings which is a trace element on every member of a finite
@@ -279,7 +279,7 @@ theorem isTraceElement_of_localization_cover
 
 [Tag 0BTB](https://stacks.math.columbia.edu/tag/0BTB) in the Stacks Project.
 
-**`Stacks.Discriminant.exists_isTraceElement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/Existence.lean, line 142](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/TraceElement/Existence.lean#L142).
+**`Stacks.Discriminant.exists_isTraceElement`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/TraceElement/Existence.lean, line 142](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/TraceElement/Existence.lean#L142).
 
 > **Stacks Project, Tag 0BTB.** A flat quasi-finite map of Noetherian rings has a trace
 > element in its relative dualizing module.
@@ -293,7 +293,7 @@ theorem exists_isTraceElement (F : FiniteOpenFactorization.{u, v, w} A B) :
 
 [Tag 0BVJ](https://stacks.math.columbia.edu/tag/0BVJ) in the Stacks Project.
 
-**`Stacks.Discriminant.relativeTraceSection`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeTraceSection.lean, line 358](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Duality/RelativeTraceSection.lean#L358).
+**`Stacks.Discriminant.relativeTraceSection`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeTraceSection.lean, line 366](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Duality/RelativeTraceSection.lean#L366).
 
 > **Stacks Project, Tag 0BVJ.** The relative trace section `τ_{Y/X}` of a flat locally
 > quasi-finite morphism of locally Noetherian schemes: the global section of the relative
@@ -304,7 +304,7 @@ theorem exists_isTraceElement (F : FiniteOpenFactorization.{u, v, w} A B) :
 def relativeTraceSection (D : RelativeDualizingModuleData f) : Γ(D.sheaf, ⊤)
 ```
 
-**`Stacks.Discriminant.localEquiv_relativeTraceSection`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeTraceSection.lean, line 384](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Duality/RelativeTraceSection.lean#L384).
+**`Stacks.Discriminant.localEquiv_relativeTraceSection`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Duality/RelativeTraceSection.lean, line 392](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Duality/RelativeTraceSection.lean#L392).
 
 > **Stacks Project, Tag 0BVJ.** On every pair of affine opens `Spec B = V ⊆ Y`,
 > `Spec A = U ⊆ X` with `f(V) ⊆ U`, the relative trace section restricts to the trace element
@@ -313,17 +313,18 @@ def relativeTraceSection (D : RelativeDualizingModuleData f) : Γ(D.sheaf, ⊤)
 
 ```lean
 theorem localEquiv_relativeTraceSection (D : RelativeDualizingModuleData f)
-    (U : X.affineOpens) (V : Y.affineOpens) (hVU : V.1 ≤ f ⁻¹ᵁ U.1) :
-    letI : Algebra Γ(X, U.1) Γ(Y, V.1) := (f.appLE U V hVU).hom.toAlgebra
-    letI : IsNoetherianRing Γ(X, U.1) := IsLocallyNoetherian.component_noetherian U
-    letI : IsNoetherianRing Γ(Y, V.1) := IsLocallyNoetherian.component_noetherian V
-    letI : Module.Flat Γ(X, U.1) Γ(Y, V.1) :=
-      RingHom.flat_algebraMap_iff.mp (f.flat_appLE U.2 V.2 hVU)
-    letI : Algebra.QuasiFinite Γ(X, U.1) Γ(Y, V.1) :=
-      RingHom.quasiFinite_algebraMap.mp (LocallyQuasiFinite.quasiFinite_appLE U.2 V.2 hVU)
-    ∀ F : FiniteOpenFactorization.{u, u, u} Γ(X, U.1) Γ(Y, V.1),
+    (U : X.affineOpens) (V : Y.affineOpens) (hVU : V.val ≤ f ⁻¹ᵁ U.val) :
+    letI : Algebra Γ(X, U.val) Γ(Y, V.val) := (f.appLE U V hVU).hom.toAlgebra
+    letI : IsNoetherianRing Γ(X, U.val) := IsLocallyNoetherian.component_noetherian U
+    letI : IsNoetherianRing Γ(Y, V.val) := IsLocallyNoetherian.component_noetherian V
+    letI : Module.Flat Γ(X, U.val) Γ(Y, V.val) :=
+      RingHom.flat_algebraMap_iff.mp (f.flat_appLE U.property V.property hVU)
+    letI : Algebra.QuasiFinite Γ(X, U.val) Γ(Y, V.val) :=
+      RingHom.quasiFinite_algebraMap.mp (LocallyQuasiFinite.quasiFinite_appLE U.property
+          V.property hVU)
+    ∀ F : FiniteOpenFactorization.{u, u, u} Γ(X, U.val) Γ(Y, V.val),
       D.localEquiv U V hVU F
-          (restrictₗ D.sheaf (le_top : V.1 ≤ ⊤) (relativeTraceSection D)) =
+          (restrictₗ D.sheaf (le_top : V.val ≤ ⊤) (relativeTraceSection D)) =
         dualizingModule.traceCandidate F
 ```
 
@@ -331,7 +332,7 @@ theorem localEquiv_relativeTraceSection (D : RelativeDualizingModuleData f)
 
 [Tag 0C13](https://stacks.math.columbia.edu/tag/0C13) in the Stacks Project.
 
-**`Stacks.Discriminant.trace_ne_zero_iff_isTraceElement_ne_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceNonvanishing.lean, line 259](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Discriminant/TraceNonvanishing.lean#L259). The attribute's comment: “conditions (1) and (2)”.
+**`Stacks.Discriminant.trace_ne_zero_iff_isTraceElement_ne_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceNonvanishing.lean, line 259](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Discriminant/TraceNonvanishing.lean#L259). The attribute's comment: “conditions (1) and (2)”.
 
 > **Stacks Project, Tag 0C13, (1) ⟺ (2).** For a finite algebra `A` over a field `k`, the
 > algebra trace `Tr_{A/k}` is nonzero exactly when a trace element of the relative dualizing module
@@ -348,7 +349,7 @@ theorem trace_ne_zero_iff_isTraceElement_ne_zero (k : Type u) (A : Type v) [Fiel
     IsTraceElement.{u, v, w, u, max u v, max u v} F τ → (Algebra.trace k A ≠ 0 ↔ τ ≠ 0)
 ```
 
-**`Stacks.Discriminant.trace_ne_zero_iff_isSeparable_and_length_ne_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceNonvanishing.lean, line 298](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Discriminant/TraceNonvanishing.lean#L298). The attribute's comment: “conditions (1) and (3)”.
+**`Stacks.Discriminant.trace_ne_zero_iff_isSeparable_and_length_ne_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Discriminant/TraceNonvanishing.lean, line 298](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Discriminant/TraceNonvanishing.lean#L298). The attribute's comment: “conditions (1) and (3)”.
 
 > **Stacks Project, Tag 0C13, (1) ⟺ (3).** For a finite local algebra `A` over a field `k`, the
 > algebra trace `Tr_{A/k}` is nonzero exactly when the residue field of `A` is separable over `k`
@@ -371,4 +372,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 49.4, Tag 0BSY](https://stacks.math.columbia.edu/tag/0BSY)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

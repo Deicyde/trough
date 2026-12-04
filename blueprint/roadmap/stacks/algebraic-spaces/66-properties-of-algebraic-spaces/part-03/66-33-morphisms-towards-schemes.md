@@ -8,13 +8,13 @@ proof: formalized
 
 # 66.33 Morphisms towards schemes
 
-Section 66.33 of the Stacks Project, [Tag 05Z0](https://stacks.math.columbia.edu/tag/05Z0). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 66.33 of the Stacks Project, [Tag 05Z0](https://stacks.math.columbia.edu/tag/05Z0). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 05Z1, a lemma
 
 [Tag 05Z1](https://stacks.math.columbia.edu/tag/05Z1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.morphismToAffineEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/MorphismToAffineScheme.lean, line 522](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/MorphismToAffineScheme.lean#L522). References: EGA II (1.2.7), “absolute case S=Spec ℤ”; EGA I (2.2.4).
+**`AlgebraicGeometry.Space.morphismToAffineEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/MorphismToAffineScheme.lean, line 522](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/MorphismToAffineScheme.lean#L522). References: EGA II (1.2.7), “absolute case S=Spec ℤ”; EGA I (2.2.4).
 
 > **Stacks 05Z1.** Pullback of regular functions is a bijection between morphisms of
 > algebraic spaces `X ⟶ T` into an affine object of the site and ring homomorphisms
@@ -27,11 +27,11 @@ Section 66.33 of the Stacks Project, [Tag 05Z0](https://stacks.math.columbia.edu
 def morphismToAffineEquiv (X : AlgebraicSpaces B S hS) (T : BigFppfOver B S hS)
     (hterminal : IsTerminal S) [IsAffine ((BigFppfOver.toScheme B S hS).obj T)] :
     { e : (X ⟶ schemeSpace T) ≃
-        (Γ((BigFppfOver.toScheme B S hS).obj T, ⊤) →+* globalFunctions B S hS X.1) //
-      ∀ (f : X ⟶ schemeSpace T) (U : SmallEtale B S hS X.1)
+        (Γ((BigFppfOver.toScheme B S hS).obj T, ⊤) →+* globalFunctions B S hS X.obj) //
+      ∀ (f : X ⟶ schemeSpace T) (U : SmallEtale B S hS X.obj)
         (s : Γ((BigFppfOver.toScheme B S hS).obj T, ⊤)),
-        ((e f) s).1 (op U) = Scheme.Γ.map (op ((BigFppfOver.toScheme B S hS).map
-          (yoneda.preimage (U.1.hom ≫ f.hom)))) s }
+        ((e f) s).val (op U) = Scheme.Γ.map (op ((BigFppfOver.toScheme B S hS).map
+          (yoneda.preimage (U.obj.hom ≫ f.hom)))) s }
 ```
 
 ## Depends on
@@ -41,4 +41,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 66.33, Tag 05Z0](https://stacks.math.columbia.edu/tag/05Z0)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

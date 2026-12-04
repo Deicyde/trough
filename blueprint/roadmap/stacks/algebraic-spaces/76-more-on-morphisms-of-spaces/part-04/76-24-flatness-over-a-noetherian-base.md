@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.24 Flatness over a Noetherian base
 
-Section 76.24 of the Stacks Project, [Tag 08VN](https://stacks.math.columbia.edu/tag/08VN). 3 tags here are carried by 7 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.24 of the Stacks Project, [Tag 08VN](https://stacks.math.columbia.edu/tag/08VN). 3 tags here are carried by 7 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0APR, a theorem
 
 [Tag 0APR](https://stacks.math.columbia.edu/tag/0APR) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_and_isFlatOnFibre_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleNoetherianFibreCriterion.lean, line 128](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleNoetherianFibreCriterion.lean#L128). The attribute's comment: “The full equivalence, at a geometric point `x̄` of `X`: condition (1) is flatness of `F` over `Z` at `x̄` (condition (2) of Stacks 05VU for `X ⟶ Z`) together with the fibre condition read on geometric stalks as in part (1) of Stacks 05WY, and condition (2) is flatness of `Y` over `Z` at the image point of `ȳ` together with flatness of `F` over `Y` at `x̄`. Local Noetherianity of `X`, `Y`, `Z` is the étale-local scheme property; coherence of `F` is used only through finiteness of `F_{x̄}` over `𝒪_{X, x̄}`, which is hypothesised, so quasi-coherence of `F` is not assumed. NOT covered: the identification of the fibre condition with flatness of a pullback of `F` to a genuine fibre product over a field-valued representative of `z̄`, which is Stacks 05WY.”.
+**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_and_isFlatOnFibre_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleNoetherianFibreCriterion.lean, line 128](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleNoetherianFibreCriterion.lean#L128). The attribute's comment: “The full equivalence, at a geometric point `x̄` of `X`: condition (1) is flatness of `F` over `Z` at `x̄` (condition (2) of Stacks 05VU for `X ⟶ Z`) together with the fibre condition read on geometric stalks as in part (1) of Stacks 05WY, and condition (2) is flatness of `Y` over `Z` at the image point of `ȳ` together with flatness of `F` over `Y` at `x̄`. Local Noetherianity of `X`, `Y`, `Z` is the étale-local scheme property; coherence of `F` is used only through finiteness of `F_{x̄}` over `𝒪_{X, x̄}`, which is hypothesised, so quasi-coherence of `F` is not assumed. NOT covered: the identification of the fibre condition with flatness of a pullback of `F` to a genuine fibre product over a field-valued representative of `z̄`, which is Stacks 05WY.”.
 
 > **Stacks 0APR.** Let `f : X ⟶ Y` and `g : Y ⟶ Z` be morphisms of algebraic spaces over `S`
 > with `X`, `Y`, `Z` locally Noetherian, let `F` be an `𝒪_X`-module and let `x̄` be a geometric
@@ -28,12 +28,12 @@ Section 76.24 of the Stacks Project, [Tag 08VN](https://stacks.math.columbia.edu
 
 ```lean
 theorem isFlatOverAtGeometricPoint_and_isFlatOnFibre_iff {X Y Z : AlgebraicSpaces B S hS}
-    (f : X ⟶ Y) (g : Y ⟶ Z) (F : Modules.{u, m} B S hS X.1 X.2)
-    (hX : HasEtaleLocalProperty B S hS X.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (hY : HasEtaleLocalProperty B S hS Y.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (hZ : HasEtaleLocalProperty B S hS Z.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (xbar : GeometricPoint B S hS X.1)
-    (hfin : Module.Finite (etaleLocalRing B S hS X.1 xbar)
+    (f : X ⟶ Y) (g : Y ⟶ Z) (F : Modules.{u, m} B S hS X.obj X.property)
+    (hX : HasEtaleLocalProperty B S hS X.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (hY : HasEtaleLocalProperty B S hS Y.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (hZ : HasEtaleLocalProperty B S hS Z.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (xbar : GeometricPoint B S hS X.obj)
+    (hfin : Module.Finite (etaleLocalRing B S hS X.obj xbar)
       (geometricModuleStalk B S hS X xbar F))
     (hne : Nontrivial (geometricModuleStalk B S hS X xbar F)) :
     (IsFlatOverAtGeometricPoint B S hS (f ≫ g) F xbar ∧
@@ -42,7 +42,7 @@ theorem isFlatOverAtGeometricPoint_and_isFlatOnFibre_iff {X Y Z : AlgebraicSpace
         IsFlatOverAtGeometricPoint B S hS f F xbar)
 ```
 
-**`AlgebraicGeometry.Space.isFlatOverAtPoint_comp_and_isFlatOnFibreAtFieldValuedPoint_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleNoetherianFibreCriterionFibreProduct.lean, line 89](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleNoetherianFibreCriterionFibreProduct.lean#L89). The attribute's comment: “The full statement: flatness of F over Z and over Y at x is the definition of Stacks 05VV (IsFlatOverAtPoint), flatness of Y over Z at y is that of Stacks 03ML, and the fibre clause is flatness of the pullback of F to the fibre product Spec(K) x\_Z X over Spec(K) x\_Z Y at the K-point, for every field-valued representative of x (condition (2) of Stacks 05WY); F is coherent and X, Y, Z are locally Noetherian.”.
+**`AlgebraicGeometry.Space.isFlatOverAtPoint_comp_and_isFlatOnFibreAtFieldValuedPoint_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleNoetherianFibreCriterionFibreProduct.lean, line 89](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleNoetherianFibreCriterionFibreProduct.lean#L89). The attribute's comment: “The full statement: flatness of F over Z and over Y at x is the definition of Stacks 05VV (IsFlatOverAtPoint), flatness of Y over Z at y is that of Stacks 03ML, and the fibre clause is flatness of the pullback of F to the fibre product Spec(K) x\_Z X over Spec(K) x\_Z Y at the K-point, for every field-valued representative of x (condition (2) of Stacks 05WY); F is coherent and X, Y, Z are locally Noetherian.”.
 
 > **Stacks 0APR.** Let `f : X ⟶ Y` and `g : Y ⟶ Z` be morphisms of locally Noetherian
 > algebraic spaces over `S`, let `F` be a coherent `𝒪_X`-module and let `x ∈ |X|`, with image
@@ -60,24 +60,24 @@ theorem isFlatOverAtGeometricPoint_and_isFlatOnFibre_iff {X Y Z : AlgebraicSpace
 ```lean
 theorem isFlatOverAtPoint_comp_and_isFlatOnFibreAtFieldValuedPoint_iff
     {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (g : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) [IsCoherent B S hS X.1 X.2 F]
-    (hX : HasEtaleLocalProperty B S hS X.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (hY : HasEtaleLocalProperty B S hS Y.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (hZ : HasEtaleLocalProperty B S hS Z.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (x : points B S hS X.1) (xbar : GeometricPoint B S hS X.1) (hxbar : xbar.LiesOver x)
+    (F : Modules.{u, u} B S hS X.obj X.property) [IsCoherent B S hS X.obj X.property F]
+    (hX : HasEtaleLocalProperty B S hS X.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (hY : HasEtaleLocalProperty B S hS Y.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (hZ : HasEtaleLocalProperty B S hS Z.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (x : points B S hS X.obj) (xbar : GeometricPoint B S hS X.obj) (hxbar : xbar.LiesOver x)
     (hne : Nontrivial (geometricModuleStalk B S hS X xbar F))
-    (p : FieldValuedPoint B S hS X.1) (hp : p.class B S hS X.1 = x) :
-    (IsFlatOverAtPoint B S hS X.2 (f ≫ g).hom F x ∧
+    (p : FieldValuedPoint B S hS X.obj) (hp : p.class B S hS X.obj = x) :
+    (IsFlatOverAtPoint B S hS X.property (f ≫ g).hom F x ∧
         IsFlatOnFibreAtFieldValuedPoint B S hS f g p F) ↔
-      (IsFlatAt B S hS g.hom (pointsMap B S hS X.1 f.hom x) ∧
-        IsFlatOverAtPoint B S hS X.2 f.hom F x)
+      (IsFlatAt B S hS g.hom (pointsMap B S hS X.obj f.hom x) ∧
+        IsFlatOverAtPoint B S hS X.property f.hom F x)
 ```
 
 ## Tag 0APS, a lemma
 
 [Tag 0APS](https://stacks.math.columbia.edu/tag/0APS) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFlat_of_flatFibreCharts`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseCriterion.lean, line 208](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseCriterion.lean#L208). The attribute's comment: “conclusion (A): flatness of the morphism; hypothesis (3) in its every-étale-chart reading `AlgebraicGeometry.Space.HasFlatFibreCharts`”.
+**`AlgebraicGeometry.Space.isFlat_of_flatFibreCharts`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseCriterion.lean, line 208](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseCriterion.lean#L208). The attribute's comment: “conclusion (A): flatness of the morphism; hypothesis (3) in its every-étale-chart reading `AlgebraicGeometry.Space.HasFlatFibreCharts`”.
 
 > **Stacks Project, Tag 0APS, conclusion (A).** Let `f : X ⟶ Y` and `g : Y ⟶ Z` be morphisms
 > of algebraic spaces over a scheme `S`. If `X`, `Y`, `Z` are locally Noetherian, `X` is flat
@@ -99,7 +99,7 @@ theorem isFlat_of_flatFibreCharts
     IsFlat B S hS f
 ```
 
-**`AlgebraicGeometry.Space.isFlat_of_flatFibreCharts_of_isSurjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseCriterion.lean, line 230](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseCriterion.lean#L230). The attribute's comment: “conclusion (B): flatness of the target over the base for surjective `f`; hypothesis (3) in its every-étale-chart reading `AlgebraicGeometry.Space.HasFlatFibreCharts`”.
+**`AlgebraicGeometry.Space.isFlat_of_flatFibreCharts_of_isSurjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseCriterion.lean, line 230](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseCriterion.lean#L230). The attribute's comment: “conclusion (B): flatness of the target over the base for surjective `f`; hypothesis (3) in its every-étale-chart reading `AlgebraicGeometry.Space.HasFlatFibreCharts`”.
 
 > **Stacks Project, Tag 0APS, conclusion (B).** In the situation of
 > `AlgebraicGeometry.Space.isFlat_of_flatFibreCharts`, if `f` is in addition surjective then `Y`
@@ -124,7 +124,7 @@ theorem isFlat_of_flatFibreCharts_of_isSurjective
 
 [Tag 08VP](https://stacks.math.columbia.edu/tag/08VP) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isOpen_flatLocus_and_preimage_subset_flatLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatLocusAdicThickenings.lean, line 576](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatLocusAdicThickenings.lean#L576).
+**`AlgebraicGeometry.Space.isOpen_flatLocus_and_preimage_subset_flatLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatLocusAdicThickenings.lean, line 581](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatLocusAdicThickenings.lean#L581).
 
 > **Stacks 08VP.**  Let `A` be a Noetherian ring, `I ⊆ A` an ideal, and `X` an algebraic space
 > locally of finite presentation over `S = Spec A`.  For `n ≥ 0` let `Xₙ = Spec(A/Iⁿ⁺¹) ×_S X` be
@@ -148,19 +148,20 @@ theorem isFlat_of_flatFibreCharts_of_isSurjective
 theorem isOpen_flatLocus_and_preimage_subset_flatLocus [IsNoetherianRing A]
     (X : AlgebraicSpaces B (Spec (.of A)) hA) (f : X ⟶ schemeSpace (baseObject A B hA))
     (hf : IsLocallyOfFinitePresentation B (Spec (.of A)) hA f.hom)
-    (F : Modules.{u, u} B (Spec (.of A)) hA X.1 X.2) [IsCoherent B (Spec (.of A)) hA X.1 X.2 F]
-    (hflat : ∀ n : ℕ, IsFlatOver B (Spec (.of A)) hA (adicFibreSpaceOf A I B hA X f n).2
+    (F : Modules.{u, u} B (Spec (.of A)) hA X.obj X.property) [IsCoherent B (Spec (.of A)) hA X.obj
+        X.property F]
+    (hflat : ∀ n : ℕ, IsFlatOver B (Spec (.of A)) hA (adicFibreSpaceOf A I B hA X f n).property
       (adicFibreProjection A I B hA X f n).hom
       ((modulePullback B (Spec (.of A)) hA (adicFibreInclusion A I B hA X f n)).obj F)) :
-    IsOpen (flatLocus B (Spec (.of A)) hA X.2 f.hom F) ∧
-      pointsMap B (Spec (.of A)) hA X.1 f.hom ⁻¹'
+    IsOpen (flatLocus B (Spec (.of A)) hA X.property f.hom F) ∧
+      pointsMap B (Spec (.of A)) hA X.obj f.hom ⁻¹'
           Set.range (pointsMap B (Spec (.of A)) hA
             (yoneda.obj (adicThickeningObject A I B hA (contains_adicThickening A I B hA) 0))
             (yoneda.map (adicThickeningMap A I B hA (contains_adicThickening A I B hA) 0))) ⊆
-        flatLocus B (Spec (.of A)) hA X.2 f.hom F
+        flatLocus B (Spec (.of A)) hA X.property f.hom F
 ```
 
-**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_of_flat_quotient_pow`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleAdicThickenings.lean, line 116](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleAdicThickenings.lean#L116). The attribute's comment: “the local step at a geometric point lying over V(J)”.
+**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_of_flat_quotient_pow`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleAdicThickenings.lean, line 116](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleAdicThickenings.lean#L116). The attribute's comment: “the local step at a geometric point lying over V(J)”.
 
 > **The local step of Stacks 08VP.**  Let `f : X ⟶ Y` be a morphism of algebraic spaces over
 > `S`, let `F` be an `𝒪_X`-module and let `x̄` be a geometric point of `X` whose étale local ring
@@ -180,24 +181,24 @@ theorem isOpen_flatLocus_and_preimage_subset_flatLocus [IsNoetherianRing A]
 ```lean
 theorem isFlatOverAtGeometricPoint_of_flat_quotient_pow
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y)
-    (F : Modules.{u, m} B S hS X.1 X.2) (xbar : GeometricPoint B S hS X.1)
-    [IsNoetherianRing (etaleLocalRing B S hS Y.1 (geometricPointMap f.hom xbar))]
-    [IsNoetherianRing (etaleLocalRing B S hS X.1 xbar)]
-    [Module.Finite (etaleLocalRing B S hS X.1 xbar) (geometricModuleStalk B S hS X xbar F)]
-    (J : Ideal (etaleLocalRing B S hS Y.1 (geometricPointMap f.hom xbar)))
-    (hJ : J.map (etaleLocalRingMap X.2 f.hom xbar) ≠ ⊤)
+    (F : Modules.{u, m} B S hS X.obj X.property) (xbar : GeometricPoint B S hS X.obj)
+    [IsNoetherianRing (etaleLocalRing B S hS Y.obj (geometricPointMap f.hom xbar))]
+    [IsNoetherianRing (etaleLocalRing B S hS X.obj xbar)]
+    [Module.Finite (etaleLocalRing B S hS X.obj xbar) (geometricModuleStalk B S hS X xbar F)]
+    (J : Ideal (etaleLocalRing B S hS Y.obj (geometricPointMap f.hom xbar)))
+    (hJ : J.map (etaleLocalRingMap X.property f.hom xbar) ≠ ⊤)
     (hflat : ∀ n : ℕ, 1 ≤ n →
-      letI : Module (etaleLocalRing B S hS Y.1 (geometricPointMap f.hom xbar))
+      letI : Module (etaleLocalRing B S hS Y.obj (geometricPointMap f.hom xbar))
           (geometricModuleStalk B S hS X xbar F) :=
-        Module.compHom _ (etaleLocalRingMap X.2 f.hom xbar)
-      Module.Flat (etaleLocalRing B S hS Y.1 (geometricPointMap f.hom xbar) ⧸ J ^ n)
+        Module.compHom _ (etaleLocalRingMap X.property f.hom xbar)
+      Module.Flat (etaleLocalRing B S hS Y.obj (geometricPointMap f.hom xbar) ⧸ J ^ n)
         (geometricModuleStalk B S hS X xbar F ⧸
-          (J ^ n • (⊤ : Submodule (etaleLocalRing B S hS Y.1 (geometricPointMap f.hom xbar))
+          (J ^ n • (⊤ : Submodule (etaleLocalRing B S hS Y.obj (geometricPointMap f.hom xbar))
             (geometricModuleStalk B S hS X xbar F))))) :
     IsFlatOverAtGeometricPoint B S hS f F xbar
 ```
 
-**`AlgebraicGeometry.Space.preimage_zeroLocus_subset_flatLocus_of_isFlatOver_adicFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleAdicThickeningsFibre.lean, line 598](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleAdicThickeningsFibre.lean#L598).
+**`AlgebraicGeometry.Space.preimage_zeroLocus_subset_flatLocus_of_isFlatOver_adicFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleAdicThickeningsFibre.lean, line 598](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleAdicThickeningsFibre.lean#L598).
 
 > **Stacks 08VP.**  Let `A` be a Noetherian ring, let `I ⊆ A` be an ideal and let `X` be an
 > algebraic space locally of finite presentation over `S = Spec A`.  For `n ≥ 1` set
@@ -220,7 +221,7 @@ theorem isFlatOverAtGeometricPoint_of_flat_quotient_pow
 theorem preimage_zeroLocus_subset_flatLocus_of_isFlatOver_adicFibre [IsNoetherianRing A]
     (hf : IsLocallyOfFinitePresentation B (Spec (.of A)) hA f)
     (F : Modules.{u, u} B (Spec (.of A)) hA X hX) [IsCoherent B (Spec (.of A)) hA X hX F]
-    (hflat : ∀ n : ℕ, IsFlatOver B (Spec (.of A)) hA (adicFibreSpace A I B hA hX f n).2
+    (hflat : ∀ n : ℕ, IsFlatOver B (Spec (.of A)) hA (adicFibreSpace A I B hA hX f n).property
       (adicFibreSnd A I B hA f n)
       ((modulePullback B (Spec (.of A)) hA (adicFibreFst A I B hA hX f n)).obj F)) :
     IsOpen (flatLocus B (Spec (.of A)) hA hX f F) ∧
@@ -237,4 +238,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.24, Tag 08VN](https://stacks.math.columbia.edu/tag/08VN)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

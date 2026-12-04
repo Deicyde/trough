@@ -8,13 +8,13 @@ proof: formalized
 
 # 109.21 Semistable curves
 
-Section 109.21 of the Stacks Project, [Tag 0E6X](https://stacks.math.columbia.edu/tag/0E6X). 5 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 109.21 of the Stacks Project, [Tag 0E6X](https://stacks.math.columbia.edu/tag/0E6X). 5 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0E6Y, a lemma
 
 [Tag 0E6Y](https://stacks.math.columbia.edu/tag/0E6Y) in the Stacks Project.
 
-**`AlgebraicGeometry.CurveFamily.hasNoRationalTailFibre_iff_isCounitSurjectiveAbove`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/NoRationalTailDualizingPowerCounit.lean, line 149](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/NoRationalTailDualizingPowerCounit.lean#L149).
+**`AlgebraicGeometry.CurveFamily.hasNoRationalTailFibre_iff_isCounitSurjectiveAbove`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/NoRationalTailDualizingPowerCounit.lean, line 148](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/NoRationalTailDualizingPowerCounit.lean#L148).
 
 > Let `f : X → S` be a prestable family of curves of genus `g ≥ 1`, with relative dualizing
 > complex `ω^•_{X/S}` and relative dualizing sheaf `ω_{X/S} = H^{-1}(ω^•_{X/S})`. Let `s ∈ S` and
@@ -29,7 +29,7 @@ theorem hasNoRationalTailFibre_iff_isCounitSurjectiveAbove (X : CurveFamily B hZ
     (s : (BigFppfOver.toScheme B integerBase hZ).obj X.base) {m : ℕ} (hm : 2 ≤ m) :
     X.HasNoRationalTailFibre B hZ (X.residueFieldPoint s) ↔
       X.IsCounitSurjectiveAbove
-        (@Space.invertibleTensorPower B integerBase hZ X.total.1 X.total.2
+        (@Space.invertibleTensorPower B integerBase hZ X.total.obj X.total.property
           (X.dualizingSheafOfComplex D) (isInvertible_dualizingSheafOfComplex hX D) m) s
 ```
 
@@ -37,7 +37,7 @@ theorem hasNoRationalTailFibre_iff_isCounitSurjectiveAbove (X : CurveFamily B hZ
 
 [Tag 0E6Z](https://stacks.math.columbia.edu/tag/0E6Z) in the Stacks Project.
 
-**`AlgebraicGeometry.IsSemistableCurveFamily`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/SemistableCurveFamilies.lean, line 78](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/SemistableCurveFamilies.lean#L78).
+**`AlgebraicGeometry.IsSemistableCurveFamily`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/SemistableCurveFamilies.lean, line 78](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/SemistableCurveFamilies.lean#L78).
 
 > **Stacks 0E6Z.** A family of curves is *semistable* when it is prestable and, for every
 > point of the base, its fibre there has genus at least one and no rational tail.
@@ -50,7 +50,7 @@ abbrev IsSemistableCurveFamily (X : CurveFamily B hZ) : Prop
 
 [Tag 0E70](https://stacks.math.columbia.edu/tag/0E70) in the Stacks Project.
 
-**`AlgebraicGeometry.curvesSemistable_isOpenSubstack_and_factors_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableSubstack.lean, line 97](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableSubstack.lean#L97). The attribute's comment: “the whole statement: the open substack Curves^\{semistable} and parts (1) and (2)”.
+**`AlgebraicGeometry.curvesSemistable_isOpenSubstack_and_factors_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableSubstack.lean, line 97](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableSubstack.lean#L97). The attribute's comment: “the whole statement: the open substack Curves^\{semistable} and parts (1) and (2)”.
 
 > There is an open substack `Curves^{semistable} ⊂ Curves` — the strictly full subcategory of
 > semistable families of curves (Stacks 0E6Z), whose inclusion is representable by algebraic spaces
@@ -75,26 +75,26 @@ theorem curvesSemistable_isOpenSubstack_and_factors_iff :
         (curvesSubstackInclusion B hZ (IsSemistableCurveFamily B hZ)
           (CurveFamily.isSemistableCurveFamily_of_hom B hZ))) ∧
     (∀ (U : BigFppfOver B integerBase hZ)
-      (y : BigFppfOver B U.left.1 U.left.2 ⥤ CurveFamily B hZ),
+      (y : BigFppfOver B U.left.obj U.left.property ⥤ CurveFamily B hZ),
       y ⋙ curvesProjectionOver B hZ = Over.map U.hom →
-      ((∃ z : BigFppfOver B U.left.1 U.left.2 ⥤
+      ((∃ z : BigFppfOver B U.left.obj U.left.property ⥤
           ObjectProperty.FullSubcategory (IsSemistableCurveFamily B hZ),
           z ⋙ ObjectProperty.ι (IsSemistableCurveFamily B hZ) = y) ↔
         IsSemistableCurveFamily B hZ (y.obj (Over.mk (𝟙 U.left))))) ∧
     (∀ (k : Type u) [Field k] (hk : B.Contains (Spec (.of k)))
       (X : Over (Spec (.of k))) [IsProper X.hom] (hdim : topologicalKrullDim X.left ≤ 1)
       (U : BigFppfOver B integerBase hZ)
-      (y : BigFppfOver B U.left.1 U.left.2 ⥤ CurveFamily B hZ),
+      (y : BigFppfOver B U.left.obj U.left.property ⥤ CurveFamily B hZ),
       y ⋙ curvesProjectionOver B hZ = Over.map U.hom →
       (y.obj (Over.mk (𝟙 U.left)) ≅ curveFamilyOfScheme X B hZ hk hdim) →
-      ((∃ z : BigFppfOver B U.left.1 U.left.2 ⥤
+      ((∃ z : BigFppfOver B U.left.obj U.left.property ⥤
           ObjectProperty.FullSubcategory (IsSemistableCurveFamily B hZ),
           z ⋙ ObjectProperty.ι (IsSemistableCurveFamily B hZ) = y) ↔
         letI : X.left.Over (Spec (.of k)) := ⟨X.hom⟩
         Stacks.Curves.HasAtWorstNodalSingularities k X.left ∧ topologicalKrullDim X.left = 1 ∧
           IsIso ((Scheme.ΓSpecIso (.of k)).inv ≫ X.hom.appTop) ∧ 1 ≤ genus X.hom ∧
             ∀ C : X.left.IdealSheafData, ¬ IsRationalTail k X.left C) ∧
-      ((∃ z : BigFppfOver B U.left.1 U.left.2 ⥤
+      ((∃ z : BigFppfOver B U.left.obj U.left.property ⥤
           ObjectProperty.FullSubcategory (IsSemistableCurveFamily B hZ),
           z ⋙ ObjectProperty.ι (IsSemistableCurveFamily B hZ) = y) ↔
         letI : X.left.Over (Spec (.of k)) := ⟨X.hom⟩
@@ -107,7 +107,7 @@ theorem curvesSemistable_isOpenSubstack_and_factors_iff :
           letI := isInvertible_dualizingSheafOverField_of_hasAtWorstNodalSingularities k X.left
             hdim1 hnodal
           ∀ m : ℕ, 2 ≤ m → SheafOfModules.IsGeneratedByGlobalSections
-            (tensorPower X.left.presheaf X.left.ringCatSheaf.2
+            (tensorPower X.left.presheaf X.left.ringCatSheaf.property
               (Stacks.Duality.dualizingSheafOverField (X.left ↘ Spec (.of k))) m)))
 ```
 
@@ -115,7 +115,7 @@ theorem curvesSemistable_isOpenSubstack_and_factors_iff :
 
 [Tag 0E71](https://stacks.math.columbia.edu/tag/0E71) in the Stacks Project.
 
-**`AlgebraicGeometry.curvesSemistableOfGenus_isOpenSubstack_and_factors_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableGenusDecomposition.lean, line 93](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableGenusDecomposition.lean#L93). The attribute's comment: “the decomposition Curves^\{semistable} = ∐\_\{g ≥ 1} Curves^\{semistable}\_g into open and closed substacks, and part (1)”.
+**`AlgebraicGeometry.curvesSemistableOfGenus_isOpenSubstack_and_factors_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableGenusDecomposition.lean, line 93](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableGenusDecomposition.lean#L93). The attribute's comment: “the decomposition Curves^\{semistable} = ∐\_\{g ≥ 1} Curves^\{semistable}\_g into open and closed substacks, and part (1)”.
 
 > For every `g`, `Curves^{semistable}_g` is an open substack of `Curves` contained in
 > `Curves^{semistable}`: its inclusion is representable by algebraic spaces and an open immersion.
@@ -152,9 +152,9 @@ theorem curvesSemistableOfGenus_isOpenSubstack_and_factors_iff :
       (∀ X : CurveFamily B hZ,
         IsSemistableCurveFamilyOfFibreGenus B hZ g X → IsSemistableCurveFamily B hZ X) ∧
       ∀ (U : BigFppfOver B integerBase hZ)
-        (y : BigFppfOver B U.left.1 U.left.2 ⥤ CurveFamily B hZ),
+        (y : BigFppfOver B U.left.obj U.left.property ⥤ CurveFamily B hZ),
         y ⋙ curvesProjectionOver B hZ = Over.map U.hom →
-        ((∃ z : BigFppfOver B U.left.1 U.left.2 ⥤
+        ((∃ z : BigFppfOver B U.left.obj U.left.property ⥤
             ObjectProperty.FullSubcategory (IsSemistableCurveFamilyOfFibreGenus B hZ g),
             z ⋙ ObjectProperty.ι (IsSemistableCurveFamilyOfFibreGenus B hZ g) = y) ↔
           IsSemistableCurveFamily B hZ (y.obj (Over.mk (𝟙 U.left))) ∧
@@ -168,7 +168,7 @@ theorem curvesSemistableOfGenus_isOpenSubstack_and_factors_iff :
               Set.range ((BigFppfOver.toScheme B integerBase hZ).map a.baseMap) ⊆ Ω g
 ```
 
-**`AlgebraicGeometry.factors_curvesSemistableOfGenus_over_field_iff_noRationalTail_and_globallyGenerated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableGenusDecomposition.lean, line 146](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableGenusDecomposition.lean#L146). The attribute's comment: “part (2): (a) ⇔ (b) and (a) ⇔ (c), for a proper scheme of dimension at most one over a field”.
+**`AlgebraicGeometry.factors_curvesSemistableOfGenus_over_field_iff_noRationalTail_and_globallyGenerated`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableGenusDecomposition.lean, line 146](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableGenusDecomposition.lean#L146). The attribute's comment: “part (2): (a) ⇔ (b) and (a) ⇔ (c), for a proper scheme of dimension at most one over a field”.
 
 > Let `g ≥ 1` and let `X` be a proper scheme of dimension at most one over a field `k` (with
 > `Spec k` in the site, so that the classifying morphism `Spec k ⟶ Curves` of `X` exists). The
@@ -183,17 +183,18 @@ theorem factors_curvesSemistableOfGenus_over_field_iff_noRationalTail_and_global
     {g : ℕ} (hg : 1 ≤ g)
     {k : Type u} [Field k] (X : Over (Spec (.of k))) [IsProper X.hom]
     (hk : B.Contains (Spec (.of k))) (hdim : topologicalKrullDim X.left ≤ 1)
-    (U : BigFppfOver B integerBase hZ) (y : BigFppfOver B U.left.1 U.left.2 ⥤ CurveFamily B hZ)
+    (U : BigFppfOver B integerBase hZ) (y : BigFppfOver B U.left.obj U.left.property ⥤
+        CurveFamily B hZ)
     (hy : y ⋙ curvesProjectionOver B hZ = Over.map U.hom)
     (e : y.obj (Over.mk (𝟙 U.left)) ≅ curveFamilyOfScheme X B hZ hk hdim) :
-    ((∃ z : BigFppfOver B U.left.1 U.left.2 ⥤
+    ((∃ z : BigFppfOver B U.left.obj U.left.property ⥤
         ObjectProperty.FullSubcategory (IsSemistableCurveFamilyOfFibreGenus B hZ g),
         z ⋙ ObjectProperty.ι (IsSemistableCurveFamilyOfFibreGenus B hZ g) = y) ↔
       letI : X.left.Over (Spec (.of k)) := ⟨X.hom⟩
       Stacks.Curves.HasAtWorstNodalSingularities k X.left ∧ topologicalKrullDim X.left = 1 ∧
         IsIso ((Scheme.ΓSpecIso (.of k)).inv ≫ X.hom.appTop) ∧ genus X.hom = g ∧
           ∀ C : X.left.IdealSheafData, ¬ IsRationalTail k X.left C) ∧
-    ((∃ z : BigFppfOver B U.left.1 U.left.2 ⥤
+    ((∃ z : BigFppfOver B U.left.obj U.left.property ⥤
         ObjectProperty.FullSubcategory (IsSemistableCurveFamilyOfFibreGenus B hZ g),
         z ⋙ ObjectProperty.ι (IsSemistableCurveFamilyOfFibreGenus B hZ g) = y) ↔
       letI : X.left.Over (Spec (.of k)) := ⟨X.hom⟩
@@ -206,7 +207,7 @@ theorem factors_curvesSemistableOfGenus_over_field_iff_noRationalTail_and_global
         letI := isInvertible_dualizingSheafOverField_of_hasAtWorstNodalSingularities k X.left
           hdim1 hnodal
         genus X.hom = g ∧ ∀ m : ℕ, 2 ≤ m → SheafOfModules.IsGeneratedByGlobalSections
-          (tensorPower X.left.presheaf X.left.ringCatSheaf.2
+          (tensorPower X.left.presheaf X.left.ringCatSheaf.property
             (Stacks.Duality.dualizingSheafOverField (X.left ↘ Spec (.of k))) m))
 ```
 
@@ -214,7 +215,7 @@ theorem factors_curvesSemistableOfGenus_over_field_iff_noRationalTail_and_global
 
 [Tag 0E72](https://stacks.math.columbia.edu/tag/0E72) in the Stacks Project.
 
-**`AlgebraicGeometry.isSmoothOverIntegers_curvesSemistable_and_curvesSemistableOfGenus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableSmoothness.lean, line 64](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableSmoothness.lean#L64). The attribute's comment: “both morphisms Curves^\{semistable} → Spec(ℤ) and Curves^\{semistable}\_g → Spec(ℤ), for every g”.
+**`AlgebraicGeometry.isSmoothOverIntegers_curvesSemistable_and_curvesSemistableOfGenus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableSmoothness.lean, line 64](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Quot/CurvesSemistableSmoothness.lean#L64). The attribute's comment: “both morphisms Curves^\{semistable} → Spec(ℤ) and Curves^\{semistable}\_g → Spec(ℤ), for every g”.
 
 > The morphisms `Curves^{semistable} → Spec(ℤ)` and, for every `g`,
 > `Curves^{semistable}_g → Spec(ℤ)` are smooth. Here `Curves^{semistable}` and
@@ -246,4 +247,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 109.21, Tag 0E6X](https://stacks.math.columbia.edu/tag/0E6X)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

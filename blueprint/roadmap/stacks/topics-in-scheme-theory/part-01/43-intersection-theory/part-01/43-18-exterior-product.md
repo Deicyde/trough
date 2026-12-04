@@ -8,13 +8,13 @@ proof: formalized
 
 # 43.18 Exterior product
 
-Section 43.18 of the Stacks Project, [Tag 0B09](https://stacks.math.columbia.edu/tag/0B09). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 43.18 of the Stacks Project, [Tag 0B09](https://stacks.math.columbia.edu/tag/0B09). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0B0S, a lemma
 
 [Tag 0B0S](https://stacks.math.columbia.edu/tag/0B0S) in the Stacks Project.
 
-**`Stacks.Chow.exteriorProduct_rationallyEquivalentToZero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/ExteriorProductRationalEquivalenceZero.lean, line 83](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Chow/ExteriorProductRationalEquivalenceZero.lean#L83). The attribute's comment: “over a field, unconditionally”.
+**`Stacks.Chow.exteriorProduct_rationallyEquivalentToZero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Chow/ExteriorProductRationalEquivalenceZero.lean, line 83](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Chow/ExteriorProductRationalEquivalenceZero.lean#L83). The attribute's comment: “over a field, unconditionally”.
 
 > **Stacks 0B0S.** Let `X` and `Y` be schemes locally of finite type over the spectrum of a
 > field, let `α` be an `r`-cycle on `X` and let `β` be an `s`-cycle on `Y`. If `α` is rationally
@@ -43,7 +43,7 @@ theorem exteriorProduct_rationallyEquivalentToZero (C : ChowSituation.{u}) [Subs
 
 [Tag 0B0R](https://stacks.math.columbia.edu/tag/0B0R) in the Stacks Project.
 
-**`Stacks.Intersection.ExteriorProductProjections.exteriorProduct_projections`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ExteriorProductIntersection.lean, line 935](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Intersection/ExteriorProductIntersection.lean#L935).
+**`Stacks.Intersection.ExteriorProductProjections.exteriorProduct_projections`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Intersection/ExteriorProductIntersection.lean, line 935](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Intersection/ExteriorProductIntersection.lean#L935).
 
 > **Stacks Project, Tag 0B0R.** Let `X` and `Y` be nonsingular varieties over an algebraically
 > closed field `k`, let `α ∈ Z_r(X)` and `β ∈ Z_s(Y)`. Then
@@ -70,34 +70,34 @@ theorem exteriorProduct_projections (hX : IsRegular X) (hY : IsRegular Y) (dX dY
     (β : CycleGroup (fieldChowSituation k) sY (s : ℤ)) :
     -- (1)
     ((flatPullback (fieldChowSituation k) (pullback.fst sX sY ≫ sX) sY (pullback.snd sX sY)
-        pullback.condition.symm dX (relativeDimension_pullbackSnd sX sY dX hdX) (s : ℤ) β).1 =
+        pullback.condition.symm dX (relativeDimension_pullbackSnd sX sY dX hdX) (s : ℤ) β).val =
       (exteriorProduct (fieldChowSituation k) sX sY (dX : ℤ) (s : ℤ)
-        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sX (𝟙 X) (dX : ℤ)) β).1 ∧
+        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sX (𝟙 X) (dX : ℤ)) β).val ∧
     (flatPullback (fieldChowSituation k) (pullback.fst sX sY ≫ sX) sX (pullback.fst sX sY) rfl dY
-        (relativeDimension_pullbackFst sX sY dY hdY) (r : ℤ) α).1 =
+        (relativeDimension_pullbackFst sX sY dY hdY) (r : ℤ) α).val =
       (exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (dY : ℤ) α
-        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sY (𝟙 Y) (dY : ℤ))).1) ∧
+        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sY (𝟙 Y) (dY : ℤ))).val) ∧
     -- (2)
     AlgebraicCycle.IntersectProperly
       (exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (dY : ℤ) α
-        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sY (𝟙 Y) (dY : ℤ))).1
+        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sY (𝟙 Y) (dY : ℤ))).val
       (exteriorProduct (fieldChowSituation k) sX sY (dX : ℤ) (s : ℤ)
-        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sX (𝟙 X) (dX : ℤ)) β).1 ∧
+        (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sX (𝟙 X) (dX : ℤ)) β).val ∧
     -- (3)
-    ((exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (s : ℤ) α β).1 =
+    ((exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (s : ℤ) α β).val =
       torFormulaCycleIntersectionProduct (fieldChowSituation k) (pullback.fst sX sY ≫ sX)
         (isRegular_pullback_of_isRegular sX sY hX hY) ((r : ℤ) + (s : ℤ))
         (exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (dY : ℤ) α
-          (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sY (𝟙 Y) (dY : ℤ))).1
+          (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sY (𝟙 Y) (dY : ℤ))).val
         (exteriorProduct (fieldChowSituation k) sX sY (dX : ℤ) (s : ℤ)
-          (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sX (𝟙 X) (dX : ℤ)) β).1 ∧
-    (exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (s : ℤ) α β).1 =
+          (cycleAssociatedToClosedSubscheme (fieldChowSituation k) sX (𝟙 X) (dX : ℤ)) β).val ∧
+    (exteriorProduct (fieldChowSituation k) sX sY (r : ℤ) (s : ℤ) α β).val =
       torFormulaCycleIntersectionProduct (fieldChowSituation k) (pullback.fst sX sY ≫ sX)
         (isRegular_pullback_of_isRegular sX sY hX hY) ((r : ℤ) + (s : ℤ))
         (flatPullback (fieldChowSituation k) (pullback.fst sX sY ≫ sX) sX (pullback.fst sX sY)
-          rfl dY (relativeDimension_pullbackFst sX sY dY hdY) (r : ℤ) α).1
+          rfl dY (relativeDimension_pullbackFst sX sY dY hdY) (r : ℤ) α).val
         (flatPullback (fieldChowSituation k) (pullback.fst sX sY ≫ sX) sY (pullback.snd sX sY)
-          pullback.condition.symm dX (relativeDimension_pullbackSnd sX sY dX hdX) (s : ℤ) β).1)
+          pullback.condition.symm dX (relativeDimension_pullbackSnd sX sY dX hdX) (s : ℤ) β).val)
 ```
 
 ## Depends on
@@ -107,4 +107,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 43.18, Tag 0B09](https://stacks.math.columbia.edu/tag/0B09)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.17 Finite morphisms and affines
 
-Section 69.17 of the Stacks Project, [Tag 07VN](https://stacks.math.columbia.edu/tag/07VN). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 69.17 of the Stacks Project, [Tag 07VN](https://stacks.math.columbia.edu/tag/07VN). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0GF7, a lemma
 
 [Tag 0GF7](https://stacks.math.columbia.edu/tag/0GF7) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCoherent_and_supportOfSheaf_eq_univ_modulePushforward_structureSheaf_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageChartCartesian.lean, line 261](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageChartCartesian.lean#L261). The attribute's comment: “the whole statement: for f finite and surjective with X locally Noetherian and i : Z -> X a closed immersion, the direct image f'\_* O\_\{Z'} along the induced morphism of the inverse image is a coherent O\_Z-module, and its support is all of Z”.
+**`AlgebraicGeometry.Space.isCoherent_and_supportOfSheaf_eq_univ_modulePushforward_structureSheaf_preimage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageChartCartesian.lean, line 263](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageChartCartesian.lean#L263). The attribute's comment: “the whole statement: for f finite and surjective with X locally Noetherian and i : Z -> X a closed immersion, the direct image f'\_* O\_\{Z'} along the induced morphism of the inverse image is a coherent O\_Z-module, and its support is all of Z”.
 
 > **Stacks 0GF7.**  Let `S` be a scheme and let `f : Y ⟶ X` be a morphism of algebraic spaces
 > over `S` which is finite and surjective, with `X` locally Noetherian.  Let `i : Z ⟶ X` be a
@@ -30,16 +30,16 @@ theorem isCoherent_and_supportOfSheaf_eq_univ_modulePushforward_structureSheaf_p
     {Z Z' : AlgebraicSpaces B S hS} (f : Y ⟶ X) (i : Z ⟶ X) {i' : Z' ⟶ Y} {f' : Z' ⟶ Z}
     (sq : IsPullback i' f' f i) (hf : IsFinite B S hS f.hom)
     (hsurj : IsSurjective B S hS f.hom)
-    (hX : HasEtaleLocalProperty B S hS X.1 (fun T : Scheme.{u} ↦ IsLocallyNoetherian T))
+    (hX : HasEtaleLocalProperty B S hS X.obj (fun T : Scheme.{u} ↦ IsLocallyNoetherian T))
     (hi : IsClosedImmersion B S hS i.hom) :
-    IsCoherent B S hS Z.1 Z.2 ((modulePushforward B S hS f').obj
+    IsCoherent B S hS Z.obj Z.property ((modulePushforward B S hS f').obj
         (SheafOfModules.unit (structureRingSheaf B S hS Z'))) ∧
-      supportOfSheaf B S hS Z.1 ((SheafOfModules.toSheaf _).obj
+      supportOfSheaf B S hS Z.obj ((SheafOfModules.toSheaf _).obj
         ((modulePushforward B S hS f').obj
           (SheafOfModules.unit (structureRingSheaf B S hS Z')))) = Set.univ
 ```
 
-**`AlgebraicGeometry.Space.supportOfSheaf_modulePushforward_structureSheaf_preimage_eq_univ`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FinitePreimageStructureSheaf.lean, line 283](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FinitePreimageStructureSheaf.lean#L283). The attribute's comment: “the support of the direct image is all of Z”.
+**`AlgebraicGeometry.Space.supportOfSheaf_modulePushforward_structureSheaf_preimage_eq_univ`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FinitePreimageStructureSheaf.lean, line 283](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FinitePreimageStructureSheaf.lean#L283). The attribute's comment: “the support of the direct image is all of Z”.
 
 > **The support assertion of Stacks 0GF7.**  Let `f : Y ⟶ X` be a surjective morphism of
 > algebraic spaces over `S`, let `i : Z ⟶ X` be any morphism and let `f' : Z' ⟶ Z` be the base
@@ -54,12 +54,12 @@ theorem isCoherent_and_supportOfSheaf_eq_univ_modulePushforward_structureSheaf_p
 theorem supportOfSheaf_modulePushforward_structureSheaf_preimage_eq_univ (f : Y ⟶ X) (i : Z ⟶ X)
     {i' : Z' ⟶ Y} {f' : Z' ⟶ Z} (sq : IsPullback i' f' f i)
     (hf : IsSurjective B S hS f.hom) :
-    supportOfSheaf B S hS Z.1 ((SheafOfModules.toSheaf _).obj
+    supportOfSheaf B S hS Z.obj ((SheafOfModules.toSheaf _).obj
         ((modulePushforward B S hS f').obj
           (SheafOfModules.unit (structureRingSheaf B S hS Z')))) = Set.univ
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_modulePushforward_structureSheaf_preimage_of_isLocallyNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FinitePreimageStructureSheafCoherent.lean, line 53](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FinitePreimageStructureSheafCoherent.lean#L53). The attribute's comment: “coherence of the direct image”.
+**`AlgebraicGeometry.Space.isCoherent_modulePushforward_structureSheaf_preimage_of_isLocallyNoetherian`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FinitePreimageStructureSheafCoherent.lean, line 53](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FinitePreimageStructureSheafCoherent.lean#L53). The attribute's comment: “coherence of the direct image”.
 
 > **The coherence assertion of Stacks 0GF7.**  Let `f : Y ⟶ X` be a finite morphism of
 > algebraic spaces over `S` with `X` locally Noetherian, let `i : Z ⟶ X` be a closed immersion,
@@ -76,9 +76,9 @@ theorem supportOfSheaf_modulePushforward_structureSheaf_preimage_eq_univ (f : Y 
 theorem isCoherent_modulePushforward_structureSheaf_preimage_of_isLocallyNoetherian (f : Y ⟶ X)
     (i : Z ⟶ X) {i' : Z' ⟶ Y} {f' : Z' ⟶ Z} (sq : IsPullback i' f' f i)
     (hf : IsFinite B S hS f.hom)
-    (hX : HasEtaleLocalProperty B S hS X.1 (fun T : Scheme.{u} ↦ IsLocallyNoetherian T))
+    (hX : HasEtaleLocalProperty B S hS X.obj (fun T : Scheme.{u} ↦ IsLocallyNoetherian T))
     (hi : IsClosedImmersion B S hS i.hom) :
-    IsCoherent B S hS Z.1 Z.2 ((modulePushforward B S hS f').obj
+    IsCoherent B S hS Z.obj Z.property ((modulePushforward B S hS f').obj
       (SheafOfModules.unit (structureRingSheaf B S hS Z')))
 ```
 
@@ -86,7 +86,7 @@ theorem isCoherent_modulePushforward_structureSheaf_preimage_of_isLocallyNoether
 
 [Tag 0GF8](https://stacks.math.columbia.edu/tag/0GF8) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.idealSmul_pushforward_eq_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IdealPushforwardAffineComparison.lean, line 255](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/IdealPushforwardAffineComparison.lean#L255).
+**`AlgebraicGeometry.Space.idealSmul_pushforward_eq_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IdealPushforwardAffineComparison.lean, line 255](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/IdealPushforwardAffineComparison.lean#L255).
 
 > **Stacks 0GF8.**  Let `S` be a scheme, let `f : Y ⟶ X` be a morphism of algebraic spaces
 > over `S`, let `F` be a quasi-coherent sheaf on `Y` and let `I` be a quasi-coherent sheaf of
@@ -102,12 +102,12 @@ theorem isCoherent_modulePushforward_structureSheaf_preimage_of_isLocallyNoether
 ```lean
 theorem idealSmul_pushforward_eq_of_isQuasicoherentOnSite
     (hI : I.toSheafOfModules.IsQuasicoherentOnSite) (hF : F.IsQuasicoherentOnSite) :
-    Stacks.Sites.idealSmul (O := structureSheaf B S hS X.1 X.2)
+    Stacks.Sites.idealSmul (O := structureSheaf B S hS X.obj X.property)
         I (⊤ : ((smallBaseChangeModulePushforward B S hS f
           (relativelyRepresentable_hom_of_isAffineHom B S hS f haff)).obj F).Submodule) =
       pushforwardSubmodule B S hS f
         (relativelyRepresentable_hom_of_isAffineHom B S hS f haff) F
-        (Stacks.Sites.idealSmul (O := structureSheaf B S hS Y.1 Y.2)
+        (Stacks.Sites.idealSmul (O := structureSheaf B S hS Y.obj Y.property)
           (pullbackIdealSubsheaf B S hS f
             (relativelyRepresentable_hom_of_isAffineHom B S hS f haff) I) (⊤ : F.Submodule))
 ```
@@ -118,7 +118,7 @@ theorem idealSmul_pushforward_eq_of_isQuasicoherentOnSite
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.isAffineSpace_of_isFinite_of_isSurjective`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FiniteSurjectiveAffineSource.lean#L721), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/AffinenessCriteria.lean, line 55](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AffinenessCriteria.lean#L55) (StacksFrontier).
+- [`AlgebraicGeometry.Space.isAffineSpace_of_isFinite_of_isSurjective`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteSurjectiveAffineSource.lean#L731), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/AffinenessCriteria.lean, line 55](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AffinenessCriteria.lean#L55) (StacksFrontier).
 
 ## Depends on
 
@@ -127,4 +127,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.17, Tag 07VN](https://stacks.math.columbia.edu/tag/07VN)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

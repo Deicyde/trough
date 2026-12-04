@@ -8,13 +8,13 @@ proof: formalized
 
 # 37.65 Reduced fibre theorem
 
-Section 37.65 of the Stacks Project, [Tag 09IJ](https://stacks.math.columbia.edu/tag/09IJ). 5 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 37.65 of the Stacks Project, [Tag 09IJ](https://stacks.math.columbia.edu/tag/09IJ). 5 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 09IK, an equation
 
 [Tag 09IK](https://stacks.math.columbia.edu/tag/09IK) in the Stacks Project.
 
-**`AlgebraicGeometry.normalizedBaseChange`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/NormalizedBaseChange.lean, line 49](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/NormalizedBaseChange.lean#L49). The attribute's comment: “the normalization morphism to the base change”.
+**`AlgebraicGeometry.normalizedBaseChange`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/NormalizedBaseChange.lean, line 49](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/NormalizedBaseChange.lean#L49). The attribute's comment: “the normalization morphism to the base change”.
 
 > The normalized pullback of a finite-type scheme over a Dedekind domain along the
 > integral closure in a finite fraction-field extension, as a scheme over the pullback.
@@ -35,7 +35,7 @@ noncomputable def normalizedBaseChange
     Over (pullback p g)
 ```
 
-**`AlgebraicGeometry.normalizedBaseChangeOverIntegralClosure`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/NormalizedBaseChange.lean, line 79](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/NormalizedBaseChange.lean#L79). The attribute's comment: “the morphism to the integral closure”.
+**`AlgebraicGeometry.normalizedBaseChangeOverIntegralClosure`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/NormalizedBaseChange.lean, line 79](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Morphisms/WeaklyEtale/NormalizedBaseChange.lean#L79). The attribute's comment: “the morphism to the integral closure”.
 
 > The structure morphism to the integral closure in the normalized base-change diagram.
 
@@ -57,7 +57,7 @@ noncomputable def normalizedBaseChangeOverIntegralClosure
 
 [Tag 09IL](https://stacks.math.columbia.edu/tag/09IL) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_finiteExtension_smoothAt_genericPoints_fiber_normalization_pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreTheorem.lean, line 379](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreTheorem.lean#L379).
+**`AlgebraicGeometry.exists_finiteExtension_smoothAt_genericPoints_fiber_normalization_pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreTheorem.lean, line 379](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreTheorem.lean#L379).
 
 > **Stacks Project, Tag 09IL (the reduced fibre theorem).**  Let `A` be a Nagata Dedekind
 > domain with fraction field `K` and let `f : X ⟶ Spec A` be flat, quasi-compact and locally of
@@ -100,7 +100,7 @@ theorem exists_finiteExtension_smoothAt_genericPoints_fiber_normalization_pullba
 
 [Tag 0BRQ](https://stacks.math.columbia.edu/tag/0BRQ) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_finiteExtension_smoothAt_genericPoints_fiber_normalization_of_isRegular`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreCurve.lean, line 835](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreCurve.lean#L835). The attribute's comment: “corrected statement: the source omits quasi-compactness and is false without it (`not_forall_exists_finiteExtension_smoothAt_genericPoints_fiber_normalization`); stated here with `X` quasi-compact, which is implied by `S` quasi-compact (see the `_of_compactSpace` corollary)”.
+**`AlgebraicGeometry.exists_finiteExtension_smoothAt_genericPoints_fiber_normalization_of_isRegular`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreCurve.lean, line 835](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreCurve.lean#L835). The attribute's comment: “corrected statement: the source omits quasi-compactness and is false without it (`not_forall_exists_finiteExtension_smoothAt_genericPoints_fiber_normalization`); stated here with `X` quasi-compact, which is implied by `S` quasi-compact (see the `_of_compactSpace` corollary)”.
 
 > **Stacks Project, Tag 0BRQ (variant of the reduced fibre theorem over curves), corrected:
 > the source omits quasi-compactness, and the statement is false without it.**  Let `f : X ⟶ S` be
@@ -161,7 +161,7 @@ theorem exists_finiteExtension_smoothAt_genericPoints_fiber_normalization_of_isR
 
 [Tag 0BRR](https://stacks.math.columbia.edu/tag/0BRR) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_finiteSeparableExtension_smoothAt_genericPoints_fiber_normalization_pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreSeparableTheorem.lean, line 411](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreSeparableTheorem.lean#L411).
+**`AlgebraicGeometry.exists_finiteSeparableExtension_smoothAt_genericPoints_fiber_normalization_pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreSeparableTheorem.lean, line 411](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreSeparableTheorem.lean#L411).
 
 > **Stacks Project, Tag 0BRR (the reduced fibre theorem with a separable extension).**  Let `A`
 > be a Dedekind domain with fraction field `K` and let `f : X ⟶ Spec A` be flat, quasi-compact and
@@ -187,7 +187,7 @@ theorem exists_finiteSeparableExtension_smoothAt_genericPoints_fiber_normalizati
     (hsep : ∀ x : X, x ∈ genericPoints X →
       letI : Algebra ((Spec (.of A)).residueField (f x)) (X.residueField x) :=
         (f.residueFieldMap x).hom.toAlgebra
-      Algebra.IsSeparableExtension ((Spec (.of A)).residueField (f x)) (X.residueField x)) :
+      Algebra.IsTranscendentalSeparable ((Spec (.of A)).residueField (f x)) (X.residueField x)) :
     ∃ (L : Type u) (_ : Field L) (_ : Algebra K L) (_ : FiniteDimensional K L)
       (_ : Algebra.IsSeparable K L) (_ : Algebra A L) (_ : IsScalarTower A K L),
       ∃ hW : ∀ U : (pullback f (Spec.map (CommRingCat.ofHom
@@ -210,7 +210,7 @@ theorem exists_finiteSeparableExtension_smoothAt_genericPoints_fiber_normalizati
 
 [Tag 0BRS](https://stacks.math.columbia.edu/tag/0BRS) in the Stacks Project.
 
-**`AlgebraicGeometry.exists_finiteSeparableExtension_smoothAt_genericPoints_fiber_normalization_of_isRegular`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreCurveSeparable.lean, line 143](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreCurveSeparable.lean#L143). The attribute's comment: “corrected statement: the source omits quasi-compactness and is false without it (`not_forall_exists_finiteSeparableExtension_smoothAt_genericPoints_fiber_normalization`); stated here with `X` quasi-compact, which is implied by `S` quasi-compact (see the `_of_compactSpace` corollary)”.
+**`AlgebraicGeometry.exists_finiteSeparableExtension_smoothAt_genericPoints_fiber_normalization_of_isRegular`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreCurveSeparable.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/MoreMorphisms/ReducedFibreCurveSeparable.lean#L143). The attribute's comment: “corrected statement: the source omits quasi-compactness and is false without it (`not_forall_exists_finiteSeparableExtension_smoothAt_genericPoints_fiber_normalization`); stated here with `X` quasi-compact, which is implied by `S` quasi-compact (see the `_of_compactSpace` corollary)”.
 
 > **Stacks Project, Tag 0BRS (variant with separable extensions over curves), corrected: the
 > source omits quasi-compactness, and the statement is false without it.**  Let `f : X ⟶ S` be
@@ -247,7 +247,7 @@ theorem exists_finiteSeparableExtension_smoothAt_genericPoints_fiber_normalizati
     (hsep : ∀ x : X, x ∈ genericPoints X →
       letI : Algebra (S.residueField (f.base x)) (X.residueField x) :=
         (f.residueFieldMap x).hom.toAlgebra
-      Algebra.IsSeparableExtension (S.residueField (f.base x)) (X.residueField x)) :
+      Algebra.IsTranscendentalSeparable (S.residueField (f.base x)) (X.residueField x)) :
     ∃ (L : Type u) (_ : Field L) (_ : Algebra S.functionField L)
       (_ : FiniteDimensional S.functionField L) (_ : Algebra.IsSeparable S.functionField L),
       ∃ hW : ∀ V : (pullback f (S.genericExtensionHom L).fromNormalization : Scheme.{u}).Opens,
@@ -271,4 +271,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 37.65, Tag 09IJ](https://stacks.math.columbia.edu/tag/09IJ)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

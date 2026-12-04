@@ -8,13 +8,13 @@ proof: formalized
 
 # 75.22 Producing perfect complexes
 
-Section 75.22 of the Stacks Project, [Tag 0A1L](https://stacks.math.columbia.edu/tag/0A1L). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 75.22 of the Stacks Project, [Tag 0A1L](https://stacks.math.columbia.edu/tag/0A1L). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 08IS, a lemma
 
 [Tag 08IS](https://stacks.math.columbia.edu/tag/08IS) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isPerfect_derivedModulePushforward_of_hasProperSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectImage.lean, line 208](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectImage.lean#L208). References: SGA 6 IV (2.12), “partial”.
+**`AlgebraicGeometry.Space.isPerfect_derivedModulePushforward_of_hasProperSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectImage.lean, line 218](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectDirectImage.lean#L218). References: SGA 6 IV (2.12), “partial”.
 
 > **Perfect direct images.**  Let `S` be a scheme, `Y` a Noetherian algebraic space over `S` and
 > `f : X ⟶ Y` a morphism of algebraic spaces which is locally of finite type and quasi-separated.
@@ -34,17 +34,17 @@ Section 75.22 of the Stacks Project, [Tag 0A1L](https://stacks.math.columbia.edu
 ```lean
 theorem isPerfect_derivedModulePushforward_of_hasProperSupport
     (hTop : B.Contains (⊤_ Scheme.{u})) (f : X ⟶ Y) (hf : IsLocallyOfFiniteType B S hS f.hom)
-    (hfqs : IsQuasiSeparated B S hS f.hom) (hY : IsNoetherian B S hS hTop Y.1)
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hE : derivedCategoryBBounded (isCoherent.{u, u} B S hS X.1 X.2) E)
-    (hsupp : ∀ i : ℤ, HasProperSupport B S hS X.2 Y.2 f.hom hf
+    (hfqs : IsQuasiSeparated B S hS f.hom) (hY : IsNoetherian B S hS hTop Y.obj)
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hE : derivedCategoryBBounded (isCoherent.{u, u} B S hS X.obj X.property) E)
+    (hsupp : ∀ i : ℤ, HasProperSupport B S hS X.property Y.property f.hom hf
       ((SheafOfModules.toSheaf _).obj
-        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.1 X.2) i).obj E)))
+        ((DerivedCategory.homologyFunctor (Modules.{u, u} B S hS X.obj X.property) i).obj E)))
     (T : Stacks.SheafOfModules.DerivedTensorProduct.{u + 1, u, u, u + 1}
       (inverseImageRingedSite B S hS f))
     (hTor : Stacks.SheafOfModules.DerivedTensorProduct.HasFiniteTorDimension.{u + 1, u, u, u + 1} T
       ((derivedScalarRestriction B S hS f).obj E)) :
-    (smallEtaleRingedSite B S hS Y.1 Y.2).IsPerfect
+    (smallEtaleRingedSite B S hS Y.obj Y.property).IsPerfect
       ((Stacks.DerivedFunctor.totalRightDerived (modulePushforward B S hS f)).obj E)
 ```
 
@@ -52,7 +52,7 @@ theorem isPerfect_derivedModulePushforward_of_hasProperSupport
 
 [Tag 0DKJ](https://stacks.math.columbia.edu/tag/0DKJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isPerfect_derivedModulePushforward_derivedTensor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectPushforwardTensor.lean, line 90](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectPushforwardTensor.lean#L90).
+**`AlgebraicGeometry.Space.isPerfect_derivedModulePushforward_derivedTensor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectPushforwardTensor.lean, line 98](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectPushforwardTensor.lean#L98).
 
 > **Stacks 0DKJ.**  Let `Y` be a Noetherian algebraic space and `f : X ⟶ Y` a morphism locally
 > of finite type and quasi-separated.  Let `E` be a perfect object of `D(𝒪_X)` and `𝒢^•` a bounded
@@ -63,14 +63,14 @@ theorem isPerfect_derivedModulePushforward_of_hasProperSupport
 ```lean
 theorem isPerfect_derivedModulePushforward_derivedTensor (hTop : B.Contains (⊤_ Scheme.{u}))
     (f : X ⟶ Y) (hf : IsLocallyOfFiniteType B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hY : IsNoetherian B S hS hTop Y.1)
+    (hY : IsNoetherian B S hS hTop Y.obj)
     (T : Stacks.SheafOfModules.DerivedTensorProduct.{u + 1, u, u, u + 1}
-      (smallEtaleRingedSite B S hS X.1 X.2))
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hE : (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect E)
-    (G : CochainComplex (Modules.{u, u} B S hS X.1 X.2) ℤ)
+      (smallEtaleRingedSite B S hS X.obj X.property))
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hE : (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect E)
+    (G : CochainComplex (Modules.{u, u} B S hS X.obj X.property) ℤ)
     (hG : FlatProperSupportComplex B S hS f hf G) :
-    (smallEtaleRingedSite B S hS Y.1 Y.2).IsPerfect
+    (smallEtaleRingedSite B S hS Y.obj Y.property).IsPerfect
       ((Stacks.DerivedFunctor.totalRightDerived (modulePushforward B S hS f)).obj
         ((T.tensor.obj E).obj (DerivedCategory.Q.obj G)))
 ```
@@ -79,7 +79,7 @@ theorem isPerfect_derivedModulePushforward_derivedTensor (hTop : B.Contains (⊤
 
 [Tag 0DKK](https://stacks.math.columbia.edu/tag/0DKK) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isPerfect_derivedModulePushforward_derivedSheafHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectPushforwardInternalHom.lean, line 62](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectPushforwardInternalHom.lean#L62).
+**`AlgebraicGeometry.Space.isPerfect_derivedModulePushforward_derivedSheafHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectPushforwardInternalHom.lean, line 68](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/PerfectPushforwardInternalHom.lean#L68).
 
 > **Stacks 0DKK.**  Let `Y` be a Noetherian algebraic space and `f : X ⟶ Y` a morphism locally
 > of finite type and quasi-separated.  Let `E` be a perfect object of `D(𝒪_X)` and `𝒢^•` a bounded
@@ -89,14 +89,15 @@ theorem isPerfect_derivedModulePushforward_derivedTensor (hTop : B.Contains (⊤
 ```lean
 theorem isPerfect_derivedModulePushforward_derivedSheafHom (hTop : B.Contains (⊤_ Scheme.{u}))
     (f : X ⟶ Y) (hf : IsLocallyOfFiniteType B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (hY : IsNoetherian B S hS hTop Y.1)
-    (E : DerivedCategory (Modules.{u, u} B S hS X.1 X.2))
-    (hE : (smallEtaleRingedSite B S hS X.1 X.2).IsPerfect E)
-    (G : CochainComplex (Modules.{u, u} B S hS X.1 X.2) ℤ)
+    (hY : IsNoetherian B S hS hTop Y.obj)
+    (E : DerivedCategory (Modules.{u, u} B S hS X.obj X.property))
+    (hE : (smallEtaleRingedSite B S hS X.obj X.property).IsPerfect E)
+    (G : CochainComplex (Modules.{u, u} B S hS X.obj X.property) ℤ)
     (hG : FlatProperSupportComplex B S hS f hf G) :
-    (smallEtaleRingedSite B S hS Y.1 Y.2).IsPerfect
+    (smallEtaleRingedSite B S hS Y.obj Y.property).IsPerfect
       ((Stacks.DerivedFunctor.totalRightDerived (modulePushforward B S hS f)).obj
-        (((RingedSite.derivedSheafHomSmallBifunctor (smallEtaleRingedSite B S hS X.1 X.2)).obj
+        (((RingedSite.derivedSheafHomSmallBifunctor
+            (smallEtaleRingedSite B S hS X.obj X.property)).obj
           (op E)).obj (DerivedCategory.Q.obj G)))
 ```
 
@@ -107,4 +108,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 75.22, Tag 0A1L](https://stacks.math.columbia.edu/tag/0A1L)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

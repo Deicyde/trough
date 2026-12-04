@@ -8,13 +8,13 @@ proof: formalized
 
 # 71.19 Admissible blowups
 
-Section 71.19 of the Stacks Project, [Tag 086A](https://stacks.math.columbia.edu/tag/086A). 5 tags here are carried by 7 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 71.19 of the Stacks Project, [Tag 086A](https://stacks.math.columbia.edu/tag/086A). 5 tags here are carried by 7 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 086B, a definition
 
 [Tag 086B](https://stacks.math.columbia.edu/tag/086B) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsAdmissibleBlowup`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowup.lean, line 229](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowup.lean#L229).
+**`AlgebraicGeometry.Space.IsAdmissibleBlowup`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowup.lean, line 229](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowup.lean#L229).
 
 > **Stacks 086B.** A morphism `f : X' ⟶ X` of algebraic spaces over `S` is a
 > **`U`-admissible blowup**, for an open subspace `U ⊆ X`, when there is a closed subspace
@@ -30,14 +30,14 @@ Section 71.19 of the Stacks Project, [Tag 086A](https://stacks.math.columbia.edu
 > theorem.
 
 ```lean
-abbrev IsAdmissibleBlowup (U : OpenSubspaces B S hS X.1) (f : X' ⟶ X) : Prop
+abbrev IsAdmissibleBlowup (U : OpenSubspaces B S hS X.obj) (f : X' ⟶ X) : Prop
 ```
 
 ## Tag 086C, a lemma
 
 [Tag 086C](https://stacks.math.columbia.edu/tag/086C) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isAdmissibleBlowup_comp_of_isQuasiCompactSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupComposition.lean, line 47](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupComposition.lean#L47).
+**`AlgebraicGeometry.Space.isAdmissibleBlowup_comp_of_isQuasiCompactSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupComposition.lean, line 47](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupComposition.lean#L47).
 
 > Let `S` be a scheme, let `X` be a quasi-compact and quasi-separated algebraic space over `S`
 > and let `U ⊆ X` be an open subspace.  Let `b : X' ⟶ X` be a `U`-admissible blowup and let
@@ -53,12 +53,13 @@ abbrev IsAdmissibleBlowup (U : OpenSubspaces B S hS X.1) (f : X' ⟶ X) : Prop
 ```lean
 theorem isAdmissibleBlowup_comp_of_isQuasiCompactSpace
     [HasSheafify (BigFppfOver.topology B S hS) (Type u)]
-    (hZ : B.Contains (⊤_ Scheme.{u})) (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
-    (U : OpenSubspaces B S hS X.1) {b : X' ⟶ X} {c : X'' ⟶ X'}
+    (hZ : B.Contains (⊤_ Scheme.{u})) (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
+    (U : OpenSubspaces B S hS X.obj) {b : X' ⟶ X} {c : X'' ⟶ X'}
     (hb : IsAdmissibleBlowup B S hS U b)
     (hc : IsAdmissibleBlowup B S hS
-      ⟨U.1.preimage b.hom, isOpenSubspace_preimage B S hS b.hom U.1 X.2 X'.2 U.2⟩ c) :
+      ⟨U.val.preimage b.hom,
+          isOpenSubspace_preimage B S hS b.hom U.val X.property X'.property U.property⟩ c) :
     IsAdmissibleBlowup B S hS U (c ≫ b)
 ```
 
@@ -66,7 +67,7 @@ theorem isAdmissibleBlowup_comp_of_isQuasiCompactSpace
 
 [Tag 086D](https://stacks.math.columbia.edu/tag/086D) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsBlowupAlong.exists_restrictionToOpen`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupExtension.lean, line 201](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupExtension.lean#L201). The attribute's comment: “unconditional: the restriction over an open subspace `V` of the blowup of `X` in `Z` is the blowup of `V` in `Z ∩ V`”.
+**`AlgebraicGeometry.Space.IsBlowupAlong.exists_restrictionToOpen`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupExtension.lean, line 204](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupExtension.lean#L204). The attribute's comment: “unconditional: the restriction over an open subspace `V` of the blowup of `X` in `Z` is the blowup of `V` in `Z ∩ V`”.
 
 > **The blowup of `X` in a closed subspace `Z` restricts, over an open subspace `V ⊆ X`, to
 > the blowup of `V` in `Z ∩ V`.**  This is the clause "whose restriction to `V` is `V'`" of Tag
@@ -78,14 +79,14 @@ theorem isAdmissibleBlowup_comp_of_isQuasiCompactSpace
 
 ```lean
 theorem IsBlowupAlong.exists_restrictionToOpen {X X' : AlgebraicSpaces B S hS} {f : X' ⟶ X}
-    (V : OpenSubspaces B S hS X.1) (Z : ClosedSubspaces B S hS X.1)
+    (V : OpenSubspaces B S hS X.obj) (Z : ClosedSubspaces B S hS X.obj)
     (hf : IsBlowupAlong B S hS Z f) :
     ∃ (P : AlgebraicSpaces B S hS) (p : P ⟶ openSubspace B S hS X V) (q : P ⟶ X'),
       IsPullback p q (openSubspaceι B S hS X V) f ∧
         IsBlowupAlong B S hS (closedSubspaceRestrict B S hS X V Z) p
 ```
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_isPullback'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupExtensionFromOpen.lean, line 64](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupExtensionFromOpen.lean#L64).
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_isPullback'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupExtensionFromOpen.lean, line 64](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupExtensionFromOpen.lean#L64).
 
 > **Stacks 086D.**  Let `X` be a quasi-compact and quasi-separated algebraic space over `S`,
 > let `U, V ⊆ X` be quasi-compact open subspaces and let `b : V' ⟶ V` be a `U ∩ V`-admissible
@@ -104,11 +105,11 @@ theorem IsBlowupAlong.exists_restrictionToOpen {X X' : AlgebraicSpaces B S hS} {
 ```lean
 theorem exists_isAdmissibleBlowup_isPullback'
     (hZ : B.Contains (⊤_ Scheme.{u})) {X V' : AlgebraicSpaces B S hS}
-    (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
-    (U V : OpenSubspaces B S hS X.1)
-    (hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor)
-    (hVqc : IsQuasiCompactSpace B S hS V.1.toFunctor)
+    (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
+    (U V : OpenSubspaces B S hS X.obj)
+    (hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor)
+    (hVqc : IsQuasiCompactSpace B S hS V.val.toFunctor)
     (b : V' ⟶ openSubspace B S hS X V)
     (hb : IsAdmissibleBlowup B S hS (openSubspaceRestrict B S hS X V U) b) :
     ∃ (X' : AlgebraicSpaces B S hS) (f : X' ⟶ X), IsAdmissibleBlowup B S hS U f ∧
@@ -119,7 +120,7 @@ theorem exists_isAdmissibleBlowup_isPullback'
 
 [Tag 086E](https://stacks.math.columbia.edu/tag/086E) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_factoring`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupDominating.lean, line 425](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupDominating.lean#L425). The attribute's comment: “clause (a): a U-admissible blowup factoring through each member of a finite family of U-admissible blowups, with no assumed inputs beyond the Stacks 085Q construction data for X -- a presentation P, the HasSheafify universe choice, and the three B.Contains side conditions on the relative Projs, asked for EVERY closed subspace of X because the centre is the sum of the given centres and is built inside the proof, so it cannot be named in advance -- none of which occurs in the conclusion”.
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_factoring`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupDominating.lean, line 426](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupDominating.lean#L426). The attribute's comment: “clause (a): a U-admissible blowup factoring through each member of a finite family of U-admissible blowups, with no assumed inputs beyond the Stacks 085Q construction data for X -- a presentation P, the HasSheafify universe choice, and the three B.Contains side conditions on the relative Projs, asked for EVERY closed subspace of X because the centre is the sum of the given centres and is built inside the proof, so it cannot be named in advance -- none of which occurs in the conclusion”.
 
 > **Stacks 086E, clause (a).**  Let `S` be a scheme, let `X` be a quasi-compact and
 > quasi-separated algebraic space over `S`, let `U ⊆ X` be a quasi-compact open subspace and let
@@ -146,10 +147,10 @@ theorem exists_isAdmissibleBlowup_isPullback'
 theorem exists_isAdmissibleBlowup_factoring
     [HasSheafify (BigFppfOver.topology B S hS) (Type u)]
     (hZtop : B.Contains (⊤_ Scheme.{u})) (X : AlgebraicSpaces B S hS)
-    (_hXqc : IsQuasiCompactSpace B S hS X.1)
-    (_hXqs : IsAbsolutelyQuasiSeparated B S hS hZtop X.1)
-    (U : OpenSubspaces B S hS X.1)
-    (_hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor)
+    (_hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (_hXqs : IsAbsolutelyQuasiSeparated B S hS hZtop X.obj)
+    (U : OpenSubspaces B S hS X.obj)
+    (_hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor)
     {ι : Type v} [Finite ι] (Xi : ι → AlgebraicSpaces B S hS) (b : ∀ i, Xi i ⟶ X)
     (hb : ∀ i, IsAdmissibleBlowup B S hS U (b i))
     (P : Presentation B S hS X.obj X.property)
@@ -164,7 +165,7 @@ theorem exists_isAdmissibleBlowup_factoring
       ∃ g : ∀ i, X' ⟶ Xi i, ∀ i, g i ≫ b i = c
 ```
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_factoring_isAdmissibleBlowup`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupDominating.lean, line 497](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupDominating.lean#L497). The attribute's comment: “clause (b): the factor morphisms of the dominating blowup are themselves admissible blowups, with no assumed inputs beyond the Stacks 085Q construction data for X and for the X i -- presentations P and Pi, the HasSheafify universe choice, and the B.Contains side conditions on the relative Projs, asked for EVERY closed subspace of X and of each X i because the centres are built inside the proof and cannot be named in advance -- none of which occurs in the conclusion”.
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_factoring_isAdmissibleBlowup`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupDominating.lean, line 498](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupDominating.lean#L498). The attribute's comment: “clause (b): the factor morphisms of the dominating blowup are themselves admissible blowups, with no assumed inputs beyond the Stacks 085Q construction data for X and for the X i -- presentations P and Pi, the HasSheafify universe choice, and the B.Contains side conditions on the relative Projs, asked for EVERY closed subspace of X and of each X i because the centres are built inside the proof and cannot be named in advance -- none of which occurs in the conclusion”.
 
 > **Stacks 086E, clause (b).**  In the situation of clause (a) the dominating `U`-admissible
 > blowup `c : X' ⟶ X` can be chosen so that, in addition, each factor morphism `g i : X' ⟶ X i` is
@@ -193,10 +194,10 @@ theorem exists_isAdmissibleBlowup_factoring
 theorem exists_isAdmissibleBlowup_factoring_isAdmissibleBlowup
     [HasSheafify (BigFppfOver.topology B S hS) (Type u)]
     (hZtop : B.Contains (⊤_ Scheme.{u})) (X : AlgebraicSpaces B S hS)
-    (_hXqc : IsQuasiCompactSpace B S hS X.1)
-    (_hXqs : IsAbsolutelyQuasiSeparated B S hS hZtop X.1)
-    (U : OpenSubspaces B S hS X.1)
-    (_hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor)
+    (_hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (_hXqs : IsAbsolutelyQuasiSeparated B S hS hZtop X.obj)
+    (U : OpenSubspaces B S hS X.obj)
+    (_hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor)
     {ι : Type v} [Finite ι] (Xi : ι → AlgebraicSpaces B S hS) (b : ∀ i, Xi i ⟶ X)
     (hb : ∀ i, IsAdmissibleBlowup B S hS U (b i))
     (P : Presentation B S hS X.obj X.property)
@@ -218,15 +219,16 @@ theorem exists_isAdmissibleBlowup_factoring_isAdmissibleBlowup
     ∃ (X' : AlgebraicSpaces B S hS) (c : X' ⟶ X), IsAdmissibleBlowup B S hS U c ∧
       ∃ g : ∀ i, X' ⟶ Xi i, (∀ i, g i ≫ b i = c) ∧
         ∀ i, IsAdmissibleBlowup B S hS
-          ⟨U.1.preimage (b i).hom,
-            isOpenSubspace_preimage B S hS (b i).hom U.1 X.2 (Xi i).2 U.2⟩ (g i)
+          ⟨U.val.preimage (b i).hom,
+            isOpenSubspace_preimage B S hS (b i).hom U.val X.property (Xi i).property
+                U.property⟩ (g i)
 ```
 
 ## Tag 086F, a lemma
 
 [Tag 086F](https://stacks.math.columbia.edu/tag/086F) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_disjoint_openSubspace_decomposition'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupSeparationQuasiCompact.lean, line 117](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupSeparationQuasiCompact.lean#L117).
+**`AlgebraicGeometry.Space.exists_isAdmissibleBlowup_disjoint_openSubspace_decomposition'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupSeparationQuasiCompact.lean, line 117](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AdmissibleBlowupSeparationQuasiCompact.lean#L117).
 
 > **Stacks 086F.**  Let `S` be a scheme, let `X` be a quasi-compact and quasi-separated
 > algebraic space over `S` and let `U, V ⊆ X` be quasi-compact open subspaces with disjoint sets
@@ -247,23 +249,23 @@ theorem exists_isAdmissibleBlowup_factoring_isAdmissibleBlowup
 ```lean
 theorem exists_isAdmissibleBlowup_disjoint_openSubspace_decomposition'
     (hZ : B.Contains (⊤_ Scheme.{u})) {X : AlgebraicSpaces B S hS}
-    (hXqc : IsQuasiCompactSpace B S hS X.1)
-    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
-    (U V : OpenSubspaces B S hS X.1)
-    (hUqc : IsQuasiCompactSpace B S hS U.1.toFunctor)
-    (hVqc : IsQuasiCompactSpace B S hS V.1.toFunctor)
-    (hUV : Disjoint (subspacePointSet B S hS X.1 U.1) (subspacePointSet B S hS X.1 V.1)) :
-    ∃ (X' : AlgebraicSpaces B S hS) (b : X' ⟶ X) (X'₁ X'₂ : OpenSubspaces B S hS X'.1),
+    (hXqc : IsQuasiCompactSpace B S hS X.obj)
+    (hXqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
+    (U V : OpenSubspaces B S hS X.obj)
+    (hUqc : IsQuasiCompactSpace B S hS U.val.toFunctor)
+    (hVqc : IsQuasiCompactSpace B S hS V.val.toFunctor)
+    (hUV : Disjoint (subspacePointSet B S hS X.obj U.val) (subspacePointSet B S hS X.obj V.val)) :
+    ∃ (X' : AlgebraicSpaces B S hS) (b : X' ⟶ X) (X'₁ X'₂ : OpenSubspaces B S hS X'.obj),
       IsAdmissibleBlowup B S hS (openSubspaceUnion B S hS X U V) b ∧
-        IsClosedSubspace B S hS X'₁.1 ∧ IsClosedSubspace B S hS X'₂.1 ∧
-          Disjoint (subspacePointSet B S hS X'.1 X'₁.1)
-            (subspacePointSet B S hS X'.1 X'₂.1) ∧
-            subspacePointSet B S hS X'.1 X'₁.1 ∪ subspacePointSet B S hS X'.1 X'₂.1
+        IsClosedSubspace B S hS X'₁.val ∧ IsClosedSubspace B S hS X'₂.val ∧
+          Disjoint (subspacePointSet B S hS X'.obj X'₁.val)
+            (subspacePointSet B S hS X'.obj X'₂.val) ∧
+            subspacePointSet B S hS X'.obj X'₁.val ∪ subspacePointSet B S hS X'.obj X'₂.val
                 = Set.univ ∧
-              (X'₁.1 ⊔ X'₂.1).sheafify (BigFppfOver.topology B S hS) = ⊤ ∧
-                X'₁.1 ⊓ X'₂.1
-                    = (⊥ : Subfunctor X'.1).sheafify (BigFppfOver.topology B S hS) ∧
-                  U.1.preimage b.hom ≤ X'₁.1 ∧ V.1.preimage b.hom ≤ X'₂.1
+              (X'₁.val ⊔ X'₂.val).sheafify (BigFppfOver.topology B S hS) = ⊤ ∧
+                X'₁.val ⊓ X'₂.val
+                    = (⊥ : Subfunctor X'.obj).sheafify (BigFppfOver.topology B S hS) ∧
+                  U.val.preimage b.hom ≤ X'₁.val ∧ V.val.preimage b.hom ≤ X'₂.val
 ```
 
 ## Depends on
@@ -273,4 +275,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 71.19, Tag 086A](https://stacks.math.columbia.edu/tag/086A)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

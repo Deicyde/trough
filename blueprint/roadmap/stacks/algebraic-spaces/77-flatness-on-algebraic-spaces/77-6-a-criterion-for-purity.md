@@ -8,13 +8,13 @@ proof: formalized
 
 # 77.6 A criterion for purity
 
-Section 77.6 of the Stacks Project, [Tag 0CW0](https://stacks.math.columbia.edu/tag/0CW0). 6 tags here are carried by 13 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 77.6 of the Stacks Project, [Tag 0CW0](https://stacks.math.columbia.edu/tag/0CW0). 6 tags here are carried by 13 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0CW1, a lemma
 
 [Tag 0CW1](https://stacks.math.columbia.edu/tag/0CW1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_specializes_isRelativeWeaklyAssociatedPoint_fibre_schemeBase`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PuritySchemeBase.lean, line 182](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PuritySchemeBase.lean#L182). The attribute's comment: “the source's own statement, unconditionally: the base is a scheme of the site (the source's S), flatness is read on the module, Stacks 05VV at a point, exactly as the source reads it, and nothing further is required of the data -- in particular no affineness, the affine etale chart being chosen inside the proof as the source chooses it”.
+**`AlgebraicGeometry.Space.exists_specializes_isRelativeWeaklyAssociatedPoint_fibre_schemeBase`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PuritySchemeBase.lean, line 182](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PuritySchemeBase.lean#L182). The attribute's comment: “the source's own statement, unconditionally: the base is a scheme of the site (the source's S), flatness is read on the module, Stacks 05VV at a point, exactly as the source reads it, and nothing further is required of the data -- in particular no affineness, the affine etale chart being chosen inside the proof as the source chooses it”.
 
 > **Stacks 0CW1.** Let `X` be a decent algebraic space over a scheme `S` of a big fppf site,
 > let `f : X ⟶ h_V` be a morphism locally of finite type into the algebraic space of a scheme `V`
@@ -37,14 +37,14 @@ Section 77.6 of the Stacks Project, [Tag 0CW0](https://stacks.math.columbia.edu/
 ```lean
 theorem exists_specializes_isRelativeWeaklyAssociatedPoint_fibre_schemeBase
     (V : BigFppfOver B S hS) {X : AlgebraicSpaces B S hS} (f : X ⟶ schemeSpace V)
-    (hXdec : IsDecentSpace B S hS X.1) (hf : IsLocallyOfFiniteType B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
-    [SheafOfModules.IsFiniteTypeOnSite F] (s : points B S hS (schemeSpace V).1)
-    (hflat : ∀ t : points B S hS X.1, pointsMap B S hS X.1 f.hom t = s →
-      IsFlatOverAtPoint B S hS X.2 f.hom F t)
-    {x' : points B S hS X.1} (hx' : IsRelativeWeaklyAssociatedPoint B S hS f F x')
-    (hmeets : ∃ t : points B S hS X.1, x' ⤳ t ∧ pointsMap B S hS X.1 f.hom t = s) :
-    ∃ x : points B S hS X.1, x' ⤳ x ∧ pointsMap B S hS X.1 f.hom x = s ∧
+    (hXdec : IsDecentSpace B S hS X.obj) (hf : IsLocallyOfFiniteType B S hS f.hom)
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
+    [SheafOfModules.IsFiniteTypeOnSite F] (s : points B S hS (schemeSpace V).obj)
+    (hflat : ∀ t : points B S hS X.obj, pointsMap B S hS X.obj f.hom t = s →
+      IsFlatOverAtPoint B S hS X.property f.hom F t)
+    {x' : points B S hS X.obj} (hx' : IsRelativeWeaklyAssociatedPoint B S hS f F x')
+    (hmeets : ∃ t : points B S hS X.obj, x' ⤳ t ∧ pointsMap B S hS X.obj f.hom t = s) :
+    ∃ x : points B S hS X.obj, x' ⤳ x ∧ pointsMap B S hS X.obj f.hom x = s ∧
       IsRelativeWeaklyAssociatedPoint B S hS f F x
 ```
 
@@ -52,7 +52,7 @@ theorem exists_specializes_isRelativeWeaklyAssociatedPoint_fibre_schemeBase
 
 [Tag 0CW2](https://stacks.math.columbia.edu/tag/0CW2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.relativeWeaklyAssociatedPoints_baseChange_subset_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceBaseChange.lean, line 289](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceBaseChange.lean#L289). The attribute's comment: “for the relative weak assassin of Stacks 0CV0, stated for an arbitrary module in place of a quasi-coherent one and with no finiteness hypothesis on f, neither of which is used by part (1) of Stacks 0CV2 or by Stacks 03H4. The base changes are presented by cartesian squares, X'\_Z as X\_Z ×\_X X' exactly as the source's proof does, so g is not required to be given as a morphism over Y”.
+**`AlgebraicGeometry.Space.relativeWeaklyAssociatedPoints_baseChange_subset_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceBaseChange.lean, line 289](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/MorphismWeaklyAssociated/SpaceBaseChange.lean#L289). The attribute's comment: “for the relative weak assassin of Stacks 0CV0, stated for an arbitrary module in place of a quasi-coherent one and with no finiteness hypothesis on f, neither of which is used by part (1) of Stacks 0CV2 or by Stacks 03H4. The base changes are presented by cartesian squares, X'\_Z as X\_Z ×\_X X' exactly as the source's proof does, so g is not required to be given as a morphism over Y”.
 
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S`, let `g : X'' ⟶ X` be a
 > morphism of algebraic spaces, and let `F` be an `𝒪_X`-module. If `WeakAss_{X/Y}(F)` is
@@ -65,18 +65,18 @@ theorem relativeWeaklyAssociatedPoints_baseChange_subset_range
     {X Y Z X'' XZ X'Z : AlgebraicSpaces B S hS} {f : X ⟶ Y} {g : X'' ⟶ X} {h : Z ⟶ Y}
     {pZ : XZ ⟶ X} {qZ : XZ ⟶ Z} {gZ : X'Z ⟶ XZ} {rZ : X'Z ⟶ X''}
     (sq : IsPullback pZ.hom qZ.hom f.hom h.hom)
-    (sq' : IsPullback gZ.hom rZ.hom pZ.hom g.hom) (F : Modules.{u, u} B S hS X.1 X.2)
+    (sq' : IsPullback gZ.hom rZ.hom pZ.hom g.hom) (F : Modules.{u, u} B S hS X.obj X.property)
     (hF : relativeWeaklyAssociatedPoints B S hS f F ⊆
-      Set.range (pointsMap B S hS X''.1 g.hom)) :
+      Set.range (pointsMap B S hS X''.obj g.hom)) :
     relativeWeaklyAssociatedPoints B S hS qZ ((modulePullback B S hS pZ).obj F) ⊆
-      Set.range (pointsMap B S hS X'Z.1 gZ.hom)
+      Set.range (pointsMap B S hS X'Z.obj gZ.hom)
 ```
 
 ## Tag 0CW3, a lemma
 
 [Tag 0CW3](https://stacks.math.columbia.edu/tag/0CW3) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.EtaleOverSource.isPureAbove_of_isPureAbove_situation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean, line 464](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean#L464). The attribute's comment: “clause (1) for purity above y: the source's own two assumptions on the etale morphism g, that Ass\_\{X/Y}(F) lies in the image of |X'| and that g^*F is pure above y, give purity of F above y. Nothing beyond the source's own assumptions is used”.
+**`AlgebraicGeometry.Space.EtaleOverSource.isPureAbove_of_isPureAbove_situation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean, line 464](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean#L464). The attribute's comment: “clause (1) for purity above y: the source's own two assumptions on the etale morphism g, that Ass\_\{X/Y}(F) lies in the image of |X'| and that g^*F is pure above y, give purity of F above y. Nothing beyond the source's own assumptions is used”.
 
 > **Stacks 0CW3, clause (1), for purity above `y`.** In the situation of Stacks 0CV6, let
 > `g : X' ⟶ X` be étale over `Y` with `X' ⟶ Y` decent and of finite type. If the relative
@@ -96,11 +96,11 @@ theorem relativeWeaklyAssociatedPoints_baseChange_subset_range
 ```lean
 theorem isPureAbove_of_isPureAbove_situation
     (hass : relativeWeaklyAssociatedPoints B S hS P.structureSpaceMorphism P.F ⊆
-      Set.range (pointsMap B S hS c.X'.1 c.g.hom))
+      Set.range (pointsMap B S hS c.X'.obj c.g.hom))
     (h : IsPureAbove c.situation) : IsPureAbove P
 ```
 
-**`AlgebraicGeometry.Space.EtaleOverSource.isUniversallyPureAbove_of_isUniversallyPureAbove_situation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean, line 486](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean#L486). The attribute's comment: “clause (1) for universal purity above y: the source's own two assumptions on the etale morphism g, that Ass\_\{X/Y}(F) lies in the image of |X'| and that g^*F is universally pure above y, give universal purity of F above y. Nothing beyond the source's own assumptions is used”.
+**`AlgebraicGeometry.Space.EtaleOverSource.isUniversallyPureAbove_of_isUniversallyPureAbove_situation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean, line 486](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean#L486). The attribute's comment: “clause (1) for universal purity above y: the source's own two assumptions on the etale morphism g, that Ass\_\{X/Y}(F) lies in the image of |X'| and that g^*F is universally pure above y, give universal purity of F above y. Nothing beyond the source's own assumptions is used”.
 
 > **Stacks 0CW3, clause (1), for universal purity above `y`.** In the situation of
 > Stacks 0CV6, let `g : X' ⟶ X` be étale over `Y` with `X' ⟶ Y` decent and of finite type. If
@@ -115,11 +115,11 @@ theorem isPureAbove_of_isPureAbove_situation
 ```lean
 theorem isUniversallyPureAbove_of_isUniversallyPureAbove_situation
     (hass : relativeWeaklyAssociatedPoints B S hS P.structureSpaceMorphism P.F ⊆
-      Set.range (pointsMap B S hS c.X'.1 c.g.hom))
+      Set.range (pointsMap B S hS c.X'.obj c.g.hom))
     (h : IsUniversallyPureAbove c.situation) : IsUniversallyPureAbove P
 ```
 
-**`AlgebraicGeometry.Space.EtaleOverSource.relativeWeaklyAssociatedPoints_subset_range_of_isAffineLocalAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean, line 789](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean#L789). The attribute's comment: “clause (2): purity of F above y, the image of |X'| meeting the whole fibre and an affine local base with closed point y give the containment of Ass\_\{X/Y}(F) in that image. Those are the source's own three assumptions, and nothing beyond them is used”.
+**`AlgebraicGeometry.Space.EtaleOverSource.relativeWeaklyAssociatedPoints_subset_range_of_isAffineLocalAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean, line 789](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean#L789). The attribute's comment: “clause (2): purity of F above y, the image of |X'| meeting the whole fibre and an affine local base with closed point y give the containment of Ass\_\{X/Y}(F) in that image. Those are the source's own three assumptions, and nothing beyond them is used”.
 
 > **Stacks 0CW3, clause (2), with nothing granted.** In the situation of Stacks 0CV6, let
 > `g : X' ⟶ X` be étale over `Y` with `X' ⟶ Y` decent and of finite type. If `ℱ` is pure above
@@ -135,12 +135,12 @@ theorem isUniversallyPureAbove_of_isUniversallyPureAbove_situation
 theorem relativeWeaklyAssociatedPoints_subset_range_of_isAffineLocalAt
     (hlocal : P.IsAffineLocalAt) (hpure : IsPureAbove P)
     (hfibre : pointsMap B S hS P.X P.f ⁻¹' {P.y} ⊆
-      Set.range (pointsMap B S hS c.X'.1 c.g.hom)) :
+      Set.range (pointsMap B S hS c.X'.obj c.g.hom)) :
     relativeWeaklyAssociatedPoints B S hS P.structureSpaceMorphism P.F ⊆
-      Set.range (pointsMap B S hS c.X'.1 c.g.hom)
+      Set.range (pointsMap B S hS c.X'.obj c.g.hom)
 ```
 
-**`AlgebraicGeometry.Space.EtaleOverSource.relativeWeaklyAssociatedPoints_subset_range_of_isFlatOver_fibre_of_isAffineLocalAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean, line 952](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean#L952). The attribute's comment: “clause (3): purity of F above y, flatness of the module F over Y at the points of the fibre, the image of |X'| meeting Ass\_\{X/Y}(F) cap F and an affine local base with closed point y give the containment of Ass\_\{X/Y}(F) in that image. Those are the source's own four assumptions, and nothing beyond them is used”.
+**`AlgebraicGeometry.Space.EtaleOverSource.relativeWeaklyAssociatedPoints_subset_range_of_isFlatOver_fibre_of_isAffineLocalAt`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean, line 952](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphism.lean#L952). The attribute's comment: “clause (3): purity of F above y, flatness of the module F over Y at the points of the fibre, the image of |X'| meeting Ass\_\{X/Y}(F) cap F and an affine local base with closed point y give the containment of Ass\_\{X/Y}(F) in that image. Those are the source's own four assumptions, and nothing beyond them is used”.
 
 > **Stacks 0CW3, clause (3), with nothing granted.** In the situation of Stacks 0CV6, let
 > `g : X' ⟶ X` be étale over `Y` with `X' ⟶ Y` decent and of finite type. If `ℱ` is pure above
@@ -167,12 +167,12 @@ theorem relativeWeaklyAssociatedPoints_subset_range_of_isFlatOver_fibre_of_isAff
       IsFlatOverAtPoint B S hS P.hX P.f P.F t)
     (hfibre : relativeWeaklyAssociatedPoints B S hS P.structureSpaceMorphism P.F ∩
         pointsMap B S hS P.X P.f ⁻¹' {P.y} ⊆
-      Set.range (pointsMap B S hS c.X'.1 c.g.hom)) :
+      Set.range (pointsMap B S hS c.X'.obj c.g.hom)) :
     relativeWeaklyAssociatedPoints B S hS P.structureSpaceMorphism P.F ⊆
-      Set.range (pointsMap B S hS c.X'.1 c.g.hom)
+      Set.range (pointsMap B S hS c.X'.obj c.g.hom)
 ```
 
-**`AlgebraicGeometry.Space.isPureAbove_of_isEtale_of_subset_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean, line 210](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean#L210). The attribute's comment: “clause (1), both the pure and the universally pure reading, under exactly the source's hypotheses”.
+**`AlgebraicGeometry.Space.isPureAbove_of_isEtale_of_subset_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean, line 210](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean#L210). The attribute's comment: “clause (1), both the pure and the universally pure reading, under exactly the source's hypotheses”.
 
 > **Stacks 0CW3, clause (1).** Let `Y` be an algebraic space over `S`, let `f : X ⟶ Y` be
 > decent and of finite type, `ℱ` a finite type quasi-coherent `𝒪_X`-module and `y ∈ |Y|` (the
@@ -190,13 +190,13 @@ theorem relativeWeaklyAssociatedPoints_subset_range_of_isFlatOver_fibre_of_isAff
 theorem isPureAbove_of_isEtale_of_subset_range (hg : IsEtale B S hS g.hom)
     (hft : IsFiniteType B S hS (g.hom ≫ P.f)) (hdec : IsDecent B S hS (g.hom ≫ P.f))
     (hass : relativeWeaklyAssociatedPoints B S hS P.structureSpaceMorphism P.F ⊆
-      Set.range (pointsMap B S hS X'.1 g.hom)) :
+      Set.range (pointsMap B S hS X'.obj g.hom)) :
     (IsPureAbove (EtaleOverSource.ofIsEtale P X' g hg hft hdec).situation → IsPureAbove P) ∧
       (IsUniversallyPureAbove (EtaleOverSource.ofIsEtale P X' g hg hft hdec).situation →
         IsUniversallyPureAbove P)
 ```
 
-**`AlgebraicGeometry.Space.relativeWeaklyAssociatedPoints_subset_range_of_isEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean, line 231](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean#L231). The attribute's comment: “clause (2), under exactly the source's hypotheses”.
+**`AlgebraicGeometry.Space.relativeWeaklyAssociatedPoints_subset_range_of_isEtale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean, line 231](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean#L231). The attribute's comment: “clause (2), under exactly the source's hypotheses”.
 
 > **Stacks 0CW3, clause (2).** In the situation of clause (1), if `ℱ` is pure above `y`, the
 > image `g(|X'|)` contains the fibre `F = f^{-1}(\{y\})`, and `Y` is affine local with closed point
@@ -211,13 +211,13 @@ theorem isPureAbove_of_isEtale_of_subset_range (hg : IsEtale B S hS g.hom)
 ```lean
 theorem relativeWeaklyAssociatedPoints_subset_range_of_isEtale (hg : IsEtale B S hS g.hom)
     (hpure : IsPureAbove P)
-    (hfibre : pointsMap B S hS P.X P.f ⁻¹' {P.y} ⊆ Set.range (pointsMap B S hS X'.1 g.hom))
+    (hfibre : pointsMap B S hS P.X P.f ⁻¹' {P.y} ⊆ Set.range (pointsMap B S hS X'.obj g.hom))
     (hlocal : P.IsAffineLocalAt) :
     relativeWeaklyAssociatedPoints B S hS P.structureSpaceMorphism P.F ⊆
-      Set.range (pointsMap B S hS X'.1 g.hom)
+      Set.range (pointsMap B S hS X'.obj g.hom)
 ```
 
-**`AlgebraicGeometry.Space.relativeWeaklyAssociatedPoints_subset_range_of_isEtale_of_isFlatOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean, line 255](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean#L255). The attribute's comment: “clause (3), under exactly the source's hypotheses; flatness is flatness of the module over Y at the points of the fibre, as in the source”.
+**`AlgebraicGeometry.Space.relativeWeaklyAssociatedPoints_subset_range_of_isEtale_of_isFlatOver`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean, line 255](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityEtaleMorphismClauses.lean#L255). The attribute's comment: “clause (3), under exactly the source's hypotheses; flatness is flatness of the module over Y at the points of the fibre, as in the source”.
 
 > **Stacks 0CW3, clause (3).** In the situation of clause (1), if `ℱ` is pure above `y`, `ℱ`
 > is flat over `Y` at all points of the fibre `F = f^{-1}(\{y\})` (Stacks 05VV at a point), the
@@ -237,17 +237,17 @@ theorem relativeWeaklyAssociatedPoints_subset_range_of_isEtale_of_isFlatOver
     (hflat : ∀ t : points B S hS P.X, pointsMap B S hS P.X P.f t = P.y →
       IsFlatOverAtPoint B S hS P.hX P.f P.F t)
     (hfibre : relativeWeaklyAssociatedPoints B S hS P.structureSpaceMorphism P.F ∩
-        pointsMap B S hS P.X P.f ⁻¹' {P.y} ⊆ Set.range (pointsMap B S hS X'.1 g.hom))
+        pointsMap B S hS P.X P.f ⁻¹' {P.y} ⊆ Set.range (pointsMap B S hS X'.obj g.hom))
     (hlocal : P.IsAffineLocalAt) :
     relativeWeaklyAssociatedPoints B S hS P.structureSpaceMorphism P.F ⊆
-      Set.range (pointsMap B S hS X'.1 g.hom)
+      Set.range (pointsMap B S hS X'.obj g.hom)
 ```
 
 ## Tag 0CW4, a lemma
 
 [Tag 0CW4](https://stacks.math.columbia.edu/tag/0CW4) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isUniversallyPureAbove_of_flat_of_isPureAbove`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/UniversalPurityOfFlatPure.lean, line 330](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/UniversalPurityOfFlatPure.lean#L330).
+**`AlgebraicGeometry.Space.isUniversallyPureAbove_of_flat_of_isPureAbove`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/UniversalPurityOfFlatPure.lean, line 330](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/UniversalPurityOfFlatPure.lean#L330).
 
 > **Stacks 0CW4.** In the situation of Stacks 0CV6 — a decent, finite type morphism
 > `f : X ⟶ Y` of algebraic spaces over `S`, a finite type quasi-coherent `𝒪_X`-module `ℱ` and a
@@ -271,7 +271,7 @@ theorem isUniversallyPureAbove_of_flat_of_isPureAbove (P : PrePureSituation.{u, 
 
 [Tag 0CW5](https://stacks.math.columbia.edu/tag/0CW5) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isPureRelative_iff_isUniversallyPureRelative_of_flat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/UniversalPurityOfFlatPure.lean, line 551](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/UniversalPurityOfFlatPure.lean#L551).
+**`AlgebraicGeometry.Space.isPureRelative_iff_isUniversallyPureRelative_of_flat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/UniversalPurityOfFlatPure.lean, line 551](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/UniversalPurityOfFlatPure.lean#L551).
 
 > **Stacks 0CW5.** In the situation of Stacks 0CV6 — a decent, finite type morphism
 > `f : X ⟶ Y` of algebraic spaces over `S` and a finite type quasi-coherent `𝒪_X`-module `ℱ` — if
@@ -293,7 +293,7 @@ theorem isPureRelative_iff_isUniversallyPureRelative_of_flat (P : PrePureSituati
 
 [Tag 0CW6](https://stacks.math.columbia.edu/tag/0CW6) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.mono_unit_of_relativeWeaklyAssociatedPoints_subset_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityFlatInjection.lean, line 470](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityFlatInjection.lean#L470). The attribute's comment: “the injectivity assertion”.
+**`AlgebraicGeometry.Space.mono_unit_of_relativeWeaklyAssociatedPoints_subset_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityFlatInjection.lean, line 475](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityFlatInjection.lean#L475). The attribute's comment: “the injectivity assertion”.
 
 > **Stacks 0CW6, injectivity.**  Let `Y` be an algebraic space over a scheme `S`, let
 > `g : X' ⟶ X` be a flat morphism of algebraic spaces over `Y` with `X` locally of finite type
@@ -310,14 +310,14 @@ theorem isPureRelative_iff_isUniversallyPureRelative_of_flat (P : PrePureSituati
 theorem mono_unit_of_relativeWeaklyAssociatedPoints_subset_range
     {X' X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (g : X' ⟶ X)
     (hf : IsLocallyOfFiniteType B S hS f.hom) (hg : IsFlat B S hS g.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite] [F.IsFiniteType]
-    (hF : IsFlatOver B S hS X.2 f.hom F)
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite] [F.IsFiniteType]
+    (hF : IsFlatOver B S hS X.property f.hom F)
     (hass : relativeWeaklyAssociatedPoints B S hS f F ⊆
-      Set.range (pointsMap B S hS X'.1 g.hom)) :
+      Set.range (pointsMap B S hS X'.obj g.hom)) :
     Mono ((modulePullbackAdjunction B S hS g).unit.app F)
 ```
 
-**`AlgebraicGeometry.Space.mono_unit_baseChange_of_relativeWeaklyAssociatedPoints_subset_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityFlatInjection.lean, line 502](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityFlatInjection.lean#L502). The attribute's comment: “the base-change assertion”.
+**`AlgebraicGeometry.Space.mono_unit_baseChange_of_relativeWeaklyAssociatedPoints_subset_range`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityFlatInjection.lean, line 507](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Flat/PurityFlatInjection.lean#L507). The attribute's comment: “the base-change assertion”.
 
 > **Stacks 0CW6, injectivity after an arbitrary base change.**  In the situation of
 > Stacks 0CW6, for every morphism `h : Z ⟶ Y` the canonical map
@@ -344,10 +344,10 @@ theorem mono_unit_baseChange_of_relativeWeaklyAssociatedPoints_subset_range
     (p : XZ ⟶ X) (fZ : XZ ⟶ Z) (q : X'Z ⟶ X') (gZ : X'Z ⟶ XZ)
     (hp : IsPullback p fZ f h) (hq : IsPullback q gZ g p)
     (hf : IsLocallyOfFiniteType B S hS f.hom) (hg : IsFlat B S hS g.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite] [F.IsFiniteType]
-    (hF : IsFlatOver B S hS X.2 f.hom F)
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite] [F.IsFiniteType]
+    (hF : IsFlatOver B S hS X.property f.hom F)
     (hass : relativeWeaklyAssociatedPoints B S hS f F ⊆
-      Set.range (pointsMap B S hS X'.1 g.hom)) :
+      Set.range (pointsMap B S hS X'.obj g.hom)) :
     Mono ((modulePullbackAdjunction B S hS gZ).unit.app
       ((modulePullback B S hS p).obj F))
 ```
@@ -359,4 +359,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 77.6, Tag 0CW0](https://stacks.math.columbia.edu/tag/0CW0)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

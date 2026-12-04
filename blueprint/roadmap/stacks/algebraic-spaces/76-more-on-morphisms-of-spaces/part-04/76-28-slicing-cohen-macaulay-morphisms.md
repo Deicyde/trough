@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.28 Slicing Cohen-Macaulay morphisms
 
-Section 76.28 of the Stacks Project, [Tag 06LV](https://stacks.math.columbia.edu/tag/06LV). 1 tag here is carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.28 of the Stacks Project, [Tag 06LV](https://stacks.math.columbia.edu/tag/06LV). 1 tag here is carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 06LW, a lemma
 
 [Tag 06LW](https://stacks.math.columbia.edu/tag/06LW) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isOpenSubspace_isFlat_vanishingSubfunctor_of_isRegular_geometricFiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreSliceFlatnessEnlargement.lean, line 117](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreSliceFlatnessEnlargement.lean#L117). The attribute's comment: “the flatness half of the conclusion”.
+**`AlgebraicGeometry.Space.exists_isOpenSubspace_isFlat_vanishingSubfunctor_of_isRegular_geometricFiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreSliceFlatnessEnlargement.lean, line 117](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreSliceFlatnessEnlargement.lean#L117). The attribute's comment: “the flatness half of the conclusion”.
 
 > **Stacks 06LW, the flatness half of the conclusion.**  Let `g : X ⟶ Y` be a morphism of
 > algebraic spaces over `S` which is flat and locally of finite presentation, let
@@ -34,26 +34,26 @@ Section 76.28 of the Stacks Project, [Tag 06LV](https://stacks.math.columbia.edu
 
 ```lean
 theorem exists_isOpenSubspace_isFlat_vanishingSubfunctor_of_isRegular_geometricFiber
-    (X Y F : AlgebraicSpaces B S hS) (g : X.1 ⟶ Y.1)
+    (X Y F : AlgebraicSpaces B S hS) (g : X.obj ⟶ Y.obj)
     (hgflat : IsFlat B S hS g) (hglfp : IsLocallyOfFinitePresentation B S hS g)
     {r : ℕ} (fs : Fin r → (SheafOfModules.unit (structureRingSheaf B S hS X)).sections)
     {k : Type u} [Field k] (hk : B.Contains (Spec (.of k))) (b : Spec (.of k) ⟶ S)
-    (t : yoneda.obj (Over.mk (⟨b⟩ : B.obj hk ⟶ B.obj hS)) ⟶ Y.1)
-    (ξ : F ⟶ X) {π : F.1 ⟶ yoneda.obj (Over.mk (⟨b⟩ : B.obj hk ⟶ B.obj hS))}
+    (t : yoneda.obj (Over.mk (⟨b⟩ : B.obj hk ⟶ B.obj hS)) ⟶ Y.obj)
+    (ξ : F ⟶ X) {π : F.obj ⟶ yoneda.obj (Over.mk (⟨b⟩ : B.obj hk ⟶ B.obj hS))}
     (sq : IsPullback ξ.hom π g t)
-    (z : GeometricPoint B S hS F.1)
+    (z : GeometricPoint B S hS F.obj)
     (hreg : ∀ Nx : SmallEtaleNeighborhood (geometricPointMap ξ.hom z),
-      RingTheory.Sequence.IsRegular (etaleLocalRing B S hS F.1 z)
-        (List.ofFn fun i : Fin r => etaleLocalRingMap F.2 ξ.hom z
-          (etaleLocalRingGerm B S hS X.1 (geometricPointMap ξ.hom z) (op Nx)
+      RingTheory.Sequence.IsRegular (etaleLocalRing B S hS F.obj z)
+        (List.ofFn fun i : Fin r => etaleLocalRingMap F.property ξ.hom z
+          (etaleLocalRingGerm B S hS X.obj (geometricPointMap ξ.hom z) (op Nx)
             ((fs i).eval (op Nx.chart))))) :
-    ∃ (W : Subfunctor X.1) (_ : IsOpenSubspace B S hS W),
-      pointsMap B S hS F.1 ξ.hom z.image ∈
+    ∃ (W : Subfunctor X.obj) (_ : IsOpenSubspace B S hS W),
+      pointsMap B S hS F.obj ξ.hom z.image ∈
           Set.range (pointsMap B S hS W.toFunctor W.ι) ∧
         IsFlat B S hS (((vanishingSubfunctor B S hS X fs).preimage W.ι).ι ≫ W.ι ≫ g)
 ```
 
-**`AlgebraicGeometry.Space.isLocallyOfFinitePresentation_vanishingSubfunctor_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/CohenMacaulaySlice.lean, line 229](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/CohenMacaulaySlice.lean#L229). The attribute's comment: “locally of finite presentation, given it for V(f₁,…,f\_r) ⟶ X”.
+**`AlgebraicGeometry.Space.isLocallyOfFinitePresentation_vanishingSubfunctor_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/CohenMacaulaySlice.lean, line 230](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/CohenMacaulaySlice.lean#L230). The attribute's comment: “locally of finite presentation, given it for V(f₁,…,f\_r) ⟶ X”.
 
 > If `X ⟶ Y` is locally of finite presentation and the closed immersion of the subspace
 > `V(f₁, …, f_r) ⊆ X` cut out by global regular functions `f₁, …, f_r` is locally of finite
@@ -61,14 +61,14 @@ theorem exists_isOpenSubspace_isFlat_vanishingSubfunctor_of_isRegular_geometricF
 
 ```lean
 theorem isLocallyOfFinitePresentation_vanishingSubfunctor_comp (X Y : AlgebraicSpaces B S hS)
-    (g : X.1 ⟶ Y.1) {r : ℕ}
+    (g : X.obj ⟶ Y.obj) {r : ℕ}
     (f : Fin r → (SheafOfModules.unit (structureRingSheaf B S hS X)).sections)
     (hslice : IsLocallyOfFinitePresentation B S hS (vanishingSubfunctor B S hS X f).ι)
     (hg : IsLocallyOfFinitePresentation B S hS g) :
     IsLocallyOfFinitePresentation B S hS ((vanishingSubfunctor B S hS X f).ι ≫ g)
 ```
 
-**`AlgebraicGeometry.Space.exists_openSubspace_isFlat_isLocallyOfFinitePresentation_vanishingSubfunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/CohenMacaulaySlice.lean, line 281](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/CohenMacaulaySlice.lean#L281).
+**`AlgebraicGeometry.Space.exists_openSubspace_isFlat_isLocallyOfFinitePresentation_vanishingSubfunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/CohenMacaulaySlice.lean, line 282](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/CohenMacaulaySlice.lean#L282).
 
 > Let `X ⟶ Y` be flat and locally of finite presentation, let a cartesian square exhibit `F`
 > as the fibre `X ×_Y Spec(k)` over a field-valued point of `Y`, and let `z` be a geometric point of
@@ -78,15 +78,15 @@ theorem isLocallyOfFinitePresentation_vanishingSubfunctor_comp (X Y : AlgebraicS
 
 ```lean
 theorem exists_openSubspace_isFlat_isLocallyOfFinitePresentation_vanishingSubfunctor
-    (X Y : AlgebraicSpaces B S hS) (g : X.1 ⟶ Y.1) (pt : FieldValuedPoint B S hS Y.1)
-    {F : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u} (hF : IsAlgebraicSpace B S hS F) (p : F ⟶ X.1)
-    (q : F ⟶ yoneda.obj (FieldValuedPoint.siteObject B S hS Y.1 pt))
+    (X Y : AlgebraicSpaces B S hS) (g : X.obj ⟶ Y.obj) (pt : FieldValuedPoint B S hS Y.obj)
+    {F : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u} (hF : IsAlgebraicSpace B S hS F) (p : F ⟶ X.obj)
+    (q : F ⟶ yoneda.obj (FieldValuedPoint.siteObject B S hS Y.obj pt))
     (hcart : IsPullback p q g (yonedaEquiv.symm pt.value)) {r : ℕ}
     (f : Fin r → (SheafOfModules.unit (structureRingSheaf B S hS X)).sections)
     (hflat : IsFlat B S hS g) (hg : IsLocallyOfFinitePresentation B S hS g)
     (z : GeometricPoint B S hS F)
     (hreg : FibreIsRegularSequenceAt B S hS X f hF p z) :
-    ∃ (V : Subfunctor X.1) (_ : IsOpenSubspace B S hS V),
+    ∃ (V : Subfunctor X.obj) (_ : IsOpenSubspace B S hS V),
       pointsMap B S hS F p z.image ∈ Set.range (pointsMap B S hS V.toFunctor V.ι) ∧
         IsFlat B S hS (((vanishingSubfunctor B S hS X f).preimage V.ι).ι ≫ V.ι ≫ g) ∧
           IsLocallyOfFinitePresentation B S hS
@@ -100,4 +100,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.28, Tag 06LV](https://stacks.math.columbia.edu/tag/06LV)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

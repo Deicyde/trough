@@ -8,13 +8,13 @@ proof: formalized
 
 # 97.19 Algebraic stacks in the étale topology
 
-Section 97.19 of the Stacks Project, [Tag 076U](https://stacks.math.columbia.edu/tag/076U). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 97.19 of the Stacks Project, [Tag 076U](https://stacks.math.columbia.edu/tag/076U). 1 tag here is carried by 1 declaration of the repository (in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 076V, a lemma
 
 [Tag 076V](https://stacks.math.columbia.edu/tag/076V) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isAlgebraicStack_of_isStackInGroupoids_etale_of_smoothAtlas`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/EtaleStackCriterion.lean, line 456](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/EtaleStackCriterion.lean#L456). The attribute's comment: “the criterion, with hypotheses (2) and (3) in the topology-independent form of the corresponding clauses of Stacks 026O”.
+**`AlgebraicGeometry.Stack.isAlgebraicStack_of_isStackInGroupoids_etale_of_smoothAtlas`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/EtaleStackCriterion.lean, line 456](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/EtaleStackCriterion.lean#L456). The attribute's comment: “the criterion, with hypotheses (2) and (3) in the topology-independent form of the corresponding clauses of Stacks 026O”.
 
 > **Stacks 076V.** Let `S` be a scheme of a big fppf site and let `𝒳` be a category over the
 > common underlying category of the big fppf and big étale sites of `S` such that
@@ -42,16 +42,16 @@ theorem isAlgebraicStack_of_isStackInGroupoids_etale_of_smoothAtlas
     (f : (schemeFibredCategory B S hS U).val ⥤ᵇ 𝒳)
     (hfrep : IsRepresentableByAlgebraicSpaces B S hS f)
     (hfprop : ∀ (V : BigFppfOver B S hS)
-        (y : BigFppfOver B V.left.1 V.left.2 ⥤ 𝒳.obj)
+        (y : BigFppfOver B V.left.obj V.left.property ⥤ 𝒳.obj)
         (_hy : y ⋙ 𝒳.p = Over.map V.hom)
-        (F : (BigFppfOver B V.left.1 V.left.2)ᵒᵖ ⥤ Type u)
-        (hF : IsAlgebraicSpace B V.left.1 V.left.2 F),
+        (F : (BigFppfOver B V.left.obj V.left.property)ᵒᵖ ⥤ Type u)
+        (hF : IsAlgebraicSpace B V.left.obj V.left.property F),
         Nonempty (StacksRepresentableCFG.EquivalenceOver
           (TwoFibreProductOver.fst (Over.map V.hom)
             (schemeFibredCategory B S hS U).val.p 𝒳.p y f.toFunctor)
           (presheafOfCategories (F ⋙ typeToCat)).p) →
         (let g := (algebraicSpaceMap B S hS V
-          ((spacesOverSmallerBaseFunctor B V.left.1 S V.left.2 hS V.hom).obj ⟨F, hF⟩)).hom
+          ((spacesOverSmallerBaseFunctor B V.left.obj S V.left.property hS V.hom).obj ⟨F, hF⟩)).hom
          Space.IsSurjective B S hS g ∧ Space.IsSmooth B S hS g)) :
     IsAlgebraicStack.{u, w} B S hS 𝒳
 ```
@@ -63,4 +63,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 97.19, Tag 076U](https://stacks.math.columbia.edu/tag/076U)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

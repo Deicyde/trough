@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.13 Coherent sheaves on Noetherian spaces
 
-Section 69.13 of the Stacks Project, [Tag 07UI](https://stacks.math.columbia.edu/tag/07UI). 4 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 69.13 of the Stacks Project, [Tag 07UI](https://stacks.math.columbia.edu/tag/07UI). 4 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 07UJ, a lemma
 
 [Tag 07UJ](https://stacks.math.columbia.edu/tag/07UJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_eventually_constant_quasicoherentSubobjects`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAscendingChain.lean, line 311](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAscendingChain.lean#L311).
+**`AlgebraicGeometry.Space.exists_eventually_constant_quasicoherentSubobjects`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAscendingChain.lean, line 311](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAscendingChain.lean#L311).
 
 > **Stacks 07UJ.** The ascending chain condition holds for the quasi-coherent submodules of a
 > coherent module on a Noetherian algebraic space: an ascending sequence of quasi-coherent subobjects
@@ -34,7 +34,7 @@ theorem exists_eventually_constant_quasicoherentSubobjects
 
 [Tag 07UK](https://stacks.math.columbia.edu/tag/07UK) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_idealPowSmul_eq_bot_iff_supportOfSheaf_subset_idealZeroLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IdealPowerSupport.lean, line 811](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/IdealPowerSupport.lean#L811). References: EGA I (9.3.4), “more general”.
+**`AlgebraicGeometry.Space.exists_idealPowSmul_eq_bot_iff_supportOfSheaf_subset_idealZeroLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IdealPowerSupport.lean, line 812](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/IdealPowerSupport.lean#L812). References: EGA I (9.3.4), “more general”.
 
 > **Stacks 07UK.** Let `X` be a Noetherian algebraic space over a scheme `S`, let `F` be a
 > coherent `𝒪_X`-module and let `ℐ ⊆ 𝒪_X` be a quasi-coherent sheaf of ideals, cutting out the
@@ -53,13 +53,13 @@ theorem exists_eventually_constant_quasicoherentSubobjects
 ```lean
 theorem exists_idealPowSmul_eq_bot_iff_supportOfSheaf_subset_idealZeroLocus
     (hZ : B.Contains (⊤_ Scheme.{u})) (X : AlgebraicSpaces B S hS)
-    (hN : IsNoetherian B S hS hZ X.1)
-    (M : Modules.{u, u} B S hS X.1 X.2) (hM : IsCoherent B S hS X.1 X.2 M)
+    (hN : IsNoetherian B S hS hZ X.obj)
+    (M : Modules.{u, u} B S hS X.obj X.property) (hM : IsCoherent B S hS X.obj X.property M)
     (I : (SheafOfModules.unit (structureRingSheaf B S hS X)).Submodule)
     (hI : I.toSheafOfModules.IsQuasicoherentOnSite) :
     (∃ n : ℕ, Stacks.Sites.idealSmul (M := M)
-        (Stacks.Sites.idealPow (O := (smallEtaleRingedSite B S hS X.1 X.2).O) I n) ⊤ = ⊥) ↔
-      supportOfSheaf B S hS X.1 ((SheafOfModules.toSheaf _).obj M) ⊆
+        (Stacks.Sites.idealPow (O := (smallEtaleRingedSite B S hS X.obj X.property).O) I n) ⊤ = ⊥) ↔
+      supportOfSheaf B S hS X.obj ((SheafOfModules.toSheaf _).obj M) ⊆
         idealZeroLocus B S hS X I
 ```
 
@@ -67,7 +67,7 @@ theorem exists_idealPowSmul_eq_bot_iff_supportOfSheaf_subset_idealZeroLocus
 
 [Tag 07UL](https://stacks.math.columbia.edu/tag/07UL) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_idealPowSmul_inf_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentArtinRees.lean, line 510](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentArtinRees.lean#L510).
+**`AlgebraicGeometry.Space.exists_idealPowSmul_inf_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentArtinRees.lean, line 510](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentArtinRees.lean#L510).
 
 > Artin-Rees for a quasi-coherent submodule `G` of a coherent module `M` and a quasi-coherent
 > sheaf of ideals `I` on a Noetherian algebraic space: there is a `c ≥ 0` with
@@ -88,7 +88,7 @@ theorem exists_idealPowSmul_inf_eq (hZ : B.Contains (⊤_ Scheme.{u}))
 
 [Tag 07UM](https://stacks.math.columbia.edu/tag/07UM) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.canonicalMapToHomRestrict_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentHomColimitBijective.lean, line 84](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentHomColimitBijective.lean#L84). The attribute's comment: “first display”.
+**`AlgebraicGeometry.Space.canonicalMapToHomRestrict_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentHomColimitBijective.lean, line 84](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentHomColimitBijective.lean#L84). The attribute's comment: “first display”.
 
 > **[Stacks, Tag 07UM], first display.**  For a Noetherian algebraic space `X` over `S`, a
 > quasi-coherent sheaf of ideals `ℐ` with open complement `U = X ∖ V(ℐ)`, a coherent `𝒪_X`-module
@@ -108,13 +108,13 @@ theorem exists_idealPowSmul_inf_eq (hZ : B.Contains (⊤_ Scheme.{u}))
 
 ```lean
 theorem canonicalMapToHomRestrict_bijective (hZ : B.Contains (⊤_ Scheme.{u}))
-    (hN : IsNoetherian B S hS hZ X.1) (hI : I.toSheafOfModules.IsQuasicoherentOnSite)
-    (G F : Modules.{u, u} B S hS X.1 X.2) (hG : IsCoherent B S hS X.1 X.2 G)
+    (hN : IsNoetherian B S hS hZ X.obj) (hI : I.toSheafOfModules.IsQuasicoherentOnSite)
+    (G F : Modules.{u, u} B S hS X.obj X.property) (hG : IsCoherent B S hS X.obj X.property G)
     [F.IsQuasicoherentOnSite] :
     Function.Bijective (canonicalMapToHomRestrict B S hS X I G F)
 ```
 
-**`AlgebraicGeometry.Space.canonicalMapToSections_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentHomColimitBijective.lean, line 109](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentHomColimitBijective.lean#L109). The attribute's comment: “the in particular display”.
+**`AlgebraicGeometry.Space.canonicalMapToSections_bijective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentHomColimitBijective.lean, line 110](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentHomColimitBijective.lean#L110). The attribute's comment: “the in particular display”.
 
 > **[Stacks, Tag 07UM], the "in particular" display.**  For a Noetherian algebraic space `X`
 > over `S`, a quasi-coherent sheaf of ideals `ℐ` with open complement `U = X ∖ V(ℐ)` and a
@@ -133,12 +133,12 @@ theorem canonicalMapToHomRestrict_bijective (hZ : B.Contains (⊤_ Scheme.{u}))
 
 ```lean
 theorem canonicalMapToSections_bijective (hZ : B.Contains (⊤_ Scheme.{u}))
-    (hN : IsNoetherian B S hS hZ X.1) (hI : I.toSheafOfModules.IsQuasicoherentOnSite)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite] :
+    (hN : IsNoetherian B S hS hZ X.obj) (hI : I.toSheafOfModules.IsQuasicoherentOnSite)
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite] :
     Function.Bijective (canonicalMapToSections B S hS X I F)
 ```
 
-**`AlgebraicGeometry.Space.idealPowHomRestrict`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HomOverIdealUnitLocus.lean, line 325](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/HomOverIdealUnitLocus.lean#L325). The attribute's comment: “the canonical map of the first display, term by term”.
+**`AlgebraicGeometry.Space.idealPowHomRestrict`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HomOverIdealUnitLocus.lean, line 329](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/HomOverIdealUnitLocus.lean#L329). The attribute's comment: “the canonical map of the first display, term by term”.
 
 > **The canonical map of the first display of [Stacks, Tag 07UM], term by term.**  A morphism
 > `φ : ℐⁿ G ⟶ F` restricts along an étale morphism `j : Y ⟶ X` whose image misses `V(ℐ)` to a
@@ -152,9 +152,9 @@ theorem canonicalMapToSections_bijective (hZ : B.Contains (⊤_ Scheme.{u}))
 
 ```lean
 noncomputable def idealPowHomRestrict {Y : AlgebraicSpaces B S hS} (j : Y ⟶ X)
-    (hj : IsEtale B S hS j.hom) (I : IdealSheaves B S hS X.1 X.2)
-    (hjU : Set.range (pointsMap B S hS Y.1 j.hom) ⊆ idealUnitLocus B S hS X I)
-    (n : ℕ) {M N : Modules.{u, u} B S hS X.1 X.2} (φ : idealPowModule I n M ⟶ N) :
+    (hj : IsEtale B S hS j.hom) (I : IdealSheaves B S hS X.obj X.property)
+    (hjU : Set.range (pointsMap B S hS Y.obj j.hom) ⊆ idealUnitLocus B S hS X I)
+    (n : ℕ) {M N : Modules.{u, u} B S hS X.obj X.property} (φ : idealPowModule I n M ⟶ N) :
     (etaleModulePullback B S hS j hj).obj M ⟶ (etaleModulePullback B S hS j hj).obj N
 ```
 
@@ -165,4 +165,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.13, Tag 07UI](https://stacks.math.columbia.edu/tag/07UI)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

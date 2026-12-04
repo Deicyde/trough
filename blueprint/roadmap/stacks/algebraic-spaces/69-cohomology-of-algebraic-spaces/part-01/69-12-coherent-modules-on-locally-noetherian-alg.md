@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.12 Coherent modules on locally Noetherian algebraic spaces
 
-Section 69.12 of the Stacks Project, [Tag 07U9](https://stacks.math.columbia.edu/tag/07U9). 9 tags here are carried by 32 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 69.12 of the Stacks Project, [Tag 07U9](https://stacks.math.columbia.edu/tag/07U9). 9 tags here are carried by 32 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 07UA, a definition
 
 [Tag 07UA](https://stacks.math.columbia.edu/tag/07UA) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsCoherent`**, a class in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentModules.lean, line 389](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentModules.lean#L389).
+**`AlgebraicGeometry.Space.IsCoherent`**, a class in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentModules.lean, line 392](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentModules.lean#L392).
 
 > A coherent module on an algebraic space is a quasi-coherent module which is coherent on its
 > small étale ringed site.
@@ -33,7 +33,7 @@ class IsCoherent (M : Modules.{u, m} B S hS F hF) : Prop
 
 [Tag 07UB](https://stacks.math.columbia.edu/tag/07UB) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCoherent_iff_forall_over`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean, line 149](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean#L149). The attribute's comment: “conditions (1) and (4)”.
+**`AlgebraicGeometry.Space.isCoherent_iff_forall_over`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean, line 149](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean#L149). The attribute's comment: “conditions (1) and (4)”.
 
 > **Stacks 07UB, conditions (1) and (4).**  A module on an algebraic space is coherent if and
 > only if its restriction to the slice at every étale chart is coherent there.
@@ -51,7 +51,7 @@ theorem isCoherent_iff_forall_over (M : Modules.{u, u} B S hS F hF) :
             ((smallEtaleRingedSite B S hS F hF).over U).O)) (M.over U)
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_iff_exists_surjective_over`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean, line 168](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean#L168). The attribute's comment: “conditions (1) and (5)”.
+**`AlgebraicGeometry.Space.isCoherent_iff_exists_surjective_over`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean, line 168](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean#L168). The attribute's comment: “conditions (1) and (5)”.
 
 > **Stacks 07UB, conditions (1) and (5).**  A module on an algebraic space is coherent if and
 > only if there is an étale chart whose structure morphism is surjective on points and whose
@@ -66,13 +66,13 @@ theorem isCoherent_iff_forall_over (M : Modules.{u, u} B S hS F hF) :
 ```lean
 theorem isCoherent_iff_exists_surjective_over (M : Modules.{u, u} B S hS F hF) :
     IsCoherent B S hS F hF M ↔
-      ∃ U : (smallEtaleRingedSite B S hS F hF).C, IsSurjective B S hS U.1.hom ∧
+      ∃ U : (smallEtaleRingedSite B S hS F hF).C, IsSurjective B S hS U.obj.hom ∧
         SheafOfModules.IsCoherentOnSite
           (R := (Stacks.SheafOfModules.Tensor.ringSheaf
             ((smallEtaleRingedSite B S hS F hF).over U).O)) (M.over U)
 ```
 
-**`AlgebraicGeometry.Space.forall_over_iff_exists_surjective_over`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean, line 190](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean#L190). The attribute's comment: “conditions (4) and (5)”.
+**`AlgebraicGeometry.Space.forall_over_iff_exists_surjective_over`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean, line 190](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentEtaleChartTfae.lean#L190). The attribute's comment: “conditions (4) and (5)”.
 
 > **Stacks 07UB, conditions (4) and (5).**  The slice restriction of a module on an algebraic
 > space is coherent at *every* étale chart if and only if it is coherent at *one* étale chart
@@ -91,13 +91,13 @@ theorem forall_over_iff_exists_surjective_over (M : Modules.{u, m} B S hS F hF) 
         SheafOfModules.IsCoherentOnSite
           (R := (Stacks.SheafOfModules.Tensor.ringSheaf
             ((smallEtaleRingedSite B S hS F hF).over U).O)) (M.over U)) ↔
-      ∃ U : (smallEtaleRingedSite B S hS F hF).C, IsSurjective B S hS U.1.hom ∧
+      ∃ U : (smallEtaleRingedSite B S hS F hF).C, IsSurjective B S hS U.obj.hom ∧
         SheafOfModules.IsCoherentOnSite
           (R := (Stacks.SheafOfModules.Tensor.ringSheaf
             ((smallEtaleRingedSite B S hS F hF).over U).O)) (M.over U)
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_iff_isFinitePresentationOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentFinitePresentation.lean, line 44](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentFinitePresentation.lean#L44). The attribute's comment: “conditions (1) and (3)”.
+**`AlgebraicGeometry.Space.isCoherent_iff_isFinitePresentationOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentFinitePresentation.lean, line 44](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentFinitePresentation.lean#L44). The attribute's comment: “conditions (1) and (3)”.
 
 > A module on a locally Noetherian algebraic space is coherent if and only if it is an
 > `𝒪_F`-module of finite presentation.
@@ -109,7 +109,7 @@ theorem isCoherent_iff_isFinitePresentationOnSite
     IsCoherent B S hS F hF M ↔ M.IsFinitePresentationOnSite
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_structureSheaf`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStructureSheaf.lean, line 391](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStructureSheaf.lean#L391). The attribute's comment: “structure sheaf”.
+**`AlgebraicGeometry.Space.isCoherent_structureSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStructureSheaf.lean, line 391](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStructureSheaf.lean#L391). The attribute's comment: “structure sheaf”.
 
 > **Stacks 07UB, the structure sheaf.**  The structure sheaf of a locally Noetherian
 > algebraic space is a coherent `𝒪_F`-module.
@@ -121,13 +121,13 @@ theorem isCoherent_iff_isFinitePresentationOnSite
 > `AlgebraicGeometry.Space.exists_covering_through_noetherianAffine`.
 
 ```lean
-instance isCoherent_structureSheaf
+theorem isCoherent_structureSheaf
     [Fact (HasEtaleLocalProperty B S hS F (fun V : Scheme.{u} => IsLocallyNoetherian V))] :
     IsCoherent B S hS F hF
       (SheafOfModules.unit (ringSheaf (smallEtaleRingedSite B S hS F hF).O))
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_iff_isQuasicoherentOnSite_and_isFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageCoherence.lean, line 126](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageCoherence.lean#L126). The attribute's comment: “conditions (1) and (2)”.
+**`AlgebraicGeometry.Space.isCoherent_iff_isQuasicoherentOnSite_and_isFiniteType`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageCoherence.lean, line 128](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageCoherence.lean#L128). The attribute's comment: “conditions (1) and (2)”.
 
 > **Stacks 07UB, conditions (1) and (2).**  A module on a locally Noetherian algebraic space
 > is coherent if and only if it is quasi-coherent and of finite type.
@@ -146,7 +146,7 @@ theorem isCoherent_iff_isQuasicoherentOnSite_and_isFiniteType
         PresheafOfModules.IsFiniteType (smallEtaleRingedSite B S hS F hF).J M.val)
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_of_fact_isFiniteLocallyFreeOnSite`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteLocallyFreeCoherent.lean, line 567](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FiniteLocallyFreeCoherent.lean#L567). The attribute's comment: “finite locally free modules”.
+**`AlgebraicGeometry.Space.isCoherent_of_fact_isFiniteLocallyFreeOnSite`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteLocallyFreeCoherent.lean, line 567](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteLocallyFreeCoherent.lean#L567). The attribute's comment: “finite locally free modules”.
 
 > **Stacks 07UB, finite locally free modules.**  A finite locally free module on a locally
 > Noetherian algebraic space is coherent, as an instance.
@@ -164,7 +164,7 @@ instance isCoherent_of_fact_isFiniteLocallyFreeOnSite
     IsCoherent B S hS F hF M
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_of_isInvertible_instance`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/InvertibleCoherent.lean, line 634](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/InvertibleCoherent.lean#L634). The attribute's comment: “invertible modules”.
+**`AlgebraicGeometry.Space.isCoherent_of_isInvertible_instance`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/InvertibleCoherent.lean, line 638](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/InvertibleCoherent.lean#L638). The attribute's comment: “invertible modules”.
 
 > **Stacks 07UB, invertible modules.**  An invertible module on a locally Noetherian algebraic
 > space is coherent, as an instance.
@@ -194,7 +194,7 @@ instance isCoherent_of_isInvertible_instance
 
 [Tag 07UC](https://stacks.math.columbia.edu/tag/07UC) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCoherent_kernel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean, line 94](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean#L94). The attribute's comment: “kernel”.
+**`AlgebraicGeometry.Space.isCoherent_kernel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean, line 101](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean#L101). The attribute's comment: “kernel”.
 
 > **[Stacks, Tag 07UC].** The kernel of a map of coherent modules on an algebraic space is
 > coherent.
@@ -207,7 +207,7 @@ theorem isCoherent_kernel {M N : Modules.{u, u} B S hS F hF} (hM : IsCoherent B 
     (hN : IsCoherent B S hS F hF N) (φ : M ⟶ N) : IsCoherent B S hS F hF (kernel φ)
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_cokernel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean, line 106](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean#L106). The attribute's comment: “cokernel”.
+**`AlgebraicGeometry.Space.isCoherent_cokernel`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean, line 113](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean#L113). The attribute's comment: “cokernel”.
 
 > **[Stacks, Tag 07UC].** The cokernel of a map of coherent modules on an algebraic space is
 > coherent.
@@ -220,7 +220,7 @@ theorem isCoherent_cokernel {M N : Modules.{u, u} B S hS F hF} (hM : IsCoherent 
     (hN : IsCoherent B S hS F hF N) (φ : M ⟶ N) : IsCoherent B S hS F hF (cokernel φ)
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_X₂_of_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean, line 122](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean#L122). The attribute's comment: “extensions”.
+**`AlgebraicGeometry.Space.isCoherent_X₂_of_shortExact`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean, line 129](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean#L129). The attribute's comment: “extensions”.
 
 > **[Stacks, Tag 07UC].** An extension of coherent modules on an algebraic space is coherent:
 > the middle term of a short exact sequence of `𝒪_F`-modules whose outer terms are coherent is
@@ -237,7 +237,7 @@ theorem isCoherent_X₂_of_shortExact {T : ShortComplex (Modules.{u, u} B S hS F
     (h₃ : IsCoherent B S hS F hF T.X₃) : IsCoherent B S hS F hF T.X₂
 ```
 
-**`AlgebraicGeometry.Space.nonempty_abelian_coherentModules`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean, line 166](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean#L166). The attribute's comment: “abelian category”.
+**`AlgebraicGeometry.Space.nonempty_abelian_coherentModules`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean, line 179](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentAbelian.lean#L179). The attribute's comment: “abelian category”.
 
 > **[Stacks, Tag 07UC].** The category `Coh(𝒪_F)` of coherent modules on an algebraic space is
 > abelian.
@@ -257,7 +257,7 @@ theorem nonempty_abelian_coherentModules :
 
 [Tag 07UD](https://stacks.math.columbia.edu/tag/07UD) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCoherentOnSite_of_mono_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean, line 359](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean#L359). The attribute's comment: “a quasi-coherent submodule of a coherent module is coherent”.
+**`AlgebraicGeometry.Space.isCoherentOnSite_of_mono_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean, line 359](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean#L359). The attribute's comment: “a quasi-coherent submodule of a coherent module is coherent”.
 
 > **The submodule clause of Stacks 07UD on the small étale ringed site.**  A quasi-coherent
 > submodule of a module coherent on the small étale ringed site of a locally Noetherian algebraic
@@ -276,7 +276,7 @@ theorem isCoherentOnSite_of_mono_of_isQuasicoherentOnSite
     SheafOfModules.IsCoherentOnSite N
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_of_mono_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean, line 371](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean#L371). The attribute's comment: “a quasi-coherent submodule of a coherent module is coherent”.
+**`AlgebraicGeometry.Space.isCoherent_of_mono_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean, line 371](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean#L371). The attribute's comment: “a quasi-coherent submodule of a coherent module is coherent”.
 
 > **The submodule clause of Stacks 07UD.**  A quasi-coherent submodule of a coherent module on a
 > locally Noetherian algebraic space is coherent, for the predicate
@@ -290,7 +290,7 @@ theorem isCoherent_of_mono_of_isQuasicoherentOnSite
     IsCoherent B S hS F hF N
 ```
 
-**`AlgebraicGeometry.Space.isCoherentOnSite_of_epi_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean, line 391](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean#L391). The attribute's comment: “a quasi-coherent quotient module of a coherent module is coherent”.
+**`AlgebraicGeometry.Space.isCoherentOnSite_of_epi_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean, line 391](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean#L391). The attribute's comment: “a quasi-coherent quotient module of a coherent module is coherent”.
 
 > **The quotient clause of Stacks 07UD on the small étale ringed site.**  A quasi-coherent
 > quotient module of a module coherent on the small étale ringed site of a locally Noetherian
@@ -311,7 +311,7 @@ theorem isCoherentOnSite_of_epi_of_isQuasicoherentOnSite
     SheafOfModules.IsCoherentOnSite Q
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_of_epi_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean, line 408](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean#L408). The attribute's comment: “a quasi-coherent quotient module of a coherent module is coherent”.
+**`AlgebraicGeometry.Space.isCoherent_of_epi_of_isQuasicoherentOnSite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean, line 408](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSubquotientNoetherian.lean#L408). The attribute's comment: “a quasi-coherent quotient module of a coherent module is coherent”.
 
 > **The quotient clause of Stacks 07UD.**  A quasi-coherent quotient module of a coherent module
 > on a locally Noetherian algebraic space is coherent, for the predicate
@@ -329,7 +329,7 @@ theorem isCoherent_of_epi_of_isQuasicoherentOnSite
 
 [Tag 07UE](https://stacks.math.columbia.edu/tag/07UE) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCoherent_smallEtaleInternalHomSmall`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentInternalHom.lean, line 164](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentInternalHom.lean#L164). The attribute's comment: “internal Hom”.
+**`AlgebraicGeometry.Space.isCoherent_smallEtaleInternalHomSmall`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentInternalHom.lean, line 169](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentInternalHom.lean#L169). The attribute's comment: “internal Hom”.
 
 > **Stacks 07UE, the sheaf-hom clause.**  The internal Hom `𝓗om_{𝒪_F}(M, N)` of two coherent
 > `𝒪_F`-modules on an algebraic space is coherent.
@@ -340,7 +340,7 @@ theorem isCoherent_smallEtaleInternalHomSmall (M N : Modules.{u, u} B S hS F hF)
     IsCoherent B S hS F hF (smallEtaleInternalHomSmall B S hS F hF M N)
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_tensorModule_and_smallEtaleInternalHomSmall`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentInternalHom.lean, line 174](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentInternalHom.lean#L174).
+**`AlgebraicGeometry.Space.isCoherent_tensorModule_and_smallEtaleInternalHomSmall`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentInternalHom.lean, line 179](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentInternalHom.lean#L179).
 
 > **Stacks 07UE.**  Let `F` be an algebraic space over a scheme `S` and let `M`, `N` be
 > coherent `𝒪_F`-modules.  Then `M ⊗_{𝒪_F} N` and `𝓗om_{𝒪_F}(M, N)` are coherent.
@@ -353,7 +353,7 @@ theorem isCoherent_tensorModule_and_smallEtaleInternalHomSmall
       IsCoherent B S hS F hF (smallEtaleInternalHomSmall B S hS F hF M N)
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_tensorModule`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentTensorProduct.lean, line 80](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentTensorProduct.lean#L80). The attribute's comment: “tensor product”.
+**`AlgebraicGeometry.Space.isCoherent_tensorModule`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentTensorProduct.lean, line 83](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentTensorProduct.lean#L83). The attribute's comment: “tensor product”.
 
 > The tensor product `AlgebraicGeometry.Space.tensorModule` of two coherent `𝒪_F`-modules on an
 > algebraic space is coherent.
@@ -368,7 +368,7 @@ theorem isCoherent_tensorModule (M N : Modules.{u, u} B S hS F hF)
 
 [Tag 07UF](https://stacks.math.columbia.edu/tag/07UF) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isOpen_isZero_restrictToOpenPoints_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean, line 458](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean#L458). The attribute's comment: “part (1)”.
+**`AlgebraicGeometry.Space.exists_isOpen_isZero_restrictToOpenPoints_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean, line 466](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean#L466). The attribute's comment: “part (1)”.
 
 > **Stacks 07UF, part (1).**  A coherent `𝒪_X`-module whose stalk at a geometric point `x̄`
 > vanishes vanishes on an open subspace of `X` containing the image of `x̄`.
@@ -379,14 +379,14 @@ theorem isCoherent_tensorModule (M N : Modules.{u, u} B S hS F hF)
 
 ```lean
 theorem exists_isOpen_isZero_restrictToOpenPoints_of_isCoherent (X : AlgebraicSpaces B S hS)
-    (M : Modules.{u, u} B S hS X.1 X.2) [IsCoherent B S hS X.1 X.2 M]
-    (x : points B S hS X.1) (p : GeometricPoint B S hS X.1) (hp : p.LiesOver x)
+    (M : Modules.{u, u} B S hS X.obj X.property) [IsCoherent B S hS X.obj X.property M]
+    (x : points B S hS X.obj) (p : GeometricPoint B S hS X.obj) (hp : p.LiesOver x)
     (hstalk : Subsingleton (stalkSet p (M.val.presheaf ⋙ forget AddCommGrpCat.{u}))) :
-    ∃ (W : Set (points B S hS X.1)) (hW : IsOpen W), x ∈ W ∧
+    ∃ (W : Set (points B S hS X.obj)) (hW : IsOpen W), x ∈ W ∧
       IsZero ((restrictToOpenPoints.{u, u} B S hS X W hW).obj M)
 ```
 
-**`AlgebraicGeometry.Space.exists_isOpen_mono_restrictToOpenPoints_map`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean, line 475](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean#L475). The attribute's comment: “part (2)”.
+**`AlgebraicGeometry.Space.exists_isOpen_mono_restrictToOpenPoints_map`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean, line 483](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean#L483). The attribute's comment: “part (2)”.
 
 > **Stacks 07UF, part (2).**  A morphism of coherent `𝒪_X`-modules injective on the stalk at a
 > geometric point `x̄` is a monomorphism after restriction to an open subspace of `X` containing
@@ -398,15 +398,15 @@ theorem exists_isOpen_isZero_restrictToOpenPoints_of_isCoherent (X : AlgebraicSp
 
 ```lean
 theorem exists_isOpen_mono_restrictToOpenPoints_map (X : AlgebraicSpaces B S hS)
-    {M N : Modules.{u, u} B S hS X.1 X.2} [IsCoherent B S hS X.1 X.2 M]
-    [IsCoherent B S hS X.1 X.2 N] (φ : M ⟶ N)
-    (x : points B S hS X.1) (p : GeometricPoint B S hS X.1) (hp : p.LiesOver x)
+    {M N : Modules.{u, u} B S hS X.obj X.property} [IsCoherent B S hS X.obj X.property M]
+    [IsCoherent B S hS X.obj X.property N] (φ : M ⟶ N)
+    (x : points B S hS X.obj) (p : GeometricPoint B S hS X.obj) (hp : p.LiesOver x)
     (hinj : Function.Injective (moduleStalkSetMap B S hS X p φ)) :
-    ∃ (W : Set (points B S hS X.1)) (hW : IsOpen W), x ∈ W ∧
+    ∃ (W : Set (points B S hS X.obj)) (hW : IsOpen W), x ∈ W ∧
       Mono ((restrictToOpenPoints.{u, u} B S hS X W hW).map φ)
 ```
 
-**`AlgebraicGeometry.Space.exists_isOpen_epi_restrictToOpenPoints_map`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean, line 496](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean#L496). The attribute's comment: “part (3)”.
+**`AlgebraicGeometry.Space.exists_isOpen_epi_restrictToOpenPoints_map`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean, line 504](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean#L504). The attribute's comment: “part (3)”.
 
 > **Stacks 07UF, part (3).**  A morphism of coherent `𝒪_X`-modules surjective on the stalk at
 > a geometric point `x̄` is an epimorphism after restriction to an open subspace of `X` containing
@@ -418,15 +418,15 @@ theorem exists_isOpen_mono_restrictToOpenPoints_map (X : AlgebraicSpaces B S hS)
 
 ```lean
 theorem exists_isOpen_epi_restrictToOpenPoints_map (X : AlgebraicSpaces B S hS)
-    {M N : Modules.{u, u} B S hS X.1 X.2} [IsCoherent B S hS X.1 X.2 M]
-    [IsCoherent B S hS X.1 X.2 N] (φ : M ⟶ N)
-    (x : points B S hS X.1) (p : GeometricPoint B S hS X.1) (hp : p.LiesOver x)
+    {M N : Modules.{u, u} B S hS X.obj X.property} [IsCoherent B S hS X.obj X.property M]
+    [IsCoherent B S hS X.obj X.property N] (φ : M ⟶ N)
+    (x : points B S hS X.obj) (p : GeometricPoint B S hS X.obj) (hp : p.LiesOver x)
     (hsurj : Function.Surjective (moduleStalkSetMap B S hS X p φ)) :
-    ∃ (W : Set (points B S hS X.1)) (hW : IsOpen W), x ∈ W ∧
+    ∃ (W : Set (points B S hS X.obj)) (hW : IsOpen W), x ∈ W ∧
       Epi ((restrictToOpenPoints.{u, u} B S hS X W hW).map φ)
 ```
 
-**`AlgebraicGeometry.Space.exists_isOpen_isIso_restrictToOpenPoints_map`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean, line 518](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean#L518). The attribute's comment: “part (4)”.
+**`AlgebraicGeometry.Space.exists_isOpen_isIso_restrictToOpenPoints_map`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean, line 526](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentStalkLocalProperties.lean#L526). The attribute's comment: “part (4)”.
 
 > **Stacks 07UF, part (4).**  A morphism of coherent `𝒪_X`-modules bijective on the stalk at a
 > geometric point `x̄` becomes an isomorphism after restriction to an open subspace of `X`
@@ -439,11 +439,11 @@ theorem exists_isOpen_epi_restrictToOpenPoints_map (X : AlgebraicSpaces B S hS)
 
 ```lean
 theorem exists_isOpen_isIso_restrictToOpenPoints_map (X : AlgebraicSpaces B S hS)
-    {M N : Modules.{u, u} B S hS X.1 X.2} [IsCoherent B S hS X.1 X.2 M]
-    [IsCoherent B S hS X.1 X.2 N] (φ : M ⟶ N)
-    (x : points B S hS X.1) (p : GeometricPoint B S hS X.1) (hp : p.LiesOver x)
+    {M N : Modules.{u, u} B S hS X.obj X.property} [IsCoherent B S hS X.obj X.property M]
+    [IsCoherent B S hS X.obj X.property N] (φ : M ⟶ N)
+    (x : points B S hS X.obj) (p : GeometricPoint B S hS X.obj) (hp : p.LiesOver x)
     (hbij : Function.Bijective (moduleStalkSetMap B S hS X p φ)) :
-    ∃ (W : Set (points B S hS X.1)) (hW : IsOpen W), x ∈ W ∧
+    ∃ (W : Set (points B S hS X.obj)) (hW : IsOpen W), x ∈ W ∧
       IsIso ((restrictToOpenPoints.{u, u} B S hS X W hW).map φ)
 ```
 
@@ -451,7 +451,7 @@ theorem exists_isOpen_isIso_restrictToOpenPoints_map (X : AlgebraicSpaces B S hS
 
 [Tag 07UG](https://stacks.math.columbia.edu/tag/07UG) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isCoherent_module_on_schemeTheoreticSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSchemeTheoreticSupport.lean, line 142](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSchemeTheoreticSupport.lean#L142).
+**`AlgebraicGeometry.Space.isCoherent_module_on_schemeTheoreticSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSchemeTheoreticSupport.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSchemeTheoreticSupport.lean#L143).
 
 > **Stacks 07UG.**  Let `X` be a locally Noetherian algebraic space over `S`, let `F` be a
 > coherent `𝒪_X`-module, let `i : Z → X` be the scheme-theoretic support of `F` and let `G` be
@@ -465,21 +465,21 @@ theorem exists_isOpen_isIso_restrictToOpenPoints_map (X : AlgebraicSpaces B S hS
 
 ```lean
 theorem isCoherent_module_on_schemeTheoreticSupport
-    (hX : HasEtaleLocalProperty B S hS X.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (F : Modules.{u, u} B S hS X.1 X.2) [IsCoherent B S hS X.1 X.2 F]
+    (hX : HasEtaleLocalProperty B S hS X.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (F : Modules.{u, u} B S hS X.obj X.property) [IsCoherent B S hS X.obj X.property F]
     (hZ : IsClosedSubspace B S hS (schemeTheoreticSupport B S hS X F))
     (G : Modules.{u, u} B S hS
-      (closedSubspaceToSpace B S hS X ⟨schemeTheoreticSupport B S hS X F, hZ⟩).1
-      (closedSubspaceToSpace B S hS X ⟨schemeTheoreticSupport B S hS X F, hZ⟩).2)
+      (closedSubspaceToSpace B S hS X ⟨schemeTheoreticSupport B S hS X F, hZ⟩).obj
+      (closedSubspaceToSpace B S hS X ⟨schemeTheoreticSupport B S hS X F, hZ⟩).property)
     (hG : G.IsQuasicoherentOnSite)
     (e : (modulePushforward B S hS (closedSubspaceInclusion B S hS X
       ⟨schemeTheoreticSupport B S hS X F, hZ⟩)).obj G ≅ F) :
     IsCoherent B S hS
-      (closedSubspaceToSpace B S hS X ⟨schemeTheoreticSupport B S hS X F, hZ⟩).1
-      (closedSubspaceToSpace B S hS X ⟨schemeTheoreticSupport B S hS X F, hZ⟩).2 G
+      (closedSubspaceToSpace B S hS X ⟨schemeTheoreticSupport B S hS X F, hZ⟩).obj
+      (closedSubspaceToSpace B S hS X ⟨schemeTheoreticSupport B S hS X F, hZ⟩).property G
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_module_on_coherentSchemeTheoreticSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSchemeTheoreticSupport.lean, line 166](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSchemeTheoreticSupport.lean#L166).
+**`AlgebraicGeometry.Space.isCoherent_module_on_coherentSchemeTheoreticSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/CoherentSchemeTheoreticSupport.lean, line 167](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/CoherentSchemeTheoreticSupport.lean#L167).
 
 > **Stacks 07UG.**  Let `X` be a locally Noetherian algebraic space over `S`, let `F` be a
 > coherent `𝒪_X`-module, let `i : Z → X` be the scheme-theoretic support of `F` and let `G` be
@@ -491,24 +491,24 @@ theorem isCoherent_module_on_schemeTheoreticSupport
 
 ```lean
 theorem isCoherent_module_on_coherentSchemeTheoreticSupport
-    (hX : HasEtaleLocalProperty B S hS X.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (F : Modules.{u, u} B S hS X.1 X.2) [IsCoherent B S hS X.1 X.2 F]
+    (hX : HasEtaleLocalProperty B S hS X.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (F : Modules.{u, u} B S hS X.obj X.property) [IsCoherent B S hS X.obj X.property F]
     (G : Modules.{u, u} B S hS
-      (closedSubspaceToSpace B S hS X (coherentSchemeTheoreticSupport B S hS X F)).1
-      (closedSubspaceToSpace B S hS X (coherentSchemeTheoreticSupport B S hS X F)).2)
+      (closedSubspaceToSpace B S hS X (coherentSchemeTheoreticSupport B S hS X F)).obj
+      (closedSubspaceToSpace B S hS X (coherentSchemeTheoreticSupport B S hS X F)).property)
     (hG : G.IsQuasicoherentOnSite)
     (e : (modulePushforward B S hS (closedSubspaceInclusion B S hS X
       (coherentSchemeTheoreticSupport B S hS X F))).obj G ≅ F) :
     IsCoherent B S hS
-      (closedSubspaceToSpace B S hS X (coherentSchemeTheoreticSupport B S hS X F)).1
-      (closedSubspaceToSpace B S hS X (coherentSchemeTheoreticSupport B S hS X F)).2 G
+      (closedSubspaceToSpace B S hS X (coherentSchemeTheoreticSupport B S hS X F)).obj
+      (closedSubspaceToSpace B S hS X (coherentSchemeTheoreticSupport B S hS X F)).property G
 ```
 
 ## Tag 08AM, a lemma
 
 [Tag 08AM](https://stacks.math.columbia.edu/tag/08AM) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.pushforwardCoherentEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionCoherentEquivalence.lean, line 299](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionCoherentEquivalence.lean#L299).
+**`AlgebraicGeometry.Space.pushforwardCoherentEquivalence`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionCoherentEquivalence.lean, line 303](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionCoherentEquivalence.lean#L303).
 
 > **Stacks 08AM.**  Let `S` be a scheme, let `i : Z ⟶ X` be a closed immersion of locally
 > Noetherian algebraic spaces over `S` and let `ℐ ⊆ 𝒪_X` be the quasi-coherent sheaf of ideals
@@ -532,16 +532,16 @@ theorem isCoherent_module_on_coherentSchemeTheoreticSupport
 
 ```lean
 def pushforwardCoherentEquivalence
-    (hX : HasEtaleLocalProperty B S hS X.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
-    (hZ : HasEtaleLocalProperty B S hS Z.1 (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (hX : HasEtaleLocalProperty B S hS X.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
+    (hZ : HasEtaleLocalProperty B S hS Z.obj (fun T : Scheme.{u} => IsLocallyNoetherian T))
     (i : Z ⟶ X) (hi : IsClosedImmersion B S hS i.hom) :
-    Σ e : CoherentModules.{u, u} B S hS Z.1 Z.2 ≌
+    Σ e : CoherentModules.{u, u} B S hS Z.obj Z.property ≌
         (coherentAnnihilatedByKerIdeal B S hS i).FullSubcategory,
       e.functor ⋙ ObjectProperty.ι (coherentAnnihilatedByKerIdeal B S hS i) ≅
         ObjectProperty.ι _ ⋙ modulePushforward B S hS i
 ```
 
-**`AlgebraicGeometry.Space.coherentModulePushforward`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionModulePushforward.lean, line 340](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionModulePushforward.lean#L340). The attribute's comment: “the induced functor into the modules annihilated by the ideal”.
+**`AlgebraicGeometry.Space.coherentModulePushforward`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionModulePushforward.lean, line 341](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionModulePushforward.lean#L341). The attribute's comment: “the induced functor into the modules annihilated by the ideal”.
 
 > **Stacks 08AM**, the induced functor, with the target weakened: direct image as a functor
 > `Coh(𝒪_X) ⥤ {𝓕 ∈ Mod(𝒪_Y) | 𝓘𝓕 = 0}` from the coherent modules of Stacks 07UA.
@@ -551,11 +551,11 @@ def pushforwardCoherentEquivalence
 
 ```lean
 def coherentModulePushforward (f : X ⟶ Y) :
-    CoherentModules.{u, u} B S hS X.1 X.2 ⥤
+    CoherentModules.{u, u} B S hS X.obj X.property ⥤
       (annihilatedByKerIdeal B S hS f).FullSubcategory
 ```
 
-**`AlgebraicGeometry.Space.fullyFaithfulCoherentModulePushforward`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionModulePushforward.lean, line 361](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionModulePushforward.lean#L361). The attribute's comment: “full faithfulness of the direct image on coherent modules”.
+**`AlgebraicGeometry.Space.fullyFaithfulCoherentModulePushforward`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionModulePushforward.lean, line 362](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ClosedImmersionModulePushforward.lean#L362). The attribute's comment: “full faithfulness of the direct image on coherent modules”.
 
 > **Stacks 08AM**, the full-faithfulness half of the equivalence: direct image along a closed
 > immersion of algebraic spaces is fully faithful on coherent modules.
@@ -573,7 +573,7 @@ def fullyFaithfulCoherentModulePushforward (f : X ⟶ Y)
 
 [Tag 07UH](https://stacks.math.columbia.edu/tag/07UH) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isZero_rightDerived_and_isCoherent_modulePushforward_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageCoherentVanishing.lean, line 50](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageCoherentVanishing.lean#L50).
+**`AlgebraicGeometry.Space.isZero_rightDerived_and_isCoherent_modulePushforward_of_isFinite`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageCoherentVanishing.lean, line 52](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageCoherentVanishing.lean#L52).
 
 > **Stacks 07UH.**  Let `f : X ⟶ Y` be a finite morphism of algebraic spaces over `S` with `Y`
 > locally Noetherian, and let `𝓕` be a coherent `𝒪_X`-module.  Then `R^p f_*𝓕 = 0` for every
@@ -582,14 +582,14 @@ def fullyFaithfulCoherentModulePushforward (f : X ⟶ Y)
 ```lean
 theorem isZero_rightDerived_and_isCoherent_modulePushforward_of_isFinite
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (hf : IsFinite B S hS f.hom)
-    (hY : HasEtaleLocalProperty B S hS Y.1 (fun T : Scheme.{u} ↦ IsLocallyNoetherian T))
-    (G : Modules.{u, u} B S hS X.1 X.2) (hG : IsCoherent B S hS X.1 X.2 G) :
-    (have := hasInjectiveResolutions_modules B S hS X.1 X.2
+    (hY : HasEtaleLocalProperty B S hS Y.obj (fun T : Scheme.{u} ↦ IsLocallyNoetherian T))
+    (G : Modules.{u, u} B S hS X.obj X.property) (hG : IsCoherent B S hS X.obj X.property G) :
+    (have := hasInjectiveResolutions_modules B S hS X.obj X.property
       ∀ p : ℕ, 0 < p → IsZero (((modulePushforward B S hS f).rightDerived p).obj G)) ∧
-      IsCoherent B S hS Y.1 Y.2 ((modulePushforward B S hS f).obj G)
+      IsCoherent B S hS Y.obj Y.property ((modulePushforward B S hS f).obj G)
 ```
 
-**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_of_isFinite_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageVanishingUnconditional.lean, line 81](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageVanishingUnconditional.lean#L81). The attribute's comment: “vanishing of the higher direct images, with nothing carried”.
+**`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_of_isFinite_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageVanishingUnconditional.lean, line 83](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageVanishingUnconditional.lean#L83). The attribute's comment: “vanishing of the higher direct images, with nothing carried”.
 
 > **The vanishing half of Stacks 07UH.**  For a finite morphism `f : X ⟶ Y` of algebraic
 > spaces over `S`, a coherent `𝒪_X`-module `𝓕` and `p > 0`, the higher direct image vanishes:
@@ -611,13 +611,13 @@ theorem isZero_rightDerived_and_isCoherent_modulePushforward_of_isFinite
 ```lean
 theorem isZero_rightDerived_modulePushforward_of_isFinite_of_isCoherent
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (hf : IsFinite B S hS f.hom)
-    (G : Modules.{u, u} B S hS X.1 X.2) (hG : IsCoherent B S hS X.1 X.2 G) (p : ℕ)
+    (G : Modules.{u, u} B S hS X.obj X.property) (hG : IsCoherent B S hS X.obj X.property G) (p : ℕ)
     (hp : 0 < p) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
     IsZero (((modulePushforward B S hS f).rightDerived p).obj G)
 ```
 
-**`AlgebraicGeometry.Space.isCoherent_modulePushforward_of_isFinite'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperRepresentableDirectImageCoherence.lean, line 190](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ProperRepresentableDirectImageCoherence.lean#L190). The attribute's comment: “coherence of the direct image”.
+**`AlgebraicGeometry.Space.isCoherent_modulePushforward_of_isFinite'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ProperRepresentableDirectImageCoherence.lean, line 192](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ProperRepresentableDirectImageCoherence.lean#L192). The attribute's comment: “coherence of the direct image”.
 
 > **Stacks 07UH, coherence of the direct image.**  Let `f : X ⟶ Y` be a finite morphism of
 > algebraic spaces over `S` with `Y` locally Noetherian, and let `𝓕` be a coherent `𝒪_X`-module.
@@ -632,14 +632,14 @@ theorem isZero_rightDerived_modulePushforward_of_isFinite_of_isCoherent
 
 ```lean
 theorem isCoherent_modulePushforward_of_isFinite' (f : X ⟶ Y) (hf : IsFinite B S hS f.hom)
-    (hY : HasEtaleLocalProperty B S hS Y.1 (fun T : Scheme.{u} ↦ IsLocallyNoetherian T))
-    (M : Modules.{u, u} B S hS X.1 X.2) (hM : IsCoherent B S hS X.1 X.2 M) :
-    IsCoherent B S hS Y.1 Y.2 ((modulePushforward B S hS f).obj M)
+    (hY : HasEtaleLocalProperty B S hS Y.obj (fun T : Scheme.{u} ↦ IsLocallyNoetherian T))
+    (M : Modules.{u, u} B S hS X.obj X.property) (hM : IsCoherent B S hS X.obj X.property M) :
+    IsCoherent B S hS Y.obj Y.property ((modulePushforward B S hS f).obj M)
 ```
 
 Declarations registered for the tag:
 
-- [`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_of_isFinite_of_isQuasicoherent`](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageVanishing.lean#L44), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/FinitePushforwardTwist.lean, line 127](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FinitePushforwardTwist.lean#L127) (StacksFrontier): “vanishing of the higher direct images R^p f\_* F, p > 0”.
+- [`AlgebraicGeometry.Space.isZero_rightDerived_modulePushforward_of_isFinite_of_isQuasicoherent`](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FiniteDirectImageVanishing.lean#L46), declared in the repository, registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/FinitePushforwardTwist.lean, line 132](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FinitePushforwardTwist.lean#L132) (StacksFrontier): “vanishing of the higher direct images R^p f\_* F, p > 0”.
 
 ## Depends on
 
@@ -648,4 +648,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.12, Tag 07U9](https://stacks.math.columbia.edu/tag/07U9)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

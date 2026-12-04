@@ -1,6 +1,6 @@
 # 15 More on Algebra
 
-Chapter 15 of the Stacks Project, *More on Algebra*, [Tag 05E3](https://stacks.math.columbia.edu/tag/05E3): the 127 sections of its 130 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 1,016 tags are carried by 1,185 declarations of the repository (all in StacksFrontier) and 51 registered declarations.
+Chapter 15 of the Stacks Project, *More on Algebra*, [Tag 05E3](https://stacks.math.columbia.edu/tag/05E3): the 127 sections of its 130 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 1,016 tags are carried by 1,183 declarations of the repository (all in StacksFrontier) and 51 registered declarations.
 
 ## [15 More on Algebra: the… to 15.21 Descent of flatness along…](part-01/README.md)
 

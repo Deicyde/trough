@@ -8,13 +8,13 @@ proof: formalized
 
 # 74.19 Properties of morphisms local in the étale topology on the source
 
-Section 74.19 of the Stacks Project, [Tag 06F3](https://stacks.math.columbia.edu/tag/06F3). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 74.19 of the Stacks Project, [Tag 06F3](https://stacks.math.columbia.edu/tag/06F3). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 06F4, a lemma
 
 [Tag 06F4](https://stacks.math.columbia.edu/tag/06F4) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEtale_isLocalAtSource_etale`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSource/Etale.lean, line 73](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSource/Etale.lean#L73).
+**`AlgebraicGeometry.Space.isEtale_isLocalAtSource_etale`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSource/Etale.lean, line 73](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSource/Etale.lean#L73).
 
 > **Stacks 06F4.** Étaleness of a morphism of algebraic spaces over `S` is local on the
 > source for the étale topology.
@@ -30,7 +30,7 @@ instance isEtale_isLocalAtSource_etale :
 
 [Tag 06F5](https://stacks.math.columbia.edu/tag/06F5) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isLocallyQuasiFinite_isLocalAtSource_etale`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSource/Etale.lean, line 92](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSource/Etale.lean#L92).
+**`AlgebraicGeometry.Space.isLocallyQuasiFinite_isLocalAtSource_etale`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSource/Etale.lean, line 92](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSource/Etale.lean#L92).
 
 > **Stacks 06F5.** Local quasi-finiteness of a morphism of algebraic spaces over `S` is local
 > on the source for the étale topology.
@@ -46,7 +46,7 @@ instance isLocallyQuasiFinite_isLocalAtSource_etale :
 
 [Tag 06F6](https://stacks.math.columbia.edu/tag/06F6) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.unramified_isLocalAtSource_etale`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleSourceLocalityTransfer.lean, line 153](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleSourceLocalityTransfer.lean#L153).
+**`AlgebraicGeometry.Space.unramified_isLocalAtSource_etale`**, an instance in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleSourceLocalityTransfer.lean, line 153](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleSourceLocalityTransfer.lean#L153).
 
 > **Stacks 06F6.** Unramifiedness of a morphism of algebraic spaces over `S` is local on the
 > source for the étale topology of Stacks 03YH.
@@ -70,4 +70,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 74.19, Tag 06F3](https://stacks.math.columbia.edu/tag/06F3)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

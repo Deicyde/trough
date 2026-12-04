@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.25 Normalization revisited
 
-Section 76.25 of the Stacks Project, [Tag 082D](https://stacks.math.columbia.edu/tag/082D). 2 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.25 of the Stacks Project, [Tag 082D](https://stacks.math.columbia.edu/tag/082D). 2 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 082E, a lemma
 
 [Tag 082E](https://stacks.math.columbia.edu/tag/082E) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_iso_algebraPullback_integralClosureSheaf_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntegralClosureSmoothPullbackUnconditional.lean, line 243](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/IntegralClosureSmoothPullbackUnconditional.lean#L243). References: SGA 3 X (8.9), “partial”.
+**`AlgebraicGeometry.Space.exists_iso_algebraPullback_integralClosureSheaf_unconditional`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntegralClosureSmoothPullbackUnconditional.lean, line 246](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/IntegralClosureSmoothPullbackUnconditional.lean#L246). References: SGA 3 X (8.9), “partial”.
 
 > **Stacks 082E.** Let `f : Y ⟶ X` be a smooth morphism of algebraic spaces over `S` and let
 > `A` be a quasi-coherent sheaf of commutative `𝒪_X`-algebras. The integral closure of `𝒪_Y` in
@@ -25,7 +25,7 @@ Section 76.25 of the Stacks Project, [Tag 082D](https://stacks.math.columbia.edu
 ```lean
 theorem exists_iso_algebraPullback_integralClosureSheaf_unconditional (f : Y ⟶ X)
     (hf : IsSmooth B S hS f.hom)
-    (A : AlgebraSheaf.{u, u} B S hS X.1 X.2) (hA : A.IsQuasicoherent) :
+    (A : AlgebraSheaf.{u, u} B S hS X.obj X.property) (hA : A.IsQuasicoherent) :
     ∃ e : (algebraPullback B S hS f).obj (AlgebraSheaf.integralClosureSheaf A) ≅
         AlgebraSheaf.integralClosureSheaf ((algebraPullback B S hS f).obj A),
       e.hom ≫ AlgebraSheaf.integralClosureInclusion ((algebraPullback B S hS f).obj A) =
@@ -36,7 +36,7 @@ theorem exists_iso_algebraPullback_integralClosureSheaf_unconditional (f : Y ⟶
 
 [Tag 082F](https://stacks.math.columbia.edu/tag/082F) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsRelativeNormalization.existsUnique_iso_baseChange_of_isSmooth`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationInSmoothBaseChange.lean, line 174](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationInSmoothBaseChange.lean#L174). The attribute's comment: “X₂' ≅ X₂ ×\_\{X₁} X₁' for f qcqs and φ smooth, for normalizations given by the universal property of Tag 0823”.
+**`AlgebraicGeometry.Space.IsRelativeNormalization.existsUnique_iso_baseChange_of_isSmooth`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationInSmoothBaseChange.lean, line 174](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationInSmoothBaseChange.lean#L174). The attribute's comment: “X₂' ≅ X₂ ×\_\{X₁} X₁' for f qcqs and φ smooth, for normalizations given by the universal property of Tag 0823”.
 
 > **Stacks 082F.**  Let `Y₂ = X₂ ×_{X₁} Y₁` be a fibre square of algebraic spaces over `S`
 > with `f : Y₁ ⟶ X₁` quasi-compact and quasi-separated and `φ : X₂ ⟶ X₁` smooth, and let
@@ -57,7 +57,7 @@ theorem existsUnique_iso_baseChange_of_isSmooth
     ∃! e : X₂' ≅ P, f₂' ≫ e.hom = hnorm₁.baseChangeFactorization sq sqP ∧ e.hom ≫ p = ν₂
 ```
 
-**`AlgebraicGeometry.Space.existsUnique_iso_normalizationInQcqs_baseChange_of_isSmooth`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationInSmoothBaseChange.lean, line 203](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationInSmoothBaseChange.lean#L203). The attribute's comment: “X₂' ≅ X₂ ×\_\{X₁} X₁' for f qcqs and φ smooth, for the normalizations of Tag 0822”.
+**`AlgebraicGeometry.Space.existsUnique_iso_normalizationInQcqs_baseChange_of_isSmooth`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationInSmoothBaseChange.lean, line 203](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationInSmoothBaseChange.lean#L203). The attribute's comment: “X₂' ≅ X₂ ×\_\{X₁} X₁' for f qcqs and φ smooth, for the normalizations of Tag 0822”.
 
 > **Stacks 082F, for the normalizations of Stacks 0822.**  Let `Y₂ = X₂ ×_{X₁} Y₁` be a fibre
 > square of algebraic spaces over `S` with `f : Y₁ ⟶ X₁` quasi-compact and quasi-separated and
@@ -74,12 +74,12 @@ theorem existsUnique_iso_normalizationInQcqs_baseChange_of_isSmooth (f : Y₁ �
     (sqP : IsPullback p q φ (normalizationInQcqsHom B S hS f hfqc hfqs)) {f₂P : Y₂ ⟶ P}
     (h₁ : f₂P ≫ q = g ≫ toNormalizationInQcqs f hfqc hfqs) (h₂ : f₂P ≫ p = f₂) :
     ∃ (hqc₂ : IsQuasiCompact B S hS f₂.hom) (hqs₂ : IsQuasiSeparated B S hS f₂.hom),
-      ∃! e : (normalizationInQcqs B S hS f₂ hqc₂ hqs₂).1 ≅ P.1,
+      ∃! e : (normalizationInQcqs B S hS f₂ hqc₂ hqs₂).obj ≅ P.obj,
         (toNormalizationInQcqs f₂ hqc₂ hqs₂).hom ≫ e.hom = f₂P.hom ∧
           e.hom ≫ p.hom = (normalizationInQcqsHom B S hS f₂ hqc₂ hqs₂).hom
 ```
 
-**`AlgebraicGeometry.Space.IsRelativeNormalization.existsUnique_baseChangeComparison`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationSmoothBaseChange.lean, line 166](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationSmoothBaseChange.lean#L166). The attribute's comment: “the morphism h of the proof: the base change X₂ ×\_\{X₁} X₁' ⟶ X₂ is integral and f₂ factors through it, so the universal property of Tag 0823 supplies a unique h”.
+**`AlgebraicGeometry.Space.IsRelativeNormalization.existsUnique_baseChangeComparison`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NormalizationSmoothBaseChange.lean, line 166](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NormalizationSmoothBaseChange.lean#L166). The attribute's comment: “the morphism h of the proof: the base change X₂ ×\_\{X₁} X₁' ⟶ X₂ is integral and f₂ factors through it, so the universal property of Tag 0823 supplies a unique h”.
 
 > **Stacks 082F, the morphism `h`.**  The base change `X₂ ×_{X₁} X₁' ⟶ X₂` is an integral
 > morphism through which `f₂` factors, so the universal property of the normalization `X₂'` of
@@ -103,4 +103,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.25, Tag 082D](https://stacks.math.columbia.edu/tag/082D)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

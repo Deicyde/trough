@@ -8,13 +8,13 @@ proof: formalized
 
 # 87.33 Maps out of affine formal schemes
 
-Section 87.33 of the Stacks Project, [Tag 0AQE](https://stacks.math.columbia.edu/tag/0AQE). 4 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 87.33 of the Stacks Project, [Tag 0AQE](https://stacks.math.columbia.edu/tag/0AQE). 4 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0AQF, a lemma
 
 [Tag 0AQF](https://stacks.math.columbia.edu/tag/0AQF) in the Stacks Project.
 
-**`AlgebraicGeometry.FormalSpace.exists_formalSpectrumToSpec`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAffine.lean, line 180](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAffine.lean#L180). The attribute's comment: “canonical map”.
+**`AlgebraicGeometry.FormalSpace.exists_formalSpectrumToSpec`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAffine.lean, line 180](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAffine.lean#L180). The attribute's comment: “canonical map”.
 
 > The canonical formal-to-ordinary-spectrum map exists and restricts to the
 > quotient-spectrum map at every stage.
@@ -24,7 +24,7 @@ public theorem exists_formalSpectrumToSpec
     (D : QuotientSystem B S hS A)
     (hAS : B.Contains (Spec (.of A))) (fA : Spec (.of A) ⟶ S)
     (hcompat : ∀ J : { I : Ideal A // TopologicalRing.IsWeakIdealOfDefinition I },
-      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ fA = D.overS J) :
+      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ fA = D.overS J) :
     ∃ q : formalSpectrum D ⟶
       (Sheaf.sheafifiedYoneda (BigFppfOver.topology B S hS)).obj
         ((BigAffineFppf.inclusion B S hS).obj (specOver hAS fA)),
@@ -35,7 +35,7 @@ public theorem exists_formalSpectrumToSpec
               (stageToSpec D hAS fA J (hcompat J)))
 ```
 
-**`AlgebraicGeometry.FormalSpace.bijective_map_into_affine`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAffine.lean, line 495](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAffine.lean#L495). The attribute's comment: “bijectivity”.
+**`AlgebraicGeometry.FormalSpace.bijective_map_into_affine`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAffine.lean, line 496](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAffine.lean#L496). The attribute's comment: “bijectivity”.
 
 > For an affine target over `S`, restriction to the quotient spectra is a
 > bijection on morphisms over `S`. The ordinary spectrum need not belong to the
@@ -48,7 +48,7 @@ public theorem bijective_map_into_affine
     (D : QuotientSystem B S hS A)
     (fA : Spec (.of A) ⟶ S)
     (hcompat : ∀ J : { I : Ideal A // TopologicalRing.IsWeakIdealOfDefinition I },
-      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ fA = D.overS J)
+      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ fA = D.overS J)
     (X : BigAffineFppf B S hS) :
     Function.Bijective (restrictToFormalSpectrum D fA hcompat
       ((BigAffineFppf.inclusion B S hS).obj X))
@@ -58,7 +58,7 @@ public theorem bijective_map_into_affine
 
 [Tag 0AQG](https://stacks.math.columbia.edu/tag/0AQG) in the Stacks Project.
 
-**`AlgebraicGeometry.FormalSpace.existsUnique_equiv_specHom_formalSpectrumHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToScheme.lean, line 610](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToScheme.lean#L610). References: SGA 3 XV (1.4).
+**`AlgebraicGeometry.FormalSpace.existsUnique_equiv_specHom_formalSpectrumHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToScheme.lean, line 611](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToScheme.lean#L611). References: SGA 3 XV (1.4).
 
 > The canonical bijection between maps from a spectrum and from its formal
 > spectrum to an `S`-scheme, characterized by restriction to every weak quotient.
@@ -72,7 +72,7 @@ public theorem existsUnique_equiv_specHom_formalSpectrumHom
     (D : QuotientSystem B S hS A)
     (p : Spec (.of A) ⟶ S)
     (hp : ∀ J : { I : Ideal A // TopologicalRing.IsWeakIdealOfDefinition I },
-      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ p = D.overS J)
+      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ p = D.overS J)
     (I : Ideal A) (hI : TopologicalRing.IsWeakIdealOfDefinition I)
     [IsLocalRing (A ⧸ I)]
     (X : Scheme.{u}) (hX : B.Contains X) (xS : X ⟶ S) :
@@ -85,7 +85,7 @@ public theorem existsUnique_equiv_specHom_formalSpectrumHom
     (J : { I : Ideal A // TopologicalRing.IsWeakIdealOfDefinition I }),
         ∃ g : (BigAffineFppf.inclusion B S hS).obj (D.stage J) ⟶ Xo,
           B.inclusion.map g.left =
-              Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ f.left ∧
+              Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ f.left ∧
             formalSpectrumInclusion D (OrderDual.toDual J) ≫ e f =
               (Sheaf.sheafifiedYoneda (BigFppfOver.topology B S hS)).map g
 ```
@@ -94,7 +94,7 @@ public theorem existsUnique_equiv_specHom_formalSpectrumHom
 
 [Tag 0AQH](https://stacks.math.columbia.edu/tag/0AQH) in the Stacks Project.
 
-**`AlgebraicGeometry.FormalSpace.injective_map_into_algebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean, line 289](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean#L289). The attribute's comment: “injectivity”. References: SGA 3 XV (1.4), “injectivity of (*)”; SGA 3 XI (3.3), “injectivity”.
+**`AlgebraicGeometry.FormalSpace.injective_map_into_algebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean, line 287](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean#L287). The attribute's comment: “injectivity”. References: SGA 3 XV (1.4), “injectivity of (*)”; SGA 3 XI (3.3), “injectivity”.
 
 > **The injectivity half of Stacks 0AQH**, in the shape of the bijectivity statement:
 > restriction along the canonical map `Spf R ⟶ Spec R` is injective on morphisms to an
@@ -110,10 +110,10 @@ public theorem injective_map_into_algebraicSpace
     (hR : IsNoetherianCompleteLocalRing R)
     (D : QuotientSystem B S hS R)
     (hD : ∀ n : ℕ, ∃ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      J.1 ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
+      J.val ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
     (hRS : B.Contains (Spec (.of R))) (p : Spec (.of R) ⟶ S)
     (hp : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ p = D.overS J)
+      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ p = D.overS J)
     (X : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (hX : IsAlgebraicSpace B S hS X) :
     Function.Injective (fun f :
       (Sheaf.sheafifiedYoneda (BigFppfOver.topology B S hS)).obj
@@ -121,7 +121,7 @@ public theorem injective_map_into_algebraicSpace
       formalSpectrumToSpec D hRS p hp ≫ f)
 ```
 
-**`AlgebraicGeometry.FormalSpace.surjective_map_into_algebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean, line 2886](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean#L2886). The attribute's comment: “surjectivity”.
+**`AlgebraicGeometry.FormalSpace.surjective_map_into_algebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean, line 2885](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean#L2885). The attribute's comment: “surjectivity”.
 
 > **The surjectivity half of Stacks 0AQH.** Restriction along the canonical map
 > `Spf R ⟶ Spec R` hits every morphism from the formal spectrum of a Noetherian complete local
@@ -136,12 +136,12 @@ public theorem surjective_map_into_algebraicSpace
     (hR : IsNoetherianCompleteLocalRing R)
     (D : QuotientSystem B S hS R)
     (hD₁ : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.1)
+      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.val)
     (hD : ∀ n : ℕ, ∃ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      J.1 ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
+      J.val ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
     (hRS : B.Contains (Spec (.of R))) (p : Spec (.of R) ⟶ S)
     (hp : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ p = D.overS J)
+      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ p = D.overS J)
     (X : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (hX : IsAlgebraicSpace B S hS X) :
     Function.Surjective (fun f :
       (Sheaf.sheafifiedYoneda (BigFppfOver.topology B S hS)).obj
@@ -149,7 +149,7 @@ public theorem surjective_map_into_algebraicSpace
       formalSpectrumToSpec D hRS p hp ≫ f)
 ```
 
-**`AlgebraicGeometry.FormalSpace.bijective_map_into_algebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean, line 2908](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean#L2908).
+**`AlgebraicGeometry.FormalSpace.bijective_map_into_algebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean, line 2907](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalSpace/MapsToAlgebraicSpace.lean#L2907).
 
 > **Stacks 0AQH.** For `R` a Noetherian complete local `S`-algebra and `X` an algebraic
 > space over `S`, restriction along `Spf R ⟶ Spec R` is a bijection
@@ -161,12 +161,12 @@ public theorem bijective_map_into_algebraicSpace
     (hR : IsNoetherianCompleteLocalRing R)
     (D : QuotientSystem B S hS R)
     (hD₁ : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.1)
+      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.val)
     (hD : ∀ n : ℕ, ∃ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      J.1 ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
+      J.val ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
     (hRS : B.Contains (Spec (.of R))) (p : Spec (.of R) ⟶ S)
     (hp : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ p = D.overS J)
+      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ p = D.overS J)
     (X : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (hX : IsAlgebraicSpace B S hS X) :
     Function.Bijective (fun f :
       (Sheaf.sheafifiedYoneda (BigFppfOver.topology B S hS)).obj
@@ -178,7 +178,7 @@ public theorem bijective_map_into_algebraicSpace
 
 [Tag 0GBU](https://stacks.math.columbia.edu/tag/0GBU) in the Stacks Project.
 
-**`AlgebraicGeometry.FormalSpace.existsUnique_algebraization_of_adic_into_completion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletion.lean, line 369](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletion.lean#L369). The attribute's comment: “The algebraization, its existence and uniqueness, and both inclusions of its fibre condition g⁻¹(T) = \{𝔪}, the second of them by Krull's intersection theorem.”.
+**`AlgebraicGeometry.FormalSpace.existsUnique_algebraization_of_adic_into_completion`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletion.lean, line 369](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletion.lean#L369). The attribute's comment: “The algebraization, its existence and uniqueness, and both inclusions of its fibre condition g⁻¹(T) = \{𝔪}, the second of them by Krull's intersection theorem.”.
 
 > **Stacks 0GBU.** Let `S` be a scheme, `X` an algebraic space over `S` and `T` a closed
 > set of points of `X` whose complementary open subspace has quasi-compact inclusion into `X`.
@@ -201,18 +201,18 @@ public theorem existsUnique_algebraization_of_adic_into_completion
     (hR : IsNoetherianCompleteLocalRing R)
     (D : QuotientSystem B S hS R)
     (hD₁ : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.1)
+      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.val)
     (hD : ∀ n : ℕ, ∃ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      J.1 ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
+      J.val ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
     (hRS : B.Contains (Spec (.of R))) (q : Spec (.of R) ⟶ S)
     (hq : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ q = D.overS J)
+      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ q = D.overS J)
     (X : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (hX : IsAlgebraicSpace B S hS X)
     (T : Set (Space.points B S hS X))
     (hT : @IsClosed _ (Space.pointTopology B S hS X) T)
     (_hTqc : letI : TopologicalSpace (Space.points B S hS X) := Space.pointTopology B S hS X
       Space.IsQuasiCompact B S hS
-        ((Space.openSubspacesOrderIso B S hS X hX).symm ⟨Tᶜ, hT.isOpen_compl⟩).1.ι)
+        ((Space.openSubspacesOrderIso B S hS X hX).symm ⟨Tᶜ, hT.isOpen_compl⟩).val.ι)
     (P : formalSpectrum D ⟶ Space.completionSheaf B S hS X T)
     (hPadic : Space.IsRepresentableByAlgebraicSpacesULift.{u + 1} B S hS P.hom) :
     ∃! g : (Sheaf.sheafifiedYoneda (BigFppfOver.topology B S hS)).obj
@@ -222,7 +222,7 @@ public theorem existsUnique_algebraization_of_adic_into_completion
           (Sheaf.sectionEquiv (BigFppfOver.topology B S hS) g).down
 ```
 
-**`AlgebraicGeometry.FormalSpace.adicCompletionHomEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletionEquiv.lean, line 628](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletionEquiv.lean#L628). The attribute's comment: “The bijection between adic morphisms Spf R ⟶ X\_\{/T} and morphisms g : Spec R ⟶ X with g⁻¹(T) = \{𝔪}.”.
+**`AlgebraicGeometry.FormalSpace.adicCompletionHomEquiv`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletionEquiv.lean, line 629](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletionEquiv.lean#L629). The attribute's comment: “The bijection between adic morphisms Spf R ⟶ X\_\{/T} and morphisms g : Spec R ⟶ X with g⁻¹(T) = \{𝔪}.”.
 
 > **Stacks 0GBU.** Let `S` be a scheme, `X` an algebraic space over `S` and `T` a closed set of
 > points of `X` whose complementary open subspace has quasi-compact inclusion into `X`. Let `R` be
@@ -243,18 +243,18 @@ def adicCompletionHomEquiv
     (hR : IsNoetherianCompleteLocalRing R)
     (D : QuotientSystem B S hS R)
     (hD₁ : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.1)
+      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.val)
     (hD : ∀ n : ℕ, ∃ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      J.1 ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
+      J.val ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
     (hRS : B.Contains (Spec (.of R))) (q : Spec (.of R) ⟶ S)
     (hq : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ q = D.overS J)
+      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ q = D.overS J)
     (X : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (hX : IsAlgebraicSpace B S hS X)
     (T : Set (Space.points B S hS X))
     (hT : @IsClosed _ (Space.pointTopology B S hS X) T)
     (hTqc : letI : TopologicalSpace (Space.points B S hS X) := Space.pointTopology B S hS X
       Space.IsQuasiCompact B S hS
-        ((Space.openSubspacesOrderIso B S hS X hX).symm ⟨Tᶜ, hT.isOpen_compl⟩).1.ι) :
+        ((Space.openSubspacesOrderIso B S hS X hX).symm ⟨Tᶜ, hT.isOpen_compl⟩).val.ι) :
     { p : formalSpectrum D ⟶ Space.completionSheaf B S hS X T //
         Space.IsRepresentableByAlgebraicSpacesULift.{u + 1} B S hS p.hom } ≃
       { g : (Sheaf.sheafifiedYoneda (BigFppfOver.topology B S hS)).obj
@@ -263,7 +263,7 @@ def adicCompletionHomEquiv
           (Sheaf.sectionEquiv (BigFppfOver.topology B S hS) g).down }
 ```
 
-**`AlgebraicGeometry.FormalSpace.adicCompletionHomEquiv_apply_eq_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletionEquiv.lean, line 703](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletionEquiv.lean#L703). The attribute's comment: “The bijection is the correspondence: p ↦ g exactly when g restricts on Spf R to p followed by X\_\{/T} ⟶ X.”.
+**`AlgebraicGeometry.FormalSpace.adicCompletionHomEquiv_apply_eq_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletionEquiv.lean, line 706](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalSpace/AdicMapsIntoCompletionEquiv.lean#L706). The attribute's comment: “The bijection is the correspondence: p ↦ g exactly when g restricts on Spf R to p followed by X\_\{/T} ⟶ X.”.
 
 > **Stacks 0GBU, the correspondence.** The bijection `adicCompletionHomEquiv` sends an adic
 > `p : Spf R ⟶ X_{/T}` to `g : Spec R ⟶ X` with `g⁻¹(T) = {𝔪}` exactly when `g` restricts on
@@ -275,18 +275,18 @@ theorem adicCompletionHomEquiv_apply_eq_iff
     (hR : IsNoetherianCompleteLocalRing R)
     (D : QuotientSystem B S hS R)
     (hD₁ : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.1)
+      ∃ n : ℕ, (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n ≤ J.val)
     (hD : ∀ n : ℕ, ∃ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      J.1 ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
+      J.val ≤ (@IsLocalRing.maximalIdeal R _ hR.isLocal) ^ n)
     (hRS : B.Contains (Spec (.of R))) (q : Spec (.of R) ⟶ S)
     (hq : ∀ J : { I : Ideal R // TopologicalRing.IsWeakIdealOfDefinition I },
-      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.1)) ≫ q = D.overS J)
+      Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk J.val)) ≫ q = D.overS J)
     (X : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (hX : IsAlgebraicSpace B S hS X)
     (T : Set (Space.points B S hS X))
     (hT : @IsClosed _ (Space.pointTopology B S hS X) T)
     (hTqc : letI : TopologicalSpace (Space.points B S hS X) := Space.pointTopology B S hS X
       Space.IsQuasiCompact B S hS
-        ((Space.openSubspacesOrderIso B S hS X hX).symm ⟨Tᶜ, hT.isOpen_compl⟩).1.ι)
+        ((Space.openSubspacesOrderIso B S hS X hX).symm ⟨Tᶜ, hT.isOpen_compl⟩).val.ι)
     (p : { p : formalSpectrum D ⟶ Space.completionSheaf B S hS X T //
         Space.IsRepresentableByAlgebraicSpacesULift.{u + 1} B S hS p.hom })
     (g : { g : (Sheaf.sheafifiedYoneda (BigFppfOver.topology B S hS)).obj
@@ -294,7 +294,7 @@ theorem adicCompletionHomEquiv_apply_eq_iff
         PreimageEqClosedPoint hR T hRS q
           (Sheaf.sectionEquiv (BigFppfOver.topology B S hS) g).down }) :
     adicCompletionHomEquiv hR D hD₁ hD hRS q hq X hX T hT hTqc p = g ↔
-      formalSpectrumToSpec D hRS q hq ≫ g.1 = p.1 ≫ completionToUpliftedSheaf X hX T
+      formalSpectrumToSpec D hRS q hq ≫ g.val = p.val ≫ completionToUpliftedSheaf X hX T
 ```
 
 ## Depends on
@@ -304,4 +304,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 87.33, Tag 0AQE](https://stacks.math.columbia.edu/tag/0AQE)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

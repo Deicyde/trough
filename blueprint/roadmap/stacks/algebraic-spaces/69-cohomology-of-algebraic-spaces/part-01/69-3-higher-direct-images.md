@@ -8,13 +8,13 @@ proof: formalized
 
 # 69.3 Higher direct images
 
-Section 69.3 of the Stacks Project, [Tag 071Y](https://stacks.math.columbia.edu/tag/071Y). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 69.3 of the Stacks Project, [Tag 071Y](https://stacks.math.columbia.edu/tag/071Y). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 071Z, an equation
 
 [Tag 071Z](https://stacks.math.columbia.edu/tag/071Z) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_moduleHigherPushforwardEtaleBaseChangeComparison_etaleSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModuleEtaleBaseChangeHFace.lean, line 782](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ModuleEtaleBaseChangeHFace.lean#L782). The attribute's comment: “for the CANONICAL comparison map and for an ÉTALE square: g étale, not merely flat, so this is a special case of Stacks 073K part (1) and not that tag. The existing 071Z attribute carries an isomorphism with the right endpoints that is not identified with the canonical map”.
+**`AlgebraicGeometry.Space.isIso_moduleHigherPushforwardEtaleBaseChangeComparison_etaleSquare`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModuleEtaleBaseChangeHFace.lean, line 786](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ModuleEtaleBaseChangeHFace.lean#L786). The attribute's comment: “for the CANONICAL comparison map and for an ÉTALE square: g étale, not merely flat, so this is a special case of Stacks 073K part (1) and not that tag. The existing 071Z attribute carries an isomorphism with the right endpoints that is not identified with the canonical map”.
 
 > **Stacks 071Z read as a statement about the canonical maps, in the étale case.**  For a
 > cartesian square of algebraic spaces whose bottom arrow `g` is étale, the canonical base-change
@@ -44,7 +44,7 @@ theorem isIso_moduleHigherPushforwardEtaleBaseChangeComparison_etaleSquare
         (isEtale_of_isPullback B S hS f' i g f sq.flip hg)) n)
 ```
 
-**`AlgebraicGeometry.Space.moduleHigherPushforwardChartBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModuleHigherPushforwardEtaleBaseChange.lean, line 187](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ModuleHigherPushforwardEtaleBaseChange.lean#L187).
+**`AlgebraicGeometry.Space.moduleHigherPushforwardChartBaseChangeIso`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ModuleHigherPushforwardEtaleBaseChange.lean, line 186](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ModuleHigherPushforwardEtaleBaseChange.lean#L186).
 
 > For a representable morphism `f : X ⟶ Y` of algebraic
 > spaces and an étale scheme chart `V` of `Y`, the higher direct images of `𝒪_X`-modules commute
@@ -58,11 +58,11 @@ theorem isIso_moduleHigherPushforwardEtaleBaseChangeComparison_etaleSquare
 
 ```lean
 noncomputable def moduleHigherPushforwardChartBaseChangeIso (f : X ⟶ Y)
-    (hf : yoneda.relativelyRepresentable f.hom) (V : SmallEtale B S hS Y.1) (n : ℕ) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
+    (hf : yoneda.relativelyRepresentable f.hom) (V : SmallEtale B S hS Y.obj) (n : ℕ) :
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
     have := hasInjectiveResolutions_modules B S hS
-      (chartSpace B S hS X ((smallBaseChange B S hS f hf).obj V)).1
-      (chartSpace B S hS X ((smallBaseChange B S hS f hf).obj V)).2
+      (chartSpace B S hS X ((smallBaseChange B S hS f hf).obj V)).obj
+      (chartSpace B S hS X ((smallBaseChange B S hS f hf).obj V)).property
     etaleModulePullback B S hS
           (chartToSpace B S hS X ((smallBaseChange B S hS f hf).obj V))
           (isEtale_chartToSpace B S hS X ((smallBaseChange B S hS f hf).obj V)) ⋙
@@ -76,7 +76,7 @@ noncomputable def moduleHigherPushforwardChartBaseChangeIso (f : X ⟶ Y)
 
 [Tag 0720](https://stacks.math.columbia.edu/tag/0720) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isQuasicoherentOnSite_rightDerived_modulePushforward'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HigherPushforwardQuasicoherentUnconditional.lean, line 77](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/HigherPushforwardQuasicoherentUnconditional.lean#L77).
+**`AlgebraicGeometry.Space.isQuasicoherentOnSite_rightDerived_modulePushforward'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HigherPushforwardQuasicoherentUnconditional.lean, line 79](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/HigherPushforwardQuasicoherentUnconditional.lean#L79).
 
 > **Stacks 0720.** Let `f : X ⟶ Y` be a quasi-compact and quasi-separated morphism of
 > algebraic spaces over a scheme `S`, and let `F` be a quasi-coherent `𝒪_X`-module on the small
@@ -85,8 +85,8 @@ noncomputable def moduleHigherPushforwardChartBaseChangeIso (f : X ⟶ Y)
 ```lean
 theorem isQuasicoherentOnSite_rightDerived_modulePushforward' {X Y : AlgebraicSpaces B S hS}
     (f : X ⟶ Y) (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite] (i : ℕ) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite] (i : ℕ) :
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
     (((modulePushforward B S hS f).rightDerived i).obj F).IsQuasicoherentOnSite
 ```
 
@@ -94,7 +94,7 @@ theorem isQuasicoherentOnSite_rightDerived_modulePushforward' {X Y : AlgebraicSp
 
 [Tag 08EX](https://stacks.math.columbia.edu/tag/08EX) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.cohomologyAffineChartIsoSectionsHigherDirectImage`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageSectionsOverAffineChart.lean, line 96](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageSectionsOverAffineChart.lean#L96). The attribute's comment: “the complete statement at the source's own data, with no extra hypothesis: f quasi-compact and quasi-separated, F quasi-coherent, V an affine object of Y\_etale. The three inputs of the source's proof (03F3(1) for the etale inclusion, 072Z via 0731(3), and 0720 with 01XB on the small etale site) are theorems of the library, applied here. The cohomology over V times\_Y X is read as the right derived functor of the composite Gamma(V, f'\_* -), as in the library's form of Stacks 0D2U. The degree q ranges over the natural numbers, which loses nothing: in the right-derived-functor convention both sides vanish in negative degrees. This is the sole registration of 08EX”.
+**`AlgebraicGeometry.Space.cohomologyAffineChartIsoSectionsHigherDirectImage`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageSectionsOverAffineChart.lean, line 93](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/HigherDirectImageSectionsOverAffineChart.lean#L93). The attribute's comment: “the complete statement at the source's own data, with no extra hypothesis: f quasi-compact and quasi-separated, F quasi-coherent, V an affine object of Y\_etale. The three inputs of the source's proof (03F3(1) for the etale inclusion, 072Z via 0731(3), and 0720 with 01XB on the small etale site) are theorems of the library, applied here. The cohomology over V times\_Y X is read as the right derived functor of the composite Gamma(V, f'\_* -), as in the library's form of Stacks 0D2U. The degree q ranges over the natural numbers, which loses nothing: in the right-derived-functor convention both sides vanish in negative degrees. This is the sole registration of 08EX”.
 
 > **Stacks 08EX.** Let `f : X ⟶ Y` be a quasi-compact and quasi-separated morphism of
 > algebraic spaces over `S`, let `F` be a quasi-coherent `𝒪_X`-module and let `V` be an affine
@@ -106,23 +106,23 @@ theorem isQuasicoherentOnSite_rightDerived_modulePushforward' {X Y : AlgebraicSp
 ```lean
 def cohomologyAffineChartIsoSectionsHigherDirectImage (f : X ⟶ Y)
     (hfqc : IsQuasiCompact B S hS f.hom) (hfqs : IsQuasiSeparated B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : F.IsQuasicoherentOnSite)
-    (V : SmallEtale B S hS Y.1) (hV : IsAffineChart B S hS Y.1 V) (q : ℕ) :
-    have := hasInjectiveResolutions_modules B S hS X.1 X.2
-    have := hasInjectiveResolutions_modules B S hS (chartBaseChangeSpace B S hS f V).1
-      (chartBaseChangeSpace B S hS f V).2
-    have := enoughInjectives_modules B S hS (chartBaseChangeTarget B S hS V).1
-      (chartBaseChangeTarget B S hS V).2
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : F.IsQuasicoherentOnSite)
+    (V : SmallEtale B S hS Y.obj) (hV : IsAffineChart B S hS Y.obj V) (q : ℕ) :
+    have := hasInjectiveResolutions_modules B S hS X.obj X.property
+    have := hasInjectiveResolutions_modules B S hS (chartBaseChangeSpace B S hS f V).obj
+      (chartBaseChangeSpace B S hS f V).property
+    have := enoughInjectives_modules B S hS (chartBaseChangeTarget B S hS V).obj
+      (chartBaseChangeTarget B S hS V).property
     ((modulePushforward B S hS (chartBaseChangeProjection B S hS f V) ⋙
             globalSectionsFunctor.{u + 1, u, u, u}
               ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS
-                (chartBaseChangeTarget B S hS V).1
-                (chartBaseChangeTarget B S hS V).2).O))).rightDerived q).obj
+                (chartBaseChangeTarget B S hS V).obj
+                (chartBaseChangeTarget B S hS V).property).O))).rightDerived q).obj
         ((chartBaseChangeModulePullback B S hS f V).obj F) ≅
       (globalSectionsFunctor.{u + 1, u, u, u}
           ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS
-            (chartBaseChangeTarget B S hS V).1
-            (chartBaseChangeTarget B S hS V).2).O))).obj
+            (chartBaseChangeTarget B S hS V).obj
+            (chartBaseChangeTarget B S hS V).property).O))).obj
         ((etaleModulePullback B S hS (chartToSpace B S hS Y V)
             (isEtale_chartToSpace B S hS Y V)).obj
           (((modulePushforward B S hS f).rightDerived q).obj F))
@@ -135,4 +135,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 69.3, Tag 071Y](https://stacks.math.columbia.edu/tag/071Y)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

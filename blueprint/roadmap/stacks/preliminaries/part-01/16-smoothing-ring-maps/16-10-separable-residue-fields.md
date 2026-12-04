@@ -1,20 +1,20 @@
 ---
 declaration: section
 origin: cited
-lean: ogoma_ker_eq_of_localization, Stacks.Smoothing.exists_parameters_pow_mem_and_annihilator_sq_eq, Stacks.Smoothing.canBeResolved_of_isRegularLocalRing_of_isSeparableExtension
+lean: ogoma_ker_eq_of_localization, Stacks.Smoothing.exists_parameters_pow_mem_and_annihilator_sq_eq, Stacks.Smoothing.canBeResolved_of_isRegularLocalRing_of_isTranscendentalSeparable
 statement: formalized
 proof: formalized
 ---
 
 # 16.10 Separable residue fields
 
-Section 16.10 of the Stacks Project, [Tag 07FB](https://stacks.math.columbia.edu/tag/07FB). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 16.10 of the Stacks Project, [Tag 07FB](https://stacks.math.columbia.edu/tag/07FB). 3 tags here are carried by 3 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 07FC, a lemma
 
 [Tag 07FC](https://stacks.math.columbia.edu/tag/07FC) in the Stacks Project.
 
-**`ogoma_ker_eq_of_localization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Smoothing/OgomaKernelStabilization.lean, line 66](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/Smoothing/OgomaKernelStabilization.lean#L66).
+**`ogoma_ker_eq_of_localization`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Smoothing/OgomaKernelStabilization.lean, line 66](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Smoothing/OgomaKernelStabilization.lean#L66).
 
 > Stacks Tag 07FC (Ogoma's lemma). Over a Noetherian ring `A`, for a finite
 > `A`-module `M`, a multiplicative subset `S` and `π : A`, if multiplication by `π`
@@ -36,7 +36,7 @@ theorem ogoma_ker_eq_of_localization {A M : Type*} [CommRing A] [AddCommGroup M]
 
 [Tag 07FD](https://stacks.math.columbia.edu/tag/07FD) in the Stacks Project.
 
-**`Stacks.Smoothing.exists_parameters_pow_mem_and_annihilator_sq_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Smoothing/ParametersWithPowersInIdeal.lean, line 214](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/Smoothing/ParametersWithPowersInIdeal.lean#L214).
+**`Stacks.Smoothing.exists_parameters_pow_mem_and_annihilator_sq_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Smoothing/ParametersWithPowersInIdeal.lean, line 214](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Smoothing/ParametersWithPowersInIdeal.lean#L214).
 
 > **Stacks 07FD.** Let `Λ` be a Noetherian ring, let `I` and `q` be ideals of `Λ` with `q`
 > prime, and let `n`, `e` be positive integers. Assume that the extension of `q ^ n` to `Λ_q` is
@@ -58,7 +58,7 @@ theorem exists_parameters_pow_mem_and_annihilator_sq_eq
           Ideal.map (algebraMap Λ (Localization.AtPrime q)) q ∧
       (∀ i : Fin d, π i ^ n ∈ I) ∧
       (∀ i : Fin d, ∀ x : Λ ⧸ Ideal.span
-          (Set.range fun j : Fin i.1 => π (j.castLE (Nat.le_of_lt i.2)) ^ e),
+          (Set.range fun j : Fin i.val => π (j.castLE (Nat.le_of_lt i.isLt)) ^ e),
         x * Ideal.Quotient.mk _ (π i) = 0 ↔ x * Ideal.Quotient.mk _ (π i ^ 2) = 0)
 ```
 
@@ -66,14 +66,14 @@ theorem exists_parameters_pow_mem_and_annihilator_sq_eq
 
 [Tag 07FE](https://stacks.math.columbia.edu/tag/07FE) in the Stacks Project.
 
-**`Stacks.Smoothing.canBeResolved_of_isRegularLocalRing_of_isSeparableExtension`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Smoothing/SeparableResidueFieldResolution/RegularSeparableResolution.lean, line 83](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/Smoothing/SeparableResidueFieldResolution/RegularSeparableResolution.lean#L83).
+**`Stacks.Smoothing.canBeResolved_of_isRegularLocalRing_of_isTranscendentalSeparable`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Smoothing/SeparableResidueFieldResolution/RegularSeparableResolution.lean, line 83](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Smoothing/SeparableResidueFieldResolution/RegularSeparableResolution.lean#L83).
 
 > **Stacks 07FE.** Let `k → A → Λ ⊃ q` be a local smoothing situation over a field `k`
 > with `Λ` Noetherian, `q` minimal over `𝔥_A = √(H_{A/k} Λ)`, `Λ_q` a regular local ring and the
 > residue field extension `κ(q)/k` separable. Then the chain can be resolved at `q`.
 
 ```lean
-theorem canBeResolved_of_isRegularLocalRing_of_isSeparableExtension
+theorem canBeResolved_of_isRegularLocalRing_of_isTranscendentalSeparable
     (k : Type u) (A : Type v) (Lambda : Type w)
     [Field k] [CommRing A] [CommRing Lambda]
     [Algebra k A] [Algebra k Lambda] [Algebra A Lambda]
@@ -82,7 +82,7 @@ theorem canBeResolved_of_isRegularLocalRing_of_isSeparableExtension
     (hq : (Ideal.map (algebraMap A Lambda)
       (Stacks.Smoothing.singularIdeal k A)).radical.IsMinimalPrime q)
     [IsRegularLocalRing (Localization.AtPrime q)]
-    [Algebra.IsSeparableExtension k q.ResidueField] :
+    [Algebra.IsTranscendentalSeparable k q.ResidueField] :
     CanBeResolved k A Lambda q
 ```
 
@@ -93,4 +93,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 16.10, Tag 07FB](https://stacks.math.columbia.edu/tag/07FB)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

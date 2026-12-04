@@ -8,13 +8,13 @@ proof: formalized
 
 # 61.20 Derived completion in the constant Noetherian case
 
-Section 61.20 of the Stacks Project, [Tag 099L](https://stacks.math.columbia.edu/tag/099L). 2 tags here are carried by 14 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 61.20 of the Stacks Project, [Tag 099L](https://stacks.math.columbia.edu/tag/099L). 2 tags here are carried by 14 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 099M, a lemma
 
 [Tag 099M](https://stacks.math.columbia.edu/tag/099M) in the Stacks Project.
 
-**`AlgebraicGeometry.RingedSite.derivedCompletion_eq_rlim_constantAdicTower`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantNoetherianCompletion.lean, line 466](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantNoetherianCompletion.lean#L466).
+**`AlgebraicGeometry.RingedSite.derivedCompletion_eq_rlim_constantAdicTower`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantNoetherianCompletion.lean, line 481](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantNoetherianCompletion.lean#L481).
 
 > Let `𝒞` be a site, let `Λ` be a Noetherian ring and let `I ⊂ Λ` be an ideal. The left adjoint
 > `K ↦ K^∧` of the inclusion of the objects of `D(𝒞, Λ)` derived complete along `IΛ̲`
@@ -31,7 +31,7 @@ theorem derivedCompletion_eq_rlim_constantAdicTower
         IsDerivedLimit (constantAdicTower J Λ I K) K)
 ```
 
-**`Stacks.ModuleSheaf.exists_leftAdjoint_isDerivedLimitWithProjections_derivedReductionTower`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/DerivedTensorModuleSheaf/DerivedCompletion.lean, line 84](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/DerivedTensorModuleSheaf/DerivedCompletion.lean#L84). The attribute's comment: “the left adjoint is `K ↦ R lim (K ⊗^L Λ/Iⁿ)`”.
+**`Stacks.ModuleSheaf.exists_leftAdjoint_isDerivedLimitWithProjections_derivedReductionTower`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/DerivedTensorModuleSheaf/DerivedCompletion.lean, line 84](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/DerivedTensorModuleSheaf/DerivedCompletion.lean#L84). The attribute's comment: “the left adjoint is `K ↦ R lim (K ⊗^L Λ/Iⁿ)`”.
 
 > **The derived completion functor in the constant Noetherian case.** The inclusion of the
 > derived complete objects of `D(C, Λ)` has a left adjoint `K ↦ K^∧`, where `K^∧` is a derived limit
@@ -50,7 +50,7 @@ theorem exists_leftAdjoint_isDerivedLimitWithProjections_derivedReductionTower :
       ∀ K (n : ℕ), adj.unit.app K ≫ (π n).app K = (derivedReductionMap J Λ I K).app ⟨n⟩
 ```
 
-**`Stacks.ModuleSheaf.isDerivedComplete_iff_isDerivedLimitWithProjections_derivedReductionTower`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/DerivedTensorModuleSheaf/DerivedCompletion.lean, line 101](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/CategoryTheory/Sites/DerivedTensorModuleSheaf/DerivedCompletion.lean#L101). The attribute's comment: “in particular: `K` is complete iff `K = R lim (K ⊗^L Λ/Iⁿ)`”.
+**`Stacks.ModuleSheaf.isDerivedComplete_iff_isDerivedLimitWithProjections_derivedReductionTower`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/CategoryTheory/Sites/DerivedTensorModuleSheaf/DerivedCompletion.lean, line 101](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/CategoryTheory/Sites/DerivedTensorModuleSheaf/DerivedCompletion.lean#L101). The attribute's comment: “in particular: `K` is complete iff `K = R lim (K ⊗^L Λ/Iⁿ)`”.
 
 > **`K` is derived complete if and only if `K = R lim (K ⊗_Λ^L \underline{Λ/Iⁿ})`**, i.e.
 > `K`, with the reductions `K → K ⊗_Λ^L \underline{Λ/Iⁿ}`, is a derived limit of the reductions.
@@ -66,7 +66,7 @@ theorem isDerivedComplete_iff_isDerivedLimitWithProjections_derivedReductionTowe
 
 [Tag 099N](https://stacks.math.columbia.edu/tag/099N) in the Stacks Project.
 
-**`MorphismOfTopoi.isDerivedComplete_constantDerivedPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantPushforwardCompletion.lean, line 350](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantPushforwardCompletion.lean#L350). The attribute's comment: “(1)”.
+**`MorphismOfTopoi.isDerivedComplete_constantDerivedPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantPushforwardCompletion.lean, line 359](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantPushforwardCompletion.lean#L359). The attribute's comment: “(1)”.
 
 > **`Rf_*` preserves derived completeness.** Let `Λ` be a Noetherian ring, `I ⊂ Λ` an ideal and
 > `f : Sh(𝒟) ⟶ Sh(𝒞)` a morphism of topoi. If `E` in `D(𝒟, Λ)` is derived complete along `IΛ̲`, so
@@ -75,14 +75,14 @@ theorem isDerivedComplete_iff_isDerivedLimitWithProjections_derivedReductionTowe
 ```lean
 theorem isDerivedComplete_constantDerivedPushforward
     (E : DerivedCategory (SheafOfModules.{u}
-      (Stacks.SheafOfModules.Tensor.ringSheaf (RingedTopos.constant K Λ).O)))
+      (Stacks.SheafOfModules.Tensor.ringSheaf (RingedSite.constant K Λ).O)))
     (hE : RingedSite.IsDerivedComplete.{u, u, u, u} (RingedSite.constant K Λ)
       (RingedSite.constantIdealSheaf K Λ I) E) :
     RingedSite.IsDerivedComplete.{u, u, u, u} (RingedSite.constant J Λ)
       (RingedSite.constantIdealSheaf J Λ I) ((constantDerivedPushforward Λ f).obj E)
 ```
 
-**`MorphismOfTopoi.constantDerivedCompletePullbackPushforwardAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean, line 126](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean#L126). The attribute's comment: “(2)”.
+**`MorphismOfTopoi.constantDerivedCompletePullbackPushforwardAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean, line 137](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean#L137). The attribute's comment: “(2)”.
 
 > **[Stacks, Tag 099N], part (2).** Let `Λ` be a Noetherian ring, `I ⊂ Λ` an ideal and
 > `f : Sh(𝒟) ⟶ Sh(𝒞)` a morphism of topoi. The functor `Rf_* : D_comp(𝒟, Λ) ⥤ D_comp(𝒞, Λ)` has
@@ -94,7 +94,7 @@ def constantDerivedCompletePullbackPushforwardAdjunction :
     constantDerivedCompletePullback Λ I f ⊣ constantDerivedCompletePushforward Λ I f
 ```
 
-**`MorphismOfTopoi.isIso_derivedCompletionComparison_constantDerivedPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean, line 134](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean#L134). The attribute's comment: “(3)”.
+**`MorphismOfTopoi.isIso_derivedCompletionComparison_constantDerivedPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean, line 145](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean#L145). The attribute's comment: “(3)”.
 
 > **[Stacks, Tag 099N], part (3).** Let `Λ` be a Noetherian ring, `I ⊂ Λ` an ideal and
 > `f : Sh(𝒟) ⟶ Sh(𝒞)` a morphism of topoi. `Rf_*` commutes with derived completion: the canonical
@@ -107,7 +107,7 @@ theorem isIso_derivedCompletionComparison_constantDerivedPushforward :
       (fun E hE => isDerivedComplete_constantDerivedPushforward Λ f I E hE))
 ```
 
-**`MorphismOfTopoi.isDerivedLimit_constantAdicTower_constantDerivedPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean, line 146](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean#L146). The attribute's comment: “(4)”.
+**`MorphismOfTopoi.isDerivedLimit_constantAdicTower_constantDerivedPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean, line 157](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean#L157). The attribute's comment: “(4)”.
 
 > **[Stacks, Tag 099N], part (4).** Let `Λ` be a Noetherian ring, `I ⊂ Λ` an ideal and
 > `f : Sh(𝒟) ⟶ Sh(𝒞)` a morphism of topoi. For `K` in `D_comp(𝒟, Λ)`,
@@ -117,14 +117,14 @@ theorem isIso_derivedCompletionComparison_constantDerivedPushforward :
 ```lean
 theorem isDerivedLimit_constantAdicTower_constantDerivedPushforward
     (E : DerivedCategory (SheafOfModules.{u}
-      (Stacks.SheafOfModules.Tensor.ringSheaf (RingedTopos.constant K Λ).O)))
+      (Stacks.SheafOfModules.Tensor.ringSheaf (RingedSite.constant K Λ).O)))
     (hE : RingedSite.IsDerivedComplete.{u, u, u, u} (RingedSite.constant K Λ)
       (RingedSite.constantIdealSheaf K Λ I) E) :
     IsDerivedLimit (RingedSite.constantAdicTower K Λ I E ⋙ constantDerivedPushforward Λ f)
       ((constantDerivedPushforward Λ f).obj E)
 ```
 
-**`MorphismOfTopoi.isDerivedLimit_constantAdicTower_constantDerivedCompletePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean, line 178](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean#L178). The attribute's comment: “(5)”.
+**`MorphismOfTopoi.isDerivedLimit_constantAdicTower_constantDerivedCompletePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean, line 189](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/ConstantToposCompletion.lean#L189). The attribute's comment: “(5)”.
 
 > **[Stacks, Tag 099N], part (5).** Let `Λ` be a Noetherian ring, `I ⊂ Λ` an ideal and
 > `f : Sh(𝒟) ⟶ Sh(𝒞)` a morphism of topoi. For `M` in `D_comp(𝒞, Λ)`,
@@ -134,12 +134,12 @@ theorem isDerivedLimit_constantAdicTower_constantDerivedPushforward
 ```lean
 theorem isDerivedLimit_constantAdicTower_constantDerivedCompletePullback
     (M : ObjectProperty.FullSubcategory (RingedSite.IsDerivedComplete.{u, u, u, u}
-      (RingedTopos.constant J Λ).toRingedSite (RingedSite.constantIdealSheaf J Λ I))) :
-    IsDerivedLimit (RingedSite.constantAdicTower J Λ I M.1 ⋙ constantDerivedPullback Λ f)
-      ((constantDerivedCompletePullback Λ I f).obj M).1
+      (RingedSite.constant J Λ) (RingedSite.constantIdealSheaf J Λ I))) :
+    IsDerivedLimit (RingedSite.constantAdicTower J Λ I M.obj ⋙ constantDerivedPullback Λ f)
+      ((constantDerivedCompletePullback Λ I f).obj M).obj
 ```
 
-**`AlgebraicGeometry.RingedSite.isDerivedLimit_derivedPushforward_adicReductionTower_of_proIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardAdicLimit.lean, line 167](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardAdicLimit.lean#L167). The attribute's comment: “part (4), for an arbitrary ringed site and `ℐ'` the ideal sheaf generated by finitely many global sections, in place of the source's constant Noetherian coefficients `(𝒞, Λ)`, and with the tower of adic quotients taken on the source site. ASSUMED: the pro-isomorphism `a` in `D(𝒪')` of the dual Koszul tower with the tower `n ↦ 𝒪'/ℐ'ⁿ⁺¹`, which is the one hypothesis of this library's form of [Stacks, Tag 099M] and which the source derives from [Stacks, Tag 0921] over a Noetherian coefficient ring; and, carried from [Stacks, Tag 0A0E], the instance `HasCoproduct` for the Koszul system, which is automatic in the source”.
+**`AlgebraicGeometry.RingedSite.isDerivedLimit_derivedPushforward_adicReductionTower_of_proIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardAdicLimit.lean, line 167](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardAdicLimit.lean#L167). The attribute's comment: “part (4), for an arbitrary ringed site and `ℐ'` the ideal sheaf generated by finitely many global sections, in place of the source's constant Noetherian coefficients `(𝒞, Λ)`, and with the tower of adic quotients taken on the source site. ASSUMED: the pro-isomorphism `a` in `D(𝒪')` of the dual Koszul tower with the tower `n ↦ 𝒪'/ℐ'ⁿ⁺¹`, which is the one hypothesis of this library's form of [Stacks, Tag 099M] and which the source derives from [Stacks, Tag 0921] over a Noetherian coefficient ring; and, carried from [Stacks, Tag 0A0E], the instance `HasCoproduct` for the Koszul system, which is automatic in the source”.
 
 > **Part (4) of [Stacks, Tag 099N], granted the pro-isomorphism of towers of
 > [Stacks, Tag 099M].** Let `f : (Sh(𝒟), 𝒪') ⟶ (Sh(𝒞), 𝒪)` be a morphism of ringed sites, let
@@ -168,7 +168,7 @@ theorem isDerivedLimit_derivedPushforward_adicReductionTower_of_proIso
       ((derivedPushforward.{u} f.toRingedToposSiteHom).obj K)
 ```
 
-**`AlgebraicGeometry.RingedSite.isDerivedLimit_adicReductionTower_derivedCompletePullback_of_proIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardAdicLimit.lean, line 207](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardAdicLimit.lean#L207). The attribute's comment: “part (5), at the generality of part (4) — an arbitrary ringed site, `ℐ'` generated by finitely many global sections, and the tower of adic quotients formed on the source site, where the source's `n ↦ Lf^*(M ⊗^𝐋 Λ/Iⁿ)` becomes `n ↦ Lf^*M ⊗^𝐋_{𝒪'} 𝒪'/ℐ'ⁿ⁺¹`. ASSUMED: exactly what part (4) assumes — the pro-isomorphism `a` and the `HasCoproduct` instance — and nothing else”.
+**`AlgebraicGeometry.RingedSite.isDerivedLimit_adicReductionTower_derivedCompletePullback_of_proIso`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardAdicLimit.lean, line 207](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardAdicLimit.lean#L207). The attribute's comment: “part (5), at the generality of part (4) — an arbitrary ringed site, `ℐ'` generated by finitely many global sections, and the tower of adic quotients formed on the source site, where the source's `n ↦ Lf^*(M ⊗^𝐋 Λ/Iⁿ)` becomes `n ↦ Lf^*M ⊗^𝐋_{𝒪'} 𝒪'/ℐ'ⁿ⁺¹`. ASSUMED: exactly what part (4) assumes — the pro-isomorphism `a` and the `HasCoproduct` instance — and nothing else”.
 
 > **Part (5) of [Stacks, Tag 099N], granted the pro-isomorphism of towers of
 > [Stacks, Tag 099M].** In the situation of
@@ -201,11 +201,11 @@ theorem isDerivedLimit_adicReductionTower_derivedCompletePullback_of_proIso
     letI := isRightAdjoint_ι_isDerivedComplete_idealOfGlobalSections X g
     IsDerivedLimit
       (adicReductionTower X (idealOfGlobalSections X g)
-        ((derivedPullback.{u} f.toRingedToposSiteHom).obj M.1))
-      ((derivedCompletePullback f I (idealOfGlobalSections X g)).obj M).1
+        ((derivedPullback.{u} f.toRingedToposSiteHom).obj M.obj))
+      ((derivedCompletePullback f I (idealOfGlobalSections X g)).obj M).obj
 ```
 
-**`AlgebraicGeometry.RingedSite.derivedCompletePushforward`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean, line 246](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean#L246). The attribute's comment: “part (1), for an arbitrary ringed site in place of the source's constant Noetherian coefficients `(𝒞, Λ)`”.
+**`AlgebraicGeometry.RingedSite.derivedCompletePushforward`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean, line 246](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean#L246). The attribute's comment: “part (1), for an arbitrary ringed site in place of the source's constant Noetherian coefficients `(𝒞, Λ)`”.
 
 > **The first statement of [Stacks, Tag 099K], for a morphism of ringed sites.** `Rf_*` as a
 > functor `D_comp(𝒪', ℐ') ⥤ D_comp(𝒪, ℐ)`: the derived direct image of a derived-complete object is
@@ -224,7 +224,7 @@ def derivedCompletePushforward :
       ObjectProperty.FullSubcategory (IsDerivedComplete.{u, u, u, u} Y I)
 ```
 
-**`AlgebraicGeometry.RingedSite.derivedCompletePullback`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean, line 268](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean#L268). The attribute's comment: “part (2), the functor `Lf^*_comp`, for an arbitrary ringed site in place of the source's constant Noetherian coefficients, and for every `ℐ'` whose derived-complete objects are reflective in `D(𝒪')` — which [Stacks, Tag 099F] gives for an ideal sheaf of finite type”.
+**`AlgebraicGeometry.RingedSite.derivedCompletePullback`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean, line 268](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean#L268). The attribute's comment: “part (2), the functor `Lf^*_comp`, for an arbitrary ringed site in place of the source's constant Noetherian coefficients, and for every `ℐ'` whose derived-complete objects are reflective in `D(𝒪')` — which [Stacks, Tag 099F] gives for an ideal sheaf of finite type”.
 
 > **The left adjoint of [Stacks, Tag 099K], for a reflective `D_comp(𝒪', ℐ')`.** `Lf^*_comp`,
 > that is `Lf^*` followed by derived completion, as a functor `D_comp(𝒪, ℐ) ⥤ D_comp(𝒪', ℐ')`.
@@ -242,7 +242,7 @@ def derivedCompletePullback :
       ObjectProperty.FullSubcategory (IsDerivedComplete.{u, u, u, u} X I')
 ```
 
-**`AlgebraicGeometry.RingedSite.derivedCompletePullbackPushforwardAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean, line 295](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean#L295). The attribute's comment: “part (2), the adjunction, at the generality named on `derivedCompletePullback`; parts (4) and (5) are in `PushforwardAdicLimit.lean`”.
+**`AlgebraicGeometry.RingedSite.derivedCompletePullbackPushforwardAdjunction`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean, line 295](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean#L295). The attribute's comment: “part (2), the adjunction, at the generality named on `derivedCompletePullback`; parts (4) and (5) are in `PushforwardAdicLimit.lean`”.
 
 > **The adjunction of [Stacks, Tag 099K], for a reflective `D_comp(𝒪', ℐ')`.** On the
 > derived-complete objects, `Lf^*` followed by derived completion is left adjoint to `Rf_*`. This
@@ -269,7 +269,7 @@ def derivedCompletePullbackPushforwardAdjunction :
     derivedCompletePullback f I I' ⊣ derivedCompletePushforward f I I' hI
 ```
 
-**`AlgebraicGeometry.RingedSite.isIso_derivedCompletionPushforwardComparison_of_isDerivedComplete`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean, line 440](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean#L440). The attribute's comment: “part (3), for a derived-complete object and an arbitrary ringed site”.
+**`AlgebraicGeometry.RingedSite.isIso_derivedCompletionPushforwardComparison_of_isDerivedComplete`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean, line 440](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/FormalGeometry/DerivedCompletionRinged/PushforwardCommutesCompletion.lean#L440). The attribute's comment: “part (3), for a derived-complete object and an arbitrary ringed site”.
 
 > **[Stacks, Tag 0A0G] at a derived-complete object.** For `K` in `D_comp(𝒪', ℐ')` the
 > canonical map `(Rf_*K)^∧ ⟶ Rf_*(K^∧)` is invertible, so `Rf_*(K^∧) = Rf_*K = (Rf_*K)^∧`: the
@@ -301,4 +301,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 61.20, Tag 099L](https://stacks.math.columbia.edu/tag/099L)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

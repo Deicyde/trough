@@ -8,13 +8,13 @@ proof: formalized
 
 # 81.3 Colimits of algebraic spaces
 
-Section 81.3 of the Stacks Project, [Tag 0GFN](https://stacks.math.columbia.edu/tag/0GFN). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 81.3 of the Stacks Project, [Tag 0GFN](https://stacks.math.columbia.edu/tag/0GFN). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 07SX, a lemma
 
 [Tag 07SX](https://stacks.math.columbia.edu/tag/07SX) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isColimit_algebraicSpaces_of_scheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/Colimits.lean, line 415](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/Colimits.lean#L415).
+**`AlgebraicGeometry.Space.isColimit_algebraicSpaces_of_scheme`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/Colimits.lean, line 416](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/Colimits.lean#L416).
 
 > Under descent of separated étale families and preservation of the scheme
 > colimit by étale base change, the colimit is also a colimit of algebraic spaces.
@@ -59,7 +59,7 @@ public theorem isColimit_algebraicSpaces_of_scheme
 
 [Tag 0GFQ](https://stacks.math.columbia.edu/tag/0GFQ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isColimit_of_fpqc_local`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ColimitsFpqcLocal.lean, line 92](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ColimitsFpqcLocal.lean#L92).
+**`AlgebraicGeometry.Space.isColimit_of_fpqc_local`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ColimitsFpqcLocal.lean, line 92](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ColimitsFpqcLocal.lean#L92).
 
 > **[Stacks, Tag 0GFQ].** Let `T` be an algebraic space over a scheme `S` of a big fppf site
 > and let `D` be a diagram of algebraic spaces over `T` with a cocone `c`. Suppose given an fpqc
@@ -105,7 +105,7 @@ theorem isColimit_of_fpqc_local
 
 [Tag 0GHL](https://stacks.math.columbia.edu/tag/0GHL) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isColimit_of_etale_local_affine_descent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/EtaleLocalAffineColimit.lean, line 1200](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/EtaleLocalAffineColimit.lean#L1200).
+**`AlgebraicGeometry.Space.isColimit_of_etale_local_affine_descent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/EtaleLocalAffineColimit.lean, line 1200](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/EtaleLocalAffineColimit.lean#L1200).
 
 > **Stacks 0GHL.** Let `B` be an algebraic space over `S`, let `D` be a diagram of algebraic
 > spaces over `B` and let `c` be a cocone on `D`. If base change along the cocone legs is an
@@ -121,13 +121,13 @@ theorem isColimit_of_etale_local_affine_descent
     (c : Cocone D)
     (h₁ : EtaleComparisonIsEquivalence site S hS c)
     (h₂ : ∀ (B' : AlgebraicSpaces site S hS) (b : B' ⟶ B),
-      IsAffineSpace site S hS B'.1 →
+      IsAffineSpace site S hS B'.obj →
       IsEtale site S hS b.hom →
       ∀ (Z : AlgebraicSpaces site S hS) (z : Z ⟶ B'),
-        IsAffineSpace site S hS Z.1 →
+        IsAffineSpace site S hS Z.obj →
         ∀ (E : CompatibleEtaleDiagram site S hS D)
           (r : EtaleRealization site S hS c E),
-          IsAffineSpace site S hS r.U.1 →
+          IsAffineSpace site S hS r.U.obj →
           ∀ (u : r.U ⟶ B'),
             r.toX ≫ c.pt.hom = u ≫ b →
             ∀ (fᵢ : E.U ⟶ (Functor.const I).obj Z),
@@ -142,7 +142,7 @@ theorem isColimit_of_etale_local_affine_descent
 
 [Tag 0GFP](https://stacks.math.columbia.edu/tag/0GFP) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isColimit_of_separated_etale_descent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/SeparatedColimitCriterion.lean, line 500](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/SeparatedColimitCriterion.lean#L500). The attribute's comment: “all five hypotheses; (1) carried by the diagram landing in the separated spaces over B, (2) by IsColimit of the cocone there, (3) stated as joint surjectivity on points, (4) and (5) stated with cartesian comparison squares”.
+**`AlgebraicGeometry.Space.isColimit_of_separated_etale_descent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/SeparatedColimitCriterion.lean, line 500](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/SeparatedColimitCriterion.lean#L500). The attribute's comment: “all five hypotheses; (1) carried by the diagram landing in the separated spaces over B, (2) by IsColimit of the cocone there, (3) stated as joint surjectivity on points, (4) and (5) stated with cartesian comparison squares”.
 
 > **Stacks 0GFP.** Let `B` be an algebraic space over `S` and let `D` be a diagram of
 > algebraic spaces separated over `B`, with a colimit `c` in the category of algebraic spaces
@@ -180,4 +180,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 81.3, Tag 0GFN](https://stacks.math.columbia.edu/tag/0GFN)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 31.37 Modifications
 
-Section 31.37 of the Stacks Project, [Tag 0AYN](https://stacks.math.columbia.edu/tag/0AYN). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 31.37 of the Stacks Project, [Tag 0AYN](https://stacks.math.columbia.edu/tag/0AYN). 2 tags here are carried by 2 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0AYP, a lemma
 
 [Tag 0AYP](https://stacks.math.columbia.edu/tag/0AYP) in the Stacks Project.
 
-**`Stacks.ProjectiveBundleSplitting.exists_modification_hasInvertibleFiltration'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProjectiveBundleSplitting/InvertibleFiltration.lean, line 47](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/ProjectiveBundleSplitting/InvertibleFiltration.lean#L47).
+**`Stacks.ProjectiveBundleSplitting.exists_modification_hasInvertibleFiltration'`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/ProjectiveBundleSplitting/InvertibleFiltration.lean, line 47](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/ProjectiveBundleSplitting/InvertibleFiltration.lean#L47).
 
 > **Stacks Project, Tag 0AYP.** Let `X` be an integral scheme and `ℰ` a finite locally free
 > `𝒪_X`-module of rank `r`. There is a modification `f : X' ⟶ X` such that `f^*ℰ` has a filtration
@@ -36,19 +36,19 @@ theorem exists_modification_hasInvertibleFiltration' (r : ℕ) (X : Scheme.{u}) 
 
 [Tag 0C4V](https://stacks.math.columbia.edu/tag/0C4V) in the Stacks Project.
 
-**`Stacks.Divisors.exists_proper_modification_resolving_partialMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/Modification/RationalMap.lean, line 63](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Divisors/Modification/RationalMap.lean#L63).
+**`Stacks.Divisors.exists_proper_modification_resolving_partialMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Divisors/Modification/RationalMap.lean, line 63](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Divisors/Modification/RationalMap.lean#L63).
 
-> **Stacks Project, Tag 0C4V.** An `S`-rational map from a Noetherian scheme to a scheme
-> proper over `S` extends to an `S`-morphism after a proper modification which is unchanged over
-> the rational map's domain.
+> **Stacks Project, Tag 0C4V.** An `S`-rational map from a Noetherian scheme `X` to a scheme
+> `Y` proper over `S` (with structure morphisms `sX` and `sY`) extends to an `S`-morphism after a
+> proper modification which is unchanged over the rational map's domain.
 
 ```lean
 theorem exists_proper_modification_resolving_partialMap
-    {S X Y : Scheme.{u}} [X.Over S] [Y.Over S] [IsNoetherian X]
-    [IsProper (Y ↘ S)] (f : X.PartialMap Y) [f.IsOver S] :
+    {S X Y : Scheme.{u}} (sX : X ⟶ S) (sY : Y ⟶ S) [IsNoetherian X]
+    [IsProper sY] (f : X.PartialMap Y) [f.IsOver sX sY] :
     ∃ (X' : Scheme.{u}) (p : X' ⟶ X) (f' : X' ⟶ Y),
       IsProper p ∧
-        f' ≫ (Y ↘ S) = p ≫ (X ↘ S) ∧
+        f' ≫ sY = p ≫ sX ∧
         IsIso (pullback.snd p f.domain.ι) ∧
         pullback.fst p f.domain.ι ≫ f' = pullback.snd p f.domain.ι ≫ f.hom
 ```
@@ -60,4 +60,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 31.37, Tag 0AYN](https://stacks.math.columbia.edu/tag/0AYN)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

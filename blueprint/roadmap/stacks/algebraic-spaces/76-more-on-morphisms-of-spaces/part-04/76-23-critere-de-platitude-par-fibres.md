@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.23 Critère de platitude par fibres
 
-Section 76.23 of the Stacks Project, [Tag 05WX](https://stacks.math.columbia.edu/tag/05WX). 8 tags here are carried by 41 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.23 of the Stacks Project, [Tag 05WX](https://stacks.math.columbia.edu/tag/05WX). 8 tags here are carried by 41 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 05WY, a lemma
 
 [Tag 05WY](https://stacks.math.columbia.edu/tag/05WY) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_chartPoint_isFibreFlatOnChartSquares_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessChartPoint.lean, line 211](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessChartPoint.lean#L211). The attribute's comment: “(1) iff (3), with condition (3) carrying a point u of U above x as the source states it rather than a lift of the geometric point; condition (3) read on the local rings of the charts”.
+**`AlgebraicGeometry.Space.exists_chartPoint_isFibreFlatOnChartSquares_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessChartPoint.lean, line 211](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessChartPoint.lean#L211). The attribute's comment: “(1) iff (3), with condition (3) carrying a point u of U above x as the source states it rather than a lift of the geometric point; condition (3) read on the local rings of the charts”.
 
 > **Stacks 05WY: condition (3) if and only if condition (1), with condition (3) carrying a
 > point of `U` above `x`.**  In Situation 05WX the following are equivalent, for a geometric point
@@ -39,20 +39,20 @@ Section 76.23 of the Stacks Project, [Tag 05WX](https://stacks.math.columbia.edu
 ```lean
 theorem exists_chartPoint_isFibreFlatOnChartSquares_iff_isFibreFlatOverAtGeometricPoint
     {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
-    (xbar : GeometricPoint B S hS X.1) :
-    (∃ (U : SmallEtale B S hS X.1) (Vc : SmallEtale B S hS Y.1) (Wc : SmallEtale B S hS Z.1)
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
+    (xbar : GeometricPoint B S hS X.obj) :
+    (∃ (U : SmallEtale B S hS X.obj) (Vc : SmallEtale B S hS Y.obj) (Wc : SmallEtale B S hS Z.obj)
         (g₁ : U.obj.left ⟶ Vc.obj.left)
         (_hcomm₁ : U.obj.hom ≫ f.hom = yoneda.map g₁ ≫ Vc.obj.hom)
         (g₂ : Vc.obj.left ⟶ Wc.obj.left)
         (_hcomm₂ : Vc.obj.hom ≫ h.hom = yoneda.map g₂ ≫ Wc.obj.hom)
         (u : chartScheme U),
       ChartPoint B S hS U.obj.left U.obj.hom u xbar.image ∧
-        IsFibreFlatOnChartSquares B S hS X.1 X.2 F U Vc Wc g₁ g₂ u) ↔
+        IsFibreFlatOnChartSquares B S hS X.obj X.property F U Vc Wc g₁ g₂ u) ↔
       IsFibreFlatOverAtGeometricPoint B S hS f h F xbar
 ```
 
-**`AlgebraicGeometry.Space.isFibreFlatOverAtGeometricPoint_congr_of_image_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessChartPoint.lean, line 243](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessChartPoint.lean#L243). The attribute's comment: “well-posedness of 'pick a geometric point xbar of X lying over x' in condition (1): the condition at a geometric point depends only on its image in |X|”.
+**`AlgebraicGeometry.Space.isFibreFlatOverAtGeometricPoint_congr_of_image_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessChartPoint.lean, line 243](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessChartPoint.lean#L243). The attribute's comment: “well-posedness of 'pick a geometric point xbar of X lying over x' in condition (1): the condition at a geometric point depends only on its image in |X|”.
 
 > **The condition of Stacks 05WY at a geometric point depends only on the point of `|X|` it
 > lies over.**  For two geometric points `x̄`, `x̄'` of `X` with the same image in `|X|`,
@@ -60,13 +60,13 @@ theorem exists_chartPoint_isFibreFlatOnChartSquares_iff_isFibreFlatOverAtGeometr
 
 ```lean
 theorem isFibreFlatOverAtGeometricPoint_congr_of_image_eq {X Y Z : AlgebraicSpaces B S hS}
-    (f : X ⟶ Y) (h : Y ⟶ Z) (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
-    (xbar xbar' : GeometricPoint B S hS X.1) (himage : xbar.image = xbar'.image) :
+    (f : X ⟶ Y) (h : Y ⟶ Z) (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
+    (xbar xbar' : GeometricPoint B S hS X.obj) (himage : xbar.image = xbar'.image) :
     IsFibreFlatOverAtGeometricPoint B S hS f h F xbar ↔
       IsFibreFlatOverAtGeometricPoint B S hS f h F xbar'
 ```
 
-**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean, line 477](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean#L477). The attribute's comment: “(1) iff (2): flatness of the pullback of F to the field fibre X\_z over Y\_z at a geometric point of X\_z, read at a geometric point as in Stacks 05VU, iff condition (1) at the image of that point in X”.
+**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean, line 482](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean#L482). The attribute's comment: “(1) iff (2): flatness of the pullback of F to the field fibre X\_z over Y\_z at a geometric point of X\_z, read at a geometric point as in Stacks 05VU, iff condition (1) at the image of that point in X”.
 
 > **Stacks 05WY: condition (2) if and only if condition (1).**  In Situation 05WX let `z` be a
 > field-valued point of `Z` with field of definition `K`, let `X_z = Spec(K) ×_{z, Z} X` and
@@ -87,8 +87,8 @@ theorem isFibreFlatOverAtGeometricPoint_congr_of_image_eq {X Y Z : AlgebraicSpac
 ```lean
 theorem isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint
     {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) (z : FieldValuedPoint B S hS Z.1)
-    (xz : GeometricPoint B S hS (fieldFibreSpace (f ≫ h) z).1) :
+    (F : Modules.{u, u} B S hS X.obj X.property) (z : FieldValuedPoint B S hS Z.obj)
+    (xz : GeometricPoint B S hS (fieldFibreSpace (f ≫ h) z).obj) :
     IsFlatOverAtGeometricPoint B S hS
         (ObjectProperty.homMk (fieldFibreSourceMap B S hS f.hom h.hom z) :
           fieldFibreSpace (f ≫ h) z ⟶ fieldFibreSpace h z)
@@ -101,7 +101,7 @@ theorem isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometri
             fieldFibreSpace (f ≫ h) z ⟶ X).hom xz)
 ```
 
-**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint_of_image_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean, line 505](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean#L505). The attribute's comment: “(1) iff (2) with condition (1) at an arbitrary chosen geometric point of X above the point, as the source states condition (1)”.
+**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint_of_image_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean, line 510](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean#L510). The attribute's comment: “(1) iff (2) with condition (1) at an arbitrary chosen geometric point of X above the point, as the source states condition (1)”.
 
 > **Stacks 05WY, condition (2) against condition (1) at a chosen geometric point of `X`.**
 > Condition (2) at a geometric point `x̄_z` of the field fibre `X_z` holds exactly when
@@ -114,10 +114,10 @@ theorem isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometri
 ```lean
 theorem isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint_of_image_eq
     {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
-    (z : FieldValuedPoint B S hS Z.1)
-    (xz : GeometricPoint B S hS (fieldFibreSpace (f ≫ h) z).1)
-    (xbar : GeometricPoint B S hS X.1)
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
+    (z : FieldValuedPoint B S hS Z.obj)
+    (xz : GeometricPoint B S hS (fieldFibreSpace (f ≫ h) z).obj)
+    (xbar : GeometricPoint B S hS X.obj)
     (himage : (geometricPointMap (ObjectProperty.homMk
         (pullback.fst (f.hom ≫ h.hom) (yonedaEquiv.symm z.value)) :
           fieldFibreSpace (f ≫ h) z ⟶ X).hom xz).image = xbar.image) :
@@ -130,7 +130,7 @@ theorem isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometri
       IsFibreFlatOverAtGeometricPoint B S hS f h F xbar
 ```
 
-**`AlgebraicGeometry.Space.isFlatOverAtPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean, line 534](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean#L534). The attribute's comment: “(1) iff (2) with condition (2) in the chartwise form of Definition 05VV, which is the predicate the source cites”.
+**`AlgebraicGeometry.Space.isFlatOverAtPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean, line 539](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean#L539). The attribute's comment: “(1) iff (2) with condition (2) in the chartwise form of Definition 05VV, which is the predicate the source cites”.
 
 > **Stacks 05WY: condition (2) in the chartwise form of Definition 05VV, if and only if
 > condition (1).**  The pullback `F_z` of `F` to the field fibre `X_z` is flat at the image in
@@ -144,10 +144,10 @@ theorem isFlatOverAtGeometricPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometri
 ```lean
 theorem isFlatOverAtPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint
     {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
-    (z : FieldValuedPoint B S hS Z.1)
-    (xz : GeometricPoint B S hS (fieldFibreSpace (f ≫ h) z).1) :
-    IsFlatOverAtPoint B S hS (fieldFibreSpace (f ≫ h) z).2
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
+    (z : FieldValuedPoint B S hS Z.obj)
+    (xz : GeometricPoint B S hS (fieldFibreSpace (f ≫ h) z).obj) :
+    IsFlatOverAtPoint B S hS (fieldFibreSpace (f ≫ h) z).property
         (ObjectProperty.homMk (fieldFibreSourceMap B S hS f.hom h.hom z) :
           fieldFibreSpace (f ≫ h) z ⟶ fieldFibreSpace h z).hom
         ((modulePullback B S hS (ObjectProperty.homMk
@@ -159,7 +159,7 @@ theorem isFlatOverAtPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint
             fieldFibreSpace (f ≫ h) z ⟶ X).hom xz)
 ```
 
-**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_fieldFibreSpace_iff_exists_chartPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean, line 564](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean#L564). The attribute's comment: “(2) iff (3), composed through condition (1); condition (3) carrying a point u of U above x as the source states it, read on the local rings of the charts”.
+**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_fieldFibreSpace_iff_exists_chartPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean, line 569](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldFibre.lean#L569). The attribute's comment: “(2) iff (3), composed through condition (1); condition (3) carrying a point u of U above x as the source states it, read on the local rings of the charts”.
 
 > **Stacks 05WY: condition (2) if and only if condition (3).**  In Situation 05WX, flatness of
 > the pullback `F_z` over `Y_z` at a geometric point `x̄_z` of the field fibre `X_z` holds exactly
@@ -170,16 +170,16 @@ theorem isFlatOverAtPoint_fieldFibreSpace_iff_isFibreFlatOverAtGeometricPoint
 ```lean
 theorem isFlatOverAtGeometricPoint_fieldFibreSpace_iff_exists_chartPoint
     {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
-    (z : FieldValuedPoint B S hS Z.1)
-    (xz : GeometricPoint B S hS (fieldFibreSpace (f ≫ h) z).1) :
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
+    (z : FieldValuedPoint B S hS Z.obj)
+    (xz : GeometricPoint B S hS (fieldFibreSpace (f ≫ h) z).obj) :
     IsFlatOverAtGeometricPoint B S hS
         (ObjectProperty.homMk (fieldFibreSourceMap B S hS f.hom h.hom z) :
           fieldFibreSpace (f ≫ h) z ⟶ fieldFibreSpace h z)
         ((modulePullback B S hS (ObjectProperty.homMk
             (pullback.fst (f.hom ≫ h.hom) (yonedaEquiv.symm z.value)) :
               fieldFibreSpace (f ≫ h) z ⟶ X)).obj F) xz ↔
-      ∃ (U : SmallEtale B S hS X.1) (Vc : SmallEtale B S hS Y.1) (Wc : SmallEtale B S hS Z.1)
+      ∃ (U : SmallEtale B S hS X.obj) (Vc : SmallEtale B S hS Y.obj) (Wc : SmallEtale B S hS Z.obj)
           (g₁ : U.obj.left ⟶ Vc.obj.left)
           (_hcomm₁ : U.obj.hom ≫ f.hom = yoneda.map g₁ ≫ Vc.obj.hom)
           (g₂ : Vc.obj.left ⟶ Wc.obj.left)
@@ -189,10 +189,10 @@ theorem isFlatOverAtGeometricPoint_fieldFibreSpace_iff_exists_chartPoint
             (geometricPointMap (ObjectProperty.homMk
               (pullback.fst (f.hom ≫ h.hom) (yonedaEquiv.symm z.value)) :
                 fieldFibreSpace (f ≫ h) z ⟶ X).hom xz).image ∧
-          IsFibreFlatOnChartSquares B S hS X.1 X.2 F U Vc Wc g₁ g₂ u
+          IsFibreFlatOnChartSquares B S hS X.obj X.property F U Vc Wc g₁ g₂ u
 ```
 
-**`AlgebraicGeometry.Space.isFlatOnFibreAtFieldValuedPoint_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldValuedPoint.lean, line 703](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldValuedPoint.lean#L703). The attribute's comment: “(1) iff (2), for every geometric point over x and every field-valued representative of x”.
+**`AlgebraicGeometry.Space.isFlatOnFibreAtFieldValuedPoint_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldValuedPoint.lean, line 706](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessFieldValuedPoint.lean#L706). The attribute's comment: “(1) iff (2), for every geometric point over x and every field-valued representative of x”.
 
 > **Stacks 05WY, (1) `⟺` (2).** Let `f : X ⟶ Y` and `h : Y ⟶ Z` be morphisms of algebraic
 > spaces over `S`, let `F` be a quasi-coherent `𝒪_X`-module and let `x` be a point of `|X|`.  For
@@ -209,14 +209,14 @@ theorem isFlatOverAtGeometricPoint_fieldFibreSpace_iff_exists_chartPoint
 
 ```lean
 theorem isFlatOnFibreAtFieldValuedPoint_iff_isFibreFlatOverAtGeometricPoint
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite] (x : points B S hS X.1)
-    (xbar : GeometricPoint B S hS X.1) (hxbar : xbar.LiesOver x)
-    (hp : p.class B S hS X.1 = x) :
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite] (x : points B S hS X.obj)
+    (xbar : GeometricPoint B S hS X.obj) (hxbar : xbar.LiesOver x)
+    (hp : p.class B S hS X.obj = x) :
     IsFlatOnFibreAtFieldValuedPoint B S hS f h p F ↔
       IsFibreFlatOverAtGeometricPoint B S hS f h F xbar
 ```
 
-**`AlgebraicGeometry.Space.exists_flatQuotSMul_chart_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessGeometricPoint.lean, line 638](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessGeometricPoint.lean#L638). The attribute's comment: “(1) iff (3), condition (3) read on the local rings of the charts”.
+**`AlgebraicGeometry.Space.exists_flatQuotSMul_chart_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessGeometricPoint.lean, line 642](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessGeometricPoint.lean#L642). The attribute's comment: “(1) iff (3), condition (3) read on the local rings of the charts”.
 
 > **Stacks 05WY: condition (3) if and only if condition (1).** In Situation 05WX — a scheme
 > `S`, algebraic spaces `X`, `Y`, `Z` over `S` with `f : X ⟶ Y` and `h : Y ⟶ Z`, a quasi-coherent
@@ -251,29 +251,29 @@ theorem isFlatOnFibreAtFieldValuedPoint_iff_isFibreFlatOverAtGeometricPoint
 ```lean
 theorem exists_flatQuotSMul_chart_iff_isFibreFlatOverAtGeometricPoint
     {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
-    (xbar : GeometricPoint B S hS X.1) :
-    (∃ (N : SmallEtaleNeighborhood xbar) (Vc : SmallEtale B S hS Y.1)
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
+    (xbar : GeometricPoint B S hS X.obj) :
+    (∃ (N : SmallEtaleNeighborhood xbar) (Vc : SmallEtale B S hS Y.obj)
         (g₁ : N.chart.obj.left ⟶ Vc.obj.left)
         (hcomm₁ : N.chart.obj.hom ≫ f.hom = yoneda.map g₁ ≫ Vc.obj.hom)
-        (Wc : SmallEtale B S hS Z.1) (g₂ : Vc.obj.left ⟶ Wc.obj.left)
+        (Wc : SmallEtale B S hS Z.obj) (g₂ : Vc.obj.left ⟶ Wc.obj.left)
         (hcomm₂ : Vc.obj.hom ≫ h.hom = yoneda.map g₂ ≫ Wc.obj.hom),
       Module.FlatQuotSMul
-        (((BigFppfOver.toScheme B S hS).map g₁).stalkMap (chartPoint B S hS X.1 N)).hom
-        ((maximalIdeal ↥(chartLocalRing B S hS Z.1 (targetNeighborhood B S hS
+        (((BigFppfOver.toScheme B S hS).map g₁).stalkMap (chartPoint B S hS X.obj N)).hom
+        ((maximalIdeal ↥(chartLocalRing B S hS Z.obj (targetNeighborhood B S hS
               (targetNeighborhood B S hS N Vc g₁ hcomm₁) Wc g₂ hcomm₂))).map
           (((BigFppfOver.toScheme B S hS).map g₂).stalkMap
-            (chartPoint B S hS Y.1 (targetNeighborhood B S hS N Vc g₁ hcomm₁))).hom)
-        (((maximalIdeal ↥(chartLocalRing B S hS Z.1 (targetNeighborhood B S hS
+            (chartPoint B S hS Y.obj (targetNeighborhood B S hS N Vc g₁ hcomm₁))).hom)
+        (((maximalIdeal ↥(chartLocalRing B S hS Z.obj (targetNeighborhood B S hS
                 (targetNeighborhood B S hS N Vc g₁ hcomm₁) Wc g₂ hcomm₂))).map
             (((BigFppfOver.toScheme B S hS).map g₂).stalkMap
-              (chartPoint B S hS Y.1 (targetNeighborhood B S hS N Vc g₁ hcomm₁))).hom).map
-          (((BigFppfOver.toScheme B S hS).map g₁).stalkMap (chartPoint B S hS X.1 N)).hom)
-        rfl ↥(chartZariskiModuleStalk B S hS X.1 X.2 N F)) ↔
+              (chartPoint B S hS Y.obj (targetNeighborhood B S hS N Vc g₁ hcomm₁))).hom).map
+          (((BigFppfOver.toScheme B S hS).map g₁).stalkMap (chartPoint B S hS X.obj N)).hom)
+        rfl ↥(chartZariskiModuleStalk B S hS X.obj X.property N F)) ↔
       IsFibreFlatOverAtGeometricPoint B S hS f h F xbar
 ```
 
-**`AlgebraicGeometry.Space.forall_flatQuotSMul_chart_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessGeometricPoint.lean, line 682](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessGeometricPoint.lean#L682). The attribute's comment: “(1) iff (3) at an arbitrary chosen diagram: the every-diagram reading of condition (3), read on the local rings of the charts”.
+**`AlgebraicGeometry.Space.forall_flatQuotSMul_chart_iff_isFibreFlatOverAtGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessGeometricPoint.lean, line 686](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessGeometricPoint.lean#L686). The attribute's comment: “(1) iff (3) at an arbitrary chosen diagram: the every-diagram reading of condition (3), read on the local rings of the charts”.
 
 > **Stacks 05WY: condition (3) at an arbitrary chosen diagram if and only if condition (1).**
 > In Situation 05WX the chart condition (3) of Stacks 05WY holds on *every* pointed pair of
@@ -289,25 +289,25 @@ theorem exists_flatQuotSMul_chart_iff_isFibreFlatOverAtGeometricPoint
 ```lean
 theorem forall_flatQuotSMul_chart_iff_isFibreFlatOverAtGeometricPoint
     {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
-    (xbar : GeometricPoint B S hS X.1) :
-    (∀ (N : SmallEtaleNeighborhood xbar) (Vc : SmallEtale B S hS Y.1)
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
+    (xbar : GeometricPoint B S hS X.obj) :
+    (∀ (N : SmallEtaleNeighborhood xbar) (Vc : SmallEtale B S hS Y.obj)
         (g₁ : N.chart.obj.left ⟶ Vc.obj.left)
         (hcomm₁ : N.chart.obj.hom ≫ f.hom = yoneda.map g₁ ≫ Vc.obj.hom)
-        (Wc : SmallEtale B S hS Z.1) (g₂ : Vc.obj.left ⟶ Wc.obj.left)
+        (Wc : SmallEtale B S hS Z.obj) (g₂ : Vc.obj.left ⟶ Wc.obj.left)
         (hcomm₂ : Vc.obj.hom ≫ h.hom = yoneda.map g₂ ≫ Wc.obj.hom),
       Module.FlatQuotSMul
-        (((BigFppfOver.toScheme B S hS).map g₁).stalkMap (chartPoint B S hS X.1 N)).hom
-        ((maximalIdeal ↥(chartLocalRing B S hS Z.1 (targetNeighborhood B S hS
+        (((BigFppfOver.toScheme B S hS).map g₁).stalkMap (chartPoint B S hS X.obj N)).hom
+        ((maximalIdeal ↥(chartLocalRing B S hS Z.obj (targetNeighborhood B S hS
               (targetNeighborhood B S hS N Vc g₁ hcomm₁) Wc g₂ hcomm₂))).map
           (((BigFppfOver.toScheme B S hS).map g₂).stalkMap
-            (chartPoint B S hS Y.1 (targetNeighborhood B S hS N Vc g₁ hcomm₁))).hom)
-        (((maximalIdeal ↥(chartLocalRing B S hS Z.1 (targetNeighborhood B S hS
+            (chartPoint B S hS Y.obj (targetNeighborhood B S hS N Vc g₁ hcomm₁))).hom)
+        (((maximalIdeal ↥(chartLocalRing B S hS Z.obj (targetNeighborhood B S hS
                 (targetNeighborhood B S hS N Vc g₁ hcomm₁) Wc g₂ hcomm₂))).map
             (((BigFppfOver.toScheme B S hS).map g₂).stalkMap
-              (chartPoint B S hS Y.1 (targetNeighborhood B S hS N Vc g₁ hcomm₁))).hom).map
-          (((BigFppfOver.toScheme B S hS).map g₁).stalkMap (chartPoint B S hS X.1 N)).hom)
-        rfl ↥(chartZariskiModuleStalk B S hS X.1 X.2 N F)) ↔
+              (chartPoint B S hS Y.obj (targetNeighborhood B S hS N Vc g₁ hcomm₁))).hom).map
+          (((BigFppfOver.toScheme B S hS).map g₁).stalkMap (chartPoint B S hS X.obj N)).hom)
+        rfl ↥(chartZariskiModuleStalk B S hS X.obj X.property N F)) ↔
       IsFibreFlatOverAtGeometricPoint B S hS f h F xbar
 ```
 
@@ -315,7 +315,7 @@ theorem forall_flatQuotSMul_chart_iff_isFibreFlatOverAtGeometricPoint
 
 [Tag 05WZ](https://stacks.math.columbia.edu/tag/05WZ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsFlatOnFibreAt`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean, line 121](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean#L121). The attribute's comment: “part (1), defined through the Lemma 05WY notion IsFibreFlatOverAtGeometricPoint (its condition (1)), asked at every geometric point over x; equal to that condition at any one such point by isFlatOnFibreAt\_iff\_...”.
+**`AlgebraicGeometry.Space.IsFlatOnFibreAt`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean, line 121](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean#L121). The attribute's comment: “part (1), defined through the Lemma 05WY notion IsFibreFlatOverAtGeometricPoint (its condition (1)), asked at every geometric point over x; equal to that condition at any one such point by isFlatOnFibreAt\_iff\_...”.
 
 > **Stacks 05WZ, part (1).** The restriction of an `𝒪_X`-module `F` to its fibre over the
 > image `z` of a point `x` of `|X|` is *flat at `x` over the fibre of `Y` over `z`* when the
@@ -330,34 +330,34 @@ theorem forall_flatQuotSMul_chart_iff_isFibreFlatOverAtGeometricPoint
 
 ```lean
 def IsFlatOnFibreAt {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (F : Modules.{u, m} B S hS X.1 X.2) (x : points B S hS X.1) : Prop
+    (F : Modules.{u, m} B S hS X.obj X.property) (x : points B S hS X.obj) : Prop
 ```
 
-**`AlgebraicGeometry.Space.IsFlatFibreAt`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean, line 166](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean#L166). The attribute's comment: “part (2), part (1) at F = O\_X, hence defined through the Lemma 05WY notion IsFibreFlatOverAtGeometricPoint at every geometric point over x”.
+**`AlgebraicGeometry.Space.IsFlatFibreAt`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean, line 166](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean#L166). The attribute's comment: “part (2), part (1) at F = O\_X, hence defined through the Lemma 05WY notion IsFibreFlatOverAtGeometricPoint at every geometric point over x”.
 
 > **Stacks 05WZ, part (2).** The fibre of `X` over the image `z` of a point `x` of `|X|` is
 > *flat at `x` over the fibre of `Y` over `z`* when part (1) holds for `F = 𝒪_X`.
 
 ```lean
 def IsFlatFibreAt {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (x : points B S hS X.1) : Prop
+    (x : points B S hS X.obj) : Prop
 ```
 
-**`AlgebraicGeometry.Space.IsFlatFibre`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean, line 174](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean#L174). The attribute's comment: “part (3), part (2) at every point of |X| over z, hence defined through the Lemma 05WY notion IsFibreFlatOverAtGeometricPoint”.
+**`AlgebraicGeometry.Space.IsFlatFibre`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean, line 174](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FibreFlatnessAtPoint.lean#L174). The attribute's comment: “part (3), part (2) at every point of |X| over z, hence defined through the Lemma 05WY notion IsFibreFlatOverAtGeometricPoint”.
 
 > **Stacks 05WZ, part (3).** The fibre of `X` over a point `z` of `|Z|` is *flat over the
 > fibre of `Y` over `z`* when part (2) holds at every point of `|X|` lying over `z`.
 
 ```lean
 def IsFlatFibre {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
-    (z : points B S hS Z.1) : Prop
+    (z : points B S hS Z.obj) : Prop
 ```
 
 ## Tag 05X0, a theorem
 
 [Tag 05X0](https://stacks.math.columbia.edu/tag/05X0) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_and_isFibreFlat_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean, line 312](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean#L312). The attribute's comment: “the equivalence of (1) and (2) at a geometric point `x̄`: flatness over `Z` and over `Y` at `x̄` are condition (2) of Stacks 05VU, the fibre condition of (1) is the one of Stacks 05WY named by the source's definition 05WZ, and flatness of `Y` over `Z` at `ȳ` is Space.IsFlatAt at its image point. Hypothesis (2) of the source is read on the Zariski site of every etale chart; the openness assertion is isOpen\_setOf\_... below.”.
+**`AlgebraicGeometry.Space.isFlatOverAtGeometricPoint_and_isFibreFlat_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean, line 314](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean#L314). The attribute's comment: “the equivalence of (1) and (2) at a geometric point `x̄`: flatness over `Z` and over `Y` at `x̄` are condition (2) of Stacks 05VU, the fibre condition of (1) is the one of Stacks 05WY named by the source's definition 05WZ, and flatness of `Y` over `Z` at `ȳ` is Space.IsFlatAt at its image point. Hypothesis (2) of the source is read on the Zariski site of every etale chart; the openness assertion is isOpen\_setOf\_... below.”.
 
 > **Stacks 05X0.** Let `f : X ⟶ Y` and `g : Y ⟶ Z` be morphisms of algebraic spaces over a
 > scheme `S`, let `F` be an `𝒪_X`-module which is quasi-coherent on the small étale site and of
@@ -377,11 +377,11 @@ def IsFlatFibre {X Y Z : AlgebraicSpaces B S hS} (f : X ⟶ Y) (h : Y ⟶ Z)
 
 ```lean
 theorem isFlatOverAtGeometricPoint_and_isFibreFlat_iff {X Y Z : AlgebraicSpaces B S hS}
-    (f : X ⟶ Y) (g : Y ⟶ Z) (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
+    (f : X ⟶ Y) (g : Y ⟶ Z) (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
     (hp : IsLocallyOfFinitePresentation B S hS (f ≫ g).hom)
     (hq : IsLocallyOfFiniteType B S hS g.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 F)
-    (xbar : GeometricPoint B S hS X.1)
+    (hfp : IsFinitePresentationOnCharts B S hS X.property F)
+    (xbar : GeometricPoint B S hS X.obj)
     (hne : Nontrivial (geometricModuleStalk B S hS X xbar F)) :
     (IsFlatOverAtGeometricPoint B S hS (f ≫ g) F xbar ∧
         IsFibreFlatOverAtGeometricPoint B S hS f g F xbar) ↔
@@ -389,7 +389,7 @@ theorem isFlatOverAtGeometricPoint_and_isFibreFlat_iff {X Y Z : AlgebraicSpaces 
         IsFlatOverAtGeometricPoint B S hS f F xbar)
 ```
 
-**`AlgebraicGeometry.Space.setOf_isFlatOverAtGeometricPoint_and_isFibreFlat_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean, line 478](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean#L478). The attribute's comment: “the openness assertion: the locus where (1) and (2) hold is the support of the module intersected with the locus where the module is flat over both `Z` and `Y`, which is open by Space.isOpen\_flatLocus\_inter\_flatLocus. Conditions (1) and (2) are read at every geometric point above the point of `|X|`, which is no restriction: by Stacks 05VU the conditions do not depend on the geometric point chosen above it.”.
+**`AlgebraicGeometry.Space.setOf_isFlatOverAtGeometricPoint_and_isFibreFlat_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean, line 481](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean#L481). The attribute's comment: “the openness assertion: the locus where (1) and (2) hold is the support of the module intersected with the locus where the module is flat over both `Z` and `Y`, which is open by Space.isOpen\_flatLocus\_inter\_flatLocus. Conditions (1) and (2) are read at every geometric point above the point of `|X|`, which is no restriction: by Stacks 05VU the conditions do not depend on the geometric point chosen above it.”.
 
 > **Stacks 05X0, the openness assertion.** Under the hypotheses of Stacks 05X0, the set of
 > points of `|X|` lying in the support of `F` at which conditions (1) and (2) hold at every
@@ -403,22 +403,22 @@ theorem isFlatOverAtGeometricPoint_and_isFibreFlat_iff {X Y Z : AlgebraicSpaces 
 
 ```lean
 theorem setOf_isFlatOverAtGeometricPoint_and_isFibreFlat_eq (f : X ⟶ Y) (g : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
     (hp : IsLocallyOfFinitePresentation B S hS (f ≫ g).hom)
     (hq : IsLocallyOfFiniteType B S hS g.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 F) :
-    {x : points B S hS X.1 |
-        x ∈ supportOfSheaf B S hS X.1 ((SheafOfModules.toSheaf _).obj F) ∧
-        ∀ xbar : GeometricPoint B S hS X.1, xbar.image = x →
+    (hfp : IsFinitePresentationOnCharts B S hS X.property F) :
+    {x : points B S hS X.obj |
+        x ∈ supportOfSheaf B S hS X.obj ((SheafOfModules.toSheaf _).obj F) ∧
+        ∀ xbar : GeometricPoint B S hS X.obj, xbar.image = x →
           (IsFlatOverAtGeometricPoint B S hS (f ≫ g) F xbar ∧
               IsFibreFlatOverAtGeometricPoint B S hS f g F xbar) ∧
             (IsFlatAt B S hS g.hom (geometricPointMap f.hom xbar).image ∧
               IsFlatOverAtGeometricPoint B S hS f F xbar)} =
-      (flatLocus B S hS X.2 (f ≫ g).hom F ∩ flatLocus B S hS X.2 f.hom F) ∩
-        supportOfSheaf B S hS X.1 ((SheafOfModules.toSheaf _).obj F)
+      (flatLocus B S hS X.property (f ≫ g).hom F ∩ flatLocus B S hS X.property f.hom F) ∩
+        supportOfSheaf B S hS X.obj ((SheafOfModules.toSheaf _).obj F)
 ```
 
-**`AlgebraicGeometry.Space.isOpen_setOf_isFlatOverAtGeometricPoint_and_isFibreFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean, line 524](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean#L524). The attribute's comment: “the openness assertion, read in the subspace topology of the support: the locus where (1) and (2) hold is open in Supp(F). Conditions (1) and (2) are read at every geometric point above the point of `|X|`, which by Stacks 05VU does not depend on the geometric point chosen. Finite presentation of the module is read on the Zariski site of every etale scheme chart.”.
+**`AlgebraicGeometry.Space.isOpen_setOf_isFlatOverAtGeometricPoint_and_isFibreFlat`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean, line 527](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleFibreCriterion.lean#L527). The attribute's comment: “the openness assertion, read in the subspace topology of the support: the locus where (1) and (2) hold is open in Supp(F). Conditions (1) and (2) are read at every geometric point above the point of `|X|`, which by Stacks 05VU does not depend on the geometric point chosen. Finite presentation of the module is read on the Zariski site of every etale scheme chart.”.
 
 > **Stacks 05X0, the openness assertion in the subspace of the support.** Under the hypotheses
 > of Stacks 05X0 the set of points of the support of `F` at which conditions (1) and (2) hold is
@@ -430,13 +430,13 @@ theorem setOf_isFlatOverAtGeometricPoint_and_isFibreFlat_eq (f : X ⟶ Y) (g : Y
 
 ```lean
 theorem isOpen_setOf_isFlatOverAtGeometricPoint_and_isFibreFlat (f : X ⟶ Y) (g : Y ⟶ Z)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
     (hp : IsLocallyOfFinitePresentation B S hS (f ≫ g).hom)
     (hq : IsLocallyOfFiniteType B S hS g.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 F) :
-    IsOpen {x : (supportOfSheaf B S hS X.1 ((SheafOfModules.toSheaf _).obj F) :
-        Set (points B S hS X.1)) |
-      ∀ xbar : GeometricPoint B S hS X.1, xbar.image = (x : points B S hS X.1) →
+    (hfp : IsFinitePresentationOnCharts B S hS X.property F) :
+    IsOpen {x : (supportOfSheaf B S hS X.obj ((SheafOfModules.toSheaf _).obj F) :
+        Set (points B S hS X.obj)) |
+      ∀ xbar : GeometricPoint B S hS X.obj, xbar.image = (x : points B S hS X.obj) →
         (IsFlatOverAtGeometricPoint B S hS (f ≫ g) F xbar ∧
             IsFibreFlatOverAtGeometricPoint B S hS f g F xbar) ∧
           (IsFlatAt B S hS g.hom (geometricPointMap f.hom xbar).image ∧
@@ -447,7 +447,7 @@ theorem isOpen_setOf_isFlatOverAtGeometricPoint_and_isFibreFlat (f : X ⟶ Y) (g
 
 [Tag 05X1](https://stacks.math.columbia.edu/tag/05X1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isFlat_of_flatFibreCharts_finitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseFinitePresentation.lean, line 195](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseFinitePresentation.lean#L195). The attribute's comment: “the first conclusion: flatness of `f`. Hypotheses (1), (2) and (4) are the library spellings Space.IsLocallyOfFinitePresentation of `f ≫ g`, Space.IsFlat of `f ≫ g` and Space.IsLocallyOfFiniteType of `g`; hypothesis (3) is CARRIED in its every-etale-chart reading Space.HasFlatFibreCharts, as in the locally Noetherian form Space.isFlat\_of\_flatFibreCharts of Stacks 0APS, the comparison of a fibre of an algebraic space with the scheme-theoretic fibre of a chart being available in this library only for properties of objects (Space.hasEtaleLocalProperty\_fiberAt\_iff) and not for a property of a morphism between two such fibres.”.
+**`AlgebraicGeometry.Space.isFlat_of_flatFibreCharts_finitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseFinitePresentation.lean, line 195](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseFinitePresentation.lean#L195). The attribute's comment: “the first conclusion: flatness of `f`. Hypotheses (1), (2) and (4) are the library spellings Space.IsLocallyOfFinitePresentation of `f ≫ g`, Space.IsFlat of `f ≫ g` and Space.IsLocallyOfFiniteType of `g`; hypothesis (3) is CARRIED in its every-etale-chart reading Space.HasFlatFibreCharts, as in the locally Noetherian form Space.isFlat\_of\_flatFibreCharts of Stacks 0APS, the comparison of a fibre of an algebraic space with the scheme-theoretic fibre of a chart being available in this library only for properties of objects (Space.hasEtaleLocalProperty\_fiberAt\_iff) and not for a property of a morphism between two such fibres.”.
 
 > **Stacks Project, Tag 05X1, the first conclusion.** Let `f : X ⟶ Y` and `g : Y ⟶ Z` be
 > morphisms of algebraic spaces over a scheme `S`. If `X` is locally of finite presentation over
@@ -466,7 +466,7 @@ theorem isFlat_of_flatFibreCharts_finitePresentation
     IsFlat B S hS f
 ```
 
-**`AlgebraicGeometry.Space.isFlat_of_flatFibreCharts_finitePresentation_of_isSurjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseFinitePresentation.lean, line 219](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseFinitePresentation.lean#L219). The attribute's comment: “the second conclusion: flatness of `Y` over `Z` for surjective `f`, with surjectivity taken as Space.IsSurjective of Stacks 03ME. Hypotheses (1), (2) and (4) are the library spellings Space.IsLocallyOfFinitePresentation of `f ≫ g`, Space.IsFlat of `f ≫ g` and Space.IsLocallyOfFiniteType of `g`; hypothesis (3) is CARRIED in its every-etale-chart reading Space.HasFlatFibreCharts, as in the locally Noetherian form Space.isFlat\_of\_flatFibreCharts\_of\_isSurjective of Stacks 0APS, the comparison of a fibre of an algebraic space with the scheme-theoretic fibre of a chart being available in this library only for properties of objects and not for a property of a morphism between two such fibres.”.
+**`AlgebraicGeometry.Space.isFlat_of_flatFibreCharts_finitePresentation_of_isSurjective`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseFinitePresentation.lean, line 219](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatFibrewiseFinitePresentation.lean#L219). The attribute's comment: “the second conclusion: flatness of `Y` over `Z` for surjective `f`, with surjectivity taken as Space.IsSurjective of Stacks 03ME. Hypotheses (1), (2) and (4) are the library spellings Space.IsLocallyOfFinitePresentation of `f ≫ g`, Space.IsFlat of `f ≫ g` and Space.IsLocallyOfFiniteType of `g`; hypothesis (3) is CARRIED in its every-etale-chart reading Space.HasFlatFibreCharts, as in the locally Noetherian form Space.isFlat\_of\_flatFibreCharts\_of\_isSurjective of Stacks 0APS, the comparison of a fibre of an algebraic space with the scheme-theoretic fibre of a chart being available in this library only for properties of objects and not for a property of a morphism between two such fibres.”.
 
 > **Stacks Project, Tag 05X1, the second conclusion.** In the situation of
 > `AlgebraicGeometry.Space.isFlat_of_flatFibreCharts_finitePresentation`, if `f` is in addition
@@ -486,7 +486,7 @@ theorem isFlat_of_flatFibreCharts_finitePresentation_of_isSurjective
 
 [Tag 05X2](https://stacks.math.columbia.edu/tag/05X2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.flatLocus_modulePullback_eq_preimage_of_isFlatOverBase`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusBaseChangeOverBase.lean, line 139](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusBaseChangeOverBase.lean#L139). The attribute's comment: “base change: the locus on the base change is the inverse image of the locus downstairs. Hypotheses (1)-(4) of the source are the finite presentation of `X` over `Z`, of the module on the small etale site, the flatness of the module over `Z`, and the finite type of `Y` over `Z`. The openness assertion is Space.isOpen\_flatLocus\_of\_isLocallyOfFinitePresentation\_comp.”.
+**`AlgebraicGeometry.Space.flatLocus_modulePullback_eq_preimage_of_isFlatOverBase`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusBaseChangeOverBase.lean, line 142](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusBaseChangeOverBase.lean#L142). The attribute's comment: “base change: the locus on the base change is the inverse image of the locus downstairs. Hypotheses (1)-(4) of the source are the finite presentation of `X` over `Z`, of the module on the small etale site, the flatness of the module over `Z`, and the finite type of `Y` over `Z`. The openness assertion is Space.isOpen\_flatLocus\_of\_isLocallyOfFinitePresentation\_comp.”.
 
 > **Stacks 05X2, the base-change assertion.** Let `f : X ⟶ Y` be a morphism of algebraic
 > spaces over `S` whose source and target are given over an algebraic space `Z` by `f ≫ q` and
@@ -502,16 +502,16 @@ theorem flatLocus_modulePullback_eq_preimage_of_isFlatOverBase
     {f : X ⟶ Y} {q : Y ⟶ Z} {h : Z' ⟶ Z} {g : Y' ⟶ Y} {q' : Y' ⟶ Z'}
     {g' : X' ⟶ X} {f' : X' ⟶ Y'}
     (sqY : IsPullback g q' q h) (sqX : IsPullback g' f' f g)
-    (F : Modules.{u, u} B S hS X.1 X.2) [F.IsQuasicoherentOnSite]
+    (F : Modules.{u, u} B S hS X.obj X.property) [F.IsQuasicoherentOnSite]
     (hFfp : F.IsFinitePresentation)
     (hp : IsLocallyOfFinitePresentation B S hS (f ≫ q).hom)
     (hq : IsLocallyOfFiniteType B S hS q.hom)
-    (hFZ : IsFlatOver B S hS X.2 (f ≫ q).hom F) :
-    flatLocus B S hS X'.2 f'.hom ((modulePullback B S hS g').obj F) =
-      pointsMap B S hS X'.1 g'.hom ⁻¹' flatLocus B S hS X.2 f.hom F
+    (hFZ : IsFlatOver B S hS X.property (f ≫ q).hom F) :
+    flatLocus B S hS X'.property f'.hom ((modulePullback B S hS g').obj F) =
+      pointsMap B S hS X'.obj g'.hom ⁻¹' flatLocus B S hS X.property f.hom F
 ```
 
-**`AlgebraicGeometry.Space.isOpen_flatLocus_of_isLocallyOfFinitePresentation_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusOverBase.lean, line 73](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusOverBase.lean#L73). The attribute's comment: “openness; hypothesis (3), flatness over the base, is not needed for this half”.
+**`AlgebraicGeometry.Space.isOpen_flatLocus_of_isLocallyOfFinitePresentation_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusOverBase.lean, line 73](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusOverBase.lean#L73). The attribute's comment: “openness; hypothesis (3), flatness over the base, is not needed for this half”.
 
 > **Stacks 05X2, the openness assertion.** Let `f : X ⟶ Y` be a morphism of algebraic spaces
 > over `S` whose source and target are given over an algebraic space `Z` by `p : X ⟶ Z` and
@@ -537,7 +537,7 @@ theorem isOpen_flatLocus_of_isLocallyOfFinitePresentation_comp
     IsOpen (flatLocus B S hS hX f F)
 ```
 
-**`AlgebraicGeometry.Space.isOpen_flatLocus_of_isFinitePresentationOnSite_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusOverBase.lean, line 102](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusOverBase.lean#L102). The attribute's comment: “openness; hypothesis (3), flatness over the base, is not needed for this half”.
+**`AlgebraicGeometry.Space.isOpen_flatLocus_of_isFinitePresentationOnSite_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusOverBase.lean, line 102](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FlatModuleLocusOverBase.lean#L102). The attribute's comment: “openness; hypothesis (3), flatness over the base, is not needed for this half”.
 
 > **Stacks 05X2, the openness assertion, from finite presentation on the small étale site.**
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S` whose source and target are given
@@ -570,7 +570,7 @@ theorem isOpen_flatLocus_of_isFinitePresentationOnSite_comp
 
 [Tag 05X3](https://stacks.math.columbia.edu/tag/05X3) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isOpen_setOf_isFlatAt_of_isLocallyOfFinitePresentation_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatLocus.lean, line 194](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatLocus.lean#L194). The attribute's comment: “openness of the flat locus”. References: SGA 3 VIB (1.3), “more general”; SGA 3 X (4.4), “partial”.
+**`AlgebraicGeometry.Space.isOpen_setOf_isFlatAt_of_isLocallyOfFinitePresentation_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatLocus.lean, line 194](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatLocus.lean#L194). The attribute's comment: “openness of the flat locus”. References: SGA 3 VIB (1.3), “more general”; SGA 3 X (4.4), “partial”.
 
 > **Stacks 05X3, the openness assertion.** Let `f : X ⟶ Y` be a morphism of algebraic spaces
 > over `S` whose source and target are given over a third algebraic space `Z` by morphisms
@@ -592,7 +592,7 @@ theorem isOpen_setOf_isFlatAt_of_isLocallyOfFinitePresentation_comp
     IsOpen {x : points B S hS X | IsFlatAt B S hS f x}
 ```
 
-**`AlgebraicGeometry.Space.flatLocusOpenAndStableUnderBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatLocusBaseChange.lean, line 536](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatLocusBaseChange.lean#L536). The attribute's comment: “openness and base change of the relative flat locus”.
+**`AlgebraicGeometry.Space.flatLocusOpenAndStableUnderBaseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatLocusBaseChange.lean, line 536](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Morphisms/FlatLocusBaseChange.lean#L536). The attribute's comment: “openness and base change of the relative flat locus”.
 
 > **Stacks 05X3.** For a commutative triangle of algebraic spaces over `S` given by
 > `f : X ⟶ Y`, `p : X ⟶ Z` and `q : Y ⟶ Z` with `f ≫ q = p`, with `p` locally of finite
@@ -622,7 +622,7 @@ theorem flatLocusOpenAndStableUnderBaseChange
 
 [Tag 0CZS](https://stacks.math.columbia.edu/tag/0CZS) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_of_isFiniteFreeNearGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusChartComparison.lean, line 208](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusChartComparison.lean#L208). The attribute's comment: “clause (4) in the SMALL-ETALE-SITE reading: the source's Zariski-chart reading of clause (4) at a geometric point xbar implies that the image point of xbar lies in the locus of points of |X| admitting an etale morphism of algebraic spaces a : V -> X through them along which the inverse image of F is finite free in the sense of 03DE(2), which is the locus of Stacks 0CZT”.
+**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_of_isFiniteFreeNearGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusChartComparison.lean, line 208](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusChartComparison.lean#L208). The attribute's comment: “clause (4) in the SMALL-ETALE-SITE reading: the source's Zariski-chart reading of clause (4) at a geometric point xbar implies that the image point of xbar lies in the locus of points of |X| admitting an etale morphism of algebraic spaces a : V -> X through them along which the inverse image of F is finite free in the sense of 03DE(2), which is the locus of Stacks 0CZT”.
 
 > **Clause (4) of Stacks 0CZS in the small-étale-site reading of Stacks 0CZT.**  If a
 > quasi-coherent `𝒪_X`-module `M` is finite free in an étale neighbourhood of a geometric point `x̄`
@@ -632,13 +632,13 @@ theorem flatLocusOpenAndStableUnderBaseChange
 
 ```lean
 theorem mem_etaleFiniteFreeLocus_of_isFiniteFreeNearGeometricPoint
-    {X : AlgebraicSpaces B S hS} (M : Modules.{u, u} B S hS X.1 X.2)
-    (hM : M.IsQuasicoherentOnSite) (xbar : GeometricPoint B S hS X.1)
+    {X : AlgebraicSpaces B S hS} (M : Modules.{u, u} B S hS X.obj X.property)
+    (hM : M.IsQuasicoherentOnSite) (xbar : GeometricPoint B S hS X.obj)
     (h : IsFiniteFreeNearGeometricPoint B S hS xbar M) :
     xbar.image ∈ etaleFiniteFreeLocus B S hS M
 ```
 
-**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusChartComparison.lean, line 248](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusChartComparison.lean#L248). The attribute's comment: “(1) implies (4) with clause (4) in the SMALL-ETALE-SITE reading, i.e. membership in the locus of Stacks 0CZT; the fibre stalk and its base ring are in the QUOTIENT FORM M\_xbar / m\_ybar M\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}, whose identification with the stalk on the geometric fibre X\_ybar is condition (2) of Stacks 05WY and is not available”.
+**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusChartComparison.lean, line 248](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusChartComparison.lean#L248). The attribute's comment: “(1) implies (4) with clause (4) in the SMALL-ETALE-SITE reading, i.e. membership in the locus of Stacks 0CZT; the fibre stalk and its base ring are in the QUOTIENT FORM M\_xbar / m\_ybar M\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}, whose identification with the stalk on the geometric fibre X\_ybar is condition (2) of Stacks 05WY and is not available”.
 
 > **Clause (1) implies clause (4), in the small-étale-site reading of Stacks 0CZT.**  Let
 > `f : X ⟶ Y` be locally of finite presentation, let `M` be a quasi-coherent `𝒪_X`-module of finite
@@ -649,17 +649,17 @@ theorem mem_etaleFiniteFreeLocus_of_isFiniteFreeNearGeometricPoint
 
 ```lean
 theorem mem_etaleFiniteFreeLocus_of_flat_geometricFibreModuleStalk
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (M : Modules.{u, u} B S hS X.1 X.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (M : Modules.{u, u} B S hS X.obj X.property)
     [M.IsQuasicoherentOnSite] (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 M)
-    (xbar : GeometricPoint B S hS X.1)
+    (hfp : IsFinitePresentationOnCharts B S hS X.property M)
+    (xbar : GeometricPoint B S hS X.obj)
     (hflat : IsFlatOverAtGeometricPoint B S hS f M xbar)
     (hfibre : Module.Flat (geometricFibreLocalRing B S hS f xbar)
       (geometricFibreModuleStalk B S hS f M xbar)) :
     xbar.image ∈ etaleFiniteFreeLocus B S hS M
 ```
 
-**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_geometricFibre_of_isFiniteFreeNearGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreEtaleFreeLocus.lean, line 278](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreEtaleFreeLocus.lean#L278). The attribute's comment: “(4) implies (3), with the geometric fibre X\_ybar formed as the fibre product of f with the geometric point ybar = f o xbar in the category of algebraic spaces over S (02X2), the etale neighbourhood of xbar inside X\_ybar read as in the locus of 0CZT, and clause (4) in the source's Zariski-chart reading”.
+**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_geometricFibre_of_isFiniteFreeNearGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreEtaleFreeLocus.lean, line 278](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreEtaleFreeLocus.lean#L278). The attribute's comment: “(4) implies (3), with the geometric fibre X\_ybar formed as the fibre product of f with the geometric point ybar = f o xbar in the category of algebraic spaces over S (02X2), the etale neighbourhood of xbar inside X\_ybar read as in the locus of 0CZT, and clause (4) in the source's Zariski-chart reading”.
 
 > **Stacks 0CZS, (4) implies (3).**  If a quasi-coherent `𝒪_X`-module `M` is finite free in an
 > étale neighbourhood of a geometric point `x̄` of `X` — clause (4), in the source's Zariski-chart
@@ -674,15 +674,15 @@ theorem mem_etaleFiniteFreeLocus_of_flat_geometricFibreModuleStalk
 
 ```lean
 theorem mem_etaleFiniteFreeLocus_geometricFibre_of_isFiniteFreeNearGeometricPoint
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (M : Modules.{u, u} B S hS X.1 X.2)
-    (hM : M.IsQuasicoherentOnSite) (xbar : GeometricPoint B S hS X.1)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (M : Modules.{u, u} B S hS X.obj X.property)
+    (hM : M.IsQuasicoherentOnSite) (xbar : GeometricPoint B S hS X.obj)
     (h : IsFiniteFreeNearGeometricPoint B S hS xbar M) :
     (geometricFibrePoint B S hS f xbar).image ∈
       etaleFiniteFreeLocus B S hS ((modulePullback B S hS
         (geometricFibreToSource B S hS f (geometricPointMap f.hom xbar))).obj M)
 ```
 
-**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_geometricFibre_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreEtaleFreeLocus.lean, line 304](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreEtaleFreeLocus.lean#L304). The attribute's comment: “(1) implies (3), with the geometric fibre X\_ybar formed as the fibre product of f with ybar = f o xbar (02X2) and the fibre stalk of clause (1) in the QUOTIENT FORM M\_xbar / m\_ybar M\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}, whose identification with the etale local ring of that fibre is condition (2) of Stacks 05WY and is not available”.
+**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_geometricFibre_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreEtaleFreeLocus.lean, line 304](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreEtaleFreeLocus.lean#L304). The attribute's comment: “(1) implies (3), with the geometric fibre X\_ybar formed as the fibre product of f with ybar = f o xbar (02X2) and the fibre stalk of clause (1) in the QUOTIENT FORM M\_xbar / m\_ybar M\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}, whose identification with the etale local ring of that fibre is condition (2) of Stacks 05WY and is not available”.
 
 > **Stacks 0CZS, (1) implies (3).**  Let `f : X ⟶ Y` be locally of finite presentation, let `M`
 > be a quasi-coherent `𝒪_X`-module of finite presentation on charts and let `x̄` be a geometric point
@@ -697,10 +697,10 @@ theorem mem_etaleFiniteFreeLocus_geometricFibre_of_isFiniteFreeNearGeometricPoin
 
 ```lean
 theorem mem_etaleFiniteFreeLocus_geometricFibre_of_flat_geometricFibreModuleStalk
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (M : Modules.{u, u} B S hS X.1 X.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (M : Modules.{u, u} B S hS X.obj X.property)
     [M.IsQuasicoherentOnSite] (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 M)
-    (xbar : GeometricPoint B S hS X.1)
+    (hfp : IsFinitePresentationOnCharts B S hS X.property M)
+    (xbar : GeometricPoint B S hS X.obj)
     (hflat : IsFlatOverAtGeometricPoint B S hS f M xbar)
     (hfibre : Module.Flat (geometricFibreLocalRing B S hS f xbar)
       (geometricFibreModuleStalk B S hS f M xbar)) :
@@ -709,7 +709,7 @@ theorem mem_etaleFiniteFreeLocus_geometricFibre_of_flat_geometricFibreModuleStal
         (geometricFibreToSource B S hS f (geometricPointMap f.hom xbar))).obj M)
 ```
 
-**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_of_isFiniteFreeNearGeometricFibrePoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean, line 263](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean#L263). The attribute's comment: “(3) implies (1), with the geometric fibre X\_ybar formed as the fibre product of f with ybar = f o xbar in the category of algebraic spaces over S (02X2), clause (3) read as finite freeness of the inverse image of F to X\_ybar on a Zariski open of an etale SCHEME chart of X\_ybar around a point above the canonical lift of xbar, and the fibre stalk of clause (1) in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}; flatness of F over Y, local finite presentation of f and finite presentation of F are not assumed”.
+**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_of_isFiniteFreeNearGeometricFibrePoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean, line 263](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean#L263). The attribute's comment: “(3) implies (1), with the geometric fibre X\_ybar formed as the fibre product of f with ybar = f o xbar in the category of algebraic spaces over S (02X2), clause (3) read as finite freeness of the inverse image of F to X\_ybar on a Zariski open of an etale SCHEME chart of X\_ybar around a point above the canonical lift of xbar, and the fibre stalk of clause (1) in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}; flatness of F over Y, local finite presentation of f and finite presentation of F are not assumed”.
 
 > **Stacks 0CZS, (3) implies (1).**  Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S`,
 > let `F` be a quasi-coherent `𝒪_X`-module and let `x̄` be a geometric point of `X` with image `ȳ`.
@@ -730,8 +730,8 @@ theorem mem_etaleFiniteFreeLocus_geometricFibre_of_flat_geometricFibreModuleStal
 
 ```lean
 theorem flat_geometricFibreModuleStalk_of_isFiniteFreeNearGeometricFibrePoint
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
-    [F.IsQuasicoherentOnSite] (xbar : GeometricPoint B S hS X.1)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
+    [F.IsQuasicoherentOnSite] (xbar : GeometricPoint B S hS X.obj)
     (h : IsFiniteFreeNearGeometricPoint B S hS (geometricFibrePoint B S hS f xbar)
       ((modulePullback B S hS
         (geometricFibreToSource B S hS f (geometricPointMap f.hom xbar))).obj F)) :
@@ -739,7 +739,7 @@ theorem flat_geometricFibreModuleStalk_of_isFiniteFreeNearGeometricFibrePoint
       (geometricFibreModuleStalk B S hS f F xbar)
 ```
 
-**`AlgebraicGeometry.Space.isFiniteFreeNearGeometricFibrePoint_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean, line 303](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean#L303). The attribute's comment: “(1) implies (3), with the geometric fibre X\_ybar formed as the fibre product of f with ybar = f o xbar in the category of algebraic spaces over S (02X2), the fibre stalk of clause (1) in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}, and clause (3) read as finite freeness of the inverse image of F to X\_ybar on a Zariski open of an etale SCHEME chart of X\_ybar around a point above the canonical lift of xbar”.
+**`AlgebraicGeometry.Space.isFiniteFreeNearGeometricFibrePoint_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean, line 303](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean#L303). The attribute's comment: “(1) implies (3), with the geometric fibre X\_ybar formed as the fibre product of f with ybar = f o xbar in the category of algebraic spaces over S (02X2), the fibre stalk of clause (1) in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}, and clause (3) read as finite freeness of the inverse image of F to X\_ybar on a Zariski open of an etale SCHEME chart of X\_ybar around a point above the canonical lift of xbar”.
 
 > **Stacks 0CZS, (1) implies (3).**  Let `f : X ⟶ Y` be locally of finite presentation, let `F`
 > be a finitely presented quasi-coherent `𝒪_X`-module and let `x̄` be a geometric point of `X` with
@@ -755,10 +755,10 @@ theorem flat_geometricFibreModuleStalk_of_isFiniteFreeNearGeometricFibrePoint
 
 ```lean
 theorem isFiniteFreeNearGeometricFibrePoint_of_flat_geometricFibreModuleStalk
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] [SheafOfModules.IsFinitePresentationOnSite F]
     (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (xbar : GeometricPoint B S hS X.1)
+    (xbar : GeometricPoint B S hS X.obj)
     (hflat : IsFlatOverAtGeometricPoint B S hS f F xbar)
     (hfibre : Module.Flat (geometricFibreLocalRing B S hS f xbar)
       (geometricFibreModuleStalk B S hS f F xbar)) :
@@ -767,7 +767,7 @@ theorem isFiniteFreeNearGeometricFibrePoint_of_flat_geometricFibreModuleStalk
         (geometricFibreToSource B S hS f (geometricPointMap f.hom xbar))).obj F)
 ```
 
-**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_geometricFibre_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean, line 368](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean#L368). The attribute's comment: “clauses (1), (2), (3) and (4) are equivalent, under the source's own hypotheses; the geometric fibre X\_ybar is formed as the fibre product of f with ybar = f o xbar in the category of algebraic spaces over S (02X2), clauses (3) and (4) are read as finite freeness on a Zariski open of an etale SCHEME chart around a point above the relevant geometric point, and clauses (1) and (2) appear BOTH in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} and in the LITERAL FORM on X\_ybar, i.e. the geometric stalk of the inverse image of F at the canonical lift of xbar over the etale local ring of X\_ybar there; the agreement of the two forms is a consequence of the equivalence and is NOT condition (2) of Stacks 05WY, which stays unavailable”.
+**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_geometricFibre_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean, line 368](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean#L368). The attribute's comment: “clauses (1), (2), (3) and (4) are equivalent, under the source's own hypotheses; the geometric fibre X\_ybar is formed as the fibre product of f with ybar = f o xbar in the category of algebraic spaces over S (02X2), clauses (3) and (4) are read as finite freeness on a Zariski open of an etale SCHEME chart around a point above the relevant geometric point, and clauses (1) and (2) appear BOTH in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} and in the LITERAL FORM on X\_ybar, i.e. the geometric stalk of the inverse image of F at the canonical lift of xbar over the etale local ring of X\_ybar there; the agreement of the two forms is a consequence of the equivalence and is NOT condition (2) of Stacks 05WY, which stays unavailable”.
 
 > **Stacks 0CZS, the equivalence of all four clauses.**  Let `f : X ⟶ Y` be a morphism of
 > algebraic spaces over `S` which is locally of finite presentation, let `F` be a finitely presented
@@ -794,24 +794,24 @@ theorem isFiniteFreeNearGeometricFibrePoint_of_flat_geometricFibreModuleStalk
 
 ```lean
 theorem flat_geometricFibreModuleStalk_geometricFibre_tfae
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] [SheafOfModules.IsFinitePresentationOnSite F]
     (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (xbar : GeometricPoint B S hS X.1)
+    (xbar : GeometricPoint B S hS X.obj)
     (hflat : IsFlatOverAtGeometricPoint B S hS f F xbar) :
     [Module.Flat (geometricFibreLocalRing B S hS f xbar)
         (geometricFibreModuleStalk B S hS f F xbar),
       Module.Free (geometricFibreLocalRing B S hS f xbar)
         (geometricFibreModuleStalk B S hS f F xbar),
       Module.Flat
-        ↥(etaleLocalRing B S hS (geometricFibre B S hS f (geometricPointMap f.hom xbar)).1
+        ↥(etaleLocalRing B S hS (geometricFibre B S hS f (geometricPointMap f.hom xbar)).obj
           (geometricFibrePoint B S hS f xbar))
         ↥(geometricModuleStalk B S hS (geometricFibre B S hS f (geometricPointMap f.hom xbar))
           (geometricFibrePoint B S hS f xbar)
           ((modulePullback B S hS
             (geometricFibreToSource B S hS f (geometricPointMap f.hom xbar))).obj F)),
       Module.Free
-        ↥(etaleLocalRing B S hS (geometricFibre B S hS f (geometricPointMap f.hom xbar)).1
+        ↥(etaleLocalRing B S hS (geometricFibre B S hS f (geometricPointMap f.hom xbar)).obj
           (geometricFibrePoint B S hS f xbar))
         ↥(geometricModuleStalk B S hS (geometricFibre B S hS f (geometricPointMap f.hom xbar))
           (geometricFibrePoint B S hS f xbar)
@@ -823,7 +823,7 @@ theorem flat_geometricFibreModuleStalk_geometricFibre_tfae
       IsFiniteFreeNearGeometricPoint B S hS xbar F].TFAE
 ```
 
-**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_of_mem_etaleFiniteFreeLocus_geometricFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean, line 453](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean#L453). The attribute's comment: “(3) implies (4) with BOTH clauses in the SMALL-ETALE-SITE reading, i.e. membership in the locus of Stacks 0CZT on the geometric fibre X\_ybar and on X respectively, X\_ybar being the fibre product of f with ybar = f o xbar in the category of algebraic spaces over S (02X2); the source's flatness of F over Y at x is STRENGTHENED to flatness of F over Y everywhere, because the Zariski-chart reading upstairs is recovered only at a geometric point chosen over the image of the lift of xbar”.
+**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_of_mem_etaleFiniteFreeLocus_geometricFibre`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean, line 453](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkClauseThree.lean#L453). The attribute's comment: “(3) implies (4) with BOTH clauses in the SMALL-ETALE-SITE reading, i.e. membership in the locus of Stacks 0CZT on the geometric fibre X\_ybar and on X respectively, X\_ybar being the fibre product of f with ybar = f o xbar in the category of algebraic spaces over S (02X2); the source's flatness of F over Y at x is STRENGTHENED to flatness of F over Y everywhere, because the Zariski-chart reading upstairs is recovered only at a geometric point chosen over the image of the lift of xbar”.
 
 > **Stacks 0CZS, (3) implies (4), both clauses in the small-étale-site reading of the locus of
 > Stacks 0CZT.**  Let `f : X ⟶ Y` be locally of finite presentation, let `F` be a quasi-coherent
@@ -847,17 +847,17 @@ theorem flat_geometricFibreModuleStalk_geometricFibre_tfae
 
 ```lean
 theorem mem_etaleFiniteFreeLocus_of_mem_etaleFiniteFreeLocus_geometricFibre
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 F)
-    (hF : IsFlatOver B S hS X.2 f.hom F) (xbar : GeometricPoint B S hS X.1)
+    (hfp : IsFinitePresentationOnCharts B S hS X.property F)
+    (hF : IsFlatOver B S hS X.property f.hom F) (xbar : GeometricPoint B S hS X.obj)
     (h : (geometricFibrePoint B S hS f xbar).image ∈ etaleFiniteFreeLocus B S hS
       ((modulePullback B S hS
         (geometricFibreToSource B S hS f (geometricPointMap f.hom xbar))).obj F)) :
     xbar.image ∈ etaleFiniteFreeLocus B S hS F
 ```
 
-**`AlgebraicGeometry.Space.isFiniteFreeNearGeometricPoint_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean, line 316](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean#L316). The attribute's comment: “(1) implies (4), with the etale neighbourhood of x taken to be a Zariski open of an etale SCHEME chart of X around a point above x and finite freeness read on the Zariski site of that chart (the source's own route through More on Morphisms 080Q); the fibre stalk and its base ring are in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}, whose identification with the stalk on the geometric fibre X\_ybar is condition (2) of Stacks 05WY and is not available”.
+**`AlgebraicGeometry.Space.isFiniteFreeNearGeometricPoint_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean, line 316](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean#L316). The attribute's comment: “(1) implies (4), with the etale neighbourhood of x taken to be a Zariski open of an etale SCHEME chart of X around a point above x and finite freeness read on the Zariski site of that chart (the source's own route through More on Morphisms 080Q); the fibre stalk and its base ring are in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}, whose identification with the stalk on the geometric fibre X\_ybar is condition (2) of Stacks 05WY and is not available”.
 
 > **Stacks 0CZS, (1) implies (4).**  Let `f : X ⟶ Y` be locally of finite presentation, let `F`
 > be a quasi-coherent `𝒪_X`-module of finite presentation on charts and let `x̄` be a geometric
@@ -875,17 +875,17 @@ theorem mem_etaleFiniteFreeLocus_of_mem_etaleFiniteFreeLocus_geometricFibre
 
 ```lean
 theorem isFiniteFreeNearGeometricPoint_of_flat_geometricFibreModuleStalk
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 F)
-    (xbar : GeometricPoint B S hS X.1)
+    (hfp : IsFinitePresentationOnCharts B S hS X.property F)
+    (xbar : GeometricPoint B S hS X.obj)
     (hflat : IsFlatOverAtGeometricPoint B S hS f F xbar)
     (hfibre : Module.Flat (geometricFibreLocalRing B S hS f xbar)
       (geometricFibreModuleStalk B S hS f F xbar)) :
     IsFiniteFreeNearGeometricPoint B S hS xbar F
 ```
 
-**`AlgebraicGeometry.Space.free_geometricFibreModuleStalk_of_isFiniteFreeNearGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean, line 343](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean#L343). The attribute's comment: “(4) implies (2), with the etale neighbourhood of x a Zariski open of an etale SCHEME chart of X and the fibre stalk in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}; flatness of F over Y, local finite presentation of f and finite presentation of F are not assumed”.
+**`AlgebraicGeometry.Space.free_geometricFibreModuleStalk_of_isFiniteFreeNearGeometricPoint`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean, line 343](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean#L343). The attribute's comment: “(4) implies (2), with the etale neighbourhood of x a Zariski open of an etale SCHEME chart of X and the fibre stalk in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar}; flatness of F over Y, local finite presentation of f and finite presentation of F are not assumed”.
 
 > **Stacks 0CZS, (4) implies (2).**  If `F` is finite free in an étale neighbourhood of `x` in
 > `X`, then the fibre stalk `(F_{ȳ})_{x̄}` is a free `𝒪_{X_{ȳ}, x̄}`-module.
@@ -897,14 +897,14 @@ theorem isFiniteFreeNearGeometricPoint_of_flat_geometricFibreModuleStalk
 
 ```lean
 theorem free_geometricFibreModuleStalk_of_isFiniteFreeNearGeometricPoint
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
-    [F.IsQuasicoherentOnSite] (xbar : GeometricPoint B S hS X.1)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
+    [F.IsQuasicoherentOnSite] (xbar : GeometricPoint B S hS X.obj)
     (h : IsFiniteFreeNearGeometricPoint B S hS xbar F) :
     Module.Free (geometricFibreLocalRing B S hS f xbar)
       (geometricFibreModuleStalk B S hS f F xbar)
 ```
 
-**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean, line 380](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean#L380). The attribute's comment: “clauses (1), (2) and (4) are equivalent, under the source's own hypotheses, with the fibre stalk and its base ring in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} and clause (4) read as finite freeness on a Zariski open of an etale SCHEME chart of X around a point above x”.
+**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean, line 380](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFiniteFree.lean#L380). The attribute's comment: “clauses (1), (2) and (4) are equivalent, under the source's own hypotheses, with the fibre stalk and its base ring in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} and clause (4) read as finite freeness on a Zariski open of an etale SCHEME chart of X around a point above x”.
 
 > **Stacks 0CZS, the equivalence of clauses (1), (2) and (4).**  Let `f : X ⟶ Y` be a morphism
 > of algebraic spaces over `S` which is locally of finite presentation, let `F` be a finitely
@@ -931,10 +931,10 @@ theorem free_geometricFibreModuleStalk_of_isFiniteFreeNearGeometricPoint
 
 ```lean
 theorem flat_geometricFibreModuleStalk_tfae
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] [SheafOfModules.IsFinitePresentationOnSite F]
     (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (xbar : GeometricPoint B S hS X.1)
+    (xbar : GeometricPoint B S hS X.obj)
     (hflat : IsFlatOverAtGeometricPoint B S hS f F xbar) :
     [Module.Flat (geometricFibreLocalRing B S hS f xbar)
         (geometricFibreModuleStalk B S hS f F xbar),
@@ -943,7 +943,7 @@ theorem flat_geometricFibreModuleStalk_tfae
       IsFiniteFreeNearGeometricPoint B S hS xbar F].TFAE
 ```
 
-**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_of_free`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean, line 417](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean#L417). The attribute's comment: “(2) implies (1), with the fibre stalk and its base ring in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} (the geometric fibre X\_ybar is not constructed in this library); flatness of F over Y and finite presentation are not assumed”.
+**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_of_free`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean, line 417](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean#L417). The attribute's comment: “(2) implies (1), with the fibre stalk and its base ring in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} (the geometric fibre X\_ybar is not constructed in this library); flatness of F over Y and finite presentation are not assumed”.
 
 > **Stacks 0CZS, (2) implies (1).** A free fibre stalk `(F_{ȳ})_{x̄}` is a flat
 > `𝒪_{X_{ȳ}, x̄}`-module.
@@ -958,14 +958,14 @@ theorem flat_geometricFibreModuleStalk_tfae
 
 ```lean
 theorem flat_geometricFibreModuleStalk_of_free {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y)
-    (F : Modules.{u, m} B S hS X.1 X.2) (xbar : GeometricPoint B S hS X.1)
+    (F : Modules.{u, m} B S hS X.obj X.property) (xbar : GeometricPoint B S hS X.obj)
     (hfree : Module.Free (geometricFibreLocalRing B S hS f xbar)
       (geometricFibreModuleStalk B S hS f F xbar)) :
     Module.Flat (geometricFibreLocalRing B S hS f xbar)
       (geometricFibreModuleStalk B S hS f F xbar)
 ```
 
-**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_iff_free_of_isFinitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean, line 482](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean#L482). The attribute's comment: “(1) iff (2) under the source's own hypotheses, with the fibre stalk and base ring in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} (the geometric fibre X\_ybar is not constructed in this library)”.
+**`AlgebraicGeometry.Space.flat_geometricFibreModuleStalk_iff_free_of_isFinitePresentation`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean, line 482](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean#L482). The attribute's comment: “(1) iff (2) under the source's own hypotheses, with the fibre stalk and base ring in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} (the geometric fibre X\_ybar is not constructed in this library)”.
 
 > **Stacks 0CZS, (1) is equivalent to (2).** For a finitely presented `𝒪_X`-module `F`,
 > flatness and freeness of the fibre stalk `(F_{ȳ})_{x̄}` over the local ring `𝒪_{X_{ȳ}, x̄}` of the
@@ -979,15 +979,15 @@ theorem flat_geometricFibreModuleStalk_of_free {X Y : AlgebraicSpaces B S hS} (f
 
 ```lean
 theorem flat_geometricFibreModuleStalk_iff_free_of_isFinitePresentation
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
-    [F.IsFinitePresentationOnSite] (xbar : GeometricPoint B S hS X.1) :
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
+    [F.IsFinitePresentationOnSite] (xbar : GeometricPoint B S hS X.obj) :
     Module.Flat (geometricFibreLocalRing B S hS f xbar)
         (geometricFibreModuleStalk B S hS f F xbar) ↔
       Module.Free (geometricFibreLocalRing B S hS f xbar)
         (geometricFibreModuleStalk B S hS f F xbar)
 ```
 
-**`AlgebraicGeometry.Space.exists_chartOpen_over_iso_free_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean, line 734](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean#L734). The attribute's comment: “(1) implies (4) under the source's own hypotheses, with clause (1) in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} (the geometric fibre X\_ybar is not constructed in this library) and clause (4) in the reading the source's proof produces: an etale SCHEME chart (U, u) over (X, xbar) together with a Zariski open W of U containing u on which the chart restriction phi^* F becomes free on finitely many generators. That W is an etale neighbourhood of xbar in X by chartOpenNeighborhood. The finite freeness is read as freeness of (phi^* F)|\_W on the slice of the Zariski site of U at W; identifying that with the chart restriction of F to W read on the Zariski site of W itself is an equivalence of sites and is NOT claimed. Clause (3) is not statable: it needs the geometric fibre X\_ybar as an algebraic space.”.
+**`AlgebraicGeometry.Space.exists_chartOpen_over_iso_free_of_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean, line 735](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean#L735). The attribute's comment: “(1) implies (4) under the source's own hypotheses, with clause (1) in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} (the geometric fibre X\_ybar is not constructed in this library) and clause (4) in the reading the source's proof produces: an etale SCHEME chart (U, u) over (X, xbar) together with a Zariski open W of U containing u on which the chart restriction phi^* F becomes free on finitely many generators. That W is an etale neighbourhood of xbar in X by chartOpenNeighborhood. The finite freeness is read as freeness of (phi^* F)|\_W on the slice of the Zariski site of U at W; identifying that with the chart restriction of F to W read on the Zariski site of W itself is an equivalence of sites and is NOT claimed. Clause (3) is not statable: it needs the geometric fibre X\_ybar as an algebraic space.”.
 
 > **Stacks 0CZS, clause (4).**  Let `f : X ⟶ Y` be locally of finite presentation, let `F` be
 > a quasi-coherent `𝒪_X`-module of finite presentation on charts and let `x̄` be a geometric point
@@ -1012,20 +1012,20 @@ theorem flat_geometricFibreModuleStalk_iff_free_of_isFinitePresentation
 
 ```lean
 theorem exists_chartOpen_over_iso_free_of_flat_geometricFibreModuleStalk
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 F)
-    (xbar : GeometricPoint B S hS X.1)
+    (hfp : IsFinitePresentationOnCharts B S hS X.property F)
+    (xbar : GeometricPoint B S hS X.obj)
     (hflat : IsFlatOverAtGeometricPoint B S hS f F xbar)
     (hfibre : Module.Flat (geometricFibreLocalRing B S hS f xbar)
       (geometricFibreModuleStalk B S hS f F xbar)) :
     ∃ (N : SmallEtaleNeighborhood xbar) (W : (chartScheme N.chart).Opens)
-        (_ : chartPoint B S hS X.1 N ∈ W) (r : ℕ),
-      Nonempty ((restrictToChart B S hS X.2 F N.chart).over W ≅
+        (_ : chartPoint B S hS X.obj N ∈ W) (r : ℕ),
+      Nonempty ((restrictToChart B S hS X.property F N.chart).over W ≅
         SheafOfModules.free (ULift.{u} (Fin r)))
 ```
 
-**`AlgebraicGeometry.Space.exists_chartOpen_over_iso_free_iff_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean, line 860](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean#L860). The attribute's comment: “(1) iff (4), clause (1) in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} (the geometric fibre X\_ybar is not constructed in this library) and clause (4) in the reading the source's proof produces: an etale SCHEME chart (U, u) over (X, xbar) with a Zariski open W of U containing u on which phi^* F becomes free on finitely many generators, the finite freeness read on the slice of the Zariski site of U at W. Identifying that slice reading with the chart restriction of F to W read on the Zariski site of W itself is an equivalence of sites and is NOT claimed; neither is the identification of clause (4) with the small-etale reading of the locus of Tag 0CZT. The (4) => (1) direction needs NONE of the source's hypotheses except quasi-coherence of F. Clause (3) is not statable: it needs the geometric fibre X\_ybar as an algebraic space.”.
+**`AlgebraicGeometry.Space.exists_chartOpen_over_iso_free_iff_flat_geometricFibreModuleStalk`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean, line 861](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/GeometricFibreStalkFreeness.lean#L861). The attribute's comment: “(1) iff (4), clause (1) in the QUOTIENT FORM F\_xbar / m\_ybar F\_xbar over O\_\{X, xbar} / m\_ybar O\_\{X, xbar} (the geometric fibre X\_ybar is not constructed in this library) and clause (4) in the reading the source's proof produces: an etale SCHEME chart (U, u) over (X, xbar) with a Zariski open W of U containing u on which phi^* F becomes free on finitely many generators, the finite freeness read on the slice of the Zariski site of U at W. Identifying that slice reading with the chart restriction of F to W read on the Zariski site of W itself is an equivalence of sites and is NOT claimed; neither is the identification of clause (4) with the small-etale reading of the locus of Tag 0CZT. The (4) => (1) direction needs NONE of the source's hypotheses except quasi-coherence of F. Clause (3) is not statable: it needs the geometric fibre X\_ybar as an algebraic space.”.
 
 > **Stacks 0CZS, clause (1) if and only if clause (4).**  For `f : X ⟶ Y` locally of finite
 > presentation, `F` a quasi-coherent `𝒪_X`-module of finite presentation on charts flat at `x`
@@ -1040,14 +1040,14 @@ theorem exists_chartOpen_over_iso_free_of_flat_geometricFibreModuleStalk
 
 ```lean
 theorem exists_chartOpen_over_iso_free_iff_flat_geometricFibreModuleStalk
-    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.1 X.2)
+    {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 F)
-    (xbar : GeometricPoint B S hS X.1)
+    (hfp : IsFinitePresentationOnCharts B S hS X.property F)
+    (xbar : GeometricPoint B S hS X.obj)
     (hflat : IsFlatOverAtGeometricPoint B S hS f F xbar) :
     (∃ (N : SmallEtaleNeighborhood xbar) (W : (chartScheme N.chart).Opens)
-        (_ : chartPoint B S hS X.1 N ∈ W) (r : ℕ),
-      Nonempty ((restrictToChart B S hS X.2 F N.chart).over W ≅
+        (_ : chartPoint B S hS X.obj N ∈ W) (r : ℕ),
+      Nonempty ((restrictToChart B S hS X.property F N.chart).over W ≅
         SheafOfModules.free (ULift.{u} (Fin r)))) ↔
       Module.Flat (geometricFibreLocalRing B S hS f xbar)
         (geometricFibreModuleStalk B S hS f F xbar)
@@ -1057,7 +1057,7 @@ theorem exists_chartOpen_over_iso_free_iff_flat_geometricFibreModuleStalk
 
 [Tag 0CZT](https://stacks.math.columbia.edu/tag/0CZT) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isOpen_etaleFreeLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocus.lean, line 181](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocus.lean#L181). The attribute's comment: “openness”.
+**`AlgebraicGeometry.Space.isOpen_etaleFreeLocus`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocus.lean, line 185](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocus.lean#L185). The attribute's comment: “openness”.
 
 > Let `f : X ⟶ Y` be a morphism of algebraic spaces over `S` which is locally of finite
 > presentation and let `F` be a finitely presented `𝒪_X`-module which is flat over `Y`.  Then the
@@ -1066,13 +1066,13 @@ theorem exists_chartOpen_over_iso_free_iff_flat_geometricFibreModuleStalk
 ```lean
 theorem isOpen_etaleFreeLocus {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y)
     (_hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (F : Modules.{u, u} B S hS X.1 X.2)
+    (F : Modules.{u, u} B S hS X.obj X.property)
     [SheafOfModules.IsFinitePresentationOnSite F]
-    (_hF : IsFlatOver B S hS X.2 f.hom F) :
-    @IsOpen _ (pointTopology B S hS X.1) (etaleFreeLocus B S hS F)
+    (_hF : IsFlatOver B S hS X.property f.hom F) :
+    @IsOpen _ (pointTopology B S hS X.obj) (etaleFreeLocus B S hS F)
 ```
 
-**`AlgebraicGeometry.Space.etaleFreeLocus_modulePullback_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusBaseChange.lean, line 327](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusBaseChange.lean#L327). The attribute's comment: “the base-change clause: the formation of the locus W commutes with arbitrary base change, as the EQUALITY W((g')^* F) = |g'|^(-1)(W(F)) of subsets of |X'|, at an arbitrary cartesian square of algebraic spaces over S. The openness clause is isOpen\_etaleFreeLocus of Spaces/EtaleFreeLocus.lean; the two together are the whole tag. Hypotheses are the source's own and are asked DOWNSTAIRS only, of f and F: f locally of finite presentation, F quasi-coherent, F of finite presentation on the small etale site, and F flat over Y. Nothing is asked of f' or of the inverse image of F, so no stability of the hypotheses under base change is used. The test scheme T of the source is not named: the statement is at a cartesian square, of which the square of a morphism of test schemes is an instance by isPullback\_baseChangeMap. Freeness is IsFreeModule, the universal-property reading on the small etale site, at an arbitrary index type.”.
+**`AlgebraicGeometry.Space.etaleFreeLocus_modulePullback_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusBaseChange.lean, line 328](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusBaseChange.lean#L328). The attribute's comment: “the base-change clause: the formation of the locus W commutes with arbitrary base change, as the EQUALITY W((g')^* F) = |g'|^(-1)(W(F)) of subsets of |X'|, at an arbitrary cartesian square of algebraic spaces over S. The openness clause is isOpen\_etaleFreeLocus of Spaces/EtaleFreeLocus.lean; the two together are the whole tag. Hypotheses are the source's own and are asked DOWNSTAIRS only, of f and F: f locally of finite presentation, F quasi-coherent, F of finite presentation on the small etale site, and F flat over Y. Nothing is asked of f' or of the inverse image of F, so no stability of the hypotheses under base change is used. The test scheme T of the source is not named: the statement is at a cartesian square, of which the square of a morphism of test schemes is an instance by isPullback\_baseChangeMap. Freeness is IsFreeModule, the universal-property reading on the small etale site, at an arbitrary index type.”.
 
 > **Stacks 0CZT, the base-change clause.**  Let
 >
@@ -1105,15 +1105,15 @@ theorem isOpen_etaleFreeLocus {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y)
 ```lean
 theorem etaleFreeLocus_modulePullback_eq
     {X Y X' Y' : AlgebraicSpaces B S hS} {g' : X' ⟶ X} {f' : X' ⟶ Y'} {f : X ⟶ Y} {g : Y' ⟶ Y}
-    (hpb : IsPullback g' f' f g) (F : Modules.{u, u} B S hS X.1 X.2)
+    (hpb : IsPullback g' f' f g) (F : Modules.{u, u} B S hS X.obj X.property)
     (hqc : F.IsQuasicoherentOnSite) (hf : IsLocallyOfFinitePresentation B S hS f.hom)
     (hfp : SheafOfModules.IsFinitePresentationOnSite F)
-    (hflat : IsFlatOver B S hS X.2 f.hom F) :
+    (hflat : IsFlatOver B S hS X.property f.hom F) :
     etaleFreeLocus B S hS ((modulePullback B S hS g').obj F) =
-      pointsMap B S hS X'.1 g'.hom ⁻¹' etaleFreeLocus B S hS F
+      pointsMap B S hS X'.obj g'.hom ⁻¹' etaleFreeLocus B S hS F
 ```
 
-**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_of_isFiniteFreeNearGeometricPoint_modulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusBaseChangeReverse.lean, line 77](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusBaseChangeReverse.lean#L77). The attribute's comment: “the reverse inclusion W' ⊆ |g'|^\{-1}(W) of the base-change clause, with membership in W' read at a geometric point xbar' of X' in the source's own Zariski-chart reading of clause (4) of Stacks 0CZS -- a Zariski open of an etale SCHEME chart of X' on which the chart restriction of (g')^*F is finite free -- and W the locus of points of |X| admitting an etale morphism of algebraic spaces through them along which the inverse image of F is finite free in the sense of 03DE(2)”.
+**`AlgebraicGeometry.Space.mem_etaleFiniteFreeLocus_of_isFiniteFreeNearGeometricPoint_modulePullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusBaseChangeReverse.lean, line 77](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusBaseChangeReverse.lean#L77). The attribute's comment: “the reverse inclusion W' ⊆ |g'|^\{-1}(W) of the base-change clause, with membership in W' read at a geometric point xbar' of X' in the source's own Zariski-chart reading of clause (4) of Stacks 0CZS -- a Zariski open of an etale SCHEME chart of X' on which the chart restriction of (g')^*F is finite free -- and W the locus of points of |X| admitting an etale morphism of algebraic spaces through them along which the inverse image of F is finite free in the sense of 03DE(2)”.
 
 > **The reverse inclusion of the base-change clause.**  Let `f : X ⟶ Y` be a morphism of
 > algebraic spaces over `S` which is locally of finite presentation, let `F` be a quasi-coherent
@@ -1133,15 +1133,15 @@ theorem etaleFreeLocus_modulePullback_eq
 ```lean
 theorem mem_etaleFiniteFreeLocus_of_isFiniteFreeNearGeometricPoint_modulePullback
     {X Y X' Y' : AlgebraicSpaces B S hS} {g' : X' ⟶ X} {f' : X' ⟶ Y'} {f : X ⟶ Y} {g : Y' ⟶ Y}
-    (hpb : IsPullback g' f' f g) (F : Modules.{u, u} B S hS X.1 X.2)
+    (hpb : IsPullback g' f' f g) (F : Modules.{u, u} B S hS X.obj X.property)
     [F.IsQuasicoherentOnSite] (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hfp : IsFinitePresentationOnCharts B S hS X.2 F)
-    (hF : IsFlatOver B S hS X.2 f.hom F) (xbar' : GeometricPoint B S hS X'.1)
+    (hfp : IsFinitePresentationOnCharts B S hS X.property F)
+    (hF : IsFlatOver B S hS X.property f.hom F) (xbar' : GeometricPoint B S hS X'.obj)
     (h : IsFiniteFreeNearGeometricPoint B S hS xbar' ((modulePullback B S hS g').obj F)) :
-    pointsMap B S hS X'.1 g'.hom xbar'.image ∈ etaleFiniteFreeLocus B S hS F
+    pointsMap B S hS X'.obj g'.hom xbar'.image ∈ etaleFiniteFreeLocus B S hS F
 ```
 
-**`AlgebraicGeometry.Space.etaleFreeLocus_modulePullback_eq_preimage_of_isPullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusFinitePresentation.lean, line 331](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusFinitePresentation.lean#L331). The attribute's comment: “the base-change clause: the etale free locus of (g')^*F on |X'| is the preimage under |g'| of the etale free locus of F on |X|, at the PLAIN-FREENESS locus the source defines and the openness clause carries, with finite presentation of F read on the small etale site”.
+**`AlgebraicGeometry.Space.etaleFreeLocus_modulePullback_eq_preimage_of_isPullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusFinitePresentation.lean, line 335](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleFreeLocusFinitePresentation.lean#L335). The attribute's comment: “the base-change clause: the etale free locus of (g')^*F on |X'| is the preimage under |g'| of the etale free locus of F on |X|, at the PLAIN-FREENESS locus the source defines and the openness clause carries, with finite presentation of F read on the small etale site”.
 
 > **The base-change clause for the étale free locus.**  Let `f : X ⟶ Y` be a morphism of
 > algebraic spaces over `S` which is locally of finite presentation, let `F` be a quasi-coherent
@@ -1163,12 +1163,12 @@ theorem mem_etaleFiniteFreeLocus_of_isFiniteFreeNearGeometricPoint_modulePullbac
 ```lean
 theorem etaleFreeLocus_modulePullback_eq_preimage_of_isPullback
     {X Y X' Y' : AlgebraicSpaces B S hS} {g' : X' ⟶ X} {f' : X' ⟶ Y'} {f : X ⟶ Y} {g : Y' ⟶ Y}
-    (hpb : IsPullback g' f' f g) (F : Modules.{u, u} B S hS X.1 X.2)
+    (hpb : IsPullback g' f' f g) (F : Modules.{u, u} B S hS X.obj X.property)
     [SheafOfModules.IsFinitePresentationOnSite F]
     (hf : IsLocallyOfFinitePresentation B S hS f.hom)
-    (hF : IsFlatOver B S hS X.2 f.hom F) :
+    (hF : IsFlatOver B S hS X.property f.hom F) :
     etaleFreeLocus B S hS ((modulePullback B S hS g').obj F) =
-      pointsMap B S hS X'.1 g'.hom ⁻¹' etaleFreeLocus B S hS F
+      pointsMap B S hS X'.obj g'.hom ⁻¹' etaleFreeLocus B S hS F
 ```
 
 ## Depends on
@@ -1178,4 +1178,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.23, Tag 05WX](https://stacks.math.columbia.edu/tag/05WX)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

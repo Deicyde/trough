@@ -1,6 +1,6 @@
 # 31 Divisors
 
-Chapter 31 of the Stacks Project, *Divisors*, [Tag 01WO](https://stacks.math.columbia.edu/tag/01WO): the 36 sections of its 37 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 284 tags are carried by 736 declarations of the repository (all in StacksFrontier) and 22 registered declarations.
+Chapter 31 of the Stacks Project, *Divisors*, [Tag 01WO](https://stacks.math.columbia.edu/tag/01WO): the 36 sections of its 37 with a tag that a declaration carries, one article each, in the Stacks Project's order. Their 284 tags are carried by 734 declarations of the repository (all in StacksFrontier) and 22 registered declarations.
 
 ## [31.2 Associated points to 31.15 Effective Cartier…](part-01/README.md)
 

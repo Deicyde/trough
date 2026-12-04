@@ -8,13 +8,13 @@ proof: formalized
 
 # 74.10 Descending properties of morphisms
 
-Section 74.10 of the Stacks Project, [Tag 03YG](https://stacks.math.columbia.edu/tag/03YG). 4 tags here are carried by 9 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 74.10 of the Stacks Project, [Tag 03YG](https://stacks.math.columbia.edu/tag/03YG). 4 tags here are carried by 9 declarations of the repository (all in StacksFrontier) and 1 registered declaration, quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 03YH, a definition
 
 [Tag 03YH](https://stacks.math.columbia.edu/tag/03YH) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.Topology`**, an inductive in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean, line 375](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean#L375). The attribute's comment: “the five topologies”.
+**`AlgebraicGeometry.Space.Topology`**, an inductive in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean, line 375](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean#L375). The attribute's comment: “the five topologies”.
 
 > **Stacks 03YH.** The topologies for which locality on the base of a property of morphisms
 > of algebraic spaces is considered.
@@ -23,7 +23,7 @@ Section 74.10 of the Stacks Project, [Tag 03YG](https://stacks.math.columbia.edu
 inductive Topology
 ```
 
-**`AlgebraicGeometry.Space.Topology.IsCovering`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean, line 392](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean#L392). The attribute's comment: “covering families”.
+**`AlgebraicGeometry.Space.Topology.IsCovering`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean, line 392](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean#L392). The attribute's comment: “covering families”.
 
 > **Stacks 03YH.** A family of morphisms of algebraic spaces over `S` with common target is
 > a covering family for the topology `τ` when its source and target presheaves are algebraic
@@ -36,7 +36,7 @@ abbrev Topology.IsCovering (τ : Topology)
     (Yi : I → (BigFppfOver B S hS)ᵒᵖ ⥤ Type u) (g : ∀ i, Yi i ⟶ Y) : Prop
 ```
 
-**`AlgebraicGeometry.Space.Topology.precoverage`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean, line 410](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean#L410). The attribute's comment: “the precoverage”.
+**`AlgebraicGeometry.Space.Topology.precoverage`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean, line 410](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean#L410). The attribute's comment: “the precoverage”.
 
 > **Stacks 03YH.** The precoverage on the category of algebraic spaces over `S` presented by
 > the `τ`-covering families. A property `P` of morphisms of algebraic spaces is local on the
@@ -51,13 +51,13 @@ def Topology.precoverage (τ : Topology)
 
 Declarations registered for the tag:
 
-- [`CategoryTheory.MorphismProperty.IsLocalAtTarget`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.MorphismProperty.IsLocalAtTarget#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean, line 418](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean#L418) (StacksFrontier): “locality on the base”. References: SGA 3 IV (4.6.3), “(e\_T)”; SGA 3 VIB (2.0), “b)”.
+- [`CategoryTheory.MorphismProperty.IsLocalAtTarget`](https://leanprover-community.github.io/mathlib4_docs/find/?pattern=CategoryTheory.MorphismProperty.IsLocalAtTarget#doc) registered with `add_to_stacks` in [StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean, line 418](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Coverings.lean#L418) (StacksFrontier): “locality on the base”. References: SGA 3 IV (4.6.3), “(e\_T)”; SGA 3 VIB (2.0), “b)”.
 
 ## Tag 06EM, a lemma
 
 [Tag 06EM](https://stacks.math.columbia.edu/tag/06EM) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.prop_fiberProduct_fst_of_isLocalAtTarget`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/Properties/LocalAtTarget.lean, line 123](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/Properties/LocalAtTarget.lean#L123).
+**`AlgebraicGeometry.Space.prop_fiberProduct_fst_of_isLocalAtTarget`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/Properties/LocalAtTarget.lean, line 119](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/Properties/LocalAtTarget.lean#L119).
 
 > A property of morphisms of algebraic spaces over `S` which is local on the base for `τ` is
 > inherited by the base change along any morphism of the kind belonging to `τ`.
@@ -84,7 +84,7 @@ theorem prop_fiberProduct_fst_of_isLocalAtTarget
 
 [Tag 06R2](https://stacks.math.columbia.edu/tag/06R2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.largestOpenSubspace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean, line 472](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean#L472). The attribute's comment: “existence and maximality”.
+**`AlgebraicGeometry.Space.largestOpenSubspace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean, line 471](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean#L471). The attribute's comment: “existence and maximality”.
 
 > **Stacks 06R2**, existence and maximality. For a property `P` of morphisms of algebraic
 > spaces over `S` which is local on the target for a topology `τ` other than the fpqc topology,
@@ -99,10 +99,10 @@ noncomputable def largestOpenSubspace (τ : Topology) (hτ : τ ≠ .fpqc)
     {W : {W : Subfunctor Y.obj // IsOpenSubspace B S hS W} //
       HasPropertyOnOpen B S hS P f W ∧
         ∀ V : {V : Subfunctor Y.obj // IsOpenSubspace B S hS V},
-          HasPropertyOnOpen B S hS P f V → V.1 ≤ W.1}
+          HasPropertyOnOpen B S hS P f V → V.val ≤ W.val}
 ```
 
-**`AlgebraicGeometry.Space.factorsThrough_largestOpenSubspace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean, line 500](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean#L500). The attribute's comment: “part (1)”.
+**`AlgebraicGeometry.Space.factorsThrough_largestOpenSubspace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean, line 499](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean#L499). The attribute's comment: “part (1)”.
 
 > **Stacks 06R2**, part (1). A morphism `g : Y' ⟶ Y` which `τ` admits as a member of a
 > covering family and along which the base change of `f` has `P` factors through the largest open
@@ -114,11 +114,11 @@ theorem factorsThrough_largestOpenSubspace (τ : Topology) (hτ : τ ≠ .fpqc)
     [P.IsLocalAtTarget (Topology.precoverage.{u, u + 1} τ B S hS)]
     {X Y Y' : AlgebraicSpaces B S hS} (f : X ⟶ Y) (g : Y' ⟶ Y)
     (hg : τ.IsMember B S hS g.hom) (hP : P (pullback.snd f g)) :
-    ∃ h : Y' ⟶ openObject B S hS (largestOpenSubspace B S hS τ hτ P f).1,
-      h ≫ openInclusion B S hS (largestOpenSubspace B S hS τ hτ P f).1 = g
+    ∃ h : Y' ⟶ openObject B S hS (largestOpenSubspace B S hS τ hτ P f).val,
+      h ≫ openInclusion B S hS (largestOpenSubspace B S hS τ hτ P f).val = g
 ```
 
-**`AlgebraicGeometry.Space.largestOpenSubspace_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean, line 520](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean#L520). The attribute's comment: “part (2)”.
+**`AlgebraicGeometry.Space.largestOpenSubspace_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean, line 519](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean#L519). The attribute's comment: “part (2)”.
 
 > **Stacks 06R2**, part (2). The largest open locus of a base change of `f` along a morphism
 > `g` which `τ` admits as a member of a covering family is the inverse image of the largest open
@@ -130,11 +130,11 @@ theorem largestOpenSubspace_baseChange (τ : Topology) (hτ : τ ≠ .fpqc)
     [P.IsLocalAtTarget (Topology.precoverage.{u, u + 1} τ B S hS)]
     {X Y Y' : AlgebraicSpaces B S hS} (f : X ⟶ Y) (g : Y' ⟶ Y)
     (hg : τ.IsMember B S hS g.hom) :
-    (largestOpenSubspace B S hS τ hτ P (pullback.snd f g)).1.1 =
-      ((largestOpenSubspace B S hS τ hτ P f).1.1).preimage g.hom
+    (largestOpenSubspace B S hS τ hτ P (pullback.snd f g)).val.val =
+      ((largestOpenSubspace B S hS τ hτ P f).val.val).preimage g.hom
 ```
 
-**`AlgebraicGeometry.Space.largestOpenSubspace_covering`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean, line 569](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean#L569). The attribute's comment: “part (3)”.
+**`AlgebraicGeometry.Space.largestOpenSubspace_covering`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean, line 568](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/LargestOpenLocus.lean#L568). The attribute's comment: “part (3)”.
 
 > **Stacks 06R2**, part (3). The largest open locus of the base change of `f` along a member
 > of a `τ`-covering of its target is the inverse image of the largest open locus of `f`.
@@ -146,15 +146,15 @@ theorem largestOpenSubspace_covering (τ : Topology) (hτ : τ ≠ .fpqc)
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) {I : Type v}
     (Yi : I → AlgebraicSpaces B S hS) (g : ∀ i, Yi i ⟶ Y)
     (hg : τ.IsCovering B S hS (fun i ↦ (Yi i).obj) (fun i ↦ (g i).hom)) (i : I) :
-    (largestOpenSubspace B S hS τ hτ P (pullback.snd f (g i))).1.1 =
-      ((largestOpenSubspace B S hS τ hτ P f).1.1).preimage (g i).hom
+    (largestOpenSubspace B S hS τ hτ P (pullback.snd f (g i))).val.val =
+      ((largestOpenSubspace B S hS τ hτ P f).val.val).preimage (g i).hom
 ```
 
 ## Tag 041J, a lemma
 
 [Tag 041J](https://stacks.math.columbia.edu/tag/041J) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isLocalAtTarget_fpqc_of_affineDescent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FpqcLocalAtTarget.lean, line 641](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/FpqcLocalAtTarget.lean#L641).
+**`AlgebraicGeometry.Space.isLocalAtTarget_fpqc_of_affineDescent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/FpqcLocalAtTarget.lean, line 641](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/FpqcLocalAtTarget.lean#L641).
 
 > An affine-local morphism property which descends along surjective flat
 > maps of affine schemes and respects finite coproducts is fpqc local on the
@@ -201,4 +201,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 74.10, Tag 03YG](https://stacks.math.columbia.edu/tag/03YG)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

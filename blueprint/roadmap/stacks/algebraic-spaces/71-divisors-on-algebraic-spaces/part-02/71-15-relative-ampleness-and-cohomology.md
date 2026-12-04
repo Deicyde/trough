@@ -8,13 +8,13 @@ proof: formalized
 
 # 71.15 Relative ampleness and cohomology
 
-Section 71.15 of the Stacks Project, [Tag 0D37](https://stacks.math.columbia.edu/tag/0D37). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 71.15 of the Stacks Project, [Tag 0D37](https://stacks.math.columbia.edu/tag/0D37). 3 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0D38, a lemma
 
 [Tag 0D38](https://stacks.math.columbia.edu/tag/0D38) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isRelativelyAmple_iff_forall_isCoherent_exists_isZero_rightDerived`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleTwistVanishing.lean, line 62](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleTwistVanishing.lean#L62).
+**`AlgebraicGeometry.Space.isRelativelyAmple_iff_forall_isCoherent_exists_isZero_rightDerived`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleTwistVanishing.lean, line 63](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/RelativeAmpleTwistVanishing.lean#L63).
 
 > **Stacks 0D38.**  Let `R` be a Noetherian ring — here an affine object `V` of the site with
 > `Γ(V, 𝒪_V) = R` Noetherian — let `X` be an algebraic space over `R` whose structure morphism
@@ -27,24 +27,25 @@ theorem isRelativelyAmple_iff_forall_isCoherent_exists_isZero_rightDerived
     (V : BigFppfOver B S hS) [IsAffine ((BigFppfOver.toScheme B S hS).obj V)]
     [IsNoetherianRing Γ((BigFppfOver.toScheme B S hS).obj V, ⊤)]
     {X : AlgebraicSpaces B S hS} (f : X ⟶ schemeSpace V) (hf : IsProper B S hS f.hom)
-    (L : Modules.{u, u} B S hS X.1 X.2)
-    [hL : Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS X.1)
-      (Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O).property L] :
-    have := enoughInjectives_modules B S hS X.1 X.2
+    (L : Modules.{u, u} B S hS X.obj X.property)
+    [hL : Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS X.obj)
+      (Stacks.SheafOfModules.Tensor.ringSheaf
+          (smallEtaleRingedSite B S hS X.obj X.property).O).property L] :
+    have := enoughInjectives_modules B S hS X.obj X.property
     IsRelativelyAmple B S hS f L ↔
-      ∀ F : Modules.{u, u} B S hS X.1 X.2, IsCoherent B S hS X.1 X.2 F →
+      ∀ F : Modules.{u, u} B S hS X.obj X.property, IsCoherent B S hS X.obj X.property F →
         ∃ n₀ : ℕ, ∀ n : ℕ, n₀ ≤ n → ∀ p : ℕ, 0 < p →
           IsZero (((globalSectionsFunctor.{u + 1, u, u, u}
             (Stacks.SheafOfModules.Tensor.ringSheaf
-              (smallEtaleRingedSite B S hS X.1 X.2).O)).rightDerived p).obj
-              (twistStep B S hS X.1 X.2 L n F))
+              (smallEtaleRingedSite B S hS X.obj X.property).O)).rightDerived p).obj
+              (twistStep B S hS X.obj X.property L n F))
 ```
 
 ## Tag 0D39, a lemma
 
 [Tag 0D39](https://stacks.math.columbia.edu/tag/0D39) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_ampleSchemeFibreTwistConclusion_tensorPow`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean, line 61](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean#L61).
+**`AlgebraicGeometry.Space.exists_ampleSchemeFibreTwistConclusion_tensorPow`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean, line 61](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean#L61).
 
 > **Stacks 0D39.**  Let `Y` be a Noetherian scheme of the site, `f : X ⟶ h_Y` a proper morphism
 > from an algebraic space, `ℒ` an invertible and `ℱ` a coherent `𝒪_X`-module, and `y ∈ Y` a point
@@ -57,11 +58,11 @@ theorem isRelativelyAmple_iff_forall_isCoherent_exists_isZero_rightDerived
 theorem exists_ampleSchemeFibreTwistConclusion_tensorPow (Y : BigFppfOver B S hS)
     [_root_.AlgebraicGeometry.IsNoetherian ((BigFppfOver.toScheme B S hS).obj Y)]
     {X : AlgebraicSpaces B S hS} (f : X ⟶ representedAlgebraicSpace B S hS Y)
-    (hf : IsProper B S hS f.hom) (L : Modules.{u, u} B S hS X.1 X.2)
-    [Stacks.SheafOfModules.IsInvertible (structureSheaf B S hS X.1 X.2).obj
-      (structureRingPresheaf_isSheaf B S hS X.1 X.2) L]
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : IsCoherent B S hS X.1 X.2 F)
-    (y : (BigFppfOver.toScheme B S hS).obj Y) (U : BigFppfOver B S hS) (p : yoneda.obj U ⟶ X.1)
+    (hf : IsProper B S hS f.hom) (L : Modules.{u, u} B S hS X.obj X.property)
+    [Stacks.SheafOfModules.IsInvertible (structureSheaf B S hS X.obj X.property).obj
+      (structureRingPresheaf_isSheaf B S hS X.obj X.property) L]
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : IsCoherent B S hS X.obj X.property F)
+    (y : (BigFppfOver.toScheme B S hS).obj Y) (U : BigFppfOver B S hS) (p : yoneda.obj U ⟶ X.obj)
     (q : U ⟶ residuePointObject Y y)
     (hsq : IsPullback p (yoneda.map q) f.hom (yoneda.map (residuePointHom Y y)))
     (hL : ∃ hL : Stacks.Ample.IsInvertibleModule ((BigFppfOver.toScheme B S hS).obj U)
@@ -74,7 +75,7 @@ theorem exists_ampleSchemeFibreTwistConclusion_tensorPow (Y : BigFppfOver B S hS
 
 [Tag 0D3A](https://stacks.math.columbia.edu/tag/0D3A) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_mem_isRelativelyAmple_openSub_of_isAmple_baseChangeModule`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean, line 85](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean#L85).
+**`AlgebraicGeometry.Space.exists_mem_isRelativelyAmple_openSub_of_isAmple_baseChangeModule`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean, line 85](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean#L85).
 
 > **Stacks 0D3A.**  Let `Y` be a Noetherian scheme of the site, `f : X ⟶ h_Y` a proper morphism
 > from an algebraic space, `ℒ` an invertible `𝒪_X`-module, and `y ∈ Y` a point such that the fibre
@@ -88,10 +89,10 @@ theorem exists_mem_isRelativelyAmple_openSub_of_isAmple_baseChangeModule
     {Y : BigFppfOver B S hS}
     [_root_.AlgebraicGeometry.IsNoetherian ((BigFppfOver.toScheme B S hS).obj Y)]
     {X : AlgebraicSpaces B S hS} (f : X ⟶ representedAlgebraicSpace B S hS Y)
-    (hf : IsProper B S hS f.hom) (L : Modules.{u, u} B S hS X.1 X.2)
-    [Stacks.SheafOfModules.IsInvertible (structureSheaf B S hS X.1 X.2).obj
-      (structureRingPresheaf_isSheaf B S hS X.1 X.2) L]
-    (y : (BigFppfOver.toScheme B S hS).obj Y) (U : BigFppfOver B S hS) (p : yoneda.obj U ⟶ X.1)
+    (hf : IsProper B S hS f.hom) (L : Modules.{u, u} B S hS X.obj X.property)
+    [Stacks.SheafOfModules.IsInvertible (structureSheaf B S hS X.obj X.property).obj
+      (structureRingPresheaf_isSheaf B S hS X.obj X.property) L]
+    (y : (BigFppfOver.toScheme B S hS).obj Y) (U : BigFppfOver B S hS) (p : yoneda.obj U ⟶ X.obj)
     (q : U ⟶ residuePointObject Y y)
     (hsq : IsPullback p (yoneda.map q) f.hom (yoneda.map (residuePointHom Y y)))
     (hamp : ∃ hL : Stacks.Ample.IsInvertibleModule ((BigFppfOver.toScheme B S hS).obj U)
@@ -103,7 +104,7 @@ theorem exists_mem_isRelativelyAmple_openSub_of_isAmple_baseChangeModule
         IsRelativelyAmple B S hS f₁ ((modulePullback B S hS p₁).obj L)
 ```
 
-**`AlgebraicGeometry.Space.exists_mem_isRelativelyAmple_openSub_of_forall_isRelativelyAmple_residueField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean, line 113](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean#L113).
+**`AlgebraicGeometry.Space.exists_mem_isRelativelyAmple_openSub_of_forall_isRelativelyAmple_residueField`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean, line 113](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/AmpleSchemeFibreTwistAndNeighbourhood.lean#L113).
 
 > **Stacks 0D3A, the fibre read through Stacks 0D31.**  Let `Y` be a Noetherian scheme of the
 > site, `f : X ⟶ h_Y` a proper morphism from an algebraic space, `ℒ` an invertible `𝒪_X`-module, and
@@ -117,9 +118,10 @@ theorem exists_mem_isRelativelyAmple_openSub_of_forall_isRelativelyAmple_residue
     {Y : BigFppfOver B S hS}
     [_root_.AlgebraicGeometry.IsNoetherian ((BigFppfOver.toScheme B S hS).obj Y)]
     {X : AlgebraicSpaces B S hS} (f : X ⟶ representedAlgebraicSpace B S hS Y)
-    (hf : IsProper B S hS f.hom) (L : Modules.{u, u} B S hS X.1 X.2)
-    (hL : Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS X.1)
-      ((Stacks.SheafOfModules.Tensor.ringSheaf (smallEtaleRingedSite B S hS X.1 X.2).O)).property
+    (hf : IsProper B S hS f.hom) (L : Modules.{u, u} B S hS X.obj X.property)
+    (hL : Stacks.SheafOfModules.IsInvertible (structurePresheaf B S hS X.obj)
+      ((Stacks.SheafOfModules.Tensor.ringSheaf
+          (smallEtaleRingedSite B S hS X.obj X.property).O)).property
         L)
     (y : (BigFppfOver.toScheme B S hS).obj Y)
     (hy : ∀ ⦃X₀ : AlgebraicSpaces B S hS⦄ (p₀ : X₀ ⟶ X)
@@ -142,4 +144,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 71.15, Tag 0D37](https://stacks.math.columbia.edu/tag/0D37)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

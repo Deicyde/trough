@@ -8,13 +8,13 @@ proof: formalized
 
 # 78.22 The 2-cartesian square of a quotient stack
 
-Section 78.22 of the Stacks Project, [Tag 04M8](https://stacks.math.columbia.edu/tag/04M8). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 78.22 of the Stacks Project, [Tag 04M8](https://stacks.math.columbia.edu/tag/04M8). 3 tags here are carried by 6 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 044V, a lemma
 
 [Tag 044V](https://stacks.math.columbia.edu/tag/044V) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isomPresheaf_equiv_arrowFiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean, line 547](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean#L547).
+**`AlgebraicGeometry.Stack.isomPresheaf_equiv_arrowFiber`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean, line 548](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean#L548).
 
 > The canonical map from pointwise groupoid arrows to isomorphisms between
 > their images in the quotient stack is an isomorphism of presheaves on the
@@ -31,7 +31,7 @@ theorem isomPresheaf_equiv_arrowFiber
     IsIso ((isFibredOneMorphism_toQuotientStack G).morPresheafMap x y)
 ```
 
-**`AlgebraicGeometry.Stack.isomPresheaf_iso_pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean, line 885](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean#L885). The attribute's comment: “pullback description of the isomorphism sheaf”.
+**`AlgebraicGeometry.Stack.isomPresheaf_iso_pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean, line 886](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean#L886). The attribute's comment: “pullback description of the isomorphism sheaf”.
 
 > The isomorphism sheaf of two presented objects is canonically the slice
 > pullback of the arrow space along their two points. The identification sends
@@ -45,14 +45,14 @@ theorem isomPresheaf_iso_pullback
     (T : BigFppfOver C S hS)
     (x' y' : G.objects.obj.obj (Opposite.op T))
     (x y : (quotientStack G).p.Fiber T)
-    (hx : x.1 = (pointwiseToQuotientStack G).obj ⟨T, x'⟩)
-    (hy : y.1 = (pointwiseToQuotientStack G).obj ⟨T, y'⟩) :
+    (hx : x.val = (pointwiseToQuotientStack G).obj ⟨T, x'⟩)
+    (hy : y.val = (pointwiseToQuotientStack G).obj ⟨T, y'⟩) :
     ∃ e : (arrowFiberOver G T x' y' ⋙ uliftFunctor.{u + 1, u}) ≅
         (quotientStack G).p.isomPresheaf x y,
       IsCanonicalArrowFiberIso G T x' y' x y hx hy e
 ```
 
-**`AlgebraicGeometry.Stack.isomPresheafPullbackIso_inv_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean, line 931](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean#L931). The attribute's comment: “canonical inverse comparison on prestack arrows”.
+**`AlgebraicGeometry.Stack.isomPresheafPullbackIso_inv_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean, line 932](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean#L932). The attribute's comment: “canonical inverse comparison on prestack arrows”.
 
 > The inverse comparison recovers the arrow-space section of each pointwise
 > prestack arrow from its canonical image in the quotient stack.
@@ -64,10 +64,10 @@ theorem isomPresheafPullbackIso_inv_app (V : Over T)
     arrowFiberOverSectionArrow G T x' y' V
       ((isomPresheafPullbackIso G T x' y' x y hx hy).inv.app (op V)
         (pointwiseArrowSection G T x' y' x y hx hy V r)).down =
-      (G.toGroupoidInFunctors.evaluationArrowEquiv (op V.left) _ _ r).1
+      (G.toGroupoidInFunctors.evaluationArrowEquiv (op V.left) _ _ r).val
 ```
 
-**`AlgebraicGeometry.Stack.isomPresheafPullbackIso_hom_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean, line 944](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean#L944). The attribute's comment: “canonical forward comparison on prestack arrows”.
+**`AlgebraicGeometry.Stack.isomPresheafPullbackIso_hom_app`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean, line 945](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheaf.lean#L945). The attribute's comment: “canonical forward comparison on prestack arrows”.
 
 > The forward comparison sends an arrow-space section to the isomorphism
 > induced by that very prestack arrow. This rules out translating the identification
@@ -79,7 +79,7 @@ theorem isomPresheafPullbackIso_hom_app (V : Over T)
         G.objects.obj.map V.hom.op x') ⟶ G.objects.obj.map V.hom.op y')
     (s : (arrowFiberOver G T x' y').obj (op V))
     (hs : arrowFiberOverSectionArrow G T x' y' V s =
-      (G.toGroupoidInFunctors.evaluationArrowEquiv (op V.left) _ _ r).1) :
+      (G.toGroupoidInFunctors.evaluationArrowEquiv (op V.left) _ _ r).val) :
     (isomPresheafPullbackIso G T x' y' x y hx hy).hom.app (op V) (ULift.up s) =
       pointwiseArrowSection G T x' y' x y hx hy V r
 ```
@@ -88,7 +88,7 @@ theorem isomPresheafPullbackIso_hom_app (V : Over T)
 
 [Tag 04M9](https://stacks.math.columbia.edu/tag/04M9) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.quotientStack_twoFibreProduct`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoFibreProduct.lean, line 1069](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoFibreProduct.lean#L1069).
+**`AlgebraicGeometry.Stack.quotientStack_twoFibreProduct`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoFibreProduct.lean, line 1069](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/TwoFibreProduct.lean#L1069).
 
 > The canonical square of the quotient stack is a two-fibre product of
 > stacks in groupoids over the big fppf site.
@@ -103,7 +103,7 @@ noncomputable def quotientStack_twoFibreProduct
 
 [Tag 044W](https://stacks.math.columbia.edu/tag/044W) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isomPresheaf_locallyAlgebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheafAlgebraic.lean, line 441](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheafAlgebraic.lean#L441).
+**`AlgebraicGeometry.Stack.isomPresheaf_locallyAlgebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheafAlgebraic.lean, line 437](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Groupoids/QuotientStackSquares/IsomorphismSheafAlgebraic.lean#L437).
 
 > The isomorphism sheaf of two quotient-stack objects is locally
 > representable by an algebraic space in the fppf topology.
@@ -118,8 +118,8 @@ theorem isomPresheaf_locallyAlgebraicSpace
     ∃ R ∈ BigFppfOver.topology C S hS T,
       ∀ ⦃V : BigFppfOver C S hS⦄ ⦃f : V ⟶ T⦄,
         R.arrows f →
-          ∃ F : (BigFppfOver C V.left.1 V.left.2)ᵒᵖ ⥤ Type u,
-            IsAlgebraicSpace C V.left.1 V.left.2 F ∧
+          ∃ F : (BigFppfOver C V.left.obj V.left.property)ᵒᵖ ⥤ Type u,
+            IsAlgebraicSpace C V.left.obj V.left.property F ∧
               Nonempty (F ⋙ uliftFunctor.{u + 1, u} ≅
                 (Over.iteratedSliceBackward V).op ⋙ (Over.map f).op ⋙
                   (quotientStack G).p.isomPresheaf x y)
@@ -132,4 +132,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 78.22, Tag 04M8](https://stacks.math.columbia.edu/tag/04M8)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

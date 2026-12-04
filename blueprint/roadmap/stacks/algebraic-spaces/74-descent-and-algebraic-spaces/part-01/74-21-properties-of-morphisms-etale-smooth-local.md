@@ -8,13 +8,13 @@ proof: formalized
 
 # 74.21 Properties of morphisms étale-smooth local on source-and-target
 
-Section 74.21 of the Stacks Project, [Tag 0CFY](https://stacks.math.columbia.edu/tag/0CFY). 5 tags here are carried by 10 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 74.21 of the Stacks Project, [Tag 0CFY](https://stacks.math.columbia.edu/tag/0CFY). 5 tags here are carried by 10 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0CFZ, a definition
 
 [Tag 0CFZ](https://stacks.math.columbia.edu/tag/0CFZ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.IsEtaleSmoothLocalOnSourceAndTarget`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleSmoothLocalOnSourceAndTarget.lean, line 59](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/EtaleSmoothLocalOnSourceAndTarget.lean#L59).
+**`AlgebraicGeometry.Space.IsEtaleSmoothLocalOnSourceAndTarget`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/EtaleSmoothLocalOnSourceAndTarget.lean, line 59](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/EtaleSmoothLocalOnSourceAndTarget.lean#L59).
 
 > **Stacks 0CFZ.** A property of morphisms of algebraic spaces over `S` is *étale-smooth local
 > on the source-and-target* when it is stable under étale precomposition and under smooth base
@@ -31,7 +31,7 @@ structure IsEtaleSmoothLocalOnSourceAndTarget
 
 [Tag 0CG0](https://stacks.math.columbia.edu/tag/0CG0) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.postcomp_of_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean, line 111](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean#L111). The attribute's comment: “etale\_postcomposition”.
+**`AlgebraicGeometry.Space.postcomp_of_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean, line 112](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean#L112). The attribute's comment: “etale\_postcomposition”.
 
 > **Stacks 0CG0**, étale postcomposition. A property of morphisms of algebraic spaces over `S`
 > which is étale-smooth local on the source-and-target is preserved by postcomposition with an
@@ -46,7 +46,7 @@ theorem postcomp_of_etale
     (hg : IsEtale B S hS g.hom) : P (f ≫ g)
 ```
 
-**`AlgebraicGeometry.Space.of_comp_etale`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean, line 142](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean#L142). The attribute's comment: “etale\_postcomposition\_permanence”.
+**`AlgebraicGeometry.Space.of_comp_etale`**, a lemma in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean#L143). The attribute's comment: “etale\_postcomposition\_permanence”.
 
 > **Stacks 0CG0**, cancelling an étale postcomposition. If a property of morphisms of
 > algebraic spaces over `S` is étale-smooth local on the source-and-target and holds for `f ≫ g`
@@ -62,7 +62,7 @@ lemma of_comp_etale
     (hfg : P (f ≫ g)) : P f
 ```
 
-**`AlgebraicGeometry.Space.isLocalAtSource_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean, line 159](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean#L159). The attribute's comment: “etale\_local\_source”.
+**`AlgebraicGeometry.Space.isLocalAtSource_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean, line 160](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean#L160). The attribute's comment: “etale\_local\_source”.
 
 > **Stacks 0CG0**, étale locality on the source. A property of morphisms of algebraic spaces
 > over `S` which is étale-smooth local on the source-and-target is local at the source for the
@@ -75,7 +75,7 @@ theorem isLocalAtSource_etale
     P.IsLocalAtSource (Topology.precoverage.{u, v} .etale B S hS)
 ```
 
-**`AlgebraicGeometry.Space.isLocalAtTarget_smooth`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean, line 207](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean#L207). The attribute's comment: “smooth\_local\_target”.
+**`AlgebraicGeometry.Space.isLocalAtTarget_smooth`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean, line 208](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothProperties.lean#L208). The attribute's comment: “smooth\_local\_target”.
 
 > **Stacks 0CG0**, smooth locality on the target. A property of morphisms of algebraic spaces
 > over `S` which is étale-smooth local on the source-and-target is local at the target for the
@@ -92,7 +92,7 @@ theorem isLocalAtTarget_smooth
 
 [Tag 0CG1](https://stacks.math.columbia.edu/tag/0CG1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.etaleSmoothLocalOnSourceAndTarget_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothTfae.lean, line 114](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothTfae.lean#L114).
+**`AlgebraicGeometry.Space.etaleSmoothLocalOnSourceAndTarget_tfae`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothTfae.lean, line 114](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothTfae.lean#L114).
 
 > **Stacks 0CG1.** Seven equivalent criteria for a morphism `f : X ⟶ Y` of algebraic spaces
 > over `S` to have a property which is étale-smooth local on the source-and-target: the property
@@ -109,14 +109,14 @@ theorem etaleSmoothLocalOnSourceAndTarget_tfae
     {X Y : AlgebraicSpaces B S hS} (f : X ⟶ Y) :
     List.TFAE [
       P f,
-      (∀ x : points B S hS X.1,
+      (∀ x : points B S hS X.obj,
         ∃ (V U : AlgebraicSpaces B S hS)
           (b : V ⟶ Y)
           (e : U ⟶ AlgebraicSpaces.fiberProduct B S hS f b)
-          (v : points B S hS U.1),
+          (v : points B S hS U.obj),
           IsSmooth B S hS b.hom ∧
           IsEtale B S hS e.hom ∧
-          pointsMap B S hS U.1
+          pointsMap B S hS U.obj
             (e ≫ (ObjectProperty.homMk (pullback.fst f.hom b.hom) :
               AlgebraicSpaces.fiberProduct B S hS f b ⟶ X)).hom v = x ∧
           P (e ≫ (ObjectProperty.homMk (pullback.snd f.hom b.hom) :
@@ -141,13 +141,13 @@ theorem etaleSmoothLocalOnSourceAndTarget_tfae
       (∃ (I : Type (u + 1))
         (V : I → AlgebraicSpaces B S hS)
         (b : ∀ i, V i ⟶ Y),
-        IsSmoothCovering B S hS (fun i => (V i).1) (fun i => (b i).hom) ∧
+        IsSmoothCovering B S hS (fun i => (V i).obj) (fun i => (b i).hom) ∧
         ∀ i, P (ObjectProperty.homMk (pullback.snd f.hom (b i).hom) :
           AlgebraicSpaces.fiberProduct B S hS f (b i) ⟶ V i)),
       (∃ (I : Type (u + 1))
         (U : I → AlgebraicSpaces B S hS)
         (a : ∀ i, U i ⟶ X),
-        IsEtaleCovering B S hS (fun i => (U i).1) (fun i => (a i).hom) ∧
+        IsEtaleCovering B S hS (fun i => (U i).obj) (fun i => (a i).hom) ∧
         ∀ i, P ((a i) ≫ f)),
       (∃ (I : Type (u + 1))
         (V : I → AlgebraicSpaces B S hS)
@@ -155,8 +155,8 @@ theorem etaleSmoothLocalOnSourceAndTarget_tfae
         (J : I → Type (u + 1))
         (U : ∀ i, J i → AlgebraicSpaces B S hS)
         (e : ∀ i j, U i j ⟶ AlgebraicSpaces.fiberProduct B S hS f (b i)),
-        IsSmoothCovering B S hS (fun i => (V i).1) (fun i => (b i).hom) ∧
-        ∀ i, IsEtaleCovering B S hS (fun j => (U i j).1) (fun j => (e i j).hom) ∧
+        IsSmoothCovering B S hS (fun i => (V i).obj) (fun i => (b i).hom) ∧
+        ∀ i, IsEtaleCovering B S hS (fun j => (U i j).obj) (fun j => (e i j).hom) ∧
           ∀ j, P (e i j ≫
             (ObjectProperty.homMk (pullback.snd f.hom (b i).hom) :
               AlgebraicSpaces.fiberProduct B S hS f (b i) ⟶ V i)))]
@@ -166,7 +166,7 @@ theorem etaleSmoothLocalOnSourceAndTarget_tfae
 
 [Tag 0CG2](https://stacks.math.columbia.edu/tag/0CG2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEtaleSmoothLocalOnSourceAndTarget_of_local`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothFromLocality/SchemeSquareDescent.lean, line 308](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothFromLocality/SchemeSquareDescent.lean#L308).
+**`AlgebraicGeometry.Space.isEtaleSmoothLocalOnSourceAndTarget_of_local`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothFromLocality/SchemeSquareDescent.lean, line 306](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothFromLocality/SchemeSquareDescent.lean#L306).
 
 > **Stacks 0CG2.** A property of morphisms of algebraic spaces over `S` which is étale local
 > on the source, smooth local on the target and stable under postcomposition with open immersions
@@ -187,7 +187,7 @@ theorem isEtaleSmoothLocalOnSourceAndTarget_of_local
 
 [Tag 0CG3](https://stacks.math.columbia.edu/tag/0CG3) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isEtale_isEtaleSmoothLocalOnSourceAndTarget`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean, line 69](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean#L69). The attribute's comment: “étale”.
+**`AlgebraicGeometry.Space.isEtale_isEtaleSmoothLocalOnSourceAndTarget`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean, line 69](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean#L69). The attribute's comment: “étale”.
 
 > Étaleness of morphisms of algebraic spaces over `S` is étale-smooth local on the
 > source-and-target.
@@ -198,7 +198,7 @@ theorem isEtale_isEtaleSmoothLocalOnSourceAndTarget :
       (fun ⦃X Y : AlgebraicSpaces B S hS⦄ (f : X ⟶ Y) => IsEtale B S hS f.hom)
 ```
 
-**`AlgebraicGeometry.Space.isLocallyQuasiFinite_isEtaleSmoothLocalOnSourceAndTarget`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean, line 90](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean#L90). The attribute's comment: “locally quasi-finite”.
+**`AlgebraicGeometry.Space.isLocallyQuasiFinite_isEtaleSmoothLocalOnSourceAndTarget`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean, line 90](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean#L90). The attribute's comment: “locally quasi-finite”.
 
 > Local quasi-finiteness of morphisms of algebraic spaces over `S` is étale-smooth local on
 > the source-and-target.
@@ -209,7 +209,7 @@ theorem isLocallyQuasiFinite_isEtaleSmoothLocalOnSourceAndTarget :
       (fun ⦃X Y : AlgebraicSpaces B S hS⦄ (f : X ⟶ Y) => IsLocallyQuasiFinite B S hS f.hom)
 ```
 
-**`AlgebraicGeometry.Space.isUnramified_isEtaleSmoothLocalOnSourceAndTarget`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean, line 112](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean#L112). The attribute's comment: “unramified”.
+**`AlgebraicGeometry.Space.isUnramified_isEtaleSmoothLocalOnSourceAndTarget`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean, line 112](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Descent/LocalOnSourceAndTarget/EtaleSmoothExamples.lean#L112). The attribute's comment: “unramified”.
 
 > Unramifiedness of morphisms of algebraic spaces over `S` is étale-smooth local on the
 > source-and-target.
@@ -227,4 +227,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 74.21, Tag 0CFY](https://stacks.math.columbia.edu/tag/0CFY)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.63 Spectral sequences for Tor
 
-Section 15.63 of the Stacks Project, [Tag 061Y](https://stacks.math.columbia.edu/tag/061Y). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 15.63 of the Stacks Project, [Tag 061Y](https://stacks.math.columbia.edu/tag/061Y). 4 tags here are carried by 4 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 061Z, an example
 
 [Tag 061Z](https://stacks.math.columbia.edu/tag/061Z) in the Stacks Project.
 
-**`CochainComplex.Tor.exists_spectral_sequences_tor_homology_and_terms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/Tor.lean, line 1258](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Homology/SpectralSequence/Tor.lean#L1258). References: EGA III (6.3.2), “Q• = module M, K bdd”; EGA III (7.6.4), “(i) spectral sequence”.
+**`CochainComplex.Tor.exists_spectral_sequences_tor_homology_and_terms`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/Tor.lean, line 1258](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/SpectralSequence/Tor.lean#L1258). References: EGA III (6.3.2), “Q• = module M, K bdd”; EGA III (7.6.4), “(i) spectral sequence”.
 
 > Let `K` be a bounded-below chain complex of `R`-modules and let `M` be an `R`-module. There
 > is a bounded-below free resolution `P` of `M`, and the two filtrations of `K ⊗[R] P` give
@@ -64,7 +64,7 @@ public theorem exists_spectral_sequences_tor_homology_and_terms
 
 [Tag 068F](https://stacks.math.columbia.edu/tag/068F) in the Stacks Project.
 
-**`CochainComplex.Tor.ChangeOfRingsSpectralSequence.exists_tor_change_of_rings_spectral_sequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Tor/ChangeOfRingsSpectralSequence.lean, line 448](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Homology/Tor/ChangeOfRingsSpectralSequence.lean#L448). References: EGA III (6.9.3), “special case”; EGA III (6.9.3.2), “special case”; EGA III (6.9.3.3), “special case”; SGA 7 VIII (2.1), “special case”.
+**`CochainComplex.Tor.ChangeOfRingsSpectralSequence.exists_tor_change_of_rings_spectral_sequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Tor/ChangeOfRingsSpectralSequence.lean, line 448](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Homology/Tor/ChangeOfRingsSpectralSequence.lean#L448). References: EGA III (6.9.3), “special case”; EGA III (6.9.3.2), “special case”; EGA III (6.9.3.3), “special case”; SGA 7 VIII (2.1), “special case”.
 
 > **Stacks 068F.** Let `R → S` be a homomorphism of commutative rings, `M` an `R`-module and
 > `N` an `S`-module. There is a free resolution `P^•` of `M` over `R` such that the homology of
@@ -108,7 +108,7 @@ public theorem exists_tor_change_of_rings_spectral_sequence
 
 [Tag 0620](https://stacks.math.columbia.edu/tag/0620) in the Stacks Project.
 
-**`RingTheory.TorBaseChange.exists_tor_base_change_spectral_sequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Tor/BaseChangeSpectralSequence.lean, line 714](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Homology/Tor/BaseChangeSpectralSequence.lean#L714). References: EGA III (6.9.8), “(6.9.8.1)”.
+**`RingTheory.TorBaseChange.exists_tor_base_change_spectral_sequence`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Homology/Tor/BaseChangeSpectralSequence.lean, line 714](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Homology/Tor/BaseChangeSpectralSequence.lean#L714). References: EGA III (6.9.8), “(6.9.8.1)”.
 
 > If `A → B` and the `B`-modules `M` and `N` are flat over `A`, then for
 > `B' = B ⊗[A] A'`, `M' = M ⊗[B] B'`, and `N' = N ⊗[B] B'`, there is a homological spectral sequence
@@ -144,7 +144,7 @@ public theorem exists_tor_base_change_spectral_sequence
 
 [Tag 0662](https://stacks.math.columbia.edu/tag/0662) in the Stacks Project.
 
-**`CochainComplex.DerivedTensorSpectralSequence.exists_derived_tensor_spectral_sequences`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/DerivedTensor.lean, line 1317](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/Algebra/Homology/SpectralSequence/DerivedTensor.lean#L1317).
+**`CochainComplex.DerivedTensorSpectralSequence.exists_derived_tensor_spectral_sequences`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/Algebra/Homology/SpectralSequence/DerivedTensor.lean, line 1308](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/Algebra/Homology/SpectralSequence/DerivedTensor.lean#L1308).
 
 > **Stacks 0662.** For two bounded-above objects `K`, `L` of the derived category of a
 > commutative ring `R` there are two convergent spectral sequences
@@ -165,8 +165,8 @@ public theorem exists_derived_tensor_spectral_sequences
       P.IsStrictlyLE bP ∧ (∀ i : ℤ, Projective (P.X i)) ∧
       Q.IsStrictlyLE bQ ∧ (∀ i : ℤ, Projective (Q.X i)) ∧
       ∃ (hPflat : P.KFlat) (hQflat : Q.KFlat)
-        (eK : K.1 ≅ DerivedCategory.Q.obj P)
-        (eL : L.1 ≅ DerivedCategory.Q.obj Q)
+        (eK : K.obj ≅ DerivedCategory.Q.obj P)
+        (eL : L.obj ≅ DerivedCategory.Q.obj Q)
         (E : AssociatedFiltrationSpectralSequence ((tensorLeft P).obj Q)
             (firstDegreeFiltration P Q bP bQ))
         (E' : AssociatedFiltrationSpectralSequence ((tensorLeft P).obj Q)
@@ -190,31 +190,31 @@ public theorem exists_derived_tensor_spectral_sequences
         (abutmentIso : ∀ n : ℤ, ((tensorLeft P).obj Q).homology n ≅
           (DerivedCategory.homologyFunctor (ModuleCat.{u} R) n).obj
             (((CochainComplex.DerivedTensor.canonicalDerivedTensorProductFunctor R).obj
-              K.1).obj L.1))
+              K.obj).obj L.obj))
         (firstOrdinaryToDerivedE₂Iso : ∀ p q : ℤ,
           ((tensorLeft P).obj ((single (ModuleCat.{u} R) (ComplexShape.up ℤ) 0).obj
             (Q.homology q))).homology p ≅
           (DerivedCategory.homologyFunctor (ModuleCat.{u} R) p).obj
-            (((CochainComplex.DerivedTensor.canonicalDerivedTensorProductFunctor R).obj K.1).obj
+            (((CochainComplex.DerivedTensor.canonicalDerivedTensorProductFunctor R).obj K.obj).obj
               ((DerivedCategory.singleFunctor (ModuleCat.{u} R) 0).obj
-                ((DerivedCategory.homologyFunctor (ModuleCat.{u} R) q).obj L.1))))
+                ((DerivedCategory.homologyFunctor (ModuleCat.{u} R) q).obj L.obj))))
         (secondOrdinaryToDerivedE₂Iso : ∀ p q : ℤ,
           ((tensorLeft ((single (ModuleCat.{u} R) (ComplexShape.up ℤ) 0).obj
             (P.homology q))).obj Q).homology p ≅
           (DerivedCategory.homologyFunctor (ModuleCat.{u} R) p).obj
             (((CochainComplex.DerivedTensor.canonicalDerivedTensorProductFunctor R).obj
               ((DerivedCategory.singleFunctor (ModuleCat.{u} R) 0).obj
-                ((DerivedCategory.homologyFunctor (ModuleCat.{u} R) q).obj K.1))).obj L.1))
+                ((DerivedCategory.homologyFunctor (ModuleCat.{u} R) q).obj K.obj))).obj L.obj))
         (firstDerivedE₂Iso : ∀ p q : ℤ, (E.spectralSequence.page 2).X (p, q) ≅
           (DerivedCategory.homologyFunctor (ModuleCat.{u} R) p).obj
-            (((CochainComplex.DerivedTensor.canonicalDerivedTensorProductFunctor R).obj K.1).obj
+            (((CochainComplex.DerivedTensor.canonicalDerivedTensorProductFunctor R).obj K.obj).obj
               ((DerivedCategory.singleFunctor (ModuleCat.{u} R) 0).obj
-                ((DerivedCategory.homologyFunctor (ModuleCat.{u} R) q).obj L.1))))
+                ((DerivedCategory.homologyFunctor (ModuleCat.{u} R) q).obj L.obj))))
         (secondDerivedE₂Iso : ∀ p q : ℤ, (E'.spectralSequence.page 2).X (p, q) ≅
           (DerivedCategory.homologyFunctor (ModuleCat.{u} R) p).obj
             (((CochainComplex.DerivedTensor.canonicalDerivedTensorProductFunctor R).obj
               ((DerivedCategory.singleFunctor (ModuleCat.{u} R) 0).obj
-                ((DerivedCategory.homologyFunctor (ModuleCat.{u} R) q).obj K.1))).obj L.1)),
+                ((DerivedCategory.homologyFunctor (ModuleCat.{u} R) q).obj K.obj))).obj L.obj)),
         (∀ p q : ℤ, (firstE₂Iso p q).hom =
           (E.pageIso 2 p q (by omega)).hom ≫ (firstFilteredE₂Iso p q).hom) ∧
         (∀ p q : ℤ, (secondE₂Iso p q).hom =
@@ -227,7 +227,7 @@ public theorem exists_derived_tensor_spectral_sequences
           (abutmentIso n).symm =
             (DerivedCategory.homologyFunctor (ModuleCat.{u} R) n).mapIso
               (((CochainComplex.DerivedTensor.canonicalDerivedTensorProductFunctor
-                  R).mapIso eK).app L.1 ≪≫
+                  R).mapIso eK).app L.obj ≪≫
                 ((CochainComplex.DerivedTensor.canonicalDerivedTensorProductFunctor R).obj
                   (DerivedCategory.Q.obj P)).mapIso eL ≪≫
                 (CochainComplex.DerivedTensor.canonicalDerivedTensorProduct R).comparison P Q
@@ -243,4 +243,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.63, Tag 061Y](https://stacks.math.columbia.edu/tag/061Y)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

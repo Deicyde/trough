@@ -8,13 +8,13 @@ proof: formalized
 
 # 81.6 Pushouts along thickenings and affine morphisms
 
-Section 81.6 of the Stacks Project, [Tag 07SW](https://stacks.math.columbia.edu/tag/07SW). 9 tags here are carried by 16 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 81.6 of the Stacks Project, [Tag 07SW](https://stacks.math.columbia.edu/tag/07SW). 9 tags here are carried by 16 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 07SY, a lemma
 
 [Tag 07SY](https://stacks.math.columbia.edu/tag/07SY) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isPushout_algebraicSpaces_of_isThickening_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffine.lean, line 1087](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffine.lean#L1087).
+**`AlgebraicGeometry.Space.isPushout_algebraicSpaces_of_isThickening_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffine.lean, line 1087](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffine.lean#L1087).
 
 > **Stacks 07SY.** The pushout `Y' = Y ⨿_X X'` of a thickening `X ⟶ X'` and an affine morphism
 > `X ⟶ Y` of schemes over `S` is also a pushout in the category of algebraic spaces over `S`. The
@@ -51,7 +51,7 @@ public theorem isPushout_algebraicSpaces_of_isThickening_of_isAffineHom
 
 [Tag 07VX](https://stacks.math.columbia.edu/tag/07VX) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_hasPushout_isThickeningHom_inr_isPullback_appTop`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTag.lean, line 59](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTag.lean#L59).
+**`AlgebraicGeometry.Space.exists_hasPushout_isThickeningHom_inr_isPullback_appTop`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTag.lean, line 59](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTag.lean#L59).
 
 > **Stacks 07VX.**  Let `i : X ⟶ X'` be a thickening and `f : X ⟶ Y` an affine morphism of
 > algebraic spaces over `S`.  Then
@@ -74,13 +74,13 @@ theorem exists_hasPushout_isThickeningHom_inr_isPullback_appTop
     (hi : IsThickeningHom B S hS i) (hf : IsAffineHom B S hS f.hom) :
     ∃ _ : HasPushout i f,
       IsThickeningHom B S hS (pushout.inr i f) ∧
-      ∀ {W W₁ W₂ W₀ : BigFppfOver B S hS} (w : yoneda.obj W ⟶ (pushout i f).1)
+      ∀ {W W₁ W₂ W₀ : BigFppfOver B S hS} (w : yoneda.obj W ⟶ (pushout i f).obj)
         (_hwE : IsEtale B S hS w)
-        {u₁ : W₁ ⟶ W} {p₁ : yoneda.obj W₁ ⟶ X'.1}
+        {u₁ : W₁ ⟶ W} {p₁ : yoneda.obj W₁ ⟶ X'.obj}
         (_h₁ : IsPullback (yoneda.map u₁) p₁ w (pushout.inl i f).hom)
-        {u₂ : W₂ ⟶ W} {p₂ : yoneda.obj W₂ ⟶ Y.1}
+        {u₂ : W₂ ⟶ W} {p₂ : yoneda.obj W₂ ⟶ Y.obj}
         (_h₂ : IsPullback (yoneda.map u₂) p₂ w (pushout.inr i f).hom)
-        {iW : W₀ ⟶ W₁} {fW : W₀ ⟶ W₂} {p₀ : yoneda.obj W₀ ⟶ X.1}
+        {iW : W₀ ⟶ W₁} {fW : W₀ ⟶ W₂} {p₀ : yoneda.obj W₀ ⟶ X.obj}
         (_h₀₁ : IsPullback (yoneda.map iW) p₀ p₁ i.hom)
         (_h₀₂ : IsPullback (yoneda.map fW) p₀ p₂ f.hom)
         (hw₀ : iW ≫ u₁ = fW ≫ u₂),
@@ -92,7 +92,7 @@ theorem exists_hasPushout_isThickeningHom_inr_isPullback_appTop
                 rw [← Φ.map_comp, ← Φ.map_comp, hw₀]))))
 ```
 
-**`AlgebraicGeometry.Space.pushout_spec_of_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 66](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L66).
+**`AlgebraicGeometry.Space.pushout_spec_of_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 66](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L66).
 
 > **[Stacks Project, Tag 07VX].** Let `i : X ⟶ X'` be a thickening of algebraic spaces over
 > `S` and `f : X ⟶ Y` an affine morphism. The pushout `Y' = Y ⨿_X X'` exists in the category of
@@ -122,7 +122,7 @@ theorem pushout_spec_of_isThickeningHom :
           (Scheme.Γ.map ((BigFppfOver.toScheme B S hS).map jX').op))
 ```
 
-**`AlgebraicGeometry.Space.hasPushout_of_isThickeningHom_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean, line 119](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean#L119). The attribute's comment: “existence of the pushout”.
+**`AlgebraicGeometry.Space.hasPushout_of_isThickeningHom_of_isAffineHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean, line 119](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean#L119). The attribute's comment: “existence of the pushout”.
 
 > **Stacks 07VX, existence.** A thickening `i : X ⟶ X'` and an affine morphism `f : X ⟶ Y` of
 > algebraic spaces over `S` have a pushout `Y' = Y ⨿_X X'` in the category of algebraic spaces over
@@ -134,7 +134,7 @@ theorem hasPushout_of_isThickeningHom_of_isAffineHom
     (hi : IsThickeningHom B S hS i) (hf : IsAffineHom B S hS f.hom) : HasPushout i f
 ```
 
-**`AlgebraicGeometry.Space.pushout_inr_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean, line 126](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean#L126). The attribute's comment: “the pushout is a thickening of Y”.
+**`AlgebraicGeometry.Space.pushout_inr_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean, line 126](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean#L126). The attribute's comment: “the pushout is a thickening of Y”.
 
 > **Stacks 07VX, `Y' = Y ⨿_X X'` is a thickening of `Y`.**
 
@@ -145,7 +145,7 @@ theorem pushout_inr_isThickeningHom
     IsThickeningHom B S hS (pushout.inr i f)
 ```
 
-**`AlgebraicGeometry.Space.pushout_isPullback_appTop`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean, line 142](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean#L142). The attribute's comment: “the structure sheaf”.
+**`AlgebraicGeometry.Space.pushout_isPullback_appTop`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean, line 142](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTheorem.lean#L142). The attribute's comment: “the structure sheaf”.
 
 > **Stacks 07VX, the structure sheaf.** `𝒪_{Y'} = 𝒪_Y ×_{f_*𝒪_X} f'_*𝒪_{X'}` as sheaves on the
 > small étale site of `Y'`, evaluated on each of its objects: for a scheme `W` étale over `Y'`
@@ -161,13 +161,13 @@ theorem pushout_inr_isThickeningHom
 theorem pushout_isPullback_appTop
     {X X' Y : AlgebraicSpaces B S hS} (i : X ⟶ X') (f : X ⟶ Y)
     (hi : IsThickeningHom B S hS i) (hf : IsAffineHom B S hS f.hom) [HasPushout i f]
-    {W W₁ W₂ W₀ : BigFppfOver B S hS} (w : yoneda.obj W ⟶ (pushout i f).1)
+    {W W₁ W₂ W₀ : BigFppfOver B S hS} (w : yoneda.obj W ⟶ (pushout i f).obj)
     (hwE : IsEtale B S hS w)
-    {u₁ : W₁ ⟶ W} {p₁ : yoneda.obj W₁ ⟶ X'.1}
+    {u₁ : W₁ ⟶ W} {p₁ : yoneda.obj W₁ ⟶ X'.obj}
     (h₁ : IsPullback (yoneda.map u₁) p₁ w (pushout.inl i f).hom)
-    {u₂ : W₂ ⟶ W} {p₂ : yoneda.obj W₂ ⟶ Y.1}
+    {u₂ : W₂ ⟶ W} {p₂ : yoneda.obj W₂ ⟶ Y.obj}
     (h₂ : IsPullback (yoneda.map u₂) p₂ w (pushout.inr i f).hom)
-    {iW : W₀ ⟶ W₁} {fW : W₀ ⟶ W₂} {p₀ : yoneda.obj W₀ ⟶ X.1}
+    {iW : W₀ ⟶ W₁} {fW : W₀ ⟶ W₂} {p₀ : yoneda.obj W₀ ⟶ X.obj}
     (h₀₁ : IsPullback (yoneda.map iW) p₀ p₁ i.hom) (h₀₂ : IsPullback (yoneda.map fW) p₀ p₂ f.hom)
     (hw₀ : iW ≫ u₁ = fW ≫ u₂) :
     let Φ := BigFppfOver.toScheme B S hS
@@ -182,7 +182,7 @@ theorem pushout_isPullback_appTop
 
 [Tag 07VY](https://stacks.math.columbia.edu/tag/07VY) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.pushoutGluing_spec_of_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 91](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L91).
+**`AlgebraicGeometry.Space.pushoutGluing_spec_of_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 91](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L91).
 
 > **[Stacks Project, Tag 07VY].** Let `i : X ⟶ X'` be a thickening of algebraic spaces over
 > `S`, `f : X ⟶ Y` an affine morphism and `Y' = Y ⨿_X X'`. The base-change functor
@@ -195,10 +195,11 @@ theorem pushoutGluing_spec_of_isThickeningHom :
     let hatlas : HasThickeningAffineAtlases B S hS :=
       hasThickeningAffineAtlases_of_chartLift B S hS (hasEtaleChartLifts B S hS)
     letI := hasPushout_of_isThickening_of_isAffineHom B S hS hatlas i f hi hf
-    (∀ Z : Over (pushout i f), Z.left.1.IsRepresentable →
-        ((pushoutBaseChangeFunctor B S hS hatlas i f hi hf).obj Z).obj.left.left.1.IsRepresentable ∧
+    (∀ Z : Over (pushout i f), Z.left.obj.IsRepresentable →
         ((pushoutBaseChangeFunctor B S hS hatlas i f hi hf).obj
-          Z).obj.right.left.1.IsRepresentable) ∧
+            Z).obj.left.left.obj.IsRepresentable ∧
+        ((pushoutBaseChangeFunctor B S hS hatlas i f hi hf).obj
+          Z).obj.right.left.obj.IsRepresentable) ∧
       Nonempty (pushoutGluingFunctor B S hS hatlas i f hi hf ⊣
         pushoutBaseChangeFunctor B S hS hatlas i f hi hf) ∧
       (∀ T : pushoutGluingData B S hS i f,
@@ -210,16 +211,16 @@ theorem pushoutGluing_spec_of_isThickeningHom :
               T.obj.left.hom ≫ pushout.inr i f ∧
             u' ≫ ((pushoutGluingFunctor B S hS hatlas i f hi hf).obj T).hom =
               T.obj.right.hom ≫ pushout.inl i f) ∧
-      (∀ T : pushoutGluingData B S hS i f, T.obj.left.left.1.IsRepresentable →
-        T.obj.right.left.1.IsRepresentable →
-        ((pushoutGluingFunctor B S hS hatlas i f hi hf).obj T).left.1.IsRepresentable)
+      (∀ T : pushoutGluingData B S hS i f, T.obj.left.left.obj.IsRepresentable →
+        T.obj.right.left.obj.IsRepresentable →
+        ((pushoutGluingFunctor B S hS hatlas i f hi hf).obj T).left.obj.IsRepresentable)
 ```
 
 ## Tag 07VZ, a lemma
 
 [Tag 07VZ](https://stacks.math.columbia.edu/tag/07VZ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isPullback_right_of_isPullback_of_surjective_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/CartesianSquareDescent.lean, line 157](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/CartesianSquareDescent.lean#L157).
+**`AlgebraicGeometry.Space.isPullback_right_of_isPullback_of_surjective_etale`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/CartesianSquareDescent.lean, line 157](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/CartesianSquareDescent.lean#L157).
 
 > **Stacks 07VZ.** Let `S` be a scheme and let `A, B, C, D, E, F` be algebraic spaces over `S`
 > sitting in a commutative diagram with rows `A ⟶ C ⟶ E` and `B ⟶ D ⟶ F` and vertical maps
@@ -242,7 +243,7 @@ theorem isPullback_right_of_isPullback_of_surjective_etale
 
 [Tag 07W0](https://stacks.math.columbia.edu/tag/07W0) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isIso_pushoutGluingAdjunction_unit_of_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 165](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L165).
+**`AlgebraicGeometry.Space.isIso_pushoutGluingAdjunction_unit_of_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 166](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L166).
 
 > **[Stacks Project, Tag 07W0].** Let `i : X ⟶ X'` be a thickening of algebraic spaces over
 > `S`, `f : X ⟶ Y` an affine morphism, `Y' = Y ⨿_X X'`, and let `G ⊣ F` be the gluing adjunction
@@ -265,7 +266,7 @@ theorem isIso_pushoutGluingAdjunction_unit_of_isThickeningHom :
 
 [Tag 07W1](https://stacks.math.columbia.edu/tag/07W1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_etaleChartCube`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 190](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L190).
+**`AlgebraicGeometry.Space.exists_etaleChartCube`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 191](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L191).
 
 > **[Stacks Project, Tag 07W1]**, equation 81.6.5.1 of the proof of Stacks 07W0. Let
 > `i : X ⟶ X'` be a thickening of algebraic spaces over `S` and `f : X ⟶ Y` an affine morphism.
@@ -280,8 +281,8 @@ theorem exists_etaleChartCube
     (hi : IsThickeningHom B S hS i) (hf : IsAffineHom B S hS f.hom) :
     ∃ (U U' V P : BigFppfOver B S hS) (Y' : AlgebraicSpaces B S hS)
       (aY : X' ⟶ Y') (bY : Y ⟶ Y') (k : U ⟶ U') (g : U ⟶ V) (aP : U' ⟶ P) (bP : V ⟶ P)
-      (p : yoneda.obj U ⟶ X.1) (p' : yoneda.obj U' ⟶ X'.1) (q : yoneda.obj V ⟶ Y.1)
-      (r : yoneda.obj P ⟶ Y'.1),
+      (p : yoneda.obj U ⟶ X.obj) (p' : yoneda.obj U' ⟶ X'.obj) (q : yoneda.obj V ⟶ Y.obj)
+      (r : yoneda.obj P ⟶ Y'.obj),
       IsPushout i f aY bY ∧
       IsPushout ((BigFppfOver.toScheme B S hS).map k) ((BigFppfOver.toScheme B S hS).map g)
         ((BigFppfOver.toScheme B S hS).map aP) ((BigFppfOver.toScheme B S hS).map bP) ∧
@@ -301,7 +302,7 @@ theorem exists_etaleChartCube
 
 [Tag 07W2](https://stacks.math.columbia.edu/tag/07W2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_etaleChartCube_gluingData`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 221](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L221).
+**`AlgebraicGeometry.Space.exists_etaleChartCube_gluingData`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 222](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L222).
 
 > **[Stacks Project, Tag 07W2]**, equation 81.6.5.2 of the proof of Stacks 07W0. Let
 > `i : X ⟶ X'` be a thickening of algebraic spaces over `S`, `f : X ⟶ Y` an affine morphism and
@@ -319,9 +320,9 @@ theorem exists_etaleChartCube_gluingData
     ∃ (U₁ U₁' V₁ G₁ : BigFppfOver B S hS) (G : AlgebraicSpaces B S hS)
       (aG : T.obj.right.left ⟶ G) (bG : T.obj.left.left ⟶ G) (k : U₁ ⟶ U₁') (g : U₁ ⟶ V₁)
       (aG₁ : U₁' ⟶ G₁) (bG₁ : V₁ ⟶ G₁)
-      (p : yoneda.obj U₁ ⟶ (pullback T.obj.right.hom i).1)
-      (p' : yoneda.obj U₁' ⟶ T.obj.right.left.1)
-      (q : yoneda.obj V₁ ⟶ T.obj.left.left.1) (r : yoneda.obj G₁ ⟶ G.1),
+      (p : yoneda.obj U₁ ⟶ (pullback T.obj.right.hom i).obj)
+      (p' : yoneda.obj U₁' ⟶ T.obj.right.left.obj)
+      (q : yoneda.obj V₁ ⟶ T.obj.left.left.obj) (r : yoneda.obj G₁ ⟶ G.obj),
       IsPushout (pullback.fst T.obj.right.hom i)
         (CategoryTheory.PushoutGluing.sourceMap i f T) aG bG ∧
       IsPushout ((BigFppfOver.toScheme B S hS).map k) ((BigFppfOver.toScheme B S hS).map g)
@@ -343,7 +344,7 @@ theorem exists_etaleChartCube_gluingData
 
 [Tag 08KV](https://stacks.math.columbia.edu/tag/08KV) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.PushoutModules.isFiniteType_iff_restrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFiniteModules.lean, line 179](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFiniteModules.lean#L179). The attribute's comment: “(a)”.
+**`AlgebraicGeometry.Space.PushoutModules.isFiniteType_iff_restrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFiniteModules.lean, line 186](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFiniteModules.lean#L186). The attribute's comment: “(a)”.
 
 > **Stacks Project, Tag 08KV (a).**  Let `i : X ⟶ X'` be a thickening and `f : X ⟶ Y` an affine
 > morphism of algebraic spaces over `S`, let `Y' = Y ⨿_X X'` be their pushout (Stacks 07VX) and
@@ -373,7 +374,7 @@ theorem isFiniteType_iff_restrict :
             M.property).obj M).obj.ambient.IsFiniteType
 ```
 
-**`AlgebraicGeometry.Space.PushoutModules.isFinitePresentationOnSite_iff_restrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFiniteModules.lean, line 309](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFiniteModules.lean#L309). The attribute's comment: “(b)”.
+**`AlgebraicGeometry.Space.PushoutModules.isFinitePresentationOnSite_iff_restrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFiniteModules.lean, line 316](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFiniteModules.lean#L316). The attribute's comment: “(b)”.
 
 > **Stacks Project, Tag 08KV (b).**  Let `i : X ⟶ X'` be a thickening and `f : X ⟶ Y` an affine
 > morphism of algebraic spaces over `S`, let `Y' = Y ⨿_X X'` be their pushout (Stacks 07VX) and
@@ -407,7 +408,7 @@ theorem isFinitePresentationOnSite_iff_restrict :
               M.property).obj M).obj.ambient)
 ```
 
-**`AlgebraicGeometry.Space.PushoutModules.isEquivalence_flatRestrictionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFlatModules.lean, line 357](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFlatModules.lean#L357). The attribute's comment: “the equivalence”.
+**`AlgebraicGeometry.Space.PushoutModules.isEquivalence_flatRestrictionFunctor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFlatModules.lean, line 361](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutFlatModules.lean#L361). The attribute's comment: “the equivalence”.
 
 > **Stacks Project, Tag 08KV, the equivalence.**  Let `i : X ⟶ X'` be a thickening and
 > `f : X ⟶ Y` an affine morphism of algebraic spaces over `S`, let `Y' = Y ⨿_X X'` be their pushout
@@ -439,7 +440,7 @@ theorem isEquivalence_flatRestrictionFunctor :
         (FlatQuasicoherentTriple i f g).FullSubcategory)).IsEquivalence
 ```
 
-**`AlgebraicGeometry.Space.PushoutModules.isEquivalence_flatRestrictionFunctor_and_finiteness_iff_restrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutModulesTag.lean, line 77](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutModulesTag.lean#L77).
+**`AlgebraicGeometry.Space.PushoutModules.isEquivalence_flatRestrictionFunctor_and_finiteness_iff_restrict`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutModulesTag.lean, line 80](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningPushoutModulesTag.lean#L80).
 
 > Let `i : X ⟶ X'` be a thickening and `f : X ⟶ Y` an affine morphism of algebraic spaces over
 > `S`, let `Y' = Y ⨿_X X'` be their pushout (Stacks 07VX) and let `g : V' ⟶ Y'` be a morphism, with
@@ -513,7 +514,7 @@ theorem isEquivalence_flatRestrictionFunctor_and_finiteness_iff_restrict :
 
 [Tag 07W3](https://stacks.math.columbia.edu/tag/07W3) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.pushoutGluing_flat_of_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 125](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L125).
+**`AlgebraicGeometry.Space.pushoutGluing_flat_of_isThickeningHom`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean, line 126](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Pushouts/ThickeningAffinePushoutTags.lean#L126).
 
 > **[Stacks Project, Tag 07W3].** Let `i : X ⟶ X'` be a thickening of algebraic spaces over
 > `S`, `f : X ⟶ Y` an affine morphism, `Y' = Y ⨿_X X'` and `G ⊣ F` the gluing adjunction of
@@ -567,4 +568,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 81.6, Tag 07SW](https://stacks.math.columbia.edu/tag/07SW)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

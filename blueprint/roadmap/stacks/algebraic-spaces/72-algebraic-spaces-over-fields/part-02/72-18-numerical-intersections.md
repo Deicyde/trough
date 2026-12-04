@@ -8,13 +8,13 @@ proof: formalized
 
 # 72.18 Numerical intersections
 
-Section 72.18 of the Stacks Project, [Tag 0DN3](https://stacks.math.columbia.edu/tag/0DN3). 8 tags here are carried by 12 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 72.18 of the Stacks Project, [Tag 0DN3](https://stacks.math.columbia.edu/tag/0DN3). 8 tags here are carried by 12 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0DN4, a lemma
 
 [Tag 0DN4](https://stacks.math.columbia.edu/tag/0DN4) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isTwistedEulerNumericalPolynomial_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerNumericalPolynomialProper.lean, line 76](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerNumericalPolynomialProper.lean#L76). The attribute's comment: “for every closed subspace Z with F = i\_*G, G coherent; the scheme-theoretic support is the smallest such Z (Stacks 07U0), and the bound at it is hasTwistedEulerPolynomialOfDegreeLE\_coherentSchemeTheoreticSupport”. References: SGA 6 X (2.3.1), “more general”.
+**`AlgebraicGeometry.Space.isTwistedEulerNumericalPolynomial_of_isCoherent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerNumericalPolynomialProper.lean, line 76](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerNumericalPolynomialProper.lean#L76). The attribute's comment: “for every closed subspace Z with F = i\_*G, G coherent; the scheme-theoretic support is the smallest such Z (Stacks 07U0), and the bound at it is hasTwistedEulerPolynomialOfDegreeLE\_coherentSchemeTheoreticSupport”. References: SGA 6 X (2.3.1), “more general”.
 
 > **Stacks 0DN4.**  Let `k` be a field, `X` a proper algebraic space over `k`, `F` a coherent
 > `𝒪_X`-module and `L₁, …, L_r` invertible `𝒪_X`-modules.  For every closed subspace `i : Z ⟶ X`
@@ -26,17 +26,17 @@ Section 72.18 of the Stacks Project, [Tag 0DN3](https://stacks.math.columbia.edu
 
 ```lean
 theorem isTwistedEulerNumericalPolynomial_of_isCoherent
-    (F : Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    (hF : IsCoherent B (Spec (.of k)) hk X.1 X.2 F)
-    (L : Fin r → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (F : Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    (hF : IsCoherent B (Spec (.of k)) hk X.obj X.property F)
+    (L : Fin r → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       ((Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O)).property (L j)] :
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O)).property (L j)] :
     @IsTwistedEulerNumericalPolynomial.{u, w} k _ B hk X r f hf F L _
       (isCoherent_twistedModuleUlift_of_isProper.{u, w} k B hk X f hf L F hF)
 ```
 
-**`AlgebraicGeometry.Space.hasTwistedEulerPolynomialOfDegreeLE_coherentSchemeTheoreticSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerNumericalPolynomialProper.lean, line 101](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerNumericalPolynomialProper.lean#L101).
+**`AlgebraicGeometry.Space.hasTwistedEulerPolynomialOfDegreeLE_coherentSchemeTheoreticSupport`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerNumericalPolynomialProper.lean, line 101](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerNumericalPolynomialProper.lean#L101).
 
 > **Stacks 0DN4.**  Let `k` be a field, `X` a proper algebraic space over `k`, `F` a coherent
 > `𝒪_X`-module and `L₁, …, L_r` invertible `𝒪_X`-modules.  The map
@@ -51,21 +51,22 @@ theorem isTwistedEulerNumericalPolynomial_of_isCoherent
 
 ```lean
 theorem hasTwistedEulerPolynomialOfDegreeLE_coherentSchemeTheoreticSupport
-    (F : Modules.{u, u} B (Spec (.of k)) hk X.1 X.2) [hF : IsCoherent B (Spec (.of k)) hk X.1 X.2 F]
-    (L : Fin r → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (F : Modules.{u, u} B (Spec (.of k)) hk X.obj X.property) [hF : IsCoherent B (Spec (.of k)) hk
+        X.obj X.property F]
+    (L : Fin r → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       ((Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O)).property (L j)] :
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O)).property (L j)] :
     @HasTwistedEulerPolynomialOfDegreeLE.{u, w} k _ B hk X r f hf F L _
       (isCoherent_twistedModuleUlift_of_isProper.{u, w} k B hk X f hf L F hF)
       (dimension B (Spec (.of k)) hk
         (closedSubspaceToSpace B (Spec (.of k)) hk X
-          (coherentSchemeTheoreticSupport B (Spec (.of k)) hk X F)).1
+          (coherentSchemeTheoreticSupport B (Spec (.of k)) hk X F)).obj
         (closedSubspaceToSpace B (Spec (.of k)) hk X
-          (coherentSchemeTheoreticSupport B (Spec (.of k)) hk X F)).2)
+          (coherentSchemeTheoreticSupport B (Spec (.of k)) hk X F)).property)
 ```
 
-**`AlgebraicGeometry.Space.hasTwistedEulerPolynomialOfDegreeLE_fin_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerPolynomial.lean, line 374](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerPolynomial.lean#L374). The attribute's comment: “the case r = 0 of no invertible modules: the constant function χ(X, F) is represented by a constant polynomial, of total degree 0, which is at most the dimension of the closed subspace carrying F whenever that subspace has a point. The empty-support case, and every case with invertible modules present, is not proved”.
+**`AlgebraicGeometry.Space.hasTwistedEulerPolynomialOfDegreeLE_fin_zero`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerPolynomial.lean, line 375](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerPolynomial.lean#L375). The attribute's comment: “the case r = 0 of no invertible modules: the constant function χ(X, F) is represented by a constant polynomial, of total degree 0, which is at most the dimension of the closed subspace carrying F whenever that subspace has a point. The empty-support case, and every case with invertible modules present, is not proved”.
 
 > **Stacks 0DN4 in the case `r = 0`.**  With no invertible modules to twist by, the function
 > on `ℤ ^ 0` is the constant `χ(X, F)`, so it is represented by a constant polynomial, whose total
@@ -84,19 +85,19 @@ theorem hasTwistedEulerPolynomialOfDegreeLE_coherentSchemeTheoreticSupport
 theorem hasTwistedEulerPolynomialOfDegreeLE_fin_zero
     (Z : AlgebraicSpaces B (Spec (.of k)) hk) (i : Z ⟶ X)
     (_hi : IsClosedImmersion B (Spec (.of k)) hk i.hom)
-    (G : Modules.{u, u} B (Spec (.of k)) hk Z.1 Z.2)
-    (_hG : IsCoherent B (Spec (.of k)) hk Z.1 Z.2 G)
+    (G : Modules.{u, u} B (Spec (.of k)) hk Z.obj Z.property)
+    (_hG : IsCoherent B (Spec (.of k)) hk Z.obj Z.property G)
     (_hF : F ≅ (modulePushforward B (Spec (.of k)) hk i).obj G)
-    (z : points B (Spec (.of k)) hk Z.1) :
+    (z : points B (Spec (.of k)) hk Z.obj) :
     HasTwistedEulerPolynomialOfDegreeLE.{u, w} k B hk X f hf F L
-      (dimension B (Spec (.of k)) hk Z.1 Z.2)
+      (dimension B (Spec (.of k)) hk Z.obj Z.property)
 ```
 
 ## Tag 0EDE, a lemma
 
 [Tag 0EDE](https://stacks.math.columbia.edu/tag/0EDE) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_twistedEuler_sub_finsum_mul_twistedEuler_topDimensionalComponent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerTopDimensionalComponents.lean, line 210](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerTopDimensionalComponents.lean#L210).
+**`AlgebraicGeometry.Space.exists_twistedEuler_sub_finsum_mul_twistedEuler_topDimensionalComponent`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerTopDimensionalComponents.lean, line 215](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/TwistedEulerTopDimensionalComponents.lean#L215).
 
 > **Stacks 0EDE.**  Let `X` be proper over a field `k`, `F` a coherent `𝒪_X`-module and
 > `L₁, …, L_r` invertible `𝒪_X`-modules.  Let `Z_C` be the reduced closed subspace on an
@@ -107,31 +108,33 @@ theorem hasTwistedEulerPolynomialOfDegreeLE_fin_zero
 
 ```lean
 theorem exists_twistedEuler_sub_finsum_mul_twistedEuler_topDimensionalComponent
-    (F : Modules.{u, u} B (Spec (.of k)) hk X.1 X.2) (hF : IsCoherent B (Spec (.of k)) hk X.1 X.2 F)
+    (F : Modules.{u, u} B (Spec (.of k)) hk X.obj X.property) (hF : IsCoherent B (Spec (.of k)) hk
+        X.obj X.property F)
     (x : irreducibleComponents (moduleSupportSet B (Spec (.of k)) hk X F) → GeometricPoint B (Spec
-        (.of k)) hk X.1)
+        (.of k)) hk X.obj)
     (hx : ∀ C, IsGenericPoint (x C).image (Subtype.val '' (C : Set (moduleSupportSet B (Spec
         (.of k)) hk X F)))) :
     have hT : IsClosed (moduleSupportSet B (Spec (.of k)) hk X F) := isClosed_moduleSupportSet B
         (Spec (.of k)) hk X F hF
     have hW : ∀ C : irreducibleComponents (moduleSupportSet B (Spec (.of k)) hk X F),
-        IsClosedSubspace B (Spec (.of k)) hk (reducedClosedSubspace B (Spec (.of k)) hk X.1 X.2 _
+        IsClosedSubspace B (Spec (.of k)) hk (reducedClosedSubspace B (Spec (.of k)) hk X.obj
+            X.property _
           (closedSetComponentPoints B (Spec (.of k)) hk (moduleSupportSet B (Spec
               (.of k)) hk X F) hT C).isClosed) := fun C =>
-      isClosedSubspace_reducedClosedSubspace B (Spec (.of k)) hk X.1 X.2 _
+      isClosedSubspace_reducedClosedSubspace B (Spec (.of k)) hk X.obj X.property _
         (closedSetComponentPoints B (Spec (.of k)) hk (moduleSupportSet B (Spec
             (.of k)) hk X F) hT C).isClosed
     have hfZ : ∀ C : irreducibleComponents (moduleSupportSet B (Spec (.of k)) hk X F),
         IsProper B (Spec (.of k)) hk ((closedSubfunctorι B (Spec (.of k)) hk (hW C)).hom ≫ f) :=
-      fun C => isProper_comp B (Spec (.of k)) hk (hW C).1 X.2
+      fun C => isProper_comp B (Spec (.of k)) hk (hW C).1 X.property
         (isAlgebraicSpace_yoneda B (Spec (.of k)) hk (baseObject k B hk)) _ f
-        (isProper_of_isClosedImmersion B (Spec (.of k)) hk (hW C).1 X.2 _ (hW C).2) hf
+        (isProper_of_isClosedImmersion B (Spec (.of k)) hk (hW C).1 X.property _ (hW C).2) hf
     ∃ P : MvPolynomial (Fin r) ℚ,
       (P = 0 ∨ (P.totalDegree : WithBot ℕ∞) < topologicalKrullDim (moduleSupportSet B (Spec
           (.of k)) hk X F)) ∧
       ∀ n : Fin r → ℤ, MvPolynomial.eval (fun j => (n j : ℚ)) P =
-        (@eulerCharacteristic.{u, w} k _ B hk X.1 X.2 f hf
-          (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.1 X.2 F L n)
+        (@eulerCharacteristic.{u, w} k _ B hk X.obj X.property f hf
+          (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.obj X.property F L n)
           (isCoherent_twistedModuleUlift_of_isProper.{u, w} k B hk X f hf L F hF n) : ℚ) -
         ∑ᶠ C ∈ {C : irreducibleComponents (moduleSupportSet B (Spec (.of k)) hk X F) |
             topologicalKrullDim (Subtype.val '' (C : Set (moduleSupportSet B (Spec
@@ -141,16 +144,16 @@ theorem exists_twistedEuler_sub_finsum_mul_twistedEuler_topDimensionalComponent
             (closedSubfunctorι B (Spec (.of k)) hk (hW C)) (L j)
           ((geometricLength B (Spec (.of k)) hk X (x C) F).toNat : ℚ) *
             (@eulerCharacteristic.{u, w} k _ B hk (closedSubfunctorSpace B (Spec (.of k)) hk
-                (hW C)).1
-              (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).2
+                (hW C)).obj
+              (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).property
               ((closedSubfunctorι B (Spec (.of k)) hk (hW C)).hom ≫ f) (hfZ C)
               (twistedModuleUlift.{u, w} B (Spec (.of k)) hk
-                (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).1
-                (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).2
+                (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).obj
+                (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).property
                 (SheafOfModules.unit (Stacks.SheafOfModules.Tensor.ringSheaf
                   (smallEtaleRingedSite B (Spec (.of k)) hk
-                    (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).1
-                    (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).2).O))
+                    (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).obj
+                    (closedSubfunctorSpace B (Spec (.of k)) hk (hW C)).property).O))
                 (fun j => (modulePullback B (Spec (.of k)) hk
                   (closedSubfunctorι B (Spec (.of k)) hk (hW C))).obj (L j)) n)
               (isCoherent_twistedModuleUlift_of_isProper.{u, w} k B hk
@@ -165,7 +168,7 @@ theorem exists_twistedEuler_sub_finsum_mul_twistedEuler_topDimensionalComponent
 
 [Tag 0EDF](https://stacks.math.columbia.edu/tag/0EDF) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.intersectionNumber`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean, line 785](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean#L785). References: SGA 6 X (4.4), “defn, algebraic spaces”.
+**`AlgebraicGeometry.Space.intersectionNumber`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean, line 790](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean#L790). References: SGA 6 X (4.4), “defn, algebraic spaces”.
 
 > **Stacks 0EDF.** The intersection number `(L₁ ⋯ L_d · Z)` of `d` invertible
 > `𝒪_X`-modules against a closed subspace `i : Z ⟶ X` of dimension `d` of a proper algebraic
@@ -178,18 +181,18 @@ theorem exists_twistedEuler_sub_finsum_mul_twistedEuler_topDimensionalComponent
 > used, so neither polynomiality nor a choice of representing polynomial enters.
 
 ```lean
-def intersectionNumber (d : ℕ) (f : X.1 ⟶ yoneda.obj (baseObject k B hk))
+def intersectionNumber (d : ℕ) (f : X.obj ⟶ yoneda.obj (baseObject k B hk))
     (hf : IsProper B (Spec (.of k)) hk f) (i : Z ⟶ X)
     (hi : IsClosedImmersion B (Spec (.of k)) hk i.hom)
-    (_hd : dimension B (Spec (.of k)) hk Z.1 Z.2 = d)
-    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (_hd : dimension B (Spec (.of k)) hk Z.obj Z.property = d)
+    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property (L j)] :
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property (L j)] :
     ℤ
 ```
 
-**`AlgebraicGeometry.Space.intersectionNumber_eq_coeff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean, line 831](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean#L831). The attribute's comment: “the coefficient of n\_1 ⋯ n\_d”. References: SGA 6 X (4.4), “defn, algebraic spaces”.
+**`AlgebraicGeometry.Space.intersectionNumber_eq_coeff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean, line 836](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean#L836). The attribute's comment: “the coefficient of n\_1 ⋯ n\_d”. References: SGA 6 X (4.4), “defn, algebraic spaces”.
 
 > **Stacks 0EDF, the coefficient of `n₁ ⋯ n_d`.**  If a rational polynomial `P` in `d`
 > variables of total degree at most `d` takes the Euler characteristics
@@ -202,18 +205,18 @@ def intersectionNumber (d : ℕ) (f : X.1 ⟶ yoneda.obj (baseObject k B hk))
 > `MvPolynomial.sum_neg_one_pow_mul_eval_indicator_eq_coeff_one`.
 
 ```lean
-theorem intersectionNumber_eq_coeff (d : ℕ) (f : X.1 ⟶ yoneda.obj (baseObject k B hk))
+theorem intersectionNumber_eq_coeff (d : ℕ) (f : X.obj ⟶ yoneda.obj (baseObject k B hk))
     (hf : IsProper B (Spec (.of k)) hk f) (i : Z ⟶ X)
     (hi : IsClosedImmersion B (Spec (.of k)) hk i.hom)
-    (hd : dimension B (Spec (.of k)) hk Z.1 Z.2 = d)
-    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (hd : dimension B (Spec (.of k)) hk Z.obj Z.property = d)
+    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property (L j)]
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property (L j)]
     (P : MvPolynomial (Fin d) ℚ)
     (hP : ∀ n : Fin d → ℤ, MvPolynomial.eval (fun j => (n j : ℚ)) P =
-      ((@eulerCharacteristic.{u, w} k _ B hk X.1 X.2 f hf
-        (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.1 X.2
+      ((@eulerCharacteristic.{u, w} k _ B hk X.obj X.property f hf
+        (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.obj X.property
           (structureSheafPushforward B (Spec (.of k)) hk i) L n)
           (isCoherent_twistedModuleUlift_structureSheafPushforward.{u, w}
             k B hk X Z f hf i hi L n) : ℤ) : ℚ))
@@ -222,21 +225,21 @@ theorem intersectionNumber_eq_coeff (d : ℕ) (f : X.1 ⟶ yoneda.obj (baseObjec
       P.coeff (Finsupp.equivFunOnFinite.symm fun _ => 1)
 ```
 
-**`AlgebraicGeometry.Space.selfIntersectionNumber`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean, line 906](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean#L906). The attribute's comment: “the self-intersection notation (L^d · Z)”.
+**`AlgebraicGeometry.Space.selfIntersectionNumber`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean, line 911](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/NumericalIntersection.lean#L911). The attribute's comment: “the self-intersection notation (L^d · Z)”.
 
 > **Stacks 0EDF, the self-intersection notation `(L^d · Z)`.**  The intersection number of a
 > single invertible `𝒪_X`-module `L` repeated `d` times against a closed subspace `i : Z ⟶ X` of
 > dimension `d`.
 
 ```lean
-def selfIntersectionNumber (d : ℕ) (f : X.1 ⟶ yoneda.obj (baseObject k B hk))
+def selfIntersectionNumber (d : ℕ) (f : X.obj ⟶ yoneda.obj (baseObject k B hk))
     (hf : IsProper B (Spec (.of k)) hk f) (i : Z ⟶ X)
     (hi : IsClosedImmersion B (Spec (.of k)) hk i.hom)
-    (hd : dimension B (Spec (.of k)) hk Z.1 Z.2 = d)
-    (L : Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (hd : dimension B (Spec (.of k)) hk Z.obj Z.property = d)
+    (L : Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property L] :
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property L] :
     ℤ
 ```
 
@@ -244,7 +247,7 @@ def selfIntersectionNumber (d : ℕ) (f : X.1 ⟶ yoneda.obj (baseObject k B hk)
 
 [Tag 0EDG](https://stacks.math.columbia.edu/tag/0EDG) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_eval_eq_eulerCharacteristic_and_exists_intCast_eq_coeff_one`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberAdditivity.lean, line 129](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberAdditivity.lean#L129). The attribute's comment: “the numerical polynomial and the integrality of its coefficient of n\_1 ⋯ n\_d”. References: SGA 6 X (2.3.1), “special case”.
+**`AlgebraicGeometry.Space.exists_eval_eq_eulerCharacteristic_and_exists_intCast_eq_coeff_one`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberAdditivity.lean, line 132](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberAdditivity.lean#L132). The attribute's comment: “the numerical polynomial and the integrality of its coefficient of n\_1 ⋯ n\_d”. References: SGA 6 X (2.3.1), “special case”.
 
 > **Stacks 0EDG.**  In the situation of Definition 0EDF — `X` a proper algebraic space over a
 > field `k`, `i : Z ⟶ X` a closed subspace of dimension `d` and `L₁, …, L_d` invertible
@@ -263,22 +266,22 @@ def selfIntersectionNumber (d : ℕ) (f : X.1 ⟶ yoneda.obj (baseObject k B hk)
 
 ```lean
 theorem exists_eval_eq_eulerCharacteristic_and_exists_intCast_eq_coeff_one (d : ℕ)
-    (f : X.1 ⟶ yoneda.obj (baseObject k B hk)) (hf : IsProper B (Spec (.of k)) hk f)
+    (f : X.obj ⟶ yoneda.obj (baseObject k B hk)) (hf : IsProper B (Spec (.of k)) hk f)
     (i : Z ⟶ X) (hi : IsClosedImmersion B (Spec (.of k)) hk i.hom)
-    (hd : dimension B (Spec (.of k)) hk Z.1 Z.2 = d)
-    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (hd : dimension B (Spec (.of k)) hk Z.obj Z.property = d)
+    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property (L j)] :
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property (L j)] :
     (∃ P : MvPolynomial (Fin d) ℚ, (∀ n : Fin d → ℤ, MvPolynomial.eval (fun j => (n j : ℚ)) P =
-      ((@eulerCharacteristic.{u, w} k _ B hk X.1 X.2 f hf
-        (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.1 X.2
+      ((@eulerCharacteristic.{u, w} k _ B hk X.obj X.property f hf
+        (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.obj X.property
           (structureSheafPushforward B (Spec (.of k)) hk i) L n)
           (isCoherent_twistedModuleUlift_structureSheafPushforward.{u, w}
             k B hk X Z f hf i hi L n) : ℤ) : ℚ)) ∧ P.totalDegree ≤ d) ∧
     ∀ P : MvPolynomial (Fin d) ℚ, (∀ n : Fin d → ℤ, MvPolynomial.eval (fun j => (n j : ℚ)) P =
-      ((@eulerCharacteristic.{u, w} k _ B hk X.1 X.2 f hf
-        (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.1 X.2
+      ((@eulerCharacteristic.{u, w} k _ B hk X.obj X.property f hf
+        (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.obj X.property
           (structureSheafPushforward B (Spec (.of k)) hk i) L n)
           (isCoherent_twistedModuleUlift_structureSheafPushforward.{u, w}
             k B hk X Z f hf i hi L n) : ℤ) : ℚ)) →
@@ -289,7 +292,7 @@ theorem exists_eval_eq_eulerCharacteristic_and_exists_intCast_eq_coeff_one (d : 
 
 [Tag 0EDH](https://stacks.math.columbia.edu/tag/0EDH) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.intersectionNumber_eq_add_intersectionNumber_of_iso_tensorSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberAdditivity.lean, line 170](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberAdditivity.lean#L170). The attribute's comment: “additivity in each of the d invertible modules”.
+**`AlgebraicGeometry.Space.intersectionNumber_eq_add_intersectionNumber_of_iso_tensorSheaf`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberAdditivity.lean, line 173](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberAdditivity.lean#L173). The attribute's comment: “additivity in each of the d invertible modules”.
 
 > **Stacks 0EDH.**  In the situation of Definition 0EDF, the intersection number is additive
 > in each of its invertible modules: if `L_{i₀} ≅ L_{i₀}' ⊗ L_{i₀}''`, and `L'` and `L''` agree with
@@ -307,23 +310,23 @@ theorem exists_eval_eq_eulerCharacteristic_and_exists_intCast_eq_coeff_one (d : 
 
 ```lean
 theorem intersectionNumber_eq_add_intersectionNumber_of_iso_tensorSheaf (d : ℕ)
-    (f : X.1 ⟶ yoneda.obj (baseObject k B hk)) (hf : IsProper B (Spec (.of k)) hk f)
+    (f : X.obj ⟶ yoneda.obj (baseObject k B hk)) (hf : IsProper B (Spec (.of k)) hk f)
     (i : Z ⟶ X) (hi : IsClosedImmersion B (Spec (.of k)) hk i.hom)
-    (hd : dimension B (Spec (.of k)) hk Z.1 Z.2 = d) (i₀ : Fin d)
-    (L L' L'' : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (hd : dimension B (Spec (.of k)) hk Z.obj Z.property = d) (i₀ : Fin d)
+    (L L' L'' : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property (L j)]
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property (L j)]
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property (L' j)]
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property (L' j)]
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property (L'' j)]
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property (L'' j)]
     (hL' : ∀ j, j ≠ i₀ → L' j = L j) (hL'' : ∀ j, j ≠ i₀ → L'' j = L j)
     (hL : L i₀ ≅ (((Stacks.SheafOfModules.Tensor.sheafTensor
-      (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).obj (L' i₀)).obj (L'' i₀) :
-        Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)) :
+      (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).obj (L' i₀)).obj (L'' i₀) :
+        Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)) :
     intersectionNumber.{u, w} k B hk X Z d f hf i hi hd L =
       intersectionNumber.{u, w} k B hk X Z d f hf i hi hd L' +
         intersectionNumber.{u, w} k B hk X Z d f hf i hi hd L''
@@ -333,7 +336,7 @@ theorem intersectionNumber_eq_add_intersectionNumber_of_iso_tensorSheaf (d : ℕ
 
 [Tag 0EDI](https://stacks.math.columbia.edu/tag/0EDI) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.intersectionNumber_eq_finsum_mul_intersectionNumber_irreducibleComponents`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberComponents.lean, line 308](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberComponents.lean#L308). References: SGA 6 X (4.4), “partial”.
+**`AlgebraicGeometry.Space.intersectionNumber_eq_finsum_mul_intersectionNumber_irreducibleComponents`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberComponents.lean, line 309](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberComponents.lean#L309). References: SGA 6 X (4.4), “partial”.
 
 > **Stacks 0EDI.**  Let `k` be a field, `X` a proper algebraic space over `k`, `i : Z ⟶ X` a
 > closed subspace of dimension `d` and `L₁, …, L_d` invertible `𝒪_X`-modules.  Let `Z_C ⊆ Z` be the
@@ -355,47 +358,51 @@ theorem intersectionNumber_eq_add_intersectionNumber_of_iso_tensorSheaf (d : ℕ
 
 ```lean
 theorem intersectionNumber_eq_finsum_mul_intersectionNumber_irreducibleComponents (d : ℕ)
-    (f : X.1 ⟶ yoneda.obj (baseObject k B hk)) (hf : IsProper B (Spec (.of k)) hk f)
+    (f : X.obj ⟶ yoneda.obj (baseObject k B hk)) (hf : IsProper B (Spec (.of k)) hk f)
     (i : Z ⟶ X) (hi : IsClosedImmersion B (Spec (.of k)) hk i.hom)
-    (hd : dimension B (Spec (.of k)) hk Z.1 Z.2 = d)
-    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (hd : dimension B (Spec (.of k)) hk Z.obj Z.property = d)
+    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property (L j)]
-    (x : irreducibleComponents (Set.range (pointsMap B (Spec (.of k)) hk Z.1 i.hom)) →
-      GeometricPoint B (Spec (.of k)) hk X.1)
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property (L j)]
+    (x : irreducibleComponents (Set.range (pointsMap B (Spec (.of k)) hk Z.obj i.hom)) →
+      GeometricPoint B (Spec (.of k)) hk X.obj)
     (hx : ∀ C, IsGenericPoint (x C).image
-      (Subtype.val '' (C : Set (Set.range (pointsMap B (Spec (.of k)) hk Z.1 i.hom))))) :
+      (Subtype.val '' (C : Set (Set.range (pointsMap B (Spec (.of k)) hk Z.obj i.hom))))) :
     intersectionNumber.{u, w} k B hk X Z d f hf i hi hd L =
-      ∑ᶠ (C : {C : irreducibleComponents (Set.range (pointsMap B (Spec (.of k)) hk Z.1 i.hom)) //
+      ∑ᶠ (C : {C : irreducibleComponents (Set.range (pointsMap B (Spec (.of k)) hk Z.obj i.hom)) //
           topologicalKrullDim (Subtype.val ''
-            (C : Set (Set.range (pointsMap B (Spec (.of k)) hk Z.1 i.hom)))) = d}),
-        ((geometricLength B (Spec (.of k)) hk X (x C.1)
+            (C : Set (Set.range (pointsMap B (Spec (.of k)) hk Z.obj i.hom)))) = d}),
+        ((geometricLength B (Spec (.of k)) hk X (x C.val)
             (structureSheafPushforward B (Spec (.of k)) hk i)).toNat : ℤ) *
           intersectionNumber.{u, w} k B hk X
             (closedSubfunctorSpace B (Spec (.of k)) hk
-              (isClosedSubspace_reducedClosedSubspace B (Spec (.of k)) hk X.1 X.2 _
+              (isClosedSubspace_reducedClosedSubspace B (Spec (.of k)) hk X.obj X.property _
                 (closedSetComponentPoints B (Spec (.of k)) hk _
-                  (isClosed_range_pointsMap_of_isClosedImmersion B (Spec (.of k)) hk X.2 i.hom hi)
-                  C.1).isClosed)) d f hf
+                  (isClosed_range_pointsMap_of_isClosedImmersion B (Spec (.of k)) hk X.property
+                      i.hom hi)
+                  C.val).isClosed)) d f hf
             (closedSubfunctorι B (Spec (.of k)) hk
-              (isClosedSubspace_reducedClosedSubspace B (Spec (.of k)) hk X.1 X.2 _
+              (isClosedSubspace_reducedClosedSubspace B (Spec (.of k)) hk X.obj X.property _
                 (closedSetComponentPoints B (Spec (.of k)) hk _
-                  (isClosed_range_pointsMap_of_isClosedImmersion B (Spec (.of k)) hk X.2 i.hom hi)
-                  C.1).isClosed))
-            (isClosedSubspace_reducedClosedSubspace B (Spec (.of k)) hk X.1 X.2 _
+                  (isClosed_range_pointsMap_of_isClosedImmersion B (Spec (.of k)) hk X.property
+                      i.hom hi)
+                  C.val).isClosed))
+            (isClosedSubspace_reducedClosedSubspace B (Spec (.of k)) hk X.obj X.property _
               (closedSetComponentPoints B (Spec (.of k)) hk _
-                (isClosed_range_pointsMap_of_isClosedImmersion B (Spec (.of k)) hk X.2 i.hom hi)
-                C.1).isClosed).2
-            ((dimension_reducedClosedSubspace B (Spec (.of k)) hk X.1 X.2
-              (isDecentSpace_of_isProper_baseObject k B hk X.1 X.2 f hf) _ _).trans C.2) L
+                (isClosed_range_pointsMap_of_isClosedImmersion B (Spec (.of k)) hk X.property
+                    i.hom hi)
+                C.val).isClosed).2
+            ((dimension_reducedClosedSubspace B (Spec (.of k)) hk X.obj X.property
+              (isDecentSpace_of_isProper_baseObject k B hk X.obj X.property f hf) _ _).trans
+                  C.property) L
 ```
 
 ## Tag 0EDJ, a lemma
 
 [Tag 0EDJ](https://stacks.math.columbia.edu/tag/0EDJ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.intersectionNumber_modulePullback_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberProperImage.lean, line 668](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberProperImage.lean#L668).
+**`AlgebraicGeometry.Space.intersectionNumber_modulePullback_eq`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberProperImage.lean, line 683](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberProperImage.lean#L683).
 
 > **Stacks 0EDJ.** Let `k` be a field, let `f : Y ⟶ X` be a morphism of algebraic spaces proper
 > over `k`, let `Z ⊂ Y` be an integral closed subspace of dimension `d` and let `L₁, …, L_d` be
@@ -418,14 +425,14 @@ theorem intersectionNumber_eq_finsum_mul_intersectionNumber_irreducibleComponent
 
 ```lean
 theorem intersectionNumber_modulePullback_eq (f : Y ⟶ X)
-    (Z : IntegralClosedSubspace B (Spec (.of k)) hk Y.1) {d : ℕ}
+    (Z : IntegralClosedSubspace B (Spec (.of k)) hk Y.obj) {d : ℕ}
     (hZd : dimension B (Spec (.of k)) hk Z.subspace.toFunctor Z.isClosedSubspace.1 = d)
-    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [hL : ∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (L : Fin d → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [hL : ∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       (Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O).property (L j)] :
-    let W := IntegralClosedSubspace.closureImage B (Spec (.of k)) hk X.2
-      (isDecentSpace_of_isProper_baseObject k B hk X.1 X.2 pX hpX) f.hom Z
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O).property (L j)] :
+    let W := IntegralClosedSubspace.closureImage B (Spec (.of k)) hk X.property
+      (isDecentSpace_of_isProper_baseObject k B hk X.obj X.property pX hpX) f.hom Z
     W.subspace = schemeTheoreticImageSubfunctor B (Spec (.of k)) hk (Z.subspace.ι ≫ f.hom) ∧
       dimension B (Spec (.of k)) hk W.subspace.toFunctor W.isClosedSubspace.1 ≤ d ∧
       @intersectionNumber.{u, w} k _ B hk Y
@@ -438,8 +445,9 @@ theorem intersectionNumber_modulePullback_eq (f : Y ⟶ X)
         if hW : dimension B (Spec (.of k)) hk W.subspace.toFunctor W.isClosedSubspace.1 = d then
           (degree B (Spec (.of k)) hk Z.isClosedSubspace.1 W.isClosedSubspace.1 Z.isIntegralSpace
               W.isIntegralSpace
-              (IntegralClosedSubspace.toClosureImage B (Spec (.of k)) hk X.2
-                (isDecentSpace_of_isProper_baseObject k B hk X.1 X.2 pX hpX) f.hom Z) : ℤ) *
+              (IntegralClosedSubspace.toClosureImage B (Spec (.of k)) hk X.property
+                (isDecentSpace_of_isProper_baseObject k B hk X.obj X.property pX hpX) f.hom
+                    Z) : ℤ) *
             intersectionNumber.{u, w} k B hk X
               (closedSubspaceToSpace B (Spec (.of k)) hk X ⟨W.subspace, W.isClosedSubspace⟩) d pX
               hpX (closedSubspaceInclusion B (Spec (.of k)) hk X ⟨W.subspace, W.isClosedSubspace⟩)
@@ -451,7 +459,7 @@ theorem intersectionNumber_modulePullback_eq (f : Y ⟶ X)
 
 [Tag 0EDK](https://stacks.math.columbia.edu/tag/0EDK) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.intersectionNumber_eq_sum_of_isEffectiveCartierDivisor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberCartierDivisor.lean, line 168](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberCartierDivisor.lean#L168). The attribute's comment: “the right-hand side as the defining sum of Definition 0EDF for D, of dimension at most d; it is intersectionNumber D when dim D = d and 0 when dim D < d”.
+**`AlgebraicGeometry.Space.intersectionNumber_eq_sum_of_isEffectiveCartierDivisor`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberCartierDivisor.lean, line 168](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/IntersectionNumberCartierDivisor.lean#L168). The attribute's comment: “the right-hand side as the defining sum of Definition 0EDF for D, of dimension at most d; it is intersectionNumber D when dim D = d and 0 when dim D < d”.
 
 > **Stacks 0EDK.**  Let `k` be a field, let `X` be a proper algebraic space over `k`, let
 > `i : Z ⟶ X` be a closed subspace of dimension `d + 1` and let `L₁, …, L_{d+1}` be invertible
@@ -476,28 +484,28 @@ theorem intersectionNumber_modulePullback_eq (f : Y ⟶ X)
 
 ```lean
 theorem intersectionNumber_eq_sum_of_isEffectiveCartierDivisor (d : ℕ)
-    (f : X.1 ⟶ yoneda.obj (baseObject k B hk)) (hf : IsProper B (Spec (.of k)) hk f) (i : Z ⟶ X)
+    (f : X.obj ⟶ yoneda.obj (baseObject k B hk)) (hf : IsProper B (Spec (.of k)) hk f) (i : Z ⟶ X)
     (hi : IsClosedImmersion B (Spec (.of k)) hk i.hom)
-    (hd : dimension B (Spec (.of k)) hk Z.1 Z.2 = d + 1)
-    (Dv : ClosedSubspaces B (Spec (.of k)) hk Z.1)
+    (hd : dimension B (Spec (.of k)) hk Z.obj Z.property = d + 1)
+    (Dv : ClosedSubspaces B (Spec (.of k)) hk Z.obj)
     (hDv : IsEffectiveCartierDivisor B (Spec (.of k)) hk Z Dv)
-    (L : Fin (d + 1) → Modules.{u, u} B (Spec (.of k)) hk X.1 X.2)
-    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.1)
+    (L : Fin (d + 1) → Modules.{u, u} B (Spec (.of k)) hk X.obj X.property)
+    [∀ j, Stacks.SheafOfModules.IsInvertible (structurePresheaf B (Spec (.of k)) hk X.obj)
       ((Stacks.SheafOfModules.Tensor.ringSheaf
-        (smallEtaleRingedSite B (Spec (.of k)) hk X.1 X.2).O)).property (L j)]
+        (smallEtaleRingedSite B (Spec (.of k)) hk X.obj X.property).O)).property (L j)]
     (hL : (modulePullback B (Spec (.of k)) hk i).obj (L 0) ≅
       associatedInvertibleSheaf B (Spec (.of k)) hk Z Dv hDv) :
     intersectionNumber.{u, w} k B hk X Z (d + 1) f hf i hi hd L =
       ∑ T : Finset (Fin d), (-1 : ℤ) ^ (d - T.card) *
-        @eulerCharacteristic.{u, w} k _ B hk X.1 X.2 f hf
-          (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.1 X.2
+        @eulerCharacteristic.{u, w} k _ B hk X.obj X.property f hf
+          (twistedModuleUlift.{u, w} B (Spec (.of k)) hk X.obj X.property
             (structureSheafPushforward B (Spec (.of k)) hk
-              ((ObjectProperty.homMk Dv.1.ι :
-                (⟨Dv.1.toFunctor, Dv.2.1⟩ : AlgebraicSpaces B (Spec (.of k)) hk) ⟶ Z) ≫ i))
+              ((ObjectProperty.homMk Dv.val.ι :
+                (⟨Dv.val.toFunctor, Dv.property.1⟩ : AlgebraicSpaces B (Spec (.of k)) hk) ⟶ Z) ≫ i))
             (fun j => L j.succ) fun j => if j ∈ T then 1 else 0)
           (isCoherent_twistedModuleUlift_structureSheafPushforward.{u, w} k B hk X
-            ⟨Dv.1.toFunctor, Dv.2.1⟩ f hf _
-            (isClosedImmersion_comp B (Spec (.of k)) hk Dv.1.ι i.hom Dv.2.2 hi) _ _)
+            ⟨Dv.val.toFunctor, Dv.property.1⟩ f hf _
+            (isClosedImmersion_comp B (Spec (.of k)) hk Dv.val.ι i.hom Dv.property.2 hi) _ _)
 ```
 
 ## Depends on
@@ -507,4 +515,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 72.18, Tag 0DN3](https://stacks.math.columbia.edu/tag/0DN3)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

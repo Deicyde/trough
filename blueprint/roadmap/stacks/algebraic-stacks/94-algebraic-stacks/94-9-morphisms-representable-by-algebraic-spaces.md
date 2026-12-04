@@ -8,13 +8,13 @@ proof: formalized
 
 # 94.9 Morphisms representable by algebraic spaces
 
-Section 94.9 of the Stacks Project, [Tag 04SX](https://stacks.math.columbia.edu/tag/04SX). 12 tags here are carried by 18 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 94.9 of the Stacks Project, [Tag 04SX](https://stacks.math.columbia.edu/tag/04SX). 12 tags here are carried by 18 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 02ZW, a definition
 
 [Tag 02ZW](https://stacks.math.columbia.edu/tag/02ZW) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.IsRepresentableByAlgebraicSpaces`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Representability.lean, line 80](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/Representability.lean#L80).
+**`AlgebraicGeometry.Stack.IsRepresentableByAlgebraicSpaces`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Representability.lean, line 80](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Representability.lean#L80).
 
 > **Stacks 02ZW.** A 1-morphism of categories over the big fppf site of `S` is *representable
 > by algebraic spaces* if, for every scheme `U` over `S` and every scheme-valued point
@@ -34,7 +34,7 @@ abbrev IsRepresentableByAlgebraicSpaces
 
 [Tag 0402](https://stacks.math.columbia.edu/tag/0402) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.exists_algebraicSpace_over_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeAlgebraicSpace.lean, line 43](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeAlgebraicSpace.lean#L43).
+**`AlgebraicGeometry.Stack.exists_algebraicSpace_over_baseChange`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeAlgebraicSpace.lean, line 43](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeAlgebraicSpace.lean#L43).
 
 > The algebraic space representing the 2-fibre product of a 1-morphism representable by
 > algebraic spaces with a scheme-valued point `y` of its target, viewed over the original base,
@@ -48,22 +48,22 @@ theorem exists_algebraicSpace_over_baseChange
       (BigFppfOver B S hS)} (f : 𝒳 ⟶ 𝒴)
     (hf : Stack.IsRepresentableByAlgebraicSpaces B S hS f.hom)
     (U : BigFppfOver B S hS)
-    (y : BigFppfOver B U.left.1 U.left.2 ⥤ 𝒴.val.obj)
+    (y : BigFppfOver B U.left.obj U.left.property ⥤ 𝒴.val.obj)
     (hy : y ⋙ 𝒴.val.p = Over.map U.hom) :
-    ∃ (F : (BigFppfOver B U.left.1 U.left.2)ᵒᵖ ⥤ Type u)
-      (hF : IsAlgebraicSpace B U.left.1 U.left.2 F)
-      (Fy : SpacesOverSmallerBase B U.left.1 S U.left.2 hS U.hom),
+    ∃ (F : (BigFppfOver B U.left.obj U.left.property)ᵒᵖ ⥤ Type u)
+      (hF : IsAlgebraicSpace B U.left.obj U.left.property F)
+      (Fy : SpacesOverSmallerBase B U.left.obj S U.left.property hS U.hom),
       Nonempty (StacksRepresentableCFG.EquivalenceOver
         (TwoFibreProductOver.fst (Over.map U.hom) 𝒳.val.p 𝒴.val.p y
           (CatFiberedInGroupoids.homFunctor f))
         (presheafOfCategories (F ⋙ typeToCat)).p) ∧
-      Fy = (spacesOverSmallerBaseFunctor B U.left.1 S U.left.2 hS U.hom).obj ⟨F, hF⟩ ∧
-      ∃ (ι : Fy.1.left ≅ (OverShriek.relocalizePresheafFunctor U.hom).obj F),
-        ∀ (W : BigFppfOver B S hS) (s : Fy.1.left.obj (op W)),
-          (Fy.1.hom.app (op W) s).left = (ι.hom.app (op W) s).1.1
+      Fy = (spacesOverSmallerBaseFunctor B U.left.obj S U.left.property hS U.hom).obj ⟨F, hF⟩ ∧
+      ∃ (ι : Fy.obj.left ≅ (OverShriek.relocalizePresheafFunctor U.hom).obj F),
+        ∀ (W : BigFppfOver B S hS) (s : Fy.obj.left.obj (op W)),
+          (Fy.obj.hom.app (op W) s).left = (ι.hom.app (op W) s).val.1
 ```
 
-**`AlgebraicGeometry.Stack.baseChangeSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean, line 99](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean#L99). The attribute's comment: “the representing algebraic space F\_y”.
+**`AlgebraicGeometry.Stack.baseChangeSpace`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean, line 99](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean#L99). The attribute's comment: “the representing algebraic space F\_y”.
 
 > **Stacks 0402.** The algebraic space `F_y` over `U` representing the 2-fibre product
 > `(Sch/U)_fppf ×_{y, 𝒴} 𝒳` of a 1-morphism `f` representable by algebraic spaces along a point
@@ -72,10 +72,10 @@ theorem exists_algebraicSpace_over_baseChange
 > This is a choice of representative; see the implementation notes.
 
 ```lean
-noncomputable def baseChangeSpace : AlgebraicSpaces B U.left.1 U.left.2
+noncomputable def baseChangeSpace : AlgebraicSpaces B U.left.obj U.left.property
 ```
 
-**`AlgebraicGeometry.Stack.nonempty_equivalenceOver_baseChangeSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean, line 106](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean#L106). The attribute's comment: “F\_y represents the 2-fibre product”.
+**`AlgebraicGeometry.Stack.nonempty_equivalenceOver_baseChangeSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean, line 106](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean#L106). The attribute's comment: “F\_y represents the 2-fibre product”.
 
 > **Stacks 0402, the squiggly arrow.** The category of elements of
 > `AlgebraicGeometry.Stack.baseChangeSpace` is equivalent, over the big fppf site of `U`, to the
@@ -85,10 +85,10 @@ noncomputable def baseChangeSpace : AlgebraicSpaces B U.left.1 U.left.2
 theorem nonempty_equivalenceOver_baseChangeSpace :
     Nonempty (StacksRepresentableCFG.EquivalenceOver
       (TwoFibreProductOver.fst (Over.map U.hom) 𝒳.p 𝒴.p y f.toFunctor)
-      (presheafOfCategories ((baseChangeSpace B S hS f hf U y hy).1 ⋙ typeToCat)).p)
+      (presheafOfCategories ((baseChangeSpace B S hS f hf U y hy).obj ⋙ typeToCat)).p)
 ```
 
-**`AlgebraicGeometry.Stack.baseChangeStructureMap`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean, line 124](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean#L124). The attribute's comment: “the structure morphism f\_y”.
+**`AlgebraicGeometry.Stack.baseChangeStructureMap`**, an abbrev in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean, line 124](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeSpace.lean#L124). The attribute's comment: “the structure morphism f\_y”.
 
 > **Stacks 0402.** The structure morphism `f_y : F_y ⟶ U` of the display, as a morphism of
 > algebraic spaces over `S` from `AlgebraicGeometry.Stack.baseChangeSpace` to the representable
@@ -96,7 +96,7 @@ theorem nonempty_equivalenceOver_baseChangeSpace :
 
 ```lean
 noncomputable abbrev baseChangeStructureMap :
-    (⟨(baseChangeSpaceOverBase B S hS f hf U y hy).1.left,
+    (⟨(baseChangeSpaceOverBase B S hS f hf U y hy).obj.left,
       (baseChangeSpaceOverBase B S hS f hf U y hy).property⟩ : AlgebraicSpaces B S hS) ⟶
       (schemeSpace (Over.mk U.hom) :
         AlgebraicSpaces B S hS)
@@ -106,7 +106,7 @@ noncomputable abbrev baseChangeStructureMap :
 
 [Tag 02ZY](https://stacks.math.columbia.edu/tag/02ZY) in the Stacks Project.
 
-**`AlgebraicGeometry.isRepresentableByAlgebraicSpaces_iff_associatedMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Algebraic/MorphismRepresentableBySpaces/Criterion.lean, line 756](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/Algebraic/MorphismRepresentableBySpaces/Criterion.lean#L756).
+**`AlgebraicGeometry.isRepresentableByAlgebraicSpaces_iff_associatedMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/Algebraic/MorphismRepresentableBySpaces/Criterion.lean, line 758](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/Algebraic/MorphismRepresentableBySpaces/Criterion.lean#L758).
 
 > **Stacks 02ZY.** A morphism of categories fibred in groupoids is representable by
 > algebraic spaces if and only if its functors on fibres are faithful and, for every
@@ -132,7 +132,7 @@ public theorem isRepresentableByAlgebraicSpaces_iff_associatedMap
 
 [Tag 0457](https://stacks.math.columbia.edu/tag/0457) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_iff_of_equivalences`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RepresentabilityInvariance.lean, line 93](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RepresentabilityInvariance.lean#L93).
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_iff_of_equivalences`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RepresentabilityInvariance.lean, line 93](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RepresentabilityInvariance.lean#L93).
 
 > Representability by algebraic spaces of a morphism of categories fibred in groupoids is
 > invariant under horizontal equivalences in a 2-commutative square.
@@ -161,7 +161,7 @@ theorem isRepresentableByAlgebraicSpaces_iff_of_equivalences
 
 [Tag 02ZZ](https://stacks.math.columbia.edu/tag/02ZZ) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_of_isRepresentableByAlgebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/AlgebraicSpaceStack.lean, line 213](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/AlgebraicSpaceStack.lean#L213).
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_of_isRepresentableByAlgebraicSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/AlgebraicSpaceStack.lean, line 214](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/AlgebraicSpaceStack.lean#L214).
 
 > **Stacks 02ZZ.** A 1-morphism of categories fibred in groupoids over the big fppf site of
 > `S` whose source and target are both representable by algebraic spaces over `S` is representable
@@ -185,7 +185,7 @@ theorem isRepresentableByAlgebraicSpaces_of_isRepresentableByAlgebraicSpace
 
 [Tag 0458](https://stacks.math.columbia.edu/tag/0458) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.associatedMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean, line 65](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean#L65). The attribute's comment: “associated morphism”.
+**`AlgebraicGeometry.Stack.associatedMap`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean, line 65](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean#L65). The attribute's comment: “associated morphism”.
 
 > The 1-morphism of categories fibred in groupoids induced by a map `a` of set-valued
 > presheaves, together with its value on objects: it sends `(U, x)` to `(U, a_U(x))`.
@@ -200,7 +200,7 @@ def associatedMap
             (Discrete.as (show Discrete (F.obj (Opposite.op x.base)) from x.fiber))))}
 ```
 
-**`AlgebraicGeometry.Stack.associatedMap_obj`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean, line 99](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean#L99). The attribute's comment: “the associated morphism on objects”.
+**`AlgebraicGeometry.Stack.associatedMap_obj`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean, line 99](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean#L99). The attribute's comment: “the associated morphism on objects”.
 
 > The 1-morphism attached to a map `a : F ⟶ G` of set-valued presheaves sends the pair
 > `(U, x)` to the pair `(U, a_U(x))`.
@@ -209,22 +209,22 @@ def associatedMap
 theorem associatedMap_obj
     {F G : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u} (a : F ⟶ G)
     (x : (fibredCategory B S hS F).val.obj) :
-    (associatedMap B S hS a).1.hom.obj x =
+    (associatedMap B S hS a).val.hom.obj x =
       ⟨x.base, Discrete.mk (a.app (Opposite.op x.base) x.fiber.as)⟩
 ```
 
-**`AlgebraicGeometry.Stack.associatedMap_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean, line 174](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean#L174). The attribute's comment: “functoriality of the associated morphism”.
+**`AlgebraicGeometry.Stack.associatedMap_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean, line 174](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/PresheafFibredCategory.lean#L174). The attribute's comment: “functoriality of the associated morphism”.
 
 > The 1-morphism attached to a composite of maps of presheaves is the composite of the two
 > attached 1-morphisms.
 
 ```lean
 theorem associatedMap_comp {F G H : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u} (a : F ⟶ G) (b : G ⟶ H) :
-    (associatedMap B S hS (a ≫ b)).1 =
-      (associatedMap B S hS a).1 ≫ (associatedMap B S hS b).1
+    (associatedMap B S hS (a ≫ b)).val =
+      (associatedMap B S hS a).val ≫ (associatedMap B S hS b).val
 ```
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_iff_associatedMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/PresheafRepresentability.lean, line 146](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/PresheafRepresentability.lean#L146). The attribute's comment: “representability equivalence”.
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_iff_associatedMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/PresheafRepresentability.lean, line 146](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/PresheafRepresentability.lean#L146). The attribute's comment: “representability equivalence”.
 
 > **Stacks 0458**, representability equivalence. A map `a : F ⟶ G` of set-valued presheaves on
 > the big fppf site of `S` is representable by algebraic spaces exactly when the 1-morphism of
@@ -240,14 +240,14 @@ theorem associatedMap_comp {F G H : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u} (a : 
 theorem isRepresentableByAlgebraicSpaces_iff_associatedMap
     {F G : (BigFppfOver B S hS)ᵒᵖ ⥤ Type u} (a : F ⟶ G) :
     Space.IsRepresentableByAlgebraicSpaces B S hS a ↔
-      IsRepresentableByAlgebraicSpaces B S hS (associatedMap B S hS a).1.hom
+      IsRepresentableByAlgebraicSpaces B S hS (associatedMap B S hS a).val.hom
 ```
 
 ## Tag 04SY, a lemma
 
 [Tag 04SY](https://stacks.math.columbia.edu/tag/04SY) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isoClassMap_isRepresentableByAlgebraicSpacesULift_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/SetoidRepresentabilityLarge.lean, line 574](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/SetoidRepresentabilityLarge.lean#L574). The attribute's comment: “total objects in any universe; `a` tested on universe-lifted points”.
+**`AlgebraicGeometry.Stack.isoClassMap_isRepresentableByAlgebraicSpacesULift_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/SetoidRepresentabilityLarge.lean, line 574](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/SetoidRepresentabilityLarge.lean#L574). The attribute's comment: “total objects in any universe; `a` tested on universe-lifted points”.
 
 > **Stacks 04SY.** Let `f : 𝒳 ⟶ 𝒴` be a 1-morphism of categories fibred in setoids over the
 > big fppf site of `S`, whose total objects lie in an arbitrary universe `w`, and let
@@ -275,7 +275,7 @@ public theorem isoClassMap_isRepresentableByAlgebraicSpacesULift_iff
 
 [Tag 0302](https://stacks.math.columbia.edu/tag/0302) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_twoFibreProductFst`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeRepresentableBySpace.lean, line 91](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeRepresentableBySpace.lean#L91).
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_twoFibreProductFst`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeRepresentableBySpace.lean, line 91](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeRepresentableBySpace.lean#L91).
 
 > If `f : 𝒳 ⟶ 𝒴` is a 1-morphism of categories fibred in groupoids over the big fppf site of
 > `S` which is representable by algebraic spaces and `g : 𝒵 ⟶ 𝒴` is any 1-morphism, then the base
@@ -296,7 +296,7 @@ theorem isRepresentableByAlgebraicSpaces_twoFibreProductFst
 
 [Tag 0300](https://stacks.math.columbia.edu/tag/0300) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpace_twoFibreProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeRepresentableBySpace.lean, line 110](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeRepresentableBySpace.lean#L110).
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpace_twoFibreProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeRepresentableBySpace.lean, line 110](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/BaseChangeRepresentableBySpace.lean#L110).
 
 > Let `f : 𝒳 ⟶ 𝒴` be a 1-morphism of categories fibred in groupoids over the big fppf site of
 > `S` which is representable by algebraic spaces, let `g : 𝒵 ⟶ 𝒴` be any 1-morphism, and assume
@@ -318,7 +318,7 @@ theorem isRepresentableByAlgebraicSpace_twoFibreProduct
 
 [Tag 0301](https://stacks.math.columbia.edu/tag/0301) in the Stacks Project.
 
-**`AlgebraicGeometry.isRepresentableByAlgebraicSpaces_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RepresentabilityComp.lean, line 332](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RepresentabilityComp.lean#L332).
+**`AlgebraicGeometry.isRepresentableByAlgebraicSpaces_comp`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RepresentabilityComp.lean, line 332](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RepresentabilityComp.lean#L332).
 
 > The composition of two morphisms representable by algebraic spaces is
 > representable by algebraic spaces.
@@ -338,7 +338,7 @@ theorem isRepresentableByAlgebraicSpaces_comp
 
 [Tag 0303](https://stacks.math.columbia.edu/tag/0303) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_productMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ProductMorphism.lean, line 360](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/ProductMorphism.lean#L360).
+**`AlgebraicGeometry.Stack.isRepresentableByAlgebraicSpaces_productMap`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/ProductMorphism.lean, line 360](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/ProductMorphism.lean#L360).
 
 > **Stacks 0303.** The product `f₁ × f₂` of two 1-morphisms of categories fibred in groupoids
 > over the big fppf site of `S`, each representable by algebraic spaces, is representable by
@@ -359,7 +359,7 @@ theorem isRepresentableByAlgebraicSpaces_productMap (f₁ : 𝒳₁ ⟶ 𝒴₁)
 
 [Tag 0CKY](https://stacks.math.columbia.edu/tag/0CKY) in the Stacks Project.
 
-**`AlgebraicGeometry.Stack.isStack_of_isTwoFibreProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RepresentableMorphismStack.lean, line 842](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Stacks/RepresentableMorphismStack.lean#L842).
+**`AlgebraicGeometry.Stack.isStack_of_isTwoFibreProduct`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Stacks/RepresentableMorphismStack.lean, line 842](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Stacks/RepresentableMorphismStack.lean#L842).
 
 > **Stacks 0CKY.** Let `𝒳 ⟶ 𝒵` and `𝒴 ⟶ 𝒵` be 1-morphisms of categories fibred in groupoids
 > over the big fppf site of `S`. If `𝒳 ⟶ 𝒵` is representable by algebraic spaces and `𝒴` is a
@@ -385,4 +385,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 94.9, Tag 04SX](https://stacks.math.columbia.edu/tag/04SX)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

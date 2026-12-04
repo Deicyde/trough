@@ -8,13 +8,13 @@ proof: formalized
 
 # 15.5 Fibre products of rings, I
 
-Section 15.5 of the Stacks Project, [Tag 08KG](https://stacks.math.columbia.edu/tag/08KG). 5 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 15.5 of the Stacks Project, [Tag 08KG](https://stacks.math.columbia.edu/tag/08KG). 5 tags here are carried by 5 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 00IT, a lemma
 
 [Tag 00IT](https://stacks.math.columbia.edu/tag/00IT) in the Stacks Project.
 
-**`Algebra.FiniteType.pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/FibreProduct.lean, line 219](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/FibreProduct.lean#L219).
+**`Algebra.FiniteType.pullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/FibreProduct.lean, line 219](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/FibreProduct.lean#L219).
 
 > **Stacks Tag 00IT.** Let `R` be a Noetherian ring and let `f : A →ₐ[R] B`
 > and `g : C →ₐ[R] B` be `R`-algebra maps. If `A` and `C` are of finite type over
@@ -32,7 +32,7 @@ theorem Algebra.FiniteType.pullback [IsNoetherianRing R] [Algebra.FiniteType R A
 
 [Tag 08NI](https://stacks.math.columbia.edu/tag/08NI) in the Stacks Project.
 
-**`RingFibreProduct.finiteType_of_pullback_pi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/FibreProduct.lean, line 259](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/FibreProduct.lean#L259).
+**`RingFibreProduct.finiteType_of_pullback_pi`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/FibreProduct.lean, line 259](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/FibreProduct.lean#L259).
 
 > Stacks Tag 08NI: in a cartesian square formed from finite products of surjective maps of
 > finite type algebras over a Noetherian ring, the lower right corner is of finite type.
@@ -65,7 +65,7 @@ public theorem finiteType_of_pullback_pi
 
 [Tag 01Z8](https://stacks.math.columbia.edu/tag/01Z8) in the Stacks Project.
 
-**`RingFibreProduct.isPullback_localization_away`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/FibreProduct/Localization.lean, line 143](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/FibreProduct/Localization.lean#L143).
+**`RingFibreProduct.isPullback_localization_away`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/FibreProduct/Localization.lean, line 143](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/FibreProduct/Localization.lean#L143).
 
 > Let `B' = B ×_R R'` be a fibre product of commutative rings along `s : B → R` and
 > `t : R' → R`, and let `h ∈ B'` map to `g ∈ B` and `f ∈ R'`, with `s g = t f`. Then the square
@@ -102,7 +102,7 @@ theorem isPullback_localization_away
 
 [Tag 0D2E](https://stacks.math.columbia.edu/tag/0D2E) in the Stacks Project.
 
-**`ModuleGlueing.extensionOfScalarsToPullback`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Localization/Glueing/CategoricalPullback.lean, line 96](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/Localization/Glueing/CategoricalPullback.lean#L96).
+**`ModuleGlueing.extensionOfScalarsToPullback`**, a def in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/Localization/Glueing/CategoricalPullback.lean, line 96](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/Localization/Glueing/CategoricalPullback.lean#L96).
 
 > A commutative square of commutative rings induces the
 > extension-of-scalars functor
@@ -124,7 +124,7 @@ noncomputable def extensionOfScalarsToPullback.{u, uB', uB, uA', uA}
 
 [Tag 0D2F](https://stacks.math.columbia.edu/tag/0D2F) in the Stacks Project.
 
-**`MilnorPatching.exists_rightAdjoint_extensionOfScalarsToPullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/MilnorPatching/ModuleCategory.lean, line 613](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/RingTheory/MilnorPatching/ModuleCategory.lean#L613).
+**`MilnorPatching.exists_rightAdjoint_extensionOfScalarsToPullback`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/RingTheory/MilnorPatching/ModuleCategory.lean, line 603](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/RingTheory/MilnorPatching/ModuleCategory.lean#L603).
 
 > **Stacks Project, Tag 0D2F.** The extension-of-scalars functor associated to a commutative
 > square of rings has a right adjoint.  Its value on `(N, M', φ)` is naturally the `B'`-module
@@ -142,12 +142,12 @@ public theorem exists_rightAdjoint_extensionOfScalarsToPullback
         compatiblePairsModule.{u} toB toR' BtoR R'toR comm X)
       (adj : extensionOfScalarsToPullback.{u} toB toR' BtoR R'toR comm ⊣ F),
       (∀ {X Y} (f : X ⟶ Y) (p : F.obj X),
-        (e Y (F.map f p)).1.1 = f.fst (e X p).1.1 ∧
-          (e Y (F.map f p)).1.2 = f.snd (e X p).1.2) ∧
+        (e Y (F.map f p)).val.1 = f.fst (e X p).val.1 ∧
+          (e Y (F.map f p)).val.2 = f.snd (e X p).val.2) ∧
       ∀ (L : ModuleCat.{max u uB uR' uR} B') (X) (h : L ⟶ F.obj X) (l : L),
-        (e X (h l)).1.1 =
+        (e X (h l)).val.1 =
             ((adj.homEquiv L X).symm h).fst ((1 : B) ⊗ₜ[B',toB] l) ∧
-          (e X (h l)).1.2 =
+          (e X (h l)).val.2 =
             ((adj.homEquiv L X).symm h).snd ((1 : R') ⊗ₜ[B',toR'] l)
 ```
 
@@ -158,4 +158,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 15.5, Tag 08KG](https://stacks.math.columbia.edu/tag/08KG)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)

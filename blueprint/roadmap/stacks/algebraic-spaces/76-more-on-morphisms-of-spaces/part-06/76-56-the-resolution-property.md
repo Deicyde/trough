@@ -8,13 +8,13 @@ proof: formalized
 
 # 76.56 The resolution property
 
-Section 76.56 of the Stacks Project, [Tag 0GUX](https://stacks.math.columbia.edu/tag/0GUX). 6 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf).
+Section 76.56 of the Stacks Project, [Tag 0GUX](https://stacks.math.columbia.edu/tag/0GUX). 6 tags here are carried by 9 declarations of the repository (all in StacksFrontier), quoted below from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) at commit [ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb).
 
 ## Tag 0GUY, a situation
 
 [Tag 0GUY](https://stacks.math.columbia.edu/tag/0GUY) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_affine_isSurjective_isEtale_of_isQuasiCompactSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentSituation.lean, line 111](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentSituation.lean#L111). The attribute's comment: “the existence of the affine surjective étale chart of the situation”.
+**`AlgebraicGeometry.Space.exists_affine_isSurjective_isEtale_of_isQuasiCompactSpace`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentSituation.lean, line 111](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentSituation.lean#L111). The attribute's comment: “the existence of the affine surjective étale chart of the situation”.
 
 > **Stacks 0GUY, the existence of the chart `V → X`.** A quasi-compact algebraic space over
 > `S` admits a surjective étale morphism from an affine scheme of the site, surjectivity being
@@ -26,13 +26,13 @@ Section 76.56 of the Stacks Project, [Tag 0GUX](https://stacks.math.columbia.edu
 
 ```lean
 theorem exists_affine_isSurjective_isEtale_of_isQuasiCompactSpace
-    (X : AlgebraicSpaces B S hS) (hX : IsQuasiCompactSpace B S hS X.1) :
-    ∃ (V : BigFppfOver B S hS) (φ : yoneda.obj V ⟶ X.1),
+    (X : AlgebraicSpaces B S hS) (hX : IsQuasiCompactSpace B S hS X.obj) :
+    ∃ (V : BigFppfOver B S hS) (φ : yoneda.obj V ⟶ X.obj),
       IsAffine ((BigFppfOver.toScheme B S hS).obj V) ∧
         IsSurjective B S hS φ ∧ IsEtale B S hS φ
 ```
 
-**`AlgebraicGeometry.Space.ResolutionPropertyDescentSituation`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentSituation.lean, line 130](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentSituation.lean#L130). The attribute's comment: “the data chosen in the situation, and the conditions imposed on it”.
+**`AlgebraicGeometry.Space.ResolutionPropertyDescentSituation`**, a structure in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentSituation.lean, line 130](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentSituation.lean#L130). The attribute's comment: “the data chosen in the situation, and the conditions imposed on it”.
 
 > **Stacks 0GUY.** The choices fixed in the situation of the source for a quasi-compact and
 > quasi-separated algebraic space `X` over `S`: an affine scheme `V` of the site with a
@@ -45,15 +45,15 @@ theorem exists_affine_isSurjective_isEtale_of_isQuasiCompactSpace
 
 ```lean
 structure ResolutionPropertyDescentSituation (X : AlgebraicSpaces B S hS)
-    (hqc : IsQuasiCompactSpace B S hS X.1)
-    (hqs : IsAbsolutelyQuasiSeparated B S hS hZ X.1)
+    (hqc : IsQuasiCompactSpace B S hS X.obj)
+    (hqs : IsAbsolutelyQuasiSeparated B S hS hZ X.obj)
 ```
 
 ## Tag 0GUZ, a lemma
 
 [Tag 0GUZ](https://stacks.math.columbia.edu/tag/0GUZ) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_epi_biproduct_idealSheafPowPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ResolutionPropertySurjection.lean, line 218](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/ResolutionPropertySurjection.lean#L218).
+**`AlgebraicGeometry.Space.exists_epi_biproduct_idealSheafPowPushforward`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/ResolutionPropertySurjection.lean, line 227](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/ResolutionPropertySurjection.lean#L227).
 
 > **Stacks 0GUZ.**  In the situation of Stacks 0GUY — a quasi-compact and quasi-separated
 > algebraic space `X`, a surjective étale `φ : V ⟶ X` from an affine scheme factored as an open
@@ -67,8 +67,8 @@ structure ResolutionPropertyDescentSituation (X : AlgebraicSpaces B S hS)
 > `AlgebraicGeometry.Space.exists_epi_biproduct_idealSheafPowPushforward_of_le` at `N = 0`.
 
 ```lean
-theorem exists_epi_biproduct_idealSheafPowPushforward (hX : IsNoetherian B S hS hZ X.1)
-    (F : Modules.{u, u} B S hS X.1 X.2) (hF : IsCoherent B S hS X.1 X.2 F) :
+theorem exists_epi_biproduct_idealSheafPowPushforward (hX : IsNoetherian B S hS hZ X.obj)
+    (F : Modules.{u, u} B S hS X.obj X.property) (hF : IsCoherent B S hS X.obj X.property F) :
     ∃ (r : ℕ) (n : Fin r → ℕ)
       (_ : HasBiproduct fun i =>
         idealSheafPowPushforward B S hS (D.piHom B S hS hZ X hqc hqs) D.I (n i))
@@ -80,7 +80,7 @@ theorem exists_epi_biproduct_idealSheafPowPushforward (hX : IsNoetherian B S hS 
 
 [Tag 0GV0](https://stacks.math.columbia.edu/tag/0GV0) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.exists_isFiniteLocallyFreeOnSite_epi_modulePushforwardIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentIdealQuotient.lean, line 134](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentIdealQuotient.lean#L134). The attribute's comment: “the direction from the resolution property: `π_*ℐ` is coherent by Stacks 07UH, so the resolution property of the Noetherian `X` exhibits it as the quotient of a finite locally free module. The converse direction is not claimed; its input Stacks 0GUZ, the powers `ℐ^n` of a quasi-coherent sheaf of ideals on an algebraic space, and the closure of finite local freeness under tensor powers and finite direct sums are all absent from the library, as the module documentation records”.
+**`AlgebraicGeometry.Space.exists_isFiniteLocallyFreeOnSite_epi_modulePushforwardIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentIdealQuotient.lean, line 134](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyDescentIdealQuotient.lean#L134). The attribute's comment: “the direction from the resolution property: `π_*ℐ` is coherent by Stacks 07UH, so the resolution property of the Noetherian `X` exhibits it as the quotient of a finite locally free module. The converse direction is not claimed; its input Stacks 0GUZ, the powers `ℐ^n` of a quasi-coherent sheaf of ideals on an algebraic space, and the closure of finite local freeness under tensor powers and finite direct sums are all absent from the library, as the module documentation records”.
 
 > **Stacks 0GV0, the direction from the resolution property.**  In the situation of
 > Stacks 0GUY with `X` Noetherian, if `X` has the resolution property then `π_*ℐ` is the quotient
@@ -89,14 +89,14 @@ theorem exists_epi_biproduct_idealSheafPowPushforward (hX : IsNoetherian B S hS 
 
 ```lean
 theorem exists_isFiniteLocallyFreeOnSite_epi_modulePushforwardIdeal
-    (hX : IsNoetherian B S hS hZ X.1)
-    (hRP : HasResolutionProperty.{u, u} B S hS X.1 X.2) :
-    ∃ (E : Modules.{u, u} B S hS X.1 X.2)
+    (hX : IsNoetherian B S hS hZ X.obj)
+    (hRP : HasResolutionProperty.{u, u} B S hS X.obj X.property) :
+    ∃ (E : Modules.{u, u} B S hS X.obj X.property)
       (_ : SheafOfModules.IsFiniteLocallyFreeOnSite E)
       (p : E ⟶ modulePushforwardIdeal B S hS hZ X hqc hqs D), Epi p
 ```
 
-**`AlgebraicGeometry.Space.hasResolutionProperty_iff_exists_epi_modulePushforwardIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyNoetherianIdealCriterion.lean, line 90](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyNoetherianIdealCriterion.lean#L90). The attribute's comment: “the whole statement, both directions”.
+**`AlgebraicGeometry.Space.hasResolutionProperty_iff_exists_epi_modulePushforwardIdeal`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyNoetherianIdealCriterion.lean, line 92](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyNoetherianIdealCriterion.lean#L92). The attribute's comment: “the whole statement, both directions”.
 
 > Let `X` be a quasi-compact and quasi-separated algebraic space, `φ : V ⟶ X` a surjective
 > étale morphism from an affine scheme factored as an open immersion `j : V ⟶ Y` followed by a
@@ -106,9 +106,10 @@ theorem exists_isFiniteLocallyFreeOnSite_epi_modulePushforwardIdeal
 
 ```lean
 theorem hasResolutionProperty_iff_exists_epi_modulePushforwardIdeal
-    (hX : IsNoetherian B S hS hZ X.1) :
-    HasResolutionProperty.{u, u} B S hS X.1 X.2 ↔
-      ∃ (E : Modules.{u, u} B S hS X.1 X.2) (_ : SheafOfModules.IsFiniteLocallyFreeOnSite E)
+    (hX : IsNoetherian B S hS hZ X.obj) :
+    HasResolutionProperty.{u, u} B S hS X.obj X.property ↔
+      ∃ (E : Modules.{u, u} B S hS X.obj
+          X.property) (_ : SheafOfModules.IsFiniteLocallyFreeOnSite E)
         (p : E ⟶ modulePushforwardIdeal B S hS hZ X hqc hqs D), Epi p
 ```
 
@@ -116,7 +117,7 @@ theorem hasResolutionProperty_iff_exists_epi_modulePushforwardIdeal
 
 [Tag 0GV1](https://stacks.math.columbia.edu/tag/0GV1) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.ResolutionPropertyDescentSituation.exists_isFiniteLocallyFreeOnSite_epi_idealDirectImage_of_hasResolutionProperty`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyIdealDirectImage.lean, line 141](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyIdealDirectImage.lean#L141). The attribute's comment: “the implication from the resolution property of `X` to `π_*ℐ` being the quotient of a finite locally free `𝒪_X`-module; the reverse implication, whose proof in the source reduces to the Noetherian case Stacks 0GV0, is not proved — see the module documentation for the inputs it needs”.
+**`AlgebraicGeometry.Space.ResolutionPropertyDescentSituation.exists_isFiniteLocallyFreeOnSite_epi_idealDirectImage_of_hasResolutionProperty`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyIdealDirectImage.lean, line 145](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyIdealDirectImage.lean#L145). The attribute's comment: “the implication from the resolution property of `X` to `π_*ℐ` being the quotient of a finite locally free `𝒪_X`-module; the reverse implication, whose proof in the source reduces to the Noetherian case Stacks 0GV0, is not proved — see the module documentation for the inputs it needs”.
 
 > **Stacks 0GV1, the implication from the resolution property.**  In the situation of Stacks
 > 0GUY, if the algebraic space `X` has the resolution property then `π_*ℐ` is the quotient of a
@@ -124,13 +125,13 @@ theorem hasResolutionProperty_iff_exists_epi_modulePushforwardIdeal
 
 ```lean
 theorem exists_isFiniteLocallyFreeOnSite_epi_idealDirectImage_of_hasResolutionProperty
-    (hX : HasResolutionProperty.{u, u} B S hS X.1 X.2) :
-    ∃ (E : Modules.{u, u} B S hS X.1 X.2)
+    (hX : HasResolutionProperty.{u, u} B S hS X.obj X.property) :
+    ∃ (E : Modules.{u, u} B S hS X.obj X.property)
       (_ : SheafOfModules.IsFiniteLocallyFreeOnSite E)
       (f : E ⟶ idealDirectImage B S hS hZ sit), Epi f
 ```
 
-**`AlgebraicGeometry.Space.hasResolutionProperty_iff_exists_epi_idealDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyIdealDirectImageConverse.lean, line 269](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyIdealDirectImageConverse.lean#L269).
+**`AlgebraicGeometry.Space.hasResolutionProperty_iff_exists_epi_idealDirectImage`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyIdealDirectImageConverse.lean, line 272](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyIdealDirectImageConverse.lean#L272).
 
 > In the situation of Stacks 0GUY — `X` a quasi-compact and quasi-separated algebraic space
 > over `S`, `V` an affine scheme with a surjective étale `φ : V ⟶ X` factored as an open immersion
@@ -141,8 +142,9 @@ theorem exists_isFiniteLocallyFreeOnSite_epi_idealDirectImage_of_hasResolutionPr
 ```lean
 theorem hasResolutionProperty_iff_exists_epi_idealDirectImage
     (sit : ResolutionPropertyDescentSituation B S hS hZ X hqc hqs) :
-    HasResolutionProperty.{u, u} B S hS X.1 X.2 ↔
-      ∃ (E : Modules.{u, u} B S hS X.1 X.2) (_ : SheafOfModules.IsFiniteLocallyFreeOnSite E)
+    HasResolutionProperty.{u, u} B S hS X.obj X.property ↔
+      ∃ (E : Modules.{u, u} B S hS X.obj
+          X.property) (_ : SheafOfModules.IsFiniteLocallyFreeOnSite E)
         (p : E ⟶ sit.idealDirectImage B S hS hZ), Epi p
 ```
 
@@ -150,7 +152,7 @@ theorem hasResolutionProperty_iff_exists_epi_idealDirectImage
 
 [Tag 0GV2](https://stacks.math.columbia.edu/tag/0GV2) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.hasResolutionProperty_limitAlgebraicSpace_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyLimitIff.lean, line 77](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyLimitIff.lean#L77).
+**`AlgebraicGeometry.Space.hasResolutionProperty_limitAlgebraicSpace_iff`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyLimitIff.lean, line 77](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyLimitIff.lean#L77).
 
 > **Stacks 0GV2.**  Let `X = lim X_i` be the limit of a cofiltered system of quasi-compact and
 > quasi-separated algebraic spaces over `S` with affine transition morphisms.  Then `X` has the
@@ -169,8 +171,8 @@ theorem hasResolutionProperty_limitAlgebraicSpace_iff
     (hqc : ∀ i, IsQuasiCompactSpace B S hS (D.obj i))
     (hqs : ∀ i, IsAbsolutelyQuasiSeparated B S hS hZ (D.obj i)) :
     HasResolutionProperty.{u, u} B S hS
-        (limitAlgebraicSpace B S hS D hSize hHomSize hD hAffine).1
-        (limitAlgebraicSpace B S hS D hSize hHomSize hD hAffine).2 ↔
+        (limitAlgebraicSpace B S hS D hSize hHomSize hD hAffine).obj
+        (limitAlgebraicSpace B S hS D hSize hHomSize hD hAffine).property ↔
       ∃ i, HasResolutionProperty.{u, u} B S hS (D.obj i) (hD i)
 ```
 
@@ -178,7 +180,7 @@ theorem hasResolutionProperty_limitAlgebraicSpace_iff
 
 [Tag 0GV3](https://stacks.math.columbia.edu/tag/0GV3) in the Stacks Project.
 
-**`AlgebraicGeometry.Space.isAffineHom_viewOverIntegers_diag_of_hasResolutionProperty`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyAffineDiagonal.lean, line 139](https://github.com/AxiomMath/Stacks/blob/f56a316ddf7a930906d88b78d6f9a2668cffd0cf/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyAffineDiagonal.lean#L139).
+**`AlgebraicGeometry.Space.isAffineHom_viewOverIntegers_diag_of_hasResolutionProperty`**, a theorem in StacksFrontier (drafted, not yet reviewed), declared in [StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyAffineDiagonal.lean, line 139](https://github.com/AxiomMath/Stacks/blob/ea58435651f8d008abd1b5ec5e534e75a56957bb/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/ResolutionPropertyAffineDiagonal.lean#L139).
 
 > **Stacks 0GV3.**  Let `X` be a quasi-compact and quasi-separated algebraic space over a
 > scheme `S` with the resolution property.  Then `X` has affine diagonal over `ℤ`: the diagonal of
@@ -201,4 +203,4 @@ No dependencies are recorded: this chapter reads the repository's source text wi
 ## Sources
 
 - [Section 76.56, Tag 0GUX](https://stacks.math.columbia.edu/tag/0GUX)
-- [AxiomMath/Stacks at f56a316d](https://github.com/AxiomMath/Stacks/tree/f56a316ddf7a930906d88b78d6f9a2668cffd0cf)
+- [AxiomMath/Stacks at ea584356](https://github.com/AxiomMath/Stacks/tree/ea58435651f8d008abd1b5ec5e534e75a56957bb)
