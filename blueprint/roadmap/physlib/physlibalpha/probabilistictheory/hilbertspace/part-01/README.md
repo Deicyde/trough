@@ -7,25 +7,25 @@ navigation: transparent
 - [Measurements in an orthonormal family](orthonormalmeasurement.md)
 - [The trace as a positive map](trace.md)
 
-Modules in [Dynamics/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/Dynamics):
+Modules in [Dynamics/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/Dynamics):
 
 - [Automorphisms of the bounded operators](dynamics-automorphism.md)
 - [Hamiltonian dynamics](dynamics-hamiltonian.md)
 
-Modules in [JointSpectral/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/JointSpectral):
+Modules in [JointSpectral/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/JointSpectral):
 
 - [The joint spectral measure of a commuting family](jointspectral-basic.md)
 
-Modules in [State/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/State):
+Modules in [State/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/State):
 
-- [Density operators](state-density.md)
+- [Density operators (PhyslibAlpha)](state-density.md)
 - [Uncertainty in density-operator states](state-densityuncertainty.md)
-- [Vector states](state-vector.md)
+- [Vector states (PhyslibAlpha)](state-vector.md)
 - [Uncertainty in vector states](state-vectoruncertainty.md)
 
-Modules in [TraceClass/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/TraceClass):
+Modules in [TraceClass/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/TraceClass):
 
-- [Trace-class operators](traceclass-basic.md)
+- [Trace-class operators (PhyslibAlpha)](traceclass-basic.md)
 - [The trace-class Banach space](traceclass-banach.md)
 - [Basis independence of the trace](traceclass-generalideal.md)
 - [Products of Hilbert–Schmidt operators](traceclass-generalproduct.md)
@@ -36,6 +36,6 @@ Modules in [TraceClass/](https://github.com/leanprover-community/physlib/tree/d6
 - [Rank-one positive operators](traceclass-rankone.md)
 - [Linearity and cyclicity of the trace](traceclass-tracealgebra.md)
 
-Modules in [Unbounded/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/Unbounded):
+Modules in [Unbounded/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/Unbounded):
 
 - [Weak-operator spectral measures](unbounded-basic.md)

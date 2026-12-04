@@ -8,7 +8,7 @@ proof: formalized
 
 # The Lie algebra `su(n)` over a `*`-algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Algebra`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean): 15 declarations (3 instances with no name), 11 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Algebra`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean): 15 declarations (3 instances with no name), 11 with a docstring.
 
 > The traceless hermitian matrices over a `*`-algebra, with the bracket `i (a b − b a)`.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Al
 
 ## A. Traceless hermitian matrices
 
-**`SUAlgebraOver.submodule`**, an abbrev, [line 61](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L61).
+**`SUAlgebraOver.submodule`**, an abbrev, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L61).
 
 > The submodule of traceless hermitian matrices.
 
@@ -47,7 +47,7 @@ abbrev SUAlgebraOver.submodule (R : Type) [CommRing R] [StarRing R] [Algebra ℝ
     [StarModule ℝ R] (n : ℕ) : Submodule ℝ (Matrix (Fin n) (Fin n) R)
 ```
 
-**`SUAlgebraOver`**, an abbrev, [line 68](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L68).
+**`SUAlgebraOver`**, an abbrev, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L68).
 
 > The Lie algebra `su(n)` over `R`, the traceless hermitian `n × n` matrices with entries in
 > `R`, a real Lie algebra with bracket `i (a b − b a)`.
@@ -57,7 +57,7 @@ abbrev SUAlgebraOver (R : Type) [CommRing R] [StarRing R] [Algebra ℝ R] [StarM
     (n : ℕ) : Type
 ```
 
-**`SUAlgebraOver.mem_iff`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L77).
+**`SUAlgebraOver.mem_iff`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L77).
 
 > A matrix lies in the real Lie algebra `su(n)` exactly when it is hermitian and traceless.
 
@@ -66,7 +66,7 @@ lemma mem_iff (A : Matrix (Fin n) (Fin n) R) :
     A ∈ submodule R n ↔ star A = A ∧ A.trace = 0
 ```
 
-**`SUAlgebraOver.ofMatrix`**, a def, [line 81](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L81).
+**`SUAlgebraOver.ofMatrix`**, a def, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L81).
 
 > An element from a traceless hermitian matrix.
 
@@ -75,14 +75,14 @@ def ofMatrix (A : Matrix (Fin n) (Fin n) R) (hA : star A = A) (hT : A.trace = 0)
     SUAlgebraOver R n
 ```
 
-**`SUAlgebraOver.ofMatrix_val`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L86).
+**`SUAlgebraOver.ofMatrix_val`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L86).
 
 ```lean
 lemma ofMatrix_val (A : Matrix (Fin n) (Fin n) R) (hA : star A = A) (hT : A.trace = 0) :
     (ofMatrix A hA hT).1 = A
 ```
 
-**`SUAlgebraOver.star_val`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L90).
+**`SUAlgebraOver.star_val`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L90).
 
 > Every element of `su(n)`, viewed as a matrix, is hermitian.
 
@@ -90,7 +90,7 @@ lemma ofMatrix_val (A : Matrix (Fin n) (Fin n) R) (hA : star A = A) (hT : A.trac
 lemma star_val (a : SUAlgebraOver R n) : star a.1 = a.1
 ```
 
-**`SUAlgebraOver.trace_val`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L93).
+**`SUAlgebraOver.trace_val`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L93).
 
 > Every element of `su(n)`, viewed as a matrix, is traceless.
 
@@ -98,7 +98,7 @@ lemma star_val (a : SUAlgebraOver R n) : star a.1 = a.1
 lemma trace_val (a : SUAlgebraOver R n) : a.1.trace = 0
 ```
 
-**`SUAlgebraOver.ext`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L97).
+**`SUAlgebraOver.ext`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L97).
 
 > Two elements of `su(n)` are equal when their underlying matrices are equal.
 
@@ -108,7 +108,7 @@ lemma ext {a b : SUAlgebraOver R n} (h : a.1 = b.1) : a = b
 
 ## B. The conjugation representation
 
-**`SUAlgebraOver.conj`**, a def, [line 106](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L106).
+**`SUAlgebraOver.conj`**, a def, [line 106](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L106).
 
 > The conjugation representation of the unitary group on `su(n)`, `a ↦ U a U†`.
 
@@ -116,7 +116,7 @@ lemma ext {a b : SUAlgebraOver R n} (h : a.1 = b.1) : a = b
 noncomputable def conj : Representation ℝ (unitaryGroup (Fin n) R) (SUAlgebraOver R n)
 ```
 
-**`SUAlgebraOver.conj_apply_val`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L119).
+**`SUAlgebraOver.conj_apply_val`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L119).
 
 ```lean
 lemma conj_apply_val (U : unitaryGroup (Fin n) R) (a : SUAlgebraOver R n) :
@@ -125,7 +125,7 @@ lemma conj_apply_val (U : unitaryGroup (Fin n) R) (a : SUAlgebraOver R n) :
 
 ## C. The bracket
 
-**An instance with no name**, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L131).
+**An instance with no name**, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L131).
 
 > The bracket `i (a b − b a)`.
 
@@ -133,7 +133,7 @@ lemma conj_apply_val (U : unitaryGroup (Fin n) R) (a : SUAlgebraOver R n) :
 noncomputable instance : Bracket (SUAlgebraOver R n) (SUAlgebraOver R n)
 ```
 
-**`SUAlgebraOver.bracket_val`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L140).
+**`SUAlgebraOver.bracket_val`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L140).
 
 > The matrix of the bracket of two elements of `su(n)` is `i` times their commutator.
 
@@ -142,13 +142,13 @@ lemma bracket_val (a b : SUAlgebraOver R n) :
     ⁅a, b⁆.1 = Complex.I • (a.1 * b.1 - b.1 * a.1)
 ```
 
-**An instance with no name**, [line 143](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L143).
+**An instance with no name**, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L143).
 
 ```lean
 noncomputable instance : LieRing (SUAlgebraOver R n)
 ```
 
-**An instance with no name**, [line 158](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L158).
+**An instance with no name**, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L158).
 
 ```lean
 noncomputable instance : LieAlgebra ℝ (SUAlgebraOver R n)
@@ -156,7 +156,7 @@ noncomputable instance : LieAlgebra ℝ (SUAlgebraOver R n)
 
 ## D. The complexification
 
-**`SUAlgebraComplexified`**, an abbrev, [line 176](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L176).
+**`SUAlgebraComplexified`**, an abbrev, [line 176](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean#L176).
 
 > The complexified Lie algebra `su(n)_ℂ = ℂ ⊗[ℝ] su(n)`, a complex vector space.
 
@@ -170,4 +170,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Algebra.lean)

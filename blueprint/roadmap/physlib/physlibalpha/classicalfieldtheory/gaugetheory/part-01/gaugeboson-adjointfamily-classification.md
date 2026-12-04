@@ -8,7 +8,7 @@ proof: formalized
 
 # The classification of gauge invariants of a gauge field
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Classification`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean): 23 declarations, 21 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Classification`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean): 23 declarations, 21 with a docstring.
 
 > A gauge-invariant polynomial in the symbols of a gauge field, and in further generators fixed
 > by the pure jets, is a polynomial in the covariant derivatives of the field strength and those
@@ -46,7 +46,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFami
 > Every family of shifts supported at a single order is realized by a pure jet trivial below that
 > order. The gauge action of a jet is also recorded here as a ring endomorphism.
 
-**`GaugeBoson.exists_translation_of_support`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L87).
+**`GaugeBoson.exists_translation_of_support`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L87).
 
 > Every top-order translation is realized by a pure jet. Any coefficient family supported
 > at exactly order `N` is the symmetrized Maurer–Cartan data of a pure jet trivial to order
@@ -63,7 +63,7 @@ lemma exists_translation_of_support (N : ℕ)
         G.adjointDualCoeff (U.1)⁻¹ x = 0
 ```
 
-**`GaugeBoson.repGauge_one`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L107).
+**`GaugeBoson.repGauge_one`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L107).
 
 > The gauge action fixes the unit, being multiplicative and invertible.
 
@@ -72,7 +72,7 @@ lemma repGauge_one (U : G.gaugeJetGroup) :
     repGauge U (1 : B) = 1
 ```
 
-**`GaugeBoson.repGaugeRingHom`**, a def, [line 120](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L120).
+**`GaugeBoson.repGaugeRingHom`**, a def, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L120).
 
 > The gauge action of a jet as a ring endomorphism of the algebra of local
 > expressions.
@@ -90,7 +90,7 @@ def repGaugeRingHom (U : G.gaugeJetGroup) : B →+* B
 > proof chooses any polynomial representation and kills its top coefficient by evaluating the
 > invariance at enough shifts.
 
-**`GaugeBoson.commute_of_mem_adjoin`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L141).
+**`GaugeBoson.commute_of_mem_adjoin`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L141).
 
 > Commutation with a generating set extends to the generated subalgebra.
 
@@ -99,7 +99,7 @@ lemma commute_of_mem_adjoin {X : Set B} {y : B} (hX : ∀ x ∈ X, Commute x y)
     {r : B} (hr : r ∈ Algebra.adjoin ℂ X) : Commute r y
 ```
 
-**`GaugeBoson.commute_symmetrizedDeriv_right`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L151).
+**`GaugeBoson.commute_symmetrizedDeriv_right`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L151).
 
 > Anything commuting with all gauge-field symbols commutes with the symmetrized
 > symbols.
@@ -112,7 +112,7 @@ lemma commute_symmetrizedDeriv_right {y : B}
     Commute y (symmetrizedDeriv r A φ)
 ```
 
-**`GaugeBoson.commute_symmetrizedDeriv`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L162).
+**`GaugeBoson.commute_symmetrizedDeriv`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L162).
 
 > For a bosonic gauge field the symmetrized symbols commute with each other.
 
@@ -124,7 +124,7 @@ lemma commute_symmetrizedDeriv
     Commute (symmetrizedDeriv r A φ) (symmetrizedDeriv r' A φ')
 ```
 
-**`GaugeBoson.exists_polynomial_rep`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L173).
+**`GaugeBoson.exists_polynomial_rep`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L173).
 
 > Any element of the subalgebra generated by a subalgebra `R` and a single element `y`
 > commuting with `R` is a polynomial in `y` with coefficients in `R`. The subalgebra is the
@@ -136,7 +136,7 @@ lemma exists_polynomial_rep (R : Subalgebra ℂ B) (y : B) (hy : ∀ r ∈ R, Co
     ∃ (n : ℕ) (r : ℕ → B), (∀ k, r k ∈ R) ∧ x = ∑ k ∈ Finset.range n, r k * y ^ k
 ```
 
-**`GaugeBoson.map_mul_pow_eq_sum`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L203).
+**`GaugeBoson.map_mul_pow_eq_sum`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L203).
 
 > The binomial expansion of the translate of a single monomial `r * y ^ k` under an
 > endomorphism fixing `r` and shifting `y` by a real scalar `t`.
@@ -148,7 +148,7 @@ lemma map_mul_pow_eq_sum (Φ : B →+* B) {r y : B} (hr : Φ r = r) {t : ℝ}
       ∑ j ∈ Finset.range (k + 1), t ^ j • ((k.choose j : ℂ) • (r * y ^ (k - j)))
 ```
 
-**`GaugeBoson.map_sum_mul_pow_eq_sum`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L222).
+**`GaugeBoson.map_sum_mul_pow_eq_sum`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L222).
 
 > The translate of a polynomial `∑ r k * y ^ k` under an endomorphism fixing the
 > coefficients and shifting `y` by a real scalar `t`, expanded in powers of `t`. The coefficient
@@ -162,7 +162,7 @@ lemma map_sum_mul_pow_eq_sum (Φ : B →+* B) {r : ℕ → B} {y : B} (hr : ∀ 
         if j ≤ k then (k.choose j : ℂ) • (r k * y ^ (k - j)) else 0
 ```
 
-**`GaugeBoson.sum_range_ite_choose_top`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L239).
+**`GaugeBoson.sum_range_ite_choose_top`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L239).
 
 > The top coefficient of the expansion `map_sum_mul_pow_eq_sum` is the top coefficient of the
 > polynomial.
@@ -174,7 +174,7 @@ lemma sum_range_ite_choose_top (r : ℕ → B) (y : B) (m : ℕ) :
       r (m + 1)
 ```
 
-**`GaugeBoson.mem_of_translationInvariant_single`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L256).
+**`GaugeBoson.mem_of_translationInvariant_single`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L256).
 
 > The single-variable extraction. An element of `R[y]` invariant under a family of ring
 > endomorphisms fixing `R` pointwise and translating `y` by arbitrary real scalars lies in
@@ -189,7 +189,7 @@ lemma mem_of_translationInvariant_single (R : Subalgebra ℂ B) (y : B)
     {x : B} (hx : x ∈ R ⊔ Algebra.adjoin ℂ {y}) (hinv : ∀ t, Φ t x = x) : x ∈ R
 ```
 
-**`GaugeBoson.mem_of_translationInvariant`**, a lemma, [line 315](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L315).
+**`GaugeBoson.mem_of_translationInvariant`**, a lemma, [line 315](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L315).
 
 > The extraction theorem. If a family of ring endomorphisms fixes a subalgebra `R`
 > pointwise and translates finitely many commuting elements `y i`, each commuting with
@@ -233,7 +233,7 @@ lemma mem_of_translationInvariant {ι : Type} [Fintype ι]
 > tower and `S`. It is fixed by the pure jets trivial to order `m`, and its elements commute
 > with every symmetrized symbol.
 
-**`GaugeBoson.repGauge_eq_of_mem_adjoin_symSymbolsLE`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L410).
+**`GaugeBoson.repGauge_eq_of_mem_adjoin_symSymbolsLE`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L410).
 
 > A pure jet trivial to order `m` fixes every generator of order at most `m`, namely the
 > symmetrized symbols with at most `m` derivatives, the covariant tower and `S`.
@@ -248,7 +248,7 @@ lemma repGauge_eq_of_mem_adjoin_symSymbolsLE {U : G.truncationKer 0}
     repGauge U.1 z = z
 ```
 
-**`GaugeBoson.commute_symmetrizedDeriv_of_mem_adjoin_symSymbolsLE`**, a lemma, [line 432](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L432).
+**`GaugeBoson.commute_symmetrizedDeriv_of_mem_adjoin_symSymbolsLE`**, a lemma, [line 432](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L432).
 
 > Every element of the order-`m` subalgebra commutes with every symmetrized symbol.
 
@@ -266,7 +266,7 @@ lemma commute_symmetrizedDeriv_of_mem_adjoin_symSymbolsLE
 > index set prescribes a shift family supported at order `m + 1`, hence a pure jet
 > translating each coordinate by the corresponding value of `t`.
 
-**`GaugeBoson.topCoord`**, a def, [line 461](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L461).
+**`GaugeBoson.topCoord`**, a def, [line 461](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L461).
 
 > The top-order coordinates, the symmetrized symbols of order `m + 1` in the basis
 > `bv`.
@@ -275,7 +275,7 @@ lemma commute_symmetrizedDeriv_of_mem_adjoin_symSymbolsLE
 noncomputable def topCoord : Sym (Fin 1 ⊕ Fin 3) (m + 1) × ι → B
 ```
 
-**`GaugeBoson.shiftFamily`**, a def, [line 465](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L465).
+**`GaugeBoson.shiftFamily`**, a def, [line 465](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L465).
 
 > The shift family supported at order `m + 1` with coordinates `t` in the basis `bv`.
 
@@ -284,7 +284,7 @@ noncomputable def shiftFamily (t : Sym (Fin 1 ⊕ Fin 3) (m + 1) × ι → ℝ) 
     {r : Multiset (Fin 1 ⊕ Fin 3) // r ≠ 0} → G.lieSubalgebra
 ```
 
-**`GaugeBoson.shiftFamily_eq_zero_of_card_ne`**, a lemma, [line 469](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L469).
+**`GaugeBoson.shiftFamily_eq_zero_of_card_ne`**, a lemma, [line 469](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L469).
 
 ```lean
 lemma shiftFamily_eq_zero_of_card_ne (t : Sym (Fin 1 ⊕ Fin 3) (m + 1) × ι → ℝ)
@@ -292,7 +292,7 @@ lemma shiftFamily_eq_zero_of_card_ne (t : Sym (Fin 1 ⊕ Fin 3) (m + 1) × ι �
     shiftFamily m bv t r = 0
 ```
 
-**`GaugeBoson.coord_shiftFamily`**, a lemma, [line 474](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L474).
+**`GaugeBoson.coord_shiftFamily`**, a lemma, [line 474](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L474).
 
 ```lean
 lemma coord_shiftFamily (t : Sym (Fin 1 ⊕ Fin 3) (m + 1) × ι → ℝ)
@@ -300,7 +300,7 @@ lemma coord_shiftFamily (t : Sym (Fin 1 ⊕ Fin 3) (m + 1) × ι → ℝ)
     bv.coord j (shiftFamily m bv t ⟨ps, hp0⟩) = t (ps, j)
 ```
 
-**`GaugeBoson.commute_topCoord_of_mem_adjoin_symSymbolsLE`**, a lemma, [line 486](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L486).
+**`GaugeBoson.commute_topCoord_of_mem_adjoin_symSymbolsLE`**, a lemma, [line 486](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L486).
 
 > The top-order coordinates commute with the order-`m` subalgebra.
 
@@ -310,7 +310,7 @@ lemma commute_topCoord_of_mem_adjoin_symSymbolsLE (p : Sym (Fin 1 ⊕ Fin 3) (m 
     Commute z (topCoord A m bv p)
 ```
 
-**`GaugeBoson.mem_sup_adjoin_range_topCoord`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L493).
+**`GaugeBoson.mem_sup_adjoin_range_topCoord`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L493).
 
 > An element of the order-`m + 1` subalgebra lies in the sup of the order-`m` subalgebra
 > and the subalgebra generated by the top-order coordinates.
@@ -322,7 +322,7 @@ lemma mem_sup_adjoin_range_topCoord {z : B}
       Algebra.adjoin ℂ (Set.range (topCoord A m bv))
 ```
 
-**`GaugeBoson.repGauge_topCoord`**, a lemma, [line 511](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L511).
+**`GaugeBoson.repGauge_topCoord`**, a lemma, [line 511](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L511).
 
 > The pure jet realizing the shift family `t` translates each top-order coordinate by
 > the corresponding value of `t`.
@@ -339,7 +339,7 @@ lemma repGauge_topCoord {U : G.truncationKer 0}
 
 ### C.3. The descent
 
-**`GaugeBoson.mem_adjoin_symSymbolsLE_of_repGauge_eq`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L537).
+**`GaugeBoson.mem_adjoin_symSymbolsLE_of_repGauge_eq`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L537).
 
 > The descent. An element of the order-`m + 1` subalgebra fixed by all pure jets lies
 > in the order-`m` subalgebra. The pure jets realizing the shift families at order
@@ -355,7 +355,7 @@ lemma mem_adjoin_symSymbolsLE_of_repGauge_eq {z : B}
 
 ### C.4. The classification
 
-**`GaugeBoson.invariant_mem_adjoin_fieldStrength`**, a lemma, [line 573](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L573).
+**`GaugeBoson.invariant_mem_adjoin_fieldStrength`**, a lemma, [line 573](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean#L573).
 
 > The classification of invariants. A gauge-invariant element of the subalgebra
 > generated by the gauge-field symbols and a set `S` of `truncationKer 0`-fixed
@@ -384,4 +384,4 @@ lemma invariant_mem_adjoin_fieldStrength (S : Set B)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Classification.lean)

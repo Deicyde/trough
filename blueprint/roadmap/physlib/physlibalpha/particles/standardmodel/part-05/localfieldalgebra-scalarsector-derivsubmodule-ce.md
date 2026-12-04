@@ -8,7 +8,7 @@ proof: formalized
 
 # The centre of `SL(2,ℂ)` on the scalar sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.ScalarSector.DerivSubmodule.Centre`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean): 3 declarations, 3 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.ScalarSector.DerivSubmodule.Centre`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean): 3 declarations, 3 with a docstring.
 
 > The centre of `SL(2,ℂ)` acts by `+1` on the Higgs derivative submodules.
 
@@ -44,7 +44,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.ScalarSector.
 > value space, which is `+1` for both. The value space of the Higgs tower carries the trivial
 > representation and that of the conjugate tower its conjugate.
 
-**`StandardModel.ScalarSector.range_covH_le_centreEigenspace`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean#L68).
+**`StandardModel.ScalarSector.range_covH_le_centreEigenspace`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean#L68).
 
 > The Higgs symbols carry the sign `+1`, their value space being a Lorentz scalar.
 
@@ -53,7 +53,7 @@ lemma range_covH_le_centreEigenspace (n : ℕ) (l : Fin n → Fin 1 ⊕ Fin 3) :
     LinearMap.range (covH n l) ≤ centreEigenspace repLorentzGroup 1
 ```
 
-**`StandardModel.ScalarSector.range_covBarH_le_centreEigenspace`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean#L73).
+**`StandardModel.ScalarSector.range_covBarH_le_centreEigenspace`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean#L73).
 
 > The conjugate Higgs symbols carry the sign `+1`, for the same reason.
 
@@ -67,7 +67,7 @@ lemma range_covBarH_le_centreEigenspace (n : ℕ) (l : Fin n → Fin 1 ⊕ Fin 3
 > The derivative submodule is the join of the two towers over the derivative slots, and an
 > eigenspace is closed under joins.
 
-**`StandardModel.ScalarSector.derivSubmodule_le_centreEigenspace`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean#L89).
+**`StandardModel.ScalarSector.derivSubmodule_le_centreEigenspace`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean#L89).
 
 > The centre of `SL(2,ℂ)` acts on the Higgs derivative submodules by `+1`, for any
 > number of covariant derivatives. The Higgs is a Lorentz scalar and the derivative slots are
@@ -85,4 +85,4 @@ lemma derivSubmodule_le_centreEigenspace (n : ℕ) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/Centre.lean)

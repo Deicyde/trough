@@ -8,7 +8,7 @@ proof: formalized
 
 # The fermionic module of a gauge theory
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionModule`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean): 5 declarations, 5 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionModule`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean): 5 declarations, 5 with a docstring.
 
 > The value space of all the fermionic species of a gauge theory at once.
 
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Fermion
 
 ## A. The fermionic module
 
-**`GaugeFieldData.FermionModule`**, an abbrev, [line 80](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L80).
+**`GaugeFieldData.FermionModule`**, an abbrev, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L80).
 
 > The fermionic module of a gauge theory, the product over the fermionic species of their
 > value spaces. One element of it is a value of the entire fermionic content of the theory, the
@@ -67,7 +67,7 @@ abbrev FermionModule : Type
 
 ### A.1. The species projections and inclusions
 
-**`GaugeFieldData.projFermionValue`**, an abbrev, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L89).
+**`GaugeFieldData.projFermionValue`**, an abbrev, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L89).
 
 > The component of a fermionic configuration in one species.
 
@@ -76,7 +76,7 @@ abbrev projFermionValue (i : T.FermionSpecies) :
     T.FermionModule →ₗ[ℂ] T.FermionValue i
 ```
 
-**`GaugeFieldData.inclFermionValue`**, an abbrev, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L95).
+**`GaugeFieldData.inclFermionValue`**, an abbrev, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L95).
 
 > The inclusion of one fermionic species into the fermionic module, extending a value
 > of that species by zero in every other.
@@ -86,7 +86,7 @@ abbrev inclFermionValue (i : T.FermionSpecies) :
     T.FermionValue i →ₗ[ℂ] T.FermionModule
 ```
 
-**`GaugeFieldData.sum_inclFermionValue_proj`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L104).
+**`GaugeFieldData.sum_inclFermionValue_proj`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L104).
 
 > A fermionic configuration is the sum of its species components. The product over
 > the species is their direct sum, the species type being finite, so nothing is lost in
@@ -99,7 +99,7 @@ lemma sum_inclFermionValue_proj (v : T.FermionModule) :
 
 ### A.2. The dimension of the fermionic module
 
-**`GaugeFieldData.finrank_fermionModule`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L119).
+**`GaugeFieldData.finrank_fermionModule`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean#L119).
 
 > The dimension of the fermionic module is the sum of the dimensions of the
 > species, each species contributing the number of complex components of its
@@ -116,4 +116,4 @@ lemma finrank_fermionModule :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionModule.lean)

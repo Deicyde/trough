@@ -8,7 +8,7 @@ proof: formalized
 
 # Weyl fermions as tensors
 
-The module `PhyslibAlpha.Relativity.Fermions.Weyl.Tensorial`, [PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean): 8 declarations, 6 with a docstring.
+The module `PhyslibAlpha.Relativity.Fermions.Weyl.Tensorial`, [PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean): 8 declarations, 6 with a docstring.
 
 > Left- and right-handed Weyl fermions are the complex Lorentz tensors with one undotted or one
 > dotted index.
@@ -39,7 +39,7 @@ The module `PhyslibAlpha.Relativity.Fermions.Weyl.Tensorial`, [PhyslibAlpha/Rela
 
 ## A. Left-handed Weyl fermions
 
-**`Fermion.LeftHandedWeyl.tensorial`**, an instance, [line 63](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L63).
+**`Fermion.LeftHandedWeyl.tensorial`**, an instance, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L63).
 
 > Left-handed Weyl fermions are the complex Lorentz tensors with one index `.upL`, through
 > `fromSingleT`.
@@ -48,14 +48,14 @@ The module `PhyslibAlpha.Relativity.Fermions.Weyl.Tensorial`, [PhyslibAlpha/Rela
 noncomputable instance tensorial : Tensorial complexLorentzTensor ![.upL] LeftHandedWeyl
 ```
 
-**`Fermion.LeftHandedWeyl.toTensor_eq_fromSingleT`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L66).
+**`Fermion.LeftHandedWeyl.toTensor_eq_fromSingleT`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L66).
 
 ```lean
 lemma toTensor_eq_fromSingleT (ψ : LeftHandedWeyl) :
     toTensor ψ = fromSingleT (S := complexLorentzTensor) (c := .upL) ψ
 ```
 
-**`Fermion.LeftHandedWeyl.toTensor_rep`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L71).
+**`Fermion.LeftHandedWeyl.toTensor_rep`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L71).
 
 > The equivalence with the one-index tensors carries the action of `SL(2, ℂ)` on left-handed
 > spinors to the action on tensors.
@@ -65,7 +65,7 @@ lemma toTensor_rep (g : SL(2,ℂ)) (ψ : LeftHandedWeyl) :
     toTensor (rep g ψ) = g • toTensor ψ
 ```
 
-**`Fermion.LeftHandedWeyl.toTensor_basis`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L76).
+**`Fermion.LeftHandedWeyl.toTensor_basis`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L76).
 
 > The basis spinor `e_a` is the basis tensor with the single component `a`.
 
@@ -77,7 +77,7 @@ lemma toTensor_basis (a : Fin 2) :
 
 ## B. Right-handed Weyl fermions
 
-**`Fermion.RightHandedWeyl.tensorial`**, an instance, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L97).
+**`Fermion.RightHandedWeyl.tensorial`**, an instance, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L97).
 
 > Right-handed Weyl fermions are the complex Lorentz tensors with one index `.upR`, through
 > `fromSingleT`.
@@ -86,14 +86,14 @@ lemma toTensor_basis (a : Fin 2) :
 noncomputable instance tensorial : Tensorial complexLorentzTensor ![.upR] RightHandedWeyl
 ```
 
-**`Fermion.RightHandedWeyl.toTensor_eq_fromSingleT`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L100).
+**`Fermion.RightHandedWeyl.toTensor_eq_fromSingleT`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L100).
 
 ```lean
 lemma toTensor_eq_fromSingleT (ψ : RightHandedWeyl) :
     toTensor ψ = fromSingleT (S := complexLorentzTensor) (c := .upR) ψ
 ```
 
-**`Fermion.RightHandedWeyl.toTensor_rep`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L105).
+**`Fermion.RightHandedWeyl.toTensor_rep`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L105).
 
 > The equivalence with the one-index tensors carries the action of `SL(2, ℂ)` on right-handed
 > spinors to the action on tensors.
@@ -103,7 +103,7 @@ lemma toTensor_rep (g : SL(2,ℂ)) (ψ : RightHandedWeyl) :
     toTensor (rep g ψ) = g • toTensor ψ
 ```
 
-**`Fermion.RightHandedWeyl.toTensor_basis`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L110).
+**`Fermion.RightHandedWeyl.toTensor_basis`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean#L110).
 
 > The basis spinor `e_a` is the basis tensor with the single component `a`.
 
@@ -119,4 +119,4 @@ lemma toTensor_basis (a : Fin 2) :
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean)
+- [PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Tensorial.lean)

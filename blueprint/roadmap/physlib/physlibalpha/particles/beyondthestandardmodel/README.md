@@ -1,12 +1,12 @@
 # BeyondTheStandardModel
 
-The folder [PhyslibAlpha/Particles/BeyondTheStandardModel/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel): 9 modules, an article each, in path order.
+The folder [PhyslibAlpha/Particles/BeyondTheStandardModel/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel): 9 modules, an article each, in path order.
 
-Modules in [GeorgiGlashow/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow):
+Modules in [GeorgiGlashow/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow):
 
 - [The Standard Model gauge homomorphism into SU(5)](georgiglashow-standardmodelhom.md)
 
-Modules in [TwoHDM/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/TwoHDM):
+Modules in [TwoHDM/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/TwoHDM):
 
 - [Charge balancing for polynomials](twohdm-chargebalance.md)
 - [The effective potential of the two Higgs doublet model](twohdm-effectivepotential.md)

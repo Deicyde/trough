@@ -1,6 +1,6 @@
 # WStarAlgebra
 
-The folder [PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra): 8 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra): 8 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [W⋆-algebras and normal states](basic.md)
 - [Bounded sesquilinear forms](boundedsesquilinearform.md)

@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Bracket.lean",
@@ -3979,68 +3979,6 @@
    "informal": 0
   },
   {
-   "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
-   "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
-   "title": "Global gauge groups",
-   "doc": "A global gauge group as a closed group of invertible matrices.\n\n## i. Overview\n\nThe global gauge group of a gauge theory is presented here as a closed subgroup `G` of the\ngeneral linear group `GL(κ, ℂ)`. These are the matrix Lie groups. They include every compact\nLie group, so every gauge group of the Standard Model and its extensions, as well as\nnon-compact groups such as `Sp(2n, ℝ)`, `SO(p, q)`, `SL(n, ℝ)` and the Lorentz group,\ndisconnected groups such as `O(n)`, and finite groups. A real group sits inside `GL(κ, ℂ)` as\nthe real matrices it contains. Lie groups with no faithful finite-dimensional\nrepresentation, such as the metaplectic group, are not covered.\n\nMost groups of physical interest are cut out of the matrices by closed conditions, such as\nunitarity, a determinant or an invariant bilinear form. Such conditions define a closed\nsubmonoid of matrices, and its invertible elements whose inverses also satisfy the conditions\nform a global gauge group, `GlobalGaugeGroup.ofSubmonoid`. The special cases `U(1)`, `SU(n)`,\n`SO(n)` and `Sp(n)` are built this way in the files `SO.lean`, `SU.lean`, `Sp.lean` and `U1.lean`.\n\nThe Lie algebra of a global gauge group is in the `LieAlgebra` directory.\n\n## ii. Key results\n\n- `GlobalGaugeGroup` : a closed subgroup of a general linear group.\n- `GlobalGaugeGroup.ofSubmonoid` : the global gauge group of the invertible elements of a\n  closed submonoid of matrices.\n\n## iii. Table of contents\n\n- A. The structure\n- B. Global gauge groups from closed submonoids of matrices\n\n## iv. References\n\n* yang-mills-group, *OpenAI-YM-20261028*, `PublicTheory.lean`, the structure `GaugeGroup`,\n  https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/PublicTheory.lean#L22-L33",
-   "copyright": "2026 Joseph Tooby-Smith",
-   "sections": [
-    {
-     "line": 59,
-     "text": "## A. The structure"
-    },
-    {
-     "line": 76,
-     "text": "## B. Global gauge groups from closed submonoids of matrices"
-    }
-   ],
-   "declarations": [
-    {
-     "name": "GlobalGaugeGroup",
-     "kind": "structure",
-     "line": 66,
-     "doc": "A global gauge group, a closed subgroup of the general linear group `GL(κ, ℂ)`.",
-     "statement": "structure GlobalGaugeGroup (κ : Type) [Fintype κ] [DecidableEq κ] where\n  /-- The group, as a subgroup of the general linear group. -/\n  group : Subgroup (GeneralLinearGroup κ ℂ)\n  /-- The group is closed in the general linear group. -/\n  isClosed : IsClosed (group : Set (GeneralLinearGroup κ ℂ))",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.ofSubmonoid",
-     "kind": "def",
-     "line": 84,
-     "doc": "The global gauge group of a closed submonoid `S` of matrices. Its elements are the\ninvertible matrices which lie in `S` together with their inverses.",
-     "statement": "def ofSubmonoid (S : Submonoid (Matrix κ κ ℂ)) (hS : IsClosed (S : Set (Matrix κ κ ℂ))) :\n    GlobalGaugeGroup κ",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.mem_ofSubmonoid_iff",
-     "kind": "lemma",
-     "line": 89,
-     "doc": "",
-     "statement": "lemma mem_ofSubmonoid_iff {S : Submonoid (Matrix κ κ ℂ)} {hS : IsClosed (S : Set (Matrix κ κ ℂ))}\n    {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).group ↔ (g : Matrix κ κ ℂ) ∈ S ∧ (↑g⁻¹ : Matrix κ κ ℂ) ∈ S",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem",
-     "kind": "lemma",
-     "line": 97,
-     "doc": "For a submonoid of unitary matrices closed under the conjugate transpose, an invertible\nmatrix lies in its global gauge group exactly when it lies in the submonoid, since its\ninverse is then its conjugate transpose.",
-     "statement": "lemma mem_ofSubmonoid_iff_of_star_mem {S : Submonoid (Matrix κ κ ℂ)}\n    {hS : IsClosed (S : Set (Matrix κ κ ℂ))} (hU : S ≤ unitaryGroup κ ℂ)\n    (hstar : ∀ A ∈ S, star A ∈ S) {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).group ↔ (g : Matrix κ κ ℂ) ∈ S",
-     "sorry": false
-    },
-    {
-     "name": "",
-     "kind": "instance",
-     "line": 107,
-     "doc": "The group structure of a global gauge group, recorded directly so that instance search\ndoes not pass through the units of the matrices.",
-     "statement": "instance (G : GlobalGaugeGroup κ) : Group G.group",
-     "sorry": false
-    }
-   ],
-   "private": 0,
-   "aliases": 0,
-   "informal": 0
-  },
-  {
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
    "title": "The jet gauge group of a global gauge group",
@@ -4052,11 +3990,11 @@
      "text": "## A. The jet gauge group"
     },
     {
-     "line": 87,
+     "line": 88,
      "text": "## B. Evaluation and constant gauge jets"
     },
     {
-     "line": 128,
+     "line": 129,
      "text": "## C. The adjoint action on the Lie algebra jets"
     }
    ],
@@ -4072,23 +4010,23 @@
     {
      "name": "GlobalGaugeGroup.mem_gaugeJetGroup",
      "kind": "lemma",
-     "line": 81,
+     "line": 82,
      "doc": "",
-     "statement": "lemma mem_gaugeJetGroup {U : GeneralLinearGroup κ SpaceTimeAlgebra} :\n    U ∈ G.gaugeJetGroup ↔ unitsEval U ∈ G.group ∧ ∀ μ,\n      (U : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) * (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra)\n        ∈ G.jetLieAlgebra",
+     "statement": "lemma mem_gaugeJetGroup {U : GeneralLinearGroup κ SpaceTimeAlgebra} :\n    U ∈ G.gaugeJetGroup ↔ unitsEval U ∈ G.toSubgroup ∧ ∀ μ,\n      (U : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) * (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra)\n        ∈ G.jetLieAlgebra",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.evalGaugeJet",
      "kind": "def",
-     "line": 94,
+     "line": 95,
      "doc": "The value of a gauge jet at the base point, as a homomorphism to the group.",
-     "statement": "noncomputable def evalGaugeJet : G.gaugeJetGroup →* G.group",
+     "statement": "noncomputable def evalGaugeJet : G.gaugeJetGroup →* G.toSubgroup",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.evalGaugeJet_val",
      "kind": "lemma",
-     "line": 100,
+     "line": 101,
      "doc": "",
      "statement": "lemma evalGaugeJet_val (U : G.gaugeJetGroup) :\n    ((G.evalGaugeJet U).1 : Matrix κ κ ℂ) =\n      (constantCoeff : SpaceTimeAlgebra →+* ℂ).mapMatrix U.1",
      "sorry": false
@@ -4096,39 +4034,39 @@
     {
      "name": "GlobalGaugeGroup.unitsOfConstant_mem_gaugeJetGroup",
      "kind": "lemma",
-     "line": 105,
+     "line": 106,
      "doc": "The jet of a constant gauge transformation is a gauge jet.",
-     "statement": "lemma unitsOfConstant_mem_gaugeJetGroup {g : GeneralLinearGroup κ ℂ} (hg : g ∈ G.group) :\n    unitsOfConstant g ∈ G.gaugeJetGroup",
+     "statement": "lemma unitsOfConstant_mem_gaugeJetGroup {g : GeneralLinearGroup κ ℂ} (hg : g ∈ G.toSubgroup) :\n    unitsOfConstant g ∈ G.gaugeJetGroup",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.gaugeJetOfConstant",
      "kind": "def",
-     "line": 112,
+     "line": 113,
      "doc": "The jet of a constant gauge transformation, as a homomorphism from the group.",
-     "statement": "noncomputable def gaugeJetOfConstant : G.group →* G.gaugeJetGroup",
+     "statement": "noncomputable def gaugeJetOfConstant : G.toSubgroup →* G.gaugeJetGroup",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.gaugeJetOfConstant_val",
      "kind": "lemma",
-     "line": 118,
+     "line": 119,
      "doc": "",
-     "statement": "lemma gaugeJetOfConstant_val (g : G.group) :\n    ((G.gaugeJetOfConstant g).1 : Matrix κ κ SpaceTimeAlgebra) =\n      (C : ℂ →+* SpaceTimeAlgebra).mapMatrix g.1",
+     "statement": "lemma gaugeJetOfConstant_val (g : G.toSubgroup) :\n    ((G.gaugeJetOfConstant g).1 : Matrix κ κ SpaceTimeAlgebra) =\n      (C : ℂ →+* SpaceTimeAlgebra).mapMatrix g.1",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.evalGaugeJet_gaugeJetOfConstant",
      "kind": "lemma",
-     "line": 124,
+     "line": 125,
      "doc": "A constant gauge jet has the constant as its value.",
-     "statement": "lemma evalGaugeJet_gaugeJetOfConstant (g : G.group) :\n    G.evalGaugeJet (G.gaugeJetOfConstant g) = g",
+     "statement": "lemma evalGaugeJet_gaugeJetOfConstant (g : G.toSubgroup) :\n    G.evalGaugeJet (G.gaugeJetOfConstant g) = g",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.adjoint_mem_jetLieAlgebra",
      "kind": "lemma",
-     "line": 135,
+     "line": 136,
      "doc": "Conjugation `A ↦ U A U⁻¹` by a gauge jet preserves the Lie algebra jets.",
      "statement": "lemma adjoint_mem_jetLieAlgebra (U : G.gaugeJetGroup) {A : Matrix κ κ SpaceTimeAlgebra}\n    (hA : A ∈ G.jetLieAlgebra) :\n    (U.1 : Matrix κ κ SpaceTimeAlgebra) * A * (↑U.1⁻¹ : Matrix κ κ SpaceTimeAlgebra)\n      ∈ G.jetLieAlgebra",
      "sorry": false
@@ -4136,7 +4074,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 143,
+     "line": 144,
      "doc": "The group structure of the gauge jets, recorded directly so that instance search does not\npass through the units of the matrices of jets.",
      "statement": "noncomputable instance : Group G.gaugeJetGroup",
      "sorry": false
@@ -4420,7 +4358,7 @@
      "kind": "def",
      "line": 342,
      "doc": "The adjoint action `a ↦ g a g⁻¹` of the group on its Lie algebra.",
-     "statement": "noncomputable def adjointRep : Representation ℝ G.group G.lieSubalgebra",
+     "statement": "noncomputable def adjointRep : Representation ℝ G.toSubgroup G.lieSubalgebra",
      "sorry": false
     },
     {
@@ -4428,7 +4366,7 @@
      "kind": "lemma",
      "line": 353,
      "doc": "",
-     "statement": "lemma adjointRep_val (g : G.group) (a : G.lieSubalgebra) :\n    (G.adjointRep g a).1 = g.1.1 * a.1 * (g.1⁻¹).1",
+     "statement": "lemma adjointRep_val (g : G.toSubgroup) (a : G.lieSubalgebra) :\n    (G.adjointRep g a).1 = g.1.1 * a.1 * (g.1⁻¹).1",
      "sorry": false
     },
     {
@@ -4554,7 +4492,7 @@
      "kind": "def",
      "line": 53,
      "doc": "The adjoint action `X ↦ g X g⁻¹` of an element `g` of the group on its Lie algebra.",
-     "statement": "def adjoint (g : G.group) (X : G.lieAlgebra) : G.lieAlgebra",
+     "statement": "def adjoint (g : G.toSubgroup) (X : G.lieAlgebra) : G.lieAlgebra",
      "sorry": false
     },
     {
@@ -4562,7 +4500,7 @@
      "kind": "lemma",
      "line": 60,
      "doc": "",
-     "statement": "lemma adjoint_val (g : G.group) (X : G.lieAlgebra) :\n    (G.adjoint g X : Matrix κ κ ℂ) = (g.1 : Matrix κ κ ℂ) * X * (↑g.1⁻¹ : Matrix κ κ ℂ)",
+     "statement": "lemma adjoint_val (g : G.toSubgroup) (X : G.lieAlgebra) :\n    (G.adjoint g X : Matrix κ κ ℂ) = (g.1 : Matrix κ κ ℂ) * X * (↑g.1⁻¹ : Matrix κ κ ℂ)",
      "sorry": false
     },
     {
@@ -4570,7 +4508,7 @@
      "kind": "lemma",
      "line": 70,
      "doc": "The one-parameter subgroup of `g X g⁻¹` is the conjugate by `g` of that of `X`.",
-     "statement": "lemma oneParameterSubgroup_adjoint (g : G.group) (X : G.lieAlgebra) (t : ℝ) :\n    G.oneParameterSubgroup (G.adjoint g X) t = g * G.oneParameterSubgroup X t * g⁻¹",
+     "statement": "lemma oneParameterSubgroup_adjoint (g : G.toSubgroup) (X : G.lieAlgebra) (t : ℝ) :\n    G.oneParameterSubgroup (G.adjoint g X) t = g * G.oneParameterSubgroup X t * g⁻¹",
      "sorry": false
     }
    ],
@@ -4608,7 +4546,7 @@
      "kind": "lemma",
      "line": 68,
      "doc": "",
-     "statement": "lemma mem_lieAlgebra_iff (X : Matrix κ κ ℂ) : X ∈ G.lieAlgebra ↔\n    ∀ t : ℝ, exp (t • X) ∈ Set.range fun g : G.group => (g.1 : Matrix κ κ ℂ)",
+     "statement": "lemma mem_lieAlgebra_iff (X : Matrix κ κ ℂ) : X ∈ G.lieAlgebra ↔\n    ∀ t : ℝ, exp (t • X) ∈ Set.range fun g : G.toSubgroup => (g.1 : Matrix κ κ ℂ)",
      "sorry": false
     },
     {
@@ -4814,7 +4752,7 @@
      "kind": "lemma",
      "line": 217,
      "doc": "Conjugation `A ↦ U⁻¹ A U` preserves the Lie algebra jets, when the value of `U` lies in\nthe group and `(∂_μ U) U⁻¹` is a Lie algebra jet. At the base point it is the adjoint\naction of the group, and the derivative of `U⁻¹ A U` is again of this form,\n`U⁻¹ (∂_μ A − [(∂_μ U) U⁻¹, A]) U`.",
-     "statement": "lemma inv_mul_mul_mem_jetLieAlgebra {U : GeneralLinearGroup κ SpaceTimeAlgebra}\n    (hU : unitsEval U ∈ G.group)\n    (hω : ∀ μ, (U : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) *\n      (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra) ∈ G.jetLieAlgebra)\n    {A : Matrix κ κ SpaceTimeAlgebra} (hA : A ∈ G.jetLieAlgebra) :\n    (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra) * A * U ∈ G.jetLieAlgebra",
+     "statement": "lemma inv_mul_mul_mem_jetLieAlgebra {U : GeneralLinearGroup κ SpaceTimeAlgebra}\n    (hU : unitsEval U ∈ G.toSubgroup)\n    (hω : ∀ μ, (U : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) *\n      (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra) ∈ G.jetLieAlgebra)\n    {A : Matrix κ κ SpaceTimeAlgebra} (hA : A ∈ G.jetLieAlgebra) :\n    (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra) * A * U ∈ G.jetLieAlgebra",
      "sorry": false
     },
     {
@@ -4822,7 +4760,7 @@
      "kind": "lemma",
      "line": 241,
      "doc": "The derivative of an inverse is a Lie algebra jet when the derivative of the matrix is. For\nan invertible matrix of jets `U` with value in the group and `(∂_μ U) U⁻¹` a Lie algebra jet,\n`(∂_μ U⁻¹) U = −U⁻¹ ((∂_μ U) U⁻¹) U` is a Lie algebra jet.",
-     "statement": "lemma map_pderiv_inv_mul_mem_jetLieAlgebra {U : GeneralLinearGroup κ SpaceTimeAlgebra}\n    (hU : unitsEval U ∈ G.group)\n    (hω : ∀ μ, (U : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) *\n      (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra) ∈ G.jetLieAlgebra) (μ : Fin 1 ⊕ Fin 3) :\n    (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) * (U : Matrix κ κ SpaceTimeAlgebra)\n      ∈ G.jetLieAlgebra",
+     "statement": "lemma map_pderiv_inv_mul_mem_jetLieAlgebra {U : GeneralLinearGroup κ SpaceTimeAlgebra}\n    (hU : unitsEval U ∈ G.toSubgroup)\n    (hω : ∀ μ, (U : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) *\n      (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra) ∈ G.jetLieAlgebra) (μ : Fin 1 ⊕ Fin 3) :\n    (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) * (U : Matrix κ κ SpaceTimeAlgebra)\n      ∈ G.jetLieAlgebra",
      "sorry": false
     },
     {
@@ -4830,7 +4768,7 @@
      "kind": "lemma",
      "line": 253,
      "doc": "Conjugation `A ↦ U A U⁻¹` preserves the Lie algebra jets, when the value of `U` lies in\nthe group and `(∂_μ U) U⁻¹` is a Lie algebra jet.",
-     "statement": "lemma mul_mul_inv_mem_jetLieAlgebra {U : GeneralLinearGroup κ SpaceTimeAlgebra}\n    (hU : unitsEval U ∈ G.group)\n    (hω : ∀ μ, (U : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) *\n      (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra) ∈ G.jetLieAlgebra)\n    {A : Matrix κ κ SpaceTimeAlgebra} (hA : A ∈ G.jetLieAlgebra) :\n    (U : Matrix κ κ SpaceTimeAlgebra) * A * (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra)\n      ∈ G.jetLieAlgebra",
+     "statement": "lemma mul_mul_inv_mem_jetLieAlgebra {U : GeneralLinearGroup κ SpaceTimeAlgebra}\n    (hU : unitsEval U ∈ G.toSubgroup)\n    (hω : ∀ μ, (U : Matrix κ κ SpaceTimeAlgebra).map (pderiv μ) *\n      (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra) ∈ G.jetLieAlgebra)\n    {A : Matrix κ κ SpaceTimeAlgebra} (hA : A ∈ G.jetLieAlgebra) :\n    (U : Matrix κ κ SpaceTimeAlgebra) * A * (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra)\n      ∈ G.jetLieAlgebra",
      "sorry": false
     },
     {
@@ -4892,7 +4830,7 @@
      "kind": "def",
      "line": 56,
      "doc": "The one-parameter subgroup `t ↦ exp (t X)` of the group generated by an element `X` of\nits Lie algebra.",
-     "statement": "noncomputable def oneParameterSubgroup (X : G.lieAlgebra) (t : ℝ) : G.group",
+     "statement": "noncomputable def oneParameterSubgroup (X : G.lieAlgebra) (t : ℝ) : G.toSubgroup",
      "sorry": false
     },
     {
@@ -4916,7 +4854,7 @@
      "kind": "lemma",
      "line": 74,
      "doc": "An element of the group with value `exp (t X)` is the one-parameter subgroup of `X` at\ntime `t`.",
-     "statement": "lemma eq_oneParameterSubgroup {X : G.lieAlgebra} {t : ℝ} {g : G.group}\n    (hg : ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ))) :\n    g = G.oneParameterSubgroup X t",
+     "statement": "lemma eq_oneParameterSubgroup {X : G.lieAlgebra} {t : ℝ} {g : G.toSubgroup}\n    (hg : ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ))) :\n    g = G.oneParameterSubgroup X t",
      "sorry": false
     },
     {
@@ -5010,7 +4948,7 @@
      "kind": "lemma",
      "line": 105,
      "doc": "A constant gauge jet has vanishing Maurer–Cartan form.",
-     "statement": "lemma maurerCartan_gaugeJetOfConstant (g : G.group) (μ : Fin 1 ⊕ Fin 3) :\n    G.maurerCartan (G.gaugeJetOfConstant g) μ = 0",
+     "statement": "lemma maurerCartan_gaugeJetOfConstant (g : G.toSubgroup) (μ : Fin 1 ⊕ Fin 3) :\n    G.maurerCartan (G.gaugeJetOfConstant g) μ = 0",
      "sorry": false
     },
     {
@@ -5094,11 +5032,11 @@
      "text": "## A. The product of global gauge groups"
     },
     {
-     "line": 106,
+     "line": 108,
      "text": "### A.1. Pairs of elements"
     },
     {
-     "line": 150,
+     "line": 152,
      "text": "## B. The Lie algebra of the product\n\n### B.1. The generators of the product"
     }
    ],
@@ -5114,31 +5052,31 @@
     {
      "name": "GlobalGaugeGroup.mem_prod_iff",
      "kind": "lemma",
-     "line": 97,
+     "line": 99,
      "doc": "The elements of the product are the block-diagonal matrices `diag(g₁, g₂)` with\n`g₁ ∈ G₁` and `g₂ ∈ G₂`.",
-     "statement": "lemma mem_prod_iff {g : GeneralLinearGroup (κ₁ ⊕ κ₂) ℂ} :\n    g ∈ (G₁.prod G₂).group ↔ ∃ g₁ ∈ G₁.group, ∃ g₂ ∈ G₂.group,\n      fromBlocks (g₁ : Matrix κ₁ κ₁ ℂ) 0 0 (g₂ : Matrix κ₂ κ₂ ℂ) = g",
+     "statement": "lemma mem_prod_iff {g : GeneralLinearGroup (κ₁ ⊕ κ₂) ℂ} :\n    g ∈ (G₁.prod G₂).toSubgroup ↔ ∃ g₁ ∈ G₁.toSubgroup, ∃ g₂ ∈ G₂.toSubgroup,\n      fromBlocks (g₁ : Matrix κ₁ κ₁ ℂ) 0 0 (g₂ : Matrix κ₂ κ₂ ℂ) = g",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.prodGroupHom",
      "kind": "def",
-     "line": 113,
+     "line": 115,
      "doc": "The pair `(g₁, g₂)` as the element `diag(g₁, g₂)` of the product.",
-     "statement": "noncomputable def prodGroupHom : G₁.group × G₂.group →* (G₁.prod G₂).group",
+     "statement": "noncomputable def prodGroupHom : G₁.toSubgroup × G₂.toSubgroup →* (G₁.prod G₂).toSubgroup",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.prodGroupHom_val",
      "kind": "lemma",
-     "line": 123,
+     "line": 125,
      "doc": "",
-     "statement": "lemma prodGroupHom_val (g : G₁.group × G₂.group) :\n    (((prodGroupHom G₁ G₂ g : (G₁.prod G₂).group) : GeneralLinearGroup (κ₁ ⊕ κ₂) ℂ) :\n      Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ) = fromBlocks ((g.1 : GeneralLinearGroup κ₁ ℂ) :\n        Matrix κ₁ κ₁ ℂ) 0 0 ((g.2 : GeneralLinearGroup κ₂ ℂ) : Matrix κ₂ κ₂ ℂ)",
+     "statement": "lemma prodGroupHom_val (g : G₁.toSubgroup × G₂.toSubgroup) :\n    (((prodGroupHom G₁ G₂ g : (G₁.prod G₂).toSubgroup) : GeneralLinearGroup (κ₁ ⊕ κ₂) ℂ) :\n      Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ) = fromBlocks ((g.1 : GeneralLinearGroup κ₁ ℂ) :\n        Matrix κ₁ κ₁ ℂ) 0 0 ((g.2 : GeneralLinearGroup κ₂ ℂ) : Matrix κ₂ κ₂ ℂ)",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.prodGroupHom_surjective",
      "kind": "lemma",
-     "line": 129,
+     "line": 131,
      "doc": "Every element of the product is a block-diagonal matrix `diag(g₁, g₂)`.",
      "statement": "lemma prodGroupHom_surjective : Function.Surjective (prodGroupHom G₁ G₂)",
      "sorry": false
@@ -5146,7 +5084,7 @@
     {
      "name": "GlobalGaugeGroup.prodGroupHom_injective",
      "kind": "lemma",
-     "line": 135,
+     "line": 137,
      "doc": "A block-diagonal matrix determines its two blocks.",
      "statement": "lemma prodGroupHom_injective : Function.Injective (prodGroupHom G₁ G₂)",
      "sorry": false
@@ -5154,23 +5092,23 @@
     {
      "name": "GlobalGaugeGroup.prodGroupEquiv",
      "kind": "def",
-     "line": 142,
+     "line": 144,
      "doc": "The elements of the product of two global gauge groups are the pairs of their elements, as\nblock-diagonal matrices.",
-     "statement": "noncomputable def prodGroupEquiv : G₁.group × G₂.group ≃* (G₁.prod G₂).group",
+     "statement": "noncomputable def prodGroupEquiv : G₁.toSubgroup × G₂.toSubgroup ≃* (G₁.prod G₂).toSubgroup",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.prodGroupEquiv_apply",
      "kind": "lemma",
-     "line": 147,
+     "line": 149,
      "doc": "",
-     "statement": "lemma prodGroupEquiv_apply (g : G₁.group × G₂.group) :\n    prodGroupEquiv G₁ G₂ g = prodGroupHom G₁ G₂ g",
+     "statement": "lemma prodGroupEquiv_apply (g : G₁.toSubgroup × G₂.toSubgroup) :\n    prodGroupEquiv G₁ G₂ g = prodGroupHom G₁ G₂ g",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.fromBlocks_mem_lieAlgebra_prod",
      "kind": "lemma",
-     "line": 160,
+     "line": 162,
      "doc": "A block-diagonal matrix `diag(X₁, X₂)` of generators of `G₁` and `G₂` is a generator of\nthe product, since its exponential is taken blockwise.",
      "statement": "lemma fromBlocks_mem_lieAlgebra_prod {X₁ : Matrix κ₁ κ₁ ℂ} {X₂ : Matrix κ₂ κ₂ ℂ}\n    (hX₁ : X₁ ∈ G₁.lieAlgebra) (hX₂ : X₂ ∈ G₂.lieAlgebra) :\n    fromBlocks X₁ 0 0 X₂ ∈ (G₁.prod G₂).lieAlgebra",
      "sorry": false
@@ -5178,7 +5116,7 @@
     {
      "name": "GlobalGaugeGroup.eq_fromBlocks_of_mem_lieAlgebra_prod",
      "kind": "lemma",
-     "line": 174,
+     "line": 176,
      "doc": "A generator of the product is block-diagonal. Its one-parameter subgroup lies in the\nclosed subspace of block-diagonal matrices, and so does its derivative at `t = 0`.",
      "statement": "lemma eq_fromBlocks_of_mem_lieAlgebra_prod {X : Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ}\n    (hX : X ∈ (G₁.prod G₂).lieAlgebra) : X = fromBlocks X.toBlocks₁₁ 0 0 X.toBlocks₂₂",
      "sorry": false
@@ -5186,7 +5124,7 @@
     {
      "name": "GlobalGaugeGroup.toBlocks_mem_lieAlgebra_of_mem_lieAlgebra_prod",
      "kind": "lemma",
-     "line": 203,
+     "line": 205,
      "doc": "The diagonal blocks of a generator of the product are generators of `G₁` and `G₂`.",
      "statement": "lemma toBlocks_mem_lieAlgebra_of_mem_lieAlgebra_prod {X : Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ}\n    (hX : X ∈ (G₁.prod G₂).lieAlgebra) :\n    X.toBlocks₁₁ ∈ G₁.lieAlgebra ∧ X.toBlocks₂₂ ∈ G₂.lieAlgebra",
      "sorry": false
@@ -5194,7 +5132,7 @@
     {
      "name": "GlobalGaugeGroup.exp_smul_eq_fromBlocks_of_mem_lieAlgebra_prod",
      "kind": "lemma",
-     "line": 229,
+     "line": 231,
      "doc": "The exponential of a generator of the product is the block-diagonal matrix of the\nexponentials of its diagonal blocks.",
      "statement": "lemma exp_smul_eq_fromBlocks_of_mem_lieAlgebra_prod {X : Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ}\n    (hX : X ∈ (G₁.prod G₂).lieAlgebra) (t : ℝ) :\n    exp (t • X) = fromBlocks (exp (t • X.toBlocks₁₁)) 0 0 (exp (t • X.toBlocks₂₂))",
      "sorry": false
@@ -5202,7 +5140,7 @@
     {
      "name": "GlobalGaugeGroup.mem_lieAlgebra_prod_iff",
      "kind": "lemma",
-     "line": 237,
+     "line": 239,
      "doc": "The generators of the product of global gauge groups are the block-diagonal matrices\n`diag(X₁, X₂)` with `X₁` a generator of `G₁` and `X₂` a generator of `G₂`.",
      "statement": "lemma mem_lieAlgebra_prod_iff {X : Matrix (κ₁ ⊕ κ₂) (κ₁ ⊕ κ₂) ℂ} :\n    X ∈ (G₁.prod G₂).lieAlgebra ↔\n      ∃ X₁ ∈ G₁.lieAlgebra, ∃ X₂ ∈ G₂.lieAlgebra, X = fromBlocks X₁ 0 0 X₂",
      "sorry": false
@@ -5306,7 +5244,7 @@
      "kind": "lemma",
      "line": 143,
      "doc": "An invertible matrix lies in `SO(n)` exactly when it is a real orthogonal matrix of\ndeterminant one.",
-     "statement": "lemma mem_SO_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :\n    g ∈ (SO n).group ↔ ∃ B : Matrix (Fin n) (Fin n) ℝ,\n      Bᵀ * B = 1 ∧ B.det = 1 ∧ Complex.ofRealHom.mapMatrix B = g",
+     "statement": "lemma mem_SO_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :\n    g ∈ (SO n).toSubgroup ↔ ∃ B : Matrix (Fin n) (Fin n) ℝ,\n      Bᵀ * B = 1 ∧ B.det = 1 ∧ Complex.ofRealHom.mapMatrix B = g",
      "sorry": false
     }
    ],
@@ -5368,7 +5306,7 @@
      "kind": "lemma",
      "line": 95,
      "doc": "An invertible matrix lies in `Sp(n)` exactly when it is unitary and symplectic.",
-     "statement": "lemma mem_Sp_iff {n : ℕ} {g : GeneralLinearGroup (Fin n ⊕ Fin n) ℂ} :\n    g ∈ (Sp n).group ↔ (g : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℂ) ∈ compactSymplecticGroup n",
+     "statement": "lemma mem_Sp_iff {n : ℕ} {g : GeneralLinearGroup (Fin n ⊕ Fin n) ℂ} :\n    g ∈ (Sp n).toSubgroup ↔\n      (g : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℂ) ∈ compactSymplecticGroup n",
      "sorry": false
     }
    ],
@@ -5418,7 +5356,7 @@
      "kind": "lemma",
      "line": 81,
      "doc": "An invertible matrix lies in `SU(n)` exactly when it is unitary of determinant one.",
-     "statement": "lemma mem_SU_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :\n    g ∈ (SU n).group ↔ (g : Matrix (Fin n) (Fin n) ℂ) ∈ specialUnitaryGroup (Fin n) ℂ",
+     "statement": "lemma mem_SU_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :\n    g ∈ (SU n).toSubgroup ↔ (g : Matrix (Fin n) (Fin n) ℂ) ∈ specialUnitaryGroup (Fin n) ℂ",
      "sorry": false
     },
     {
@@ -5426,7 +5364,7 @@
      "kind": "def",
      "line": 87,
      "doc": "The special unitary matrices are the elements of the global gauge group `SU(n)`.",
-     "statement": "noncomputable def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).group",
+     "statement": "noncomputable def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).toSubgroup",
      "sorry": false
     },
     {
@@ -5434,7 +5372,7 @@
      "kind": "lemma",
      "line": 96,
      "doc": "",
-     "statement": "lemma SU.groupEquiv_val {n : ℕ} (g : specialUnitaryGroup (Fin n) ℂ) :\n    (((SU.groupEquiv n g : (SU n).group) : GeneralLinearGroup (Fin n) ℂ) :\n      Matrix (Fin n) (Fin n) ℂ) = g",
+     "statement": "lemma SU.groupEquiv_val {n : ℕ} (g : specialUnitaryGroup (Fin n) ℂ) :\n    (((SU.groupEquiv n g : (SU n).toSubgroup) : GeneralLinearGroup (Fin n) ℂ) :\n      Matrix (Fin n) (Fin n) ℂ) = g",
      "sorry": false
     },
     {
@@ -6870,7 +6808,7 @@
      "kind": "lemma",
      "line": 396,
      "doc": "The matrix entries of every color depend continuously on the element of the global gauge group\n`SU(N)`.",
-     "statement": "lemma continuous_toMatrix_rep (k : Color) (x y : basisIdx N k) :\n    Continuous fun h : (GlobalGaugeGroup.SU N).group => LinearMap.toMatrix (basis N k)\n      (basis N k) (rep N k ((GlobalGaugeGroup.SU.groupEquiv N).symm h)) x y",
+     "statement": "lemma continuous_toMatrix_rep (k : Color) (x y : basisIdx N k) :\n    Continuous fun h : (GlobalGaugeGroup.SU N).toSubgroup => LinearMap.toMatrix (basis N k)\n      (basis N k) (rep N k ((GlobalGaugeGroup.SU.groupEquiv N).symm h)) x y",
      "sorry": false
     },
     {
@@ -8582,7 +8520,7 @@
      "kind": "lemma",
      "line": 66,
      "doc": "",
-     "statement": "lemma mem_U1_iff_mem_unitaryGroup {g : GeneralLinearGroup (Fin 1) ℂ} :\n    g ∈ U1.group ↔ (g : Matrix (Fin 1) (Fin 1) ℂ) ∈ unitaryGroup (Fin 1) ℂ",
+     "statement": "lemma mem_U1_iff_mem_unitaryGroup {g : GeneralLinearGroup (Fin 1) ℂ} :\n    g ∈ U1.toSubgroup ↔ (g : Matrix (Fin 1) (Fin 1) ℂ) ∈ unitaryGroup (Fin 1) ℂ",
      "sorry": false
     },
     {
@@ -8590,7 +8528,7 @@
      "kind": "lemma",
      "line": 78,
      "doc": "An invertible `1 × 1` matrix lies in `U(1)` exactly when its entry is a phase, of\nmodulus one.",
-     "statement": "lemma mem_U1_iff {g : GeneralLinearGroup (Fin 1) ℂ} :\n    g ∈ U1.group ↔ ‖(g : Matrix (Fin 1) (Fin 1) ℂ) 0 0‖ = 1",
+     "statement": "lemma mem_U1_iff {g : GeneralLinearGroup (Fin 1) ℂ} :\n    g ∈ U1.toSubgroup ↔ ‖(g : Matrix (Fin 1) (Fin 1) ℂ) 0 0‖ = 1",
      "sorry": false
     },
     {
@@ -8598,7 +8536,7 @@
      "kind": "def",
      "line": 95,
      "doc": "The phases are the elements of the global gauge group `U(1)`, as scalar `1 × 1`\nmatrices.",
-     "statement": "noncomputable def U1.groupEquiv : unitary ℂ ≃* U1.group",
+     "statement": "noncomputable def U1.groupEquiv : unitary ℂ ≃* U1.toSubgroup",
      "sorry": false
     },
     {
@@ -8606,7 +8544,7 @@
      "kind": "lemma",
      "line": 113,
      "doc": "",
-     "statement": "lemma U1.groupEquiv_val (u : unitary ℂ) :\n    (((U1.groupEquiv u : U1.group) : GeneralLinearGroup (Fin 1) ℂ) : Matrix (Fin 1) (Fin 1) ℂ) =\n      scalar (Fin 1) (u : ℂ)",
+     "statement": "lemma U1.groupEquiv_val (u : unitary ℂ) :\n    (((U1.groupEquiv u : U1.toSubgroup) : GeneralLinearGroup (Fin 1) ℂ) :\n      Matrix (Fin 1) (Fin 1) ℂ) = scalar (Fin 1) (u : ℂ)",
      "sorry": false
     },
     {
@@ -8742,7 +8680,7 @@
      "kind": "lemma",
      "line": 69,
      "doc": "The generators of a global gauge group all of whose elements are unitary are\nanti-hermitian. The conjugate transpose of `exp (t X)` is `exp (t X†)` and is the inverse\n`exp (−t X)`, so the two one-parameter families have the same derivative at `t = 0`.",
-     "statement": "lemma star_eq_neg_of_mem_lieAlgebra (hG : ∀ g ∈ G.group, star (g : Matrix κ κ ℂ) * g = 1)\n    {X : Matrix κ κ ℂ} (hX : X ∈ G.lieAlgebra) : star X = -X",
+     "statement": "lemma star_eq_neg_of_mem_lieAlgebra (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    {X : Matrix κ κ ℂ} (hX : X ∈ G.lieAlgebra) : star X = -X",
      "sorry": false
     },
     {
@@ -8758,7 +8696,7 @@
      "kind": "lemma",
      "line": 105,
      "doc": "A Lie algebra jet of a global gauge group all of whose elements are unitary is\nanti-hermitian as a matrix of jets.",
-     "statement": "lemma star_eq_neg_of_mem_jetLieAlgebra (hG : ∀ g ∈ G.group, star (g : Matrix κ κ ℂ) * g = 1)\n    {A : Matrix κ κ SpaceTimeAlgebra} (hA : A ∈ G.jetLieAlgebra) : star A = -A",
+     "statement": "lemma star_eq_neg_of_mem_jetLieAlgebra (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    {A : Matrix κ κ SpaceTimeAlgebra} (hA : A ∈ G.jetLieAlgebra) : star A = -A",
      "sorry": false
     },
     {
@@ -8766,7 +8704,7 @@
      "kind": "lemma",
      "line": 120,
      "doc": "A gauge jet of a global gauge group all of whose elements are unitary is a unitary\nmatrix of jets, `U† U = 1`. The product `U† U` has vanishing derivatives, since the\nMaurer–Cartan form is anti-hermitian, so it is the constant of its value.",
-     "statement": "lemma star_mul_self_gaugeJet (hG : ∀ g ∈ G.group, star (g : Matrix κ κ ℂ) * g = 1)\n    (U : G.gaugeJetGroup) :\n    star (U.1 : Matrix κ κ SpaceTimeAlgebra) * (U.1 : Matrix κ κ SpaceTimeAlgebra) = 1",
+     "statement": "lemma star_mul_self_gaugeJet (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    (U : G.gaugeJetGroup) :\n    star (U.1 : Matrix κ κ SpaceTimeAlgebra) * (U.1 : Matrix κ κ SpaceTimeAlgebra) = 1",
      "sorry": false
     },
     {
@@ -8774,7 +8712,7 @@
      "kind": "lemma",
      "line": 143,
      "doc": "The inverse of a gauge jet of a global gauge group all of whose elements are unitary is\nits conjugate transpose.",
-     "statement": "lemma star_eq_inv_gaugeJet (hG : ∀ g ∈ G.group, star (g : Matrix κ κ ℂ) * g = 1)\n    (U : G.gaugeJetGroup) :\n    star (U.1 : Matrix κ κ SpaceTimeAlgebra) = (↑U.1⁻¹ : Matrix κ κ SpaceTimeAlgebra)",
+     "statement": "lemma star_eq_inv_gaugeJet (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    (U : G.gaugeJetGroup) :\n    star (U.1 : Matrix κ κ SpaceTimeAlgebra) = (↑U.1⁻¹ : Matrix κ κ SpaceTimeAlgebra)",
      "sorry": false
     },
     {
@@ -8782,7 +8720,7 @@
      "kind": "lemma",
      "line": 160,
      "doc": "The elements of `SU(n)` are unitary, `g† g = 1`.",
-     "statement": "lemma SU.star_mul_self_val {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ}\n    (hg : g ∈ (SU n).group) : star (g : Matrix (Fin n) (Fin n) ℂ) * g = 1",
+     "statement": "lemma SU.star_mul_self_val {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ}\n    (hg : g ∈ (SU n).toSubgroup) : star (g : Matrix (Fin n) (Fin n) ℂ) * g = 1",
      "sorry": false
     },
     {
@@ -8814,7 +8752,7 @@
      "kind": "lemma",
      "line": 187,
      "doc": "The elements of `U(1)` are unitary, `g† g = 1`.",
-     "statement": "lemma U1.star_mul_self_val {g : GeneralLinearGroup (Fin 1) ℂ} (hg : g ∈ U1.group) :\n    star (g : Matrix (Fin 1) (Fin 1) ℂ) * g = 1",
+     "statement": "lemma U1.star_mul_self_val {g : GeneralLinearGroup (Fin 1) ℂ} (hg : g ∈ U1.toSubgroup) :\n    star (g : Matrix (Fin 1) (Fin 1) ℂ) * g = 1",
      "sorry": false
     },
     {
@@ -10949,7 +10887,7 @@
     },
     {
      "line": 647,
-     "text": "## D. The gauge laws through a representation of the value group\n\nA constant jet acts on a matter tower through the zeroth Taylor coefficient of its inverse,\nwhich is the species representation of the inverse value. When that representation factors\nthrough a representation `ρ` of a group `H` along `e : H →* G.group`, the ordinary gauge\ngroup acts on the tower through the contragredient `ρ.dual`."
+     "text": "## D. The gauge laws through a representation of the value group\n\nA constant jet acts on a matter tower through the zeroth Taylor coefficient of its inverse,\nwhich is the species representation of the inverse value. When that representation factors\nthrough a representation `ρ` of a group `H` along `e : H →* G.toSubgroup`, the ordinary gauge\ngroup acts on the tower through the contragredient `ρ.dual`."
     },
     {
      "line": 723,
@@ -11322,7 +11260,7 @@
      "kind": "def",
      "line": 491,
      "doc": "The action of the ordinary gauge group on the covariant field algebra, the jet action at\nthe constant jets.",
-     "statement": "noncomputable def repValue : Representation ℂ G.group T.LocalCovFieldAlgebra",
+     "statement": "noncomputable def repValue : Representation ℂ G.toSubgroup T.LocalCovFieldAlgebra",
      "sorry": false
     },
     {
@@ -11330,7 +11268,7 @@
      "kind": "lemma",
      "line": 497,
      "doc": "",
-     "statement": "lemma coe_repValue (g : G.group) (x : T.LocalCovFieldAlgebra) :\n    (repValue T g x : T.LocalFieldAlgebra) = T.repJet (G.gaugeJetOfConstant g) x",
+     "statement": "lemma coe_repValue (g : G.toSubgroup) (x : T.LocalCovFieldAlgebra) :\n    (repValue T g x : T.LocalFieldAlgebra) = T.repJet (G.gaugeJetOfConstant g) x",
      "sorry": false
     },
     {
@@ -11338,7 +11276,7 @@
      "kind": "lemma",
      "line": 500,
      "doc": "",
-     "statement": "lemma repValue_apply_mul (g : G.group) (x y : T.LocalCovFieldAlgebra) :\n    repValue T g (x * y) = repValue T g x * repValue T g y",
+     "statement": "lemma repValue_apply_mul (g : G.toSubgroup) (x y : T.LocalCovFieldAlgebra) :\n    repValue T g (x * y) = repValue T g x * repValue T g y",
      "sorry": false
     },
     {
@@ -11362,7 +11300,7 @@
      "kind": "lemma",
      "line": 550,
      "doc": "The ordinary gauge group rotates the adjoint index of the field-strength tower through\nthe dual adjoint action of the inverse.",
-     "statement": "lemma repValue_covFieldStrength (g : G.group) (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3)\n    (φ : Module.Dual ℝ G.lieSubalgebra) :\n    repValue T g (covFieldStrength T l μ ν φ)\n      = covFieldStrength T l μ ν ((G.adjointRep g⁻¹).dualMap φ)",
+     "statement": "lemma repValue_covFieldStrength (g : G.toSubgroup) (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3)\n    (φ : Module.Dual ℝ G.lieSubalgebra) :\n    repValue T g (covFieldStrength T l μ ν φ)\n      = covFieldStrength T l μ ν ((G.adjointRep g⁻¹).dualMap φ)",
      "sorry": false
     },
     {
@@ -11450,7 +11388,7 @@
      "kind": "lemma",
      "line": 660,
      "doc": "The zeroth Taylor coefficient of the jet action of a matter field at the constant jet of\na group element is the action of that element.",
-     "statement": "lemma repCoeff_zero_gaugeJetOfConstant (M : G.MatterField) (g : G.group) :\n    GlobalGaugeGroup.repCoeff M.repJet (G.gaugeJetOfConstant g) 0 =\n      (((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) : M.V →ₗ[ℂ] M.V)",
+     "statement": "lemma repCoeff_zero_gaugeJetOfConstant (M : G.MatterField) (g : G.toSubgroup) :\n    GlobalGaugeGroup.repCoeff M.repJet (G.gaugeJetOfConstant g) 0 =\n      (((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) : M.V →ₗ[ℂ] M.V)",
      "sorry": false
     },
     {
@@ -11458,7 +11396,7 @@
      "kind": "lemma",
      "line": 668,
      "doc": "The ordinary gauge group acts on the covariant tower of a fermionic species through the\ncontragredient of a representation `ρ` that the species representation factors through.",
-     "statement": "lemma repValue_covFermion_eq_dual {H : Type} [Group H] (e : H →* G.group)\n    (i : T.FermionSpecies) {ρ : Representation ℂ H (T.FermionValue i)}\n    (hρ : ∀ h : H, ((((T.fermion i).rep (e h) : ((T.fermion i).V →L[ℂ] (T.fermion i).V)ˣ) :\n      (T.fermion i).V →L[ℂ] (T.fermion i).V) : (T.fermion i).V →ₗ[ℂ] (T.fermion i).V) = ρ h)\n    (h : H) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (φ : Module.Dual ℂ (T.FermionValue i)) :\n    repValue T (e h) (covFermion T i l φ) = covFermion T i l (ρ.dual h φ)",
+     "statement": "lemma repValue_covFermion_eq_dual {H : Type} [Group H] (e : H →* G.toSubgroup)\n    (i : T.FermionSpecies) {ρ : Representation ℂ H (T.FermionValue i)}\n    (hρ : ∀ h : H, ((((T.fermion i).rep (e h) : ((T.fermion i).V →L[ℂ] (T.fermion i).V)ˣ) :\n      (T.fermion i).V →L[ℂ] (T.fermion i).V) : (T.fermion i).V →ₗ[ℂ] (T.fermion i).V) = ρ h)\n    (h : H) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (φ : Module.Dual ℂ (T.FermionValue i)) :\n    repValue T (e h) (covFermion T i l φ) = covFermion T i l (ρ.dual h φ)",
      "sorry": false
     },
     {
@@ -11466,7 +11404,7 @@
      "kind": "lemma",
      "line": 682,
      "doc": "The conjugate form of `repValue_covFermion_eq_dual`. The conjugate tower transforms\nthrough the conjugate contragredient `ρ.conj.dual`.",
-     "statement": "lemma repValue_covConjFermion_eq_dual {H : Type} [Group H] (e : H →* G.group)\n    (i : T.FermionSpecies) {ρ : Representation ℂ H (T.FermionValue i)}\n    (hρ : ∀ h : H, ((((T.fermion i).rep (e h) : ((T.fermion i).V →L[ℂ] (T.fermion i).V)ˣ) :\n      (T.fermion i).V →L[ℂ] (T.fermion i).V) : (T.fermion i).V →ₗ[ℂ] (T.fermion i).V) = ρ h)\n    (h : H) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))\n    (φ : Module.Dual ℂ (ConjModule (T.FermionValue i))) :\n    repValue T (e h) (covConjFermion T i l φ) = covConjFermion T i l (ρ.conj.dual h φ)",
+     "statement": "lemma repValue_covConjFermion_eq_dual {H : Type} [Group H] (e : H →* G.toSubgroup)\n    (i : T.FermionSpecies) {ρ : Representation ℂ H (T.FermionValue i)}\n    (hρ : ∀ h : H, ((((T.fermion i).rep (e h) : ((T.fermion i).V →L[ℂ] (T.fermion i).V)ˣ) :\n      (T.fermion i).V →L[ℂ] (T.fermion i).V) : (T.fermion i).V →ₗ[ℂ] (T.fermion i).V) = ρ h)\n    (h : H) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))\n    (φ : Module.Dual ℂ (ConjModule (T.FermionValue i))) :\n    repValue T (e h) (covConjFermion T i l φ) = covConjFermion T i l (ρ.conj.dual h φ)",
      "sorry": false
     },
     {
@@ -11474,7 +11412,7 @@
      "kind": "lemma",
      "line": 697,
      "doc": "The ordinary gauge group acts on the covariant tower of a bosonic species through the\ncontragredient of a representation `ρ` that the species representation factors through.",
-     "statement": "lemma repValue_covBoson_eq_dual {H : Type} [Group H] (e : H →* G.group)\n    (j : T.BosonSpecies) {ρ : Representation ℂ H (T.BosonValue j)}\n    (hρ : ∀ h : H, ((((T.boson j).rep (e h) : ((T.boson j).V →L[ℂ] (T.boson j).V)ˣ) :\n      (T.boson j).V →L[ℂ] (T.boson j).V) : (T.boson j).V →ₗ[ℂ] (T.boson j).V) = ρ h)\n    (h : H) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (φ : Module.Dual ℂ (T.BosonValue j)) :\n    repValue T (e h) (covBoson T j l φ) = covBoson T j l (ρ.dual h φ)",
+     "statement": "lemma repValue_covBoson_eq_dual {H : Type} [Group H] (e : H →* G.toSubgroup)\n    (j : T.BosonSpecies) {ρ : Representation ℂ H (T.BosonValue j)}\n    (hρ : ∀ h : H, ((((T.boson j).rep (e h) : ((T.boson j).V →L[ℂ] (T.boson j).V)ˣ) :\n      (T.boson j).V →L[ℂ] (T.boson j).V) : (T.boson j).V →ₗ[ℂ] (T.boson j).V) = ρ h)\n    (h : H) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (φ : Module.Dual ℂ (T.BosonValue j)) :\n    repValue T (e h) (covBoson T j l φ) = covBoson T j l (ρ.dual h φ)",
      "sorry": false
     },
     {
@@ -11482,7 +11420,7 @@
      "kind": "lemma",
      "line": 710,
      "doc": "The conjugate form of `repValue_covBoson_eq_dual`.",
-     "statement": "lemma repValue_covConjBoson_eq_dual {H : Type} [Group H] (e : H →* G.group)\n    (j : T.BosonSpecies) {ρ : Representation ℂ H (T.BosonValue j)}\n    (hρ : ∀ h : H, ((((T.boson j).rep (e h) : ((T.boson j).V →L[ℂ] (T.boson j).V)ˣ) :\n      (T.boson j).V →L[ℂ] (T.boson j).V) : (T.boson j).V →ₗ[ℂ] (T.boson j).V) = ρ h)\n    (h : H) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))\n    (φ : Module.Dual ℂ (ConjModule (T.BosonValue j))) :\n    repValue T (e h) (covConjBoson T j l φ) = covConjBoson T j l (ρ.conj.dual h φ)",
+     "statement": "lemma repValue_covConjBoson_eq_dual {H : Type} [Group H] (e : H →* G.toSubgroup)\n    (j : T.BosonSpecies) {ρ : Representation ℂ H (T.BosonValue j)}\n    (hρ : ∀ h : H, ((((T.boson j).rep (e h) : ((T.boson j).V →L[ℂ] (T.boson j).V)ˣ) :\n      (T.boson j).V →L[ℂ] (T.boson j).V) : (T.boson j).V →ₗ[ℂ] (T.boson j).V) = ρ h)\n    (h : H) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))\n    (φ : Module.Dual ℂ (ConjModule (T.BosonValue j))) :\n    repValue T (e h) (covConjBoson T j l φ) = covConjBoson T j l (ρ.conj.dual h φ)",
      "sorry": false
     },
     {
@@ -11912,7 +11850,7 @@
      "kind": "lemma",
      "line": 546,
      "doc": "The ordinary gauge group preserves the span of the products of any given kinds and\nweight.",
-     "statement": "lemma repValue_mem_span_weightedMonomials (g : G.group) {A : Finset FieldKind} {w : ℕ}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ Submodule.span ℂ (T.weightedMonomials A w)) :\n    LocalCovFieldAlgebra.repValue T g x ∈ Submodule.span ℂ (T.weightedMonomials A w)",
+     "statement": "lemma repValue_mem_span_weightedMonomials (g : G.toSubgroup) {A : Finset FieldKind} {w : ℕ}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ Submodule.span ℂ (T.weightedMonomials A w)) :\n    LocalCovFieldAlgebra.repValue T g x ∈ Submodule.span ℂ (T.weightedMonomials A w)",
      "sorry": false
     },
     {
@@ -12222,7 +12160,7 @@
      "kind": "lemma",
      "line": 356,
      "doc": "The ordinary gauge group preserves every weight piece.",
-     "statement": "lemma repValue_mem_massWeightSubmodule (hP : IsMassWeightPoly P) (g : G.group) {w : ℕ}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ massWeightSubmodule P w) :\n    repValue T g x ∈ massWeightSubmodule P w",
+     "statement": "lemma repValue_mem_massWeightSubmodule (hP : IsMassWeightPoly P) (g : G.toSubgroup) {w : ℕ}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ massWeightSubmodule P w) :\n    repValue T g x ∈ massWeightSubmodule P w",
      "sorry": false
     },
     {
@@ -12238,7 +12176,7 @@
      "kind": "lemma",
      "line": 369,
      "doc": "Taking a weight component commutes with the ordinary gauge group.",
-     "statement": "lemma massWeightComponent_repValue (hP : IsMassWeightPoly P) (g : G.group) (k : ℕ)\n    (x : T.LocalCovFieldAlgebra) :\n    massWeightComponent P k (repValue T g x) = repValue T g (massWeightComponent P k x)",
+     "statement": "lemma massWeightComponent_repValue (hP : IsMassWeightPoly P) (g : G.toSubgroup) (k : ℕ)\n    (x : T.LocalCovFieldAlgebra) :\n    massWeightComponent P k (repValue T g x) = repValue T g (massWeightComponent P k x)",
      "sorry": false
     },
     {
@@ -12342,7 +12280,7 @@
      "kind": "lemma",
      "line": 473,
      "doc": "The ordinary gauge group preserves the filtration.",
-     "statement": "lemma repValue_mem_massWeightSubmoduleLE (hP : IsMassWeightPoly P) (g : G.group) {w : ℕ}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ massWeightSubmoduleLE P w) :\n    repValue T g x ∈ massWeightSubmoduleLE P w",
+     "statement": "lemma repValue_mem_massWeightSubmoduleLE (hP : IsMassWeightPoly P) (g : G.toSubgroup) {w : ℕ}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ massWeightSubmoduleLE P w) :\n    repValue T g x ∈ massWeightSubmoduleLE P w",
      "sorry": false
     },
     {
@@ -12378,7 +12316,7 @@
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Realization",
    "title": "Realizations of the covariant field algebra",
-   "doc": "Equivariant algebra maps out of the covariant field algebra of a gauge theory.\n\n## i. Overview\n\nA complex algebra `B` carries the covariant expressions of a gauge-field datum when the\ncovariant field algebra maps into it by a complex algebra map equivariant for the ordinary\ngauge group `G.group` and for the Lorentz group, both acting on `B` by algebra endomorphisms.\nSuch a map is a `GaugeFieldData.LocalCovFieldAlgebra.Realization`. The gauge compatibility is\nwith `G.group` alone because the source action of the ordinary gauge group is the jet action at\nthe constant jets. The Lorentz action of the source exists only under\n`GaugeFieldData.GaugeLorentzCompatible`, which is therefore a parameter.\n\nA realization of the local field algebra restricts to one of the covariant field algebra\n(`GaugeFieldData.Realization.restrict`), with `G.group` acting on the target through the\nconstant jets. The converse extension is not claimed.\n\n## ii. Key results\n\n- `GaugeFieldData.LocalCovFieldAlgebra.Realization` : an algebra carrying the covariant\n  field algebra, with the equivariance laws `map_repValue` and `map_repLorentz`.\n- `GaugeFieldData.Realization.restrict` : restriction to the covariant field algebra.\n\n## iii. Table of contents\n\n- A. Realizations\n- B. Restriction from the local field algebra\n\n## iv. References\n\n* None.",
+   "doc": "Equivariant algebra maps out of the covariant field algebra of a gauge theory.\n\n## i. Overview\n\nA complex algebra `B` carries the covariant expressions of a gauge-field datum when the\ncovariant field algebra maps into it by a complex algebra map equivariant for the ordinary\ngauge group `G.toSubgroup` and for the Lorentz group, both acting on `B` by algebra endomorphisms.\nSuch a map is a `GaugeFieldData.LocalCovFieldAlgebra.Realization`. The gauge compatibility is\nwith `G.toSubgroup` alone because the source action of the ordinary gauge group is the jet action at\nthe constant jets. The Lorentz action of the source exists only under\n`GaugeFieldData.GaugeLorentzCompatible`, which is therefore a parameter.\n\nA realization of the local field algebra restricts to one of the covariant field algebra\n(`GaugeFieldData.Realization.restrict`), with `G.toSubgroup` acting on the target through the\nconstant jets. The converse extension is not claimed.\n\n## ii. Key results\n\n- `GaugeFieldData.LocalCovFieldAlgebra.Realization` : an algebra carrying the covariant\n  field algebra, with the equivariance laws `map_repValue` and `map_repLorentz`.\n- `GaugeFieldData.Realization.restrict` : restriction to the covariant field algebra.\n\n## iii. Table of contents\n\n- A. Realizations\n- B. Restriction from the local field algebra\n\n## iv. References\n\n* None.",
    "copyright": "2026 Nathaneal Sajan",
    "sections": [
     {
@@ -12396,7 +12334,7 @@
      "kind": "abbrev",
      "line": 71,
      "doc": "A complex algebra `B` carrying the covariant expressions of the datum `T`, through a complex\nalgebra map out of the covariant field algebra, equivariant for the ordinary gauge group\nand the Lorentz group, both acting on the whole of `B` by algebra endomorphisms. The\nLorentz action of the source needs `GaugeFieldData.GaugeLorentzCompatible`, which is a\nparameter. No other species condition is used. It is built from the fields `toAlgHom`,\n`map_fst`, `map_snd`, `fst_mul`, `snd_mul` of `Representation.EquivariantAlgHom`, which\nthe lemmas `map_repValue`, `map_repLorentz`, `repGauge_mul` and `repLorentz_mul` name.",
-     "statement": "abbrev Realization (T : GaugeFieldData G) (hGL : T.GaugeLorentzCompatible) (B : Type)\n    [Semiring B] [Algebra ℂ B] (repGauge : Representation ℂ G.group B)\n    (repLorentz : Representation ℂ SL(2,ℂ) B)",
+     "statement": "abbrev Realization (T : GaugeFieldData G) (hGL : T.GaugeLorentzCompatible) (B : Type)\n    [Semiring B] [Algebra ℂ B] (repGauge : Representation ℂ G.toSubgroup B)\n    (repLorentz : Representation ℂ SL(2,ℂ) B)",
      "sorry": false
     },
     {
@@ -12404,7 +12342,7 @@
      "kind": "lemma",
      "line": 84,
      "doc": "The map is equivariant for the ordinary gauge group.",
-     "statement": "lemma map_repValue (g : G.group) (x : ↥T.LocalCovFieldAlgebra) :\n    k.toAlgHom (repValue T g x) = repGauge g (k.toAlgHom x)",
+     "statement": "lemma map_repValue (g : G.toSubgroup) (x : ↥T.LocalCovFieldAlgebra) :\n    k.toAlgHom (repValue T g x) = repGauge g (k.toAlgHom x)",
      "sorry": false
     },
     {
@@ -12420,7 +12358,7 @@
      "kind": "lemma",
      "line": 95,
      "doc": "The ordinary gauge group acts on the whole of `B` by algebra endomorphisms.",
-     "statement": "lemma repGauge_mul (g : G.group) (b₁ b₂ : B) :\n    repGauge g (b₁ * b₂) = repGauge g b₁ * repGauge g b₂",
+     "statement": "lemma repGauge_mul (g : G.toSubgroup) (b₁ b₂ : B) :\n    repGauge g (b₁ * b₂) = repGauge g b₁ * repGauge g b₂",
      "sorry": false
     },
     {
@@ -12678,7 +12616,7 @@
      "kind": "lemma",
      "line": 282,
      "doc": "The ordinary gauge group preserves every sector.",
-     "statement": "lemma repValue_mem_sector (g : G.group) {A : Finset FieldKind} {x : T.LocalCovFieldAlgebra}\n    (hx : x ∈ T.sector A) : repValue T g x ∈ T.sector A",
+     "statement": "lemma repValue_mem_sector (g : G.toSubgroup) {A : Finset FieldKind} {x : T.LocalCovFieldAlgebra}\n    (hx : x ∈ T.sector A) : repValue T g x ∈ T.sector A",
      "sorry": false
     },
     {
@@ -12694,7 +12632,7 @@
      "kind": "lemma",
      "line": 296,
      "doc": "The joint action of the gauge and Lorentz groups preserves every sector.",
-     "statement": "lemma repGaugeLorentz_mem_sector (hC : T.GaugeLorentzCommute) (q : G.group × SL(2,ℂ))\n    {A : Finset FieldKind}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sector A) :\n    repGaugeLorentz T hC q x ∈ T.sector A",
+     "statement": "lemma repGaugeLorentz_mem_sector (hC : T.GaugeLorentzCommute) (q : G.toSubgroup × SL(2,ℂ))\n    {A : Finset FieldKind}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sector A) :\n    repGaugeLorentz T hC q x ∈ T.sector A",
      "sorry": false
     },
     {
@@ -12702,7 +12640,7 @@
      "kind": "lemma",
      "line": 304,
      "doc": "Every element of the monoid algebra of `G × SL(2,ℂ)` preserves every sector.",
-     "statement": "lemma asAlgebraHom_repGaugeLorentz_mem_sector (hC : T.GaugeLorentzCommute)\n    (r : MonoidAlgebra ℂ (G.group × SL(2,ℂ)))\n    {A : Finset FieldKind} {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sector A) :\n    (repGaugeLorentz T hC).asAlgebraHom r x ∈ T.sector A",
+     "statement": "lemma asAlgebraHom_repGaugeLorentz_mem_sector (hC : T.GaugeLorentzCommute)\n    (r : MonoidAlgebra ℂ (G.toSubgroup × SL(2,ℂ)))\n    {A : Finset FieldKind} {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sector A) :\n    (repGaugeLorentz T hC).asAlgebraHom r x ∈ T.sector A",
      "sorry": false
     },
     {
@@ -12766,7 +12704,7 @@
      "kind": "lemma",
      "line": 404,
      "doc": "The gauge group preserves the weight pieces of every sector.",
-     "statement": "lemma repValue_mem_sectorMassWeight (g : G.group) {A : Finset FieldKind} {w : ℕ}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sectorMassWeight A w) :\n    repValue T g x ∈ T.sectorMassWeight A w",
+     "statement": "lemma repValue_mem_sectorMassWeight (g : G.toSubgroup) {A : Finset FieldKind} {w : ℕ}\n    {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sectorMassWeight A w) :\n    repValue T g x ∈ T.sectorMassWeight A w",
      "sorry": false
     },
     {
@@ -12942,7 +12880,7 @@
      "kind": "lemma",
      "line": 767,
      "doc": "A finite family of elements of the covariant field algebra lies in one finite-dimensional\nsubrepresentation of the joint action of the gauge and Lorentz groups, on which both groups\nact with continuous matrix coefficients. This is the version of\n`LocalCovFieldAlgebra.exists_subrepresentation` for a finite family.",
-     "statement": "lemma exists_subrepresentation_forall_mem (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {ι : Type*} [Fintype ι]\n    (a : ι → T.LocalCovFieldAlgebra) :\n    ∃ W : Subrepresentation (repGaugeLorentz T hC), (∀ i, a i ∈ W.toSubmodule) ∧\n      FiniteDimensional ℂ W.toSubmodule ∧\n      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.group SL(2,ℂ))) ∧\n      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.group SL(2,ℂ)))",
+     "statement": "lemma exists_subrepresentation_forall_mem (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {ι : Type*} [Fintype ι]\n    (a : ι → T.LocalCovFieldAlgebra) :\n    ∃ W : Subrepresentation (repGaugeLorentz T hC), (∀ i, a i ∈ W.toSubmodule) ∧\n      FiniteDimensional ℂ W.toSubmodule ∧\n      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.toSubgroup SL(2,ℂ))) ∧\n      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.toSubgroup SL(2,ℂ)))",
      "sorry": false
     },
     {
@@ -12950,7 +12888,7 @@
      "kind": "lemma",
      "line": 793,
      "doc": "For a compact gauge group, the joint action of the gauge and Lorentz groups has a Reynolds\nelement on every finite-dimensional subrepresentation with continuous matrix coefficients.",
-     "statement": "lemma exists_isReynolds_repGaugeLorentz [CompactSpace G.group]\n    (hC : T.GaugeLorentzCommute)\n    (W : Subrepresentation (repGaugeLorentz T hC)) [FiniteDimensional ℂ W.toSubmodule]\n    (h₁ : Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.group SL(2,ℂ))))\n    (h₂ : Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.group SL(2,ℂ)))) :\n    ∃ r, (repGaugeLorentz T hC).IsReynolds W.toSubmodule r",
+     "statement": "lemma exists_isReynolds_repGaugeLorentz [CompactSpace G.toSubgroup]\n    (hC : T.GaugeLorentzCommute)\n    (W : Subrepresentation (repGaugeLorentz T hC)) [FiniteDimensional ℂ W.toSubmodule]\n    (h₁ : Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.toSubgroup SL(2,ℂ))))\n    (h₂ : Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.toSubgroup SL(2,ℂ)))) :\n    ∃ r, (repGaugeLorentz T hC).IsReynolds W.toSubmodule r",
      "sorry": false
     },
     {
@@ -12958,7 +12896,7 @@
      "kind": "lemma",
      "line": 817,
      "doc": "An element of the covariant field algebra invariant under the gauge and Lorentz groups is a\nsum of one element from the sector of each set of kinds, every one of them invariant under\nboth groups. This needs a compact gauge group, continuous Lorentz representations, and\ncommuting gauge and Lorentz representations of every species. The decomposition is not\nunique, since the covariant field algebra is not free on its generators.",
-     "statement": "lemma exists_eq_sum_sector_of_mem_invariants [CompactSpace G.group]\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {x : T.LocalCovFieldAlgebra} (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ y : Finset FieldKind → T.LocalCovFieldAlgebra, (∀ A, y A ∈ T.sector A ∧\n      y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = ∑ A, y A",
+     "statement": "lemma exists_eq_sum_sector_of_mem_invariants [CompactSpace G.toSubgroup]\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {x : T.LocalCovFieldAlgebra} (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ y : Finset FieldKind → T.LocalCovFieldAlgebra, (∀ A, y A ∈ T.sector A ∧\n      y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = ∑ A, y A",
      "sorry": false
     },
     {
@@ -12966,7 +12904,7 @@
      "kind": "lemma",
      "line": 853,
      "doc": "An element of the covariant field algebra invariant under the gauge and Lorentz groups is a\nconstant plus a sum of one element from each of the seven nonempty sectors,\n`x = c • 1 + ∑_{A ≠ ∅} x_A`, every `x_A` invariant under both groups. This needs a compact\ngauge group, continuous Lorentz representations, and commuting gauge and Lorentz\nrepresentations of every species.\n\nThe decomposition is not unique. The covariant field algebra is not free on its generators.\nThe Ricci identity `[∇_μ, ∇_ν] ψ = F_μν ψ` and the Bianchi identity relate products of\ndifferent kinds, so the sectors span the covariant field algebra but their sum is not\ndirect.",
-     "statement": "lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants [CompactSpace G.group]\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {x : T.LocalCovFieldAlgebra} (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ (c : ℂ) (y : Finset FieldKind → T.LocalCovFieldAlgebra), (∀ A, y A ∈ T.sector A ∧\n      y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = c • 1 + ∑ A ∈ Finset.univ.erase ∅, y A",
+     "statement": "lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants [CompactSpace G.toSubgroup]\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {x : T.LocalCovFieldAlgebra} (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ (c : ℂ) (y : Finset FieldKind → T.LocalCovFieldAlgebra), (∀ A, y A ∈ T.sector A ∧\n      y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = c • 1 + ∑ A ∈ Finset.univ.erase ∅, y A",
      "sorry": false
     },
     {
@@ -12974,7 +12912,7 @@
      "kind": "lemma",
      "line": 880,
      "doc": "Under `IsMassWeightPoly P`, an invariant element of mass weight at most `w` is a sum of one\nelement from the sector of each set of kinds, every one of them of mass weight at most `w` and\ninvariant under the gauge and Lorentz groups.",
-     "statement": "lemma exists_eq_sum_sector_of_mem_invariants_massWeightLE [CompactSpace G.group]\n    (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w)\n    (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ y : Finset FieldKind → T.LocalCovFieldAlgebra, (∀ A, y A ∈ T.sector A ∧\n      y A ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w ∧ y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = ∑ A, y A",
+     "statement": "lemma exists_eq_sum_sector_of_mem_invariants_massWeightLE [CompactSpace G.toSubgroup]\n    (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w)\n    (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ y : Finset FieldKind → T.LocalCovFieldAlgebra, (∀ A, y A ∈ T.sector A ∧\n      y A ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w ∧ y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = ∑ A, y A",
      "sorry": false
     },
     {
@@ -12982,7 +12920,7 @@
      "kind": "lemma",
      "line": 916,
      "doc": "Under `IsMassWeightPoly P`, an invariant element of mass weight at most `w` is a constant\nplus a sum of one element from each of the seven nonempty sectors,\n`x = c • 1 + ∑_{A ≠ ∅} x_A`, every `x_A` of mass weight at most `w` and invariant under the\ngauge and Lorentz groups. This needs a compact gauge group, continuous Lorentz\nrepresentations, and commuting gauge and Lorentz representations of every species. The\ndecomposition is not unique.",
-     "statement": "lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeightLE\n    [CompactSpace G.group] (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w)\n    (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ (c : ℂ) (y : Finset FieldKind → T.LocalCovFieldAlgebra), (∀ A, y A ∈ T.sector A ∧\n      y A ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w ∧ y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = c • 1 + ∑ A ∈ Finset.univ.erase ∅, y A",
+     "statement": "lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeightLE\n    [CompactSpace G.toSubgroup] (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w)\n    (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ (c : ℂ) (y : Finset FieldKind → T.LocalCovFieldAlgebra), (∀ A, y A ∈ T.sector A ∧\n      y A ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w ∧ y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = c • 1 + ∑ A ∈ Finset.univ.erase ∅, y A",
      "sorry": false
     },
     {
@@ -12990,7 +12928,7 @@
      "kind": "lemma",
      "line": 933,
      "doc": "Under `IsMassWeightPoly P`, an invariant element of mass weight `w` is a sum of one element\nfrom the sector of each set of kinds, every one of them of mass weight `w` and invariant under\nthe gauge and Lorentz groups.",
-     "statement": "lemma exists_eq_sum_sector_of_mem_invariants_massWeight [CompactSpace G.group]\n    (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmodule P w)\n    (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ y : Finset FieldKind → T.LocalCovFieldAlgebra, (∀ A, y A ∈ T.sector A ∧\n      y A ∈ LocalCovFieldAlgebra.massWeightSubmodule P w ∧ y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = ∑ A, y A",
+     "statement": "lemma exists_eq_sum_sector_of_mem_invariants_massWeight [CompactSpace G.toSubgroup]\n    (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmodule P w)\n    (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ y : Finset FieldKind → T.LocalCovFieldAlgebra, (∀ A, y A ∈ T.sector A ∧\n      y A ∈ LocalCovFieldAlgebra.massWeightSubmodule P w ∧ y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = ∑ A, y A",
      "sorry": false
     },
     {
@@ -12998,7 +12936,7 @@
      "kind": "lemma",
      "line": 957,
      "doc": "Under `IsMassWeightPoly P`, an invariant element of mass weight `w` is a constant plus a sum\nof one element from each of the seven nonempty sectors, `x = c • 1 + ∑_{A ≠ ∅} x_A`, every\n`x_A` of mass weight `w` and invariant under the gauge and Lorentz groups. The decomposition is\nnot unique.",
-     "statement": "lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeight\n    [CompactSpace G.group] (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmodule P w)\n    (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ (c : ℂ) (y : Finset FieldKind → T.LocalCovFieldAlgebra), (∀ A, y A ∈ T.sector A ∧\n      y A ∈ LocalCovFieldAlgebra.massWeightSubmodule P w ∧ y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = c • 1 + ∑ A ∈ Finset.univ.erase ∅, y A",
+     "statement": "lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeight\n    [CompactSpace G.toSubgroup] (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmodule P w)\n    (h₁ : x ∈ (repValue T).invariants)\n    (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :\n    ∃ (c : ℂ) (y : Finset FieldKind → T.LocalCovFieldAlgebra), (∀ A, y A ∈ T.sector A ∧\n      y A ∈ LocalCovFieldAlgebra.massWeightSubmodule P w ∧ y A ∈ (repValue T).invariants ∧\n      y A ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) ∧\n      x = c • 1 + ∑ A ∈ Finset.univ.erase ∅, y A",
      "sorry": false
     }
    ],
@@ -13922,7 +13860,7 @@
      "kind": "lemma",
      "line": 138,
      "doc": "For a compact gauge group, the joint action of the gauge and Lorentz groups has a Reynolds\nelement on `finiteSubrep`, the product of the Reynolds elements of the two groups.",
-     "statement": "lemma exists_isReynolds_finiteSubrep [CompactSpace G.group] (hL : T.LorentzContinuous)\n    (hC : T.GaugeLorentzCommute) (a : T.LocalCovFieldAlgebra) :\n    ∃ (r₁ : MonoidAlgebra ℂ G.group) (r₂ : MonoidAlgebra ℂ SL(2,ℂ)),\n      Representation.IsReynolds ((repGaugeLorentz T hC).comp (MonoidHom.inl _ _))\n        (finiteSubrep hL hC a).toSubmodule r₁ ∧\n      Representation.IsReynolds ((repGaugeLorentz T hC).comp (MonoidHom.inr _ _))\n        (finiteSubrep hL hC a).toSubmodule r₂",
+     "statement": "lemma exists_isReynolds_finiteSubrep [CompactSpace G.toSubgroup] (hL : T.LorentzContinuous)\n    (hC : T.GaugeLorentzCommute) (a : T.LocalCovFieldAlgebra) :\n    ∃ (r₁ : MonoidAlgebra ℂ G.toSubgroup) (r₂ : MonoidAlgebra ℂ SL(2,ℂ)),\n      Representation.IsReynolds ((repGaugeLorentz T hC).comp (MonoidHom.inl _ _))\n        (finiteSubrep hL hC a).toSubmodule r₁ ∧\n      Representation.IsReynolds ((repGaugeLorentz T hC).comp (MonoidHom.inr _ _))\n        (finiteSubrep hL hC a).toSubmodule r₂",
      "sorry": false
     },
     {
@@ -13930,7 +13868,7 @@
      "kind": "lemma",
      "line": 169,
      "doc": "Invariants descend along realizations. If the image `k a` of a covariant expression under a\nrealization is invariant under the gauge and Lorentz groups, it is the image of a covariant\nexpression invariant under both groups. This needs a compact gauge group, continuous Lorentz\nrepresentations, and commuting gauge and Lorentz representations of every species.",
-     "statement": "lemma exists_mem_invariants_map_eq [CompactSpace G.group] (hL : T.LorentzContinuous)\n    (hC : T.GaugeLorentzCommute) (k : Realization T hGL B repGauge repLorentz)\n    (a : T.LocalCovFieldAlgebra) (h₁ : k.toAlgHom a ∈ repGauge.invariants)\n    (h₂ : k.toAlgHom a ∈ repLorentz.invariants) :\n    ∃ a' : T.LocalCovFieldAlgebra, a' ∈ (repValue T).invariants ∧\n      a' ∈ (repLorentzGroup T hGL).invariants ∧ k.toAlgHom a' = k.toAlgHom a",
+     "statement": "lemma exists_mem_invariants_map_eq [CompactSpace G.toSubgroup] (hL : T.LorentzContinuous)\n    (hC : T.GaugeLorentzCommute) (k : Realization T hGL B repGauge repLorentz)\n    (a : T.LocalCovFieldAlgebra) (h₁ : k.toAlgHom a ∈ repGauge.invariants)\n    (h₂ : k.toAlgHom a ∈ repLorentz.invariants) :\n    ∃ a' : T.LocalCovFieldAlgebra, a' ∈ (repValue T).invariants ∧\n      a' ∈ (repLorentzGroup T hGL).invariants ∧ k.toAlgHom a' = k.toAlgHom a",
      "sorry": false
     },
     {
@@ -14002,7 +13940,7 @@
      "kind": "lemma",
      "line": 377,
      "doc": "The gauge and Lorentz invariants of a realization of the local field algebra. The image\n`k x` is invariant under the jet gauge group and the Lorentz group exactly when it is the image\nof a covariant expression invariant under the ordinary gauge group and the Lorentz group. This\nneeds a compact gauge group, continuous Lorentz representations, and commuting gauge and\nLorentz representations of every species.",
-     "statement": "lemma mem_invariants_iff_exists_mem_invariants [CompactSpace G.group]\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute) (x : T.LocalFieldAlgebra) :\n    k.toAlgHom x ∈ repJet.invariants ∧ k.toAlgHom x ∈ repLorentz.invariants ↔\n      ∃ a' : T.LocalCovFieldAlgebra, a' ∈ (LocalCovFieldAlgebra.repValue T).invariants ∧\n        a' ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants ∧\n        k.toAlgHom (a' : T.LocalFieldAlgebra) = k.toAlgHom x",
+     "statement": "lemma mem_invariants_iff_exists_mem_invariants [CompactSpace G.toSubgroup]\n    (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute) (x : T.LocalFieldAlgebra) :\n    k.toAlgHom x ∈ repJet.invariants ∧ k.toAlgHom x ∈ repLorentz.invariants ↔\n      ∃ a' : T.LocalCovFieldAlgebra, a' ∈ (LocalCovFieldAlgebra.repValue T).invariants ∧\n        a' ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants ∧\n        k.toAlgHom (a' : T.LocalFieldAlgebra) = k.toAlgHom x",
      "sorry": false
     }
    ],
@@ -14014,7 +13952,7 @@
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
    "title": "Conditions for the reduction of invariants",
-   "doc": "Compactness of the gauge group, continuity of the Lorentz representations and commutation of the\ngauge and Lorentz actions.\n\n## i. Overview\n\nInvariants of a realization of the covariant field algebra descend to invariants of the\ncovariant field algebra itself when both symmetry groups can be averaged over. This needs three\nconditions on a gauge theory.\n\nThe gauge group must be compact, so that it has a normalized Haar measure. This is\n`CompactSpace G.group`, for the topology of `G.group` as a subspace of `GL(κ, ℂ)`. A global\ngauge group made of unitary matrices is compact, being closed in the compact unitary group, and\nthis covers `SU(n)`, `U(1)`, `SO(n)` and `Sp(n)`. The product of two compact global gauge groups\nis compact, being the continuous image of the product of the two groups. So the gauge group of\nthe Standard Model is compact by these instances.\n\nThe Lorentz representation of every species must be continuous, in the sense that its matrix\ncoefficients `Λ ↦ φ (ρ(Λ) v)` are continuous on `SL(2,ℂ)`. The gauge representation of a matter\nfield is continuous by definition, and its matrix coefficients are continuous too.\n\nThe gauge and Lorentz representations of every species must commute,\n`GaugeFieldData.GaugeLorentzCommute`. This implies the infinitesimal condition\n`GaugeFieldData.GaugeLorentzCompatible` used by the covariant derivative, but not conversely,\nsince the infinitesimal action does not determine the action of a disconnected gauge group. For\na matter field built as a tensor product of a gauge multiplet and a Lorentz multiplet the two\nactions commute.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.compactSpace_ofSubmonoid` : a global gauge group of unitary matrices is\n  compact.\n- `GlobalGaugeGroup.compactSpace_prod` : the product of compact global gauge groups is compact.\n- `GlobalGaugeGroup.MatterField.LorentzContinuous` : continuity of the Lorentz representation of\n  a matter field.\n- `GlobalGaugeGroup.MatterField.continuous_rep_apply` : continuity of the matrix coefficients of\n  the gauge representation of a matter field.\n- `GlobalGaugeGroup.MatterField.ofMatrixRep_lorentzContinuous`,\n  `GlobalGaugeGroup.MatterField.ofMatrixRep_gaugeLorentzCommute` : both conditions hold for the\n  matter field of a matrix representation, given continuity of the Lorentz representation on the\n  Lorentz factor.\n- `Fermion.LeftHandedWeyl.continuous_rep_apply`, `Fermion.RightHandedWeyl.continuous_rep_apply` :\n  continuity of the Weyl representations.\n- `GaugeFieldData.LorentzContinuous` : the continuity condition on every species of a field\n  datum.\n\n## iii. Table of contents\n\n- A. Compact global gauge groups\n  - A.1. Global gauge groups of unitary matrices\n  - A.2. The groups SU(n), U(1), SO(n) and Sp(n)\n  - A.3. Products\n- B. Conditions on matter fields\n  - B.1. Continuity of the gauge representation\n  - B.2. Continuity of the Lorentz representation\n  - B.3. Matter fields of matrix representations\n  - B.4. Continuity of the Weyl representations\n- C. Conditions on a field datum\n\n## iv. References\n\n- The compact classical groups, see for example\n  T. Bröcker and T. tom Dieck, *Representations of Compact Lie Groups*.",
+   "doc": "Compactness of the gauge group, continuity of the Lorentz representations and commutation of the\ngauge and Lorentz actions.\n\n## i. Overview\n\nInvariants of a realization of the covariant field algebra descend to invariants of the\ncovariant field algebra itself when both symmetry groups can be averaged over. This needs three\nconditions on a gauge theory.\n\nThe gauge group must be compact, so that it has a normalized Haar measure. This is\n`CompactSpace G.toSubgroup`, for the topology of `G.toSubgroup` as a subspace of `GL(κ, ℂ)`. A\nglobal gauge group made of unitary matrices is compact, being closed in the compact unitary group,\nand this covers `SU(n)`, `U(1)`, `SO(n)` and `Sp(n)`. The product of two compact global gauge\ngroups is compact, being the continuous image of the product of the two groups. So the gauge group\nof the Standard Model is compact by these instances.\n\nThe Lorentz representation of every species must be continuous, in the sense that its matrix\ncoefficients `Λ ↦ φ (ρ(Λ) v)` are continuous on `SL(2,ℂ)`. The gauge representation of a matter\nfield is continuous by definition, and its matrix coefficients are continuous too.\n\nThe gauge and Lorentz representations of every species must commute,\n`GaugeFieldData.GaugeLorentzCommute`. This implies the infinitesimal condition\n`GaugeFieldData.GaugeLorentzCompatible` used by the covariant derivative, but not conversely,\nsince the infinitesimal action does not determine the action of a disconnected gauge group. For\na matter field built as a tensor product of a gauge multiplet and a Lorentz multiplet the two\nactions commute.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.compactSpace_ofSubmonoid` : a global gauge group of unitary matrices is\n  compact.\n- `GlobalGaugeGroup.compactSpace_prod` : the product of compact global gauge groups is compact.\n- `GlobalGaugeGroup.MatterField.LorentzContinuous` : continuity of the Lorentz representation of\n  a matter field.\n- `GlobalGaugeGroup.MatterField.continuous_rep_apply` : continuity of the matrix coefficients of\n  the gauge representation of a matter field.\n- `GlobalGaugeGroup.MatterField.ofMatrixRep_lorentzContinuous`,\n  `GlobalGaugeGroup.MatterField.ofMatrixRep_gaugeLorentzCommute` : both conditions hold for the\n  matter field of a matrix representation, given continuity of the Lorentz representation on the\n  Lorentz factor.\n- `Fermion.LeftHandedWeyl.continuous_rep_apply`, `Fermion.RightHandedWeyl.continuous_rep_apply` :\n  continuity of the Weyl representations.\n- `GaugeFieldData.LorentzContinuous` : the continuity condition on every species of a field\n  datum.\n\n## iii. Table of contents\n\n- A. Compact global gauge groups\n  - A.1. Global gauge groups of unitary matrices\n  - A.2. The groups SU(n), U(1), SO(n) and Sp(n)\n  - A.3. Products\n- B. Conditions on matter fields\n  - B.1. Continuity of the gauge representation\n  - B.2. Continuity of the Lorentz representation\n  - B.3. Matter fields of matrix representations\n  - B.4. Continuity of the Weyl representations\n- C. Conditions on a field datum\n\n## iv. References\n\n- The compact classical groups, see for example\n  T. Bröcker and T. tom Dieck, *Representations of Compact Lie Groups*.",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
@@ -14030,23 +13968,23 @@
      "text": "### A.3. Products"
     },
     {
-     "line": 170,
+     "line": 171,
      "text": "## B. Conditions on matter fields\n\n### B.1. Continuity of the gauge representation"
     },
     {
-     "line": 189,
+     "line": 190,
      "text": "### B.2. Continuity of the Lorentz representation"
     },
     {
-     "line": 201,
+     "line": 202,
      "text": "### B.3. Matter fields of matrix representations"
     },
     {
-     "line": 239,
+     "line": 240,
      "text": "### B.4. Continuity of the Weyl representations"
     },
     {
-     "line": 288,
+     "line": 289,
      "text": "## C. Conditions on a field datum"
     }
    ],
@@ -14064,7 +14002,7 @@
      "kind": "lemma",
      "line": 111,
      "doc": "The global gauge group of a closed submonoid of unitary matrices is compact.",
-     "statement": "lemma compactSpace_ofSubmonoid {S : Submonoid (Matrix κ κ ℂ)}\n    (hS : IsClosed (S : Set (Matrix κ κ ℂ))) (hU : S ≤ unitaryGroup κ ℂ) :\n    CompactSpace (ofSubmonoid S hS).group",
+     "statement": "lemma compactSpace_ofSubmonoid {S : Submonoid (Matrix κ κ ℂ)}\n    (hS : IsClosed (S : Set (Matrix κ κ ℂ))) (hU : S ≤ unitaryGroup κ ℂ) :\n    CompactSpace (ofSubmonoid S hS).toSubgroup",
      "sorry": false
     },
     {
@@ -14072,7 +14010,7 @@
      "kind": "instance",
      "line": 123,
      "doc": "",
-     "statement": "instance (n : ℕ) : CompactSpace (SU n).group",
+     "statement": "instance (n : ℕ) : CompactSpace (SU n).toSubgroup",
      "sorry": false
     },
     {
@@ -14080,7 +14018,7 @@
      "kind": "instance",
      "line": 125,
      "doc": "",
-     "statement": "instance : CompactSpace U1.group",
+     "statement": "instance : CompactSpace U1.toSubgroup",
      "sorry": false
     },
     {
@@ -14088,7 +14026,7 @@
      "kind": "instance",
      "line": 127,
      "doc": "",
-     "statement": "instance (n : ℕ) : CompactSpace (SO n).group",
+     "statement": "instance (n : ℕ) : CompactSpace (SO n).toSubgroup",
      "sorry": false
     },
     {
@@ -14096,7 +14034,7 @@
      "kind": "instance",
      "line": 130,
      "doc": "",
-     "statement": "instance (n : ℕ) : CompactSpace (Sp n).group",
+     "statement": "instance (n : ℕ) : CompactSpace (Sp n).toSubgroup",
      "sorry": false
     },
     {
@@ -14110,23 +14048,23 @@
     {
      "name": "GlobalGaugeGroup.compactSpace_prod",
      "kind": "instance",
-     "line": 164,
+     "line": 165,
      "doc": "The product of two compact global gauge groups is compact.",
-     "statement": "instance compactSpace_prod [CompactSpace G₁.group] [CompactSpace G₂.group] :\n    CompactSpace (G₁.prod G₂).group",
+     "statement": "instance compactSpace_prod [CompactSpace G₁.toSubgroup] [CompactSpace G₂.toSubgroup] :\n    CompactSpace (G₁.prod G₂).toSubgroup",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatterField.continuous_rep_apply",
      "kind": "lemma",
-     "line": 184,
+     "line": 185,
      "doc": "The matrix coefficients `g ↦ φ (ρ(g) v)` of the gauge representation of a matter field are\ncontinuous.",
-     "statement": "lemma continuous_rep_apply (v : M.V) (φ : Module.Dual ℂ M.V) :\n    Continuous fun g : G.group => φ ((M.rep g : M.V →L[ℂ] M.V) v)",
+     "statement": "lemma continuous_rep_apply (v : M.V) (φ : Module.Dual ℂ M.V) :\n    Continuous fun g : G.toSubgroup => φ ((M.rep g : M.V →L[ℂ] M.V) v)",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatterField.LorentzContinuous",
      "kind": "def",
-     "line": 198,
+     "line": 199,
      "doc": "The Lorentz representation of a matter field is continuous, meaning that its matrix coefficients\n`Λ ↦ φ (ρ(Λ) v)` are continuous on `SL(2,ℂ)`. As the value space is finite-dimensional, this is\ncontinuity of `Λ ↦ ρ(Λ)` for the unique vector space topology on its linear maps.",
      "statement": "def LorentzContinuous : Prop",
      "sorry": false
@@ -14134,7 +14072,7 @@
     {
      "name": "GlobalGaugeGroup.MatterField.ofMatrixRep_gaugeLorentzCommute",
      "kind": "lemma",
-     "line": 214,
+     "line": 215,
      "doc": "The gauge and Lorentz representations of the matter field of a matrix representation\ncommute, since they act on different tensor factors.",
      "statement": "lemma ofMatrixRep_gaugeLorentzCommute : (ofMatrixRep e ρ repL w σ).GaugeLorentzCommute",
      "sorry": false
@@ -14142,7 +14080,7 @@
     {
      "name": "GlobalGaugeGroup.MatterField.ofMatrixRep_lorentzContinuous",
      "kind": "lemma",
-     "line": 219,
+     "line": 220,
      "doc": "The Lorentz representation of the matter field of a matrix representation is continuous\nwhen the representation on the Lorentz factor has continuous matrix coefficients.",
      "statement": "lemma ofMatrixRep_lorentzContinuous\n    (h : ∀ (s : S) (ψ : Module.Dual ℂ S), Continuous fun Λ : SL(2,ℂ) => ψ (repL Λ s)) :\n    (ofMatrixRep e ρ repL w σ).LorentzContinuous",
      "sorry": false
@@ -14150,7 +14088,7 @@
     {
      "name": "continuous_specialLinearGroup_apply",
      "kind": "lemma",
-     "line": 248,
+     "line": 249,
      "doc": "The entries of an element of `SL(2,ℂ)` are continuous.",
      "statement": "lemma continuous_specialLinearGroup_apply (i j : Fin 2) :\n    Continuous fun Λ : SL(2,ℂ) => (Λ : Matrix (Fin 2) (Fin 2) ℂ) i j",
      "sorry": false
@@ -14158,7 +14096,7 @@
     {
      "name": "Fermion.LeftHandedWeyl.continuous_rep_apply",
      "kind": "lemma",
-     "line": 256,
+     "line": 257,
      "doc": "The matrix coefficients `Λ ↦ ψ (ρ(Λ) s)` of the left-handed Weyl representation are\ncontinuous.",
      "statement": "lemma LeftHandedWeyl.continuous_rep_apply (s : LeftHandedWeyl) (ψ : Module.Dual ℂ LeftHandedWeyl) :\n    Continuous fun Λ : SL(2,ℂ) => ψ (LeftHandedWeyl.rep Λ s)",
      "sorry": false
@@ -14166,7 +14104,7 @@
     {
      "name": "Fermion.RightHandedWeyl.continuous_rep_apply",
      "kind": "lemma",
-     "line": 271,
+     "line": 272,
      "doc": "The matrix coefficients `Λ ↦ ψ (ρ(Λ) s)` of the right-handed Weyl representation are\ncontinuous.",
      "statement": "lemma RightHandedWeyl.continuous_rep_apply (s : RightHandedWeyl)\n    (ψ : Module.Dual ℂ RightHandedWeyl) :\n    Continuous fun Λ : SL(2,ℂ) => ψ (RightHandedWeyl.rep Λ s)",
      "sorry": false
@@ -14174,7 +14112,7 @@
     {
      "name": "GaugeFieldData.LorentzContinuous",
      "kind": "def",
-     "line": 299,
+     "line": 300,
      "doc": "The Lorentz representation of every species of the datum is continuous.",
      "statement": "def LorentzContinuous : Prop",
      "sorry": false
@@ -14204,19 +14142,19 @@
      "text": "## B. The joint action of the gauge and Lorentz groups"
     },
     {
-     "line": 298,
+     "line": 299,
      "text": "## C. Continuity on the covariant towers\n\n### C.1. The Lorentz matrix"
     },
     {
-     "line": 314,
+     "line": 315,
      "text": "### C.2. The field-strength tower"
     },
     {
-     "line": 379,
+     "line": 380,
      "text": "### C.3. The matter towers"
     },
     {
-     "line": 415,
+     "line": 416,
      "text": "## D. Finite-dimensional stable subspaces"
     }
    ],
@@ -14226,7 +14164,7 @@
      "kind": "lemma",
      "line": 101,
      "doc": "A constant gauge jet acts on the dual of the value space through the gauge representation of\nthe inverse of its value.",
-     "statement": "lemma repDualCoeff_gaugeJetOfConstant_inv (g : G.group) :\n    repDualCoeff M.repJet (G.gaugeJetOfConstant g)⁻¹ 0 =\n      ((M.rep g⁻¹ : M.V →L[ℂ] M.V) : M.V →ₗ[ℂ] M.V).dualMap",
+     "statement": "lemma repDualCoeff_gaugeJetOfConstant_inv (g : G.toSubgroup) :\n    repDualCoeff M.repJet (G.gaugeJetOfConstant g)⁻¹ 0 =\n      ((M.rep g⁻¹ : M.V →L[ℂ] M.V) : M.V →ₗ[ℂ] M.V).dualMap",
      "sorry": false
     },
     {
@@ -14234,7 +14172,7 @@
      "kind": "lemma",
      "line": 109,
      "doc": "A constant gauge jet acts on the dual of the conjugate value space through the conjugate of\nthe gauge representation of the inverse of its value.",
-     "statement": "lemma repDualCoeff_repConj_gaugeJetOfConstant_inv (g : G.group) :\n    repDualCoeff (FieldDerivSpace.repConj M.repJet) (G.gaugeJetOfConstant g)⁻¹ 0 =\n      (ConjModule.endConj ((M.rep g⁻¹ : M.V →L[ℂ] M.V) : M.V →ₗ[ℂ] M.V)).dualMap",
+     "statement": "lemma repDualCoeff_repConj_gaugeJetOfConstant_inv (g : G.toSubgroup) :\n    repDualCoeff (FieldDerivSpace.repConj M.repJet) (G.gaugeJetOfConstant g)⁻¹ 0 =\n      (ConjModule.endConj ((M.rep g⁻¹ : M.V →L[ℂ] M.V) : M.V →ₗ[ℂ] M.V)).dualMap",
      "sorry": false
     },
     {
@@ -14242,7 +14180,7 @@
      "kind": "lemma",
      "line": 117,
      "doc": "",
-     "statement": "lemma continuousCoeff_rep :\n    ContinuousCoeff fun g : G.group => ((M.rep g : M.V →L[ℂ] M.V) : Module.End ℂ M.V)",
+     "statement": "lemma continuousCoeff_rep :\n    ContinuousCoeff fun g : G.toSubgroup => ((M.rep g : M.V →L[ℂ] M.V) : Module.End ℂ M.V)",
      "sorry": false
     },
     {
@@ -14250,7 +14188,7 @@
      "kind": "lemma",
      "line": 122,
      "doc": "The gauge group acts on the dual of the value space with continuous coefficients.",
-     "statement": "lemma continuousCoeff_repDualCoeff :\n    ContinuousCoeff fun g : G.group => repDualCoeff M.repJet (G.gaugeJetOfConstant g)⁻¹ 0",
+     "statement": "lemma continuousCoeff_repDualCoeff :\n    ContinuousCoeff fun g : G.toSubgroup => repDualCoeff M.repJet (G.gaugeJetOfConstant g)⁻¹ 0",
      "sorry": false
     },
     {
@@ -14258,7 +14196,7 @@
      "kind": "lemma",
      "line": 129,
      "doc": "The gauge group acts on the dual of the conjugate value space with continuous\ncoefficients.",
-     "statement": "lemma continuousCoeff_repDualCoeff_repConj : ContinuousCoeff fun g : G.group =>\n    repDualCoeff (FieldDerivSpace.repConj M.repJet) (G.gaugeJetOfConstant g)⁻¹ 0",
+     "statement": "lemma continuousCoeff_repDualCoeff_repConj : ContinuousCoeff fun g : G.toSubgroup =>\n    repDualCoeff (FieldDerivSpace.repConj M.repJet) (G.gaugeJetOfConstant g)⁻¹ 0",
      "sorry": false
     },
     {
@@ -14282,7 +14220,7 @@
      "kind": "lemma",
      "line": 157,
      "doc": "When the gauge and Lorentz representations commute, so do their actions on the dual of the\nvalue space.",
-     "statement": "lemma GaugeLorentzCommute.repDualCoeff_dual {M : G.MatterField} (hM : M.GaugeLorentzCommute)\n    (g : G.group) (Λ : SL(2,ℂ)) (φ : Module.Dual ℂ M.V) :\n    repDualCoeff M.repJet (G.gaugeJetOfConstant g)⁻¹ 0 (M.repLorentz.dual Λ φ) =\n      M.repLorentz.dual Λ (repDualCoeff M.repJet (G.gaugeJetOfConstant g)⁻¹ 0 φ)",
+     "statement": "lemma GaugeLorentzCommute.repDualCoeff_dual {M : G.MatterField} (hM : M.GaugeLorentzCommute)\n    (g : G.toSubgroup) (Λ : SL(2,ℂ)) (φ : Module.Dual ℂ M.V) :\n    repDualCoeff M.repJet (G.gaugeJetOfConstant g)⁻¹ 0 (M.repLorentz.dual Λ φ) =\n      M.repLorentz.dual Λ (repDualCoeff M.repJet (G.gaugeJetOfConstant g)⁻¹ 0 φ)",
      "sorry": false
     },
     {
@@ -14290,7 +14228,7 @@
      "kind": "lemma",
      "line": 169,
      "doc": "When the gauge and Lorentz representations commute, so do their actions on the dual of the\nconjugate value space.",
-     "statement": "lemma GaugeLorentzCommute.repDualCoeff_conj_dual {M : G.MatterField}\n    (hM : M.GaugeLorentzCommute) (g : G.group) (Λ : SL(2,ℂ))\n    (φ : Module.Dual ℂ (ConjModule M.V)) :\n    repDualCoeff (FieldDerivSpace.repConj M.repJet) (G.gaugeJetOfConstant g)⁻¹ 0\n        (M.repLorentz.conj.dual Λ φ) =\n      M.repLorentz.conj.dual Λ\n        (repDualCoeff (FieldDerivSpace.repConj M.repJet) (G.gaugeJetOfConstant g)⁻¹ 0 φ)",
+     "statement": "lemma GaugeLorentzCommute.repDualCoeff_conj_dual {M : G.MatterField}\n    (hM : M.GaugeLorentzCommute) (g : G.toSubgroup) (Λ : SL(2,ℂ))\n    (φ : Module.Dual ℂ (ConjModule M.V)) :\n    repDualCoeff (FieldDerivSpace.repConj M.repJet) (G.gaugeJetOfConstant g)⁻¹ 0\n        (M.repLorentz.conj.dual Λ φ) =\n      M.repLorentz.conj.dual Λ\n        (repDualCoeff (FieldDerivSpace.repConj M.repJet) (G.gaugeJetOfConstant g)⁻¹ 0 φ)",
      "sorry": false
     },
     {
@@ -14298,7 +14236,7 @@
      "kind": "lemma",
      "line": 200,
      "doc": "A constant gauge jet commutes with the Lorentz group on the field-strength tower.",
-     "statement": "lemma repJet_repLorentzGroup_covDerivFieldStrength (g : G.group) (Λ : SL(2,ℂ))\n    (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3) (φ : Module.Dual ℝ G.lieSubalgebra) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivFieldStrength l μ ν φ)) =\n      T.repLorentzGroup Λ\n        (T.repJet (G.gaugeJetOfConstant g) (T.covDerivFieldStrength l μ ν φ))",
+     "statement": "lemma repJet_repLorentzGroup_covDerivFieldStrength (g : G.toSubgroup) (Λ : SL(2,ℂ))\n    (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3) (φ : Module.Dual ℝ G.lieSubalgebra) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivFieldStrength l μ ν φ)) =\n      T.repLorentzGroup Λ\n        (T.repJet (G.gaugeJetOfConstant g) (T.covDerivFieldStrength l μ ν φ))",
      "sorry": false
     },
     {
@@ -14306,7 +14244,7 @@
      "kind": "lemma",
      "line": 211,
      "doc": "A constant gauge jet commutes with the Lorentz group on the tower of a fermionic species.",
-     "statement": "lemma repJet_repLorentzGroup_covDerivFermion (hC : T.GaugeLorentzCommute) (g : G.group)\n    (Λ : SL(2,ℂ)) (i : T.FermionSpecies) {n : ℕ}\n    (l : Fin n → Fin 1 ⊕ Fin 3) (φ : Module.Dual ℂ (T.FermionValue i)) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivFermion i l φ)) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) (T.covDerivFermion i l φ))",
+     "statement": "lemma repJet_repLorentzGroup_covDerivFermion (hC : T.GaugeLorentzCommute) (g : G.toSubgroup)\n    (Λ : SL(2,ℂ)) (i : T.FermionSpecies) {n : ℕ}\n    (l : Fin n → Fin 1 ⊕ Fin 3) (φ : Module.Dual ℂ (T.FermionValue i)) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivFermion i l φ)) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) (T.covDerivFermion i l φ))",
      "sorry": false
     },
     {
@@ -14314,7 +14252,7 @@
      "kind": "lemma",
      "line": 220,
      "doc": "",
-     "statement": "lemma repJet_repLorentzGroup_covDerivConjFermion (hC : T.GaugeLorentzCommute) (g : G.group)\n    (Λ : SL(2,ℂ)) (i : T.FermionSpecies) {n : ℕ}\n    (l : Fin n → Fin 1 ⊕ Fin 3) (φ : Module.Dual ℂ (ConjModule (T.FermionValue i))) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivConjFermion i l φ)) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) (T.covDerivConjFermion i l φ))",
+     "statement": "lemma repJet_repLorentzGroup_covDerivConjFermion (hC : T.GaugeLorentzCommute) (g : G.toSubgroup)\n    (Λ : SL(2,ℂ)) (i : T.FermionSpecies) {n : ℕ}\n    (l : Fin n → Fin 1 ⊕ Fin 3) (φ : Module.Dual ℂ (ConjModule (T.FermionValue i))) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivConjFermion i l φ)) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) (T.covDerivConjFermion i l φ))",
      "sorry": false
     },
     {
@@ -14322,7 +14260,7 @@
      "kind": "lemma",
      "line": 229,
      "doc": "",
-     "statement": "lemma repJet_repLorentzGroup_covDerivBoson (hC : T.GaugeLorentzCommute) (g : G.group)\n    (Λ : SL(2,ℂ)) (j : T.BosonSpecies) {n : ℕ}\n    (l : Fin n → Fin 1 ⊕ Fin 3) (φ : Module.Dual ℂ (T.BosonValue j)) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivBoson j l φ)) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) (T.covDerivBoson j l φ))",
+     "statement": "lemma repJet_repLorentzGroup_covDerivBoson (hC : T.GaugeLorentzCommute) (g : G.toSubgroup)\n    (Λ : SL(2,ℂ)) (j : T.BosonSpecies) {n : ℕ}\n    (l : Fin n → Fin 1 ⊕ Fin 3) (φ : Module.Dual ℂ (T.BosonValue j)) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivBoson j l φ)) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) (T.covDerivBoson j l φ))",
      "sorry": false
     },
     {
@@ -14330,7 +14268,7 @@
      "kind": "lemma",
      "line": 238,
      "doc": "",
-     "statement": "lemma repJet_repLorentzGroup_covDerivConjBoson (hC : T.GaugeLorentzCommute) (g : G.group)\n    (Λ : SL(2,ℂ)) (j : T.BosonSpecies) {n : ℕ}\n    (l : Fin n → Fin 1 ⊕ Fin 3) (φ : Module.Dual ℂ (ConjModule (T.BosonValue j))) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivConjBoson j l φ)) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) (T.covDerivConjBoson j l φ))",
+     "statement": "lemma repJet_repLorentzGroup_covDerivConjBoson (hC : T.GaugeLorentzCommute) (g : G.toSubgroup)\n    (Λ : SL(2,ℂ)) (j : T.BosonSpecies) {n : ℕ}\n    (l : Fin n → Fin 1 ⊕ Fin 3) (φ : Module.Dual ℂ (ConjModule (T.BosonValue j))) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ (T.covDerivConjBoson j l φ)) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) (T.covDerivConjBoson j l φ))",
      "sorry": false
     },
     {
@@ -14338,7 +14276,7 @@
      "kind": "lemma",
      "line": 249,
      "doc": "On the covariant field algebra, a constant gauge jet commutes with the Lorentz group when\nthe gauge and Lorentz representations of every species commute.",
-     "statement": "lemma repJet_repLorentzGroup_comm (hC : T.GaugeLorentzCommute) (g : G.group) (Λ : SL(2,ℂ))\n    {x : T.LocalFieldAlgebra} (hx : x ∈ T.LocalCovFieldAlgebra) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ x) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) x)",
+     "statement": "lemma repJet_repLorentzGroup_comm (hC : T.GaugeLorentzCommute) (g : G.toSubgroup) (Λ : SL(2,ℂ))\n    {x : T.LocalFieldAlgebra} (hx : x ∈ T.LocalCovFieldAlgebra) :\n    T.repJet (G.gaugeJetOfConstant g) (T.repLorentzGroup Λ x) =\n      T.repLorentzGroup Λ (T.repJet (G.gaugeJetOfConstant g) x)",
      "sorry": false
     },
     {
@@ -14346,7 +14284,7 @@
      "kind": "lemma",
      "line": 268,
      "doc": "",
-     "statement": "lemma repValue_apply_one (g : G.group) : repValue T g 1 = 1",
+     "statement": "lemma repValue_apply_one (g : G.toSubgroup) : repValue T g 1 = 1",
      "sorry": false
     },
     {
@@ -14362,37 +14300,37 @@
      "kind": "lemma",
      "line": 277,
      "doc": "The ordinary gauge group and the Lorentz group act on the covariant field algebra by\ncommuting operators, when the gauge and Lorentz representations of every species commute.",
-     "statement": "lemma commute_repValue_repLorentzGroup (hC : T.GaugeLorentzCommute) (g : G.group) (Λ : SL(2,ℂ)) :\n    Commute (repValue T g) (repLorentzGroup T hC.gaugeLorentzCompatible Λ)",
+     "statement": "lemma commute_repValue_repLorentzGroup (hC : T.GaugeLorentzCommute) (g : G.toSubgroup)\n    (Λ : SL(2,ℂ)) :\n    Commute (repValue T g) (repLorentzGroup T hC.gaugeLorentzCompatible Λ)",
      "sorry": false
     },
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.repGaugeLorentz",
      "kind": "def",
-     "line": 284,
+     "line": 285,
      "doc": "The action of `G × SL(2,ℂ)` on the covariant field algebra, built from the commuting actions\nof the ordinary gauge group and of the Lorentz group.",
-     "statement": "noncomputable def repGaugeLorentz (hC : T.GaugeLorentzCommute) :\n    Representation ℂ (G.group × SL(2,ℂ)) T.LocalCovFieldAlgebra",
+     "statement": "noncomputable def repGaugeLorentz (hC : T.GaugeLorentzCommute) :\n    Representation ℂ (G.toSubgroup × SL(2,ℂ)) T.LocalCovFieldAlgebra",
      "sorry": false
     },
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.repGaugeLorentz_comp_inl",
      "kind": "lemma",
-     "line": 289,
+     "line": 290,
      "doc": "",
-     "statement": "lemma repGaugeLorentz_comp_inl (hC : T.GaugeLorentzCommute) :\n    (repGaugeLorentz T hC).comp (MonoidHom.inl G.group SL(2,ℂ)) = repValue T",
+     "statement": "lemma repGaugeLorentz_comp_inl (hC : T.GaugeLorentzCommute) :\n    (repGaugeLorentz T hC).comp (MonoidHom.inl G.toSubgroup SL(2,ℂ)) = repValue T",
      "sorry": false
     },
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.repGaugeLorentz_comp_inr",
      "kind": "lemma",
-     "line": 293,
+     "line": 294,
      "doc": "",
-     "statement": "lemma repGaugeLorentz_comp_inr (hC : T.GaugeLorentzCommute) :\n    (repGaugeLorentz T hC).comp (MonoidHom.inr G.group SL(2,ℂ)) =\n      repLorentzGroup T hC.gaugeLorentzCompatible",
+     "statement": "lemma repGaugeLorentz_comp_inr (hC : T.GaugeLorentzCommute) :\n    (repGaugeLorentz T hC).comp (MonoidHom.inr G.toSubgroup SL(2,ℂ)) =\n      repLorentzGroup T hC.gaugeLorentzCompatible",
      "sorry": false
     },
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.continuous_toLorentzGroup_apply",
      "kind": "lemma",
-     "line": 307,
+     "line": 308,
      "doc": "The entries of the Lorentz matrix of `Λ : SL(2,ℂ)` depend continuously on `Λ`.",
      "statement": "lemma continuous_toLorentzGroup_apply (b a : Fin 1 ⊕ Fin 3) :\n    Continuous fun Λ : SL(2,ℂ) => L[Λ] b a",
      "sorry": false
@@ -14400,15 +14338,15 @@
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.continuousCoeff_adjointRep",
      "kind": "lemma",
-     "line": 321,
+     "line": 322,
      "doc": "The adjoint representation of the gauge group has continuous coefficients.",
-     "statement": "lemma continuousCoeff_adjointRep : ContinuousCoeff fun g : G.group => G.adjointRep g",
+     "statement": "lemma continuousCoeff_adjointRep : ContinuousCoeff fun g : G.toSubgroup => G.adjointRep g",
      "sorry": false
     },
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.covFieldStrength_eq_sum",
      "kind": "lemma",
-     "line": 338,
+     "line": 339,
      "doc": "The field-strength tower is real-linear in its adjoint index.",
      "statement": "lemma covFieldStrength_eq_sum (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3)\n    (φ : Module.Dual ℝ G.lieSubalgebra) :\n    covFieldStrength T l μ ν φ = ∑ j, ((Module.finBasis ℝ _ |>.repr φ j : ℝ) : ℂ) •\n      covFieldStrength T l μ ν (Module.finBasis ℝ (Module.Dual ℝ G.lieSubalgebra) j)",
      "sorry": false
@@ -14416,7 +14354,7 @@
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.hasContinuousSpan_covFieldStrength",
      "kind": "lemma",
-     "line": 351,
+     "line": 352,
      "doc": "The field-strength tower has a continuous span.",
      "statement": "lemma hasContinuousSpan_covFieldStrength (hGL : T.GaugeLorentzCompatible) {n : ℕ}\n    (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ Fin 3) (φ : Module.Dual ℝ G.lieSubalgebra) :\n    HasContinuousSpan (repValue T) (repLorentzGroup T hGL)\n      (covFieldStrength T (List.ofFn l) μ ν φ)",
      "sorry": false
@@ -14424,15 +14362,15 @@
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.hasContinuousSpan_tower",
      "kind": "lemma",
-     "line": 389,
+     "line": 390,
      "doc": "A tower `t p x`, linear in `x`, on which the gauge group acts through an operator family with\ncontinuous coefficients on `x`, and the Lorentz group through the Lorentz matrix on the\ndirections `p` and an operator family with continuous coefficients on `x`, has a continuous\nspan.",
-     "statement": "lemma hasContinuousSpan_tower (hGL : T.GaugeLorentzCompatible) {D : Type} [AddCommGroup D]\n    [Module ℂ D] [FiniteDimensional ℂ D] {n : ℕ}\n    (t : (Fin n → Fin 1 ⊕ Fin 3) → D →ₗ[ℂ] T.LocalCovFieldAlgebra)\n    {σ₁ : G.group → Module.End ℂ D} (hσ₁ : ContinuousCoeff σ₁)\n    (h₁ : ∀ g p x, repValue T g (t p x) = t p (σ₁ g x))\n    {σ₂ : SL(2,ℂ) → Module.End ℂ D} (hσ₂ : ContinuousCoeff σ₂)\n    (h₂ : ∀ Λ p x, repLorentzGroup T hGL Λ (t p x) =\n      ∑ p', (∏ k, L[Λ] (p' k) (p k)) • t p' (σ₂ Λ x))\n    (l : Fin n → Fin 1 ⊕ Fin 3) (x : D) :\n    HasContinuousSpan (repValue T) (repLorentzGroup T hGL) (t l x)",
+     "statement": "lemma hasContinuousSpan_tower (hGL : T.GaugeLorentzCompatible) {D : Type} [AddCommGroup D]\n    [Module ℂ D] [FiniteDimensional ℂ D] {n : ℕ}\n    (t : (Fin n → Fin 1 ⊕ Fin 3) → D →ₗ[ℂ] T.LocalCovFieldAlgebra)\n    {σ₁ : G.toSubgroup → Module.End ℂ D} (hσ₁ : ContinuousCoeff σ₁)\n    (h₁ : ∀ g p x, repValue T g (t p x) = t p (σ₁ g x))\n    {σ₂ : SL(2,ℂ) → Module.End ℂ D} (hσ₂ : ContinuousCoeff σ₂)\n    (h₂ : ∀ Λ p x, repLorentzGroup T hGL Λ (t p x) =\n      ∑ p', (∏ k, L[Λ] (p' k) (p k)) • t p' (σ₂ Λ x))\n    (l : Fin n → Fin 1 ⊕ Fin 3) (x : D) :\n    HasContinuousSpan (repValue T) (repLorentzGroup T hGL) (t l x)",
      "sorry": false
     },
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.hasContinuousSpan",
      "kind": "lemma",
-     "line": 423,
+     "line": 424,
      "doc": "Every element of the covariant field algebra lies in the span of a finite family on which\nthe ordinary gauge group and the Lorentz group act with continuous coefficients.",
      "statement": "lemma hasContinuousSpan (hGL : T.GaugeLorentzCompatible) (hL : T.LorentzContinuous)\n    (a : T.LocalCovFieldAlgebra) : HasContinuousSpan (repValue T) (repLorentzGroup T hGL) a",
      "sorry": false
@@ -14440,15 +14378,15 @@
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.exists_subrepresentation",
      "kind": "lemma",
-     "line": 464,
+     "line": 465,
      "doc": "Every element of the covariant field algebra lies in a finite-dimensional subrepresentation\nfor the joint action of the gauge and Lorentz groups, on which both groups act with continuous\nmatrix coefficients.",
-     "statement": "lemma exists_subrepresentation (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    (a : T.LocalCovFieldAlgebra) :\n    ∃ W : Subrepresentation (repGaugeLorentz T hC), a ∈ W.toSubmodule ∧\n      FiniteDimensional ℂ W.toSubmodule ∧\n      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.group SL(2,ℂ))) ∧\n      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.group SL(2,ℂ)))",
+     "statement": "lemma exists_subrepresentation (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    (a : T.LocalCovFieldAlgebra) :\n    ∃ W : Subrepresentation (repGaugeLorentz T hC), a ∈ W.toSubmodule ∧\n      FiniteDimensional ℂ W.toSubmodule ∧\n      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.toSubgroup SL(2,ℂ))) ∧\n      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.toSubgroup SL(2,ℂ)))",
      "sorry": false
     },
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.finiteSubrep",
      "kind": "def",
-     "line": 477,
+     "line": 478,
      "doc": "A chosen finite-dimensional subrepresentation for the joint action of the gauge and Lorentz\ngroups containing `a`, on which both groups act with continuous matrix coefficients.",
      "statement": "noncomputable def finiteSubrep (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)\n    (a : T.LocalCovFieldAlgebra) :\n    Subrepresentation (repGaugeLorentz T hC)",
      "sorry": false
@@ -14456,7 +14394,7 @@
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.mem_finiteSubrep",
      "kind": "lemma",
-     "line": 484,
+     "line": 485,
      "doc": "",
      "statement": "lemma mem_finiteSubrep : a ∈ (finiteSubrep hL hC a).toSubmodule",
      "sorry": false
@@ -14464,7 +14402,7 @@
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.finiteDimensional_finiteSubrep",
      "kind": "instance",
-     "line": 487,
+     "line": 488,
      "doc": "",
      "statement": "instance finiteDimensional_finiteSubrep :\n    FiniteDimensional ℂ (finiteSubrep hL hC a).toSubmodule",
      "sorry": false
@@ -14472,17 +14410,17 @@
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.continuousMatrixCoeff_finiteSubrep_inl",
      "kind": "lemma",
-     "line": 491,
+     "line": 492,
      "doc": "",
-     "statement": "lemma continuousMatrixCoeff_finiteSubrep_inl : Representation.ContinuousMatrixCoeff\n    ((finiteSubrep hL hC a).comp (MonoidHom.inl G.group SL(2,ℂ)))",
+     "statement": "lemma continuousMatrixCoeff_finiteSubrep_inl : Representation.ContinuousMatrixCoeff\n    ((finiteSubrep hL hC a).comp (MonoidHom.inl G.toSubgroup SL(2,ℂ)))",
      "sorry": false
     },
     {
      "name": "GaugeFieldData.LocalCovFieldAlgebra.continuousMatrixCoeff_finiteSubrep_inr",
      "kind": "lemma",
-     "line": 495,
+     "line": 496,
      "doc": "",
-     "statement": "lemma continuousMatrixCoeff_finiteSubrep_inr : Representation.ContinuousMatrixCoeff\n    ((finiteSubrep hL hC a).comp (MonoidHom.inr G.group SL(2,ℂ)))",
+     "statement": "lemma continuousMatrixCoeff_finiteSubrep_inr : Representation.ContinuousMatrixCoeff\n    ((finiteSubrep hL hC a).comp (MonoidHom.inr G.toSubgroup SL(2,ℂ)))",
      "sorry": false
     }
    ],
@@ -14502,27 +14440,27 @@
      "text": "## A. The global gauge group SL(n, ℂ)"
     },
     {
-     "line": 141,
+     "line": 143,
      "text": "## B. The span of the operators ρ g - 1\n\n### B.1. Products and polynomials"
     },
     {
-     "line": 199,
+     "line": 201,
      "text": "### B.2. Derivatives"
     },
     {
-     "line": 242,
+     "line": 244,
      "text": "## C. Representations of SL(2, ℂ)\n\n### C.1. The derivative on all matrices"
     },
     {
-     "line": 298,
+     "line": 300,
      "text": "### C.2. Generation by exponentials"
     },
     {
-     "line": 327,
+     "line": 329,
      "text": "### C.3. The projection onto the invariants"
     },
     {
-     "line": 424,
+     "line": 426,
      "text": "## D. Reynolds elements for SL(2, ℂ)"
     }
    ],
@@ -14538,15 +14476,15 @@
     {
      "name": "GlobalGaugeGroup.mem_SL_iff",
      "kind": "lemma",
-     "line": 106,
+     "line": 108,
      "doc": "An invertible matrix lies in `SL(n, ℂ)` exactly when it has determinant one.",
-     "statement": "lemma mem_SL_iff {n : ℕ} {g : GL (Fin n) ℂ} :\n    g ∈ (SL n).group ↔ (g : Matrix (Fin n) (Fin n) ℂ).det = 1",
+     "statement": "lemma mem_SL_iff {n : ℕ} {g : GL (Fin n) ℂ} :\n    g ∈ (SL n).toSubgroup ↔ (g : Matrix (Fin n) (Fin n) ℂ).det = 1",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.mem_lieAlgebra_SL",
      "kind": "lemma",
-     "line": 111,
+     "line": 113,
      "doc": "A traceless matrix is a generator of `SL(n, ℂ)`, since `det (exp (t X)) = exp (t tr X) = 1`.",
      "statement": "lemma mem_lieAlgebra_SL {n : ℕ} {X : Matrix (Fin n) (Fin n) ℂ} (htr : X.trace = 0) :\n    X ∈ (SL n).lieAlgebra",
      "sorry": false
@@ -14554,7 +14492,7 @@
     {
      "name": "GlobalGaugeGroup.mem_lieSubalgebra_SL",
      "kind": "lemma",
-     "line": 119,
+     "line": 121,
      "doc": "A traceless matrix lies in the Lie algebra of `SL(n, ℂ)`.",
      "statement": "lemma mem_lieSubalgebra_SL {n : ℕ} {X : Matrix (Fin n) (Fin n) ℂ} (htr : X.trace = 0) :\n    X ∈ (SL n).lieSubalgebra",
      "sorry": false
@@ -14562,15 +14500,15 @@
     {
      "name": "GlobalGaugeGroup.SL.toSpecialLinearGroup",
      "kind": "def",
-     "line": 125,
+     "line": 127,
      "doc": "The elements of `SL(n, ℂ)` as a global gauge group are those of Mathlib's special linear\ngroup.",
-     "statement": "noncomputable def SL.toSpecialLinearGroup (n : ℕ) :\n    (SL n).group ≃* SpecialLinearGroup (Fin n) ℂ",
+     "statement": "noncomputable def SL.toSpecialLinearGroup (n : ℕ) :\n    (SL n).toSubgroup ≃* SpecialLinearGroup (Fin n) ℂ",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.continuous_SL_toSpecialLinearGroup",
      "kind": "lemma",
-     "line": 136,
+     "line": 138,
      "doc": "The identification of the two forms of `SL(n, ℂ)` is continuous.",
      "statement": "lemma continuous_SL_toSpecialLinearGroup (n : ℕ) : Continuous (SL.toSpecialLinearGroup n)",
      "sorry": false
@@ -14578,7 +14516,7 @@
     {
      "name": "Submodule.mul_mem_span_sub_one",
      "kind": "lemma",
-     "line": 155,
+     "line": 157,
      "doc": "The span of `σ h - 1`, for a monoid homomorphism `σ` into an algebra, is closed under\nmultiplication, since `(σ g - 1) (σ h - 1) = (σ (g h) - 1) - (σ g - 1) - (σ h - 1)`.",
      "statement": "lemma mul_mem_span_sub_one {H : Type*} [Monoid H] (σ : H →* A) {a b : A}\n    (ha : a ∈ span K (Set.range fun h => σ h - 1)) (hb : b ∈ span K (Set.range fun h => σ h - 1)) :\n    a * b ∈ span K (Set.range fun h => σ h - 1)",
      "sorry": false
@@ -14586,7 +14524,7 @@
     {
      "name": "Submodule.aeval_sub_algebraMap_coeff_zero_mem",
      "kind": "lemma",
-     "line": 172,
+     "line": 174,
      "doc": "In a subspace closed under multiplication, a polynomial in an element `x` of it differs from\nits constant term by an element of it.",
      "statement": "lemma aeval_sub_algebraMap_coeff_zero_mem {S : Submodule K A}\n    (hS : ∀ a ∈ S, ∀ b ∈ S, a * b ∈ S) {x : A} (hx : x ∈ S) (q : K[X]) :\n    aeval x q - algebraMap K A (q.coeff 0) ∈ S",
      "sorry": false
@@ -14594,7 +14532,7 @@
     {
      "name": "Commute.aeval_right",
      "kind": "lemma",
-     "line": 190,
+     "line": 192,
      "doc": "An element commuting with `b` commutes with every polynomial in `b`.",
      "statement": "lemma aeval_right {a b : A} (h : Commute a b) (p : K[X]) : Commute a (aeval b p)",
      "sorry": false
@@ -14602,7 +14540,7 @@
     {
      "name": "Submodule.mem_of_hasDerivAt",
      "kind": "lemma",
-     "line": 209,
+     "line": 211,
      "doc": "A closed subspace containing every difference `f t - f 0` contains the derivative of `f`\nat `0`, the limit of the difference quotients.",
      "statement": "lemma mem_of_hasDerivAt {E : Type*} [NormedAddCommGroup E] [NormedSpace ℂ E]\n    {S : Submodule ℂ E} (hS : IsClosed (S : Set E)) {f : ℝ → E} {f' : E}\n    (hf : HasDerivAt f f' 0) (hmem : ∀ t, f t - f 0 ∈ S) : f' ∈ S",
      "sorry": false
@@ -14610,7 +14548,7 @@
     {
      "name": "GlobalGaugeGroup.derivRep_mem_span",
      "kind": "lemma",
-     "line": 225,
+     "line": 227,
      "doc": "The derivative of a representation along a generator lies in the span of the operators\n`ρ g - 1`, as the limit of the difference quotients `(ρ (exp (t X)) - 1) / t`.",
      "statement": "lemma derivRep_mem_span (X : G.lieSubalgebra) :\n    derivRep ρ X ∈\n      Submodule.span ℂ (Set.range fun g => ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) - 1)",
      "sorry": false
@@ -14618,7 +14556,7 @@
     {
      "name": "GlobalGaugeGroup.SL.tracelessPart",
      "kind": "def",
-     "line": 254,
+     "line": 256,
      "doc": "The traceless part `X - (tr X / 2) 1` of a `2 × 2` complex matrix, as a homomorphism of real\nLie algebras into the Lie algebra of `SL(2, ℂ)`.",
      "statement": "noncomputable def SL.tracelessPart : Matrix (Fin 2) (Fin 2) ℂ →ₗ⁅ℝ⁆ (SL 2).lieSubalgebra",
      "sorry": false
@@ -14626,7 +14564,7 @@
     {
      "name": "GlobalGaugeGroup.SL.tracelessPart_of_trace_eq_zero",
      "kind": "lemma",
-     "line": 272,
+     "line": 274,
      "doc": "The traceless part of a traceless matrix is the matrix itself.",
      "statement": "lemma SL.tracelessPart_of_trace_eq_zero {X : Matrix (Fin 2) (Fin 2) ℂ} (htr : X.trace = 0) :\n    SL.tracelessPart X = ⟨X, mem_lieSubalgebra_SL htr⟩",
      "sorry": false
@@ -14634,7 +14572,7 @@
     {
      "name": "GlobalGaugeGroup.SL.derivRepMatrix",
      "kind": "def",
-     "line": 281,
+     "line": 283,
      "doc": "The derivative of a continuous representation of `SL(2, ℂ)`, extended to all `2 × 2` complex\nmatrices through their traceless part.",
      "statement": "noncomputable def SL.derivRepMatrix : Matrix (Fin 2) (Fin 2) ℂ →ₗ⁅ℝ⁆ E →L[ℂ] E",
      "sorry": false
@@ -14642,7 +14580,7 @@
     {
      "name": "GlobalGaugeGroup.SL.derivRepMatrix_mem_span",
      "kind": "lemma",
-     "line": 285,
+     "line": 287,
      "doc": "The derivative lies in the span of the operators `ρ g - 1`.",
      "statement": "lemma SL.derivRepMatrix_mem_span (X : Matrix (Fin 2) (Fin 2) ℂ) :\n    SL.derivRepMatrix ρ X ∈\n      Submodule.span ℂ (Set.range fun g => ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) - 1)",
      "sorry": false
@@ -14650,31 +14588,31 @@
     {
      "name": "GlobalGaugeGroup.SL.apply_eq_exp_derivRepMatrix",
      "kind": "lemma",
-     "line": 291,
+     "line": 293,
      "doc": "The representation maps `exp X`, for a traceless `X`, to `exp (dρ X)`.",
-     "statement": "lemma SL.apply_eq_exp_derivRepMatrix {g : (SL 2).group} {X : Matrix (Fin 2) (Fin 2) ℂ}\n    (htr : X.trace = 0) (hg : ((g : GL (Fin 2) ℂ) : Matrix (Fin 2) (Fin 2) ℂ) = exp X) :\n    ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) = exp (SL.derivRepMatrix ρ X)",
+     "statement": "lemma SL.apply_eq_exp_derivRepMatrix {g : (SL 2).toSubgroup} {X : Matrix (Fin 2) (Fin 2) ℂ}\n    (htr : X.trace = 0) (hg : ((g : GL (Fin 2) ℂ) : Matrix (Fin 2) (Fin 2) ℂ) = exp X) :\n    ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) = exp (SL.derivRepMatrix ρ X)",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.SL.induction",
      "kind": "lemma",
-     "line": 306,
+     "line": 308,
      "doc": "An induction principle for `SL(2, ℂ)`. A property of group elements which holds for every\nexponential of a traceless matrix and is stable under products holds for every element.",
-     "statement": "lemma SL.induction {p : (SL 2).group → Prop}\n    (hexp : ∀ (g : (SL 2).group) (X : Matrix (Fin 2) (Fin 2) ℂ), X.trace = 0 →\n      ((g : GL (Fin 2) ℂ) : Matrix (Fin 2) (Fin 2) ℂ) = exp X → p g)\n    (hmul : ∀ g h, p g → p h → p (g * h)) (g : (SL 2).group) : p g",
+     "statement": "lemma SL.induction {p : (SL 2).toSubgroup → Prop}\n    (hexp : ∀ (g : (SL 2).toSubgroup) (X : Matrix (Fin 2) (Fin 2) ℂ), X.trace = 0 →\n      ((g : GL (Fin 2) ℂ) : Matrix (Fin 2) (Fin 2) ℂ) = exp X → p g)\n    (hmul : ∀ g h, p g → p h → p (g * h)) (g : (SL 2).toSubgroup) : p g",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.SL.apply_eq_self_of_sl2",
      "kind": "lemma",
-     "line": 338,
+     "line": 340,
      "doc": "A vector killed by the holomorphic and antiholomorphic images of the standard `sl₂` triple is\ninvariant under the representation.",
-     "statement": "lemma SL.apply_eq_self_of_sl2 {w : E}\n    (hL : ∀ X ∈ ({sl2E, sl2F, sl2H} : Set (Matrix (Fin 2) (Fin 2) ℂ)),\n      (SL.derivRepMatrix ρ).holPart X w = 0)\n    (hR : ∀ X ∈ ({sl2E, sl2F, sl2H} : Set (Matrix (Fin 2) (Fin 2) ℂ)),\n      (SL.derivRepMatrix ρ).antiholPart X w = 0) (g : (SL 2).group) :\n    ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) w = w",
+     "statement": "lemma SL.apply_eq_self_of_sl2 {w : E}\n    (hL : ∀ X ∈ ({sl2E, sl2F, sl2H} : Set (Matrix (Fin 2) (Fin 2) ℂ)),\n      (SL.derivRepMatrix ρ).holPart X w = 0)\n    (hR : ∀ X ∈ ({sl2E, sl2F, sl2H} : Set (Matrix (Fin 2) (Fin 2) ℂ)),\n      (SL.derivRepMatrix ρ).antiholPart X w = 0) (g : (SL 2).toSubgroup) :\n    ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) w = w",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.SL.apply_eq_zero_of_mem_maxGenEigenspace",
      "kind": "lemma",
-     "line": 364,
+     "line": 366,
      "doc": "A vector in the generalized kernel of the Casimir of a map preserving brackets and real\nmultiples is killed by the images of the standard `sl₂` triple.",
      "statement": "lemma SL.apply_eq_zero_of_mem_maxGenEigenspace {φ : Matrix (Fin 2) (Fin 2) ℂ → E →L[ℂ] E}\n    (hlie : ∀ X Y, ⁅φ X, φ Y⁆ = φ ⁅X, Y⁆) (hsmul : ∀ (r : ℝ) X, φ ((r : ℂ) • X) = (r : ℂ) • φ X)\n    {w : E} (hw : w ∈ Module.End.maxGenEigenspace (ψ (sl2Casimir φ)) 0) :\n    ∀ X ∈ ({sl2E, sl2F, sl2H} : Set (Matrix (Fin 2) (Fin 2) ℂ)), φ X w = 0",
      "sorry": false
@@ -14682,7 +14620,7 @@
     {
      "name": "GlobalGaugeGroup.SL.exists_sub_one_mem_span",
      "kind": "lemma",
-     "line": 380,
+     "line": 382,
      "doc": "A continuous finite-dimensional representation of `SL(2, ℂ)` has an operator in\n`1 + span {ρ g - 1}` with image in the invariants, the product `q_L(C_L) q_R(C_R)` of the\nprojections onto the generalized kernels of the two Casimirs.",
      "statement": "lemma SL.exists_sub_one_mem_span :\n    ∃ P : E →L[ℂ] E,\n      P - 1 ∈ Submodule.span ℂ (Set.range fun g => ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) - 1) ∧\n      ∀ g v, ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) (P v) = P v",
      "sorry": false
@@ -14690,23 +14628,23 @@
     {
      "name": "Representation.coordRepSL",
      "kind": "def",
-     "line": 440,
+     "line": 442,
      "doc": "The coordinate form of a continuous finite-dimensional subrepresentation of `SL(2, ℂ)`, as a\ncontinuous homomorphism from `SL(2, ℂ)` as a global gauge group into the invertible operators.",
-     "statement": "noncomputable def coordRepSL (hW : ContinuousMatrixCoeff W) :\n    (SL 2).group →ₜ* ((Fin (Module.finrank ℂ W.toSubmodule) → ℂ) →L[ℂ]\n      (Fin (Module.finrank ℂ W.toSubmodule) → ℂ))ˣ",
+     "statement": "noncomputable def coordRepSL (hW : ContinuousMatrixCoeff W) :\n    (SL 2).toSubgroup →ₜ* ((Fin (Module.finrank ℂ W.toSubmodule) → ℂ) →L[ℂ]\n      (Fin (Module.finrank ℂ W.toSubmodule) → ℂ))ˣ",
      "sorry": false
     },
     {
      "name": "Representation.coordRepSL_apply",
      "kind": "lemma",
-     "line": 455,
+     "line": 457,
      "doc": "The coordinate form on `SL(2, ℂ)` as a global gauge group is that on Mathlib's special linear\ngroup.",
-     "statement": "lemma coordRepSL_apply (hW : ContinuousMatrixCoeff W) (g : (SL 2).group) :\n    ((coordRepSL W hW g : (_ →L[ℂ] _)ˣ) : _ →L[ℂ] _) = coordRep W (SL.toSpecialLinearGroup 2 g)",
+     "statement": "lemma coordRepSL_apply (hW : ContinuousMatrixCoeff W) (g : (SL 2).toSubgroup) :\n    ((coordRepSL W hW g : (_ →L[ℂ] _)ˣ) : _ →L[ℂ] _) = coordRep W (SL.toSpecialLinearGroup 2 g)",
      "sorry": false
     },
     {
      "name": "Representation.exists_isReynolds_of_specialLinearGroup",
      "kind": "lemma",
-     "line": 461,
+     "line": 463,
      "doc": "A representation of `SL(2, ℂ)` which is continuous on a finite-dimensional\nsubrepresentation has a Reynolds element on it.",
      "statement": "lemma exists_isReynolds_of_specialLinearGroup (hW : ContinuousMatrixCoeff W) :\n    ∃ r, ρ.IsReynolds W.toSubmodule r",
      "sorry": false
@@ -15274,7 +15212,7 @@
      "kind": "structure",
      "line": 70,
      "doc": "A matter field transforming under a continuous representation of the global gauge group\n`G`. It has a finite-dimensional complex normed target space `V`, the continuous\nrepresentation `rep : G → GL(V)` by invertible linear maps, the Lorentz representation on\n`V`, the mass weight of the field (in the units in which a derivative has weight `2`), and\nits declared statistics.",
-     "statement": "structure MatterField (G : GlobalGaugeGroup κ) where\n  /-- The target space of the field. -/\n  V : Type\n  [instNormedAddCommGroup : NormedAddCommGroup V]\n  [instNormedSpace : NormedSpace ℂ V]\n  [instFiniteDimensional : FiniteDimensional ℂ V]\n  /-- The continuous representation of the global gauge group on the target space. -/\n  rep : G.group →ₜ* (V →L[ℂ] V)ˣ\n  /-- The representation of the Lorentz group on the target space. -/\n  repLorentz : Representation ℂ SL(2,ℂ) V\n  /-- The mass weight of the field. -/\n  massWeight : ℕ\n  /-- The statistics the field is declared to obey, bosonic or fermionic. -/\n  statistic : FieldStatistic",
+     "statement": "structure MatterField (G : GlobalGaugeGroup κ) where\n  /-- The target space of the field. -/\n  V : Type\n  [instNormedAddCommGroup : NormedAddCommGroup V]\n  [instNormedSpace : NormedSpace ℂ V]\n  [instFiniteDimensional : FiniteDimensional ℂ V]\n  /-- The continuous representation of the global gauge group on the target space. -/\n  rep : G.toSubgroup →ₜ* (V →L[ℂ] V)ˣ\n  /-- The representation of the Lorentz group on the target space. -/\n  repLorentz : Representation ℂ SL(2,ℂ) V\n  /-- The mass weight of the field. -/\n  massWeight : ℕ\n  /-- The statistics the field is declared to obey, bosonic or fermionic. -/\n  statistic : FieldStatistic",
      "sorry": false
     },
     {
@@ -15774,7 +15712,7 @@
      "kind": "lemma",
      "line": 197,
      "doc": "The derivative of the representation intertwines the adjoint actions,\n`dρ(g X g⁻¹) = ρ(g) dρ(X) ρ(g)⁻¹`.",
-     "statement": "lemma derivRepFun_adjoint (g : G.group) (X : G.lieAlgebra) :\n    derivRepFun ρ (G.adjoint g X) =\n      ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) * derivRepFun ρ X *\n        (↑(ρ g : (W →L[ℂ] W)ˣ)⁻¹ : W →L[ℂ] W)",
+     "statement": "lemma derivRepFun_adjoint (g : G.toSubgroup) (X : G.lieAlgebra) :\n    derivRepFun ρ (G.adjoint g X) =\n      ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) * derivRepFun ρ X *\n        (↑(ρ g : (W →L[ℂ] W)ˣ)⁻¹ : W →L[ℂ] W)",
      "sorry": false
     },
     {
@@ -15798,7 +15736,7 @@
      "kind": "lemma",
      "line": 264,
      "doc": "The representation maps the one-parameter subgroup of a generator `X` to that of `dρ(X)`,\n`ρ (exp (t X)) = exp (t dρ(X))`.",
-     "statement": "lemma apply_eq_exp_derivRep {X : G.lieSubalgebra} {t : ℝ} {g : G.group}\n    (hg : ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ))) :\n    ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) = exp (t • derivRep ρ X)",
+     "statement": "lemma apply_eq_exp_derivRep {X : G.lieSubalgebra} {t : ℝ} {g : G.toSubgroup}\n    (hg : ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ))) :\n    ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) = exp (t • derivRep ρ X)",
      "sorry": false
     },
     {
@@ -15806,7 +15744,7 @@
      "kind": "lemma",
      "line": 272,
      "doc": "The Lie algebra representation at a generator `X` is the unique linear map `Z` with\n`ρ (exp (t X)) = exp (t Z)` for all `t`.",
-     "statement": "lemma derivRep_eq_of {X : G.lieSubalgebra} {Z : W →L[ℂ] W}\n    (hZ : ∀ (t : ℝ) (g : G.group),\n      ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ)) →\n        ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) = exp (t • Z)) :\n    derivRep ρ X = Z",
+     "statement": "lemma derivRep_eq_of {X : G.lieSubalgebra} {Z : W →L[ℂ] W}\n    (hZ : ∀ (t : ℝ) (g : G.toSubgroup),\n      ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ)) →\n        ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) = exp (t • Z)) :\n    derivRep ρ X = Z",
      "sorry": false
     },
     {
@@ -15814,7 +15752,7 @@
      "kind": "lemma",
      "line": 281,
      "doc": "The Lie algebra representation intertwines the adjoint actions,\n`dρ(g X g⁻¹) = ρ(g) dρ(X) ρ(g)⁻¹`.",
-     "statement": "lemma derivRep_adjoint (g : G.group) (X : G.lieSubalgebra) :\n    derivRep ρ ⟨(g.1 : Matrix κ κ ℂ) * X * (↑g.1⁻¹ : Matrix κ κ ℂ),\n      conj_mem_lieAlgebraOfIsClosed (hH := G.isClosed) g X.2⟩ =\n      ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) * derivRep ρ X *\n        (↑(ρ g : (W →L[ℂ] W)ˣ)⁻¹ : W →L[ℂ] W)",
+     "statement": "lemma derivRep_adjoint (g : G.toSubgroup) (X : G.lieSubalgebra) :\n    derivRep ρ ⟨(g.1 : Matrix κ κ ℂ) * X * (↑g.1⁻¹ : Matrix κ κ ℂ),\n      conj_mem_lieAlgebraOfIsClosed (hH := G.isClosed') g X.2⟩ =\n      ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) * derivRep ρ X *\n        (↑(ρ g : (W →L[ℂ] W)ˣ)⁻¹ : W →L[ℂ] W)",
      "sorry": false
     },
     {
@@ -15862,7 +15800,7 @@
      "kind": "lemma",
      "line": 335,
      "doc": "The derivative of the representation intertwines the adjoint actions,\n`dρ(g X g⁻¹) = ρ(g) dρ(X) ρ(g)⁻¹`.",
-     "statement": "lemma lieAlgebraRepFun_adjoint (g : G.group) (X : G.lieAlgebra) :\n    lieAlgebraRepFun M (G.adjoint g X) =\n      ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) * lieAlgebraRepFun M X *\n        (↑(M.rep g : (M.V →L[ℂ] M.V)ˣ)⁻¹ : M.V →L[ℂ] M.V)",
+     "statement": "lemma lieAlgebraRepFun_adjoint (g : G.toSubgroup) (X : G.lieAlgebra) :\n    lieAlgebraRepFun M (G.adjoint g X) =\n      ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) * lieAlgebraRepFun M X *\n        (↑(M.rep g : (M.V →L[ℂ] M.V)ˣ)⁻¹ : M.V →L[ℂ] M.V)",
      "sorry": false
     },
     {
@@ -15886,7 +15824,7 @@
      "kind": "lemma",
      "line": 354,
      "doc": "The representation maps the one-parameter subgroup of a generator `X` to that of `dρ(X)`,\n`ρ (exp (t X)) = exp (t dρ(X))`.",
-     "statement": "lemma rep_eq_exp_lieAlgebraRep {X : G.lieSubalgebra} {t : ℝ} {g : G.group}\n    (hg : ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ))) :\n    ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) = exp (t • lieAlgebraRep M X)",
+     "statement": "lemma rep_eq_exp_lieAlgebraRep {X : G.lieSubalgebra} {t : ℝ} {g : G.toSubgroup}\n    (hg : ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ))) :\n    ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) = exp (t • lieAlgebraRep M X)",
      "sorry": false
     },
     {
@@ -15894,7 +15832,7 @@
      "kind": "lemma",
      "line": 361,
      "doc": "The Lie algebra representation at a generator `X` is the unique linear map `Z` with\n`ρ (exp (t X)) = exp (t Z)` for all `t`.",
-     "statement": "lemma lieAlgebraRep_eq_of {X : G.lieSubalgebra} {Z : M.V →L[ℂ] M.V}\n    (hZ : ∀ (t : ℝ) (g : G.group),\n      ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ)) →\n        ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) = exp (t • Z)) :\n    lieAlgebraRep M X = Z",
+     "statement": "lemma lieAlgebraRep_eq_of {X : G.lieSubalgebra} {Z : M.V →L[ℂ] M.V}\n    (hZ : ∀ (t : ℝ) (g : G.toSubgroup),\n      ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ)) →\n        ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) = exp (t • Z)) :\n    lieAlgebraRep M X = Z",
      "sorry": false
     },
     {
@@ -17216,7 +17154,7 @@
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/OfMatrixRep.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep",
    "title": "Matter fields from matrix representations of a global gauge group",
-   "doc": "Continuous representations of a global gauge group by complex matrices, and the matter fields\nthey define.\n\n## i. Overview\n\nA model-building table says how a field transforms by writing down a matrix. The field has an\ninternal index `ι`, and a gauge transformation acts on it by an invertible `ι × ι` complex\nmatrix. Such a matrix representation of the global gauge group `G` is a continuous\nhomomorphism `G.group →ₜ* (Matrix ι ι ℂ)ˣ`. Its derivative `GlobalGaugeGroup.derivMat ρ c` is\nthe matrix by which an element `c` of the Lie algebra acts. It is the matrix version of\n`GlobalGaugeGroup.derivRep`, and is characterised by the exponential law\n`ρ (exp (t c)) = exp (t derivMat ρ c)`.\n\nThe representations named in a table are assembled from a few pieces. These are the trivial\nrepresentation, the Kronecker product `MatrixRep.kron` and the twist `MatrixRep.charge` by a\npower of a character of the gauge group. The derivative of each is computed from the\nexponential law.\n\nA matrix representation `ρ` on `ι` gives a matter field on any target space\n`V ≃ S ⊗ (ι → ℂ)`, where `S` carries a representation of the Lorentz group. The gauge group\nacts by `ρ` on the internal index and the Lorentz group on `S`. This is\n`MatterField.ofMatrixRep`. Its action of the Lie algebra is the derivative of `ρ`, and its jet\naction is then fixed by the derivative.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.derivMat` : the derivative of a matrix representation, a matrix for each\n  element of the Lie algebra.\n- `GlobalGaugeGroup.apply_eq_exp_derivMat`, `GlobalGaugeGroup.derivMat_eq_of` : the exponential\n  law, and the uniqueness of the derivative.\n- `GlobalGaugeGroup.MatrixRep.trivial`, `GlobalGaugeGroup.MatrixRep.kron`,\n  `GlobalGaugeGroup.MatrixRep.charge` : the trivial representation, the Kronecker product and\n  the charge twist.\n- `GlobalGaugeGroup.MatrixRep.derivMat_trivial`, `GlobalGaugeGroup.MatrixRep.derivMat_kron`,\n  `GlobalGaugeGroup.MatrixRep.derivMat_charge` : their derivatives.\n- `GlobalGaugeGroup.MatrixRep.valEnd` : the endomorphism of `V ≃ S ⊗ (ι → ℂ)` defined by a\n  matrix on the internal index.\n- `GlobalGaugeGroup.MatrixRep.repLorentz` : the Lorentz action on `V ≃ S ⊗ (ι → ℂ)`, which\n  commutes with every `valEnd`.\n- `GlobalGaugeGroup.MatterField.ofMatrixRep` : the matter field of a matrix\n  representation.\n- `GlobalGaugeGroup.MatterField.ofMatrixRep_repAlgebra` : its action of the Lie algebra\n  is the derivative of the matrix representation.\n\n## iii. Table of contents\n\n- A. The derivative of a matrix representation\n- B. The standard constructions\n- C. Endomorphisms from matrices\n- D. The matter field of a matrix representation\n\n## iv. References\n\n* None.",
+   "doc": "Continuous representations of a global gauge group by complex matrices, and the matter fields\nthey define.\n\n## i. Overview\n\nA model-building table says how a field transforms by writing down a matrix. The field has an\ninternal index `ι`, and a gauge transformation acts on it by an invertible `ι × ι` complex\nmatrix. Such a matrix representation of the global gauge group `G` is a continuous\nhomomorphism `G.toSubgroup →ₜ* (Matrix ι ι ℂ)ˣ`. Its derivative `GlobalGaugeGroup.derivMat ρ c` is\nthe matrix by which an element `c` of the Lie algebra acts. It is the matrix version of\n`GlobalGaugeGroup.derivRep`, and is characterised by the exponential law\n`ρ (exp (t c)) = exp (t derivMat ρ c)`.\n\nThe representations named in a table are assembled from a few pieces. These are the trivial\nrepresentation, the Kronecker product `MatrixRep.kron` and the twist `MatrixRep.charge` by a\npower of a character of the gauge group. The derivative of each is computed from the\nexponential law.\n\nA matrix representation `ρ` on `ι` gives a matter field on any target space\n`V ≃ S ⊗ (ι → ℂ)`, where `S` carries a representation of the Lorentz group. The gauge group\nacts by `ρ` on the internal index and the Lorentz group on `S`. This is\n`MatterField.ofMatrixRep`. Its action of the Lie algebra is the derivative of `ρ`, and its jet\naction is then fixed by the derivative.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.derivMat` : the derivative of a matrix representation, a matrix for each\n  element of the Lie algebra.\n- `GlobalGaugeGroup.apply_eq_exp_derivMat`, `GlobalGaugeGroup.derivMat_eq_of` : the exponential\n  law, and the uniqueness of the derivative.\n- `GlobalGaugeGroup.MatrixRep.trivial`, `GlobalGaugeGroup.MatrixRep.kron`,\n  `GlobalGaugeGroup.MatrixRep.charge` : the trivial representation, the Kronecker product and\n  the charge twist.\n- `GlobalGaugeGroup.MatrixRep.derivMat_trivial`, `GlobalGaugeGroup.MatrixRep.derivMat_kron`,\n  `GlobalGaugeGroup.MatrixRep.derivMat_charge` : their derivatives.\n- `GlobalGaugeGroup.MatrixRep.valEnd` : the endomorphism of `V ≃ S ⊗ (ι → ℂ)` defined by a\n  matrix on the internal index.\n- `GlobalGaugeGroup.MatrixRep.repLorentz` : the Lorentz action on `V ≃ S ⊗ (ι → ℂ)`, which\n  commutes with every `valEnd`.\n- `GlobalGaugeGroup.MatterField.ofMatrixRep` : the matter field of a matrix\n  representation.\n- `GlobalGaugeGroup.MatterField.ofMatrixRep_repAlgebra` : its action of the Lie algebra\n  is the derivative of the matrix representation.\n\n## iii. Table of contents\n\n- A. The derivative of a matrix representation\n- B. The standard constructions\n- C. Endomorphisms from matrices\n- D. The matter field of a matrix representation\n\n## iv. References\n\n* None.",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
@@ -17228,11 +17166,11 @@
      "text": "## B. The standard constructions\n\nA character of the gauge group, such as the hypercharge phase, twists a representation by an\ninteger power. The derivative of a character `χ` at `c` is a number `z` with\n`χ (exp (t c)) = exp (t z)`."
     },
     {
-     "line": 287,
+     "line": 289,
      "text": "## C. Endomorphisms from matrices\n\nThe target space of a field is `V ≃ S ⊗ (ι → ℂ)`, where the gauge group acts on the internal\nindex `ι` and the Lorentz group on `S`. A matrix on `ι` then acts on `V` with `S` untouched.\nOn a normed target space it acts by a continuous linear map, and a matrix representation\nbecomes a continuous representation on `V`."
     },
     {
-     "line": 391,
+     "line": 394,
      "text": "## D. The matter field of a matrix representation\n\nA matrix representation `ρ` gives a matter field on any normed target space\n`V ≃ S ⊗ (ι → ℂ)`, with the gauge group acting by `ρ` on the internal index and the Lorentz\ngroup on `S`. Its action of the Lie algebra is the derivative of `ρ`."
     }
    ],
@@ -17290,7 +17228,7 @@
      "kind": "def",
      "line": 126,
      "doc": "A matrix representation of the global gauge group `G`, as a representation on Euclidean\nspace.",
-     "statement": "noncomputable def clmRep (ρ : G.group →ₜ* (Matrix ι ι ℂ)ˣ) :\n    G.group →ₜ* (EuclideanSpace ℂ ι →L[ℂ] EuclideanSpace ℂ ι)ˣ",
+     "statement": "noncomputable def clmRep (ρ : G.toSubgroup →ₜ* (Matrix ι ι ℂ)ˣ) :\n    G.toSubgroup →ₜ* (EuclideanSpace ℂ ι →L[ℂ] EuclideanSpace ℂ ι)ˣ",
      "sorry": false
     },
     {
@@ -17314,7 +17252,7 @@
      "kind": "lemma",
      "line": 144,
      "doc": "The matrix representation maps the one-parameter subgroup of a generator `c` to the\nexponential of its derivative, `ρ (exp (t c)) = exp (t derivMat ρ c)`.",
-     "statement": "lemma apply_eq_exp_derivMat {c : G.lieSubalgebra} {t : ℝ} {g : G.group}\n    (hg : ((g : GL κ ℂ) : Matrix κ κ ℂ) = exp (t • (c : Matrix κ κ ℂ))) :\n    ((ρ g : (Matrix ι ι ℂ)ˣ) : Matrix ι ι ℂ) = exp (t • derivMat ρ c)",
+     "statement": "lemma apply_eq_exp_derivMat {c : G.lieSubalgebra} {t : ℝ} {g : G.toSubgroup}\n    (hg : ((g : GL κ ℂ) : Matrix κ κ ℂ) = exp (t • (c : Matrix κ κ ℂ))) :\n    ((ρ g : (Matrix ι ι ℂ)ˣ) : Matrix ι ι ℂ) = exp (t • derivMat ρ c)",
      "sorry": false
     },
     {
@@ -17322,7 +17260,7 @@
      "kind": "lemma",
      "line": 153,
      "doc": "The derivative of a matrix representation at `c` is the unique matrix `Z` with\n`ρ (exp (t c)) = exp (t Z)` for all `t`.",
-     "statement": "lemma derivMat_eq_of {c : G.lieSubalgebra} {Z : Matrix ι ι ℂ}\n    (hZ : ∀ (t : ℝ) (g : G.group),\n      ((g : GL κ ℂ) : Matrix κ κ ℂ) = exp (t • (c : Matrix κ κ ℂ)) →\n        ((ρ g : (Matrix ι ι ℂ)ˣ) : Matrix ι ι ℂ) = exp (t • Z)) :\n    derivMat ρ c = Z",
+     "statement": "lemma derivMat_eq_of {c : G.lieSubalgebra} {Z : Matrix ι ι ℂ}\n    (hZ : ∀ (t : ℝ) (g : G.toSubgroup),\n      ((g : GL κ ℂ) : Matrix κ κ ℂ) = exp (t • (c : Matrix κ κ ℂ)) →\n        ((ρ g : (Matrix ι ι ℂ)ˣ) : Matrix ι ι ℂ) = exp (t • Z)) :\n    derivMat ρ c = Z",
      "sorry": false
     },
     {
@@ -17330,7 +17268,7 @@
      "kind": "def",
      "line": 183,
      "doc": "The trivial representation on one internal index. Every gauge transformation acts as the\nidentity.",
-     "statement": "noncomputable def trivial : G.group →ₜ* (Matrix (Fin 1) (Fin 1) ℂ)ˣ",
+     "statement": "noncomputable def trivial : G.toSubgroup →ₜ* (Matrix (Fin 1) (Fin 1) ℂ)ˣ",
      "sorry": false
     },
     {
@@ -17362,29 +17300,29 @@
      "kind": "def",
      "line": 207,
      "doc": "The Kronecker product of two matrix representations, acting on the product of their\ninternal indices.",
-     "statement": "noncomputable def kron (ρ₁ : G.group →ₜ* (Matrix ι₁ ι₁ ℂ)ˣ) (ρ₂ : G.group →ₜ* (Matrix ι₂ ι₂ ℂ)ˣ) :\n    G.group →ₜ* (Matrix (ι₁ × ι₂) (ι₁ × ι₂) ℂ)ˣ",
+     "statement": "noncomputable def kron (ρ₁ : G.toSubgroup →ₜ* (Matrix ι₁ ι₁ ℂ)ˣ)\n    (ρ₂ : G.toSubgroup →ₜ* (Matrix ι₂ ι₂ ℂ)ˣ) :\n    G.toSubgroup →ₜ* (Matrix (ι₁ × ι₂) (ι₁ × ι₂) ℂ)ˣ",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatrixRep.kron_val",
      "kind": "lemma",
-     "line": 221,
+     "line": 222,
      "doc": "A gauge transformation acts on the Kronecker product by the Kronecker product of its two\nactions.",
-     "statement": "lemma kron_val (ρ₁ : G.group →ₜ* (Matrix ι₁ ι₁ ℂ)ˣ) (ρ₂ : G.group →ₜ* (Matrix ι₂ ι₂ ℂ)ˣ)\n    (g : G.group) :\n    ((kron ρ₁ ρ₂ g : (Matrix (ι₁ × ι₂) (ι₁ × ι₂) ℂ)ˣ) : Matrix (ι₁ × ι₂) (ι₁ × ι₂) ℂ) =\n      (ρ₁ g : Matrix ι₁ ι₁ ℂ) ⊗ₖ (ρ₂ g : Matrix ι₂ ι₂ ℂ)",
+     "statement": "lemma kron_val (ρ₁ : G.toSubgroup →ₜ* (Matrix ι₁ ι₁ ℂ)ˣ) (ρ₂ : G.toSubgroup →ₜ* (Matrix ι₂ ι₂ ℂ)ˣ)\n    (g : G.toSubgroup) :\n    ((kron ρ₁ ρ₂ g : (Matrix (ι₁ × ι₂) (ι₁ × ι₂) ℂ)ˣ) : Matrix (ι₁ × ι₂) (ι₁ × ι₂) ℂ) =\n      (ρ₁ g : Matrix ι₁ ι₁ ℂ) ⊗ₖ (ρ₂ g : Matrix ι₂ ι₂ ℂ)",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatrixRep.derivMat_kron",
      "kind": "lemma",
-     "line": 228,
+     "line": 229,
      "doc": "The derivative of the Kronecker product of two representations is the Kronecker sum of\ntheir derivatives.",
-     "statement": "lemma derivMat_kron (ρ₁ : G.group →ₜ* (Matrix ι₁ ι₁ ℂ)ˣ) (ρ₂ : G.group →ₜ* (Matrix ι₂ ι₂ ℂ)ˣ)\n    (c : G.lieSubalgebra) :\n    derivMat (kron ρ₁ ρ₂) c =\n      derivMat ρ₁ c ⊗ₖ (1 : Matrix ι₂ ι₂ ℂ) + (1 : Matrix ι₁ ι₁ ℂ) ⊗ₖ derivMat ρ₂ c",
+     "statement": "lemma derivMat_kron (ρ₁ : G.toSubgroup →ₜ* (Matrix ι₁ ι₁ ℂ)ˣ)\n    (ρ₂ : G.toSubgroup →ₜ* (Matrix ι₂ ι₂ ℂ)ˣ) (c : G.lieSubalgebra) :\n    derivMat (kron ρ₁ ρ₂) c =\n      derivMat ρ₁ c ⊗ₖ (1 : Matrix ι₂ ι₂ ℂ) + (1 : Matrix ι₁ ι₁ ℂ) ⊗ₖ derivMat ρ₂ c",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatrixRep.scalarUnits",
      "kind": "def",
-     "line": 237,
+     "line": 238,
      "doc": "The scalar matrices, as a homomorphism of unit groups from the nonzero complex numbers.",
      "statement": "noncomputable def scalarUnits (ι : Type) [Fintype ι] [DecidableEq ι] :\n    ℂˣ →* (Matrix ι ι ℂ)ˣ",
      "sorry": false
@@ -17392,7 +17330,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.continuous_scalarUnits",
      "kind": "lemma",
-     "line": 241,
+     "line": 242,
      "doc": "",
      "statement": "lemma continuous_scalarUnits (ι : Type) [Fintype ι] [DecidableEq ι] :\n    Continuous (scalarUnits ι)",
      "sorry": false
@@ -17400,7 +17338,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.mul_scalarUnits_comm",
      "kind": "lemma",
-     "line": 246,
+     "line": 247,
      "doc": "Scalar matrices commute with every invertible matrix.",
      "statement": "lemma mul_scalarUnits_comm (U : (Matrix ι ι ℂ)ˣ) (z : ℂˣ) :\n    U * scalarUnits ι z = scalarUnits ι z * U",
      "sorry": false
@@ -17408,31 +17346,31 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.charge",
      "kind": "def",
-     "line": 253,
+     "line": 254,
      "doc": "The twist of a matrix representation `ρ` by the `n`-th power of a character `χ`. A gauge\ntransformation `g` acts by `χ(g)ⁿ ρ(g)`. This is how a field of charge `n` under a `U(1)`\nfactor is built from its neutral part.",
-     "statement": "noncomputable def charge (n : ℤ) (χ : G.group →ₜ* ℂˣ) (ρ : G.group →ₜ* (Matrix ι ι ℂ)ˣ) :\n    G.group →ₜ* (Matrix ι ι ℂ)ˣ",
+     "statement": "noncomputable def charge (n : ℤ) (χ : G.toSubgroup →ₜ* ℂˣ) (ρ : G.toSubgroup →ₜ* (Matrix ι ι ℂ)ˣ) :\n    G.toSubgroup →ₜ* (Matrix ι ι ℂ)ˣ",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatrixRep.charge_val",
      "kind": "lemma",
-     "line": 268,
+     "line": 269,
      "doc": "A gauge transformation acts on the charge twist by the scalar `χ(g)ⁿ` times its action\non `ρ`.",
-     "statement": "lemma charge_val (n : ℤ) (χ : G.group →ₜ* ℂˣ) (ρ : G.group →ₜ* (Matrix ι ι ℂ)ˣ) (g : G.group) :\n    ((charge n χ ρ g : (Matrix ι ι ℂ)ˣ) : Matrix ι ι ℂ) =\n      ((χ g ^ n : ℂˣ) : ℂ) • (ρ g : Matrix ι ι ℂ)",
+     "statement": "lemma charge_val (n : ℤ) (χ : G.toSubgroup →ₜ* ℂˣ) (ρ : G.toSubgroup →ₜ* (Matrix ι ι ℂ)ˣ)\n    (g : G.toSubgroup) :\n    ((charge n χ ρ g : (Matrix ι ι ℂ)ˣ) : Matrix ι ι ℂ) =\n      ((χ g ^ n : ℂˣ) : ℂ) • (ρ g : Matrix ι ι ℂ)",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatrixRep.derivMat_charge",
      "kind": "lemma",
-     "line": 275,
+     "line": 277,
      "doc": "The derivative of the charge twist. If `z` is the derivative of the character `χ` at `c`,\nthat is `χ (exp (t c)) = exp (t z)`, the derivative of the twist is `dρ + (n z) 1`.",
-     "statement": "lemma derivMat_charge (n : ℤ) (χ : G.group →ₜ* ℂˣ) (ρ : G.group →ₜ* (Matrix ι ι ℂ)ˣ)\n    {c : G.lieSubalgebra} {z : ℂ}\n    (hχ : ∀ (t : ℝ) (g : G.group),\n      ((g : GL κ ℂ) : Matrix κ κ ℂ) = exp (t • (c : Matrix κ κ ℂ)) →\n        ((χ g : ℂˣ) : ℂ) = Complex.exp (t * z)) :\n    derivMat (charge n χ ρ) c = derivMat ρ c + ((n : ℂ) * z) • (1 : Matrix ι ι ℂ)",
+     "statement": "lemma derivMat_charge (n : ℤ) (χ : G.toSubgroup →ₜ* ℂˣ) (ρ : G.toSubgroup →ₜ* (Matrix ι ι ℂ)ˣ)\n    {c : G.lieSubalgebra} {z : ℂ}\n    (hχ : ∀ (t : ℝ) (g : G.toSubgroup),\n      ((g : GL κ ℂ) : Matrix κ κ ℂ) = exp (t • (c : Matrix κ κ ℂ)) →\n        ((χ g : ℂˣ) : ℂ) = Complex.exp (t * z)) :\n    derivMat (charge n χ ρ) c = derivMat ρ c + ((n : ℂ) * z) • (1 : Matrix ι ι ℂ)",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEndAlgHom",
      "kind": "def",
-     "line": 305,
+     "line": 307,
      "doc": "The endomorphism of the target space `V ≃ S ⊗ (ι → ℂ)` defined by a complex matrix on\nthe internal index, as an algebra map.",
      "statement": "noncomputable def valEndAlgHom : Matrix ι ι ℂ →ₐ[ℂ] Module.End ℂ V",
      "sorry": false
@@ -17440,7 +17378,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd",
      "kind": "def",
-     "line": 312,
+     "line": 314,
      "doc": "The endomorphism of the target space `V ≃ S ⊗ (ι → ℂ)` defined by a complex matrix on\nthe internal index, with the Lorentz factor untouched.",
      "statement": "noncomputable def valEnd (B : Matrix ι ι ℂ) : V →ₗ[ℂ] V",
      "sorry": false
@@ -17448,7 +17386,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_apply",
      "kind": "lemma",
-     "line": 314,
+     "line": 316,
      "doc": "",
      "statement": "lemma valEnd_apply (B : Matrix ι ι ℂ) (d : V) :\n    valEnd e B d = e.symm (LinearMap.lTensor S (Matrix.toLin' B) (e d))",
      "sorry": false
@@ -17456,7 +17394,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_apply_symm_tmul",
      "kind": "lemma",
-     "line": 318,
+     "line": 320,
      "doc": "A matrix on the internal index acts on a pure tensor through its action on the vector.",
      "statement": "lemma valEnd_apply_symm_tmul (B : Matrix ι ι ℂ) (s : S) (v : ι → ℂ) :\n    valEnd e B (e.symm (s ⊗ₜ[ℂ] v)) = e.symm (s ⊗ₜ[ℂ] (B.mulVec v))",
      "sorry": false
@@ -17464,7 +17402,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_add",
      "kind": "lemma",
-     "line": 322,
+     "line": 324,
      "doc": "",
      "statement": "lemma valEnd_add (A B : Matrix ι ι ℂ) : valEnd e (A + B) = valEnd e A + valEnd e B",
      "sorry": false
@@ -17472,7 +17410,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_smul",
      "kind": "lemma",
-     "line": 325,
+     "line": 327,
      "doc": "",
      "statement": "lemma valEnd_smul (z : ℂ) (A : Matrix ι ι ℂ) : valEnd e (z • A) = z • valEnd e A",
      "sorry": false
@@ -17480,7 +17418,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_zero",
      "kind": "lemma",
-     "line": 328,
+     "line": 330,
      "doc": "",
      "statement": "lemma valEnd_zero : valEnd e (0 : Matrix ι ι ℂ) = 0",
      "sorry": false
@@ -17488,7 +17426,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_neg",
      "kind": "lemma",
-     "line": 330,
+     "line": 332,
      "doc": "",
      "statement": "lemma valEnd_neg (A : Matrix ι ι ℂ) : valEnd e (-A) = -valEnd e A",
      "sorry": false
@@ -17496,7 +17434,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_multiset_sum",
      "kind": "lemma",
-     "line": 333,
+     "line": 335,
      "doc": "",
      "statement": "lemma valEnd_multiset_sum (m : Multiset (Matrix ι ι ℂ)) :\n    valEnd e m.sum = (m.map (valEnd e)).sum",
      "sorry": false
@@ -17504,7 +17442,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_mul",
      "kind": "lemma",
-     "line": 337,
+     "line": 339,
      "doc": "",
      "statement": "lemma valEnd_mul (A B : Matrix ι ι ℂ) : valEnd e (A * B) = valEnd e A ∘ₗ valEnd e B",
      "sorry": false
@@ -17512,7 +17450,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_one",
      "kind": "lemma",
-     "line": 340,
+     "line": 342,
      "doc": "",
      "statement": "lemma valEnd_one : valEnd e (1 : Matrix ι ι ℂ) = LinearMap.id",
      "sorry": false
@@ -17520,7 +17458,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.repLorentz",
      "kind": "def",
-     "line": 344,
+     "line": 346,
      "doc": "The Lorentz action on the target space `V ≃ S ⊗ (ι → ℂ)`, the given action on the Lorentz\nfactor `S` transported through the identification.",
      "statement": "noncomputable def repLorentz (ρ : Representation ℂ SL(2,ℂ) S) : Representation ℂ SL(2,ℂ) V",
      "sorry": false
@@ -17528,7 +17466,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.repLorentz_apply_symm_tmul",
      "kind": "lemma",
-     "line": 350,
+     "line": 352,
      "doc": "The Lorentz action on a pure tensor acts on the Lorentz factor.",
      "statement": "lemma repLorentz_apply_symm_tmul (ρ : Representation ℂ SL(2,ℂ) S) (Λ : SL(2,ℂ)) (s : S)\n    (v : ι → ℂ) : repLorentz e ρ Λ (e.symm (s ⊗ₜ[ℂ] v)) = e.symm (ρ Λ s ⊗ₜ[ℂ] v)",
      "sorry": false
@@ -17536,7 +17474,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEnd_comm_repLorentz",
      "kind": "lemma",
-     "line": 357,
+     "line": 359,
      "doc": "A matrix on the internal index commutes with the Lorentz action, since the two act on\ndifferent tensor factors. This is how the gauge action of a field commutes with its Lorentz\naction.",
      "statement": "lemma valEnd_comm_repLorentz (ρ : Representation ℂ SL(2,ℂ) S) (B : Matrix ι ι ℂ) (Λ : SL(2,ℂ))\n    (v : V) : valEnd e B (repLorentz e ρ Λ v) = repLorentz e ρ Λ (valEnd e B v)",
      "sorry": false
@@ -17544,7 +17482,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEndCLM",
      "kind": "def",
-     "line": 376,
+     "line": 378,
      "doc": "A matrix on the internal index, as a continuous linear endomorphism of a normed target\nspace `V ≃ S ⊗ (ι → ℂ)`.",
      "statement": "noncomputable def valEndCLM : Matrix ι ι ℂ →ₐ[ℂ] (V →L[ℂ] V)",
      "sorry": false
@@ -17552,7 +17490,7 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.continuous_valEndCLM",
      "kind": "lemma",
-     "line": 379,
+     "line": 381,
      "doc": "",
      "statement": "lemma continuous_valEndCLM : Continuous (valEndCLM e)",
      "sorry": false
@@ -17560,23 +17498,23 @@
     {
      "name": "GlobalGaugeGroup.MatrixRep.valEndRep",
      "kind": "def",
-     "line": 384,
+     "line": 386,
      "doc": "The continuous representation of the global gauge group on `V` by the matrices of a matrix\nrepresentation on the internal index.",
-     "statement": "noncomputable def valEndRep (ρ : G.group →ₜ* (Matrix ι ι ℂ)ˣ) : G.group →ₜ* (V →L[ℂ] V)ˣ",
+     "statement": "noncomputable def valEndRep (ρ : G.toSubgroup →ₜ* (Matrix ι ι ℂ)ˣ) :\n    G.toSubgroup →ₜ* (V →L[ℂ] V)ˣ",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatterField.ofMatrixRep",
      "kind": "def",
-     "line": 412,
+     "line": 415,
      "doc": "The matter field of a matrix representation `ρ`, on a target space `V ≃ S ⊗ (ι → ℂ)`.\nThe global gauge group acts by `ρ` on the internal index and the Lorentz group through\n`repL` on `S`. The field has mass weight `w` and statistics `σ`.",
-     "statement": "noncomputable def ofMatrixRep (ρ : G.group →ₜ* (Matrix ι ι ℂ)ˣ)\n    (repL : Representation ℂ SL(2,ℂ) S) (w : ℕ) (σ : FieldStatistic) : G.MatterField",
+     "statement": "noncomputable def ofMatrixRep (ρ : G.toSubgroup →ₜ* (Matrix ι ι ℂ)ˣ)\n    (repL : Representation ℂ SL(2,ℂ) S) (w : ℕ) (σ : FieldStatistic) : G.MatterField",
      "sorry": false
     },
     {
      "name": "GlobalGaugeGroup.MatterField.lieAlgebraRep_ofMatrixRep",
      "kind": "lemma",
-     "line": 426,
+     "line": 429,
      "doc": "The Lie algebra representation of the matter field of a matrix representation is the\nderivative of the matrix representation, acting on the internal index.",
      "statement": "lemma lieAlgebraRep_ofMatrixRep (c : G.lieSubalgebra) :\n    lieAlgebraRep (ofMatrixRep e ρ repL w σ) c = valEndCLM e (derivMat ρ c)",
      "sorry": false
@@ -17584,7 +17522,7 @@
     {
      "name": "GlobalGaugeGroup.MatterField.ofMatrixRep_repAlgebra",
      "kind": "lemma",
-     "line": 437,
+     "line": 440,
      "doc": "The action of the Lie algebra on the matter field of a matrix representation is the\nderivative of the representation, acting on the internal index.",
      "statement": "lemma ofMatrixRep_repAlgebra (c : G.lieSubalgebra) :\n    (ofMatrixRep e ρ repL w σ).repAlgebra c = valEnd e (derivMat ρ c)",
      "sorry": false
@@ -17660,7 +17598,7 @@
      "kind": "def",
      "line": 137,
      "doc": "The direct sum `g ↦ (ρ_{M i}(g))ᵢ` of the representations of a family of matrix matter\nfields.",
-     "statement": "noncomputable def repPiUnits : G.group →ₜ* ((∀ i, (M i).V) →L[ℂ] (∀ i, (M i).V))ˣ",
+     "statement": "noncomputable def repPiUnits : G.toSubgroup →ₜ* ((∀ i, (M i).V) →L[ℂ] (∀ i, (M i).V))ˣ",
      "sorry": false
     },
     {
@@ -17668,7 +17606,7 @@
      "kind": "lemma",
      "line": 148,
      "doc": "",
-     "statement": "lemma repPiUnits_apply (g : G.group) :\n    ((repPiUnits M g : ((∀ i, (M i).V) →L[ℂ] (∀ i, (M i).V))ˣ) :\n        (∀ i, (M i).V) →L[ℂ] (∀ i, (M i).V)) =\n      piMapRingHom M fun i => ((M i).rep g : (M i).V →L[ℂ] (M i).V)",
+     "statement": "lemma repPiUnits_apply (g : G.toSubgroup) :\n    ((repPiUnits M g : ((∀ i, (M i).V) →L[ℂ] (∀ i, (M i).V))ˣ) :\n        (∀ i, (M i).V) →L[ℂ] (∀ i, (M i).V)) =\n      piMapRingHom M fun i => ((M i).rep g : (M i).V →L[ℂ] (M i).V)",
      "sorry": false
     },
     {
@@ -17858,7 +17796,7 @@
      "kind": "def",
      "line": 95,
      "doc": "The direct sum `g ↦ ρ_M(g) × ρ_N(g)` of the representations of two matter fields.",
-     "statement": "noncomputable def repProd : G.group →ₜ* ((M.V × N.V) →L[ℂ] (M.V × N.V))ˣ",
+     "statement": "noncomputable def repProd : G.toSubgroup →ₜ* ((M.V × N.V) →L[ℂ] (M.V × N.V))ˣ",
      "sorry": false
     },
     {
@@ -17866,7 +17804,7 @@
      "kind": "lemma",
      "line": 105,
      "doc": "",
-     "statement": "lemma repProd_apply (g : G.group) :\n    ((repProd M N g : ((M.V × N.V) →L[ℂ] (M.V × N.V))ˣ) : (M.V × N.V) →L[ℂ] (M.V × N.V)) =\n      ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V).prodMap\n        ((N.rep g : (N.V →L[ℂ] N.V)ˣ) : N.V →L[ℂ] N.V)",
+     "statement": "lemma repProd_apply (g : G.toSubgroup) :\n    ((repProd M N g : ((M.V × N.V) →L[ℂ] (M.V × N.V))ˣ) : (M.V × N.V) →L[ℂ] (M.V × N.V)) =\n      ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V).prodMap\n        ((N.rep g : (N.V →L[ℂ] N.V)ˣ) : N.V →L[ℂ] N.V)",
      "sorry": false
     },
     {

@@ -1,7 +1,61 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
+  {
+   "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
+   "module": "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   "title": "Global gauge groups",
+   "doc": "A global gauge group as a closed group of invertible matrices.\n\n## i. Overview\n\nIn a gauge theory, a gauge transformation may vary from one spacetime point to the next, while\nits value at each point lies in one fixed group. In an `SU(2)` gauge theory, for instance, it is\na function `U(x)` whose value at every point is a unitary `2 × 2` matrix of determinant one.\nThat fixed group is the global gauge group of the theory, so called because its own elements\nare the gauge transformations which take the same value at every point.\n\nWe take a global gauge group to be a matrix Lie group, a closed subgroup `G` of the invertible\ncomplex matrices `GL(κ, ℂ)`. This is general enough to include every compact Lie group, and\nwith them the gauge groups of the Standard Model.\n\n## ii. Key results\n\n- `GlobalGaugeGroup` : a closed subgroup of a general linear group.\n- `GlobalGaugeGroup.ofSubmonoid` : the group of units of a closed matrix submonoid.\n- `GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem` : for unitary `S` stable under `†`,\n  membership in the group is membership in `S`.\n\n## iii. Table of contents\n\n- A. Global gauge groups\n- B. Global gauge groups from closed submonoids of matrices\n\n## iv. References\n\n* yang-mills-group, *OpenAI-YM-20261028*, `PublicTheory.lean`, the structure `GaugeGroup`,\n  https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/PublicTheory.lean#L22-L33",
+   "copyright": "2026 Joseph Tooby-Smith",
+   "sections": [
+    {
+     "line": 55,
+     "text": "## A. Global gauge groups"
+    },
+    {
+     "line": 69,
+     "text": "## B. Global gauge groups from closed submonoids of matrices\n\nGroups such as `SU(2)` are specified by matrix equations. When their solutions form a closed\nsubmonoid, its units form a global gauge group."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GlobalGaugeGroup",
+     "kind": "abbrev",
+     "line": 62,
+     "doc": "A global gauge group, a closed subgroup of the general linear group `GL(κ, ℂ)`.",
+     "statement": "abbrev GlobalGaugeGroup (κ : Type) [Fintype κ] [DecidableEq κ] : Type",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.ofSubmonoid",
+     "kind": "def",
+     "line": 80,
+     "doc": "The global gauge group of invertible matrices `g` with `g` and `g⁻¹` in a closed\nsubmonoid `S`.",
+     "statement": "def ofSubmonoid (S : Submonoid (Matrix κ κ ℂ)) (hS : IsClosed (S : Set (Matrix κ κ ℂ))) :\n    GlobalGaugeGroup κ",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.mem_ofSubmonoid_iff",
+     "kind": "lemma",
+     "line": 85,
+     "doc": "",
+     "statement": "lemma mem_ofSubmonoid_iff {S : Submonoid (Matrix κ κ ℂ)} {hS : IsClosed (S : Set (Matrix κ κ ℂ))}\n    {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSubgroup ↔ (g : Matrix κ κ ℂ) ∈ S ∧ (↑g⁻¹ : Matrix κ κ ℂ) ∈ S",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "For unitary `S` stable under `†`, `g` lies in the group exactly when `g ∈ S`.",
+     "statement": "lemma mem_ofSubmonoid_iff_of_star_mem {S : Submonoid (Matrix κ κ ℂ)}\n    {hS : IsClosed (S : Set (Matrix κ κ ℂ))} (hU : S ≤ unitaryGroup κ ℂ)\n    (hstar : ∀ A ∈ S, star A ∈ S) {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSubgroup ↔ (g : Matrix κ κ ℂ) ∈ S",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
   {
    "file": "Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData/Basic.lean",
    "module": "Physlib.ClassicalFieldTheory.GaugeTheory.LocalGaugeData.Basic",

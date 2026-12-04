@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge law of a gauge field and of its covariant expressions
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean): 14 declarations, 14 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean): 14 declarations, 14 with a docstring.
 
 > A family of gauge-field symbols transforming as a gauge field makes its field strength and the
 > covariant derivatives of it transform in the adjoint.
@@ -56,7 +56,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFami
 
 ## A. The gauge and Lorentz laws of a gauge field
 
-**`GaugeBoson.TransformsAsGaugeField`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L90).
+**`GaugeBoson.TransformsAsGaugeField`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L90).
 
 > A family `A` of gauge-field symbols `∂_s A_μ^φ` transforms as a gauge field under the
 > representation `repGauge` of the jet gauge group. A jet `U` acts on `∂_s A_μ^φ` by the
@@ -70,7 +70,7 @@ def TransformsAsGaugeField (repGauge : Representation ℂ G.gaugeJetGroup B)
     Prop
 ```
 
-**`GaugeBoson.LorentzTransformsAsGaugeField`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L102).
+**`GaugeBoson.LorentzTransformsAsGaugeField`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L102).
 
 > A family `A` of gauge-field symbols transforms as a gauge field under the Lorentz
 > representation `repLorentz`. The symbol carries one covector index, and each derivative slot
@@ -84,7 +84,7 @@ def LorentzTransformsAsGaugeField (repLorentz : Representation ℂ SL(2,ℂ) B)
 
 ## B. The gauge law of the derived commutators
 
-**`GaugeBoson.algebraMap_maurerCartan_structure`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L125).
+**`GaugeBoson.algebraMap_maurerCartan_structure`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L125).
 
 > The structural equation of the Maurer–Cartan form of `U⁻¹`, at every derivative order, read
 > through a dual vector into the scalars of `B`.
@@ -99,7 +99,7 @@ lemma algebraMap_maurerCartan_structure (U : G.gaugeJetGroup) (s : Multiset (Fin
           (-G.maurerCartan U⁻¹ ν))⁆)).sum
 ```
 
-**`GaugeBoson.TransformsAsGaugeField.repGauge_cons`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L145).
+**`GaugeBoson.TransformsAsGaugeField.repGauge_cons`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L145).
 
 > The `κ ::ₘ s` case of the gauge law, with the extra derivative traced through. The result
 > is the Leibniz splittings where `κ` stays a derivative, minus (by
@@ -123,7 +123,7 @@ lemma TransformsAsGaugeField.repGauge_cons
           (-G.maurerCartan U⁻¹ τ))))
 ```
 
-**`GaugeBoson.TransformsAsGaugeField.repGauge_commutatorFam`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L182).
+**`GaugeBoson.TransformsAsGaugeField.repGauge_commutatorFam`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L182).
 
 > The all-orders gauge transformation of the derived commutator term. It is the Leibniz
 > convolution of the transformed commutator, the two `ad` cross-term convolutions,
@@ -158,7 +158,7 @@ lemma TransformsAsGaugeField.repGauge_commutatorFam
 
 ## C. The field strength and its covariant derivatives transform in the adjoint
 
-**`GaugeBoson.TransformsAsGaugeField.repGauge_fieldStrength`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L243).
+**`GaugeBoson.TransformsAsGaugeField.repGauge_fieldStrength`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L243).
 
 > The field strength transforms in the adjoint, at every derivative order. Under a gauge
 > jet `U` every derivative symbol of `F_μν` transforms by the pure Leibniz convolution of the
@@ -179,7 +179,7 @@ lemma TransformsAsGaugeField.repGauge_fieldStrength
         fieldStrength A μ ν p.2 (G.adjointDualCoeff U⁻¹ p.1 φ)).sum
 ```
 
-**`GaugeBoson.TransformsAsGaugeField.transformsInAdjoint_fieldStrength`**, a lemma, [line 297](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L297).
+**`GaugeBoson.TransformsAsGaugeField.transformsInAdjoint_fieldStrength`**, a lemma, [line 297](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L297).
 
 > The field strength is an adjoint gauge tensor. This packages
 > `TransformsAsGaugeField.repGauge_fieldStrength` as `TransformsInAdjoint`, the base case of
@@ -190,7 +190,7 @@ lemma TransformsAsGaugeField.transformsInAdjoint_fieldStrength
     (μ ν : Fin 1 ⊕ Fin 3) : TransformsInAdjoint G repGauge (fieldStrength A μ ν)
 ```
 
-**`GaugeBoson.TransformsInAdjoint.repGauge_bracketFamConv`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L306).
+**`GaugeBoson.TransformsInAdjoint.repGauge_bracketFamConv`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L306).
 
 > The all-orders gauge transformation of the derived bracket `⁅A_ρ, F⁆` against an
 > adjoint gauge tensor `F`. Since `F` transforms homogeneously, only one `ad` cross-term
@@ -214,7 +214,7 @@ lemma TransformsInAdjoint.repGauge_bracketFamConv
                   (-G.maurerCartan U⁻¹ ρ)))))).sum).sum
 ```
 
-**`GaugeBoson.TransformsInAdjoint.covDerivAdjoint`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L354).
+**`GaugeBoson.TransformsInAdjoint.covDerivAdjoint`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L354).
 
 > Adjoint gauge tensors are closed under the covariant derivative. If `F` transforms in the
 > adjoint, so does `∇_ρ F = [∂_ρ F] + ⁅A_ρ, F⁆`. The single inhomogeneous convolution of
@@ -231,7 +231,7 @@ lemma TransformsInAdjoint.covDerivAdjoint
     TransformsInAdjoint G repGauge (GaugeBoson.covDerivAdjoint A F ρ)
 ```
 
-**`GaugeBoson.TransformsAsGaugeField.transformsInAdjoint_iteratedCovDerivAdjoint`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L395).
+**`GaugeBoson.TransformsAsGaugeField.transformsInAdjoint_iteratedCovDerivAdjoint`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L395).
 
 > Every iterated covariant derivative of the field strength is an adjoint gauge tensor, by
 > the recursion of `TransformsInAdjoint.covDerivAdjoint` over the list of directions, from
@@ -244,7 +244,7 @@ lemma TransformsAsGaugeField.transformsInAdjoint_iteratedCovDerivAdjoint (l : Li
       (iteratedCovDerivAdjoint A l (fieldStrength A ν lam))
 ```
 
-**`GaugeBoson.TransformsAsGaugeField.repGauge_fieldStrengthTower_of_mem_truncationKer_zero`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L405).
+**`GaugeBoson.TransformsAsGaugeField.repGauge_fieldStrengthTower_of_mem_truncationKer_zero`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L405).
 
 > The covariant derivatives of the field strength are invariant under the pure jets.
 
@@ -258,7 +258,7 @@ lemma TransformsAsGaugeField.repGauge_fieldStrengthTower_of_mem_truncationKer_ze
 
 ## D. The gauge action on the symmetrized derivatives
 
-**`GaugeBoson.TransformsAsGaugeField.repGauge_symmetrizedDeriv`**, a lemma, [line 427](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L427).
+**`GaugeBoson.TransformsAsGaugeField.repGauge_symmetrizedDeriv`**, a lemma, [line 427](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L427).
 
 > The gauge transformation of the symmetrized derivatives. Averaging the gauge law of the
 > individual derivative symbols over the multiset `s`, the homogeneous part is the
@@ -278,7 +278,7 @@ lemma TransformsAsGaugeField.repGauge_symmetrizedDeriv
       + algebraMap ℂ B (φ (G.evalLie (G.symmetrizedMaurerCartanForm U⁻¹ s)))
 ```
 
-**`GaugeBoson.TransformsAsGaugeField.repGauge_symmetrizedDeriv_truncationKer`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L460).
+**`GaugeBoson.TransformsAsGaugeField.repGauge_symmetrizedDeriv_truncationKer`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L460).
 
 > A pure jet acts on the symmetrized derivatives through the symmetrized Maurer–Cartan
 > data. For a gauge jet `U` with identity value, the inhomogeneous shift of `sym(∂_s A)^φ`
@@ -296,7 +296,7 @@ lemma TransformsAsGaugeField.repGauge_symmetrizedDeriv_truncationKer
       + algebraMap ℂ B (φ (G.symmetrizedMaurerCartanCoeff U⁻¹ ⟨s, hs⟩))
 ```
 
-**`GaugeBoson.TransformsAsGaugeField.repGauge_symmetrizedDeriv_translation`**, a lemma, [line 476](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L476).
+**`GaugeBoson.TransformsAsGaugeField.repGauge_symmetrizedDeriv_translation`**, a lemma, [line 476](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean#L476).
 
 > Pure translation. When all positive dual adjoint coefficients of `U⁻¹` below the order
 > of `s` vanish, the adjoint convolution in the transformation of the symmetrized symbol
@@ -321,4 +321,4 @@ lemma TransformsAsGaugeField.repGauge_symmetrizedDeriv_translation
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/GaugeLaw.lean)

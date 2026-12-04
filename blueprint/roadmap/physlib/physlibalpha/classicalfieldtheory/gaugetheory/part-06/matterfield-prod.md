@@ -8,7 +8,7 @@ proof: formalized
 
 # The direct sum of two matter fields
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Prod`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean): 20 declarations, 12 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Prod`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean): 20 declarations, 12 with a docstring; 2 private, not shown.
 
 > Two matter fields of one mass weight and statistics as a single matter field.
 
@@ -53,7 +53,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Prod`, [Ph
 > product of their value spaces. The global gauge group and the Lorentz group act componentwise,
 > and the weight and statistics are those of the first summand.
 
-**`GlobalGaugeGroup.MatterField.prodMapRingHom`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L83).
+**`GlobalGaugeGroup.MatterField.prodMapRingHom`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L83).
 
 > The pair of continuous linear maps `(f, g)` as the continuous linear map `f × g` of the
 > product, a ring homomorphism.
@@ -63,30 +63,30 @@ noncomputable def prodMapRingHom :
     (M.V →L[ℂ] M.V) × (N.V →L[ℂ] N.V) →+* ((M.V × N.V) →L[ℂ] (M.V × N.V))
 ```
 
-**`GlobalGaugeGroup.MatterField.continuous_prodMapRingHom`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L91).
+**`GlobalGaugeGroup.MatterField.continuous_prodMapRingHom`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L91).
 
 ```lean
 lemma continuous_prodMapRingHom : Continuous (prodMapRingHom M N)
 ```
 
-**`GlobalGaugeGroup.MatterField.repProd`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L95).
+**`GlobalGaugeGroup.MatterField.repProd`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L95).
 
 > The direct sum `g ↦ ρ_M(g) × ρ_N(g)` of the representations of two matter fields.
 
 ```lean
-noncomputable def repProd : G.group →ₜ* ((M.V × N.V) →L[ℂ] (M.V × N.V))ˣ
+noncomputable def repProd : G.toSubgroup →ₜ* ((M.V × N.V) →L[ℂ] (M.V × N.V))ˣ
 ```
 
-**`GlobalGaugeGroup.MatterField.repProd_apply`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L105).
+**`GlobalGaugeGroup.MatterField.repProd_apply`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L105).
 
 ```lean
-lemma repProd_apply (g : G.group) :
+lemma repProd_apply (g : G.toSubgroup) :
     ((repProd M N g : ((M.V × N.V) →L[ℂ] (M.V × N.V))ˣ) : (M.V × N.V) →L[ℂ] (M.V × N.V)) =
       ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V).prodMap
         ((N.rep g : (N.V →L[ℂ] N.V)ˣ) : N.V →L[ℂ] N.V)
 ```
 
-**`GlobalGaugeGroup.MatterField.prod`**, a def, [line 113](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L113).
+**`GlobalGaugeGroup.MatterField.prod`**, a def, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L113).
 
 > The direct sum of two matter fields of the same mass weight and statistics, as one
 > field valued in `M.V × N.V`, on which the global gauge group and the Lorentz group act
@@ -97,25 +97,25 @@ noncomputable def prod (_h : M.massWeight = N.massWeight) (_hσ : M.statistic = 
     G.MatterField
 ```
 
-**`GlobalGaugeGroup.MatterField.prod_V`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L124).
+**`GlobalGaugeGroup.MatterField.prod_V`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L124).
 
 ```lean
 lemma prod_V : (prod M N h hσ).V = (M.V × N.V)
 ```
 
-**`GlobalGaugeGroup.MatterField.prod_repLorentz`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L127).
+**`GlobalGaugeGroup.MatterField.prod_repLorentz`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L127).
 
 ```lean
 lemma prod_repLorentz : (prod M N h hσ).repLorentz = M.repLorentz.prod N.repLorentz
 ```
 
-**`GlobalGaugeGroup.MatterField.prod_massWeight`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L130).
+**`GlobalGaugeGroup.MatterField.prod_massWeight`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L130).
 
 ```lean
 lemma prod_massWeight : (prod M N h hσ).massWeight = M.massWeight
 ```
 
-**`GlobalGaugeGroup.MatterField.prod_statistic`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L133).
+**`GlobalGaugeGroup.MatterField.prod_statistic`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L133).
 
 ```lean
 lemma prod_statistic : (prod M N h hσ).statistic = M.statistic
@@ -129,7 +129,7 @@ lemma prod_statistic : (prod M N h hσ).statistic = M.statistic
 > is the last field, that the componentwise algebra action still generates the componentwise
 > jet action.
 
-**`GlobalGaugeGroup.MatterField.repJetProd`**, a def, [line 164](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L164).
+**`GlobalGaugeGroup.MatterField.repJetProd`**, a def, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L164).
 
 > The jet gauge action of a direct sum, the two actions read through the
 > identification of the jets of `M.V × N.V` with the pair of jets.
@@ -139,7 +139,7 @@ noncomputable def repJetProd :
     Representation ℂ G.gaugeJetGroup (SpaceTimeAlgebra ⊗[ℂ] (M.V × N.V))
 ```
 
-**`GlobalGaugeGroup.MatterField.repJetProd_apply`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L170).
+**`GlobalGaugeGroup.MatterField.repJetProd_apply`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L170).
 
 ```lean
 lemma repJetProd_apply (U : G.gaugeJetGroup) (z : SpaceTimeAlgebra ⊗[ℂ] (M.V × N.V)) :
@@ -147,7 +147,7 @@ lemma repJetProd_apply (U : G.gaugeJetGroup) (z : SpaceTimeAlgebra ⊗[ℂ] (M.V
       jetProdEquiv.symm (M.repJet U (jetProdEquiv z).1, N.repJet U (jetProdEquiv z).2)
 ```
 
-**`GlobalGaugeGroup.MatterField.repAlgebraProd`**, a def, [line 175](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L175).
+**`GlobalGaugeGroup.MatterField.repAlgebraProd`**, a def, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L175).
 
 > The infinitesimal action of a direct sum, the two actions on the two summands.
 
@@ -155,14 +155,14 @@ lemma repJetProd_apply (U : G.gaugeJetGroup) (z : SpaceTimeAlgebra ⊗[ℂ] (M.V
 noncomputable def repAlgebraProd : G.lieSubalgebra →ₗ[ℝ] (M.V × N.V) →ₗ[ℂ] (M.V × N.V)
 ```
 
-**`GlobalGaugeGroup.MatterField.repAlgebraProd_apply`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L183).
+**`GlobalGaugeGroup.MatterField.repAlgebraProd_apply`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L183).
 
 ```lean
 lemma repAlgebraProd_apply (c : G.lieSubalgebra) :
     repAlgebraProd M N c = (M.repAlgebra c).prodMap (N.repAlgebra c)
 ```
 
-**`GlobalGaugeGroup.MatterField.repCoeff_repJetProd`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L189).
+**`GlobalGaugeGroup.MatterField.repCoeff_repJetProd`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L189).
 
 > The base-point Taylor coefficients of the summed jet action are the pair of the
 > coefficients of the summands, since `jetOfConstant`, `jetIteratedDeriv` and `jetEval` all act
@@ -175,7 +175,7 @@ lemma repCoeff_repJetProd (U : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fin 3))
         (GlobalGaugeGroup.repCoeff N.repJet U x)
 ```
 
-**`GlobalGaugeGroup.MatterField.repJetProd_smul`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L203).
+**`GlobalGaugeGroup.MatterField.repJetProd_smul`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L203).
 
 > The componentwise jet action is fibrewise.
 
@@ -185,7 +185,7 @@ lemma repJetProd_smul (U : G.gaugeJetGroup) (χ : SpaceTimeAlgebra)
       U z
 ```
 
-**`GlobalGaugeGroup.MatterField.isInfinitesimalActionOf_repAlgebraProd`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L213).
+**`GlobalGaugeGroup.MatterField.isInfinitesimalActionOf_repAlgebraProd`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L213).
 
 > The componentwise algebra action generates the componentwise jet action. Both laws
 > of `IsInfinitesimalActionOf` are the corresponding laws of the summands, read through
@@ -202,7 +202,7 @@ lemma isInfinitesimalActionOf_repAlgebraProd :
 > The Lie algebra action and the jet gauge action that the direct sum inherits from its
 > representation are the componentwise ones.
 
-**`GlobalGaugeGroup.MatterField.lieAlgebraRep_prod`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L241).
+**`GlobalGaugeGroup.MatterField.lieAlgebraRep_prod`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L241).
 
 > The Lie algebra acts on a direct sum componentwise, since the exponential of `dρ_M(X) × dρ_N(X)`
 > is the pair of exponentials.
@@ -212,7 +212,7 @@ lemma lieAlgebraRep_prod (X : G.lieSubalgebra) :
     lieAlgebraRep (prod M N h hσ) X = (lieAlgebraRep M X).prodMap (lieAlgebraRep N X)
 ```
 
-**`GlobalGaugeGroup.MatterField.prod_repAlgebra`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L258).
+**`GlobalGaugeGroup.MatterField.prod_repAlgebra`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L258).
 
 > The Lie algebra of a direct sum acts componentwise.
 
@@ -220,7 +220,7 @@ lemma lieAlgebraRep_prod (X : G.lieSubalgebra) :
 lemma prod_repAlgebra : (prod M N h hσ).repAlgebra = repAlgebraProd M N
 ```
 
-**`GlobalGaugeGroup.MatterField.prod_repJet`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L266).
+**`GlobalGaugeGroup.MatterField.prod_repJet`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L266).
 
 > The gauge jets act on a direct sum componentwise, since both actions are generated by the
 > componentwise action of the Lie algebra, and agree at the base point.
@@ -231,7 +231,7 @@ lemma prod_repJet : (prod M N h hσ).repJet = repJetProd M N
 
 ## D. The component space of a direct sum
 
-**`FieldDerivSpace.prodEquiv`**, a def, [line 288](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L288).
+**`FieldDerivSpace.prodEquiv`**, a def, [line 288](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean#L288).
 
 > The component space of a direct sum splits. The component functions of the direct
 > sum `M.prod N h hσ` are those of `M` together with those of `N`, since the dual and the conjugate
@@ -251,4 +251,4 @@ noncomputable def _root_.FieldDerivSpace.prodEquiv (M N : G.MatterField)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Prod.lean)

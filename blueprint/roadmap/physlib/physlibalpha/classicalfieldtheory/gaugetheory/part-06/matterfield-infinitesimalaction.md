@@ -8,7 +8,7 @@ proof: formalized
 
 # The infinitesimal action underlying a matter representation
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.InfinitesimalAction`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean): 27 declarations, 25 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.InfinitesimalAction`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean): 27 declarations, 25 with a docstring.
 
 > The compatibility of a Lie-algebra action with a jet representation, and the covariance of the
 > covariant derivative it implies.
@@ -68,7 +68,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Infinitesi
 
 ## A. The infinitesimal action underlying a representation
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf`**, a structure, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L126).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf`**, a structure, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L126).
 
 > `act` is the *infinitesimal action* of the gauge algebra underlying the
 > representation `rep` of the jet gauge group, when the base-point Taylor
@@ -103,7 +103,7 @@ structure IsInfinitesimalActionOf (G : GlobalGaugeGroup κ)
         act (G.adjointCoeff U p.1 c) ∘ₗ repCoeff rep U p.2).sum)
 ```
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.repDualCoeff_cons`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L143).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.repDualCoeff_cons`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L143).
 
 > The dual form of the Leibniz law. The once-more-derived dual coefficient is
 > minus the antidiagonal convolution of dual coefficients against `act` of the
@@ -123,7 +123,7 @@ lemma IsInfinitesimalActionOf.repDualCoeff_cons
 
 ## B. The covariant derivative preserves the transformation law
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.actionFam_repDualCoeff`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L179).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.actionFam_repDualCoeff`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L179).
 
 > The action of families against the dual representation coefficients, the
 > antidiagonal convolution mixing the adjoint transport on the field slot with the
@@ -142,7 +142,7 @@ lemma IsInfinitesimalActionOf.actionFam_repDualCoeff
           (g ∘ₗ repDualCoeff rep U p.2) φ).sum
 ```
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_cons`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L211).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_cons`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L211).
 
 > If `F` transforms by the Leibniz law of `rep`, the transformation of its `κ ::ₘ s`-derived
 > symbols has the extra derivative traced through `IsInfinitesimalActionOf.repDualCoeff_cons`,
@@ -166,7 +166,7 @@ lemma IsInfinitesimalActionOf.repGauge_cons (hact : IsInfinitesimalActionOf G ac
                 (-G.maurerCartan U⁻¹ κ)))))).sum).sum
 ```
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.sum_actionFam_conv_eq`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L245).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.sum_actionFam_conv_eq`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L245).
 
 > The action of the transformed gauge-field symbols on the transformed matter symbols,
 > summed over the antidiagonal, is the antidiagonal convolution of the derived action `A_ρ · F`
@@ -187,7 +187,7 @@ lemma IsInfinitesimalActionOf.sum_actionFam_conv_eq (hact : IsInfinitesimalActio
         actionFamConv A act ρ F p.2 (repDualCoeff rep U⁻¹ p.1 φ)).sum
 ```
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_actionFamConv`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L298).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_actionFamConv`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L298).
 
 > The all-orders gauge transformation of the derived action `A_ρ · F` for `F`
 > transforming by the Leibniz law of `rep`. Since `F` transforms homogeneously, only one
@@ -212,7 +212,7 @@ lemma IsInfinitesimalActionOf.repGauge_actionFamConv (hact : IsInfinitesimalActi
                 (-G.maurerCartan U⁻¹ ρ)))))).sum).sum
 ```
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_covDerivAction`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L354).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_covDerivAction`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L354).
 
 > The covariant derivative preserves the transformation law. If each derivative symbol of `F`
 > transforms by the Leibniz convolution of the coefficients of `rep`, and `act` is the
@@ -234,7 +234,7 @@ lemma IsInfinitesimalActionOf.repGauge_covDerivAction (hact : IsInfinitesimalAct
         (repDualCoeff rep U⁻¹ p.1 φ)).sum
 ```
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_covDerivIter`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L399).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_covDerivIter`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L399).
 
 > Every iterated covariant derivative preserves the transformation law. If each derivative
 > symbol of `F` transforms by the Leibniz convolution of the coefficients of `rep`, and `act` is
@@ -254,7 +254,7 @@ lemma IsInfinitesimalActionOf.repGauge_covDerivIter (hact : IsInfinitesimalActio
         (repDualCoeff rep U⁻¹ p.1 φ)).sum
 ```
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_covDerivIter_zero`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L415).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.repGauge_covDerivIter_zero`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L415).
 
 > The underived symbol of an iterated covariant derivative transforms through the
 > base-point coefficient alone, since the antidiagonal of the empty multiset has a single term.
@@ -272,7 +272,7 @@ lemma IsInfinitesimalActionOf.repGauge_covDerivIter_zero
 
 ## C. The conjugate action and the conjugate representation
 
-**`GlobalGaugeGroup.actionConj`**, a def, [line 438](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L438).
+**`GlobalGaugeGroup.actionConj`**, a def, [line 438](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L438).
 
 > The conjugate of an infinitesimal action. It is the same maps, read on the conjugate
 > module, the generators of the conjugate representation.
@@ -282,14 +282,14 @@ noncomputable def actionConj (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V)
     G.lieSubalgebra →ₗ[ℝ] ConjModule V →ₗ[ℂ] ConjModule V
 ```
 
-**`GlobalGaugeGroup.actionConj_apply`**, a lemma, [line 445](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L445).
+**`GlobalGaugeGroup.actionConj_apply`**, a lemma, [line 445](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L445).
 
 ```lean
 lemma actionConj_apply (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V) (c : G.lieSubalgebra) :
     actionConj act c = ConjModule.endConj (act c)
 ```
 
-**`GlobalGaugeGroup.conjJetEquiv`**, a def, [line 452](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L452).
+**`GlobalGaugeGroup.conjJetEquiv`**, a def, [line 452](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L452).
 
 > The identification of the jets of a conjugate field with the conjugates of the
 > jets. Conjugation is monoidal, and the star of the jet-ring factor absorbs the
@@ -301,7 +301,7 @@ noncomputable def conjJetEquiv :
     ConjModule (SpaceTimeAlgebra ⊗[ℂ] V) ≃ₗ[ℂ] SpaceTimeAlgebra ⊗[ℂ] ConjModule V
 ```
 
-**`GlobalGaugeGroup.conjJetEquiv_conjEquiv_tmul`**, a lemma, [line 457](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L457).
+**`GlobalGaugeGroup.conjJetEquiv_conjEquiv_tmul`**, a lemma, [line 457](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L457).
 
 ```lean
 lemma conjJetEquiv_conjEquiv_tmul (g : SpaceTimeAlgebra) (u : V) :
@@ -309,7 +309,7 @@ lemma conjJetEquiv_conjEquiv_tmul (g : SpaceTimeAlgebra) (u : V) :
       = star g ⊗ₜ[ℂ] conjEquiv (k := ℂ) (M := V) u
 ```
 
-**`GlobalGaugeGroup.repConj_conjJetEquiv`**, a lemma, [line 470](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L470).
+**`GlobalGaugeGroup.repConj_conjJetEquiv`**, a lemma, [line 470](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L470).
 
 > The conjugate representation acts through `conjJetEquiv` by the original maps.
 
@@ -321,7 +321,7 @@ lemma repConj_conjJetEquiv (rep : Representation ℂ G.gaugeJetGroup (SpaceTimeA
       = conjJetEquiv (conjEquiv (k := ℂ) (M := SpaceTimeAlgebra ⊗[ℂ] V) (rep U w))
 ```
 
-**`GlobalGaugeGroup.repCoeff_repConj`**, a lemma, [line 483](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L483).
+**`GlobalGaugeGroup.repCoeff_repConj`**, a lemma, [line 483](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L483).
 
 > The base-point Taylor coefficients of the conjugate representation are the
 > conjugated coefficients. The derivative directions are real, so conjugation passes
@@ -334,7 +334,7 @@ lemma repCoeff_repConj (rep : Representation ℂ G.gaugeJetGroup (SpaceTimeAlgeb
       = ConjModule.endConj (repCoeff rep U x)
 ```
 
-**`GlobalGaugeGroup.repCoeff_repConj_zero_eq_id`**, a lemma, [line 531](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L531).
+**`GlobalGaugeGroup.repCoeff_repConj_zero_eq_id`**, a lemma, [line 531](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L531).
 
 > The base-point triviality of the zeroth Taylor coefficient passes to the
 > conjugate representation.
@@ -345,7 +345,7 @@ lemma repCoeff_repConj_zero_eq_id {W : G.gaugeJetGroup}
     repCoeff (FieldDerivSpace.repConj rep) W 0 = LinearMap.id
 ```
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.conj`**, a lemma, [line 540](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L540).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.conj`**, a lemma, [line 540](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L540).
 
 > The conjugate of an infinitesimal action underlies the conjugate
 > representation. Conjugating the Taylor coefficients preserves both the
@@ -363,7 +363,7 @@ lemma IsInfinitesimalActionOf.conj (h : IsInfinitesimalActionOf G act rep) :
 > Taylor coefficient, by its values at the base point: `repCoeff_cons` expresses each
 > coefficient through coefficients of lower order.
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.repCoeff_eq_of_repCoeff_zero`**, a lemma, [line 579](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L579).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.repCoeff_eq_of_repCoeff_zero`**, a lemma, [line 579](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L579).
 
 > Two representations with the same infinitesimal action and the same base-point values
 > of a gauge jet have the same Taylor coefficients at that jet.
@@ -376,7 +376,7 @@ lemma IsInfinitesimalActionOf.repCoeff_eq_of_repCoeff_zero
     repCoeff rep U x = repCoeff rep' U x
 ```
 
-**`GlobalGaugeGroup.IsInfinitesimalActionOf.eq_of_repCoeff_zero`**, a lemma, [line 597](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L597).
+**`GlobalGaugeGroup.IsInfinitesimalActionOf.eq_of_repCoeff_zero`**, a lemma, [line 597](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L597).
 
 > A fibrewise representation is determined by its infinitesimal action and its
 > base-point values. Two fibrewise representations generated by the same action, with the
@@ -395,7 +395,7 @@ lemma IsInfinitesimalActionOf.eq_of_repCoeff_zero [FiniteDimensional ℂ V]
 > If pure jets act trivially at the base point, the base-point action of a jet is that of the
 > constant jet of its value.
 
-**`GlobalGaugeGroup.repCoeff_zero_eq_ofConstant_eval`**, a lemma, [line 626](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L626).
+**`GlobalGaugeGroup.repCoeff_zero_eq_ofConstant_eval`**, a lemma, [line 626](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L626).
 
 > If pure jets act trivially at the base point, the zeroth Taylor coefficient of a jet
 > is that of the constant jet of its value. Every jet is a pure jet times the constant jet
@@ -412,7 +412,7 @@ lemma repCoeff_zero_eq_ofConstant_eval
     repCoeff rep U 0 = repCoeff rep (G.gaugeJetOfConstant (G.evalGaugeJet U)) 0
 ```
 
-**`GlobalGaugeGroup.repDualCoeff_inv_zero_eq_ofConstant_eval`**, a lemma, [line 644](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L644).
+**`GlobalGaugeGroup.repDualCoeff_inv_zero_eq_ofConstant_eval`**, a lemma, [line 644](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L644).
 
 > If pure jets act trivially at the base point, the dual base-point coefficient of the
 > inverse of a jet is that of the inverse of the constant jet of its value.
@@ -433,7 +433,7 @@ lemma repDualCoeff_inv_zero_eq_ofConstant_eval
 > action `M.repJet` form such a pair, by the Leibniz and intertwining laws of
 > `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.GaugeJetAction`.
 
-**`GlobalGaugeGroup.MatterField.repCoeff_repJet`**, a lemma, [line 672](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L672).
+**`GlobalGaugeGroup.MatterField.repCoeff_repJet`**, a lemma, [line 672](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L672).
 
 > The base-point Taylor coefficients of the jet action are those of the jet action as a
 > representation.
@@ -443,7 +443,7 @@ lemma repCoeff_repJet (U : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fin 3)) :
     GlobalGaugeGroup.repCoeff M.repJet U x = M.repCoeff U x
 ```
 
-**`GlobalGaugeGroup.MatterField.isInfinitesimalActionOf`**, a lemma, [line 677](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L677).
+**`GlobalGaugeGroup.MatterField.isInfinitesimalActionOf`**, a lemma, [line 677](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L677).
 
 > The action `dρ` of the Lie algebra is the infinitesimal action underlying the jet action
 > of the gauge jets.
@@ -454,7 +454,7 @@ lemma isInfinitesimalActionOf : G.IsInfinitesimalActionOf M.repAlgebra M.repJet
 
 ## G. Pure jets act trivially
 
-**`GlobalGaugeGroup.MatterField.repCoeff_zero_of_eval_eq_one`**, a lemma, [line 688](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L688).
+**`GlobalGaugeGroup.MatterField.repCoeff_zero_of_eval_eq_one`**, a lemma, [line 688](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L688).
 
 > Pure jets act trivially at the base point. A jet of value one has identity zeroth Taylor
 > coefficient on the target space, for every matter field.
@@ -466,7 +466,7 @@ lemma repCoeff_zero_of_eval_eq_one {W : G.gaugeJetGroup} (hW : G.evalGaugeJet W 
 
 ## H. Compatibility of the gauge and Lorentz actions
 
-**`GlobalGaugeGroup.MatterField.GaugeLorentzCommute`**, a def, [line 701](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L701).
+**`GlobalGaugeGroup.MatterField.GaugeLorentzCommute`**, a def, [line 701](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L701).
 
 > The gauge and Lorentz representations of a matter field commute.
 
@@ -474,7 +474,7 @@ lemma repCoeff_zero_of_eval_eq_one {W : G.gaugeJetGroup} (hW : G.evalGaugeJet W 
 def GaugeLorentzCommute : Prop
 ```
 
-**`GlobalGaugeGroup.MatterField.GaugeLorentzCompatible`**, a def, [line 713](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L713).
+**`GlobalGaugeGroup.MatterField.GaugeLorentzCompatible`**, a def, [line 713](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L713).
 
 > The internal gauge symmetry of the matter field commutes with its Lorentz symmetry, that
 > is, the action of the Lie algebra commutes with the Lorentz representation on the target
@@ -489,7 +489,7 @@ def GaugeLorentzCommute : Prop
 def GaugeLorentzCompatible : Prop
 ```
 
-**`GlobalGaugeGroup.MatterField.GaugeLorentzCommute.gaugeLorentzCompatible`**, a lemma, [line 721](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L721).
+**`GlobalGaugeGroup.MatterField.GaugeLorentzCommute.gaugeLorentzCompatible`**, a lemma, [line 721](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean#L721).
 
 > If the gauge and Lorentz representations commute, so do the Lie algebra action and the
 > Lorentz representation, the Lie algebra action being the derivative of the gauge
@@ -509,4 +509,4 @@ lemma GaugeLorentzCommute.gaugeLorentzCompatible (h : M.GaugeLorentzCommute) :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/InfinitesimalAction.lean)

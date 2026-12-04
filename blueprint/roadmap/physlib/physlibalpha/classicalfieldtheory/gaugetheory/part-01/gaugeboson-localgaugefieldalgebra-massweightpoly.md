@@ -8,7 +8,7 @@ proof: formalized
 
 # The mass-weight polynomial on the gauge-boson jet algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.MassWeightPoly`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean): 16 declarations, 14 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.MassWeightPoly`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean): 16 declarations, 14 with a docstring.
 
 > The mass-weight grading of the gauge-boson jet algebra, as an algebra map into polynomials.
 
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeF
 
 ## A. The mass-weight polynomial of a component function
 
-**`LocalGaugeFieldAlgebra.monomialₗ`**, a def, [line 74](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L74).
+**`LocalGaugeFieldAlgebra.monomialₗ`**, a def, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L74).
 
 > The monomial map into polynomials over the complexified jet algebra, as a map of
 > `ℝ`-modules rather than of modules over the complexified jet algebra.
@@ -58,14 +58,14 @@ noncomputable def monomialₗ (n : ℕ) :
       Polynomial (ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.monomialₗ_apply`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L80).
+**`LocalGaugeFieldAlgebra.monomialₗ_apply`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L80).
 
 ```lean
 lemma monomialₗ_apply (n : ℕ) (x : ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G) :
     (monomialₗ (G := G)) n x = Polynomial.monomial n x
 ```
 
-**`LocalGaugeFieldAlgebra.ιComplex`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L85).
+**`LocalGaugeFieldAlgebra.ιComplex`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L85).
 
 > A component function, viewed inside the complexified jet algebra, the generator
 > `∂_s A_μ^φ` tensored with the scalar one.
@@ -75,7 +75,7 @@ noncomputable def ιComplex :
     (GaugeBoson.FieldDerivSpace G) →ₗ[ℝ] ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G
 ```
 
-**`LocalGaugeFieldAlgebra.ιComplex_apply`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L91).
+**`LocalGaugeFieldAlgebra.ιComplex_apply`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L91).
 
 ```lean
 lemma ιComplex_apply (x : (GaugeBoson.FieldDerivSpace G)) :
@@ -83,7 +83,7 @@ lemma ιComplex_apply (x : (GaugeBoson.FieldDerivSpace G)) :
       (1 : ℂ) ⊗ₜ[ℝ] SymmetricAlgebra.ι ℝ (GaugeBoson.FieldDerivSpace G) x
 ```
 
-**`LocalGaugeFieldAlgebra.jetComponentPoly`**, a def, [line 98](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L98).
+**`LocalGaugeFieldAlgebra.jetComponentPoly`**, a def, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L98).
 
 > The mass-weight polynomial of a component function, the linear map sending the symbol
 > `∂_s A^φ` to `X ^ (2 + 2 |s|)` times itself, read off from the multiset basis of the real
@@ -95,7 +95,7 @@ noncomputable def jetComponentPoly :
       Polynomial (ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.jetComponentPoly_basisMultiset_tmul`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L108).
+**`LocalGaugeFieldAlgebra.jetComponentPoly_basisMultiset_tmul`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L108).
 
 > On the symbol `∂_s A^φ` the component map is the monomial of degree `2 + 2 |s|`. The
 > gauge field contributes two and each derivative two more.
@@ -110,7 +110,7 @@ lemma jetComponentPoly_basisMultiset_tmul (s : Multiset (Fin 1 ⊕ Fin 3))
 
 ## B. The mass-weight polynomial on the real jet algebra
 
-**`LocalGaugeFieldAlgebra.massWeightPoly`**, a def, [line 125](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L125).
+**`LocalGaugeFieldAlgebra.massWeightPoly`**, a def, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L125).
 
 > The mass-weight polynomial on the gauge-boson jet algebra, the `ℝ`-algebra map sending
 > a generator of mass weight `n` to `X ^ n` times its image in the complexification. It
@@ -122,7 +122,7 @@ noncomputable def massWeightPoly :
       Polynomial (ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.massWeightPoly_ι`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L133).
+**`LocalGaugeFieldAlgebra.massWeightPoly_ι`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L133).
 
 > On a component function the mass-weight polynomial is the component-function map.
 
@@ -132,7 +132,7 @@ lemma massWeightPoly_ι (x : (GaugeBoson.FieldDerivSpace G)) :
       jetComponentPoly x
 ```
 
-**`LocalGaugeFieldAlgebra.massWeightPoly_iteratedJetDeriv_ofA`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L140).
+**`LocalGaugeFieldAlgebra.massWeightPoly_iteratedJetDeriv_ofA`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L140).
 
 > The generator `∂_s A_μ^φ` is a monomial eigenvector of mass weight `2 + 2 |s|`.
 
@@ -148,7 +148,7 @@ lemma massWeightPoly_iteratedJetDeriv_ofA (s : Multiset (Fin 1 ⊕ Fin 3))
 
 ## C. The mass-weight polynomial on the complexification
 
-**`LocalGaugeFieldAlgebra.complexMassWeightPoly`**, a def, [line 159](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L159).
+**`LocalGaugeFieldAlgebra.complexMassWeightPoly`**, a def, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L159).
 
 > The mass-weight polynomial on the complexified gauge-boson jet algebra, the `ℂ`-algebra
 > map obtained from the real one by extending the scalars, the grading the jet algebra of
@@ -160,7 +160,7 @@ noncomputable def complexMassWeightPoly :
       Polynomial (ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.complexMassWeightPoly_tmul`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L170).
+**`LocalGaugeFieldAlgebra.complexMassWeightPoly_tmul`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L170).
 
 > On a pure tensor the complexified grading is the scalar times the real grading.
 
@@ -170,7 +170,7 @@ lemma complexMassWeightPoly_tmul (z : ℂ) (x : LocalGaugeFieldAlgebra G) :
       Polynomial.C (z ⊗ₜ[ℝ] (1 : LocalGaugeFieldAlgebra G)) * massWeightPoly x
 ```
 
-**`LocalGaugeFieldAlgebra.complexMassWeightPoly_tmul_iteratedJetDeriv_ofA`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L179).
+**`LocalGaugeFieldAlgebra.complexMassWeightPoly_tmul_iteratedJetDeriv_ofA`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L179).
 
 > The generator `∂_s A_μ^φ` of the complexified jet algebra, with any complex coefficient,
 > is a monomial eigenvector of mass weight `2 + 2 |s|`.
@@ -187,7 +187,7 @@ lemma complexMassWeightPoly_tmul_iteratedJetDeriv_ofA (z : ℂ)
 
 ## D. Evaluating the mass-weight polynomial
 
-**`LocalGaugeFieldAlgebra.jetComponentPoly_eval_one`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L199).
+**`LocalGaugeFieldAlgebra.jetComponentPoly_eval_one`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L199).
 
 > Setting the formal variable to one collapses the component map back to the component
 > function it graded. The derivative monomials span, so it is enough to check this on the
@@ -198,7 +198,7 @@ lemma jetComponentPoly_eval_one (x : (GaugeBoson.FieldDerivSpace G)) :
     ((jetComponentPoly (G := G)) x).eval 1 = ιComplex x
 ```
 
-**`LocalGaugeFieldAlgebra.jetComponentPoly_eval_algebraMap`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L220).
+**`LocalGaugeFieldAlgebra.jetComponentPoly_eval_algebraMap`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L220).
 
 > Setting the formal variable to a real number `c` turns the component map into the
 > mass-weight scaling by `c`. It is enough to check this on the multiset basis, where both
@@ -210,7 +210,7 @@ lemma jetComponentPoly_eval_algebraMap (c : ℝ) (x : GaugeBoson.FieldDerivSpace
       ιComplex (GaugeBoson.FieldDerivSpace.massWeightScale G c x)
 ```
 
-**`LocalGaugeFieldAlgebra.massWeightPoly_eval_one`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L240).
+**`LocalGaugeFieldAlgebra.massWeightPoly_eval_one`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L240).
 
 > Setting the formal variable to one recovers the original element, viewed in the
 > complexification.
@@ -222,7 +222,7 @@ lemma massWeightPoly_eval_one (x : LocalGaugeFieldAlgebra G) :
         (B := LocalGaugeFieldAlgebra G) x
 ```
 
-**`LocalGaugeFieldAlgebra.complexMassWeightPoly_eval_one`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L258).
+**`LocalGaugeFieldAlgebra.complexMassWeightPoly_eval_one`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean#L258).
 
 > Setting the formal variable to one recovers the original element of the complexified
 > jet algebra. The mass-weight pieces sum back to it.
@@ -238,4 +238,4 @@ lemma complexMassWeightPoly_eval_one (y : ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassWeightPoly.lean)

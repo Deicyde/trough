@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: Cosmology.FLRW.FriedmannEquation.ContinuityEquation, Cosmology.FLRW.FriedmannEquation.deriv_firstOrderFriedmann, Cosmology.FLRW.FriedmannEquation.continuityEquation_of_friedmann, Cosmology.FLRW.FriedmannEquation.secondOrderFriedmann_of_continuityEquation, Cosmology.FLRW.FriedmannSolution.continuityEquation, Cosmology.FLRW.FriedmannEquation.barotropicPressure, Cosmology.FLRW.FriedmannEquation.deriv_of_continuityEquation_barotropic, Cosmology.FLRW.FriedmannEquation.density_scaling
+lean: Cosmology.FLRW.FriedmannEquation.ContinuityEquation, Cosmology.FLRW.FriedmannEquation.deriv_firstOrderFriedmann, Cosmology.FLRW.FriedmannEquation.continuityEquation_of_friedmann, Cosmology.FLRW.FriedmannEquation.secondOrderFriedmann_of_continuityEquation, Cosmology.FLRW.FriedmannSolution.continuityEquation, Cosmology.CosmicFluid.EquationOfState, Cosmology.FLRW.FriedmannEquation.deriv_of_continuityEquation_eos, Cosmology.FLRW.FriedmannEquation.deriv_of_continuityEquation_barotropic
 statement: formalized
 proof: formalized
 ---
 
 # Matter content of FLRW cosmology
 
-The module `Physlib.Cosmology.FLRW.MatterContent`, [Physlib/Cosmology/FLRW/MatterContent.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean): 15 declarations, 15 with a docstring.
+The module `Physlib.Cosmology.FLRW.MatterContent`, [Physlib/Cosmology/FLRW/MatterContent.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean): 16 declarations, 16 with a docstring.
 
 ## i. Overview
 
@@ -25,10 +25,11 @@ The module `Physlib.Cosmology.FLRW.MatterContent`, [Physlib/Cosmology/FLRW/Matte
 > the continuity equation is derived from them; accordingly, the proposition
 > `FLRW.FriedmannSolution` consists of the two Friedmann equations, and the continuity equation is
 > the lemma `FLRW.FriedmannSolution.continuityEquation`. For a barotropic equation of state
-> `p = w ρ c²` with
-> constant `w`, the continuity equation gives the density scaling law `ρ ∝ a^(-3(1+w))`,
-> specialised to dust, radiation and vacuum energy; and the cosmological constant is equivalent
-> to a `w = -1` fluid of density `ρ_Λ = Λ c² / (8 π G)`. …
+> `p = w ρ c²` with constant `w`, the continuity equation gives the density scaling law
+> `ρ ∝ a^(-3(1+w))`, specialised to dust, radiation and vacuum energy;
+> `CosmicFluid.EquationOfState` lets the equation-of-state parameter `w` depend on time, as in
+> models of dynamical dark energy, with constant `w` as its barotropic case; and the cosmological
+> constant is equivalent to a `w = -1` fluid of density `ρ_Λ = Λ c² / (8 π G)`. …
 >
 > Time derivatives of curves `Time → ℝ` are computed through the bridge
 > `Time.hasDerivAt_mk_of_differentiableAt` to Mathlib's `HasDerivAt` on `ℝ`.
@@ -44,21 +45,32 @@ The module `Physlib.Cosmology.FLRW.MatterContent`, [Physlib/Cosmology/FLRW/Matte
 >   from the first-order equation and the continuity equation when `∂ₜ a ≠ 0`.
 > - `FLRW.FriedmannSolution.continuityEquation`: the continuity equation holds on the interval of
 >   an FLRW model whose cosmic fluid solves the Friedmann equations.
-> - `barotropicPressure`: `p = w ρ c²`; `density_scaling`: under the barotropic continuity
->   equation at all times, `ρ t = ρ t₀ (a t / a t₀)^(-3(1+w))`; `continuityEquation_of_scaling`:
->   the converse; `density_scaling_dust`, `density_scaling_radiation`,
->   `density_scaling_vacuum`: `ρ ∝ a⁻³`, `ρ ∝ a⁻⁴`, `ρ` constant.
+> - `CosmicFluid.EquationOfState`: the condition `p = w ρ c²` on the pressure of a cosmic fluid,
+>   with an equation-of-state parameter `w` that may depend on time;
+>   `deriv_of_continuityEquation_eos`: under its continuity equation,
+>   `∂ₜ ρ = -3 (1 + w) H ρ`.
+> - `density_scaling`: under the barotropic
+>   continuity equation at all times, `ρ t = ρ t₀ (a t / a t₀)^(-3(1+w))`;
+>   `continuityEquation_of_scaling`: the converse; `density_scaling_dust`,
+>   `density_scaling_radiation`, `density_scaling_vacuum`: `ρ ∝ a⁻³`, `ρ ∝ a⁻⁴`, `ρ` constant.
 > - `firstOrderFriedmann_iff_lambdaFluid`, `secondOrderFriedmann_iff_lambdaFluid`: the Friedmann
 >   equations with `Λ` are the Friedmann equations without `Λ` for the fluid `ρ + ρ_Λ`, `p + p_Λ`,
 >   where `ρ_Λ = Λ c² / (8 π G)` and `p_Λ = - ρ_Λ c²` (`cosmologicalConstantDensity` and
 >   `cosmologicalConstantPressure`, defined in `Physlib.Cosmology.FLRW.Basic`);
->   `cosmologicalConstantPressure_eq_barotropic`: `p_Λ` is the `w = -1` barotropic pressure.
+>   `equationOfState_cosmologicalConstant`: `p_Λ` and `ρ_Λ` obey the `w = -1` equation of state.
+
+## iv. References
+
+> * D. Tong, Cosmology, Cambridge Part II lecture notes (2019), Section 1.2.1 (perfect fluids: the
+>   energy density and the pressure are two quantities, related by the equation of state
+>   `P = P(ρ)`, with `P = w ρ` as in (1.35)),
+>   https://davidtong.org/pdfs/teaching/cosmology/cosmo.pdf [ref: tong\_cosmology]
 
 ## A. The continuity equation
 
 ### A.1. The definition
 
-**`Cosmology.FLRW.FriedmannEquation.ContinuityEquation`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L97).
+**`Cosmology.FLRW.FriedmannEquation.ContinuityEquation`**, a def, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L109).
 
 > The continuity equation of the cosmic fluid at the instant `t`:
 > `∂ₜ ρ + 3 H (ρ + p / c²) = 0`, with `H = hubbleConstant a`.
@@ -69,7 +81,7 @@ def ContinuityEquation (a ρ p : Time → ℝ) (c : SpeedOfLight) (t : Time) : P
 
 ### A.2. The derivative of the first-order Friedmann equation
 
-**`Cosmology.FLRW.FriedmannEquation.deriv_firstOrderFriedmann`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L108).
+**`Cosmology.FLRW.FriedmannEquation.deriv_firstOrderFriedmann`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L120).
 
 > Differentiating the first-order Friedmann equation, assumed at all times near `t`, at `t`:
 > `2 H (a''/a - H²) = (8 π G / 3) ρ' + 2 k c² H / a²`.
@@ -84,7 +96,7 @@ lemma deriv_firstOrderFriedmann {a ρ : Time → ℝ} {k Λ G : ℝ} {c : SpeedO
 
 ### A.3. Continuity from the Friedmann equations
 
-**`Cosmology.FLRW.FriedmannEquation.continuityEquation_of_friedmann`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L138).
+**`Cosmology.FLRW.FriedmannEquation.continuityEquation_of_friedmann`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L150).
 
 > The continuity equation follows from the first-order Friedmann equation, assumed at all
 > times near `t`, and the second-order Friedmann equation at `t`; `a` must be twice
@@ -101,7 +113,7 @@ lemma continuityEquation_of_friedmann {a ρ p : Time → ℝ} {k Λ G : ℝ} {c 
 
 ### A.4. The second-order Friedmann equation from continuity
 
-**`Cosmology.FLRW.FriedmannEquation.secondOrderFriedmann_of_continuityEquation`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L163).
+**`Cosmology.FLRW.FriedmannEquation.secondOrderFriedmann_of_continuityEquation`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L175).
 
 > The second-order Friedmann equation at `t` follows from the first-order Friedmann
 > equation, assumed at all times near `t`, and the continuity equation at `t`, provided
@@ -119,7 +131,7 @@ lemma secondOrderFriedmann_of_continuityEquation {a ρ p : Time → ℝ} {k Λ G
 
 ### A.5. The continuity equation of a solution of the Friedmann equations
 
-**`Cosmology.FLRW.FriedmannSolution.continuityEquation`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L190).
+**`Cosmology.FLRW.FriedmannSolution.continuityEquation`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L202).
 
 > If the FLRW model `U` filled with the cosmic fluid `F` solves the Friedmann equations, the
 > continuity equation holds at every time of the interval `U.I` at which the energy density is
@@ -137,84 +149,108 @@ lemma _root_.Cosmology.FLRW.FriedmannSolution.continuityEquation {U : FLRW} {F :
 
 ### B.1. The equation of state
 
-**`Cosmology.FLRW.FriedmannEquation.barotropicPressure`**, a def, [line 211](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L211).
+**`Cosmology.CosmicFluid.EquationOfState`**, a def, [line 229](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L229).
 
-> The barotropic pressure `p = w ρ c²` with constant equation-of-state parameter `w`.
+> The pressure `F.p` and the density `F.ρ` of the cosmic fluid `F` obey the equation of state
+> `p = w ρ c²` at all times, with equation-of-state parameter `w`, which may depend on time. The
+> pressure of a cosmic fluid is any function of time and this is a condition on it, so `w` is the
+> ratio `p / (ρ c²)` wherever `ρ ≠ 0`. A
+> constant `w`, written `fun _ => w`, is a barotropic equation of state: dust (`w = 0`), radiation
+> (`w = 1/3`) and vacuum energy (`w = -1`). Dark-energy models such as the
+> Chevallier-Polarski-Linder parametrization let `w` evolve with the scale factor.
 
 ```lean
-noncomputable def barotropicPressure (w : ℝ) (ρ : Time → ℝ) (c : SpeedOfLight) : Time → ℝ
+def _root_.Cosmology.CosmicFluid.EquationOfState (F : CosmicFluid) (w : Time → ℝ)
+    (c : SpeedOfLight) : Prop
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.deriv_of_continuityEquation_barotropic`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L215).
+**`Cosmology.FLRW.FriedmannEquation.deriv_of_continuityEquation_eos`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L235).
+
+> Under the continuity equation with `p = w ρ c²`, `∂ₜ ρ = -3 (1 + w) H ρ`, with `w`
+> evaluated at the same time.
+
+```lean
+lemma deriv_of_continuityEquation_eos {a w : Time → ℝ} {F : CosmicFluid} {c : SpeedOfLight}
+    {t : Time} (hp : F.EquationOfState w c) (hC : ContinuityEquation a F.ρ F.p c t) :
+    ∂ₜ F.ρ t = -3 * (1 + w t) * hubbleConstant a t * F.ρ t
+```
+
+**`Cosmology.FLRW.FriedmannEquation.deriv_of_continuityEquation_barotropic`**, a lemma, [line 247](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L247).
 
 > Under the barotropic continuity equation, `∂ₜ ρ = -3 (1 + w) H ρ`.
 
 ```lean
-lemma deriv_of_continuityEquation_barotropic {a ρ : Time → ℝ} {w : ℝ} {c : SpeedOfLight}
-    {t : Time} (hC : ContinuityEquation a ρ (barotropicPressure w ρ c) c t) :
-    ∂ₜ ρ t = -3 * (1 + w) * hubbleConstant a t * ρ t
+lemma deriv_of_continuityEquation_barotropic {a : Time → ℝ} {F : CosmicFluid} {w : ℝ}
+    {c : SpeedOfLight} {t : Time} (hp : F.EquationOfState (fun _ => w) c)
+    (hC : ContinuityEquation a F.ρ F.p c t) :
+    ∂ₜ F.ρ t = -3 * (1 + w) * hubbleConstant a t * F.ρ t
 ```
 
 ### B.2. The density scaling law
 
-**`Cosmology.FLRW.FriedmannEquation.density_scaling`**, a lemma, [line 234](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L234).
+**`Cosmology.FLRW.FriedmannEquation.density_scaling`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L262).
 
 > The density scaling law: under the barotropic continuity equation at all times, with `a`
 > and `ρ` differentiable and `a > 0`, `ρ t = ρ t₀ (a t / a t₀)^(-3(1+w))`. The proof shows that
 > `ρ a^(3(1+w))` has zero derivative along the time chart.
 
 ```lean
-lemma density_scaling {a ρ : Time → ℝ} {w : ℝ} {c : SpeedOfLight} (hd1 : Differentiable ℝ a)
-    (hdρ : Differentiable ℝ ρ) (hapos : ∀ s, 0 < a s)
-    (hC : ∀ s, ContinuityEquation a ρ (barotropicPressure w ρ c) c s) (t t₀ : Time) :
-    ρ t = ρ t₀ * (a t / a t₀) ^ (-(3 * (1 + w)))
+lemma density_scaling {a : Time → ℝ} {F : CosmicFluid} {w : ℝ} {c : SpeedOfLight}
+    (hd1 : Differentiable ℝ a) (hdρ : Differentiable ℝ F.ρ) (hapos : ∀ s, 0 < a s)
+    (hp : F.EquationOfState (fun _ => w) c) (hC : ∀ s, ContinuityEquation a F.ρ F.p c s)
+    (t t₀ : Time) :
+    F.ρ t = F.ρ t₀ * (a t / a t₀) ^ (-(3 * (1 + w)))
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.continuityEquation_of_scaling`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L263).
+**`Cosmology.FLRW.FriedmannEquation.continuityEquation_of_scaling`**, a lemma, [line 292](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L292).
 
 > Conversely, `ρ = ρ₀ (a / a₀)^(-3(1+w))` satisfies the barotropic continuity equation at
 > all times, for `a` differentiable and positive.
 
 ```lean
-lemma continuityEquation_of_scaling {a : Time → ℝ} {w : ℝ} {c : SpeedOfLight} {ρ₀ a₀ : ℝ}
-    (ha₀ : a₀ ≠ 0) (hd1 : Differentiable ℝ a) (hapos : ∀ s, 0 < a s) (t : Time) :
-    ContinuityEquation a (fun s => ρ₀ * (a s / a₀) ^ (-(3 * (1 + w))))
-      (barotropicPressure w (fun s => ρ₀ * (a s / a₀) ^ (-(3 * (1 + w)))) c) c t
+lemma continuityEquation_of_scaling {a : Time → ℝ} {F : CosmicFluid} {w : ℝ}
+    {c : SpeedOfLight} {ρ₀ a₀ : ℝ} (ha₀ : a₀ ≠ 0) (hd1 : Differentiable ℝ a)
+    (hapos : ∀ s, 0 < a s) (hρ : F.ρ = fun s => ρ₀ * (a s / a₀) ^ (-(3 * (1 + w))))
+    (hp : F.EquationOfState (fun _ => w) c) (t : Time) :
+    ContinuityEquation a F.ρ F.p c t
 ```
 
 ### B.3. Dust, radiation and vacuum energy
 
-**`Cosmology.FLRW.FriedmannEquation.density_scaling_dust`**, a lemma, [line 288](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L288).
+**`Cosmology.FLRW.FriedmannEquation.density_scaling_dust`**, a lemma, [line 320](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L320).
 
 > Dust, `w = 0`: `ρ ∝ a⁻³`.
 
 ```lean
-lemma density_scaling_dust {a ρ : Time → ℝ} {c : SpeedOfLight} (hd1 : Differentiable ℝ a)
-    (hdρ : Differentiable ℝ ρ) (hapos : ∀ s, 0 < a s)
-    (hC : ∀ s, ContinuityEquation a ρ (barotropicPressure 0 ρ c) c s) (t t₀ : Time) :
-    ρ t = ρ t₀ * (a t₀ / a t) ^ 3
+lemma density_scaling_dust {a : Time → ℝ} {F : CosmicFluid} {c : SpeedOfLight}
+    (hd1 : Differentiable ℝ a) (hdρ : Differentiable ℝ F.ρ) (hapos : ∀ s, 0 < a s)
+    (hp : F.EquationOfState (fun _ => 0) c) (hC : ∀ s, ContinuityEquation a F.ρ F.p c s)
+    (t t₀ : Time) :
+    F.ρ t = F.ρ t₀ * (a t₀ / a t) ^ 3
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.density_scaling_radiation`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L298).
+**`Cosmology.FLRW.FriedmannEquation.density_scaling_radiation`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L331).
 
 > Radiation, `w = 1/3`: `ρ ∝ a⁻⁴`.
 
 ```lean
-lemma density_scaling_radiation {a ρ : Time → ℝ} {c : SpeedOfLight} (hd1 : Differentiable ℝ a)
-    (hdρ : Differentiable ℝ ρ) (hapos : ∀ s, 0 < a s)
-    (hC : ∀ s, ContinuityEquation a ρ (barotropicPressure (1 / 3) ρ c) c s) (t t₀ : Time) :
-    ρ t = ρ t₀ * (a t₀ / a t) ^ 4
+lemma density_scaling_radiation {a : Time → ℝ} {F : CosmicFluid} {c : SpeedOfLight}
+    (hd1 : Differentiable ℝ a) (hdρ : Differentiable ℝ F.ρ) (hapos : ∀ s, 0 < a s)
+    (hp : F.EquationOfState (fun _ => 1 / 3) c) (hC : ∀ s, ContinuityEquation a F.ρ F.p c s)
+    (t t₀ : Time) :
+    F.ρ t = F.ρ t₀ * (a t₀ / a t) ^ 4
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.density_scaling_vacuum`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L308).
+**`Cosmology.FLRW.FriedmannEquation.density_scaling_vacuum`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L342).
 
 > Vacuum energy, `w = -1`: `ρ` is constant.
 
 ```lean
-lemma density_scaling_vacuum {a ρ : Time → ℝ} {c : SpeedOfLight} (hd1 : Differentiable ℝ a)
-    (hdρ : Differentiable ℝ ρ) (hapos : ∀ s, 0 < a s)
-    (hC : ∀ s, ContinuityEquation a ρ (barotropicPressure (-1) ρ c) c s) (t t₀ : Time) :
-    ρ t = ρ t₀
+lemma density_scaling_vacuum {a : Time → ℝ} {F : CosmicFluid} {c : SpeedOfLight}
+    (hd1 : Differentiable ℝ a) (hdρ : Differentiable ℝ F.ρ) (hapos : ∀ s, 0 < a s)
+    (hp : F.EquationOfState (fun _ => -1) c) (hC : ∀ s, ContinuityEquation a F.ρ F.p c s)
+    (t t₀ : Time) :
+    F.ρ t = F.ρ t₀
 ```
 
 ## C. The cosmological constant as a fluid
@@ -223,7 +259,7 @@ lemma density_scaling_vacuum {a ρ : Time → ℝ} {c : SpeedOfLight} (hd1 : Dif
 > cosmological constant, and the cosmic fluid `CosmicFluid.addCosmologicalConstant` with the
 > cosmological constant folded in, are defined in `Physlib.Cosmology.FLRW.Basic`.
 
-**`Cosmology.FLRW.FriedmannEquation.firstOrderFriedmann_iff_lambdaFluid`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L327).
+**`Cosmology.FLRW.FriedmannEquation.firstOrderFriedmann_iff_lambdaFluid`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L362).
 
 > The first-order Friedmann equation with `Λ` is the first-order Friedmann equation without
 > `Λ` for the density `ρ + ρ_Λ`.
@@ -235,7 +271,7 @@ lemma firstOrderFriedmann_iff_lambdaFluid {a ρ : Time → ℝ} {k Λ G : ℝ} {
       FirstOrderFriedmann a (fun s => ρ s + cosmologicalConstantDensity Λ G c) k 0 G c t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.secondOrderFriedmann_iff_lambdaFluid`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L342).
+**`Cosmology.FLRW.FriedmannEquation.secondOrderFriedmann_iff_lambdaFluid`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L377).
 
 > The second-order Friedmann equation with `Λ` is the second-order Friedmann equation
 > without `Λ` for the density `ρ + ρ_Λ` and the pressure `p + p_Λ`.
@@ -248,14 +284,14 @@ lemma secondOrderFriedmann_iff_lambdaFluid {a ρ p : Time → ℝ} {Λ G : ℝ} 
         (fun s => p s + cosmologicalConstantPressure Λ G c) 0 G c t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.cosmologicalConstantPressure_eq_barotropic`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean#L359).
+**`Cosmology.FLRW.FriedmannEquation.equationOfState_cosmologicalConstant`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean#L395).
 
-> `p_Λ` is the barotropic pressure of `ρ_Λ` with `w = -1`.
+> The cosmological constant obeys the barotropic equation of state with `w = -1`:
+> `p_Λ = -ρ_Λ c²`.
 
 ```lean
-lemma cosmologicalConstantPressure_eq_barotropic (Λ G : ℝ) (c : SpeedOfLight) (t : Time) :
-    cosmologicalConstantPressure Λ G c
-      = barotropicPressure (-1) (fun _ => cosmologicalConstantDensity Λ G c) c t
+lemma equationOfState_cosmologicalConstant (Λ G : ℝ) (c : SpeedOfLight) :
+    (CosmicFluid.empty.addCosmologicalConstant Λ G c).EquationOfState (fun _ => -1) c
 ```
 
 …
@@ -266,4 +302,4 @@ lemma cosmologicalConstantPressure_eq_barotropic (Λ G : ℝ) (c : SpeedOfLight)
 
 ## Sources
 
-- [Physlib/Cosmology/FLRW/MatterContent.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Cosmology/FLRW/MatterContent.lean)
+- [Physlib/Cosmology/FLRW/MatterContent.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/MatterContent.lean)

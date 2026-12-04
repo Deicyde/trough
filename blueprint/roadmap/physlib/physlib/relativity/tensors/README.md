@@ -1,8 +1,8 @@
 # Tensors
 
-The folder [Physlib/Relativity/Tensors/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Relativity/Tensors): 67 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Relativity/Tensors/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors): 67 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Tensors* ([Physlib/Relativity/Tensors/API-map.md](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Relativity/Tensors/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Tensors* ([Physlib/Relativity/Tensors/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -135,7 +135,7 @@ Its references:
 - [Physlib.Relativity.Tensors.RealTensor.Basic](part-03/realtensor-basic.md)
 - [Complex Lorentz tensors from real Lorentz tensors](part-03/realtensor-tocomplex.md)
 - [Components of real Lorentz cross contractions](part-03/realtensor-contraction-crosstoend.md)
-- [Lorentz co vectors](part-03/realtensor-covector-basic.md)
+- [Lorentz covectors](part-03/realtensor-covector-basic.md)
 - [Representation of the Lorentz group on Lorentz vectors (CoVector/Representation)](part-03/realtensor-covector-representation.md)
 - [Tensorial nature of Lorentz covectors](part-03/realtensor-covector-tensorial.md)
 - [Tensor products of two real Lorentz vectors](part-03/realtensor-matrix-pre.md)
@@ -144,7 +144,7 @@ Its references:
 - [Contraction of Real Lorentz Vectors and Covectors](part-03/realtensor-representation-contraction.md)
 - [Unit tensors for real Lorentz tensors](part-03/realtensor-units-basic.md)
 - [Unit for complex Lorentz vectors (RealTensor/Units/Pre)](part-03/realtensor-units-pre.md)
-- [Lorentz Vectors](part-03/realtensor-vector-basic.md)
+- [Lorentz vectors](part-03/realtensor-vector-basic.md)
 - [Minkowski product on Lorentz vectors](part-03/realtensor-vector-minkowskiproduct.md)
 - [Representation of the Lorentz group on Lorentz vectors (Vector/Representation)](part-03/realtensor-vector-representation.md)
 

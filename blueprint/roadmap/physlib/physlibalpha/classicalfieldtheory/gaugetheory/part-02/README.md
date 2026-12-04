@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# The bosonic generators of a… to The Lie algebra of a global…
+# The bosonic generators of a… to The adjoint action of a global…
 
 - [The bosonic generators of a gauge theory](gaugefielddata-bosongenerators.md)
 - [The bosonic matter field of a gauge theory](gaugefielddata-bosonmatterfield.md)
@@ -11,9 +11,8 @@ navigation: transparent
 - [The fermionic matter field of a gauge theory](gaugefielddata-fermionmatterfield.md)
 - [The fermionic module of a gauge theory](gaugefielddata-fermionmodule.md)
 
-Modules in [GlobalGaugeGroup/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup):
+Modules in [GlobalGaugeGroup/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup):
 
-- [Global gauge groups](globalgaugegroup-basic.md)
 - [The Taylor coefficients of the adjoint action](globalgaugegroup-adjointcoeff.md)
 - [The jet gauge group of a global gauge group](globalgaugegroup-gaugejetgroup.md)
 - [The jet operations of a global gauge group](globalgaugegroup-jetoperations.md)
@@ -27,6 +26,7 @@ Modules in [GlobalGaugeGroup/](https://github.com/leanprover-community/physlib/t
 - [The global gauge group U(1)](globalgaugegroup-u1.md)
 - [The gauge jets of unitary gauge groups](globalgaugegroup-unitaryjet.md)
 
-Modules in [GlobalGaugeGroup/LieAlgebra/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra):
+Modules in [GlobalGaugeGroup/LieAlgebra/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra):
 
 - [The Lie algebra of a global gauge group](globalgaugegroup-liealgebra-basic.md)
+- [The adjoint action of a global gauge group on its Lie algebra](globalgaugegroup-liealgebra-adjoint.md)

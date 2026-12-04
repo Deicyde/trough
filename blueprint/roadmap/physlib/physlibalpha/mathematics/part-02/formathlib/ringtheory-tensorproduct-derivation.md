@@ -8,7 +8,7 @@ proof: formalized
 
 # Derivations of one factor of a tensor product of algebras
 
-The module `PhyslibAlpha.Mathematics.ForMathlib.RingTheory.TensorProduct.Derivation`, [PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.Mathematics.ForMathlib.RingTheory.TensorProduct.Derivation`, [PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean): 2 declarations, 2 with a docstring.
 
 > A derivation of one factor of a tensor product of algebras extends to the tensor product.
 
@@ -33,7 +33,7 @@ The module `PhyslibAlpha.Mathematics.ForMathlib.RingTheory.TensorProduct.Derivat
 
 ## A. Derivations of one factor
 
-**`TensorProduct.map_derivation_left`**, a lemma, [line 50](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean#L50).
+**`TensorProduct.map_derivation_left`**, a lemma, [line 50](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean#L50).
 
 > A derivation of the left factor extends to a derivation of the tensor product.
 
@@ -46,7 +46,7 @@ lemma map_derivation_left {R A B : Type*} [CommRing R] [Ring A] [Algebra R A]
         + x * TensorProduct.map D LinearMap.id y
 ```
 
-**`TensorProduct.map_derivation_right`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean#L72).
+**`TensorProduct.map_derivation_right`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean#L72).
 
 > A derivation of the right factor extends to a derivation of the tensor product.
 
@@ -65,4 +65,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean)
+- [PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/RingTheory/TensorProduct/Derivation.lean)

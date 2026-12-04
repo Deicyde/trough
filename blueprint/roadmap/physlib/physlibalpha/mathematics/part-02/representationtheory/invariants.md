@@ -8,7 +8,7 @@ proof: formalized
 
 # Invariants and intertwining maps out of the trivial representation
 
-The module `PhyslibAlpha.Mathematics.RepresentationTheory.Invariants`, [PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean): 14 declarations, 14 with a docstring.
+The module `PhyslibAlpha.Mathematics.RepresentationTheory.Invariants`, [PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean): 14 declarations, 14 with a docstring.
 
 > How the invariants of a representation control the intertwining maps out of the trivial one.
 
@@ -54,7 +54,7 @@ The module `PhyslibAlpha.Mathematics.RepresentationTheory.Invariants`, [PhyslibA
 
 ## A. Intertwining maps out of the trivial representation
 
-**`Representation.IntertwiningMap.apply_mem_invariants`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L81).
+**`Representation.IntertwiningMap.apply_mem_invariants`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L81).
 
 > An intertwining map sends invariants to invariants.
 
@@ -63,7 +63,7 @@ lemma apply_mem_invariants (f : σ.IntertwiningMap ρ) {v : V} (hv : v ∈ σ.in
     f v ∈ ρ.invariants
 ```
 
-**`Representation.IntertwiningMap.apply_one_mem_invariants`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L85).
+**`Representation.IntertwiningMap.apply_one_mem_invariants`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L85).
 
 > The value at `1` of an intertwining map out of the trivial representation is invariant.
 
@@ -71,7 +71,7 @@ lemma apply_mem_invariants (f : σ.IntertwiningMap ρ) {v : V} (hv : v ∈ σ.in
 lemma apply_one_mem_invariants (φ : (trivial k G k).IntertwiningMap σ) : φ 1 ∈ σ.invariants
 ```
 
-**`Representation.IntertwiningMap.ext_one`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L89).
+**`Representation.IntertwiningMap.ext_one`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L89).
 
 > An intertwining map out of the trivial representation is fixed by its value at `1`.
 
@@ -81,7 +81,7 @@ lemma ext_one {φ ψ : (trivial k G k).IntertwiningMap σ} (h : φ 1 = ψ 1) : �
 
 ## B. From the invariants to invariant maps and elements
 
-**`Representation.IntertwiningMap.exists_eq_smul_of_invariants_eq_span`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L100).
+**`Representation.IntertwiningMap.exists_eq_smul_of_invariants_eq_span`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L100).
 
 > When the invariants of `σ` are the line through `φ₀ 1`, every intertwining map out of the
 > trivial representation is a multiple of `φ₀`.
@@ -92,7 +92,7 @@ lemma exists_eq_smul_of_invariants_eq_span {φ₀ : (trivial k G k).Intertwining
     ∃ z : k, φ = z • φ₀
 ```
 
-**`Representation.IntertwiningMap.eq_zero_of_invariants_eq_bot`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L110).
+**`Representation.IntertwiningMap.eq_zero_of_invariants_eq_bot`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L110).
 
 > When `σ` has no invariants but zero, the only intertwining map out of the trivial
 > representation is zero.
@@ -102,7 +102,7 @@ lemma eq_zero_of_invariants_eq_bot (h : σ.invariants = ⊥)
     (φ : (trivial k G k).IntertwiningMap σ) : φ = 0
 ```
 
-**`Representation.invariants_eq_span_singleton`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L120).
+**`Representation.invariants_eq_span_singleton`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L120).
 
 > The invariants are the line through an invariant `v` when every invariant is a multiple of
 > it.
@@ -112,7 +112,7 @@ lemma invariants_eq_span_singleton {v : V} (hv : v ∈ σ.invariants)
     (h : ∀ x ∈ σ.invariants, ∃ a : k, x = a • v) : σ.invariants = k ∙ v
 ```
 
-**`Representation.invariants_eq_bot_of_forall`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L127).
+**`Representation.invariants_eq_bot_of_forall`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L127).
 
 > There are no invariants but zero when every invariant vanishes.
 
@@ -120,7 +120,7 @@ lemma invariants_eq_span_singleton {v : V} (hv : v ∈ σ.invariants)
 lemma invariants_eq_bot_of_forall (h : ∀ x ∈ σ.invariants, x = 0) : σ.invariants = ⊥
 ```
 
-**`Representation.exists_eq_smul_of_invariants_eq_span`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L131).
+**`Representation.exists_eq_smul_of_invariants_eq_span`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L131).
 
 > When the invariants of `σ` are the line through `v`, every invariant is a multiple of `v`.
 
@@ -129,7 +129,7 @@ lemma exists_eq_smul_of_invariants_eq_span {v : V} (h : σ.invariants = k ∙ v)
     (hx : ∀ g, σ g x = x) : ∃ a : k, x = a • v
 ```
 
-**`Representation.eq_zero_of_invariants_eq_bot`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L138).
+**`Representation.eq_zero_of_invariants_eq_bot`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L138).
 
 > When `σ` has no invariants but zero, every invariant is zero.
 
@@ -140,7 +140,7 @@ lemma eq_zero_of_invariants_eq_bot (h : σ.invariants = ⊥) {x : V} (hx : ∀ g
 
 ## C. Invariants in the range of an intertwining map
 
-**`Representation.invariants_inf_range_eq_map_of_descent`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L150).
+**`Representation.invariants_inf_range_eq_map_of_descent`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L150).
 
 > The invariants in the range of `f` are the image of the invariants of `σ` when every
 > invariant in the range is the image of an invariant, the descent property `hd`.
@@ -151,7 +151,7 @@ lemma invariants_inf_range_eq_map_of_descent (f : σ.IntertwiningMap ρ)
     ρ.invariants ⊓ f.range.toSubmodule = σ.invariants.map f.toLinearMap
 ```
 
-**`Representation.invariants_inf_range_eq_span_of_descent`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L161).
+**`Representation.invariants_inf_range_eq_span_of_descent`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L161).
 
 > With descent, the invariants in the range of `f` are the line through `f v` when the
 > invariants of `σ` are the line through `v`.
@@ -162,7 +162,7 @@ lemma invariants_inf_range_eq_span_of_descent {v : V} (h : σ.invariants = k ∙
     ρ.invariants ⊓ f.range.toSubmodule = k ∙ f v
 ```
 
-**`Representation.invariants_inf_range_eq_bot_of_descent`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L168).
+**`Representation.invariants_inf_range_eq_bot_of_descent`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L168).
 
 > With descent, the invariants in the range of `f` are zero when those of `σ` are.
 
@@ -172,7 +172,7 @@ lemma invariants_inf_range_eq_bot_of_descent (h : σ.invariants = ⊥) (f : σ.I
     ρ.invariants ⊓ f.range.toSubmodule = ⊥
 ```
 
-**`Representation.IsReynolds.invariants_inf_range_eq_map`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L175).
+**`Representation.IsReynolds.invariants_inf_range_eq_map`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L175).
 
 > A Reynolds element of `σ` on all of `V` gives descent along every intertwining map, so the
 > invariants in the range of `f` are the image of the invariants of `σ`.
@@ -183,7 +183,7 @@ lemma IsReynolds.invariants_inf_range_eq_map {r : MonoidAlgebra k G} (hr : σ.Is
     ρ.invariants ⊓ f.range.toSubmodule = σ.invariants.map f.toLinearMap
 ```
 
-**`Representation.invariants_eq_map_of_bijective`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L184).
+**`Representation.invariants_eq_map_of_bijective`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean#L184).
 
 > A bijective intertwining map carries the invariants onto the invariants.
 
@@ -198,4 +198,4 @@ lemma invariants_eq_map_of_bijective (f : σ.IntertwiningMap ρ) (hf : Function.
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean)
+- [PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Invariants.lean)

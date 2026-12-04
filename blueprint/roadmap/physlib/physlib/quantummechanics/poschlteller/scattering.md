@@ -8,7 +8,7 @@ proof: formalized
 
 # Scattering states of the 1d Pöschl-Teller system
 
-The module `Physlib.QuantumMechanics.PoschlTeller.Scattering`, [Physlib/QuantumMechanics/PoschlTeller/Scattering.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean): 34 declarations, 34 with a docstring.
+The module `Physlib.QuantumMechanics.PoschlTeller.Scattering`, [Physlib/QuantumMechanics/PoschlTeller/Scattering.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean): 34 declarations, 34 with a docstring.
 
 > The Pöschl-Teller potential is reflectionless.
 
@@ -51,7 +51,7 @@ The module `Physlib.QuantumMechanics.PoschlTeller.Scattering`, [Physlib/QuantumM
 
 ### A.1. The scattering polynomials
 
-**`QuantumMechanics.PoschlTeller.polyDeriv`**, a def, [line 91](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L91).
+**`QuantumMechanics.PoschlTeller.polyDeriv`**, a def, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L91).
 
 > The derivative acting on the polynomial of a wave `p(tanh (κ x)) e^{i k x}`,
 > `p ↦ κ (1 - X²) p' + i k p`, so that
@@ -61,7 +61,7 @@ The module `Physlib.QuantumMechanics.PoschlTeller.Scattering`, [Physlib/QuantumM
 def polyDeriv (k : ℝ) (p : ℂ[X]) : ℂ[X]
 ```
 
-**`QuantumMechanics.PoschlTeller.polyRaise`**, a def, [line 96](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L96).
+**`QuantumMechanics.PoschlTeller.polyRaise`**, a def, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L96).
 
 > The raising operator `-∂ₓ + n κ tanh (κ x)` acting on the polynomial of a wave
 > `p(tanh (κ x)) e^{i k x}`.
@@ -70,7 +70,7 @@ def polyDeriv (k : ℝ) (p : ℂ[X]) : ℂ[X]
 def polyRaise (k : ℝ) (n : ℕ) (p : ℂ[X]) : ℂ[X]
 ```
 
-**`QuantumMechanics.PoschlTeller.polyScattering`**, a def, [line 101](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L101).
+**`QuantumMechanics.PoschlTeller.polyScattering`**, a def, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L101).
 
 > The polynomial `Pₖ` of the scattering state `Pₖ(tanh (κ x)) e^{i k x}` of the Pöschl-Teller
 > system with family number `n`, obtained by applying the raising operators with
@@ -82,7 +82,7 @@ def polyScattering (k : ℝ) : ℕ → ℂ[X]
 
 ### A.2. Waves modulated by polynomials in `tanh (κ x)`
 
-**`QuantumMechanics.PoschlTeller.waveOfPoly`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L110).
+**`QuantumMechanics.PoschlTeller.waveOfPoly`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L110).
 
 > The wave `x ↦ p(tanh (κ x)) e^{i k x}`.
 
@@ -90,7 +90,7 @@ def polyScattering (k : ℝ) : ℕ → ℂ[X]
 def waveOfPoly (k : ℝ) (p : ℂ[X]) (x : ℝ) : ℂ
 ```
 
-**`QuantumMechanics.PoschlTeller.waveOfPoly_hasTemperateGrowth`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L114).
+**`QuantumMechanics.PoschlTeller.waveOfPoly_hasTemperateGrowth`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L114).
 
 > The wave `p(tanh (κ x)) e^{i k x}` has temperate growth.
 
@@ -99,7 +99,7 @@ lemma waveOfPoly_hasTemperateGrowth (k : ℝ) (p : ℂ[X]) :
     (Q.waveOfPoly k p).HasTemperateGrowth
 ```
 
-**`QuantumMechanics.PoschlTeller.conj_waveOfPoly_hasTemperateGrowth`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L126).
+**`QuantumMechanics.PoschlTeller.conj_waveOfPoly_hasTemperateGrowth`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L126).
 
 > The complex conjugate of `p(tanh (κ x)) e^{i k x}`, as a function on `Space 1`, has temperate
 > growth.
@@ -111,7 +111,7 @@ lemma conj_waveOfPoly_hasTemperateGrowth (k : ℝ) (p : ℂ[X]) :
 
 ### A.3. The scattering state as a bra
 
-**`QuantumMechanics.PoschlTeller.scatteringState`**, a def, [line 139](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L139).
+**`QuantumMechanics.PoschlTeller.scatteringState`**, a def, [line 139](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L139).
 
 > The scattering state with wavenumber `k` as a member of the strong dual of the Schwartz space.
 >
@@ -122,7 +122,7 @@ lemma conj_waveOfPoly_hasTemperateGrowth (k : ℝ) (p : ℂ[X]) :
 def scatteringState (k : ℝ) : StrongDual ℂ 𝓢(Space 1, ℂ)
 ```
 
-**`QuantumMechanics.PoschlTeller.scatteringState_apply`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L144).
+**`QuantumMechanics.PoschlTeller.scatteringState_apply`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L144).
 
 > The defining property of the scattering state.
 
@@ -135,7 +135,7 @@ lemma scatteringState_apply (k : ℝ) (φ : 𝓢(Space 1, ℂ)) :
 
 ### B.1. The intertwining relation
 
-**`QuantumMechanics.PoschlTeller.polyReducedHamiltonian`**, a def, [line 161](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L161).
+**`QuantumMechanics.PoschlTeller.polyReducedHamiltonian`**, a def, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L161).
 
 > The operator `-∂ₓ² - n (n + 1) κ² / cosh² (κ x)` acting on the polynomial of a wave
 > `p(tanh (κ x)) e^{i k x}`. This is `2 m / ℏ²` times the Hamiltonian of the Pöschl-Teller system
@@ -145,7 +145,7 @@ lemma scatteringState_apply (k : ℝ) (φ : 𝓢(Space 1, ℂ)) :
 def polyReducedHamiltonian (k : ℝ) (n : ℕ) (p : ℂ[X]) : ℂ[X]
 ```
 
-**`QuantumMechanics.PoschlTeller.polyReducedHamiltonian_polyRaise`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L165).
+**`QuantumMechanics.PoschlTeller.polyReducedHamiltonian_polyRaise`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L165).
 
 > The raising operator intertwines the Hamiltonians with family numbers `n` and `n + 1`.
 
@@ -155,7 +155,7 @@ lemma polyReducedHamiltonian_polyRaise (k : ℝ) (n : ℕ) (p : ℂ[X]) :
       Q.polyRaise k (n + 1) (Q.polyReducedHamiltonian k n p)
 ```
 
-**`QuantumMechanics.PoschlTeller.polyDeriv_C`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L176).
+**`QuantumMechanics.PoschlTeller.polyDeriv_C`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L176).
 
 > The derivative of a constant multiple of the plane wave `c e^{i k x}` is `i k c e^{i k x}`.
 
@@ -163,7 +163,7 @@ lemma polyReducedHamiltonian_polyRaise (k : ℝ) (n : ℕ) (p : ℂ[X]) :
 lemma polyDeriv_C (k : ℝ) (c : ℂ) : Q.polyDeriv k (C c) = C (k * I * c)
 ```
 
-**`QuantumMechanics.PoschlTeller.polyRaise_C_mul`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L180).
+**`QuantumMechanics.PoschlTeller.polyRaise_C_mul`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L180).
 
 > The raising operator is linear with respect to constant multiples.
 
@@ -172,7 +172,7 @@ lemma polyRaise_C_mul (k : ℝ) (n : ℕ) (c : ℂ) (p : ℂ[X]) :
     Q.polyRaise k n (C c * p) = C c * Q.polyRaise k n p
 ```
 
-**`QuantumMechanics.PoschlTeller.polyReducedHamiltonian_polyScattering`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L187).
+**`QuantumMechanics.PoschlTeller.polyReducedHamiltonian_polyScattering`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L187).
 
 > The scattering polynomial with family number `n` is an eigenvector of the reduced Hamiltonian
 > with eigenvalue `k²`.
@@ -185,7 +185,7 @@ lemma polyReducedHamiltonian_polyScattering (k : ℝ) (n : ℕ) :
 
 ### B.2. Values at `±1`
 
-**`QuantumMechanics.PoschlTeller.eval_one_polyRaise`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L203).
+**`QuantumMechanics.PoschlTeller.eval_one_polyRaise`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L203).
 
 > At `tanh (κ x) = 1` the raising operator acts as multiplication by `n κ - i k`.
 
@@ -194,7 +194,7 @@ lemma eval_one_polyRaise (k : ℝ) (n : ℕ) (p : ℂ[X]) :
     (Q.polyRaise k n p).eval 1 = (n * Q.κ - k * I) * p.eval 1
 ```
 
-**`QuantumMechanics.PoschlTeller.eval_neg_one_polyRaise`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L211).
+**`QuantumMechanics.PoschlTeller.eval_neg_one_polyRaise`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L211).
 
 > At `tanh (κ x) = -1` the raising operator acts as multiplication by `-n κ - i k`.
 
@@ -203,7 +203,7 @@ lemma eval_neg_one_polyRaise (k : ℝ) (n : ℕ) (p : ℂ[X]) :
     (Q.polyRaise k n p).eval (-1) = (-(n * Q.κ) - k * I) * p.eval (-1)
 ```
 
-**`QuantumMechanics.PoschlTeller.polyScattering_eval_one`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L219).
+**`QuantumMechanics.PoschlTeller.polyScattering_eval_one`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L219).
 
 > The value at `1` of the scattering polynomial is `∏ₙ (n κ - i k)`.
 
@@ -212,7 +212,7 @@ lemma polyScattering_eval_one (k : ℝ) (n : ℕ) :
     (Q.polyScattering k n).eval 1 = ∏ j ∈ Finset.range n, ((j + 1) * Q.κ - k * I)
 ```
 
-**`QuantumMechanics.PoschlTeller.polyScattering_eval_neg_one`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L229).
+**`QuantumMechanics.PoschlTeller.polyScattering_eval_neg_one`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L229).
 
 > The value at `-1` of the scattering polynomial is `∏ₙ (-n κ - i k)`.
 
@@ -221,7 +221,7 @@ lemma polyScattering_eval_neg_one (k : ℝ) (n : ℕ) :
     (Q.polyScattering k n).eval (-1) = ∏ j ∈ Finset.range n, (-((j + 1) * Q.κ) - k * I)
 ```
 
-**`QuantumMechanics.PoschlTeller.polyScattering_eval_one_ne_zero`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L239).
+**`QuantumMechanics.PoschlTeller.polyScattering_eval_one_ne_zero`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L239).
 
 > The value at `1` of the scattering polynomial is non-zero.
 
@@ -229,7 +229,7 @@ lemma polyScattering_eval_neg_one (k : ℝ) (n : ℕ) :
 lemma polyScattering_eval_one_ne_zero (k : ℝ) (n : ℕ) : (Q.polyScattering k n).eval 1 ≠ 0
 ```
 
-**`QuantumMechanics.PoschlTeller.polyScattering_eval_neg_one_ne_zero`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L249).
+**`QuantumMechanics.PoschlTeller.polyScattering_eval_neg_one_ne_zero`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L249).
 
 > The value at `-1` of the scattering polynomial is non-zero.
 
@@ -242,7 +242,7 @@ lemma polyScattering_eval_neg_one_ne_zero (k : ℝ) (n : ℕ) :
 
 ### C.1. Derivatives
 
-**`QuantumMechanics.PoschlTeller.hasDerivAt_waveOfPoly`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L268).
+**`QuantumMechanics.PoschlTeller.hasDerivAt_waveOfPoly`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L268).
 
 > The derivative of `p(tanh (κ x)) e^{i k x}` is `(polyDeriv k p)(tanh (κ x)) e^{i k x}`.
 
@@ -251,7 +251,7 @@ lemma hasDerivAt_waveOfPoly (k : ℝ) (p : ℂ[X]) (x : ℝ) :
     HasDerivAt (Q.waveOfPoly k p) (Q.waveOfPoly k (Q.polyDeriv k p) x) x
 ```
 
-**`QuantumMechanics.PoschlTeller.deriv_conj_waveOfPoly`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L283).
+**`QuantumMechanics.PoschlTeller.deriv_conj_waveOfPoly`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L283).
 
 > The derivative of the complex conjugate of `p(tanh (κ x)) e^{i k x}` on `Space 1`.
 
@@ -263,7 +263,7 @@ lemma deriv_conj_waveOfPoly (k : ℝ) (p : ℂ[X]) :
 
 ### C.2. The Hamiltonian
 
-**`QuantumMechanics.PoschlTeller.waveOfPoly_C_mul`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L303).
+**`QuantumMechanics.PoschlTeller.waveOfPoly_C_mul`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L303).
 
 > Multiplying the polynomial by a constant multiplies the wave by that constant.
 
@@ -272,7 +272,7 @@ lemma waveOfPoly_C_mul (k : ℝ) (c : ℂ) (p : ℂ[X]) :
     Q.waveOfPoly k (C c * p) = c • Q.waveOfPoly k p
 ```
 
-**`QuantumMechanics.PoschlTeller.waveOfPoly_polyReducedHamiltonian`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L311).
+**`QuantumMechanics.PoschlTeller.waveOfPoly_polyReducedHamiltonian`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L311).
 
 > The Hamiltonian `-ℏ² / (2 m) ∂ₓ² + V` acts on `p(tanh (κ x)) e^{i k x}` through the reduced
 > Hamiltonian with family number `N`.
@@ -286,7 +286,7 @@ lemma waveOfPoly_polyReducedHamiltonian (k : ℝ) (p : ℂ[X]) (x : Space 1) :
 
 ### C.3. Asymptotics
 
-**`QuantumMechanics.PoschlTeller.waveOfPoly_mul_exp`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L325).
+**`QuantumMechanics.PoschlTeller.waveOfPoly_mul_exp`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L325).
 
 > Removing the plane wave factor from `p(tanh (κ x)) e^{i k x}` leaves `p(tanh (κ x))`.
 
@@ -295,7 +295,7 @@ lemma waveOfPoly_mul_exp (k : ℝ) (p : ℂ[X]) (x : ℝ) :
     Q.waveOfPoly k p x * exp (-(k * x * I)) = p.eval (Real.tanh (Q.κ * x) : ℂ)
 ```
 
-**`QuantumMechanics.PoschlTeller.tendsto_waveOfPoly_mul_exp_atTop`**, a lemma, [line 330](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L330).
+**`QuantumMechanics.PoschlTeller.tendsto_waveOfPoly_mul_exp_atTop`**, a lemma, [line 330](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L330).
 
 > As `x → ∞`, `p(tanh (κ x)) e^{i k x}` approaches `p(1) e^{i k x}`.
 
@@ -304,7 +304,7 @@ lemma tendsto_waveOfPoly_mul_exp_atTop (k : ℝ) (p : ℂ[X]) :
     Tendsto (fun x => Q.waveOfPoly k p x * exp (-(k * x * I))) atTop (𝓝 (p.eval 1))
 ```
 
-**`QuantumMechanics.PoschlTeller.tendsto_waveOfPoly_mul_exp_atBot`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L339).
+**`QuantumMechanics.PoschlTeller.tendsto_waveOfPoly_mul_exp_atBot`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L339).
 
 > As `x → -∞`, `p(tanh (κ x)) e^{i k x}` approaches `p(-1) e^{i k x}`.
 
@@ -315,7 +315,7 @@ lemma tendsto_waveOfPoly_mul_exp_atBot (k : ℝ) (p : ℂ[X]) :
 
 ## D. Scattering states as generalized eigenvectors
 
-**`QuantumMechanics.PoschlTeller.integral_conj_waveOfPoly_polyScattering_mul_hamiltonianCLM`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L354).
+**`QuantumMechanics.PoschlTeller.integral_conj_waveOfPoly_polyScattering_mul_hamiltonianCLM`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L354).
 
 > The scattering wave `ψₖ = waveOfPoly k (polyScattering k N)` solves the time-independent
 > Schrödinger equation at energy `ℏ² k² / (2 m)` against all Schwartz maps,
@@ -329,7 +329,7 @@ lemma integral_conj_waveOfPoly_polyScattering_mul_hamiltonianCLM (k : ℝ) (φ :
         ∫ x, conj (Q.waveOfPoly k (Q.polyScattering k Q.N) (x 0)) * φ x
 ```
 
-**`QuantumMechanics.PoschlTeller.scatteringState_comp_hamiltonianCLM`**, a lemma, [line 406](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L406).
+**`QuantumMechanics.PoschlTeller.scatteringState_comp_hamiltonianCLM`**, a lemma, [line 406](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L406).
 
 > The scattering state `scatteringState k` is a generalized eigenvector of the Hamiltonian with
 > energy `ℏ² k² / (2 m)`, in the bra form `⟨ψₖ| H = E ⟨ψₖ|` as functionals on Schwartz space.
@@ -342,7 +342,7 @@ lemma scatteringState_comp_hamiltonianCLM (k : ℝ) :
 
 ## E. Reflectionlessness
 
-**`QuantumMechanics.PoschlTeller.exists_norm_waveOfPoly_le`**, a lemma, [line 418](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L418).
+**`QuantumMechanics.PoschlTeller.exists_norm_waveOfPoly_le`**, a lemma, [line 418](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L418).
 
 > The wave `p(tanh (κ x)) e^{i k x}` is bounded.
 
@@ -350,7 +350,7 @@ lemma scatteringState_comp_hamiltonianCLM (k : ℝ) :
 lemma exists_norm_waveOfPoly_le (k : ℝ) (p : ℂ[X]) : ∃ M, ∀ x, ‖Q.waveOfPoly k p x‖ ≤ M
 ```
 
-**`QuantumMechanics.PoschlTeller.integral_conj_waveOfPoly_mul_translateSchwartz`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L426).
+**`QuantumMechanics.PoschlTeller.integral_conj_waveOfPoly_mul_translateSchwartz`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L426).
 
 > Translating a Schwartz map by `a` shifts the argument of the wave by `a`.
 
@@ -360,7 +360,7 @@ lemma integral_conj_waveOfPoly_mul_translateSchwartz (k a : ℝ) (p : ℂ[X]) (�
       ∫ x, conj (Q.waveOfPoly k p (x 0 + a)) * φ x
 ```
 
-**`QuantumMechanics.PoschlTeller.tendsto_exp_mul_integral_conj_waveOfPoly_mul_translateSchwartz`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L438).
+**`QuantumMechanics.PoschlTeller.tendsto_exp_mul_integral_conj_waveOfPoly_mul_translateSchwartz`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L438).
 
 > If `ψ(x) e^{-i k x}` tends to `c` far along the filter `l`, then translating a test function
 > along `l` pairs it with `c̄ ⟨k|`, up to the phase `e^{-i k a}`.
@@ -374,7 +374,7 @@ lemma tendsto_exp_mul_integral_conj_waveOfPoly_mul_translateSchwartz {l : Filter
       (𝓝 (conj c * momentumState (oneEquiv.symm k) φ))
 ```
 
-**`QuantumMechanics.PoschlTeller.tendsto_exp_mul_scatteringState_translateSchwartz_atTop`**, a lemma, [line 474](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L474).
+**`QuantumMechanics.PoschlTeller.tendsto_exp_mul_scatteringState_translateSchwartz_atTop`**, a lemma, [line 474](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L474).
 
 > Far to the right the scattering state looks like the bra of the transmitted plane wave:
 > `e^{i k a} ⟨ψₖ|τₐ φ⟩ → conj (∏ₙ (n κ - i k)) ⟨k|φ⟩` as `a → ∞`.
@@ -387,7 +387,7 @@ lemma tendsto_exp_mul_scatteringState_translateSchwartz_atTop (k : ℝ) (φ : �
         momentumState (oneEquiv.symm k) φ))
 ```
 
-**`QuantumMechanics.PoschlTeller.tendsto_exp_mul_scatteringState_translateSchwartz_atBot`**, a lemma, [line 486](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L486).
+**`QuantumMechanics.PoschlTeller.tendsto_exp_mul_scatteringState_translateSchwartz_atBot`**, a lemma, [line 486](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L486).
 
 > Far to the left the scattering state looks like the bra of the same plane wave, with no
 > reflected part: `e^{i k a} ⟨ψₖ|τₐ φ⟩ → conj (∏ₙ (-n κ - i k)) ⟨k|φ⟩` as `a → -∞`.
@@ -400,7 +400,7 @@ lemma tendsto_exp_mul_scatteringState_translateSchwartz_atBot (k : ℝ) (φ : �
         momentumState (oneEquiv.symm k) φ))
 ```
 
-**`QuantumMechanics.PoschlTeller.isReflectionless`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L498).
+**`QuantumMechanics.PoschlTeller.isReflectionless`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean#L498).
 
 > The Pöschl-Teller potential is reflectionless: for every wavenumber `k ≠ 0` the scattering
 > state passes the well with no reflected wave `e^{-i k x}`.
@@ -415,4 +415,4 @@ lemma isReflectionless : Q.toSpaceDQuantumSystem.IsReflectionless
 
 ## Sources
 
-- [Physlib/QuantumMechanics/PoschlTeller/Scattering.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean)
+- [Physlib/QuantumMechanics/PoschlTeller/Scattering.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/PoschlTeller/Scattering.lean)

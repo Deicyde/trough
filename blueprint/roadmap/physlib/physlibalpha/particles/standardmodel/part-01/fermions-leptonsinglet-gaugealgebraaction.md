@@ -8,7 +8,7 @@ proof: formalized
 
 # The infinitesimal gauge action on the charged-lepton singlet
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonSinglet.GaugeAlgebraAction`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean): 4 declarations, 4 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonSinglet.GaugeAlgebraAction`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean): 4 declarations, 4 with a docstring.
 
 > The explicit `(1, 1)_{-6}` action of the gauge algebra on the charged-lepton singlet, and its
 > agreement with the matter field.
@@ -39,7 +39,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonSinglet.GaugeAlg
 > The `(1, 1)_{-6}` representation acts through the `u(1)` factor alone, so its
 > derivative is scalar multiplication by `i (-6)` times the `u(1)` value.
 
-**`StandardModel.LeptonSinglet.gaugeAlgebraAction`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean#L66).
+**`StandardModel.LeptonSinglet.gaugeAlgebraAction`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean#L66).
 
 > The infinitesimal action of the gauge algebra on the charged-lepton singlet, the derivative
 > of the `(1, 1)_{-6}` action of the gauge group. It is scalar multiplication by `i` times `-6`
@@ -51,7 +51,7 @@ noncomputable def gaugeAlgebraAction :
     GaugeAlgebra →ₗ[ℝ] LeptonSinglet →ₗ[ℂ] LeptonSinglet
 ```
 
-**`StandardModel.LeptonSinglet.gaugeAlgebraAction_apply`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean#L86).
+**`StandardModel.LeptonSinglet.gaugeAlgebraAction_apply`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean#L86).
 
 > The gauge-algebra action on the charged-lepton singlet is scalar multiplication
 > by `i` times `-6` times the `u(1)` value.
@@ -65,7 +65,7 @@ lemma gaugeAlgebraAction_apply (c : GaugeAlgebra) :
 
 ## B. The action of the matter field
 
-**`StandardModel.LeptonSinglet.matterField_repAlgebra_gaugeAlgebraEquiv`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean#L99).
+**`StandardModel.LeptonSinglet.matterField_repAlgebra_gaugeAlgebraEquiv`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean#L99).
 
 > The action of the gauge algebra of the matter field of the charged-lepton singlet,
 > evaluated on the image of a gauge algebra element, is `gaugeAlgebraAction`.
@@ -77,7 +77,7 @@ lemma matterField_repAlgebra_gaugeAlgebraEquiv (c : GaugeAlgebra) :
 
 ## C. The gauge action commutes with the Lorentz action
 
-**`StandardModel.LeptonSinglet.gaugeAlgebraAction_comm_repLorentzGroup`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean#L121).
+**`StandardModel.LeptonSinglet.gaugeAlgebraAction_comm_repLorentzGroup`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean#L121).
 
 > The infinitesimal gauge action on the charged-lepton singlet is a scalar, so it
 > commutes with the Lorentz action.
@@ -96,4 +96,4 @@ lemma gaugeAlgebraAction_comm_repLorentzGroup (c : GaugeAlgebra) (Λ : SL(2,ℂ)
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/GaugeAlgebraAction.lean)

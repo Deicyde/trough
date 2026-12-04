@@ -8,7 +8,7 @@ proof: formalized
 
 # The derivative of a representation of a global gauge group
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean): 25 declarations, 22 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean): 25 declarations, 22 with a docstring.
 
 > A continuous representation `ρ : G → GL(W)` of a global gauge group differentiates to a
 > representation `dρ` of its Lie algebra by linear maps on `W`.
@@ -57,7 +57,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep`,
 
 > * B. C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., Springer (2015).
 
-**`GlobalGaugeGroup.instCompleteSpaceW`**, an instance, [line 84](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L84).
+**`GlobalGaugeGroup.instCompleteSpaceW`**, an instance, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L84).
 
 > A finite-dimensional complex normed space is complete.
 
@@ -67,7 +67,7 @@ local instance instCompleteSpaceW : CompleteSpace W
 
 ## A. The derivative of a representation along a generator
 
-**`GlobalGaugeGroup.derivRepFun`**, a def, [line 94](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L94).
+**`GlobalGaugeGroup.derivRepFun`**, a def, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L94).
 
 > The derivative `dρ(X) = d/dt ρ (exp (t X))` at `t = 0` of the representation along a
 > generator `X` of the global gauge group, a linear map on the target space.
@@ -76,7 +76,7 @@ local instance instCompleteSpaceW : CompleteSpace W
 noncomputable def derivRepFun (X : G.lieAlgebra) : W →L[ℂ] W
 ```
 
-**`GlobalGaugeGroup.derivRep_oneParameterSubgroup`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L100).
+**`GlobalGaugeGroup.derivRep_oneParameterSubgroup`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L100).
 
 > The representation maps the one-parameter subgroup of a generator `X` to that of its
 > derivative `dρ(X)`, `ρ (exp (t X)) = exp (t dρ(X))`.
@@ -87,7 +87,7 @@ lemma derivRep_oneParameterSubgroup (X : G.lieAlgebra) (t : ℝ) :
       exp (t • derivRepFun ρ X)
 ```
 
-**`GlobalGaugeGroup.derivRep_oneParameterSubgroup_inv`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L109).
+**`GlobalGaugeGroup.derivRep_oneParameterSubgroup_inv`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L109).
 
 > The inverse of the image of a one-parameter subgroup, `ρ (exp (t X))⁻¹ = exp (−t dρ(X))`.
 
@@ -97,7 +97,7 @@ lemma derivRep_oneParameterSubgroup_inv (X : G.lieAlgebra) (t : ℝ) :
       exp (t • -derivRepFun ρ X)
 ```
 
-**`GlobalGaugeGroup.derivRepFun_eq`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L119).
+**`GlobalGaugeGroup.derivRepFun_eq`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L119).
 
 > The derivative `dρ(X)` is the unique linear map `Z` with `ρ (exp (t X)) = exp (t Z)` for
 > all `t`.
@@ -110,14 +110,14 @@ lemma derivRepFun_eq {X : G.lieAlgebra} {Z : W →L[ℂ] W}
 
 ## B. Linearity
 
-**`GlobalGaugeGroup.derivRepFun_smul`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L132).
+**`GlobalGaugeGroup.derivRepFun_smul`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L132).
 
 ```lean
 lemma derivRepFun_smul (r : ℝ) (X : G.lieAlgebra) :
     derivRepFun ρ (r • X) = r • derivRepFun ρ X
 ```
 
-**`GlobalGaugeGroup.derivRepFun_add`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L142).
+**`GlobalGaugeGroup.derivRepFun_add`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L142).
 
 > The derivative of a representation is additive. Applying the representation to the Lie
 > product formula for `exp (t (X + Y))` gives the Lie product formula for
@@ -128,7 +128,7 @@ lemma derivRepFun_add (X Y : G.lieAlgebra) :
     derivRepFun ρ (X + Y) = derivRepFun ρ X + derivRepFun ρ Y
 ```
 
-**`GlobalGaugeGroup.derivRepLinear`**, a def, [line 184](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L184).
+**`GlobalGaugeGroup.derivRepLinear`**, a def, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L184).
 
 > The derivative of the representation, as a real-linear map on the Lie algebra.
 
@@ -138,19 +138,19 @@ noncomputable def derivRepLinear : G.lieAlgebra →ₗ[ℝ] W →L[ℂ] W
 
 ## C. The adjoint action and the commutator
 
-**`GlobalGaugeGroup.derivRepFun_adjoint`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L197).
+**`GlobalGaugeGroup.derivRepFun_adjoint`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L197).
 
 > The derivative of the representation intertwines the adjoint actions,
 > `dρ(g X g⁻¹) = ρ(g) dρ(X) ρ(g)⁻¹`.
 
 ```lean
-lemma derivRepFun_adjoint (g : G.group) (X : G.lieAlgebra) :
+lemma derivRepFun_adjoint (g : G.toSubgroup) (X : G.lieAlgebra) :
     derivRepFun ρ (G.adjoint g X) =
       ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) * derivRepFun ρ X *
         (↑(ρ g : (W →L[ℂ] W)ˣ)⁻¹ : W →L[ℂ] W)
 ```
 
-**`GlobalGaugeGroup.derivRepFun_commutator`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L209).
+**`GlobalGaugeGroup.derivRepFun_commutator`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L209).
 
 > The derivative of the representation preserves the commutator. Differentiating the
 > intertwining property `dρ(exp (s X) Y exp (−s X)) = exp (s dρ(X)) dρ(Y) exp (−s dρ(X))` at
@@ -165,7 +165,7 @@ lemma derivRepFun_commutator (X Y : G.lieAlgebra) :
 
 ## D. The Lie algebra representation
 
-**`GlobalGaugeGroup.derivRep`**, a def, [line 254](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L254).
+**`GlobalGaugeGroup.derivRep`**, a def, [line 254](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L254).
 
 > The Lie algebra representation `dρ : 𝔤 → 𝔤𝔩(W)` of the continuous representation
 > `ρ : G → GL(W)` of with `ρ (exp (t X)) = exp (t dρ(X))`.
@@ -174,44 +174,44 @@ lemma derivRepFun_commutator (X Y : G.lieAlgebra) :
 noncomputable def derivRep : G.lieSubalgebra →ₗ⁅ℝ⁆ W →L[ℂ] W
 ```
 
-**`GlobalGaugeGroup.apply_eq_exp_derivRep`**, a lemma, [line 264](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L264).
+**`GlobalGaugeGroup.apply_eq_exp_derivRep`**, a lemma, [line 264](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L264).
 
 > The representation maps the one-parameter subgroup of a generator `X` to that of `dρ(X)`,
 > `ρ (exp (t X)) = exp (t dρ(X))`.
 
 ```lean
-lemma apply_eq_exp_derivRep {X : G.lieSubalgebra} {t : ℝ} {g : G.group}
+lemma apply_eq_exp_derivRep {X : G.lieSubalgebra} {t : ℝ} {g : G.toSubgroup}
     (hg : ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ))) :
     ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) = exp (t • derivRep ρ X)
 ```
 
-**`GlobalGaugeGroup.derivRep_eq_of`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L272).
+**`GlobalGaugeGroup.derivRep_eq_of`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L272).
 
 > The Lie algebra representation at a generator `X` is the unique linear map `Z` with
 > `ρ (exp (t X)) = exp (t Z)` for all `t`.
 
 ```lean
 lemma derivRep_eq_of {X : G.lieSubalgebra} {Z : W →L[ℂ] W}
-    (hZ : ∀ (t : ℝ) (g : G.group),
+    (hZ : ∀ (t : ℝ) (g : G.toSubgroup),
       ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ)) →
         ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) = exp (t • Z)) :
     derivRep ρ X = Z
 ```
 
-**`GlobalGaugeGroup.derivRep_adjoint`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L281).
+**`GlobalGaugeGroup.derivRep_adjoint`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L281).
 
 > The Lie algebra representation intertwines the adjoint actions,
 > `dρ(g X g⁻¹) = ρ(g) dρ(X) ρ(g)⁻¹`.
 
 ```lean
-lemma derivRep_adjoint (g : G.group) (X : G.lieSubalgebra) :
+lemma derivRep_adjoint (g : G.toSubgroup) (X : G.lieSubalgebra) :
     derivRep ρ ⟨(g.1 : Matrix κ κ ℂ) * X * (↑g.1⁻¹ : Matrix κ κ ℂ),
-      conj_mem_lieAlgebraOfIsClosed (hH := G.isClosed) g X.2⟩ =
+      conj_mem_lieAlgebraOfIsClosed (hH := G.isClosed') g X.2⟩ =
       ((ρ g : (W →L[ℂ] W)ˣ) : W →L[ℂ] W) * derivRep ρ X *
         (↑(ρ g : (W →L[ℂ] W)ˣ)⁻¹ : W →L[ℂ] W)
 ```
 
-**`GlobalGaugeGroup.commute_derivRep`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L291).
+**`GlobalGaugeGroup.commute_derivRep`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L291).
 
 > A linear map commuting with every `ρ(g)` commutes with every `dρ(X)`. Both
 > `exp (t dρ(X)) L` and `L exp (t dρ(X))` are the same function of `t`, and their derivatives at
@@ -227,7 +227,7 @@ lemma commute_derivRep {L : W →L[ℂ] W}
 
 > The Lie algebra representation of a matter field is the derivative of its representation.
 
-**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun`**, a def, [line 319](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L319).
+**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun`**, a def, [line 319](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L319).
 
 > The derivative `dρ(X) = d/dt ρ (exp (t X))` at `t = 0` of the representation of a matter
 > field along a generator `X` of the global gauge group.
@@ -236,21 +236,21 @@ lemma commute_derivRep {L : W →L[ℂ] W}
 noncomputable def lieAlgebraRepFun (X : G.lieAlgebra) : M.V →L[ℂ] M.V
 ```
 
-**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun_smul`**, a lemma, [line 321](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L321).
+**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun_smul`**, a lemma, [line 321](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L321).
 
 ```lean
 lemma lieAlgebraRepFun_smul (r : ℝ) (X : G.lieAlgebra) :
     lieAlgebraRepFun M (r • X) = r • lieAlgebraRepFun M X
 ```
 
-**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun_add`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L325).
+**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun_add`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L325).
 
 ```lean
 lemma lieAlgebraRepFun_add (X Y : G.lieAlgebra) :
     lieAlgebraRepFun M (X + Y) = lieAlgebraRepFun M X + lieAlgebraRepFun M Y
 ```
 
-**`GlobalGaugeGroup.MatterField.lieAlgebraRepLinear`**, a def, [line 330](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L330).
+**`GlobalGaugeGroup.MatterField.lieAlgebraRepLinear`**, a def, [line 330](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L330).
 
 > The derivative of the representation, as a real-linear map on the Lie algebra.
 
@@ -258,19 +258,19 @@ lemma lieAlgebraRepFun_add (X Y : G.lieAlgebra) :
 noncomputable def lieAlgebraRepLinear : G.lieAlgebra →ₗ[ℝ] M.V →L[ℂ] M.V
 ```
 
-**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun_adjoint`**, a lemma, [line 335](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L335).
+**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun_adjoint`**, a lemma, [line 335](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L335).
 
 > The derivative of the representation intertwines the adjoint actions,
 > `dρ(g X g⁻¹) = ρ(g) dρ(X) ρ(g)⁻¹`.
 
 ```lean
-lemma lieAlgebraRepFun_adjoint (g : G.group) (X : G.lieAlgebra) :
+lemma lieAlgebraRepFun_adjoint (g : G.toSubgroup) (X : G.lieAlgebra) :
     lieAlgebraRepFun M (G.adjoint g X) =
       ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) * lieAlgebraRepFun M X *
         (↑(M.rep g : (M.V →L[ℂ] M.V)ˣ)⁻¹ : M.V →L[ℂ] M.V)
 ```
 
-**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun_commutator`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L342).
+**`GlobalGaugeGroup.MatterField.lieAlgebraRepFun_commutator`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L342).
 
 > The derivative of the representation preserves the commutator.
 
@@ -281,7 +281,7 @@ lemma lieAlgebraRepFun_commutator (X Y : G.lieAlgebra) :
         lieAlgebraRepFun M Y * lieAlgebraRepFun M X
 ```
 
-**`GlobalGaugeGroup.MatterField.lieAlgebraRep`**, a def, [line 350](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L350).
+**`GlobalGaugeGroup.MatterField.lieAlgebraRep`**, a def, [line 350](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L350).
 
 > The Lie algebra representation `dρ : 𝔤 → 𝔤𝔩(V)` of the continuous representation
 > `ρ : G → GL(V)` of a matter field, with `ρ (exp (t X)) = exp (t dρ(X))`.
@@ -290,31 +290,31 @@ lemma lieAlgebraRepFun_commutator (X Y : G.lieAlgebra) :
 noncomputable def lieAlgebraRep : G.lieSubalgebra →ₗ⁅ℝ⁆ M.V →L[ℂ] M.V
 ```
 
-**`GlobalGaugeGroup.MatterField.rep_eq_exp_lieAlgebraRep`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L354).
+**`GlobalGaugeGroup.MatterField.rep_eq_exp_lieAlgebraRep`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L354).
 
 > The representation maps the one-parameter subgroup of a generator `X` to that of `dρ(X)`,
 > `ρ (exp (t X)) = exp (t dρ(X))`.
 
 ```lean
-lemma rep_eq_exp_lieAlgebraRep {X : G.lieSubalgebra} {t : ℝ} {g : G.group}
+lemma rep_eq_exp_lieAlgebraRep {X : G.lieSubalgebra} {t : ℝ} {g : G.toSubgroup}
     (hg : ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ))) :
     ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) = exp (t • lieAlgebraRep M X)
 ```
 
-**`GlobalGaugeGroup.MatterField.lieAlgebraRep_eq_of`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L361).
+**`GlobalGaugeGroup.MatterField.lieAlgebraRep_eq_of`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L361).
 
 > The Lie algebra representation at a generator `X` is the unique linear map `Z` with
 > `ρ (exp (t X)) = exp (t Z)` for all `t`.
 
 ```lean
 lemma lieAlgebraRep_eq_of {X : G.lieSubalgebra} {Z : M.V →L[ℂ] M.V}
-    (hZ : ∀ (t : ℝ) (g : G.group),
+    (hZ : ∀ (t : ℝ) (g : G.toSubgroup),
       ((g : GeneralLinearGroup κ ℂ) : Matrix κ κ ℂ) = exp (t • (X : Matrix κ κ ℂ)) →
         ((M.rep g : (M.V →L[ℂ] M.V)ˣ) : M.V →L[ℂ] M.V) = exp (t • Z)) :
     lieAlgebraRep M X = Z
 ```
 
-**`GlobalGaugeGroup.MatterField.commute_lieAlgebraRep`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L370).
+**`GlobalGaugeGroup.MatterField.commute_lieAlgebraRep`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean#L370).
 
 > A linear map commuting with the representation of every group element commutes with the
 > Lie algebra representation.
@@ -327,7 +327,7 @@ lemma commute_lieAlgebraRep {L : M.V →L[ℂ] M.V}
 
 ## Depends on
 
-- [The adjoint action of a global gauge group on its Lie algebra](../part-03/globalgaugegroup-liealgebra-adjoint.md)
+- [The adjoint action of a global gauge group on its Lie algebra](../part-02/globalgaugegroup-liealgebra-adjoint.md)
 - [Matter fields of a global gauge group](matterfield-basic.md)
 
 ## Proof depends on
@@ -336,4 +336,4 @@ lemma commute_lieAlgebraRep {L : M.V →L[ℂ] M.V}
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/DerivRep.lean)

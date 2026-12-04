@@ -8,7 +8,7 @@ proof: formalized
 
 # The invariants below mass weight eight (FermionSector/MassWeight/MassDimLTEight)
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.MassWeight.MassDimLTEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean): 30 declarations, 30 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.MassWeight.MassDimLTEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean): 30 declarations, 30 with a docstring.
 
 ## i. Overview
 
@@ -70,7 +70,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector
 > index, which is the shape the chirality laws `repLorentz_leftComp` and `repLorentz_rightComp`
 > are stated in.
 
-**`StandardModel.FermionSector.LeftIdx`**, an inductive, [line 101](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L101).
+**`StandardModel.FermionSector.LeftIdx`**, an inductive, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L101).
 
 > An index for the components of the five undotted fermion species, the generation
 > together with the colour and isospin the species carries.
@@ -85,7 +85,7 @@ inductive LeftIdx
   deriving DecidableEq, Fintype
 ```
 
-**`StandardModel.FermionSector.RightIdx`**, an inductive, [line 111](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L111).
+**`StandardModel.FermionSector.RightIdx`**, an inductive, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L111).
 
 > An index for the components of the five dotted fermion species, the generation
 > together with the colour and isospin the species carries.
@@ -100,7 +100,7 @@ inductive RightIdx
   deriving DecidableEq, Fintype
 ```
 
-**`StandardModel.FermionSector.leftComp`**, a def, [line 121](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L121).
+**`StandardModel.FermionSector.leftComp`**, a def, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L121).
 
 > The components of the five undotted species at the derivative slots `l`, presented as
 > a two-element family in the spinor index.
@@ -110,7 +110,7 @@ noncomputable def leftComp
     {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) : LeftIdx → Fin 2 → fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.rightComp`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L131).
+**`StandardModel.FermionSector.rightComp`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L131).
 
 > The components of the five dotted species at the derivative slots `l`, presented as a
 > two-element family in the spinor index.
@@ -120,7 +120,7 @@ noncomputable def rightComp
     {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) : RightIdx → Fin 2 → fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.repLorentz_leftComp`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L141).
+**`StandardModel.FermionSector.repLorentz_leftComp`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L141).
 
 > Every undotted component family carries a dual undotted spinor index, at zero
 > covariant derivatives.
@@ -130,7 +130,7 @@ lemma repLorentz_leftComp (i : LeftIdx) (Λ : SL(2,ℂ)) (a : Fin 2) :
     repLorentz Λ (leftComp ![] i a) = ∑ β, (Λ⁻¹).1 a β • leftComp ![] i β
 ```
 
-**`StandardModel.FermionSector.repLorentz_rightComp`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L152).
+**`StandardModel.FermionSector.repLorentz_rightComp`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L152).
 
 > Every dotted component family carries a dual dotted spinor index, at zero covariant
 > derivatives.
@@ -148,7 +148,7 @@ lemma repLorentz_rightComp (i : RightIdx) (Λ : SL(2,ℂ)) (a : Fin 2) :
 > Collecting the ten ranges into the two chirality spans is then a matter of naming the
 > right index.
 
-**`StandardModel.FermionSector.leftSpan`**, a def, [line 175](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L175).
+**`StandardModel.FermionSector.leftSpan`**, a def, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L175).
 
 > The join of the lines through the components of the five undotted species.
 
@@ -157,7 +157,7 @@ noncomputable def leftSpan
     {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.rightSpan`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L180).
+**`StandardModel.FermionSector.rightSpan`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L180).
 
 > The join of the lines through the components of the five dotted species.
 
@@ -166,7 +166,7 @@ noncomputable def rightSpan
     {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.range_bard_le_leftSpan`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L185).
+**`StandardModel.FermionSector.range_bard_le_leftSpan`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L185).
 
 > The range of the `bard` symbols lies in the undotted span.
 
@@ -175,7 +175,7 @@ lemma range_bard_le_leftSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
     LinearMap.range (bard f l) ≤ leftSpan l
 ```
 
-**`StandardModel.FermionSector.range_baru_le_leftSpan`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L194).
+**`StandardModel.FermionSector.range_baru_le_leftSpan`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L194).
 
 > The range of the `baru` symbols lies in the undotted span.
 
@@ -184,7 +184,7 @@ lemma range_baru_le_leftSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
     LinearMap.range (baru f l) ≤ leftSpan l
 ```
 
-**`StandardModel.FermionSector.range_Q_le_leftSpan`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L203).
+**`StandardModel.FermionSector.range_Q_le_leftSpan`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L203).
 
 > The range of the `Q` symbols lies in the undotted span.
 
@@ -193,7 +193,7 @@ lemma range_Q_le_leftSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) 
     LinearMap.range (Q f l) ≤ leftSpan l
 ```
 
-**`StandardModel.FermionSector.range_L_le_leftSpan`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L212).
+**`StandardModel.FermionSector.range_L_le_leftSpan`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L212).
 
 > The range of the `L` symbols lies in the undotted span.
 
@@ -202,7 +202,7 @@ lemma range_L_le_leftSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) 
     LinearMap.range (L f l) ≤ leftSpan l
 ```
 
-**`StandardModel.FermionSector.range_bare_le_leftSpan`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L221).
+**`StandardModel.FermionSector.range_bare_le_leftSpan`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L221).
 
 > The range of the `bare` symbols lies in the undotted span.
 
@@ -211,7 +211,7 @@ lemma range_bare_le_leftSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
     LinearMap.range (bare f l) ≤ leftSpan l
 ```
 
-**`StandardModel.FermionSector.range_d_le_rightSpan`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L230).
+**`StandardModel.FermionSector.range_d_le_rightSpan`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L230).
 
 > The range of the `d` symbols lies in the dotted span.
 
@@ -220,7 +220,7 @@ lemma range_d_le_rightSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     LinearMap.range (d f l) ≤ rightSpan l
 ```
 
-**`StandardModel.FermionSector.range_u_le_rightSpan`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L239).
+**`StandardModel.FermionSector.range_u_le_rightSpan`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L239).
 
 > The range of the `u` symbols lies in the dotted span.
 
@@ -229,7 +229,7 @@ lemma range_u_le_rightSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     LinearMap.range (u f l) ≤ rightSpan l
 ```
 
-**`StandardModel.FermionSector.range_barQ_le_rightSpan`**, a lemma, [line 248](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L248).
+**`StandardModel.FermionSector.range_barQ_le_rightSpan`**, a lemma, [line 248](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L248).
 
 > The range of the `barQ` symbols lies in the dotted span.
 
@@ -238,7 +238,7 @@ lemma range_barQ_le_rightSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin
     LinearMap.range (barQ f l) ≤ rightSpan l
 ```
 
-**`StandardModel.FermionSector.range_barL_le_rightSpan`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L257).
+**`StandardModel.FermionSector.range_barL_le_rightSpan`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L257).
 
 > The range of the `barL` symbols lies in the dotted span.
 
@@ -247,7 +247,7 @@ lemma range_barL_le_rightSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin
     LinearMap.range (barL f l) ≤ rightSpan l
 ```
 
-**`StandardModel.FermionSector.range_e_le_rightSpan`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L266).
+**`StandardModel.FermionSector.range_e_le_rightSpan`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L266).
 
 > The range of the `e` symbols lies in the dotted span.
 
@@ -280,7 +280,7 @@ lemma range_e_le_rightSpan (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
 > of the same chirality. The fermion masses have to come from somewhere else, and they do,
 > from the Yukawa sector, where the Higgs doublet supplies the missing index.
 
-**`StandardModel.FermionSector.mul_le_iSup_span_pair`**, a lemma, [line 305](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L305).
+**`StandardModel.FermionSector.mul_le_iSup_span_pair`**, a lemma, [line 305](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L305).
 
 > If `V` lies in the join of the lines through an undotted family and `W` in the join
 > for a dotted one, the product lies in the join of the spans of the pair families.
@@ -294,7 +294,7 @@ lemma mul_le_iSup_span_pair {ι κ : Type}
     V * W ≤ ⨆ (p : ι × κ) (l : Fin 2 × Fin 2), ℂ ∙ (X p.1 l.1 * Y p.2 l.2)
 ```
 
-**`StandardModel.FermionSector.mul_le_iSup_span_pair_swap`**, a lemma, [line 319](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L319).
+**`StandardModel.FermionSector.mul_le_iSup_span_pair_swap`**, a lemma, [line 319](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L319).
 
 > The mirror of `mul_le_iSup_span_pair` with the two spinor slots exchanged, for a
 > product whose left factor is the dotted one.
@@ -308,7 +308,7 @@ lemma mul_le_iSup_span_pair_swap {ι κ : Type}
     V * W ≤ ⨆ (p : ι × κ) (l : Fin 2 × Fin 2), ℂ ∙ (X p.1 l.2 * Y p.2 l.1)
 ```
 
-**`StandardModel.FermionSector.sixFamily`**, a def, [line 333](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L333).
+**`StandardModel.FermionSector.sixFamily`**, a def, [line 333](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L333).
 
 > The mass-weight six families, a product of two underived components of opposite
 > chirality, in either order.
@@ -318,7 +318,7 @@ noncomputable def sixFamily :
     (LeftIdx × RightIdx) ⊕ (RightIdx × LeftIdx) → Fin 2 × Fin 2 → fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.sixSpan`**, a def, [line 339](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L339).
+**`StandardModel.FermionSector.sixSpan`**, a def, [line 339](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L339).
 
 > The join of the spans of the mass-weight six families.
 
@@ -327,7 +327,7 @@ noncomputable def sixSpan :
     Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.isEquivariant_downLDownR_sixFamily`**, a lemma, [line 346](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L346).
+**`StandardModel.FermionSector.isEquivariant_downLDownR_sixFamily`**, a lemma, [line 346](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L346).
 
 > Each mass-weight six family carries one dual undotted and one dual dotted spinor
 > index.
@@ -339,7 +339,7 @@ lemma isEquivariant_downLDownR_sixFamily
       (liftComponents (sixFamily i ∘ pairIdx))
 ```
 
-**`StandardModel.FermionSector.mul_le_sixSpan_left`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L359).
+**`StandardModel.FermionSector.mul_le_sixSpan_left`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L359).
 
 > An undotted range times a dotted one lies in the mass-weight six span.
 
@@ -348,7 +348,7 @@ lemma mul_le_sixSpan_left {V W : Submodule ℂ fieldData.LocalCovFieldAlgebra} (
     (hW : W ≤ rightSpan ![]) : V * W ≤ sixSpan
 ```
 
-**`StandardModel.FermionSector.mul_le_sixSpan_right`**, a lemma, [line 365](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L365).
+**`StandardModel.FermionSector.mul_le_sixSpan_right`**, a lemma, [line 365](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L365).
 
 > A dotted range times an undotted one lies in the mass-weight six span.
 
@@ -358,7 +358,7 @@ lemma mul_le_sixSpan_right {V W : Submodule ℂ fieldData.LocalCovFieldAlgebra}
     (hW : W ≤ leftSpan ![]) : V * W ≤ sixSpan
 ```
 
-**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightSix_piece_zero_le`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L374).
+**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightSix_piece_zero_le`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L374).
 
 > The weight-zero piece at mass weight six lies in the span of the mass-weight six families, since
 > each of the ten conjugate pairings is a product of an undotted range with a dotted one, in one
@@ -369,7 +369,7 @@ lemma massWeightSubmoduleGaugeWeightSix_piece_zero_le :
     (massWeightSubmoduleGaugeWeightSix).piece 0 ≤ sixSpan
 ```
 
-**`StandardModel.FermionSector.mem_of_invariant_of_mem_massWeightSubmoduleSix_sup`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L405).
+**`StandardModel.FermionSector.mem_of_invariant_of_mem_massWeightSubmoduleSix_sup`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L405).
 
 > Mass weight six carries no invariant modulo a stable submodule, there being no Dirac
 > mass term. A gauge- and Lorentz-invariant element of `massWeightSubmodule 6 ⊔ S` lies
@@ -399,7 +399,7 @@ lemma mem_of_invariant_of_mem_massWeightSubmoduleSix_sup
 > `one_le_massWeightSubmodule_zero`, and `1` is fixed by both groups, the two
 > representations being multiplicative, without lying in any given `S`.
 
-**`StandardModel.FermionSector.mem_of_invariant_massWeightSubmodule_lt_eight_sup`**, a lemma, [line 440](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L440).
+**`StandardModel.FermionSector.mem_of_invariant_massWeightSubmodule_lt_eight_sup`**, a lemma, [line 440](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L440).
 
 > Between mass weight zero and mass weight eight the fermion sector carries no
 > invariant. An element of `massWeightSubmodule w ⊔ S` for `0 < w < 8` fixed by both
@@ -416,7 +416,7 @@ lemma mem_of_invariant_massWeightSubmodule_lt_eight_sup (w : ℕ) (hw0 : 0 < w)
     (hL : ∀ g : SL(2,ℂ), repLorentz g x = x) : x ∈ S
 ```
 
-**`StandardModel.FermionSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 462](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L462).
+**`StandardModel.FermionSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 462](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L462).
 
 > The classification below mass weight eight as an equivalence, in the shape of
 > `mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff`. An element of
@@ -437,7 +437,7 @@ lemma mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff (w : 
           ∧ x = y
 ```
 
-**`StandardModel.FermionSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 481](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L481).
+**`StandardModel.FermionSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 481](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean#L481).
 
 > The same classification without the existential. Below mass weight eight an element
 > of `massWeightSubmodule w ⊔ S` fixed by both groups is an element of `S` fixed by both
@@ -467,4 +467,4 @@ lemma mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem (
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean)

@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: ProbabilisticTheory.Classical.eval, ProbabilisticTheory.Classical.dirac, ProbabilisticTheory.Classical.dirac_apply, ProbabilisticTheory.Classical.sq_apply_le_apply_sq, ProbabilisticTheory.Classical.eq_dirac_iff, ProbabilisticTheory.Classical.isPure_dirac
+lean: ProbabilisticTheory.Classical.eval, ProbabilisticTheory.Classical.dirac, ProbabilisticTheory.Classical.dirac_apply, ProbabilisticTheory.Classical.sq_apply_le_apply_sq, ProbabilisticTheory.Classical.eq_dirac_iff, ProbabilisticTheory.Classical.isPure_dirac, ProbabilisticTheory.Classical.isNormal_dirac, ProbabilisticTheory.Classical.dirac_injective
 statement: formalized
 proof: formalized
 ---
 
 # Dirac states
 
-The module `Physlib.ProbabilisticTheory.Classical.Dirac`, [Physlib/ProbabilisticTheory/Classical/Dirac.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Dirac.lean): 6 declarations, 6 with a docstring.
+The module `Physlib.ProbabilisticTheory.Classical.Dirac`, [Physlib/ProbabilisticTheory/Classical/Dirac.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean): 8 declarations, 8 with a docstring.
 
 > A classical system in a definite configuration is in a pure state.
 
@@ -25,12 +25,16 @@ The module `Physlib.ProbabilisticTheory.Classical.Dirac`, [Physlib/Probabilistic
 > - `ProbabilisticTheory.Classical.eq_dirac_iff` : the Dirac state is the state in which every
 >   observable has a sharp value.
 > - `ProbabilisticTheory.Classical.isPure_dirac` : Dirac states are pure.
+> - `ProbabilisticTheory.Classical.isNormal_dirac` : Dirac states of the measurable theory are
+>   normal.
+> - `ProbabilisticTheory.Classical.dirac_injective` : different configurations give different Dirac
+>   states.
 
 ## iv. References
 
 ## A. Dirac states
 
-**`ProbabilisticTheory.Classical.eval`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L55).
+**`ProbabilisticTheory.Classical.eval`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L60).
 
 > Reading off the value of each quantity in the configuration `x`.
 
@@ -38,7 +42,7 @@ The module `Physlib.ProbabilisticTheory.Classical.Dirac`, [Physlib/Probabilistic
 noncomputable def eval (x : X) : S →ₚ[ℂ] ℂ
 ```
 
-**`ProbabilisticTheory.Classical.dirac`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L63).
+**`ProbabilisticTheory.Classical.dirac`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L68).
 
 > The Dirac state at a configuration `x` evaluates observables at `x`.
 
@@ -46,7 +50,7 @@ noncomputable def eval (x : X) : S →ₚ[ℂ] ℂ
 noncomputable def dirac (x : X) : State (classical S)
 ```
 
-**`ProbabilisticTheory.Classical.dirac_apply`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L68).
+**`ProbabilisticTheory.Classical.dirac_apply`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L73).
 
 > The Dirac state at `x` assigns each observable its value at `x`.
 
@@ -56,7 +60,7 @@ lemma dirac_apply (x : X) (f : Observables (classical S)) : dirac S x f = f x
 
 ## B. Sharp values
 
-**`ProbabilisticTheory.Classical.sq_apply_le_apply_sq`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L75).
+**`ProbabilisticTheory.Classical.sq_apply_le_apply_sq`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L80).
 
 > The square of the mean is at most the mean of the square.
 
@@ -65,7 +69,7 @@ lemma sq_apply_le_apply_sq (ω : State (classical S)) (f : Observables (classica
     ω f ^ 2 ≤ ω (f ^ 2)
 ```
 
-**`ProbabilisticTheory.Classical.eq_dirac_iff`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L85).
+**`ProbabilisticTheory.Classical.eq_dirac_iff`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L90).
 
 > The Dirac state at `x` is the state in which every observable has the sharp value it takes
 > at `x`.
@@ -77,7 +81,7 @@ lemma eq_dirac_iff {ω : State (classical S)} {x : X} :
 
 ## C. Purity
 
-**`ProbabilisticTheory.Classical.isPure_dirac`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L94).
+**`ProbabilisticTheory.Classical.isPure_dirac`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L99).
 
 > A classical system in a definite configuration is in a pure state.
 
@@ -85,12 +89,35 @@ lemma eq_dirac_iff {ω : State (classical S)} {x : X} :
 lemma isPure_dirac (x : X) : (dirac S x).IsPure
 ```
 
+## D. Dirac states of the measurable theory
+
+**`ProbabilisticTheory.Classical.isNormal_dirac`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L115).
+
+> Dirac states are normal.
+
+```lean
+lemma isNormal_dirac (x : X) : (dirac _ x : State (measurable X)).IsNormal
+```
+
+**`ProbabilisticTheory.Classical.dirac_injective`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean#L119).
+
+> Different configurations give different Dirac states.
+
+```lean
+lemma dirac_injective [MeasurableSingletonClass X] :
+    Function.Injective (dirac _ : X → State (measurable X))
+```
+
 ## Depends on
 
 - [Classical probabilistic theories](basic.md)
 - [Channels of C⋆-algebras](../cstaralgebra/channel.md)
-- [Convex state spaces (Physlib)](../state/convex.md)
+- [States](../state/basic.md)
+
+## Proof depends on
+
+- [Effects of classical theories](effect.md)
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/Classical/Dirac.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Dirac.lean)
+- [Physlib/ProbabilisticTheory/Classical/Dirac.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Dirac.lean)

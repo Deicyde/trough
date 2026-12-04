@@ -19,7 +19,7 @@ navigation: transparent
 - [Klein–Gordon fields and causal propagation](solution.md)
 - [The solution as a tempered distribution in space](temperedslice.md)
 
-Modules in [ClosedForm/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/ClosedForm):
+Modules in [ClosedForm/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/ClosedForm):
 
 - [The massive sine evolution through the massless one](closedform-massdeformation.md)
 - [The retarded solution of the Klein–Gordon equation on the line](closedform-massiveline.md)

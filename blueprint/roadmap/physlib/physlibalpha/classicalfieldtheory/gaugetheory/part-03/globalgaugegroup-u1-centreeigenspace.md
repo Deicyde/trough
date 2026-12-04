@@ -8,7 +8,7 @@ proof: formalized
 
 # The eigenspaces of the elements of `U(1)`
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1.CentreEigenspace`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean): 6 declarations, 6 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1.CentreEigenspace`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean): 6 declarations, 6 with a docstring.
 
 > The subspaces on which an element of `U(1)` acts by a scalar, and the families of a given charge.
 
@@ -40,7 +40,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1.Ce
 
 ## A. The eigenspaces
 
-**`GlobalGaugeGroup.U1.centreEigenspace`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L63).
+**`GlobalGaugeGroup.U1.centreEigenspace`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L63).
 
 > The subspace on which the element `z` of `U(1)` acts by the scalar `ε`.
 
@@ -49,7 +49,7 @@ def centreEigenspace (ρ : Representation ℂ (unitary ℂ) V) (z : unitary ℂ)
     Submodule ℂ V
 ```
 
-**`GlobalGaugeGroup.U1.mem_centreEigenspace`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L68).
+**`GlobalGaugeGroup.U1.mem_centreEigenspace`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L68).
 
 > Membership of `centreEigenspace` unfolded: `z` scales the vector by `ε`.
 
@@ -60,7 +60,7 @@ lemma mem_centreEigenspace {ρ : Representation ℂ (unitary ℂ) V} {z : unitar
 
 ## B. Families of a given charge
 
-**`GlobalGaugeGroup.U1.span_le_centreEigenspace_of_charge`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L80).
+**`GlobalGaugeGroup.U1.span_le_centreEigenspace_of_charge`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L80).
 
 > A family of charge `q`, moved by every `u` to `u ^ q` times itself, spans a subspace of the
 > eigenspace of `z` at `z ^ q`.
@@ -73,7 +73,7 @@ lemma span_le_centreEigenspace_of_charge {ρ : Representation ℂ (unitary ℂ) 
 
 ## C. Scalars multiply
 
-**`GlobalGaugeGroup.U1.mul_le_centreEigenspace`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L93).
+**`GlobalGaugeGroup.U1.mul_le_centreEigenspace`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L93).
 
 > For a representation by multiplicative maps, the scalar of a product is the product of the
 > scalars.
@@ -89,7 +89,7 @@ lemma mul_le_centreEigenspace {A : Type} [Ring A] [Algebra ℂ A]
 
 ## D. Invariants in an eigenspace
 
-**`GlobalGaugeGroup.U1.eq_zero_of_invariant_of_mem_centreEigenspace`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L111).
+**`GlobalGaugeGroup.U1.eq_zero_of_invariant_of_mem_centreEigenspace`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L111).
 
 > A vector fixed by `U(1)` that lies in an eigenspace of `z` with `ε ≠ 1` is zero: `z` fixes it
 > and scales it by `ε`.
@@ -100,7 +100,7 @@ lemma eq_zero_of_invariant_of_mem_centreEigenspace {ρ : Representation ℂ (uni
     (hinv : ∀ u : unitary ℂ, ρ u x = x) : x = 0
 ```
 
-**`GlobalGaugeGroup.U1.mem_of_invariant_of_mem_sup_centreEigenspace`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L120).
+**`GlobalGaugeGroup.U1.mem_of_invariant_of_mem_sup_centreEigenspace`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean#L120).
 
 > A subspace on which `z` acts by `ε ≠ 1` carries no invariant beyond a stable submodule `S`: an
 > invariant of the join with `S` already lies in `S`.
@@ -123,4 +123,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1/CentreEigenspace.lean)

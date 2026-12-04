@@ -8,7 +8,7 @@ proof: formalized
 
 # Generation of SL(2, ℂ) by exponentials
 
-The module `PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.Exponential`, [PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean): 6 declarations, 6 with a docstring.
+The module `PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.Exponential`, [PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean): 6 declarations, 6 with a docstring.
 
 > Every `2 × 2` complex matrix of determinant one is a product of exponentials of traceless
 > matrices.
@@ -40,7 +40,7 @@ The module `PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.Exponential`, [Phy
 
 ## A. Exponentials fixing vectors
 
-**`NormedSpace.exp_eq_one_add_of_mul_self_eq_zero`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L65).
+**`NormedSpace.exp_eq_one_add_of_mul_self_eq_zero`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L65).
 
 > The exponential of a square-zero element of a topological algebra is `1 + N`.
 
@@ -49,7 +49,7 @@ lemma exp_eq_one_add_of_mul_self_eq_zero {𝔸 : Type*} [Ring 𝔸] [Algebra ℂ
     [IsTopologicalRing 𝔸] {N : 𝔸} (hN : N * N = 0) : exp N = 1 + N
 ```
 
-**`ContinuousLinearMap.exp_apply_of_apply_eq_zero`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L81).
+**`ContinuousLinearMap.exp_apply_of_apply_eq_zero`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L81).
 
 > The exponential of an operator fixes every vector killed by the operator.
 
@@ -57,7 +57,7 @@ lemma exp_eq_one_add_of_mul_self_eq_zero {𝔸 : Type*} [Ring 𝔸] [Algebra ℂ
 lemma exp_apply_of_apply_eq_zero {A : E →L[ℂ] E} {w : E} (hw : A w = 0) : exp A w = w
 ```
 
-**`Module.Basis.apply_eq_self_of_hasDerivAt_repr`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L99).
+**`Module.Basis.apply_eq_self_of_hasDerivAt_repr`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L99).
 
 > A one-parameter group of operators `F s` fixes every vector whose coordinates along the group
 > have derivative zero at the identity. By the group law the coordinates then have derivative zero
@@ -71,7 +71,7 @@ lemma apply_eq_self_of_hasDerivAt_repr (b : Module.Basis ι ℂ V) {F : ℝ → 
 
 ## B. Generation of SL(2, ℂ) by exponentials
 
-**`Matrix.exists_trace_eq_zero_exp_eq_transvection`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L126).
+**`Matrix.exists_trace_eq_zero_exp_eq_transvection`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L126).
 
 > A transvection is the exponential of a traceless matrix.
 
@@ -80,7 +80,7 @@ lemma exists_trace_eq_zero_exp_eq_transvection {n : Type*} [Fintype n] [Decidabl
     (t : TransvectionStruct n ℂ) : ∃ X : Matrix n n ℂ, X.trace = 0 ∧ exp X = t.toMatrix
 ```
 
-**`Matrix.exists_trace_eq_zero_exp_eq_diagonal`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L134).
+**`Matrix.exists_trace_eq_zero_exp_eq_diagonal`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L134).
 
 > A diagonal `2 × 2` matrix of determinant one is the exponential of a traceless diagonal
 > matrix.
@@ -90,7 +90,7 @@ lemma exists_trace_eq_zero_exp_eq_diagonal {D : Fin 2 → ℂ} (hD : (diagonal D
     ∃ X : Matrix (Fin 2) (Fin 2) ℂ, X.trace = 0 ∧ exp X = diagonal D
 ```
 
-**`Matrix.mem_closure_exp_of_det_eq_one`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L149).
+**`Matrix.mem_closure_exp_of_det_eq_one`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean#L149).
 
 > Every `2 × 2` complex matrix of determinant one is a product of exponentials of traceless
 > matrices.
@@ -106,4 +106,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean)
+- [PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Exponential.lean)

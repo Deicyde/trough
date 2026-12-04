@@ -8,7 +8,7 @@ proof: formalized
 
 # The global gauge group SU(n)
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean): 11 declarations, 10 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean): 11 declarations, 10 with a docstring.
 
 > The special unitary group, as a global gauge group.
 
@@ -46,7 +46,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU`, 
 
 ## A. The group SU(n)
 
-**`GlobalGaugeGroup.isClosed_specialUnitaryGroup`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L70).
+**`GlobalGaugeGroup.isClosed_specialUnitaryGroup`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L70).
 
 > The special unitary matrices form a closed set, as unitarity and the determinant are
 > closed conditions.
@@ -56,7 +56,7 @@ lemma isClosed_specialUnitaryGroup (n : ℕ) :
     IsClosed (specialUnitaryGroup (Fin n) ℂ : Set (Matrix (Fin n) (Fin n) ℂ))
 ```
 
-**`GlobalGaugeGroup.SU`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L77).
+**`GlobalGaugeGroup.SU`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L77).
 
 > The global gauge group `SU(n)`, the unitary `n × n` complex matrices of determinant
 > one.
@@ -65,34 +65,34 @@ lemma isClosed_specialUnitaryGroup (n : ℕ) :
 def SU (n : ℕ) : GlobalGaugeGroup (Fin n)
 ```
 
-**`GlobalGaugeGroup.mem_SU_iff`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L81).
+**`GlobalGaugeGroup.mem_SU_iff`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L81).
 
 > An invertible matrix lies in `SU(n)` exactly when it is unitary of determinant one.
 
 ```lean
 lemma mem_SU_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :
-    g ∈ (SU n).group ↔ (g : Matrix (Fin n) (Fin n) ℂ) ∈ specialUnitaryGroup (Fin n) ℂ
+    g ∈ (SU n).toSubgroup ↔ (g : Matrix (Fin n) (Fin n) ℂ) ∈ specialUnitaryGroup (Fin n) ℂ
 ```
 
-**`GlobalGaugeGroup.SU.groupEquiv`**, a def, [line 87](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L87).
+**`GlobalGaugeGroup.SU.groupEquiv`**, a def, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L87).
 
 > The special unitary matrices are the elements of the global gauge group `SU(n)`.
 
 ```lean
-noncomputable def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).group
+noncomputable def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).toSubgroup
 ```
 
-**`GlobalGaugeGroup.SU.groupEquiv_val`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L96).
+**`GlobalGaugeGroup.SU.groupEquiv_val`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L96).
 
 ```lean
 lemma SU.groupEquiv_val {n : ℕ} (g : specialUnitaryGroup (Fin n) ℂ) :
-    (((SU.groupEquiv n g : (SU n).group) : GeneralLinearGroup (Fin n) ℂ) :
+    (((SU.groupEquiv n g : (SU n).toSubgroup) : GeneralLinearGroup (Fin n) ℂ) :
       Matrix (Fin n) (Fin n) ℂ) = g
 ```
 
 ## B. The Lie algebra of SU(n)
 
-**`GlobalGaugeGroup.mem_lieAlgebra_SU`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L108).
+**`GlobalGaugeGroup.mem_lieAlgebra_SU`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L108).
 
 > A traceless anti-hermitian matrix is a generator of `SU(n)`. Its exponential is unitary,
 > with conjugate transpose the exponential of `−X`, and has determinant `exp (tr X) = 1`.
@@ -102,7 +102,7 @@ lemma mem_lieAlgebra_SU {n : ℕ} {X : Matrix (Fin n) (Fin n) ℂ} (hX : star X 
     (htr : X.trace = 0) : X ∈ (SU n).lieAlgebra
 ```
 
-**`GlobalGaugeGroup.trace_eq_zero_of_mem_lieAlgebra_SU`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L123).
+**`GlobalGaugeGroup.trace_eq_zero_of_mem_lieAlgebra_SU`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L123).
 
 > A generator of `SU(n)` is traceless. The determinant of `exp (t X)` is `exp (t tr X)`, and
 > it is one for all real `t`, so the derivative `tr X` of this function at `t = 0` vanishes.
@@ -114,7 +114,7 @@ lemma trace_eq_zero_of_mem_lieAlgebra_SU {n : ℕ} {X : Matrix (Fin n) (Fin n) �
 
 ## C. The centre of SU(n)
 
-**`GlobalGaugeGroup.rootOfUnity`**, a def, [line 144](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L144).
+**`GlobalGaugeGroup.rootOfUnity`**, a def, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L144).
 
 > The primitive `N`-th root of unity `exp (2 π i / N)`.
 
@@ -122,7 +122,7 @@ lemma trace_eq_zero_of_mem_lieAlgebra_SU {n : ℕ} {X : Matrix (Fin n) (Fin n) �
 noncomputable def rootOfUnity (N : ℕ) : ℂ
 ```
 
-**`GlobalGaugeGroup.rootOfUnity_isPrimitiveRoot`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L147).
+**`GlobalGaugeGroup.rootOfUnity_isPrimitiveRoot`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L147).
 
 > For `N ≠ 0`, `exp (2 π i / N)` is a primitive `N`-th root of unity.
 
@@ -131,7 +131,7 @@ lemma rootOfUnity_isPrimitiveRoot {N : ℕ} (hN : N ≠ 0) :
     IsPrimitiveRoot (rootOfUnity N) N
 ```
 
-**`GlobalGaugeGroup.rootOfUnity_mul_star`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L153).
+**`GlobalGaugeGroup.rootOfUnity_mul_star`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L153).
 
 > The root of unity `exp (2 π i / N)` has modulus one, so it times its complex conjugate is
 > one.
@@ -140,7 +140,7 @@ lemma rootOfUnity_isPrimitiveRoot {N : ℕ} (hN : N ≠ 0) :
 lemma rootOfUnity_mul_star {N : ℕ} : rootOfUnity N * star (rootOfUnity N) = 1
 ```
 
-**`GlobalGaugeGroup.SU.centreGenerator`**, a def, [line 161](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L161).
+**`GlobalGaugeGroup.SU.centreGenerator`**, a def, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean#L161).
 
 > The generator `ω 1` of the centre `ℤ_N` of `SU(N)`, for `ω = exp (2 π i / N)` the primitive
 > `N`-th root of unity. The scalar matrix `ω 1` is unitary and has determinant `ω ^ N = 1`.
@@ -155,8 +155,8 @@ noncomputable def SU.centreGenerator (N : ℕ) (hN : N ≠ 0) : specialUnitaryGr
 
 ## Proof depends on
 
-- [Lie's Trace Formula](../../../../physlib/mathematics/formathlib/part-01/datastructures-matrix-lietrace.md)
+- [Lie's Trace Formula](../../../../physlib/mathematics/formathlib/part-02/datastructures-matrix-lietrace.md)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean)

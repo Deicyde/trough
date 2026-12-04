@@ -8,7 +8,7 @@ proof: formalized
 
 # The generation theorem for the gauge-field symbols
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Generation`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean): 25 declarations, 19 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Generation`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean): 25 declarations, 19 with a docstring.
 
 > The symbols of a gauge field generate the same algebra as its symmetrized derivatives together
 > with the covariant derivatives of its field strength.
@@ -43,7 +43,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFami
 
 ## A. The symmetrized derivative symbols
 
-**`GaugeBoson.symmetrizedDeriv`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L76).
+**`GaugeBoson.symmetrizedDeriv`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L76).
 
 > The symmetrized derivative symbol `sym(∂_s A)^φ`, the average over the directions
 > `μ ∈ s` of the symbols `∂_{s−μ} A_μ^φ`, so that the direction of the gauge field is
@@ -55,7 +55,7 @@ noncomputable def symmetrizedDeriv (s : Multiset (Fin 1 ⊕ Fin 3))
     (φ : Module.Dual ℝ G.lieSubalgebra) : B
 ```
 
-**`GaugeBoson.symmetrizedDeriv_singleton`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L83).
+**`GaugeBoson.symmetrizedDeriv_singleton`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L83).
 
 ```lean
 lemma symmetrizedDeriv_singleton (μ : Fin 1 ⊕ Fin 3)
@@ -63,7 +63,7 @@ lemma symmetrizedDeriv_singleton (μ : Fin 1 ⊕ Fin 3)
     (φ : Module.Dual ℝ G.lieSubalgebra) : symmetrizedDeriv ({μ}) A φ = A 0 μ φ
 ```
 
-**`GaugeBoson.deriv_sub_symmetrizedDeriv_eq_sum`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L91).
+**`GaugeBoson.deriv_sub_symmetrizedDeriv_eq_sum`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L91).
 
 > The symmetrization defect of a symbol, the average of its differences with the symbols
 > in which one derivative direction has been exchanged with the field direction.
@@ -76,7 +76,7 @@ lemma deriv_sub_symmetrizedDeriv_eq_sum (s : Multiset (Fin 1 ⊕ Fin 3))
       ((1/(s.card + 1 : ℝ)) • ((s.map fun ν => A s μ φ - A (μ ::ₘ s - {ν}) ν φ).sum))
 ```
 
-**`GaugeBoson.symmetrizedDerivₗ`**, a def, [line 105](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L105).
+**`GaugeBoson.symmetrizedDerivₗ`**, a def, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L105).
 
 > The symmetrized symbols are linear in the dual index.
 
@@ -86,7 +86,7 @@ noncomputable def symmetrizedDerivₗ (s : Multiset (Fin 1 ⊕ Fin 3))
     Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] B
 ```
 
-**`GaugeBoson.symmetrizedDeriv_eq_sum_coord`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L120).
+**`GaugeBoson.symmetrizedDeriv_eq_sum_coord`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L120).
 
 > The expansion of a symmetrized symbol in a basis of the gauge algebra.
 
@@ -102,7 +102,7 @@ lemma symmetrizedDeriv_eq_sum_coord {ι : Type} [Fintype ι] (bv : Module.Basis 
 > symbols `∂_p A_μ`, the symmetrized symbols `sym(∂_r A)`, and the covariant derivatives
 > `𝒟_l F` of the field strength, each filtered by the number of derivatives.
 
-**`GaugeBoson.symbolsLE`**, an abbrev, [line 145](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L145).
+**`GaugeBoson.symbolsLE`**, an abbrev, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L145).
 
 > The derivative symbols `∂_p A_μ^φ` with at most `n` derivatives.
 
@@ -110,7 +110,7 @@ lemma symmetrizedDeriv_eq_sum_coord {ι : Type} [Fintype ι] (bv : Module.Basis 
 abbrev symbolsLE (n : ℕ) : Set B
 ```
 
-**`GaugeBoson.symbols`**, an abbrev, [line 151](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L151).
+**`GaugeBoson.symbols`**, an abbrev, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L151).
 
 > All derivative symbols `∂_p A_μ^φ`.
 
@@ -118,7 +118,7 @@ abbrev symbolsLE (n : ℕ) : Set B
 abbrev symbols : Set B
 ```
 
-**`GaugeBoson.symSymbolsLE`**, an abbrev, [line 157](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L157).
+**`GaugeBoson.symSymbolsLE`**, an abbrev, [line 157](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L157).
 
 > The symmetrized symbols `sym(∂_r A)^φ` with at least one and at most `n` derivatives.
 
@@ -126,7 +126,7 @@ abbrev symbols : Set B
 abbrev symSymbolsLE (n : ℕ) : Set B
 ```
 
-**`GaugeBoson.towerLT`**, an abbrev, [line 164](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L164).
+**`GaugeBoson.towerLT`**, an abbrev, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L164).
 
 > The covariant derivatives `𝒟_l F_{ν λ}^φ` of the field strength with fewer than `n`
 > derivatives.
@@ -135,7 +135,7 @@ abbrev symSymbolsLE (n : ℕ) : Set B
 abbrev towerLT (n : ℕ) : Set B
 ```
 
-**`GaugeBoson.tower`**, an abbrev, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L170).
+**`GaugeBoson.tower`**, an abbrev, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L170).
 
 > All covariant derivatives `𝒟_l F_{ν λ}^φ` of the field strength.
 
@@ -143,37 +143,37 @@ abbrev towerLT (n : ℕ) : Set B
 abbrev tower : Set B
 ```
 
-**`GaugeBoson.symbolsLE_mono`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L175).
+**`GaugeBoson.symbolsLE_mono`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L175).
 
 ```lean
 lemma symbolsLE_mono {n m : ℕ} (hnm : n ≤ m) : symbolsLE A n ⊆ symbolsLE A m
 ```
 
-**`GaugeBoson.symbolsLE_subset_symbols`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L180).
+**`GaugeBoson.symbolsLE_subset_symbols`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L180).
 
 ```lean
 lemma symbolsLE_subset_symbols (n : ℕ) : symbolsLE A n ⊆ symbols A
 ```
 
-**`GaugeBoson.symSymbolsLE_mono`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L185).
+**`GaugeBoson.symSymbolsLE_mono`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L185).
 
 ```lean
 lemma symSymbolsLE_mono {n m : ℕ} (hnm : n ≤ m) : symSymbolsLE A n ⊆ symSymbolsLE A m
 ```
 
-**`GaugeBoson.towerLT_mono`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L189).
+**`GaugeBoson.towerLT_mono`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L189).
 
 ```lean
 lemma towerLT_mono {n m : ℕ} (hnm : n ≤ m) : towerLT A n ⊆ towerLT A m
 ```
 
-**`GaugeBoson.towerLT_subset_tower`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L193).
+**`GaugeBoson.towerLT_subset_tower`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L193).
 
 ```lean
 lemma towerLT_subset_tower (n : ℕ) : towerLT A n ⊆ tower A
 ```
 
-**`GaugeBoson.adjoin_symbols_mono`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L205).
+**`GaugeBoson.adjoin_symbols_mono`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L205).
 
 > Symbol subalgebras are monotone in the order bound.
 
@@ -182,7 +182,7 @@ lemma adjoin_symbols_mono {n m : ℕ} (hnm : n ≤ m) :
     Algebra.adjoin ℂ (symbolsLE A n) ≤ Algebra.adjoin ℂ (symbolsLE A m)
 ```
 
-**`GaugeBoson.symmetrizedDeriv_mem_adjoin_symbolsLE`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L211).
+**`GaugeBoson.symmetrizedDeriv_mem_adjoin_symbolsLE`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L211).
 
 > A symmetrized symbol with `r` derivatives is a polynomial in the symbols with fewer
 > than `r` derivatives.
@@ -203,7 +203,7 @@ lemma symmetrizedDeriv_mem_adjoin_symbolsLE (r : Multiset (Fin 1 ⊕ Fin 3))
 > derivative of a family shifts the derivative index and adds a bracket convolution, both of
 > which stay inside the symbol subalgebras by construction.
 
-**`GaugeBoson.bracketFam_mem_adjoin_symbols`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L236).
+**`GaugeBoson.bracketFam_mem_adjoin_symbols`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L236).
 
 > The bracket of two component families whose components are order-`n` symbol
 > polynomials is again an order-`n` symbol polynomial, componentwise.
@@ -215,7 +215,7 @@ lemma bracketFam_mem_adjoin_symbols {n : ℕ} {f g : Module.Dual ℝ G.lieSubalg
     bracketFam f g φ ∈ Algebra.adjoin ℂ (symbolsLE A n)
 ```
 
-**`GaugeBoson.fieldStrength_mem_adjoin_symbols`**, a lemma, [line 247](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L247).
+**`GaugeBoson.fieldStrength_mem_adjoin_symbols`**, a lemma, [line 247](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L247).
 
 > Every derivative symbol of the field strength is a symbol polynomial of order
 > one higher than the number of derivatives.
@@ -226,7 +226,7 @@ lemma fieldStrength_mem_adjoin_symbols (q : Multiset (Fin 1 ⊕ Fin 3)) (ν lam 
     fieldStrength A ν lam q φ ∈ Algebra.adjoin ℂ (symbolsLE A (q.card + 1))
 ```
 
-**`GaugeBoson.iteratedCovDerivAdjoint_sub_mem`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L260).
+**`GaugeBoson.iteratedCovDerivAdjoint_sub_mem`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L260).
 
 > Unitriangularity of the covariant tower. The covariant and plain derivative symbols of
 > the field strength differ by a polynomial in lower-order symbols. Stated at every
@@ -241,7 +241,7 @@ lemma iteratedCovDerivAdjoint_sub_mem (l : List (Fin 1 ⊕ Fin 3)) (ν lam : Fin
       Algebra.adjoin ℂ (symbolsLE A (l.length + s.card))
 ```
 
-**`GaugeBoson.iteratedCovDerivAdjoint_fieldStrength_mem_adjoin_symbols`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L303).
+**`GaugeBoson.iteratedCovDerivAdjoint_fieldStrength_mem_adjoin_symbols`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L303).
 
 > The underived covariant field-strength tower consists of polynomials in the
 > gauge-field symbols.
@@ -252,7 +252,7 @@ lemma iteratedCovDerivAdjoint_fieldStrength_mem_adjoin_symbols
     iteratedCovDerivAdjoint A l (fieldStrength A ν lam) 0 φ ∈ Algebra.adjoin ℂ (symbols A)
 ```
 
-**`GaugeBoson.symbol_mem_symFieldAdjoin_sup`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L317).
+**`GaugeBoson.symbol_mem_symFieldAdjoin_sup`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L317).
 
 > The inductive step of the generation theorem. Every derivative symbol of order `n + 1`
 > lies in the subalgebra generated by its symmetrization, the covariant derivatives of the
@@ -265,7 +265,7 @@ lemma symbol_mem_symFieldAdjoin_sup (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1
       Algebra.adjoin ℂ (symbolsLE A (s.card - 1))
 ```
 
-**`GaugeBoson.symbolAdjoin_eq_symFieldAdjoin`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L364).
+**`GaugeBoson.symbolAdjoin_eq_symFieldAdjoin`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L364).
 
 > The generation theorem, by strong induction on the order. The derivative symbols of
 > order at most `n` and the symmetrized symbols together with the covariant field-strength
@@ -279,7 +279,7 @@ lemma symbolAdjoin_eq_symFieldAdjoin (n : ℕ) :
       Algebra.adjoin ℂ (symSymbolsLE A (n + 1) ∪ towerLT A n)
 ```
 
-**`GaugeBoson.symbolAdjoin_union_eq_symFieldAdjoin_union`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L400).
+**`GaugeBoson.symbolAdjoin_union_eq_symFieldAdjoin_union`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L400).
 
 > The generation theorem relativized to an arbitrary set `S` of extra generators.
 
@@ -289,7 +289,7 @@ lemma symbolAdjoin_union_eq_symFieldAdjoin_union (n : ℕ) (S : Set B) :
       Algebra.adjoin ℂ ((symSymbolsLE A (n + 1) ∪ towerLT A n) ∪ S)
 ```
 
-**`GaugeBoson.exists_le_of_mem_adjoin_symbols_union`**, a lemma, [line 407](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L407).
+**`GaugeBoson.exists_le_of_mem_adjoin_symbols_union`**, a lemma, [line 407](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean#L407).
 
 > Finite order bound. Membership in the subalgebra generated by all symbols and `S`
 > uses only finitely many generators, hence symbols of some bounded order.
@@ -306,4 +306,4 @@ lemma exists_le_of_mem_adjoin_symbols_union (S : Set B) {x : B}
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Generation.lean)

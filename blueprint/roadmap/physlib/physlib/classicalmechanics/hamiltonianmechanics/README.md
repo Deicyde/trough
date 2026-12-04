@@ -1,8 +1,8 @@
 # HamiltonianMechanics
 
-The folder [Physlib/ClassicalMechanics/HamiltonianMechanics/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HamiltonianMechanics): 3 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/ClassicalMechanics/HamiltonianMechanics/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HamiltonianMechanics): 3 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Hamiltonian mechanics* ([Physlib/ClassicalMechanics/HamiltonianMechanics/API-map.md](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HamiltonianMechanics/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Hamiltonian mechanics* ([Physlib/ClassicalMechanics/HamiltonianMechanics/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HamiltonianMechanics/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -18,7 +18,7 @@ The repository's API map for this folder, *Hamiltonian mechanics* ([Physlib/Clas
 >
 > ### Poisson brackets and observable evolution
 >
-> The coordinate Poisson bracket is \{f, g} = ⟨∇qf, ∇ₚg⟩ − ⟨∇ₚf, ∇qg⟩. [\[2\]](poissonbracket.md) It is antisymmetric, bilinear and satisfies the Leibniz rule, with the differentiability assumptions needed for the gradient rules. \[5\] Along a differentiable solution of Hamilton's equations, a time-independent observable differentiable at the current state satisfies d f(p(t), q(t))/dt = \{f, H(t)}(p(t), q(t)). \[6\] …
+> The coordinate Poisson bracket is \{f, g} = ⟨∇qf, ∇ₚg⟩ − ⟨∇ₚf, ∇qg⟩. [\[2\]](poissonbracket.md) It is antisymmetric, bilinear and satisfies the Leibniz rule, with the differentiability assumptions needed for the gradient rules. \[5\] Along a differentiable solution of Hamilton's equations, a time-independent observable differentiable at the current state satisfies d f(p(t), q(t))/dt = \{f, H(t)}(p(t), q(t)). \[6\] For a Euclidean phase space indexed by finitely many coordinates with decidable equality, the canonical relations \{qᵢ, pⱼ} = δᵢⱼ and \{qᵢ, qⱼ} = \{pᵢ, pⱼ} = 0 hold at every point, with momentum as the first phase-space argument and position second. \[21\] …
 >
 > ### Symmetries and conserved quantities
 >

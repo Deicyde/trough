@@ -8,7 +8,7 @@ proof: formalized
 
 # Curl on Space
 
-The module `Physlib.SpaceAndTime.Space.Derivatives.Curl`, [Physlib/SpaceAndTime/Space/Derivatives/Curl.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean): 25 declarations, 7 with a docstring; 10 private, not shown.
+The module `Physlib.SpaceAndTime.Space.Derivatives.Curl`, [Physlib/SpaceAndTime/Space/Derivatives/Curl.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean): 32 declarations, 14 with a docstring; 10 private, not shown.
 
 ## i. Overview
 
@@ -22,9 +22,26 @@ The module `Physlib.SpaceAndTime.Space.Derivatives.Curl`, [Physlib/SpaceAndTime/
 > - `curl` : The curl operator on functions from `Space 3` to `EuclideanSpace ℝ (Fin 3)`.
 > - `distCurl` : The curl operator on distributions from `Space 3` to `EuclideanSpace ℝ (Fin 3)`.
 > - `div_of_curl_eq_zero` : The divergence of the curl of a function is zero.
+> - `exists_curl_of_div_zero` : A divergence-free `C¹` vector field admits a differentiable
+>   vector potential whose curl equals the field.
+> - `exists_curl_of_div_zero_contDiff` : For finite or infinite order `n ≥ 1`, a divergence-free
+>   `Cⁿ` spatial field admits a `Cⁿ` vector potential.
+> - `exists_grad_of_curl_zero_contDiff` : For finite or infinite order `n ≥ 1`, a curl-free
+>   `Cⁿ` spatial field admits a scalar potential of differentiability order `n + 1`.
+> - `exists_curl_of_div_zero_time_dependent` : For any finite or infinite differentiability order
+>   `n ≥ 1`, a jointly `Cⁿ` time-dependent vector field that is divergence-free at each time admits
+>   a vector potential that is jointly `Cⁿ` in time and space.
+> - `exists_grad_of_curl_zero_time_dependent` : For any finite or infinite order `n ≥ 1`, a jointly
+>   `Cⁿ` field with zero spatial curl at each time admits a jointly `Cⁿ` scalar potential that
+>   vanishes at the spatial origin at each time.
+> - `eq_of_grad_eq_time_dependent` : Spatial gradients and values at the origin determine a
+>   time-dependent scalar potential that is differentiable on each time slice.
 > - `distCurl_distGrad_eq_zero` : The curl of the gradient of a distribution is zero.
+> - `distDiv_distCurl_eq_zero` : The divergence of the curl of a vector-valued tempered
+>   distribution is zero.
 > - `curl_eq_sum_leviCivitaSymbol` : The components of the curl as a contraction with the
 >   Levi-Civita symbol.
+> - `div_cross` : Vector calculus identity `∇ ⬝ (f × g) = ⟪g, ∇ ⨯ f⟫ - ⟪f, ∇ ⨯ g⟫`.
 
 ## iv. References
 
@@ -32,7 +49,7 @@ The module `Physlib.SpaceAndTime.Space.Derivatives.Curl`, [Physlib/SpaceAndTime/
 
 ## A. The curl on functions
 
-**`Space.curl`**, a def, [line 72](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L72).
+**`Space.curl`**, a def, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L92).
 
 > The vector calculus operator `curl`.
 
@@ -43,7 +60,7 @@ noncomputable def curl (f : Space → EuclideanSpace ℝ (Fin 3)) :
 
 ### A.1. The curl on the zero function
 
-**`Space.curl_zero`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L90).
+**`Space.curl_zero`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L110).
 
 ```lean
 lemma curl_zero : ∇ ⨯ (0 : Space → EuclideanSpace ℝ (Fin 3)) = 0
@@ -51,7 +68,7 @@ lemma curl_zero : ∇ ⨯ (0 : Space → EuclideanSpace ℝ (Fin 3)) = 0
 
 ### A.2. The curl on a constant function
 
-**`Space.curl_const`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L103).
+**`Space.curl_const`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L123).
 
 ```lean
 lemma curl_const : ∇ ⨯ (fun _ : Space => v₃) = 0
@@ -59,7 +76,7 @@ lemma curl_const : ∇ ⨯ (fun _ : Space => v₃) = 0
 
 ### A.3. Basic operations on curl
 
-**`Space.curl_add`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L116).
+**`Space.curl_add`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L136).
 
 ```lean
 lemma curl_add (f1 f2 : Space → EuclideanSpace ℝ (Fin 3))
@@ -67,7 +84,7 @@ lemma curl_add (f1 f2 : Space → EuclideanSpace ℝ (Fin 3))
     ∇ ⨯ (f1 + f2) = ∇ ⨯ f1 + ∇ ⨯ f2
 ```
 
-**`Space.curl_smul`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L129).
+**`Space.curl_smul`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L149).
 
 ```lean
 lemma curl_smul (f : Space → EuclideanSpace ℝ (Fin 3)) (k : ℝ)
@@ -75,14 +92,14 @@ lemma curl_smul (f : Space → EuclideanSpace ℝ (Fin 3)) (k : ℝ)
     ∇ ⨯ (k • f) = k • ∇ ⨯ f
 ```
 
-**`Space.curl_neg`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L139).
+**`Space.curl_neg`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L159).
 
 ```lean
 lemma curl_neg (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : Differentiable ℝ f) :
     ∇ ⨯ (-f) = -∇ ⨯ f
 ```
 
-**`Space.curl_sub`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L144).
+**`Space.curl_sub`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L164).
 
 ```lean
 lemma curl_sub (f1 f2 : Space → EuclideanSpace ℝ (Fin 3))
@@ -92,7 +109,7 @@ lemma curl_sub (f1 f2 : Space → EuclideanSpace ℝ (Fin 3))
 
 ### A.4. The curl of a linear map is a linear map
 
-**`Space.curl_linear_map`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L158).
+**`Space.curl_linear_map`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L178).
 
 ```lean
 lemma curl_linear_map (f : W → Space 3 → EuclideanSpace ℝ (Fin 3))
@@ -103,7 +120,7 @@ lemma curl_linear_map (f : W → Space 3 → EuclideanSpace ℝ (Fin 3))
 
 ### A.5. Preliminary lemmas about second derivatives
 
-**`Space.deriv_coord_2nd_add`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L177).
+**`Space.deriv_coord_2nd_add`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L197).
 
 > Second derivatives distribute coordinate-wise over addition (all three components for div).
 
@@ -114,7 +131,7 @@ lemma deriv_coord_2nd_add (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContD
     (∂[i] (∂[w] (fun x => f x w)))
 ```
 
-**`Space.deriv_coord_2nd_sub`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L189).
+**`Space.deriv_coord_2nd_sub`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L209).
 
 > Second derivatives distribute coordinate-wise over subtraction (two components for curl).
 
@@ -126,7 +143,7 @@ lemma deriv_coord_2nd_sub (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContD
 
 ### A.6. The div of a curl is zero
 
-**`Space.div_of_curl_eq_zero`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L205).
+**`Space.div_of_curl_eq_zero`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L225).
 
 ```lean
 lemma div_of_curl_eq_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :
@@ -135,7 +152,7 @@ lemma div_of_curl_eq_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContD
 
 ### A.7. The curl of a grad is zero
 
-**`Space.curl_of_grad_eq_zero`**, a lemma, [line 227](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L227).
+**`Space.curl_of_grad_eq_zero`**, a lemma, [line 247](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L247).
 
 ```lean
 lemma curl_of_grad_eq_zero (f : Space → ℝ) (hf : ContDiff ℝ 2 f) :
@@ -144,7 +161,7 @@ lemma curl_of_grad_eq_zero (f : Space → ℝ) (hf : ContDiff ℝ 2 f) :
 
 ### A.8. The curl of a curl
 
-**`Space.curl_of_curl`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L241).
+**`Space.curl_of_curl`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L261).
 
 ```lean
 lemma curl_of_curl (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :
@@ -162,12 +179,16 @@ lemma curl_of_curl (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ
 > ```
 > ∫ t in 0..1, (t • x) ⨯ f (t • x)
 > ```
-> and show that the curl of this is equal to `f`.
+> and show that the negative curl of this is equal to `f`.
 >
 > We call the integrand of this function the `homotopyOperatorIntegrand`.
 > We build API around this to help in our proof.
+>
+> We extend this result to time-dependent vector fields, preserving joint
+> continuous differentiability in time and space for any finite or infinite
+> differentiability order `n ≥ 1`.
 
-**`Space.eq_neg_curl_of_div_zero`**, a lemma, [line 484](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L484).
+**`Space.eq_neg_curl_of_div_zero`**, a lemma, [line 508](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L508).
 
 ```lean
 lemma eq_neg_curl_of_div_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 1 f)
@@ -175,7 +196,34 @@ lemma eq_neg_curl_of_div_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : C
     f = - curl (fun x => ∫ (t : ℝ) in 0..1, (t • basis.repr x) ⨯ₑ₃ f (t • x) ∂(volume))
 ```
 
-**`Space.exists_curl_of_div_zero`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L532).
+**`Space.exists_curl_of_div_zero_time_dependent`**, a lemma, [line 560](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L560).
+
+> For any finite or infinite differentiability order `n ≥ 1`, a time-dependent
+> vector field that is jointly `Cⁿ` in time and space and divergence-free at each
+> time admits a jointly `Cⁿ` vector potential whose spatial curl equals the field
+> at each time.
+
+```lean
+lemma exists_curl_of_div_zero_time_dependent {n : ENat} (hn : 1 ≤ n)
+    (f : Time → Space → EuclideanSpace ℝ (Fin 3))
+    (hf : ContDiff ℝ n ↿f)
+    (hdiv : ∀ t : Time, ∇ ⬝ (f t) = 0) :
+    ∃ g : Time → Space → EuclideanSpace ℝ (Fin 3),
+      (∀ t : Time, f t = curl (g t)) ∧ ContDiff ℝ n ↿g
+```
+
+**`Space.exists_curl_of_div_zero_contDiff`**, a lemma, [line 588](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L588).
+
+> A divergence-free spatial field of finite or infinite order `n ≥ 1` admits a
+> `Cⁿ` vector potential.
+
+```lean
+lemma exists_curl_of_div_zero_contDiff {n : ENat} (hn : 1 ≤ n)
+    (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ n f) (hdiv : div f = 0) :
+    ∃ A : Space → EuclideanSpace ℝ (Fin 3), f = curl A ∧ ContDiff ℝ n A
+```
+
+**`Space.exists_curl_of_div_zero`**, a lemma, [line 595](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L595).
 
 ```lean
 lemma exists_curl_of_div_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 1 f)
@@ -190,8 +238,15 @@ lemma exists_curl_of_div_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : C
 > `Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric`, which is
 > a more general version of this result in Mathlib. We turn this here into something
 > more familiar, to the physicists via `deriv_comm_of_curl_zero`.
+>
+> For any finite or infinite order `n ≥ 1`, a time-dependent vector field that is jointly `Cⁿ`
+> in time and space and curl-free at each time admits a jointly `Cⁿ` scalar potential.
+> Integrating from the spatial origin gives a potential with `φ t 0 = 0` at every time.
+> To see why this normalisation makes the potential unique, observe that two differentiable
+> potentials with the same spatial gradient differ by a constant on each time slice. This constant
+> vanishes if both potentials are zero at the origin.
 
-**`Space.deriv_comm_of_curl_zero`**, a lemma, [line 561](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L561).
+**`Space.deriv_comm_of_curl_zero`**, a lemma, [line 620](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L620).
 
 ```lean
 lemma deriv_comm_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : Differentiable ℝ f)
@@ -199,14 +254,14 @@ lemma deriv_comm_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : D
     ∂[i] f x j = ∂[j] f x i
 ```
 
-**`Space.exists_grad_of_curl_zero`**, a lemma, [line 590](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L590).
+**`Space.exists_grad_of_curl_zero`**, a lemma, [line 649](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L649).
 
 ```lean
 lemma exists_grad_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : Differentiable ℝ f)
     (hcurl : curl f = 0) : ∃ g : Space → ℝ, f = grad g ∧ Differentiable ℝ g
 ```
 
-**`Space.eq_grad_integral_of_curl_zero`**, a lemma, [line 644](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L644).
+**`Space.eq_grad_integral_of_curl_zero`**, a lemma, [line 703](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L703).
 
 > A constructive form of the statement that if the curl of a function is zero,
 > then it is equal to the grad of another function.
@@ -221,9 +276,47 @@ lemma eq_grad_integral_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (
     f = grad (fun x => ∫ t in (0 : ℝ)..1, ⟪f (t • x), basis.repr x⟫_ℝ ∂(volume))
 ```
 
+**`Space.exists_grad_of_curl_zero_time_dependent`**, a lemma, [line 719](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L719).
+
+> For any finite or infinite differentiability order `n ≥ 1`, a time-dependent vector field
+> that is jointly `Cⁿ` in time and space and curl-free at each time admits a jointly `Cⁿ` scalar
+> potential whose spatial gradient equals the field and whose value at the origin is zero
+> at each time.
+
+```lean
+lemma exists_grad_of_curl_zero_time_dependent {n : ENat} (hn : 1 ≤ n)
+    (f : Time → Space → EuclideanSpace ℝ (Fin 3))
+    (hf : ContDiff ℝ n ↿f)
+    (hcurl : ∀ t : Time, curl (f t) = 0) :
+    ∃ φ : Time → Space → ℝ,
+      (∀ t : Time, f t = grad (φ t)) ∧ ContDiff ℝ n ↿φ ∧ ∀ t, φ t 0 = 0
+```
+
+**`Space.exists_grad_of_curl_zero_contDiff`**, a lemma, [line 744](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L744).
+
+> A curl-free spatial field of finite or infinite order `n ≥ 1` admits a scalar potential
+> of order `n + 1` that vanishes at the origin.
+
+```lean
+lemma exists_grad_of_curl_zero_contDiff {n : ENat} (hn : 1 ≤ n)
+    (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ n f) (hcurl : curl f = 0) :
+    ∃ φ : Space → ℝ, f = grad φ ∧ ContDiff ℝ (n + 1) φ ∧ φ 0 = 0
+```
+
+**`Space.eq_of_grad_eq_time_dependent`**, a lemma, [line 764](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L764).
+
+> Two time-dependent scalar potentials that are spatially differentiable at each time are
+> equal if their spatial gradients agree and they agree at the origin at each time.
+
+```lean
+lemma eq_of_grad_eq_time_dependent {d : ℕ} {φ ψ : Time → Space d → ℝ}
+    (hφ : ∀ t, Differentiable ℝ (φ t)) (hψ : ∀ t, Differentiable ℝ (ψ t))
+    (hgrad : ∀ t, grad (φ t) = grad (ψ t)) (hzero : ∀ t, φ t 0 = ψ t 0) : φ = ψ
+```
+
 ### A.11. The curl in terms of the Levi-Civita symbol
 
-**`Space.curl_eq_sum_leviCivitaSymbol`**, a lemma, [line 669](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L669).
+**`Space.curl_eq_sum_leviCivitaSymbol`**, a lemma, [line 783](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L783).
 
 > The components of the curl as a contraction with the Levi-Civita symbol,
 > `(∇ ⨯ f) x i = ∑ j k, ε_{ijk} ∂[j] fₖ x`.
@@ -234,9 +327,22 @@ lemma curl_eq_sum_leviCivitaSymbol (f : Space → EuclideanSpace ℝ (Fin 3))
     (∇ ⨯ f) x i = ∑ j, ∑ k, (leviCivitaSymbol ![i, j, k] : ℝ) * ∂[j] (fun y => f y k) x
 ```
 
+### A.12. Divergence of a cross product
+
+**`Space.div_cross`**, a lemma, [line 801](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L801).
+
+> Vector calculus identity `∇ ⬝ (f × g) = ⟪g, ∇ ⨯ f⟫ - ⟪f, ∇ ⨯ g⟫` on `Space 3`.
+
+```lean
+lemma div_cross (f g : Space 3 → EuclideanSpace ℝ (Fin 3))
+    (hf : Differentiable ℝ f) (hg : Differentiable ℝ g) (x : Space 3) :
+    (∇ ⬝ (fun y => f y ⨯ₑ₃ g y)) x =
+      inner ℝ (g x) ((∇ ⨯ f) x) - inner ℝ (f x) ((∇ ⨯ g) x)
+```
+
 ## B. The curl on distributions
 
-**`Space.distCurl`**, a def, [line 690](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L690).
+**`Space.distCurl`**, a def, [line 838](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L838).
 
 > The curl of a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))` as a distribution
 > `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))`.
@@ -248,7 +354,7 @@ noncomputable def distCurl : (Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) →�
 
 ### B.1. The components of the curl
 
-**`Space.distCurl_coord_apply`**, a lemma, [line 723](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L723).
+**`Space.distCurl_coord_apply`**, a lemma, [line 871](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L871).
 
 ```lean
 lemma distCurl_coord_apply {i : Fin 3}
@@ -257,7 +363,7 @@ lemma distCurl_coord_apply {i : Fin 3}
     + f (SchwartzMap.evalCLM ℝ Space ℝ (basis (i+1)) (fderivCLM ℝ Space ℝ η)) (i+2)
 ```
 
-**`Space.distCurl_apply_one`**, a lemma, [line 729](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L729).
+**`Space.distCurl_apply_one`**, a lemma, [line 877](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L877).
 
 ```lean
 lemma distCurl_apply_one (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :
@@ -265,7 +371,7 @@ lemma distCurl_apply_one (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η 
     + f (SchwartzMap.evalCLM ℝ Space ℝ (basis 2) (fderivCLM ℝ Space ℝ η)) 0
 ```
 
-**`Space.distCurl_apply_two`**, a lemma, [line 734](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L734).
+**`Space.distCurl_apply_two`**, a lemma, [line 882](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L882).
 
 ```lean
 lemma distCurl_apply_two (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :
@@ -275,7 +381,7 @@ lemma distCurl_apply_two (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η 
 
 ### B.2. Basic equalities
 
-**`Space.distCurl_apply`**, a lemma, [line 745](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L745).
+**`Space.distCurl_apply`**, a lemma, [line 893](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L893).
 
 ```lean
 lemma distCurl_apply (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :
@@ -286,7 +392,7 @@ lemma distCurl_apply (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : �
 
 ### B.3. The curl of a grad is zero
 
-**`Space.distCurl_distGrad_eq_zero`**, a lemma, [line 760](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L760).
+**`Space.distCurl_distGrad_eq_zero`**, a lemma, [line 908](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L908).
 
 > The curl of a grad is equal to zero.
 
@@ -295,11 +401,27 @@ lemma distCurl_distGrad_eq_zero (f : (Space) →d[ℝ] ℝ) :
     ∇ᵈ ⨯ (∇ᵈ f) = 0
 ```
 
+### B.4. The div of a curl is zero
+
+**`Space.distDiv_distCurl_eq_zero`**, a lemma, [line 926](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean#L926).
+
+> The distributional divergence of the curl of a vector-valued tempered distribution is zero.
+
+```lean
+lemma distDiv_distCurl_eq_zero (f : Space →d[ℝ] EuclideanSpace ℝ (Fin 3)) :
+    ∇ᵈ ⬝ (∇ᵈ ⨯ f) = 0
+```
+
 ## Depends on
 
 - [The Levi-Civita symbol in general dimension](../../../mathematics/levicivita/basic.md)
 - [The Laplacian operator on `Space d`](derivatives-laplacian.md)
 
+## Proof depends on
+
+- [Parametric Integration](../../../mathematics/calculus/parametricintegration.md)
+- [The cross product on Euclidean vectors in three dimensions](crossproduct.md)
+
 ## Sources
 
-- [Physlib/SpaceAndTime/Space/Derivatives/Curl.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean)
+- [Physlib/SpaceAndTime/Space/Derivatives/Curl.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Curl.lean)

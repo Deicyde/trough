@@ -8,7 +8,7 @@ proof: formalized
 
 # The one-kind sectors of the Standard Model
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.Sectors`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean): 13 declarations, 13 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.Sectors`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean): 13 declarations, 13 with a docstring.
 
 > The pure gauge, Higgs and fermion sectors of the Standard Model as its three sector algebras.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovField
 
 ## A. The field-strength tower at a functional on the Lie algebra
 
-**`StandardModel.LocalCovFieldAlgebra.covF_comp_gaugeAlgebraEquiv`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L64).
+**`StandardModel.LocalCovFieldAlgebra.covF_comp_gaugeAlgebraEquiv`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L64).
 
 > The tower `covF`, indexed by functionals on `GaugeAlgebra`, at the transport of a
 > functional on the Lie algebra of the global gauge group, is the tower `fieldStrength`,
@@ -54,7 +54,7 @@ lemma covF_comp_gaugeAlgebraEquiv {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
 
 ## B. The sector algebras and the generators of their kind
 
-**`StandardModel.LocalCovFieldAlgebra.gaugeAlgebra_generators_subset`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L81).
+**`StandardModel.LocalCovFieldAlgebra.gaugeAlgebra_generators_subset`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L81).
 
 > The field-strength towers generating `GaugeSector.gaugeAlgebra` are gauge generators.
 
@@ -65,7 +65,7 @@ lemma gaugeAlgebra_generators_subset :
       ⊆ fieldData.kindGenerators .gauge
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.kindGenerators_gauge_subset_gaugeAlgebra`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L92).
+**`StandardModel.LocalCovFieldAlgebra.kindGenerators_gauge_subset_gaugeAlgebra`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L92).
 
 > Every gauge generator lies in `GaugeSector.gaugeAlgebra`.
 
@@ -74,7 +74,7 @@ lemma kindGenerators_gauge_subset_gaugeAlgebra :
     fieldData.kindGenerators .gauge ⊆ GaugeSector.gaugeAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.higgsAlgebra_generators_subset`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L104).
+**`StandardModel.LocalCovFieldAlgebra.higgsAlgebra_generators_subset`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L104).
 
 > The Higgs towers generating `ScalarSector.higgsAlgebra` are scalar generators.
 
@@ -85,7 +85,7 @@ lemma higgsAlgebra_generators_subset :
       ⊆ fieldData.kindGenerators .scalar
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.kindGenerators_scalar_subset_higgsAlgebra`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L116).
+**`StandardModel.LocalCovFieldAlgebra.kindGenerators_scalar_subset_higgsAlgebra`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L116).
 
 > Every scalar generator lies in `ScalarSector.higgsAlgebra`, the Higgs being the only bosonic
 > species.
@@ -95,7 +95,7 @@ lemma kindGenerators_scalar_subset_higgsAlgebra :
     fieldData.kindGenerators .scalar ⊆ ScalarSector.higgsAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.fermionAlgebra_generators_subset`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L125).
+**`StandardModel.LocalCovFieldAlgebra.fermionAlgebra_generators_subset`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L125).
 
 > The fermion towers generating `FermionSector.fermionAlgebra` are fermionic generators.
 
@@ -110,7 +110,7 @@ lemma fermionAlgebra_generators_subset :
       ⊆ fieldData.kindGenerators .fermion
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.kindGenerators_fermion_subset_fermionAlgebra`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L151).
+**`StandardModel.LocalCovFieldAlgebra.kindGenerators_fermion_subset_fermionAlgebra`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L151).
 
 > Every fermionic generator lies in `FermionSector.fermionAlgebra`. The witness is read off
 > the species, `d` for the down-type singlets, `u` for the up-type singlets, `Q` for the quark
@@ -123,7 +123,7 @@ lemma kindGenerators_fermion_subset_fermionAlgebra :
 
 ## C. The one-kind sectors are the sector algebras
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_le`**, a lemma, [line 186](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L186).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_le`**, a lemma, [line 186](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L186).
 
 > The weight-`w` piece of the gauge sector lies in the weight-`w` piece of
 > `GaugeSector.gaugeAlgebra`.
@@ -133,7 +133,7 @@ lemma sectorMassWeight_gauge_le (w : ℕ) :
     fieldData.sectorMassWeight {FieldKind.gauge} w ≤ GaugeSector.massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_eq`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L194).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_eq`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L194).
 
 > At a non-zero weight the weight piece of the gauge sector is the weight piece of
 > `GaugeSector.gaugeAlgebra`. At weight zero the algebra also contains the constants.
@@ -143,7 +143,7 @@ lemma sectorMassWeight_gauge_eq {w : ℕ} (hw : w ≠ 0) :
     fieldData.sectorMassWeight {FieldKind.gauge} w = GaugeSector.massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_higgs_le`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L202).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_higgs_le`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L202).
 
 > The weight-`w` piece of the Higgs sector lies in the weight-`w` piece of
 > `ScalarSector.higgsAlgebra`.
@@ -153,7 +153,7 @@ lemma sectorMassWeight_higgs_le (w : ℕ) :
     fieldData.sectorMassWeight {FieldKind.scalar} w ≤ ScalarSector.massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_higgs_eq`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L212).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_higgs_eq`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L212).
 
 > At a non-zero weight the weight piece of the Higgs sector is the weight piece of
 > `ScalarSector.higgsAlgebra`. At weight zero the algebra also contains the constants.
@@ -163,7 +163,7 @@ lemma sectorMassWeight_higgs_eq {w : ℕ} (hw : w ≠ 0) :
     fieldData.sectorMassWeight {FieldKind.scalar} w = ScalarSector.massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_fermion_le`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L220).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_fermion_le`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L220).
 
 > The weight-`w` piece of the fermion sector lies in the weight-`w` piece of
 > `FermionSector.fermionAlgebra`.
@@ -173,7 +173,7 @@ lemma sectorMassWeight_fermion_le (w : ℕ) :
     fieldData.sectorMassWeight {FieldKind.fermion} w ≤ FermionSector.massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_fermion_eq`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L230).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_fermion_eq`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean#L230).
 
 > At a non-zero weight the weight piece of the fermion sector is the weight piece of
 > `FermionSector.fermionAlgebra`. At weight zero the algebra also contains the constants.
@@ -197,4 +197,4 @@ lemma sectorMassWeight_fermion_eq {w : ℕ} (hw : w ≠ 0) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Sectors.lean)

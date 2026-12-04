@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: QuantumMechanics.QuantumHilbertSpace
+lean: QuantumMechanics.QuantumHilbertSpace, ProbabilisticTheory.quantum, QuantumMechanics.QuantumChannel
 statement: formalized
 proof: formalized
 ---
 
 # The Hilbert space of a quantum system
 
-The module `Physlib.QuantumMechanics.HilbertSpaces.Basic`, [Physlib/QuantumMechanics/HilbertSpaces/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.QuantumMechanics.HilbertSpaces.Basic`, [Physlib/QuantumMechanics/HilbertSpaces/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean): 4 declarations (1 instance with no name), 4 with a docstring.
 
 ## i. Overview
 
@@ -29,11 +29,18 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Basic`, [Physlib/QuantumMecha
 > Accepting it records the expanded form, which Lean then checks if the instances change.
 > A concrete system is given by its type, for example `Qubit`, on which these instances are found
 > directly.
+>
+> The bounded operators `𝓑(H)` on a Hilbert space `H` form a C⋆-algebra. Its self-adjoint elements
+> are the bounded observables of the system. A quantum channel between two systems is a completely
+> positive channel between their bounded operators.
 
 ## ii. Key results
 
 > - `QuantumHilbertSpace` : the instances making a type a complex Hilbert space, the space of
 >   states of a quantum system.
+> - `𝓑(H)` : the bounded operators on a Hilbert space.
+> - `ProbabilisticTheory.quantum` : the probabilistic theory of the bounded observables.
+> - `QuantumMechanics.QuantumChannel` : the quantum channels between two quantum systems.
 
 ## iv. References
 
@@ -41,7 +48,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Basic`, [Physlib/QuantumMecha
 
 ## A. The variable alias `QuantumHilbertSpace`
 
-**`QuantumMechanics.QuantumHilbertSpace`**, a structure, [line 63](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L63).
+**`QuantumMechanics.QuantumHilbertSpace`**, a structure, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L74).
 
 > The Hilbert space of a quantum system: the instances making `HS` a complex Hilbert space.
 > This is a `variable_alias`, to be used with `variable?`.
@@ -51,10 +58,37 @@ structure QuantumHilbertSpace (HS : Type*) [NormedAddCommGroup HS] [InnerProduct
     [CompleteSpace HS]
 ```
 
+## B. The quantum theory of bounded observables
+
+**`ProbabilisticTheory.quantum`**, an abbrev, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L98).
+
+> The quantum theory whose observables are the self-adjoint bounded operators on the Hilbert
+> space `H`.
+
+```lean
+noncomputable abbrev _root_.ProbabilisticTheory.quantum : ProbabilisticTheory
+```
+
+**`QuantumMechanics.QuantumChannel`**, an abbrev, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L102).
+
+> A quantum channel is a completely positive channel from `quantum H` to `quantum K`.
+
+```lean
+abbrev QuantumChannel
+```
+
+**An instance with no name**, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L105).
+
+> The quantum channels of a system form a monoid under composition.
+
+```lean
+noncomputable instance : Monoid (QuantumChannel H H)
+```
+
 ## Depends on
 
-Its declarations' statements use no declaration of another module with an article here.
+- [Completely positive channels](../../probabilistictheory/cstaralgebra/completelypositive.md)
 
 ## Sources
 
-- [Physlib/QuantumMechanics/HilbertSpaces/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean)
+- [Physlib/QuantumMechanics/HilbertSpaces/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Continuous families of a representation
 
-The module `PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.ContinuousFamily`, [PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean): 21 declarations, 20 with a docstring.
+The module `PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.ContinuousFamily`, [PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean): 21 declarations, 20 with a docstring.
 
 > Finite families of vectors on which a representation acts with continuous coefficients, and the
 > finite-dimensional subrepresentations they span.
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.ContinuousFam
 
 ## A. Operator families with continuous coefficients
 
-**`Representation.ContinuousCoeff`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L75).
+**`Representation.ContinuousCoeff`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L75).
 
 > A family `σ` of operators on `D` has continuous coefficients if every matrix coefficient
 > `h ↦ ψ (σ h x)`, with `ψ` a linear functional on `D`, is continuous. For a finite-dimensional
@@ -57,7 +57,7 @@ The module `PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.ContinuousFam
 def ContinuousCoeff (σ : H → Module.End 𝕜 D) : Prop
 ```
 
-**`Representation.ContinuousCoeff.comp`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L79).
+**`Representation.ContinuousCoeff.comp`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L79).
 
 > Continuous coefficients stay continuous after precomposing with a continuous map.
 
@@ -66,7 +66,7 @@ lemma ContinuousCoeff.comp {σ : H → Module.End 𝕜 D} (hσ : ContinuousCoeff
     (hf : Continuous f) : ContinuousCoeff fun h => σ (f h)
 ```
 
-**`Representation.ContinuousCoeff.dualMap`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L85).
+**`Representation.ContinuousCoeff.dualMap`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L85).
 
 > The transposes of an operator family with continuous coefficients on a finite-dimensional
 > space have continuous coefficients.
@@ -76,7 +76,7 @@ lemma ContinuousCoeff.dualMap [FiniteDimensional 𝕜 D] {σ : H → Module.End 
     (hσ : ContinuousCoeff σ) : ContinuousCoeff fun h => (σ h).dualMap
 ```
 
-**`Representation.ContinuousCoeff.continuous_coord`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L92).
+**`Representation.ContinuousCoeff.continuous_coord`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L92).
 
 > The coefficients of an operator family in a basis are continuous.
 
@@ -86,7 +86,7 @@ lemma ContinuousCoeff.continuous_coord {ι : Type*} {σ : H → Module.End 𝕜 
     Continuous fun h => b.coord j (σ h (b i))
 ```
 
-**`Representation.ContinuousCoeff.endConj`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L101).
+**`Representation.ContinuousCoeff.endConj`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L101).
 
 > The conjugates of an operator family with continuous coefficients have continuous
 > coefficients.
@@ -99,7 +99,7 @@ lemma ContinuousCoeff.endConj {H D : Type*} [TopologicalSpace H] [AddCommGroup D
 
 ## B. Families with continuous coefficients
 
-**`Representation.IsContinuousFamily`**, a def, [line 122](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L122).
+**`Representation.IsContinuousFamily`**, a def, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L122).
 
 > The representation acts on the finite family `v` by continuous coefficients,
 > `ρ h (v i) = Σ j, a i j h • v j`.
@@ -108,7 +108,7 @@ lemma ContinuousCoeff.endConj {H D : Type*} [TopologicalSpace H] [AddCommGroup D
 def IsContinuousFamily (ρ : Representation ℂ H V) {ι : Type*} [Fintype ι] (v : ι → V) : Prop
 ```
 
-**`Representation.isContinuousFamily_one`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L126).
+**`Representation.isContinuousFamily_one`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L126).
 
 > The family consisting of the unit, for a representation fixing the unit.
 
@@ -117,7 +117,7 @@ lemma isContinuousFamily_one (h1 : ∀ h, ρ h 1 = 1) :
     IsContinuousFamily ρ fun _ : Unit => (1 : A)
 ```
 
-**`Representation.IsContinuousFamily.sumElim`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L131).
+**`Representation.IsContinuousFamily.sumElim`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L131).
 
 > The union of two families with continuous coefficients has continuous coefficients.
 
@@ -127,7 +127,7 @@ lemma IsContinuousFamily.sumElim {ι ι' : Type*} [Fintype ι] [Fintype ι'] {v 
     IsContinuousFamily ρV (Sum.elim v u)
 ```
 
-**`Representation.IsContinuousFamily.mul`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L143).
+**`Representation.IsContinuousFamily.mul`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L143).
 
 > For a representation acting by algebra maps, the products of two families with continuous
 > coefficients have continuous coefficients.
@@ -138,7 +138,7 @@ lemma IsContinuousFamily.mul (hmul : ∀ h x y, ρ h (x * y) = ρ h x * ρ h y) 
     (hu : IsContinuousFamily ρ u) : IsContinuousFamily ρ fun p : ι × ι' => v p.1 * u p.2
 ```
 
-**`Representation.isContinuousFamily_tower`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L156).
+**`Representation.isContinuousFamily_tower`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L156).
 
 > A tower `t p x`, linear in `x` up to the scalar map `ι𝕜`, on which the representation acts
 > by continuous coefficients on the label `p` and by an operator family with continuous
@@ -159,7 +159,7 @@ lemma isContinuousFamily_tower {𝕜 D P : Type*} [Field 𝕜] [TopologicalSpace
 
 ## C. Elements spanned by continuous families
 
-**`Representation.HasContinuousSpan`**, a def, [line 189](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L189).
+**`Representation.HasContinuousSpan`**, a def, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L189).
 
 > The element `a` lies in the span of a finite family on which both representations act by
 > continuous coefficients.
@@ -168,7 +168,7 @@ lemma isContinuousFamily_tower {𝕜 D P : Type*} [Field 𝕜] [TopologicalSpace
 def HasContinuousSpan (ρ₁ : Representation ℂ H₁ A) (ρ₂ : Representation ℂ H₂ A) (a : A) : Prop
 ```
 
-**`Representation.HasContinuousSpan.of_mem_span`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L195).
+**`Representation.HasContinuousSpan.of_mem_span`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L195).
 
 > An element of the span of a family continuous for both representations has a
 > continuous span.
@@ -179,7 +179,7 @@ lemma HasContinuousSpan.of_mem_span {ι : Type} [Fintype ι] {v : ι → A}
     (ha : a ∈ Submodule.span ℂ (Set.range v)) : HasContinuousSpan ρ₁ ρ₂ a
 ```
 
-**`Representation.hasContinuousSpan_smul_one`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L201).
+**`Representation.hasContinuousSpan_smul_one`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L201).
 
 > The scalars have a continuous span, for representations fixing the unit.
 
@@ -188,7 +188,7 @@ lemma hasContinuousSpan_smul_one (h₁ : ∀ h, ρ₁ h 1 = 1) (h₂ : ∀ h, ρ
     HasContinuousSpan ρ₁ ρ₂ (z • 1)
 ```
 
-**`Representation.HasContinuousSpan.add`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L207).
+**`Representation.HasContinuousSpan.add`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L207).
 
 > Having a continuous span is closed under addition.
 
@@ -197,7 +197,7 @@ lemma HasContinuousSpan.add {a b : A} (ha : HasContinuousSpan ρ₁ ρ₂ a)
     (hb : HasContinuousSpan ρ₁ ρ₂ b) : HasContinuousSpan ρ₁ ρ₂ (a + b)
 ```
 
-**`Representation.HasContinuousSpan.mul`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L219).
+**`Representation.HasContinuousSpan.mul`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L219).
 
 > Having a continuous span is closed under multiplication when both representations
 > are multiplicative.
@@ -211,7 +211,7 @@ lemma HasContinuousSpan.mul (hmul₁ : ∀ h x y, ρ₁ h (x * y) = ρ₁ h x * 
 
 ## D. Finite-dimensional subrepresentations
 
-**`Subrepresentation.comp`**, an abbrev, [line 243](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L243).
+**`Subrepresentation.comp`**, an abbrev, [line 243](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L243).
 
 > A subrepresentation restricted along a monoid homomorphism, as a subrepresentation of the
 > restricted representation with the same underlying subspace. It is reducible, so that
@@ -223,7 +223,7 @@ abbrev _root_.Subrepresentation.comp {k H H' V : Type*} [Semiring k] [Monoid H] 
     (f : H' →* H) : Subrepresentation (ρ.comp f)
 ```
 
-**`Subrepresentation.toSubmodule_comp`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L250).
+**`Subrepresentation.toSubmodule_comp`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L250).
 
 ```lean
 lemma _root_.Subrepresentation.toSubmodule_comp {k H H' V : Type*} [Semiring k] [Monoid H]
@@ -231,7 +231,7 @@ lemma _root_.Subrepresentation.toSubmodule_comp {k H H' V : Type*} [Semiring k] 
     (W : Subrepresentation ρ) (f : H' →* H) : (W.comp f).toSubmodule = W.toSubmodule
 ```
 
-**`Representation.IsContinuousFamily.apply_mem_span`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L260).
+**`Representation.IsContinuousFamily.apply_mem_span`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L260).
 
 > The span of a family with continuous coefficients is stable.
 
@@ -241,7 +241,7 @@ lemma IsContinuousFamily.apply_mem_span {ρ : Representation ℂ H V} {ι : Type
     (hx : x ∈ Submodule.span ℂ (Set.range v)) : ρ h x ∈ Submodule.span ℂ (Set.range v)
 ```
 
-**`Representation.spanSubrepresentation`**, a def, [line 271](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L271).
+**`Representation.spanSubrepresentation`**, a def, [line 271](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L271).
 
 > The subrepresentation of the product spanned by a family with continuous coefficients
 > for both factors.
@@ -253,7 +253,7 @@ def spanSubrepresentation {ρ₁ : Representation ℂ H₁ V} {ρ₂ : Represent
     Subrepresentation (prodOfCommute ρ₁ ρ₂ hc)
 ```
 
-**`Representation.continuousMatrixCoeff_of_isContinuousFamily`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L282).
+**`Representation.continuousMatrixCoeff_of_isContinuousFamily`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L282).
 
 > A finite family with continuous coefficients gives a subrepresentation with continuous
 > matrix coefficients.
@@ -265,7 +265,7 @@ lemma continuousMatrixCoeff_of_isContinuousFamily {ρ : Representation ℂ H V}
     ContinuousMatrixCoeff W
 ```
 
-**`Representation.exists_subrepresentation_of_isContinuousFamily`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L293).
+**`Representation.exists_subrepresentation_of_isContinuousFamily`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean#L293).
 
 > A vector in the span of a finite family with continuous coefficients for two commuting
 > representations lies in a finite-dimensional subrepresentation of the product, on which both
@@ -289,4 +289,4 @@ lemma exists_subrepresentation_of_isContinuousFamily {ρ₁ : Representation ℂ
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean)
+- [PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/ContinuousFamily.lean)

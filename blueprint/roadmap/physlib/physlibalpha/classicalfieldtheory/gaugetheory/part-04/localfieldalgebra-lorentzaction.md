@@ -8,7 +8,7 @@ proof: formalized
 
 # The Lorentz action on the local field algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LorentzAction`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean): 20 declarations, 11 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LorentzAction`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean): 20 declarations, 11 with a docstring.
 
 > The action of `SL(2,ℂ)` on the local field algebra by algebra endomorphisms.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Lore
 
 ## A. The Lorentz assignment of a transformation
 
-**`GaugeFieldData.lorentzConnection`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L63).
+**`GaugeFieldData.lorentzConnection`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L63).
 
 > The connection generators after a Lorentz transformation, the gauge-only action on the
 > degree-one element, included into the local field algebra.
@@ -48,7 +48,7 @@ noncomputable def lorentzConnection (Λ : SL(2,ℂ)) :
     GaugeBoson.FieldDerivSpace G →ₗ[ℝ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.lorentzAssignment`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L75).
+**`GaugeFieldData.lorentzAssignment`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L75).
 
 > The assignment of the generators defining the action of a Lorentz transformation. Each
 > matter species acts on its own component functions, the connection generators through
@@ -60,7 +60,7 @@ noncomputable def lorentzAssignment (Λ : SL(2,ℂ)) : T.Assignment T.LocalField
 
 ## B. The action of a transformation
 
-**`GaugeFieldData.repLorentzAlgHom`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L95).
+**`GaugeFieldData.repLorentzAlgHom`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L95).
 
 > The action of a Lorentz transformation on the local field algebra, as an algebra
 > endomorphism, the lift of its Lorentz assignment.
@@ -70,7 +70,7 @@ noncomputable def repLorentzAlgHom (Λ : SL(2,ℂ)) :
     T.LocalFieldAlgebra →ₐ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.repLorentzAlgHom_ιFermion`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L102).
+**`GaugeFieldData.repLorentzAlgHom_ιFermion`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L102).
 
 ```lean
 lemma repLorentzAlgHom_ιFermion (Λ : SL(2,ℂ)) (i : T.FermionSpecies)
@@ -79,7 +79,7 @@ lemma repLorentzAlgHom_ιFermion (Λ : SL(2,ℂ)) (i : T.FermionSpecies)
       = T.ιFermion i (FieldDerivSpace.repLorentzGroup (T.fermion i) Λ x)
 ```
 
-**`GaugeFieldData.repLorentzAlgHom_ιBoson`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L109).
+**`GaugeFieldData.repLorentzAlgHom_ιBoson`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L109).
 
 ```lean
 lemma repLorentzAlgHom_ιBoson (Λ : SL(2,ℂ)) (j : T.BosonSpecies)
@@ -88,7 +88,7 @@ lemma repLorentzAlgHom_ιBoson (Λ : SL(2,ℂ)) (j : T.BosonSpecies)
       = T.ιBoson j (FieldDerivSpace.repLorentzGroup (T.boson j) Λ y)
 ```
 
-**`GaugeFieldData.repLorentzAlgHom_ιConnection`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L116).
+**`GaugeFieldData.repLorentzAlgHom_ιConnection`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L116).
 
 ```lean
 lemma repLorentzAlgHom_ιConnection (Λ : SL(2,ℂ)) (v : GaugeBoson.FieldDerivSpace G) :
@@ -99,7 +99,7 @@ lemma repLorentzAlgHom_ιConnection (Λ : SL(2,ℂ)) (v : GaugeBoson.FieldDerivS
 
 ## C. The action on the connection factor
 
-**`GaugeFieldData.repLorentzAlgHom_comp_includeConnection`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L131).
+**`GaugeFieldData.repLorentzAlgHom_comp_includeConnection`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L131).
 
 > The action of a Lorentz transformation restricts to the complexified gauge-only action
 > on the connection factor, as an equation of algebra maps out of the complexified
@@ -111,7 +111,7 @@ lemma repLorentzAlgHom_comp_includeConnection (Λ : SL(2,ℂ)) :
       = T.includeConnection.comp (LocalGaugeFieldAlgebra.complexRepLorentzGroupAlgHom G Λ)
 ```
 
-**`GaugeFieldData.repLorentzAlgHom_includeConnection`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L141).
+**`GaugeFieldData.repLorentzAlgHom_includeConnection`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L141).
 
 > The action of a Lorentz transformation restricts to the complexified gauge-only action
 > on the connection factor.
@@ -122,7 +122,7 @@ lemma repLorentzAlgHom_includeConnection (Λ : SL(2,ℂ)) (y : ℂ ⊗[ℝ] Loca
       = T.includeConnection (LocalGaugeFieldAlgebra.complexRepLorentzGroup G Λ y)
 ```
 
-**`GaugeFieldData.repLorentzAlgHom_includeConnection_one_tmul`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L149).
+**`GaugeFieldData.repLorentzAlgHom_includeConnection_one_tmul`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L149).
 
 > On the real gauge-only algebra, included, a Lorentz transformation acts through the
 > gauge-only action.
@@ -136,7 +136,7 @@ lemma repLorentzAlgHom_includeConnection_one_tmul (Λ : SL(2,ℂ)) (x : LocalGau
 
 ## D. The representation
 
-**`GaugeFieldData.repLorentzAlgHom_one`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L162).
+**`GaugeFieldData.repLorentzAlgHom_one`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L162).
 
 > The identity transformation acts as the identity.
 
@@ -144,7 +144,7 @@ lemma repLorentzAlgHom_includeConnection_one_tmul (Λ : SL(2,ℂ)) (x : LocalGau
 lemma repLorentzAlgHom_one : T.repLorentzAlgHom 1 = AlgHom.id ℂ T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.repLorentzAlgHom_mul`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L170).
+**`GaugeFieldData.repLorentzAlgHom_mul`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L170).
 
 > The action of a product of transformations is the composite of the actions.
 
@@ -153,7 +153,7 @@ lemma repLorentzAlgHom_mul (Λ₁ Λ₂ : SL(2,ℂ)) :
     T.repLorentzAlgHom (Λ₁ * Λ₂) = (T.repLorentzAlgHom Λ₁).comp (T.repLorentzAlgHom Λ₂)
 ```
 
-**`GaugeFieldData.repLorentzGroup`**, a def, [line 187](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L187).
+**`GaugeFieldData.repLorentzGroup`**, a def, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L187).
 
 > The action of the Lorentz group on the local field algebra.
 
@@ -161,28 +161,28 @@ lemma repLorentzAlgHom_mul (Λ₁ Λ₂ : SL(2,ℂ)) :
 noncomputable def repLorentzGroup : Representation ℂ SL(2,ℂ) T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.repLorentzGroup_apply`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L194).
+**`GaugeFieldData.repLorentzGroup_apply`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L194).
 
 ```lean
 lemma repLorentzGroup_apply (Λ : SL(2,ℂ)) (x : T.LocalFieldAlgebra) :
     T.repLorentzGroup Λ x = T.repLorentzAlgHom Λ x
 ```
 
-**`GaugeFieldData.repLorentzGroup_apply_mul`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L197).
+**`GaugeFieldData.repLorentzGroup_apply_mul`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L197).
 
 ```lean
 lemma repLorentzGroup_apply_mul (Λ : SL(2,ℂ)) (x y : T.LocalFieldAlgebra) :
     T.repLorentzGroup Λ (x * y) = T.repLorentzGroup Λ x * T.repLorentzGroup Λ y
 ```
 
-**`GaugeFieldData.repLorentzGroup_apply_one`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L201).
+**`GaugeFieldData.repLorentzGroup_apply_one`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L201).
 
 ```lean
 lemma repLorentzGroup_apply_one (Λ : SL(2,ℂ)) :
     T.repLorentzGroup Λ (1 : T.LocalFieldAlgebra) = 1
 ```
 
-**`GaugeFieldData.repLorentzGroup_ιFermion`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L206).
+**`GaugeFieldData.repLorentzGroup_ιFermion`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L206).
 
 ```lean
 lemma repLorentzGroup_ιFermion (Λ : SL(2,ℂ)) (i : T.FermionSpecies)
@@ -191,7 +191,7 @@ lemma repLorentzGroup_ιFermion (Λ : SL(2,ℂ)) (i : T.FermionSpecies)
       = T.ιFermion i (FieldDerivSpace.repLorentzGroup (T.fermion i) Λ x)
 ```
 
-**`GaugeFieldData.repLorentzGroup_ιBoson`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L213).
+**`GaugeFieldData.repLorentzGroup_ιBoson`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L213).
 
 ```lean
 lemma repLorentzGroup_ιBoson (Λ : SL(2,ℂ)) (j : T.BosonSpecies)
@@ -200,7 +200,7 @@ lemma repLorentzGroup_ιBoson (Λ : SL(2,ℂ)) (j : T.BosonSpecies)
       = T.ιBoson j (FieldDerivSpace.repLorentzGroup (T.boson j) Λ y)
 ```
 
-**`GaugeFieldData.repLorentzGroup_ιConnection`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L220).
+**`GaugeFieldData.repLorentzGroup_ιConnection`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L220).
 
 ```lean
 lemma repLorentzGroup_ιConnection (Λ : SL(2,ℂ)) (v : GaugeBoson.FieldDerivSpace G) :
@@ -209,7 +209,7 @@ lemma repLorentzGroup_ιConnection (Λ : SL(2,ℂ)) (v : GaugeBoson.FieldDerivSp
           LocalGaugeFieldAlgebra.repLorentzGroup G Λ (SymmetricAlgebra.ι ℝ _ v))
 ```
 
-**`GaugeFieldData.repLorentzGroup_includeConnection`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L228).
+**`GaugeFieldData.repLorentzGroup_includeConnection`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L228).
 
 > The Lorentz action restricts to the complexified gauge-only action on the connection
 > factor.
@@ -220,7 +220,7 @@ lemma repLorentzGroup_includeConnection (Λ : SL(2,ℂ)) (y : ℂ ⊗[ℝ] Local
       = T.includeConnection (LocalGaugeFieldAlgebra.complexRepLorentzGroup G Λ y)
 ```
 
-**`GaugeFieldData.repLorentzGroup_ιConnection_eq`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L237).
+**`GaugeFieldData.repLorentzGroup_ιConnection_eq`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean#L237).
 
 > The Lorentz law of the connection generators. A transformation carries a connection
 > generator to the generator of the transformed component, with no shift. This is the
@@ -240,4 +240,4 @@ lemma repLorentzGroup_ιConnection_eq (Λ : SL(2,ℂ)) (v : GaugeBoson.FieldDeri
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LorentzAction.lean)

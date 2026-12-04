@@ -8,7 +8,7 @@ proof: formalized
 
 # The field symbols of the local field algebra and their transformation laws
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Symbols`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean): 32 declarations, 27 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Symbols`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean): 32 declarations, 27 with a docstring; 2 private, not shown.
 
 > The derivative symbols of the matter species as families in the local field algebra, with their
 > gauge and Lorentz laws.
@@ -45,7 +45,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Symb
 
 ## A. The gauge-field symbols of the connection factor
 
-**`GaugeFieldData.gaugeField`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L77).
+**`GaugeFieldData.gaugeField`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L77).
 
 > The gauge-field symbols `∂_s A_μ^φ` of `J(T)`, the symbols of the gauge-boson jet algebra
 > carried in by the inclusion of the connection factor. The real structure on `J(T)` is the
@@ -56,7 +56,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Symb
 noncomputable def gaugeField
 ```
 
-**`GaugeFieldData.gaugeField_apply`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L83).
+**`GaugeFieldData.gaugeField_apply`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L83).
 
 ```lean
 lemma gaugeField_apply (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 3)
@@ -64,7 +64,7 @@ lemma gaugeField_apply (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 3)
     T.gaugeField s μ φ = T.includeConnection (LocalGaugeFieldAlgebra.gaugeField G s μ φ)
 ```
 
-**`GaugeFieldData.transformsAsGaugeField_gaugeField`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L89).
+**`GaugeFieldData.transformsAsGaugeField_gaugeField`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L89).
 
 > The gauge-field symbols of `J(T)` transform as a gauge field under the jet gauge group,
 > since the inclusion of the connection factor intertwines the two actions.
@@ -74,7 +74,7 @@ lemma transformsAsGaugeField_gaugeField :
     GaugeBoson.TransformsAsGaugeField G T.repJet T.gaugeField
 ```
 
-**`GaugeFieldData.lorentzTransformsAsGaugeField_gaugeField`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L95).
+**`GaugeFieldData.lorentzTransformsAsGaugeField_gaugeField`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L95).
 
 > The gauge-field symbols of `J(T)` transform as a gauge field under the Lorentz group.
 
@@ -85,7 +85,7 @@ lemma lorentzTransformsAsGaugeField_gaugeField :
 
 ## B. The matter symbol families
 
-**`GaugeFieldData.fermionSymbolMap`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L110).
+**`GaugeFieldData.fermionSymbolMap`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L110).
 
 > The unconjugated symbols of a fermionic species, as a linear map on the unconjugated
 > half of its component space.
@@ -95,7 +95,7 @@ noncomputable def fermionSymbolMap (i : T.FermionSpecies) :
     SpaceTimeDerivAlgebraℂ ⊗[ℂ] Module.Dual ℂ (T.FermionValue i) →ₗ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.conjFermionSymbolMap`**, a def, [line 116](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L116).
+**`GaugeFieldData.conjFermionSymbolMap`**, a def, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L116).
 
 > The conjugate symbols of a fermionic species, as a linear map on the conjugate half of
 > its component space.
@@ -106,7 +106,7 @@ noncomputable def conjFermionSymbolMap (i : T.FermionSpecies) :
       T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.bosonSymbolMap`**, a def, [line 123](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L123).
+**`GaugeFieldData.bosonSymbolMap`**, a def, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L123).
 
 > The unconjugated symbols of a bosonic species, as a linear map on the unconjugated
 > half of its component space.
@@ -116,7 +116,7 @@ noncomputable def bosonSymbolMap (j : T.BosonSpecies) :
     SpaceTimeDerivAlgebraℂ ⊗[ℂ] Module.Dual ℂ (T.BosonValue j) →ₗ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.conjBosonSymbolMap`**, a def, [line 129](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L129).
+**`GaugeFieldData.conjBosonSymbolMap`**, a def, [line 129](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L129).
 
 > The conjugate symbols of a bosonic species, as a linear map on the conjugate half of
 > its component space.
@@ -127,7 +127,7 @@ noncomputable def conjBosonSymbolMap (j : T.BosonSpecies) :
       T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.fermionSymbol`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L136).
+**`GaugeFieldData.fermionSymbol`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L136).
 
 > The derivative symbols `∂_s ψ^φ` of a fermionic species, the family over the
 > derivative multiset `s`, indexed by the covectors of the value space.
@@ -137,7 +137,7 @@ noncomputable def fermionSymbol (i : T.FermionSpecies) (s : Multiset (Fin 1 ⊕ 
     Module.Dual ℂ (T.FermionValue i) →ₗ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.conjFermionSymbol`**, a def, [line 142](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L142).
+**`GaugeFieldData.conjFermionSymbol`**, a def, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L142).
 
 > The conjugate derivative symbols `∂_s ψ̄^φ` of a fermionic species, indexed by the
 > covectors of the conjugate value space.
@@ -147,7 +147,7 @@ noncomputable def conjFermionSymbol (i : T.FermionSpecies) (s : Multiset (Fin 1 
     Module.Dual ℂ (ConjModule (T.FermionValue i)) →ₗ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.bosonSymbol`**, a def, [line 147](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L147).
+**`GaugeFieldData.bosonSymbol`**, a def, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L147).
 
 > The derivative symbols `∂_s φ^χ` of a bosonic species.
 
@@ -156,7 +156,7 @@ noncomputable def bosonSymbol (j : T.BosonSpecies) (s : Multiset (Fin 1 ⊕ Fin 
     Module.Dual ℂ (T.BosonValue j) →ₗ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.conjBosonSymbol`**, a def, [line 152](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L152).
+**`GaugeFieldData.conjBosonSymbol`**, a def, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L152).
 
 > The conjugate derivative symbols `∂_s φ̄^χ` of a bosonic species.
 
@@ -165,7 +165,7 @@ noncomputable def conjBosonSymbol (j : T.BosonSpecies) (s : Multiset (Fin 1 ⊕ 
     Module.Dual ℂ (ConjModule (T.BosonValue j)) →ₗ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.fermionSymbol_apply`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L158).
+**`GaugeFieldData.fermionSymbol_apply`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L158).
 
 ```lean
 lemma fermionSymbol_apply (i : T.FermionSpecies) (s : Multiset (Fin 1 ⊕ Fin 3))
@@ -173,7 +173,7 @@ lemma fermionSymbol_apply (i : T.FermionSpecies) (s : Multiset (Fin 1 ⊕ Fin 3)
     T.fermionSymbol i s φ = T.ιFermion i (SpaceTimeDerivAlgebraℂ.basis s ⊗ₜ[ℂ] φ, 0)
 ```
 
-**`GaugeFieldData.conjFermionSymbol_apply`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L162).
+**`GaugeFieldData.conjFermionSymbol_apply`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L162).
 
 ```lean
 lemma conjFermionSymbol_apply (i : T.FermionSpecies) (s : Multiset (Fin 1 ⊕ Fin 3))
@@ -181,7 +181,7 @@ lemma conjFermionSymbol_apply (i : T.FermionSpecies) (s : Multiset (Fin 1 ⊕ Fi
     T.conjFermionSymbol i s φ = T.ιFermion i (0, SpaceTimeDerivAlgebraℂ.basis s ⊗ₜ[ℂ] φ)
 ```
 
-**`GaugeFieldData.bosonSymbol_apply`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L166).
+**`GaugeFieldData.bosonSymbol_apply`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L166).
 
 ```lean
 lemma bosonSymbol_apply (j : T.BosonSpecies) (s : Multiset (Fin 1 ⊕ Fin 3))
@@ -189,7 +189,7 @@ lemma bosonSymbol_apply (j : T.BosonSpecies) (s : Multiset (Fin 1 ⊕ Fin 3))
     T.bosonSymbol j s φ = T.ιBoson j (SpaceTimeDerivAlgebraℂ.basis s ⊗ₜ[ℂ] φ, 0)
 ```
 
-**`GaugeFieldData.conjBosonSymbol_apply`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L170).
+**`GaugeFieldData.conjBosonSymbol_apply`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L170).
 
 ```lean
 lemma conjBosonSymbol_apply (j : T.BosonSpecies) (s : Multiset (Fin 1 ⊕ Fin 3))
@@ -203,7 +203,7 @@ lemma conjBosonSymbol_apply (j : T.BosonSpecies) (s : Multiset (Fin 1 ⊕ Fin 3)
 > on its half of the component space, and the law of the symbols is
 > `FieldDerivSpace.repDual_basis_tmul` pushed through the symbol map.
 
-**`GaugeFieldData.repJet_fermionSymbolMap`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L206).
+**`GaugeFieldData.repJet_fermionSymbolMap`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L206).
 
 > The unconjugated fermionic symbol map intertwines the jet gauge actions.
 
@@ -215,7 +215,7 @@ lemma repJet_fermionSymbolMap (i : T.FermionSpecies) (U : G.gaugeJetGroup)
         (FieldDerivSpace.repDual (T.fermion i).repJet (T.fermion i).repJet_smul U x)
 ```
 
-**`GaugeFieldData.repJet_conjFermionSymbolMap`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L216).
+**`GaugeFieldData.repJet_conjFermionSymbolMap`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L216).
 
 > The conjugate fermionic symbol map intertwines the jet gauge actions.
 
@@ -228,7 +228,7 @@ lemma repJet_conjFermionSymbolMap (i : T.FermionSpecies) (U : G.gaugeJetGroup)
           (FieldDerivSpace.repConj_smul_comm (T.fermion i).repJet_smul) U x)
 ```
 
-**`GaugeFieldData.repJet_bosonSymbolMap`**, a lemma, [line 227](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L227).
+**`GaugeFieldData.repJet_bosonSymbolMap`**, a lemma, [line 227](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L227).
 
 > The unconjugated bosonic symbol map intertwines the jet gauge actions.
 
@@ -240,7 +240,7 @@ lemma repJet_bosonSymbolMap (j : T.BosonSpecies) (U : G.gaugeJetGroup)
         (FieldDerivSpace.repDual (T.boson j).repJet (T.boson j).repJet_smul U x)
 ```
 
-**`GaugeFieldData.repJet_conjBosonSymbolMap`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L237).
+**`GaugeFieldData.repJet_conjBosonSymbolMap`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L237).
 
 > The conjugate bosonic symbol map intertwines the jet gauge actions.
 
@@ -253,7 +253,7 @@ lemma repJet_conjBosonSymbolMap (j : T.BosonSpecies) (U : G.gaugeJetGroup)
           (FieldDerivSpace.repConj_smul_comm (T.boson j).repJet_smul) U x)
 ```
 
-**`GaugeFieldData.repJet_fermionSymbol`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L250).
+**`GaugeFieldData.repJet_fermionSymbol`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L250).
 
 > The symbols of a fermionic species transform in the jet gauge representation of the
 > species, each derivative symbol by the Leibniz convolution of the dual base-point
@@ -267,7 +267,7 @@ lemma repJet_fermionSymbol (i : T.FermionSpecies) (U : G.gaugeJetGroup)
         T.fermionSymbol i p.2 (repDualCoeff (T.fermion i).repJet U⁻¹ p.1 φ)).sum
 ```
 
-**`GaugeFieldData.repJet_conjFermionSymbol`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L259).
+**`GaugeFieldData.repJet_conjFermionSymbol`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L259).
 
 > The conjugate symbols of a fermionic species transform in the conjugate of the jet
 > gauge representation of the species.
@@ -281,7 +281,7 @@ lemma repJet_conjFermionSymbol (i : T.FermionSpecies) (U : G.gaugeJetGroup)
           (repDualCoeff (FieldDerivSpace.repConj (T.fermion i).repJet) U⁻¹ p.1 φ)).sum
 ```
 
-**`GaugeFieldData.repJet_bosonSymbol`**, a lemma, [line 269](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L269).
+**`GaugeFieldData.repJet_bosonSymbol`**, a lemma, [line 269](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L269).
 
 > The symbols of a bosonic species transform in the jet gauge representation of the
 > species.
@@ -294,7 +294,7 @@ lemma repJet_bosonSymbol (j : T.BosonSpecies) (U : G.gaugeJetGroup)
         T.bosonSymbol j p.2 (repDualCoeff (T.boson j).repJet U⁻¹ p.1 φ)).sum
 ```
 
-**`GaugeFieldData.repJet_conjBosonSymbol`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L278).
+**`GaugeFieldData.repJet_conjBosonSymbol`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L278).
 
 > The conjugate symbols of a bosonic species transform in the conjugate of the jet gauge
 > representation of the species.
@@ -315,7 +315,7 @@ lemma repJet_conjBosonSymbol (j : T.BosonSpecies) (U : G.gaugeJetGroup)
 > of the symbols is that of the derivative monomials,
 > `SpaceTimeDerivAlgebraℂ.repLorentzGroup_basis_ofFn`.
 
-**`GaugeFieldData.repLorentzGroup_fermionSymbolMap`**, a lemma, [line 322](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L322).
+**`GaugeFieldData.repLorentzGroup_fermionSymbolMap`**, a lemma, [line 322](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L322).
 
 > The unconjugated fermionic symbol map intertwines the Lorentz actions.
 
@@ -327,7 +327,7 @@ lemma repLorentzGroup_fermionSymbolMap (i : T.FermionSpecies) (Λ : SL(2,ℂ))
         ((SpaceTimeDerivAlgebraℂ.repLorentzGroup.tprod (T.fermion i).repLorentz.dual) Λ x)
 ```
 
-**`GaugeFieldData.repLorentzGroup_conjFermionSymbolMap`**, a lemma, [line 332](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L332).
+**`GaugeFieldData.repLorentzGroup_conjFermionSymbolMap`**, a lemma, [line 332](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L332).
 
 > The conjugate fermionic symbol map intertwines the Lorentz actions.
 
@@ -340,7 +340,7 @@ lemma repLorentzGroup_conjFermionSymbolMap (i : T.FermionSpecies) (Λ : SL(2,ℂ
             (T.fermion i).repLorentz.conj.dual) Λ x)
 ```
 
-**`GaugeFieldData.repLorentzGroup_bosonSymbolMap`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L344).
+**`GaugeFieldData.repLorentzGroup_bosonSymbolMap`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L344).
 
 > The unconjugated bosonic symbol map intertwines the Lorentz actions.
 
@@ -352,7 +352,7 @@ lemma repLorentzGroup_bosonSymbolMap (j : T.BosonSpecies) (Λ : SL(2,ℂ))
         ((SpaceTimeDerivAlgebraℂ.repLorentzGroup.tprod (T.boson j).repLorentz.dual) Λ x)
 ```
 
-**`GaugeFieldData.repLorentzGroup_conjBosonSymbolMap`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L354).
+**`GaugeFieldData.repLorentzGroup_conjBosonSymbolMap`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L354).
 
 > The conjugate bosonic symbol map intertwines the Lorentz actions.
 
@@ -364,7 +364,7 @@ lemma repLorentzGroup_conjBosonSymbolMap (j : T.BosonSpecies) (Λ : SL(2,ℂ))
         ((SpaceTimeDerivAlgebraℂ.repLorentzGroup.tprod (T.boson j).repLorentz.conj.dual) Λ x)
 ```
 
-**`GaugeFieldData.isLorentzDerivTransforms_fermionSymbol`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L366).
+**`GaugeFieldData.isLorentzDerivTransforms_fermionSymbol`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L366).
 
 > The symbols of a fermionic species transform as the derivative symbols of a field in
 > the Lorentz representation of the species.
@@ -375,7 +375,7 @@ lemma isLorentzDerivTransforms_fermionSymbol (i : T.FermionSpecies) :
       (T.fermion i).repLorentz (T.fermionSymbol i)
 ```
 
-**`GaugeFieldData.isLorentzDerivTransforms_conjFermionSymbol`**, a lemma, [line 373](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L373).
+**`GaugeFieldData.isLorentzDerivTransforms_conjFermionSymbol`**, a lemma, [line 373](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L373).
 
 > The conjugate symbols of a fermionic species transform as the derivative symbols of a
 > field in the conjugate of the Lorentz representation of the species.
@@ -386,7 +386,7 @@ lemma isLorentzDerivTransforms_conjFermionSymbol (i : T.FermionSpecies) :
       (T.fermion i).repLorentz.conj (T.conjFermionSymbol i)
 ```
 
-**`GaugeFieldData.isLorentzDerivTransforms_bosonSymbol`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L380).
+**`GaugeFieldData.isLorentzDerivTransforms_bosonSymbol`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L380).
 
 > The symbols of a bosonic species transform as the derivative symbols of a field in the
 > Lorentz representation of the species.
@@ -397,7 +397,7 @@ lemma isLorentzDerivTransforms_bosonSymbol (j : T.BosonSpecies) :
       (T.boson j).repLorentz (T.bosonSymbol j)
 ```
 
-**`GaugeFieldData.isLorentzDerivTransforms_conjBosonSymbol`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L387).
+**`GaugeFieldData.isLorentzDerivTransforms_conjBosonSymbol`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean#L387).
 
 > The conjugate symbols of a bosonic species transform as the derivative symbols of a
 > field in the conjugate of the Lorentz representation of the species.
@@ -420,4 +420,4 @@ lemma isLorentzDerivTransforms_conjBosonSymbol (j : T.BosonSpecies) :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Symbols.lean)

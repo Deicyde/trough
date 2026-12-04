@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/ClassicalMechanics/Basic.lean",
@@ -22,7 +22,7 @@
    "copyright": "2026 Michal Mogielnicki",
    "sections": [
     {
-     "line": 41,
+     "line": 40,
      "text": "## A. Configuration spaces"
     }
    ],
@@ -30,7 +30,7 @@
     {
      "name": "ClassicalMechanics.ConfigurationSpace",
      "kind": "structure",
-     "line": 46,
+     "line": 45,
      "doc": "A smooth manifold without boundary.",
      "statement": "structure ConfigurationSpace (I : ModelWithCorners ℝ E H) where\n  /-- The configurations. -/\n  carrier : Type*\n  [topologicalSpace : TopologicalSpace carrier]\n  [chartedSpace : ChartedSpace H carrier]\n  [isManifold : IsManifold I ∞ carrier]\n  [boundarylessManifold : BoundarylessManifold I carrier]",
      "sorry": false
@@ -38,7 +38,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 56,
+     "line": 55,
      "doc": "",
      "statement": "instance : CoeSort (ConfigurationSpace I) (Type _)",
      "sorry": false
@@ -46,7 +46,7 @@
    ],
    "private": 0,
    "aliases": 0,
-   "informal": 1
+   "informal": 0
   },
   {
    "file": "Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean",
@@ -2064,31 +2064,31 @@
    "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean",
    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic",
    "title": "Configuration space of the harmonic oscillator",
-   "doc": "## i. Overview\n\nThe configuration space `Q` of the one-dimensional harmonic oscillator is the space of\npossible positions of the oscillator, formalised here as a one-dimensional smooth manifold.\n\n`Q` carries a single chosen global coordinate, modeled by `EuclideanSpace ℝ (Fin 1)`. This\ncoordinate supplies the topology and the smooth-manifold structure through a single global\nchart.\n\nThe global coordinate also identifies each tangent space with the same Euclidean model. The\nmap `tangentCoord q` records the coordinate representative of a tangent vector at `q`; this\ntangent-coordinate infrastructure is used by later geometric constructions on the oscillator.\n\n## ii. Key results\n\n- `ConfigurationSpace` : the configuration manifold `Q` of the harmonic oscillator, wrapping\n  the chosen `EuclideanSpace ℝ (Fin 1)` coordinate.\n- `ConfigurationSpace.valEquiv` : the coordinate equivalence identifying `Q` with its\n  `EuclideanSpace ℝ (Fin 1)` model.\n- `ConfigurationSpace.valHomeomorphism` : the global coordinate homeomorphism underlying the\n  manifold chart.\n- `ConfigurationSpace.valDiffeomorph` : the global coordinate chart as an analytic\n  diffeomorphism, upgrading `valHomeomorphism` to a smooth identification of `Q` with its model.\n- the `ChartedSpace` and `IsManifold` instances, exhibiting `Q` as a one-dimensional analytic\n  manifold modeled on `EuclideanSpace ℝ (Fin 1)`.\n- `tangentCoord` : the chart-induced continuous linear equivalence from the tangent space at a\n  configuration to `EuclideanSpace ℝ (Fin 1)`.\n- `instNormedAddCommGroupTangent` and `instNormedSpaceTangent` : the normed real vector-space\n  structure on tangent spaces, supplied through the global coordinate model.\n- `instFiniteDimensionalTangent` : finite-dimensionality of each tangent space, transported\n  through `tangentCoord`.\n- `ConfigurationSpace.toSpace` : the point of physical `Space 1` determined by a\n  configuration.\n\n## iii. Table of contents\n\n- A. The configuration space type\n- B. Topology and coordinate homeomorphism\n- C. Smooth manifold structure\n- D. The coordinate diffeomorphism\n- E. Tangent-coordinate infrastructure\n- F. Map to physical space\n\n## iv. References\n\n* Ivo Terek, Introductory Variational Calculus on Manifolds, page 1 (Section 1, Basic definitions\n  and examples). [ref: terek_variational_manifolds]",
+   "doc": "## i. Overview\n\nThe configuration space `Q` of the one-dimensional harmonic oscillator is the space of\npossible positions of the oscillator, formalised here as a one-dimensional smooth manifold.\n\n`Q` carries a single chosen global coordinate, modeled by `EuclideanSpace ℝ (Fin 1)`. This\ncoordinate supplies the topology and the smooth-manifold structure through a single global\nchart.\n\nThe global coordinate also identifies each tangent space with the same Euclidean model. The\nmap `tangentCoord q` records the coordinate representative of a tangent vector at `q`; this\ntangent-coordinate infrastructure is used by later geometric constructions on the oscillator.\n\n## ii. Key results\n\n- `ConfigurationSpace` : the configuration manifold `Q` of the harmonic oscillator, wrapping\n  the chosen `EuclideanSpace ℝ (Fin 1)` coordinate.\n- `ConfigurationSpace.valEquiv` : the coordinate equivalence identifying `Q` with its\n  `EuclideanSpace ℝ (Fin 1)` model.\n- `ConfigurationSpace.valHomeomorphism` : the global coordinate homeomorphism underlying the\n  manifold chart.\n- `ConfigurationSpace.valDiffeomorph` : the global coordinate chart as an analytic\n  diffeomorphism, upgrading `valHomeomorphism` to a smooth identification of `Q` with its model.\n- the `ChartedSpace` and `IsManifold` instances, exhibiting `Q` as a one-dimensional analytic\n  manifold modeled on `EuclideanSpace ℝ (Fin 1)`.\n- `tangentCoord` : the chart-induced continuous linear equivalence from the tangent space at a\n  configuration to `EuclideanSpace ℝ (Fin 1)`.\n- `contMDiff_tangentCoord` : position and velocity coordinates are jointly smooth on the\n  tangent bundle.\n- `instNormedAddCommGroupTangent` and `instNormedSpaceTangent` : the normed real vector-space\n  structure on tangent spaces, supplied through the global coordinate model.\n- `instFiniteDimensionalTangent` : finite-dimensionality of each tangent space, transported\n  through `tangentCoord`.\n- `ConfigurationSpace.toSpace` : the point of physical `Space 1` determined by a\n  configuration.\n\n## iii. Table of contents\n\n- A. The configuration space type\n- B. Topology and coordinate homeomorphism\n- C. Smooth manifold structure\n- D. The coordinate diffeomorphism\n- E. Tangent-coordinate infrastructure\n- F. Map to physical space\n\n## iv. References\n\n* Ivo Terek, Introductory Variational Calculus on Manifolds, page 1 (Section 1, Basic definitions\n  and examples). [ref: terek_variational_manifolds]",
    "copyright": "2026 Nicola Bernini",
    "sections": [
     {
-     "line": 75,
+     "line": 79,
      "text": "## A. The configuration space type\n\n`ConfigurationSpace` wraps a single chosen global coordinate valued in\n`EuclideanSpace ℝ (Fin 1)`. We record extensionality in this coordinate together with a\nfunction-like coordinate access mirroring that of `EuclideanSpace ℝ (Fin 1)`."
     },
     {
-     "line": 110,
+     "line": 114,
      "text": "## B. Topology and coordinate homeomorphism\n\n`ConfigurationSpace` carries the topology induced by its chosen coordinate\n`ConfigurationSpace.val`: a set of configurations is open exactly when it is the preimage of\nan open set under `val`. The wrapper/unwrapper pair is the coordinate equivalence `valEquiv`,\nwhich is a homeomorphism `valHomeomorphism` for this induced topology — its continuity in\nboth directions is just the universal property of the induced topology. We transport Hausdorffness\nand second countability across it from the model space, so `Q` is a well-behaved topological\nmanifold."
     },
     {
-     "line": 155,
+     "line": 159,
      "text": "## C. Smooth manifold structure\n\n`ConfigurationSpace` is an analytic manifold modeled on `EuclideanSpace ℝ (Fin 1)`, via the\nsingle global chart `valHomeomorphism`. With one chart the only coordinate change is the\nchart's self-transition, which is analytic, so chart compatibility is immediate."
     },
     {
-     "line": 186,
+     "line": 190,
      "text": "## D. The coordinate diffeomorphism\n\nThe single global chart is an analytic diffeomorphism, not merely a homeomorphism, so `Q` is\nidentified with its `EuclideanSpace ℝ (Fin 1)` model as a smooth manifold. With one chart this\nis immediate: the only transition is the analytic self-transition already recorded in the\nmanifold structure. This smooth identification is what lets smoothness of maps to or from `Q`\nbe tested in the chosen global coordinate, the device used for trajectories and their velocities."
     },
     {
-     "line": 217,
+     "line": 221,
      "text": "## E. Tangent-coordinate infrastructure\n\nThe global coordinate on `ConfigurationSpace` also gives a coordinate representative for tangent\nvectors. The tangent spaces inherit their normed real vector-space structure from the Euclidean\ncoordinate model, and `tangentCoord q` records the resulting continuous linear equivalence."
     },
     {
-     "line": 259,
+     "line": 282,
      "text": "## F. Map to physical space\n\nThe point of one-dimensional physical `Space 1` determined by a configuration, obtained by\nreading off the underlying coordinate. This links the abstract configuration manifold to the\nconcrete coordinate model."
     }
    ],
@@ -2096,7 +2096,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace",
      "kind": "structure",
-     "line": 86,
+     "line": 90,
      "doc": "The one-dimensional configuration space `Q` of the harmonic oscillator: the space of\npossible positions of the oscillator, equipped with a single chosen global coordinate\nmodeled by `EuclideanSpace ℝ (Fin 1)`.",
      "statement": "structure ConfigurationSpace where\n  /-- The chosen global coordinate of the configuration, valued in\n  `EuclideanSpace ℝ (Fin 1)`. -/\n  val : EuclideanSpace ℝ (Fin 1)",
      "sorry": false
@@ -2104,7 +2104,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.ext",
      "kind": "lemma",
-     "line": 95,
+     "line": 99,
      "doc": "Two configurations are equal when their chosen global coordinates are equal.",
      "statement": "lemma ext {x y : ConfigurationSpace} (h : x.val = y.val) : x = y",
      "sorry": false
@@ -2112,7 +2112,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 103,
+     "line": 107,
      "doc": "A configuration may be applied like a function `Fin 1 → ℝ`, evaluating its\nunderlying coordinate. This mirrors the function-like use of `EuclideanSpace ℝ (Fin 1)`.",
      "statement": "instance : CoeFun ConfigurationSpace (fun _ => Fin 1 → ℝ)",
      "sorry": false
@@ -2120,7 +2120,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.coe_apply",
      "kind": "lemma",
-     "line": 108,
+     "line": 112,
      "doc": "Applying a configuration as a function reads the corresponding component of its global\ncoordinate.",
      "statement": "lemma coe_apply (x : ConfigurationSpace) (i : Fin 1) : x i = x.val i",
      "sorry": false
@@ -2128,7 +2128,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 124,
+     "line": 128,
      "doc": "The topology on configuration space, induced by the chosen coordinate\n`ConfigurationSpace.val` into `EuclideanSpace ℝ (Fin 1)`.",
      "statement": "instance : TopologicalSpace ConfigurationSpace",
      "sorry": false
@@ -2136,7 +2136,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valEquiv",
      "kind": "def",
-     "line": 129,
+     "line": 133,
      "doc": "The coordinate equivalence between configuration space and its `EuclideanSpace ℝ (Fin 1)`\nmodel, given by `ConfigurationSpace.val` with its wrapper inverse.",
      "statement": "def valEquiv : ConfigurationSpace ≃ EuclideanSpace ℝ (Fin 1)",
      "sorry": false
@@ -2144,7 +2144,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valHomeomorphism",
      "kind": "def",
-     "line": 139,
+     "line": 143,
      "doc": "The global coordinate homeomorphism between configuration space and its\n`EuclideanSpace ℝ (Fin 1)` model. Continuity in both directions is exactly the universal\nproperty of the induced topology, so no norm or isometry structure is involved. This\nhomeomorphism underlies the single global chart used for the smooth-manifold structure.",
      "statement": "def valHomeomorphism : ConfigurationSpace ≃ₜ EuclideanSpace ℝ (Fin 1)",
      "sorry": false
@@ -2152,7 +2152,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 148,
+     "line": 152,
      "doc": "Configuration space is Hausdorff, transported from `EuclideanSpace ℝ (Fin 1)` across the\ncoordinate homeomorphism.",
      "statement": "instance : T2Space ConfigurationSpace",
      "sorry": false
@@ -2160,7 +2160,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 152,
+     "line": 156,
      "doc": "Configuration space is second countable, transported from `EuclideanSpace ℝ (Fin 1)`\nacross the coordinate homeomorphism.",
      "statement": "instance : SecondCountableTopology ConfigurationSpace",
      "sorry": false
@@ -2168,7 +2168,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 165,
+     "line": 169,
      "doc": "The structure of a charted space on `ConfigurationSpace`, modeled on its\n`EuclideanSpace ℝ (Fin 1)` coordinate via the single global chart `valHomeomorphism`.",
      "statement": "instance : ChartedSpace (EuclideanSpace ℝ (Fin 1)) ConfigurationSpace",
      "sorry": false
@@ -2176,7 +2176,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 179,
+     "line": 183,
      "doc": "The structure of a smooth (indeed analytic) manifold on `ConfigurationSpace`. With a\nsingle global chart, the only coordinate change is the chart's self-transition, which is\nanalytic.",
      "statement": "instance : IsManifold 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) ω ConfigurationSpace",
      "sorry": false
@@ -2184,7 +2184,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valDiffeomorph",
      "kind": "def",
-     "line": 198,
+     "line": 202,
      "doc": "The global coordinate chart as an analytic diffeomorphism between `ConfigurationSpace` and\nits `EuclideanSpace ℝ (Fin 1)` model, upgrading `valHomeomorphism` to a smooth identification.",
      "statement": "def valDiffeomorph :\n    ConfigurationSpace ≃ₘ^ω⟮𝓘(ℝ, EuclideanSpace ℝ (Fin 1)), 𝓘(ℝ, EuclideanSpace ℝ (Fin 1))⟯\n      EuclideanSpace ℝ (Fin 1)",
      "sorry": false
@@ -2192,7 +2192,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.instNormedAddCommGroupTangent",
      "kind": "instance",
-     "line": 231,
+     "line": 235,
      "doc": "The model-space normed additive group structure on tangent spaces.",
      "statement": "instance instNormedAddCommGroupTangent (q : ConfigurationSpace) :\n    NormedAddCommGroup (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)",
      "sorry": false
@@ -2200,7 +2200,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.instNormedSpaceTangent",
      "kind": "instance",
-     "line": 236,
+     "line": 240,
      "doc": "The model-space real normed vector space structure on tangent spaces.",
      "statement": "instance instNormedSpaceTangent (q : ConfigurationSpace) :\n    NormedSpace ℝ (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)",
      "sorry": false
@@ -2208,15 +2208,23 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.tangentCoord",
      "kind": "def",
-     "line": 242,
+     "line": 246,
      "doc": "The chart-induced continuous linear equivalence from the tangent space at `q` to the\nEuclidean coordinate model `EuclideanSpace ℝ (Fin 1)`.",
      "statement": "def tangentCoord (q : ConfigurationSpace) :\n    TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q ≃L[ℝ] EuclideanSpace ℝ (Fin 1)",
      "sorry": false
     },
     {
+     "name": "ClassicalMechanics.HarmonicOscillator.contMDiff_tangentCoord",
+     "kind": "lemma",
+     "line": 255,
+     "doc": "The global position and velocity coordinates are jointly smooth on the tangent bundle.",
+     "statement": "lemma contMDiff_tangentCoord :\n    ContMDiff (𝓡 1).tangent 𝓘(ℝ, EuclideanSpace ℝ (Fin 1) × EuclideanSpace ℝ (Fin 1)) ∞\n      (fun p : TangentBundle (𝓡 1) ConfigurationSpace =>\n        (p.proj.val, tangentCoord p.proj p.snd))",
+     "sorry": false
+    },
+    {
      "name": "ClassicalMechanics.HarmonicOscillator.instFiniteDimensionalTangent",
      "kind": "instance",
-     "line": 251,
+     "line": 274,
      "doc": "Each tangent space is finite-dimensional because it is linearly equivalent to\n`EuclideanSpace ℝ (Fin 1)` through `tangentCoord`.",
      "statement": "instance instFiniteDimensionalTangent (q : ConfigurationSpace) :\n    FiniteDimensional ℝ (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)",
      "sorry": false
@@ -2224,7 +2232,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.toSpace",
      "kind": "def",
-     "line": 268,
+     "line": 291,
      "doc": "The position in one-dimensional space associated to the configuration.",
      "statement": "def toSpace (q : ConfigurationSpace) : Space 1",
      "sorry": false
@@ -2232,7 +2240,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.toSpace_apply",
      "kind": "lemma",
-     "line": 272,
+     "line": 295,
      "doc": "The physical-space coordinate associated to a configuration is its chosen global\ncoordinate.",
      "statement": "lemma toSpace_apply (q : ConfigurationSpace) (i : Fin 1) : q.toSpace i = q.val i",
      "sorry": false
@@ -2246,23 +2254,23 @@
    "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean",
    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.KineticEnergy",
    "title": "Geometric kinetic energy of the harmonic oscillator",
-   "doc": "## i. Overview\n\nThe configuration space of the geometric harmonic oscillator is `ConfigurationSpace`.\nAt a configuration `q`, velocities are tangent vectors in\n`TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q`.\n\nThe oscillator mass determines a Riemannian metric on `ConfigurationSpace`. At each\nconfiguration `q`, the metric is the mass-scaled Euclidean inner product on tangent\nvectors, recorded by `massMetricVal S q`.\n\nThe kinetic energy associated with this mass metric is\n`geometricKineticEnergy S q v = (1 / 2 : ℝ) * S.massRiemannianMetric.inner q v v`.\nIn coordinates this gives the standard expression\n`(1 / 2 : ℝ) * S.m * ⟪tangentCoord q v, tangentCoord q v⟫_ℝ`.\n\n## ii. Key results\n\n- `massRiemannianMetric` : the mass-scaled Euclidean inner product as a Riemannian metric\n  on `ConfigurationSpace`.\n- `geometricKineticEnergy` : the geometric kinetic-energy function associated to the\n  oscillator mass metric.\n- `massRiemannianMetric_inner_apply` : evaluation of the mass metric in global tangent\n  coordinates.\n- `massRiemannianMetric_pos` : positive definiteness of the mass Riemannian metric.\n- `geometricKineticEnergy_massMetric_eq` : the metric-induced kinetic energy for\n  the oscillator mass metric is the mass-scaled coordinate kinetic energy.\n\n## iii. Table of contents\n\n- A. Pointwise mass metric\n- B. Riemannian mass metric\n- C. Geometric kinetic energy\n- D. Coordinate formula\n\n## iv. References\n\n* Ivo Terek, Introductory Variational Calculus on Manifolds, pages 1-2.\n  [ref: terek_variational_manifolds]",
+   "doc": "The mass metric gives the kinetic energy of a configuration and tangent velocity.\n\n## i. Overview\n\nThe configuration space of the geometric harmonic oscillator is `ConfigurationSpace`.\nAt a configuration `q`, velocities are tangent vectors in\n`TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q`.\n\nThe oscillator mass determines a Riemannian metric on `ConfigurationSpace`. At each\nconfiguration `q`, the metric is the mass-scaled Euclidean inner product on tangent\nvectors, recorded by `massMetricVal S q`.\n\nThe kinetic energy associated with this mass metric is\n`geometricKineticEnergy S q v = (1 / 2 : ℝ) * S.massRiemannianMetric.inner q v v`.\nIn coordinates this gives the standard expression\n`(1 / 2 : ℝ) * S.m * ⟪tangentCoord q v, tangentCoord q v⟫_ℝ`.\n\n## ii. Key results\n\n- `massRiemannianMetric` : the mass-scaled Euclidean inner product as a Riemannian metric\n  on `ConfigurationSpace`.\n- `geometricKineticEnergy` : the geometric kinetic-energy function associated to the\n  oscillator mass metric.\n- `massRiemannianMetric_inner_apply` : evaluation of the mass metric in global tangent\n  coordinates.\n- `massRiemannianMetric_pos` : positive definiteness of the mass Riemannian metric.\n- `geometricKineticEnergy_massMetric_eq` : the metric-induced kinetic energy for\n  the oscillator mass metric is the mass-scaled coordinate kinetic energy.\n- `geometricKineticEnergy_eq_kineticEnergy` : kinetic energy along a trajectory agrees with\n  the kinetic energy of its coordinate curve.\n\n## iii. Table of contents\n\n- A. Pointwise mass metric\n- B. Riemannian mass metric\n- C. Geometric kinetic energy\n- D. Coordinate formula\n\n## iv. References\n\n* Ivo Terek, Introductory Variational Calculus on Manifolds, pages 1-2.\n  [ref: terek_variational_manifolds]",
    "copyright": "2026 Nathaneal Sajan",
    "sections": [
     {
-     "line": 71,
+     "line": 75,
      "text": "## A. Pointwise mass metric\n\nThe pointwise mass metric is the mass-scaled Euclidean inner product in global tangent\ncoordinates. Its positivity, boundedness, and smoothness properties are established here\nbefore assembling the Riemannian metric."
     },
     {
-     "line": 152,
+     "line": 156,
      "text": "## B. Riemannian mass metric\n\nThe pointwise bilinear forms assemble into a `ContMDiffRiemannianMetric` on the oscillator\nconfiguration space."
     },
     {
-     "line": 172,
+     "line": 176,
      "text": "## C. Geometric kinetic energy\n\nThe geometric kinetic energy is defined directly from the oscillator's mass Riemannian\nmetric."
     },
     {
-     "line": 194,
+     "line": 198,
      "text": "## D. Coordinate formula\n\nThe coordinate identities below recover the usual mass-scaled formula for kinetic energy."
     }
    ],
@@ -2270,7 +2278,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.massMetricVal",
      "kind": "def",
-     "line": 82,
+     "line": 86,
      "doc": "The value of the oscillator mass metric at `q`. It is the mass-scaled pullback of the\nEuclidean inner product along `tangentCoord q`, so\n`massMetricVal S q v w = S.m * ⟪tangentCoord q v, tangentCoord q w⟫_ℝ`.",
      "statement": "noncomputable def massMetricVal (S : HarmonicOscillator) (q : ConfigurationSpace) :\n    TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q →L[ℝ]\n      TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q →L[ℝ] ℝ",
      "sorry": false
@@ -2278,7 +2286,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.massMetricVal_apply",
      "kind": "lemma",
-     "line": 90,
+     "line": 94,
      "doc": "Applying the mass metric value to two tangent vectors gives the mass-scaled Euclidean\ninner product of their coordinate representatives.",
      "statement": "lemma massMetricVal_apply\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v w : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) :\n    massMetricVal S q v w = S.m * ⟪tangentCoord q v, tangentCoord q w⟫_ℝ",
      "sorry": false
@@ -2286,7 +2294,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.tangentCoord_ne_zero",
      "kind": "lemma",
-     "line": 97,
+     "line": 101,
      "doc": "A nonzero tangent vector has nonzero coordinate representative under `tangentCoord`.",
      "statement": "lemma tangentCoord_ne_zero {q : ConfigurationSpace}\n    {v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q}\n    (hv : v ≠ 0) : tangentCoord q v ≠ 0",
      "sorry": false
@@ -2294,7 +2302,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.massMetricVal_pos",
      "kind": "lemma",
-     "line": 105,
+     "line": 109,
      "doc": "The oscillator mass metric is positive on nonzero tangent vectors.",
      "statement": "lemma massMetricVal_pos\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) (hv : v ≠ 0) :\n    0 < massMetricVal S q v v",
      "sorry": false
@@ -2302,7 +2310,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.massMetricVal_isVonNBounded",
      "kind": "lemma",
-     "line": 113,
+     "line": 117,
      "doc": "The mass metric unit ball is bounded in the model norm.",
      "statement": "lemma massMetricVal_isVonNBounded\n    (S : HarmonicOscillator) (q : ConfigurationSpace) :\n    IsVonNBounded ℝ\n      {v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q | massMetricVal S q v v < 1}",
      "sorry": false
@@ -2310,7 +2318,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.massMetricVal_contMDiff",
      "kind": "lemma",
-     "line": 133,
+     "line": 137,
      "doc": "The oscillator mass metric is constant in the global tangent-bundle chart.",
      "statement": "lemma massMetricVal_contMDiff (S : HarmonicOscillator) :\n    ContMDiff 𝓘(ℝ, EuclideanSpace ℝ (Fin 1))\n      (𝓘(ℝ, EuclideanSpace ℝ (Fin 1)).prod\n        𝓘(ℝ, EuclideanSpace ℝ (Fin 1) →L[ℝ]\n          EuclideanSpace ℝ (Fin 1) →L[ℝ] ℝ)) ω\n      (fun q : ConfigurationSpace =>\n        TotalSpace.mk'\n          (EuclideanSpace ℝ (Fin 1) →L[ℝ] EuclideanSpace ℝ (Fin 1) →L[ℝ] ℝ)\n          (E := fun q : ConfigurationSpace =>\n            TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q →L[ℝ]\n              TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q →L[ℝ] ℝ)\n          q (massMetricVal S q))",
      "sorry": false
@@ -2318,7 +2326,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.massRiemannianMetric",
      "kind": "def",
-     "line": 161,
+     "line": 165,
      "doc": "The mass-scaled Euclidean inner product as a Riemannian metric on the oscillator\nconfiguration space.",
      "statement": "noncomputable def massRiemannianMetric (S : HarmonicOscillator) :\n    ContMDiffRiemannianMetric 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) ω\n      (EuclideanSpace ℝ (Fin 1))\n      (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) : ConfigurationSpace → Type _)",
      "sorry": false
@@ -2326,7 +2334,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy",
      "kind": "def",
-     "line": 180,
+     "line": 184,
      "doc": "The defining formula for the oscillator geometric kinetic energy.",
      "statement": "noncomputable def geometricKineticEnergy\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) : ℝ",
      "sorry": false
@@ -2334,7 +2342,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_eq",
      "kind": "lemma",
-     "line": 187,
+     "line": 191,
      "doc": "The geometric kinetic energy is one half the mass Riemannian metric applied to `v`\ntwice.",
      "statement": "lemma geometricKineticEnergy_eq\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) :\n    geometricKineticEnergy S q v =\n      (1 / 2 : ℝ) * S.massRiemannianMetric.inner q v v",
      "sorry": false
@@ -2342,7 +2350,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.massRiemannianMetric_pos",
      "kind": "lemma",
-     "line": 201,
+     "line": 205,
      "doc": "The oscillator mass Riemannian metric is positive definite.",
      "statement": "lemma massRiemannianMetric_pos\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)\n    (hv : v ≠ 0) :\n    0 < S.massRiemannianMetric.inner q v v",
      "sorry": false
@@ -2350,7 +2358,7 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.massRiemannianMetric_inner_apply",
      "kind": "lemma",
-     "line": 210,
+     "line": 214,
      "doc": "In the global coordinate, the oscillator mass metric is the mass-scaled Euclidean inner\nproduct of coordinate representatives.",
      "statement": "lemma massRiemannianMetric_inner_apply\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v w : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) :\n    S.massRiemannianMetric.inner q v w =\n      S.m * ⟪tangentCoord q v, tangentCoord q w⟫_ℝ",
      "sorry": false
@@ -2358,9 +2366,93 @@
     {
      "name": "ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_massMetric_eq",
      "kind": "lemma",
-     "line": 219,
+     "line": 223,
      "doc": "The metric-induced kinetic energy for the mass metric has the standard\nharmonic-oscillator coordinate form.",
      "statement": "lemma geometricKineticEnergy_massMetric_eq\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) :\n    geometricKineticEnergy S q v =\n      (1 / 2 : ℝ) * S.m * ⟪tangentCoord q v, tangentCoord q v⟫_ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_eq_kineticEnergy",
+     "kind": "lemma",
+     "line": 232,
+     "doc": "Along a trajectory, the mass metric gives the kinetic energy of the coordinate curve.",
+     "statement": "lemma geometricKineticEnergy_eq_kineticEnergy (S : HarmonicOscillator) (γ : Trajectory) (t : Time) :\n    S.geometricKineticEnergy (γ t) (γ.velocity t) = S.kineticEnergy γ.coord t",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean",
+   "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Lagrangian",
+   "title": "Geometric Lagrangian of the harmonic oscillator",
+   "doc": "The oscillator Lagrangian is its kinetic energy minus its spring potential energy.\n\n## i. Overview\n\nAt a configuration `q` with tangent velocity `v`, the mass metric determines the kinetic\nenergy and the displacement from equilibrium determines the spring potential energy.\n\n## ii. Key results\n\n- `geometricLagrangian` gives kinetic energy minus spring potential energy at a tangent vector.\n- `geometricLagrangian_eq_lagrangian` identifies it with the coordinate Lagrangian at every time.\n- `contMDiff_geometricLagrangian` establishes smoothness on the tangent bundle.\n\n## iii. Table of contents\n\n- A. Geometric Lagrangian\n\n## iv. References\n\n* See `Physlib.ClassicalMechanics.HarmonicOscillator.Basic` for the coordinate Lagrangian.",
+   "copyright": "2026 Robert Forrest",
+   "sections": [
+    {
+     "line": 42,
+     "text": "## A. Geometric Lagrangian"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.HarmonicOscillator.geometricLagrangian",
+     "kind": "def",
+     "line": 47,
+     "doc": "The kinetic energy of the tangent velocity `v` minus the spring potential energy at `q`.",
+     "statement": "noncomputable def geometricLagrangian\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.HarmonicOscillator.geometricLagrangian_eq_lagrangian",
+     "kind": "lemma",
+     "line": 54,
+     "doc": "In global position and velocity coordinates, the geometric Lagrangian agrees with the\noscillator's coordinate Lagrangian at every time `t`.",
+     "statement": "lemma geometricLagrangian_eq_lagrangian\n    (S : HarmonicOscillator) (q : ConfigurationSpace)\n    (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)\n    (t : Time) :\n    S.geometricLagrangian q v = S.lagrangian t q.val (tangentCoord q v)",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.HarmonicOscillator.contMDiff_geometricLagrangian",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "The geometric Lagrangian is smooth on the tangent bundle of the configuration space.",
+     "statement": "lemma contMDiff_geometricLagrangian\n    (S : HarmonicOscillator) :\n    ContMDiff (𝓡 1).tangent 𝓘(ℝ, ℝ) ∞\n      (fun p : TangentBundle (𝓡 1) ConfigurationSpace =>\n        S.geometricLagrangian p.1 p.2)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean",
+   "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.PotentialEnergy",
+   "title": "Geometric potential energy of the harmonic oscillator",
+   "doc": "Spring potential energy is determined by the distance from equilibrium.\n\n## i. Overview\n\nAt configuration `q`, the oscillator occupies the point `q.toSpace` in physical space\n`Space 1`. With equilibrium at the origin, the spring extension has magnitude\n`dist q.toSpace 0`. The geometric potential energy is half the spring constant `S.k` times\nthe square of this distance. It vanishes at equilibrium and takes the same value for equal\ndisplacements on either side. In the global coordinate, the distance is `‖q.val‖`, so the\ngeometric definition recovers `S.potentialEnergy q.val`.\n\n## ii. Key results\n\n- `geometricPotentialEnergy` assigns the energy `(1 / 2) * S.k * dist q.toSpace 0 ^ 2`\n  to a configuration `q`.\n- `geometricPotentialEnergy_eq_potentialEnergy` identifies it with the coordinate potential energy.\n\n## iii. Table of contents\n\n- A. Spring potential energy\n\n## iv. References\n\n* See `Physlib.ClassicalMechanics.HarmonicOscillator.Basic` for the coordinate energy.",
+   "copyright": "2026 Robert Forrest",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. Spring potential energy"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy",
+     "kind": "def",
+     "line": 51,
+     "doc": "The spring potential energy is half the spring constant times the squared distance\nfrom the equilibrium position at the origin.",
+     "statement": "noncomputable def geometricPotentialEnergy (S : HarmonicOscillator) (q : ConfigurationSpace) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy_eq_potentialEnergy",
+     "kind": "lemma",
+     "line": 55,
+     "doc": "The physical displacement and the global coordinate give the same spring potential energy.",
+     "statement": "lemma geometricPotentialEnergy_eq_potentialEnergy\n    (S : HarmonicOscillator) (q : ConfigurationSpace) :\n    S.geometricPotentialEnergy q = S.potentialEnergy q.val",
      "sorry": false
     }
    ],
@@ -3172,19 +3264,19 @@
    "copyright": "2026 Michal Mogielnicki",
    "sections": [
     {
-     "line": 55,
+     "line": 56,
      "text": "## A. Lagrangian systems"
     },
     {
-     "line": 68,
+     "line": 69,
      "text": "### A.1. Basic instances"
     },
     {
-     "line": 83,
+     "line": 84,
      "text": "### A.2. The coordinate form"
     },
     {
-     "line": 118,
+     "line": 119,
      "text": "### A.3. The action"
     }
    ],
@@ -3192,7 +3284,7 @@
     {
      "name": "ClassicalMechanics.LagrangianSystem",
      "kind": "structure",
-     "line": 60,
+     "line": 61,
      "doc": "A smooth time-dependent Lagrangian on `TM`, depending on first-order derivatives only.",
      "statement": "structure LagrangianSystem where\n  /-- `L(t, q, q̇)`. -/\n  toFun : Time × TangentBundle I M → ℝ\n  /-- `L` is smooth. -/\n  contMDiff : ContMDiff (𝓘(ℝ, ℝ).prod I.tangent) 𝓘(ℝ, ℝ) ∞ toFun",
      "sorry": false
@@ -3200,7 +3292,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 74,
+     "line": 75,
      "doc": "",
      "statement": "instance : FunLike (LagrangianSystem I M) (Time × TangentBundle I M) ℝ",
      "sorry": false
@@ -3208,7 +3300,7 @@
     {
      "name": "ClassicalMechanics.LagrangianSystem.ofNormedSpace",
      "kind": "def",
-     "line": 90,
+     "line": 91,
      "doc": "The Lagrangian system on a normed space `E` given by a smooth `L(t, q, q̇)`.",
      "statement": "def ofNormedSpace (L : Time × E × E → ℝ)\n    (hL : ContMDiff (𝓘(ℝ, ℝ).prod 𝓘(ℝ, E × E)) 𝓘(ℝ, ℝ) ∞ L) :\n    LagrangianSystem 𝓘(ℝ, E) ⟨E⟩",
      "sorry": false
@@ -3216,7 +3308,7 @@
     {
      "name": "ClassicalMechanics.LagrangianSystem.coord",
      "kind": "def",
-     "line": 97,
+     "line": 98,
      "doc": "`L` in the time coordinate `τ ↦ τ +ᵥ t₀`.",
      "statement": "noncomputable def coord (S : LagrangianSystem 𝓘(ℝ, E) ⟨E⟩) (t₀ : Time) (p : ℝ × E × E) : ℝ",
      "sorry": false
@@ -3224,7 +3316,7 @@
     {
      "name": "ClassicalMechanics.LagrangianSystem.contDiff_coord",
      "kind": "lemma",
-     "line": 101,
+     "line": 102,
      "doc": "`S.coord t₀` is smooth.",
      "statement": "lemma contDiff_coord (S : LagrangianSystem 𝓘(ℝ, E) ⟨E⟩) (t₀ : Time) :\n    ContDiff ℝ ∞ (S.coord t₀)",
      "sorry": false
@@ -3232,7 +3324,7 @@
     {
      "name": "ClassicalMechanics.LagrangianSystem.coord_ofNormedSpace",
      "kind": "lemma",
-     "line": 112,
+     "line": 113,
      "doc": "",
      "statement": "lemma coord_ofNormedSpace (L : Time × E × E → ℝ)\n    (hL : ContMDiff (𝓘(ℝ, ℝ).prod 𝓘(ℝ, E × E)) 𝓘(ℝ, ℝ) ∞ L) (t₀ : Time) (p : ℝ × E × E) :\n    (ofNormedSpace L hL).coord t₀ p = L (p.1 +ᵥ t₀, p.2)",
      "sorry": false
@@ -3240,7 +3332,7 @@
     {
      "name": "ClassicalMechanics.LagrangianSystem.action",
      "kind": "def",
-     "line": 125,
+     "line": 126,
      "doc": "The action `∫ L(t, γ, γ̇) dt` over `[t₀, t₁]`.",
      "statement": "noncomputable def action (γ : Time → M) (t₀ t₁ : Time) : ℝ",
      "sorry": false
@@ -3248,7 +3340,7 @@
     {
      "name": "ClassicalMechanics.LagrangianSystem.action_eq_zero_of_vsub_nonpos",
      "kind": "lemma",
-     "line": 129,
+     "line": 130,
      "doc": "The action over an empty or one-point interval vanishes.",
      "statement": "lemma action_eq_zero_of_vsub_nonpos (h : t₁ -ᵥ t₀ ≤ 0) : S.action γ t₀ t₁ = 0",
      "sorry": false
@@ -3256,7 +3348,7 @@
     {
      "name": "ClassicalMechanics.LagrangianSystem.action_eq_integral_coord",
      "kind": "lemma",
-     "line": 134,
+     "line": 135,
      "doc": "The action is the integral over `[0, t₁ -ᵥ t₀]` of `S.coord t₀ (s, q s, q' s)`, where\n`q τ = γ (τ +ᵥ t₀)` and `q' = deriv q`.",
      "statement": "lemma action_eq_integral_coord (S : LagrangianSystem 𝓘(ℝ, E) ⟨E⟩) (γ : Time → E) (t₀ t₁ : Time) :\n    S.action γ t₀ t₁ = ∫ s in Set.Icc 0 (t₁ -ᵥ t₀),\n      S.coord t₀ (s, γ (s +ᵥ t₀), deriv (fun τ : ℝ ↦ γ (τ +ᵥ t₀)) s)",
      "sorry": false
@@ -5746,23 +5838,31 @@
    "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean",
    "module": "Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest",
    "title": "The simple pendulum released from rest",
-   "doc": "## i. Overview\n\nThis module collects what is known about the simple pendulum released from rest at an angle\n`θ₀`, across both the exact nonlinear dynamics and the small-angle approximation.\n\nFor the exact equation of motion, this module begins the identification of\n`SimplePendulum.periodFormula` with the actual period of the nonlinear pendulum, the theorem\nleft open by `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.PeriodFormula`. The classical\nargument (Landau & Lifshitz, §11, Problem 1) starts from the energy first integral: multiplying\nthe equation of motion by the angular velocity and integrating once, using energy conservation,\ngives `θ̇² = (2g/ℓ)(cos θ - cos θ₀)` along a solution released from rest at the angle `θ₀`. That\nquadrature is proved here. It is purely algebraic — a rearrangement of\n`SimplePendulum.energy_conservation_of_equationOfMotion'` together with the initial data of a\nmotion released from rest — and does not yet touch the harder analytic content of the classical\nargument: the quarter period as a first hitting time, the further substitution turning the\nquadrature into `SimplePendulum.periodFormula`, and the identification of the resulting period\nwith a genuine (globally defined) solution. Those remain open; see the module docstring of\n`PeriodFormula` for the full list of milestones.\n\nFor the small-angle approximation, this module also records the linearized motion released from\nrest, the cosine `θ₀ cos (ω t)`: its identification with the small-angle trajectory of the\ncorresponding initial data, its initial angle and vanishing initial angular velocity, and its\ndynamics — satisfying the linearized equation of motion and being periodic with the small-angle\nperiod.\n\n## ii. Key results\n\n- `SimplePendulum.inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero`: along a solution `θ` of\n  the exact equation of motion with `θ 0 0 = θ₀` and released from rest,\n  `I θ̇² = 2 m g ℓ (cos θ - cos θ₀)` at every instant.\n- `SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero`: the same identity with the mass and\n  moment of inertia cancelled, `θ̇² = 2 ω² (cos θ - cos θ₀)`.\n- `SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'`: the classical form,\n  `θ̇² = (2 g / ℓ) (cos θ - cos θ₀)`.\n- `SimplePendulum.releasedFromRest` is the small-angle motion released from rest at angle `θ₀`,\n  the cosine `θ₀ cos (ω t)`, identified with the small-angle trajectory of the corresponding\n  initial data by `releasedFromRest_eq`, with its initial data recorded by\n  `releasedFromRest_at_zero` and `releasedFromRest_velocity_at_zero`, and its dynamics by\n  `releasedFromRest_linearizedEquationOfMotion` and `releasedFromRest_periodic`.\n\n## iii. Table of contents\n\n- A. The energy first integral of a motion released from rest\n- B. The linearized motion released from rest\n  - B.1. The motion and its identification with the small-angle trajectory\n  - B.2. Initial data and dynamics\n\n## iv. References\n\n- Landau & Lifshitz, Mechanics, 3rd ed., §11, Problem 1 (the quadrature of the energy first\n  integral on the descent).\n- The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.PeriodFormula`, for the theorem\n  this quadrature is a first step towards.\n- The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle`, for the small-angle\n  approximation and its solution theory, of which section B is a specialization.",
+   "doc": "## i. Overview\n\nThis module collects what is known about the simple pendulum released from rest at an angle\n`θ₀`, across both the exact nonlinear dynamics and the small-angle approximation.\n\nFor the exact equation of motion, this module begins the identification of\n`SimplePendulum.periodFormula` with the actual period of the nonlinear pendulum, the theorem\nleft open by `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.PeriodFormula`. The classical\nargument (Landau & Lifshitz, §11, Problem 1) starts from the energy first integral: multiplying\nthe equation of motion by the angular velocity and integrating once, using energy conservation,\ngives `θ̇² = (2g/ℓ)(cos θ - cos θ₀)` along a solution released from rest at the angle `θ₀`. That\nidentity follows from energy conservation and the initial data. When `|θ₀| < π`, it combines\nwith continuity to show that `|θ| ≤ |θ₀|` at all times, with equality exactly when the angular\nvelocity vanishes. See the module docstring of `PeriodFormula` for the remaining milestones.\n\nFor the small-angle approximation, this module also records the linearized motion released from\nrest, the cosine `θ₀ cos (ω t)`: its identification with the small-angle trajectory of the\ncorresponding initial data, its initial angle and vanishing initial angular velocity, and its\ndynamics — satisfying the linearized equation of motion and being periodic with the small-angle\nperiod.\n\n## ii. Key results\n\n- `SimplePendulum.inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero`: along a solution `θ` of\n  the exact equation of motion with `θ 0 0 = θ₀` and released from rest,\n  `I θ̇² = 2 m g ℓ (cos θ - cos θ₀)` at every instant.\n- `SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero`: the same identity with the mass and\n  moment of inertia cancelled, `θ̇² = 2 ω² (cos θ - cos θ₀)`.\n- `SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'`: the classical form,\n  `θ̇² = (2 g / ℓ) (cos θ - cos θ₀)`.\n- `SimplePendulum.abs_angle_le_abs_initial_of_isSolution_of_deriv_zero` bounds the absolute angle\n  by its initial value when `|θ₀| < π`.\n- `SimplePendulum.deriv_eq_zero_iff_abs_angle_eq_abs_initial` characterizes zero angular velocity\n  by equality in that bound.\n- `SimplePendulum.releasedFromRest` is the small-angle motion released from rest at angle `θ₀`,\n  the cosine `θ₀ cos (ω t)`, identified with the small-angle trajectory of the corresponding\n  initial data by `releasedFromRest_eq`, with its initial data recorded by\n  `releasedFromRest_at_zero` and `releasedFromRest_velocity_at_zero`, and its dynamics by\n  `releasedFromRest_linearizedEquationOfMotion` and `releasedFromRest_periodic`.\n\n## iii. Table of contents\n\n- A. The nonlinear motion released from rest\n  - A.1. The energy first integral\n  - A.2. Amplitude bound and turning points\n- B. The linearized motion released from rest\n  - B.1. The motion and its identification with the small-angle trajectory\n  - B.2. Initial data and dynamics\n\n## iv. References\n\n- Landau & Lifshitz, Mechanics, 3rd ed., §11, Problem 1 (the quadrature of the energy first\n  integral on the descent).\n- The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.PeriodFormula`, for the theorem\n  this quadrature is a first step towards.\n- The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle`, for the small-angle\n  approximation and its solution theory, of which section B is a specialization.",
    "copyright": "2026 Rithwik Ranganathan",
    "sections": [
     {
-     "line": 81,
-     "text": "## A. The energy first integral of a motion released from rest\n\nA solution released from rest at the angle `θ₀` has, at the initial instant, vanishing kinetic\nenergy and potential energy `m g ℓ (1 - cos θ₀)`; by energy conservation this total is carried\nunchanged to every later instant, and reading off the kinetic energy there gives the quadrature.\nThe computation is the same rearrangement used throughout `SimplePendulum.Basic`, so no new\nanalytic input is needed here, only the two special values of the energy at time `0`."
+     "line": 83,
+     "text": "## A. The nonlinear motion released from rest"
     },
     {
-     "line": 130,
+     "line": 89,
+     "text": "### A.1. The energy first integral\n\nA solution released from rest at the angle `θ₀` has, at the initial instant, vanishing kinetic\nenergy and potential energy `m g ℓ (1 - cos θ₀)`; by energy conservation this total is carried\nunchanged to every later instant, and reading off the kinetic energy there gives the quadrature.\nThe computation is the same rearrangement used throughout `SimplePendulum.Basic`, so no new\nanalytic input is needed here, only the two special values of the energy at time `0`."
+    },
+    {
+     "line": 138,
+     "text": "### A.2. Amplitude bound and turning points\n\nBelow the inverted position, the initial energy is smaller than the potential energy at either\nangle `±π`. By continuity the angle stays in `(-π, π)`. On this interval the cosine decreases\nas the absolute angle increases, so the first integral bounds the absolute angle by its initial\nvalue and determines when the angular velocity vanishes."
+    },
+    {
+     "line": 196,
      "text": "## B. The linearized motion released from rest\n\nThe classical small-angle experiment: the pendulum is displaced to an angle `θ₀` and released\nfrom rest. Its small-angle motion is the cosine `θ₀ cos (ω t)`, the small-angle trajectory of\nthe initial conditions with initial angle `θ₀` and zero initial angular velocity; it starts at\nthe angle `θ₀` with vanishing angular velocity, and satisfies the linearized equation of\nmotion."
     },
     {
-     "line": 142,
+     "line": 208,
      "text": "### B.1. The motion and its identification with the small-angle trajectory"
     },
     {
-     "line": 162,
+     "line": 228,
      "text": "### B.2. Initial data and dynamics"
     }
    ],
@@ -5770,7 +5870,7 @@
     {
      "name": "ClassicalMechanics.SimplePendulum.inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero",
      "kind": "lemma",
-     "line": 99,
+     "line": 107,
      "doc": "Along a solution of the simple pendulum with `θ 0 0 = θ₀` and released from rest,\n`∂ₜ θ 0 = 0`, the energy first integral holds at every instant in the form\n`I θ̇² = 2 m g ℓ (cos θ - cos θ₀)`, with the moment of inertia `I` and the mass `m` not yet\ncancelled. This is read off from energy conservation (`IsSolution.energy_eq`) at the two\nspecial values of the energy at time `0`: zero kinetic energy and potential energy\n`m g ℓ (1 - cos θ₀)`.",
      "statement": "lemma inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero\n    {θ : Time → EuclideanSpace ℝ (Fin 1)} {θ₀ : ℝ} (h : S.IsSolution θ) (hx0 : θ 0 0 = θ₀)\n    (hv0 : ∂ₜ θ 0 = 0) (t : Time) :\n    S.inertia * (∂ₜ θ t 0) ^ 2 = 2 * (S.m * S.g * S.ℓ) * (Real.cos (θ t 0) - Real.cos θ₀)",
      "sorry": false
@@ -5778,7 +5878,7 @@
     {
      "name": "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero",
      "kind": "lemma",
-     "line": 112,
+     "line": 120,
      "doc": "Along a solution of the simple pendulum with `θ 0 0 = θ₀` and released from rest,\n`∂ₜ θ 0 = 0`, the energy first integral holds with the mass cancelled,\n`θ̇² = 2 ω² (cos θ - cos θ₀)`, where `ω = √(g/ℓ)`.",
      "statement": "lemma sq_deriv_eq_of_isSolution_of_deriv_zero\n    {θ : Time → EuclideanSpace ℝ (Fin 1)} {θ₀ : ℝ} (h : S.IsSolution θ) (hx0 : θ 0 0 = θ₀)\n    (hv0 : ∂ₜ θ 0 = 0) (t : Time) :\n    (∂ₜ θ t 0) ^ 2 = 2 * S.ω ^ 2 * (Real.cos (θ t 0) - Real.cos θ₀)",
      "sorry": false
@@ -5786,15 +5886,31 @@
     {
      "name": "ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'",
      "kind": "lemma",
-     "line": 124,
+     "line": 132,
      "doc": "Along a solution of the simple pendulum with `θ 0 0 = θ₀` and released from rest,\n`∂ₜ θ 0 = 0`, the energy first integral in the classical `g / ℓ` form:\n`θ̇² = (2 g / ℓ) (cos θ - cos θ₀)`.",
      "statement": "lemma sq_deriv_eq_of_isSolution_of_deriv_zero'\n    {θ : Time → EuclideanSpace ℝ (Fin 1)} {θ₀ : ℝ} (h : S.IsSolution θ) (hx0 : θ 0 0 = θ₀)\n    (hv0 : ∂ₜ θ 0 = 0) (t : Time) :\n    (∂ₜ θ t 0) ^ 2 = 2 * (S.g / S.ℓ) * (Real.cos (θ t 0) - Real.cos θ₀)",
      "sorry": false
     },
     {
+     "name": "ClassicalMechanics.SimplePendulum.abs_angle_le_abs_initial_of_isSolution_of_deriv_zero",
+     "kind": "lemma",
+     "line": 151,
+     "doc": "A nonlinear pendulum released from rest at an absolute angle less than `π` stays within\nits initial amplitude.",
+     "statement": "lemma abs_angle_le_abs_initial_of_isSolution_of_deriv_zero\n    {θ : Time → EuclideanSpace ℝ (Fin 1)} {θ₀ : ℝ} (h : S.IsSolution θ) (hx0 : θ 0 0 = θ₀)\n    (hv0 : ∂ₜ θ 0 = 0) (hθ₀ : |θ₀| < π) (t : Time) : |θ t 0| ≤ |θ₀|",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.SimplePendulum.deriv_eq_zero_iff_abs_angle_eq_abs_initial",
+     "kind": "lemma",
+     "line": 180,
+     "doc": "For a nonlinear pendulum released from rest at an absolute angle less than `π`, the angular\nvelocity vanishes exactly when the absolute angle equals its initial value.",
+     "statement": "lemma deriv_eq_zero_iff_abs_angle_eq_abs_initial\n    {θ : Time → EuclideanSpace ℝ (Fin 1)} {θ₀ : ℝ} (h : S.IsSolution θ) (hx0 : θ 0 0 = θ₀)\n    (hv0 : ∂ₜ θ 0 = 0) (hθ₀ : |θ₀| < π) (t : Time) :\n    ∂ₜ θ t 0 = 0 ↔ |θ t 0| = |θ₀|",
+     "sorry": false
+    },
+    {
      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest",
      "kind": "def",
-     "line": 150,
+     "line": 216,
      "doc": "The small-angle motion of the pendulum released from rest at initial angle `θ₀`: the\ncosine `θ₀ cos (ω t)` of angular frequency `ω`.",
      "statement": "noncomputable def releasedFromRest (θ₀ : ℝ) : Time → EuclideanSpace ℝ (Fin 1)",
      "sorry": false
@@ -5802,7 +5918,7 @@
     {
      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_eq",
      "kind": "lemma",
-     "line": 155,
+     "line": 221,
      "doc": "The motion released from rest at angle `θ₀` is the small-angle trajectory of the initial\nconditions with initial angle `θ₀` and zero initial angular velocity.",
      "statement": "lemma releasedFromRest_eq (θ₀ : ℝ) :\n    S.releasedFromRest θ₀ = S.smallAngleTrajectory ⟨EuclideanSpace.single 0 θ₀, 0⟩",
      "sorry": false
@@ -5810,7 +5926,7 @@
     {
      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_at_zero",
      "kind": "lemma",
-     "line": 170,
+     "line": 236,
      "doc": "At time `0` the motion released from rest at angle `θ₀` is at the angle `θ₀`.",
      "statement": "lemma releasedFromRest_at_zero (θ₀ : ℝ) :\n    S.releasedFromRest θ₀ 0 = EuclideanSpace.single 0 θ₀",
      "sorry": false
@@ -5818,7 +5934,7 @@
     {
      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_velocity_at_zero",
      "kind": "lemma",
-     "line": 177,
+     "line": 243,
      "doc": "The motion released from rest at angle `θ₀` is genuinely released from rest: its angular\nvelocity at time `0` vanishes.",
      "statement": "lemma releasedFromRest_velocity_at_zero (θ₀ : ℝ) : ∂ₜ (S.releasedFromRest θ₀) 0 = 0",
      "sorry": false
@@ -5826,7 +5942,7 @@
     {
      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_linearizedEquationOfMotion",
      "kind": "lemma",
-     "line": 183,
+     "line": 249,
      "doc": "The motion released from rest at angle `θ₀` satisfies the linearized equation of\nmotion.",
      "statement": "lemma releasedFromRest_linearizedEquationOfMotion (θ₀ : ℝ) :\n    S.LinearizedEquationOfMotion (S.releasedFromRest θ₀)",
      "sorry": false
@@ -5834,7 +5950,7 @@
     {
      "name": "ClassicalMechanics.SimplePendulum.releasedFromRest_periodic",
      "kind": "lemma",
-     "line": 190,
+     "line": 256,
      "doc": "The motion released from rest at angle `θ₀` is periodic with the small-angle period: after\neach time `2π √(ℓ/g)` the motion returns to the angle `θ₀` with zero angular velocity.",
      "statement": "lemma releasedFromRest_periodic (θ₀ : ℝ) :\n    Function.Periodic (S.releasedFromRest θ₀) (S.smallAnglePeriod : Time)",
      "sorry": false
@@ -6430,7 +6546,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.normedSpaceDiffeomorph",
      "kind": "def",
-     "line": 125,
+     "line": 124,
      "doc": "Global covector-position coordinates on the phase space of a real normed space.",
      "statement": "noncomputable def normedSpaceDiffeomorph :\n    PhaseSpace 𝓘(ℝ, E) ⟨E⟩ ≃ₘ^∞ ⟮(𝓘(ℝ, E)).prod 𝓘(ℝ, E →L[ℝ] ℝ),\n      𝓘(ℝ, (E →L[ℝ] ℝ) × E)⟯ (E →L[ℝ] ℝ) × E",
      "sorry": false
@@ -6438,7 +6554,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.normedSpaceDiffeomorph_apply",
      "kind": "lemma",
-     "line": 150,
+     "line": 149,
      "doc": "",
      "statement": "lemma normedSpaceDiffeomorph_apply (s : PhaseSpace 𝓘(ℝ, E) ⟨E⟩) :\n    normedSpaceDiffeomorph E s =\n      (s.momentum.comp (NormedSpace.fromTangentSpace s.position).symm.toContinuousLinearMap,\n        s.position)",
      "sorry": false
@@ -6446,7 +6562,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.normedSpaceDiffeomorph_symm_apply",
      "kind": "lemma",
-     "line": 156,
+     "line": 155,
      "doc": "",
      "statement": "lemma normedSpaceDiffeomorph_symm_apply (p : E →L[ℝ] ℝ) (q : E) :\n    (normedSpaceDiffeomorph E).symm (p, q) =\n      mk q (p.comp (NormedSpace.fromTangentSpace q).toContinuousLinearMap)",
      "sorry": false
@@ -6454,7 +6570,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.ofNormedSpace",
      "kind": "def",
-     "line": 164,
+     "line": 163,
      "doc": "The phase-space state on a normed space with momentum covector `p` and position `q`.\nThe argument order agrees with the momentum-position coordinates of Hamilton's equations.",
      "statement": "def ofNormedSpace (p : E →L[ℝ] ℝ) (q : E) : PhaseSpace 𝓘(ℝ, E) ⟨E⟩",
      "sorry": false
@@ -6462,7 +6578,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.position_ofNormedSpace",
      "kind": "lemma",
-     "line": 168,
+     "line": 167,
      "doc": "",
      "statement": "lemma position_ofNormedSpace (p : E →L[ℝ] ℝ) (q : E) :\n    (ofNormedSpace p q).position = q",
      "sorry": false
@@ -6470,7 +6586,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.momentum_ofNormedSpace_apply",
      "kind": "lemma",
-     "line": 175,
+     "line": 174,
      "doc": "The constructed momentum covector acts on tangent vectors through their normed-space\ncoordinates.",
      "statement": "lemma momentum_ofNormedSpace_apply (p : E →L[ℝ] ℝ) (q : E) (v : TangentSpace 𝓘(ℝ, E) q) :\n    DFunLike.coe (F := TangentSpace 𝓘(ℝ, E) q →L[ℝ] ℝ) (ofNormedSpace p q).momentum v =\n      p (NormedSpace.fromTangentSpace q v)",
      "sorry": false
@@ -6478,7 +6594,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.innerProductSpaceDiffeomorph",
      "kind": "def",
-     "line": 186,
+     "line": 185,
      "doc": "Global momentum-vector-position coordinates, using the real Hilbert-space Riesz map.",
      "statement": "noncomputable def innerProductSpaceDiffeomorph :\n    PhaseSpace 𝓘(ℝ, E) ⟨E⟩ ≃ₘ^∞ ⟮(𝓘(ℝ, E)).prod 𝓘(ℝ, E →L[ℝ] ℝ),\n      𝓘(ℝ, E × E)⟯ E × E",
      "sorry": false
@@ -6486,7 +6602,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.innerProductSpaceDiffeomorph_symm_apply",
      "kind": "lemma",
-     "line": 195,
+     "line": 194,
      "doc": "A coordinate momentum vector acts on velocities by the real inner product.",
      "statement": "lemma innerProductSpaceDiffeomorph_symm_apply (p q : E) :\n    (innerProductSpaceDiffeomorph E).symm (p, q) =\n      mk q ((InnerProductSpace.toDual ℝ E p).comp\n        (NormedSpace.fromTangentSpace q).toContinuousLinearMap)",
      "sorry": false
@@ -6494,7 +6610,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.ofInnerProductSpace",
      "kind": "def",
-     "line": 205,
+     "line": 204,
      "doc": "The phase-space state on a real Hilbert space with momentum vector `p` and position `q`.\nThe Riesz map turns `p` into a momentum covector, with the same argument order as Hamilton's\nequations.",
      "statement": "def ofInnerProductSpace (p q : E) : PhaseSpace 𝓘(ℝ, E) ⟨E⟩",
      "sorry": false
@@ -6502,7 +6618,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.position_ofInnerProductSpace",
      "kind": "lemma",
-     "line": 209,
+     "line": 208,
      "doc": "",
      "statement": "lemma position_ofInnerProductSpace (p q : E) :\n    (ofInnerProductSpace p q).position = q",
      "sorry": false
@@ -6510,7 +6626,7 @@
     {
      "name": "ClassicalMechanics.PhaseSpace.momentum_ofInnerProductSpace_apply",
      "kind": "lemma",
-     "line": 214,
+     "line": 213,
      "doc": "The momentum covector associated to `p` acts by taking the inner product with `p`.",
      "statement": "lemma momentum_ofInnerProductSpace_apply (p q : E) (v : TangentSpace 𝓘(ℝ, E) q) :\n    DFunLike.coe (F := TangentSpace 𝓘(ℝ, E) q →L[ℝ] ℝ) (ofInnerProductSpace p q).momentum v =\n      inner ℝ p (NormedSpace.fromTangentSpace q v)",
      "sorry": false
@@ -6566,34 +6682,64 @@
    "informal": 0
   },
   {
+   "file": "Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean",
+   "module": "Physlib.ClassicalMechanics.PointParticle.ConfigurationSpace",
+   "title": "Configuration space of a point particle",
+   "doc": "The position of an unconstrained point particle in `d` dimensions is a point of `Space d`.\n\n## i. Overview\n\nThe standard smooth manifold structure on physical space supplies the charts for the\nparticle's configuration space.\n\n## ii. Key results\n\n- `ConfigurationSpace.pointParticle` bundles `Space d` as a smooth manifold without boundary.\n\n## iii. Table of contents\n\n- A. Point-particle configurations\n\n## iv. References\n\n* See `Physlib.ClassicalMechanics.ConfigurationSpace.Basic` for the general definition.",
+   "copyright": "2026 Robert Forrest",
+   "sections": [
+    {
+     "line": 40,
+     "text": "## A. Point-particle configurations"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.ConfigurationSpace.pointParticle",
+     "kind": "def",
+     "line": 46,
+     "doc": "The configuration space of an unconstrained point particle in\n`d`-dimensional Euclidean space.",
+     "statement": "noncomputable def ConfigurationSpace.pointParticle (d : ℕ) :\n    ConfigurationSpace (𝓡 d)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Basic.lean",
    "module": "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
    "title": "Newtonian point-particle systems",
-   "doc": "This module defines `NewtonianSystem`, consisting of an inertial reference frame, a finite\ncollection of point particles, and the internal and external forces acting on\nthem. Particles carry masses and positions over time; forces carry vector values\nover time and identify the particles they act on.\n\nNewton's second law requires the net force on each particle to equal its mass\ntimes its acceleration. Newton's third law requires the multiset of internal\nforces to be invariant under equal-and-opposite reversal.\n\nParticles and forces are stored in multisets. For example, if two identical springs\nconnect the same pair of particles, the net force on either particle must count\nboth spring forces, even though they are equal.\n\nMany classical systems are specified by constraints rather than explicit position\nand force functions. Such models can be formalized as conditions on `NewtonianSystem`\nvalues: which particles and forces are present, geometric constraints such as\nfixed distances, and restrictions on the forces such as centrality.\n\nResults can be proved for arbitrary systems satisfying these conditions. An\nexistence proof establishes that a satisfying system exists for given parameters\nand initial conditions; choice can then be used to select one. Explicit formulas\nfor the positions and forces are not required to state the conditions or to\nreason about systems satisfying them.",
+   "doc": "Particles and their forces in an inertial reference frame.\n\n## i. Overview\n\nThis module defines `NewtonianSystem`, consisting of an inertial reference frame, a finite\ncollection of point particles, and the internal and external forces acting on\nthem. Particles carry masses and positions over time; forces carry vector values\nover time and identify the particles they act on.\n\nNewton's second law requires the net force on each particle to equal its mass\ntimes its acceleration. Newton's third law requires the multiset of internal\nforces to be invariant under equal-and-opposite reversal.\n\nParticles and forces are stored in multisets. For example, if two identical springs\nconnect the same pair of particles, the net force on either particle must count\nboth spring forces, even though they are equal.\n\nMany classical systems are specified by constraints rather than explicit position\nand force functions. Such models can be formalized as conditions on `NewtonianSystem`\nvalues: which particles and forces are present, geometric constraints such as\nfixed distances, and restrictions on the forces such as centrality.\n\nResults can be proved for arbitrary systems satisfying these conditions. An\nexistence proof establishes that a satisfying system exists for given parameters\nand initial conditions; choice can then be used to select one. Explicit formulas\nfor the positions and forces are not required to state the conditions or to\nreason about systems satisfying them.\n\n## ii. Key results\n\n- `internalForce_sum_zero` gives the cancellation of all internal forces.\n- `hasDerivAt_momentum` gives the net external force as the derivative of total momentum.\n\n## iii. Table of contents\n\n- A. Systems\n- B. System particles\n- C. System forces\n- D. Aggregate quantities\n  - D.1. Net external force\n\n## iv. References\n\n* [ref: goldstein_classicalmechanics], Chapter 1.",
    "copyright": "2026 Raunak Chhatwal",
    "sections": [
     {
-     "line": 48,
+     "line": 70,
      "text": "## A. Systems"
     },
     {
-     "line": 73,
+     "line": 95,
      "text": "## B. System particles"
     },
     {
-     "line": 107,
+     "line": 126,
      "text": "## C. System forces"
     },
     {
-     "line": 212,
+     "line": 214,
      "text": "## D. Aggregate quantities"
+    },
+    {
+     "line": 228,
+     "text": "### D.1. Net external force"
     }
    ],
    "declarations": [
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem",
      "kind": "structure",
-     "line": 53,
+     "line": 75,
      "doc": "A finite system of point particles satisfying Newton's laws.",
      "statement": "structure NewtonianSystem (d : ℕ) where\n  /-- The system's reference frame. -/\n  frame : ReferenceFrame d\n  frame_inertial : frame.IsInertial\n  /-- The particles in the system. -/\n  particles : Multiset frame.Particle\n  /-- Forces between particles in the system. -/\n  internalForces : Multiset (frame.InternalForce particles)\n  /-- Forces on the system from external sources. -/\n  externalForces : Multiset (frame.Force particles)\n  /-- Newton's second law: the net force on each particle equals its mass times its acceleration. -/\n  newton_second_law : ∀ particle : particles,\n    netForce particle internalForces externalForces = particle.1.mass • particle.1.acceleration\n  /-- Newton's third law: internal forces and their reverses occur with equal multiplicities. -/\n  newton_third_law : internalForces.map .reverse = internalForces",
      "sorry": false
@@ -6601,7 +6747,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Vector",
      "kind": "abbrev",
-     "line": 78,
+     "line": 100,
      "doc": "Vectors in the system's frame.",
      "statement": "abbrev Vector",
      "sorry": false
@@ -6609,7 +6755,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle",
      "kind": "abbrev",
-     "line": 81,
+     "line": 103,
      "doc": "A particle in `system`.",
      "statement": "abbrev Particle : Type",
      "sorry": false
@@ -6617,7 +6763,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.mass",
      "kind": "def",
-     "line": 88,
+     "line": 110,
      "doc": "The particle's mass.",
      "statement": "def mass : ℝ+",
      "sorry": false
@@ -6625,7 +6771,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.pos",
      "kind": "def",
-     "line": 91,
+     "line": 113,
      "doc": "The particle's position at `t`.",
      "statement": "def pos : system.Vector",
      "sorry": false
@@ -6633,7 +6779,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.velocity",
      "kind": "def",
-     "line": 94,
+     "line": 116,
      "doc": "The particle's velocity at `t`.",
      "statement": "def velocity : system.Vector",
      "sorry": false
@@ -6641,7 +6787,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.acceleration",
      "kind": "def",
-     "line": 97,
+     "line": 119,
      "doc": "The particle's acceleration at `t`.",
      "statement": "def acceleration : system.Vector",
      "sorry": false
@@ -6649,23 +6795,15 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.momentum",
      "kind": "def",
-     "line": 100,
+     "line": 122,
      "doc": "The particle's momentum at `t`.",
      "statement": "def momentum : system.Vector",
      "sorry": false
     },
     {
-     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.kineticEnergy",
-     "kind": "def",
-     "line": 103,
-     "doc": "The particle's kinetic energy at `t`.",
-     "statement": "def kineticEnergy : ℝ",
-     "sorry": false
-    },
-    {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Force",
      "kind": "abbrev",
-     "line": 112,
+     "line": 131,
      "doc": "A force in `system`.",
      "statement": "abbrev Force : Type",
      "sorry": false
@@ -6673,7 +6811,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Force.inner",
      "kind": "def",
-     "line": 120,
+     "line": 139,
      "doc": "The underlying force.",
      "statement": "def inner : system.frame.Force system.Particle",
      "sorry": false
@@ -6681,7 +6819,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 123,
+     "line": 142,
      "doc": "",
      "statement": "instance : Coe system.Force (system.frame.Force system.Particle)",
      "sorry": false
@@ -6689,7 +6827,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Force.value",
      "kind": "def",
-     "line": 126,
+     "line": 145,
      "doc": "The force at `t`.",
      "statement": "def value (t : ℝ) : system.Vector",
      "sorry": false
@@ -6697,7 +6835,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 128,
+     "line": 147,
      "doc": "",
      "statement": "instance : CoeFun system.Force (fun _ => ℝ → system.Vector)",
      "sorry": false
@@ -6705,7 +6843,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Force.target",
      "kind": "def",
-     "line": 132,
+     "line": 151,
      "doc": "The force's target.",
      "statement": "def target : system.Particle",
      "sorry": false
@@ -6713,7 +6851,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Force.Internal",
      "kind": "def",
-     "line": 135,
+     "line": 154,
      "doc": "Whether `force` is internal.",
      "statement": "def Internal : Prop",
      "sorry": false
@@ -6721,7 +6859,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Force.External",
      "kind": "def",
-     "line": 138,
+     "line": 157,
      "doc": "Whether `force` is external.",
      "statement": "def External : Prop",
      "sorry": false
@@ -6729,7 +6867,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.InternalForce",
      "kind": "abbrev",
-     "line": 143,
+     "line": 162,
      "doc": "An internal force in `system`.",
      "statement": "abbrev InternalForce : Type",
      "sorry": false
@@ -6737,7 +6875,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 150,
+     "line": 169,
      "doc": "View an internal force as a system force.",
      "statement": "instance : Coe system.InternalForce system.Force",
      "sorry": false
@@ -6745,7 +6883,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.InternalForce.value",
      "kind": "def",
-     "line": 153,
+     "line": 172,
      "doc": "The force at `t`.",
      "statement": "def value (t : ℝ) : system.Vector",
      "sorry": false
@@ -6753,7 +6891,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.InternalForce.target",
      "kind": "def",
-     "line": 156,
+     "line": 175,
      "doc": "The force's target.",
      "statement": "def target : system.Particle",
      "sorry": false
@@ -6761,7 +6899,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.InternalForce.source",
      "kind": "def",
-     "line": 159,
+     "line": 178,
      "doc": "The force's source.",
      "statement": "def source : system.Particle",
      "sorry": false
@@ -6769,7 +6907,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.InternalForce.reverse_count_eq",
      "kind": "lemma",
-     "line": 162,
+     "line": 181,
      "doc": "A force and its reverse have the same multiplicity.",
      "statement": "lemma reverse_count_eq :\n    system.internalForces.count force.1.reverse = system.internalForces.count force.1",
      "sorry": false
@@ -6777,7 +6915,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.InternalForce.reverse",
      "kind": "def",
-     "line": 171,
+     "line": 190,
      "doc": "The reverse force.",
      "statement": "def reverse : system.InternalForce",
      "sorry": false
@@ -6785,7 +6923,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.InternalForce.Central",
      "kind": "def",
-     "line": 175,
+     "line": 194,
      "doc": "Whether the force lies along the line joining its source and target.",
      "statement": "def Central : Prop",
      "sorry": false
@@ -6793,23 +6931,15 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.internalForce_sum_zero",
      "kind": "lemma",
-     "line": 181,
+     "line": 200,
      "doc": "The internal forces cancel in pairs by Newton's third law.",
      "statement": "lemma internalForce_sum_zero (t : ℝ) :\n    (system.internalForces.map (fun f => f.value t)).sum = 0",
      "sorry": false
     },
     {
-     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.sum_mass_acceleration_eq_zero",
-     "kind": "lemma",
-     "line": 196,
-     "doc": "With no external forces, the sum of mass times acceleration vanishes.",
-     "statement": "lemma sum_mass_acceleration_eq_zero (hExt : system.externalForces = 0) (t : ℝ) :\n    ∑ p : system.Particle, p.mass.val • p.acceleration t = 0",
-     "sorry": false
-    },
-    {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.mass",
      "kind": "def",
-     "line": 219,
+     "line": 221,
      "doc": "Total mass.",
      "statement": "def mass : ℝ",
      "sorry": false
@@ -6817,7 +6947,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.momentum",
      "kind": "def",
-     "line": 223,
+     "line": 225,
      "doc": "Total momentum at `t`.",
      "statement": "def momentum : system.Vector",
      "sorry": false
@@ -6825,17 +6955,49 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.netExternalForce",
      "kind": "def",
-     "line": 227,
+     "line": 233,
      "doc": "Net external force at `t`.",
      "statement": "def netExternalForce : system.Vector",
      "sorry": false
     },
     {
-     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy",
-     "kind": "def",
-     "line": 231,
-     "doc": "Total kinetic energy at `t`.",
-     "statement": "def kineticEnergy : ℝ",
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.netExternalForce_eq_sum",
+     "kind": "lemma",
+     "line": 237,
+     "doc": "The net external force is the sum over the multiset of external forces.",
+     "statement": "lemma netExternalForce_eq_sum :\n    system.netExternalForce t = (system.externalForces.map (fun f => f.value t)).sum",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.netExternalForce_eq_zero_of_externalForces_eq_zero",
+     "kind": "lemma",
+     "line": 246,
+     "doc": "If there are no external forces, their resultant vanishes.",
+     "statement": "lemma netExternalForce_eq_zero_of_externalForces_eq_zero (hExt : system.externalForces = 0) :\n    system.netExternalForce = 0",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.sum_mass_acceleration_eq_netExternalForce",
+     "kind": "lemma",
+     "line": 253,
+     "doc": "The sum of mass times acceleration equals the net external force.",
+     "statement": "lemma sum_mass_acceleration_eq_netExternalForce :\n    ∑ p : system.Particle, p.mass.val • p.acceleration t = system.netExternalForce t",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.sum_mass_acceleration_eq_zero_of_externalForces_eq_zero",
+     "kind": "lemma",
+     "line": 265,
+     "doc": "With no external forces, the sum of mass times acceleration vanishes.",
+     "statement": "lemma sum_mass_acceleration_eq_zero_of_externalForces_eq_zero\n    (hExt : system.externalForces = 0) (t : ℝ) :\n    ∑ p : system.Particle, p.mass.val • p.acceleration t = 0",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_momentum",
+     "kind": "lemma",
+     "line": 272,
+     "doc": "The time derivative of total momentum is the net external force.",
+     "statement": "lemma hasDerivAt_momentum : HasDerivAt system.momentum (system.netExternalForce t) t",
      "sorry": false
     }
    ],
@@ -6847,7 +7009,7 @@
    "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean",
    "module": "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMass",
    "title": "Center of mass of a Newtonian system",
-   "doc": "Motion of the mass-weighted average of the particle positions in an inertial frame.\n\n## i. Overview\n\nThe center of mass is the mass-weighted average of the particle positions. Its velocity is\nthe total momentum divided by the total mass. When there are no external forces,\n`sum_mass_acceleration_eq_zero` from `NewtonianSystem.Basic` gives a zero derivative for\nthe total momentum. The center of mass then moves with constant velocity, so its position\nat any time is determined by its position and the total momentum at a reference time.\n\n## ii. Key results\n\n- `hasDerivAt_centerOfMass` expresses the center-of-mass velocity in terms of total momentum.\n- `centerOfMass_eq_of_noExternalForces` gives the center-of-mass position at any time from\n  its position and the total momentum at a reference time.\n\n## iii. Table of contents\n\n- A. Motion of the center of mass\n\n## iv. References\n\n* [ref: goldstein_classicalmechanics], Chapter 1.",
+   "doc": "Motion of the mass-weighted average of the particle positions in an inertial frame.\n\n## i. Overview\n\nThe center of mass is the mass-weighted average of the particle positions. Its velocity is\nthe total momentum divided by the total mass. By `hasDerivAt_momentum`, the derivative\nof total momentum is the net external force. When that force vanishes, the center of mass\nmoves with constant velocity. Its position at any time is determined by its position and\nthe total momentum at a reference time.\n\n## ii. Key results\n\n- `hasDerivAt_centerOfMass` expresses the center-of-mass velocity in terms of total momentum.\n- `centerOfMass_eq_of_netExternalForce_eq_zero` gives the center-of-mass position at any time from\n  its position and the total momentum at a reference time.\n\n## iii. Table of contents\n\n- A. Motion of the center of mass\n\n## iv. References\n\n* [ref: goldstein_classicalmechanics], Chapter 1.",
    "copyright": "2026 Qianli Ma",
    "sections": [
     {
@@ -6873,19 +7035,213 @@
      "sorry": false
     },
     {
-     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_centerOfMass_of_noExternalForces",
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_centerOfMass_of_netExternalForce_eq_zero",
      "kind": "lemma",
      "line": 66,
+     "doc": "If the net external force vanishes, the center of mass moves with constant velocity.",
+     "statement": "lemma hasDerivAt_centerOfMass_of_netExternalForce_eq_zero (hExt : S.netExternalForce = 0)\n    (t₀ t : ℝ) : HasDerivAt S.centerOfMass (S.mass⁻¹ • S.momentum t₀) t",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_centerOfMass_of_noExternalForces",
+     "kind": "lemma",
+     "line": 75,
      "doc": "In the absence of external forces, the center of mass moves with a constant velocity.",
      "statement": "lemma hasDerivAt_centerOfMass_of_noExternalForces (hExt : S.externalForces = 0) (t₀ t : ℝ) :\n    HasDerivAt S.centerOfMass (S.mass⁻¹ • S.momentum t₀) t",
      "sorry": false
     },
     {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_netExternalForce_eq_zero",
+     "kind": "lemma",
+     "line": 81,
+     "doc": "The center of mass follows the straight line fixed by its initial position and momentum.",
+     "statement": "lemma centerOfMass_eq_of_netExternalForce_eq_zero (hExt : S.netExternalForce = 0) (t₀ t : ℝ) :\n    S.centerOfMass t = S.centerOfMass t₀ + (t - t₀) • (S.mass⁻¹ • S.momentum t₀)",
+     "sorry": false
+    },
+    {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_noExternalForces",
      "kind": "lemma",
-     "line": 79,
-     "doc": "The center of mass follows the straight line fixed by its initial position and momentum.",
+     "line": 94,
+     "doc": "With no external forces, the center of mass follows its initial straight-line motion.",
      "statement": "lemma centerOfMass_eq_of_noExternalForces (hExt : S.externalForces = 0) (t₀ t : ℝ) :\n    S.centerOfMass t = S.centerOfMass t₀ + (t - t₀) • (S.mass⁻¹ • S.momentum t₀)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/KineticEnergy.lean",
+   "module": "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.KineticEnergy",
+   "title": "Kinetic energy of a Newtonian system",
+   "doc": "The total kinetic energy splits into motion of the center of mass and motion relative to it.\n\n## i. Overview\n\nThe total kinetic energy is the sum of the particles' kinetic energies.\nThe velocity of the center of mass is the mass-weighted average of the particle velocities.\nWhen each particle velocity is written as the sum of this velocity and its relative velocity,\nthe cross terms in the total kinetic energy cancel.\n\n## ii. Key results\n\n- `Particle.kineticEnergy` and `kineticEnergy` give the particle and system kinetic energies.\n- `kineticEnergy_eq_centerOfMass_add_relative` gives the kinetic-energy decomposition.\n\n## iii. Table of contents\n\n- A. Particle and system kinetic energy\n- B. Kinetic energy decomposition\n\n## iv. References\n\n* [ref: goldstein_classicalmechanics], Chapter 1.",
+   "copyright": "2026 Qianli Ma",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. Particle and system kinetic energy"
+    },
+    {
+     "line": 57,
+     "text": "## B. Kinetic energy decomposition"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.kineticEnergy",
+     "kind": "def",
+     "line": 50,
+     "doc": "The kinetic energy of a particle at time `t`.",
+     "statement": "def Particle.kineticEnergy {system : NewtonianSystem d} (particle : system.Particle) (t : ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy",
+     "kind": "def",
+     "line": 54,
+     "doc": "The total kinetic energy of a Newtonian system at time `t`.",
+     "statement": "def kineticEnergy (system : NewtonianSystem d) (t : ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.kineticEnergy_eq_centerOfMass_add_relative",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "The total kinetic energy is the sum of the translational kinetic energy of the center\nof mass and the kinetic energy of the particles relative to it.",
+     "statement": "lemma kineticEnergy_eq_centerOfMass_add_relative (S : NewtonianSystem d) (t : ℝ) :\n    let v := deriv S.centerOfMass t\n    S.kineticEnergy t = S.mass * ‖v‖ ^ 2 / 2 +\n      ∑ p : S.Particle, p.mass.val * ‖p.velocity t - v‖ ^ 2 / 2",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean",
+   "module": "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.MomentOfInertia",
+   "title": "Moment of inertia about the origin",
+   "doc": "The mass-weighted squared radius of a Newtonian particle system.\n\n## i. Overview\n\nThe scalar moment of inertia about the inertial frame's origin is the sum of the particle\nmasses times their squared distances from the origin. Its derivative is twice the scalar\nvirial. Differentiating once more gives the Lagrange-Jacobi identity.\n\n## ii. Key results\n\n- `hasDerivAt_momentOfInertia` gives the first derivative.\n- `deriv_deriv_momentOfInertia` gives the second derivative in terms of kinetic energy and\n  the force virial.\n\n## iii. Table of contents\n\n- A. Particle moment of inertia\n- B. System moment of inertia\n\n## iv. References\n\n* See the Newtonian-system API map.",
+   "copyright": "2026 Qianli Ma",
+   "sections": [
+    {
+     "line": 49,
+     "text": "## A. Particle moment of inertia"
+    },
+    {
+     "line": 68,
+     "text": "## B. System moment of inertia"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.momentOfInertia",
+     "kind": "def",
+     "line": 54,
+     "doc": "The mass-weighted squared distance of a particle from its frame's origin.",
+     "statement": "def Particle.momentOfInertia {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_momentOfInertia",
+     "kind": "lemma",
+     "line": 58,
+     "doc": "The mass-weighted squared distance changes at twice the scalar virial.",
+     "statement": "lemma Particle.hasDerivAt_momentOfInertia {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) :\n    HasDerivAt p.momentOfInertia (2 * p.virial t) t",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.momentOfInertia",
+     "kind": "def",
+     "line": 75,
+     "doc": "The total mass-weighted squared distance to the inertial frame's origin.",
+     "statement": "def momentOfInertia (t : ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_momentOfInertia",
+     "kind": "lemma",
+     "line": 79,
+     "doc": "The total mass-weighted squared radius changes at twice the scalar virial.",
+     "statement": "lemma hasDerivAt_momentOfInertia (t : ℝ) :\n    HasDerivAt S.momentOfInertia (2 * S.virial t) t",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_deriv_momentOfInertia",
+     "kind": "lemma",
+     "line": 86,
+     "doc": "The derivative of the mass-weighted squared radius has derivative `4 T + 2 W`.",
+     "statement": "lemma hasDerivAt_deriv_momentOfInertia (t : ℝ) :\n    HasDerivAt (deriv S.momentOfInertia)\n      (4 * S.kineticEnergy t + 2 * S.forceVirial t) t",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.deriv_deriv_momentOfInertia",
+     "kind": "lemma",
+     "line": 96,
+     "doc": "The Lagrange-Jacobi identity for a finite Newtonian particle system.",
+     "statement": "lemma deriv_deriv_momentOfInertia (t : ℝ) :\n    deriv (deriv S.momentOfInertia) t = 4 * S.kineticEnergy t + 2 * S.forceVirial t",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean",
+   "module": "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Virial",
+   "title": "The instantaneous virial identity",
+   "doc": "The time derivative of the scalar virial of a Newtonian system.\n\n## i. Overview\n\nFor each particle, pair its position with its momentum and sum to obtain the scalar virial\n`G`. Newton's second law gives `G' = 2 T + W`, where `T` is total kinetic energy and `W`\nis the sum of positions paired with net forces.\nThese instantaneous identities hold for finite Newtonian systems in any spatial dimension.\nA time-averaged virial theorem requires further conditions on the boundary term.\n\n## ii. Key results\n\n- `Particle.hasDerivAt_virial` gives the single-particle identity.\n- `hasDerivAt_virial` gives the derivative of the total scalar virial.\n\n## iii. Table of contents\n\n- A. Single-particle virial identities\n- B. Total virial\n\n## iv. References\n\n* See the Newtonian-system API map.",
+   "copyright": "2026 Qianli Ma",
+   "sections": [
+    {
+     "line": 50,
+     "text": "## A. Single-particle virial identities"
+    },
+    {
+     "line": 78,
+     "text": "## B. Total virial"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.virial",
+     "kind": "def",
+     "line": 55,
+     "doc": "The scalar virial of a particle about its frame's origin.",
+     "statement": "def Particle.virial {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_virial",
+     "kind": "lemma",
+     "line": 59,
+     "doc": "The scalar virial changes at twice the kinetic energy plus position paired with net force.",
+     "statement": "lemma Particle.hasDerivAt_virial {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) :\n    HasDerivAt p.virial\n      (2 * p.kineticEnergy t + ⟪p.pos t, netForce p S.internalForces S.externalForces t⟫_ℝ) t",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.virial",
+     "kind": "def",
+     "line": 85,
+     "doc": "The sum of the scalar virials of the particles.",
+     "statement": "def virial (t : ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.forceVirial",
+     "kind": "def",
+     "line": 89,
+     "doc": "The sum of particle positions paired with the net forces acting on them.",
+     "statement": "def forceVirial (t : ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_virial",
+     "kind": "lemma",
+     "line": 93,
+     "doc": "The total scalar virial changes at twice the kinetic energy plus the force virial.",
+     "statement": "lemma hasDerivAt_virial (t : ℝ) :\n    HasDerivAt S.virial (2 * S.kineticEnergy t + S.forceVirial t) t",
      "sorry": false
     }
    ],

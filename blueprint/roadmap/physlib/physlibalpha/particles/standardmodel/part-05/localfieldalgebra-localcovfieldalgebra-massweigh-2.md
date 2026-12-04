@@ -8,7 +8,7 @@ proof: formalized
 
 # The mass-weight filtration and the constant term
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.MassWeight.Filtration`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean): 18 declarations, 18 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.MassWeight.Filtration`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean): 18 declarations, 18 with a docstring.
 
 > The gauge and Lorentz invariants of the Standard Model of mass dimension at most four, the
 > constant term included.
@@ -62,7 +62,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovField
 
 ## A. The mass-weight filtration
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_massWeightSubmoduleLE`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L92).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_massWeightSubmoduleLE`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L92).
 
 > The filtration is carried into itself by both groups, since each graded piece is.
 
@@ -73,7 +73,7 @@ lemma isStableUnder_massWeightSubmoduleLE (w : ℕ) :
 
 ## B. The constant term at weight zero
 
-**`StandardModel.LocalCovFieldAlgebra.isFixedBy_massWeightSubmodule_zero`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L109).
+**`StandardModel.LocalCovFieldAlgebra.isFixedBy_massWeightSubmodule_zero`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L109).
 
 > The scalars are fixed by both groups, since each acts by an algebra map, so each fixes the
 > unit. This is what makes the constant term an invariant, and it is what the backward
@@ -86,7 +86,7 @@ lemma isFixedBy_massWeightSubmodule_zero :
 
 ## C. The span of the filtration
 
-**`StandardModel.LocalCovFieldAlgebra.standardModelSpanLE`**, a def, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L126).
+**`StandardModel.LocalCovFieldAlgebra.standardModelSpanLE`**, a def, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L126).
 
 > The gauge- and Lorentz-invariant content of the Standard Model up to mass weight `w`. It is
 > the weight-zero part of the field algebra, which is the constant term, joined with the
@@ -96,7 +96,7 @@ lemma isFixedBy_massWeightSubmodule_zero :
 noncomputable def standardModelSpanLE (w : ℕ) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightSubmodule_zero_le_standardModelSpanLE`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L130).
+**`StandardModel.LocalCovFieldAlgebra.massWeightSubmodule_zero_le_standardModelSpanLE`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L130).
 
 > The constant term lies in the span of the filtration, at every bound.
 
@@ -105,7 +105,7 @@ lemma massWeightSubmodule_zero_le_standardModelSpanLE (w : ℕ) :
     massWeightSubmodule 0 ≤ standardModelSpanLE w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_le_standardModelSpanLE`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L136).
+**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_le_standardModelSpanLE`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L136).
 
 > The graded span of a weight at most `w` lies in the span of the filtration at `w`.
 
@@ -114,7 +114,7 @@ lemma standardModelSpan_le_standardModelSpanLE {k w : ℕ} (hk : k ≤ w) :
     standardModelSpan k ≤ standardModelSpanLE w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.standardModelSpanLE_le_massWeightSubmoduleLE`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L143).
+**`StandardModel.LocalCovFieldAlgebra.standardModelSpanLE_le_massWeightSubmoduleLE`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L143).
 
 > The span of the filtration at `w` has mass weight at most `w`. The constant term has
 > weight zero and each graded span has its own weight.
@@ -124,7 +124,7 @@ lemma standardModelSpanLE_le_massWeightSubmoduleLE (w : ℕ) :
     standardModelSpanLE w ≤ massWeightSubmoduleLE w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isFixedBy_standardModelSpanLE`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L153).
+**`StandardModel.LocalCovFieldAlgebra.isFixedBy_standardModelSpanLE`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L153).
 
 > The span of the filtration is fixed pointwise by the gauge and Lorentz groups
 > together. At positive weight this is the fixedness of the graded spans; at weight zero
@@ -135,7 +135,7 @@ lemma isFixedBy_standardModelSpanLE (w : ℕ) :
     IsFixedBy (gaugeLorentzMaps repGaugeGroupI repLorentzGroup) (standardModelSpanLE w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_of_mem_standardModelSpanLE`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L159).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_of_mem_standardModelSpanLE`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L159).
 
 > Every element of the span of the filtration is a gauge invariant.
 
@@ -145,7 +145,7 @@ lemma repGauge_of_mem_standardModelSpanLE (w : ℕ) (g : GaugeGroupI)
     (hy : y ∈ standardModelSpanLE w) : repGaugeGroupI g y = y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_of_mem_standardModelSpanLE`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L165).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_of_mem_standardModelSpanLE`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L165).
 
 > Every element of the span of the filtration is a Lorentz invariant.
 
@@ -155,7 +155,7 @@ lemma repLorentz_of_mem_standardModelSpanLE (w : ℕ) (Λ : SL(2,ℂ))
     (hy : y ∈ standardModelSpanLE w) : repLorentzGroup Λ y = y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.standardModelSpanLE_eight`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L174).
+**`StandardModel.LocalCovFieldAlgebra.standardModelSpanLE_eight`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L174).
 
 > The span of the filtration at bound eight in reduced form. Of the nine graded spans
 > only two are non-trivial, the Higgs mass term at weight four and the dimension-four
@@ -173,7 +173,7 @@ lemma standardModelSpanLE_eight :
 
 ## D. Reducing the filtration
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_massWeightSubmoduleLE`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L208).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_massWeightSubmoduleLE`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L208).
 
 > The filtration reduces to its span, at every bound up to eight. The filtration is a
 > join of the graded pieces, each of them stable under both groups, and `ReducesInvariantsTo` is
@@ -188,7 +188,7 @@ lemma reducesInvariantsTo_massWeightSubmoduleLE {w : ℕ} (hw : w ≤ 8) :
       (standardModelSpanLE w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_standardModelSpanLE_eight_of_mem_sector`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L228).
+**`StandardModel.LocalCovFieldAlgebra.mem_standardModelSpanLE_eight_of_mem_sector`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L228).
 
 > An element of a sector of mass weight at most eight fixed by both groups lies in the span
 > of the filtration at bound eight. Its weight components lie in the weight pieces of the
@@ -205,7 +205,7 @@ lemma mem_standardModelSpanLE_eight_of_mem_sector {A : Finset GaugeFieldData.Fie
 
 ## E. The classification up to mass dimension four
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L266).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L266).
 
 > The classification of the Standard Model up to mass weight `w ≤ 8` as an equivalence,
 > in the shape every sector uses. An element of `massWeightSubmoduleLE w ⊔ S`, with `S`
@@ -225,7 +225,7 @@ lemma mem_massWeightSubmoduleLE_sup_and_gauge_lorentz_invariant_iff (w : ℕ) (h
           ∧ x - y ∈ standardModelSpanLE w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.exists_mem_standardModelSpanLE_of_gauge_and_lorentz_invariant`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L285).
+**`StandardModel.LocalCovFieldAlgebra.exists_mem_standardModelSpanLE_of_gauge_and_lorentz_invariant`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L285).
 
 > The gauge and Lorentz invariants of mass weight at most `w`, for `w ≤ 8`, modulo a
 > submodule `S` stable under both groups. Such an invariant is a combination of the
@@ -246,7 +246,7 @@ lemma exists_mem_standardModelSpanLE_of_gauge_and_lorentz_invariant (w : ℕ) (h
       ∧ x - y ∈ standardModelSpanLE w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L301).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L301).
 
 > The same classification without the existential. At every bound up to eight an element
 > of `massWeightSubmoduleLE w ⊔ S` fixed by both groups is an element of the span of the
@@ -265,7 +265,7 @@ lemma mem_massWeightSubmoduleLE_sup_and_gauge_lorentz_invariant_iff_mem (w : ℕ
 
 ## F. The Standard Model Lagrangian with its constant and mass terms
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L325).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L325).
 
 > The classification at bound eight, that is at mass dimension at most four, as an
 > equivalence. An element of `massWeightSubmoduleLE 8 ⊔ S`, with `S` stable under both
@@ -284,7 +284,7 @@ lemma mem_massWeightSubmoduleLE_eight_sup_and_gauge_lorentz_invariant_iff
           ∧ x - y ∈ standardModelSpanLE 8
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 337](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L337).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 337](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L337).
 
 > The same at bound eight without the existential.
 
@@ -299,7 +299,7 @@ lemma mem_massWeightSubmoduleLE_eight_sup_and_gauge_lorentz_invariant_iff_mem
           ∧ ∀ g : SL(2,ℂ), repLorentzGroup g x = x)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_eight_sup_and_gauge_lorentz_invariant_iff_lagrangian`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L361).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE_eight_sup_and_gauge_lorentz_invariant_iff_lagrangian`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean#L361).
 
 > The invariant content of the Standard Model up to mass dimension four. An element of
 > `massWeightSubmoduleLE 8 ⊔ S`, for `S` a submodule stable under both groups, is fixed by
@@ -337,4 +337,4 @@ lemma mem_massWeightSubmoduleLE_eight_sup_and_gauge_lorentz_invariant_iff_lagran
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Filtration.lean)

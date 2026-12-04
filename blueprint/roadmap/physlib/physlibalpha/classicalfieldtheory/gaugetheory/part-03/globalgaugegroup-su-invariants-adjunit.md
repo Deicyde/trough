@@ -8,7 +8,7 @@ proof: formalized
 
 # The unit tensor of the adjoint colour of `SU(N)`
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Invariants.AdjUnit`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean): 18 declarations, 18 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Invariants.AdjUnit`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean): 18 declarations, 18 with a docstring.
 
 > Up to scale, the unit tensor is the only invariant with two adjoint indices.
 
@@ -44,7 +44,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.In
 
 ## A. Two adjoint indices
 
-**`suTensor.adjPairIdx`**, a def, [line 71](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L71).
+**`suTensor.adjPairIdx`**, a def, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L71).
 
 > The component indices of a tensor with two adjoint indices, as the pair of their Gell-Mann
 > labels.
@@ -53,7 +53,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.In
 def adjPairIdx : ComponentIdx (S := suTensor N) ![.adj, .adj] ≃ (Fin 2 → GellMann.Index N)
 ```
 
-**`suTensor.basis_repr_smul_adjPair`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L83).
+**`suTensor.basis_repr_smul_adjPair`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L83).
 
 > The components of `g • t` for a tensor with two adjoint indices. The matrix of components
 > `C` is moved to `M C Mᵀ`.
@@ -66,7 +66,7 @@ lemma basis_repr_smul_adjPair (g : SU N) (t : SuT[N, .adj, .adj])
         * (Tensor.basis _).repr t (adjPairIdx.symm ![x, y])
 ```
 
-**`suTensor.adjUnitTensor`**, a def, [line 96](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L96).
+**`suTensor.adjUnitTensor`**, a def, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L96).
 
 > The unit tensor of the adjoint color, `∑ λ_a ⊗ λ_a / 2`, with two adjoint indices.
 
@@ -74,7 +74,7 @@ lemma basis_repr_smul_adjPair (g : SU N) (t : SuT[N, .adj, .adj])
 noncomputable def adjUnitTensor : SuT[N, .adj, .adj]
 ```
 
-**`suTensor.adjUnitTensor_invariant`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L99).
+**`suTensor.adjUnitTensor_invariant`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L99).
 
 > The unit tensor of the adjoint color is invariant.
 
@@ -82,7 +82,7 @@ noncomputable def adjUnitTensor : SuT[N, .adj, .adj]
 lemma adjUnitTensor_invariant (g : SU N) : g • adjUnitTensor N = adjUnitTensor N
 ```
 
-**`suTensor.basis_repr_adjUnitTensor`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L104).
+**`suTensor.basis_repr_adjUnitTensor`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L104).
 
 > The components of the unit tensor of the adjoint color, `δ / 2`, the Gell-Mann matrices
 > being orthogonal with `tr (λ_a λ_b) = 2 δ_ab`.
@@ -93,7 +93,7 @@ lemma basis_repr_adjUnitTensor (n : Fin 2 → GellMann.Index N) :
       = if n 0 = n 1 then 1 / 2 else 0
 ```
 
-**`suTensor.invariants_adj_adj_eq_span_adjUnitTensor`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L126).
+**`suTensor.invariants_adj_adj_eq_span_adjUnitTensor`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L126).
 
 > The invariant tensors with two adjoint indices are the line through the unit tensor of the
 > adjoint color. The matrix of components of an invariant tensor commutes with the matrices of the
@@ -105,7 +105,7 @@ lemma invariants_adj_adj_eq_span_adjUnitTensor :
     ((suTensor N).tensorRep ![.adj, .adj]).invariants = ℂ ∙ adjUnitTensor N
 ```
 
-**`suTensor.invariants_adj_adj_eq_span_two_smul_adjUnitTensor`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L167).
+**`suTensor.invariants_adj_adj_eq_span_two_smul_adjUnitTensor`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L167).
 
 > The invariant tensors with two adjoint indices are the line through twice the unit tensor,
 > the tensor whose image under a map of a family is the trace contraction.
@@ -117,7 +117,7 @@ lemma invariants_adj_adj_eq_span_two_smul_adjUnitTensor :
 
 ## B. The invariants of equivariant maps
 
-**`suTensor.reducesInvariantsTo_bot_of_isEquivariant_adj`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L182).
+**`suTensor.reducesInvariantsTo_bot_of_isEquivariant_adj`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L182).
 
 > For an equivariant map out of the tensors with one adjoint index, the invariants of the range
 > reduce to `⊥`.
@@ -130,7 +130,7 @@ lemma reducesInvariantsTo_bot_of_isEquivariant_adj {f : SuT[N, .adj] →ₗ[ℂ]
 
 ## C. Maps from components
 
-**`suTensor.adjIdx`**, a def, [line 194](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L194).
+**`suTensor.adjIdx`**, a def, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L194).
 
 > The component indices of a tensor with one adjoint index, as its Gell-Mann label.
 
@@ -138,7 +138,7 @@ lemma reducesInvariantsTo_bot_of_isEquivariant_adj {f : SuT[N, .adj] →ₗ[ℂ]
 def adjIdx : ComponentIdx (S := suTensor N) ![.adj] ≃ GellMann.Index N
 ```
 
-**`suTensor.liftComponents_adj_smul_of_law`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L205).
+**`suTensor.liftComponents_adj_smul_of_law`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L205).
 
 > A linear map moving a family indexed by one adjoint label by the matrix of the adjoint action
 > of `g` intertwines the map of the family with the action of `g`.
@@ -149,7 +149,7 @@ lemma liftComponents_adj_smul_of_law (T : GellMann.Index N → B) {σ : B →ₗ
     σ (liftComponents (T ∘ adjIdx) t) = liftComponents (T ∘ adjIdx) (g • t)
 ```
 
-**`suTensor.isEquivariant_liftComponents_adj`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L214).
+**`suTensor.isEquivariant_liftComponents_adj`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L214).
 
 > The map of a family indexed by one adjoint label is equivariant when the family moves by the
 > matrix of the adjoint action, the summed label first.
@@ -160,7 +160,7 @@ lemma isEquivariant_liftComponents_adj (T : GellMann.Index N → B)
     (suTensor N).IsEquivariant ![.adj] ρ (liftComponents (T ∘ adjIdx))
 ```
 
-**`suTensor.reducesInvariantsTo_bot_span_adj`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L221).
+**`suTensor.reducesInvariantsTo_bot_span_adj`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L221).
 
 > For a family indexed by one adjoint label whose map is equivariant, the invariants of the
 > span of the family reduce to `⊥`.
@@ -171,7 +171,7 @@ lemma reducesInvariantsTo_bot_span_adj {T : GellMann.Index N → B}
     ReducesInvariantsTo (fun g : SU N => ρ g) (Submodule.span ℂ (Set.range T)) ⊥
 ```
 
-**`suTensor.liftComponents_two_smul_adjUnitTensor`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L229).
+**`suTensor.liftComponents_two_smul_adjUnitTensor`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L229).
 
 > The map of a family relabelled by `adjPairIdx` sends twice the unit tensor to the trace
 > contraction `∑ a, T ![a, a]`.
@@ -181,7 +181,7 @@ lemma liftComponents_two_smul_adjUnitTensor (T : (Fin 2 → GellMann.Index N) �
     liftComponents (T ∘ adjPairIdx) ((2 : ℂ) • adjUnitTensor N) = ∑ a, T ![a, a]
 ```
 
-**`suTensor.liftComponents_adjPair_smul_of_law`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L243).
+**`suTensor.liftComponents_adjPair_smul_of_law`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L243).
 
 > A linear map moving a family indexed by two adjoint labels by the matrix of the adjoint
 > action of `g` on each label intertwines the map of the family with the action of `g`.
@@ -194,7 +194,7 @@ lemma liftComponents_adjPair_smul_of_law (T : (Fin 2 → GellMann.Index N) → B
     σ (liftComponents (T ∘ adjPairIdx) t) = liftComponents (T ∘ adjPairIdx) (g • t)
 ```
 
-**`suTensor.isEquivariant_liftComponents_adjPair`**, a lemma, [line 254](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L254).
+**`suTensor.isEquivariant_liftComponents_adjPair`**, a lemma, [line 254](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L254).
 
 > The map of a family indexed by two adjoint labels is equivariant when the family moves by the
 > matrix of the adjoint action on each label, the summed label first.
@@ -206,7 +206,7 @@ lemma isEquivariant_liftComponents_adjPair (T : (Fin 2 → GellMann.Index N) →
     (suTensor N).IsEquivariant ![.adj, .adj] ρ (liftComponents (T ∘ adjPairIdx))
 ```
 
-**`suTensor.invariantReductionToTrace`**, a def, [line 262](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L262).
+**`suTensor.invariantReductionToTrace`**, a def, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L262).
 
 > For a family indexed by two adjoint labels whose map is equivariant, the invariants of the
 > span of the family reduce to the span of the trace contraction `∑ a, T ![a, a]`.
@@ -219,7 +219,7 @@ noncomputable def invariantReductionToTrace {T : (Fin 2 → GellMann.Index N) �
 
 ## D. The invariants of the tensor square of the adjoint representation
 
-**`suTensor.adjUnitTensor_eq_fromPairT`**, a lemma, [line 276](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L276).
+**`suTensor.adjUnitTensor_eq_fromPairT`**, a lemma, [line 276](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L276).
 
 > The unit tensor of the adjoint color is the tensor of `∑ b_a ⊗ bᵃ`.
 
@@ -228,7 +228,7 @@ lemma adjUnitTensor_eq_fromPairT :
     adjUnitTensor N = fromPairT (S := suTensor N) (c1 := .adj) (c2 := .adj) (adjUnitVal N)
 ```
 
-**`suTensor.invariants_tprod_eq_span_adjUnitVal`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L283).
+**`suTensor.invariants_tprod_eq_span_adjUnitVal`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean#L283).
 
 > The invariants of the tensor square of the adjoint representation are the line through the
 > unit `∑ b_a ⊗ bᵃ`.
@@ -248,4 +248,4 @@ lemma invariants_tprod_eq_span_adjUnitVal :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/AdjUnit.lean)

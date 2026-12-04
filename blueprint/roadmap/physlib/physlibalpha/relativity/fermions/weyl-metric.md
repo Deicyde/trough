@@ -8,7 +8,7 @@ proof: formalized
 
 # Invariants of two Weyl indices
 
-The module `PhyslibAlpha.Relativity.Fermions.Weyl.Metric`, [PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean): 28 declarations, 28 with a docstring.
+The module `PhyslibAlpha.Relativity.Fermions.Weyl.Metric`, [PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean): 28 declarations, 28 with a docstring.
 
 > The invariants of two Weyl indices are the metric `ε` or zero, and `ε` lies in `SL(2, ℂ)`.
 
@@ -71,7 +71,7 @@ The module `PhyslibAlpha.Relativity.Fermions.Weyl.Metric`, [PhyslibAlpha/Relativ
 
 ## A. Invariance of the left metric
 
-**`Fermion.LeftHandedWeyl.metricVal_rep`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L110).
+**`Fermion.LeftHandedWeyl.metricVal_rep`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L110).
 
 > The metric `εᵃᵃ` is invariant under the action of `SL(2,ℂ)`.
 
@@ -88,7 +88,7 @@ lemma LeftHandedWeyl.metricVal_rep (M : SL(2,ℂ)) :
 > becomes a factor of `g` or of its conjugate on the other slot: they are `metricRaw_comm` and
 > `metricRaw_comm_star` at `g⁻¹`, read entrywise.
 
-**`Lorentz.SL2C.epsilon`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L137).
+**`Lorentz.SL2C.epsilon`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L137).
 
 > The antisymmetric symplectic form `ε = !![0, 1; -1, 0]`, the Weyl metric
 > `Fermion.metricRaw`, as an element of `SL(2,ℂ)`.
@@ -97,7 +97,7 @@ lemma LeftHandedWeyl.metricVal_rep (M : SL(2,ℂ)) :
 def epsilon : SL(2,ℂ)
 ```
 
-**`Lorentz.SL2C.epsilon_coe`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L141).
+**`Lorentz.SL2C.epsilon_coe`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L141).
 
 > The matrix underlying `epsilon`.
 
@@ -105,7 +105,7 @@ def epsilon : SL(2,ℂ)
 lemma epsilon_coe : (epsilon : Matrix (Fin 2) (Fin 2) ℂ) = !![0, 1; -1, 0]
 ```
 
-**`Lorentz.SL2C.epsilon_coe_metricRaw`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L144).
+**`Lorentz.SL2C.epsilon_coe_metricRaw`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L144).
 
 > The matrix underlying `epsilon` is the Weyl metric `Fermion.metricRaw`.
 
@@ -113,7 +113,7 @@ lemma epsilon_coe : (epsilon : Matrix (Fin 2) (Fin 2) ℂ) = !![0, 1; -1, 0]
 lemma epsilon_coe_metricRaw : (epsilon : Matrix (Fin 2) (Fin 2) ℂ) = Fermion.metricRaw
 ```
 
-**`Lorentz.SL2C.epsilon_mul_inv`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L147).
+**`Lorentz.SL2C.epsilon_mul_inv`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L147).
 
 > `ε g⁻¹ = gᵀ ε`, `Fermion.metricRaw_comm` at `g⁻¹`.
 
@@ -121,7 +121,7 @@ lemma epsilon_coe_metricRaw : (epsilon : Matrix (Fin 2) (Fin 2) ℂ) = Fermion.m
 lemma epsilon_mul_inv (g : SL(2,ℂ)) : epsilon.1 * g.1⁻¹ = g.1ᵀ * epsilon.1
 ```
 
-**`Lorentz.SL2C.transpose_mul_epsilon_mul`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L153).
+**`Lorentz.SL2C.transpose_mul_epsilon_mul`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L153).
 
 > `ε` is the invariant symplectic form of `SL(2,ℂ)`, `gᵀ ε g = ε`.
 
@@ -129,7 +129,7 @@ lemma epsilon_mul_inv (g : SL(2,ℂ)) : epsilon.1 * g.1⁻¹ = g.1ᵀ * epsilon.
 lemma transpose_mul_epsilon_mul (g : SL(2,ℂ)) : g.1ᵀ * epsilon.1 * g.1 = epsilon.1
 ```
 
-**`Lorentz.SL2C.sum_epsilon_mul_inv_transpose`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L158).
+**`Lorentz.SL2C.sum_epsilon_mul_inv_transpose`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L158).
 
 > Single-index form. A factor of `(g⁻¹)ᵀ` moved across `ε` becomes a factor of `g` on the
 > other slot.
@@ -139,7 +139,7 @@ lemma sum_epsilon_mul_inv_transpose (g : SL(2,ℂ)) (l a : Fin 2) :
     ∑ k : Fin 2, epsilon.1 l k * (g.1⁻¹)ᵀ a k = ∑ b : Fin 2, g.1 b l * epsilon.1 b a
 ```
 
-**`Lorentz.SL2C.sum_epsilon_mul_inv_conjTranspose`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L165).
+**`Lorentz.SL2C.sum_epsilon_mul_inv_conjTranspose`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L165).
 
 > The conjugate single-index form. A factor of `(g⁻¹)ᴴ` moved across `ε` becomes a factor of
 > the conjugate of `g` on the other slot.
@@ -156,7 +156,7 @@ lemma sum_epsilon_mul_inv_conjTranspose (g : SL(2,ℂ)) (l a : Fin 2) :
 > fixed by it. On the other three Weyl representations the group acts through `(M⁻¹)ᵀ`, the
 > conjugate of `M`, or `(M⁻¹)ᴴ`, and each of these runs over all of `SL(2,ℂ)` as `M` does.
 
-**`Fermion.inv_coe_transpose_inv`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L193).
+**`Fermion.inv_coe_transpose_inv`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L193).
 
 > The element of `SL(2,ℂ)` whose matrix `(M⁻¹)ᵀ` is the given `N`.
 
@@ -164,7 +164,7 @@ lemma sum_epsilon_mul_inv_conjTranspose (g : SL(2,ℂ)) (l a : Fin 2) :
 lemma inv_coe_transpose_inv (N : SL(2,ℂ)) : (N.transpose⁻¹ : SL(2,ℂ)).1⁻¹ = N.1ᵀ
 ```
 
-**`Fermion.map_star_coe_map_starRingEnd`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L197).
+**`Fermion.map_star_coe_map_starRingEnd`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L197).
 
 > The element of `SL(2,ℂ)` whose conjugate matrix is the given `N`.
 
@@ -173,7 +173,7 @@ lemma map_star_coe_map_starRingEnd (N : SL(2,ℂ)) :
     (SpecialLinearGroup.map (starRingEnd ℂ) N).1.map star = N.1
 ```
 
-**`Fermion.conjTranspose_inv_coe_transpose_inv_map`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L203).
+**`Fermion.conjTranspose_inv_coe_transpose_inv_map`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L203).
 
 > The element of `SL(2,ℂ)` whose matrix `(M⁻¹)ᴴ` is the given `N`.
 
@@ -182,7 +182,7 @@ lemma conjTranspose_inv_coe_transpose_inv_map (N : SL(2,ℂ)) :
     ((SpecialLinearGroup.map (starRingEnd ℂ) N).transpose⁻¹ : SL(2,ℂ)).1⁻¹ᴴ = N.1
 ```
 
-**`Fermion.mul_metricRaw_mul_transpose`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L210).
+**`Fermion.mul_metricRaw_mul_transpose`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L210).
 
 > The Weyl metric is fixed by the action `X ↦ M X Mᵀ` of `SL(2,ℂ)` on two undotted indices.
 
@@ -202,7 +202,7 @@ lemma mul_metricRaw_mul_transpose (M : SL(2,ℂ)) : M.1 * metricRaw * M.1ᵀ = m
 
 ### D.1. The diagonal part
 
-**`Fermion.diagonal_eq_smul_boost_sub`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L241).
+**`Fermion.diagonal_eq_smul_boost_sub`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L241).
 
 > The diagonal part of a `2 × 2` matrix as a combination of its images under the boosts
 > `diag (2, 2⁻¹)` and `diag (2⁻¹, 2)`, with coefficients summing to zero.
@@ -213,7 +213,7 @@ lemma diagonal_eq_smul_boost_sub (Y : Matrix (Fin 2) (Fin 2) ℂ) :
       !![2⁻¹, 0; 0, 2] * Y * !![2⁻¹, 0; 0, 2]ᵀ - (2 : ℂ) • Y)
 ```
 
-**`Fermion.map_diagonal_eq_zero_of_invariant`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L249).
+**`Fermion.map_diagonal_eq_zero_of_invariant`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L249).
 
 > An equivariant map with `F Y` invariant vanishes on the diagonal part of `Y`.
 
@@ -225,7 +225,7 @@ lemma map_diagonal_eq_zero_of_invariant (hF : ∀ (M : SL(2,ℂ)) Y, F (M.1 * Y 
 
 ### D.2. The symmetric off-diagonal part
 
-**`Fermion.map_offDiagonal_eq_zero_of_invariant`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L266).
+**`Fermion.map_offDiagonal_eq_zero_of_invariant`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L266).
 
 > An equivariant map with `F !![0, c; c, 0]` invariant vanishes on `!![0, c; c, 0]`.
 
@@ -237,7 +237,7 @@ lemma map_offDiagonal_eq_zero_of_invariant
 
 ### D.3. The antisymmetric part
 
-**`Fermion.map_eq_smul_map_metricRaw_of_invariant`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L293).
+**`Fermion.map_eq_smul_map_metricRaw_of_invariant`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L293).
 
 > An equivariant map with `F X` invariant sends `X` to a multiple of the image of the Weyl
 > metric.
@@ -255,7 +255,7 @@ lemma map_eq_smul_map_metricRaw_of_invariant
 > the matrix of components. So the invariants of each tensor square are the line through its
 > metric.
 
-**`Fermion.LeftHandedWeyl.invariants_tprod_eq_span_metricVal`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L325).
+**`Fermion.LeftHandedWeyl.invariants_tprod_eq_span_metricVal`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L325).
 
 > The `SL(2,ℂ)`-invariants of `LeftHandedWeyl ⊗ LeftHandedWeyl` are the line through the
 > metric `εᵃᵃ`.
@@ -265,7 +265,7 @@ lemma LeftHandedWeyl.invariants_tprod_eq_span_metricVal :
     (rep.tprod rep).invariants = ℂ ∙ metricVal
 ```
 
-**`Fermion.DualLeftHandedWeyl.invariants_tprod_eq_span_metricVal`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L341).
+**`Fermion.DualLeftHandedWeyl.invariants_tprod_eq_span_metricVal`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L341).
 
 > The `SL(2,ℂ)`-invariants of `DualLeftHandedWeyl ⊗ DualLeftHandedWeyl` are the line through
 > the metric `εₐₐ`.
@@ -275,7 +275,7 @@ lemma DualLeftHandedWeyl.invariants_tprod_eq_span_metricVal :
     (rep.tprod rep).invariants = ℂ ∙ metricVal
 ```
 
-**`Fermion.RightHandedWeyl.invariants_tprod_eq_span_metricVal`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L359).
+**`Fermion.RightHandedWeyl.invariants_tprod_eq_span_metricVal`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L359).
 
 > The `SL(2,ℂ)`-invariants of `RightHandedWeyl ⊗ RightHandedWeyl` are the line through the
 > metric `ε^{ȧȧ}`.
@@ -285,7 +285,7 @@ lemma RightHandedWeyl.invariants_tprod_eq_span_metricVal :
     (rep.tprod rep).invariants = ℂ ∙ metricVal
 ```
 
-**`Fermion.DualRightHandedWeyl.invariants_tprod_eq_span_metricVal`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L377).
+**`Fermion.DualRightHandedWeyl.invariants_tprod_eq_span_metricVal`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L377).
 
 > The `SL(2,ℂ)`-invariants of `DualRightHandedWeyl ⊗ DualRightHandedWeyl` are the line through
 > the metric `ε_{ȧȧ}`.
@@ -305,7 +305,7 @@ lemma DualRightHandedWeyl.invariants_tprod_eq_span_metricVal :
 
 ### F.1. The matrix of components
 
-**`Fermion.tensorToMatrix`**, a def, [line 418](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L418).
+**`Fermion.tensorToMatrix`**, a def, [line 418](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L418).
 
 > The matrix of components of an element of `V ⊗ W`, in a basis of `V` and a basis of `W`.
 
@@ -313,7 +313,7 @@ lemma DualRightHandedWeyl.invariants_tprod_eq_span_metricVal :
 def tensorToMatrix : V ⊗[ℂ] W ≃ₗ[ℂ] Matrix (Fin 2) (Fin 2) ℂ
 ```
 
-**`Fermion.tensorToMatrix_tmul`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L423).
+**`Fermion.tensorToMatrix_tmul`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L423).
 
 > The components of a pure tensor are the products of the components of its factors.
 
@@ -322,7 +322,7 @@ lemma tensorToMatrix_tmul (x : V) (y : W) (i j : Fin 2) :
     tensorToMatrix b c (x ⊗ₜ y) i j = b.repr x i * c.repr y j
 ```
 
-**`Fermion.tensorToMatrix_map`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L429).
+**`Fermion.tensorToMatrix_map`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L429).
 
 > A pair of linear maps acts on the matrix of components by `X ↦ A X Bᵀ`.
 
@@ -332,7 +332,7 @@ lemma tensorToMatrix_map (f : V →ₗ[ℂ] V) (g : W →ₗ[ℂ] W) (v : V ⊗[
       LinearMap.toMatrix b b f * tensorToMatrix b c v * (LinearMap.toMatrix c c g)ᵀ
 ```
 
-**`Fermion.symm_act_eq`**, a lemma, [line 443](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L443).
+**`Fermion.symm_act_eq`**, a lemma, [line 443](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L443).
 
 > An element of `V ⊗ W` with invariant components `Y` is unchanged by an element of
 > `SL(2,ℂ)` acting on the components.
@@ -347,7 +347,7 @@ lemma symm_act_eq {ρV : Representation ℂ SL(2,ℂ) V} {ρW : Representation �
 
 ### F.2. Three elements of `SL(2, ℂ)`
 
-**`Lorentz.SL2C.boostTwo`**, a def, [line 463](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L463).
+**`Lorentz.SL2C.boostTwo`**, a def, [line 463](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L463).
 
 > The boost along `z` with matrix `diag (2, 2⁻¹)`.
 
@@ -355,7 +355,7 @@ lemma symm_act_eq {ρV : Representation ℂ SL(2,ℂ) V} {ρW : Representation �
 def _root_.Lorentz.SL2C.boostTwo : SL(2,ℂ)
 ```
 
-**`Lorentz.SL2C.boostHalf`**, a def, [line 466](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L466).
+**`Lorentz.SL2C.boostHalf`**, a def, [line 466](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L466).
 
 > The boost along `z` with matrix `diag (2⁻¹, 2)`, the inverse of `boostTwo`.
 
@@ -373,7 +373,7 @@ def _root_.Lorentz.SL2C.boostHalf : SL(2,ℂ)
 > a map carries no invariant is `Lorentz.reducesInvariantsTo_bot_leftRight`, in
 > `PhyslibAlpha.Relativity.Bispinors.ComplexifiedAction`.
 
-**`Lorentz.isEquivariant_downLDownR_mul`**, a lemma, [line 516](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L516).
+**`Lorentz.isEquivariant_downLDownR_mul`**, a lemma, [line 516](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L516).
 
 > A family `X` with a dual undotted spinor index, moved by the contragredient of the
 > left-handed Weyl representation, times a family `Y` with a dual dotted spinor index, moved by
@@ -387,7 +387,7 @@ lemma isEquivariant_downLDownR_mul {X Y : Fin 2 → B}
       (liftComponents ((fun p => X p.1 * Y p.2) ∘ pairIdx))
 ```
 
-**`Lorentz.isEquivariant_downLDownR_mul_swap`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L532).
+**`Lorentz.isEquivariant_downLDownR_mul_swap`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean#L532).
 
 > A dotted family times an undotted one is an equivariant map out of `ℂT[.downL, .downR]`, the
 > two spinor slots exchanged.
@@ -411,4 +411,4 @@ lemma isEquivariant_downLDownR_mul_swap {X Y : Fin 2 → B}
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean)
+- [PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Metric.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Lagrange's circular equilateral solution
 
-The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.LagrangeEquilateral`, [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean): 1 declaration, 1 with a docstring; 22 private, not shown.
+The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.LagrangeEquilateral`, [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean): 1 declaration, 1 with a docstring; 22 private, not shown.
 
 > Three positive masses form a rotating equilateral triangle in a Newtonian gravitational system.
 
@@ -37,7 +37,7 @@ The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.LagrangeEquilateral
 
 ## C. The Lagrange solution
 
-**`ClassicalMechanics.LagrangeOrbit.exists_lagrange_equilateral_solution`**, a lemma, [line 277](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean#L277).
+**`ClassicalMechanics.LagrangeOrbit.exists_lagrange_equilateral_solution`**, a lemma, [line 277](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean#L277).
 
 > The Lagrange relative equilibrium for three positive masses in a planar inertial frame.
 > The labelled particles move on a rigid equilateral triangle about their mass barycentre,
@@ -66,4 +66,4 @@ public lemma exists_lagrange_equilateral_solution (frame : ReferenceFrame 2)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean)
+- [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/LagrangeEquilateral.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The symmetrized Maurer–Cartan form of a global gauge group
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SymmetrizedMaurerCartan`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean): 10 declarations, 8 with a docstring; 1 private, not shown.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SymmetrizedMaurerCartan`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean): 10 declarations, 8 with a docstring; 1 private, not shown.
 
 > The average of the derivatives of the Maurer–Cartan form over its directions.
 
@@ -59,7 +59,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Symme
 
 ## A. The structural equation at the base point
 
-**`GlobalGaugeGroup.evalLie_iteratedDerivJ_maurerCartan_structure`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L90).
+**`GlobalGaugeGroup.evalLie_iteratedDerivJ_maurerCartan_structure`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L90).
 
 > The all-orders structural equation of the Maurer–Cartan form `−ω`, at the base point.
 > It is the `s`-th derivative of `∂_μ (−ω_ν) − ∂_ν (−ω_μ) + ⁅−ω_μ, −ω_ν⁆ = 0`, with the bracket
@@ -77,7 +77,7 @@ lemma evalLie_iteratedDerivJ_maurerCartan_structure
 
 ## B. The symmetrized Maurer–Cartan form
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanForm`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L115).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanForm`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L115).
 
 > The symmetrized Maurer–Cartan form `ω̄_r(U) = (1/|r|) ∑_{μ ∈ r} ∂_{r − {μ}} ω_μ(U)`,
 > the average, over the directions of `r`, of the Maurer–Cartan form in one direction
@@ -88,21 +88,21 @@ noncomputable def symmetrizedMaurerCartanForm (U : G.gaugeJetGroup) (r : Multise
     G.jetLieSubalgebra
 ```
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanForm_zero`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L121).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanForm_zero`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L121).
 
 ```lean
 lemma symmetrizedMaurerCartanForm_zero (U : G.gaugeJetGroup) :
     G.symmetrizedMaurerCartanForm U 0 = 0
 ```
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanForm_singleton`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L126).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanForm_singleton`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L126).
 
 ```lean
 lemma symmetrizedMaurerCartanForm_singleton (U : G.gaugeJetGroup) (μ : Fin 1 ⊕ Fin 3) :
     G.symmetrizedMaurerCartanForm U {μ} = (-G.maurerCartan U μ)
 ```
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanForm_cons`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L132).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanForm_cons`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L132).
 
 > The recursion for the symmetrized Maurer–Cartan form, peeling one direction off the
 > multiset.
@@ -117,7 +117,7 @@ lemma symmetrizedMaurerCartanForm_cons (U : G.gaugeJetGroup) (μ : Fin 1 ⊕ Fin
 
 ## C. Determination of the Maurer–Cartan form by its symmetrized coefficients
 
-**`GlobalGaugeGroup.iteratedDerivJ_maurerCartan_eq_symmetrized_add`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L169).
+**`GlobalGaugeGroup.iteratedDerivJ_maurerCartan_eq_symmetrized_add`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L169).
 
 > The symmetrization defect of the Maurer–Cartan form. An iterated derivative of
 > `ω` is the corresponding symmetrized form plus an average of iterated derivatives
@@ -134,7 +134,7 @@ lemma iteratedDerivJ_maurerCartan_eq_symmetrized_add (U : G.gaugeJetGroup)
           ⁅-G.maurerCartan U μ, -G.maurerCartan U ν⁆).sum
 ```
 
-**`GlobalGaugeGroup.evalLie_iteratedDerivJ_maurerCartan_eq_zero_of_symmetrized_eq_zero`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L212).
+**`GlobalGaugeGroup.evalLie_iteratedDerivJ_maurerCartan_eq_zero_of_symmetrized_eq_zero`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L212).
 
 > Maurer–Cartan triangularity, base-point half. If the base-point symmetrized
 > Maurer–Cartan data of `U` vanish in every nonempty multiset of at most `n` directions,
@@ -155,7 +155,7 @@ lemma evalLie_iteratedDerivJ_maurerCartan_eq_zero_of_symmetrized_eq_zero
       = 0
 ```
 
-**`GlobalGaugeGroup.evalLie_iteratedDerivJ_maurerCartan_eq_of_symmetrized_eq`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L256).
+**`GlobalGaugeGroup.evalLie_iteratedDerivJ_maurerCartan_eq_of_symmetrized_eq`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L256).
 
 > The determination step. If the base-point symmetrized Maurer–Cartan data of `U` and
 > `V` agree, and their Maurer–Cartan Taylor data agree in fewer than `n` directions,
@@ -176,7 +176,7 @@ lemma evalLie_iteratedDerivJ_maurerCartan_eq_of_symmetrized_eq
         (-G.maurerCartan V μ))
 ```
 
-**`GlobalGaugeGroup.evalLie_iteratedDerivJ_maurerCartan_eq_of_symmetrized_eq_all`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L287).
+**`GlobalGaugeGroup.evalLie_iteratedDerivJ_maurerCartan_eq_of_symmetrized_eq_all`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L287).
 
 > The symmetrized data determine the Maurer–Cartan Taylor data. If the base-point
 > symmetrized Maurer–Cartan data of `U` and `V` agree, so do all base-point Taylor
@@ -196,7 +196,7 @@ lemma evalLie_iteratedDerivJ_maurerCartan_eq_of_symmetrized_eq_all
 
 ## D. Vanishing of the Maurer–Cartan form
 
-**`GlobalGaugeGroup.maurerCartan_eq_zero_iff`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L314).
+**`GlobalGaugeGroup.maurerCartan_eq_zero_iff`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean#L314).
 
 > The Maurer–Cartan form of a gauge jet vanishes exactly when the jet is constant.
 
@@ -211,4 +211,4 @@ lemma maurerCartan_eq_zero_iff (U : G.gaugeJetGroup) :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SymmetrizedMaurerCartan.lean)

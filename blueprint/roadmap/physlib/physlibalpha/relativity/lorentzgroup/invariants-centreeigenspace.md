@@ -8,7 +8,7 @@ proof: formalized
 
 # The eigenspaces of the centre of `SL(2,ℂ)`
 
-The module `PhyslibAlpha.Relativity.LorentzGroup.Invariants.CentreEigenspace`, [PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean): 11 declarations, 11 with a docstring.
+The module `PhyslibAlpha.Relativity.LorentzGroup.Invariants.CentreEigenspace`, [PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean): 11 declarations, 11 with a docstring.
 
 > The subspaces on which the central element `-1` of `SL(2,ℂ)` acts by a scalar, and the Lorentz
 > invariants of a half-integer spin.
@@ -63,7 +63,7 @@ The module `PhyslibAlpha.Relativity.LorentzGroup.Invariants.CentreEigenspace`, [
 > involution and the only signs on offer are `±1`. A tensor of four-vector indices carries `1`,
 > a Weyl index carries `-1`, and nothing else is needed of the pattern.
 
-**`Lorentz.Invariants.centreEigenspace`**, a def, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L93).
+**`Lorentz.Invariants.centreEigenspace`**, a def, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L93).
 
 > The subspace on which the centre of `SL(2,ℂ)` acts by the scalar `ε`: an integer spin
 > sits at `ε = 1` and a half-integer spin at `ε = -1`.
@@ -72,7 +72,7 @@ The module `PhyslibAlpha.Relativity.LorentzGroup.Invariants.CentreEigenspace`, [
 def centreEigenspace (repLorentz : Representation ℂ SL(2,ℂ) V) (ε : ℂ) : Submodule ℂ V
 ```
 
-**`Lorentz.Invariants.mem_centreEigenspace`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L97).
+**`Lorentz.Invariants.mem_centreEigenspace`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L97).
 
 > Membership of `centreEigenspace` unfolded: the centre scales the vector by `ε`.
 
@@ -81,7 +81,7 @@ lemma mem_centreEigenspace {repLorentz : Representation ℂ SL(2,ℂ) V} {ε : �
     x ∈ centreEigenspace repLorentz ε ↔ repLorentz (-1) x = ε • x
 ```
 
-**`Lorentz.Invariants.dual_neg_one_eq_smul_id`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L103).
+**`Lorentz.Invariants.dual_neg_one_eq_smul_id`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L103).
 
 > Dualising a representation preserves the sign at the centre: `-1` is its own inverse, so
 > the contragredient action of the centre is the transpose of a scalar.
@@ -99,7 +99,7 @@ lemma dual_neg_one_eq_smul_id {rep : Representation ℂ SL(2,ℂ) V} {ε : ℂ}
 > which carries the sign of `rep` by section A. Both signs that occur are recorded, `ε = 1` for
 > the Lorentz-scalar value spaces and `ε = -1` for the Weyl ones.
 
-**`Lorentz.Invariants.range_le_centreEigenspace`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L124).
+**`Lorentz.Invariants.range_le_centreEigenspace`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L124).
 
 > **The span of one symbol family carries the sign of its value space.**
 
@@ -112,7 +112,7 @@ lemma range_le_centreEigenspace {repLorentz : Representation ℂ SL(2,ℂ) A}
     LinearMap.range (F l) ≤ centreEigenspace repLorentz ε
 ```
 
-**`Lorentz.Invariants.range_le_centreEigenspace_neg_one`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L136).
+**`Lorentz.Invariants.range_le_centreEigenspace_neg_one`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L136).
 
 > The half-integer case of `range_le_centreEigenspace`, in the form the Weyl value spaces
 > state their sign.
@@ -132,7 +132,7 @@ lemma range_le_centreEigenspace_neg_one {repLorentz : Representation ℂ SL(2,�
 > the product of the signs of its factors. This is the whole of the bookkeeping: two Weyl
 > indices cancel and an odd number does not.
 
-**`Lorentz.Invariants.mul_le_centreEigenspace`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L155).
+**`Lorentz.Invariants.mul_le_centreEigenspace`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L155).
 
 > The sign of a product is the product of the signs.
 
@@ -151,7 +151,7 @@ lemma mul_le_centreEigenspace {repLorentz : Representation ℂ SL(2,ℂ) A}
 > `reducesInvariantsTo_bot_of_apply_eq_smul`: the invariance leaves `-2` times the vector inside
 > `S`, and dividing by `-2` is allowed over `ℂ`; no quotient representation is needed.
 
-**`Lorentz.Invariants.mem_of_invariant_of_mem_sup_centreEigenspace_neg_one`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L178).
+**`Lorentz.Invariants.mem_of_invariant_of_mem_sup_centreEigenspace_neg_one`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L178).
 
 > A subspace of half-integer spin carries no Lorentz invariant beyond a Lorentz-stable
 > submodule `S`: an invariant of the join with `S` already lies in `S`. The centre acts on the
@@ -173,7 +173,7 @@ lemma mem_of_invariant_of_mem_sup_centreEigenspace_neg_one
 > (`TensorSpecies.tensorRep_eq_prod_smul`). With an odd number of Weyl colours this is `-1`, and an
 > invariant tensor both fixed and negated by `-1` is zero.
 
-**`Lorentz.centreSign`**, a def, [line 204](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L204).
+**`Lorentz.centreSign`**, a def, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L204).
 
 > The sign by which `-1` acts on a colour: `1` on the four-vector colours and `-1` on the Weyl
 > colours.
@@ -182,7 +182,7 @@ lemma mem_of_invariant_of_mem_sup_centreEigenspace_neg_one
 def centreSign (k : complexLorentzTensor.Color) : ℂ
 ```
 
-**`Lorentz.rep_neg_one`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L208).
+**`Lorentz.rep_neg_one`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L208).
 
 > The element `-1` acts on the representation of each colour by its sign.
 
@@ -191,7 +191,7 @@ lemma rep_neg_one (k : complexLorentzTensor.Color) :
     complexLorentzTensor.rep k (-1) = centreSign k • LinearMap.id
 ```
 
-**`complexLorentzTensor.tensorRep_neg_one`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L237).
+**`complexLorentzTensor.tensorRep_neg_one`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L237).
 
 > The element `-1` acts on the tensors with colours `c` by `(-1)` to the number of Weyl colours
 > of `c`.
@@ -204,7 +204,7 @@ lemma _root_.complexLorentzTensor.tensorRep_neg_one {n : ℕ}
         LinearMap.id
 ```
 
-**`complexLorentzTensor.invariants_eq_bot_of_odd_weyl`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L249).
+**`complexLorentzTensor.invariants_eq_bot_of_odd_weyl`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean#L249).
 
 > The tensors with an odd number of Weyl indices have no invariants but zero. The element `-1`
 > negates them, and an invariant tensor is fixed by it.
@@ -228,4 +228,4 @@ lemma _root_.complexLorentzTensor.invariants_eq_bot_of_odd_weyl {n : ℕ}
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean)
+- [PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Invariants/CentreEigenspace.lean)

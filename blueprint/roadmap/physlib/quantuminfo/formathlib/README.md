@@ -1,6 +1,6 @@
 # ForMathlib
 
-The folder [QuantumInfo/ForMathlib/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/QuantumInfo/ForMathlib): 17 modules, an article each, in path order; then 3 folders below it, a page each, 45 modules in all.
+The folder [QuantumInfo/ForMathlib/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/QuantumInfo/ForMathlib): 17 modules, an article each, in path order; then 3 folders below it, a page each, 45 modules in all.
 
 - [QuantumInfo.ForMathlib.ComplexLaplaceTransform](complexlaplacetransform.md)
 - [Continuous linear maps](continuouslinearmap.md)

@@ -1,12 +1,12 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/Cosmology/Basic.lean",
    "module": "Physlib.Cosmology.Basic",
    "title": "Cosmology",
-   "doc": "This directory is currently a place holder.\nPlease feel free to contribute!\n\nSome directories which are NOT currently place holders are:\n- Mathematics\n- Meta\n- Particles\n- QFT\n- Quantum Mechanics\n- Relativity",
+   "doc": "An overview of the cosmology directory, which formalizes FLRW cosmology.\n\n## i. Overview\n\nThis module introduces no declarations. The definitions and results live in the\n`Physlib.Cosmology.FLRW` submodules, which develop homogeneous and isotropic (FLRW) cosmology:\nthe models and the Friedmann equations, their matter content and exact solutions, and the\nobservables built from them.\n\n## ii. Key results\n\n- `Physlib.Cosmology.FLRW.Basic`: the structures `FLRW` and `CosmicFluid`, the Friedmann\n  equations, and the Hubble and deceleration parameters.\n- `Physlib.Cosmology.FLRW.MatterContent`, `Physlib.Cosmology.FLRW.FriedmannSolution`: the\n  continuity equation and the scaling `ρ ∝ a^(-3(1+w))`, acceleration and the Big-Bang bound.\n- `Physlib.Cosmology.FLRW.Solutions`, `Physlib.Cosmology.FLRW.DeSitter` and the\n  `SpecificCases` submodules: the power-law, radiation, Einstein-de Sitter, Milne and de Sitter\n  solutions.\n- `Physlib.Cosmology.FLRW.DensityParameters`, `Physlib.Cosmology.FLRW.ReducedHubble`,\n  `Physlib.Cosmology.FLRW.Age`, `Physlib.Cosmology.FLRW.Distances`: density parameters, the\n  reduced Hubble function, the age of the universe, distances, redshift and horizons.\n- `Physlib.Cosmology.FLRW.EnergyConditions`: the null, weak, strong and dominant energy\n  conditions.\n\n## iii. Table of contents\n\n- A. Future work\n\n## iv. References\n\n* None.\n\n## A. Future work\n\nOpen items are recorded as TODOs in the FLRW submodules, for example the conformal time in\n`Physlib.Cosmology.FLRW.ConformalTime`.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [],
    "declarations": [],
@@ -858,11 +858,11 @@
      "text": "## C. The deceleration parameter in terms of the density parameters"
     },
     {
-     "line": 196,
+     "line": 197,
      "text": "## D. Eternal expansion"
     },
     {
-     "line": 244,
+     "line": 245,
      "text": "## E. The Big-Bang bound for a solution of the Friedmann equations"
     }
    ],
@@ -896,21 +896,21 @@
      "kind": "lemma",
      "line": 135,
      "doc": "For a solution of the Friedmann equations without cosmological constant whose cosmic fluid is\na sum of barotropic components of pressure `w_i ρ_i c²`, the deceleration parameter is\n`q = ½ Σ_i Ω_i (1 + 3 w_i)` at the times of the interval of the model at which `H ≠ 0`, for\n`G ≠ 0`.",
-     "statement": "lemma decelerationParameter_eq_sum {n : ℕ} {Fi : Fin n → CosmicFluid} {w : Fin n → ℝ}\n    (h : U.FriedmannSolution F 0 G c) (hG : G ≠ 0) (hρ : ∀ s, F.ρ s = ∑ i, (Fi i).ρ s)\n    (hp : ∀ s, F.p s = ∑ i, (Fi i).p s) (hw : ∀ i, (Fi i).p = barotropicPressure (w i) (Fi i).ρ c)\n    {t : Time} (ht : t ∈ U.I) (hH : hubbleConstant U.a t ≠ 0) :\n    decelerationParameter U.a t\n      = 1 / 2 * ∑ i, U.densityParameter (Fi i) G t * (1 + 3 * w i)",
+     "statement": "lemma decelerationParameter_eq_sum {n : ℕ} {Fi : Fin n → CosmicFluid} {w : Fin n → ℝ}\n    (h : U.FriedmannSolution F 0 G c) (hG : G ≠ 0) (hρ : ∀ s, F.ρ s = ∑ i, (Fi i).ρ s)\n    (hp : ∀ s, F.p s = ∑ i, (Fi i).p s)\n    (hw : ∀ i, (Fi i).EquationOfState (fun _ => w i) c)\n    {t : Time} (ht : t ∈ U.I) (hH : hubbleConstant U.a t ≠ 0) :\n    decelerationParameter U.a t\n      = 1 / 2 * ∑ i, U.densityParameter (Fi i) G t * (1 + 3 * w i)",
      "sorry": false
     },
     {
      "name": "Cosmology.FLRW.FriedmannSolution.decelerationParameter_lambdaCDM",
      "kind": "lemma",
-     "line": 173,
+     "line": 174,
      "doc": "For a solution of the Friedmann equations whose cosmic fluid is the sum of matter (zero\npressure) and radiation (pressure `ρ_r c² / 3`), the deceleration parameter is\n`q = ½ (Ω_m + 2 Ω_r - 2 Ω_Λ)` at the times of the interval of the model (the ΛCDM case).",
-     "statement": "lemma decelerationParameter_lambdaCDM {Fm Fr : CosmicFluid} (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) (hp : ∀ s, F.p s = Fm.p s + Fr.p s)\n    (hm : Fm.p = barotropicPressure 0 Fm.ρ c) (hr : Fr.p = barotropicPressure (1 / 3) Fr.ρ c)\n    {t : Time} (ht : t ∈ U.I) :\n    decelerationParameter U.a t = 1 / 2 * (U.densityParameter Fm G t\n      + 2 * U.densityParameter Fr G t - 2 * U.lambdaDensityParameter Λ c t)",
+     "statement": "lemma decelerationParameter_lambdaCDM {Fm Fr : CosmicFluid} (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) (hp : ∀ s, F.p s = Fm.p s + Fr.p s)\n    (hm : Fm.EquationOfState (fun _ => 0) c)\n    (hr : Fr.EquationOfState (fun _ => 1 / 3) c)\n    {t : Time} (ht : t ∈ U.I) :\n    decelerationParameter U.a t = 1 / 2 * (U.densityParameter Fm G t\n      + 2 * U.densityParameter Fr G t - 2 * U.lambdaDensityParameter Λ c t)",
      "sorry": false
     },
     {
      "name": "Cosmology.FLRW.FriedmannSolution.deriv_scaleFactor_ne_zero",
      "kind": "lemma",
-     "line": 205,
+     "line": 206,
      "doc": "For a spatial geometry of non-positive curvature parameter, `0 ≤ Λ` and a positive density\nat a time `t` of the interval, the first-order Friedmann equation forces `0 < H²` at `t`:\nthe derivative `∂ₜ a` of the scale factor does not vanish at `t`.",
      "statement": "lemma deriv_scaleFactor_ne_zero (h : U.FriedmannSolution F Λ G c)\n    (hk : U.geometry.curvature ≤ 0) (hΛ : 0 ≤ Λ) (hG : 0 < G) {t : Time} (ht : t ∈ U.I)\n    (hρ : 0 < F.ρ t) : ∂ₜ U.a t ≠ 0",
      "sorry": false
@@ -918,7 +918,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannSolution.deriv_scaleFactor_pos",
      "kind": "lemma",
-     "line": 226,
+     "line": 227,
      "doc": "If moreover the density is positive on the interval and the model expands at one time `t₀`\nof `U.I`, it expands at all times of `U.I`: with a non-positive curvature parameter, `0 ≤ Λ`\nand a positive density, an expanding model expands forever.",
      "statement": "lemma deriv_scaleFactor_pos (h : U.FriedmannSolution F Λ G c) (hk : U.geometry.curvature ≤ 0)\n    (hΛ : 0 ≤ Λ) (hG : 0 < G) (hρ : ∀ s ∈ U.I, 0 < F.ρ s) {t₀ : Time} (ht₀ : t₀ ∈ U.I)\n    (h0 : 0 < ∂ₜ U.a t₀) {t : Time} (ht : t ∈ U.I) : 0 < ∂ₜ U.a t",
      "sorry": false
@@ -926,7 +926,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannSolution.deriv_deriv_scaleFactor_nonpos",
      "kind": "lemma",
-     "line": 252,
+     "line": 253,
      "doc": "With `0 ≤ ρ`, `0 ≤ p` and `Λ = 0` at a time `t` of the interval, the second-order Friedmann\nequation gives `∂ₜ ∂ₜ a ≤ 0` at `t`: the expansion decelerates.",
      "statement": "lemma deriv_deriv_scaleFactor_nonpos (h : U.FriedmannSolution F 0 G c) (hG : 0 < G) {t : Time}\n    (ht : t ∈ U.I) (hρ : 0 ≤ F.ρ t) (hp : 0 ≤ F.p t) : ∂ₜ (∂ₜ U.a) t ≤ 0",
      "sorry": false
@@ -934,7 +934,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannSolution.lt_of_mem_I",
      "kind": "lemma",
-     "line": 269,
+     "line": 270,
      "doc": "The Big-Bang bound for a solution of the Friedmann equations with `0 ≤ ρ`, `0 ≤ p` and\n`Λ = 0` on its interval: if the model expands at `t₀ ∈ U.I`, every time of `U.I` is later than\n`t₀ - 1 / H(t₀)`, the Big Bang being at most `1 / H(t₀)` in the past.",
      "statement": "lemma lt_of_mem_I (h : U.FriedmannSolution F 0 G c) (hG : 0 < G) (hρ : ∀ s ∈ U.I, 0 ≤ F.ρ s)\n    (hp : ∀ s ∈ U.I, 0 ≤ F.p s) {t₀ : Time} (ht₀ : t₀ ∈ U.I) (h0 : 0 < ∂ₜ U.a t₀) {t : Time}\n    (ht : t ∈ U.I) :\n    t₀.val - 1 / hubbleConstant U.a t₀ < t.val",
      "sorry": false
@@ -942,7 +942,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannSolution.bddBelow_I",
      "kind": "lemma",
-     "line": 280,
+     "line": 281,
      "doc": "Under the same assumptions, the interval of the model is bounded below.",
      "statement": "lemma bddBelow_I (h : U.FriedmannSolution F 0 G c) (hG : 0 < G) (hρ : ∀ s ∈ U.I, 0 ≤ F.ρ s)\n    (hp : ∀ s ∈ U.I, 0 ≤ F.p s) {t₀ : Time} (ht₀ : t₀ ∈ U.I) (h0 : 0 < ∂ₜ U.a t₀) :\n    BddBelow U.I",
      "sorry": false
@@ -956,55 +956,55 @@
    "file": "Physlib/Cosmology/FLRW/MatterContent.lean",
    "module": "Physlib.Cosmology.FLRW.MatterContent",
    "title": "Matter content of FLRW cosmology",
-   "doc": "## i. Overview\n\nThis file describes the matter content of a Friedmann-Lemaître-Robertson-Walker universe\nthrough the continuity equation `∂ₜ ρ + 3 H (ρ + p / c²) = 0` of the cosmic fluid and its\nrelation to the two Friedmann equations of `Physlib.Cosmology.FLRW.Basic`: the continuity\nequation follows from the first-order equation (holding at all times near the instant\nconsidered) and the second-order equation, and conversely the second-order equation follows\nfrom the first-order equation and the continuity equation whenever `∂ₜ a ≠ 0`. The three\nequations are therefore not independent, but not symmetrically so: where `∂ₜ a = 0` the\nfirst-order and the continuity equations leave `p` unconstrained, while the second-order\nequation still fixes `ρ + 3 p / c²` (the Einstein static universe of\n`Physlib.Cosmology.FLRW.Solutions`). The two Friedmann equations are the primitive pair, and\nthe continuity equation is derived from them; accordingly, the proposition\n`FLRW.FriedmannSolution` consists of the two Friedmann equations, and the continuity equation is\nthe lemma `FLRW.FriedmannSolution.continuityEquation`. For a barotropic equation of state\n`p = w ρ c²` with\nconstant `w`, the continuity equation gives the density scaling law `ρ ∝ a^(-3(1+w))`,\nspecialised to dust, radiation and vacuum energy; and the cosmological constant is equivalent\nto a `w = -1` fluid of density `ρ_Λ = Λ c² / (8 π G)`. The perfect-fluid stress-energy\ntensor is still a TODO item.\n\nTime derivatives of curves `Time → ℝ` are computed through the bridge\n`Time.hasDerivAt_mk_of_differentiableAt` to Mathlib's `HasDerivAt` on `ℝ`.\n\n## ii. Key results\n\n- `ContinuityEquation`: the continuity equation at an instant `t`.\n- `deriv_firstOrderFriedmann`: the time derivative of the first-order Friedmann equation,\n  `2 H (a''/a - H²) = (8 π G / 3) ρ' + 2 k c² H / a²`.\n- `continuityEquation_of_friedmann`: the continuity equation follows from the two Friedmann\n  equations.\n- `secondOrderFriedmann_of_continuityEquation`: the second-order Friedmann equation follows\n  from the first-order equation and the continuity equation when `∂ₜ a ≠ 0`.\n- `FLRW.FriedmannSolution.continuityEquation`: the continuity equation holds on the interval of\n  an FLRW model whose cosmic fluid solves the Friedmann equations.\n- `barotropicPressure`: `p = w ρ c²`; `density_scaling`: under the barotropic continuity\n  equation at all times, `ρ t = ρ t₀ (a t / a t₀)^(-3(1+w))`; `continuityEquation_of_scaling`:\n  the converse; `density_scaling_dust`, `density_scaling_radiation`,\n  `density_scaling_vacuum`: `ρ ∝ a⁻³`, `ρ ∝ a⁻⁴`, `ρ` constant.\n- `firstOrderFriedmann_iff_lambdaFluid`, `secondOrderFriedmann_iff_lambdaFluid`: the Friedmann\n  equations with `Λ` are the Friedmann equations without `Λ` for the fluid `ρ + ρ_Λ`, `p + p_Λ`,\n  where `ρ_Λ = Λ c² / (8 π G)` and `p_Λ = - ρ_Λ c²` (`cosmologicalConstantDensity` and\n  `cosmologicalConstantPressure`, defined in `Physlib.Cosmology.FLRW.Basic`);\n  `cosmologicalConstantPressure_eq_barotropic`: `p_Λ` is the `w = -1` barotropic pressure.\n\n## iii. Table of contents\n\n- A. The continuity equation\n  - A.1. The definition\n  - A.2. The derivative of the first-order Friedmann equation\n  - A.3. Continuity from the Friedmann equations\n  - A.4. The second-order Friedmann equation from continuity\n  - A.5. The continuity equation of a solution of the Friedmann equations\n- B. The barotropic equation of state and the density scaling law\n  - B.1. The equation of state\n  - B.2. The density scaling law\n  - B.3. Dust, radiation and vacuum energy\n- C. The cosmological constant as a fluid\n- D. Remaining TODO items",
+   "doc": "## i. Overview\n\nThis file describes the matter content of a Friedmann-Lemaître-Robertson-Walker universe\nthrough the continuity equation `∂ₜ ρ + 3 H (ρ + p / c²) = 0` of the cosmic fluid and its\nrelation to the two Friedmann equations of `Physlib.Cosmology.FLRW.Basic`: the continuity\nequation follows from the first-order equation (holding at all times near the instant\nconsidered) and the second-order equation, and conversely the second-order equation follows\nfrom the first-order equation and the continuity equation whenever `∂ₜ a ≠ 0`. The three\nequations are therefore not independent, but not symmetrically so: where `∂ₜ a = 0` the\nfirst-order and the continuity equations leave `p` unconstrained, while the second-order\nequation still fixes `ρ + 3 p / c²` (the Einstein static universe of\n`Physlib.Cosmology.FLRW.Solutions`). The two Friedmann equations are the primitive pair, and\nthe continuity equation is derived from them; accordingly, the proposition\n`FLRW.FriedmannSolution` consists of the two Friedmann equations, and the continuity equation is\nthe lemma `FLRW.FriedmannSolution.continuityEquation`. For a barotropic equation of state\n`p = w ρ c²` with constant `w`, the continuity equation gives the density scaling law\n`ρ ∝ a^(-3(1+w))`, specialised to dust, radiation and vacuum energy;\n`CosmicFluid.EquationOfState` lets the equation-of-state parameter `w` depend on time, as in\nmodels of dynamical dark energy, with constant `w` as its barotropic case; and the cosmological\nconstant is equivalent to a `w = -1` fluid of density `ρ_Λ = Λ c² / (8 π G)`. The perfect-fluid\nstress-energy tensor is still a TODO item.\n\nTime derivatives of curves `Time → ℝ` are computed through the bridge\n`Time.hasDerivAt_mk_of_differentiableAt` to Mathlib's `HasDerivAt` on `ℝ`.\n\n## ii. Key results\n\n- `ContinuityEquation`: the continuity equation at an instant `t`.\n- `deriv_firstOrderFriedmann`: the time derivative of the first-order Friedmann equation,\n  `2 H (a''/a - H²) = (8 π G / 3) ρ' + 2 k c² H / a²`.\n- `continuityEquation_of_friedmann`: the continuity equation follows from the two Friedmann\n  equations.\n- `secondOrderFriedmann_of_continuityEquation`: the second-order Friedmann equation follows\n  from the first-order equation and the continuity equation when `∂ₜ a ≠ 0`.\n- `FLRW.FriedmannSolution.continuityEquation`: the continuity equation holds on the interval of\n  an FLRW model whose cosmic fluid solves the Friedmann equations.\n- `CosmicFluid.EquationOfState`: the condition `p = w ρ c²` on the pressure of a cosmic fluid,\n  with an equation-of-state parameter `w` that may depend on time;\n  `deriv_of_continuityEquation_eos`: under its continuity equation,\n  `∂ₜ ρ = -3 (1 + w) H ρ`.\n- `density_scaling`: under the barotropic\n  continuity equation at all times, `ρ t = ρ t₀ (a t / a t₀)^(-3(1+w))`;\n  `continuityEquation_of_scaling`: the converse; `density_scaling_dust`,\n  `density_scaling_radiation`, `density_scaling_vacuum`: `ρ ∝ a⁻³`, `ρ ∝ a⁻⁴`, `ρ` constant.\n- `firstOrderFriedmann_iff_lambdaFluid`, `secondOrderFriedmann_iff_lambdaFluid`: the Friedmann\n  equations with `Λ` are the Friedmann equations without `Λ` for the fluid `ρ + ρ_Λ`, `p + p_Λ`,\n  where `ρ_Λ = Λ c² / (8 π G)` and `p_Λ = - ρ_Λ c²` (`cosmologicalConstantDensity` and\n  `cosmologicalConstantPressure`, defined in `Physlib.Cosmology.FLRW.Basic`);\n  `equationOfState_cosmologicalConstant`: `p_Λ` and `ρ_Λ` obey the `w = -1` equation of state.\n\n## iii. Table of contents\n\n- A. The continuity equation\n  - A.1. The definition\n  - A.2. The derivative of the first-order Friedmann equation\n  - A.3. Continuity from the Friedmann equations\n  - A.4. The second-order Friedmann equation from continuity\n  - A.5. The continuity equation of a solution of the Friedmann equations\n- B. The barotropic equation of state and the density scaling law\n  - B.1. The equation of state\n  - B.2. The density scaling law\n  - B.3. Dust, radiation and vacuum energy\n- C. The cosmological constant as a fluid\n- D. Remaining TODO items\n\n## iv. References\n\n* D. Tong, Cosmology, Cambridge Part II lecture notes (2019), Section 1.2.1 (perfect fluids: the\n  energy density and the pressure are two quantities, related by the equation of state\n  `P = P(ρ)`, with `P = w ρ` as in (1.35)),\n  https://davidtong.org/pdfs/teaching/cosmology/cosmo.pdf [ref: tong_cosmology]",
    "copyright": "2026 Jinzheng Li",
    "sections": [
     {
-     "line": 83,
+     "line": 95,
      "text": "## A. The continuity equation"
     },
     {
-     "line": 89,
+     "line": 101,
      "text": "### A.1. The definition"
     },
     {
-     "line": 100,
+     "line": 112,
      "text": "### A.2. The derivative of the first-order Friedmann equation"
     },
     {
-     "line": 129,
+     "line": 141,
      "text": "### A.3. Continuity from the Friedmann equations"
     },
     {
-     "line": 153,
+     "line": 165,
      "text": "### A.4. The second-order Friedmann equation from continuity"
     },
     {
-     "line": 180,
+     "line": 192,
      "text": "### A.5. The continuity equation of a solution of the Friedmann equations"
     },
     {
-     "line": 198,
+     "line": 210,
      "text": "## B. The barotropic equation of state and the density scaling law"
     },
     {
-     "line": 204,
+     "line": 216,
      "text": "### B.1. The equation of state"
     },
     {
-     "line": 225,
+     "line": 253,
      "text": "### B.2. The density scaling law"
     },
     {
-     "line": 281,
+     "line": 313,
      "text": "### B.3. Dust, radiation and vacuum energy"
     },
     {
-     "line": 315,
+     "line": 350,
      "text": "## C. The cosmological constant as a fluid\n\nThe density `cosmologicalConstantDensity` and the pressure `cosmologicalConstantPressure` of the\ncosmological constant, and the cosmic fluid `CosmicFluid.addCosmologicalConstant` with the\ncosmological constant folded in, are defined in `Physlib.Cosmology.FLRW.Basic`."
     },
     {
-     "line": 365,
+     "line": 402,
      "text": "## D. Remaining TODO items"
     }
    ],
@@ -1012,7 +1012,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.ContinuityEquation",
      "kind": "def",
-     "line": 97,
+     "line": 109,
      "doc": "The continuity equation of the cosmic fluid at the instant `t`:\n`∂ₜ ρ + 3 H (ρ + p / c²) = 0`, with `H = hubbleConstant a`.",
      "statement": "def ContinuityEquation (a ρ p : Time → ℝ) (c : SpeedOfLight) (t : Time) : Prop",
      "sorry": false
@@ -1020,7 +1020,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.deriv_firstOrderFriedmann",
      "kind": "lemma",
-     "line": 108,
+     "line": 120,
      "doc": "Differentiating the first-order Friedmann equation, assumed at all times near `t`, at `t`:\n`2 H (a''/a - H²) = (8 π G / 3) ρ' + 2 k c² H / a²`.",
      "statement": "lemma deriv_firstOrderFriedmann {a ρ : Time → ℝ} {k Λ G : ℝ} {c : SpeedOfLight} {t : Time}\n    (ha : a t ≠ 0) (hd1 : DifferentiableAt ℝ a t) (hd2 : DifferentiableAt ℝ (∂ₜ a) t)\n    (hdρ : DifferentiableAt ℝ ρ t) (hF1 : ∀ᶠ s in 𝓝 t, FirstOrderFriedmann a ρ k Λ G c s) :\n    2 * (∂ₜ a t / a t) * (∂ₜ (∂ₜ a) t / a t - (∂ₜ a t / a t) ^ 2)\n      = 8 * π * G / 3 * ∂ₜ ρ t + 2 * k * (c : ℝ) ^ 2 * (∂ₜ a t / a t) / (a t) ^ 2",
      "sorry": false
@@ -1028,7 +1028,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.continuityEquation_of_friedmann",
      "kind": "lemma",
-     "line": 138,
+     "line": 150,
      "doc": "The continuity equation follows from the first-order Friedmann equation, assumed at all\ntimes near `t`, and the second-order Friedmann equation at `t`; `a` must be twice\ndifferentiable and `ρ` differentiable at `t`.",
      "statement": "lemma continuityEquation_of_friedmann {a ρ p : Time → ℝ} {k Λ G : ℝ} {c : SpeedOfLight}\n    {t : Time} (hG : G ≠ 0) (ha : a t ≠ 0) (hd1 : DifferentiableAt ℝ a t)\n    (hd2 : DifferentiableAt ℝ (∂ₜ a) t)\n    (hdρ : DifferentiableAt ℝ ρ t) (hF1 : ∀ᶠ s in 𝓝 t, FirstOrderFriedmann a ρ k Λ G c s)\n    (hF2 : SecondOrderFriedmann a ρ p Λ G c t) :\n    ContinuityEquation a ρ p c t",
      "sorry": false
@@ -1036,7 +1036,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.secondOrderFriedmann_of_continuityEquation",
      "kind": "lemma",
-     "line": 163,
+     "line": 175,
      "doc": "The second-order Friedmann equation at `t` follows from the first-order Friedmann\nequation, assumed at all times near `t`, and the continuity equation at `t`, provided\n`∂ₜ a t ≠ 0`. Together with `continuityEquation_of_friedmann`, the three equations are not\nindependent.",
      "statement": "lemma secondOrderFriedmann_of_continuityEquation {a ρ p : Time → ℝ} {k Λ G : ℝ}\n    {c : SpeedOfLight} {t : Time} (ha : a t ≠ 0) (ha' : ∂ₜ a t ≠ 0) (hd1 : DifferentiableAt ℝ a t)\n    (hd2 : DifferentiableAt ℝ (∂ₜ a) t) (hdρ : DifferentiableAt ℝ ρ t)\n    (hF1 : ∀ᶠ s in 𝓝 t, FirstOrderFriedmann a ρ k Λ G c s)\n    (hC : ContinuityEquation a ρ p c t) :\n    SecondOrderFriedmann a ρ p Λ G c t",
      "sorry": false
@@ -1044,71 +1044,79 @@
     {
      "name": "Cosmology.FLRW.FriedmannSolution.continuityEquation",
      "kind": "lemma",
-     "line": 190,
+     "line": 202,
      "doc": "If the FLRW model `U` filled with the cosmic fluid `F` solves the Friedmann equations, the\ncontinuity equation holds at every time of the interval `U.I` at which the energy density is\ndifferentiable: it is obtained from the two Friedmann equations through\n`continuityEquation_of_friedmann`.",
      "statement": "lemma _root_.Cosmology.FLRW.FriedmannSolution.continuityEquation {U : FLRW} {F : CosmicFluid}\n    {Λ G : ℝ} {c : SpeedOfLight} (h : U.FriedmannSolution F Λ G c) (hG : G ≠ 0) {t : Time}\n    (ht : t ∈ U.I) (hdρ : DifferentiableAt ℝ F.ρ t) :\n    ContinuityEquation U.a F.ρ F.p c t",
      "sorry": false
     },
     {
-     "name": "Cosmology.FLRW.FriedmannEquation.barotropicPressure",
+     "name": "Cosmology.CosmicFluid.EquationOfState",
      "kind": "def",
-     "line": 211,
-     "doc": "The barotropic pressure `p = w ρ c²` with constant equation-of-state parameter `w`.",
-     "statement": "noncomputable def barotropicPressure (w : ℝ) (ρ : Time → ℝ) (c : SpeedOfLight) : Time → ℝ",
+     "line": 229,
+     "doc": "The pressure `F.p` and the density `F.ρ` of the cosmic fluid `F` obey the equation of state\n`p = w ρ c²` at all times, with equation-of-state parameter `w`, which may depend on time. The\npressure of a cosmic fluid is any function of time and this is a condition on it, so `w` is the\nratio `p / (ρ c²)` wherever `ρ ≠ 0`. A\nconstant `w`, written `fun _ => w`, is a barotropic equation of state: dust (`w = 0`), radiation\n(`w = 1/3`) and vacuum energy (`w = -1`). Dark-energy models such as the\nChevallier-Polarski-Linder parametrization let `w` evolve with the scale factor.",
+     "statement": "def _root_.Cosmology.CosmicFluid.EquationOfState (F : CosmicFluid) (w : Time → ℝ)\n    (c : SpeedOfLight) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.FriedmannEquation.deriv_of_continuityEquation_eos",
+     "kind": "lemma",
+     "line": 235,
+     "doc": "Under the continuity equation with `p = w ρ c²`, `∂ₜ ρ = -3 (1 + w) H ρ`, with `w`\nevaluated at the same time.",
+     "statement": "lemma deriv_of_continuityEquation_eos {a w : Time → ℝ} {F : CosmicFluid} {c : SpeedOfLight}\n    {t : Time} (hp : F.EquationOfState w c) (hC : ContinuityEquation a F.ρ F.p c t) :\n    ∂ₜ F.ρ t = -3 * (1 + w t) * hubbleConstant a t * F.ρ t",
      "sorry": false
     },
     {
      "name": "Cosmology.FLRW.FriedmannEquation.deriv_of_continuityEquation_barotropic",
      "kind": "lemma",
-     "line": 215,
+     "line": 247,
      "doc": "Under the barotropic continuity equation, `∂ₜ ρ = -3 (1 + w) H ρ`.",
-     "statement": "lemma deriv_of_continuityEquation_barotropic {a ρ : Time → ℝ} {w : ℝ} {c : SpeedOfLight}\n    {t : Time} (hC : ContinuityEquation a ρ (barotropicPressure w ρ c) c t) :\n    ∂ₜ ρ t = -3 * (1 + w) * hubbleConstant a t * ρ t",
+     "statement": "lemma deriv_of_continuityEquation_barotropic {a : Time → ℝ} {F : CosmicFluid} {w : ℝ}\n    {c : SpeedOfLight} {t : Time} (hp : F.EquationOfState (fun _ => w) c)\n    (hC : ContinuityEquation a F.ρ F.p c t) :\n    ∂ₜ F.ρ t = -3 * (1 + w) * hubbleConstant a t * F.ρ t",
      "sorry": false
     },
     {
      "name": "Cosmology.FLRW.FriedmannEquation.density_scaling",
      "kind": "lemma",
-     "line": 234,
+     "line": 262,
      "doc": "The density scaling law: under the barotropic continuity equation at all times, with `a`\nand `ρ` differentiable and `a > 0`, `ρ t = ρ t₀ (a t / a t₀)^(-3(1+w))`. The proof shows that\n`ρ a^(3(1+w))` has zero derivative along the time chart.",
-     "statement": "lemma density_scaling {a ρ : Time → ℝ} {w : ℝ} {c : SpeedOfLight} (hd1 : Differentiable ℝ a)\n    (hdρ : Differentiable ℝ ρ) (hapos : ∀ s, 0 < a s)\n    (hC : ∀ s, ContinuityEquation a ρ (barotropicPressure w ρ c) c s) (t t₀ : Time) :\n    ρ t = ρ t₀ * (a t / a t₀) ^ (-(3 * (1 + w)))",
+     "statement": "lemma density_scaling {a : Time → ℝ} {F : CosmicFluid} {w : ℝ} {c : SpeedOfLight}\n    (hd1 : Differentiable ℝ a) (hdρ : Differentiable ℝ F.ρ) (hapos : ∀ s, 0 < a s)\n    (hp : F.EquationOfState (fun _ => w) c) (hC : ∀ s, ContinuityEquation a F.ρ F.p c s)\n    (t t₀ : Time) :\n    F.ρ t = F.ρ t₀ * (a t / a t₀) ^ (-(3 * (1 + w)))",
      "sorry": false
     },
     {
      "name": "Cosmology.FLRW.FriedmannEquation.continuityEquation_of_scaling",
      "kind": "lemma",
-     "line": 263,
+     "line": 292,
      "doc": "Conversely, `ρ = ρ₀ (a / a₀)^(-3(1+w))` satisfies the barotropic continuity equation at\nall times, for `a` differentiable and positive.",
-     "statement": "lemma continuityEquation_of_scaling {a : Time → ℝ} {w : ℝ} {c : SpeedOfLight} {ρ₀ a₀ : ℝ}\n    (ha₀ : a₀ ≠ 0) (hd1 : Differentiable ℝ a) (hapos : ∀ s, 0 < a s) (t : Time) :\n    ContinuityEquation a (fun s => ρ₀ * (a s / a₀) ^ (-(3 * (1 + w))))\n      (barotropicPressure w (fun s => ρ₀ * (a s / a₀) ^ (-(3 * (1 + w)))) c) c t",
+     "statement": "lemma continuityEquation_of_scaling {a : Time → ℝ} {F : CosmicFluid} {w : ℝ}\n    {c : SpeedOfLight} {ρ₀ a₀ : ℝ} (ha₀ : a₀ ≠ 0) (hd1 : Differentiable ℝ a)\n    (hapos : ∀ s, 0 < a s) (hρ : F.ρ = fun s => ρ₀ * (a s / a₀) ^ (-(3 * (1 + w))))\n    (hp : F.EquationOfState (fun _ => w) c) (t : Time) :\n    ContinuityEquation a F.ρ F.p c t",
      "sorry": false
     },
     {
      "name": "Cosmology.FLRW.FriedmannEquation.density_scaling_dust",
      "kind": "lemma",
-     "line": 288,
+     "line": 320,
      "doc": "Dust, `w = 0`: `ρ ∝ a⁻³`.",
-     "statement": "lemma density_scaling_dust {a ρ : Time → ℝ} {c : SpeedOfLight} (hd1 : Differentiable ℝ a)\n    (hdρ : Differentiable ℝ ρ) (hapos : ∀ s, 0 < a s)\n    (hC : ∀ s, ContinuityEquation a ρ (barotropicPressure 0 ρ c) c s) (t t₀ : Time) :\n    ρ t = ρ t₀ * (a t₀ / a t) ^ 3",
+     "statement": "lemma density_scaling_dust {a : Time → ℝ} {F : CosmicFluid} {c : SpeedOfLight}\n    (hd1 : Differentiable ℝ a) (hdρ : Differentiable ℝ F.ρ) (hapos : ∀ s, 0 < a s)\n    (hp : F.EquationOfState (fun _ => 0) c) (hC : ∀ s, ContinuityEquation a F.ρ F.p c s)\n    (t t₀ : Time) :\n    F.ρ t = F.ρ t₀ * (a t₀ / a t) ^ 3",
      "sorry": false
     },
     {
      "name": "Cosmology.FLRW.FriedmannEquation.density_scaling_radiation",
      "kind": "lemma",
-     "line": 298,
+     "line": 331,
      "doc": "Radiation, `w = 1/3`: `ρ ∝ a⁻⁴`.",
-     "statement": "lemma density_scaling_radiation {a ρ : Time → ℝ} {c : SpeedOfLight} (hd1 : Differentiable ℝ a)\n    (hdρ : Differentiable ℝ ρ) (hapos : ∀ s, 0 < a s)\n    (hC : ∀ s, ContinuityEquation a ρ (barotropicPressure (1 / 3) ρ c) c s) (t t₀ : Time) :\n    ρ t = ρ t₀ * (a t₀ / a t) ^ 4",
+     "statement": "lemma density_scaling_radiation {a : Time → ℝ} {F : CosmicFluid} {c : SpeedOfLight}\n    (hd1 : Differentiable ℝ a) (hdρ : Differentiable ℝ F.ρ) (hapos : ∀ s, 0 < a s)\n    (hp : F.EquationOfState (fun _ => 1 / 3) c) (hC : ∀ s, ContinuityEquation a F.ρ F.p c s)\n    (t t₀ : Time) :\n    F.ρ t = F.ρ t₀ * (a t₀ / a t) ^ 4",
      "sorry": false
     },
     {
      "name": "Cosmology.FLRW.FriedmannEquation.density_scaling_vacuum",
      "kind": "lemma",
-     "line": 308,
+     "line": 342,
      "doc": "Vacuum energy, `w = -1`: `ρ` is constant.",
-     "statement": "lemma density_scaling_vacuum {a ρ : Time → ℝ} {c : SpeedOfLight} (hd1 : Differentiable ℝ a)\n    (hdρ : Differentiable ℝ ρ) (hapos : ∀ s, 0 < a s)\n    (hC : ∀ s, ContinuityEquation a ρ (barotropicPressure (-1) ρ c) c s) (t t₀ : Time) :\n    ρ t = ρ t₀",
+     "statement": "lemma density_scaling_vacuum {a : Time → ℝ} {F : CosmicFluid} {c : SpeedOfLight}\n    (hd1 : Differentiable ℝ a) (hdρ : Differentiable ℝ F.ρ) (hapos : ∀ s, 0 < a s)\n    (hp : F.EquationOfState (fun _ => -1) c) (hC : ∀ s, ContinuityEquation a F.ρ F.p c s)\n    (t t₀ : Time) :\n    F.ρ t = F.ρ t₀",
      "sorry": false
     },
     {
      "name": "Cosmology.FLRW.FriedmannEquation.firstOrderFriedmann_iff_lambdaFluid",
      "kind": "lemma",
-     "line": 327,
+     "line": 362,
      "doc": "The first-order Friedmann equation with `Λ` is the first-order Friedmann equation without\n`Λ` for the density `ρ + ρ_Λ`.",
      "statement": "lemma firstOrderFriedmann_iff_lambdaFluid {a ρ : Time → ℝ} {k Λ G : ℝ} {c : SpeedOfLight}\n    {t : Time} (hG : G ≠ 0) :\n    FirstOrderFriedmann a ρ k Λ G c t ↔\n      FirstOrderFriedmann a (fun s => ρ s + cosmologicalConstantDensity Λ G c) k 0 G c t",
      "sorry": false
@@ -1116,17 +1124,17 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.secondOrderFriedmann_iff_lambdaFluid",
      "kind": "lemma",
-     "line": 342,
+     "line": 377,
      "doc": "The second-order Friedmann equation with `Λ` is the second-order Friedmann equation\nwithout `Λ` for the density `ρ + ρ_Λ` and the pressure `p + p_Λ`.",
      "statement": "lemma secondOrderFriedmann_iff_lambdaFluid {a ρ p : Time → ℝ} {Λ G : ℝ} {c : SpeedOfLight}\n    {t : Time} (hG : G ≠ 0) :\n    SecondOrderFriedmann a ρ p Λ G c t ↔\n      SecondOrderFriedmann a (fun s => ρ s + cosmologicalConstantDensity Λ G c)\n        (fun s => p s + cosmologicalConstantPressure Λ G c) 0 G c t",
      "sorry": false
     },
     {
-     "name": "Cosmology.FLRW.FriedmannEquation.cosmologicalConstantPressure_eq_barotropic",
+     "name": "Cosmology.FLRW.FriedmannEquation.equationOfState_cosmologicalConstant",
      "kind": "lemma",
-     "line": 359,
-     "doc": "`p_Λ` is the barotropic pressure of `ρ_Λ` with `w = -1`.",
-     "statement": "lemma cosmologicalConstantPressure_eq_barotropic (Λ G : ℝ) (c : SpeedOfLight) (t : Time) :\n    cosmologicalConstantPressure Λ G c\n      = barotropicPressure (-1) (fun _ => cosmologicalConstantDensity Λ G c) c t",
+     "line": 395,
+     "doc": "The cosmological constant obeys the barotropic equation of state with `w = -1`:\n`p_Λ = -ρ_Λ c²`.",
+     "statement": "lemma equationOfState_cosmologicalConstant (Λ G : ℝ) (c : SpeedOfLight) :\n    (CosmicFluid.empty.addCosmologicalConstant Λ G c).EquationOfState (fun _ => -1) c",
      "sorry": false
     }
    ],
@@ -1228,39 +1236,39 @@
    "file": "Physlib/Cosmology/FLRW/Solutions.lean",
    "module": "Physlib.Cosmology.FLRW.Solutions",
    "title": "Exact solutions of the Friedmann equations",
-   "doc": "## i. Overview\n\nThis file collects the standard closed-form solutions of the Friedmann equations\n(`FirstOrderFriedmann` and `SecondOrderFriedmann` of `Physlib.Cosmology.FLRW.Basic`) and\nproves that they solve them: the spatially flat power-law solutions (radiation-dominated\nand Einstein-de Sitter), the Milne model, and the equilibrium relations of the Einstein static\nuniverse. The de Sitter solution is in `Physlib.Cosmology.FLRW.DeSitter`. The vanishing of the\ncurvature of the Milne model and the instability of the Einstein static universe are still TODO\nitems: neither the curvature of the FLRW metric nor a perturbation theory of the Friedmann\nequations is available yet.\n\nThe flat power-law solutions are also given as FLRW models: `FLRW.powerLaw` in\n`Physlib.Cosmology.FLRW.SpecificCases.PowerLaw`, `FLRW.radiationDominated` in\n`Physlib.Cosmology.FLRW.SpecificCases.RadiationDominated` and `FLRW.einsteinDeSitter` in\n`Physlib.Cosmology.FLRW.SpecificCases.EinsteinDeSitter`.\n\nEach solution is a scale factor `a : Time → ℝ` given by an explicit function of the time\ncoordinate `t.val`. Its time derivative `∂ₜ a` is computed through the bridge\n`deriv_comp_toRealCLE_of_hasDerivAt` from Mathlib's `HasDerivAt` on `ℝ`.\n\n## ii. Key results\n\n- `hubbleConstant_powerLaw`, `decelerationParameter_powerLaw`, `powerLaw_firstOrderFriedmann`,\n  `powerLaw_secondOrderFriedmann`: the flat power-law solutions `a = (t / t₀) ^ n`, stated\n  inline, have Hubble parameter `n / t` and deceleration parameter `(1 - n) / n`, and solve the\n  flat (`k = 0`, `Λ = 0`) Friedmann equations with the density `ρ = 3 n² / (8 π G t²)` and the\n  pressure `p = w ρ c²`, `1 + 3 w = 2 (1 - n) / n`, for `t > 0`.\n- `radiationScaleFactor_firstOrderFriedmann`, `radiationScaleFactor_secondOrderFriedmann`:\n  `a = (t / t₀) ^ (1/2)` solves the flat Friedmann equations with the density\n  `ρ = 3 / (32 π G t²)` and the radiation pressure `p = ρ c² / 3`; `q = 1` and\n  `H(t₀) = 1 / (2 t₀)`.\n- `einsteinDeSitterScaleFactor_firstOrderFriedmann`,\n  `einsteinDeSitterScaleFactor_secondOrderFriedmann`: `a = (t / t₀) ^ (2/3)` solves the flat\n  Friedmann equations with the dust density `ρ = 1 / (6 π G t²)` and `p = 0`; `q = 1 / 2` and\n  `H(t₀) = 2 / (3 t₀)`.\n\n- `milneScaleFactor_firstOrderFriedmann`, `milneScaleFactor_secondOrderFriedmann`: the Milne\n  scale factor `a = c t` solves the empty (`ρ = 0`, `p = 0`, `Λ = 0`) Friedmann equations with\n  `k = -1`; `q = 0`. `FLRW.milne`, `FLRW.friedmannSolution_milne`: the Milne model on the\n  interval `t > 0`, with the saddle geometry of curvature parameter `-1`, filled with the empty\n  cosmic fluid solves the Friedmann equations.\n- `einsteinStatic_density`, `einsteinStatic_curvature`: if `∂ₜ a = ∂ₜ ∂ₜ a = 0` at `t` and the\n  Friedmann equations hold there with `p = 0`, then `ρ = Λ c² / (4 π G)` and\n  `k c² / a² = 4 π G ρ`, so that `k > 0` when `ρ > 0` (`einsteinStatic_curvature_pos`).\n\nIn the power-law solutions `t₀ : Time` is the normalisation epoch (`a(t₀) = 1`) and the Big\nBang is at the origin `t.val = 0` of the time chart.\n\n## iii. Table of contents\n\n- A. The spatially flat power-law solutions\n  - A.1. Derivatives of the power-law scale factor\n  - A.2. The Hubble and deceleration parameters\n  - A.3. The radiation-dominated solution\n  - A.4. The Einstein-de Sitter solution\n- B. The Milne solution\n- C. The Einstein static universe\n- D. Remaining TODO items",
+   "doc": "## i. Overview\n\nThis file collects the standard closed-form solutions of the Friedmann equations\n(`FirstOrderFriedmann` and `SecondOrderFriedmann` of `Physlib.Cosmology.FLRW.Basic`) and\nproves that they solve them: the spatially flat power-law solutions (radiation-dominated\nand Einstein-de Sitter), the Milne model, and the equilibrium relations of the Einstein static\nuniverse and its instability. The de Sitter solution is in `Physlib.Cosmology.FLRW.DeSitter`.\nThe vanishing of the curvature of the Milne model is still a TODO item: the curvature of the FLRW\nmetric is not available yet.\n\nThe flat power-law solutions are also given as FLRW models: `FLRW.powerLaw` in\n`Physlib.Cosmology.FLRW.SpecificCases.PowerLaw`, `FLRW.radiationDominated` in\n`Physlib.Cosmology.FLRW.SpecificCases.RadiationDominated` and `FLRW.einsteinDeSitter` in\n`Physlib.Cosmology.FLRW.SpecificCases.EinsteinDeSitter`.\n\nEach solution is a scale factor `a : Time → ℝ` given by an explicit function of the time\ncoordinate `t.val`. Its time derivative `∂ₜ a` is computed through the bridge\n`deriv_comp_toRealCLE_of_hasDerivAt` from Mathlib's `HasDerivAt` on `ℝ`.\n\n## ii. Key results\n\n- `hubbleConstant_powerLaw`, `decelerationParameter_powerLaw`, `powerLaw_firstOrderFriedmann`,\n  `powerLaw_secondOrderFriedmann`: the flat power-law solutions `a = (t / t₀) ^ n`, stated\n  inline, have Hubble parameter `n / t` and deceleration parameter `(1 - n) / n`, and solve the\n  flat (`k = 0`, `Λ = 0`) Friedmann equations with the density `ρ = 3 n² / (8 π G t²)` and the\n  pressure `p = w ρ c²`, `1 + 3 w = 2 (1 - n) / n`, for `t > 0`.\n- `radiationScaleFactor_firstOrderFriedmann`, `radiationScaleFactor_secondOrderFriedmann`:\n  `a = (t / t₀) ^ (1/2)` solves the flat Friedmann equations with the density\n  `ρ = 3 / (32 π G t²)` and the radiation pressure `p = ρ c² / 3`; `q = 1` and\n  `H(t₀) = 1 / (2 t₀)`.\n- `einsteinDeSitterScaleFactor_firstOrderFriedmann`,\n  `einsteinDeSitterScaleFactor_secondOrderFriedmann`: `a = (t / t₀) ^ (2/3)` solves the flat\n  Friedmann equations with the dust density `ρ = 1 / (6 π G t²)` and `p = 0`; `q = 1 / 2` and\n  `H(t₀) = 2 / (3 t₀)`.\n\n- `milneScaleFactor_firstOrderFriedmann`, `milneScaleFactor_secondOrderFriedmann`: the Milne\n  scale factor `a = c t` solves the empty (`ρ = 0`, `p = 0`, `Λ = 0`) Friedmann equations with\n  `k = -1`; `q = 0`. `FLRW.milne`, `FLRW.friedmannSolution_milne`: the Milne model on the\n  interval `t > 0`, with the saddle geometry of curvature parameter `-1`, filled with the empty\n  cosmic fluid solves the Friedmann equations.\n- `einsteinStatic_density`, `einsteinStatic_curvature`: if `∂ₜ a = ∂ₜ ∂ₜ a = 0` at `t` and the\n  Friedmann equations hold there with `p = 0`, then `ρ = Λ c² / (4 π G)` and\n  `k c² / a² = 4 π G ρ`, so that `k > 0` when `ρ > 0` (`einsteinStatic_curvature_pos`).\n- `einsteinStatic_unstable`: for dust with `ρ ∝ a⁻³`, `∂ₜ ∂ₜ a > 0` exactly when `a` is larger\n  than its equilibrium value, so the Einstein static universe is unstable.\n\nIn the power-law solutions `t₀ : Time` is the normalisation epoch (`a(t₀) = 1`) and the Big\nBang is at the origin `t.val = 0` of the time chart.\n\n## iii. Table of contents\n\n- A. The spatially flat power-law solutions\n  - A.1. Derivatives of the power-law scale factor\n  - A.2. The Hubble and deceleration parameters\n  - A.3. The radiation-dominated solution\n  - A.4. The Einstein-de Sitter solution\n- B. The Milne solution\n- C. The Einstein static universe\n- D. Remaining TODO items\n\n## iv. References\n\n* A. S. Eddington, On the Instability of Einstein's Spherical World, Monthly Notices of the Royal\n  Astronomical Society 90 (1930) 668, https://doi.org/10.1093/mnras/90.7.668\n  [ref: eddington_1930]",
    "copyright": "2026 Jinzheng Li",
    "sections": [
     {
-     "line": 81,
+     "line": 88,
      "text": "## A. The spatially flat power-law solutions\n\nThe radiation-dominated and Einstein-de Sitter solutions are both of the form\n`a(t) = (t / t₀) ^ n`; the Hubble parameter is `n / t` and the deceleration parameter\n`(1 - n) / n`. Their densities are imposed by the first-order Friedmann equation with `k = 0`\nand `Λ = 0`: `ρ = 3 H² / (8 π G) = 3 n² / (8 π G t²)`. The general power-law solution is\nstated inline, only the two named solutions get a definition.\n\nThroughout, `t₀` is the normalisation epoch, `a(t₀) = 1`, the Big Bang sits at the origin\n`t.val = 0` of the time chart (`Time` has no distinguished origin by itself), and the values\nfor `t.val ≤ 0` are junk (`Real.rpow` on a non-positive base); every statement therefore\nassumes `0 < t.val`."
     },
     {
-     "line": 98,
+     "line": 105,
      "text": "### A.1. Derivatives of the power-law scale factor"
     },
     {
-     "line": 136,
+     "line": 143,
      "text": "### A.2. The Hubble and deceleration parameters"
     },
     {
-     "line": 195,
+     "line": 202,
      "text": "### A.3. The radiation-dominated solution"
     },
     {
-     "line": 252,
+     "line": 259,
      "text": "### A.4. The Einstein-de Sitter solution"
     },
     {
-     "line": 309,
+     "line": 316,
      "text": "## B. The Milne solution\n\nThe Milne universe is the empty (`ρ = 0`, `p = 0`, `Λ = 0`) solution with `k = -1` and\n`a(t) = c t` for `t > 0`. That it is Minkowski space in expanding coordinates (vanishing\ncurvature) is not stated here: the FLRW metric is not yet an object of Physlib."
     },
     {
-     "line": 391,
-     "text": "## C. The Einstein static universe\n\nAt an instant where `∂ₜ a = ∂ₜ ∂ₜ a = 0`, the two Friedmann equations with dust (`p = 0`)\nforce the density `ρ = Λ c² / (4 π G)` (twice the density `Λ c² / (8 π G)` that the\ncosmological constant carries as a `w = -1` fluid, a matter-content statement that belongs to\n`Physlib.Cosmology.FLRW.MatterContent`) and `k c² / a² = 4 π G ρ`, hence a positive curvature\nparameter when `ρ > 0`. That this equilibrium is unstable is not stated here."
+     "line": 398,
+     "text": "## C. The Einstein static universe\n\nAt an instant where `∂ₜ a = ∂ₜ ∂ₜ a = 0`, the two Friedmann equations with dust (`p = 0`)\nforce the density `ρ = Λ c² / (4 π G)` (twice the density `Λ c² / (8 π G)` that the\ncosmological constant carries as a `w = -1` fluid, a matter-content statement that belongs to\n`Physlib.Cosmology.FLRW.MatterContent`) and `k c² / a² = 4 π G ρ`, hence a positive curvature\nparameter when `ρ > 0`. The equilibrium is unstable: with `ρ ∝ a⁻³`,\n`∂ₜ ∂ₜ a = (Λ c² / 3) (a³ - a₀³) / a²`, so `a` accelerates away from its equilibrium value `a₀`."
     },
     {
-     "line": 443,
+     "line": 477,
      "text": "## D. Remaining TODO items"
     }
    ],
@@ -1268,7 +1276,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.deriv_powerLaw",
      "kind": "lemma",
-     "line": 105,
+     "line": 112,
      "doc": "`∂ₜ (t / t₀) ^ n = n / t₀ (t / t₀) ^ (n - 1)` away from `t.val = 0`.",
      "statement": "lemma deriv_powerLaw {t₀ : Time} (ht₀ : t₀.val ≠ 0) (n : ℝ) {t : Time} (ht : t.val ≠ 0) :\n    ∂ₜ (fun s : Time => (s.val / t₀.val) ^ n) t = n / t₀.val * (t.val / t₀.val) ^ (n - 1)",
      "sorry": false
@@ -1276,7 +1284,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.deriv_deriv_powerLaw",
      "kind": "lemma",
-     "line": 119,
+     "line": 126,
      "doc": "`∂ₜ ∂ₜ (t / t₀) ^ n = n (n - 1) / t₀² (t / t₀) ^ (n - 2)` for `0 < t.val`. The first\nderivative is only known away from `t.val = 0`, which is enough since `0 < t.val` is an open\ncondition.",
      "statement": "lemma deriv_deriv_powerLaw {t₀ : Time} (ht₀ : t₀.val ≠ 0) (n : ℝ) {t : Time}\n    (ht : 0 < t.val) :\n    ∂ₜ (∂ₜ (fun s : Time => (s.val / t₀.val) ^ n)) t =\n      n / t₀.val * ((n - 1) / t₀.val * (t.val / t₀.val) ^ (n - 1 - 1))",
      "sorry": false
@@ -1284,7 +1292,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant_powerLaw",
      "kind": "lemma",
-     "line": 143,
+     "line": 150,
      "doc": "The Hubble parameter of the power-law solution is `n / t` for `0 < t.val`.",
      "statement": "lemma hubbleConstant_powerLaw {t₀ : Time} (ht₀ : 0 < t₀.val) (n : ℝ) {t : Time}\n    (ht : 0 < t.val) :\n    hubbleConstant (fun s : Time => (s.val / t₀.val) ^ n) t = n / t.val",
      "sorry": false
@@ -1292,7 +1300,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_powerLaw",
      "kind": "lemma",
-     "line": 153,
+     "line": 160,
      "doc": "The deceleration parameter of the power-law solution is `(1 - n) / n` for `0 < t.val`,\n`n ≠ 0`.",
      "statement": "lemma decelerationParameter_powerLaw {t₀ : Time} {n : ℝ} (ht₀ : 0 < t₀.val) (hn : n ≠ 0)\n    {t : Time} (ht : 0 < t.val) :\n    decelerationParameter (fun s : Time => (s.val / t₀.val) ^ n) t = (1 - n) / n",
      "sorry": false
@@ -1300,7 +1308,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.powerLaw_firstOrderFriedmann",
      "kind": "lemma",
-     "line": 165,
+     "line": 172,
      "doc": "The flat power-law solution solves the first-order Friedmann equation with `k = 0`,\n`Λ = 0` and the density `ρ = 3 n² / (8 π G t²)` that it imposes, for `0 < t.val`.",
      "statement": "lemma powerLaw_firstOrderFriedmann {t₀ : Time} {G : ℝ} {c : SpeedOfLight} (ht₀ : 0 < t₀.val)\n    (hG : 0 < G) (n : ℝ) {t : Time} (ht : 0 < t.val) :\n    FirstOrderFriedmann (fun s : Time => (s.val / t₀.val) ^ n)\n      (fun s => 3 * n ^ 2 / (8 * π * G * s.val ^ 2)) 0 0 G c t",
      "sorry": false
@@ -1308,7 +1316,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.powerLaw_secondOrderFriedmann",
      "kind": "lemma",
-     "line": 179,
+     "line": 186,
      "doc": "The second-order Friedmann equation for the flat power-law solution with the pressure\n`p = w ρ c²`, where `1 + 3 w = 2 (1 - n) / n`, for `0 < t.val`.",
      "statement": "lemma powerLaw_secondOrderFriedmann {t₀ : Time} {G : ℝ} {c : SpeedOfLight} {n w : ℝ}\n    (ht₀ : 0 < t₀.val) (hG : 0 < G) (hn : n ≠ 0) (hw : 1 + 3 * w = 2 * (1 - n) / n) {t : Time}\n    (ht : 0 < t.val) :\n    SecondOrderFriedmann (fun s : Time => (s.val / t₀.val) ^ n)\n      (fun s => 3 * n ^ 2 / (8 * π * G * s.val ^ 2))\n      (fun s => w * (3 * n ^ 2 / (8 * π * G * s.val ^ 2)) * (c : ℝ) ^ 2) 0 G c t",
      "sorry": false
@@ -1316,7 +1324,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.radiationScaleFactor",
      "kind": "def",
-     "line": 204,
+     "line": 211,
      "doc": "The radiation-dominated scale factor `a(t) = (t / t₀) ^ (1/2)`, normalised by `a(t₀) = 1`.\nThe Big Bang is at the origin `t.val = 0` of the time chart; the values for `t.val ≤ 0` are\njunk.",
      "statement": "noncomputable def radiationScaleFactor (t₀ : Time) : Time → ℝ",
      "sorry": false
@@ -1324,7 +1332,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.radiationScaleFactor_firstOrderFriedmann",
      "kind": "lemma",
-     "line": 209,
+     "line": 216,
      "doc": "The radiation-dominated solution solves the first-order Friedmann equation with `k = 0`,\n`Λ = 0` and the density `ρ = 3 / (32 π G t²)`, for `0 < t.val`.",
      "statement": "lemma radiationScaleFactor_firstOrderFriedmann {t₀ : Time} {G : ℝ} {c : SpeedOfLight}\n    (ht₀ : 0 < t₀.val) (hG : 0 < G) {t : Time} (ht : 0 < t.val) :\n    FirstOrderFriedmann (radiationScaleFactor t₀) (fun s => 3 / (32 * π * G * s.val ^ 2))\n      0 0 G c t",
      "sorry": false
@@ -1332,7 +1340,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.radiationScaleFactor_secondOrderFriedmann",
      "kind": "lemma",
-     "line": 223,
+     "line": 230,
      "doc": "The radiation-dominated solution solves the second-order Friedmann equation with the\ndensity `ρ = 3 / (32 π G t²)`, the pressure `p = ρ c² / 3` and `Λ = 0`, for `0 < t.val`.",
      "statement": "lemma radiationScaleFactor_secondOrderFriedmann {t₀ : Time} {G : ℝ} {c : SpeedOfLight}\n    (ht₀ : 0 < t₀.val) (hG : 0 < G) {t : Time} (ht : 0 < t.val) :\n    SecondOrderFriedmann (radiationScaleFactor t₀) (fun s => 3 / (32 * π * G * s.val ^ 2))\n      (fun s => 3 / (32 * π * G * s.val ^ 2) * (c : ℝ) ^ 2 / 3) 0 G c t",
      "sorry": false
@@ -1340,7 +1348,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_radiationScaleFactor",
      "kind": "lemma",
-     "line": 238,
+     "line": 245,
      "doc": "The deceleration parameter of the radiation-dominated solution is `q = 1`.",
      "statement": "lemma decelerationParameter_radiationScaleFactor {t₀ : Time} (ht₀ : 0 < t₀.val) {t : Time}\n    (ht : 0 < t.val) :\n    decelerationParameter (radiationScaleFactor t₀) t = 1",
      "sorry": false
@@ -1348,7 +1356,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant_radiationScaleFactor_t₀",
      "kind": "lemma",
-     "line": 246,
+     "line": 253,
      "doc": "`H(t₀) = 1 / (2 t₀)` for the radiation-dominated solution, that is `t₀ = 1 / (2 H₀)`.",
      "statement": "lemma hubbleConstant_radiationScaleFactor_t₀ {t₀ : Time} (ht₀ : 0 < t₀.val) :\n    hubbleConstant (radiationScaleFactor t₀) t₀ = 1 / (2 * t₀.val)",
      "sorry": false
@@ -1356,7 +1364,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor",
      "kind": "def",
-     "line": 261,
+     "line": 268,
      "doc": "The Einstein-de Sitter (flat, dust) scale factor `a(t) = (t / t₀) ^ (2/3)`, normalised by\n`a(t₀) = 1`. The Big Bang is at the origin `t.val = 0` of the time chart; the values for\n`t.val ≤ 0` are junk.",
      "statement": "noncomputable def einsteinDeSitterScaleFactor (t₀ : Time) : Time → ℝ",
      "sorry": false
@@ -1364,7 +1372,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor_firstOrderFriedmann",
      "kind": "lemma",
-     "line": 266,
+     "line": 273,
      "doc": "The Einstein-de Sitter solution solves the first-order Friedmann equation with `k = 0`,\n`Λ = 0` and the dust density `ρ = 1 / (6 π G t²)`, for `0 < t.val`.",
      "statement": "lemma einsteinDeSitterScaleFactor_firstOrderFriedmann {t₀ : Time} {G : ℝ} {c : SpeedOfLight}\n    (ht₀ : 0 < t₀.val) (hG : 0 < G) {t : Time} (ht : 0 < t.val) :\n    FirstOrderFriedmann (einsteinDeSitterScaleFactor t₀) (fun s => 1 / (6 * π * G * s.val ^ 2))\n      0 0 G c t",
      "sorry": false
@@ -1372,7 +1380,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor_secondOrderFriedmann",
      "kind": "lemma",
-     "line": 280,
+     "line": 287,
      "doc": "The Einstein-de Sitter solution solves the second-order Friedmann equation with the dust\ndensity `ρ = 1 / (6 π G t²)`, `p = 0` and `Λ = 0`, for `0 < t.val`.",
      "statement": "lemma einsteinDeSitterScaleFactor_secondOrderFriedmann {t₀ : Time} {G : ℝ} {c : SpeedOfLight}\n    (ht₀ : 0 < t₀.val) (hG : 0 < G) {t : Time} (ht : 0 < t.val) :\n    SecondOrderFriedmann (einsteinDeSitterScaleFactor t₀) (fun s => 1 / (6 * π * G * s.val ^ 2))\n      (fun _ => 0) 0 G c t",
      "sorry": false
@@ -1380,7 +1388,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_einsteinDeSitterScaleFactor",
      "kind": "lemma",
-     "line": 295,
+     "line": 302,
      "doc": "The deceleration parameter of the Einstein-de Sitter solution is `q = 1 / 2`.",
      "statement": "lemma decelerationParameter_einsteinDeSitterScaleFactor {t₀ : Time} (ht₀ : 0 < t₀.val)\n    {t : Time} (ht : 0 < t.val) :\n    decelerationParameter (einsteinDeSitterScaleFactor t₀) t = 1 / 2",
      "sorry": false
@@ -1388,7 +1396,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant_einsteinDeSitterScaleFactor_t₀",
      "kind": "lemma",
-     "line": 303,
+     "line": 310,
      "doc": "`H(t₀) = 2 / (3 t₀)` for the Einstein-de Sitter solution, that is `t₀ = 2 / (3 H₀)`.",
      "statement": "lemma hubbleConstant_einsteinDeSitterScaleFactor_t₀ {t₀ : Time} (ht₀ : 0 < t₀.val) :\n    hubbleConstant (einsteinDeSitterScaleFactor t₀) t₀ = 2 / (3 * t₀.val)",
      "sorry": false
@@ -1396,7 +1404,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.milneScaleFactor",
      "kind": "def",
-     "line": 321,
+     "line": 328,
      "doc": "The Milne scale factor `a(t) = c t`. The Big Bang is at the origin `t.val = 0` of the time\nchart; the values for `t.val ≤ 0` are not part of the model.",
      "statement": "noncomputable def milneScaleFactor (c : SpeedOfLight) : Time → ℝ",
      "sorry": false
@@ -1404,7 +1412,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.deriv_milneScaleFactor",
      "kind": "lemma",
-     "line": 324,
+     "line": 331,
      "doc": "",
      "statement": "lemma deriv_milneScaleFactor (c : SpeedOfLight) : ∂ₜ (milneScaleFactor c) = fun _ => (c : ℝ)",
      "sorry": false
@@ -1412,7 +1420,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.deriv_deriv_milneScaleFactor",
      "kind": "lemma",
-     "line": 329,
+     "line": 336,
      "doc": "",
      "statement": "lemma deriv_deriv_milneScaleFactor (c : SpeedOfLight) :\n    ∂ₜ (∂ₜ (milneScaleFactor c)) = fun _ => 0",
      "sorry": false
@@ -1420,7 +1428,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.milneScaleFactor_firstOrderFriedmann",
      "kind": "lemma",
-     "line": 337,
+     "line": 344,
      "doc": "The Milne solution solves the first-order Friedmann equation with `ρ = 0`, `k = -1` and\n`Λ = 0`, for `t > 0`.",
      "statement": "lemma milneScaleFactor_firstOrderFriedmann {G : ℝ} {c : SpeedOfLight} {t : Time} (ht : 0 < t.val) :\n    FirstOrderFriedmann (milneScaleFactor c) (fun _ => 0) (-1) 0 G c t",
      "sorry": false
@@ -1428,7 +1436,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.milneScaleFactor_secondOrderFriedmann",
      "kind": "lemma",
-     "line": 348,
+     "line": 355,
      "doc": "The Milne solution solves the second-order Friedmann equation with `ρ = 0`, `p = 0` and\n`Λ = 0`.",
      "statement": "lemma milneScaleFactor_secondOrderFriedmann {G : ℝ} {c : SpeedOfLight} (t : Time) :\n    SecondOrderFriedmann (milneScaleFactor c) (fun _ => 0) (fun _ => 0) 0 G c t",
      "sorry": false
@@ -1436,7 +1444,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_milneScaleFactor",
      "kind": "lemma",
-     "line": 355,
+     "line": 362,
      "doc": "The deceleration parameter of the Milne solution is `q = 0`.",
      "statement": "lemma decelerationParameter_milneScaleFactor (c : SpeedOfLight) (t : Time) :\n    decelerationParameter (milneScaleFactor c) t = 0",
      "sorry": false
@@ -1444,7 +1452,7 @@
     {
      "name": "Cosmology.FLRW.milne",
      "kind": "def",
-     "line": 364,
+     "line": 371,
      "doc": "The Milne model, defined on the interval `I = {t | 0 < t.val}` after the Big Bang at\n`t.val = 0`: the FLRW model with the scale factor `milneScaleFactor c` and the saddle\ngeometry `Saddle 1` of curvature parameter `-1`.",
      "statement": "noncomputable def _root_.Cosmology.FLRW.milne (c : SpeedOfLight) : FLRW",
      "sorry": false
@@ -1452,7 +1460,7 @@
     {
      "name": "Cosmology.FLRW.friedmannSolution_milne",
      "kind": "lemma",
-     "line": 381,
+     "line": 388,
      "doc": "The Milne model filled with the empty cosmic fluid solves the Friedmann equations with\n`Λ = 0` on its interval `t > 0`.",
      "statement": "lemma _root_.Cosmology.FLRW.friedmannSolution_milne (G : ℝ) (c : SpeedOfLight) :\n    (FLRW.milne c).FriedmannSolution CosmicFluid.empty 0 G c",
      "sorry": false
@@ -1460,7 +1468,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.einsteinStatic_density",
      "kind": "lemma",
-     "line": 404,
+     "line": 412,
      "doc": "In the Einstein static universe the dust density is `ρ = Λ c² / (4 π G)`.",
      "statement": "lemma einsteinStatic_density {a ρ : Time → ℝ} {Λ G : ℝ} {c : SpeedOfLight} {t : Time}\n    (hG : 0 < G) (h2 : ∂ₜ (∂ₜ a) t = 0) (hF2 : SecondOrderFriedmann a ρ (fun _ => 0) Λ G c t) :\n    ρ t = Λ * (c : ℝ) ^ 2 / (4 * π * G)",
      "sorry": false
@@ -1468,7 +1476,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.einsteinStatic_curvature",
      "kind": "lemma",
-     "line": 415,
+     "line": 423,
      "doc": "In the Einstein static universe `k c² / a² = 4 π G ρ`.",
      "statement": "lemma einsteinStatic_curvature {a ρ : Time → ℝ} {k Λ G : ℝ} {c : SpeedOfLight} {t : Time}\n    (h1 : ∂ₜ a t = 0) (h2 : ∂ₜ (∂ₜ a) t = 0) (hF1 : FirstOrderFriedmann a ρ k Λ G c t)\n    (hF2 : SecondOrderFriedmann a ρ (fun _ => 0) Λ G c t) :\n    k * (c : ℝ) ^ 2 / (a t) ^ 2 = 4 * π * G * ρ t",
      "sorry": false
@@ -1476,15 +1484,23 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.einsteinStatic_curvature_pos",
      "kind": "lemma",
-     "line": 428,
+     "line": 436,
      "doc": "In the Einstein static universe with positive density, the curvature parameter is\npositive.",
      "statement": "lemma einsteinStatic_curvature_pos {a ρ : Time → ℝ} {k Λ G : ℝ} {c : SpeedOfLight} {t : Time}\n    (hG : 0 < G) (ha : a t ≠ 0) (hρ : 0 < ρ t) (h1 : ∂ₜ a t = 0) (h2 : ∂ₜ (∂ₜ a) t = 0)\n    (hF1 : FirstOrderFriedmann a ρ k Λ G c t)\n    (hF2 : SecondOrderFriedmann a ρ (fun _ => 0) Λ G c t) :\n    0 < k",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.FriedmannEquation.einsteinStatic_unstable",
+     "kind": "lemma",
+     "line": 455,
+     "doc": "The Einstein static universe is unstable: take dust, diluting as `ρ ∝ a⁻³`, with\n`∂ₜ ∂ₜ a = 0` at `t₀`. Then at any instant `∂ₜ ∂ₜ a` has the sign of `a - a(t₀)`: a universe\nslightly larger than the static one accelerates outwards, and one slightly smaller decelerates\ninwards.",
+     "statement": "lemma einsteinStatic_unstable {a ρ : Time → ℝ} {Λ G : ℝ} {c : SpeedOfLight} {t₀ t : Time}\n    (hG : 0 < G) (hρ : 0 < ρ t₀) (ha₀ : 0 < a t₀) (ha : 0 < a t)\n    (h2 : ∂ₜ (∂ₜ a) t₀ = 0) (hF2₀ : SecondOrderFriedmann a ρ (fun _ => 0) Λ G c t₀)\n    (hF2 : SecondOrderFriedmann a ρ (fun _ => 0) Λ G c t)\n    (hdust : ρ t = ρ t₀ * (a t₀ / a t) ^ 3) :\n    0 < ∂ₜ (∂ₜ a) t ↔ a t₀ < a t",
      "sorry": false
     }
    ],
    "private": 0,
    "aliases": 0,
-   "informal": 2
+   "informal": 1
   },
   {
    "file": "Physlib/Cosmology/FLRW/SpecificCases/EinsteinDeSitter.lean",

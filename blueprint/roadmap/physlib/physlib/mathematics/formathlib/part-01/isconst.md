@@ -8,7 +8,7 @@ proof: formalized
 
 # The value of a constant function
 
-The module `Physlib.Mathematics.ForMathlib.IsConst`, [Physlib/Mathematics/ForMathlib/IsConst.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/IsConst.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.IsConst`, [Physlib/Mathematics/ForMathlib/IsConst.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/IsConst.lean): 2 declarations, 2 with a docstring.
 
 > Extract the common value of a constant function on a nonempty domain.
 
@@ -27,7 +27,7 @@ The module `Physlib.Mathematics.ForMathlib.IsConst`, [Physlib/Mathematics/ForMat
 
 ## A. The common value
 
-**`Function.IsConst.value`**, a def, [line 43](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/IsConst.lean#L43).
+**`Function.IsConst.value`**, a def, [line 43](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/IsConst.lean#L43).
 
 > The common value of a constant function on a nonempty domain.
 
@@ -35,7 +35,7 @@ The module `Physlib.Mathematics.ForMathlib.IsConst`, [Physlib/Mathematics/ForMat
 def value : β
 ```
 
-**`Function.IsConst.apply_eq_value`**, a lemma, [line 47](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/IsConst.lean#L47).
+**`Function.IsConst.apply_eq_value`**, a lemma, [line 47](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/IsConst.lean#L47).
 
 > A constant function takes its common value at every input.
 
@@ -49,4 +49,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/IsConst.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/IsConst.lean)
+- [Physlib/Mathematics/ForMathlib/IsConst.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/IsConst.lean)

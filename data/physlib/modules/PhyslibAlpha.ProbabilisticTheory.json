@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "PhyslibAlpha/ProbabilisticTheory/Algebra/Alternative.lean",
@@ -6880,7 +6880,7 @@
    "file": "PhyslibAlpha/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean",
    "module": "PhyslibAlpha.ProbabilisticTheory.CStarAlgebra.Uncertainty",
    "title": "Uncertainty relations",
-   "doc": "Cauchy–Schwarz for states and the Robertson and Robertson–Schrödinger uncertainty relations.\n\n## i. Overview\n\nA state gives the sesquilinear form `(x, y) ↦ ω(x⋆ y)`, which is the inner product of the GNS\nvectors of `x` and `y`. Cauchy–Schwarz for it, applied to centered observables, gives the\nRobertson–Schrödinger relation, and from it the Robertson relation `|ω⟨⁅a, b⁆⟩| ≤ σ_a σ_b` and the\nbound on the covariance.\n\nFor a family of observables `a : ι → Observable A`, the covariance matrix `Σ` and the matrix `Ω`\nof expectations of brackets give the matrix `Σ + iΩ` of GNS inner products of the centered\nobservables. It is a Gram matrix, and with its transpose `Σ − iΩ` it gives Robertson's relation\nfor several observables, `|det Ω| ≤ det Σ`.\n\nThe equality case: if `A` is positive definite and `‖det B‖ = det A`, the normalized `B` has all\nits eigenvalues equal to `±1`, so `(A + B) A⁻¹ (A − B) = 0`, and the kernels of `A + B` and\n`A − B` together span everything. For `A ± B = Σ ± iΩ` the two kernels have the same dimension.\nThis extends to `n` observables the equality case of two, `robertson_schrodinger_eq_iff_gram_zero`.\n\n## ii. Key results\n\n- `UnitalPositiveLinearMap.gns_cauchy_schwarz` : Cauchy–Schwarz for a state.\n- `UnitalPositiveLinearMap.robertson_schrodinger` : **the Robertson–Schrödinger uncertainty\n  relation.**\n- `UnitalPositiveLinearMap.robertson` : **the Robertson uncertainty relation.**\n- `UnitalPositiveLinearMap.covariance_cauchy_schwarz` : `|cov(a, b)| ≤ σ_a σ_b`.\n- `Matrix.PosDef.norm_det_le_re_det` : `‖det B‖ ≤ det A` when `A ± B` are positive semidefinite.\n- `Matrix.PosDef.add_mul_inv_mul_sub_eq_zero` : at equality, `(A + B) A⁻¹ (A − B) = 0`.\n- `Matrix.card_le_two_mul_finrank_ker` : at equality `|det W| = det S ≠ 0`, the kernel of\n  `S + iW` has at least half the dimension.\n- `UnitalPositiveLinearMap.robertson_det` : **Robertson's uncertainty relation for several\n  observables**, `|det Ω| ≤ det Σ`.\n\n## iii. Table of contents\n\n- A. Cauchy–Schwarz\n- B. Uncertainty relations\n- C. Equality in the uncertainty relations\n- D. Normalized variance bounds\n- E. A determinant bound for positive matrices\n  - E.1. The equality case\n- F. Several observables\n\n## iv. References\n\n* None.",
+   "doc": "Cauchy–Schwarz for states and the Robertson and Robertson–Schrödinger uncertainty relations.\n\n## i. Overview\n\nA state gives the sesquilinear form `(x, y) ↦ ω(x⋆ y)`, which is the inner product of the GNS\nvectors of `x` and `y`. Cauchy–Schwarz for it, applied to centered observables, gives the\nRobertson–Schrödinger relation, and from it the Robertson relation `|ω⟨⁅a, b⁆⟩| ≤ σ_a σ_b` and the\nbound on the covariance.\n\nFor a family of observables `a : ι → Observable A`, the covariance matrix `Σ` and the matrix `Ω`\nof expectations of brackets give the matrix `Σ + iΩ` of GNS inner products of the centered\nobservables. It is a Gram matrix, and with its transpose `Σ − iΩ` it gives Robertson's relation\nfor several observables, `|det Ω| ≤ det Σ`.\n\nThe equality case: if `A` is positive definite and `‖det B‖ = det A`, the normalized `B` has all\nits eigenvalues equal to `±1`, so `(A + B) A⁻¹ (A − B) = 0`, and the kernels of `A + B` and\n`A − B` together span everything. For `A ± B = Σ ± iΩ` the two kernels have the same dimension.\nThis extends to `n` observables the equality case of two, `robertson_schrodinger_eq_iff_gram_zero`.\n\n## ii. Key results\n\n- `UnitalPositiveLinearMap.gns_cauchy_schwarz` : Cauchy–Schwarz for a state.\n- `UnitalPositiveLinearMap.robertson_schrodinger` : **the Robertson–Schrödinger uncertainty\n  relation.**\n- `UnitalPositiveLinearMap.robertson` : **the Robertson uncertainty relation.**\n- `UnitalPositiveLinearMap.covariance_cauchy_schwarz` : `|cov(a, b)| ≤ σ_a σ_b`.\n- `Matrix.PosDef.add_mul_inv_mul_sub_eq_zero` : at equality, `(A + B) A⁻¹ (A − B) = 0`.\n- `Matrix.card_le_two_mul_finrank_ker` : at equality `|det W| = det S ≠ 0`, the kernel of\n  `S + iW` has at least half the dimension.\n- `UnitalPositiveLinearMap.robertson_det` : **Robertson's uncertainty relation for several\n  observables**, `|det Ω| ≤ det Σ`.\n\n## iii. Table of contents\n\n- A. Cauchy–Schwarz\n- B. Uncertainty relations\n- C. Equality in the uncertainty relations\n- D. Normalized variance bounds\n- E. A determinant bound for positive matrices\n  - E.1. The equality case\n- F. Several observables\n\n## iv. References\n\n* None.",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
@@ -6904,11 +6904,11 @@
      "text": "## E. A determinant bound for positive matrices"
     },
     {
-     "line": 417,
+     "line": 317,
      "text": "### E.1. The equality case"
     },
     {
-     "line": 585,
+     "line": 486,
      "text": "## F. Several observables"
     }
    ],
@@ -7074,41 +7074,9 @@
      "sorry": false
     },
     {
-     "name": "Matrix.IsHermitian.abs_eigenvalues_le_one",
-     "kind": "lemma",
-     "line": 319,
-     "doc": "The eigenvalues of a hermitian `K` with `1 − K` and `1 + K` positive semidefinite lie in\n`[−1, 1]`.",
-     "statement": "lemma IsHermitian.abs_eigenvalues_le_one {K : Matrix n n ℂ} (hK : K.IsHermitian)\n    (hm : (1 - K).PosSemidef) (hp : (1 + K).PosSemidef) (i : n) : |hK.eigenvalues i| ≤ 1",
-     "sorry": false
-    },
-    {
-     "name": "Matrix.PosDef.norm_det_le_re_det",
-     "kind": "lemma",
-     "line": 337,
-     "doc": "If `A` is positive definite, `B` hermitian and `A − B`, `A + B` positive semidefinite, then\n`‖det B‖ ≤ re (det A)`: conjugating by the normalizer of `A` puts `B` between `−1` and `1`.",
-     "statement": "lemma PosDef.norm_det_le_re_det {A B : Matrix n n ℂ} (hA : A.PosDef) (hB : B.IsHermitian)\n    (h₁ : (A - B).PosSemidef) (h₂ : (A + B).PosSemidef) : ‖B.det‖ ≤ (A.det).re",
-     "sorry": false
-    },
-    {
-     "name": "Matrix.map_ofReal_add_smul_one",
-     "kind": "lemma",
-     "line": 370,
-     "doc": "",
-     "statement": "lemma map_ofReal_add_smul_one (S : Matrix n n ℝ) (ε : ℝ) :\n    (S + ε • 1).map ((↑) : ℝ → ℂ) = S.map ((↑) : ℝ → ℂ) + (ε : ℂ) • 1",
-     "sorry": false
-    },
-    {
-     "name": "Matrix.abs_det_le_det_of_posSemidef",
-     "kind": "lemma",
-     "line": 377,
-     "doc": "For real `S` and `W`, if `S − iW` and `S + iW` are positive semidefinite then\n`|det W| ≤ det S`.",
-     "statement": "lemma abs_det_le_det_of_posSemidef {S W : Matrix n n ℝ}\n    (h₁ : (S.map ((↑) : ℝ → ℂ) - Complex.I • W.map ((↑) : ℝ → ℂ)).PosSemidef)\n    (h₂ : (S.map ((↑) : ℝ → ℂ) + Complex.I • W.map ((↑) : ℝ → ℂ)).PosSemidef) :\n    |W.det| ≤ S.det",
-     "sorry": false
-    },
-    {
      "name": "Matrix.IsHermitian.mul_self_eq_one",
      "kind": "lemma",
-     "line": 420,
+     "line": 320,
      "doc": "A hermitian `K` with eigenvalues in `[−1, 1]` and `‖det K‖ = 1` squares to the identity.",
      "statement": "lemma IsHermitian.mul_self_eq_one {K : Matrix n n ℂ} (hK : K.IsHermitian)\n    (hle : ∀ i, |hK.eigenvalues i| ≤ 1) (h1 : ‖K.det‖ = 1) : K * K = 1",
      "sorry": false
@@ -7116,7 +7084,7 @@
     {
      "name": "Matrix.PosDef.inv_eq_conjTranspose_normalizer_mul",
      "kind": "lemma",
-     "line": 450,
+     "line": 350,
      "doc": "The normalizer of a positive definite `A` is invertible, and `A⁻¹ = Tᴴ T`.",
      "statement": "lemma PosDef.inv_eq_conjTranspose_normalizer_mul {A : Matrix n n ℂ} (hA : A.PosDef) :\n    A⁻¹ = hA.normalizerᴴ * hA.normalizer",
      "sorry": false
@@ -7124,7 +7092,7 @@
     {
      "name": "Matrix.PosDef.add_mul_inv_mul_sub_eq_zero",
      "kind": "lemma",
-     "line": 466,
+     "line": 366,
      "doc": "**The equality case.** If `A` is positive definite, `B` hermitian, `A ∓ B` positive\nsemidefinite and `‖det B‖ = re (det A)`, then `(A + B) A⁻¹ (A − B) = 0`: every eigenvalue of the\nnormalized `B` is `±1`.",
      "statement": "lemma PosDef.add_mul_inv_mul_sub_eq_zero {A B : Matrix n n ℂ} (hA : A.PosDef)\n    (hB : B.IsHermitian) (h₁ : (A - B).PosSemidef) (h₂ : (A + B).PosSemidef)\n    (heq : ‖B.det‖ = (A.det).re) : (A + B) * A⁻¹ * (A - B) = 0",
      "sorry": false
@@ -7132,7 +7100,7 @@
     {
      "name": "Matrix.PosDef.card_le_finrank_ker_add_finrank_ker",
      "kind": "lemma",
-     "line": 512,
+     "line": 413,
      "doc": "At equality the kernels of `A + B` and `A − B` together have dimension at least `n`: every\nvector is `A⁻¹ (A − B) x / 2 + A⁻¹ (A + B) x / 2`.",
      "statement": "lemma PosDef.card_le_finrank_ker_add_finrank_ker {A B : Matrix n n ℂ} (hA : A.PosDef)\n    (hB : B.IsHermitian) (h₁ : (A - B).PosSemidef) (h₂ : (A + B).PosSemidef)\n    (heq : ‖B.det‖ = (A.det).re) :\n    Fintype.card n ≤ Module.finrank ℂ (LinearMap.ker (A + B).mulVecLin) +\n      Module.finrank ℂ (LinearMap.ker (A - B).mulVecLin)",
      "sorry": false
@@ -7140,7 +7108,7 @@
     {
      "name": "Matrix.finrank_ker_transpose",
      "kind": "lemma",
-     "line": 539,
+     "line": 440,
      "doc": "`G` and `Gᵀ` have kernels of the same dimension.",
      "statement": "lemma finrank_ker_transpose (G : Matrix n n ℂ) :\n    Module.finrank ℂ (LinearMap.ker Gᵀ.mulVecLin) =\n      Module.finrank ℂ (LinearMap.ker G.mulVecLin)",
      "sorry": false
@@ -7148,7 +7116,7 @@
     {
      "name": "Matrix.card_le_two_mul_finrank_ker",
      "kind": "lemma",
-     "line": 551,
+     "line": 452,
      "doc": "**Equality in Robertson's determinant relation.** Let `G = S + iW` be positive semidefinite\nwith `Gᵀ = S − iW`, for real `S` and `W`. If `|det W| = det S ≠ 0`, the kernel of `G` has at\nleast half the dimension.",
      "statement": "lemma card_le_two_mul_finrank_ker {G : Matrix n n ℂ} {S W : Matrix n n ℝ} (hG : G.PosSemidef)\n    (hGS : G = S.map ((↑) : ℝ → ℂ) + Complex.I • W.map ((↑) : ℝ → ℂ))\n    (hGT : Gᵀ = S.map ((↑) : ℝ → ℂ) - Complex.I • W.map ((↑) : ℝ → ℂ)) (hW : W.det ≠ 0)\n    (heq : |W.det| = S.det) :\n    Fintype.card n ≤ 2 * Module.finrank ℂ (LinearMap.ker G.mulVecLin)",
      "sorry": false
@@ -7156,7 +7124,7 @@
     {
      "name": "PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.covarianceMatrix",
      "kind": "def",
-     "line": 598,
+     "line": 499,
      "doc": "The covariance matrix `Σ_jk = cov(a_j, a_k)` of a family of observables.",
      "statement": "noncomputable def covarianceMatrix (ω : 𝓢[ℂ, A]) (a : ι → Observable A) : Matrix ι ι ℝ",
      "sorry": false
@@ -7164,7 +7132,7 @@
     {
      "name": "PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.bracketMatrix",
      "kind": "def",
-     "line": 602,
+     "line": 503,
      "doc": "The matrix `Ω_jk = ω⟨⁅a_j, a_k⁆⟩` of expectations of brackets of a family of observables.",
      "statement": "noncomputable def bracketMatrix (ω : 𝓢[ℂ, A]) (a : ι → Observable A) : Matrix ι ι ℝ",
      "sorry": false
@@ -7172,7 +7140,7 @@
     {
      "name": "PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.centeredGNSVector",
      "kind": "def",
-     "line": 606,
+     "line": 507,
      "doc": "The GNS vectors of the centered observables.",
      "statement": "noncomputable def centeredGNSVector (ω : 𝓢[ℂ, A]) (a : Observable A)",
      "sorry": false
@@ -7180,23 +7148,15 @@
     {
      "name": "PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.gram_centeredGNSVector",
      "kind": "lemma",
-     "line": 610,
+     "line": 511,
      "doc": "`Σ + iΩ` is the Gram matrix of the GNS vectors of the centered observables.",
      "statement": "lemma gram_centeredGNSVector (ω : 𝓢[ℂ, A]) (a : ι → Observable A) :\n    gram ℂ (fun j => centeredGNSVector ω (a j)) =\n      (covarianceMatrix ω a).map ((↑) : ℝ → ℂ) +\n        Complex.I • (bracketMatrix ω a).map ((↑) : ℝ → ℂ)",
      "sorry": false
     },
     {
-     "name": "PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.transpose_gram_centeredGNSVector",
-     "kind": "lemma",
-     "line": 621,
-     "doc": "`Σ − iΩ` is the transpose of the Gram matrix.",
-     "statement": "lemma transpose_gram_centeredGNSVector (ω : 𝓢[ℂ, A]) (a : ι → Observable A) :\n    (gram ℂ (fun j => centeredGNSVector ω (a j)))ᵀ =\n      (covarianceMatrix ω a).map ((↑) : ℝ → ℂ) -\n        Complex.I • (bracketMatrix ω a).map ((↑) : ℝ → ℂ)",
-     "sorry": false
-    },
-    {
      "name": "PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.robertson_det",
      "kind": "lemma",
-     "line": 633,
+     "line": 523,
      "doc": "**Robertson's uncertainty relation for several observables**: for every state and every\nfinite family of observables, `|det Ω| ≤ det Σ`.",
      "statement": "lemma robertson_det [Fintype ι] [DecidableEq ι] (ω : 𝓢[ℂ, A]) (a : ι → Observable A) :\n    |(bracketMatrix ω a).det| ≤ (covarianceMatrix ω a).det",
      "sorry": false
@@ -15838,7 +15798,7 @@
      "kind": "lemma",
      "line": 254,
      "doc": "Transport an unbounded spectral theorem through a Hilbert-space unitary. This is the\nrepresentation-level engine: once the theorem is proved for a multiplication model, this\nconstructor gives it for every unitarily equivalent self-adjoint operator.",
-     "statement": "lemma unitaryConj {H' : Type*} [NormedAddCommGroup H'] [InnerProductSpace ℂ H']\n    [CompleteSpace H'] (D : SelfAdjointSpectralTheorem T μS) (u : H ≃ₗᵢ[ℂ] H') :\n    SelfAdjointSpectralTheorem (LinearPMap.unitaryConj u T)\n      (WOTSpectralMeasure.unitaryConjSpectralMeasure u μS)",
+     "statement": "lemma unitaryConj {H' : Type*} [NormedAddCommGroup H'] [InnerProductSpace ℂ H']\n    [CompleteSpace H'] (D : SelfAdjointSpectralTheorem T μS) (u : H ≃ₗᵢ[ℂ] H') :\n    SelfAdjointSpectralTheorem (u.unitaryConj T)\n      (WOTSpectralMeasure.unitaryConjSpectralMeasure u μS)",
      "sorry": false
     },
     {
@@ -15846,7 +15806,7 @@
      "kind": "lemma",
      "line": 290,
      "doc": "Transport the domain-aware theorem through a Hilbert-space unitary. The only additional input\nbeyond the weak transport is the diagonal-measure equivariance lemma, which makes the\nsquare-moment domain equivariant as well.",
-     "statement": "lemma unitaryConj {H' : Type*} [NormedAddCommGroup H'] [InnerProductSpace ℂ H']\n    [CompleteSpace H'] (D : DomainAwareSelfAdjointSpectralTheorem T μS)\n    (u : H ≃ₗᵢ[ℂ] H') :\n    DomainAwareSelfAdjointSpectralTheorem (LinearPMap.unitaryConj u T)\n      (WOTSpectralMeasure.unitaryConjSpectralMeasure u μS)",
+     "statement": "lemma unitaryConj {H' : Type*} [NormedAddCommGroup H'] [InnerProductSpace ℂ H']\n    [CompleteSpace H'] (D : DomainAwareSelfAdjointSpectralTheorem T μS)\n    (u : H ≃ₗᵢ[ℂ] H') :\n    DomainAwareSelfAdjointSpectralTheorem (u.unitaryConj T)\n      (WOTSpectralMeasure.unitaryConjSpectralMeasure u μS)",
      "sorry": false
     }
    ],
@@ -31878,7 +31838,7 @@
      "text": "## C. Uncertainty relations"
     },
     {
-     "line": 191,
+     "line": 189,
      "text": "## D. Symmetric states"
     }
    ],
@@ -32014,7 +31974,7 @@
     {
      "name": "PhyslibAlpha.ProbabilisticTheory.AlgState.apply_eq_zero_of_symm",
      "kind": "lemma",
-     "line": 199,
+     "line": 197,
      "doc": "",
      "statement": "lemma apply_eq_zero_of_symm : ω (b : A) = 0",
      "sorry": false
@@ -32022,7 +31982,7 @@
     {
      "name": "PhyslibAlpha.ProbabilisticTheory.AlgState.apply_mul_eq_zero_of_symm",
      "kind": "lemma",
-     "line": 207,
+     "line": 205,
      "doc": "",
      "statement": "lemma apply_mul_eq_zero_of_symm : ω ((a : A) * b) = 0",
      "sorry": false
@@ -32030,7 +31990,7 @@
     {
      "name": "PhyslibAlpha.ProbabilisticTheory.AlgState.covariance_eq_zero_of_symm",
      "kind": "lemma",
-     "line": 216,
+     "line": 214,
      "doc": "**In a symmetric state, an even and an odd observable have covariance zero.**",
      "statement": "lemma covariance_eq_zero_of_symm : ω.covariance a b = 0",
      "sorry": false
@@ -32038,7 +31998,7 @@
     {
      "name": "PhyslibAlpha.ProbabilisticTheory.AlgState.bracket_eq_zero_of_symm",
      "kind": "lemma",
-     "line": 224,
+     "line": 222,
      "doc": "**In a symmetric state, an even and an odd observable have a bracket of expectation\nzero.**",
      "statement": "lemma bracket_eq_zero_of_symm : ω.bracket a b = 0",
      "sorry": false

@@ -8,7 +8,7 @@ proof: formalized
 
 # The Pauli tensor is the unique invariant
 
-The module `PhyslibAlpha.Relativity.Bispinors.Pauli.Basic`, [PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean): 24 declarations, 24 with a docstring.
+The module `PhyslibAlpha.Relativity.Bispinors.Pauli.Basic`, [PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean): 24 declarations, 24 with a docstring.
 
 > Up to scale, the Pauli tensor `σ^{μ α α̇}` is the only invariant with a vector, a left-handed and a
 > right-handed Weyl index.
@@ -56,7 +56,7 @@ The module `PhyslibAlpha.Relativity.Bispinors.Pauli.Basic`, [PhyslibAlpha/Relati
 
 ## A. The Pauli matrices as an equivariant map
 
-**`Lorentz.ComplexVector.contrToLeftRightLinear`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L90).
+**`Lorentz.ComplexVector.contrToLeftRightLinear`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L90).
 
 > The covariant Pauli matrices as a map `e_μ ↦ σ_μ` from complex four-vectors to a left- and a
 > right-handed Weyl index.
@@ -65,7 +65,7 @@ The module `PhyslibAlpha.Relativity.Bispinors.Pauli.Basic`, [PhyslibAlpha/Relati
 def contrToLeftRightLinear : ComplexVector →ₗ[ℂ] LeftHandedWeyl ⊗[ℂ] RightHandedWeyl
 ```
 
-**`Lorentz.ComplexVector.contrToLeftRightLinear_basis`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L94).
+**`Lorentz.ComplexVector.contrToLeftRightLinear_basis`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L94).
 
 > The basis vector `e_μ` is sent to the lowered Pauli matrix `σ_μ`.
 
@@ -74,7 +74,7 @@ lemma contrToLeftRightLinear_basis (μ : Fin 1 ⊕ Fin 3) :
     contrToLeftRightLinear (ComplexVector.basis μ) = leftRightToMatrix.symm (pauliLower μ)
 ```
 
-**`Lorentz.ComplexVector.contrToLeftRightLinear_rep`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L99).
+**`Lorentz.ComplexVector.contrToLeftRightLinear_rep`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L99).
 
 > The covariant Pauli matrices move as a covariant vector, so `e_μ ↦ σ_μ` is equivariant.
 
@@ -85,7 +85,7 @@ lemma contrToLeftRightLinear_rep (M : SL(2,ℂ)) (v : ComplexVector) :
         (contrToLeftRightLinear v)
 ```
 
-**`Lorentz.ComplexVector.contrToLeftRight`**, a def, [line 121](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L121).
+**`Lorentz.ComplexVector.contrToLeftRight`**, a def, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L121).
 
 > The covariant Pauli matrices as an intertwining map `e_μ ↦ σ_μ` from complex four-vectors to
 > a left- and a right-handed Weyl index.
@@ -95,7 +95,7 @@ def contrToLeftRight :
     ComplexVector.SL2CRep.IntertwiningMap (LeftHandedWeyl.rep.tprod RightHandedWeyl.rep)
 ```
 
-**`Lorentz.ComplexVector.contrToLeftRight_basis`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L126).
+**`Lorentz.ComplexVector.contrToLeftRight_basis`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L126).
 
 > The basis vector `e_μ` is sent to the lowered Pauli matrix `σ_μ`.
 
@@ -104,7 +104,7 @@ lemma contrToLeftRight_basis (μ : Fin 1 ⊕ Fin 3) :
     contrToLeftRight (ComplexVector.basis μ) = leftRightToMatrix.symm (pauliLower μ)
 ```
 
-**`Lorentz.ComplexVector.contrToLeftRight_surjective`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L132).
+**`Lorentz.ComplexVector.contrToLeftRight_surjective`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L132).
 
 > The covariant Pauli matrices span the `2 × 2` matrices, by the Fierz completeness relation,
 > so `e_μ ↦ σ_μ` is onto.
@@ -115,7 +115,7 @@ lemma contrToLeftRight_surjective : Function.Surjective contrToLeftRight
 
 ## B. The metric goes to the Pauli tensor
 
-**`Lorentz.ComplexVector.lTensor_contrToLeftRight_metricVal`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L163).
+**`Lorentz.ComplexVector.lTensor_contrToLeftRight_metricVal`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L163).
 
 > Applying `e_μ ↦ σ_μ` to the second index of the metric `η^{μν}` gives the Pauli tensor. The
 > lowering in `σ_μ` cancels the metric.
@@ -128,7 +128,7 @@ lemma lTensor_contrToLeftRight_metricVal :
 
 ## C. The Pauli tensor is the unique invariant
 
-**`Lorentz.ComplexVector.contrToLeftRight_bijective`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L178).
+**`Lorentz.ComplexVector.contrToLeftRight_bijective`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L178).
 
 > The map `e_μ ↦ σ_μ` is bijective: it is onto, between spaces of dimension four.
 
@@ -136,7 +136,7 @@ lemma lTensor_contrToLeftRight_metricVal :
 lemma contrToLeftRight_bijective : Function.Bijective contrToLeftRight
 ```
 
-**`Lorentz.ComplexVector.invariants_tprod_eq_span_pauliVal`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L195).
+**`Lorentz.ComplexVector.invariants_tprod_eq_span_pauliVal`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L195).
 
 > The `SL(2,ℂ)`-invariants of `ComplexVector ⊗ (LeftHandedWeyl ⊗ RightHandedWeyl)` are the line
 > through the Pauli tensor `σ^{μ α α̇}`. The bijection `id ⊗ contrToLeftRight` carries the
@@ -174,7 +174,7 @@ lemma invariants_tprod_eq_span_pauliVal :
 
 ### D.1. The invariant tensors
 
-**`Lorentz.ComplexVector.toTensor_SL2CRep_tprod`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L250).
+**`Lorentz.ComplexVector.toTensor_SL2CRep_tprod`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L250).
 
 > The equivalence `toTensor` carries the action of `SL(2, ℂ)` on
 > `ComplexVector ⊗ (LeftHandedWeyl ⊗ RightHandedWeyl)` to the action on tensors.
@@ -186,7 +186,7 @@ lemma ComplexVector.toTensor_SL2CRep_tprod (g : SL(2,ℂ))
       = g • toTensor x
 ```
 
-**`Lorentz.pauliTensor`**, a def, [line 267](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L267).
+**`Lorentz.pauliTensor`**, a def, [line 267](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L267).
 
 > The Pauli tensor `σ^{μ α α̇}` as a tensor of `ℂT[.up, .upL, .upR]`, the tensor
 > `toTensor pauliVal` with its colours `Fin.append ![.up] (Fin.append ![.upL] ![.upR])` relabelled
@@ -196,7 +196,7 @@ lemma ComplexVector.toTensor_SL2CRep_tprod (g : SL(2,ℂ))
 noncomputable def pauliTensor : ℂT[.up, .upL, .upR]
 ```
 
-**`complexLorentzTensor.invariants_up_upL_upR_eq_span_pauli`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L274).
+**`complexLorentzTensor.invariants_up_upL_upR_eq_span_pauli`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L274).
 
 > The invariant tensors with a four-vector index and a left-right Weyl pair are the line
 > through the Pauli tensor. The equivalence `toTensor` carries the invariants of the tensor
@@ -208,7 +208,7 @@ lemma _root_.complexLorentzTensor.invariants_up_upL_upR_eq_span_pauli :
     (complexLorentzTensor.tensorRep ![.up, .upL, .upR]).invariants = ℂ ∙ pauliTensor
 ```
 
-**`Lorentz.invariantReductionToPauliVal`**, a def, [line 289](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L289).
+**`Lorentz.invariantReductionToPauliVal`**, a def, [line 289](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L289).
 
 > For an equivariant map `f` out of the tensors with the indices of the Pauli tensor, the
 > Lorentz invariants of the range of `f` reduce to the span of the image `f pauliTensor` of the
@@ -229,7 +229,7 @@ noncomputable def invariantReductionToPauliVal {B : Type*} [AddCommGroup B] [Mod
 > of the Pauli tensor. Composing with it gives an equivariant map with the same range out of the
 > latter, and section D.1 applies.
 
-**`Lorentz.dualWeylMap`**, a def, [line 311](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L311).
+**`Lorentz.dualWeylMap`**, a def, [line 311](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L311).
 
 > Dualising the two Weyl indices of a tensor with the indices of the Pauli tensor, the dual
 > indices listed in the order of `ℂT[.up, .downR, .downL]`.
@@ -238,7 +238,7 @@ noncomputable def invariantReductionToPauliVal {B : Type*} [AddCommGroup B] [Mod
 noncomputable def dualWeylMap : ℂT[.up, .upL, .upR] →ₗ[ℂ] ℂT[.up, .downR, .downL]
 ```
 
-**`Lorentz.dualWeylMap_equivariant`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L317).
+**`Lorentz.dualWeylMap_equivariant`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L317).
 
 > Dualising the Weyl indices commutes with the action of `SL(2,ℂ)`.
 
@@ -247,7 +247,7 @@ lemma dualWeylMap_equivariant (g : SL(2,ℂ)) (t : ℂT[.up, .upL, .upR]) :
     dualWeylMap (g • t) = g • dualWeylMap t
 ```
 
-**`Lorentz.dualWeylMap_surjective`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L326).
+**`Lorentz.dualWeylMap_surjective`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L326).
 
 > Dualising the Weyl indices is surjective. The dualisations are inverted by raising the
 > indices again, and the relabelling by its inverse.
@@ -256,7 +256,7 @@ lemma dualWeylMap_equivariant (g : SL(2,ℂ)) (t : ℂT[.up, .upL, .upR]) :
 lemma dualWeylMap_surjective : Function.Surjective dualWeylMap
 ```
 
-**`Lorentz.isEquivariant_comp_dualWeylMap`**, a lemma, [line 343](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L343).
+**`Lorentz.isEquivariant_comp_dualWeylMap`**, a lemma, [line 343](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L343).
 
 > Composing with the dualisation of the Weyl indices gives an equivariant map out of the
 > tensors with the indices of the Pauli tensor.
@@ -266,7 +266,7 @@ lemma isEquivariant_comp_dualWeylMap :
     complexLorentzTensor.IsEquivariant ![.up, .upL, .upR] repLorentz (f ∘ₗ dualWeylMap)
 ```
 
-**`Lorentz.range_comp_dualWeylMap`**, a lemma, [line 349](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L349).
+**`Lorentz.range_comp_dualWeylMap`**, a lemma, [line 349](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L349).
 
 > Composing with the dualisation of the Weyl indices does not change the range.
 
@@ -274,7 +274,7 @@ lemma isEquivariant_comp_dualWeylMap :
 lemma range_comp_dualWeylMap : LinearMap.range (f ∘ₗ dualWeylMap) = LinearMap.range f
 ```
 
-**`Lorentz.invariantReductionToPauliValDualWeyl`**, a def, [line 356](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L356).
+**`Lorentz.invariantReductionToPauliValDualWeyl`**, a def, [line 356](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L356).
 
 > The Lorentz invariants of the range of `f` reduce to the span of the image
 > `f (dualWeylMap pauliTensor)` of the Pauli tensor with dual Weyl indices, the kinetic term of a
@@ -292,7 +292,7 @@ noncomputable def invariantReductionToPauliValDualWeyl :
 > `liftComponents (T ∘ dualIndexEquiv)` sends `e_μ ⊗ e_α' ⊗ e_α` to `T (μ, α, α')`. It is
 > equivariant when the vectors are moved as the basis tensors are.
 
-**`Lorentz.dualIndexEquiv`**, a def, [line 384](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L384).
+**`Lorentz.dualIndexEquiv`**, a def, [line 384](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L384).
 
 > The component indices of a tensor of `ℂT[.up, .downR, .downL]`, as a four-vector index, a
 > dual left-handed and a dual right-handed Weyl index.
@@ -302,7 +302,7 @@ def dualIndexEquiv : ComponentIdx (S := complexLorentzTensor) ![.up, .downR, .do
     (Fin 1 ⊕ Fin 3) × Fin 2 × Fin 2
 ```
 
-**`Lorentz.isEquivariant_liftComponents_upDownRDownL`**, a lemma, [line 396](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L396).
+**`Lorentz.isEquivariant_liftComponents_upDownRDownL`**, a lemma, [line 396](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L396).
 
 > The map of a family relabelled by `dualIndexEquiv` is equivariant when `T (μ, α, α')` is moved
 > as `T^μ{}_{α α'}`, the vector index by the Lorentz matrix, the dual left index by `(g⁻¹)ᵀ` and
@@ -319,7 +319,7 @@ lemma isEquivariant_liftComponents_upDownRDownL
       (liftComponents (T ∘ dualIndexEquiv))
 ```
 
-**`Lorentz.invariantReductionToPauliValDualWeylOfComponents`**, a def, [line 417](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L417).
+**`Lorentz.invariantReductionToPauliValDualWeylOfComponents`**, a def, [line 417](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L417).
 
 > For a family whose map is equivariant, the Lorentz invariants of the span of the family
 > reduce to the span of the image under `liftComponents (T ∘ dualIndexEquiv)` of the Pauli tensor
@@ -343,7 +343,7 @@ noncomputable def invariantReductionToPauliValDualWeylOfComponents
 > plain Lorentz law. A one-index family of one chirality times a once-derived family of the other
 > is an equivariant map out of `ℂT[.up, .downR, .downL]`, in either order.
 
-**`Lorentz.isEquivariant_upDownRDownL_mul`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L453).
+**`Lorentz.isEquivariant_upDownRDownL_mul`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L453).
 
 > An undotted family times a once-derived dotted one is an equivariant map out of
 > `ℂT[.up, .downR, .downL]`, the derivative supplying the four-vector index.
@@ -357,7 +357,7 @@ lemma isEquivariant_upDownRDownL_mul {X : Fin 2 → B} {Y : (Fin 1 ⊕ Fin 3) �
       (liftComponents ((fun p => X p.2.1 * Y p.1 p.2.2) ∘ dualIndexEquiv))
 ```
 
-**`Lorentz.isEquivariant_upDownRDownL_mul_swap`**, a lemma, [line 473](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L473).
+**`Lorentz.isEquivariant_upDownRDownL_mul_swap`**, a lemma, [line 473](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean#L473).
 
 > A dotted family times a once-derived undotted one is an equivariant map out of
 > `ℂT[.up, .downR, .downL]`, the two spinor slots exchanged.
@@ -386,4 +386,4 @@ lemma isEquivariant_upDownRDownL_mul_swap {X : Fin 2 → B} {Y : (Fin 1 ⊕ Fin 
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean)
+- [PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/Pauli/Basic.lean)

@@ -1,0 +1,144 @@
+{
+ "schema": "trough-physlib/v1",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "modules": [
+  {
+   "file": "PhyslibAlpha/Cosmology/FLRW/LinearGrowth.lean",
+   "module": "PhyslibAlpha.Cosmology.FLRW.LinearGrowth",
+   "title": "Linear growth of matter perturbations",
+   "doc": "## i. Overview\n\nLet `ρ` be the mean density of pressureless matter in an FLRW universe and `δ = δρ / ρ` the\ndensity contrast, the fractional overdensity relative to that mean. On scales much smaller than\nthe Hubble radius `c / H`, where Newtonian gravity applies, a small `δ` obeys the linear growth\nequation `δ̈ + 2 H δ̇ = 4 π G ρ δ`. The term `2 H δ̇` is the Hubble drag: the expansion slows the\ncollapse of an overdensity.\n\nIn the Einstein-de Sitter universe, `a ∝ t^(2/3)`, `H = 2 / (3 t)` and `4 π G ρ = 2 / (3 t²)`.\nA power law `δ ∝ t^n` then solves the growth equation exactly when `n = 2/3` or `n = -1`. The\nfirst is the growing mode `δ ∝ a`, the second the decaying mode `δ ∝ t⁻¹`. So in a\nmatter-dominated universe perturbations grow only as a power of the scale factor, not\nexponentially, and at late times only the growing mode survives.\n\n## ii. Key results\n\n- `GrowthEquation`: the linear growth equation `δ̈ + 2 H δ̇ = 4 π G ρ δ`.\n- `growthEquation_einsteinDeSitter_powerLaw_iff`: in the Einstein-de Sitter universe,\n  `δ ∝ t^n` solves the growth equation if and only if `n = 2/3` or `n = -1`.\n- `growthEquation_einsteinDeSitter_growingMode`: the growing mode `δ ∝ a`.\n- `growthEquation_einsteinDeSitter_decayingMode`: the decaying mode `δ ∝ t⁻¹`.\n- `deriv_hubbleConstant_of_friedmannSolution`: `Ḣ = -4 π G (ρ + p / c²) + k c² / a²`.\n- `growthEquation_hubbleConstant`: with dust and a cosmological constant, the Hubble parameter\n  `H` solves the growth equation; in the matter era it is the decaying mode.\n- `growthEquation_reductionOfOrder`: reduction of order, a second solution `δ u` with\n  `u̇ = 1 / (a² δ²)`.\n- `growthEquation_hubbleConstant_mul`: with dust and a cosmological constant, `H u` with\n  `u̇ = 1 / (a H)²` solves the growth equation. This is the form of Heath's growing mode; that it\n  grows is not proved here.\n- `MeszarosEquation`, `meszarosEquation_growingMode`: in a universe of matter and radiation, the\n  matter density contrast as a function of `y = a / a_eq` has the growing mode `δ ∝ 1 + 3y/2`.\n- `growthEquation_iff_meszarosEquation`: the Mészáros equation is the linear growth equation\n  written in the variable `y`.\n\n## iii. Table of contents\n\n- A. The linear growth equation\n- B. Growth in the Einstein-de Sitter universe\n- C. Growth through matter-radiation equality: the Mészáros equation\n- D. The decaying mode with dust and a cosmological constant\n- E. The growing mode by reduction of order\n\n## iv. References\n\n* D. Tong, Lectures on Cosmology, Section 3.1.4, pages 141-142,\n  https://davidtong.org/pdfs/teaching/cosmology/cosmo3.pdf#page=14 [ref: tong_cosmology]\n* P. Mészáros, The behaviour of point masses in an expanding cosmological substratum,\n  Astronomy and Astrophysics 37 (1974) 225. [ref: meszaros_1974]\n* D. J. Heath, The growth of density perturbations in zero pressure Friedmann-Lemaître\n  universes, Monthly Notices of the Royal Astronomical Society 179 (1977) 351,\n  https://doi.org/10.1093/mnras/179.3.351, free at\n  https://ui.adsabs.harvard.edu/abs/1977MNRAS.179..351H [ref: heath_1977]",
+   "copyright": "2026 Elijah Cavan",
+   "sections": [
+    {
+     "line": 75,
+     "text": "## A. The linear growth equation"
+    },
+    {
+     "line": 87,
+     "text": "## B. Growth in the Einstein-de Sitter universe"
+    },
+    {
+     "line": 132,
+     "text": "## C. Growth through matter-radiation equality: the Mészáros equation\n\nIn a flat universe of matter and radiation, take as variable the scale factor in units of its\nvalue at matter-radiation equality, `y = a / a_eq`. Well inside the horizon the radiation is\nsmooth, and the matter density contrast obeys the Mészáros equation\n`δ'' + (2 + 3y) / (2y (1 + y)) δ' - 3 / (2y (1 + y)) δ = 0`, where `'` is `d / dy`.\nIts growing mode is `δ ∝ 1 + 3y/2`: deep in the radiation era (`y ≪ 1`) the density contrast\nbarely grows, and between `y = 0` and equality it grows only by a factor `5/2`. This is the\nMészáros effect. Well after equality (`y ≫ 1`), `δ ∝ y ∝ a` as in the Einstein-de Sitter\nuniverse.\n\nThe Mészáros equation follows from `GrowthEquation` by changing variable from `t` to `y`, using\n`ẏ = H y`, `ÿ = (ä / a) y` and the two Friedmann equations for matter and radiation."
+    },
+    {
+     "line": 244,
+     "text": "## D. The decaying mode with dust and a cosmological constant\n\nFor any solution of the Friedmann equations, `Ḣ = -4 π G (ρ + p / c²) + k c² / a²`. For an\nFLRW universe filled with dust and a cosmological constant, of any spatial curvature,\ndifferentiating once more and using the continuity equation `ρ̇ = -3 H ρ` of dust shows that the\nHubble parameter `H` itself solves the linear growth equation. In an expanding universe with\n`k ≤ 0`, `H` decreases, and during matter domination it is the decaying mode `H ∝ t⁻¹` of the\nEinstein-de Sitter universe. A second solution follows by reduction of order (section E)."
+    },
+    {
+     "line": 315,
+     "text": "## E. The growing mode by reduction of order\n\nGiven one solution `δ₁` of the linear growth equation, a second one is `δ₁ u`, where\n`u̇ = 1 / (a² δ₁²)`. With dust and a cosmological constant, taking `δ₁ = H` from section D gives\n`D = H u` with `u̇ = 1 / (a H)²`. Since `u` is fixed only up to a constant, `D` is fixed only up to\nadding a multiple of `H`. Taking `u = ∫ dt / (a H)²` from the Big Bang gives Heath's closed form\nfor the growing mode in these universes; here only the fact that `H u` is a solution is proved."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.GrowthEquation",
+     "kind": "def",
+     "line": 84,
+     "doc": "The linear growth equation `δ̈ + 2 H δ̇ = 4 π G ρ δ` at time `t` for the density contrast `δ`\nof pressureless matter with mean density `ρ`, in an FLRW universe with scale factor `a`. Like\n`FirstOrderFriedmann`, it takes the scale factor and density as plain functions of time.",
+     "statement": "def GrowthEquation (a δ ρ : Time → ℝ) (G : ℝ) (t : Time) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.growthEquation_einsteinDeSitter_powerLaw_iff",
+     "kind": "lemma",
+     "line": 98,
+     "doc": "In a matter-dominated (Einstein-de Sitter) universe, a density contrast growing as a power of\ncosmic time, `δ = (t / t₀)^n`, solves the growth equation at `t > 0` only for the exponents of\nthe growing mode `n = 2/3` and the decaying mode `n = -1`. Here `ρ = 1 / (6 π G t²)` is the\nEinstein-de Sitter dust density, as in\n`einsteinDeSitterScaleFactor_firstOrderFriedmann`.",
+     "statement": "lemma growthEquation_einsteinDeSitter_powerLaw_iff {t₀ : Time} {G n : ℝ} (ht₀ : 0 < t₀.val)\n    (hG : 0 < G) {t : Time} (ht : 0 < t.val) :\n    GrowthEquation (einsteinDeSitterScaleFactor t₀) (fun s => (s.val / t₀.val) ^ n)\n      (fun s => 1 / (6 * π * G * s.val ^ 2)) G t ↔ n = 2 / 3 ∨ n = -1",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.growthEquation_einsteinDeSitter_growingMode",
+     "kind": "lemma",
+     "line": 118,
+     "doc": "The growing mode: in the Einstein-de Sitter universe the density contrast `δ ∝ a` solves the\ngrowth equation, so perturbations grow in step with the scale factor.",
+     "statement": "lemma growthEquation_einsteinDeSitter_growingMode {t₀ : Time} {G : ℝ} (ht₀ : 0 < t₀.val)\n    (hG : 0 < G) {t : Time} (ht : 0 < t.val) :\n    GrowthEquation (einsteinDeSitterScaleFactor t₀) (einsteinDeSitterScaleFactor t₀)\n      (fun s => 1 / (6 * π * G * s.val ^ 2)) G t",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.growthEquation_einsteinDeSitter_decayingMode",
+     "kind": "lemma",
+     "line": 126,
+     "doc": "The decaying mode: in the Einstein-de Sitter universe the density contrast `δ ∝ t⁻¹` solves\nthe growth equation.",
+     "statement": "lemma growthEquation_einsteinDeSitter_decayingMode {t₀ : Time} {G : ℝ} (ht₀ : 0 < t₀.val)\n    (hG : 0 < G) {t : Time} (ht : 0 < t.val) :\n    GrowthEquation (einsteinDeSitterScaleFactor t₀) (fun s => (s.val / t₀.val) ^ (-1 : ℝ))\n      (fun s => 1 / (6 * π * G * s.val ^ 2)) G t",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.MeszarosEquation",
+     "kind": "def",
+     "line": 152,
+     "doc": "The Mészáros equation `δ'' + (2 + 3y) / (2y (1 + y)) δ' - 3 / (2y (1 + y)) δ = 0` at\n`y = a / a_eq` for the matter density contrast `δ` as a function of `y`.",
+     "statement": "def MeszarosEquation (δ : ℝ → ℝ) (y : ℝ) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.meszarosEquation_growingMode",
+     "kind": "lemma",
+     "line": 157,
+     "doc": "The growing mode `δ = 1 + 3y/2` solves the Mészáros equation for `y > 0`.",
+     "statement": "lemma meszarosEquation_growingMode {y : ℝ} (hy : 0 < y) :\n    MeszarosEquation (fun y => 1 + 3 * y / 2) y",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.deriv_comp_scaleFactor_div",
+     "kind": "lemma",
+     "line": 170,
+     "doc": "The chain rule for a function `D` of `y = a / a_eq`: the time derivative of `D(a(t) / a_eq)`\nis `D'(y) ȧ / a_eq`.",
+     "statement": "lemma deriv_comp_scaleFactor_div {U : FLRW} {D : ℝ → ℝ} {aeq : ℝ} (haeq : 0 < aeq)\n    (hD : DifferentiableOn ℝ D (Set.Ioi 0)) {t : Time} (ht : t ∈ U.I) :\n    ∂ₜ (fun s => D (U.a s / aeq)) t = deriv D (U.a t / aeq) * (∂ₜ U.a t / aeq)",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.deriv_deriv_comp_scaleFactor_div",
+     "kind": "lemma",
+     "line": 179,
+     "doc": "The chain rule for a function `D` of `y = a / a_eq`: the second time derivative of\n`D(a(t) / a_eq)` is `D''(y) (ȧ / a_eq)² + D'(y) ä / a_eq`.",
+     "statement": "lemma deriv_deriv_comp_scaleFactor_div {U : FLRW} {D : ℝ → ℝ} {aeq : ℝ} (haeq : 0 < aeq)\n    (hD : DifferentiableOn ℝ D (Set.Ioi 0)) (hD' : DifferentiableOn ℝ (deriv D) (Set.Ioi 0))\n    {t : Time} (ht : t ∈ U.I) :\n    ∂ₜ (∂ₜ (fun s => D (U.a s / aeq))) t = deriv (deriv D) (U.a t / aeq) *\n      (∂ₜ U.a t / aeq) ^ 2 + deriv D (U.a t / aeq) * (∂ₜ (∂ₜ U.a) t / aeq)",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.growthEquation_iff_meszarosEquation",
+     "kind": "lemma",
+     "line": 202,
+     "doc": "In a flat FLRW universe of matter and radiation, with no cosmological constant, the growth\nequation for the density contrast `δ(t) = D(a(t) / a_eq)` is equivalent to the Mészáros\nequation for `D` at `y = a / a_eq`. Here `a_eq` is the scale factor at matter-radiation\nequality, where matter and radiation both have density `ρ_eq`, so that the matter density is\n`ρ_eq y⁻³` and the radiation density is `ρ_eq y⁻⁴`, with pressure `ρ_eq y⁻⁴ c² / 3`.",
+     "statement": "lemma growthEquation_iff_meszarosEquation {U : FLRW} {F : CosmicFluid} {G aeq ρe : ℝ}\n    {c : SpeedOfLight} {ρ : Time → ℝ} {D : ℝ → ℝ} (h : U.FriedmannSolution F 0 G c)\n    (hk : U.geometry.curvature = 0) (haeq : 0 < aeq) (hGρ : 0 < G * ρe)\n    (hD : DifferentiableOn ℝ D (Set.Ioi 0)) (hD' : DifferentiableOn ℝ (deriv D) (Set.Ioi 0))\n    {t : Time} (ht : t ∈ U.I)\n    (hF : F.ρ t = ρe * ((aeq / U.a t) ^ 3 + (aeq / U.a t) ^ 4))\n    (hp : F.p t = ρe * (aeq / U.a t) ^ 4 * (c : ℝ) ^ 2 / 3)\n    (hρ : ρ t = ρe * (aeq / U.a t) ^ 3) :\n    GrowthEquation U.a (fun s => D (U.a s / aeq)) ρ G t ↔ MeszarosEquation D (U.a t / aeq)",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.deriv_hubbleConstant_of_friedmannSolution",
+     "kind": "lemma",
+     "line": 260,
+     "doc": "For an FLRW model that solves the Friedmann equations,\n`Ḣ = -4 π G (ρ + p / c²) + k c² / a²` on the interval of the model, with `k` the curvature\nparameter.",
+     "statement": "lemma deriv_hubbleConstant_of_friedmannSolution {U : FLRW} {F : CosmicFluid} {Λ G : ℝ}\n    {c : SpeedOfLight} (h : U.FriedmannSolution F Λ G c) {t : Time} (ht : t ∈ U.I) :\n    ∂ₜ (hubbleConstant U.a) t = -(4 * π * G * (F.ρ t + F.p t / (c : ℝ) ^ 2)) +\n      U.geometry.curvature * (c : ℝ) ^ 2 / U.a t ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.growthEquation_hubbleConstant",
+     "kind": "lemma",
+     "line": 280,
+     "doc": "In an FLRW model filled with dust that solves the Friedmann equations with a cosmological\nconstant, the Hubble parameter `H` solves the linear growth equation for the density contrast.\nIn an expanding universe with `k ≤ 0` it decreases, and in the matter era it is the decaying\nmode `∝ t⁻¹`.",
+     "statement": "lemma growthEquation_hubbleConstant {U : FLRW} {F : CosmicFluid} {Λ G : ℝ} {c : SpeedOfLight}\n    (h : U.FriedmannSolution F Λ G c) (hp : F.p = fun _ => 0) (hG : G ≠ 0)\n    (hdρ : DifferentiableOn ℝ F.ρ U.I) {t : Time} (ht : t ∈ U.I) :\n    GrowthEquation U.a (hubbleConstant U.a) F.ρ G t",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.growthEquation_reductionOfOrder",
+     "kind": "lemma",
+     "line": 330,
+     "doc": "Reduction of order: one solution `δ` of the linear growth equation gives a second one `δ u`,\nwhere the function of time `u` has `u̇ = 1 / (a² δ²)`. This holds on an open set `S` of times\non which the scale factor `a` and `δ` are nonzero.",
+     "statement": "lemma growthEquation_reductionOfOrder {a δ ρ u : Time → ℝ} {G : ℝ} {S : Set Time}\n    (hS : IsOpen S) (ha_diff : DifferentiableOn ℝ a S) (hdδ : DifferentiableOn ℝ δ S)\n    (hdδ' : DifferentiableOn ℝ (∂ₜ δ) S) (hu : ∀ s ∈ S, ∂ₜ u s = 1 / (a s ^ 2 * δ s ^ 2))\n    (ha : ∀ s ∈ S, a s ≠ 0) (hδ : ∀ s ∈ S, δ s ≠ 0) {t : Time} (ht : t ∈ S)\n    (h : GrowthEquation a δ ρ G t) : GrowthEquation a (fun s => δ s * u s) ρ G t",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.LinearGrowth.growthEquation_hubbleConstant_mul",
+     "kind": "lemma",
+     "line": 383,
+     "doc": "The second mode from the Hubble parameter: with dust and a cosmological constant, if the\nfunction of time `u` has `u̇ = 1 / (a H)²`, then `H u` solves the linear growth equation, on an\nopen set `S` of times where `H ≠ 0`. With `u = ∫ dt / (a H)²` from the Big Bang this is Heath's\ngrowing mode `D = H ∫ dt / (a H)²`; other choices of `u` add a multiple of the solution `H`.",
+     "statement": "lemma growthEquation_hubbleConstant_mul {U : FLRW} {F : CosmicFluid} {Λ G : ℝ}\n    {c : SpeedOfLight} (h : U.FriedmannSolution F Λ G c) (hp : F.p = fun _ => 0) (hG : G ≠ 0)\n    (hdρ : DifferentiableOn ℝ F.ρ U.I) {u : Time → ℝ} {S : Set Time} (hS : IsOpen S)\n    (hS_sub : S ⊆ U.I) (hH : ∀ s ∈ S, hubbleConstant U.a s ≠ 0)\n    (hu : ∀ s ∈ S, ∂ₜ u s = 1 / (U.a s ^ 2 * hubbleConstant U.a s ^ 2)) {t : Time}\n    (ht : t ∈ S) : GrowthEquation U.a (fun s => hubbleConstant U.a s * u s) F.ρ G t",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  }
+ ]
+}

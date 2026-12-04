@@ -8,7 +8,7 @@ proof: formalized
 
 # The complex tensor species of `SU(N)`
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.TensorSpecies`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean): 36 declarations, 27 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.TensorSpecies`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean): 36 declarations, 27 with a docstring.
 
 > The tensors of `SU(N)` with fundamental, anti-fundamental and adjoint indices.
 
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Te
 
 ## A. The colors and the carriers
 
-**`suTensor.Color`**, an inductive, [line 80](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L80).
+**`suTensor.Color`**, an inductive, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L80).
 
 > The colors of the complex tensors of `SU(N)`.
 
@@ -67,7 +67,7 @@ inductive Color
   deriving DecidableEq
 ```
 
-**`suTensor.modules`**, an abbrev, [line 92](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L92).
+**`suTensor.modules`**, an abbrev, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L92).
 
 > The carriers of the three colors.
 
@@ -75,19 +75,19 @@ inductive Color
 abbrev modules : Color → Type
 ```
 
-**`suTensor.modulesAddCommGroup`**, an instance, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L97).
+**`suTensor.modulesAddCommGroup`**, an instance, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L97).
 
 ```lean
 noncomputable instance modulesAddCommGroup : ∀ c, AddCommGroup (modules N c)
 ```
 
-**`suTensor.modulesModule`**, an instance, [line 102](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L102).
+**`suTensor.modulesModule`**, an instance, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L102).
 
 ```lean
 noncomputable instance modulesModule : ∀ c, Module ℂ (modules N c)
 ```
 
-**`suTensor.basisIdx`**, an abbrev, [line 109](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L109).
+**`suTensor.basisIdx`**, an abbrev, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L109).
 
 > The labels of the basis vectors, `Fin N` for the fundamental and anti-fundamental colors,
 > and the labels of the generalized Gell-Mann matrices for the adjoint.
@@ -96,19 +96,19 @@ noncomputable instance modulesModule : ∀ c, Module ℂ (modules N c)
 abbrev basisIdx : Color → Type
 ```
 
-**`suTensor.basisIdxFintype`**, an instance, [line 114](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L114).
+**`suTensor.basisIdxFintype`**, an instance, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L114).
 
 ```lean
 instance basisIdxFintype : ∀ c, Fintype (basisIdx N c)
 ```
 
-**`suTensor.basisIdxDecidableEq`**, an instance, [line 119](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L119).
+**`suTensor.basisIdxDecidableEq`**, an instance, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L119).
 
 ```lean
 instance basisIdxDecidableEq : ∀ c, DecidableEq (basisIdx N c)
 ```
 
-**`suTensor.basis`**, an abbrev, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L126).
+**`suTensor.basis`**, an abbrev, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L126).
 
 > The bases of the carriers, the standard basis for the fundamental and anti-fundamental colors,
 > and the generalized Gell-Mann matrices for the adjoint.
@@ -119,7 +119,7 @@ noncomputable abbrev basis : (c : Color) → Basis (basisIdx N c) ℂ (modules N
 
 ## B. The representations
 
-**`suTensor.fundRep`**, a def, [line 138](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L138).
+**`suTensor.fundRep`**, a def, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L138).
 
 > The fundamental representation, `v ↦ g v`.
 
@@ -127,7 +127,7 @@ noncomputable abbrev basis : (c : Color) → Basis (basisIdx N c) ℂ (modules N
 noncomputable def fundRep : Representation ℂ (SU N) (Fin N → ℂ)
 ```
 
-**`suTensor.antiFundRep`**, a def, [line 149](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L149).
+**`suTensor.antiFundRep`**, a def, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L149).
 
 > The anti-fundamental representation, `v ↦ (g⁻¹)ᵀ v`, the dual of the fundamental one. For
 > unitary `g`, `(g⁻¹)ᵀ` is the complex conjugate of `g`.
@@ -136,7 +136,7 @@ noncomputable def fundRep : Representation ℂ (SU N) (Fin N → ℂ)
 noncomputable def antiFundRep : Representation ℂ (SU N) (Fin N → ℂ)
 ```
 
-**`suTensor.rep`**, an abbrev, [line 159](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L159).
+**`suTensor.rep`**, an abbrev, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L159).
 
 > The representations of the three colors.
 
@@ -146,7 +146,7 @@ noncomputable abbrev rep : (c : Color) → Representation ℂ (SU N) (modules N 
 
 ## C. The contractions
 
-**`suTensor.fundContr`**, a def, [line 172](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L172).
+**`suTensor.fundContr`**, a def, [line 172](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L172).
 
 > The contraction of a fundamental against an anti-fundamental index, the dot product
 > `v ⊗ w ↦ ∑ vᵢ wᵢ`.
@@ -156,7 +156,7 @@ noncomputable def fundContr : ((fundRep N).tprod (antiFundRep N)).IntertwiningMa
     (Representation.trivial ℂ (SU N) ℂ)
 ```
 
-**`suTensor.antiFundContr`**, a def, [line 181](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L181).
+**`suTensor.antiFundContr`**, a def, [line 181](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L181).
 
 > The contraction of an anti-fundamental against a fundamental index, the dot product
 > `w ⊗ v ↦ ∑ wᵢ vᵢ`.
@@ -174,7 +174,7 @@ noncomputable def antiFundContr : ((antiFundRep N).tprod (fundRep N)).Intertwini
 > injective, so a unit is unique, and it is invariant, its transform being sent to
 > `g ∘ id ∘ g⁻¹ = id`.
 
-**`suTensor.coevalMap`**, a def, [line 208](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L208).
+**`suTensor.coevalMap`**, a def, [line 208](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L208).
 
 > The endomorphism `x ↦ ∑ contr (x ⊗ wᵢ) vᵢ` of `V` attached to `∑ wᵢ ⊗ vᵢ ∈ W ⊗ V`.
 
@@ -183,14 +183,14 @@ noncomputable def coevalMap (contr : (ρ.tprod σ).IntertwiningMap
     (Representation.trivial ℂ (SU N) ℂ)) : W ⊗[ℂ] V →ₗ[ℂ] V →ₗ[ℂ] V
 ```
 
-**`suTensor.coevalMap_tmul`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L216).
+**`suTensor.coevalMap_tmul`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L216).
 
 ```lean
 lemma coevalMap_tmul (w : W) (v x : V) :
     coevalMap contr (w ⊗ₜ v) x = contr (x ⊗ₜ w) • v
 ```
 
-**`suTensor.lid_rTensor_assoc_symm_eq_coevalMap`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L220).
+**`suTensor.lid_rTensor_assoc_symm_eq_coevalMap`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L220).
 
 > The contraction of `x` against the first factor of `U` is `coevalMap contr U x`.
 
@@ -200,7 +200,7 @@ lemma lid_rTensor_assoc_symm_eq_coevalMap (x : V) (U : W ⊗[ℂ] V) :
       ((TensorProduct.assoc ℂ V W V).symm (x ⊗ₜ[ℂ] U))) = coevalMap contr U x
 ```
 
-**`suTensor.coevalMap_injective`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L228).
+**`suTensor.coevalMap_injective`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L228).
 
 > `coevalMap` is injective when the contraction separates `W`.
 
@@ -210,7 +210,7 @@ lemma coevalMap_injective [FiniteDimensional ℂ V]
     Function.Injective (coevalMap contr)
 ```
 
-**`suTensor.coevalMap_map`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L237).
+**`suTensor.coevalMap_map`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L237).
 
 > Transforming both factors of `U` conjugates `coevalMap contr U`, by the invariance of the
 > contraction.
@@ -221,7 +221,7 @@ lemma coevalMap_map (g : SU N) (U : W ⊗[ℂ] V) :
       = ρ g ∘ₗ coevalMap contr U ∘ₗ ρ g⁻¹
 ```
 
-**`suTensor.map_eq_self_of_coevalMap_eq_id`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L252).
+**`suTensor.map_eq_self_of_coevalMap_eq_id`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L252).
 
 > An element whose `coevalMap` is the identity is invariant, when the contraction separates
 > `W`.
@@ -233,7 +233,7 @@ lemma map_eq_self_of_coevalMap_eq_id [FiniteDimensional ℂ V]
     TensorProduct.map (σ g) (ρ g) U = U
 ```
 
-**`suTensor.unitOf`**, a def, [line 262](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L262).
+**`suTensor.unitOf`**, a def, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L262).
 
 > The unit intertwining map `a ↦ a • U` of an invariant element `U ∈ W ⊗ V`.
 
@@ -242,14 +242,14 @@ noncomputable def unitOf {U : W ⊗[ℂ] V} (hU : ∀ g : SU N, TensorProduct.ma
     (Representation.trivial ℂ (SU N) ℂ).IntertwiningMap (σ.tprod ρ)
 ```
 
-**`suTensor.unitOf_apply`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L271).
+**`suTensor.unitOf_apply`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L271).
 
 ```lean
 lemma unitOf_apply {U : W ⊗[ℂ] V} (hU : ∀ g : SU N, TensorProduct.map (σ g) (ρ g) U = U)
     (a : ℂ) : unitOf hU a = a • U
 ```
 
-**`suTensor.pairUnitVal`**, a def, [line 278](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L278).
+**`suTensor.pairUnitVal`**, a def, [line 278](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L278).
 
 > The element `∑ eᵢ ⊗ eᵢ` of `ℂᴺ ⊗ ℂᴺ`, the unit of the fundamental and of the anti-fundamental
 > color.
@@ -258,13 +258,13 @@ lemma unitOf_apply {U : W ⊗[ℂ] V} (hU : ∀ g : SU N, TensorProduct.map (σ 
 noncomputable def pairUnitVal : (Fin N → ℂ) ⊗[ℂ] (Fin N → ℂ)
 ```
 
-**`suTensor.comm_pairUnitVal`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L281).
+**`suTensor.comm_pairUnitVal`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L281).
 
 ```lean
 lemma comm_pairUnitVal : TensorProduct.comm ℂ _ _ (pairUnitVal N) = pairUnitVal N
 ```
 
-**`suTensor.dotProduct_flip_injective`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L285).
+**`suTensor.dotProduct_flip_injective`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L285).
 
 > The dot product separates vectors.
 
@@ -274,7 +274,7 @@ lemma dotProduct_flip_injective : Function.Injective
       (Fin N → ℂ) ⊗[ℂ] (Fin N → ℂ) →ₗ[ℂ] ℂ)).flip
 ```
 
-**`suTensor.coevalMap_pairUnitVal`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L291).
+**`suTensor.coevalMap_pairUnitVal`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L291).
 
 > Contracting against `∑ eᵢ ⊗ eᵢ` by the dot product is the identity.
 
@@ -285,7 +285,7 @@ lemma coevalMap_pairUnitVal {ρ σ : Representation ℂ (SU N) (Fin N → ℂ)}
     coevalMap contr (pairUnitVal N) = LinearMap.id
 ```
 
-**`suTensor.fundUnit`**, a def, [line 302](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L302).
+**`suTensor.fundUnit`**, a def, [line 302](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L302).
 
 > The unit of the fundamental color, `∑ eᵢ ⊗ eᵢ` in anti-fundamental ⊗ fundamental.
 
@@ -294,7 +294,7 @@ noncomputable def fundUnit : (Representation.trivial ℂ (SU N) ℂ).Intertwinin
     ((antiFundRep N).tprod (fundRep N))
 ```
 
-**`suTensor.antiFundUnit`**, a def, [line 308](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L308).
+**`suTensor.antiFundUnit`**, a def, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L308).
 
 > The unit of the anti-fundamental color, `∑ eᵢ ⊗ eᵢ` in fundamental ⊗ anti-fundamental.
 
@@ -303,7 +303,7 @@ noncomputable def antiFundUnit : (Representation.trivial ℂ (SU N) ℂ).Intertw
     ((fundRep N).tprod (antiFundRep N))
 ```
 
-**`suTensor.adjUnitVal`**, a def, [line 315](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L315).
+**`suTensor.adjUnitVal`**, a def, [line 315](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L315).
 
 > The element `∑ b_a ⊗ bᵃ` of `su(N)_ℂ ⊗ su(N)_ℂ`, for the Gell-Mann basis `b` and its dual basis
 > `bᵃ` under the trace form, the unit of the adjoint color.
@@ -312,20 +312,20 @@ noncomputable def antiFundUnit : (Representation.trivial ℂ (SU N) ℂ).Intertw
 noncomputable def adjUnitVal : (SUAlgebraComplexified N) ⊗[ℂ] (SUAlgebraComplexified N)
 ```
 
-**`suTensor.coevalMap_adjUnitVal`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L318).
+**`suTensor.coevalMap_adjUnitVal`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L318).
 
 ```lean
 lemma coevalMap_adjUnitVal : coevalMap (adjContr N) (adjUnitVal N) = LinearMap.id
 ```
 
-**`suTensor.coevalMap_comm_adjUnitVal`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L328).
+**`suTensor.coevalMap_comm_adjUnitVal`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L328).
 
 ```lean
 lemma coevalMap_comm_adjUnitVal :
     coevalMap (adjContr N) (TensorProduct.comm ℂ _ _ (adjUnitVal N)) = LinearMap.id
 ```
 
-**`suTensor.comm_adjUnitVal`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L344).
+**`suTensor.comm_adjUnitVal`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L344).
 
 > The unit of the adjoint color is symmetric.
 
@@ -333,7 +333,7 @@ lemma coevalMap_comm_adjUnitVal :
 lemma comm_adjUnitVal : TensorProduct.comm ℂ _ _ (adjUnitVal N) = adjUnitVal N
 ```
 
-**`suTensor.adjUnit`**, a def, [line 349](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L349).
+**`suTensor.adjUnit`**, a def, [line 349](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L349).
 
 > The unit of the adjoint color, `∑ b_a ⊗ bᵃ`.
 
@@ -344,7 +344,7 @@ noncomputable def adjUnit : (Representation.trivial ℂ (SU N) ℂ).Intertwining
 
 ## E. The tensor species
 
-**`suTensor`**, a def, [line 363](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L363).
+**`suTensor`**, a def, [line 363](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L363).
 
 > The complex tensor species of `SU(N)`, with fundamental, anti-fundamental and adjoint
 > indices. The fundamental and anti-fundamental colors are dual to each other, the adjoint
@@ -357,7 +357,7 @@ noncomputable def _root_.suTensor : TensorSpecies ℂ Color (SU N)
 
 ## F. The matrices of the fundamental and anti-fundamental colors
 
-**`suTensor.toMatrix_fundRep`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L423).
+**`suTensor.toMatrix_fundRep`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L423).
 
 > The matrix of `g` on the fundamental color is `g`.
 
@@ -366,7 +366,7 @@ lemma toMatrix_fundRep (g : SU N) :
     LinearMap.toMatrix (Pi.basisFun ℂ (Fin N)) (Pi.basisFun ℂ (Fin N)) (fundRep N g) = g.1
 ```
 
-**`suTensor.toMatrix_antiFundRep`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L429).
+**`suTensor.toMatrix_antiFundRep`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L429).
 
 > The matrix of `g` on the anti-fundamental color is `(g⁻¹)ᵀ`.
 
@@ -378,7 +378,7 @@ lemma toMatrix_antiFundRep (g : SU N) :
 
 ## G. One adjoint index
 
-**`suTensor.invariants_adj_eq_bot`**, a lemma, [line 445](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L445).
+**`suTensor.invariants_adj_eq_bot`**, a lemma, [line 445](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean#L445).
 
 > There are no invariant tensors with one adjoint index but zero. A tensor with one adjoint
 > index is `fromSingleT` of an element of the adjoint representation, which has none.
@@ -394,4 +394,4 @@ lemma invariants_adj_eq_bot : ((suTensor N).tensorRep ![.adj]).invariants = ⊥
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/TensorSpecies.lean)

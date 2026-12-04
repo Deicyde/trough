@@ -8,7 +8,7 @@ proof: formalized
 
 # The invariant content of the Standard Model
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.MassWeight.Invariants`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean): 31 declarations, 31 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.MassWeight.Invariants`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean): 31 declarations, 31 with a docstring.
 
 > The gauge and Lorentz invariants of the Standard Model at each mass weight from one to eight,
 > obtained by joining the classifications of the eight sectors.
@@ -83,7 +83,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovField
 
 ## A. The span of the Standard Model Lagrangian
 
-**`StandardModel.LocalCovFieldAlgebra.standardModelSpan`**, a def, [line 130](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L130).
+**`StandardModel.LocalCovFieldAlgebra.standardModelSpan`**, a def, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L130).
 
 > The gauge- and Lorentz-invariant content of the Standard Model at mass weight `w`, the join of
 > the surviving spans of the eight sectors. At weight eight it is the gauge sector's four Lorentz
@@ -101,7 +101,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovField
 noncomputable def standardModelSpan (w : ℕ) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_eight`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L139).
+**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_eight`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L139).
 
 > At mass weight eight the span is the gauge, Higgs, fermion and Yukawa spans
 > together.
@@ -113,7 +113,7 @@ lemma standardModelSpan_eight :
       ⊔ (FermionSector.kineticSpan ⊔ yukawaSpan)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_four`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L147).
+**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_four`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L147).
 
 > At mass weight four the span is the line through the Higgs mass term `H† H`, the one
 > invariant of the Standard Model below mass dimension four.
@@ -122,7 +122,7 @@ lemma standardModelSpan_eight :
 lemma standardModelSpan_four : standardModelSpan 4 = ScalarSector.dotSpan 0 0
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_eq_bot`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L154).
+**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_eq_bot`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L154).
 
 > At every mass weight other than four and eight the span is trivial. Apart from the
 > Higgs mass term there is no Standard-Model term below mass dimension four.
@@ -150,7 +150,7 @@ lemma standardModelSpan_eq_bot {w : ℕ} (hw : w ≠ 8) (hw4 : w ≠ 4) :
 > the Standard Model are ordinary ones. Nothing is said about the
 > gluon and `W` components, whose covariant derivatives do not commute.
 
-**`StandardModel.LocalCovFieldAlgebra.hyperchargeDeriv_comp_swap_zero_one`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L183).
+**`StandardModel.LocalCovFieldAlgebra.hyperchargeDeriv_comp_swap_zero_one`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L183).
 
 > The twice-derived hypercharge field strengths are symmetric in their two derivative
 > slots.
@@ -160,7 +160,7 @@ lemma hyperchargeDeriv_comp_swap_zero_one (d : GaugeSector.EightIdx) :
     GaugeSector.hyperchargeDeriv (d ∘ Equiv.swap 0 1) = GaugeSector.hyperchargeDeriv d
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.hyperchargeDeriv_contractionTensor_one`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L197).
+**`StandardModel.LocalCovFieldAlgebra.hyperchargeDeriv_contractionTensor_one`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L197).
 
 > The metric contraction `η^{μρ} η^{νσ} ∇_μ ∇_ν B_{ρσ}` vanishes, a symmetric pair of
 > derivatives being contracted against the antisymmetric pair of field-strength indices.
@@ -170,7 +170,7 @@ lemma hyperchargeDeriv_contractionTensor_one :
     liftComponents GaugeSector.hyperchargeDeriv (RankFour.contractionTensor 1) = 0
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.hyperchargeDeriv_contractionTensor_three`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L205).
+**`StandardModel.LocalCovFieldAlgebra.hyperchargeDeriv_contractionTensor_three`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L205).
 
 > The Levi-Civita contraction `ε^{μνρσ} ∇_μ ∇_ν B_{ρσ}` vanishes, a symmetric pair of
 > derivatives being contracted against the antisymmetric symbol.
@@ -180,7 +180,7 @@ lemma hyperchargeDeriv_contractionTensor_three :
     liftComponents GaugeSector.hyperchargeDeriv (RankFour.contractionTensor 3) = 0
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.gaugeSector_lorentzContractionEightSpan_eq_traceFamilies`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L217).
+**`StandardModel.LocalCovFieldAlgebra.gaugeSector_lorentzContractionEightSpan_eq_traceFamilies`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L217).
 
 > The gauge contribution at mass weight eight is spanned by the Lorentz contractions of the
 > three trace families alone. For each of `gluonTrace`, `wTrace` and `hyperchargeTrace` these are
@@ -202,7 +202,7 @@ lemma gaugeSector_lorentzContractionEightSpan_eq_traceFamilies :
 
 ## B. The span is made of invariants of the right weight
 
-**`StandardModel.LocalCovFieldAlgebra.gaugeSector_massWeightSubmodule_le`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L237).
+**`StandardModel.LocalCovFieldAlgebra.gaugeSector_massWeightSubmodule_le`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L237).
 
 > At a non-zero weight the gauge sector's mass-weight submodule sits inside that of the
 > covariant field algebra, being the `{gauge}` piece of the sector decomposition there.
@@ -212,7 +212,7 @@ lemma gaugeSector_massWeightSubmodule_le {w : ℕ} (hw : w ≠ 0) :
     GaugeSector.massWeightSubmodule w ≤ massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.scalarSector_massWeightSubmodule_le`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L244).
+**`StandardModel.LocalCovFieldAlgebra.scalarSector_massWeightSubmodule_le`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L244).
 
 > At a non-zero weight the Higgs sector's mass-weight submodule sits inside that of the
 > covariant field algebra.
@@ -222,7 +222,7 @@ lemma scalarSector_massWeightSubmodule_le {w : ℕ} (hw : w ≠ 0) :
     ScalarSector.massWeightSubmodule w ≤ massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.fermionSector_massWeightSubmodule_le`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L251).
+**`StandardModel.LocalCovFieldAlgebra.fermionSector_massWeightSubmodule_le`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L251).
 
 > At a non-zero weight the fermion sector's mass-weight submodule sits inside that of the
 > covariant field algebra.
@@ -232,7 +232,7 @@ lemma fermionSector_massWeightSubmodule_le {w : ℕ} (hw : w ≠ 0) :
     FermionSector.massWeightSubmodule w ≤ massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_le_massWeightSubmodule`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L258).
+**`StandardModel.LocalCovFieldAlgebra.standardModelSpan_le_massWeightSubmodule`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L258).
 
 > The span at weight `w` has mass weight `w`, each of its contributions is a
 > combination of words of that weight.
@@ -242,7 +242,7 @@ lemma standardModelSpan_le_massWeightSubmodule (w : ℕ) :
     standardModelSpan w ≤ massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isFixedBy_standardModelSpan`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L283).
+**`StandardModel.LocalCovFieldAlgebra.isFixedBy_standardModelSpan`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L283).
 
 > The span at weight `w` is fixed pointwise by the gauge and Lorentz groups together, since
 > every one of its contributions is a span of invariants. This is the easy direction of
@@ -256,7 +256,7 @@ lemma isFixedBy_standardModelSpan (w : ℕ) :
 
 ## C. Each sector reduces to the span
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_empty`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L300).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_empty`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L300).
 
 > The empty sector reduces to the span. Away from weight zero it is trivial, its only word
 > being the empty one.
@@ -267,7 +267,7 @@ lemma reducesInvariantsTo_sectorMassWeight_empty {w : ℕ} (hw : w ≠ 0) :
       (fieldData.sectorMassWeight ∅ w) (standardModelSpan w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_gauge`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L308).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_gauge`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L308).
 
 > The gauge sector reduces to the span, at weight eight to the four Lorentz contractions of
 > its four families, two of each spanning, below it to nothing at all.
@@ -278,7 +278,7 @@ lemma reducesInvariantsTo_sectorMassWeight_gauge {w : ℕ} (hw0 : 0 < w) (hw : w
       (fieldData.sectorMassWeight {FieldKind.gauge} w) (standardModelSpan w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_higgs`**, a lemma, [line 323](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L323).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_higgs`**, a lemma, [line 323](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L323).
 
 > The Higgs sector reduces to the span, at weight eight to the two box terms, the kinetic
 > term and the quartic potential, at weight four to the Higgs mass term, and elsewhere to
@@ -290,7 +290,7 @@ lemma reducesInvariantsTo_sectorMassWeight_higgs {w : ℕ} (hw0 : 0 < w) (hw : w
       (fieldData.sectorMassWeight {FieldKind.scalar} w) (standardModelSpan w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_fermion`**, a lemma, [line 336](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L336).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_fermion`**, a lemma, [line 336](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L336).
 
 > The fermion sector reduces to the span, at weight eight to the ten kinetic terms over the
 > nine family pairs and below it to nothing. There is no Dirac mass term.
@@ -301,7 +301,7 @@ lemma reducesInvariantsTo_sectorMassWeight_fermion {w : ℕ} (hw0 : 0 < w) (hw :
       (fieldData.sectorMassWeight {FieldKind.fermion} w) (standardModelSpan w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_higgs_fermion`**, a lemma, [line 353](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L353).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_higgs_fermion`**, a lemma, [line 353](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L353).
 
 > The Yukawa sector reduces to the span, at weight eight to the six Yukawa couplings over the
 > nine family pairs, below it to nothing.
@@ -313,7 +313,7 @@ lemma reducesInvariantsTo_sectorMassWeight_higgs_fermion {w : ℕ} (hw : w ≤ 8
       (standardModelSpan w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_gauge_higgs`**, a lemma, [line 367](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L367).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_gauge_higgs`**, a lemma, [line 367](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L367).
 
 > The gauge-Higgs sector reduces to nothing, as it carries no Lorentz invariant below weight
 > nine.
@@ -325,7 +325,7 @@ lemma reducesInvariantsTo_sectorMassWeight_gauge_higgs {w : ℕ} (hw : w ≤ 8) 
       (standardModelSpan w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_gauge_fermion`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L377).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_gauge_fermion`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L377).
 
 > The gauge-fermion sector reduces to nothing, as it carries no Lorentz invariant below weight
 > nine.
@@ -337,7 +337,7 @@ lemma reducesInvariantsTo_sectorMassWeight_gauge_fermion {w : ℕ} (hw : w ≤ 8
       (standardModelSpan w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_mixed`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L386).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_mixed`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L386).
 
 > The mixed sector reduces to nothing, as it is trivial below weight nine.
 
@@ -351,7 +351,7 @@ lemma reducesInvariantsTo_sectorMassWeight_mixed {w : ℕ} (hw : w ≤ 8) :
 
 ## D. Joining the eight sectors
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_sectorMassWeight`**, a lemma, [line 402](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L402).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_sectorMassWeight`**, a lemma, [line 402](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L402).
 
 > Every weight part of every sector is carried into itself by both groups. This is the
 > stability the join of the reductions asks of its summands.
@@ -362,7 +362,7 @@ lemma isStableUnder_sectorMassWeight (T : Finset FieldKind) (w : ℕ) :
       (fieldData.sectorMassWeight T w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight`**, a lemma, [line 412](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L412).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight`**, a lemma, [line 412](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L412).
 
 > Every sector reduces to the span, at every weight from one to eight. The three
 > constructors of `GaugeFieldData.FieldKind` give eight sets of kinds, and section C treats
@@ -375,7 +375,7 @@ lemma reducesInvariantsTo_sectorMassWeight {w : ℕ} (hw0 : 0 < w) (hw : w ≤ 8
       (fieldData.sectorMassWeight T w) (standardModelSpan w)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_massWeightSubmodule`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L438).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_massWeightSubmodule`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L438).
 
 > The whole weight-`w` submodule reduces to the span, for `w` from one to eight. The
 > mass-weight submodule is the join of the eight sectors' weight-`w` parts, each of them
@@ -391,7 +391,7 @@ lemma reducesInvariantsTo_massWeightSubmodule {w : ℕ} (hw0 : 0 < w) (hw : w �
 
 ## E. The classification at mass dimension at most four
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L460).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L460).
 
 > The classification of the Standard Model at mass dimension at most four as an
 > equivalence, in the shape every sector uses. An element of `massWeightSubmodule w ⊔ S`
@@ -414,7 +414,7 @@ lemma mem_massWeightSubmodule_sup_and_gauge_lorentz_invariant_iff (w : ℕ) (hw0
           ∧ x - y ∈ standardModelSpan w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.exists_mem_standardModelSpan_of_gauge_and_lorentz_invariant`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L477).
+**`StandardModel.LocalCovFieldAlgebra.exists_mem_standardModelSpan_of_gauge_and_lorentz_invariant`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L477).
 
 > The gauge and Lorentz invariants of mass weight `w` for `0 < w ≤ 8`, modulo a
 > submodule `S` stable under both groups. Such an invariant is a combination of the
@@ -434,7 +434,7 @@ lemma exists_mem_standardModelSpan_of_gauge_and_lorentz_invariant (w : ℕ)
       ∧ x - y ∈ standardModelSpan w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L493).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L493).
 
 > The same classification without the existential. At every weight from one to eight an
 > element of `massWeightSubmodule w ⊔ S` fixed by both groups is an element of the
@@ -453,7 +453,7 @@ lemma mem_massWeightSubmodule_sup_and_gauge_lorentz_invariant_iff_mem (w : ℕ)
 
 ## F. The Standard Model Lagrangian
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff_lagrangian`**, a lemma, [line 528](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L528).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff_lagrangian`**, a lemma, [line 528](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L528).
 
 > The invariant content of the Standard Model at mass dimension four. An element of
 > `massWeightSubmodule 8 ⊔ S`, for `S` a submodule stable under both groups, is fixed by
@@ -486,7 +486,7 @@ lemma mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff_lagrangi
               ⊔ (FermionSector.kineticSpan ⊔ yukawaSpan)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff_lagrangian_traceFamilies`**, a lemma, [line 551](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L551).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff_lagrangian_traceFamilies`**, a lemma, [line 551](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L551).
 
 > The invariant content of the Standard Model at mass dimension four with the gauge
 > contribution written through the Lorentz contractions of the three trace families alone,
@@ -517,7 +517,7 @@ lemma mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff_lagrangi
               ⊔ (FermionSector.kineticSpan ⊔ yukawaSpan)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_gauge_and_lorentz_invariant_massWeightSubmodule_sup`**, a lemma, [line 575](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L575).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_gauge_and_lorentz_invariant_massWeightSubmodule_sup`**, a lemma, [line 575](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L575).
 
 > Below mass dimension two there is nothing at all, and at mass dimension two only the
 > Higgs mass term. At every weight from one to seven other than four an element of
@@ -533,7 +533,7 @@ lemma mem_of_gauge_and_lorentz_invariant_massWeightSubmodule_sup (w : ℕ) (hw0 
     (hL : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_four_sup_and_gauge_lorentz_invariant_iff_higgsMass`**, a lemma, [line 589](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L589).
+**`StandardModel.LocalCovFieldAlgebra.mem_massWeightSubmodule_four_sup_and_gauge_lorentz_invariant_iff_higgsMass`**, a lemma, [line 589](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean#L589).
 
 > At mass dimension two the only invariant of the Standard Model is the Higgs mass term
 > `H† H`. An element of `massWeightSubmodule 4 ⊔ S` fixed by both groups is a multiple of
@@ -570,4 +570,4 @@ lemma mem_massWeightSubmodule_four_sup_and_gauge_lorentz_invariant_iff_higgsMass
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight/Invariants.lean)

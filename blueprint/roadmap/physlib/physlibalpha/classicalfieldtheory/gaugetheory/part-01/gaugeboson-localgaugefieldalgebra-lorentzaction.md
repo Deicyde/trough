@@ -8,7 +8,7 @@ proof: formalized
 
 # The Lorentz action on the gauge-boson jet algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.LorentzAction`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean): 19 declarations, 12 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.LorentzAction`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean): 19 declarations, 12 with a docstring.
 
 > The action of `SL(2,ℂ)` on the gauge-boson jet algebra, for which the total derivative is a
 > Lorentz vector.
@@ -36,7 +36,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeF
 
 ## A. The Lorentz action on the component space
 
-**`GaugeBoson.FieldDerivSpace.repLorentzGroup`**, a def, [line 69](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L69).
+**`GaugeBoson.FieldDerivSpace.repLorentzGroup`**, a def, [line 69](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L69).
 
 > The Lorentz action on the field-derivative space of the gauge bosons. The derivative
 > label transforms in `SpaceTimeDerivAlgebraℝ` and the target index contragrediently.
@@ -48,7 +48,7 @@ noncomputable def FieldDerivSpace.repLorentzGroup :
 
 ### A.1. Covariance of the derivative shift
 
-**`SpaceTimeDerivAlgebraℝ.repLorentzGroup_basis_singleton`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L81).
+**`SpaceTimeDerivAlgebraℝ.repLorentzGroup_basis_singleton`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L81).
 
 > The Lorentz action on the singleton derivative symbol. The derivative slot transforms
 > by the columns of the Lorentz matrix.
@@ -62,7 +62,7 @@ lemma _root_.SpaceTimeDerivAlgebraℝ.repLorentzGroup_basis_singleton
         SpaceTimeDerivAlgebraℝ.basisMultiset ({a} : Multiset (Fin 1 ⊕ Fin 3))
 ```
 
-**`GaugeBoson.FieldDerivSpace.repLorentzGroup_jetDeriv`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L95).
+**`GaugeBoson.FieldDerivSpace.repLorentzGroup_jetDeriv`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L95).
 
 > The derivative shift is a Lorentz vector on the component space. Appending `∂_μ`
 > and then acting is acting and then appending the transformed `∂_μ`.
@@ -77,7 +77,7 @@ lemma FieldDerivSpace.repLorentzGroup_jetDeriv (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ 
 
 ## B. The Lorentz action on the jet algebra
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L136).
+**`LocalGaugeFieldAlgebra.repLorentzGroup`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L136).
 
 > The Lorentz action on the gauge-boson jet algebra, the symmetric-algebra functor
 > applied to the Lorentz action on the field-derivative space.
@@ -86,7 +86,7 @@ lemma FieldDerivSpace.repLorentzGroup_jetDeriv (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ 
 noncomputable def repLorentzGroup : Representation ℝ SL(2,ℂ) (LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_apply`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L145).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_apply`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L145).
 
 ```lean
 lemma repLorentzGroup_apply (Λ : SL(2,ℂ)) (x : (LocalGaugeFieldAlgebra G)) :
@@ -94,21 +94,21 @@ lemma repLorentzGroup_apply (Λ : SL(2,ℂ)) (x : (LocalGaugeFieldAlgebra G)) :
       SymmetricAlgebra.map ((GaugeBoson.FieldDerivSpace.repLorentzGroup G) Λ) x
 ```
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_apply_one`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L150).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_apply_one`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L150).
 
 ```lean
 lemma repLorentzGroup_apply_one (Λ : SL(2,ℂ)) :
     (repLorentzGroup G) Λ (1 : (LocalGaugeFieldAlgebra G)) = 1
 ```
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_apply_mul`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L154).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_apply_mul`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L154).
 
 ```lean
 lemma repLorentzGroup_apply_mul (Λ : SL(2,ℂ)) (x y : (LocalGaugeFieldAlgebra G)) :
     (repLorentzGroup G) Λ (x * y) = (repLorentzGroup G) Λ x * (repLorentzGroup G) Λ y
 ```
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_ι`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L159).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_ι`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L159).
 
 ```lean
 lemma repLorentzGroup_ι (Λ : SL(2,ℂ)) (v : (GaugeBoson.FieldDerivSpace G)) :
@@ -118,7 +118,7 @@ lemma repLorentzGroup_ι (Λ : SL(2,ℂ)) (v : (GaugeBoson.FieldDerivSpace G)) :
 
 ## C. Lorentz covariance of the total derivative
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_jetDeriv`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L171).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_jetDeriv`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L171).
 
 > The total derivative on the gauge-boson jet algebra is a Lorentz vector.
 
@@ -131,7 +131,7 @@ lemma repLorentzGroup_jetDeriv (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ Fin 3) (x : (Loc
 
 ## D. The complexified action
 
-**`LocalGaugeFieldAlgebra.complexRepLorentzGroup`**, a def, [line 202](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L202).
+**`LocalGaugeFieldAlgebra.complexRepLorentzGroup`**, a def, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L202).
 
 > The Lorentz action on the complexified gauge-boson jet algebra, by base change.
 
@@ -140,14 +140,14 @@ noncomputable def complexRepLorentzGroup :
     Representation ℂ SL(2,ℂ) (ℂ ⊗[ℝ] (LocalGaugeFieldAlgebra G))
 ```
 
-**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_tmul`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L211).
+**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_tmul`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L211).
 
 ```lean
 lemma complexRepLorentzGroup_tmul (Λ : SL(2,ℂ)) (z : ℂ) (x : (LocalGaugeFieldAlgebra G)) :
     (complexRepLorentzGroup G) Λ (z ⊗ₜ[ℝ] x) = z ⊗ₜ[ℝ] (repLorentzGroup G) Λ x
 ```
 
-**`LocalGaugeFieldAlgebra.complexRepLorentzGroupAlgHom`**, a def, [line 218](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L218).
+**`LocalGaugeFieldAlgebra.complexRepLorentzGroupAlgHom`**, a def, [line 218](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L218).
 
 > The action of a Lorentz transformation on the complexified gauge-boson jet algebra, as
 > an algebra endomorphism, the base change of the symmetric-algebra functor applied to the
@@ -158,14 +158,14 @@ noncomputable def complexRepLorentzGroupAlgHom (Λ : SL(2,ℂ)) :
     ℂ ⊗[ℝ] (LocalGaugeFieldAlgebra G) →ₐ[ℂ] ℂ ⊗[ℝ] (LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_apply`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L223).
+**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_apply`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L223).
 
 ```lean
 lemma complexRepLorentzGroup_apply (Λ : SL(2,ℂ)) (x : ℂ ⊗[ℝ] (LocalGaugeFieldAlgebra G)) :
     (complexRepLorentzGroup G) Λ x = complexRepLorentzGroupAlgHom G Λ x
 ```
 
-**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_apply_mul`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L229).
+**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_apply_mul`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L229).
 
 ```lean
 lemma complexRepLorentzGroup_apply_mul (Λ : SL(2,ℂ)) (x y : ℂ ⊗[ℝ] (LocalGaugeFieldAlgebra G)) :
@@ -173,7 +173,7 @@ lemma complexRepLorentzGroup_apply_mul (Λ : SL(2,ℂ)) (x y : ℂ ⊗[ℝ] (Loc
       = (complexRepLorentzGroup G) Λ x * (complexRepLorentzGroup G) Λ y
 ```
 
-**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_jetDeriv`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L243).
+**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_jetDeriv`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L243).
 
 > The complexified total derivative is a Lorentz vector.
 
@@ -185,7 +185,7 @@ lemma complexRepLorentzGroup_jetDeriv (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ Fin 3)
         (complexJetDeriv G) a ((complexRepLorentzGroup G) Λ x)
 ```
 
-**`LocalGaugeFieldAlgebra.instIsLorentzDeriv`**, an instance, [line 263](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L263).
+**`LocalGaugeFieldAlgebra.instIsLorentzDeriv`**, an instance, [line 263](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L263).
 
 > The complexified total derivatives form a Lorentz derivative, a family of derivatives
 > transforming as a Lorentz vector.
@@ -197,7 +197,7 @@ instance instIsLorentzDeriv :
 
 ## E. The Lorentz law of the gauge-field generators
 
-**`GaugeBoson.repLorentzGroup_dual_componentDual`**, a lemma, [line 275](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L275).
+**`GaugeBoson.repLorentzGroup_dual_componentDual`**, a lemma, [line 275](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L275).
 
 > The contragredient Lorentz action passes through a component covector to its spacetime
 > slot. The adjoint index is Lorentz-inert.
@@ -209,7 +209,7 @@ lemma _root_.GaugeBoson.repLorentzGroup_dual_componentDual (Λ : SL(2,ℂ))
       = (GaugeBoson.componentDual G) (Lorentz.CoVector.sl2Rep.dual Λ ω) φ
 ```
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_ofA`**, a lemma, [line 294](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L294).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_ofA`**, a lemma, [line 294](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L294).
 
 > The gauge field is a Lorentz covector. The generator `A_μ^φ` mixes into the `A_a^φ`
 > by the columns of the Lorentz matrix, with the adjoint index untouched.
@@ -221,7 +221,7 @@ lemma repLorentzGroup_ofA (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ Fin 3)
       = ∑ a, ((Lorentz.SL2C.toLorentzGroup Λ).1 a μ) • (ofA G) a φ
 ```
 
-**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_one_tmul_ofA`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L314).
+**`LocalGaugeFieldAlgebra.complexRepLorentzGroup_one_tmul_ofA`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean#L314).
 
 > The Lorentz law of the gauge-field generators on the complexification.
 
@@ -240,4 +240,4 @@ lemma complexRepLorentzGroup_one_tmul_ofA (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ Fin 3
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/LorentzAction.lean)

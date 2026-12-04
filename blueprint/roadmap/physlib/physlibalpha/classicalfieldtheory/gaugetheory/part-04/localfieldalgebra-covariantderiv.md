@@ -8,7 +8,7 @@ proof: formalized
 
 # The covariant derivatives in the local field algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.CovariantDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean): 48 declarations, 41 with a docstring; 1 private, not shown.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.CovariantDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean): 48 declarations, 41 with a docstring; 1 private, not shown.
 
 > The iterated covariant derivatives of the matter fields and of the field strength in the local
 > field algebra, with their gauge and Lorentz laws.
@@ -62,7 +62,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Cova
 
 ## A. The covariant matter towers
 
-**`GaugeFieldData.covDerivFermion`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L97).
+**`GaugeFieldData.covDerivFermion`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L97).
 
 > The iterated covariant derivative `∇_{l 0} ⋯ ∇_{l (n-1)} ψ` of a fermionic species along
 > an ordered tuple of directions, as a family over the covectors of its value space.
@@ -72,7 +72,7 @@ noncomputable def covDerivFermion (i : T.FermionSpecies) {n : ℕ} (l : Fin n �
     Module.Dual ℂ (T.FermionValue i) →ₗ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.covDerivConjFermion`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L103).
+**`GaugeFieldData.covDerivConjFermion`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L103).
 
 > The iterated covariant derivative of the conjugate components of a fermionic species,
 > through the conjugate infinitesimal action.
@@ -83,7 +83,7 @@ noncomputable def covDerivConjFermion (i : T.FermionSpecies) {n : ℕ}
     Module.Dual ℂ (ConjModule (T.FermionValue i)) →ₗ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.covDerivBoson`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L110).
+**`GaugeFieldData.covDerivBoson`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L110).
 
 > The iterated covariant derivative of a bosonic species.
 
@@ -92,7 +92,7 @@ noncomputable def covDerivBoson (j : T.BosonSpecies) {n : ℕ} (l : Fin n → (F
     Module.Dual ℂ (T.BosonValue j) →ₗ[ℂ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.covDerivConjBoson`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L115).
+**`GaugeFieldData.covDerivConjBoson`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L115).
 
 > The iterated covariant derivative of the conjugate components of a bosonic species.
 
@@ -104,7 +104,7 @@ noncomputable def covDerivConjBoson (j : T.BosonSpecies) {n : ℕ}
 
 ## B. The included field-strength tower
 
-**`GaugeFieldData.covDerivFieldStrength`**, a def, [line 129](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L129).
+**`GaugeFieldData.covDerivFieldStrength`**, a def, [line 129](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L129).
 
 > The field strength and its ordered covariant derivatives `∇_l F_μν^φ`, included from
 > the real gauge-only algebra through the connection factor.
@@ -114,7 +114,7 @@ noncomputable def covDerivFieldStrength (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fi
     Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] T.LocalFieldAlgebra
 ```
 
-**`GaugeFieldData.covDerivFieldStrength_apply`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L138).
+**`GaugeFieldData.covDerivFieldStrength_apply`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L138).
 
 ```lean
 lemma covDerivFieldStrength_apply (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3)
@@ -124,7 +124,7 @@ lemma covDerivFieldStrength_apply (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 �
           LocalGaugeFieldAlgebra.covDerivFieldStrength G l μ ν φ)
 ```
 
-**`GaugeFieldData.covDerivFieldStrength_nil`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L145).
+**`GaugeFieldData.covDerivFieldStrength_nil`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L145).
 
 > Zero covariant derivatives give the included field strength.
 
@@ -135,7 +135,7 @@ lemma covDerivFieldStrength_nil (μ ν : Fin 1 ⊕ Fin 3) (φ : Module.Dual ℝ 
         φ)
 ```
 
-**`GaugeFieldData.covDerivFieldStrength_eq_iteratedCovDerivAdjoint`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L153).
+**`GaugeFieldData.covDerivFieldStrength_eq_iteratedCovDerivAdjoint`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L153).
 
 > The included tower is the covariant tower of the gauge-field symbols of `J(T)` computed
 > by the realization theory, the tower being natural along the inclusion of the connection
@@ -151,7 +151,7 @@ lemma covDerivFieldStrength_eq_iteratedCovDerivAdjoint (l : List (Fin 1 ⊕ Fin 
 
 ## C. The gauge laws
 
-**`GaugeFieldData.repJet_covDerivFermion`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L194).
+**`GaugeFieldData.repJet_covDerivFermion`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L194).
 
 > The gauge law of the covariant tower of a fermionic species. A jet acts through the
 > zeroth dual Taylor coefficient of its inverse on the value index alone.
@@ -163,7 +163,7 @@ lemma repJet_covDerivFermion (i : T.FermionSpecies) {n : ℕ} (l : Fin n → (Fi
       = T.covDerivFermion i l (repDualCoeff (T.fermion i).repJet U⁻¹ 0 φ)
 ```
 
-**`GaugeFieldData.repJet_covDerivConjFermion`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L204).
+**`GaugeFieldData.repJet_covDerivConjFermion`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L204).
 
 > The gauge law of the conjugate covariant tower of a fermionic species, through the
 > conjugate representation.
@@ -176,7 +176,7 @@ lemma repJet_covDerivConjFermion (i : T.FermionSpecies) {n : ℕ}
           (repDualCoeff (FieldDerivSpace.repConj (T.fermion i).repJet) U⁻¹ 0 φ)
 ```
 
-**`GaugeFieldData.repJet_covDerivBoson`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L214).
+**`GaugeFieldData.repJet_covDerivBoson`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L214).
 
 > The gauge law of the covariant tower of a bosonic species.
 
@@ -187,7 +187,7 @@ lemma repJet_covDerivBoson (j : T.BosonSpecies) {n : ℕ} (l : Fin n → (Fin 1 
       = T.covDerivBoson j l (repDualCoeff (T.boson j).repJet U⁻¹ 0 φ)
 ```
 
-**`GaugeFieldData.repJet_covDerivConjBoson`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L223).
+**`GaugeFieldData.repJet_covDerivConjBoson`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L223).
 
 > The gauge law of the conjugate covariant tower of a bosonic species.
 
@@ -199,7 +199,7 @@ lemma repJet_covDerivConjBoson (j : T.BosonSpecies) {n : ℕ} (l : Fin n → (Fi
           (repDualCoeff (FieldDerivSpace.repConj (T.boson j).repJet) U⁻¹ 0 φ)
 ```
 
-**`GaugeFieldData.repJet_covDerivFieldStrength`**, a lemma, [line 234](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L234).
+**`GaugeFieldData.repJet_covDerivFieldStrength`**, a lemma, [line 234](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L234).
 
 > The gauge law of the included field-strength tower. A jet acts through the dual
 > adjoint action of the value of its inverse, from the gauge-only law.
@@ -212,7 +212,7 @@ lemma repJet_covDerivFieldStrength (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 �
         U⁻¹)).dualMap φ)
 ```
 
-**`GaugeFieldData.repJet_covDerivFermion_ofConstant_eval`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L245).
+**`GaugeFieldData.repJet_covDerivFermion_ofConstant_eval`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L245).
 
 > The jet action on the covariant tower of a species factors through evaluation, since pure
 > jets act trivially. A jet acts as the constant jet of its value.
@@ -226,7 +226,7 @@ lemma repJet_covDerivFermion_ofConstant_eval (i : T.FermionSpecies)
           (T.covDerivFermion i l φ)
 ```
 
-**`GaugeFieldData.repJet_covDerivConjFermion_ofConstant_eval`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L255).
+**`GaugeFieldData.repJet_covDerivConjFermion_ofConstant_eval`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L255).
 
 ```lean
 lemma repJet_covDerivConjFermion_ofConstant_eval (i : T.FermionSpecies)
@@ -237,7 +237,7 @@ lemma repJet_covDerivConjFermion_ofConstant_eval (i : T.FermionSpecies)
         φ)
 ```
 
-**`GaugeFieldData.repJet_covDerivBoson_ofConstant_eval`**, a lemma, [line 267](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L267).
+**`GaugeFieldData.repJet_covDerivBoson_ofConstant_eval`**, a lemma, [line 267](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L267).
 
 ```lean
 lemma repJet_covDerivBoson_ofConstant_eval (j : T.BosonSpecies)
@@ -247,7 +247,7 @@ lemma repJet_covDerivBoson_ofConstant_eval (j : T.BosonSpecies)
       = T.repJet (G.gaugeJetOfConstant (G.evalGaugeJet U)) (T.covDerivBoson j l φ)
 ```
 
-**`GaugeFieldData.repJet_covDerivConjBoson_ofConstant_eval`**, a lemma, [line 276](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L276).
+**`GaugeFieldData.repJet_covDerivConjBoson_ofConstant_eval`**, a lemma, [line 276](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L276).
 
 ```lean
 lemma repJet_covDerivConjBoson_ofConstant_eval (j : T.BosonSpecies)
@@ -258,7 +258,7 @@ lemma repJet_covDerivConjBoson_ofConstant_eval (j : T.BosonSpecies)
         φ)
 ```
 
-**`GaugeFieldData.repJet_covDerivFieldStrength_ofConstant_eval`**, a lemma, [line 290](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L290).
+**`GaugeFieldData.repJet_covDerivFieldStrength_ofConstant_eval`**, a lemma, [line 290](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L290).
 
 > The jet action on the field-strength tower factors through evaluation, with no
 > condition.
@@ -273,7 +273,7 @@ lemma repJet_covDerivFieldStrength_ofConstant_eval (l : List (Fin 1 ⊕ Fin 3))
 
 ## D. The Lorentz laws
 
-**`GaugeFieldData.repLorentzGroup_covDerivFermion`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L317).
+**`GaugeFieldData.repLorentzGroup_covDerivFermion`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L317).
 
 > The Lorentz law of the covariant tower of a fermionic species, under
 > `GlobalGaugeGroup.MatterField.GaugeLorentzCompatible` for the species. Every covariant slot
@@ -288,7 +288,7 @@ lemma repLorentzGroup_covDerivFermion (i : T.FermionSpecies)
           T.covDerivFermion i p ((T.fermion i).repLorentz.dual Λ φ)
 ```
 
-**`GaugeFieldData.repLorentzGroup_covDerivConjFermion`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L328).
+**`GaugeFieldData.repLorentzGroup_covDerivConjFermion`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L328).
 
 > The Lorentz law of the conjugate covariant tower of a fermionic species.
 
@@ -301,7 +301,7 @@ lemma repLorentzGroup_covDerivConjFermion (i : T.FermionSpecies)
           T.covDerivConjFermion i p ((T.fermion i).repLorentz.conj.dual Λ φ)
 ```
 
-**`GaugeFieldData.repLorentzGroup_covDerivBoson`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L339).
+**`GaugeFieldData.repLorentzGroup_covDerivBoson`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L339).
 
 > The Lorentz law of the covariant tower of a bosonic species.
 
@@ -314,7 +314,7 @@ lemma repLorentzGroup_covDerivBoson (j : T.BosonSpecies)
           T.covDerivBoson j p ((T.boson j).repLorentz.dual Λ φ)
 ```
 
-**`GaugeFieldData.repLorentzGroup_covDerivConjBoson`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L350).
+**`GaugeFieldData.repLorentzGroup_covDerivConjBoson`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L350).
 
 > The Lorentz law of the conjugate covariant tower of a bosonic species.
 
@@ -327,7 +327,7 @@ lemma repLorentzGroup_covDerivConjBoson (j : T.BosonSpecies)
           T.covDerivConjBoson j p ((T.boson j).repLorentz.conj.dual Λ φ)
 ```
 
-**`GaugeFieldData.repLorentzGroup_covDerivFieldStrength`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L370).
+**`GaugeFieldData.repLorentzGroup_covDerivFieldStrength`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L370).
 
 > The Lorentz law of the field-strength tower, with no condition. Every covariant slot
 > and both covector indices mix by the columns of the Lorentz matrix.
@@ -347,7 +347,7 @@ lemma repLorentzGroup_covDerivFieldStrength {n : ℕ} (l : Fin n → (Fin 1 ⊕ 
 > nothing about the other elements of such a subalgebra; the covariant field algebra and its
 > sector subalgebras obtain their stability from it by generation.
 
-**`GaugeFieldData.repLorentzGroup_covDerivFermion_mem`**, a lemma, [line 404](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L404).
+**`GaugeFieldData.repLorentzGroup_covDerivFermion_mem`**, a lemma, [line 404](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L404).
 
 > Under `GlobalGaugeGroup.MatterField.GaugeLorentzCompatible` for the species, a Lorentz
 > transformation
@@ -363,7 +363,7 @@ lemma repLorentzGroup_covDerivFermion_mem (i : T.FermionSpecies)
     T.repLorentzGroup Λ (T.covDerivFermion i l φ) ∈ S
 ```
 
-**`GaugeFieldData.repLorentzGroup_covDerivConjFermion_mem`**, a lemma, [line 413](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L413).
+**`GaugeFieldData.repLorentzGroup_covDerivConjFermion_mem`**, a lemma, [line 413](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L413).
 
 ```lean
 lemma repLorentzGroup_covDerivConjFermion_mem (i : T.FermionSpecies)
@@ -374,7 +374,7 @@ lemma repLorentzGroup_covDerivConjFermion_mem (i : T.FermionSpecies)
     T.repLorentzGroup Λ (T.covDerivConjFermion i l φ) ∈ S
 ```
 
-**`GaugeFieldData.repLorentzGroup_covDerivBoson_mem`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L422).
+**`GaugeFieldData.repLorentzGroup_covDerivBoson_mem`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L422).
 
 ```lean
 lemma repLorentzGroup_covDerivBoson_mem (j : T.BosonSpecies)
@@ -385,7 +385,7 @@ lemma repLorentzGroup_covDerivBoson_mem (j : T.BosonSpecies)
     T.repLorentzGroup Λ (T.covDerivBoson j l φ) ∈ S
 ```
 
-**`GaugeFieldData.repLorentzGroup_covDerivConjBoson_mem`**, a lemma, [line 431](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L431).
+**`GaugeFieldData.repLorentzGroup_covDerivConjBoson_mem`**, a lemma, [line 431](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L431).
 
 ```lean
 lemma repLorentzGroup_covDerivConjBoson_mem (j : T.BosonSpecies)
@@ -396,7 +396,7 @@ lemma repLorentzGroup_covDerivConjBoson_mem (j : T.BosonSpecies)
     T.repLorentzGroup Λ (T.covDerivConjBoson j l φ) ∈ S
 ```
 
-**`GaugeFieldData.repLorentzGroup_covDerivFieldStrength_mem`**, a lemma, [line 442](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L442).
+**`GaugeFieldData.repLorentzGroup_covDerivFieldStrength_mem`**, a lemma, [line 442](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L442).
 
 > A Lorentz transformation carries an element of the field-strength tower into any
 > subalgebra containing the whole tower of its adjoint covector, with no condition.
@@ -418,7 +418,7 @@ lemma repLorentzGroup_covDerivFieldStrength_mem (l : List (Fin 1 ⊕ Fin 3))
 
 ### E.1. Centrality of the bosonic towers
 
-**`GaugeFieldData.gaugeField_commute`**, a lemma, [line 470](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L470).
+**`GaugeFieldData.gaugeField_commute`**, a lemma, [line 470](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L470).
 
 > The gauge-field symbols are central, since they lie in the connection factor.
 
@@ -428,7 +428,7 @@ lemma gaugeField_commute (p : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 3)
     Commute (T.gaugeField p μ ψ) x
 ```
 
-**`GaugeFieldData.commute_covDerivFieldStrength`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L477).
+**`GaugeFieldData.commute_covDerivFieldStrength`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L477).
 
 > The field-strength tower is central, since it lies in the connection factor.
 
@@ -438,7 +438,7 @@ lemma commute_covDerivFieldStrength (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 
     Commute (T.covDerivFieldStrength l μ ν φ) x
 ```
 
-**`GaugeFieldData.commute_covDerivBoson`**, a lemma, [line 485](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L485).
+**`GaugeFieldData.commute_covDerivBoson`**, a lemma, [line 485](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L485).
 
 > The covariant tower of a bosonic species is central, since it is a polynomial in the
 > gauge-field symbols and the generators of the species, all of which are central.
@@ -449,7 +449,7 @@ lemma commute_covDerivBoson (j : T.BosonSpecies) {n : ℕ} (l : Fin n → (Fin 1
     Commute (T.covDerivBoson j l φ) x
 ```
 
-**`GaugeFieldData.commute_covDerivConjBoson`**, a lemma, [line 497](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L497).
+**`GaugeFieldData.commute_covDerivConjBoson`**, a lemma, [line 497](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L497).
 
 > The conjugate covariant tower of a bosonic species is central.
 
@@ -461,7 +461,7 @@ lemma commute_covDerivConjBoson (j : T.BosonSpecies) {n : ℕ} (l : Fin n → (F
 
 ### E.2. Anticommutation of the fermionic towers
 
-**`GaugeFieldData.covDerivFermion_mem_anticommuteSubmodule`**, a lemma, [line 516](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L516).
+**`GaugeFieldData.covDerivFermion_mem_anticommuteSubmodule`**, a lemma, [line 516](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L516).
 
 > An element commuting with the connection factor and anticommuting with every fermionic
 > generator anticommutes with every element of a fermionic tower.
@@ -474,7 +474,7 @@ lemma covDerivFermion_mem_anticommuteSubmodule (i : T.FermionSpecies) {x : T.Loc
     T.covDerivFermion i l φ ∈ GaugeBoson.anticommuteSubmodule x
 ```
 
-**`GaugeFieldData.covDerivConjFermion_mem_anticommuteSubmodule`**, a lemma, [line 529](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L529).
+**`GaugeFieldData.covDerivConjFermion_mem_anticommuteSubmodule`**, a lemma, [line 529](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L529).
 
 > The conjugate form of `covDerivFermion_mem_anticommuteSubmodule`.
 
@@ -488,7 +488,7 @@ lemma covDerivConjFermion_mem_anticommuteSubmodule (i : T.FermionSpecies)
     T.covDerivConjFermion i l φ ∈ GaugeBoson.anticommuteSubmodule x
 ```
 
-**`GaugeFieldData.ιFermion_anticomm_covDerivFermion`**, a lemma, [line 544](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L544).
+**`GaugeFieldData.ιFermion_anticomm_covDerivFermion`**, a lemma, [line 544](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L544).
 
 > A fermionic generator anticommutes with every element of a fermionic tower.
 
@@ -499,7 +499,7 @@ lemma ιFermion_anticomm_covDerivFermion (j : T.FermionSpecies) (y : FieldDerivS
     T.ιFermion j y * T.covDerivFermion i l φ = -(T.covDerivFermion i l φ * T.ιFermion j y)
 ```
 
-**`GaugeFieldData.ιFermion_anticomm_covDerivConjFermion`**, a lemma, [line 551](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L551).
+**`GaugeFieldData.ιFermion_anticomm_covDerivConjFermion`**, a lemma, [line 551](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L551).
 
 > A fermionic generator anticommutes with every element of a conjugate fermionic tower.
 
@@ -511,7 +511,7 @@ lemma ιFermion_anticomm_covDerivConjFermion (j : T.FermionSpecies)
       = -(T.covDerivConjFermion i l φ * T.ιFermion j y)
 ```
 
-**`GaugeFieldData.covDerivFermion_anticomm_covDerivFermion`**, a lemma, [line 559](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L559).
+**`GaugeFieldData.covDerivFermion_anticomm_covDerivFermion`**, a lemma, [line 559](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L559).
 
 > Two fermionic towers anticommute, of the same species or of different ones.
 
@@ -523,7 +523,7 @@ lemma covDerivFermion_anticomm_covDerivFermion (i j : T.FermionSpecies) {n m : �
       = -(T.covDerivFermion j l' φ' * T.covDerivFermion i l φ)
 ```
 
-**`GaugeFieldData.covDerivFermion_anticomm_covDerivConjFermion`**, a lemma, [line 569](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L569).
+**`GaugeFieldData.covDerivFermion_anticomm_covDerivConjFermion`**, a lemma, [line 569](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L569).
 
 > A fermionic tower anticommutes with a conjugate fermionic tower.
 
@@ -535,7 +535,7 @@ lemma covDerivFermion_anticomm_covDerivConjFermion (i j : T.FermionSpecies) {n m
       = -(T.covDerivConjFermion j l' φ' * T.covDerivFermion i l φ)
 ```
 
-**`GaugeFieldData.covDerivConjFermion_anticomm_covDerivFermion`**, a lemma, [line 579](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L579).
+**`GaugeFieldData.covDerivConjFermion_anticomm_covDerivFermion`**, a lemma, [line 579](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L579).
 
 > A conjugate fermionic tower anticommutes with a fermionic tower.
 
@@ -547,7 +547,7 @@ lemma covDerivConjFermion_anticomm_covDerivFermion (i j : T.FermionSpecies) {n m
       = -(T.covDerivFermion j l' φ' * T.covDerivConjFermion i l φ)
 ```
 
-**`GaugeFieldData.covDerivConjFermion_anticomm_covDerivConjFermion`**, a lemma, [line 589](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L589).
+**`GaugeFieldData.covDerivConjFermion_anticomm_covDerivConjFermion`**, a lemma, [line 589](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L589).
 
 > Two conjugate fermionic towers anticommute.
 
@@ -561,7 +561,7 @@ lemma covDerivConjFermion_anticomm_covDerivConjFermion (i j : T.FermionSpecies) 
 
 ### E.3. The symmetries of the field-strength tower
 
-**`GaugeFieldData.covDerivFieldStrength_swap`**, a lemma, [line 607](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L607).
+**`GaugeFieldData.covDerivFieldStrength_swap`**, a lemma, [line 607](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L607).
 
 > The field-strength tower is antisymmetric in its two covector indices. The field strength
 > is, the gauge-field symbols commuting, and the iterated covariant derivative is linear in
@@ -573,7 +573,7 @@ lemma covDerivFieldStrength_swap (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕
     T.covDerivFieldStrength l ν μ φ = - T.covDerivFieldStrength l μ ν φ
 ```
 
-**`GaugeFieldData.covDerivFieldStrength_eq_of_perm_of_map_lie`**, a lemma, [line 623](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L623).
+**`GaugeFieldData.covDerivFieldStrength_eq_of_perm_of_map_lie`**, a lemma, [line 623](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L623).
 
 > Along a functional vanishing on every bracket, such as a hypercharge coordinate, the
 > field-strength tower depends only on the multiset of its derivative slots, since there the
@@ -595,7 +595,7 @@ lemma covDerivFieldStrength_eq_of_perm_of_map_lie {φ : Module.Dual ℝ G.lieSub
 > polynomial `GaugeFieldData.massWeightPoly`, defined in `LocalFieldAlgebra/MassWeight.lean`, is
 > such a map (`GaugeFieldData.massWeightPoly_gaugeField`).
 
-**`GaugeFieldData.gaugeField_mem_massWeightEigenspace`**, a lemma, [line 653](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L653).
+**`GaugeFieldData.gaugeField_mem_massWeightEigenspace`**, a lemma, [line 653](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L653).
 
 > The gauge-field hypothesis in the form of the eigenspace submodules.
 
@@ -606,7 +606,7 @@ lemma gaugeField_mem_massWeightEigenspace (p : Multiset (Fin 1 ⊕ Fin 3))
       GaugeBoson.massWeightEigenspace P (2 * (1 + Multiset.card p))
 ```
 
-**`GaugeFieldData.massWeight_covDerivFieldStrength`**, a lemma, [line 661](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L661).
+**`GaugeFieldData.massWeight_covDerivFieldStrength`**, a lemma, [line 661](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L661).
 
 > The mass weight of the field-strength tower is `4 + 2 * |l|`.
 
@@ -617,7 +617,7 @@ lemma massWeight_covDerivFieldStrength (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin
       = Polynomial.monomial (4 + 2 * l.length) (T.covDerivFieldStrength l μ ν φ)
 ```
 
-**`GaugeFieldData.massWeight_covDerivFermion`**, a lemma, [line 677](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L677).
+**`GaugeFieldData.massWeight_covDerivFermion`**, a lemma, [line 677](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L677).
 
 > The mass weight of the covariant tower of a fermionic species whose symbols have weight
 > `c + 2 * |s|` is `c + 2 * n`.
@@ -631,7 +631,7 @@ lemma massWeight_covDerivFermion (i : T.FermionSpecies) (c : ℕ)
     P (T.covDerivFermion i l φ) = Polynomial.monomial (c + 2 * n) (T.covDerivFermion i l φ)
 ```
 
-**`GaugeFieldData.massWeight_covDerivConjFermion`**, a lemma, [line 693](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L693).
+**`GaugeFieldData.massWeight_covDerivConjFermion`**, a lemma, [line 693](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L693).
 
 > The mass weight of the conjugate covariant tower of a fermionic species.
 
@@ -645,7 +645,7 @@ lemma massWeight_covDerivConjFermion (i : T.FermionSpecies) (c : ℕ)
       = Polynomial.monomial (c + 2 * n) (T.covDerivConjFermion i l φ)
 ```
 
-**`GaugeFieldData.massWeight_covDerivBoson`**, a lemma, [line 711](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L711).
+**`GaugeFieldData.massWeight_covDerivBoson`**, a lemma, [line 711](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L711).
 
 > The mass weight of the covariant tower of a bosonic species whose symbols have weight
 > `c + 2 * |s|` is `c + 2 * n`.
@@ -659,7 +659,7 @@ lemma massWeight_covDerivBoson (j : T.BosonSpecies) (c : ℕ)
     P (T.covDerivBoson j l φ) = Polynomial.monomial (c + 2 * n) (T.covDerivBoson j l φ)
 ```
 
-**`GaugeFieldData.massWeight_covDerivConjBoson`**, a lemma, [line 727](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L727).
+**`GaugeFieldData.massWeight_covDerivConjBoson`**, a lemma, [line 727](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean#L727).
 
 > The mass weight of the conjugate covariant tower of a bosonic species.
 
@@ -684,4 +684,4 @@ lemma massWeight_covDerivConjBoson (j : T.BosonSpecies) (c : ℕ)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/CovariantDeriv.lean)

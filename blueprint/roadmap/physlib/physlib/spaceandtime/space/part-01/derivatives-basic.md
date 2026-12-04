@@ -8,7 +8,7 @@ proof: formalized
 
 # Derivatives on Space
 
-The module `Physlib.SpaceAndTime.Space.Derivatives.Basic`, [Physlib/SpaceAndTime/Space/Derivatives/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean): 40 declarations, 13 with a docstring.
+The module `Physlib.SpaceAndTime.Space.Derivatives.Basic`, [Physlib/SpaceAndTime/Space/Derivatives/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean): 41 declarations, 14 with a docstring.
 
 ## i. Overview
 
@@ -19,6 +19,8 @@ The module `Physlib.SpaceAndTime.Space.Derivatives.Basic`, [Physlib/SpaceAndTime
 
 > - `deriv` : The derivative of a function on space in a given direction.
 > - `distDeriv` : The derivative of a distribution on space in a given direction.
+> - `schwartzMap_fderivCLM_comm` : Mixed coordinate derivatives of a real-valued Schwartz map
+>   on `Space d` commute as Schwartz maps.
 
 ## iv. References
 
@@ -26,7 +28,7 @@ The module `Physlib.SpaceAndTime.Space.Derivatives.Basic`, [Physlib/SpaceAndTime
 
 ## A. Derivatives of functions on `Space d`
 
-**`Space.deriv`**, a def, [line 69](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L69).
+**`Space.deriv`**, a def, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L71).
 
 > Given a function `f : Space d → M` the derivative of `f` in direction `μ`.
 
@@ -37,7 +39,7 @@ noncomputable def deriv {M d} [AddCommGroup M] [Module ℝ M] [TopologicalSpace 
 
 ### A.1. Basic equalities
 
-**`Space.deriv_eq`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L82).
+**`Space.deriv_eq`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L84).
 
 ```lean
 lemma deriv_eq [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
@@ -45,7 +47,7 @@ lemma deriv_eq [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
     deriv μ f x = fderiv ℝ f x (basis μ)
 ```
 
-**`Space.deriv_eq_fderiv_fun`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L86).
+**`Space.deriv_eq_fderiv_fun`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L88).
 
 ```lean
 lemma deriv_eq_fderiv_fun [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
@@ -53,7 +55,7 @@ lemma deriv_eq_fderiv_fun [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
     deriv μ f = fun x => fderiv ℝ (fun x => f x) x (basis μ)
 ```
 
-**`Space.deriv_eq_fderiv_basis`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L90).
+**`Space.deriv_eq_fderiv_basis`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L92).
 
 ```lean
 lemma deriv_eq_fderiv_basis [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
@@ -61,7 +63,7 @@ lemma deriv_eq_fderiv_basis [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
     deriv μ f x = fderiv ℝ f x (basis μ)
 ```
 
-**`Space.fderiv_eq_sum_deriv`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L94).
+**`Space.fderiv_eq_sum_deriv`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L96).
 
 ```lean
 lemma fderiv_eq_sum_deriv {M d} [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
@@ -69,7 +71,7 @@ lemma fderiv_eq_sum_deriv {M d} [AddCommGroup M] [Module ℝ M] [TopologicalSpac
     fderiv ℝ f x y = ∑ i : Fin d, y i • ∂[i] f x
 ```
 
-**`Space.deriv_eq_mfderiv`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L103).
+**`Space.deriv_eq_mfderiv`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L105).
 
 > The spatial-derivative in terms of the derivative of functions between
 > manifolds.
@@ -80,7 +82,7 @@ lemma deriv_eq_mfderiv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
     deriv μ f x = mfderiv 𝓘(ℝ, Space d) 𝓘(ℝ, M) f x (basis μ)
 ```
 
-**`Space.mdifferentiable_manifoldStructure_iff_differentiable`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L110).
+**`Space.mdifferentiable_manifoldStructure_iff_differentiable`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L112).
 
 ```lean
 lemma mdifferentiable_manifoldStructure_iff_differentiable {M d} [NormedAddCommGroup M]
@@ -88,7 +90,7 @@ lemma mdifferentiable_manifoldStructure_iff_differentiable {M d} [NormedAddCommG
     MDifferentiableAt (𝓡 d) 𝓘(ℝ, M) f x ↔ DifferentiableAt ℝ f x
 ```
 
-**`Space.deriv_eq_mfderiv_manifoldStructure`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L126).
+**`Space.deriv_eq_mfderiv_manifoldStructure`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L128).
 
 > The spatial-derivative in terms of the derivative of functions between
 > manifolds with the manifold structure `Space.manifoldStructure d`.
@@ -101,7 +103,7 @@ lemma deriv_eq_mfderiv_manifoldStructure {M d} [NormedAddCommGroup M] [NormedSpa
 
 ### A.2. Derivative of the constant function
 
-**`Space.deriv_const`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L151).
+**`Space.deriv_const`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L153).
 
 ```lean
 lemma deriv_const [NormedAddCommGroup M] [NormedSpace ℝ M] (m : M) (μ : Fin d) :
@@ -110,7 +112,7 @@ lemma deriv_const [NormedAddCommGroup M] [NormedSpace ℝ M] (m : M) (μ : Fin d
 
 ### A.3. Derivative distributes over addition and subtraction
 
-**`Space.deriv_add`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L163).
+**`Space.deriv_add`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L165).
 
 > Derivatives on space distribute over addition.
 
@@ -120,7 +122,7 @@ lemma deriv_add [NormedAddCommGroup M] [NormedSpace ℝ M]
     ∂[u] (f1 + f2) = ∂[u] f1 + ∂[u] f2
 ```
 
-**`Space.deriv_coord_add`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L170).
+**`Space.deriv_coord_add`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L172).
 
 > Derivatives on space distribute coordinate-wise over addition.
 
@@ -131,7 +133,7 @@ lemma deriv_coord_add (f1 f2 : Space d → EuclideanSpace ℝ (Fin d))
       (∂[u] (fun x => f1 x i)) + (∂[u] (fun x => f2 x i))
 ```
 
-**`Space.deriv_sub`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L178).
+**`Space.deriv_sub`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L180).
 
 > Derivatives on space distribute over subtraction.
 
@@ -143,7 +145,7 @@ lemma deriv_sub [NormedAddCommGroup M] [NormedSpace ℝ M]
 
 ### A.4. Derivative distributes over scalar multiplication
 
-**`Space.deriv_smul`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L191).
+**`Space.deriv_smul`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L193).
 
 > Space derivatives on scalar product of functions.
 
@@ -154,7 +156,7 @@ lemma deriv_smul [NormedAddCommGroup M] [NormedSpace ℝ M] [NontriviallyNormedF
     ∂[u] (c • f) x = c x • ∂[u] f x + ∂[u] c x • f x
 ```
 
-**`Space.deriv_const_smul`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L198).
+**`Space.deriv_const_smul`**, a lemma, [line 200](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L200).
 
 > Space derivatives on scalar times function.
 
@@ -164,7 +166,7 @@ lemma deriv_const_smul [NormedAddCommGroup M] [NormedSpace ℝ M] [Semiring R]
     (h : Differentiable ℝ f) : ∂[u] (c • f) = c • ∂[u] f
 ```
 
-**`Space.deriv_coord_smul`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L205).
+**`Space.deriv_coord_smul`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L207).
 
 > Coordinate-wise scalar multiplication on space derivatives.
 
@@ -176,7 +178,7 @@ lemma deriv_coord_smul (f : Space d → EuclideanSpace ℝ (Fin d)) (k : ℝ)
 
 ### A.5. Two spatial derivatives commute
 
-**`Space.deriv_commute`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L217).
+**`Space.deriv_commute`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L219).
 
 > Derivatives on space commute with one another.
 
@@ -187,21 +189,21 @@ lemma deriv_commute [NormedAddCommGroup M] [NormedSpace ℝ M]
 
 ### A.6. Derivative of a component
 
-**`Space.deriv_component_same`**, a lemma, [line 234](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L234).
+**`Space.deriv_component_same`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L236).
 
 ```lean
 lemma deriv_component_same (μ : Fin d) (x : Space d) :
     ∂[μ] (fun x => x μ) x = 1
 ```
 
-**`Space.deriv_component_diff`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L240).
+**`Space.deriv_component_diff`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L242).
 
 ```lean
 lemma deriv_component_diff (μ ν : Fin d) (x : Space d) (h : μ ≠ ν) :
     (deriv μ (fun x => x ν) x) = 0
 ```
 
-**`Space.deriv_component`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L246).
+**`Space.deriv_component`**, a lemma, [line 248](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L248).
 
 ```lean
 lemma deriv_component (μ ν : Fin d) (x : Space d) :
@@ -210,7 +212,7 @@ lemma deriv_component (μ ν : Fin d) (x : Space d) :
 
 ### A.7. Derivative of a component squared
 
-**`Space.deriv_component_sq`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L258).
+**`Space.deriv_component_sq`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L260).
 
 ```lean
 lemma deriv_component_sq {d : ℕ} {ν μ : Fin d} (x : Space d) :
@@ -219,7 +221,7 @@ lemma deriv_component_sq {d : ℕ} {ν μ : Fin d} (x : Space d) :
 
 ### A.8. Derivative of a product of functions of single coordinates
 
-**`Space.deriv_prod_coord`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L271).
+**`Space.deriv_prod_coord`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L273).
 
 > The derivative in direction `μ` of `x ↦ ∏ⱼ gⱼ (xⱼ)`, a product of differentiable functions
 > of one coordinate each, is `gμ' (xμ)` times the product of the other factors.
@@ -233,7 +235,7 @@ lemma deriv_prod_coord {d : ℕ} (g : Fin d → ℝ → ℂ) (hg : ∀ j, Differ
 
 ### A.8. Derivivatives of components
 
-**`Space.deriv_euclid`**, a lemma, [line 299](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L299).
+**`Space.deriv_euclid`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L301).
 
 ```lean
 lemma deriv_euclid {d ν μ} {f : Space d → EuclideanSpace ℝ (Fin n)}
@@ -241,7 +243,7 @@ lemma deriv_euclid {d ν μ} {f : Space d → EuclideanSpace ℝ (Fin n)}
     deriv ν (fun x => f x μ) x = deriv ν (fun x => f x) x μ
 ```
 
-**`Space.deriv_lorentz_vector`**, a lemma, [line 307](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L307).
+**`Space.deriv_lorentz_vector`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L309).
 
 ```lean
 lemma deriv_lorentz_vector {d ν μ} {f : Space d → Lorentz.Vector d}
@@ -253,7 +255,7 @@ lemma deriv_lorentz_vector {d ν μ} {f : Space d → Lorentz.Vector d}
 
 #### A.9.1. Differentiability of the norm squared function
 
-**`Space.norm_sq_differentiable`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L327).
+**`Space.norm_sq_differentiable`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L329).
 
 ```lean
 lemma norm_sq_differentiable : Differentiable ℝ (fun x : Space d => ‖x‖ ^ 2)
@@ -261,7 +263,7 @@ lemma norm_sq_differentiable : Differentiable ℝ (fun x : Space d => ‖x‖ ^ 
 
 #### A.9.2. Derivative of the norm squared function
 
-**`Space.deriv_norm_sq`**, a lemma, [line 336](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L336).
+**`Space.deriv_norm_sq`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L338).
 
 ```lean
 lemma deriv_norm_sq (x : Space d) (i : Fin d) :
@@ -272,7 +274,7 @@ lemma deriv_norm_sq (x : Space d) (i : Fin d) :
 
 #### A.10.1. Differentiability of the inner product function
 
-**`Space.inner_differentiable`**, a lemma, [line 356](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L356).
+**`Space.inner_differentiable`**, a lemma, [line 358](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L358).
 
 > The inner product is differentiable.
 
@@ -281,14 +283,14 @@ lemma inner_differentiable {d : ℕ} :
     Differentiable ℝ (fun y : Space d => ⟪y, y⟫_ℝ)
 ```
 
-**`Space.inner_differentiableAt`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L361).
+**`Space.inner_differentiableAt`**, a lemma, [line 363](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L363).
 
 ```lean
 lemma inner_differentiableAt {d : ℕ} (x : Space d) :
     DifferentiableAt ℝ (fun y : Space d => ⟪y, y⟫_ℝ) x
 ```
 
-**`Space.inner_apply_differentiableAt`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L366).
+**`Space.inner_apply_differentiableAt`**, a lemma, [line 368](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L368).
 
 ```lean
 lemma inner_apply_differentiableAt {d : ℕ} [NormedAddCommGroup M]
@@ -298,7 +300,7 @@ lemma inner_apply_differentiableAt {d : ℕ} [NormedAddCommGroup M]
     DifferentiableAt ℝ (fun y : M => ⟪f y, g y⟫_ℝ) x
 ```
 
-**`Space.inner_apply_differentiable`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L374).
+**`Space.inner_apply_differentiable`**, a lemma, [line 376](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L376).
 
 ```lean
 lemma inner_apply_differentiable {d : ℕ} [NormedAddCommGroup M]
@@ -308,14 +310,14 @@ lemma inner_apply_differentiable {d : ℕ} [NormedAddCommGroup M]
     Differentiable ℝ (fun y : M => ⟪f y, g y⟫_ℝ)
 ```
 
-**`Space.inner_contDiff`**, a lemma, [line 381](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L381).
+**`Space.inner_contDiff`**, a lemma, [line 383](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L383).
 
 ```lean
 lemma inner_contDiff {n : WithTop ℕ∞} {d : ℕ} :
     ContDiff ℝ n (fun y : Space d => ⟪y, y⟫_ℝ)
 ```
 
-**`Space.inner_apply_contDiff`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L386).
+**`Space.inner_apply_contDiff`**, a lemma, [line 388](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L388).
 
 ```lean
 lemma inner_apply_contDiff {n : WithTop ℕ∞} {d : ℕ} [NormedAddCommGroup M]
@@ -327,7 +329,7 @@ lemma inner_apply_contDiff {n : WithTop ℕ∞} {d : ℕ} [NormedAddCommGroup M]
 
 #### A.10.2. Derivative of the inner product function
 
-**`Space.deriv_eq_inner_self`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L398).
+**`Space.deriv_eq_inner_self`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L400).
 
 ```lean
 lemma deriv_eq_inner_self (x : Space d) (i : Fin d) :
@@ -336,14 +338,14 @@ lemma deriv_eq_inner_self (x : Space d) (i : Fin d) :
 
 #### A.10.3. Derivative of the inner product on one side
 
-**`Space.deriv_inner_left`**, a lemma, [line 409](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L409).
+**`Space.deriv_inner_left`**, a lemma, [line 411](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L411).
 
 ```lean
 lemma deriv_inner_left {d} (x1 x2 : Space d) (i : Fin d) :
     deriv i (fun x => ⟪x, x2⟫_ℝ) x1 = x2 i
 ```
 
-**`Space.deriv_inner_right`**, a lemma, [line 414](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L414).
+**`Space.deriv_inner_right`**, a lemma, [line 416](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L416).
 
 ```lean
 lemma deriv_inner_right {d} (x1 x2 : Space d) (i : Fin d) :
@@ -352,7 +354,7 @@ lemma deriv_inner_right {d} (x1 x2 : Space d) (i : Fin d) :
 
 ### A.11. Differentiability of derivatives
 
-**`Space.deriv_differentiable`**, a lemma, [line 424](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L424).
+**`Space.deriv_differentiable`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L426).
 
 ```lean
 lemma deriv_differentiable {M} [NormedAddCommGroup M]
@@ -361,7 +363,7 @@ lemma deriv_differentiable {M} [NormedAddCommGroup M]
     Differentiable ℝ (deriv i f)
 ```
 
-**`Space.deriv_contDiff`**, a lemma, [line 433](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L433).
+**`Space.deriv_contDiff`**, a lemma, [line 435](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L435).
 
 ```lean
 lemma deriv_contDiff {d} {f : Space d → ℝ} (hf : ContDiff ℝ (n + 1) f) :
@@ -372,7 +374,7 @@ lemma deriv_contDiff {d} {f : Space d → ℝ} (hf : ContDiff ℝ (n + 1) f) :
 
 ### B.1. The definition
 
-**`Space.distDeriv`**, a def, [line 453](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L453).
+**`Space.distDeriv`**, a def, [line 455](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L455).
 
 > Given a distribution (function) `f : Space d →d[ℝ] M` the derivative
 > of `f` in direction `μ`.
@@ -384,7 +386,7 @@ noncomputable def distDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
 
 ### B.2. Basic equality
 
-**`Space.distDeriv_apply`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L477).
+**`Space.distDeriv_apply`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L479).
 
 ```lean
 lemma distDeriv_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -394,7 +396,7 @@ lemma distDeriv_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
 
 ### B.3. Commutation of derivatives
 
-**`Space.schwartMap_fderiv_comm`**, a lemma, [line 488](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L488).
+**`Space.schwartMap_fderiv_comm`**, a lemma, [line 490](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L490).
 
 ```lean
 lemma schwartMap_fderiv_comm {d}
@@ -407,7 +409,19 @@ lemma schwartMap_fderiv_comm {d}
       ((fderivCLM ℝ (Space d) ℝ) η)))) x
 ```
 
-**`Space.distDeriv_commute`**, a lemma, [line 499](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L499).
+**`Space.schwartzMap_fderivCLM_comm`**, a lemma, [line 502](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L502).
+
+> The two mixed coordinate derivatives of a real-valued Schwartz map agree as Schwartz maps.
+
+```lean
+lemma schwartzMap_fderivCLM_comm {d} (μ ν : Fin d) (η : 𝓢(Space d, ℝ)) :
+    SchwartzMap.evalCLM ℝ (Space d) ℝ (basis μ) (fderivCLM ℝ (Space d) ℝ
+      (SchwartzMap.evalCLM ℝ (Space d) ℝ (basis ν) (fderivCLM ℝ (Space d) ℝ η))) =
+    SchwartzMap.evalCLM ℝ (Space d) ℝ (basis ν) (fderivCLM ℝ (Space d) ℝ
+      (SchwartzMap.evalCLM ℝ (Space d) ℝ (basis μ) (fderivCLM ℝ (Space d) ℝ η)))
+```
+
+**`Space.distDeriv_commute`**, a lemma, [line 509](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean#L509).
 
 ```lean
 lemma distDeriv_commute {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -418,9 +432,9 @@ lemma distDeriv_commute {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
 ## Depends on
 
 - [Distributions](../../../mathematics/distribution/tempereddistribution.md)
-- [Lorentz Vectors](../../../relativity/tensors/part-03/realtensor-vector-basic.md)
+- [Lorentz vectors](../../../relativity/tensors/part-03/realtensor-vector-basic.md)
 - [The structure of a module on Space](module.md)
 
 ## Sources
 
-- [Physlib/SpaceAndTime/Space/Derivatives/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean)
+- [Physlib/SpaceAndTime/Space/Derivatives/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Basic.lean)

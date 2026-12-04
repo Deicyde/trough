@@ -1,8 +1,8 @@
 # WaveVectorSpace
 
-The folder [Physlib/SpaceAndTime/WaveVectorSpace/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/WaveVectorSpace): 4 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/SpaceAndTime/WaveVectorSpace/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace): 5 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Wavevector space* ([Physlib/SpaceAndTime/WaveVectorSpace/API-map.md](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/WaveVectorSpace/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Wavevector space* ([Physlib/SpaceAndTime/WaveVectorSpace/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -20,7 +20,7 @@ The repository's API map for this folder, *Wavevector space* ([Physlib/SpaceAndT
 >
 > ### Fourier transforms
 >
-> The Fourier transform (FT) takes a suitably nice function of space to a function of wavevector, resolving its spatial dependence into plane-wave components; the inverse Fourier transform (IFT) reconstructs the spatial function from those components. [\[8\]](fourier.md) Under suitable regularity and integrability assumptions, the FT maps derivatives with respect to space to multiplication by wavevector and *vice versa* [\[9\]](fourier.md) , the FT and IFT are in fact left and right inverses with a consistent choice of normalization \[10\] , and the FT and IFT are continuously differentiable [\[11\]](fourier.md) .
+> The Fourier transform (FT) takes a suitably nice function of space to a function of wavevector, resolving its spatial dependence into plane-wave components; the inverse Fourier transform (IFT) reconstructs the spatial function from those components. \[8\] Under suitable regularity and integrability assumptions, the FT maps derivatives with respect to space to multiplication by wavevector and *vice versa* [\[9\]](fourier-basic.md) , the FT and IFT are in fact left and right inverses with a consistent choice of normalization \[10\] , and the FT and IFT are continuously differentiable [\[11\]](fourier-basic.md) . The FT and IFT between Schwartz spaces are continuous linear maps, and together comprise a continuous linear equivalence when the target space is complete. [\[12\]](fourier-schwartzmap.md)
 
 Its references:
 
@@ -28,8 +28,12 @@ Its references:
 
 - [Wave Vector Space](basic.md)
 - [Duality of `Space` and `WaveVectorSpace`](dualpairing.md)
-- [Fourier transforms between `Space` and `WaveVectorSpace`](fourier.md)
 
-Modules in [Derivatives/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/WaveVectorSpace/Derivatives):
+Modules in [Derivatives/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Derivatives):
 
 - [Derivatives on `WaveVectorSpace`](derivatives-basic.md)
+
+Modules in [Fourier/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier):
+
+- [Fourier transforms between `Space` and `WaveVectorSpace`](fourier-basic.md)
+- [Fourier transforms between `𝓢(Space d, E)` and `𝓢(WaveVectorSpace d, E)`](fourier-schwartzmap.md)

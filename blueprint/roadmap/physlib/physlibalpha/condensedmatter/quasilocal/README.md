@@ -1,6 +1,6 @@
 # QuasiLocal
 
-The folder [PhyslibAlpha/CondensedMatter/QuasiLocal/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/CondensedMatter/QuasiLocal): 8 modules, an article each, in path order.
+The folder [PhyslibAlpha/CondensedMatter/QuasiLocal/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/QuasiLocal): 8 modules, an article each, in path order.
 
 - [Gibbs weights and states of a finite-dimensional system](gibbs.md)
 - [Covariance of the finite-volume ensembles under site symmetries](gibbssymmetry.md)

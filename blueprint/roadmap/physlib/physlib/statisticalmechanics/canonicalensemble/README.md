@@ -1,8 +1,8 @@
 # CanonicalEnsemble
 
-The folder [Physlib/StatisticalMechanics/CanonicalEnsemble/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/StatisticalMechanics/CanonicalEnsemble): 4 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/StatisticalMechanics/CanonicalEnsemble/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/StatisticalMechanics/CanonicalEnsemble): 4 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Canonical ensemble* ([Physlib/StatisticalMechanics/CanonicalEnsemble/API-map.md](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/StatisticalMechanics/CanonicalEnsemble/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Canonical ensemble* ([Physlib/StatisticalMechanics/CanonicalEnsemble/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/StatisticalMechanics/CanonicalEnsemble/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 

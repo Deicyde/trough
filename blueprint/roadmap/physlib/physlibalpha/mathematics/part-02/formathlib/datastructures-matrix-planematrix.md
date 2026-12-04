@@ -8,7 +8,7 @@ proof: formalized
 
 # Matrices acting in a coordinate plane
 
-The module `PhyslibAlpha.Mathematics.ForMathlib.DataStructures.Matrix.PlaneMatrix`, [PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean): 17 declarations, 16 with a docstring.
+The module `PhyslibAlpha.Mathematics.ForMathlib.DataStructures.Matrix.PlaneMatrix`, [PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean): 17 declarations, 16 with a docstring.
 
 > The matrices which act on the plane spanned by two coordinates and fix every other coordinate.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.Mathematics.ForMathlib.DataStructures.Matrix.PlaneMatri
 
 ## A. The plane matrices
 
-**`Matrix.planeInclusion`**, a def, [line 62](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L62).
+**`Matrix.planeInclusion`**, a def, [line 62](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L62).
 
 > The inclusion of the plane of the coordinates `p` and `q`, the `N × 2` matrix whose columns
 > are the basis vectors `e_p` and `e_q`.
@@ -47,14 +47,14 @@ The module `PhyslibAlpha.Mathematics.ForMathlib.DataStructures.Matrix.PlaneMatri
 def planeInclusion (p q : Fin N) : Matrix (Fin N) (Fin 2) ℂ
 ```
 
-**`Matrix.planeInclusion_apply`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L66).
+**`Matrix.planeInclusion_apply`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L66).
 
 ```lean
 lemma planeInclusion_apply (p q : Fin N) (x : Fin N) (i : Fin 2) :
     planeInclusion p q x i = if x = ![p, q] i then 1 else 0
 ```
 
-**`Matrix.planeInclusion_transpose_mul`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L70).
+**`Matrix.planeInclusion_transpose_mul`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L70).
 
 > The inclusion of the plane of two distinct coordinates is an isometry.
 
@@ -63,7 +63,7 @@ lemma planeInclusion_transpose_mul {p q : Fin N} (hpq : p ≠ q) :
     (planeInclusion p q)ᵀ * planeInclusion p q = 1
 ```
 
-**`Matrix.conjTranspose_planeInclusion`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L78).
+**`Matrix.conjTranspose_planeInclusion`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L78).
 
 > The inclusion of the plane has real entries, so its conjugate transpose is its transpose.
 
@@ -72,7 +72,7 @@ lemma conjTranspose_planeInclusion (p q : Fin N) :
     (planeInclusion p q)ᴴ = (planeInclusion p q)ᵀ
 ```
 
-**`Matrix.planeMatrix`**, a def, [line 86](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L86).
+**`Matrix.planeMatrix`**, a def, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L86).
 
 > The matrix acting as `U` on the plane of the coordinates `p` and `q` and as the identity on
 > the other coordinates.
@@ -81,7 +81,7 @@ lemma conjTranspose_planeInclusion (p q : Fin N) :
 def planeMatrix (p q : Fin N) (U : Matrix (Fin 2) (Fin 2) ℂ) : Matrix (Fin N) (Fin N) ℂ
 ```
 
-**`Matrix.planeMatrix_one`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L93).
+**`Matrix.planeMatrix_one`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L93).
 
 > The plane matrix of the identity is the identity.
 
@@ -89,7 +89,7 @@ def planeMatrix (p q : Fin N) (U : Matrix (Fin 2) (Fin 2) ℂ) : Matrix (Fin N) 
 lemma planeMatrix_one : planeMatrix p q 1 = 1
 ```
 
-**`Matrix.planeMatrix_mul`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L97).
+**`Matrix.planeMatrix_mul`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L97).
 
 > The plane matrices multiply as the matrices on the plane.
 
@@ -98,7 +98,7 @@ lemma planeMatrix_mul (hpq : p ≠ q) (U V : Matrix (Fin 2) (Fin 2) ℂ) :
     planeMatrix p q U * planeMatrix p q V = planeMatrix p q (U * V)
 ```
 
-**`Matrix.conjTranspose_planeMatrix`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L112).
+**`Matrix.conjTranspose_planeMatrix`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L112).
 
 > The conjugate transpose of a plane matrix is the plane matrix of the conjugate
 > transpose.
@@ -108,7 +108,7 @@ lemma conjTranspose_planeMatrix (U : Matrix (Fin 2) (Fin 2) ℂ) :
     (planeMatrix p q U)ᴴ = planeMatrix p q Uᴴ
 ```
 
-**`Matrix.det_planeMatrix`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L123).
+**`Matrix.det_planeMatrix`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L123).
 
 > A plane matrix has the determinant of the matrix on the plane.
 
@@ -117,7 +117,7 @@ lemma det_planeMatrix (hpq : p ≠ q) (U : Matrix (Fin 2) (Fin 2) ℂ) :
     (planeMatrix p q U).det = U.det
 ```
 
-**`Matrix.planeMatrix_mul_planeInclusion`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L129).
+**`Matrix.planeMatrix_mul_planeInclusion`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L129).
 
 > A plane matrix moves the plane as the matrix on the plane does.
 
@@ -126,7 +126,7 @@ lemma planeMatrix_mul_planeInclusion (hpq : p ≠ q) (U : Matrix (Fin 2) (Fin 2)
     planeMatrix p q U * planeInclusion p q = planeInclusion p q * U
 ```
 
-**`Matrix.transpose_planeInclusion_mul_planeMatrix`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L137).
+**`Matrix.transpose_planeInclusion_mul_planeMatrix`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L137).
 
 > The transpose of the inclusion of the plane intertwines a plane matrix with the matrix on
 > the plane.
@@ -138,7 +138,7 @@ lemma transpose_planeInclusion_mul_planeMatrix (hpq : p ≠ q) (U : Matrix (Fin 
 
 ## B. Conjugation, blocks and diagonal matrices
 
-**`Matrix.planeMatrix_conj`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L150).
+**`Matrix.planeMatrix_conj`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L150).
 
 > Conjugating a matrix supported on the plane by a plane matrix conjugates it on the plane.
 
@@ -148,7 +148,7 @@ lemma planeMatrix_conj (hpq : p ≠ q) (U M : Matrix (Fin 2) (Fin 2) ℂ) :
       = planeInclusion p q * (U * M * Uᴴ) * (planeInclusion p q)ᵀ
 ```
 
-**`Matrix.planeBlock_conj`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L160).
+**`Matrix.planeBlock_conj`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L160).
 
 > The block on the plane of a matrix conjugated by a plane matrix is the conjugate of its
 > block.
@@ -159,7 +159,7 @@ lemma planeBlock_conj (hpq : p ≠ q) (U : Matrix (Fin 2) (Fin 2) ℂ) (C : Matr
       = U * ((planeInclusion p q)ᵀ * C * planeInclusion p q) * Uᴴ
 ```
 
-**`Matrix.planeBlock_apply`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L172).
+**`Matrix.planeBlock_apply`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L172).
 
 > The entries of the block on the plane are the entries of the matrix at the two
 > coordinates.
@@ -169,7 +169,7 @@ lemma planeBlock_apply (C : Matrix (Fin N) (Fin N) ℂ) (i j : Fin 2) :
     ((planeInclusion p q)ᵀ * C * planeInclusion p q) i j = C (![p, q] i) (![p, q] j)
 ```
 
-**`Matrix.planeMatrix_diagonal`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L177).
+**`Matrix.planeMatrix_diagonal`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L177).
 
 > A plane matrix of a diagonal matrix is diagonal.
 
@@ -179,7 +179,7 @@ lemma planeMatrix_diagonal (hpq : p ≠ q) (a b : ℂ) :
       = diagonal fun x => if x = p then a else if x = q then b else 1
 ```
 
-**`Matrix.planeBlock_eq_of_conj_eq`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L189).
+**`Matrix.planeBlock_eq_of_conj_eq`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L189).
 
 > A matrix fixed by conjugation by a plane matrix has its block on the plane fixed by
 > conjugation by the matrix on the plane.
@@ -191,7 +191,7 @@ lemma planeBlock_eq_of_conj_eq (hpq : p ≠ q) {U : Matrix (Fin 2) (Fin 2) ℂ}
       = (planeInclusion p q)ᵀ * C * planeInclusion p q
 ```
 
-**`Matrix.planeInclusion_single`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L197).
+**`Matrix.planeInclusion_single`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean#L197).
 
 > The inclusion of the plane carries the matrix units of the plane to those of the
 > coordinates.
@@ -208,4 +208,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean)
+- [PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/DataStructures/Matrix/PlaneMatrix.lean)

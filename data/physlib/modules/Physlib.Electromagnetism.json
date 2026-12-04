@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/Electromagnetism/Basic.lean",
@@ -686,15 +686,15 @@
      "text": "### A.3. The canonical momentum in terms of the electric field"
     },
     {
-     "line": 176,
+     "line": 177,
      "text": "## B. The Hamiltonian"
     },
     {
-     "line": 188,
+     "line": 189,
      "text": "### B.1. The hamiltonian in terms of the vector potential"
     },
     {
-     "line": 241,
+     "line": 242,
      "text": "### B.2. The hamiltonian in terms of the electric and magnetic fields"
     }
    ],
@@ -720,7 +720,7 @@
      "kind": "lemma",
      "line": 129,
      "doc": "",
-     "statement": "lemma canonicalMomentum_eq {d} {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 2 A) (J : LorentzCurrentDensity d) :\n    A.canonicalMomentum 𝓕 J = fun x => fun μ =>\n      (1/𝓕.μ₀) * η μ μ • toScalar {A.toFieldStrength x | [μ] [Sum.inl 0]}ᵀ",
+     "statement": "lemma canonicalMomentum_eq {d} {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 2 A) (J : LorentzCurrentDensity d) :\n    A.canonicalMomentum 𝓕 J = fun x => ⟨fun μ =>\n      (1/𝓕.μ₀) * η μ μ • toScalar {A.toFieldStrength x | [μ] [Sum.inl 0]}ᵀ⟩",
      "sorry": false
     },
     {
@@ -728,13 +728,13 @@
      "kind": "lemma",
      "line": 159,
      "doc": "",
-     "statement": "lemma canonicalMomentum_eq_electricField {d} {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 2 A) (J : LorentzCurrentDensity d) :\n    A.canonicalMomentum 𝓕 J = fun x => fun μ =>\n      match μ with\n      | Sum.inl 0 => 0\n      | Sum.inr i => - (1/(𝓕.μ₀ * 𝓕.c)) * A.electricField 𝓕.c (x.time 𝓕.c) x.space i",
+     "statement": "lemma canonicalMomentum_eq_electricField {d} {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 2 A) (J : LorentzCurrentDensity d) :\n    A.canonicalMomentum 𝓕 J = fun x => ⟨fun μ =>\n      match μ with\n      | Sum.inl 0 => 0\n      | Sum.inr i => - (1/(𝓕.μ₀ * 𝓕.c)) * A.electricField 𝓕.c (x.time 𝓕.c) x.space i⟩",
      "sorry": false
     },
     {
      "name": "Electromagnetism.ElectromagneticPotential.hamiltonian",
      "kind": "def",
-     "line": 184,
+     "line": 185,
      "doc": "The Hamiltonian associated with an electromagnetic potential\nand a Lorentz current density.",
      "statement": "noncomputable def hamiltonian (𝓕 : FreeSpace) (A : ElectromagneticPotential d)\n    (J : LorentzCurrentDensity d) (x : SpaceTime d) : ℝ",
      "sorry": false
@@ -742,7 +742,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.hamiltonian_eq_electricField_vectorPotential",
      "kind": "lemma",
-     "line": 195,
+     "line": 196,
      "doc": "",
      "statement": "lemma hamiltonian_eq_electricField_vectorPotential {d} {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d) (hA : ContDiff ℝ 2 A)\n    (J : LorentzCurrentDensity d) (x : SpaceTime d) :\n    A.hamiltonian 𝓕 J x =\n      - (1/ 𝓕.c.val^2 * 𝓕.μ₀⁻¹) * ∑ i, A.electricField 𝓕.c (x.time 𝓕.c) x.space i *\n      (∂ₜ (A.vectorPotential 𝓕.c · x.space) (x.time 𝓕.c) i) - lagrangian 𝓕 A J x",
      "sorry": false
@@ -750,7 +750,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.hamiltonian_eq_electricField_scalarPotential",
      "kind": "lemma",
-     "line": 218,
+     "line": 219,
      "doc": "",
      "statement": "lemma hamiltonian_eq_electricField_scalarPotential {d} {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d) (hA : ContDiff ℝ 2 A)\n    (J : LorentzCurrentDensity d) (x : SpaceTime d) :\n    A.hamiltonian 𝓕 J x =\n      (1/ 𝓕.c.val^2 * 𝓕.μ₀⁻¹) * (‖A.electricField 𝓕.c (x.time 𝓕.c) x.space‖ ^ 2\n      + ⟪A.electricField 𝓕.c (x.time 𝓕.c) x.space,\n        Space.grad (A.scalarPotential 𝓕.c (x.time 𝓕.c) ·) x.space⟫_ℝ)\n        - lagrangian 𝓕 A J x",
      "sorry": false
@@ -758,7 +758,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.hamiltonian_eq_electricField_magneticField",
      "kind": "lemma",
-     "line": 247,
+     "line": 248,
      "doc": "",
      "statement": "lemma hamiltonian_eq_electricField_magneticField (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ 2 A) (J : LorentzCurrentDensity d) (x : SpaceTime d) :\n    A.hamiltonian 𝓕 J x = 1/2 * 𝓕.ε₀ * (‖A.electricField 𝓕.c (x.time 𝓕.c) x.space‖ ^ 2\n      + 𝓕.c ^ 2 / 2 * ∑ i, ∑ j, ‖A.magneticFieldMatrix 𝓕.c (x.time 𝓕.c) x.space (i, j)‖ ^ 2)\n      + 𝓕.ε₀ * ⟪A.electricField 𝓕.c (x.time 𝓕.c) x.space,\n        Space.grad (A.scalarPotential 𝓕.c (x.time 𝓕.c) ·) x.space⟫_ℝ\n      + A.scalarPotential 𝓕.c (x.time 𝓕.c) x.space * J.chargeDensity 𝓕.c (x.time 𝓕.c) x.space\n      - ∑ i, A.vectorPotential 𝓕.c (x.time 𝓕.c) x.space i *\n        J.currentDensity 𝓕.c (x.time 𝓕.c) x.space i",
      "sorry": false
@@ -842,7 +842,7 @@
      "kind": "lemma",
      "line": 131,
      "doc": "",
-     "statement": "lemma isExtrema_iff_tensors {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) (J : LorentzCurrentDensity d) (hJ : ContDiff ℝ ∞ J) :\n    IsExtrema 𝓕 A J ↔ ∀ x,\n    {((1/ 𝓕.μ₀ : ℝ) • tensorDeriv A.toFieldStrength x | κ κ ν') + - (J x | ν')}ᵀ = 0",
+     "statement": "lemma isExtrema_iff_tensors {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) (J : LorentzCurrentDensity d) (hJ : ContDiff ℝ ∞ J) :\n    IsExtrema 𝓕 A J ↔ ∀ x,\n    {((1/ 𝓕.μ₀ : ℝ) • derivOfTensor A.toFieldStrength x | κ κ ν') + - (J x | ν')}ᵀ = 0",
      "sorry": false
     },
     {
@@ -930,35 +930,35 @@
      "text": "### A.7. The kinetic term shifted by time mul a constant\n\nThis result is used in finding the canonical momentum."
     },
     {
-     "line": 367,
+     "line": 369,
      "text": "## B. Variational gradient of the kinetic term\n\nWe define the variational gradient of the kinetic term, which is the left-hand side\nof Gauss's law and Ampère's law in vacuum."
     },
     {
-     "line": 381,
+     "line": 383,
      "text": "### B.1. Variational gradient in terms of fderiv\n\nWe give a first simplification of the variational gradient in terms of the\na complicated expression involving `fderiv`. This is not very useful in itself,\nbut acts as a starting point for further simplifications."
     },
     {
-     "line": 433,
+     "line": 435,
      "text": "### B.2. Writing the variational gradient as a sums over double derivatives of the potential\n\nWe rewrite the variational gradient as a simple double sum over\nsecond derivatives of the potential."
     },
     {
-     "line": 493,
+     "line": 495,
      "text": "### B.3. Variational gradient as sums over the components of the field strength tensor\n\nWe rewrite the variational gradient as a simple double sum over the\ncomponents of the field strength tensor."
     },
     {
-     "line": 536,
+     "line": 538,
      "text": "### B.4. Variational gradient in terms of the Gauss's and Ampère laws\n\nWe rewrite the variational gradient in terms of the electric and magnetic fields,\nexplicitly relating it to Gauss's law and Ampère's law."
     },
     {
-     "line": 581,
+     "line": 583,
      "text": "### B.5. Linearity properties of the variational gradient"
     },
     {
-     "line": 635,
+     "line": 637,
      "text": "### B.6. HasVarGradientAt for the variational gradient"
     },
     {
-     "line": 672,
+     "line": 674,
      "text": "### B.7. Gradient of the kinetic term in terms of the tensor derivative"
     }
    ],
@@ -1070,7 +1070,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradKineticTerm",
      "kind": "def",
-     "line": 377,
+     "line": 379,
      "doc": "The variational gradient of the kinetic term of an electromagnetic potential.",
      "statement": "noncomputable def gradKineticTerm {d} (𝓕 : FreeSpace) (A : ElectromagneticPotential d) :\n    SpaceTime d → Lorentz.Vector d",
      "sorry": false
@@ -1078,7 +1078,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradKineticTerm_eq_sum_fderiv",
      "kind": "lemma",
-     "line": 390,
+     "line": 392,
      "doc": "",
      "statement": "lemma gradKineticTerm_eq_sum_fderiv {d} {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) :\n    let F' : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d) → (SpaceTime d → ℝ) →\n    SpaceTime d → Lorentz.Vector d := fun μν => (fun ψ x =>\n    -(fderiv ℝ (fun x' => (fun x' => η μν.1 μν.1 * η μν.2 μν.2 * ψ x') x' * ∂_ μν.1 A x' μν.2) x)\n              (Lorentz.Vector.basis μν.1) •\n          Lorentz.Vector.basis μν.2 +\n        -(fderiv ℝ (fun x' => ∂_ μν.1 A x' μν.2 *\n          (fun x' => η μν.1 μν.1 * η μν.2 μν.2 * ψ x') x') x)\n              (Lorentz.Vector.basis μν.1) • Lorentz.Vector.basis μν.2 +\n      -(-(fderiv ℝ (fun x' => ψ x' * ∂_ μν.2 A x' μν.1) x) (Lorentz.Vector.basis μν.1) •\n        Lorentz.Vector.basis μν.2 +\n          -(fderiv ℝ (fun x' => ∂_ μν.1 A x' μν.2 * ψ x') x) (Lorentz.Vector.basis μν.2) •\n          Lorentz.Vector.basis μν.1))\n    A.gradKineticTerm 𝓕 = fun x => ∑ μν, F' μν (fun x' => -1/(2 * 𝓕.μ₀) * (fun _ => 1) x') x",
      "sorry": false
@@ -1086,7 +1086,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradKineticTerm_eq_sum_sum",
      "kind": "lemma",
-     "line": 441,
+     "line": 443,
      "doc": "",
      "statement": "lemma gradKineticTerm_eq_sum_sum {d} {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d) (x : SpaceTime d) (ha : ContDiff ℝ ∞ A) :\n    A.gradKineticTerm 𝓕 x = ∑ (ν : (Fin 1 ⊕ Fin d)), ∑ (μ : (Fin 1 ⊕ Fin d)),\n        (1 / (𝓕.μ₀) * (η μ μ * η ν ν * ∂_ μ (fun x' => ∂_ μ A x' ν) x -\n        ∂_ μ (fun x' => ∂_ ν A x' μ) x)) • Lorentz.Vector.basis ν",
      "sorry": false
@@ -1094,7 +1094,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradKineticTerm_eq_fieldStrength",
      "kind": "lemma",
-     "line": 502,
+     "line": 504,
      "doc": "",
      "statement": "lemma gradKineticTerm_eq_fieldStrength {d} {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (x : SpaceTime d) (ha : ContDiff ℝ ∞ A) :\n    A.gradKineticTerm 𝓕 x = ∑ (ν : (Fin 1 ⊕ Fin d)), (1/𝓕.μ₀ * η ν ν) •\n    (∑ (μ : (Fin 1 ⊕ Fin d)), (∂_ μ (fun x => toScalar {A.toFieldStrength x | [μ] [ν]}ᵀ) x))\n    • Lorentz.Vector.basis ν",
      "sorry": false
@@ -1102,7 +1102,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradKineticTerm_eq_electric_magnetic",
      "kind": "lemma",
-     "line": 546,
+     "line": 548,
      "doc": "",
      "statement": "lemma gradKineticTerm_eq_electric_magnetic {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (x : SpaceTime d) (ha : ContDiff ℝ ∞ A) :\n    A.gradKineticTerm 𝓕 x =\n    (1/(𝓕.μ₀ * 𝓕.c) * Space.div (A.electricField 𝓕.c (x.time 𝓕.c)) x.space) •\n    Lorentz.Vector.basis (Sum.inl 0) +\n    ∑ i, (𝓕.μ₀⁻¹ * (1 / 𝓕.c ^ 2 * ∂ₜ (fun t => A.electricField 𝓕.c t x.space) (x.time 𝓕.c) i-\n      ∑ j, Space.deriv j (A.magneticFieldMatrix 𝓕.c (x.time 𝓕.c) · (j, i)) x.space)) •\n      Lorentz.Vector.basis (Sum.inr i)",
      "sorry": false
@@ -1110,7 +1110,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradKineticTerm_eq_electric_magnetic_three",
      "kind": "lemma",
-     "line": 571,
+     "line": 573,
      "doc": "",
      "statement": "lemma gradKineticTerm_eq_electric_magnetic_three {𝓕 : FreeSpace} (A : ElectromagneticPotential)\n    (x : SpaceTime) (ha : ContDiff ℝ ∞ A) :\n    A.gradKineticTerm 𝓕 x =\n    (1/(𝓕.μ₀ * 𝓕.c) * Space.div (A.electricField 𝓕.c (x.time 𝓕.c)) x.space) •\n      Lorentz.Vector.basis (Sum.inl 0) +\n    ∑ i, (𝓕.μ₀⁻¹ * (1 / 𝓕.c ^ 2 * ∂ₜ (fun t => A.electricField 𝓕.c t x.space) (x.time 𝓕.c) i-\n      Space.curl (A.magneticField 𝓕.c (x.time 𝓕.c)) x.space i)) •\n      Lorentz.Vector.basis (Sum.inr i)",
      "sorry": false
@@ -1118,7 +1118,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradKineticTerm_add",
      "kind": "lemma",
-     "line": 587,
+     "line": 589,
      "doc": "",
      "statement": "lemma gradKineticTerm_add {d} {𝓕 : FreeSpace} (A1 A2 : ElectromagneticPotential d)\n    (hA1 : ContDiff ℝ ∞ A1) (hA2 : ContDiff ℝ ∞ A2) :\n    (A1 + A2).gradKineticTerm 𝓕 = A1.gradKineticTerm 𝓕 + A2.gradKineticTerm 𝓕",
      "sorry": false
@@ -1126,7 +1126,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradKineticTerm_smul",
      "kind": "lemma",
-     "line": 609,
+     "line": 611,
      "doc": "",
      "statement": "lemma gradKineticTerm_smul {d} {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) (c : ℝ) :\n    (c • A).gradKineticTerm 𝓕 = c • A.gradKineticTerm 𝓕",
      "sorry": false
@@ -1134,7 +1134,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.kineticTerm_hasVarGradientAt",
      "kind": "lemma",
-     "line": 641,
+     "line": 643,
      "doc": "",
      "statement": "lemma kineticTerm_hasVarGradientAt {d} {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) :\n    HasVarGradientAt (fun A => kineticTerm 𝓕 ⟨A⟩) (A.gradKineticTerm 𝓕) A",
      "sorry": false
@@ -1142,9 +1142,9 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradKineticTerm_eq_tensorDeriv",
      "kind": "lemma",
-     "line": 679,
+     "line": 681,
      "doc": "",
-     "statement": "lemma gradKineticTerm_eq_tensorDeriv {d} {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d) (x : SpaceTime d)\n    (hA : ContDiff ℝ ∞ A) (ν : Fin 1 ⊕ Fin d) :\n    A.gradKineticTerm 𝓕 x ν = η ν ν * ((Tensorial.toTensor (M := Lorentz.Vector d)).symm\n    (permT id (IsReindexing.auto) {(1/ 𝓕.μ₀ : ℝ) •\n      tensorDeriv A.toFieldStrength x | κ κ ν'}ᵀ)) ν",
+     "statement": "lemma gradKineticTerm_eq_tensorDeriv {d} {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d) (x : SpaceTime d)\n    (hA : ContDiff ℝ ∞ A) (ν : Fin 1 ⊕ Fin d) :\n    A.gradKineticTerm 𝓕 x ν = η ν ν * ((Tensorial.toTensor (M := Lorentz.Vector d)).symm\n    (permT id (IsReindexing.auto) {(1/ 𝓕.μ₀ : ℝ) •\n      derivOfTensor A.toFieldStrength x | κ κ ν'}ᵀ)) ν",
      "sorry": false
     }
    ],
@@ -1200,27 +1200,27 @@
      "text": "### C.1. The lagrangian density has a variational gradient"
     },
     {
-     "line": 266,
+     "line": 267,
      "text": "### C.2. The definition of, `gradLagrangian`, the variational gradient of the lagrangian density"
     },
     {
-     "line": 277,
+     "line": 278,
      "text": "### C.3. The variational gradient in terms of the gradient of the kinetic term"
     },
     {
-     "line": 289,
+     "line": 290,
      "text": "### C.4. The lagrangian density has the variational gradient equal to `gradLagrangian`"
     },
     {
-     "line": 301,
+     "line": 302,
      "text": "### C.5. The variational gradient in terms of the field strength tensor"
     },
     {
-     "line": 322,
+     "line": 323,
      "text": "### C.6. The lagrangian gradient recovering Gauss's and Ampère laws"
     },
     {
-     "line": 351,
+     "line": 352,
      "text": "### C.7. The lagrangian gradient in tensor notation"
     }
    ],
@@ -1324,7 +1324,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradLagrangian",
      "kind": "def",
-     "line": 273,
+     "line": 274,
      "doc": "The variational gradient of the lagrangian of electromagnetic field.",
      "statement": "noncomputable def gradLagrangian {d} (𝓕 : FreeSpace) (A : ElectromagneticPotential d)\n    (J : LorentzCurrentDensity d) : SpaceTime d → Lorentz.Vector d",
      "sorry": false
@@ -1332,7 +1332,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradLagrangian_eq_kineticTerm_sub",
      "kind": "lemma",
-     "line": 283,
+     "line": 284,
      "doc": "",
      "statement": "lemma gradLagrangian_eq_kineticTerm_sub {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) (J : LorentzCurrentDensity d)\n    (hJ : ContDiff ℝ ∞ J) :\n    A.gradLagrangian 𝓕 J = A.gradKineticTerm 𝓕 - A.gradFreeCurrentPotential J",
      "sorry": false
@@ -1340,7 +1340,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.lagrangian_hasVarGradientAt_gradLagrangian",
      "kind": "lemma",
-     "line": 294,
+     "line": 295,
      "doc": "",
      "statement": "lemma lagrangian_hasVarGradientAt_gradLagrangian {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) (J : LorentzCurrentDensity d) (hJ : ContDiff ℝ ∞ J) :\n    HasVarGradientAt (fun A => lagrangian 𝓕 ⟨A⟩ J) (A.gradLagrangian 𝓕 J) A",
      "sorry": false
@@ -1348,7 +1348,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradLagrangian_eq_sum_toFieldStrength_eval",
      "kind": "lemma",
-     "line": 307,
+     "line": 308,
      "doc": "",
      "statement": "lemma gradLagrangian_eq_sum_toFieldStrength_eval {𝓕 : FreeSpace} (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) (J : LorentzCurrentDensity d) (hJ : ContDiff ℝ ∞ J) :\n    A.gradLagrangian 𝓕 J = fun x => ∑ ν,\n      (η ν ν • (1 / 𝓕.μ₀ * ∑ μ, ∂_ μ (fun x => toScalar {A.toFieldStrength x | [μ] [ν]}ᵀ) x\n      - J x ν) • Lorentz.Vector.basis ν)",
      "sorry": false
@@ -1356,7 +1356,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradLagrangian_eq_electricField_magneticField",
      "kind": "lemma",
-     "line": 329,
+     "line": 330,
      "doc": "",
      "statement": "lemma gradLagrangian_eq_electricField_magneticField {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) (J : LorentzCurrentDensity d)\n    (hJ : ContDiff ℝ ∞ J) (x : SpaceTime d) :\n    A.gradLagrangian 𝓕 J x = (1 / (𝓕.μ₀ * 𝓕.c.val) *\n        Space.div (electricField 𝓕.c A ((time 𝓕.c) x)) (space x) +\n        - 𝓕.c * J.chargeDensity 𝓕.c (x.time 𝓕.c) x.space) •\n      Lorentz.Vector.basis (Sum.inl 0) +\n    ∑ i, (𝓕.μ₀⁻¹ * (𝓕.ε₀ * 𝓕.μ₀ * ∂ₜ (electricField 𝓕.c A · x.space) ((time 𝓕.c) x) i -\n      ∑ j, ∂[j] (magneticFieldMatrix 𝓕.c A (x.time 𝓕.c) · (j, i)) x.space) +\n      J.currentDensity 𝓕.c (x.time 𝓕.c) x.space i) •\n        Lorentz.Vector.basis (Sum.inr i)",
      "sorry": false
@@ -1364,9 +1364,9 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.gradLagrangian_eq_tensor",
      "kind": "lemma",
-     "line": 357,
+     "line": 358,
      "doc": "",
-     "statement": "lemma gradLagrangian_eq_tensor {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) (J : LorentzCurrentDensity d)\n    (hJ : ContDiff ℝ ∞ J) (x : SpaceTime d) (ν : Fin 1 ⊕ Fin d) :\n    A.gradLagrangian 𝓕 J x ν =\n    η ν ν * ((Tensorial.toTensor (M := Lorentz.Vector d)).symm\n    (permT id (IsReindexing.auto) {((1/ 𝓕.μ₀ : ℝ) • tensorDeriv A.toFieldStrength x | κ κ ν') +\n    - (J x | ν')}ᵀ)) ν",
+     "statement": "lemma gradLagrangian_eq_tensor {𝓕 : FreeSpace}\n    (A : ElectromagneticPotential d)\n    (hA : ContDiff ℝ ∞ A) (J : LorentzCurrentDensity d)\n    (hJ : ContDiff ℝ ∞ J) (x : SpaceTime d) (ν : Fin 1 ⊕ Fin d) :\n    A.gradLagrangian 𝓕 J x ν =\n    η ν ν * ((Tensorial.toTensor (M := Lorentz.Vector d)).symm\n    (permT id (IsReindexing.auto) {((1/ 𝓕.μ₀ : ℝ) • derivOfTensor A.toFieldStrength x | κ κ ν') +\n    - (J x | ν')}ᵀ)) ν",
      "sorry": false
     }
    ],
@@ -1378,39 +1378,43 @@
    "file": "Physlib/Electromagnetism/Kinematics/Boosts.lean",
    "module": "Physlib.Electromagnetism.Kinematics.Boosts",
    "title": "Boosts on the electric and magnetic fields",
-   "doc": "## i. Overview\n\nWe find the transformations of the electric and magnetic field matrix under\nboosts in the 'x' direction. We do this in full-generality for `d+1` space dimensions.\n\n## ii. Key results\n\n- `electricField_apply_x_boost_zero` : The transformation of the x-component of the electric\n  field under a boost in the 'x' direction.\n- `electricField_apply_x_boost_succ` : The transformation of the other components of the electric\n  field under a boost in the 'x' direction.\n- `magneticFieldMatrix_apply_x_boost_zero_succ` : The transformation of the 'x-components' of the\n  magnetic field matrix under a boost in the 'x' direction\n- `magneticFieldMatrix_apply_x_boost_succ_succ` : The transformation of the other components of the\n  magnetic field matrix under a boost in the 'x' direction.\n\n## iii. Table of contents\n\n- A. Boost of the electric field\n  - A.1. Boost of the x-component of the electric field\n  - A.2. Boost of other components of the electric field\n- B. Boost of the magnetic field\n  - B.1. Boost of the 'x-components' of the magnetic field matrix\n  - B.2. Boost of the other components of the magnetic field matrix\n\n## iv. References\n\n* https://en.wikipedia.org/wiki/Classical_electromagnetism_and_special_relativity.\n  [ref: wiki_classical_em_and_sr]",
+   "doc": "## i. Overview\n\nWe find the transformations of the electric and magnetic field matrix under\nboosts in the 'x' direction. We do this in full-generality for `d+1` space dimensions.\n\n## ii. Key results\n\n- `electricField_apply_x_boost_zero` : The transformation of the x-component of the electric\n  field under a boost in the 'x' direction.\n- `electricField_apply_x_boost_succ` : The transformation of the other components of the electric\n  field under a boost in the 'x' direction.\n- `magneticFieldMatrix_apply_x_boost_zero_succ` : The transformation of the 'x-components' of the\n  magnetic field matrix under a boost in the 'x' direction\n- `magneticFieldMatrix_apply_x_boost_succ_succ` : The transformation of the other components of the\n  magnetic field matrix under a boost in the 'x' direction.\n- `magneticFieldMatrix_x_boost_of_rest_zero` : Boosted law `B_{0, i+1} = (β / c) E_{i+1}`\n  when the rest-frame magnetic component vanishes.\n- `electricField_sq_sub_magneticFieldMatrix_sq_x_boost` : Boost invariance of\n  `E_{i+1}² - c² B_{0, i+1}²`.\n\n## iii. Table of contents\n\n- A. Boost of the electric field\n  - A.1. Boost of the x-component of the electric field\n  - A.2. Boost of other components of the electric field\n- B. Boost of the magnetic field\n  - B.1. Boost of the 'x-components' of the magnetic field matrix\n  - B.2. Boost of the other components of the magnetic field matrix\n- C. Boost invariants and purely electric rest frames\n\n## iv. References\n\n* https://en.wikipedia.org/wiki/Classical_electromagnetism_and_special_relativity.\n  [ref: wiki_classical_em_and_sr]",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 55,
+     "line": 60,
      "text": "## A. Boost of the electric field"
     },
     {
-     "line": 61,
+     "line": 66,
      "text": "### A.1. Boost of the x-component of the electric field"
     },
     {
-     "line": 95,
+     "line": 100,
      "text": "### A.2. Boost of other components of the electric field"
     },
     {
-     "line": 125,
+     "line": 130,
      "text": "## B. Boost of the magnetic field"
     },
     {
-     "line": 131,
+     "line": 136,
      "text": "### B.1. Boost of the 'x-components' of the magnetic field matrix"
     },
     {
-     "line": 159,
+     "line": 164,
      "text": "### B.2. Boost of the other components of the magnetic field matrix"
+    },
+    {
+     "line": 186,
+     "text": "## C. Boost invariants and purely electric rest frames\n\nConsider an electromagnetic potential `A` whose magnetic field vanishes in its rest frame\n(a purely electric rest frame, such as the field of a static charge distribution). In particular,\neach transverse magnetic component `A.magneticFieldMatrix c t' x' (0, i.succ)` vanishes at the\ncorresponding rest-frame event `(t', x')`. Under an `x`-boost `Λ` with speed parameter `β`\n(`|β| < 1`), the boosted potential `Λ • A` acquires a transverse electric field\n`E_{i+1} = γ E'_{i+1}` and an induced magnetic field component `B_{0, i+1} = (β / c) E_{i+1}`\ngenerated purely by the rest-frame electric field.\n\nFor a general electromagnetic potential `A` (not necessarily purely electric), we also prove\nexact invariance of the transverse quadratic combination `E_{i+1}² - c² B_{0, i+1}²` under\nan `x`-boost."
     }
    ],
    "declarations": [
     {
      "name": "Electromagnetism.ElectromagneticPotential.electricField_apply_x_boost_zero",
      "kind": "lemma",
-     "line": 66,
+     "line": 71,
      "doc": "",
      "statement": "lemma electricField_apply_x_boost_zero {d : ℕ} {c : SpeedOfLight} (β : ℝ) (hβ : |β| < 1)\n    (A : ElectromagneticPotential d.succ) (hA : Differentiable ℝ A) (t : Time) (x : Space d.succ) :\n    let Λ := LorentzGroup.boost (d := d.succ) 0 β hβ\n    let t' : Time := γ β * (t.val + β /c * x 0)\n    let x' : Space d.succ := ⟨fun\n      | 0 => γ β * (x 0 + c * β * t.val)\n      | ⟨Nat.succ n, ih⟩ => x ⟨Nat.succ n, ih⟩⟩\n    electricField c (Λ • A) t x 0 =\n    A.electricField c t' x' 0",
      "sorry": false
@@ -1418,7 +1422,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.electricField_apply_x_boost_succ",
      "kind": "lemma",
-     "line": 101,
+     "line": 106,
      "doc": "",
      "statement": "lemma electricField_apply_x_boost_succ {d : ℕ} {c : SpeedOfLight} (β : ℝ) (hβ : |β| < 1)\n    (A : ElectromagneticPotential d.succ) (hA : Differentiable ℝ A) (t : Time) (x : Space d.succ)\n    (i : Fin d) :\n    let Λ := LorentzGroup.boost (d := d.succ) 0 β hβ\n    let t' : Time := γ β * (t.val + β /c * x 0)\n    let x' : Space d.succ := ⟨fun\n      | 0 => γ β * (x 0 + c * β * t.val)\n      | ⟨Nat.succ n, ih⟩ => x ⟨Nat.succ n, ih⟩⟩\n    electricField c (Λ • A) t x i.succ =\n    γ β * (A.electricField c t' x' i.succ + c * β * A.magneticFieldMatrix c t' x' (0, i.succ))",
      "sorry": false
@@ -1426,7 +1430,7 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_apply_x_boost_zero_succ",
      "kind": "lemma",
-     "line": 137,
+     "line": 142,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_apply_x_boost_zero_succ {d : ℕ} {c : SpeedOfLight} (β : ℝ) (hβ : |β| < 1)\n    (A : ElectromagneticPotential d.succ) (hA : Differentiable ℝ A) (t : Time) (x : Space d.succ)\n    (i : Fin d) :\n    let Λ := LorentzGroup.boost (d := d.succ) 0 β hβ\n    let t' : Time := γ β * (t.val + β /c * x 0)\n    let x' : Space d.succ := ⟨fun\n      | 0 => γ β * (x 0 + c * β * t.val)\n      | ⟨Nat.succ n, ih⟩ => x ⟨Nat.succ n, ih⟩⟩\n    magneticFieldMatrix c (Λ • A) t x (0, i.succ) =\n    γ β * (A.magneticFieldMatrix c t' x' (0, i.succ) + β / c * A.electricField c t' x' i.succ)",
      "sorry": false
@@ -1434,9 +1438,25 @@
     {
      "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_apply_x_boost_succ_succ",
      "kind": "lemma",
-     "line": 165,
+     "line": 170,
      "doc": "",
      "statement": "lemma magneticFieldMatrix_apply_x_boost_succ_succ {d : ℕ} {c : SpeedOfLight} (β : ℝ) (hβ : |β| < 1)\n    (A : ElectromagneticPotential d.succ) (hA : Differentiable ℝ A) (t : Time) (x : Space d.succ)\n    (i j : Fin d) :\n    let Λ := LorentzGroup.boost (d := d.succ) 0 β hβ\n    let t' : Time := γ β * (t.val + β /c * x 0)\n    let x' : Space d.succ := ⟨fun\n      | 0 => γ β * (x 0 + c * β * t.val)\n      | ⟨Nat.succ n, ih⟩ => x ⟨Nat.succ n, ih⟩⟩\n    magneticFieldMatrix c (Λ • A) t x (i.succ, j.succ) =\n    A.magneticFieldMatrix c t' x' (i.succ, j.succ)",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_x_boost_of_rest_zero",
+     "kind": "lemma",
+     "line": 208,
+     "doc": "When the rest-frame transverse magnetic component `B'_{0, i+1}` vanishes at `(t', x')` (for\ninstance in a purely electric rest frame where the magnetic field of `A` is identically zero), an\n`x`-boost of speed `β` (`|β| < 1`) produces `E_{i+1} = γ E'_{i+1}` and an induced magnetic\ncomponent `B_{0, i+1} = (β / c) E_{i+1}` in the boosted frame.",
+     "statement": "lemma magneticFieldMatrix_x_boost_of_rest_zero {d : ℕ} {c : SpeedOfLight} (β : ℝ) (hβ : |β| < 1)\n    (A : ElectromagneticPotential d.succ) (hA : Differentiable ℝ A) (t : Time) (x : Space d.succ)\n    (i : Fin d)\n    (hB0 :\n      let t' : Time := γ β * (t.val + β / c * x 0)\n      let x' : Space d.succ := ⟨fun\n        | 0 => γ β * (x 0 + c * β * t.val)\n        | ⟨Nat.succ n, ih⟩ => x ⟨Nat.succ n, ih⟩⟩\n      A.magneticFieldMatrix c t' x' (0, i.succ) = 0) :\n    let Λ := LorentzGroup.boost (d := d.succ) 0 β hβ\n    magneticFieldMatrix c (Λ • A) t x (0, i.succ) =\n      (β / c) * electricField c (Λ • A) t x i.succ",
+     "sorry": false
+    },
+    {
+     "name": "Electromagnetism.ElectromagneticPotential.electricField_sq_sub_magneticFieldMatrix_sq_x_boost",
+     "kind": "lemma",
+     "line": 229,
+     "doc": "Exact Lorentz invariance of the transverse quadratic combination `E_{i+1}² - c² B_{0, i+1}²`\nunder an `x`-boost in arbitrary spatial dimension `d + 1`.",
+     "statement": "lemma electricField_sq_sub_magneticFieldMatrix_sq_x_boost {d : ℕ} {c : SpeedOfLight}\n    (β : ℝ) (hβ : |β| < 1)\n    (A : ElectromagneticPotential d.succ) (hA : Differentiable ℝ A) (t : Time) (x : Space d.succ)\n    (i : Fin d) :\n    let Λ := LorentzGroup.boost (d := d.succ) 0 β hβ\n    let t' : Time := γ β * (t.val + β / c * x 0)\n    let x' : Space d.succ := ⟨fun\n      | 0 => γ β * (x 0 + c * β * t.val)\n      | ⟨Nat.succ n, ih⟩ => x ⟨Nat.succ n, ih⟩⟩\n    (electricField c (Λ • A) t x i.succ) ^ 2 -\n      (c : ℝ) ^ 2 * (magneticFieldMatrix c (Λ • A) t x (0, i.succ)) ^ 2 =\n    (A.electricField c t' x' i.succ) ^ 2 -\n      (c : ℝ) ^ 2 * (A.magneticFieldMatrix c t' x' (0, i.succ)) ^ 2",
      "sorry": false
     }
    ],
@@ -1944,19 +1964,19 @@
      "sorry": false
     },
     {
-     "name": "Electromagnetism.ElectromagneticPotential.differentiable_deriv_component_of_smooth",
+     "name": "Electromagnetism.ElectromagneticPotential.differentiable_spaceTimeDeriv_of_smooth",
      "kind": "lemma",
-     "line": 309,
-     "doc": "",
-     "statement": "lemma differentiable_deriv_component_of_smooth {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ ∞ A) (μ ν : Fin 1 ⊕ Fin d) :\n    Differentiable ℝ (fun x => ∂_ μ A x ν)",
+     "line": 310,
+     "doc": "The derivative `∂_ μ A` of a smooth potential is differentiable.",
+     "statement": "lemma differentiable_spaceTimeDeriv_of_smooth {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ ∞ A) (μ : Fin 1 ⊕ Fin d) : Differentiable ℝ (∂_ μ A)",
      "sorry": false
     },
     {
-     "name": "Electromagnetism.ElectromagneticPotential.contDiff_deriv_component_of_smooth",
+     "name": "Electromagnetism.ElectromagneticPotential.contDiff_spaceTimeDeriv_of_smooth",
      "kind": "lemma",
-     "line": 316,
-     "doc": "",
-     "statement": "lemma contDiff_deriv_component_of_smooth {n : ℕ} {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ ∞ A) (μ ν : Fin 1 ⊕ Fin d) :\n    ContDiff ℝ n (fun x => ∂_ μ A x ν)",
+     "line": 317,
+     "doc": "The derivative `∂_ μ A` of a smooth potential is `C^n`.",
+     "statement": "lemma contDiff_spaceTimeDeriv_of_smooth {n : ℕ} {d} {A : ElectromagneticPotential d}\n    (hA : ContDiff ℝ ∞ A) (μ : Fin 1 ⊕ Fin d) : ContDiff ℝ n (∂_ μ A)",
      "sorry": false
     },
     {
@@ -2076,7 +2096,7 @@
      "kind": "lemma",
      "line": 552,
      "doc": "",
-     "statement": "lemma deriv_eq_tensorDeriv {d} (A : ElectromagneticPotential d)\n    (hA : Differentiable ℝ A) (x : SpaceTime d) :\n    A.deriv x = tensorDeriv A.val x",
+     "statement": "lemma deriv_eq_tensorDeriv {d} (A : ElectromagneticPotential d)\n    (hA : Differentiable ℝ A) (x : SpaceTime d) :\n    A.deriv x = derivOfTensor A.val x",
      "sorry": false
     },
     {
@@ -2092,7 +2112,7 @@
      "kind": "lemma",
      "line": 603,
      "doc": "Evaluation of the tensor components of `∂_ μ A x ν`.",
-     "statement": "lemma tensorDeriv_eval_eq {d} {A : ElectromagneticPotential d} (hA : Differentiable ℝ A)\n    (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d) :\n    toScalar {tensorDeriv A.val x | [μ] [ν]}ᵀ = ∂_ μ A x ν",
+     "statement": "lemma tensorDeriv_eval_eq {d} {A : ElectromagneticPotential d} (hA : Differentiable ℝ A)\n    (x : SpaceTime d) (μ ν : Fin 1 ⊕ Fin d) :\n    toScalar {derivOfTensor A.val x | [μ] [ν]}ᵀ = ∂_ μ A x ν",
      "sorry": false
     },
     {
@@ -2210,7 +2230,7 @@
      "kind": "lemma",
      "line": 96,
      "doc": "",
-     "statement": "lemma toFieldStrength_eq_tensorDeriv {d} {A : ElectromagneticPotential d}\n    (hA : Differentiable ℝ A) (x : SpaceTime d) :\n    toFieldStrength A x =\n    Tensorial.toTensor.symm (permT id IsReindexing.auto {(η d | μ μ' ⊗ tensorDeriv A x | μ' ν)\n    + - (η d | ν ν' ⊗ tensorDeriv A x | ν' μ)}ᵀ)",
+     "statement": "lemma toFieldStrength_eq_tensorDeriv {d} {A : ElectromagneticPotential d}\n    (hA : Differentiable ℝ A) (x : SpaceTime d) :\n    toFieldStrength A x =\n    Tensorial.toTensor.symm (permT id IsReindexing.auto {(η d | μ μ' ⊗ derivOfTensor A x | μ' ν)\n    + - (η d | ν ν' ⊗ derivOfTensor A x | ν' μ)}ᵀ)",
      "sorry": false
     },
     {
@@ -2226,7 +2246,7 @@
      "kind": "lemma",
      "line": 111,
      "doc": "",
-     "statement": "lemma toFieldStrength_eq_sub_tensorDeriv {d} {A : ElectromagneticPotential d}\n    (hA : Differentiable ℝ A) (x : SpaceTime d) :\n    toFieldStrength A x =\n    Tensorial.toTensor.symm (permT id IsReindexing.auto {η d | μ μ' ⊗ tensorDeriv A x | μ' ν}ᵀ)\n    - Tensorial.toTensor.symm (permT ![1, 0] IsReindexing.auto\n    {η d | μ μ' ⊗ tensorDeriv A x | μ' ν}ᵀ)",
+     "statement": "lemma toFieldStrength_eq_sub_tensorDeriv {d} {A : ElectromagneticPotential d}\n    (hA : Differentiable ℝ A) (x : SpaceTime d) :\n    toFieldStrength A x =\n    Tensorial.toTensor.symm (permT id IsReindexing.auto {η d | μ μ' ⊗ derivOfTensor A x | μ' ν}ᵀ)\n    - Tensorial.toTensor.symm (permT ![1, 0] IsReindexing.auto\n    {η d | μ μ' ⊗ derivOfTensor A x | μ' ν}ᵀ)",
      "sorry": false
     },
     {
@@ -2620,7 +2640,7 @@
      "kind": "lemma",
      "line": 342,
      "doc": "The `(inl 0, inr i)` component of the field strength tensor of the bare-gradient potential\n`B^μ := ∂_μ χ` for `χ(x) = x⁰·xⁱ` equals `2`. This witnesses that the bare covariant gradient\ndoes not produce a gauge-invariant field strength, so the raised-index contraction\n`η^{μν} ∂_ν χ` in `ofGradient` is necessary (see the module overview).",
-     "statement": "lemma toFieldStrength_eval_bareGradient_inl_inr {d : ℕ} (i : Fin d)\n    (x : SpaceTime d) :\n    let χ : SpaceTime d → ℝ := fun y => y (Sum.inl 0) * y (Sum.inr i)\n    let B : ElectromagneticPotential d := ⟨fun y μ => ∂_ μ χ y⟩\n    toScalar {B.toFieldStrength x | [Sum.inl 0] [Sum.inr i]}ᵀ = 2",
+     "statement": "lemma toFieldStrength_eval_bareGradient_inl_inr {d : ℕ} (i : Fin d)\n    (x : SpaceTime d) :\n    let χ : SpaceTime d → ℝ := fun y => y (Sum.inl 0) * y (Sum.inr i)\n    let B : ElectromagneticPotential d := ⟨fun y => ⟨fun μ => ∂_ μ χ y⟩⟩\n    toScalar {B.toFieldStrength x | [Sum.inl 0] [Sum.inr i]}ᵀ = 2",
      "sorry": false
     },
     {
@@ -2628,7 +2648,7 @@
      "kind": "lemma",
      "line": 390,
      "doc": "The field strength of the bare-gradient potential `B^μ := ∂_μ χ` for\n`χ(x) = x⁰·xⁱ` is nonzero (follows from `toFieldStrength_eval_bareGradient_inl_inr`).",
-     "statement": "lemma toFieldStrength_bareGradient_ne_zero {d : ℕ} (i : Fin d)\n    (x : SpaceTime d) :\n    let χ : SpaceTime d → ℝ := fun y => y (Sum.inl 0) * y (Sum.inr i)\n    let B : ElectromagneticPotential d := ⟨fun y μ => ∂_ μ χ y⟩\n    B.toFieldStrength x ≠ 0",
+     "statement": "lemma toFieldStrength_bareGradient_ne_zero {d : ℕ} (i : Fin d)\n    (x : SpaceTime d) :\n    let χ : SpaceTime d → ℝ := fun y => y (Sum.inl 0) * y (Sum.inr i)\n    let B : ElectromagneticPotential d := ⟨fun y => ⟨fun μ => ∂_ μ χ y⟩⟩\n    B.toFieldStrength x ≠ 0",
      "sorry": false
     }
    ],
@@ -3256,7 +3276,7 @@
      "kind": "lemma",
      "line": 65,
      "doc": "",
-     "statement": "lemma oneDimPointParticleCurrentDensity_eq_distTranslate (c : SpeedOfLight) (q : ℝ) (r₀ : Space 1) :\n    oneDimPointParticleCurrentDensity c q r₀ = ((tempDistTimeSlice c).symm <|\n    constantTime <|\n    distTranslate (basis.repr r₀) <|\n    ((c * q) • diracDelta' ℝ 0 (Lorentz.Vector.basis (Sum.inl 0))))",
+     "statement": "lemma oneDimPointParticleCurrentDensity_eq_distTranslate (c : SpeedOfLight) (q : ℝ) (r₀ : Space 1) :\n    oneDimPointParticleCurrentDensity c q r₀ = ((timeSliceOfTempDist c).symm <|\n    constantTime <|\n    distTranslate (basis.repr r₀) <|\n    ((c * q) • diracDelta' ℝ 0 (Lorentz.Vector.basis (Sum.inl 0))))",
      "sorry": false
     },
     {
@@ -3288,7 +3308,7 @@
      "kind": "lemma",
      "line": 115,
      "doc": "",
-     "statement": "lemma oneDimPointParticle_eq_distTranslate (𝓕 : FreeSpace) (q : ℝ) (r₀ : Space 1) :\n    oneDimPointParticle 𝓕 q r₀ = ((tempDistTimeSlice 𝓕.c).symm <|\n    constantTime <|\n    distTranslate (basis.repr r₀) <|\n    distOfFunction (fun x => ((- (q * 𝓕.μ₀ * 𝓕.c)/ 2) * ‖x‖) • Lorentz.Vector.basis (Sum.inl 0))\n      (by fun_prop))",
+     "statement": "lemma oneDimPointParticle_eq_distTranslate (𝓕 : FreeSpace) (q : ℝ) (r₀ : Space 1) :\n    oneDimPointParticle 𝓕 q r₀ = ((timeSliceOfTempDist 𝓕.c).symm <|\n    constantTime <|\n    distTranslate (basis.repr r₀) <|\n    distOfFunction (fun x => ((- (q * 𝓕.μ₀ * 𝓕.c)/ 2) * ‖x‖) • Lorentz.Vector.basis (Sum.inl 0))\n      (by fun_prop))",
      "sorry": false
     },
     {
@@ -3418,7 +3438,7 @@
      "kind": "lemma",
      "line": 74,
      "doc": "",
-     "statement": "lemma threeDimPointParticleCurrentDensity_eq_distTranslate (c : SpeedOfLight) (q : ℝ)\n    (r₀ : Space 3) :\n    threeDimPointParticleCurrentDensity c q r₀ = ((tempDistTimeSlice c).symm <|\n    constantTime <|\n    distTranslate (basis.repr r₀) <|\n    ((c * q) • diracDelta' ℝ 0 (Lorentz.Vector.basis (Sum.inl 0))))",
+     "statement": "lemma threeDimPointParticleCurrentDensity_eq_distTranslate (c : SpeedOfLight) (q : ℝ)\n    (r₀ : Space 3) :\n    threeDimPointParticleCurrentDensity c q r₀ = ((timeSliceOfTempDist c).symm <|\n    constantTime <|\n    distTranslate (basis.repr r₀) <|\n    ((c * q) • diracDelta' ℝ 0 (Lorentz.Vector.basis (Sum.inl 0))))",
      "sorry": false
     },
     {
@@ -3450,7 +3470,7 @@
      "kind": "lemma",
      "line": 155,
      "doc": "",
-     "statement": "lemma threeDimPointParticle_eq_distTranslate (𝓕 : FreeSpace) (q : ℝ) (r₀ : Space 3) :\n    threeDimPointParticle 𝓕 q r₀ = ((tempDistTimeSlice 𝓕.c).symm <|\n    constantTime <|\n    distTranslate (basis.repr r₀) <|\n    distOfFunction (fun x => (((q * 𝓕.μ₀ * 𝓕.c)/ (4 * π))* ‖x‖⁻¹) •\n      Lorentz.Vector.basis (Sum.inl 0))\n      (((IsDistBounded.inv (by norm_num)).const_mul_fun _).smul_const _))",
+     "statement": "lemma threeDimPointParticle_eq_distTranslate (𝓕 : FreeSpace) (q : ℝ) (r₀ : Space 3) :\n    threeDimPointParticle 𝓕 q r₀ = ((timeSliceOfTempDist 𝓕.c).symm <|\n    constantTime <|\n    distTranslate (basis.repr r₀) <|\n    distOfFunction (fun x => (((q * 𝓕.μ₀ * 𝓕.c)/ (4 * π))* ‖x‖⁻¹) •\n      Lorentz.Vector.basis (Sum.inl 0))\n      (((IsDistBounded.inv (by norm_num)).const_mul_fun _).smul_const _))",
      "sorry": false
     },
     {
@@ -3608,7 +3628,7 @@
      "kind": "lemma",
      "line": 144,
      "doc": "",
-     "statement": "lemma distTensorDeriv_eq_sum_sum {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    distTensorDeriv A ε =∑ μ, ∑ ν, (SpaceTime.distDeriv μ A ε ν) •\n      Lorentz.CoVector.basis μ ⊗ₜ[ℝ] Lorentz.Vector.basis ν",
+     "statement": "lemma distTensorDeriv_eq_sum_sum {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    derivOfDistTensor A ε =∑ μ, ∑ ν, (derivOfTempDist μ A ε ν) •\n      Lorentz.CoVector.basis μ ⊗ₜ[ℝ] Lorentz.Vector.basis ν",
      "sorry": false
     },
     {
@@ -3616,7 +3636,7 @@
      "kind": "lemma",
      "line": 165,
      "doc": "",
-     "statement": "lemma distTensorDeriv_basis_repr_apply {d} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)}\n    (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    (Lorentz.CoVector.basis.tensorProduct Lorentz.Vector.basis).repr (distTensorDeriv A ε) μν =\n    distDeriv μν.1 A ε μν.2",
+     "statement": "lemma distTensorDeriv_basis_repr_apply {d} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)}\n    (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    (Lorentz.CoVector.basis.tensorProduct Lorentz.Vector.basis).repr (derivOfDistTensor A ε) μν =\n    derivOfTempDist μν.1 A ε μν.2",
      "sorry": false
     },
     {
@@ -3624,7 +3644,7 @@
      "kind": "lemma",
      "line": 184,
      "doc": "",
-     "statement": "lemma toTensor_distTensorDeriv_basis_repr_apply {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (b : ComponentIdx (S := realLorentzTensor d)\n      (Fin.append ![Color.down] ![Color.up])) :\n    (Tensor.basis _).repr (Tensorial.toTensor (distTensorDeriv A ε)) b =\n    distDeriv (b 0) A ε (b 1)",
+     "statement": "lemma toTensor_distTensorDeriv_basis_repr_apply {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (b : ComponentIdx (S := realLorentzTensor d)\n      (Fin.append ![Color.down] ![Color.up])) :\n    (Tensor.basis _).repr (Tensorial.toTensor (derivOfDistTensor A ε)) b =\n    derivOfTempDist (b 0) A ε (b 1)",
      "sorry": false
     }
    ],
@@ -3756,7 +3776,7 @@
      "kind": "lemma",
      "line": 183,
      "doc": "",
-     "statement": "lemma isExterma_iff_tensor {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d)\n    (J : TempDistLorentzCurrentDensity d) :\n    IsExtrema 𝓕 A J ↔ ∀ ε,\n    {((1/ 𝓕.μ₀ : ℝ) • distTensorDeriv A.fieldStrength ε | κ κ ν') + - (J ε | ν')}ᵀ = 0",
+     "statement": "lemma isExterma_iff_tensor {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d)\n    (J : TempDistLorentzCurrentDensity d) :\n    IsExtrema 𝓕 A J ↔ ∀ ε,\n    {((1/ 𝓕.μ₀ : ℝ) • derivOfDistTensor A.fieldStrength ε | κ κ ν') + - (J ε | ν')}ᵀ = 0",
      "sorry": false
     },
     {
@@ -3784,7 +3804,7 @@
      "text": "## A. The gradient of the kinetic term for distributions\n\nFor distributions we define the gradient of the kinetic term directly\nusing `ElectromagneticPotential.gradKineticTerm_eq_sum_sum` as the defining formula."
     },
     {
-     "line": 170,
+     "line": 171,
      "text": "### A.1. The gradient of the kinetic term as a tensor"
     }
    ],
@@ -3802,7 +3822,7 @@
      "kind": "lemma",
      "line": 95,
      "doc": "",
-     "statement": "lemma gradKineticTerm_eq_sum_sum {d} {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.gradKineticTerm 𝓕 ε = ∑ ν, ∑ μ,\n        (1 / (𝓕.μ₀) * (η μ μ * η ν ν * distDeriv μ (distDeriv μ A) ε ν -\n        distDeriv μ (distDeriv ν A) ε μ)) • Lorentz.Vector.basis ν",
+     "statement": "lemma gradKineticTerm_eq_sum_sum {d} {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.gradKineticTerm 𝓕 ε = ∑ ν, ∑ μ,\n        (1 / (𝓕.μ₀) * (η μ μ * η ν ν * derivOfTempDist μ (derivOfTempDist μ A) ε ν -\n        derivOfTempDist μ (derivOfTempDist ν A) ε μ)) • Lorentz.Vector.basis ν",
      "sorry": false
     },
     {
@@ -3810,7 +3830,7 @@
      "kind": "lemma",
      "line": 101,
      "doc": "",
-     "statement": "lemma gradKineticTerm_eq_fieldStrength {d} {𝓕 : FreeSpace} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.gradKineticTerm 𝓕 ε = ∑ ν, (1/𝓕.μ₀ * η ν ν) •\n    (∑ μ, ((Vector.basis.tensorProduct Vector.basis).repr\n      (distDeriv μ (A.fieldStrength) ε) (μ, ν))) • Lorentz.Vector.basis ν",
+     "statement": "lemma gradKineticTerm_eq_fieldStrength {d} {𝓕 : FreeSpace} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.gradKineticTerm 𝓕 ε = ∑ ν, (1/𝓕.μ₀ * η ν ν) •\n    (∑ μ, ((Vector.basis.tensorProduct Vector.basis).repr\n      (derivOfTempDist μ (A.fieldStrength) ε) (μ, ν))) • Lorentz.Vector.basis ν",
      "sorry": false
     },
     {
@@ -3818,7 +3838,7 @@
      "kind": "lemma",
      "line": 122,
      "doc": "",
-     "statement": "lemma gradKineticTerm_sum_inl_eq {d} {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.gradKineticTerm 𝓕 ε (Sum.inl 0) =  (1/(𝓕.μ₀ * 𝓕.c) *\n   (tempDistTimeSlice 𝓕.c).symm (Space.distSpaceDiv (A.electricField 𝓕.c)) ε)",
+     "statement": "lemma gradKineticTerm_sum_inl_eq {d} {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.gradKineticTerm 𝓕 ε (Sum.inl 0) =  (1/(𝓕.μ₀ * 𝓕.c) *\n   (timeSliceOfTempDist 𝓕.c).symm (Space.distSpaceDiv (A.electricField 𝓕.c)) ε)",
      "sorry": false
     },
     {
@@ -3826,15 +3846,15 @@
      "kind": "lemma",
      "line": 143,
      "doc": "",
-     "statement": "lemma gradKineticTerm_sum_inr_eq {d} {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) (i : Fin d) :\n    A.gradKineticTerm 𝓕 ε (Sum.inr i) =\n    (𝓕.μ₀⁻¹ * (1 / 𝓕.c ^ 2 * (tempDistTimeSlice 𝓕.c).symm\n      (Space.distTimeDeriv (A.electricField 𝓕.c)) ε i -\n      ∑ j, ((PiLp.basisFun 2 ℝ (Fin d)).tensorProduct (PiLp.basisFun 2 ℝ (Fin d))).repr\n        ((tempDistTimeSlice 𝓕.c).symm (Space.distSpaceDeriv j\n          (A.magneticFieldMatrix 𝓕.c)) ε) (j, i)))",
+     "statement": "lemma gradKineticTerm_sum_inr_eq {d} {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) (i : Fin d) :\n    A.gradKineticTerm 𝓕 ε (Sum.inr i) =\n    (𝓕.μ₀⁻¹ * (1 / 𝓕.c ^ 2 * (timeSliceOfTempDist 𝓕.c).symm\n      (Space.distTimeDeriv (A.electricField 𝓕.c)) ε i -\n      ∑ j, ((PiLp.basisFun 2 ℝ (Fin d)).tensorProduct (PiLp.basisFun 2 ℝ (Fin d))).repr\n        ((timeSliceOfTempDist 𝓕.c).symm (Space.distSpaceDeriv j\n          (A.magneticFieldMatrix 𝓕.c)) ε) (j, i)))",
      "sorry": false
     },
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_eq_distTensorDeriv",
      "kind": "lemma",
-     "line": 177,
+     "line": 178,
      "doc": "",
-     "statement": "lemma gradKineticTerm_eq_distTensorDeriv {d} {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) (ν : Fin 1 ⊕ Fin d) :\n    A.gradKineticTerm 𝓕 ε ν = η ν ν * ((Tensorial.toTensor (M := Lorentz.Vector d)).symm\n    (permT id (IsReindexing.auto) {(1/ 𝓕.μ₀ : ℝ) •\n    distTensorDeriv A.fieldStrength ε | κ κ ν'}ᵀ)) ν",
+     "statement": "lemma gradKineticTerm_eq_distTensorDeriv {d} {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) (ν : Fin 1 ⊕ Fin d) :\n    A.gradKineticTerm 𝓕 ε ν = η ν ν * ((Tensorial.toTensor (M := Lorentz.Vector d)).symm\n    (permT id (IsReindexing.auto) {(1/ 𝓕.μ₀ : ℝ) •\n    derivOfDistTensor A.fieldStrength ε | κ κ ν'}ᵀ)) ν",
      "sorry": false
     }
    ],
@@ -3892,7 +3912,7 @@
      "kind": "lemma",
      "line": 103,
      "doc": "",
-     "statement": "lemma gradFreeCurrentPotential_sum_inl_0 (𝓕 : FreeSpace) {d}\n    (J : TempDistLorentzCurrentDensity d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    (gradFreeCurrentPotential J) ε (Sum.inl 0) =\n    𝓕.c * (tempDistTimeSlice 𝓕.c).symm (J.chargeDensity 𝓕.c) ε",
+     "statement": "lemma gradFreeCurrentPotential_sum_inl_0 (𝓕 : FreeSpace) {d}\n    (J : TempDistLorentzCurrentDensity d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    (gradFreeCurrentPotential J) ε (Sum.inl 0) =\n    𝓕.c * (timeSliceOfTempDist 𝓕.c).symm (J.chargeDensity 𝓕.c) ε",
      "sorry": false
     },
     {
@@ -3900,7 +3920,7 @@
      "kind": "lemma",
      "line": 117,
      "doc": "",
-     "statement": "lemma gradFreeCurrentPotential_sum_inr_i (𝓕 : FreeSpace) {d}\n    (J : TempDistLorentzCurrentDensity d) (ε : 𝓢(SpaceTime d, ℝ)) (i : Fin d) :\n    (gradFreeCurrentPotential J) ε (Sum.inr i) =\n    - (tempDistTimeSlice 𝓕.c).symm (J.currentDensity 𝓕.c) ε i",
+     "statement": "lemma gradFreeCurrentPotential_sum_inr_i (𝓕 : FreeSpace) {d}\n    (J : TempDistLorentzCurrentDensity d) (ε : 𝓢(SpaceTime d, ℝ)) (i : Fin d) :\n    (gradFreeCurrentPotential J) ε (Sum.inr i) =\n    - (timeSliceOfTempDist 𝓕.c).symm (J.currentDensity 𝓕.c) ε i",
      "sorry": false
     },
     {
@@ -3924,7 +3944,7 @@
      "kind": "lemma",
      "line": 162,
      "doc": "",
-     "statement": "lemma gradLagrangian_sum_inl_0 {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (J : TempDistLorentzCurrentDensity d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.gradLagrangian 𝓕 J ε (Sum.inl 0) =\n    (1/(𝓕.μ₀ * 𝓕.c) * (tempDistTimeSlice 𝓕.c).symm (Space.distSpaceDiv (A.electricField 𝓕.c)) ε)\n    - 𝓕.c * (tempDistTimeSlice 𝓕.c).symm (J.chargeDensity 𝓕.c) ε",
+     "statement": "lemma gradLagrangian_sum_inl_0 {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (J : TempDistLorentzCurrentDensity d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.gradLagrangian 𝓕 J ε (Sum.inl 0) =\n    (1/(𝓕.μ₀ * 𝓕.c) * (timeSliceOfTempDist 𝓕.c).symm (Space.distSpaceDiv (A.electricField 𝓕.c)) ε)\n    - 𝓕.c * (timeSliceOfTempDist 𝓕.c).symm (J.chargeDensity 𝓕.c) ε",
      "sorry": false
     },
     {
@@ -3932,7 +3952,7 @@
      "kind": "lemma",
      "line": 170,
      "doc": "",
-     "statement": "lemma gradLagrangian_sum_inr_i {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (J : TempDistLorentzCurrentDensity d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (i : Fin d) :\n    A.gradLagrangian 𝓕 J ε (Sum.inr i) =\n    𝓕.μ₀⁻¹ * (1 / 𝓕.c ^ 2 *\n      (tempDistTimeSlice 𝓕.c).symm (Space.distTimeDeriv (A.electricField 𝓕.c)) ε i -\n      ∑ j, ((PiLp.basisFun 2 ℝ (Fin d)).tensorProduct (PiLp.basisFun 2 ℝ (Fin d))).repr\n        ((tempDistTimeSlice 𝓕.c).symm (Space.distSpaceDeriv j (A.magneticFieldMatrix 𝓕.c)) ε)\n        (j, i)) + (tempDistTimeSlice 𝓕.c).symm (J.currentDensity 𝓕.c) ε i",
+     "statement": "lemma gradLagrangian_sum_inr_i {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (J : TempDistLorentzCurrentDensity d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (i : Fin d) :\n    A.gradLagrangian 𝓕 J ε (Sum.inr i) =\n    𝓕.μ₀⁻¹ * (1 / 𝓕.c ^ 2 *\n      (timeSliceOfTempDist 𝓕.c).symm (Space.distTimeDeriv (A.electricField 𝓕.c)) ε i -\n      ∑ j, ((PiLp.basisFun 2 ℝ (Fin d)).tensorProduct (PiLp.basisFun 2 ℝ (Fin d))).repr\n        ((timeSliceOfTempDist 𝓕.c).symm (Space.distSpaceDeriv j (A.magneticFieldMatrix 𝓕.c)) ε)\n        (j, i)) + (timeSliceOfTempDist 𝓕.c).symm (J.currentDensity 𝓕.c) ε i",
      "sorry": false
     },
     {
@@ -3940,7 +3960,7 @@
      "kind": "lemma",
      "line": 188,
      "doc": "",
-     "statement": "lemma gradLagrangian_eq_tensor {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (J : TempDistLorentzCurrentDensity d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (ν : Fin 1 ⊕ Fin d) :\n    A.gradLagrangian 𝓕 J ε ν =\n    η ν ν * ((Tensorial.toTensor (M := Lorentz.Vector d)).symm\n    (permT id (IsReindexing.auto) {((1/ 𝓕.μ₀ : ℝ) • (distTensorDeriv A.fieldStrength ε) | κ κ ν') +\n    - (J ε | ν')}ᵀ)) ν",
+     "statement": "lemma gradLagrangian_eq_tensor {𝓕 : FreeSpace}\n    (A : TempDistElectromagneticPotential d) (J : TempDistLorentzCurrentDensity d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (ν : Fin 1 ⊕ Fin d) :\n    A.gradLagrangian 𝓕 J ε ν =\n    η ν ν * ((Tensorial.toTensor (M := Lorentz.Vector d)).symm\n    (permT id (IsReindexing.auto) {((1/ 𝓕.μ₀ : ℝ) • (derivOfDistTensor A.fieldStrength ε) | κ κ ν')\n    + - (J ε | ν')}ᵀ)) ν",
      "sorry": false
     }
    ],
@@ -3974,7 +3994,7 @@
      "kind": "lemma",
      "line": 76,
      "doc": "",
-     "statement": "lemma electricField_eq_fieldStrength {d} {c : SpeedOfLight}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(Time × Space d, ℝ))\n    (i : Fin d) : A.electricField c ε i = - c * (Vector.basis.tensorProduct Vector.basis).repr\n      (tempDistTimeSlice c (A.fieldStrength) ε) (Sum.inl 0, Sum.inr i)",
+     "statement": "lemma electricField_eq_fieldStrength {d} {c : SpeedOfLight}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(Time × Space d, ℝ))\n    (i : Fin d) : A.electricField c ε i = - c * (Vector.basis.tensorProduct Vector.basis).repr\n      (timeSliceOfTempDist c (A.fieldStrength) ε) (Sum.inl 0, Sum.inr i)",
      "sorry": false
     }
    ],
@@ -3998,15 +4018,15 @@
      "text": "### A.1. Auxiliary definition of field strength for distributions, with no linearity"
     },
     {
-     "line": 190,
+     "line": 191,
      "text": "### A.2. The definition of the field strength"
     },
     {
-     "line": 235,
+     "line": 236,
      "text": "### A.3. Field strength written in terms of a basis"
     },
     {
-     "line": 280,
+     "line": 282,
      "text": "### A.4. Equivariance of the field strength for distributions"
     }
    ],
@@ -4024,7 +4044,7 @@
      "kind": "lemma",
      "line": 72,
      "doc": "",
-     "statement": "lemma fieldStrengthAux_eq_add {d} (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    fieldStrengthAux A ε =\n    Tensorial.toTensor.symm\n      (permT id (IsReindexing.auto) {(η d | μ μ' ⊗ distTensorDeriv A ε | μ' ν)}ᵀ)\n    - Tensorial.toTensor.symm (permT ![1, 0] (IsReindexing.auto)\n      {(η d | μ μ' ⊗ distTensorDeriv A ε | μ' ν)}ᵀ)",
+     "statement": "lemma fieldStrengthAux_eq_add {d} (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    fieldStrengthAux A ε =\n    Tensorial.toTensor.symm\n      (permT id (IsReindexing.auto) {(η d | μ μ' ⊗ derivOfDistTensor A ε | μ' ν)}ᵀ)\n    - Tensorial.toTensor.symm (permT ![1, 0] (IsReindexing.auto)\n      {(η d | μ μ' ⊗ derivOfDistTensor A ε | μ' ν)}ᵀ)",
      "sorry": false
     },
     {
@@ -4032,7 +4052,7 @@
      "kind": "lemma",
      "line": 86,
      "doc": "",
-     "statement": "lemma toTensor_fieldStrengthAux {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    Tensorial.toTensor (fieldStrengthAux A ε) =\n    (permT id (IsReindexing.auto) {(η d | μ μ' ⊗ distTensorDeriv A ε | μ' ν)}ᵀ)\n    - (permT ![1, 0] (IsReindexing.auto)\n      {(η d | μ μ' ⊗ distTensorDeriv A ε | μ' ν)}ᵀ)",
+     "statement": "lemma toTensor_fieldStrengthAux {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    Tensorial.toTensor (fieldStrengthAux A ε) =\n    (permT id (IsReindexing.auto) {(η d | μ μ' ⊗ derivOfDistTensor A ε | μ' ν)}ᵀ)\n    - (permT ![1, 0] (IsReindexing.auto)\n      {(η d | μ μ' ⊗ derivOfDistTensor A ε | μ' ν)}ᵀ)",
      "sorry": false
     },
     {
@@ -4040,7 +4060,7 @@
      "kind": "lemma",
      "line": 95,
      "doc": "",
-     "statement": "lemma toTensor_fieldStrengthAux_basis_repr {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ))\n    (b : ComponentIdx (S := realLorentzTensor d) (Fin.append ![Color.up] ![Color.up])) :\n    (Tensor.basis _).repr (Tensorial.toTensor (fieldStrengthAux A ε)) b =\n    ∑ κ, (η (b 0) κ * SpaceTime.distDeriv κ A ε (b 1) -\n      η (b 1) κ * SpaceTime.distDeriv κ A ε (b 0))",
+     "statement": "lemma toTensor_fieldStrengthAux_basis_repr {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ))\n    (b : ComponentIdx (S := realLorentzTensor d) (Fin.append ![Color.up] ![Color.up])) :\n    (Tensor.basis _).repr (Tensorial.toTensor (fieldStrengthAux A ε)) b =\n    ∑ κ, (η (b 0) κ * derivOfTempDist κ A ε (b 1) -\n      η (b 1) κ * derivOfTempDist κ A ε (b 0))",
      "sorry": false
     },
     {
@@ -4056,7 +4076,7 @@
      "kind": "lemma",
      "line": 147,
      "doc": "",
-     "statement": "lemma fieldStrengthAux_basis_repr_apply {d} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr (A.fieldStrengthAux ε) μν =\n    ∑ κ, ((η μν.1 κ * distDeriv κ A ε μν.2) - η μν.2 κ * distDeriv κ A ε μν.1)",
+     "statement": "lemma fieldStrengthAux_basis_repr_apply {d} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr (A.fieldStrengthAux ε) μν =\n    ∑ κ, ((η μν.1 κ * derivOfTempDist κ A ε μν.2) - η μν.2 κ * derivOfTempDist κ A ε μν.1)",
      "sorry": false
     },
     {
@@ -4064,21 +4084,21 @@
      "kind": "lemma",
      "line": 158,
      "doc": "",
-     "statement": "lemma fieldStrengthAux_basis_repr_apply_eq_single {d} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr (A.fieldStrengthAux ε) μν =\n    ((η μν.1 μν.1 * distDeriv μν.1 A ε μν.2) - η μν.2 μν.2 * distDeriv μν.2 A ε μν.1)",
+     "statement": "lemma fieldStrengthAux_basis_repr_apply_eq_single {d} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr (A.fieldStrengthAux ε) μν =\n    ((η μν.1 μν.1 * derivOfTempDist μν.1 A ε μν.2)\n      - η μν.2 μν.2 * derivOfTempDist μν.2 A ε μν.1)",
      "sorry": false
     },
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.fieldStrengthAux_eq_basis",
      "kind": "lemma",
-     "line": 176,
+     "line": 177,
      "doc": "",
-     "statement": "lemma fieldStrengthAux_eq_basis {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    (A.fieldStrengthAux ε) = ∑ μ, ∑ ν,\n      ((η μ μ * distDeriv μ A ε ν) - η ν ν * distDeriv ν A ε μ)\n      • Lorentz.Vector.basis μ ⊗ₜ[ℝ] Lorentz.Vector.basis ν",
+     "statement": "lemma fieldStrengthAux_eq_basis {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    (A.fieldStrengthAux ε) = ∑ μ, ∑ ν,\n      ((η μ μ * derivOfTempDist μ A ε ν) - η ν ν * derivOfTempDist ν A ε μ)\n      • Lorentz.Vector.basis μ ⊗ₜ[ℝ] Lorentz.Vector.basis ν",
      "sorry": false
     },
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.fieldStrength",
      "kind": "def",
-     "line": 197,
+     "line": 198,
      "doc": "The field strength of an electromagnetic potential which is a distribution.",
      "statement": "noncomputable def fieldStrength {d} :\n    TempDistElectromagneticPotential d →ₗ[ℝ]\n    (SpaceTime d) →d[ℝ] Lorentz.Vector d ⊗[ℝ] Lorentz.Vector d",
      "sorry": false
@@ -4086,7 +4106,7 @@
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.fieldStrength_eq_fieldStrengthAux",
      "kind": "lemma",
-     "line": 232,
+     "line": 233,
      "doc": "",
      "statement": "lemma fieldStrength_eq_fieldStrengthAux {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.fieldStrength ε = A.fieldStrengthAux ε",
      "sorry": false
@@ -4094,23 +4114,23 @@
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.fieldStrength_eq_basis",
      "kind": "lemma",
-     "line": 241,
+     "line": 242,
      "doc": "",
-     "statement": "lemma fieldStrength_eq_basis {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.fieldStrength ε = ∑ μ, ∑ ν,\n      ((η μ μ * distDeriv μ A ε ν) - η ν ν * distDeriv ν A ε μ)\n      • Lorentz.Vector.basis μ ⊗ₜ[ℝ] Lorentz.Vector.basis ν",
+     "statement": "lemma fieldStrength_eq_basis {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) :\n    A.fieldStrength ε = ∑ μ, ∑ ν,\n      ((η μ μ * derivOfTempDist μ A ε ν) - η ν ν * derivOfTempDist ν A ε μ)\n      • Lorentz.Vector.basis μ ⊗ₜ[ℝ] Lorentz.Vector.basis ν",
      "sorry": false
     },
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.fieldStrength_basis_repr_eq_single",
      "kind": "lemma",
-     "line": 249,
+     "line": 250,
      "doc": "",
-     "statement": "lemma fieldStrength_basis_repr_eq_single {d} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr (A.fieldStrength ε) μν =\n    ((η μν.1 μν.1 * distDeriv μν.1 A ε μν.2) - η μν.2 μν.2 * distDeriv μν.2 A ε μν.1)",
+     "statement": "lemma fieldStrength_basis_repr_eq_single {d} {μν : (Fin 1 ⊕ Fin d) × (Fin 1 ⊕ Fin d)}\n    (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :\n    (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr (A.fieldStrength ε) μν =\n    ((η μν.1 μν.1 * derivOfTempDist μν.1 A ε μν.2)\n      - η μν.2 μν.2 * derivOfTempDist μν.2 A ε μν.1)",
      "sorry": false
     },
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.fieldStrength_diag_zero",
      "kind": "lemma",
-     "line": 257,
+     "line": 259,
      "doc": "",
      "statement": "lemma fieldStrength_diag_zero {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (μ : Fin 1 ⊕ Fin d) :\n    (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr\n    (A.fieldStrength ε) (μ, μ) = 0",
      "sorry": false
@@ -4118,15 +4138,15 @@
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.distDeriv_fieldStrength_diag_zero",
      "kind": "lemma",
-     "line": 265,
+     "line": 267,
      "doc": "",
-     "statement": "lemma distDeriv_fieldStrength_diag_zero {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (μ ν : Fin 1 ⊕ Fin d) :\n    (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr\n    (distDeriv ν A.fieldStrength ε) (μ, μ) = 0",
+     "statement": "lemma distDeriv_fieldStrength_diag_zero {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (μ ν : Fin 1 ⊕ Fin d) :\n    (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr\n    (derivOfTempDist ν A.fieldStrength ε) (μ, μ) = 0",
      "sorry": false
     },
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.fieldStrength_antisymmetric_basis",
      "kind": "lemma",
-     "line": 272,
+     "line": 274,
      "doc": "",
      "statement": "lemma fieldStrength_antisymmetric_basis {d} (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(SpaceTime d, ℝ)) (μ ν : Fin 1 ⊕ Fin d) :\n    (Vector.basis.tensorProduct Vector.basis).repr\n    (A.fieldStrength ε) (μ, ν) = - (Vector.basis.tensorProduct Vector.basis).repr\n    (A.fieldStrength ε) (ν, μ)",
      "sorry": false
@@ -4134,7 +4154,7 @@
     {
      "name": "Electromagnetism.TempDistElectromagneticPotential.fieldStrength_equivariant",
      "kind": "lemma",
-     "line": 286,
+     "line": 288,
      "doc": "",
      "statement": "lemma fieldStrength_equivariant {d} (A : TempDistElectromagneticPotential d)\n    (Λ : LorentzGroup d) :\n    (Λ • A).fieldStrength = Λ • A.fieldStrength",
      "sorry": false
@@ -4206,7 +4226,7 @@
      "kind": "lemma",
      "line": 123,
      "doc": "",
-     "statement": "lemma magneticFieldMatrix_basis_repr_eq_fieldStrength {c : SpeedOfLight}\n    (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(Time × Space d, ℝ)) (i j : Fin d) :\n    ((PiLp.basisFun 2 ℝ (Fin d)).tensorProduct (PiLp.basisFun 2 ℝ (Fin d))).repr\n        (A.magneticFieldMatrix c ε) (i, j) =\n      (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr\n        (tempDistTimeSlice c A.fieldStrength ε) (Sum.inr i, Sum.inr j)",
+     "statement": "lemma magneticFieldMatrix_basis_repr_eq_fieldStrength {c : SpeedOfLight}\n    (A : TempDistElectromagneticPotential d)\n    (ε : 𝓢(Time × Space d, ℝ)) (i j : Fin d) :\n    ((PiLp.basisFun 2 ℝ (Fin d)).tensorProduct (PiLp.basisFun 2 ℝ (Fin d))).repr\n        (A.magneticFieldMatrix c ε) (i, j) =\n      (Lorentz.Vector.basis.tensorProduct Lorentz.Vector.basis).repr\n        (timeSliceOfTempDist c A.fieldStrength ε) (Sum.inr i, Sum.inr j)",
      "sorry": false
     },
     {

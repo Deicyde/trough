@@ -8,7 +8,7 @@ proof: formalized
 
 # The field-derivative space of a matter field
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean): 33 declarations, 21 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean): 33 declarations, 21 with a docstring; 2 private, not shown.
 
 > The span of the derivative symbols of a matter field and their conjugates, with its Lorentz
 > action, jet derivative and mass-weight scaling.
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDeriv
 
 > * None.
 
-**`FieldDerivSpace`**, an abbrev, [line 83](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L83).
+**`FieldDerivSpace`**, an abbrev, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L83).
 
 > The space of component functions of the matter field `M`, the span of the symbols
 > `∂_s ψ_α` and their conjugates `∂_s ψ̄_α`, where `α` runs over the target space `M.V`. The
@@ -71,7 +71,7 @@ abbrev FieldDerivSpace (M : G.MatterField) : Type
 
 ## A. The Lorentz action on the component space
 
-**`FieldDerivSpace.repLorentzGroup`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L103).
+**`FieldDerivSpace.repLorentzGroup`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L103).
 
 > The Lorentz action on the field-derivative space. Under a Lorentz transformation a
 > matter field transforms as `ψ(x) ↦ ρ(Λ) ψ(Λ⁻¹ x)`, so a derivative symbol `∂_s ψ_α` is
@@ -89,7 +89,7 @@ noncomputable def FieldDerivSpace.repLorentzGroup (M : G.MatterField) :
     Representation ℂ SL(2,ℂ) (FieldDerivSpace M)
 ```
 
-**`FieldDerivSpace.repLorentzGroup_fst`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L109).
+**`FieldDerivSpace.repLorentzGroup_fst`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L109).
 
 ```lean
 lemma FieldDerivSpace.repLorentzGroup_fst (Λ : SL(2,ℂ)) (x : FieldDerivSpace M) :
@@ -97,7 +97,7 @@ lemma FieldDerivSpace.repLorentzGroup_fst (Λ : SL(2,ℂ)) (x : FieldDerivSpace 
       = (SpaceTimeDerivAlgebraℂ.repLorentzGroup.tprod M.repLorentz.dual) Λ x.1
 ```
 
-**`FieldDerivSpace.repLorentzGroup_snd`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L114).
+**`FieldDerivSpace.repLorentzGroup_snd`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L114).
 
 ```lean
 lemma FieldDerivSpace.repLorentzGroup_snd (Λ : SL(2,ℂ)) (x : FieldDerivSpace M) :
@@ -107,7 +107,7 @@ lemma FieldDerivSpace.repLorentzGroup_snd (Λ : SL(2,ℂ)) (x : FieldDerivSpace 
 
 ## B. The jet derivative
 
-**`FieldDerivSpace.jetDeriv`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L131).
+**`FieldDerivSpace.jetDeriv`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L131).
 
 > The derivative of components in the field-derivative space,
 > in the direction `μ`, the shift `∂_s ψ_α ↦ ∂_{s + {μ}} ψ_α` of the derivative label,
@@ -122,7 +122,7 @@ noncomputable def FieldDerivSpace.jetDeriv (μ : Fin 1 ⊕ Fin 3) :
     FieldDerivSpace M →ₗ[ℂ] FieldDerivSpace M
 ```
 
-**`FieldDerivSpace.jetDeriv_fst_tmul`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L142).
+**`FieldDerivSpace.jetDeriv_fst_tmul`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L142).
 
 ```lean
 lemma FieldDerivSpace.jetDeriv_fst_tmul (μ : Fin 1 ⊕ Fin 3)
@@ -132,7 +132,7 @@ lemma FieldDerivSpace.jetDeriv_fst_tmul (μ : Fin 1 ⊕ Fin 3)
       = (a * SpaceTimeDerivAlgebraℂ.basis ({μ} : Multiset (Fin 1 ⊕ Fin 3))) ⊗ₜ[ℂ] φ
 ```
 
-**`FieldDerivSpace.jetDeriv_snd_tmul`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L149).
+**`FieldDerivSpace.jetDeriv_snd_tmul`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L149).
 
 ```lean
 lemma FieldDerivSpace.jetDeriv_snd_tmul (μ : Fin 1 ⊕ Fin 3)
@@ -142,7 +142,7 @@ lemma FieldDerivSpace.jetDeriv_snd_tmul (μ : Fin 1 ⊕ Fin 3)
       = (a * SpaceTimeDerivAlgebraℂ.basis ({μ} : Multiset (Fin 1 ⊕ Fin 3))) ⊗ₜ[ℂ] φ
 ```
 
-**`FieldDerivSpace.jetDeriv_comm`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L157).
+**`FieldDerivSpace.jetDeriv_comm`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L157).
 
 > Total derivatives commute. Mixed partials agree because the derivative labels
 > live in a *symmetric* algebra; no basis of `V` is involved.
@@ -153,7 +153,7 @@ lemma FieldDerivSpace.jetDeriv_comm (μ ν : Fin 1 ⊕ Fin 3) :
       = (FieldDerivSpace.jetDeriv (M := M) ν).comp (FieldDerivSpace.jetDeriv μ)
 ```
 
-**`FieldDerivSpace.jetDeriv_fst`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L170).
+**`FieldDerivSpace.jetDeriv_fst`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L170).
 
 ```lean
 lemma FieldDerivSpace.jetDeriv_fst (μ : Fin 1 ⊕ Fin 3) (v : FieldDerivSpace M) :
@@ -163,7 +163,7 @@ lemma FieldDerivSpace.jetDeriv_fst (μ : Fin 1 ⊕ Fin 3) (v : FieldDerivSpace M
         LinearMap.id v.1
 ```
 
-**`FieldDerivSpace.jetDeriv_snd`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L177).
+**`FieldDerivSpace.jetDeriv_snd`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L177).
 
 ```lean
 lemma FieldDerivSpace.jetDeriv_snd (μ : Fin 1 ⊕ Fin 3) (v : FieldDerivSpace M) :
@@ -175,7 +175,7 @@ lemma FieldDerivSpace.jetDeriv_snd (μ : Fin 1 ⊕ Fin 3) (v : FieldDerivSpace M
 
 ## C. Lorentz covariance of the jet derivative
 
-**`FieldDerivSpace.repLorentzGroup_jetDeriv`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L230).
+**`FieldDerivSpace.repLorentzGroup_jetDeriv`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L230).
 
 > The jet derivative is a Lorentz vector on the component space. Appending `∂_μ` and
 > then acting is acting and then appending the transformed `∂_μ`, which is a combination of
@@ -193,7 +193,7 @@ lemma FieldDerivSpace.repLorentzGroup_jetDeriv (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ 
 
 ## D. Functoriality in the target space
 
-**`FieldDerivSpace.comap`**, a def, [line 256](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L256).
+**`FieldDerivSpace.comap`**, a def, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L256).
 
 > The component space is contravariant in the target space. A linear map `f : M.V →ₗ N.V`
 > of target spaces pulls the component functions of the field `N` back to component
@@ -206,7 +206,7 @@ noncomputable def FieldDerivSpace.comap (f : M.V →ₗ[ℂ] N.V) :
     FieldDerivSpace N →ₗ[ℂ] FieldDerivSpace M
 ```
 
-**`FieldDerivSpace.comap_fst_tmul`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L263).
+**`FieldDerivSpace.comap_fst_tmul`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L263).
 
 ```lean
 lemma FieldDerivSpace.comap_fst_tmul (f : M.V →ₗ[ℂ] N.V) (a : SpaceTimeDerivAlgebraℂ)
@@ -214,7 +214,7 @@ lemma FieldDerivSpace.comap_fst_tmul (f : M.V →ₗ[ℂ] N.V) (a : SpaceTimeDer
     (FieldDerivSpace.comap f (a ⊗ₜ[ℂ] φ, y)).1 = a ⊗ₜ[ℂ] (φ ∘ₗ f)
 ```
 
-**`FieldDerivSpace.comap_snd_tmul`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L268).
+**`FieldDerivSpace.comap_snd_tmul`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L268).
 
 ```lean
 lemma FieldDerivSpace.comap_snd_tmul (f : M.V →ₗ[ℂ] N.V)
@@ -223,14 +223,14 @@ lemma FieldDerivSpace.comap_snd_tmul (f : M.V →ₗ[ℂ] N.V)
     (FieldDerivSpace.comap f (x, a ⊗ₜ[ℂ] φ)).2 = a ⊗ₜ[ℂ] (φ ∘ₗ ConjModule.map f)
 ```
 
-**`FieldDerivSpace.comap_id`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L274).
+**`FieldDerivSpace.comap_id`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L274).
 
 ```lean
 lemma FieldDerivSpace.comap_id :
     FieldDerivSpace.comap (LinearMap.id : M.V →ₗ[ℂ] M.V) = LinearMap.id
 ```
 
-**`FieldDerivSpace.comap_comp`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L285).
+**`FieldDerivSpace.comap_comp`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L285).
 
 > Functoriality. Pulling back along `g ∘ f` is pulling back along `g` and then along `f`.
 > The order reverses, as it must for a contravariant construction.
@@ -242,7 +242,7 @@ lemma FieldDerivSpace.comap_comp {P : G.MatterField}
       = (FieldDerivSpace.comap f).comp (FieldDerivSpace.comap g)
 ```
 
-**`FieldDerivSpace.comapEquiv`**, a def, [line 299](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L299).
+**`FieldDerivSpace.comapEquiv`**, a def, [line 299](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L299).
 
 > A relabelling of the target space relabels the component functions. An isomorphism
 > `e : M.V ≃ₗ N.V` of target spaces identifies the two component spaces, contravariantly, so the
@@ -255,14 +255,14 @@ noncomputable def FieldDerivSpace.comapEquiv (e : M.V ≃ₗ[ℂ] N.V) :
     FieldDerivSpace N ≃ₗ[ℂ] FieldDerivSpace M
 ```
 
-**`FieldDerivSpace.comapEquiv_apply`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L311).
+**`FieldDerivSpace.comapEquiv_apply`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L311).
 
 ```lean
 lemma FieldDerivSpace.comapEquiv_apply (e : M.V ≃ₗ[ℂ] N.V) (x : FieldDerivSpace N) :
     FieldDerivSpace.comapEquiv e x = FieldDerivSpace.comap e.toLinearMap x
 ```
 
-**`FieldDerivSpace.comap_comp_repLorentzGroup`**, a lemma, [line 319](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L319).
+**`FieldDerivSpace.comap_comp_repLorentzGroup`**, a lemma, [line 319](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L319).
 
 > An equivariant map of target spaces gives an equivariant pullback. If `f : M.V →ₗ N.V`
 > intertwines the two Lorentz representations then `comap f` intertwines the induced actions on
@@ -278,7 +278,7 @@ lemma FieldDerivSpace.comap_comp_repLorentzGroup (f : M.V →ₗ[ℂ] N.V)
       = (FieldDerivSpace.repLorentzGroup M Λ).comp (FieldDerivSpace.comap f)
 ```
 
-**`FieldDerivSpace.comap_jetDeriv`**, a lemma, [line 355](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L355).
+**`FieldDerivSpace.comap_jetDeriv`**, a lemma, [line 355](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L355).
 
 > The pullback commutes with the jet derivative. The two act on different tensor
 > factors — the derivative label and the target index — so an inclusion of species is a map
@@ -298,7 +298,7 @@ lemma FieldDerivSpace.comap_jetDeriv (f : M.V →ₗ[ℂ] N.V) (μ : Fin 1 ⊕ F
 > of `c ^ 2` per derivative. The scaling on the component space below lifts functorially to
 > the bosonic and fermionic algebras, where it defines their mass-dimension grading.
 
-**`FieldDerivSpace.massWeightScale`**, a def, [line 379](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L379).
+**`FieldDerivSpace.massWeightScale`**, a def, [line 379](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L379).
 
 > The mass-weight scaling on the field-derivative space of a field of mass weight `w`
 > (twice the mass dimension). The generator `∂_s φ_α` and its conjugate are scaled by
@@ -310,7 +310,7 @@ noncomputable def FieldDerivSpace.massWeightScale (w : ℕ) (c : ℂ) :
     FieldDerivSpace M →ₗ[ℂ] FieldDerivSpace M
 ```
 
-**`FieldDerivSpace.massWeightScale_fst_basis_tmul`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L387).
+**`FieldDerivSpace.massWeightScale_fst_basis_tmul`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L387).
 
 > On an unconjugated component function `∂_s φ_α` the mass-weight scaling is
 > multiplication by `c ^ (w + 2 |s|)`.
@@ -324,7 +324,7 @@ lemma FieldDerivSpace.massWeightScale_fst_basis_tmul (w : ℕ) (c : ℂ)
       = c ^ (w + 2 * Multiset.card s) • (SpaceTimeDerivAlgebraℂ.basis s ⊗ₜ[ℂ] φ)
 ```
 
-**`FieldDerivSpace.massWeightScale_fst`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L399).
+**`FieldDerivSpace.massWeightScale_fst`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L399).
 
 ```lean
 lemma FieldDerivSpace.massWeightScale_fst (w : ℕ) (c : ℂ) (v : FieldDerivSpace M) :
@@ -333,7 +333,7 @@ lemma FieldDerivSpace.massWeightScale_fst (w : ℕ) (c : ℂ) (v : FieldDerivSpa
           (SpaceTimeDerivAlgebraℂ.gradeScale (c ^ 2)).toLinearMap LinearMap.id v.1
 ```
 
-**`FieldDerivSpace.massWeightScale_snd`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L405).
+**`FieldDerivSpace.massWeightScale_snd`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L405).
 
 ```lean
 lemma FieldDerivSpace.massWeightScale_snd (w : ℕ) (c : ℂ) (v : FieldDerivSpace M) :
@@ -342,7 +342,7 @@ lemma FieldDerivSpace.massWeightScale_snd (w : ℕ) (c : ℂ) (v : FieldDerivSpa
           (SpaceTimeDerivAlgebraℂ.gradeScale (c ^ 2)).toLinearMap LinearMap.id v.2
 ```
 
-**`FieldDerivSpace.massWeightScale_jetDeriv`**, a lemma, [line 431](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L431).
+**`FieldDerivSpace.massWeightScale_jetDeriv`**, a lemma, [line 431](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L431).
 
 > The total derivative carries mass weight two on the component space. The scaling
 > intertwines the derivative shift up to a factor `c ^ 2`.
@@ -354,7 +354,7 @@ lemma FieldDerivSpace.massWeightScale_jetDeriv (w : ℕ) (c : ℂ) (μ : Fin 1 �
           (FieldDerivSpace.massWeightScale w c)
 ```
 
-**`FieldDerivSpace.comap_comp_massWeightScale`**, a lemma, [line 455](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L455).
+**`FieldDerivSpace.comap_comp_massWeightScale`**, a lemma, [line 455](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L455).
 
 > The mass-weight scaling is natural in the target space. It commutes with every
 > pullback, acting as it does on the derivative label and not on the target index. So the
@@ -382,7 +382,7 @@ lemma FieldDerivSpace.comap_comp_massWeightScale (f : M.V →ₗ[ℂ] N.V) (w : 
 > infinite product is strictly larger than the product of the duals, and `TensorProduct.piRight` is an
 > equivalence only in the finite case.
 
-**`prodPiEquiv`**, a def, [line 486](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L486).
+**`prodPiEquiv`**, a def, [line 486](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L486).
 
 > A pair of families is the same thing as a family of pairs. This is the last step of
 > the splitting of a component space over a product of target spaces. The two halves split
@@ -395,7 +395,7 @@ def prodPiEquiv {A B : ι → Type*} [∀ i, AddCommGroup (A i)] [∀ i, Module 
     ((∀ i, A i) × (∀ i, B i)) ≃ₗ[ℂ] ∀ i, (A i × B i)
 ```
 
-**`FieldDerivSpace.fstPiEquiv`**, a def, [line 500](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L500).
+**`FieldDerivSpace.fstPiEquiv`**, a def, [line 500](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L500).
 
 > The unconjugated half of the component space of a finite direct sum splits. The
 > symbols `∂_s ψ_α` of a `(∀ i, E i)`-valued field are the families, over the index, of
@@ -408,7 +408,7 @@ noncomputable def FieldDerivSpace.fstPiEquiv :
       ≃ₗ[ℂ] ∀ i, SpaceTimeDerivAlgebraℂ ⊗[ℂ] Module.Dual ℂ (E i)
 ```
 
-**`FieldDerivSpace.fstPiEquiv_tmul`**, a lemma, [line 511](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L511).
+**`FieldDerivSpace.fstPiEquiv_tmul`**, a lemma, [line 511](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L511).
 
 > On a pure symbol the splitting restricts the target index to one summand. The
 > component `∂_s ψ_α` of the direct sum in the summand `i` is `∂_s` of the covector `φ`
@@ -420,7 +420,7 @@ lemma FieldDerivSpace.fstPiEquiv_tmul (a : SpaceTimeDerivAlgebraℂ)
     fstPiEquiv E (a ⊗ₜ[ℂ] φ) i = a ⊗ₜ[ℂ] (φ ∘ₗ LinearMap.single ℂ E i)
 ```
 
-**`FieldDerivSpace.sndPiEquiv`**, a def, [line 518](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L518).
+**`FieldDerivSpace.sndPiEquiv`**, a def, [line 518](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L518).
 
 > The conjugate half of the component space of a finite direct sum splits, by the
 > same argument applied to the conjugate modules, using that conjugation commutes with
@@ -432,7 +432,7 @@ noncomputable def FieldDerivSpace.sndPiEquiv :
       ≃ₗ[ℂ] ∀ i, SpaceTimeDerivAlgebraℂ ⊗[ℂ] Module.Dual ℂ (ConjModule (E i))
 ```
 
-**`FieldDerivSpace.sndPiEquiv_tmul`**, a lemma, [line 529](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L529).
+**`FieldDerivSpace.sndPiEquiv_tmul`**, a lemma, [line 529](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L529).
 
 > On a pure conjugate symbol the splitting again restricts the target index to one
 > summand, the inclusion being read through the conjugation.
@@ -444,7 +444,7 @@ lemma FieldDerivSpace.sndPiEquiv_tmul (a : SpaceTimeDerivAlgebraℂ)
       = a ⊗ₜ[ℂ] (ψ ∘ₗ ConjModule.map (k := ℂ) (LinearMap.single ℂ E i))
 ```
 
-**`FieldDerivSpace.fstPiEquiv_symm_single`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L537).
+**`FieldDerivSpace.fstPiEquiv_symm_single`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L537).
 
 > The splitting sends the family supported on one summand back to the pullback along
 > the projection onto that summand. A component function of the summand `i`, read as a
@@ -457,7 +457,7 @@ lemma FieldDerivSpace.fstPiEquiv_symm_single (i : ι)
       = TensorProduct.map LinearMap.id (Module.Dual.transpose (LinearMap.proj i)) z
 ```
 
-**`FieldDerivSpace.sndPiEquiv_symm_single`**, a lemma, [line 560](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L560).
+**`FieldDerivSpace.sndPiEquiv_symm_single`**, a lemma, [line 560](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean#L560).
 
 > The conjugate half of the splitting behaves in the same way, the projection read
 > through the conjugation.
@@ -478,4 +478,4 @@ lemma FieldDerivSpace.sndPiEquiv_symm_single (i : ι)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/Basic.lean)

@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean",
@@ -2036,27 +2036,159 @@
    "file": "Physlib/QuantumMechanics/HilbertSpaces/Basic.lean",
    "module": "Physlib.QuantumMechanics.HilbertSpaces.Basic",
    "title": "The Hilbert space of a quantum system",
-   "doc": "## i. Overview\n\nA quantum system is specified first of all by its Hilbert space of states: a complex Hilbert\nspace, that is a normed additive commutative group with a complex inner product, complete for\nthe induced norm.\n\n`QuantumHilbertSpace HS` is a `variable_alias` for this collection of instances on a type `HS`.\nIt carries no data and is not a class. Its purpose is to state the assumptions of a quantum\nsystem in one place: one only types\n\n```\nvariable? (HS : Type*) [QuantumHilbertSpace HS]\n```\n\nand Lean inserts the instances `NormedAddCommGroup HS`, `InnerProductSpace ℂ HS` and\n`CompleteSpace HS` itself, offering a `Try this` suggestion that appends them after `=>`.\nAccepting it records the expanded form, which Lean then checks if the instances change.\nA concrete system is given by its type, for example `Qubit`, on which these instances are found\ndirectly.\n\n## ii. Key results\n\n- `QuantumHilbertSpace` : the instances making a type a complex Hilbert space, the space of\n  states of a quantum system.\n\n## iii. Table of contents\n\n- A. The variable alias `QuantumHilbertSpace`\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nA quantum system is specified first of all by its Hilbert space of states: a complex Hilbert\nspace, that is a normed additive commutative group with a complex inner product, complete for\nthe induced norm.\n\n`QuantumHilbertSpace HS` is a `variable_alias` for this collection of instances on a type `HS`.\nIt carries no data and is not a class. Its purpose is to state the assumptions of a quantum\nsystem in one place: one only types\n\n```\nvariable? (HS : Type*) [QuantumHilbertSpace HS]\n```\n\nand Lean inserts the instances `NormedAddCommGroup HS`, `InnerProductSpace ℂ HS` and\n`CompleteSpace HS` itself, offering a `Try this` suggestion that appends them after `=>`.\nAccepting it records the expanded form, which Lean then checks if the instances change.\nA concrete system is given by its type, for example `Qubit`, on which these instances are found\ndirectly.\n\nThe bounded operators `𝓑(H)` on a Hilbert space `H` form a C⋆-algebra. Its self-adjoint elements\nare the bounded observables of the system. A quantum channel between two systems is a completely\npositive channel between their bounded operators.\n\n## ii. Key results\n\n- `QuantumHilbertSpace` : the instances making a type a complex Hilbert space, the space of\n  states of a quantum system.\n- `𝓑(H)` : the bounded operators on a Hilbert space.\n- `ProbabilisticTheory.quantum` : the probabilistic theory of the bounded observables.\n- `QuantumMechanics.QuantumChannel` : the quantum channels between two quantum systems.\n\n## iii. Table of contents\n\n- A. The variable alias `QuantumHilbertSpace`\n- B. The quantum theory of bounded observables\n\n## iv. References\n\n* None.",
    "copyright": "2026 Daniel Leonforte",
    "sections": [
     {
-     "line": 54,
+     "line": 65,
      "text": "## A. The variable alias `QuantumHilbertSpace`"
+    },
+    {
+     "line": 83,
+     "text": "## B. The quantum theory of bounded observables"
     }
    ],
    "declarations": [
     {
      "name": "QuantumMechanics.QuantumHilbertSpace",
      "kind": "structure",
-     "line": 63,
+     "line": 74,
      "doc": "The Hilbert space of a quantum system: the instances making `HS` a complex Hilbert space.\nThis is a `variable_alias`, to be used with `variable?`.",
      "statement": "structure QuantumHilbertSpace (HS : Type*) [NormedAddCommGroup HS] [InnerProductSpace ℂ HS]\n    [CompleteSpace HS]",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.quantum",
+     "kind": "abbrev",
+     "line": 98,
+     "doc": "The quantum theory whose observables are the self-adjoint bounded operators on the Hilbert\nspace `H`.",
+     "statement": "noncomputable abbrev _root_.ProbabilisticTheory.quantum : ProbabilisticTheory",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.QuantumChannel",
+     "kind": "abbrev",
+     "line": 102,
+     "doc": "A quantum channel is a completely positive channel from `quantum H` to `quantum K`.",
+     "statement": "abbrev QuantumChannel",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 105,
+     "doc": "The quantum channels of a system form a monoid under composition.",
+     "statement": "noncomputable instance : Monoid (QuantumChannel H H)",
      "sorry": false
     }
    ],
    "private": 0,
    "aliases": 0,
-   "informal": 3
+   "informal": 2
+  },
+  {
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean",
+   "module": "Physlib.QuantumMechanics.HilbertSpaces.DensityOperator",
+   "title": "Density operators",
+   "doc": "The positive trace-class operators of trace one on the Hilbert space of a quantum system.\n\n## i. Overview\n\nA density operator of a quantum system is a positive trace-class operator of trace one on its\nHilbert space. The Hilbert space can have any dimension.\n\n## ii. Key results\n\n- `QuantumMechanics.DensityOperator` : the density operators.\n\n## iii. Table of contents\n\n- A. Density operators\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis, Section\n  VI.6. [ref: Reed1972]",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. Density operators"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QuantumMechanics.DensityOperator",
+     "kind": "abbrev",
+     "line": 49,
+     "doc": "A density operator is a positive trace-class operator of trace one.",
+     "statement": "abbrev DensityOperator",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/Effect.lean",
+   "module": "Physlib.QuantumMechanics.HilbertSpaces.Effect",
+   "title": "Effects of subspaces",
+   "doc": "The sharp effects of a quantum system are exactly the closed subspaces of its Hilbert space.\n\n## i. Overview\n\nThe orthogonal projection onto a closed subspace `K` of the Hilbert space `H` is an effect of the\nquantum system. This effect is sharp. A smaller subspace gives a smaller effect and the orthogonal\ncomplement `Kᗮ` gives the complementary effect `1 - P`.\n\nEvery sharp effect is the projection onto its range. So the sharp effects are exactly the closed\nsubspaces.\n\n## ii. Key results\n\n- `Submodule.toEffect` : the effect of a subspace.\n- `Submodule.toEffect_orthogonal` : the orthogonal complement gives the complementary effect.\n- `Submodule.starProjectionOrderIso` : the closed subspaces correspond to their projections.\n- `Submodule.sharpEffectOrderIso` : the sharp effects are exactly the closed subspaces.\n\n## iii. Table of contents\n\n- A. The projection of a subspace as an effect\n- B. Sharp effects are closed subspaces\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 50,
+     "text": "## A. The projection of a subspace as an effect"
+    },
+    {
+     "line": 78,
+     "text": "## B. Sharp effects are closed subspaces"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Submodule.toEffect",
+     "kind": "def",
+     "line": 53,
+     "doc": "The effect of a subspace `K`, the orthogonal projection onto `K`.",
+     "statement": "noncomputable def toEffect (K : Submodule ℂ H) [K.HasOrthogonalProjection] : (quantum H).Effect",
+     "sorry": false
+    },
+    {
+     "name": "Submodule.coe_toEffect",
+     "kind": "lemma",
+     "line": 57,
+     "doc": "",
+     "statement": "lemma coe_toEffect (K : Submodule ℂ H) [K.HasOrthogonalProjection] :\n    (K.toEffect : 𝓑(H)) = K.starProjection",
+     "sorry": false
+    },
+    {
+     "name": "Submodule.toEffect_le_toEffect_iff",
+     "kind": "lemma",
+     "line": 61,
+     "doc": "The order of effects is the inclusion of subspaces.",
+     "statement": "lemma toEffect_le_toEffect_iff {K L : Submodule ℂ H} [K.HasOrthogonalProjection]\n    [L.HasOrthogonalProjection] : K.toEffect ≤ L.toEffect ↔ K ≤ L",
+     "sorry": false
+    },
+    {
+     "name": "Submodule.toEffect_orthogonal",
+     "kind": "lemma",
+     "line": 67,
+     "doc": "The orthogonal complement gives the complementary effect.",
+     "statement": "lemma toEffect_orthogonal (K : Submodule ℂ H) [K.HasOrthogonalProjection] :\n    Kᗮ.toEffect = complement K.toEffect",
+     "sorry": false
+    },
+    {
+     "name": "Submodule.isSharp_toEffect",
+     "kind": "lemma",
+     "line": 74,
+     "doc": "The effect of a subspace is sharp.",
+     "statement": "lemma isSharp_toEffect (K : Submodule ℂ H) [K.HasOrthogonalProjection] :\n    IsSharp K.toEffect",
+     "sorry": false
+    },
+    {
+     "name": "Submodule.starProjectionOrderIso",
+     "kind": "def",
+     "line": 81,
+     "doc": "The closed subspaces of `H` correspond to the projections onto them.",
+     "statement": "noncomputable def starProjectionOrderIso :\n    ClosedSubmodule ℂ H ≃o {P : 𝓑(H) // IsStarProjection P}",
+     "sorry": false
+    },
+    {
+     "name": "Submodule.sharpEffectOrderIso",
+     "kind": "def",
+     "line": 95,
+     "doc": "The sharp effects of a quantum system are exactly the closed subspaces of its Hilbert space.",
+     "statement": "noncomputable def sharpEffectOrderIso :\n    ClosedSubmodule ℂ H ≃o {e : (quantum H).Effect // IsSharp e}",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
   },
   {
    "file": "Physlib/QuantumMechanics/HilbertSpaces/FiniteTarget/Basic.lean",
@@ -2219,6 +2351,32 @@
    "private": 0,
    "aliases": 0,
    "informal": 1
+  },
+  {
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/FiniteTarget/Operators.lean",
+   "module": "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
+   "title": "Matrices as operators on a finite target Hilbert space",
+   "doc": "## i. Overview\n\nA square matrix indexed by `d` acts on `𝓗[d]` through the standard basis. `toOperator` packages\nthis as a star algebra equivalence between `Matrix d d ℂ` and the bounded operators `𝓑(𝓗[d])`, so\nthat products, adjoints and unitaries of matrices correspond to those of operators. Identities\nbetween operators can then be proved by computing with matrices, and general results such as\n`IsSelfAdjoint.map` and `Unitary.map_mem` transfer self-adjointness and unitarity.\n\n## ii. Key results\n\n- `FiniteHilbertSpace.toOperator` : square matrices as operators on `𝓗[d]`.\n\n## iii. Table of contents\n\n- A. Matrices as operators\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 46,
+     "text": "## A. Matrices as operators"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QuantumMechanics.FiniteHilbertSpace.toOperator",
+     "kind": "def",
+     "line": 54,
+     "doc": "Square matrices as operators on `𝓗[d]`, via the standard basis. This is a star algebra\nequivalence, so products, adjoints and unitaries correspond.",
+     "statement": "noncomputable def toOperator : Matrix d d ℂ ≃⋆ₐ[ℂ] 𝓑(FiniteHilbertSpace d)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
   },
   {
    "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/Basic.lean",
@@ -2702,6 +2860,354 @@
      "line": 60,
      "doc": "The Hilbert space of the qubit is two-dimensional.",
      "statement": "lemma finrank_eq_two : Module.finrank ℂ Qubit = 2",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Hadamard.lean",
+   "module": "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Hadamard",
+   "title": "The Hadamard gate",
+   "doc": "## i. Overview\n\nThe Hadamard gate as a bounded operator on `Qubit`, the image of its matrix in the standard basis\nunder `FiniteHilbertSpace.toOperator`. It squares to the identity, exchanges the Pauli gates\n`X` and `Z` under conjugation, and is self-adjoint and unitary.\n\n## ii. Key results\n\n- `Qubit.hadamard` : the Hadamard gate.\n- `Qubit.hadamard_mul_self` : `H² = 1`.\n- `Qubit.hadamard_mul_pauli_one`, `Qubit.hadamard_mul_pauli_three` : `H X = Z H`, `H Z = X H`.\n- `Qubit.isSelfAdjoint_hadamard`, `Qubit.hadamard_mem_unitary` : `H` is self-adjoint and\n  unitary.\n\n## iii. Table of contents\n\n- A. The Hadamard gate\n- B. Products with the Hadamard gate\n- C. Self-adjointness and unitarity\n\n## iv. References\n\n* M. A. Nielsen, I. L. Chuang, *Quantum Computation and Quantum Information*, Section 4.2.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 48,
+     "text": "## A. The Hadamard gate"
+    },
+    {
+     "line": 59,
+     "text": "## B. Products with the Hadamard gate"
+    },
+    {
+     "line": 78,
+     "text": "## C. Self-adjointness and unitarity"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QuantumMechanics.Qubit.hadamard",
+     "kind": "def",
+     "line": 55,
+     "doc": "The Hadamard gate.",
+     "statement": "noncomputable def hadamard : 𝓑(Qubit)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.hadamard_mul_self",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "",
+     "statement": "lemma hadamard_mul_self : hadamard * hadamard = 1",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.hadamard_mul_pauli_one",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "",
+     "statement": "lemma hadamard_mul_pauli_one : hadamard * pauli 1 = pauli 3 * hadamard",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.hadamard_mul_pauli_three",
+     "kind": "lemma",
+     "line": 74,
+     "doc": "",
+     "statement": "lemma hadamard_mul_pauli_three : hadamard * pauli 3 = pauli 1 * hadamard",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.isSelfAdjoint_hadamard",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "",
+     "statement": "lemma isSelfAdjoint_hadamard : IsSelfAdjoint hadamard",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.hadamard_mem_unitary",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "",
+     "statement": "lemma hadamard_mem_unitary : hadamard ∈ unitary 𝓑(Qubit)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Pauli.lean",
+   "module": "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Pauli",
+   "title": "The Pauli gates",
+   "doc": "## i. Overview\n\nThe Pauli gates as bounded operators on `Qubit`. `Qubit.pauli μ` for `μ : Fin 4` is the image of\nthe Pauli matrix `PauliMatrix.pauliMatrix` under `FiniteHilbertSpace.toOperator`, with `pauli 0`\nthe identity and `pauli 1`, `pauli 2`, `pauli 3` the gates `X`, `Y`, `Z`. The relations between\nthe gates are transferred from the Pauli matrices.\n\n## ii. Key results\n\n- `Qubit.pauli` : the Pauli gates, indexed by `Fin 4`.\n- `Qubit.pauli_mul_self` : each Pauli gate squares to the identity.\n- `Qubit.pauli_two_mul_pauli_one` and the other anticommutators of `X`, `Y`, `Z`.\n- `Qubit.isSelfAdjoint_pauli`, `Qubit.pauli_mem_unitary` : the Pauli gates are self-adjoint\n  and unitary.\n\n## iii. Table of contents\n\n- A. The Pauli gates\n- B. Products of Pauli gates\n- C. Self-adjointness and unitarity\n\n## iv. References\n\n* M. A. Nielsen, I. L. Chuang, *Quantum Computation and Quantum Information*, Section 4.2.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 51,
+     "text": "## A. The Pauli gates"
+    },
+    {
+     "line": 71,
+     "text": "## B. Products of Pauli gates"
+    },
+    {
+     "line": 93,
+     "text": "## C. Self-adjointness and unitarity"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QuantumMechanics.Qubit.pauli",
+     "kind": "def",
+     "line": 59,
+     "doc": "The Pauli gates on a qubit: `pauli 0` is the identity and `pauli 1`, `pauli 2`, `pauli 3` are\nthe gates `X`, `Y`, `Z`.",
+     "statement": "noncomputable def pauli (μ : Fin 4) : 𝓑(Qubit)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_zero",
+     "kind": "lemma",
+     "line": 61,
+     "doc": "",
+     "statement": "lemma pauli_zero : pauli 0 = 1",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_one",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "",
+     "statement": "lemma pauli_one : pauli 1 = toOperator !![0, 1; 1, 0]",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_two",
+     "kind": "lemma",
+     "line": 67,
+     "doc": "",
+     "statement": "lemma pauli_two : pauli 2 = toOperator !![0, -I; I, 0]",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_three",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "",
+     "statement": "lemma pauli_three : pauli 3 = toOperator !![1, 0; 0, -1]",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_mul_self",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "",
+     "statement": "lemma pauli_mul_self (μ : Fin 4) : pauli μ * pauli μ = 1",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_two_mul_pauli_one",
+     "kind": "lemma",
+     "line": 81,
+     "doc": "",
+     "statement": "lemma pauli_two_mul_pauli_one : pauli 2 * pauli 1 = -(pauli 1 * pauli 2)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_three_mul_pauli_one",
+     "kind": "lemma",
+     "line": 85,
+     "doc": "",
+     "statement": "lemma pauli_three_mul_pauli_one : pauli 3 * pauli 1 = -(pauli 1 * pauli 3)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_three_mul_pauli_two",
+     "kind": "lemma",
+     "line": 89,
+     "doc": "",
+     "statement": "lemma pauli_three_mul_pauli_two : pauli 3 * pauli 2 = -(pauli 2 * pauli 3)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.isSelfAdjoint_pauli",
+     "kind": "lemma",
+     "line": 99,
+     "doc": "",
+     "statement": "lemma isSelfAdjoint_pauli (μ : Fin 4) : IsSelfAdjoint (pauli μ)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_mem_unitary",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "",
+     "statement": "lemma pauli_mem_unitary (μ : Fin 4) : pauli μ ∈ unitary 𝓑(Qubit)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean",
+   "module": "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Phase",
+   "title": "The phase gates",
+   "doc": "## i. Overview\n\nThe phase gates `S` and `T` as bounded operators on `Qubit`, the images of their matrices in the\nstandard basis under `FiniteHilbertSpace.toOperator`. They satisfy `T² = S` and `S² = Z`,\ncommute with each other and with the Pauli gate `Z`, and are unitary.\n\n## ii. Key results\n\n- `Qubit.phaseS`, `Qubit.phaseT` : the phase gates.\n- `Qubit.phaseS_mul_self`, `Qubit.phaseT_mul_self` : `S² = Z`, `T² = S`.\n- `Qubit.pauli_three_mul_phaseS` and the other commutation relations.\n- `Qubit.phaseS_mem_unitary`, `Qubit.phaseT_mem_unitary` : `S` and `T` are unitary.\n\n## iii. Table of contents\n\n- A. The phase gates\n- B. Products of phase gates\n- C. Unitarity\n\n## iv. References\n\n* M. A. Nielsen, I. L. Chuang, *Quantum Computation and Quantum Information*, Section 4.2.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 48,
+     "text": "## A. The phase gates"
+    },
+    {
+     "line": 60,
+     "text": "## B. Products of phase gates"
+    },
+    {
+     "line": 88,
+     "text": "## C. Unitarity"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QuantumMechanics.Qubit.phaseS",
+     "kind": "def",
+     "line": 55,
+     "doc": "The phase gate `S`.",
+     "statement": "noncomputable def phaseS : 𝓑(Qubit)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.phaseT",
+     "kind": "def",
+     "line": 58,
+     "doc": "The phase gate `T`.",
+     "statement": "noncomputable def phaseT : 𝓑(Qubit)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.phaseS_mul_self",
+     "kind": "lemma",
+     "line": 66,
+     "doc": "",
+     "statement": "lemma phaseS_mul_self : phaseS * phaseS = pauli 3",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.phaseT_mul_self",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "",
+     "statement": "lemma phaseT_mul_self : phaseT * phaseT = phaseS",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_three_mul_phaseS",
+     "kind": "lemma",
+     "line": 76,
+     "doc": "",
+     "statement": "lemma pauli_three_mul_phaseS : pauli 3 * phaseS = phaseS * pauli 3",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauli_three_mul_phaseT",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "",
+     "statement": "lemma pauli_three_mul_phaseT : pauli 3 * phaseT = phaseT * pauli 3",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.phaseS_mul_phaseT",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "",
+     "statement": "lemma phaseS_mul_phaseT : phaseS * phaseT = phaseT * phaseS",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.phaseS_mem_unitary",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "",
+     "statement": "lemma phaseS_mem_unitary : phaseS ∈ unitary 𝓑(Qubit)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.phaseT_mem_unitary",
+     "kind": "lemma",
+     "line": 99,
+     "doc": "",
+     "statement": "lemma phaseT_mem_unitary : phaseT ∈ unitary 𝓑(Qubit)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean",
+   "module": "Physlib.QuantumMechanics.HilbertSpaces.Reversible",
+   "title": "Reversible quantum channels",
+   "doc": "The reversible quantum channels form the projective unitary group.\n\n## i. Overview\n\nA reversible quantum channel sends an observable `A` to `U A U⋆` for a unitary `U`, which is\nunique up to a phase. So the reversible quantum channels form the projective unitary group of the\nHilbert space.\n\n## ii. Key results\n\n- `QuantumMechanics.ProjectiveUnitary` : unitaries up to a global phase.\n- `QuantumMechanics.projectiveUnitaryEquiv` : the projective unitaries are the ⋆-automorphisms of\n  the bounded operators.\n- `QuantumMechanics.reversibleQuantumChannelEquiv` : the reversible quantum channels are the\n  projective unitaries.\n- `QuantumMechanics.extend_reversibleQuantumChannelEquiv_symm` : the reversible quantum channel\n  of a unitary `U` sends `A` to `U A U⋆`.\n\n## iii. Table of contents\n\n- A. The projective unitary group\n- B. Reversible quantum channels\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 54,
+     "text": "## A. The projective unitary group"
+    },
+    {
+     "line": 73,
+     "text": "## B. Reversible quantum channels"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QuantumMechanics.ProjectiveUnitary",
+     "kind": "abbrev",
+     "line": 57,
+     "doc": "The projective unitary group of `H`, unitaries up to a global phase.",
+     "statement": "abbrev ProjectiveUnitary",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.conjStarAlgAut_surjective",
+     "kind": "lemma",
+     "line": 61,
+     "doc": "Every ⋆-automorphism of the bounded operators is conjugation by a unitary.",
+     "statement": "lemma conjStarAlgAut_surjective : Function.Surjective (Unitary.conjStarAlgAut ℂ 𝓑(H))",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.projectiveUnitaryEquiv",
+     "kind": "def",
+     "line": 70,
+     "doc": "The projective unitaries are the ⋆-automorphisms of the bounded operators.",
+     "statement": "noncomputable def projectiveUnitaryEquiv : ProjectiveUnitary H ≃* (𝓑(H) ≃⋆ₐ[ℂ] 𝓑(H))",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.reversibleQuantumChannelEquiv",
+     "kind": "def",
+     "line": 76,
+     "doc": "The reversible quantum channels are the projective unitaries.",
+     "statement": "noncomputable def reversibleQuantumChannelEquiv : (QuantumChannel H H)ˣ ≃* ProjectiveUnitary H",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.extend_reversibleQuantumChannelEquiv_symm",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "The reversible quantum channel of a unitary `U` sends `A` to `U A U⋆`.",
+     "statement": "lemma extend_reversibleQuantumChannelEquiv_symm (U : unitary 𝓑(H)) (A : 𝓑(H)) :\n    ((reversibleQuantumChannelEquiv H).symm U : QuantumChannel H H).1.extend A =\n      U * A * star (U : 𝓑(H))",
      "sorry": false
     }
    ],
@@ -4108,6 +4614,68 @@
    "informal": 2
   },
   {
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean",
+   "module": "Physlib.QuantumMechanics.HilbertSpaces.VectorState",
+   "title": "Vector states",
+   "doc": "The vector state of a ray of a Hilbert space.\n\n## i. Overview\n\nA vector `v` of the Hilbert space `H` defines the positive functional `A ↦ ⟪v, A v⟫` on the\nbounded operators. Dividing by `‖v‖²` normalizes it to a state. This state only depends on the ray\nthrough `v`. Different rays give different states.\n\n## ii. Key results\n\n- `QuantumMechanics.vectorFunctional` : the vector functional `A ↦ ⟪v, A v⟫` of a vector.\n- `QuantumMechanics.vectorState` : the vector state of a ray.\n- `QuantumMechanics.extend_vectorState_mk` : the vector state of `v` sends `A` to\n  `⟪v, A v⟫ / ‖v‖²`.\n- `QuantumMechanics.vectorState_inj` : different rays give different vector states.\n\n## iii. Table of contents\n\n- A. Vector states\n- B. Projections onto subspaces\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 52,
+     "text": "## A. Vector states"
+    },
+    {
+     "line": 84,
+     "text": "## B. Projections onto subspaces"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QuantumMechanics.vectorFunctional",
+     "kind": "def",
+     "line": 55,
+     "doc": "The vector functional `A ↦ ⟪v, A v⟫` of a vector `v`.",
+     "statement": "noncomputable def vectorFunctional (v : H) : 𝓑(H) →ₚ[ℂ] ℂ",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.vectorState",
+     "kind": "def",
+     "line": 60,
+     "doc": "The vector state of a ray `p`, the vector functional of a unit vector on `p`.",
+     "statement": "noncomputable def vectorState (p : ℙ ℂ H) : (quantum H).State",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.extend_vectorState_mk",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "The vector state of the ray through `v` sends `A` to `⟪v, A v⟫ / ‖v‖²`.",
+     "statement": "lemma extend_vectorState_mk (v : H) (hv : v ≠ 0) (A : 𝓑(H)) :\n    (vectorState (mk ℂ v hv)).extend A = ⟪v, A v⟫_ℂ / ‖v‖ ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.extend_vectorState_starProjection_eq_one_iff",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "A vector state has value one on the projection onto a closed subspace `K` exactly when its\nray lies in `K`.",
+     "statement": "lemma extend_vectorState_starProjection_eq_one_iff (p : ℙ ℂ H) (K : Submodule ℂ H)\n    [K.HasOrthogonalProjection] :\n    (vectorState p).extend K.starProjection = 1 ↔ p.submodule ≤ K",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.vectorState_inj",
+     "kind": "lemma",
+     "line": 104,
+     "doc": "Different rays give different vector states.",
+     "statement": "lemma vectorState_inj {p q : ℙ ℂ H} : vectorState p = vectorState q ↔ p = q",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 1
+  },
+  {
    "file": "Physlib/QuantumMechanics/Hydrogen/Basic.lean",
    "module": "Physlib.QuantumMechanics.Hydrogen.Basic",
    "title": "Hydrogen atom",
@@ -4782,59 +5350,43 @@
    "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
    "module": "Physlib.QuantumMechanics.Operators.Basic",
    "title": "Unbounded operators",
-   "doc": "## i. Overview\n\nThe appropriate mathematical objects for discussing operators in non-relativistic quantum mechanics\nare partially-defined linear map (`LinearPMap`) between complex Hilbert spaces, `H →ₗ.[ℂ] H'`.\nAn import class of operators in NRQM are those which are both densely defined and closable,\nwhich we refer to as _unbounded_. When `H = H'` operators may also be symmetric, self-adjoint or\nessentially self-adjoint (closure is self-adjoint).\n\nIn this module we collect results on how the properties `HasDenseDomain`, `IsUnbounded`,\n`IsSymmetric`, and `IsSelfAdjoint` interact with the basic algebraic\noperations, closure, adjoints, unitary conjugation and each other.\n\n**Notes**\n\n- Naming convention : Definitions of `LinearPMap`s for quantum mechanical unbounded operators should\n    have a name of the form `[…]Operator` and notation should use calligraphic capital letters,\n    e.g. `mulOperator f` (`𝓜 f`) for the multiplication operator associated with the function `f`.\n\n- Implementation : Although operators encountered in quantum mechanics are almost always unbounded,\n    we opt to implement unbounded operators via the property `IsUnbounded` on `LinearPMap` rather\n    than as a structure `UnboundedOperator` extending `LinearPMap`. The basic reason for this\n    is that addition/subtraction and composition of unbounded operators in general does not result\n    in another unbounded operator. This means, for example, that any attempt to define addition of\n    `UnboundedOperator`s would inevitably require introducing junk values that spoil associativity.\n\n## ii. Key results\n\nDefinitions\n- `HasDenseDomain` : An operator `U : H →ₗ.[ℂ] H'` has dense domain if `U.domain` is dense in `H`.\n- `IsUnbounded` : An operator is unbounded if it is both densely defined and closable.\n- `IsSymmetric` : An operator `T : H →ₗ.[ℂ] H` is symmetric if `⟪T x, y⟫_ℂ = ⟪x, T y⟫_ℂ` holds\n    for all `x y : T.domain`.\n\nResults\n- `adjoint_add_le_add_adjoint` : The inequality `U₁† + U₂† ≤ (U₁ + U₂)†` when `U₁ + U₂` has\n    dense domain.\n- `unitaryConj` : The conjugation `u A u⁻¹ : H' →ₗ.[ℂ] H'` of `A` by a unitary `u`, with domain\n    `u (A.domain)`.\n- `IsFormalAdjoint.unitaryConj` : Unitary conjugation preserves formal-adjoint pairs.\n- `HasDenseDomain.unitaryConj_dense_domain` : If `A` has dense domain, then so does `u A u⁻¹`.\n- `unitaryConj_sub_smul_surjective` : If `A - z` is surjective for a scalar `z : ℂ`,\n    then so is `u A u⁻¹ - z`.\n- `adjoint_compRestricted_le_compRestricted_adjoint` : The inequality `U† ∘ᵣ V† ≤ (V ∘ᵣ U)†`\n    when `V` and `V ∘ᵣ U` have dense domain.\n- `IsUnbounded.adjoint` : The adjoint of an unbounded operator is also unbounded.\n- `IsUnbounded.adjoint_closure_eq_adjoint` : An unbounded operator and its closure have\n    the same adjoint.\n- `IsUnbounded.adjoint_adjoint_eq_closure` : An unbounded operator `U` satisfies `U†† = U.closure`.\n\n## iii. Table of contents\n\n- A. Definitions\n- B. Basic properties\n  - B.1. Dense domain\n  - B.2. Closability\n  - B.3. Adjoints\n  - B.4. Continuity / boundedness\n  - B.5. Unitary conjugation\n- C. Classes of operators\n  - C.1. Unbounded operators\n  - C.2. Symmetric operators\n  - C.3. Self-adjoint operators\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis.\n  [ref: Reed1972]\n* Konrad Schmüdgen, Unbounded Self-Adjoint Operators on Hilbert Space. [ref: Schmudgen2012]",
+   "doc": "## i. Overview\n\nThe appropriate mathematical objects for discussing operators in non-relativistic quantum mechanics\nare partially-defined linear map (`LinearPMap`) between complex Hilbert spaces, `H →ₗ.[ℂ] H'`.\nAn import class of operators in NRQM are those which are both densely defined and closable,\nwhich we refer to as _unbounded_. When `H = H'` operators may also be symmetric, self-adjoint or\nessentially self-adjoint (closure is self-adjoint).\n\nIn this module we collect results on how the property `HasDenseDomain`, basic algebraic operations,\nclosure, and adjoints interact.\n\n**Notes**\n\n- Naming convention : Definitions of `LinearPMap`s for quantum mechanical unbounded operators should\n    have a name of the form `[…]Operator` and notation should use calligraphic capital letters,\n    e.g. `mulOperator f` (`𝓜 f`) for the multiplication operator associated with the function `f`.\n\n## ii. Key results\n\nDefinitions\n- `HasDenseDomain` : An operator `U : H →ₗ.[ℂ] H'` has dense domain if `U.domain` is dense in `H`.\n\nResults\n- `adjoint_add_le_add_adjoint` : The inequality `U₁† + U₂† ≤ (U₁ + U₂)†` when `U₁ + U₂` has\n    dense domain.\n- `adjoint_compRestricted_le_compRestricted_adjoint` : The inequality `U† ∘ᵣ V† ≤ (V ∘ᵣ U)†`\n    when `V` and `V ∘ᵣ U` have dense domain.\n\n## iii. Table of contents\n\n- A. Definitions\n- B. Basic properties\n  - B.1. Dense domain\n  - B.2. Closability\n  - B.3. Adjoints\n  - B.4. Continuity / boundedness\n- C. Polarization identities\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis.\n  [ref: Reed1972]\n* Konrad Schmüdgen, Unbounded Self-Adjoint Operators on Hilbert Space. [ref: Schmudgen2012]",
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 109,
-     "text": "## A. Definitions\n\nSee `LinearPMap.instStar` and `LinearPMap.isSelfAdjoint_def` for the definition of `IsSelfAdjoint`\nfor `LinearPMap`s."
+     "line": 84,
+     "text": "## A. Definitions"
     },
     {
-     "line": 133,
+     "line": 95,
      "text": "## B. Basic properties"
     },
     {
-     "line": 137,
+     "line": 99,
      "text": "### B.1. Dense domain"
     },
     {
-     "line": 212,
+     "line": 170,
      "text": "### B.2. Closability"
     },
     {
-     "line": 291,
+     "line": 249,
      "text": "### B.3. Adjoints"
     },
     {
-     "line": 392,
+     "line": 350,
      "text": "### B.4. Continuity / boundedness"
     },
     {
-     "line": 579,
-     "text": "### B.5. Unitary conjugation"
-    },
-    {
-     "line": 644,
-     "text": "## C. Classes of operators"
-    },
-    {
-     "line": 648,
-     "text": "### C.1. Unbounded operators"
-    },
-    {
-     "line": 717,
-     "text": "### C.2. Symmetric operators"
-    },
-    {
-     "line": 858,
-     "text": "### C.3. Self-adjoint operators"
+     "line": 537,
+     "text": "## C. Polarization identities"
     }
    ],
    "declarations": [
     {
      "name": "LinearPMap.HasDenseDomain",
      "kind": "def",
-     "line": 117,
+     "line": 89,
      "doc": "A LinearPMap `U` has dense domain iff `U.domain` is dense in `H`.",
      "statement": "def HasDenseDomain (U : H →ₗ.[ℂ] H') : Prop",
      "sorry": false
@@ -4842,63 +5394,23 @@
     {
      "name": "LinearPMap.hasDenseDomain_def",
      "kind": "lemma",
-     "line": 119,
+     "line": 91,
      "doc": "",
      "statement": "lemma hasDenseDomain_def : U.HasDenseDomain ↔ Dense (U.domain : Set H)",
      "sorry": false
     },
     {
-     "name": "LinearPMap.IsUnbounded",
-     "kind": "def",
-     "line": 122,
-     "doc": "A LinearPMap is an unbounded operator iff it has dense domain and is closable.",
-     "statement": "def IsUnbounded (U : H →ₗ.[ℂ] H') : Prop",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.isUnbounded_def",
-     "kind": "lemma",
-     "line": 124,
-     "doc": "",
-     "statement": "lemma isUnbounded_def : U.IsUnbounded ↔ U.HasDenseDomain ∧ U.IsClosable",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric",
-     "kind": "def",
-     "line": 127,
-     "doc": "A LinearPMap `T` is symmetric iff `⟪T x, y⟫_ℂ = ⟪x, T y⟫_ℂ` for all `x y : T.domain`.",
-     "statement": "def IsSymmetric (T : H →ₗ.[ℂ] H) : Prop",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.isSymmetric_def",
-     "kind": "lemma",
-     "line": 129,
-     "doc": "",
-     "statement": "lemma isSymmetric_def : T.IsSymmetric ↔ T.IsFormalAdjoint T",
-     "sorry": false
-    },
-    {
      "name": "LinearPMap.isStarNormal_def",
      "kind": "lemma",
-     "line": 131,
+     "line": 93,
      "doc": "",
      "statement": "lemma isStarNormal_def [CompleteSpace H] : IsStarNormal T ↔ T† * T = T * T†",
      "sorry": false
     },
     {
-     "name": "LinearPMap.HasDenseDomain.isUnbounded_iff_isClosable",
-     "kind": "lemma",
-     "line": 141,
-     "doc": "",
-     "statement": "lemma HasDenseDomain.isUnbounded_iff_isClosable (h : U.HasDenseDomain) :\n    U.IsUnbounded ↔ U.IsClosable",
-     "sorry": false
-    },
-    {
      "name": "LinearPMap.HasDenseDomain.closure",
      "kind": "lemma",
-     "line": 145,
+     "line": 103,
      "doc": "",
      "statement": "lemma HasDenseDomain.closure (h : U.HasDenseDomain) : U.closure.HasDenseDomain",
      "sorry": false
@@ -4906,7 +5418,7 @@
     {
      "name": "LinearPMap.closure_domain_le_domain_closure",
      "kind": "lemma",
-     "line": 148,
+     "line": 106,
      "doc": "",
      "statement": "lemma closure_domain_le_domain_closure (U : H →ₗ.[ℂ] H') : U.closure.domain ≤ U.domain.closure",
      "sorry": false
@@ -4914,7 +5426,7 @@
     {
      "name": "LinearPMap.hasDenseDomain_iff_closure_hasDenseDomain",
      "kind": "lemma",
-     "line": 160,
+     "line": 118,
      "doc": "",
      "statement": "lemma hasDenseDomain_iff_closure_hasDenseDomain : U.HasDenseDomain ↔ U.closure.HasDenseDomain",
      "sorry": false
@@ -4922,7 +5434,7 @@
     {
      "name": "LinearPMap.HasDenseDomain.neg",
      "kind": "lemma",
-     "line": 163,
+     "line": 121,
      "doc": "",
      "statement": "lemma HasDenseDomain.neg (h : U.HasDenseDomain) : (-U).HasDenseDomain",
      "sorry": false
@@ -4930,7 +5442,7 @@
     {
      "name": "LinearPMap.HasDenseDomain.smul",
      "kind": "lemma",
-     "line": 165,
+     "line": 123,
      "doc": "",
      "statement": "lemma HasDenseDomain.smul (h : U.HasDenseDomain) (c : ℂ) : (c • U).HasDenseDomain",
      "sorry": false
@@ -4938,7 +5450,7 @@
     {
      "name": "LinearPMap.HasDenseDomain.add_of_le",
      "kind": "lemma",
-     "line": 167,
+     "line": 125,
      "doc": "",
      "statement": "lemma HasDenseDomain.add_of_le (h₁ : U₁.HasDenseDomain) (h_le : U₁.domain ≤ U₂.domain) :\n    (U₁ + U₂).HasDenseDomain",
      "sorry": false
@@ -4946,7 +5458,7 @@
     {
      "name": "LinearPMap.HasDenseDomain.sub_of_le",
      "kind": "lemma",
-     "line": 171,
+     "line": 129,
      "doc": "",
      "statement": "lemma HasDenseDomain.sub_of_le (h₁ : U₁.HasDenseDomain) (h_le : U₁.domain ≤ U₂.domain) :\n    (U₁ - U₂).HasDenseDomain",
      "sorry": false
@@ -4954,7 +5466,7 @@
     {
      "name": "LinearPMap.HasDenseDomain.sum_of_le",
      "kind": "lemma",
-     "line": 175,
+     "line": 133,
      "doc": "",
      "statement": "lemma HasDenseDomain.sum_of_le\n    {E : Submodule ℂ H} (hE : Dense (E : Set H)) (h : ∀ a, E ≤ (W a).domain) :\n    (sum W).HasDenseDomain",
      "sorry": false
@@ -4962,7 +5474,7 @@
     {
      "name": "LinearPMap.HasDenseDomain.pow",
      "kind": "lemma",
-     "line": 180,
+     "line": 138,
      "doc": "",
      "statement": "lemma HasDenseDomain.pow\n    (h : T.HasDenseDomain) (h_range : ∀ x : T.domain, T x ∈ T.domain) (n : ℕ) :\n    (T ^ n).HasDenseDomain",
      "sorry": false
@@ -4970,7 +5482,7 @@
     {
      "name": "LinearPMap.pow_hasDenseDomain_of_le",
      "kind": "lemma",
-     "line": 188,
+     "line": 146,
      "doc": "",
      "statement": "lemma pow_hasDenseDomain_of_le\n    {n : ℕ} (h : (T ^ n).HasDenseDomain) {k : ℕ} (hle : k ≤ n) : (T ^ k).HasDenseDomain",
      "sorry": false
@@ -4978,7 +5490,7 @@
     {
      "name": "LinearPMap.HasDenseDomain.orthogonal_range",
      "kind": "lemma",
-     "line": 195,
+     "line": 153,
      "doc": "`U.rangeᗮ = U†.ker`\n\nc.f. `LinearMap.orthogonal_range` and `ContinuousLinearMap.orthogonal_range`",
      "statement": "lemma HasDenseDomain.orthogonal_range [CompleteSpace H] (h : U.HasDenseDomain) :\n    U.toFun.rangeᗮ = U†.toFun.ker.map U†.domain.subtype",
      "sorry": false
@@ -4986,7 +5498,7 @@
     {
      "name": "LinearPMap.HasDenseDomain.orthogonal_adjoint_ker",
      "kind": "lemma",
-     "line": 207,
+     "line": 165,
      "doc": "`U†.kerᗮ = U.range.closure`",
      "statement": "lemma HasDenseDomain.orthogonal_adjoint_ker [CompleteSpace H] [CompleteSpace H']\n    (h : U.HasDenseDomain) :\n    (U†.toFun.ker.map U†.domain.subtype)ᗮ = U.toFun.range.closure",
      "sorry": false
@@ -4994,7 +5506,7 @@
     {
      "name": "LinearPMap.IsClosed.closure_eq",
      "kind": "lemma",
-     "line": 216,
+     "line": 174,
      "doc": "",
      "statement": "lemma IsClosed.closure_eq (h : U.IsClosed) : U.closure = U",
      "sorry": false
@@ -5002,7 +5514,7 @@
     {
      "name": "LinearPMap.IsClosable.isClosed_iff",
      "kind": "lemma",
-     "line": 219,
+     "line": 177,
      "doc": "",
      "statement": "lemma IsClosable.isClosed_iff (h : U.IsClosable) : U.IsClosed ↔ U.closure = U",
      "sorry": false
@@ -5010,7 +5522,7 @@
     {
      "name": "LinearPMap.isClosable_of_exists_dense_formalAdjoint",
      "kind": "lemma",
-     "line": 223,
+     "line": 181,
      "doc": "A LinearPMap with densely-defined formal adjoint is closable.",
      "statement": "lemma isClosable_of_exists_dense_formalAdjoint [CompleteSpace H] [CompleteSpace H']\n    (h : U.HasDenseDomain) (h_fadj : ∃ U' : H' →ₗ.[ℂ] H, U'.HasDenseDomain ∧ U'.IsFormalAdjoint U) :\n    U.IsClosable",
      "sorry": false
@@ -5018,7 +5530,7 @@
     {
      "name": "LinearPMap.isClosable_of_zero",
      "kind": "lemma",
-     "line": 236,
+     "line": 194,
      "doc": "A zero LinearPMap (any domain) is closable.",
      "statement": "lemma isClosable_of_zero (h_zero : ⇑U = 0) : U.IsClosable",
      "sorry": false
@@ -5026,7 +5538,7 @@
     {
      "name": "LinearPMap.IsClosable.smul",
      "kind": "lemma",
-     "line": 245,
+     "line": 203,
      "doc": "",
      "statement": "lemma IsClosable.smul (h : U.IsClosable) (c : ℂ) : (c • U).IsClosable",
      "sorry": false
@@ -5034,7 +5546,7 @@
     {
      "name": "LinearPMap.IsClosable.smul_iff",
      "kind": "lemma",
-     "line": 262,
+     "line": 220,
      "doc": "",
      "statement": "lemma IsClosable.smul_iff {c : ℂ} (hc : c ≠ 0) : (c • U).IsClosable ↔ U.IsClosable",
      "sorry": false
@@ -5042,7 +5554,7 @@
     {
      "name": "LinearPMap.neg_eq_neg_one_smul",
      "kind": "lemma",
-     "line": 265,
+     "line": 223,
      "doc": "",
      "statement": "lemma neg_eq_neg_one_smul (U : H →ₗ.[ℂ] H') : -U = (-1 : ℂ) • U",
      "sorry": false
@@ -5050,7 +5562,7 @@
     {
      "name": "LinearPMap.IsClosable.neg",
      "kind": "lemma",
-     "line": 268,
+     "line": 226,
      "doc": "",
      "statement": "lemma IsClosable.neg (h : U.IsClosable) : (-U).IsClosable",
      "sorry": false
@@ -5058,7 +5570,7 @@
     {
      "name": "LinearPMap.closure_smul",
      "kind": "lemma",
-     "line": 270,
+     "line": 228,
      "doc": "",
      "statement": "lemma closure_smul (U : H →ₗ.[ℂ] H') {c : ℂ} (hc : c ≠ 0) : (c • U).closure = c • U.closure",
      "sorry": false
@@ -5066,7 +5578,7 @@
     {
      "name": "LinearPMap.adjoint_one",
      "kind": "lemma",
-     "line": 296,
+     "line": 254,
      "doc": "",
      "statement": "lemma adjoint_one [CompleteSpace H] : (1 : H →ₗ.[ℂ] H)† = 1",
      "sorry": false
@@ -5074,7 +5586,7 @@
     {
      "name": "LinearPMap.adjoint_of_zero",
      "kind": "lemma",
-     "line": 303,
+     "line": 261,
      "doc": "The adjoint of a zero LinearPMap (any domain) is zero (domain `⊤`).",
      "statement": "lemma adjoint_of_zero [CompleteSpace H] (h_zero : ⇑U = 0) : U† = 0",
      "sorry": false
@@ -5082,7 +5594,7 @@
     {
      "name": "LinearPMap.adjoint_zero",
      "kind": "lemma",
-     "line": 313,
+     "line": 271,
      "doc": "",
      "statement": "lemma adjoint_zero [CompleteSpace H] : (0 : H →ₗ.[ℂ] H')† = 0",
      "sorry": false
@@ -5090,7 +5602,7 @@
     {
      "name": "LinearPMap.adjoint_smul",
      "kind": "lemma",
-     "line": 316,
+     "line": 274,
      "doc": "",
      "statement": "lemma adjoint_smul [CompleteSpace H] (U : H →ₗ.[ℂ] H') {c : ℂ} (hc : c ≠ 0) :\n    (c • U)† = conj c • U†",
      "sorry": false
@@ -5098,7 +5610,7 @@
     {
      "name": "LinearPMap.adjoint_neg",
      "kind": "lemma",
-     "line": 328,
+     "line": 286,
      "doc": "",
      "statement": "lemma adjoint_neg [CompleteSpace H] (U : H →ₗ.[ℂ] H') : (-U)† = -U†",
      "sorry": false
@@ -5106,7 +5618,7 @@
     {
      "name": "LinearPMap.adjoint_antitone",
      "kind": "lemma",
-     "line": 331,
+     "line": 289,
      "doc": "",
      "statement": "lemma adjoint_antitone [CompleteSpace H]\n    (h₁₂ : U₁.HasDenseDomain ∨ ¬U₂.HasDenseDomain) (h_le : U₁ ≤ U₂) : U₂† ≤ U₁†",
      "sorry": false
@@ -5114,7 +5626,7 @@
     {
      "name": "LinearPMap.adjoint_add_le_add_adjoint",
      "kind": "lemma",
-     "line": 349,
+     "line": 307,
      "doc": "",
      "statement": "lemma adjoint_add_le_add_adjoint [CompleteSpace H]\n    (U₁ U₂ : H →ₗ.[ℂ] H') (h₁₂ : (U₁ + U₂).HasDenseDomain) : U₁† + U₂† ≤ (U₁ + U₂)†",
      "sorry": false
@@ -5122,7 +5634,7 @@
     {
      "name": "LinearPMap.adjoint_sub_le_sub_adjoint",
      "kind": "lemma",
-     "line": 365,
+     "line": 323,
      "doc": "",
      "statement": "lemma adjoint_sub_le_sub_adjoint [CompleteSpace H]\n    (U₁ U₂ : H →ₗ.[ℂ] H') (h₁₂ : (U₁ - U₂).HasDenseDomain) : U₁† - U₂† ≤ (U₁ - U₂)†",
      "sorry": false
@@ -5130,7 +5642,7 @@
     {
      "name": "LinearPMap.adjoint_compRestricted_le_compRestricted_adjoint",
      "kind": "lemma",
-     "line": 370,
+     "line": 328,
      "doc": "",
      "statement": "lemma adjoint_compRestricted_le_compRestricted_adjoint [CompleteSpace H] [CompleteSpace H']\n    (hV : V.HasDenseDomain) (hVU : (V ∘ᵣ U).HasDenseDomain) : U† ∘ᵣ V† ≤ (V ∘ᵣ U)†",
      "sorry": false
@@ -5138,7 +5650,7 @@
     {
      "name": "LinearPMap.adjoint_pow_le_pow_adjoint",
      "kind": "lemma",
-     "line": 383,
+     "line": 341,
      "doc": "",
      "statement": "lemma adjoint_pow_le_pow_adjoint [CompleteSpace H] {n : ℕ} (h : (T ^ n).HasDenseDomain) :\n    T† ^ n ≤ (T ^ n)†",
      "sorry": false
@@ -5146,7 +5658,7 @@
     {
      "name": "LinearMap.continuous_iff_bounded",
      "kind": "lemma",
-     "line": 400,
+     "line": 358,
      "doc": "`f : E →ₗ[𝕜] F` is continuous iff there exists `M > 0` s.t. `‖f x‖ ≤ M * ‖x‖` for all `x : E`.\n\nThis is a (convenient) immediate consequence of\n`IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap`.",
      "statement": "lemma _root_.LinearMap.continuous_iff_bounded {𝕜 E F : Type*} [NontriviallyNormedField 𝕜]\n    [SeminormedAddCommGroup E] [NormedSpace 𝕜 E] [SeminormedAddCommGroup F] [NormedSpace 𝕜 F]\n    {f : E →ₗ[𝕜] F} : Continuous f ↔ ∃ M, 0 < M ∧ ∀ x : E, ‖f x‖ ≤ M * ‖x‖",
      "sorry": false
@@ -5154,7 +5666,7 @@
     {
      "name": "LinearPMap.isClosable_of_continuous",
      "kind": "lemma",
-     "line": 408,
+     "line": 366,
      "doc": "Continuous operators are closable.",
      "statement": "lemma isClosable_of_continuous (h : Continuous U) : U.IsClosable",
      "sorry": false
@@ -5162,7 +5674,7 @@
     {
      "name": "LinearPMap.closure_domain_eq_domain_closure_of_continuous",
      "kind": "lemma",
-     "line": 422,
+     "line": 380,
      "doc": "A strengthening of `closure_domain_le_domain_closure` for continuous operators.",
      "statement": "lemma closure_domain_eq_domain_closure_of_continuous [CompleteSpace H'] (h : Continuous U) :\n    U.closure.domain = U.domain.closure",
      "sorry": false
@@ -5170,7 +5682,7 @@
     {
      "name": "LinearPMap.isClosed_iff_isClosed_domain_of_continuous",
      "kind": "lemma",
-     "line": 449,
+     "line": 407,
      "doc": "A continuous operator is closed iff its domain is closed.",
      "statement": "lemma isClosed_iff_isClosed_domain_of_continuous [CompleteSpace H'] (h : Continuous U) :\n    U.IsClosed ↔ _root_.IsClosed (U.domain : Set H)",
      "sorry": false
@@ -5178,7 +5690,7 @@
     {
      "name": "LinearPMap.IsClosed.isClosed_toFun_graph",
      "kind": "lemma",
-     "line": 458,
+     "line": 416,
      "doc": "",
      "statement": "lemma IsClosed.isClosed_toFun_graph (hU : U.IsClosed) :\n    _root_.IsClosed (U.toFun.graph : Set (U.domain × H'))",
      "sorry": false
@@ -5186,7 +5698,7 @@
     {
      "name": "LinearPMap.IsClosed.continuous_of_isClosed_domain",
      "kind": "lemma",
-     "line": 475,
+     "line": 433,
      "doc": "The **closed graph theorem** for partial linear maps:\na closed operator with closed domain is continuous.\n\nThis follows immediately from `LinearMap.continuous_of_isClosed_graph`\nand the completeness of `H` and `H'`.",
      "statement": "lemma IsClosed.continuous_of_isClosed_domain [CompleteSpace H] [CompleteSpace H']\n    (hU : U.IsClosed) (h : _root_.IsClosed (U.domain : Set H)) :\n    Continuous U",
      "sorry": false
@@ -5194,7 +5706,7 @@
     {
      "name": "LinearPMap.IsClosable.add_continuous",
      "kind": "lemma",
-     "line": 482,
+     "line": 440,
      "doc": "Closability is preserved upon adding a continuous operator.",
      "statement": "lemma IsClosable.add_continuous\n    (h₁ : U₁.IsClosable) (h₂ : Continuous U₂) (h : U₁.domain ≤ U₂.domain) :\n    (U₁ + U₂).IsClosable",
      "sorry": false
@@ -5202,7 +5714,7 @@
     {
      "name": "LinearPMap.IsClosable.sub_continuous",
      "kind": "lemma",
-     "line": 501,
+     "line": 459,
      "doc": "Closability is preserved upon subtracting a continuous operator.",
      "statement": "lemma IsClosable.sub_continuous\n    (h₁ : U₁.IsClosable) (h₂ : Continuous U₂) (h : U₁.domain ≤ U₂.domain) : (U₁ - U₂).IsClosable",
      "sorry": false
@@ -5210,7 +5722,7 @@
     {
      "name": "LinearPMap.IsClosed.add_continuous",
      "kind": "lemma",
-     "line": 506,
+     "line": 464,
      "doc": "Closedness is preserved upon adding a continuous operator.",
      "statement": "lemma IsClosed.add_continuous [CompleteSpace H']\n    (h₁ : U₁.IsClosed) (h₂ : Continuous U₂) (h : U₁.domain ≤ U₂.domain) : (U₁ + U₂).IsClosed",
      "sorry": false
@@ -5218,7 +5730,7 @@
     {
      "name": "LinearPMap.IsClosed.sub_continuous",
      "kind": "lemma",
-     "line": 541,
+     "line": 499,
      "doc": "Closedness is preserved upon subtracting a continuous operator.",
      "statement": "lemma IsClosed.sub_continuous [CompleteSpace H']\n    (h₁ : U₁.IsClosed) (h₂ : Continuous U₂) (h : U₁.domain ≤ U₂.domain) : (U₁ - U₂).IsClosed",
      "sorry": false
@@ -5226,7 +5738,7 @@
     {
      "name": "LinearPMap.adjoint_domain_of_continuous",
      "kind": "lemma",
-     "line": 545,
+     "line": 503,
      "doc": "",
      "statement": "lemma adjoint_domain_of_continuous [CompleteSpace H] (h : Continuous U) : U†.domain = ⊤",
      "sorry": false
@@ -5234,7 +5746,7 @@
     {
      "name": "LinearPMap.HasDenseDomain.adjoint_add_continuous",
      "kind": "lemma",
-     "line": 550,
+     "line": 508,
      "doc": "",
      "statement": "lemma HasDenseDomain.adjoint_add_continuous [CompleteSpace H]\n    (h₁ : T₁.HasDenseDomain) (h₂ : Continuous T₂) (h : T₁.domain ≤ T₂.domain) :\n    (T₁ + T₂)† = T₁† + T₂†",
      "sorry": false
@@ -5242,159 +5754,15 @@
     {
      "name": "LinearPMap.HasDenseDomain.adjoint_sub_continuous",
      "kind": "lemma",
-     "line": 573,
+     "line": 531,
      "doc": "",
      "statement": "lemma HasDenseDomain.adjoint_sub_continuous [CompleteSpace H]\n    (h₁ : T₁.HasDenseDomain) (h₂ : Continuous T₂) (h : T₁.domain ≤ T₂.domain) :\n    (T₁ - T₂)† = T₁† - T₂†",
      "sorry": false
     },
     {
-     "name": "LinearPMap.unitaryConj",
-     "kind": "def",
-     "line": 588,
-     "doc": "The conjugation `u A u⁻¹` of a partially-defined operator `A : H →ₗ.[ℂ] H` by a unitary\n`u : H ≃ₗᵢ[ℂ] H'`, with domain `u (A.domain) = u⁻¹ ⁻¹' (A.domain)` and action\n`y ↦ u (A (u⁻¹ y))`. Since `u` and `u⁻¹` are `ℂ`-linear, the result is again `ℂ`-linear.",
-     "statement": "def unitaryConj : H' →ₗ.[ℂ] H'",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.mem_unitaryConj_domain_iff",
-     "kind": "lemma",
-     "line": 596,
-     "doc": "Membership in the conjugated domain: `x ∈ D(u A u⁻¹) ↔ u⁻¹ x ∈ D(A)`.",
-     "statement": "lemma mem_unitaryConj_domain_iff {x : H'} :\n    x ∈ (unitaryConj u A).domain ↔ u.symm x ∈ A.domain",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.unitaryConj_apply",
-     "kind": "lemma",
-     "line": 600,
-     "doc": "The defining formula `(u A u⁻¹) x = u (A (u⁻¹ x))`.",
-     "statement": "lemma unitaryConj_apply (x : (unitaryConj u A).domain) :\n    unitaryConj u A x = u (A ⟨u.symm (x : H'), (mem_unitaryConj_domain_iff u A).mp x.2⟩)",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.map_mem_unitaryConj_domain",
-     "kind": "lemma",
-     "line": 604,
-     "doc": "`u` maps `D(A)` into `D(u A u⁻¹)`.",
-     "statement": "lemma map_mem_unitaryConj_domain (y : A.domain) : u (y : H) ∈ (unitaryConj u A).domain",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.unitaryConj_apply_map",
-     "kind": "lemma",
-     "line": 608,
-     "doc": "The action on the image domain: `(u A u⁻¹)(u y) = u (A y)` for `y ∈ D(A)`.",
-     "statement": "lemma unitaryConj_apply_map (y : A.domain) :\n    unitaryConj u A ⟨u (y : H), map_mem_unitaryConj_domain u A y⟩ = u (A y)",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsFormalAdjoint.unitaryConj",
-     "kind": "lemma",
-     "line": 617,
-     "doc": "Unitary conjugation preserves formal adjointness. If `A` is a formal adjoint of `B`, then\n`u A u⁻¹` is a formal adjoint of `u B u⁻¹`. Unitary conjugation preserves symmetry when `A = B`.",
-     "statement": "lemma IsFormalAdjoint.unitaryConj {B : H →ₗ.[ℂ] H} (h : A.IsFormalAdjoint B) :\n    (unitaryConj u A).IsFormalAdjoint (unitaryConj u B)",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.HasDenseDomain.unitaryConj_dense_domain",
-     "kind": "lemma",
-     "line": 629,
-     "doc": "If `A` has dense domain, then so does `u A u⁻¹`: the domain `u⁻¹ ⁻¹' (A.domain)` is the\npreimage of a dense set under a homeomorphism.",
-     "statement": "lemma HasDenseDomain.unitaryConj_dense_domain (hdense : A.HasDenseDomain) :\n    (unitaryConj u A).HasDenseDomain",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.unitaryConj_sub_smul_surjective",
-     "kind": "lemma",
-     "line": 633,
-     "doc": "If `A - z` is surjective for a scalar `z : ℂ`, then so is `u A u⁻¹ - z`.",
-     "statement": "lemma unitaryConj_sub_smul_surjective {z : ℂ} (h : Function.Surjective (A - z • 1).toFun) :\n    Function.Surjective (unitaryConj u A - z • 1).toFun",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.hasDenseDomain",
-     "kind": "lemma",
-     "line": 652,
-     "doc": "",
-     "statement": "lemma IsUnbounded.hasDenseDomain (h : U.IsUnbounded) : U.HasDenseDomain",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.isClosable",
-     "kind": "lemma",
-     "line": 654,
-     "doc": "",
-     "statement": "lemma IsUnbounded.isClosable (h : U.IsUnbounded) : U.IsClosable",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.adjoint",
-     "kind": "lemma",
-     "line": 656,
-     "doc": "",
-     "statement": "lemma IsUnbounded.adjoint [CompleteSpace H] [CompleteSpace H'] (h : U.IsUnbounded) :\n    U†.IsUnbounded",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.closure",
-     "kind": "lemma",
-     "line": 675,
-     "doc": "",
-     "statement": "lemma IsUnbounded.closure (h : U.IsUnbounded) : U.closure.IsUnbounded",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.adjoint_closure_eq_adjoint",
-     "kind": "lemma",
-     "line": 679,
-     "doc": "",
-     "statement": "lemma IsUnbounded.adjoint_closure_eq_adjoint [CompleteSpace H] (h : U.IsUnbounded) :\n    U.closure† = U†",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.adjoint_adjoint_eq_closure",
-     "kind": "lemma",
-     "line": 689,
-     "doc": "",
-     "statement": "lemma IsUnbounded.adjoint_adjoint_eq_closure [CompleteSpace H] [CompleteSpace H']\n    (h : U.IsUnbounded) :\n    U†† = U.closure",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.le_adjoint_adjoint",
-     "kind": "lemma",
-     "line": 699,
-     "doc": "",
-     "statement": "lemma IsUnbounded.le_adjoint_adjoint [CompleteSpace H] [CompleteSpace H'] (h : U.IsUnbounded) :\n    U ≤ U††",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.isClosed_iff",
-     "kind": "lemma",
-     "line": 703,
-     "doc": "",
-     "statement": "lemma IsUnbounded.isClosed_iff [CompleteSpace H] [CompleteSpace H'] (h : U.IsUnbounded) :\n    U.IsClosed ↔ U†† = U",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.orthogonal_adjoint_range",
-     "kind": "lemma",
-     "line": 708,
-     "doc": "`U†.rangeᗮ = U.closure.ker`",
-     "statement": "lemma IsUnbounded.orthogonal_adjoint_range [CompleteSpace H] [CompleteSpace H']\n    (h : U.IsUnbounded) : U†.toFun.rangeᗮ = U.closure.toFun.ker.map U.closure.domain.subtype",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsUnbounded.orthogonal_closure_ker",
-     "kind": "lemma",
-     "line": 713,
-     "doc": "`U.closure.kerᗮ = U†.range`",
-     "statement": "lemma IsUnbounded.orthogonal_closure_ker [CompleteSpace H] [CompleteSpace H'] (h : U.IsUnbounded) :\n    (U.closure.toFun.ker.map U.closure.domain.subtype)ᗮ = U†.toFun.range.closure",
-     "sorry": false
-    },
-    {
      "name": "LinearPMap.inner_map_polarization",
      "kind": "lemma",
-     "line": 722,
+     "line": 542,
      "doc": "The analogue of `inner_map_polarization` for LinearPMap.",
      "statement": "lemma inner_map_polarization (x y : T.domain) :\n    ⟪T y, x⟫_ℂ = (⟪T (x + y), ↑(x + y)⟫_ℂ - ⟪T (x - y), ↑(x - y)⟫_ℂ\n      + I * ⟪T (x + I • y), ↑(x + I • y)⟫_ℂ - I * ⟪T (x - I • y), ↑(x - I • y)⟫_ℂ) / 4",
      "sorry": false
@@ -5402,225 +5770,9 @@
     {
      "name": "LinearPMap.inner_map_polarization'",
      "kind": "theorem",
-     "line": 732,
+     "line": 552,
      "doc": "The analogue of `inner_map_polarization'` for LinearPMap.",
      "statement": "theorem inner_map_polarization' (x y : T.domain) :\n    ⟪T x, y⟫_ℂ = (⟪T (x + y), ↑(x + y)⟫_ℂ - ⟪T (x - y), ↑(x - y)⟫_ℂ\n      - I * ⟪T (x + I • y), ↑(x + I • y)⟫_ℂ + I * ⟪T (x - I • y), ↑(x - I • y)⟫_ℂ) / 4",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.isSymmetric_iff_inner_map_self_real",
-     "kind": "lemma",
-     "line": 742,
-     "doc": "",
-     "statement": "lemma isSymmetric_iff_inner_map_self_real :\n    T.IsSymmetric ↔ ∀ x : T.domain, conj ⟪T x, x⟫_ℂ = ⟪T x, x⟫_ℂ",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.isClosable",
-     "kind": "lemma",
-     "line": 750,
-     "doc": "",
-     "statement": "lemma IsSymmetric.isClosable [CompleteSpace H] (h : T.IsSymmetric) (h' : T.HasDenseDomain) :\n    T.IsClosable",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.isUnbounded_iff_hasDenseDomain",
-     "kind": "lemma",
-     "line": 754,
-     "doc": "",
-     "statement": "lemma IsSymmetric.isUnbounded_iff_hasDenseDomain [CompleteSpace H] (h : T.IsSymmetric) :\n    T.IsUnbounded ↔ T.HasDenseDomain",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.isSymmetric_iff_le_adjoint",
-     "kind": "lemma",
-     "line": 758,
-     "doc": "",
-     "statement": "lemma isSymmetric_iff_le_adjoint [CompleteSpace H] (h : T.HasDenseDomain) :\n    T.IsSymmetric ↔ T ≤ T†",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.closure_le_adjoint",
-     "kind": "lemma",
-     "line": 764,
-     "doc": "",
-     "statement": "lemma IsSymmetric.closure_le_adjoint [CompleteSpace H] (h : T.IsSymmetric) (h' : T.HasDenseDomain) :\n    T.closure ≤ T†",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.isSelfAdjoint_iff",
-     "kind": "lemma",
-     "line": 769,
-     "doc": "",
-     "statement": "lemma IsSymmetric.isSelfAdjoint_iff [CompleteSpace H] (h : T.IsSymmetric) (h' : T.HasDenseDomain) :\n    IsSelfAdjoint T ↔ T†.domain = T.domain",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.add_adjoint_isSymmetric",
-     "kind": "lemma",
-     "line": 775,
-     "doc": "",
-     "statement": "lemma add_adjoint_isSymmetric [CompleteSpace H] (h : T.HasDenseDomain) :\n    (T + T.adjoint).IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.pow",
-     "kind": "lemma",
-     "line": 785,
-     "doc": "",
-     "statement": "lemma IsSymmetric.pow (h : T.IsSymmetric) (n : ℕ) : (T ^ n).IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.neg",
-     "kind": "lemma",
-     "line": 801,
-     "doc": "",
-     "statement": "lemma IsSymmetric.neg (h : T.IsSymmetric) : (-T).IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.add",
-     "kind": "lemma",
-     "line": 804,
-     "doc": "",
-     "statement": "lemma IsSymmetric.add (h₁ : T₁.IsSymmetric) (h₂ : T₂.IsSymmetric) : (T₁ + T₂).IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.sub",
-     "kind": "lemma",
-     "line": 810,
-     "doc": "",
-     "statement": "lemma IsSymmetric.sub (h₁ : T₁.IsSymmetric) (h₂ : T₂.IsSymmetric) : (T₁ - T₂).IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.smul",
-     "kind": "lemma",
-     "line": 814,
-     "doc": "",
-     "statement": "lemma IsSymmetric.smul (h : T.IsSymmetric) {c : ℂ} (hc : conj c = c) : (c • T).IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.real_smul",
-     "kind": "lemma",
-     "line": 818,
-     "doc": "",
-     "statement": "lemma IsSymmetric.real_smul (h : T.IsSymmetric) (r : ℝ) : (r • T).IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.sum",
-     "kind": "lemma",
-     "line": 822,
-     "doc": "",
-     "statement": "lemma IsSymmetric.sum (h : ∀ a, (S a).IsSymmetric) : (sum S).IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.of_le",
-     "kind": "lemma",
-     "line": 826,
-     "doc": "",
-     "statement": "lemma IsSymmetric.of_le (h₁ : T₁.IsSymmetric) (h_le : T₂ ≤ T₁) : T₂.IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.closure",
-     "kind": "lemma",
-     "line": 834,
-     "doc": "The closure of a symmetric densely-defined operator is symmetric: `T††` is a symmetric\nclosed extension of `T`, so it extends `T.closure`, whose symmetry then descends.",
-     "statement": "lemma IsSymmetric.closure [CompleteSpace H] (hsym : T.IsSymmetric) (hdense : T.HasDenseDomain) :\n    T.closure.IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.isUnbounded_of_dense_of_isSymmetric",
-     "kind": "lemma",
-     "line": 847,
-     "doc": "A LinearPMap constructed from a symmetric LinearMap with dense domain\nis an unbounded operator.",
-     "statement": "lemma isUnbounded_of_dense_of_isSymmetric [CompleteSpace H] {E : Submodule ℂ H}\n    (hE : Dense (E : Set H)) {f : E →ₗ[ℂ] H} (h : ∀ x y : E, ⟪f x, ↑y⟫_ℂ = ⟪↑x, f y⟫_ℂ) :\n    (mk E f).IsUnbounded",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.isUnbounded_of_dense_of_isSymmetric'",
-     "kind": "lemma",
-     "line": 853,
-     "doc": "Variant of `of_dense_of_isSymmetric` for an endomorphism satisfying `LinearMap.IsSymmetric`.",
-     "statement": "lemma isUnbounded_of_dense_of_isSymmetric' [CompleteSpace H]\n    {E : Submodule ℂ H} (hE : Dense (E : Set H)) {f : E →ₗ[ℂ] E} (h : f.IsSymmetric) :\n    (mk E (E.subtype ∘ₗ f)).IsUnbounded",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSelfAdjoint.isSymmetric",
-     "kind": "lemma",
-     "line": 862,
-     "doc": "",
-     "statement": "lemma IsSelfAdjoint.isSymmetric [CompleteSpace H] (h : IsSelfAdjoint T) : T.IsSymmetric",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSelfAdjoint.isClosed",
-     "kind": "lemma",
-     "line": 867,
-     "doc": "",
-     "statement": "lemma IsSelfAdjoint.isClosed [CompleteSpace H] (h : IsSelfAdjoint T) : T.IsClosed",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSelfAdjoint.isClosable",
-     "kind": "lemma",
-     "line": 870,
-     "doc": "",
-     "statement": "lemma IsSelfAdjoint.isClosable [CompleteSpace H] (h : IsSelfAdjoint T) : T.IsClosable",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSelfAdjoint.isUnbounded",
-     "kind": "lemma",
-     "line": 873,
-     "doc": "",
-     "statement": "lemma IsSelfAdjoint.isUnbounded [CompleteSpace H] (h : IsSelfAdjoint T) : T.IsUnbounded",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSelfAdjoint.adjoint",
-     "kind": "lemma",
-     "line": 877,
-     "doc": "",
-     "statement": "lemma IsSelfAdjoint.adjoint [CompleteSpace H] (h : IsSelfAdjoint T) : IsSelfAdjoint T†",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSelfAdjoint.smul",
-     "kind": "lemma",
-     "line": 882,
-     "doc": "",
-     "statement": "lemma IsSelfAdjoint.smul [CompleteSpace H]\n    (h : IsSelfAdjoint T) {c : ℂ} (hc : c ≠ 0) (hc' : conj c = c) :\n    IsSelfAdjoint (c • T)",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSelfAdjoint.real_smul",
-     "kind": "lemma",
-     "line": 888,
-     "doc": "",
-     "statement": "lemma IsSelfAdjoint.real_smul [CompleteSpace H] (h : IsSelfAdjoint T) {r : ℝ} (hr : r ≠ 0) :\n    IsSelfAdjoint (r • T)",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSelfAdjoint.neg",
-     "kind": "lemma",
-     "line": 893,
-     "doc": "",
-     "statement": "lemma IsSelfAdjoint.neg [CompleteSpace H] (h : IsSelfAdjoint T) : IsSelfAdjoint (-T)",
-     "sorry": false
-    },
-    {
-     "name": "LinearPMap.IsSymmetric.isSelfAdjoint_of_range_eq_top",
-     "kind": "lemma",
-     "line": 898,
-     "doc": "Self-adjointness from surjectivity of `T ± i`: a symmetric, densely-defined operator `T` for\nwhich `T + I • 1` and `T - I • 1` both have full range is self-adjoint.",
-     "statement": "lemma IsSymmetric.isSelfAdjoint_of_range_eq_top [CompleteSpace H] (hsym : T.IsSymmetric)\n    (hdense : T.HasDenseDomain)\n    (hadd : (T + I • 1).toFun.range = ⊤) (hsub : (T - I • 1).toFun.range = ⊤) :\n    IsSelfAdjoint T",
      "sorry": false
     }
    ],
@@ -6412,6 +6564,100 @@
      "line": 70,
      "doc": "The condition for an unbounded operator to be *symmetric* (equivalently, formally\nself-adjoint): `⟪U ψ1, ι ψ2⟫ = ⟪ι ψ1, U ψ2⟫` for all `ψ1 ψ2`. This is the Hermitian\npairing on the underlying space `S`; on its own it does **not** imply genuine\nself-adjointness (`A† = A`, including equality of domains), which for an unbounded\noperator on a proper dense core is strictly stronger.",
      "statement": "def IsSymmetric : Prop",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/Operators/SelfAdjoint.lean",
+   "module": "Physlib.QuantumMechanics.Operators.SelfAdjoint",
+   "title": "Self-adjoint operators",
+   "doc": "## i. Overview\n\nThe purpose of this module is to collect basic properties of self-adjoint operators.\nFor aspects of the spectral theory of self-adjoint operators\nsee `Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint`.\n\nSee `LinearPMap.instStar` and `LinearPMap.isSelfAdjoint_def` for the definition of `IsSelfAdjoint`\nfor `LinearPMap`s.\n\n## ii. Key results\n\n## iii. Table of contents\n\n- A. Self-adjoint from symmetric\n- B. Properties\n\n## iv. References",
+   "copyright": "2026 Gregory J. Loges",
+   "sections": [
+    {
+     "line": 40,
+     "text": "## A. Self-adjoint from symmetric"
+    },
+    {
+     "line": 86,
+     "text": "## B. Properties"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LinearPMap.IsSymmetric.isSelfAdjoint_iff",
+     "kind": "lemma",
+     "line": 46,
+     "doc": "A densely-defined symmetric operators is self-adjoint *if and only if*\nit has the same domain as its adjoint.",
+     "statement": "lemma IsSymmetric.isSelfAdjoint_iff (h : T.IsSymmetric) (h' : T.HasDenseDomain) :\n    IsSelfAdjoint T ↔ T†.domain = T.domain",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.isSelfAdjoint_of_range_eq_top",
+     "kind": "lemma",
+     "line": 55,
+     "doc": "Self-adjointness from surjectivity of `T ± i`: a symmetric, densely-defined operator `T` for\nwhich `T + I • 1` and `T - I • 1` both have full range is self-adjoint.",
+     "statement": "lemma IsSymmetric.isSelfAdjoint_of_range_eq_top (hsym : T.IsSymmetric) (hdense : T.HasDenseDomain)\n    (hadd : (T + I • 1).toFun.range = ⊤) (hsub : (T - I • 1).toFun.range = ⊤) :\n    IsSelfAdjoint T",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSelfAdjoint.isSymmetric",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "A self-adjoint operator is symmetric.",
+     "statement": "lemma isSymmetric : T.IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSelfAdjoint.isClosable",
+     "kind": "lemma",
+     "line": 103,
+     "doc": "A self-adjoint operator is closable.",
+     "statement": "lemma isClosable : T.IsClosable",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSelfAdjoint.isUnbounded",
+     "kind": "lemma",
+     "line": 106,
+     "doc": "A self-adjoint operator is unbounded (densely defined and closable).",
+     "statement": "lemma isUnbounded : T.IsUnbounded",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSelfAdjoint.adjoint",
+     "kind": "lemma",
+     "line": 110,
+     "doc": "The adjoint of a self-adjoint operator is self-adjoint.",
+     "statement": "protected lemma adjoint : IsSelfAdjoint T†",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSelfAdjoint.smul",
+     "kind": "lemma",
+     "line": 114,
+     "doc": "",
+     "statement": "protected lemma smul {c : ℂ} (hc : c ≠ 0) (hc' : conj c = c) : IsSelfAdjoint (c • T)",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSelfAdjoint.real_smul",
+     "kind": "lemma",
+     "line": 118,
+     "doc": "",
+     "statement": "protected lemma real_smul {r : ℝ} (hr : r ≠ 0) : IsSelfAdjoint (r • T)",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSelfAdjoint.neg",
+     "kind": "lemma",
+     "line": 122,
+     "doc": "",
+     "statement": "protected lemma neg : IsSelfAdjoint (-T)",
      "sorry": false
     }
    ],
@@ -7719,39 +7965,39 @@
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 65,
+     "line": 66,
      "text": "## A. Schwartz operators"
     },
     {
-     "line": 72,
+     "line": 73,
      "text": "### A.1. Position vector"
     },
     {
-     "line": 110,
+     "line": 111,
      "text": "### A.2. Radius powers (regularized)"
     },
     {
-     "line": 154,
+     "line": 155,
      "text": "### A.3. Radius powers"
     },
     {
-     "line": 269,
+     "line": 270,
      "text": "#### A.3.1. As limit of regularized operators"
     },
     {
-     "line": 338,
+     "line": 339,
      "text": "## B. Unbounded operators"
     },
     {
-     "line": 345,
+     "line": 346,
      "text": "### B.1. Position vector"
     },
     {
-     "line": 365,
+     "line": 366,
      "text": "### B.2. Radius powers (regularized)"
     },
     {
-     "line": 389,
+     "line": 390,
      "text": "### B.3. Radius powers"
     }
    ],
@@ -7759,7 +8005,7 @@
     {
      "name": "QuantumMechanics.positionCLM",
      "kind": "def",
-     "line": 78,
+     "line": 79,
      "doc": "Component `i` of the position operator is the continuous linear map\nfrom `𝓢(Space d, ℂ)` to itself which maps `ψ` to `xᵢψ`.",
      "statement": "def positionCLM : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)",
      "sorry": false
@@ -7767,7 +8013,7 @@
     {
      "name": "QuantumMechanics.positionCLM_apply_fun",
      "kind": "lemma",
-     "line": 87,
+     "line": 88,
      "doc": "",
      "statement": "lemma positionCLM_apply_fun (ψ : 𝓢(Space d, ℂ)) : 𝐱 i ψ = (fun x : Space d ↦ x i) • ⇑ψ",
      "sorry": false
@@ -7775,7 +8021,7 @@
     {
      "name": "QuantumMechanics.positionCLM_apply",
      "kind": "lemma",
-     "line": 94,
+     "line": 95,
      "doc": "",
      "statement": "lemma positionCLM_apply (ψ : 𝓢(Space d, ℂ)) (x : Space d) : 𝐱 i ψ x = x i * ψ x",
      "sorry": false
@@ -7783,7 +8029,7 @@
     {
      "name": "QuantumMechanics.positionCLM_inner",
      "kind": "lemma",
-     "line": 99,
+     "line": 100,
      "doc": "The position operator is symmetric on Schwartz maps, in terms of `positionCLM`.",
      "statement": "lemma positionCLM_inner (f g : 𝓢(Space d, ℂ)) :\n    ⟪(SpaceDHilbertSpace.schwartzEquiv volume (𝐱 i f) : SpaceDHilbertSpace d),\n      SpaceDHilbertSpace.schwartzEquiv volume g⟫_ℂ\n      = ⟪(SpaceDHilbertSpace.schwartzEquiv volume f : SpaceDHilbertSpace d),\n        SpaceDHilbertSpace.schwartzEquiv volume (𝐱 i g)⟫_ℂ",
      "sorry": false
@@ -7791,7 +8037,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM",
      "kind": "def",
-     "line": 116,
+     "line": 117,
      "doc": "The radius operator to power `s`, regularized by `ε ≠ 0`, is the continuous linear map\nfrom `𝓢(Space d, ℂ)` to itself which maps `ψ` to `(‖x‖² + ε²)^(s/2) • ψ`.",
      "statement": "def radiusRegPowCLM {d : ℕ} (ε : ℝˣ) (s : ℝ) : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)",
      "sorry": false
@@ -7799,7 +8045,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM_apply_fun",
      "kind": "lemma",
-     "line": 125,
+     "line": 126,
      "doc": "",
      "statement": "lemma radiusRegPowCLM_apply_fun {d : ℕ} (ε : ℝˣ) (s : ℝ) (ψ : 𝓢(Space d, ℂ)) :\n    𝐫₀ ε s ψ = fun x ↦ (‖x‖ ^ 2 + ε ^ 2) ^ (s / 2) • ψ x",
      "sorry": false
@@ -7807,7 +8053,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM_apply",
      "kind": "lemma",
-     "line": 133,
+     "line": 134,
      "doc": "",
      "statement": "lemma radiusRegPowCLM_apply {d : ℕ} (ε : ℝˣ) (s : ℝ) (ψ : 𝓢(Space d, ℂ)) (x : Space d) :\n    𝐫₀ ε s ψ x = (‖x‖ ^ 2 + ε ^ 2) ^ (s / 2) • ψ x",
      "sorry": false
@@ -7815,7 +8061,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM_comp_eq",
      "kind": "lemma",
-     "line": 138,
+     "line": 139,
      "doc": "",
      "statement": "lemma radiusRegPowCLM_comp_eq {d : ℕ} (ε : ℝˣ) (s t : ℝ) :\n    𝐫₀[d] ε s ∘L 𝐫₀ ε t = 𝐫₀ ε (s+t)",
      "sorry": false
@@ -7823,7 +8069,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowCLM_zero",
      "kind": "lemma",
-     "line": 144,
+     "line": 145,
      "doc": "",
      "statement": "lemma radiusRegPowCLM_zero {d : ℕ} (ε : ℝˣ) :\n    𝐫₀ ε 0 = ContinuousLinearMap.id ℂ 𝓢(Space d, ℂ)",
      "sorry": false
@@ -7831,7 +8077,7 @@
     {
      "name": "QuantumMechanics.positionSqCLM_eq",
      "kind": "lemma",
-     "line": 149,
+     "line": 150,
      "doc": "",
      "statement": "lemma positionSqCLM_eq {d : ℕ} (ε : ℝˣ) :\n    ∑ i, 𝐱 i ∘L 𝐱 i = 𝐫₀ ε 2 - ε.1 ^ 2 • ContinuousLinearMap.id ℂ 𝓢(Space d, ℂ)",
      "sorry": false
@@ -7839,7 +8085,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM",
      "kind": "def",
-     "line": 160,
+     "line": 161,
      "doc": "The radius operator to power `s` is the linear map from `𝓢(Space d, ℂ)` to `Space d → ℂ` that\nmaps `ψ` to `x ↦ ‖x‖ˢψ(x)` (which is 'nearly' Schwartz for general `s`).",
      "statement": "def radiusPowLM {d : ℕ} (s : ℝ) : 𝓢(Space d, ℂ) →ₗ[ℂ] Space d → ℂ",
      "sorry": false
@@ -7847,7 +8093,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_fun",
      "kind": "lemma",
-     "line": 171,
+     "line": 172,
      "doc": "",
      "statement": "lemma radiusPowLM_apply_fun {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) :\n    𝐫 s ψ = fun x ↦ ‖x‖ ^ s • ψ x",
      "sorry": false
@@ -7855,7 +8101,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply",
      "kind": "lemma",
-     "line": 175,
+     "line": 176,
      "doc": "",
      "statement": "lemma radiusPowLM_apply {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) (x : Space d) :\n    𝐫 s ψ x = ‖x‖ ^ s • ψ x",
      "sorry": false
@@ -7863,7 +8109,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_contDiffAt",
      "kind": "lemma",
-     "line": 181,
+     "line": 182,
      "doc": "`x ↦ ‖x‖ˢψ(x)` is smooth away from `x = 0`.",
      "statement": "lemma radiusPowLM_apply_contDiffAt {d : ℕ} (s : ℝ) (n : ℕ∞) (ψ : 𝓢(Space d, ℂ)) {x : Space d}\n    (hx : x ≠ 0) : ContDiffAt ℝ n (𝐫 s ψ) x",
      "sorry": false
@@ -7871,7 +8117,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_stronglyMeasurable",
      "kind": "lemma",
-     "line": 191,
+     "line": 192,
      "doc": "`x ↦ ‖x‖ˢψ(x)` is strongly measurable.",
      "statement": "lemma radiusPowLM_apply_stronglyMeasurable {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) :\n    StronglyMeasurable (𝐫 s ψ)",
      "sorry": false
@@ -7879,7 +8125,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_memHS",
      "kind": "lemma",
-     "line": 198,
+     "line": 199,
      "doc": "`x ↦ ‖x‖ˢψ(x)` is square-integrable provided `s` is not too negative.",
      "statement": "lemma radiusPowLM_apply_memHS {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) (a : ℕ)\n    (hψ : ψ ∈ PolyBddSchwartzMap d a) (h : 0 < d + 2 * (a + s)) :\n    MemHS (𝐫 s ψ)",
      "sorry": false
@@ -7887,7 +8133,7 @@
     {
      "name": "QuantumMechanics.nhdsZeroUnits",
      "kind": "abbrev",
-     "line": 275,
+     "line": 276,
      "doc": "Neighborhoods of \"0\" in the non-zero reals, i.e. those sets containing `(-ε,0) ∪ (0,ε) ⊆ ℝˣ`\nfor some `ε > 0`.",
      "statement": "abbrev nhdsZeroUnits : Filter ℝˣ",
      "sorry": false
@@ -7895,7 +8141,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 277,
+     "line": 278,
      "doc": "",
      "statement": "instance : NeBot nhdsZeroUnits",
      "sorry": false
@@ -7903,7 +8149,7 @@
     {
      "name": "QuantumMechanics.radiusRegPow_tendsto_radiusPow",
      "kind": "lemma",
-     "line": 284,
+     "line": 285,
      "doc": "`𝐫[ε,s] ψ` converges pointwise to `𝐫[s] ψ` as `ε → 0` except perhaps at `x = 0`.",
      "statement": "lemma radiusRegPow_tendsto_radiusPow {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) {x : Space d}\n    (hx : x ≠ 0) : Tendsto (fun ε ↦ 𝐫₀ ε s ψ x) nhdsZeroUnits (nhds (𝐫 s ψ x))",
      "sorry": false
@@ -7911,7 +8157,7 @@
     {
      "name": "QuantumMechanics.radiusRegPow_tendsto_radiusPow'",
      "kind": "lemma",
-     "line": 294,
+     "line": 295,
      "doc": "`𝐫[ε,s] ψ` converges pointwise to `𝐫[s] ψ` as `ε → 0` provided `𝐫[ε,s] ψ 0` is bounded.",
      "statement": "lemma radiusRegPow_tendsto_radiusPow' {d : ℕ} (s : ℝ) (ψ : 𝓢(Space d, ℂ)) (h : 0 ≤ s ∨ ψ 0 = 0) :\n    Tendsto (fun ε ↦ ⇑(𝐫₀ ε s ψ)) nhdsZeroUnits (nhds (𝐫 s ψ))",
      "sorry": false
@@ -7919,7 +8165,7 @@
     {
      "name": "QuantumMechanics.radiusRegPow_ae_tendsto_radiusPow",
      "kind": "lemma",
-     "line": 310,
+     "line": 311,
      "doc": "a.e. version of `radiusRegPow_tendsto_radiusPow`",
      "statement": "lemma radiusRegPow_ae_tendsto_radiusPow {d : ℕ} [NeZero d] (s : ℝ) (ψ : 𝓢(Space d, ℂ)) :\n    ∀ᵐ x, Tendsto (fun ε ↦ 𝐫₀ ε s ψ x) nhdsZeroUnits (nhds (𝐫 s ψ x))",
      "sorry": false
@@ -7927,7 +8173,7 @@
     {
      "name": "QuantumMechanics.radiusRegPow_ae_tendsto_iff",
      "kind": "lemma",
-     "line": 319,
+     "line": 320,
      "doc": "",
      "statement": "lemma radiusRegPow_ae_tendsto_iff {d : ℕ} [NeZero d] {s : ℝ} {ψ : 𝓢(Space d, ℂ)}\n    {φ : Space d → ℂ} : (∀ᵐ x, Tendsto (fun ε ↦ 𝐫₀ ε s ψ x) nhdsZeroUnits (nhds (φ x)))\n    ↔ φ =ᵐ[volume] 𝐫 s ψ",
      "sorry": false
@@ -7935,7 +8181,7 @@
     {
      "name": "QuantumMechanics.positionOperator",
      "kind": "def",
-     "line": 350,
+     "line": 351,
      "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by `fun x ↦ xᵢ`.",
      "statement": "def positionOperator : SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ",
      "sorry": false
@@ -7943,7 +8189,7 @@
     {
      "name": "QuantumMechanics.positionOperator_hasDenseDomain",
      "kind": "lemma",
-     "line": 356,
+     "line": 357,
      "doc": "",
      "statement": "lemma positionOperator_hasDenseDomain : (𝓧 μ i).HasDenseDomain",
      "sorry": false
@@ -7951,7 +8197,7 @@
     {
      "name": "QuantumMechanics.positionOperator_isSelfAdjoint",
      "kind": "lemma",
-     "line": 359,
+     "line": 360,
      "doc": "",
      "statement": "lemma positionOperator_isSelfAdjoint [IsFiniteMeasureOnCompacts μ] : IsSelfAdjoint (𝓧 μ i)",
      "sorry": false
@@ -7959,7 +8205,7 @@
     {
      "name": "QuantumMechanics.positionOperator_isUnbounded",
      "kind": "lemma",
-     "line": 362,
+     "line": 363,
      "doc": "",
      "statement": "lemma positionOperator_isUnbounded [IsFiniteMeasureOnCompacts μ] : (𝓧 μ i).IsUnbounded",
      "sorry": false
@@ -7967,7 +8213,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowOperator",
      "kind": "def",
-     "line": 371,
+     "line": 372,
      "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by\n`fun x ↦ (‖x‖² + ε²)^(s/2)`.",
      "statement": "def radiusRegPowOperator (ε : ℝˣ) (s : ℝ) :\n    SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ",
      "sorry": false
@@ -7975,7 +8221,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowOperator_hasDenseDomain",
      "kind": "lemma",
-     "line": 378,
+     "line": 379,
      "doc": "",
      "statement": "lemma radiusRegPowOperator_hasDenseDomain (ε : ℝˣ) (s : ℝ) : (𝓡₀ μ ε s).HasDenseDomain",
      "sorry": false
@@ -7983,7 +8229,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowOperator_isSelfAdjoint",
      "kind": "lemma",
-     "line": 381,
+     "line": 382,
      "doc": "",
      "statement": "lemma radiusRegPowOperator_isSelfAdjoint [IsFiniteMeasureOnCompacts μ] (ε : ℝˣ) (s : ℝ) :\n    IsSelfAdjoint (𝓡₀ μ ε s)",
      "sorry": false
@@ -7991,7 +8237,7 @@
     {
      "name": "QuantumMechanics.radiusRegPowOperator_isUnbounded",
      "kind": "lemma",
-     "line": 385,
+     "line": 386,
      "doc": "",
      "statement": "lemma radiusRegPowOperator_isUnbounded [IsFiniteMeasureOnCompacts μ] (ε : ℝˣ) (s : ℝ) :\n    (𝓡₀ μ ε s).IsUnbounded",
      "sorry": false
@@ -7999,7 +8245,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator",
      "kind": "def",
-     "line": 394,
+     "line": 395,
      "doc": "The operator on `SpaceDHilbertSpace d` acting by multiplication by `fun x ↦ ‖x‖ˢ`.",
      "statement": "def radiusPowOperator (s : ℝ) : SpaceDHilbertSpace d μ →ₗ.[ℂ] SpaceDHilbertSpace d μ",
      "sorry": false
@@ -8007,7 +8253,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator_hasDenseDomain",
      "kind": "lemma",
-     "line": 400,
+     "line": 401,
      "doc": "",
      "statement": "lemma radiusPowOperator_hasDenseDomain (s : ℝ) : (𝓡 μ s).HasDenseDomain",
      "sorry": false
@@ -8015,7 +8261,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator_isSelfAdjoint",
      "kind": "lemma",
-     "line": 403,
+     "line": 404,
      "doc": "",
      "statement": "lemma radiusPowOperator_isSelfAdjoint [IsFiniteMeasureOnCompacts μ] (s : ℝ) :\n    IsSelfAdjoint (𝓡 μ s)",
      "sorry": false
@@ -8023,7 +8269,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator_isUnbounded",
      "kind": "lemma",
-     "line": 407,
+     "line": 408,
      "doc": "",
      "statement": "lemma radiusPowOperator_isUnbounded [IsFiniteMeasureOnCompacts μ] (s : ℝ) : (𝓡 μ s).IsUnbounded",
      "sorry": false
@@ -8031,7 +8277,7 @@
     {
      "name": "QuantumMechanics.radiusPowLM_apply_polyBddSchwartz_memHS",
      "kind": "lemma",
-     "line": 419,
+     "line": 420,
      "doc": "",
      "statement": "lemma radiusPowLM_apply_polyBddSchwartz_memHS\n    {d : ℕ} {s : ℝ} (ψ : PolyBddSchwartzSubmodule d ⌊1 - d / 2 - s⌋.toNat) :\n    MemHS (𝐫[d] s ((polyBddSchwartzEquiv volume).symm ψ))",
      "sorry": false
@@ -8039,7 +8285,7 @@
     {
      "name": "QuantumMechanics.radiusPowOperator_domain_ge",
      "kind": "lemma",
-     "line": 425,
+     "line": 426,
      "doc": "",
      "statement": "lemma radiusPowOperator_domain_ge {d : ℕ} (s : ℝ) :\n    PolyBddSchwartzSubmodule d ⌊1 - d / 2 - s⌋.toNat ≤ (radiusPowOperator volume s).domain",
      "sorry": false
@@ -8672,6 +8918,86 @@
    "informal": 1
   },
   {
+   "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean",
+   "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.EssentiallySelfAdjoint",
+   "title": "Spectral theory for essentially self-adjoint operators",
+   "doc": "## i. Overview\n\nAn operator `T` is essentially self-adjoint if its closure is self-adjoint. Many properties of\n`T` follow from the corresponding results for the self-adjoint operator `T.closure`. In this\nmodule we collect such properties.\n\nFor non-real `z` the operator `T.closure - z • 1` is surjective. Since `T` and `T.closure` have\nthe same defect numbers off the real axis, the defect numbers of `T` vanish there, and the range\nof `T - z • 1` is dense.\n\n## ii. Key results\n\n- `IsEssentiallySelfAdjoint.mem_regularityDomain_of_im_ne_zero` : every non-real `z` lies in the\n    regularity domain of an essentially self-adjoint operator.\n- `IsEssentiallySelfAdjoint.defectNumber_eq_zero` : the defect numbers of an essentially\n    self-adjoint operator vanish at every non-real `z`.\n- `IsEssentiallySelfAdjoint.dense_range_sub_smul` : for an essentially self-adjoint operator the\n    range of `T - z • 1` is dense for every non-real `z`.\n\n## iii. Table of contents\n\n- A. Defect numbers and dense ranges\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 53,
+     "text": "## A. Defect numbers and dense ranges"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LinearPMap.IsEssentiallySelfAdjoint.mem_regularityDomain_of_im_ne_zero",
+     "kind": "lemma",
+     "line": 60,
+     "doc": "Every non-real `z` lies in the regularity domain of an essentially self-adjoint operator.",
+     "statement": "lemma mem_regularityDomain_of_im_ne_zero {z : ℂ} (hz : z.im ≠ 0) : z ∈ T.regularityDomain",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsEssentiallySelfAdjoint.defectNumber_eq_zero",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "The defect numbers of an essentially self-adjoint operator vanish at every non-real `z`:\n`T.closure - z • 1` is surjective, and `T` has the same defect number as its closure.",
+     "statement": "lemma defectNumber_eq_zero {z : ℂ} (hz : z.im ≠ 0) : T.defectNumber z = 0",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsEssentiallySelfAdjoint.dense_range_sub_smul",
+     "kind": "lemma",
+     "line": 73,
+     "doc": "For an essentially self-adjoint operator the range of `T - z • 1` is dense for every\nnon-real `z`.",
+     "statement": "lemma dense_range_sub_smul {z : ℂ} (hz : z.im ≠ 0) :\n    Dense ((T - z • 1).toFun.range : Set H)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean",
+   "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.KatoRellich",
+   "title": "The Kato–Rellich theorem",
+   "doc": "## i. Overview\n\nA symmetric perturbation `B` of an essentially self-adjoint operator `A` keeps essential\nself-adjointness when it is small relative to `A`: if `D(A) ⊆ D(B)` and\n`‖B x‖ ≤ a ‖A x‖ + b ‖x‖` with `a < 1`, then `A + B` is essentially self-adjoint on `D(A)`.\nThis is the standard tool for showing that Schrödinger operators `-Δ + V` are essentially\nself-adjoint.\n\nThe proof works with defect numbers. For `μ > 0` large enough the relative bound becomes\n`‖B x‖ ≤ c ‖(A - μ i) x‖` with `c < 1`. Since the range of `A - μ i` is dense, a vector orthogonal\nto the range of `A + B - μ i` satisfies `‖y‖² ≤ c ‖y‖²` and vanishes. The defect numbers of\n`A + B` at `±μ i` are therefore zero, and by constancy on the half-planes also at `±i`.\n\n## ii. Key results\n\n- `LinearPMap.IsEssentiallySelfAdjoint.defectNumber_add_eq_zero` : a relative bound\n  `‖B x‖ ≤ c ‖(A - z) x‖` with `c < 1` forces the defect number of `A + B` at a non-real `z` to\n  vanish.\n- `LinearPMap.IsEssentiallySelfAdjoint.add_of_relBound` : the Kato–Rellich theorem.\n\n## iii. Table of contents\n\n- A. Defect numbers of relatively bounded perturbations\n- B. The Kato–Rellich theorem\n\n## iv. References\n\n- M. Reed, B. Simon, *Methods of Modern Mathematical Physics II*, Theorem X.12.\n- K. Schmüdgen, *Unbounded Self-Adjoint Operators on Hilbert Space*, Theorem 8.5.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 56,
+     "text": "## A. Defect numbers of relatively bounded perturbations"
+    },
+    {
+     "line": 93,
+     "text": "## B. The Kato–Rellich theorem"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LinearPMap.IsEssentiallySelfAdjoint.defectNumber_add_eq_zero",
+     "kind": "lemma",
+     "line": 64,
+     "doc": "Key step of the Kato–Rellich theorem: a relative bound `‖B x‖ ≤ c ‖(A - z) x‖` with\n`c < 1` forces the defect number of `A + B` at a non-real `z` to vanish.",
+     "statement": "lemma IsEssentiallySelfAdjoint.defectNumber_add_eq_zero (hA : A.IsEssentiallySelfAdjoint)\n    (hdom : A.domain ≤ B.domain) {z : ℂ} (hz : z.im ≠ 0) {c : ℝ} (hc : c < 1)\n    (hbound : ∀ (x : H) (hx : x ∈ A.domain), ‖B ⟨x, hdom hx⟩‖ ≤ c * ‖A ⟨x, hx⟩ - z • x‖) :\n    (A + B).defectNumber z = 0",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsEssentiallySelfAdjoint.add_of_relBound",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "**Kato–Rellich theorem** (essentially self-adjoint version). Let `A` be essentially\nself-adjoint and `B` symmetric with `D(A) ⊆ D(B)` and `‖B x‖ ≤ a ‖A x‖ + b ‖x‖` for some `a < 1`.\nThen `A + B` is essentially self-adjoint on `D(A)`.",
+     "statement": "lemma IsEssentiallySelfAdjoint.add_of_relBound (hA : A.IsEssentiallySelfAdjoint)\n    (hB : B.IsSymmetric) (hdom : A.domain ≤ B.domain) {a b : ℝ} (ha : a < 1)\n    (hbound : ∀ (x : H) (hx : x ∈ A.domain),\n      ‖B ⟨x, hdom hx⟩‖ ≤ a * ‖A ⟨x, hx⟩‖ + b * ‖x‖) :\n    (A + B).IsEssentiallySelfAdjoint",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Multiplication.lean",
    "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Multiplication",
    "title": "Spectrum of multiplication operators",
@@ -8733,15 +9059,15 @@
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 52,
+     "line": 53,
      "text": "## A. Resolvent set"
     },
     {
-     "line": 91,
+     "line": 92,
      "text": "## B. Spectrum"
     },
     {
-     "line": 107,
+     "line": 108,
      "text": "## C. Unitary conjugation"
     }
    ],
@@ -8749,7 +9075,7 @@
     {
      "name": "LinearPMap.IsSelfAdjoint.resolventSet_eq_regularityDomain",
      "kind": "lemma",
-     "line": 56,
+     "line": 57,
      "doc": "",
      "statement": "lemma resolventSet_eq_regularityDomain : ρ T = T.regularityDomain",
      "sorry": false
@@ -8757,7 +9083,7 @@
     {
      "name": "LinearPMap.IsSelfAdjoint.mem_resolventSet_of_im_ne_zero",
      "kind": "lemma",
-     "line": 70,
+     "line": 71,
      "doc": "Every non-real `z` lies in the resolvent set of a self-adjoint operator.",
      "statement": "lemma mem_resolventSet_of_im_ne_zero {z : ℂ} (hz : z.im ≠ 0) : z ∈ ρ T",
      "sorry": false
@@ -8765,7 +9091,7 @@
     {
      "name": "LinearPMap.IsSelfAdjoint.sub_smul_surjective",
      "kind": "lemma",
-     "line": 76,
+     "line": 77,
      "doc": "A self-adjoint operator has `T - z • 1` surjective for every non-real `z`: off the real\naxis a self-adjoint operator has `z` in its resolvent set, so `T - z • 1` has full range.",
      "statement": "lemma sub_smul_surjective {z : ℂ} (hz : z.im ≠ 0) : Function.Surjective (T - z • 1).toFun",
      "sorry": false
@@ -8773,7 +9099,7 @@
     {
      "name": "LinearPMap.IsSelfAdjoint.mem_resolventSet_of_range_eq_top",
      "kind": "lemma",
-     "line": 81,
+     "line": 82,
      "doc": "`(T - z • 1).range = ⊤` is a sufficient condition for `z ∈ ρ T`\n(and it is a necessary condition by definition of `ρ`).",
      "statement": "lemma mem_resolventSet_of_range_eq_top {z : ℂ} (h : (T - z • 1).toFun.range = ⊤) : z ∈ ρ T",
      "sorry": false
@@ -8781,7 +9107,7 @@
     {
      "name": "LinearPMap.IsSelfAdjoint.spectrum_real",
      "kind": "lemma",
-     "line": 96,
+     "line": 97,
      "doc": "The spectrum of a self-adjoint operator is real.",
      "statement": "lemma spectrum_real : σ T ⊆ range ofReal",
      "sorry": false
@@ -8789,7 +9115,7 @@
     {
      "name": "LinearPMap.IsSelfAdjoint.residualSpectrum_eq_empty",
      "kind": "lemma",
-     "line": 101,
+     "line": 102,
      "doc": "The residual spectrum of a self-adjoint operator is empty.",
      "statement": "lemma residualSpectrum_eq_empty : σʳ T = ∅",
      "sorry": false
@@ -8797,9 +9123,9 @@
     {
      "name": "LinearPMap.unitaryConj_isSelfAdjoint",
      "kind": "lemma",
-     "line": 120,
+     "line": 121,
      "doc": "Unitary conjugation preserves self-adjointness: if `A` is a self-adjoint operator on `H` and\n`u : H ≃ₗᵢ[ℂ] H'` is unitary, then `u A u⁻¹` is self-adjoint on `H'`. Symmetry, dense domain, and\nthe two deficiency surjectivities of `A` all transfer through `u`.",
-     "statement": "lemma unitaryConj_isSelfAdjoint (u : H ≃ₗᵢ[ℂ] H') {A : H →ₗ.[ℂ] H} (hA : IsSelfAdjoint A) :\n    IsSelfAdjoint (A.unitaryConj u)",
+     "statement": "lemma unitaryConj_isSelfAdjoint {A : H →ₗ.[ℂ] H} (hA : IsSelfAdjoint A) (u : H ≃ₗᵢ[ℂ] H') :\n    IsSelfAdjoint (u.unitaryConj A)",
      "sorry": false
     }
    ],
@@ -8913,31 +9239,39 @@
    "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Symmetric.lean",
    "module": "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric",
    "title": "Spectral theory for symmetric operators",
-   "doc": "## i. Overview\n\nIn this module we develop the spectral theory for symmetric operators.\n\nThe numerical range of an operator, `Θ T = {⟪x, T x⟫_ℂ | x ∈ T.domain ∧ ‖x‖ = 1}`, is a subset of ℂ.\nFor symmetric operators the numerical range consists only of real numbers and it is meaningful\nto discuss its upper/lower bounds. To facilitate this, we define `LinearPMap.realNumericalRange`\nas the projection of `LinearPMap.numericalRange` onto the real axis. For symmetric operators this\nsimply reinterprets the numerical range as a subset of ℝ.\n\nA self-adjoint operator generates a one-parameter group of unitary operators (Stone's theorem).\nOperators of quantum mechanics are often first defined on a convenient dense domain, where they\nare only symmetric, and one then asks whether they are essentially self-adjoint, that is, whether\ntheir closure is self-adjoint. A sufficient criterion is that the eigenvectors of the operator\nlying in its domain span a dense subspace. For example, the eigenfunctions of the Hamiltonian of\nthe quantum harmonic oscillator span a dense subspace of `L²(ℝ)` (proved in Physlib assuming\nPlancherel's theorem), so this Hamiltonian, defined on their span, is essentially self-adjoint.\n\n## ii. Key results\n\n- `realNumericalRange` (`Θᵣₑ`) : The projection of the numerical range onto the real axis.\n- `compl_ofReal_subset_regularityDomain` : The regularity domain of a symmetric operator contains\n    all complex numbers with non-zero imaginary part.\n- `regularityDomain_isConnected_iff` : The regularity domain of a symmetric operator is connected\n    if and only if it contains a real number.\n- `IsSymmetric.isEssentiallySelfAdjoint_of_defectNumber_eq_zero` : The basic criterion for\n    essential self-adjointness: symmetric + densely defined + vanishing defect numbers at `± i`.\n- `IsSymmetric.isEssentiallySelfAdjoint_of_dense_span_eigenvectors` : A symmetric operator whose\n    eigenvectors span a dense subspace is essentially self-adjoint.\n\n## iii. Table of contents\n\n- A. Numerical range\n- B. Regularity domain\n- C. Point spectrum\n- D. Essential self-adjointness\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nIn this module we develop the spectral theory for symmetric operators.\n\nThe numerical range of an operator, `Θ T = {⟪x, T x⟫_ℂ | x ∈ T.domain ∧ ‖x‖ = 1}`, is a subset of ℂ.\nFor symmetric operators the numerical range consists only of real numbers and it is meaningful\nto discuss its upper/lower bounds. To facilitate this, we define `LinearPMap.realNumericalRange`\nas the projection of `LinearPMap.numericalRange` onto the real axis. For symmetric operators this\nsimply reinterprets the numerical range as a subset of ℝ.\n\nA self-adjoint operator generates a one-parameter group of unitary operators (Stone's theorem).\nOperators of quantum mechanics are often first defined on a convenient dense domain, where they\nare only symmetric, and one then asks whether they are essentially self-adjoint, that is, whether\ntheir closure is self-adjoint. A sufficient criterion is that the eigenvectors of the operator\nlying in its domain span a dense subspace. For example, the eigenfunctions of the Hamiltonian of\nthe quantum harmonic oscillator span a dense subspace of `L²(ℝ)` (proved in Physlib assuming\nPlancherel's theorem), so this Hamiltonian, defined on their span, is essentially self-adjoint.\n\n## ii. Key results\n\n- `realNumericalRange` (`Θᵣₑ`) : The projection of the numerical range onto the real axis.\n- `compl_ofReal_subset_regularityDomain` : The regularity domain of a symmetric operator contains\n    all complex numbers with non-zero imaginary part.\n- `regularityDomain_isConnected_iff` : The regularity domain of a symmetric operator is connected\n    if and only if it contains a real number.\n- `IsSymmetric.norm_sub_smul_I_sq` : `‖(T - μ i) x‖² = ‖T x‖² + μ² ‖x‖²` for a symmetric operator\n    and real `μ`.\n- `IsSymmetric.defectNumber_eq_of_im_pos`, `IsSymmetric.defectNumber_eq_of_im_neg` : The defect\n    number of a densely defined symmetric operator is constant on each open half-plane.\n- `IsSymmetric.isEssentiallySelfAdjoint_of_defectNumber_eq_zero` : The basic criterion for\n    essential self-adjointness: symmetric + densely defined + vanishing defect numbers at `± i`.\n- `IsSymmetric.isEssentiallySelfAdjoint_of_dense_span_eigenvectors` : A symmetric operator whose\n    eigenvectors span a dense subspace is essentially self-adjoint.\n\n## iii. Table of contents\n\n- A. Numerical range\n- B. Regularity domain\n- C. Point spectrum\n- D. The norm of `T - μ i`\n- E. Defect numbers on the half-planes\n- F. Essential self-adjointness\n\n## iv. References\n\n* None.",
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 68,
+     "line": 75,
      "text": "## A. Numerical range"
     },
     {
-     "line": 108,
+     "line": 115,
      "text": "## B. Regularity domain"
     },
     {
-     "line": 216,
+     "line": 223,
      "text": "## C. Point spectrum"
     },
     {
-     "line": 244,
-     "text": "## D. Essential self-adjointness"
+     "line": 251,
+     "text": "## D. The norm of `T - μ i`"
+    },
+    {
+     "line": 262,
+     "text": "## E. Defect numbers on the half-planes"
+    },
+    {
+     "line": 286,
+     "text": "## F. Essential self-adjointness"
     }
    ],
    "declarations": [
     {
      "name": "LinearPMap.IsSymmetric.realNumericalRange",
      "kind": "def",
-     "line": 73,
+     "line": 80,
      "doc": "The projection of the numerical range onto the real axis.",
      "statement": "def realNumericalRange (T : H →ₗ.[ℂ] H) : Set ℝ",
      "sorry": false
@@ -8945,7 +9279,7 @@
     {
      "name": "LinearPMap.IsSymmetric.realNumericalRange_eq",
      "kind": "lemma",
-     "line": 78,
+     "line": 85,
      "doc": "",
      "statement": "lemma realNumericalRange_eq (T : H →ₗ.[ℂ] H) : Θᵣₑ T = re '' Θ T",
      "sorry": false
@@ -8953,7 +9287,7 @@
     {
      "name": "LinearPMap.IsSymmetric.realNumericalRange_neg",
      "kind": "lemma",
-     "line": 81,
+     "line": 88,
      "doc": "",
      "statement": "lemma realNumericalRange_neg (T : H →ₗ.[ℂ] H) : Θᵣₑ (-T) = -Θᵣₑ T",
      "sorry": false
@@ -8961,7 +9295,7 @@
     {
      "name": "LinearPMap.IsSymmetric.im_eq_zero_of_mem_numericalRange",
      "kind": "lemma",
-     "line": 89,
+     "line": 96,
      "doc": "The numerical range of a symmetric operator is contained in the real axis.",
      "statement": "lemma im_eq_zero_of_mem_numericalRange {z : ℂ} (hz : z ∈ Θ T) : z.im = 0",
      "sorry": false
@@ -8969,7 +9303,7 @@
     {
      "name": "LinearPMap.IsSymmetric.numericalRange_subset",
      "kind": "lemma",
-     "line": 95,
+     "line": 102,
      "doc": "The numerical range of a symmetric operator is contained in the real axis.",
      "statement": "lemma numericalRange_subset : Θ T ⊆ range ofReal",
      "sorry": false
@@ -8977,7 +9311,7 @@
     {
      "name": "LinearPMap.IsSymmetric.numericalRange_eq",
      "kind": "lemma",
-     "line": 99,
+     "line": 106,
      "doc": "The numerical range of a symmetric operator is equal to its projection onto the real axis.",
      "statement": "lemma numericalRange_eq : Θ T = ofReal '' Θᵣₑ T",
      "sorry": false
@@ -8985,7 +9319,7 @@
     {
      "name": "LinearPMap.IsSymmetric.closure_numericalRange_subset",
      "kind": "lemma",
-     "line": 104,
+     "line": 111,
      "doc": "",
      "statement": "lemma closure_numericalRange_subset : _root_.closure (Θ T) ⊆ range ofReal",
      "sorry": false
@@ -8993,7 +9327,7 @@
     {
      "name": "LinearPMap.IsSymmetric.mem_regularityDomain_of_im_ne_zero",
      "kind": "lemma",
-     "line": 114,
+     "line": 121,
      "doc": "The regularity domain of a symmetric operator contains all complex numbers with non-zero\nimaginary part.",
      "statement": "lemma mem_regularityDomain_of_im_ne_zero {z : ℂ} (hz : z.im ≠ 0) : z ∈ T.regularityDomain",
      "sorry": false
@@ -9001,7 +9335,7 @@
     {
      "name": "LinearPMap.IsSymmetric.compl_ofReal_subset_regularityDomain",
      "kind": "lemma",
-     "line": 122,
+     "line": 129,
      "doc": "The regularity domain of a symmetric operator contains all complex numbers with non-zero\nimaginary part.",
      "statement": "lemma compl_ofReal_subset_regularityDomain : (range ofReal)ᶜ ⊆ T.regularityDomain",
      "sorry": false
@@ -9009,7 +9343,7 @@
     {
      "name": "LinearPMap.IsSymmetric.Iio_subset_regularityDomain",
      "kind": "lemma",
-     "line": 126,
+     "line": 133,
      "doc": "If `m` is a lower bound on the numerical range then the regularity domain contains `(-∞,m)`.",
      "statement": "lemma Iio_subset_regularityDomain {m : ℝ} (h : m ∈ lowerBounds (Θᵣₑ T)) :\n    ofReal '' Iio m ⊆ T.regularityDomain",
      "sorry": false
@@ -9017,7 +9351,7 @@
     {
      "name": "LinearPMap.IsSymmetric.Ioi_subset_regularityDomain",
      "kind": "lemma",
-     "line": 146,
+     "line": 153,
      "doc": "If `m` is an upper bound on the numerical range then the regularity domain contains `(m,∞)`.",
      "statement": "lemma Ioi_subset_regularityDomain {m : ℝ} (h : m ∈ upperBounds (Θᵣₑ T)) :\n    ofReal '' Ioi m ⊆ T.regularityDomain",
      "sorry": false
@@ -9025,7 +9359,7 @@
     {
      "name": "LinearPMap.IsSymmetric.regularityDomain_isConnected_iff",
      "kind": "lemma",
-     "line": 155,
+     "line": 162,
      "doc": "The regularity domain of a symmetric operator is connected iff it contains a real number.",
      "statement": "lemma regularityDomain_isConnected_iff :\n    IsConnected T.regularityDomain ↔ (ofReal ⁻¹' T.regularityDomain).Nonempty",
      "sorry": false
@@ -9033,7 +9367,7 @@
     {
      "name": "LinearPMap.IsSymmetric.regularityDomain_isConnected_of_bddBelow",
      "kind": "lemma",
-     "line": 203,
+     "line": 210,
      "doc": "The regularity domain of a lower semibounded symmetric operator is connected.",
      "statement": "lemma regularityDomain_isConnected_of_bddBelow (h : BddBelow (Θᵣₑ T)) :\n    IsConnected T.regularityDomain",
      "sorry": false
@@ -9041,7 +9375,7 @@
     {
      "name": "LinearPMap.IsSymmetric.regularityDomain_isConnected_of_bddAbove",
      "kind": "lemma",
-     "line": 210,
+     "line": 217,
      "doc": "The regularity domain of an upper semibounded symmetric operator is connected.",
      "statement": "lemma regularityDomain_isConnected_of_bddAbove (h : BddAbove (Θᵣₑ T)) :\n    IsConnected T.regularityDomain",
      "sorry": false
@@ -9049,7 +9383,7 @@
     {
      "name": "LinearPMap.IsSymmetric.pointSpectrum_real",
      "kind": "lemma",
-     "line": 221,
+     "line": 228,
      "doc": "Eigenvalues of a symmetric unbounded operator are real.",
      "statement": "lemma pointSpectrum_real : σᵖ T ⊆ range ofReal",
      "sorry": false
@@ -9057,15 +9391,39 @@
     {
      "name": "LinearPMap.IsSymmetric.mem_range_sub_of_apply_eq_of_im_ne_zero",
      "kind": "lemma",
-     "line": 236,
+     "line": 243,
      "doc": "If `T` is symmetric and `T x = c • x`, then `x` lies in the range of `T - z • 1` for every `z`\nwith non-zero imaginary part.",
      "statement": "lemma mem_range_sub_of_apply_eq_of_im_ne_zero {x : T.domain} {c z : ℂ}\n    (hx : T x = c • (x : H)) (hz : z.im ≠ 0) : (x : H) ∈ (T - z • 1).toFun.range",
      "sorry": false
     },
     {
+     "name": "LinearPMap.IsSymmetric.norm_sub_smul_I_sq",
+     "kind": "lemma",
+     "line": 258,
+     "doc": "For a symmetric operator and real `μ`, `‖(T - μ i) x‖² = ‖T x‖² + μ² ‖x‖²`.",
+     "statement": "lemma norm_sub_smul_I_sq (μ : ℝ) (x : T.domain) :\n    ‖T x - ((μ : ℂ) * I) • (x : H)‖ ^ 2 = ‖T x‖ ^ 2 + μ ^ 2 * ‖(x : H)‖ ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.defectNumber_eq_of_im_pos",
+     "kind": "lemma",
+     "line": 272,
+     "doc": "The defect number of a densely defined symmetric operator is constant on the upper\nhalf-plane.",
+     "statement": "lemma defectNumber_eq_of_im_pos (hdense : T.HasDenseDomain) {z₁ z₂ : ℂ} (h₁ : 0 < z₁.im)\n    (h₂ : 0 < z₂.im) : T.defectNumber z₁ = T.defectNumber z₂",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.defectNumber_eq_of_im_neg",
+     "kind": "lemma",
+     "line": 280,
+     "doc": "The defect number of a densely defined symmetric operator is constant on the lower\nhalf-plane.",
+     "statement": "lemma defectNumber_eq_of_im_neg (hdense : T.HasDenseDomain) {z₁ z₂ : ℂ} (h₁ : z₁.im < 0)\n    (h₂ : z₂.im < 0) : T.defectNumber z₁ = T.defectNumber z₂",
+     "sorry": false
+    },
+    {
      "name": "LinearPMap.IsSymmetric.isEssentiallySelfAdjoint_of_defectNumber_eq_zero",
      "kind": "lemma",
-     "line": 252,
+     "line": 294,
      "doc": "The basic criterion for essential self-adjointness: a symmetric, densely-defined operator\nwhose defect numbers at `I` and `-I` both vanish is essentially self-adjoint.",
      "statement": "lemma isEssentiallySelfAdjoint_of_defectNumber_eq_zero\n    (hdense : T.HasDenseDomain) (hpos : T.defectNumber I = 0) (hneg : T.defectNumber (-I) = 0) :\n    T.IsEssentiallySelfAdjoint",
      "sorry": false
@@ -9073,7 +9431,7 @@
     {
      "name": "LinearPMap.IsSymmetric.isEssentiallySelfAdjoint_of_dense_span_eigenvectors",
      "kind": "lemma",
-     "line": 273,
+     "line": 315,
      "doc": "A symmetric operator `T` is essentially self-adjoint if a family of vectors `v j` of its\ndomain, with `T (v j) = c j • v j`, spans a dense subspace. The `v j` need not be orthonormal,\nand some of them may be zero.",
      "statement": "lemma isEssentiallySelfAdjoint_of_dense_span_eigenvectors {ι : Type*} (v : ι → T.domain)\n    {c : ι → ℂ} (hv : ∀ j, T (v j) = c j • (v j : H))\n    (hspan : Dense (Submodule.span ℂ (Set.range fun j ↦ (v j : H)) : Set H)) :\n    T.IsEssentiallySelfAdjoint",
      "sorry": false
@@ -9355,6 +9713,378 @@
    "informal": 0
   },
   {
+   "file": "Physlib/QuantumMechanics/Operators/Symmetric.lean",
+   "module": "Physlib.QuantumMechanics.Operators.Symmetric",
+   "title": "Symmetric operators",
+   "doc": "## i. Overview\n\nA symmetric operator `T` on an inner product space is one for which `⟪T x, y⟫ = ⟪x, T y⟫`\nfor all `x` and `y` in its domain. When `H` is complete (a Hilbert space) this is a weaker notio\nthan `T` being self-adjoint: it amounts to `T ≤ T†` rather than `T = T†`.\n\nThis module is dedicated to defining the `IsSymmetric` property and collecting its basic properties.\nFor aspects of the spectral theory of symmetric operators\nsee `Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric`.\n\n## ii. Key results\n\n- `IsSymmetric` : An operator `T` is symmetric if `⟪T x, y⟫ = ⟪x, T y⟫` for all `x` and `y` in its\n  domain.\n- `isSymmetric_iff_inner_map_self_real` : An operator `T` is symmetric *if and only if* `⟪T x, x⟫`\n  is real for all `x` in its domain.\n- `isSymmetric_iff_le_adjoint` : An operator `T` is symmetric *if and only if* `T ≤ T†`.\n- `add_adjoint_isSymmetric` : For *any* densely-defined operator `T`, `T + T†` is symmetric.\n\n## iii. Table of contents\n\n- A. Definition of symmetric operator\n- B. Criteria for symmetric operators\n- C. Properties\n- D. Unbounded operator from symmetric endomorphism\n\n## iv. References",
+   "copyright": "2026 Gregory J. Loges",
+   "sections": [
+    {
+     "line": 52,
+     "text": "## A. Definition of symmetric operator"
+    },
+    {
+     "line": 61,
+     "text": "## B. Criteria for symmetric operators"
+    },
+    {
+     "line": 91,
+     "text": "## C. Properties"
+    },
+    {
+     "line": 187,
+     "text": "## D. Unbounded operator from symmetric endomorphism"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LinearPMap.IsSymmetric",
+     "kind": "def",
+     "line": 57,
+     "doc": "An operator `T` is symmetric if `⟪T x, y⟫_ℂ = ⟪x, T y⟫_ℂ` for all `x y : T.domain`.",
+     "statement": "def IsSymmetric (T : H →ₗ.[ℂ] H) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.isSymmetric_def",
+     "kind": "lemma",
+     "line": 59,
+     "doc": "",
+     "statement": "lemma isSymmetric_def : T.IsSymmetric ↔ T.IsFormalAdjoint T",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.isSymmetric_iff_inner_map_self_real",
+     "kind": "lemma",
+     "line": 66,
+     "doc": "",
+     "statement": "lemma isSymmetric_iff_inner_map_self_real :\n    T.IsSymmetric ↔ ∀ x : T.domain, conj ⟪T x, x⟫_ℂ = ⟪T x, x⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.isSymmetric_iff_le_adjoint",
+     "kind": "lemma",
+     "line": 76,
+     "doc": "A densely-defined operator on a Hilbert space is symmetric *if and only if*\nit has its adjoint as an extension.",
+     "statement": "lemma isSymmetric_iff_le_adjoint [CompleteSpace H] (h : T.HasDenseDomain) :\n    T.IsSymmetric ↔ T ≤ T†",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.add_adjoint_isSymmetric",
+     "kind": "lemma",
+     "line": 83,
+     "doc": "For a densely-defined operator `T` on a Hilbert space, `T + T†` is symmetric.",
+     "statement": "lemma add_adjoint_isSymmetric [CompleteSpace H] (h : T.HasDenseDomain) : (T + T†).IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.isClosable",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "A densely-defined symmetric operator on a Hilbert space is closable.",
+     "statement": "lemma isClosable [CompleteSpace H] (h' : T.HasDenseDomain) : T.IsClosable",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.closure_isClosed",
+     "kind": "lemma",
+     "line": 106,
+     "doc": "The closure of a densely-defined symmetric operator is closed.",
+     "statement": "lemma closure_isClosed [CompleteSpace H] (h' : T.HasDenseDomain) : T.closure.IsClosed",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.im_inner_map_self_eq_zero",
+     "kind": "lemma",
+     "line": 111,
+     "doc": "The inner product `⟪T x, x⟫` of a symmetric operator is real.",
+     "statement": "lemma im_inner_map_self_eq_zero (x : T.domain) : (⟪T x, x⟫_ℂ).im = 0",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.isUnbounded_iff_hasDenseDomain",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "A symmetric operator on a Hilbert space is unbounded (densely defined and closed)\n*if and only if* it is densely defined.",
+     "statement": "lemma isUnbounded_iff_hasDenseDomain [CompleteSpace H] : T.IsUnbounded ↔ T.HasDenseDomain",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.closure_le_adjoint",
+     "kind": "lemma",
+     "line": 120,
+     "doc": "The adjoint of a densely-defined symmetric operator is an extension of its closure.",
+     "statement": "lemma closure_le_adjoint [CompleteSpace H] (h' : T.HasDenseDomain) : T.closure ≤ T†",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.pow",
+     "kind": "lemma",
+     "line": 125,
+     "doc": "",
+     "statement": "protected lemma pow (n : ℕ) : (T ^ n).IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.neg",
+     "kind": "lemma",
+     "line": 141,
+     "doc": "",
+     "statement": "protected lemma neg : (-T).IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.add",
+     "kind": "lemma",
+     "line": 144,
+     "doc": "",
+     "statement": "protected lemma add (h₂ : T₂.IsSymmetric) : (T + T₂).IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.sub",
+     "kind": "lemma",
+     "line": 150,
+     "doc": "",
+     "statement": "protected lemma sub (h₂ : T₂.IsSymmetric) : (T - T₂).IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.smul",
+     "kind": "lemma",
+     "line": 154,
+     "doc": "",
+     "statement": "protected lemma smul {c : ℂ} (hc : conj c = c) : (c • T).IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.real_smul",
+     "kind": "lemma",
+     "line": 158,
+     "doc": "",
+     "statement": "protected lemma real_smul (r : ℝ) : (r • T).IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.sum",
+     "kind": "lemma",
+     "line": 162,
+     "doc": "",
+     "statement": "protected lemma sum {α : Type*} [Fintype α] {S : α → H →ₗ.[ℂ] H} (h : ∀ a, (S a).IsSymmetric) :\n    (sum S).IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.of_le",
+     "kind": "lemma",
+     "line": 167,
+     "doc": "",
+     "statement": "protected lemma of_le (h_le : T₂ ≤ T) : T₂.IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsSymmetric.closure",
+     "kind": "lemma",
+     "line": 175,
+     "doc": "The closure of a symmetric densely-defined operator is symmetric: `T††` is a symmetric\nclosed extension of `T`, so it extends `T.closure`, whose symmetry then descends.",
+     "statement": "lemma closure [CompleteSpace H] (h' : T.HasDenseDomain) : T.closure.IsSymmetric",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.isUnbounded_of_dense_of_isSymmetric",
+     "kind": "lemma",
+     "line": 193,
+     "doc": "A LinearPMap constructed from a symmetric LinearMap with dense domain\nis an unbounded operator.",
+     "statement": "lemma isUnbounded_of_dense_of_isSymmetric [CompleteSpace H] {E : Submodule ℂ H}\n    (hE : Dense (E : Set H)) {f : E →ₗ[ℂ] H} (h : ∀ x y : E, ⟪f x, ↑y⟫_ℂ = ⟪↑x, f y⟫_ℂ) :\n    (mk E f).IsUnbounded",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.isUnbounded_of_dense_of_isSymmetric'",
+     "kind": "lemma",
+     "line": 200,
+     "doc": "Variant of `isUnbounded_of_dense_of_isSymmetric` for an endomorphism\nsatisfying `LinearMap.IsSymmetric`.",
+     "statement": "lemma isUnbounded_of_dense_of_isSymmetric' [CompleteSpace H]\n    {E : Submodule ℂ H} (hE : Dense (E : Set H)) {f : E →ₗ[ℂ] E} (h : f.IsSymmetric) :\n    (mk E (E.subtype ∘ₗ f)).IsUnbounded",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/Operators/Unbounded.lean",
+   "module": "Physlib.QuantumMechanics.Operators.Unbounded",
+   "title": "Unbounded operators",
+   "doc": "## i. Overview\n\nWe take a more narrow definition of *unbounded operator* to be a partially-defined linear map\nwhich is both densely-defined and closable.\n\n## ii. Key results\n\n- `IsUnbounded` : The definition of an unbounded operator as being both densely defined\n  and closable.\n- `IsUnbounded.adjoint` : The adjoint of an unbounded operator is unbounded.\n- `IsUnbounded.adjoint_closure_eq_adjoint` : The identity `U.closure† = U†` for unbounded `U`.\n- `IsUnbounded.adjoint_adjoint_eq_closure` : The identity `U†† = U.closure` for unbounded `U`.\n\n## iii. Table of contents\n\n- A. Definition of unbounded operator\n- B. Unbounded from dense domain and closable\n- C. Properties of unbounded operators\n  - C.1. Algebraic\n  - C.2. Adjoints and closures\n  - C.3. Range, kernel and orthogonal subspaces\n\n## iv. References",
+   "copyright": "2026 Gregory J. Loges",
+   "sections": [
+    {
+     "line": 49,
+     "text": "## A. Definition of unbounded operator"
+    },
+    {
+     "line": 58,
+     "text": "## B. Unbounded from dense domain and closable"
+    },
+    {
+     "line": 76,
+     "text": "## C. Properties of unbounded operators"
+    },
+    {
+     "line": 92,
+     "text": "### C.1. Algebraic"
+    },
+    {
+     "line": 102,
+     "text": "### C.2. Adjoints and closures"
+    },
+    {
+     "line": 154,
+     "text": "### C.3. Range, kernel and orthogonal subspaces"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LinearPMap.IsUnbounded",
+     "kind": "def",
+     "line": 54,
+     "doc": "A `LinearPMap` is an unbounded operator if it has dense domain and is closable.",
+     "statement": "def IsUnbounded (U : H →ₗ.[ℂ] H') : Prop",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.isUnbounded_def",
+     "kind": "lemma",
+     "line": 56,
+     "doc": "",
+     "statement": "lemma isUnbounded_def : U.IsUnbounded ↔ U.HasDenseDomain ∧ U.IsClosable",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.HasDenseDomain.isUnbounded_iff_isClosable",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "A densely defined operators is unbounded *if and only if* it is closable.",
+     "statement": "lemma HasDenseDomain.isUnbounded_iff_isClosable (h : U.HasDenseDomain) :\n    U.IsUnbounded ↔ U.IsClosable",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsClosable.isUnbounded_iff_hasDenseDomain",
+     "kind": "lemma",
+     "line": 68,
+     "doc": "A closable operator is unbounded *if and only if* it is densely defined.",
+     "statement": "lemma IsClosable.isUnbounded_iff_hasDenseDomain (h : U.IsClosable) :\n    U.IsUnbounded ↔ U.HasDenseDomain",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsClosed.isUnbounded_iff_hasDenseDomain",
+     "kind": "lemma",
+     "line": 73,
+     "doc": "A closed operator is unbounded *if and only if* it is densely defined.",
+     "statement": "lemma IsClosed.isUnbounded_iff_hasDenseDomain (h : U.IsClosed) : U.IsUnbounded ↔ U.HasDenseDomain",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.hasDenseDomain",
+     "kind": "lemma",
+     "line": 87,
+     "doc": "An unbounded operator is densely defined.",
+     "statement": "lemma hasDenseDomain : U.HasDenseDomain",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.isClosable",
+     "kind": "lemma",
+     "line": 90,
+     "doc": "An unbounded operator is closable.",
+     "statement": "lemma isClosable : U.IsClosable",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.smul",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "",
+     "statement": "protected lemma smul (c : ℂ) : (c • U).IsUnbounded",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.neg",
+     "kind": "lemma",
+     "line": 100,
+     "doc": "",
+     "statement": "protected lemma neg : (-U).IsUnbounded",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.adjoint",
+     "kind": "lemma",
+     "line": 107,
+     "doc": "The adjoint of an unbounded operator is unbounded.",
+     "statement": "lemma adjoint [CompleteSpace H] [CompleteSpace H'] : U†.IsUnbounded",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.closure",
+     "kind": "lemma",
+     "line": 126,
+     "doc": "The closure of an unbounded operator is unbounded.",
+     "statement": "lemma closure : U.closure.IsUnbounded",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.adjoint_closure_eq_adjoint",
+     "kind": "lemma",
+     "line": 130,
+     "doc": "An unbounded operator has the same adjoint as its closure.",
+     "statement": "lemma adjoint_closure_eq_adjoint [CompleteSpace H] : U.closure† = U†",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.adjoint_adjoint_eq_closure",
+     "kind": "lemma",
+     "line": 140,
+     "doc": "The double adjoint of an unbounded operator is its closure.",
+     "statement": "lemma adjoint_adjoint_eq_closure [CompleteSpace H] [CompleteSpace H'] : U†† = U.closure",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.le_adjoint_adjoint",
+     "kind": "lemma",
+     "line": 148,
+     "doc": "",
+     "statement": "lemma le_adjoint_adjoint [CompleteSpace H] [CompleteSpace H'] : U ≤ U††",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.isClosed_iff",
+     "kind": "lemma",
+     "line": 151,
+     "doc": "",
+     "statement": "lemma isClosed_iff [CompleteSpace H] [CompleteSpace H'] : U.IsClosed ↔ U†† = U",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.orthogonal_adjoint_range",
+     "kind": "lemma",
+     "line": 159,
+     "doc": "`U†.rangeᗮ = U.closure.ker`",
+     "statement": "lemma orthogonal_adjoint_range [CompleteSpace H] [CompleteSpace H'] :\n    U†.toFun.rangeᗮ = U.closure.toFun.ker.map U.closure.domain.subtype",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsUnbounded.orthogonal_closure_ker",
+     "kind": "lemma",
+     "line": 164,
+     "doc": "`U.closure.kerᗮ = U†.range`",
+     "statement": "lemma orthogonal_closure_ker [CompleteSpace H] [CompleteSpace H'] :\n    (U.closure.toFun.ker.map U.closure.domain.subtype)ᗮ = U†.toFun.range.closure",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/QuantumMechanics/Operators/Uncertainty.lean",
    "module": "Physlib.QuantumMechanics.Operators.Uncertainty",
    "title": "Uncertainty bounds for partial linear maps",
@@ -9489,6 +10219,100 @@
     }
    ],
    "private": 1,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/Operators/UnitaryConj.lean",
+   "module": "Physlib.QuantumMechanics.Operators.UnitaryConj",
+   "title": "Unitary conjugation",
+   "doc": "## i. Overview\n\nThis module defines the conjugation of partially-defined operators by a unitary operator\n(*i.e.* linear isometry equivalence).\n\n## ii. Key results\n\n- `unitaryConj u` : For `u : H ≃ₗᵢ[ℂ] H'`, the map from `H →ₗ.[ℂ] H` to `H' →ₗ.[ℂ] H'` which sends\n  `A` to the conjugated operator \"`u A u⁻¹`\".\n- `IsFormalAdjoint.unitaryConj` : Conjugation by `u` preserves formal adjoints.\n- `HasDenseDomain.unitaryConj` : Conjugation by `u` preserves dense domains.\n- `unitaryConj_sub_smul_surjective` : For a partially-defined operator `A`,\n  if `A - z • 1` is surjective then so too is `u.unitaryConj A - z • 1`.\n\n## iii. Table of contents\n\n- A. Definition of unitary conjugation\n  - A.1. Domain\n  - A.2. Linear map\n- B. Miscellanea\n\n## iv. References",
+   "copyright": "2026 Adam Bornemann",
+   "sections": [
+    {
+     "line": 46,
+     "text": "## A. Definition of unitary conjugation"
+    },
+    {
+     "line": 60,
+     "text": "### A.1. Domain"
+    },
+    {
+     "line": 73,
+     "text": "### A.2. Linear map"
+    },
+    {
+     "line": 89,
+     "text": "## B. Miscellanea"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LinearIsometryEquiv.unitaryConj",
+     "kind": "def",
+     "line": 53,
+     "doc": "For a unitary operator `u : H ≃ₗᵢ[ℂ] H'`, the map which sends a partially-defined\noperator `A : H →ₗ.[ℂ] H` to the conjugated operator `u A u⁻¹ : H' →ₗ.[ℂ] H'`\nthat has domain `u (A.domain) = u⁻¹ ⁻¹' (A.domain)` and acts as `y ↦ u (A (u⁻¹ y)) `.",
+     "statement": "def unitaryConj : H' →ₗ.[ℂ] H'",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.mem_unitaryConj_domain_iff",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "Membership in the conjugated domain: `x ∈ D(u A u⁻¹) ↔ u⁻¹ x ∈ D(A)`.",
+     "statement": "lemma mem_unitaryConj_domain_iff {x : H'} : x ∈ (unitaryConj u A).domain ↔ u.symm x ∈ A.domain",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.map_mem_unitaryConj_domain",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "`u` maps `D(A)` into `D(u A u⁻¹)`.",
+     "statement": "lemma map_mem_unitaryConj_domain (y : A.domain) : u (y : H) ∈ (unitaryConj u A).domain",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_apply",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "The defining formula `(u A u⁻¹) x = u (A (u⁻¹ x))`.",
+     "statement": "lemma unitaryConj_apply (x : (u.unitaryConj A).domain) :\n    u.unitaryConj A x = u (A ⟨u.symm x, mem_unitaryConj_domain_iff.mp x.2⟩)",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_apply_map",
+     "kind": "lemma",
+     "line": 83,
+     "doc": "The action on the image domain: `(u A u⁻¹)(u y) = u (A y)` for `y ∈ D(A)`.",
+     "statement": "lemma unitaryConj_apply_map (y : A.domain) :\n    u.unitaryConj A ⟨u y, u.map_mem_unitaryConj_domain y⟩ = u (A y)",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.IsFormalAdjoint.unitaryConj",
+     "kind": "lemma",
+     "line": 100,
+     "doc": "Unitary conjugation preserves formal adjointness. If `A` is a formal adjoint of `B`, then\n`u A u⁻¹` is a formal adjoint of `u B u⁻¹`. Unitary conjugation preserves symmetry when `A = B`.",
+     "statement": "lemma IsFormalAdjoint.unitaryConj {B : H →ₗ.[ℂ] H} (h : A.IsFormalAdjoint B) :\n    (u.unitaryConj A).IsFormalAdjoint (u.unitaryConj B)",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.HasDenseDomain.unitaryConj",
+     "kind": "lemma",
+     "line": 112,
+     "doc": "If `A` has dense domain, then so does `u A u⁻¹`: the domain `u⁻¹ ⁻¹' (A.domain)` is the\npreimage of a dense set under a homeomorphism.",
+     "statement": "lemma HasDenseDomain.unitaryConj (hdense : A.HasDenseDomain) : (u.unitaryConj A).HasDenseDomain",
+     "sorry": false
+    },
+    {
+     "name": "LinearPMap.unitaryConj_sub_smul_surjective",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "If `A - z` is surjective for a scalar `z : ℂ`, then so is `u A u⁻¹ - z`.",
+     "statement": "lemma unitaryConj_sub_smul_surjective {z : ℂ} (h : Function.Surjective (A - z • 1).toFun) :\n    Function.Surjective (u.unitaryConj A - z • 1).toFun",
+     "sorry": false
+    }
+   ],
+   "private": 0,
    "aliases": 0,
    "informal": 0
   },

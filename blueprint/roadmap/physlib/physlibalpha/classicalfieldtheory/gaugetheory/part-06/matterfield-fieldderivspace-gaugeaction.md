@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge action on the field-derivative space
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.GaugeAction`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean): 12 declarations, 9 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.GaugeAction`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean): 12 declarations, 9 with a docstring.
 
 > The action of gauge jets on the derivative symbols of a matter field and their conjugates.
 
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDeriv
 
 ## A. The action of a coefficient on the symbols
 
-**`FieldDerivSpace.symbolAction`**, a def, [line 81](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L81).
+**`FieldDerivSpace.symbolAction`**, a def, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L81).
 
 > The action of a coefficient on the symbols. A coefficient `g ⊗ T` acts by
 > `jetRingAction g` on the derivative label — the Leibniz convolution redistributing
@@ -66,7 +66,7 @@ noncomputable def symbolAction :
         (SpaceTimeDerivAlgebraℂ ⊗[ℂ] Module.Dual ℂ V))
 ```
 
-**`FieldDerivSpace.symbolAction_tmul`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L109).
+**`FieldDerivSpace.symbolAction_tmul`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L109).
 
 ```lean
 lemma symbolAction_tmul (g : SpaceTimeAlgebra) (T : V →ₗ[ℂ] W) :
@@ -74,7 +74,7 @@ lemma symbolAction_tmul (g : SpaceTimeAlgebra) (T : V →ₗ[ℂ] W) :
       = TensorProduct.map (SpaceTimeDerivAlgebraℂ.jetRingAction g) (Module.Dual.transpose T)
 ```
 
-**`FieldDerivSpace.symbolAction_one_tmul`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L118).
+**`FieldDerivSpace.symbolAction_one_tmul`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L118).
 
 > A coefficient acts on the undifferentiated symbol through its value at the base
 > point. On `1 ⊗ φ` — the symbol `ψ_φ` carrying no derivatives — only the constant term of
@@ -92,7 +92,7 @@ lemma symbolAction_one_tmul (c : SpaceTimeAlgebra ⊗[ℂ] Module.End ℂ V) (φ
 
 ## B. The gauge action on the field-derivative space
 
-**`FieldDerivSpace.repDual`**, a def, [line 148](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L148).
+**`FieldDerivSpace.repDual`**, a def, [line 148](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L148).
 
 > The gauge action on the symbols. Given a fibrewise gauge action on the jets of a
 > `V`-valued field, this is the induced (contragredient) action on the derivative symbols
@@ -110,7 +110,7 @@ noncomputable def repDual [Module.Free ℂ V] [Module.Finite ℂ V]
     Representation ℂ G.gaugeJetGroup (SpaceTimeDerivAlgebraℂ ⊗[ℂ] Module.Dual ℂ V)
 ```
 
-**`FieldDerivSpace.repDual_one_tmul`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L180).
+**`FieldDerivSpace.repDual_one_tmul`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L180).
 
 > The undifferentiated symbol transforms by the value of the gauge transformation at
 > the base point. No derivative of the gauge jet contributes, and the symbol `ψ_φ` is acted on
@@ -128,7 +128,7 @@ lemma repDual_one_tmul [Module.Free ℂ V] [Module.Finite ℂ V]
         Module.Dual.transpose (jetEval ∘ₗ (rep U⁻¹).comp jetOfConstant) φ
 ```
 
-**`FieldDerivSpace.repJet`**, a def, [line 209](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L209).
+**`FieldDerivSpace.repJet`**, a def, [line 209](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L209).
 
 > The gauge action on the field-derivative space. The induced action of the jets of
 > gauge transformations on the full space of component functions of the matter field `M` —
@@ -150,14 +150,14 @@ noncomputable def repJet (M : G.MatterField) :
     Representation ℂ G.gaugeJetGroup (FieldDerivSpace M)
 ```
 
-**`FieldDerivSpace.repJet_fst`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L215).
+**`FieldDerivSpace.repJet_fst`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L215).
 
 ```lean
 lemma repJet_fst (M : G.MatterField) (U : G.gaugeJetGroup) (x : FieldDerivSpace M) :
     (repJet M U x).1 = repDual M.repJet M.repJet_smul U x.1
 ```
 
-**`FieldDerivSpace.repJet_snd`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L219).
+**`FieldDerivSpace.repJet_snd`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L219).
 
 ```lean
 lemma repJet_snd (M : G.MatterField) (U : G.gaugeJetGroup) (x : FieldDerivSpace M) :
@@ -180,7 +180,7 @@ lemma repJet_snd (M : G.MatterField) (U : G.gaugeJetGroup) (x : FieldDerivSpace 
 > symbol carries `star` of the gauge matrix, so nothing about it follows from the
 > unconjugated half.
 
-**`FieldDerivSpace.map_transpose_comp_symbolAction`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L245).
+**`FieldDerivSpace.map_transpose_comp_symbolAction`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L245).
 
 > Pulling back and then acting is acting and then pulling back, on the symbols of a
 > coefficient. Precomposing the symbol action of a coefficient of `W` with the pullback
@@ -192,7 +192,7 @@ lemma map_transpose_comp_symbolAction (f : V →ₗ[ℂ] W) (y : SpaceTimeAlgebr
       = symbolAction (LinearMap.lTensor SpaceTimeAlgebra (LinearMap.lcomp ℂ W f) y)
 ```
 
-**`FieldDerivSpace.symbolAction_comp_map_transpose`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L258).
+**`FieldDerivSpace.symbolAction_comp_map_transpose`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L258).
 
 > The companion of `map_transpose_comp_symbolAction` on the other side. Postcomposing
 > the symbol action of a coefficient of `V` with the pullback along `f` is the symbol
@@ -204,7 +204,7 @@ lemma symbolAction_comp_map_transpose (f : V →ₗ[ℂ] W) (x : SpaceTimeAlgebr
       = symbolAction (LinearMap.lTensor SpaceTimeAlgebra (LinearMap.llcomp ℂ V V W f) x)
 ```
 
-**`FieldDerivSpace.comap_comp_repDual`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L274).
+**`FieldDerivSpace.comap_comp_repDual`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L274).
 
 > The gauge action on the unconjugated symbols is natural in the value space. A
 > linear map of value spaces intertwining two fibrewise jet actions makes the pullback of
@@ -230,7 +230,7 @@ lemma comap_comp_repDual [Module.Free ℂ V] [Module.Finite ℂ V]
         (TensorProduct.map LinearMap.id (Module.Dual.transpose f))
 ```
 
-**`FieldDerivSpace.comap_comp_repJet`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L303).
+**`FieldDerivSpace.comap_comp_repJet`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean#L303).
 
 > The gauge action on the field-derivative space is natural in the value space. If
 > `f : M.V →ₗ N.V` intertwines the two fields' actions on the jets, then the pullback of component
@@ -258,4 +258,4 @@ lemma comap_comp_repJet {M N : G.MatterField} (f : M.V →ₗ[ℂ] N.V)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/GaugeAction.lean)

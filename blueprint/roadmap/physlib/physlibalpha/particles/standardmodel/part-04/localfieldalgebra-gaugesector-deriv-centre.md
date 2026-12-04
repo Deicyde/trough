@@ -8,7 +8,7 @@ proof: formalized
 
 # The centre of `SL(2,ℂ)` on the gauge sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.Deriv.Centre`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean): 3 declarations, 3 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.Deriv.Centre`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean): 3 declarations, 3 with a docstring.
 
 > The centre of `SL(2,ℂ)` acts by `+1` on the field-strength derivative submodules.
 
@@ -46,7 +46,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.D
 > At the centre each of the three sums of `repLorentz_F` is a sum against a row of the identity
 > matrix, so each collapses to its diagonal term and the symbol is returned unchanged.
 
-**`StandardModel.GaugeSector.repLorentz_neg_one_F`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean#L71).
+**`StandardModel.GaugeSector.repLorentz_neg_one_F`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean#L71).
 
 > A field-strength symbol is fixed by the centre of `SL(2,ℂ)`, since all of its indices mix by
 > the Lorentz matrix, which is the identity there.
@@ -57,7 +57,7 @@ lemma repLorentz_neg_one_F {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fi
       gaugeFieldStrength l μ ν φ
 ```
 
-**`StandardModel.GaugeSector.span_range_F_le_centreEigenspace`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean#L84).
+**`StandardModel.GaugeSector.span_range_F_le_centreEigenspace`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean#L84).
 
 > The span of a field-strength symbol family carries the sign `+1`.
 
@@ -73,7 +73,7 @@ lemma span_range_F_le_centreEigenspace {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
 > The derivative submodule is the join of the symbol spans over the derivative slots and the two
 > covector indices, and an eigenspace is closed under joins.
 
-**`StandardModel.GaugeSector.derivSubmodule_le_centreEigenspace`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean#L104).
+**`StandardModel.GaugeSector.derivSubmodule_le_centreEigenspace`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean#L104).
 
 > The centre of `SL(2,ℂ)` acts on the field-strength derivative submodules by `+1`, for
 > any number of covariant derivatives. The field strength is of integer spin and every one of
@@ -91,4 +91,4 @@ lemma derivSubmodule_le_centreEigenspace (n : ℕ) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv/Centre.lean)

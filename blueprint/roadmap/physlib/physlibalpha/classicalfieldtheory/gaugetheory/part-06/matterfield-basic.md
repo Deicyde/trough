@@ -8,7 +8,7 @@ proof: formalized
 
 # Matter fields of a global gauge group
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean): 2 declarations (1 instance with no name), 2 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean): 2 declarations (1 instance with no name), 2 with a docstring.
 
 > A matter field transforming under a continuous finite-dimensional representation of a global
 > gauge group.
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic`, [P
 
 ## A. Matter fields
 
-**`GlobalGaugeGroup.MatterField`**, a structure, [line 70](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean#L70).
+**`GlobalGaugeGroup.MatterField`**, a structure, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean#L70).
 
 > A matter field transforming under a continuous representation of the global gauge group
 > `G`. It has a finite-dimensional complex normed target space `V`, the continuous
@@ -54,7 +54,7 @@ structure MatterField (G : GlobalGaugeGroup κ) where
   [instNormedSpace : NormedSpace ℂ V]
   [instFiniteDimensional : FiniteDimensional ℂ V]
   /-- The continuous representation of the global gauge group on the target space. -/
-  rep : G.group →ₜ* (V →L[ℂ] V)ˣ
+  rep : G.toSubgroup →ₜ* (V →L[ℂ] V)ˣ
   /-- The representation of the Lorentz group on the target space. -/
   repLorentz : Representation ℂ SL(2,ℂ) V
   /-- The mass weight of the field. -/
@@ -63,7 +63,7 @@ structure MatterField (G : GlobalGaugeGroup κ) where
   statistic : FieldStatistic
 ```
 
-**An instance with no name**, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean#L89).
+**An instance with no name**, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean#L89).
 
 > The target space of a matter field is complete, being finite-dimensional.
 
@@ -73,9 +73,9 @@ instance (G : GlobalGaugeGroup κ) (M : G.MatterField) : CompleteSpace M.V
 
 ## Depends on
 
+- [Global gauge groups](../../../../physlib/classicalfieldtheory/gaugetheory/globalgaugegroup-basic.md)
 - [Field statistics](../../../../physlib/qft/perturbationtheory/part-01/fieldstatistics-basic.md)
-- [Global gauge groups](../part-02/globalgaugegroup-basic.md)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/Basic.lean)

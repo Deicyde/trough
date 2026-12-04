@@ -8,7 +8,7 @@ proof: formalized
 
 # Reference frames
 
-The module `Physlib.SpaceAndTime.ReferenceFrame`, [Physlib/SpaceAndTime/ReferenceFrame.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean): 23 declarations (6 instances with no name), 18 with a docstring.
+The module `Physlib.SpaceAndTime.ReferenceFrame`, [Physlib/SpaceAndTime/ReferenceFrame.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean): 23 declarations (6 instances with no name), 18 with a docstring.
 
 > A point in space and a list of coordinates are different kinds of data. Assigning coordinates to a
 > point requires an origin and a basis for measuring displacements from that origin. A
@@ -34,7 +34,7 @@ The module `Physlib.SpaceAndTime.ReferenceFrame`, [Physlib/SpaceAndTime/Referenc
 > A reference frame can be pictured as a coordinate grid carried through time. It is part of how
 > motion is described, not an additional physical object moving with the particles.
 
-**`ClassicalMechanics.ReferenceFrame`**, a structure, [line 52](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L52).
+**`ClassicalMechanics.ReferenceFrame`**, a structure, [line 52](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L52).
 
 > A time origin and a time-indexed spatial origin and basis in `d`-dimensional space.
 
@@ -54,7 +54,7 @@ structure ReferenceFrame (d : ℕ) where
   gram_matrix_constant : (Matrix.gram ℝ <| basis ·).IsConst
 ```
 
-**`ClassicalMechanics.ReferenceFrame.timeEquiv`**, a def, [line 71](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L71).
+**`ClassicalMechanics.ReferenceFrame.timeEquiv`**, a def, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L71).
 
 > Convert a frame's real-valued time coordinate into an instant in affine time.
 
@@ -62,7 +62,7 @@ structure ReferenceFrame (d : ℕ) where
 def timeEquiv : ℝ ≃ᵃ[ℝ] Time
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Orthonormal`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L75).
+**`ClassicalMechanics.ReferenceFrame.Orthonormal`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L75).
 
 > Whether the frame's coordinate basis is orthonormal at every time.
 
@@ -70,7 +70,7 @@ def timeEquiv : ℝ ≃ᵃ[ℝ] Time
 def Orthonormal : Prop
 ```
 
-**`ClassicalMechanics.ReferenceFrame.velocity`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L79).
+**`ClassicalMechanics.ReferenceFrame.velocity`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L79).
 
 > The geometric velocity of the frame's origin at time coordinate `t`.
 
@@ -84,7 +84,7 @@ def velocity (t : ℝ) : EuclideanSpace ℝ (Fin d)
 > moves in a straight line at constant velocity. These conditions restrict the frame, not the
 > particles described in that frame.
 
-**`ClassicalMechanics.ReferenceFrame.IsInertial`**, a structure, [line 91](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L91).
+**`ClassicalMechanics.ReferenceFrame.IsInertial`**, a structure, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L91).
 
 > Whether a reference frame is related to its initial grid by uniform translation alone.
 
@@ -96,7 +96,7 @@ structure IsInertial (frame : ReferenceFrame d) : Prop where
   basis_constant : frame.basis.IsConst
 ```
 
-**`ClassicalMechanics.ReferenceFrame.IsInertial.velocity`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L102).
+**`ClassicalMechanics.ReferenceFrame.IsInertial.velocity`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L102).
 
 > The time-independent velocity of an inertial frame's coordinate origin.
 
@@ -104,7 +104,7 @@ structure IsInertial (frame : ReferenceFrame d) : Prop where
 def velocity : EuclideanSpace ℝ (Fin d)
 ```
 
-**`ClassicalMechanics.ReferenceFrame.IsInertial.origin_vsub_eq`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L106).
+**`ClassicalMechanics.ReferenceFrame.IsInertial.origin_vsub_eq`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L106).
 
 > The origin of an inertial frame moves by elapsed time times its constant velocity.
 
@@ -113,7 +113,7 @@ lemma origin_vsub_eq (t₁ t₂ : Time) :
     frame.origin t₂ -ᵥ frame.origin t₁ = (t₂ -ᵥ t₁) • h.velocity
 ```
 
-**`ClassicalMechanics.ReferenceFrame.IsInertial.of_relative_motion`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L118).
+**`ClassicalMechanics.ReferenceFrame.IsInertial.of_relative_motion`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L118).
 
 > A frame with fixed axes moving uniformly relative to an inertial frame is inertial,
 > with velocity given by addition of the ambient velocities.
@@ -135,7 +135,7 @@ lemma of_relative_motion {other : ReferenceFrame d} {u : EuclideanSpace ℝ (Fin
 > supplied by the surrounding definitions. When a vector represents a displacement, `dispEquiv`
 > converts its coordinates into the corresponding geometric displacement at a given time.
 
-**`ClassicalMechanics.ReferenceFrame.Vector`**, a structure, [line 148](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L148).
+**`ClassicalMechanics.ReferenceFrame.Vector`**, a structure, [line 148](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L148).
 
 > The `d` real components used to express a vector quantity relative to `frame`.
 
@@ -145,7 +145,7 @@ structure Vector (frame : ReferenceFrame d) where
   components : Fin d → ℝ
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Vector.componentEquiv`**, a def, [line 157](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L157).
+**`ClassicalMechanics.ReferenceFrame.Vector.componentEquiv`**, a def, [line 157](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L157).
 
 > Equivalence between frame vectors and coordinate components
 
@@ -153,19 +153,19 @@ structure Vector (frame : ReferenceFrame d) where
 def componentEquiv : frame.Vector ≃ (Fin d → ℝ)
 ```
 
-**An instance with no name**, [line 160](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L160).
+**An instance with no name**, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L160).
 
 ```lean
 instance : AddCommGroup frame.Vector
 ```
 
-**An instance with no name**, [line 162](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L162).
+**An instance with no name**, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L162).
 
 ```lean
 instance : Module ℝ frame.Vector
 ```
 
-**An instance with no name**, [line 166](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L166).
+**An instance with no name**, [line 166](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L166).
 
 > Scalar multiplication by a positive real.
 
@@ -173,7 +173,7 @@ instance : Module ℝ frame.Vector
 instance : SMul {x : ℝ // 0 < x} frame.Vector
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Vector.componentLinearEquiv`**, a def, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L170).
+**`ClassicalMechanics.ReferenceFrame.Vector.componentLinearEquiv`**, a def, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L170).
 
 > Linear equivalence between frame vectors and coordinate components.
 
@@ -181,13 +181,13 @@ instance : SMul {x : ℝ // 0 < x} frame.Vector
 def componentLinearEquiv : frame.Vector ≃ₗ[ℝ] (Fin d → ℝ)
 ```
 
-**An instance with no name**, [line 173](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L173).
+**An instance with no name**, [line 173](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L173).
 
 ```lean
 instance : FiniteDimensional ℝ frame.Vector
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Vector.dispEquiv`**, a def, [line 178](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L178).
+**`ClassicalMechanics.ReferenceFrame.Vector.dispEquiv`**, a def, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L178).
 
 > Equivalence between frame vectors and geometric displacements in space,
 > defined by the frame's basis at time coordinate `t`.
@@ -196,7 +196,7 @@ instance : FiniteDimensional ℝ frame.Vector
 def dispEquiv (t : ℝ) : frame.Vector ≃ₗ[ℝ] EuclideanSpace ℝ (Fin d)
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Vector.inducedInnerProduct`**, a def, [line 182](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L182).
+**`ClassicalMechanics.ReferenceFrame.Vector.inducedInnerProduct`**, a def, [line 182](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L182).
 
 > The geometric inner product pulled back to frame vectors at time coordinate `t`.
 
@@ -204,7 +204,7 @@ def dispEquiv (t : ℝ) : frame.Vector ≃ₗ[ℝ] EuclideanSpace ℝ (Fin d)
 def inducedInnerProduct (t : ℝ) : InnerProductSpace.Core ℝ frame.Vector
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Vector.inner_product_conserved`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L191).
+**`ClassicalMechanics.ReferenceFrame.Vector.inner_product_conserved`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L191).
 
 > The frame's constant Gram matrix makes the induced inner product independent of time.
 
@@ -212,19 +212,19 @@ def inducedInnerProduct (t : ℝ) : InnerProductSpace.Core ℝ frame.Vector
 lemma inner_product_conserved : inducedInnerProduct (frame := frame) |>.IsConst
 ```
 
-**An instance with no name**, [line 197](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L197).
+**An instance with no name**, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L197).
 
 ```lean
 instance : NormedAddCommGroup frame.Vector
 ```
 
-**An instance with no name**, [line 200](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L200).
+**An instance with no name**, [line 200](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L200).
 
 ```lean
 instance : InnerProductSpace ℝ frame.Vector
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Vector.dispIsometry`**, a def, [line 204](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L204).
+**`ClassicalMechanics.ReferenceFrame.Vector.dispIsometry`**, a def, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L204).
 
 > The linear isometry from frame vectors to geometric displacements at time `t`.
 
@@ -232,7 +232,7 @@ instance : InnerProductSpace ℝ frame.Vector
 def dispIsometry (t : ℝ) : frame.Vector ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin d)
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Vector.inner_euclidean_if_orthonormal`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L208).
+**`ClassicalMechanics.ReferenceFrame.Vector.inner_euclidean_if_orthonormal`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L208).
 
 > In an orthonormal frame, the inner product is the sum of component products.
 
@@ -241,7 +241,7 @@ lemma inner_euclidean_if_orthonormal : frame.Orthonormal →
     ∀ v w : frame.Vector, ⟪v, w⟫ = ∑ i, v.components i * w.components i
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Vector.norm_euclidean_if_orthonormal`**, a lemma, [line 218](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean#L218).
+**`ClassicalMechanics.ReferenceFrame.Vector.norm_euclidean_if_orthonormal`**, a lemma, [line 218](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean#L218).
 
 > In an orthonormal frame, the squared norm is the sum of squared components.
 
@@ -258,4 +258,4 @@ lemma norm_euclidean_if_orthonormal : frame.Orthonormal →
 
 ## Sources
 
-- [Physlib/SpaceAndTime/ReferenceFrame.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/ReferenceFrame.lean)
+- [Physlib/SpaceAndTime/ReferenceFrame.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/ReferenceFrame.lean)

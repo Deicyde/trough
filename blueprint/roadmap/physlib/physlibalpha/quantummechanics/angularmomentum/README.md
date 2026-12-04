@@ -1,6 +1,6 @@
 # AngularMomentum
 
-The folder [PhyslibAlpha/QuantumMechanics/AngularMomentum/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum): 21 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/QuantumMechanics/AngularMomentum/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum): 21 modules, an article each, in path order with Basic.lean first in its folder.
 
 ## [Abstract angular momentum… to The Wigner–Eckart theorem for…](part-01/README.md)
 

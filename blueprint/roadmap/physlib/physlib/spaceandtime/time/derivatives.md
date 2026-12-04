@@ -8,7 +8,7 @@ proof: formalized
 
 # Time Derivatives
 
-The module `Physlib.SpaceAndTime.Time.Derivatives`, [Physlib/SpaceAndTime/Time/Derivatives.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean): 39 declarations, 19 with a docstring.
+The module `Physlib.SpaceAndTime.Time.Derivatives`, [Physlib/SpaceAndTime/Time/Derivatives.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean): 40 declarations, 20 with a docstring.
 
 ## i. Overview
 
@@ -28,6 +28,7 @@ The module `Physlib.SpaceAndTime.Time.Derivatives`, [Physlib/SpaceAndTime/Time/D
 >   real-valued curve `f : Time → ℝ`, stated at `t : Time` through the curve `τ ↦ f ⟨τ⟩` on `ℝ`.
 > - `deriv_comp_neg` and `deriv_deriv_comp_neg` : The first and second time derivatives under the
 >   reversal of time `t ↦ -t`.
+> - `deriv_inner` : Product rule for `Time.deriv` of the real inner product.
 
 ## iv. References
 
@@ -37,7 +38,7 @@ The module `Physlib.SpaceAndTime.Time.Derivatives`, [Physlib/SpaceAndTime/Time/D
 
 ### A.1. Derivatives of functions into vector spaces
 
-**`Time.deriv`**, a def, [line 74](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L74).
+**`Time.deriv`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L75).
 
 > Given a function `f : Time → M` the derivative of `f`.
 
@@ -46,7 +47,7 @@ noncomputable def deriv [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
     (f : Time → M) : Time → M
 ```
 
-**`Time.deriv_eq`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L81).
+**`Time.deriv_eq`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L82).
 
 ```lean
 lemma deriv_eq [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
@@ -62,7 +63,7 @@ lemma deriv_eq [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
 > `Time`. Conversely, a `HasDerivAt` on `ℝ` at `toRealCLE t` is the time derivative at `t` of the
 > curve pulled back to `Time` through `toRealCLE`.
 
-**`Time.toRealCLE_symm_one`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L98).
+**`Time.toRealCLE_symm_one`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L99).
 
 > The canonical equivalence `toRealCLE.symm : ℝ ≃L[ℝ] Time` sends `1 : ℝ` to `1 : Time`.
 
@@ -70,7 +71,7 @@ lemma deriv_eq [AddCommGroup M] [Module ℝ M] [TopologicalSpace M]
 lemma toRealCLE_symm_one : toRealCLE.symm (1 : ℝ) = (1 : Time)
 ```
 
-**`Time.hasDerivAt_comp_toRealCLE_symm`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L104).
+**`Time.hasDerivAt_comp_toRealCLE_symm`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L105).
 
 > Bridge from the time derivative to `HasDerivAt`: if `w : Time → M` is differentiable at
 > `toRealCLE.symm τ`, then the curve `τ ↦ w (toRealCLE.symm τ)` on `ℝ` has derivative
@@ -82,7 +83,7 @@ lemma hasDerivAt_comp_toRealCLE_symm [NormedAddCommGroup M] [NormedSpace ℝ M]
     HasDerivAt (fun τ : ℝ => w (toRealCLE.symm τ)) (∂ₜ w (toRealCLE.symm τ)) τ
 ```
 
-**`Time.deriv_comp_toRealCLE_of_hasDerivAt`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L113).
+**`Time.deriv_comp_toRealCLE_of_hasDerivAt`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L114).
 
 > The converse of the bridge `hasDerivAt_comp_toRealCLE_symm`: if the curve `γ : ℝ → M` has
 > derivative `v` at `toRealCLE t`, then the curve `t ↦ γ (toRealCLE t)` on `Time` has time
@@ -94,7 +95,7 @@ lemma deriv_comp_toRealCLE_of_hasDerivAt [NormedAddCommGroup M] [NormedSpace ℝ
     ∂ₜ (fun s => γ (toRealCLE s)) t = v
 ```
 
-**`Time.deriv_eq_of_hasDerivAt`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L123).
+**`Time.deriv_eq_of_hasDerivAt`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L124).
 
 > The time derivative of any `f : Time → ℝ` at `t` is the derivative at `t.val` of the curve
 > `τ ↦ f ⟨τ⟩` on `ℝ`.
@@ -104,7 +105,7 @@ lemma deriv_eq_of_hasDerivAt {f : Time → ℝ} {t : Time} {v : ℝ}
     (h : HasDerivAt (fun τ : ℝ => f ⟨τ⟩) v t.val) : ∂ₜ f t = v
 ```
 
-**`Time.hasDerivAt_mk_of_differentiableAt`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L129).
+**`Time.hasDerivAt_mk_of_differentiableAt`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L130).
 
 > A curve `f : Time → ℝ` differentiable at `t` gives the curve `σ ↦ f ⟨σ⟩` on `ℝ`,
 > whose Mathlib derivative at `t.val` is the time derivative `∂ₜ f t`.
@@ -117,7 +118,7 @@ lemma hasDerivAt_mk_of_differentiableAt {f : Time → ℝ} {t : Time}
 
 ### A.3. Derivatives of functions into manifolds
 
-**`Time.manifoldDeriv`**, a def, [line 143](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L143).
+**`Time.manifoldDeriv`**, a def, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L144).
 
 > The time derivative of a function from `Time` to a manifold, as a tangent vector at
 > the value of the function.
@@ -128,7 +129,7 @@ noncomputable def manifoldDeriv {E H N : Type} [NormedAddCommGroup E] [NormedSpa
     [ChartedSpace H N] (f : Time → N) : (t : Time) → TangentSpace I (f t)
 ```
 
-**`Time.manifoldDeriv_eq`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L149).
+**`Time.manifoldDeriv_eq`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L150).
 
 ```lean
 lemma manifoldDeriv_eq {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]
@@ -138,7 +139,7 @@ lemma manifoldDeriv_eq {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]
       mfderiv 𝓘(ℝ, Time) I f t ((1 : Time) : TangentSpace 𝓘(ℝ, Time) t)
 ```
 
-**`Time.deriv_eq_mfderiv`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L157).
+**`Time.deriv_eq_mfderiv`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L158).
 
 > The time derivative is the manifold derivative for functions into normed spaces.
 
@@ -150,7 +151,7 @@ lemma deriv_eq_mfderiv [NormedAddCommGroup M] [NormedSpace ℝ M]
         ((1 : Time) : TangentSpace 𝓘(ℝ, Time) t)
 ```
 
-**`Time.deriv_eq_manifoldDeriv`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L166).
+**`Time.deriv_eq_manifoldDeriv`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L167).
 
 ```lean
 lemma deriv_eq_manifoldDeriv [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -158,7 +159,7 @@ lemma deriv_eq_manifoldDeriv [NormedAddCommGroup M] [NormedSpace ℝ M]
     deriv f t = manifoldDeriv 𝓘(ℝ, M) f t
 ```
 
-**`Time.manifoldDeriv_const`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L174).
+**`Time.manifoldDeriv_const`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L175).
 
 ```lean
 lemma manifoldDeriv_const {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]
@@ -176,7 +177,7 @@ lemma manifoldDeriv_const {E H N : Type} [NormedAddCommGroup E] [NormedSpace ℝ
 > curve `s ↦ f s -ᵥ f t`, which is `V`-valued, so that no origin of `P` is ever chosen. The
 > reference point used to form the displacement is irrelevant, see `derivVec_eq_fderiv_vsub`.
 
-**`Time.derivVec`**, a def, [line 196](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L196).
+**`Time.derivVec`**, a def, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L197).
 
 > The time derivative of a trajectory into a torsor `P` over a vector space `V`,
 > valued in `V`. For a trajectory `f : Time → Space d` this is the velocity, a spatial vector in
@@ -187,7 +188,7 @@ noncomputable def derivVec {V P : Type} [AddCommGroup V] [Module ℝ V] [Topolog
     [AddTorsor V P] (f : Time → P) : Time → V
 ```
 
-**`Time.derivVec_eq`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L203).
+**`Time.derivVec_eq`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L204).
 
 ```lean
 lemma derivVec_eq {V P : Type} [AddCommGroup V] [Module ℝ V] [TopologicalSpace V]
@@ -195,7 +196,7 @@ lemma derivVec_eq {V P : Type} [AddCommGroup V] [Module ℝ V] [TopologicalSpace
     ∂ₜᵥ f t = fderiv ℝ (fun s => f s -ᵥ f t) t 1
 ```
 
-**`Time.derivVec_eq_fderiv_vsub`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L211).
+**`Time.derivVec_eq_fderiv_vsub`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L212).
 
 > The derivative of a trajectory into a torsor does not depend on the reference point used
 > to form the displacement: any base point `p` gives the same derivative. The normed hypotheses on
@@ -210,7 +211,7 @@ lemma derivVec_eq_fderiv_vsub {V P : Type} [NormedAddCommGroup V] [NormedSpace �
 
 ## B. Linearlity properties of the derivative
 
-**`Time.deriv_smul`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L225).
+**`Time.deriv_smul`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L226).
 
 ```lean
 lemma deriv_smul (f : Time → EuclideanSpace ℝ (Fin d)) (k : ℝ)
@@ -218,14 +219,14 @@ lemma deriv_smul (f : Time → EuclideanSpace ℝ (Fin d)) (k : ℝ)
     ∂ₜ (fun t => k • f t) t = k • ∂ₜ (fun t => f t) t
 ```
 
-**`Time.deriv_neg`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L232).
+**`Time.deriv_neg`**, a lemma, [line 233](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L233).
 
 ```lean
 lemma deriv_neg [NormedAddCommGroup M] [NormedSpace ℝ M] (f : Time → M) :
     ∂ₜ (-f) t = -∂ₜ f t
 ```
 
-**`Time.deriv_add`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L237).
+**`Time.deriv_add`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L238).
 
 ```lean
 lemma deriv_add [NormedAddCommGroup M] [NormedSpace ℝ M] (f g : Time → M)
@@ -233,7 +234,7 @@ lemma deriv_add [NormedAddCommGroup M] [NormedSpace ℝ M] (f g : Time → M)
     ∂ₜ (fun s => f s + g s) t = ∂ₜ f t + ∂ₜ g t
 ```
 
-**`Time.deriv_fun_sum`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L243).
+**`Time.deriv_fun_sum`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L244).
 
 ```lean
 lemma deriv_fun_sum {ι : Type*} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -241,14 +242,14 @@ lemma deriv_fun_sum {ι : Type*} [NormedAddCommGroup M] [NormedSpace ℝ M]
     ∂ₜ (fun x => ∑ i ∈ s, a i x) t = ∑ i ∈ s, ∂ₜ (a i) t
 ```
 
-**`Time.deriv_mul_const`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L249).
+**`Time.deriv_mul_const`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L250).
 
 ```lean
 lemma deriv_mul_const (f : Time → ℝ) (c : ℝ) (hf : DifferentiableAt ℝ f t) :
     ∂ₜ (fun s => f s * c) t = ∂ₜ f t * c
 ```
 
-**`Time.deriv_div`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L257).
+**`Time.deriv_div`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L258).
 
 > Quotient rule for `Time.deriv` on real-valued functions: if `c` and `g` are
 > differentiable at `t` and `g t ≠ 0`, then
@@ -261,16 +262,27 @@ lemma deriv_div {c g : Time → ℝ}
       (∂ₜ c t * g t - c t * ∂ₜ g t) / (g t) ^ 2
 ```
 
+**`Time.deriv_inner`**, a lemma, [line 270](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L270).
+
+> Product rule for `Time.deriv` of the real inner product of two differentiable curves.
+
+```lean
+lemma deriv_inner [NormedAddCommGroup M] [InnerProductSpace ℝ M]
+    {f g : Time → M} (hf : DifferentiableAt ℝ f t) (hg : DifferentiableAt ℝ g t) :
+    ∂ₜ (fun s => inner ℝ (f s) (g s)) t =
+      inner ℝ (∂ₜ f t) (g t) + inner ℝ (f t) (∂ₜ g t)
+```
+
 ## C. Derivative of constant functions
 
-**`Time.deriv_const`**, a lemma, [line 275](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L275).
+**`Time.deriv_const`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L287).
 
 ```lean
 lemma deriv_const [NormedAddCommGroup M] [NormedSpace ℝ M] (m : M) :
     ∂ₜ (fun _ => m) t = 0
 ```
 
-**`Time.derivVec_const`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L282).
+**`Time.derivVec_const`**, a lemma, [line 294](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L294).
 
 > A trajectory constant at a point of a torsor has zero derivative.
 
@@ -282,13 +294,13 @@ lemma derivVec_const {V P : Type} [AddCommGroup V] [Module ℝ V] [TopologicalSp
 
 ## D. Smoothness properties and the reversal of time
 
-**`Time.val_contDiff`**, a lemma, [line 296](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L296).
+**`Time.val_contDiff`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L308).
 
 ```lean
 lemma val_contDiff {n : WithTop ℕ∞} : ContDiff ℝ n Time.val
 ```
 
-**`Time.deriv_differentiable_of_contDiff`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L301).
+**`Time.deriv_differentiable_of_contDiff`**, a lemma, [line 313](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L313).
 
 ```lean
 lemma deriv_differentiable_of_contDiff {M : Type}
@@ -296,7 +308,7 @@ lemma deriv_differentiable_of_contDiff {M : Type}
     Differentiable ℝ (∂ₜ f)
 ```
 
-**`Time.deriv_contDiff_of_contDiff`**, a lemma, [line 312](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L312).
+**`Time.deriv_contDiff_of_contDiff`**, a lemma, [line 324](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L324).
 
 ```lean
 lemma deriv_contDiff_of_contDiff {M : Type}
@@ -304,7 +316,7 @@ lemma deriv_contDiff_of_contDiff {M : Type}
     ContDiff ℝ ∞ (∂ₜ f)
 ```
 
-**`Time.deriv_contDiff_of_contDiff_succ`**, a lemma, [line 321](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L321).
+**`Time.deriv_contDiff_of_contDiff_succ`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L333).
 
 > The time derivative of a `C^(n+1)` curve is `C^n`.
 
@@ -314,7 +326,7 @@ lemma deriv_contDiff_of_contDiff_succ {M : Type} {n : WithTop ℕ∞}
     ContDiff ℝ n (∂ₜ f)
 ```
 
-**`Time.deriv_differentiable_of_contDiff_two`**, a lemma, [line 330](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L330).
+**`Time.deriv_differentiable_of_contDiff_two`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L342).
 
 > The time derivative of a `C²` curve is differentiable.
 
@@ -324,7 +336,7 @@ lemma deriv_differentiable_of_contDiff_two {M : Type}
     Differentiable ℝ (∂ₜ f)
 ```
 
-**`Time.deriv_contDiff_of_space`**, a lemma, [line 337](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L337).
+**`Time.deriv_contDiff_of_space`**, a lemma, [line 349](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L349).
 
 ```lean
 lemma deriv_contDiff_of_space {n} {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -332,7 +344,7 @@ lemma deriv_contDiff_of_space {n} {M : Type} [NormedAddCommGroup M] [NormedSpace
     ContDiff ℝ n fun (x : Space d) => (∂ₜ fun t => f t x) t
 ```
 
-**`Time.deriv_comp_neg`**, a lemma, [line 345](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L345).
+**`Time.deriv_comp_neg`**, a lemma, [line 357](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L357).
 
 > The chain rule for the time derivative under the reversal of time: the derivative of
 > `t ↦ f (-t)` at `t` is minus the derivative of `f` at `-t`.
@@ -343,7 +355,7 @@ lemma deriv_comp_neg {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]
     ∂ₜ (fun s => f (-s)) t = -∂ₜ f (-t)
 ```
 
-**`Time.deriv_deriv_comp_neg`**, a lemma, [line 354](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L354).
+**`Time.deriv_deriv_comp_neg`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L366).
 
 > The second derivative is unchanged by the reversal of time: for a `C²` curve `f`, the second
 > derivative of `t ↦ f (-t)` at `t` is the second derivative of `f` at `-t`, the two changes of sign
@@ -357,7 +369,7 @@ lemma deriv_deriv_comp_neg {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]
 
 ## E. Derivatives of components
 
-**`Time.differentiable_euclid`**, a lemma, [line 369](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L369).
+**`Time.differentiable_euclid`**, a lemma, [line 381](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L381).
 
 ```lean
 lemma differentiable_euclid {f : Time → EuclideanSpace ℝ (Fin n)}
@@ -365,7 +377,7 @@ lemma differentiable_euclid {f : Time → EuclideanSpace ℝ (Fin n)}
     Differentiable ℝ f
 ```
 
-**`Time.deriv_comp_coord`**, a lemma, [line 378](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L378).
+**`Time.deriv_comp_coord`**, a lemma, [line 390](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L390).
 
 > Chain rule for a real function of one coordinate of a curve in Euclidean space: the time
 > derivative of `t ↦ f (r t i)` is `f'` times the `i`-th component of the velocity, where `f'` is
@@ -378,7 +390,7 @@ lemma deriv_comp_coord {ι : Type} [Fintype ι] {f : ℝ → ℝ} {f' : ℝ}
     ∂ₜ (fun s => f (r s i)) t = f' * ∂ₜ r t i
 ```
 
-**`Time.deriv_euclid`**, a lemma, [line 389](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L389).
+**`Time.deriv_euclid`**, a lemma, [line 401](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L401).
 
 ```lean
 lemma deriv_euclid { μ} {f : Time→ EuclideanSpace ℝ (Fin n)}
@@ -386,7 +398,7 @@ lemma deriv_euclid { μ} {f : Time→ EuclideanSpace ℝ (Fin n)}
     deriv (fun t => f t μ) t = deriv (fun t => f t) t μ
 ```
 
-**`Time.fderiv_euclid`**, a lemma, [line 401](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L401).
+**`Time.fderiv_euclid`**, a lemma, [line 413](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L413).
 
 ```lean
 lemma fderiv_euclid { μ} {f : Time→ EuclideanSpace ℝ (Fin n)}
@@ -394,7 +406,7 @@ lemma fderiv_euclid { μ} {f : Time→ EuclideanSpace ℝ (Fin n)}
     fderiv ℝ (fun t => f t μ) t dt = fderiv ℝ (fun t => f t) t dt μ
 ```
 
-**`Time.deriv_lorentzVector`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L410).
+**`Time.deriv_lorentzVector`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L422).
 
 ```lean
 lemma deriv_lorentzVector {d : ℕ} {f : Time → Lorentz.Vector d}
@@ -402,7 +414,7 @@ lemma deriv_lorentzVector {d : ℕ} {f : Time → Lorentz.Vector d}
     deriv (fun t => f t i) t = deriv (fun t => f t) t i
 ```
 
-**`Time.deriv_space`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L422).
+**`Time.deriv_space`**, a lemma, [line 434](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L434).
 
 ```lean
 lemma deriv_space {d : ℕ} {f : Time → Space d}
@@ -423,7 +435,7 @@ lemma deriv_space {d : ℕ} {f : Time → Space d}
 > Instance resolution selects the former, so `∂ₜᵥ` of a trajectory in `Space d` is valued in
 > `EuclideanSpace ℝ (Fin d)` as intended.
 
-**`Time.derivVec_space`**, a lemma, [line 446](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L446).
+**`Time.derivVec_space`**, a lemma, [line 458](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L458).
 
 > The components of the torsor derivative of a trajectory in `Space d` are the time
 > derivatives of the coordinates of the trajectory.
@@ -433,7 +445,7 @@ lemma derivVec_space {f : Time → Space d} (hf : Differentiable ℝ f) (t : Tim
     ∂ₜᵥ f t i = ∂ₜ (fun s => f s i) t
 ```
 
-**`Time.derivVec_eq_deriv_vsub_zero`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean#L460).
+**`Time.derivVec_eq_deriv_vsub_zero`**, a lemma, [line 472](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean#L472).
 
 > The torsor derivative of a trajectory in `Space d` agrees with the vector space derivative
 > `∂ₜ` under the identification of `Space d` with its displacement space given by the zero
@@ -446,10 +458,10 @@ lemma derivVec_eq_deriv_vsub_zero {f : Time → Space d} (hf : Differentiable �
 
 ## Depends on
 
-- [Lorentz Vectors](../../relativity/tensors/part-03/realtensor-vector-basic.md)
+- [Lorentz vectors](../../relativity/tensors/part-03/realtensor-vector-basic.md)
 - [The structure of a module on Space](../space/part-01/module.md)
 - [Time as an inner product space](innerproductspace.md)
 
 ## Sources
 
-- [Physlib/SpaceAndTime/Time/Derivatives.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Time/Derivatives.lean)
+- [Physlib/SpaceAndTime/Time/Derivatives.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Time/Derivatives.lean)

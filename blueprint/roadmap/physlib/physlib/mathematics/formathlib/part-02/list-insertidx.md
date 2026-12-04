@@ -8,16 +8,16 @@ proof: formalized
 
 # List lemmas (InsertIdx)
 
-The module `Physlib.Mathematics.ForMathlib.List.InsertIdx`, [Physlib/Mathematics/ForMathlib/List/InsertIdx.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean): 14 declarations, none with a docstring.
+The module `Physlib.Mathematics.ForMathlib.List.InsertIdx`, [Physlib/Mathematics/ForMathlib/List/InsertIdx.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean): 14 declarations, none with a docstring.
 
-**`Physlib.List.insertIdx_map`**, a lemma, [line 23](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L23).
+**`Physlib.List.insertIdx_map`**, a lemma, [line 23](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L23).
 
 ```lean
 lemma insertIdx_map {I J : Type} (f : I → J) : (i : ℕ) → (r : List I) → (r0 : I) →
     (List.insertIdx r i r0).map f = List.insertIdx (r.map f) i (f r0)
 ```
 
-**`Physlib.List.eraseIdx_sorted`**, a lemma, [line 32](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L32).
+**`Physlib.List.eraseIdx_sorted`**, a lemma, [line 32](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L32).
 
 ```lean
 lemma eraseIdx_sorted {I : Type} (le : I → I → Prop) :
@@ -25,7 +25,7 @@ lemma eraseIdx_sorted {I : Type} (le : I → I → Prop) :
     List.Pairwise le r → List.Pairwise le (r.eraseIdx n)
 ```
 
-**`Physlib.List.mem_eraseIdx_nodup`**, a lemma, [line 48](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L48).
+**`Physlib.List.mem_eraseIdx_nodup`**, a lemma, [line 48](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L48).
 
 ```lean
 lemma mem_eraseIdx_nodup {I : Type} (i : I) :
@@ -47,14 +47,14 @@ lemma mem_eraseIdx_nodup {I : Type} (i : I) :
     obtain ⟨left, right⟩
 ```
 
-**`Physlib.List.insertIdx_eq_take_drop`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L78).
+**`Physlib.List.insertIdx_eq_take_drop`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L78).
 
 ```lean
 lemma insertIdx_eq_take_drop {I : Type} (i : I) : (r : List I) → (n : Fin r.length.succ) →
     List.insertIdx r n i = List.take n r ++ i :: r.drop n
 ```
 
-**`Physlib.List.insertIdx_length_fin`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L89).
+**`Physlib.List.insertIdx_length_fin`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L89).
 
 ```lean
 lemma insertIdx_length_fin {I : Type} (i : I) :
@@ -62,7 +62,7 @@ lemma insertIdx_length_fin {I : Type} (i : I) :
     (List.insertIdx r n i).length = r.length.succ
 ```
 
-**`Physlib.List.insertIdx_getElem_fin`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L99).
+**`Physlib.List.insertIdx_getElem_fin`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L99).
 
 ```lean
 lemma insertIdx_getElem_fin {I : Type} (i : I) :
@@ -70,7 +70,7 @@ lemma insertIdx_getElem_fin {I : Type} (i : I) :
     (List.insertIdx r k i)[(k.succAbove m).val] = r[m.val]
 ```
 
-**`Physlib.List.insertIdx_eraseIdx_fin`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L117).
+**`Physlib.List.insertIdx_eraseIdx_fin`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L117).
 
 ```lean
 lemma insertIdx_eraseIdx_fin {I : Type} :
@@ -78,14 +78,14 @@ lemma insertIdx_eraseIdx_fin {I : Type} :
     (List.eraseIdx r k).insertIdx k r[k] = r
 ```
 
-**`Physlib.List.insertIdx_length_fst_append`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L127).
+**`Physlib.List.insertIdx_length_fst_append`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L127).
 
 ```lean
 lemma insertIdx_length_fst_append {I : Type} (φ : I) : (φs φs' : List I) →
     List.insertIdx (φs ++ φs') φs.length φ = (φs ++ φ :: φs')
 ```
 
-**`Physlib.List.get_eq_insertIdx_succAbove`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L135).
+**`Physlib.List.get_eq_insertIdx_succAbove`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L135).
 
 ```lean
 lemma get_eq_insertIdx_succAbove {I : Type} (i : I) (r : List I) (k : Fin r.length.succ) :
@@ -93,7 +93,7 @@ lemma get_eq_insertIdx_succAbove {I : Type} (i : I) (r : List I) (k : Fin r.leng
     (finCongr (insertIdx_length_fin i r k).symm) ∘ k.succAbove
 ```
 
-**`Physlib.List.take_insert_same`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L141).
+**`Physlib.List.take_insert_same`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L141).
 
 ```lean
 lemma take_insert_same {I : Type} (i : I) :
@@ -101,7 +101,7 @@ lemma take_insert_same {I : Type} (i : I) :
     List.take n (List.insertIdx r n i) = List.take n r
 ```
 
-**`Physlib.List.take_eraseIdx_same`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L150).
+**`Physlib.List.take_eraseIdx_same`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L150).
 
 ```lean
 lemma take_eraseIdx_same {I : Type} :
@@ -109,7 +109,7 @@ lemma take_eraseIdx_same {I : Type} :
     List.take n (List.eraseIdx r n) = List.take n r
 ```
 
-**`Physlib.List.drop_eraseIdx_succ`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L159).
+**`Physlib.List.drop_eraseIdx_succ`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L159).
 
 ```lean
 lemma drop_eraseIdx_succ {I : Type} :
@@ -117,7 +117,7 @@ lemma drop_eraseIdx_succ {I : Type} :
     r[n] :: List.drop n (List.eraseIdx r n) = List.drop n r
 ```
 
-**`Physlib.List.take_insert_gt`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L171).
+**`Physlib.List.take_insert_gt`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L171).
 
 ```lean
 lemma take_insert_gt {I : Type} (i : I) :
@@ -125,7 +125,7 @@ lemma take_insert_gt {I : Type} (i : I) :
     List.take n (List.insertIdx r m i) = List.take n r
 ```
 
-**`Physlib.List.take_insert_let`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L181).
+**`Physlib.List.take_insert_let`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean#L181).
 
 ```lean
 lemma take_insert_let {I : Type} (i : I) :
@@ -139,4 +139,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/List/InsertIdx.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean)
+- [Physlib/Mathematics/ForMathlib/List/InsertIdx.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertIdx.lean)

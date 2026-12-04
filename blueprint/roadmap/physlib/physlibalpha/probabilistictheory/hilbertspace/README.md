@@ -1,6 +1,6 @@
 # HilbertSpace
 
-The folder [PhyslibAlpha/ProbabilisticTheory/HilbertSpace/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ProbabilisticTheory/HilbertSpace): 67 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/ProbabilisticTheory/HilbertSpace/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/HilbertSpace): 67 modules, an article each, in path order with Basic.lean first in its folder.
 
 ## [Measurements in an orthonormal… to Weak-operator spectral measures](part-01/README.md)
 
@@ -9,11 +9,11 @@ The folder [PhyslibAlpha/ProbabilisticTheory/HilbertSpace/](https://github.com/l
 - [Automorphisms of the bounded operators](part-01/dynamics-automorphism.md)
 - [Hamiltonian dynamics](part-01/dynamics-hamiltonian.md)
 - [The joint spectral measure of a commuting family](part-01/jointspectral-basic.md)
-- [Density operators](part-01/state-density.md)
+- [Density operators (PhyslibAlpha)](part-01/state-density.md)
 - [Uncertainty in density-operator states](part-01/state-densityuncertainty.md)
-- [Vector states](part-01/state-vector.md)
+- [Vector states (PhyslibAlpha)](part-01/state-vector.md)
 - [Uncertainty in vector states](part-01/state-vectoruncertainty.md)
-- [Trace-class operators](part-01/traceclass-basic.md)
+- [Trace-class operators (PhyslibAlpha)](part-01/traceclass-basic.md)
 - [The trace-class Banach space](part-01/traceclass-banach.md)
 - [Basis independence of the trace](part-01/traceclass-generalideal.md)
 - [Products of Hilbert–Schmidt operators](part-01/traceclass-generalproduct.md)

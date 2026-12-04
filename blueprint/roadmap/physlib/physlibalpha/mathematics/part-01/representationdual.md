@@ -8,7 +8,7 @@ proof: formalized
 
 # Dual representations on a dual basis
 
-The module `PhyslibAlpha.Mathematics.RepresentationDual`, [PhyslibAlpha/Mathematics/RepresentationDual.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationDual.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.Mathematics.RepresentationDual`, [PhyslibAlpha/Mathematics/RepresentationDual.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationDual.lean): 2 declarations, 2 with a docstring.
 
 > The dual of a representation on a dual basis, and the range of a linear map out of a dual space.
 
@@ -33,7 +33,7 @@ The module `PhyslibAlpha.Mathematics.RepresentationDual`, [PhyslibAlpha/Mathemat
 
 ## A. The dual representation on a dual basis
 
-**`Representation.dual_apply_dualBasis`**, a lemma, [line 53](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationDual.lean#L53).
+**`Representation.dual_apply_dualBasis`**, a lemma, [line 53](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationDual.lean#L53).
 
 > The components of a dual representation on a dual basis: if `ρ g⁻¹` has
 > matrix `M` in the basis `b` (columns indexing the argument), then `ρ.dual g`
@@ -49,7 +49,7 @@ lemma dual_apply_dualBasis {k G V ι : Type*} [CommRing k]
 
 ## B. Maps out of a dual space
 
-**`LinearMap.range_eq_iSup_span_coord`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationDual.lean#L74).
+**`LinearMap.range_eq_iSup_span_coord`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationDual.lean#L74).
 
 > The range of a linear map out of the dual of a space with a finite basis is the join of the
 > lines through its values on the coordinate functionals of the basis.
@@ -67,4 +67,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/RepresentationDual.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationDual.lean)
+- [PhyslibAlpha/Mathematics/RepresentationDual.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationDual.lean)

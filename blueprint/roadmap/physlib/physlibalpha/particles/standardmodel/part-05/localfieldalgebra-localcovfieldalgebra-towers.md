@@ -8,7 +8,7 @@ proof: formalized
 
 # The covariant towers of the Standard Model
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.Towers`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean): 47 declarations, 47 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.Towers`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean): 47 declarations, 47 with a docstring.
 
 > The thirteen covariant towers of the Standard Model in the notation of the classification of
 > invariants, their commutation across sectors, and the algebra they generate.
@@ -45,7 +45,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovField
 > The thirteen covariant towers the theory is written in are the towers of the covariant field
 > algebra of the Standard Model. The field-strength tower is real-linear in its value index.
 
-**`StandardModel.LocalCovFieldAlgebra.covF`**, an abbrev, [line 71](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L71).
+**`StandardModel.LocalCovFieldAlgebra.covF`**, an abbrev, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L71).
 
 > The covariant derivatives `∇_l F_{μν}` of the field strength inside the covariant field
 > algebra of the Standard Model.
@@ -55,7 +55,7 @@ noncomputable abbrev covF {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (μ ν : F
     Module.Dual ℝ GaugeAlgebra →ₗ[ℝ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covH`**, an abbrev, [line 77](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L77).
+**`StandardModel.LocalCovFieldAlgebra.covH`**, an abbrev, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L77).
 
 > The covariant derivatives `∇_l H` of the Higgs field inside the covariant field algebra of the
 > Standard Model.
@@ -65,7 +65,7 @@ noncomputable abbrev covH {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) :
     Module.Dual ℂ HiggsVec →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covBarH`**, an abbrev, [line 83](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L83).
+**`StandardModel.LocalCovFieldAlgebra.covBarH`**, an abbrev, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L83).
 
 > The covariant derivatives `∇_l H̄` of the conjugate Higgs field inside the covariant field
 > algebra of the Standard Model.
@@ -75,7 +75,7 @@ noncomputable abbrev covBarH {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) :
     Module.Dual ℂ (ConjModule HiggsVec) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covD`**, an abbrev, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L89).
+**`StandardModel.LocalCovFieldAlgebra.covD`**, an abbrev, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L89).
 
 > The covariant derivatives of the `i`-th generation down-type quark singlet inside the
 > covariant field algebra of the Standard Model.
@@ -85,7 +85,7 @@ noncomputable abbrev covD (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)
     Module.Dual ℂ DownSinglet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covBarD`**, an abbrev, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L95).
+**`StandardModel.LocalCovFieldAlgebra.covBarD`**, an abbrev, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L95).
 
 > The covariant derivatives of the `i`-th generation conjugate down-type quark singlet inside
 > the covariant field algebra of the Standard Model.
@@ -95,7 +95,7 @@ noncomputable abbrev covBarD (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin
     Module.Dual ℂ (ConjModule DownSinglet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covU`**, an abbrev, [line 101](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L101).
+**`StandardModel.LocalCovFieldAlgebra.covU`**, an abbrev, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L101).
 
 > The covariant derivatives of the `i`-th generation up-type quark singlet inside the covariant
 > field algebra of the Standard Model.
@@ -105,7 +105,7 @@ noncomputable abbrev covU (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)
     Module.Dual ℂ UpSinglet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covBarU`**, an abbrev, [line 107](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L107).
+**`StandardModel.LocalCovFieldAlgebra.covBarU`**, an abbrev, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L107).
 
 > The covariant derivatives of the `i`-th generation conjugate up-type quark singlet inside the
 > covariant field algebra of the Standard Model.
@@ -115,7 +115,7 @@ noncomputable abbrev covBarU (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin
     Module.Dual ℂ (ConjModule UpSinglet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covQ`**, an abbrev, [line 113](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L113).
+**`StandardModel.LocalCovFieldAlgebra.covQ`**, an abbrev, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L113).
 
 > The covariant derivatives of the `i`-th generation quark doublet inside the covariant field
 > algebra of the Standard Model.
@@ -125,7 +125,7 @@ noncomputable abbrev covQ (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)
     Module.Dual ℂ QuarkDoublet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covBarQ`**, an abbrev, [line 119](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L119).
+**`StandardModel.LocalCovFieldAlgebra.covBarQ`**, an abbrev, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L119).
 
 > The covariant derivatives of the `i`-th generation conjugate quark doublet inside the
 > covariant field algebra of the Standard Model.
@@ -135,7 +135,7 @@ noncomputable abbrev covBarQ (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin
     Module.Dual ℂ (ConjModule QuarkDoublet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covL`**, an abbrev, [line 125](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L125).
+**`StandardModel.LocalCovFieldAlgebra.covL`**, an abbrev, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L125).
 
 > The covariant derivatives of the `i`-th generation lepton doublet inside the covariant field
 > algebra of the Standard Model.
@@ -145,7 +145,7 @@ noncomputable abbrev covL (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)
     Module.Dual ℂ LeptonDoubletV →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covBarL`**, an abbrev, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L131).
+**`StandardModel.LocalCovFieldAlgebra.covBarL`**, an abbrev, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L131).
 
 > The covariant derivatives of the `i`-th generation conjugate lepton doublet inside the
 > covariant field algebra of the Standard Model.
@@ -155,7 +155,7 @@ noncomputable abbrev covBarL (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin
     Module.Dual ℂ (ConjModule LeptonDoubletV) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covE`**, an abbrev, [line 137](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L137).
+**`StandardModel.LocalCovFieldAlgebra.covE`**, an abbrev, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L137).
 
 > The covariant derivatives of the `i`-th generation charged-lepton singlet inside the covariant
 > field algebra of the Standard Model.
@@ -165,7 +165,7 @@ noncomputable abbrev covE (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)
     Module.Dual ℂ LeptonSinglet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.covBarE`**, an abbrev, [line 143](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L143).
+**`StandardModel.LocalCovFieldAlgebra.covBarE`**, an abbrev, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L143).
 
 > The covariant derivatives of the `i`-th generation conjugate charged-lepton singlet inside the
 > covariant field algebra of the Standard Model.
@@ -177,7 +177,7 @@ noncomputable abbrev covBarE (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin
 
 ## B. The field strength at a dual vector vanishing on brackets
 
-**`StandardModel.LocalCovFieldAlgebra.covF_comp_perm_of_map_lie`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L157).
+**`StandardModel.LocalCovFieldAlgebra.covF_comp_perm_of_map_lie`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L157).
 
 > At a dual vector vanishing on every bracket, such as the hypercharge coordinate, the
 > field-strength tower is symmetric in its derivative slots, at every order. In the covariant field
@@ -197,7 +197,7 @@ lemma covF_comp_perm_of_map_lie {φ : Module.Dual ℝ GaugeAlgebra}
 > `conjHiggsField_commute`), so it commutes with every tower of another sector. The rules are
 > named as the classification of invariants uses them.
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_H`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L182).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_H`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L182).
 
 > A field-strength tower commutes with a Higgs tower.
 
@@ -208,7 +208,7 @@ lemma F_comm_H {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ Fi
     Commute (covF l μ ν ψ) (covH l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_barH`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L189).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_barH`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L189).
 
 > A field-strength tower commutes with a conjugate Higgs tower.
 
@@ -219,7 +219,7 @@ lemma F_comm_barH {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕
     Commute (covF l μ ν ψ) (covBarH l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_d`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L196).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_d`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L196).
 
 > A field-strength tower commutes with a down-type quark singlet tower.
 
@@ -230,7 +230,7 @@ lemma F_comm_d {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ Fi
     Commute (covF l μ ν ψ) (covD i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_bard`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L203).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_bard`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L203).
 
 > A field-strength tower commutes with a conjugate down-type quark singlet tower.
 
@@ -241,7 +241,7 @@ lemma F_comm_bard {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕
     Commute (covF l μ ν ψ) (covBarD i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_u`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L210).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_u`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L210).
 
 > A field-strength tower commutes with an up-type quark singlet tower.
 
@@ -252,7 +252,7 @@ lemma F_comm_u {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ Fi
     Commute (covF l μ ν ψ) (covU i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_baru`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L217).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_baru`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L217).
 
 > A field-strength tower commutes with a conjugate up-type quark singlet tower.
 
@@ -263,7 +263,7 @@ lemma F_comm_baru {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕
     Commute (covF l μ ν ψ) (covBarU i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_Q`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L224).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_Q`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L224).
 
 > A field-strength tower commutes with a quark doublet tower.
 
@@ -274,7 +274,7 @@ lemma F_comm_Q {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ Fi
     Commute (covF l μ ν ψ) (covQ i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_barQ`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L231).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_barQ`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L231).
 
 > A field-strength tower commutes with a conjugate quark doublet tower.
 
@@ -285,7 +285,7 @@ lemma F_comm_barQ {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕
     Commute (covF l μ ν ψ) (covBarQ i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_L`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L238).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_L`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L238).
 
 > A field-strength tower commutes with a lepton doublet tower.
 
@@ -296,7 +296,7 @@ lemma F_comm_L {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ Fi
     Commute (covF l μ ν ψ) (covL i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_barL`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L245).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_barL`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L245).
 
 > A field-strength tower commutes with a conjugate lepton doublet tower.
 
@@ -307,7 +307,7 @@ lemma F_comm_barL {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕
     Commute (covF l μ ν ψ) (covBarL i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_e`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L252).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_e`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L252).
 
 > A field-strength tower commutes with a charged-lepton singlet tower.
 
@@ -318,7 +318,7 @@ lemma F_comm_e {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ Fi
     Commute (covF l μ ν ψ) (covE i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.F_comm_bare`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L259).
+**`StandardModel.LocalCovFieldAlgebra.F_comm_bare`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L259).
 
 > A field-strength tower commutes with a conjugate charged-lepton singlet tower.
 
@@ -329,7 +329,7 @@ lemma F_comm_bare {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕
     Commute (covF l μ ν ψ) (covBarE i l' φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_d`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L266).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_d`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L266).
 
 > A Higgs tower commutes with a down-type quark singlet tower.
 
@@ -340,7 +340,7 @@ lemma H_comm_d {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covD i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_bard`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L273).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_bard`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L273).
 
 > A Higgs tower commutes with a conjugate down-type quark singlet tower.
 
@@ -351,7 +351,7 @@ lemma H_comm_bard {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covBarD i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_u`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L280).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_u`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L280).
 
 > A Higgs tower commutes with an up-type quark singlet tower.
 
@@ -362,7 +362,7 @@ lemma H_comm_u {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covU i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_baru`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L287).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_baru`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L287).
 
 > A Higgs tower commutes with a conjugate up-type quark singlet tower.
 
@@ -373,7 +373,7 @@ lemma H_comm_baru {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covBarU i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_Q`**, a lemma, [line 294](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L294).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_Q`**, a lemma, [line 294](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L294).
 
 > A Higgs tower commutes with a quark doublet tower.
 
@@ -384,7 +384,7 @@ lemma H_comm_Q {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covQ i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_barQ`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L301).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_barQ`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L301).
 
 > A Higgs tower commutes with a conjugate quark doublet tower.
 
@@ -395,7 +395,7 @@ lemma H_comm_barQ {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covBarQ i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_L`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L308).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_L`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L308).
 
 > A Higgs tower commutes with a lepton doublet tower.
 
@@ -406,7 +406,7 @@ lemma H_comm_L {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covL i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_barL`**, a lemma, [line 315](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L315).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_barL`**, a lemma, [line 315](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L315).
 
 > A Higgs tower commutes with a conjugate lepton doublet tower.
 
@@ -417,7 +417,7 @@ lemma H_comm_barL {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covBarL i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_e`**, a lemma, [line 322](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L322).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_e`**, a lemma, [line 322](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L322).
 
 > A Higgs tower commutes with a charged-lepton singlet tower.
 
@@ -428,7 +428,7 @@ lemma H_comm_e {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covE i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.H_comm_bare`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L329).
+**`StandardModel.LocalCovFieldAlgebra.H_comm_bare`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L329).
 
 > A Higgs tower commutes with a conjugate charged-lepton singlet tower.
 
@@ -439,7 +439,7 @@ lemma H_comm_bare {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covH l φ) (covBarE i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_d`**, a lemma, [line 336](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L336).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_d`**, a lemma, [line 336](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L336).
 
 > A conjugate Higgs tower commutes with a down-type quark singlet tower.
 
@@ -450,7 +450,7 @@ lemma barH_comm_d {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covBarH l φ) (covD i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_bard`**, a lemma, [line 343](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L343).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_bard`**, a lemma, [line 343](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L343).
 
 > A conjugate Higgs tower commutes with a conjugate down-type quark singlet tower.
 
@@ -461,7 +461,7 @@ lemma barH_comm_bard {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covBarH l φ) (covBarD i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_u`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L350).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_u`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L350).
 
 > A conjugate Higgs tower commutes with an up-type quark singlet tower.
 
@@ -472,7 +472,7 @@ lemma barH_comm_u {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covBarH l φ) (covU i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_baru`**, a lemma, [line 357](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L357).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_baru`**, a lemma, [line 357](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L357).
 
 > A conjugate Higgs tower commutes with a conjugate up-type quark singlet tower.
 
@@ -483,7 +483,7 @@ lemma barH_comm_baru {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covBarH l φ) (covBarU i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_Q`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L364).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_Q`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L364).
 
 > A conjugate Higgs tower commutes with a quark doublet tower.
 
@@ -494,7 +494,7 @@ lemma barH_comm_Q {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covBarH l φ) (covQ i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_barQ`**, a lemma, [line 371](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L371).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_barQ`**, a lemma, [line 371](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L371).
 
 > A conjugate Higgs tower commutes with a conjugate quark doublet tower.
 
@@ -505,7 +505,7 @@ lemma barH_comm_barQ {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covBarH l φ) (covBarQ i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_L`**, a lemma, [line 378](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L378).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_L`**, a lemma, [line 378](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L378).
 
 > A conjugate Higgs tower commutes with a lepton doublet tower.
 
@@ -516,7 +516,7 @@ lemma barH_comm_L {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covBarH l φ) (covL i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_barL`**, a lemma, [line 385](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L385).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_barL`**, a lemma, [line 385](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L385).
 
 > A conjugate Higgs tower commutes with a conjugate lepton doublet tower.
 
@@ -527,7 +527,7 @@ lemma barH_comm_barL {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covBarH l φ) (covBarL i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_e`**, a lemma, [line 392](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L392).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_e`**, a lemma, [line 392](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L392).
 
 > A conjugate Higgs tower commutes with a charged-lepton singlet tower.
 
@@ -538,7 +538,7 @@ lemma barH_comm_e {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     Commute (covBarH l φ) (covE i l' φ')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barH_comm_bare`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L399).
+**`StandardModel.LocalCovFieldAlgebra.barH_comm_bare`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L399).
 
 > A conjugate Higgs tower commutes with a conjugate charged-lepton singlet tower.
 
@@ -551,7 +551,7 @@ lemma barH_comm_bare {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
 
 ## D. The field algebra
 
-**`StandardModel.LocalCovFieldAlgebra.fieldAlgebra`**, a def, [line 414](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L414).
+**`StandardModel.LocalCovFieldAlgebra.fieldAlgebra`**, a def, [line 414](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean#L414).
 
 > The algebra generated by all the covariant fields of the Standard Model, the
 > covariant-derivative towers of the field strength, of the Higgs and its conjugate, and of
@@ -567,4 +567,4 @@ noncomputable def fieldAlgebra : Subalgebra ℂ fieldData.LocalCovFieldAlgebra
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Towers.lean)

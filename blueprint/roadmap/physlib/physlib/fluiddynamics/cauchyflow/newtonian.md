@@ -8,7 +8,7 @@ proof: formalized
 
 # Newtonian stress law for Cauchy flows
 
-The module `Physlib.FluidDynamics.CauchyFlow.Newtonian`, [Physlib/FluidDynamics/CauchyFlow/Newtonian.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/FluidDynamics/CauchyFlow/Newtonian.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.FluidDynamics.CauchyFlow.Newtonian`, [Physlib/FluidDynamics/CauchyFlow/Newtonian.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/CauchyFlow/Newtonian.lean): 1 declaration, 1 with a docstring.
 
 ## i. Overview
 
@@ -24,7 +24,7 @@ The module `Physlib.FluidDynamics.CauchyFlow.Newtonian`, [Physlib/FluidDynamics/
 
 ## A. Newtonian Cauchy flows
 
-**`FluidDynamics.CauchyFlow.IsNewtonian`**, a def, [line 44](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/FluidDynamics/CauchyFlow/Newtonian.lean#L44).
+**`FluidDynamics.CauchyFlow.IsNewtonian`**, a def, [line 44](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/CauchyFlow/Newtonian.lean#L44).
 
 > A Cauchy flow is Newtonian when its stress tensor has the Newtonian constitutive form.
 
@@ -41,4 +41,4 @@ def IsNewtonian
 
 ## Sources
 
-- [Physlib/FluidDynamics/CauchyFlow/Newtonian.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/FluidDynamics/CauchyFlow/Newtonian.lean)
+- [Physlib/FluidDynamics/CauchyFlow/Newtonian.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/CauchyFlow/Newtonian.lean)

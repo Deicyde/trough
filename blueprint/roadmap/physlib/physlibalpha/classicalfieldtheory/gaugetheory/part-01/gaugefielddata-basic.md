@@ -8,7 +8,7 @@ proof: formalized
 
 # The field data of a gauge theory
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean): 6 declarations, 6 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean): 6 declarations, 6 with a docstring.
 
 > The matter content of a gauge theory, its fermionic and bosonic species over a gauge group.
 
@@ -73,7 +73,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic`,
 > factor. A single datum lets the sibling files assemble the species into one fermionic and one
 > bosonic matter field and keeps the statistic of each family explicit.
 
-**`GaugeFieldData`**, a structure, [line 109](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L109).
+**`GaugeFieldData`**, a structure, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L109).
 
 > The field data of a gauge theory. Over a global gauge group `G`, it records a finite
 > family of fermionic species and a finite family of bosonic species, each given by a
@@ -132,7 +132,7 @@ structure GaugeFieldData {κ : Type} [Fintype κ] [DecidableEq κ] (G : GlobalGa
 > `G.lieSubalgebra` is what makes `Module.Dual ℝ G.lieSubalgebra` the span of the adjoint components,
 > so that these generators really are the `A_μ^a`.
 
-**`GaugeFieldData.FermionValue`**, an abbrev, [line 158](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L158).
+**`GaugeFieldData.FermionValue`**, an abbrev, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L158).
 
 > The value space of a fermionic species.
 
@@ -140,7 +140,7 @@ structure GaugeFieldData {κ : Type} [Fintype κ] [DecidableEq κ] (G : GlobalGa
 abbrev FermionValue (i : T.FermionSpecies) : Type
 ```
 
-**`GaugeFieldData.BosonValue`**, an abbrev, [line 161](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L161).
+**`GaugeFieldData.BosonValue`**, an abbrev, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L161).
 
 > The value space of a bosonic species.
 
@@ -157,7 +157,7 @@ abbrev BosonValue (j : T.BosonSpecies) : Type
 > condition where it needs it, and the descent of invariants assumes the group condition, which
 > implies it.
 
-**`GaugeFieldData.GaugeLorentzCommute`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L180).
+**`GaugeFieldData.GaugeLorentzCommute`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L180).
 
 > The gauge and Lorentz representations of every species of the datum commute.
 
@@ -165,7 +165,7 @@ abbrev BosonValue (j : T.BosonSpecies) : Type
 def GaugeLorentzCommute : Prop
 ```
 
-**`GaugeFieldData.GaugeLorentzCompatible`**, a def, [line 185](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L185).
+**`GaugeFieldData.GaugeLorentzCompatible`**, a def, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L185).
 
 > The infinitesimal gauge action of every species of the datum commutes with its Lorentz
 > representation.
@@ -174,7 +174,7 @@ def GaugeLorentzCommute : Prop
 def GaugeLorentzCompatible : Prop
 ```
 
-**`GaugeFieldData.GaugeLorentzCommute.gaugeLorentzCompatible`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L191).
+**`GaugeFieldData.GaugeLorentzCommute.gaugeLorentzCompatible`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean#L191).
 
 > If the gauge and Lorentz representations of every species commute, so do the
 > infinitesimal gauge actions and the Lorentz representations.
@@ -190,4 +190,4 @@ lemma GaugeLorentzCommute.gaugeLorentzCompatible (h : T.GaugeLorentzCommute) :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/Basic.lean)

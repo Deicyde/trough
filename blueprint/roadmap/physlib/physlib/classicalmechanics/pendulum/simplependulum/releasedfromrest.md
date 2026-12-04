@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: ClassicalMechanics.SimplePendulum.inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero, ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero, ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero', ClassicalMechanics.SimplePendulum.releasedFromRest, ClassicalMechanics.SimplePendulum.releasedFromRest_eq, ClassicalMechanics.SimplePendulum.releasedFromRest_at_zero, ClassicalMechanics.SimplePendulum.releasedFromRest_velocity_at_zero, ClassicalMechanics.SimplePendulum.releasedFromRest_linearizedEquationOfMotion
+lean: ClassicalMechanics.SimplePendulum.inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero, ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero, ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero', ClassicalMechanics.SimplePendulum.abs_angle_le_abs_initial_of_isSolution_of_deriv_zero, ClassicalMechanics.SimplePendulum.deriv_eq_zero_iff_abs_angle_eq_abs_initial, ClassicalMechanics.SimplePendulum.releasedFromRest, ClassicalMechanics.SimplePendulum.releasedFromRest_eq, ClassicalMechanics.SimplePendulum.releasedFromRest_at_zero
 statement: formalized
 proof: formalized
 ---
 
 # The simple pendulum released from rest
 
-The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest`, [Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean): 9 declarations, 9 with a docstring.
+The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest`, [Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean): 11 declarations, 11 with a docstring.
 
 ## i. Overview
 
@@ -21,13 +21,9 @@ The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest`
 > argument (Landau & Lifshitz, §11, Problem 1) starts from the energy first integral: multiplying
 > the equation of motion by the angular velocity and integrating once, using energy conservation,
 > gives `θ̇² = (2g/ℓ)(cos θ - cos θ₀)` along a solution released from rest at the angle `θ₀`. That
-> quadrature is proved here. It is purely algebraic — a rearrangement of
-> `SimplePendulum.energy_conservation_of_equationOfMotion'` together with the initial data of a
-> motion released from rest — and does not yet touch the harder analytic content of the classical
-> argument: the quarter period as a first hitting time, the further substitution turning the
-> quadrature into `SimplePendulum.periodFormula`, and the identification of the resulting period
-> with a genuine (globally defined) solution. Those remain open; see the module docstring of
-> `PeriodFormula` for the full list of milestones.
+> identity follows from energy conservation and the initial data. When `|θ₀| < π`, it combines
+> with continuity to show that `|θ| ≤ |θ₀|` at all times, with equality exactly when the angular
+> velocity vanishes. See the module docstring of `PeriodFormula` for the remaining milestones.
 >
 > For the small-angle approximation, this module also records the linearized motion released from
 > rest, the cosine `θ₀ cos (ω t)`: its identification with the small-angle trajectory of the
@@ -44,6 +40,10 @@ The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest`
 >   moment of inertia cancelled, `θ̇² = 2 ω² (cos θ - cos θ₀)`.
 > - `SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'`: the classical form,
 >   `θ̇² = (2 g / ℓ) (cos θ - cos θ₀)`.
+> - `SimplePendulum.abs_angle_le_abs_initial_of_isSolution_of_deriv_zero` bounds the absolute angle
+>   by its initial value when `|θ₀| < π`.
+> - `SimplePendulum.deriv_eq_zero_iff_abs_angle_eq_abs_initial` characterizes zero angular velocity
+>   by equality in that bound.
 > - `SimplePendulum.releasedFromRest` is the small-angle motion released from rest at angle `θ₀`,
 >   the cosine `θ₀ cos (ω t)`, identified with the small-angle trajectory of the corresponding
 >   initial data by `releasedFromRest_eq`, with its initial data recorded by
@@ -59,7 +59,9 @@ The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest`
 > - The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.SmallAngle`, for the small-angle
 >   approximation and its solution theory, of which section B is a specialization.
 
-## A. The energy first integral of a motion released from rest
+## A. The nonlinear motion released from rest
+
+### A.1. The energy first integral
 
 > A solution released from rest at the angle `θ₀` has, at the initial instant, vanishing kinetic
 > energy and potential energy `m g ℓ (1 - cos θ₀)`; by energy conservation this total is carried
@@ -67,7 +69,7 @@ The module `Physlib.ClassicalMechanics.Pendulum.SimplePendulum.ReleasedFromRest`
 > The computation is the same rearrangement used throughout `SimplePendulum.Basic`, so no new
 > analytic input is needed here, only the two special values of the energy at time `0`.
 
-**`ClassicalMechanics.SimplePendulum.inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L99).
+**`ClassicalMechanics.SimplePendulum.inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L107).
 
 > Along a solution of the simple pendulum with `θ 0 0 = θ₀` and released from rest,
 > `∂ₜ θ 0 = 0`, the energy first integral holds at every instant in the form
@@ -83,7 +85,7 @@ lemma inertia_mul_sq_deriv_eq_of_isSolution_of_deriv_zero
     S.inertia * (∂ₜ θ t 0) ^ 2 = 2 * (S.m * S.g * S.ℓ) * (Real.cos (θ t 0) - Real.cos θ₀)
 ```
 
-**`ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L112).
+**`ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L120).
 
 > Along a solution of the simple pendulum with `θ 0 0 = θ₀` and released from rest,
 > `∂ₜ θ 0 = 0`, the energy first integral holds with the mass cancelled,
@@ -96,7 +98,7 @@ lemma sq_deriv_eq_of_isSolution_of_deriv_zero
     (∂ₜ θ t 0) ^ 2 = 2 * S.ω ^ 2 * (Real.cos (θ t 0) - Real.cos θ₀)
 ```
 
-**`ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L124).
+**`ClassicalMechanics.SimplePendulum.sq_deriv_eq_of_isSolution_of_deriv_zero'`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L132).
 
 > Along a solution of the simple pendulum with `θ 0 0 = θ₀` and released from rest,
 > `∂ₜ θ 0 = 0`, the energy first integral in the classical `g / ℓ` form:
@@ -109,6 +111,36 @@ lemma sq_deriv_eq_of_isSolution_of_deriv_zero'
     (∂ₜ θ t 0) ^ 2 = 2 * (S.g / S.ℓ) * (Real.cos (θ t 0) - Real.cos θ₀)
 ```
 
+### A.2. Amplitude bound and turning points
+
+> Below the inverted position, the initial energy is smaller than the potential energy at either
+> angle `±π`. By continuity the angle stays in `(-π, π)`. On this interval the cosine decreases
+> as the absolute angle increases, so the first integral bounds the absolute angle by its initial
+> value and determines when the angular velocity vanishes.
+
+**`ClassicalMechanics.SimplePendulum.abs_angle_le_abs_initial_of_isSolution_of_deriv_zero`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L151).
+
+> A nonlinear pendulum released from rest at an absolute angle less than `π` stays within
+> its initial amplitude.
+
+```lean
+lemma abs_angle_le_abs_initial_of_isSolution_of_deriv_zero
+    {θ : Time → EuclideanSpace ℝ (Fin 1)} {θ₀ : ℝ} (h : S.IsSolution θ) (hx0 : θ 0 0 = θ₀)
+    (hv0 : ∂ₜ θ 0 = 0) (hθ₀ : |θ₀| < π) (t : Time) : |θ t 0| ≤ |θ₀|
+```
+
+**`ClassicalMechanics.SimplePendulum.deriv_eq_zero_iff_abs_angle_eq_abs_initial`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L180).
+
+> For a nonlinear pendulum released from rest at an absolute angle less than `π`, the angular
+> velocity vanishes exactly when the absolute angle equals its initial value.
+
+```lean
+lemma deriv_eq_zero_iff_abs_angle_eq_abs_initial
+    {θ : Time → EuclideanSpace ℝ (Fin 1)} {θ₀ : ℝ} (h : S.IsSolution θ) (hx0 : θ 0 0 = θ₀)
+    (hv0 : ∂ₜ θ 0 = 0) (hθ₀ : |θ₀| < π) (t : Time) :
+    ∂ₜ θ t 0 = 0 ↔ |θ t 0| = |θ₀|
+```
+
 ## B. The linearized motion released from rest
 
 > The classical small-angle experiment: the pendulum is displaced to an angle `θ₀` and released
@@ -119,7 +151,7 @@ lemma sq_deriv_eq_of_isSolution_of_deriv_zero'
 
 ### B.1. The motion and its identification with the small-angle trajectory
 
-**`ClassicalMechanics.SimplePendulum.releasedFromRest`**, a def, [line 150](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L150).
+**`ClassicalMechanics.SimplePendulum.releasedFromRest`**, a def, [line 216](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L216).
 
 > The small-angle motion of the pendulum released from rest at initial angle `θ₀`: the
 > cosine `θ₀ cos (ω t)` of angular frequency `ω`.
@@ -128,7 +160,7 @@ lemma sq_deriv_eq_of_isSolution_of_deriv_zero'
 noncomputable def releasedFromRest (θ₀ : ℝ) : Time → EuclideanSpace ℝ (Fin 1)
 ```
 
-**`ClassicalMechanics.SimplePendulum.releasedFromRest_eq`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L155).
+**`ClassicalMechanics.SimplePendulum.releasedFromRest_eq`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L221).
 
 > The motion released from rest at angle `θ₀` is the small-angle trajectory of the initial
 > conditions with initial angle `θ₀` and zero initial angular velocity.
@@ -140,7 +172,7 @@ lemma releasedFromRest_eq (θ₀ : ℝ) :
 
 ### B.2. Initial data and dynamics
 
-**`ClassicalMechanics.SimplePendulum.releasedFromRest_at_zero`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L170).
+**`ClassicalMechanics.SimplePendulum.releasedFromRest_at_zero`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L236).
 
 > At time `0` the motion released from rest at angle `θ₀` is at the angle `θ₀`.
 
@@ -149,7 +181,7 @@ lemma releasedFromRest_at_zero (θ₀ : ℝ) :
     S.releasedFromRest θ₀ 0 = EuclideanSpace.single 0 θ₀
 ```
 
-**`ClassicalMechanics.SimplePendulum.releasedFromRest_velocity_at_zero`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L177).
+**`ClassicalMechanics.SimplePendulum.releasedFromRest_velocity_at_zero`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L243).
 
 > The motion released from rest at angle `θ₀` is genuinely released from rest: its angular
 > velocity at time `0` vanishes.
@@ -158,7 +190,7 @@ lemma releasedFromRest_at_zero (θ₀ : ℝ) :
 lemma releasedFromRest_velocity_at_zero (θ₀ : ℝ) : ∂ₜ (S.releasedFromRest θ₀) 0 = 0
 ```
 
-**`ClassicalMechanics.SimplePendulum.releasedFromRest_linearizedEquationOfMotion`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L183).
+**`ClassicalMechanics.SimplePendulum.releasedFromRest_linearizedEquationOfMotion`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L249).
 
 > The motion released from rest at angle `θ₀` satisfies the linearized equation of
 > motion.
@@ -168,7 +200,7 @@ lemma releasedFromRest_linearizedEquationOfMotion (θ₀ : ℝ) :
     S.LinearizedEquationOfMotion (S.releasedFromRest θ₀)
 ```
 
-**`ClassicalMechanics.SimplePendulum.releasedFromRest_periodic`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L190).
+**`ClassicalMechanics.SimplePendulum.releasedFromRest_periodic`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean#L256).
 
 > The motion released from rest at angle `θ₀` is periodic with the small-angle period: after
 > each time `2π √(ℓ/g)` the motion returns to the angle `θ₀` with zero angular velocity.
@@ -184,4 +216,4 @@ lemma releasedFromRest_periodic (θ₀ : ℝ) :
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean)
+- [Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean)

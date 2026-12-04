@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "PhyslibAlpha/Mathematics/AlgebraGeneration.lean",
@@ -716,6 +716,246 @@
      "line": 69,
      "doc": "An average of numbers bounded by `A`, with weight at least `1 - θ` on the `i`-th number, is\nwithin `2 * A * θ` of it.",
      "statement": "lemma abs_sum_mul_sub_le {ι : Type*} [Fintype ι] [DecidableEq ι] {q c : ι → ℝ}\n    (hq0 : ∀ l, 0 ≤ q l) (hq1 : ∑ l, q l = 1) (i : ι) {θ A : ℝ} (hqi : 1 - θ ≤ q i)\n    (hc : ∀ l, |c l| ≤ A) : |∑ l, c l * q l - c i| ≤ 2 * A * θ",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean",
+   "module": "PhyslibAlpha.Mathematics.Analysis.SecondDifference",
+   "title": "The symmetric second difference",
+   "doc": "The symmetric second difference of a real profile, and its Taylor limits: at a fixed centre for\n`C^2` profiles, and along refinements whose sampled sites move.\n\n## i. Overview\n\nThe symmetric second difference `(φ (x + h) - 2 φ x + φ (x - h)) / h^2` is the standard finite\ndifference approximation of the second derivative. For a `C^2` profile it tends to the second\nderivative at the centre as the step tends to zero, and the same limit holds along any family of\ncentres tending to the centre with steps tending to zero, with no relation between the rate of the\ncentre and the spacing. The general statement takes an arbitrary centre family `xk` tending to `x`,\nand the proof applies the Lagrange remainder form of Taylor's theorem at each moving centre and\nuses continuity of the second derivative. The fixed-centre statement is the constant-centre case.\n\nThese statements are pure analysis; the sampled residual of the AQUAL discrete action is the\napplication that motivates them.\n\n## ii. Key results\n\n- `secondDifference` : the symmetric second difference of a profile.\n- `secondDifference_tendsto_of_tendsto_site` : the limit along any family of centres tending\n  to `x` and steps tending to zero.\n- `secondDifference_tendsto` : the `C^2` Taylor limit at a fixed centre.\n\n## iii. Table of contents\n\n- A. The symmetric second difference\n- B. The Taylor limits\n\n## iv. References\n\n* J. D. Bekenstein, *Relativistic Gravitation Theory for the Modified Newtonian Dynamics\n  Paradigm* (2004), §II.1, Eqs. (2)–(3), for the continuum AQUAL Lagrangian and field equation.\n  (https://arxiv.org/html/astro-ph/0403694#S2.SS1) [ref: Bekenstein2004]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 59,
+     "text": "## A. The symmetric second difference"
+    },
+    {
+     "line": 65,
+     "text": "## B. The Taylor limits"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GeneralRelativity.secondDifference",
+     "kind": "def",
+     "line": 62,
+     "doc": "The symmetric second difference of a profile.",
+     "statement": "noncomputable def secondDifference (φ : ℝ → ℝ) (x h : ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.secondDifference_tendsto_of_tendsto_site",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "The symmetric second difference of a `C^2` profile tends to the second derivative at the\ncentre, along any family of centres `xk` tending to `x` and any steps `h` tending to zero. The\nproof uses Taylor's theorem with the Lagrange remainder at each moving centre, so no relation\nbetween the rate of the centre and the spacing is needed.",
+     "statement": "lemma secondDifference_tendsto_of_tendsto_site (φ : ℝ → ℝ) (hφ : ContDiff ℝ 2 φ)\n    {ι : Type*} {l : Filter ι} {x : ℝ} (xk h : ι → ℝ)\n    (hh : Filter.Tendsto h l (nhdsWithin (0 : ℝ) ({0}ᶜ)))\n    (hx : Filter.Tendsto xk l (nhds x)) :\n    Filter.Tendsto (fun k => secondDifference φ (xk k) (h k)) l (nhds (deriv (deriv φ) x))",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.secondDifference_tendsto",
+     "kind": "lemma",
+     "line": 184,
+     "doc": "The symmetric second difference of a `C^2` profile tends to the second\nderivative at the centre.  This is Taylor's theorem at order two.",
+     "statement": "lemma secondDifference_tendsto (φ : ℝ → ℝ) (hφ : ContDiff ℝ 2 φ) (x : ℝ) :\n    Filter.Tendsto (fun h : ℝ => secondDifference φ x h)\n      (nhdsWithin (0 : ℝ) ({0}ᶜ)) (nhds (deriv (deriv φ) x))",
+     "sorry": false
+    }
+   ],
+   "private": 2,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean",
+   "module": "PhyslibAlpha.Mathematics.Calculus.CoordDeriv",
+   "title": "Coordinate partial derivatives",
+   "doc": "Coordinate-axis partial derivatives `coordDeriv μ f x` on `Fin n → ℝ`, with algebraic and\nregularity API and Schwarz mixed-derivative symmetry.\n\n## i. Overview\n\nOn a coordinate chart `Fin n → ℝ`, `CoordinateCurvature.coordDeriv μ f x` is Mathlib's line\nderivative `lineDeriv ℝ f x (Pi.single μ 1)`: the derivative of the single-variable slice\n`s ↦ f (Function.update x μ s)` at `x μ`. This module supplies the slice form of that derivative,\nlinearity, the quotient rule, neighbourhood congruence, `C³ → C²` regularity of coordinate\nderivatives and Schwarz symmetry.\n\n## ii. Key results\n\n- `CoordinateCurvature.coordDeriv` : coordinate partial derivative `∂_μ f(x)`, Mathlib's line\n  derivative along the coordinate direction `Pi.single μ 1`.\n- `CoordinateCurvature.coordDeriv_eq_deriv_update` : the coordinate derivative as the derivative\n  of the single-variable slice.\n- `CoordinateCurvature.coordDeriv_eq_fderiv` : directional Fréchet-derivative form.\n- `CoordinateCurvature.coordDeriv_congr_nhds` : agreement on a neighbourhood.\n- `CoordinateCurvature.coordDeriv_comm` : Schwarz mixed-derivative symmetry.\n- `CoordinateCurvature.contDiffAt_coordDeriv` : a `C³` field has `C²` coordinate derivatives.\n- `CoordinateCurvature.coordDeriv_differentiableAt` : a `C²` field has differentiable coordinate\n  derivatives.\n- `CoordinateCurvature.hasDerivAt_sin_sq` : the derivative of the trigonometric slice\n  `t ↦ sin² t`.\n- `CoordinateCurvature.coordDeriv_add`, `CoordinateCurvature.coordDeriv_mul`,\n  `CoordinateCurvature.coordDeriv_div`, `CoordinateCurvature.coordDeriv_neg` : the\n  algebraic rules.\n\n## iii. Table of contents\n\n- A. Coordinate partial derivatives and derivative API\n\n## iv. References\n\n* R. M. Wald, *General Relativity* (1984), Ch. 3 (Sec. 3.1). [ref: wald_1984_general_relativity]\n* C. W. Misner, K. S. Thorne, and J. A. Wheeler, *Gravitation* (1973), Ch. 8 & Ch. 13.\n  [ref: mtw_1973_gravitation]\n* S. M. Carroll, *Lecture Notes on General Relativity* (1997), Ch. 3 (Sec. 3.1)\n  (https://arxiv.org/pdf/gr-qc/9712019#page=57). [ref: Carroll1997]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 70,
+     "text": "## A. Coordinate partial derivatives and derivative API\n\nCoordinate partial derivatives along basis axes `μ : Fin n` evaluate directional derivatives\n`∂_μ f(x)` and preserve `C³ → C²` regularity and mixed-derivative symmetry."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv",
+     "kind": "def",
+     "line": 82,
+     "doc": "The partial derivative of a scalar field along a coordinate axis: Mathlib's line derivative\nalong the coordinate direction `Pi.single μ 1`, i.e. the derivative of the single-variable slice\n`s ↦ f (Function.update x μ s)` at `x μ`.",
+     "statement": "noncomputable def coordDeriv {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_eq_deriv_update",
+     "kind": "lemma",
+     "line": 87,
+     "doc": "The coordinate derivative is the derivative of the single-variable slice\n`s ↦ f (Function.update x μ s)` at `x μ`.",
+     "statement": "lemma coordDeriv_eq_deriv_update {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) :\n    coordDeriv μ f x = deriv (fun s : ℝ => f (Function.update x μ s)) (x μ)",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_of_hasDerivAt",
+     "kind": "lemma",
+     "line": 101,
+     "doc": "If the coordinate slice `s ↦ f (Function.update x μ s)` has derivative `d` at `x μ`, then\n`coordDeriv μ f x = d`.",
+     "statement": "lemma coordDeriv_of_hasDerivAt {n : ℕ} (μ : Fin n) {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} {d : ℝ}\n    (h : HasDerivAt (fun s => f (Function.update x μ s)) d (x μ)) :\n    coordDeriv μ f x = d",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_const_slice",
+     "kind": "lemma",
+     "line": 108,
+     "doc": "If the coordinate slice `s ↦ f (Function.update x μ s)` is constant, then `coordDeriv μ f x`\nvanishes.",
+     "statement": "lemma coordDeriv_const_slice {n : ℕ} (μ : Fin n) {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (c : ℝ)\n    (h : ∀ s, f (Function.update x μ s) = c) :\n    coordDeriv μ f x = 0",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_const",
+     "kind": "lemma",
+     "line": 115,
+     "doc": "The coordinate partial derivative of a constant field vanishes.",
+     "statement": "lemma coordDeriv_const {n : ℕ} (μ : Fin n) (c : ℝ) (x : Fin n → ℝ) :\n    coordDeriv μ (fun _ => c) x = 0",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_congr",
+     "kind": "lemma",
+     "line": 121,
+     "doc": "`coordDeriv` depends only on the pointwise values of the field.",
+     "statement": "lemma coordDeriv_congr {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (h : ∀ y, f y = g y) : coordDeriv μ f x = coordDeriv μ g x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_eq_of_slice_eq",
+     "kind": "lemma",
+     "line": 128,
+     "doc": "`coordDeriv` along `μ` equals the ordinary derivative of the slice, once the\nslice is rewritten to a single-variable function `g`.",
+     "statement": "lemma coordDeriv_eq_of_slice_eq {n : ℕ} {μ : Fin n} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ}\n    {g : ℝ → ℝ} (h : (fun s => f (Function.update x μ s)) = g) :\n    coordDeriv μ f x = deriv g (x μ)",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_congr_nhds",
+     "kind": "lemma",
+     "line": 134,
+     "doc": "Agreement of partial derivatives for locally equal functions on a neighborhood of `x`.",
+     "statement": "lemma coordDeriv_congr_nhds {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hfg : f =ᶠ[nhds x] g) : coordDeriv μ f x = coordDeriv μ g x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_eq_fderiv",
+     "kind": "lemma",
+     "line": 140,
+     "doc": "Partial derivative along axis `μ` equals directional Fréchet derivative along\n`Pi.single μ 1`.",
+     "statement": "lemma coordDeriv_eq_fderiv {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} {μ : Fin n}\n    (hf : DifferentiableAt ℝ f x) :\n    coordDeriv μ f x = fderiv ℝ f x (Pi.single μ 1)",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_comm",
+     "kind": "lemma",
+     "line": 147,
+     "doc": "Schwarz symmetry of mixed second coordinate partial derivatives for `ContDiffAt ℝ 2`\nfields.",
+     "statement": "lemma coordDeriv_comm {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ ν : Fin n)\n    (hf : ContDiffAt ℝ 2 f x) :\n    coordDeriv μ (coordDeriv ν f) x = coordDeriv ν (coordDeriv μ f) x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_add",
+     "kind": "lemma",
+     "line": 177,
+     "doc": "Linearity of `coordDeriv` under pointwise addition of differentiable coordinate slices.",
+     "statement": "lemma coordDeriv_add {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) :\n    coordDeriv μ (fun y => f y + g y) x = coordDeriv μ f x + coordDeriv μ g x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_sub",
+     "kind": "lemma",
+     "line": 185,
+     "doc": "Linearity of `coordDeriv` under pointwise subtraction of differentiable coordinate slices.",
+     "statement": "lemma coordDeriv_sub {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) :\n    coordDeriv μ (fun y => f y - g y) x = coordDeriv μ f x - coordDeriv μ g x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_const_mul",
+     "kind": "lemma",
+     "line": 193,
+     "doc": "Linearity of `coordDeriv` under constant scalar multiplication.",
+     "statement": "lemma coordDeriv_const_mul {n : ℕ} (μ : Fin n) (c : ℝ) {f : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ) :\n    coordDeriv μ (fun y => c * f y) x = c * coordDeriv μ f x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_sum",
+     "kind": "lemma",
+     "line": 199,
+     "doc": "Linearity of `coordDeriv` over finite `Fin m` sums of differentiable slices.",
+     "statement": "lemma coordDeriv_sum {n m : ℕ} (μ : Fin n) (F : Fin m → (Fin n → ℝ) → ℝ) (x : Fin n → ℝ)\n    (hF : ∀ k, DifferentiableAt ℝ (fun s => F k (Function.update x μ s)) (x μ)) :\n    coordDeriv μ (fun y => ∑ k : Fin m, F k y) x = ∑ k : Fin m, coordDeriv μ (F k) x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.contDiffAt_coordDeriv",
+     "kind": "lemma",
+     "line": 209,
+     "doc": "A `C³` scalar field has `C²` coordinate partial derivatives.",
+     "statement": "lemma contDiffAt_coordDeriv {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ : Fin n)\n    (hf : ContDiffAt ℝ 3 f x) : ContDiffAt ℝ 2 (coordDeriv μ f) x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_differentiableAt",
+     "kind": "lemma",
+     "line": 221,
+     "doc": "A `C²` scalar field has differentiable coordinate partial derivatives.",
+     "statement": "lemma coordDeriv_differentiableAt {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ : Fin n)\n    (hf : ContDiffAt ℝ 2 f x) :\n    DifferentiableAt ℝ (fun y => coordDeriv μ f y) x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_neg",
+     "kind": "lemma",
+     "line": 233,
+     "doc": "The coordinate derivative of a negated field is the negation of its coordinate\nderivative.",
+     "statement": "lemma coordDeriv_neg {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) :\n    coordDeriv μ (fun y => -f y) x = -coordDeriv μ f x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_mul",
+     "kind": "lemma",
+     "line": 240,
+     "doc": "Leibniz rule for `coordDeriv` under pointwise multiplication of differentiable\nslices.",
+     "statement": "lemma coordDeriv_mul {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) :\n    coordDeriv μ (fun y => f y * g y) x =\n      coordDeriv μ f x * g x + f x * coordDeriv μ g x",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.coordDeriv_div",
+     "kind": "lemma",
+     "line": 249,
+     "doc": "Quotient rule for `coordDeriv` under pointwise division of differentiable slices.",
+     "statement": "lemma coordDeriv_div {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x : Fin n → ℝ)\n    (hf : DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ))\n    (hg : DifferentiableAt ℝ (fun s => g (Function.update x μ s)) (x μ)) (hg0 : g x ≠ 0) :\n    coordDeriv μ (fun y => f y / g y) x =\n      (coordDeriv μ f x * g x - f x * coordDeriv μ g x) / g x ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.hasDerivAt_update_slice",
+     "kind": "lemma",
+     "line": 261,
+     "doc": "A differentiable field on `ℝⁿ` admits `HasDerivAt` along each coordinate slice, with\nderivative `coordDeriv`.",
+     "statement": "lemma hasDerivAt_update_slice {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ : Fin n)\n    (hf : DifferentiableAt ℝ f x) :\n    HasDerivAt (fun s => f (Function.update x μ s)) (coordDeriv μ f x) (x μ)",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.hasDerivAt_sin_sq",
+     "kind": "lemma",
+     "line": 272,
+     "doc": "The derivative of the trigonometric slice `t ↦ sin² t`: `(sin² t)' = 2 sin t cos t`.\nThis is the identity a coordinate derivative needs when it runs along an angular\ndirection.",
+     "statement": "lemma hasDerivAt_sin_sq (θ : ℝ) :\n    HasDerivAt (fun t : ℝ => Real.sin t ^ 2) (2 * Real.sin θ * Real.cos θ) θ",
+     "sorry": false
+    },
+    {
+     "name": "GeneralRelativity.CoordinateCurvature.slice_differentiableAt",
+     "kind": "lemma",
+     "line": 277,
+     "doc": "A differentiable field on `ℝⁿ` has differentiable coordinate slices.",
+     "statement": "lemma slice_differentiableAt {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ} (μ : Fin n)\n    (hf : DifferentiableAt ℝ f x) :\n    DifferentiableAt ℝ (fun s => f (Function.update x μ s)) (x μ)",
      "sorry": false
     }
    ],
@@ -4222,6 +4462,52 @@
    "informal": 0
   },
   {
+   "file": "PhyslibAlpha/Mathematics/GeneralizedKronecker.lean",
+   "module": "PhyslibAlpha.Mathematics.GeneralizedKronecker",
+   "title": "Generalized Kronecker deltas and symmetric-group coset decompositions",
+   "doc": "Pigeonhole vanishing of the generalized Kronecker delta for `n < k`, and coset decompositions of\nthe permutation groups `S_4` and `S_5`.\n\n## i. Overview\n\nThe generalized Kronecker delta `δ^{a_0 … a_{k-1}}_{b_0 … b_{k-1}}` of `k` spacetime indices is the\ndeterminant of the Kronecker matrix of the labelings `a, b : Fin k → Fin n`; it is\n`KroneckerDelta.generalizedKroneckerDelta` of `Physlib.Mathematics.KroneckerDelta`, used here as\nis. In `n` dimensions it vanishes identically whenever `n < k`, by the pigeonhole principle: two\nof the `k` indices must coincide, and the determinant has two equal rows. This module proves that\nvanishing and the symmetric-group coset splits that organise a permutation sum into explicit index\npairings. Only the latter are specific to this file; the delta itself is reused, not restated.\n\n## ii. Key results\n\n- `generalizedKroneckerDelta_eq_zero_of_lt` : the delta of `k` indices vanishes in dimension\n  `n < k`.\n- `generalizedKroneckerDelta_five_eq_sum_perm` : the five-index delta rewritten as a signed sum\n  over `S_5`.\n- `perm_fin4_split` : the six pairing terms of a doubly antisymmetric `S_4` permutation sum.\n- `perm_fin5_fiber_split` : the coset split of an antisymmetric permutation sum on `S_5` into\n  signed index pairings on the four remaining coordinates.\n\n## iii. Table of contents\n\n- A. Dimensional vanishing of the generalized Kronecker delta\n- B. Antisymmetric coset decompositions of `S_4` and `S_5`\n\n## iv. References\n\n* Cornelius Lanczos, *A Remarkable Property of the Riemann-Christoffel Tensor in Four Dimensions*,\n  *Annals of Mathematics* 39, pp. 842-850 (1938). [ref: Lanczos1938]\n* David Lovelock, *The Einstein Tensor and Its Generalizations*, *Journal of Mathematical Physics*\n  12, pp. 498-501 (1971), Sec. 2-3. [ref: Lovelock1971]\n* David Lovelock, *The Four-Dimensionality of Space and the Einstein Tensor*, *Journal of\n  Mathematical Physics* 13, pp. 874-876 (1972). [ref: Lovelock1972]\n* T. Padmanabhan and D. Kothawala, *Lanczos-Lovelock Models of Gravity*, *Physics Reports* (2013),\n  Sec. 2-3 (https://arxiv.org/pdf/1302.2151#page=4). [ref: PadmanabhanKothawala2013]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 68,
+     "text": "## A. Dimensional vanishing of the generalized Kronecker delta\n\nThe `k`-index generalized Kronecker delta antisymmetrizes `k` spacetime indices, so it vanishes\nidentically whenever the spacetime dimension `n` is smaller than `k`."
+    },
+    {
+     "line": 127,
+     "text": "## B. Antisymmetric coset decompositions of `S_4` and `S_5`\n\nSplitting `S_5` by cosets of `S_4` turns the 120-term five-index Lovelock contraction into the\nfive explicit curvature invariants forming the Lanczos tensor `H^i_j`. The helper\n`perm_fin4_split` factors each pair-antisymmetric `S_4` contraction into six signed index\npairings."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GeneralizedKronecker.generalizedKroneckerDelta_eq_zero_of_lt",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "Pigeonhole vanishing of the generalized Kronecker delta: in dimension `n < k`, any `k`-index\ngeneralized Kronecker delta vanishes identically.",
+     "statement": "lemma generalizedKroneckerDelta_eq_zero_of_lt {n k : ℕ} (h : n < k) (a b : Fin k → Fin n) :\n    KroneckerDelta.generalizedKroneckerDelta a b = 0",
+     "sorry": false
+    },
+    {
+     "name": "GeneralizedKronecker.generalizedKroneckerDelta_five_eq_sum_perm",
+     "kind": "lemma",
+     "line": 99,
+     "doc": "Reindexing a 5-index generalized Kronecker delta `δ^{i a b c d}_{j e f g h}` by permutation\ninversion isolates the fiber condition `p 0 ↦ j` from the four tensor contraction indices.",
+     "statement": "lemma generalizedKroneckerDelta_five_eq_sum_perm {n : ℕ} (i j a b c d e f g h : Fin n) :\n    KroneckerDelta.generalizedKroneckerDelta ![i, a, b, c, d] ![j, e, f, g, h] =\n      ∑ p : Perm (Fin 5), (Perm.sign p : ℤ) *\n        (if ![i, a, b, c, d] (p 0) = j then 1 else 0) *\n        ((if ![i, a, b, c, d] (p 1) = e then 1 else 0) *\n         (if ![i, a, b, c, d] (p 2) = f then 1 else 0) *\n         (if ![i, a, b, c, d] (p 3) = g then 1 else 0) *\n         (if ![i, a, b, c, d] (p 4) = h then 1 else 0))",
+     "sorry": false
+    },
+    {
+     "name": "GeneralizedKronecker.perm_fin5_fiber_split",
+     "kind": "lemma",
+     "line": 229,
+     "doc": "Coset fiber decomposition of the alternating permutation sum on `S_5` isolating index `p 0 = k`\ninto six signed curvature pairings on the remaining four coordinates.",
+     "statement": "lemma perm_fin5_fiber_split (k : Fin 5) (F : Fin 5 → Fin 5 → Fin 5 → Fin 5 → ℝ)\n    (h12 : ∀ a b c d, F a b c d = -F b a c d)\n    (h34 : ∀ a b c d, F a b c d = -F a b d c) :\n    (∑ q : Perm (Fin 4),\n      ((Perm.sign (Perm.decomposeFin.symm (k, q)) : ℤ) : ℝ) *\n        F (Perm.decomposeFin.symm (k, q) 1) (Perm.decomposeFin.symm (k, q) 2)\n          (Perm.decomposeFin.symm (k, q) 3) (Perm.decomposeFin.symm (k, q) 4))\n      = ((if k = 0 then (1 : ℝ) else -1)) * 4 *\n        (let s := fun m : Fin 4 => Equiv.swap 0 k m.succ\n         F (s 0) (s 1) (s 2) (s 3) - F (s 0) (s 2) (s 1) (s 3) + F (s 0) (s 3) (s 1) (s 2)\n           + F (s 1) (s 2) (s 0) (s 3) - F (s 1) (s 3) (s 0) (s 2)\n           + F (s 2) (s 3) (s 0) (s 1))",
+     "sorry": false
+    }
+   ],
+   "private": 11,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "PhyslibAlpha/Mathematics/Geometry/Simplex.lean",
    "module": "PhyslibAlpha.Mathematics.Geometry.Simplex",
    "title": "Simplices",
@@ -4713,6 +4999,40 @@
      "line": 292,
      "doc": "The sphere measure is invariant under the antipodal map.",
      "statement": "lemma integral_sphere_neg {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F]\n    (f : Space 3 → F) : ∫ n : Sph, f (-n.1) ∂sphereMeasure = ∫ n : Sph, f n.1 ∂sphereMeasure",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/Mathematics/GraphDivergence.lean",
+   "module": "PhyslibAlpha.Mathematics.GraphDivergence",
+   "title": "The divergence of a link field on a finite graph",
+   "doc": "The discrete divergence of a field on the links of a finite graph, and the summation by parts\nformula that pairs it with a site field.\n\n## i. Overview\n\nA finite graph with site set `V` and link set `E` is given by the two endpoint maps `a, b : E → V`,\nthought of as the tail and head of each link; a link field is a function `E → ℝ` and a site field a\nfunction `V → ℝ`. The divergence at a site is the sum of the incoming links minus the sum of the\noutgoing links. Summation by parts says that pairing a difference of a site field along the links\nwith a link field equals pairing the site field with the divergence of the link field. This is the\nalgebraic ingredient of every discrete variational derivation on a graph. The graph action that\nmotivates it is a discretization of the AQUAL Lagrangian, whose continuum form and field equation\nare given in [ref: Bekenstein2004], §II.1, Eqs. (2)–(3).\n\n## ii. Key results\n\n- `GraphDivergence.discreteDivergence` : the divergence of a link field at a site.\n- `GraphDivergence.sum_link_mul_difference` : summation by parts on a finite graph.\n\n## iii. Table of contents\n\n- A. The divergence and summation by parts\n\n## iv. References\n\n* J. D. Bekenstein, *Relativistic Gravitation Theory for the Modified Newtonian Dynamics\n  Paradigm* (2004), §II.1, Eqs. (2)–(3): the continuum AQUAL Lagrangian and field equation whose\n  discretization on a graph motivates the graph action. [ref: Bekenstein2004]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 50,
+     "text": "## A. The divergence and summation by parts"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GraphDivergence.discreteDivergence",
+     "kind": "def",
+     "line": 58,
+     "doc": "The divergence of a link field: the sum of the incoming links minus the sum of\nthe outgoing links at a site.",
+     "statement": "noncomputable def discreteDivergence (a b : E → V) (d : E → ℝ) (x : V) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "GraphDivergence.sum_link_mul_difference",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "Summation by parts on a finite graph: the link pairing of a difference with\na link field equals the site pairing of the field with the divergence.",
+     "statement": "lemma sum_link_mul_difference (a b : E → V) (d : E → ℝ) (v : V → ℝ) :\n    (∑ e : E, d e * (v (b e) - v (a e)))\n      = ∑ x : V, v x * discreteDivergence a b d x",
      "sorry": false
     }
    ],

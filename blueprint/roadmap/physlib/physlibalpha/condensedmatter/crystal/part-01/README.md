@@ -18,7 +18,7 @@ navigation: transparent
 - [Reciprocal lattice](reciprocal.md)
 - [Symmetries of a crystal graph](symmetry.md)
 
-Modules in [Examples/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/CondensedMatter/Crystal/Examples):
+Modules in [Examples/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/Crystal/Examples):
 
 - [Standard crystals](examples-basic.md)
 - [The nearest neighbours of fcc and bcc are words of axis steps](examples-axisstepwords.md)

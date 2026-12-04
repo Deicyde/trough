@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/Mathematics/Calculus/AdjFDeriv.lean",
@@ -1604,6 +1604,56 @@
    "informal": 0
   },
   {
+   "file": "Physlib/Mathematics/CStarAlgebra/CompletelyPositiveMap.lean",
+   "module": "Physlib.Mathematics.CStarAlgebra.CompletelyPositiveMap",
+   "title": "The Kadison–Schwarz inequality",
+   "doc": "Unital completely positive maps satisfy `f a⋆ f a ≤ f (a⋆ a)`.\n\n## i. Overview\n\nA positive map is multiplicative if equality holds for every `a`.\n\n## ii. Key results\n\n- `CompletelyPositiveMap.star_apply_mul_apply_le` : the Kadison–Schwarz inequality.\n- `PositiveLinearMap.apply_mul_of_apply_star_mul_self` : multiplicativity from equality.\n\n## iii. Table of contents\n\n- A. Diagonal entries of positive matrices\n- B. The Kadison–Schwarz inequality\n- C. Multiplicativity\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 42,
+     "text": "## A. Diagonal entries of positive matrices"
+    },
+    {
+     "line": 55,
+     "text": "## B. The Kadison–Schwarz inequality"
+    },
+    {
+     "line": 67,
+     "text": "## C. Multiplicativity"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "CStarMatrix.nonneg_apply_self",
+     "kind": "lemma",
+     "line": 45,
+     "doc": "The diagonal entries of a positive matrix over a C⋆-algebra are positive.",
+     "statement": "lemma CStarMatrix.nonneg_apply_self {M : CStarMatrix n n B} (hM : 0 ≤ M) (i : n) :\n    0 ≤ M i i",
+     "sorry": false
+    },
+    {
+     "name": "CompletelyPositiveMap.star_apply_mul_apply_le",
+     "kind": "lemma",
+     "line": 58,
+     "doc": "The Kadison–Schwarz inequality `f a⋆ f a ≤ f (a⋆ a)` for a unital completely positive map.",
+     "statement": "lemma CompletelyPositiveMap.star_apply_mul_apply_le (f : A →CP B) (hf : f 1 = 1) (a : A) :\n    star (f a) * f a ≤ f (star a * a)",
+     "sorry": false
+    },
+    {
+     "name": "PositiveLinearMap.apply_mul_of_apply_star_mul_self",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "A positive linear map with `f (a⋆ a) = f a⋆ f a` for every `a` is multiplicative.",
+     "statement": "lemma PositiveLinearMap.apply_mul_of_apply_star_mul_self (f : A →ₚ[ℂ] B)\n    (h : ∀ a, f (star a * a) = star (f a) * f a) (a b : A) : f (a * b) = f a * f b",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/Mathematics/Distribution/PowMul.lean",
    "module": "Physlib.Mathematics.Distribution.PowMul",
    "title": "",
@@ -2007,92 +2057,6 @@
    "informal": 0
   },
   {
-   "file": "Physlib/Mathematics/ForMathlib/Contraction.lean",
-   "module": "Physlib.Mathematics.ForMathlib.Contraction",
-   "title": "The coordinate pairing of two bases",
-   "doc": "Two bases with the same labels pair two modules by their coordinates.\n\n## i. Overview\n\nMathlib pairs a module `M` with its own dual. In physics the space paired with `M` is often a\ntype of its own with its own basis, not `Module.Dual M`. Covectors `w_μ`, with the basis `e^μ`,\npair with vectors `x^μ`, with the basis `e_μ`, as `x^μ w_μ = ∑ μ, x^μ w_μ`. This file gives that\npairing for any two modules `M` and `N` with bases `b` and `b'` labelled by the same finite type\n`ι`, and shows that it identifies `N` with the dual of `M`, so Mathlib's results on duals apply.\n\nThe coordinate pairing `coordPairing` sends `x ⊗ y` to `∑_I (b x)_I (b' y)_I`. It is Mathlib's\n`b'.toDual`, applied after the equivalence `b.equiv b'` that sends `b I` to `b' I`. The two bases\nare dual for it, it is the only pairing for which they are, and it is a perfect pairing in\nMathlib's sense. When the two modules carry representations and some invariant pairing makes the\nbases dual, the coordinate pairing is that pairing, so it is invariant.\n\n## ii. Key results\n\n- `Module.Basis.coordPairing` : the coordinate pairing `∑_I (b x)_I (b' y)_I` of two bases with\n  the same labels.\n- `Module.Basis.coordPairing_basis_basis` : the two bases are dual for the coordinate pairing, and\n  `Module.Basis.eq_coordPairing` : it is the only such pairing.\n- `Module.Basis.isPerfPair_coordPairing` : the coordinate pairing is a perfect pairing.\n- `Module.Basis.coordPairing_invariant` : the coordinate pairing is invariant when an invariant\n  pairing makes the bases dual.\n\n## iii. Table of contents\n\n- A. The coordinate pairing of two bases\n- B. Invariance of the coordinate pairing\n\n## iv. References\n\nThere are no known references for the material in this module.",
-   "copyright": "2026 Andrea Pari",
-   "sections": [
-    {
-     "line": 58,
-     "text": "## A. The coordinate pairing of two bases"
-    },
-    {
-     "line": 116,
-     "text": "## B. Invariance of the coordinate pairing"
-    }
-   ],
-   "declarations": [
-    {
-     "name": "Module.Basis.coordPairing",
-     "kind": "def",
-     "line": 69,
-     "doc": "The coordinate pairing `M ⊗ N → R` of two bases with the same labels. It sends `x ⊗ y` to\n`b'.toDual x' y`, where `x'` is the vector of `N` with the coordinates of `x`.",
-     "statement": "noncomputable def coordPairing (b : Module.Basis ι R M) (b' : Module.Basis ι R N) :\n    M ⊗[R] N →ₗ[R] R",
-     "sorry": false
-    },
-    {
-     "name": "Module.Basis.coordPairing_tmul_basis",
-     "kind": "lemma",
-     "line": 74,
-     "doc": "Pairing with the second basis reads off a coordinate, `b.coordPairing b' (x ⊗ₜ b' J) = x_J`.",
-     "statement": "lemma coordPairing_tmul_basis (b : Module.Basis ι R M) (b' : Module.Basis ι R N) (x : M) (J : ι) :\n    b.coordPairing b' (x ⊗ₜ[R] b' J) = b.equivFun x J",
-     "sorry": false
-    },
-    {
-     "name": "Module.Basis.coordPairing_tmul",
-     "kind": "lemma",
-     "line": 79,
-     "doc": "`b.coordPairing b' (x ⊗ₜ y) = ∑_I (b x)_I (b' y)_I`.",
-     "statement": "lemma coordPairing_tmul (b : Module.Basis ι R M) (b' : Module.Basis ι R N) (x : M) (y : N) :\n    b.coordPairing b' (x ⊗ₜ[R] y) = ∑ I, b.equivFun x I * b'.equivFun y I",
-     "sorry": false
-    },
-    {
-     "name": "Module.Basis.coordPairing_basis_basis",
-     "kind": "lemma",
-     "line": 85,
-     "doc": "The two bases are dual, `b.coordPairing b' (b I ⊗ₜ b' J) = δ_{IJ}`.",
-     "statement": "lemma coordPairing_basis_basis (b : Module.Basis ι R M) (b' : Module.Basis ι R N) (I J : ι) :\n    b.coordPairing b' (b I ⊗ₜ[R] b' J) = if I = J then 1 else 0",
-     "sorry": false
-    },
-    {
-     "name": "Module.Basis.eq_coordPairing",
-     "kind": "lemma",
-     "line": 90,
-     "doc": "A pairing for which the two bases are dual is the coordinate pairing.",
-     "statement": "lemma eq_coordPairing (b : Module.Basis ι R M) (b' : Module.Basis ι R N) (p : M ⊗[R] N →ₗ[R] R)\n    (h : ∀ I J, p (b I ⊗ₜ[R] b' J) = if I = J then 1 else 0) : p = b.coordPairing b'",
-     "sorry": false
-    },
-    {
-     "name": "Module.Basis.coordPairing_comm",
-     "kind": "lemma",
-     "line": 97,
-     "doc": "Swapping the factors swaps the bases,\n`b.coordPairing b' (x ⊗ₜ y) = b'.coordPairing b (y ⊗ₜ x)`.",
-     "statement": "lemma coordPairing_comm (b : Module.Basis ι R M) (b' : Module.Basis ι R N) (x : M) (y : N) :\n    b.coordPairing b' (x ⊗ₜ[R] y) = b'.coordPairing b (y ⊗ₜ[R] x)",
-     "sorry": false
-    },
-    {
-     "name": "Module.Basis.isPerfPair_coordPairing",
-     "kind": "instance",
-     "line": 102,
-     "doc": "The coordinate pairing of two bases with the same labels is a perfect pairing.",
-     "statement": "instance isPerfPair_coordPairing (b : Module.Basis ι R M) (b' : Module.Basis ι R N) :\n    (TensorProduct.curry (b.coordPairing b')).IsPerfPair",
-     "sorry": false
-    },
-    {
-     "name": "Module.Basis.coordPairing_invariant",
-     "kind": "lemma",
-     "line": 124,
-     "doc": "The coordinate pairing is invariant when an invariant pairing `p` makes the bases dual, since\nthen `p` is the coordinate pairing.",
-     "statement": "lemma coordPairing_invariant {G : Type*} [Monoid G] {ρ : Representation R G M}\n    {ρ' : Representation R G N} {b : Module.Basis ι R M} {b' : Module.Basis ι R N}\n    (p : (ρ.tprod ρ').IntertwiningMap (Representation.trivial R G R))\n    (h : ∀ I J, p (b I ⊗ₜ b' J) = if I = J then 1 else 0) (g : G) (x : M) (y : N) :\n    b.coordPairing b' (ρ g x ⊗ₜ ρ' g y) = b.coordPairing b' (x ⊗ₜ y)",
-     "sorry": false
-    }
-   ],
-   "private": 0,
-   "aliases": 0,
-   "informal": 0
-  },
-  {
    "file": "Physlib/Mathematics/ForMathlib/Cutoff.lean",
    "module": "Physlib.Mathematics.ForMathlib.Cutoff",
    "title": "Cutoff functions",
@@ -2331,6 +2295,48 @@
      "line": 53,
      "doc": "",
      "statement": "lemma compContinuousLinearEquiv_apply_apply {E E'} [NormedAddCommGroup E]\n    [NormedAddCommGroup E'] [NormedSpace ℝ E] [NormedSpace ℝ E']\n    {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F]\n    {Ω : Opens E} {Ω' : Opens E'} (g : E ≃L[ℝ] E')\n    (h : g.invFun '' Ω' ⊆ ↑Ω) (T : Distribution Ω F ⊤)\n    (κ : TestFunction Ω' ℝ ⊤):\n    compContinuousLinearEquiv g h T κ =\n    T (compCLMofContinuousLinearEquiv (F := ℝ) g h κ)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/Exponential.lean",
+   "module": "Physlib.Mathematics.ForMathlib.Exponential",
+   "title": "Derivatives of the exponential in a Banach algebra",
+   "doc": "The derivatives of `t ↦ exp (t x)` at `0` give the powers of `x`.\n\n## i. Overview\n\nIn a complete normed algebra the `n`-th derivative of `t ↦ exp (t x)` is `exp (t x) xⁿ`. For a\ncontinuous linear map `L` the values `L (xⁿ)` are the moments of `x` under `L`. They are the\nderivatives at `0` of `t ↦ L (exp (t x))`.\n\n## ii. Key results\n\n- `iteratedDeriv_exp_smul_const` : the `n`-th derivative of `t ↦ exp (t x)` is `exp (t x) xⁿ`.\n- `ContinuousLinearMap.iteratedDeriv_comp_exp_smul_const_zero` : the derivatives at `0` of\n  `t ↦ L (exp (t x))` are the moments `L (xⁿ)`.\n\n## iii. Table of contents\n\n- A. Iterated derivatives of the exponential\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. Iterated derivatives of the exponential"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "iteratedDeriv_exp_smul_const",
+     "kind": "lemma",
+     "line": 48,
+     "doc": "The `n`-th derivative of `t ↦ exp (t x)` is `exp (t x) xⁿ`.",
+     "statement": "lemma iteratedDeriv_exp_smul_const (x : 𝔸) (n : ℕ) (t : 𝕂) :\n    iteratedDeriv n (fun u : 𝕂 ↦ NormedSpace.exp (u • x)) t = NormedSpace.exp (t • x) * x ^ n",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.iteratedDeriv_comp_exp_smul_const",
+     "kind": "lemma",
+     "line": 59,
+     "doc": "The `n`-th derivative of `t ↦ L (exp (t x))` is `L (exp (t x) xⁿ)`.",
+     "statement": "lemma iteratedDeriv_comp_exp_smul_const (L : 𝔸 →L[𝕂] F) (x : 𝔸) (n : ℕ) (t : 𝕂) :\n    iteratedDeriv n (fun u : 𝕂 ↦ L (NormedSpace.exp (u • x))) t =\n      L (NormedSpace.exp (t • x) * x ^ n)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.iteratedDeriv_comp_exp_smul_const_zero",
+     "kind": "lemma",
+     "line": 71,
+     "doc": "The derivatives at `0` of `t ↦ L (exp (t x))` are the moments `L (xⁿ)`.",
+     "statement": "lemma iteratedDeriv_comp_exp_smul_const_zero (L : 𝔸 →L[𝕂] F) (x : 𝔸) (n : ℕ) :\n    iteratedDeriv n (fun u : 𝕂 ↦ L (NormedSpace.exp (u • x))) 0 = L (x ^ n)",
      "sorry": false
     }
    ],
@@ -3088,6 +3094,348 @@
      "line": 57,
      "doc": "The product of a function of temperate growth and a Schwartz map is integrable.",
      "statement": "lemma integrable_mul_schwartzMap {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] {μ : MeasureTheory.Measure E}\n    [μ.HasTemperateGrowth] {g : E → ℂ} (hg : HasTemperateGrowth g) (ψ : SchwartzMap E ℂ) :\n    MeasureTheory.Integrable (fun x => g x * ψ x) μ",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/Hermitian.lean",
+   "module": "Physlib.Mathematics.ForMathlib.Hermitian",
+   "title": "Eigenvalue bounds for Hermitian matrices",
+   "doc": "The matrix order bounds the eigenvalues of a Hermitian matrix.\n\n## i. Overview\n\nIf a Hermitian matrix `K` lies between `-1` and `1`, so do its eigenvalues.\n\n## ii. Key results\n\n- `Matrix.IsHermitian.abs_eigenvalues_le_one` : the eigenvalues have absolute value at most one.\n\n## iii. Table of contents\n\n- A. Eigenvalues of a matrix between `-1` and `1`\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 39,
+     "text": "## A. Eigenvalues of a matrix between `-1` and `1`"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Matrix.IsHermitian.abs_eigenvalues_le_one",
+     "kind": "lemma",
+     "line": 42,
+     "doc": "The eigenvalues of a Hermitian `K` with `-1 ≤ K ≤ 1` lie in `[-1, 1]`.",
+     "statement": "lemma abs_eigenvalues_le_one {K : Matrix n n 𝕜} (hK : K.IsHermitian)\n    (h₁ : -1 ≤ K) (h₂ : K ≤ 1) (i : n) : |hK.eigenvalues i| ≤ 1",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.Parseval",
+   "title": "Parseval's identity",
+   "doc": "For a Hilbert basis `bᵢ` every vector `v` satisfies `∑ |⟪bᵢ, v⟫|² = ‖v‖²`.\n\n## i. Overview\n\nThis file proves Parseval's identity. Applied to vectors `xₙ` it shows that the double sum\n`∑ |⟪bᵢ, xₙ⟫|²` over `i` and `n` is finite if `∑ ‖xₙ‖²` is finite.\n\n## ii. Key results\n\n- `HilbertBasis.hasSum_norm_sq_inner` : Parseval's identity.\n- `HilbertBasis.summable_norm_sq_inner` : the double sum `∑ |⟪bᵢ, xₙ⟫|²` is finite.\n\n## iii. Table of contents\n\n- A. Parseval's identity\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 43,
+     "text": "## A. Parseval's identity"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "HilbertBasis.hasSum_norm_sq_inner",
+     "kind": "lemma",
+     "line": 46,
+     "doc": "Parseval's identity `∑ |⟪bᵢ, v⟫|² = ‖v‖²`.",
+     "statement": "lemma hasSum_norm_sq_inner (b : HilbertBasis ι 𝕜 H) (v : H) :\n    HasSum (fun i ↦ ‖⟪b i, v⟫_𝕜‖ ^ 2) (‖v‖ ^ 2)",
+     "sorry": false
+    },
+    {
+     "name": "HilbertBasis.summable_norm_sq_inner",
+     "kind": "lemma",
+     "line": 52,
+     "doc": "If `∑ ‖xₙ‖²` is finite, then so is the double sum `∑ |⟪bᵢ, xₙ⟫|²`.",
+     "statement": "lemma summable_norm_sq_inner (b : HilbertBasis ι 𝕜 H)\n    (hx : Summable fun n ↦ ‖x n‖ ^ 2) : Summable fun p : ℕ × ι ↦ ‖⟪b p.2, x p.1⟫_𝕜‖ ^ 2",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic",
+   "title": "Trace-class operators",
+   "doc": "The sums of rank-one operators that have a trace.\n\n## i. Overview\n\nThe rank-one operator `|x⟩⟨y|` maps a vector `v` to `⟪y, v⟫ x` and has trace `⟪y, x⟫`. A sum of\nrank-one operators `T = ∑ |xₙ⟩⟨yₙ|` should therefore have the trace `∑ ⟪yₙ, xₙ⟫`. This sum is\nfinite if `x` and `y` have finite `ℓ²` norm, so if `∑ ‖xₙ‖²` and `∑ ‖yₙ‖²` are finite. Such an\noperator `T` is called trace class. Its diagonal entries sum to `∑ ⟪yₙ, xₙ⟫` in every Hilbert\nbasis.\n\n## ii. Key results\n\n- `ContinuousLinearMap.HasRankOneSum` : the sum `T = ∑ |xₙ⟩⟨yₙ|` with finite `ℓ²` norms.\n- `ContinuousLinearMap.IsTraceClass` : the trace-class operators.\n- `ContinuousLinearMap.HasRankOneSum.hasSum_inner` : the diagonal sum is the same in every basis.\n- `ContinuousLinearMap.IsTraceClass.add` : the sum of two trace-class operators is trace class.\n- `ContinuousLinearMap.IsTraceClass.mul` : a condition for a product to be trace class.\n\n## iii. Table of contents\n\n- A. Trace-class operators\n- B. The diagonal sum does not depend on the basis\n- C. Products with bounded operators and adjoints\n- D. The diagonal of a trace-class operator\n- E. Constructing trace-class operators\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis, Section\n  VI.6. [ref: Reed1972]",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 56,
+     "text": "## A. Trace-class operators"
+    },
+    {
+     "line": 75,
+     "text": "## B. The diagonal sum does not depend on the basis"
+    },
+    {
+     "line": 93,
+     "text": "## C. Products with bounded operators and adjoints"
+    },
+    {
+     "line": 123,
+     "text": "## D. The diagonal of a trace-class operator"
+    },
+    {
+     "line": 131,
+     "text": "## E. Constructing trace-class operators"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ContinuousLinearMap.HasRankOneSum",
+     "kind": "structure",
+     "line": 59,
+     "doc": "The operator `T` is the sum `∑ |xₙ⟩⟨yₙ|` and both `∑ ‖xₙ‖²` and `∑ ‖yₙ‖²` are finite.",
+     "statement": "structure HasRankOneSum (x y : ℕ → H) (T : H →L[ℂ] H) : Prop where\n  /-- The sum `∑ ‖xₙ‖²` is finite. -/\n  left : Summable fun n ↦ ‖x n‖ ^ 2\n  /-- The sum `∑ ‖yₙ‖²` is finite. -/\n  right : Summable fun n ↦ ‖y n‖ ^ 2\n  /-- The operator `T` is the sum `∑ |xₙ⟩⟨yₙ|`. -/\n  hasSum : HasSum (fun n ↦ rankOne ℂ (x n) (y n)) T",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.IsTraceClass",
+     "kind": "def",
+     "line": 69,
+     "doc": "An operator is trace class if it is a sum `∑ |xₙ⟩⟨yₙ|` with finite `∑ ‖xₙ‖²` and\n`∑ ‖yₙ‖²`.",
+     "statement": "def IsTraceClass (T : H →L[ℂ] H) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.HasRankOneSum.summable_inner_mul_inner",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "The double series of the diagonal entries converges absolutely.",
+     "statement": "lemma summable_inner_mul_inner (h : HasRankOneSum x y T) (b : HilbertBasis ι ℂ H) :\n    Summable fun p : ℕ × ι ↦ ⟪y p.1, b p.2⟫_ℂ * ⟪b p.2, x p.1⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.HasRankOneSum.hasSum_inner",
+     "kind": "lemma",
+     "line": 86,
+     "doc": "The sum of the diagonal entries `⟪bᵢ, T bᵢ⟫` is `∑ ⟪yₙ, xₙ⟫` in every Hilbert basis.",
+     "statement": "lemma hasSum_inner (h : HasRankOneSum x y T) (b : HilbertBasis ι ℂ H) :\n    HasSum (fun i ↦ ⟪b i, T (b i)⟫_ℂ) (∑' n, ⟪y n, x n⟫_ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.HasRankOneSum.mul_left",
+     "kind": "lemma",
+     "line": 96,
+     "doc": "The product `A T` is the sum of the rank-one operators `|A xₙ⟩⟨yₙ|`.",
+     "statement": "lemma mul_left (h : HasRankOneSum x y T) (A : H →L[ℂ] H) : HasRankOneSum (A ∘ x) y (A * T)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.HasRankOneSum.star",
+     "kind": "lemma",
+     "line": 107,
+     "doc": "The adjoint `T⋆` is the sum of the rank-one operators `|yₙ⟩⟨xₙ|`.",
+     "statement": "lemma star (h : HasRankOneSum x y T) : HasRankOneSum y x (star T)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.HasRankOneSum.mul_right",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "The product `T A` is the sum of the rank-one operators `|xₙ⟩⟨A⋆ yₙ|`.",
+     "statement": "lemma mul_right (h : HasRankOneSum x y T) (A : H →L[ℂ] H) :\n    HasRankOneSum x (A.adjoint ∘ y) (T * A)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.IsTraceClass.summable_inner",
+     "kind": "lemma",
+     "line": 126,
+     "doc": "The diagonal of a trace-class operator is summable in every Hilbert basis.",
+     "statement": "lemma summable_inner (hT : T.IsTraceClass) (b : HilbertBasis ι ℂ H) :\n    Summable fun i ↦ ⟪b i, T (b i)⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.IsTraceClass.of_hasSum",
+     "kind": "lemma",
+     "line": 135,
+     "doc": "A sum `∑ |xₖ⟩⟨yₖ|` with finite `∑ ‖xₖ‖²` and `∑ ‖yₖ‖²` is trace class, even if there are\nuncountably many `k`. Only countably many `xₖ` are nonzero.",
+     "statement": "lemma of_hasSum {x y : κ → H} (hx : Summable fun k ↦ ‖x k‖ ^ 2)\n    (hy : Summable fun k ↦ ‖y k‖ ^ 2) (h : HasSum (fun k ↦ rankOne ℂ (x k) (y k)) T) :\n    T.IsTraceClass",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.IsTraceClass.add",
+     "kind": "lemma",
+     "line": 151,
+     "doc": "The sum of two trace-class operators is trace class.",
+     "statement": "lemma add (hS : S.IsTraceClass) (hT : T.IsTraceClass) : (S + T).IsTraceClass",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.IsTraceClass.mul",
+     "kind": "lemma",
+     "line": 162,
+     "doc": "The product `R S` is trace class if `∑ ‖R bᵢ‖²` and `∑ ‖S⋆ bᵢ‖²` are finite for a Hilbert\nbasis `bᵢ`. It is the sum of the rank-one operators `|R bᵢ⟩⟨S⋆ bᵢ|`.",
+     "statement": "lemma mul {R S : H →L[ℂ] H} (b : HilbertBasis ι ℂ H)\n    (hR : Summable fun i ↦ ‖R (b i)‖ ^ 2) (hS : Summable fun i ↦ ‖S.adjoint (b i)‖ ^ 2) :\n    (R * S).IsTraceClass",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
+   "title": "The ideal of trace-class operators",
+   "doc": "The trace-class operators are a left ideal of the bounded operators.\n\n## i. Overview\n\nSums of trace-class operators and their products with bounded operators are trace class. The\ntrace-class operators are therefore a left ideal and a bounded operator `A` acts on a trace-class\noperator `T` by `A • T`. They have their own type, since their natural norm is not the operator\nnorm.\n\n## ii. Key results\n\n- `ContinuousLinearMap.traceClassIdeal` : the left ideal of trace-class operators.\n- `ContinuousLinearMap.TraceClass` : the space of trace-class operators.\n- `ContinuousLinearMap.TraceClass.toOperator` : the inclusion into the bounded operators.\n\n## iii. Table of contents\n\n- A. The left ideal\n- B. The space of trace-class operators\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. The left ideal"
+    },
+    {
+     "line": 55,
+     "text": "## B. The space of trace-class operators"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ContinuousLinearMap.traceClassIdeal",
+     "kind": "def",
+     "line": 49,
+     "doc": "The trace-class operators as a left ideal of the bounded operators.",
+     "statement": "def traceClassIdeal : Submodule (H →L[ℂ] H) (H →L[ℂ] H)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass",
+     "kind": "def",
+     "line": 59,
+     "doc": "The space of trace-class operators. It does not carry the operator norm.",
+     "statement": "def TraceClass : Type _",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 63,
+     "doc": "",
+     "statement": "instance : AddCommGroup (TraceClass H)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 65,
+     "doc": "",
+     "statement": "instance : Module (H →L[ℂ] H) (TraceClass H)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 68,
+     "doc": "",
+     "statement": "instance : Module ℂ (TraceClass H)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 70,
+     "doc": "",
+     "statement": "instance : IsScalarTower ℂ (H →L[ℂ] H) (TraceClass H)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.toOperator",
+     "kind": "def",
+     "line": 74,
+     "doc": "The inclusion of the trace class into the bounded operators.",
+     "statement": "def toOperator : TraceClass H →ₗ[H →L[ℂ] H] H →L[ℂ] H",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.toOperator_injective",
+     "kind": "lemma",
+     "line": 76,
+     "doc": "",
+     "statement": "lemma toOperator_injective : Function.Injective (toOperator (H := H))",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.isTraceClass",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "",
+     "statement": "lemma isTraceClass (T : TraceClass H) : (toOperator T).IsTraceClass",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.ofOperator",
+     "kind": "def",
+     "line": 81,
+     "doc": "A trace-class bounded operator as an element of the trace class.",
+     "statement": "def ofOperator (T : H →L[ℂ] H) (hT : T.IsTraceClass) : TraceClass H",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.toOperator_ofOperator",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "",
+     "statement": "lemma toOperator_ofOperator (T : H →L[ℂ] H) (hT : T.IsTraceClass) :\n    toOperator (ofOperator T hT) = T",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Trace.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace",
+   "title": "The trace of a trace-class operator",
+   "doc": "The trace is the sum of the diagonal entries in any Hilbert basis.\n\n## i. Overview\n\nA trace-class operator is a sum of rank-one operators `T = ∑ |xₙ⟩⟨yₙ|`. Its diagonal entries sum to\n`∑ ⟪yₙ, xₙ⟫` in every Hilbert basis, so the trace does not depend on the basis. In finite\ndimensions it is the usual trace.\n\n## ii. Key results\n\n- `ContinuousLinearMap.TraceClass.trace` : the trace as a linear map.\n- `ContinuousLinearMap.TraceClass.hasSum_trace` : the trace in any Hilbert basis.\n- `ContinuousLinearMap.TraceClass.trace_eq_linearMap_trace` : the trace in finite dimensions.\n\n## iii. Table of contents\n\n- A. The trace\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 48,
+     "text": "## A. The trace"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ContinuousLinearMap.TraceClass.trace",
+     "kind": "def",
+     "line": 51,
+     "doc": "The trace of a trace-class operator.",
+     "statement": "noncomputable def trace : TraceClass H →ₗ[ℂ] ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.trace_eq_tsum",
+     "kind": "lemma",
+     "line": 61,
+     "doc": "The trace of a sum of rank-one operators `|xₙ⟩⟨yₙ|` is the sum of `⟪yₙ, xₙ⟫`.",
+     "statement": "lemma trace_eq_tsum {x y : ℕ → H} {T : TraceClass H} (h : HasRankOneSum x y (toOperator T)) :\n    trace T = ∑' n, ⟪y n, x n⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.hasSum_trace",
+     "kind": "lemma",
+     "line": 66,
+     "doc": "The trace is the sum of the diagonal entries in any Hilbert basis.",
+     "statement": "lemma hasSum_trace (T : TraceClass H) (b : HilbertBasis ι ℂ H) :\n    HasSum (fun i ↦ ⟪b i, toOperator T (b i)⟫_ℂ) (trace T)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.trace_eq_linearMap_trace",
+     "kind": "lemma",
+     "line": 73,
+     "doc": "In finite dimensions the trace is the usual trace.",
+     "statement": "lemma trace_eq_linearMap_trace [FiniteDimensional ℂ H] (T : TraceClass H) :\n    trace T = LinearMap.trace ℂ H (toOperator T).toLinearMap",
      "sorry": false
     }
    ],
@@ -4584,7 +4932,7 @@
    "copyright": "2024 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 337,
+     "line": 335,
      "text": "## Insertion sort with equal fields"
     }
    ],
@@ -4712,7 +5060,7 @@
     {
      "name": "Physlib.List.insertionSortEquiv_commute",
      "kind": "lemma",
-     "line": 200,
+     "line": 199,
      "doc": "",
      "statement": "lemma insertionSortEquiv_commute {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [Std.Total r] [IsTrans α r] (a b : α) (hr : ¬ r a b) (n : ℕ) : (l : List α) →\n    (hn : n + 2 < (a :: b :: l).length) →\n    insertionSortEquiv r (a :: b :: l) ⟨n + 2, hn⟩ = (finCongr (by simp))\n    (insertionSortEquiv r (b :: a :: l) ⟨n + 2, hn⟩)",
      "sorry": false
@@ -4720,7 +5068,7 @@
     {
      "name": "Physlib.List.insertionSortEquiv_orderedInsert_append",
      "kind": "lemma",
-     "line": 259,
+     "line": 258,
      "doc": "",
      "statement": "lemma insertionSortEquiv_orderedInsert_append {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [Std.Total r] [IsTrans α r] (a a2 : α) : (l1 l2 : List α) →\n    (insertionSortEquiv r (List.orderedInsert r a l1 ++ a2 :: l2) ⟨l1.length + 1, by\n      simp⟩)\n    = (finCongr (by\n      simp only [List.cons_append, List.insertionSort_cons, orderedInsert_length, List.length_cons,\n        List.length_insertionSort, List.length_append]\n      omega))\n      ((insertionSortEquiv r (a :: l1 ++ a2 :: l2)) ⟨l1.length + 1, by simp⟩)",
      "sorry": false
@@ -4728,7 +5076,7 @@
     {
      "name": "Physlib.List.insertionSortEquiv_insertionSort_append",
      "kind": "lemma",
-     "line": 309,
+     "line": 307,
      "doc": "",
      "statement": "lemma insertionSortEquiv_insertionSort_append {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [Std.Total r] [IsTrans α r] (a : α) : (l1 l2 : List α) →\n    (insertionSortEquiv r (List.insertionSort r l1 ++ a :: l2) ⟨l1.length, by simp⟩)\n    = finCongr (by simp) (insertionSortEquiv r (l1 ++ a :: l2) ⟨l1.length, by simp⟩)",
      "sorry": false
@@ -4736,7 +5084,7 @@
     {
      "name": "Physlib.List.orderedInsert_filter_of_pos",
      "kind": "lemma",
-     "line": 343,
+     "line": 341,
      "doc": "",
      "statement": "lemma orderedInsert_filter_of_pos {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [IsTrans α r] (a : α) (p : α → Prop) [DecidablePred p] (h : p a) : (l : List α) →\n    (hl : l.Pairwise r) →\n    List.filter p (List.orderedInsert r a l) = List.orderedInsert r a (List.filter p l)",
      "sorry": false
@@ -4744,7 +5092,7 @@
     {
      "name": "Physlib.List.orderedInsert_filter_of_neg",
      "kind": "lemma",
-     "line": 390,
+     "line": 388,
      "doc": "",
      "statement": "lemma orderedInsert_filter_of_neg {α : Type} (r : α → α → Prop) [DecidableRel r]\n    (a : α) (p : α → Prop) [DecidablePred p] (h : ¬ p a) (l : List α) :\n    List.filter p (List.orderedInsert r a l) = (List.filter p l)",
      "sorry": false
@@ -4752,7 +5100,7 @@
     {
      "name": "Physlib.List.insertionSort_filter",
      "kind": "lemma",
-     "line": 397,
+     "line": 395,
      "doc": "",
      "statement": "lemma insertionSort_filter {α : Type} (r : α → α → Prop) [DecidableRel r] [Std.Total r]\n    [IsTrans α r] (p : α → Prop) [DecidablePred p] : (l : List α) →\n    List.insertionSort r (List.filter p l) =\n    List.filter p (List.insertionSort r l)",
      "sorry": false
@@ -4760,7 +5108,7 @@
     {
      "name": "Physlib.List.takeWhile_sorted_eq_filter",
      "kind": "lemma",
-     "line": 412,
+     "line": 410,
      "doc": "",
      "statement": "lemma takeWhile_sorted_eq_filter {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [IsTrans α r] (a : α) : (l : List α) → (hl : l.Pairwise r) →\n    List.takeWhile (fun c => ¬ r a c) l = List.filter (fun c => ¬ r a c) l",
      "sorry": false
@@ -4768,7 +5116,7 @@
     {
      "name": "Physlib.List.dropWhile_sorted_eq_filter",
      "kind": "lemma",
-     "line": 427,
+     "line": 425,
      "doc": "",
      "statement": "lemma dropWhile_sorted_eq_filter {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [IsTrans α r] (a : α) : (l : List α) → (hl : l.Pairwise r) →\n    List.dropWhile (fun c => ¬ r a c) l = List.filter (fun c => r a c) l",
      "sorry": false
@@ -4776,7 +5124,7 @@
     {
      "name": "Physlib.List.dropWhile_sorted_eq_filter_filter",
      "kind": "lemma",
-     "line": 445,
+     "line": 443,
      "doc": "",
      "statement": "lemma dropWhile_sorted_eq_filter_filter {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [IsTrans α r] (a : α) :(l : List α) → (hl : l.Pairwise r) →\n    List.filter (fun c => r a c) l =\n    List.filter (fun c => r a c ∧ r c a) l ++ List.filter (fun c => r a c ∧ ¬ r c a) l",
      "sorry": false
@@ -4784,7 +5132,7 @@
     {
      "name": "Physlib.List.filter_rel_eq_insertionSort",
      "kind": "lemma",
-     "line": 481,
+     "line": 479,
      "doc": "",
      "statement": "lemma filter_rel_eq_insertionSort {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [Std.Total r] [IsTrans α r] (a : α) : (l : List α) →\n    List.filter (fun c => r a c ∧ r c a) (l.insertionSort r) =\n    List.filter (fun c => r a c ∧ r c a) l",
      "sorry": false
@@ -4792,7 +5140,7 @@
     {
      "name": "Physlib.List.insertionSort_of_eq_list",
      "kind": "lemma",
-     "line": 535,
+     "line": 533,
      "doc": "",
      "statement": "lemma insertionSort_of_eq_list {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [Std.Total r] [IsTrans α r] (a : α) (l1 l l2 : List α)\n    (h : ∀ b ∈ l, r a b ∧ r b a) :\n    List.insertionSort r (l1 ++ l ++ l2) =\n    (List.takeWhile (fun c => ¬ r a c) ((l1 ++ l2).insertionSort r))\n    ++ (List.filter (fun c => r a c ∧ r c a) l1)\n    ++ l\n    ++ (List.filter (fun c => r a c ∧ r c a) l2)\n    ++ (List.filter (fun c => r a c ∧ ¬ r c a) ((l1 ++ l2).insertionSort r))",
      "sorry": false
@@ -4800,7 +5148,7 @@
     {
      "name": "Physlib.List.insertionSort_of_takeWhile_filter",
      "kind": "lemma",
-     "line": 585,
+     "line": 583,
      "doc": "",
      "statement": "lemma insertionSort_of_takeWhile_filter {α : Type} (r : α → α → Prop) [DecidableRel r]\n    [Std.Total r] [IsTrans α r] (a : α) (l1 l2 : List α) :\n    List.insertionSort r (l1 ++ l2) =\n    (List.takeWhile (fun c => ¬ r a c) ((l1 ++ l2).insertionSort r))\n    ++ (List.filter (fun c => r a c ∧ r c a) l1)\n    ++ (List.filter (fun c => r a c ∧ r c a) l2)\n    ++ (List.filter (fun c => r a c ∧ ¬ r c a) ((l1 ++ l2).insertionSort r))",
      "sorry": false
@@ -4814,23 +5162,27 @@
    "file": "Physlib/Mathematics/ForMathlib/LpStarOrder.lean",
    "module": "Physlib.Mathematics.ForMathlib.LpStarOrder",
    "title": "The pointwise star order on bounded functions",
-   "doc": "Bounded complex functions are ordered pointwise, and this order is their star order.\n\n## i. Overview\n\nThe bounded complex functions `lp (fun _ : X ↦ ℂ) ∞` on a type `X` form a commutative\nC⋆-algebra. Ordering them pointwise makes them a star-ordered ring: a bounded function is\npositive exactly when it is the square of the square root of its real part. Every closed\nstar subalgebra is then a commutative C⋆-algebra with the same star order.\n\n## ii. Key results\n\n- `lp.instStarOrderedRing` : the pointwise order on bounded complex functions is the star order.\n- `lp.instStarOrderedSubalgebra` : a closed star subalgebra carries the pointwise star order.\n\n## iii. Table of contents\n\n- A. The pointwise order\n- B. Closed subalgebras\n\n## iv. References",
+   "doc": "Bounded complex functions are ordered pointwise, and this order is their star order.\n\n## i. Overview\n\nThe bounded complex functions `lp (fun _ : X ↦ ℂ) ∞` on a type `X` form a commutative\nC⋆-algebra. Ordering them pointwise makes them a star-ordered ring: a bounded function is\npositive exactly when it is the square of the square root of its real part. Every closed\nstar subalgebra is then a commutative C⋆-algebra with the same star order. On a measurable space\nthe bounded measurable functions form such a closed star subalgebra.\n\n## ii. Key results\n\n- `lp.instStarOrderedRing` : the pointwise order on bounded complex functions is the star order.\n- `lp.instStarOrderedSubalgebra` : a closed star subalgebra carries the pointwise star order.\n- `lp.measurableSubalgebra` : the closed star subalgebra of bounded measurable functions.\n\n## iii. Table of contents\n\n- A. The pointwise order\n- B. Closed subalgebras\n- C. Bounded measurable functions\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 47,
+     "line": 52,
      "text": "## A. The pointwise order"
     },
     {
-     "line": 80,
+     "line": 85,
      "text": "## B. Closed subalgebras"
+    },
+    {
+     "line": 98,
+     "text": "## C. Bounded measurable functions"
     }
    ],
    "declarations": [
     {
      "name": "lp.instPartialOrder",
      "kind": "instance",
-     "line": 50,
+     "line": 55,
      "doc": "Bounded functions are ordered pointwise.",
      "statement": "noncomputable instance instPartialOrder : PartialOrder (lp (fun _ : X ↦ ℂ) ∞)",
      "sorry": false
@@ -4838,7 +5190,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 54,
+     "line": 59,
      "doc": "Adding a bounded function preserves the pointwise order.",
      "statement": "instance : IsOrderedAddMonoid (lp (fun _ : X ↦ ℂ) ∞)",
      "sorry": false
@@ -4846,7 +5198,7 @@
     {
      "name": "lp.sqrtRe",
      "kind": "def",
-     "line": 58,
+     "line": 63,
      "doc": "The pointwise square root of the real part of a bounded function.",
      "statement": "noncomputable def sqrtRe (f : lp (fun _ : X ↦ ℂ) ∞) : lp (fun _ : X ↦ ℂ) ∞",
      "sorry": false
@@ -4854,7 +5206,7 @@
     {
      "name": "lp.star_sqrtRe_mul_self",
      "kind": "lemma",
-     "line": 65,
+     "line": 70,
      "doc": "A positive bounded function is the square of its square root.",
      "statement": "lemma star_sqrtRe_mul_self {f : lp (fun _ : X ↦ ℂ) ∞} (hf : 0 ≤ f) :\n    star (sqrtRe f) * sqrtRe f = f",
      "sorry": false
@@ -4862,7 +5214,7 @@
     {
      "name": "lp.instStarOrderedRing",
      "kind": "instance",
-     "line": 75,
+     "line": 80,
      "doc": "The pointwise order is the star order: positive bounded functions are squares.",
      "statement": "noncomputable instance instStarOrderedRing : StarOrderedRing (lp (fun _ : X ↦ ℂ) ∞)",
      "sorry": false
@@ -4870,7 +5222,7 @@
     {
      "name": "lp.instCommCStarSubalgebra",
      "kind": "instance",
-     "line": 83,
+     "line": 88,
      "doc": "A closed algebra of bounded functions is a commutative C⋆-algebra.",
      "statement": "noncomputable instance instCommCStarSubalgebra : CommCStarAlgebra S",
      "sorry": false
@@ -4878,9 +5230,25 @@
     {
      "name": "lp.instStarOrderedSubalgebra",
      "kind": "instance",
-     "line": 87,
+     "line": 92,
      "doc": "A closed algebra of bounded functions carries the pointwise star order.",
      "statement": "noncomputable instance instStarOrderedSubalgebra : StarOrderedRing S",
+     "sorry": false
+    },
+    {
+     "name": "lp.measurableSubalgebra",
+     "kind": "def",
+     "line": 103,
+     "doc": "The bounded measurable complex functions on `X`.",
+     "statement": "noncomputable def measurableSubalgebra : StarSubalgebra ℂ (lp (fun _ : X ↦ ℂ) ∞)",
+     "sorry": false
+    },
+    {
+     "name": "lp.isClosed_measurableSubalgebra",
+     "kind": "instance",
+     "line": 113,
+     "doc": "A uniform limit of bounded measurable functions is measurable.",
+     "statement": "instance isClosed_measurableSubalgebra :\n    IsClosed (measurableSubalgebra X : Set (lp (fun _ : X ↦ ℂ) ∞))",
      "sorry": false
     }
    ],
@@ -5128,6 +5496,208 @@
    "informal": 0
   },
   {
+   "file": "Physlib/Mathematics/ForMathlib/PerfectPairing.lean",
+   "module": "Physlib.Mathematics.ForMathlib.PerfectPairing",
+   "title": "Pairings with dual bases",
+   "doc": "A pairing for which two bases are dual identifies one basis with Mathlib's dual basis of the\nother, and is perfect.\n\n## i. Overview\n\nA pairing `p : M →ₗ[R] N →ₗ[R] R` pairs a vector of `M` with a vector of `N`, as the contraction\n`u^μ α_μ` pairs a Lorentz vector with a covector. Bases `b` of `M` and `b'` of `N` are dual under\n`p` when `p (b μ) (b' ν) = δ_μν`, as the basis `e_μ` of vectors and the basis `e^ν` of covectors\nare dual under the contraction.\n\nRead as a linear form on `M`, `b' ν` is then Mathlib's dual basis `b.dualBasis ν`\n(`LinearMap.flip_apply_eq_dualBasis`). So `p` is perfect: it identifies `M` with the linear forms on\n`N` and `N` with the linear forms on `M` (`LinearMap.IsPerfPair.of_basis`).\n\nMathlib proves a pairing perfect from the maps it induces: bijective into the dual of a reflexive\nmodule (`LinearMap.IsPerfPair.of_bijective`), or injective both ways over a field in finite\ndimension (`LinearMap.IsPerfPair.of_injective`). It does not prove it from a pair of dual bases,\nwhich is how a pairing such as the contraction of `e_μ` with `e^ν` is usually given. This file gives\nthat step, over any commutative ring.\n\n## ii. Key results\n\n- `LinearMap.flip_apply_eq_dualBasis` : for bases dual under `p`, `p.flip (b' ν)` is\n  `b.dualBasis ν`.\n- `LinearMap.IsPerfPair.of_basis` : a pairing for which two bases are dual is perfect.\n\n## iii. Table of contents\n\n- A. Pairings with dual bases\n\n## iv. References\n\nNone.",
+   "copyright": "2026 Andrea Pari",
+   "sections": [
+    {
+     "line": 52,
+     "text": "## A. Pairings with dual bases"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LinearMap.flip_apply_eq_dualBasis",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "For bases `b` and `b'` dual under `p`, `p (b μ) (b' ν) = δ_μν`, the linear form `p.flip (b' ν)`\nis Mathlib's dual basis `b.dualBasis ν`.",
+     "statement": "lemma flip_apply_eq_dualBasis (p : M →ₗ[R] N →ₗ[R] R) (b : Module.Basis ι R M)\n    (b' : Module.Basis ι R N) (h : ∀ μ ν, p (b μ) (b' ν) = if μ = ν then 1 else 0) (ν : ι) :\n    p.flip (b' ν) = b.dualBasis ν",
+     "sorry": false
+    },
+    {
+     "name": "LinearMap.IsPerfPair.of_basis",
+     "kind": "lemma",
+     "line": 71,
+     "doc": "A pairing `p` for which bases `b` and `b'` are dual, `p (b μ) (b' ν) = δ_μν`, is perfect.",
+     "statement": "lemma IsPerfPair.of_basis (p : M →ₗ[R] N →ₗ[R] R) (b : Module.Basis ι R M)\n    (b' : Module.Basis ι R N) (h : ∀ μ ν, p (b μ) (b' ν) = if μ = ν then 1 else 0) :\n    p.IsPerfPair",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/PosSemidef.lean",
+   "module": "Physlib.Mathematics.ForMathlib.PosSemidef",
+   "title": "A determinant bound for positive semidefinite matrices",
+   "doc": "If `-A ≤ B ≤ A`, then `‖det B‖ ≤ det A`.\n\n## i. Overview\n\nThe order `A ≤ B` means that `B - A` is positive semidefinite. The inequalities\n`-A ≤ B ≤ A` imply that `A` is positive semidefinite and `B` is Hermitian.\nFor positive definite `A` conjugation by its inverse square root reduces the determinant bound\nto the case `A = 1`.\n\n## ii. Key results\n\n- `Matrix.norm_det_le_one` : `‖det K‖ ≤ 1` when `-1 ≤ K ≤ 1`.\n- `Matrix.norm_det_le_re_det` : `‖det B‖ ≤ det A` when `-A ≤ B ≤ A`.\n- `Matrix.abs_det_le_det_of_posSemidef` : `|det W| ≤ det S` when `S + i W` is positive\n  semidefinite.\n\n## iii. Table of contents\n\n- A. Matrices between `-1` and `1`\n- B. Positive definite matrices\n- C. Positive semidefinite matrices\n- D. Real and imaginary parts\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 51,
+     "text": "## A. Matrices between `-1` and `1`"
+    },
+    {
+     "line": 62,
+     "text": "## B. Positive definite matrices"
+    },
+    {
+     "line": 98,
+     "text": "## C. Positive semidefinite matrices"
+    },
+    {
+     "line": 117,
+     "text": "## D. Real and imaginary parts"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Matrix.norm_det_le_one",
+     "kind": "lemma",
+     "line": 54,
+     "doc": "A matrix `K` with `-1 ≤ K ≤ 1` has `‖det K‖ ≤ 1`.",
+     "statement": "lemma norm_det_le_one {K : Matrix n n 𝕜} (h₁ : -1 ≤ K) (h₂ : K ≤ 1) : ‖K.det‖ ≤ 1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.PosDef.inv_sqrt_mul_mul_conjTranspose",
+     "kind": "lemma",
+     "line": 67,
+     "doc": "The inverse square root `T` of a positive definite `A` satisfies `T A Tᴴ = 1`.",
+     "statement": "lemma inv_sqrt_mul_mul_conjTranspose {A : Matrix n n 𝕜} (hA : A.PosDef) :\n    (CFC.sqrt A)⁻¹ * A * ((CFC.sqrt A)⁻¹)ᴴ = 1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.PosDef.norm_det_le_re_det",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "If `-A ≤ B ≤ A` for a positive definite `A`, then `‖det B‖ ≤ re (det A)`: conjugating by the\ninverse square root of `A` puts `B` between `-1` and `1`.",
+     "statement": "lemma norm_det_le_re_det {A B : Matrix n n 𝕜} (hA : A.PosDef) (h₁ : -A ≤ B) (h₂ : B ≤ A) :\n    ‖B.det‖ ≤ RCLike.re A.det",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.norm_det_le_re_det",
+     "kind": "lemma",
+     "line": 101,
+     "doc": "If `-A ≤ B ≤ A`, then `‖det B‖ ≤ re (det A)`.",
+     "statement": "lemma norm_det_le_re_det {A B : Matrix n n 𝕜} (h₁ : -A ≤ B) (h₂ : B ≤ A) :\n    ‖B.det‖ ≤ RCLike.re A.det",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.abs_det_le_det_of_posSemidef",
+     "kind": "lemma",
+     "line": 120,
+     "doc": "For real `S` and `W`, if `S + i W` is positive semidefinite then `|det W| ≤ det S`.",
+     "statement": "lemma abs_det_le_det_of_posSemidef {S W : Matrix n n ℝ}\n    (h : (S.map Complex.ofReal + Complex.I • W.map Complex.ofReal).PosSemidef) :\n    |W.det| ≤ S.det",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/Representation.lean",
+   "module": "Physlib.Mathematics.ForMathlib.Representation",
+   "title": "Constructions on representations",
+   "doc": "The tensor product of a family of representations, invariant pairings, and the cast along an\nequality of indices.\n\n## i. Overview\n\n`piTprod ρ` is the representation of a monoid `G` on the tensor product `⨂[k] i, M i` of a family\nof representations `ρ i` on the `k`-modules `M i`. An element `g` of `G` acts by `ρ i g` on every\nfactor at once. Mathlib has this for two factors, `Representation.tprod`.\n\nFor a Lorentz tensor `T^μ_ν` the two factors are the vectors, where a Lorentz transformation `Λ`\nacts by `v^μ ↦ Λ^μ_σ v^σ`, and the covectors, where it acts by `α_ν ↦ α_τ (Λ⁻¹)^τ_ν`. Then\n`piTprod ρ Λ` sends the pure tensor `v ⊗ α` to `Λv ⊗ Λα` (`piTprod_tprod`), so\n`(ΛT)^μ_ν = Λ^μ_σ (Λ⁻¹)^τ_ν T^σ_τ`.\n\nAn invariant perfect pairing of `ρ` with `σ` gives an equivalence of `ρ` with the dual of `σ`,\n`IntertwiningMap.toDualEquiv` (B). For Lorentz vectors and covectors it reads `u^μ` as the linear\nform `α_μ ↦ u^μ α_μ`.\n\nFor a family of representations `ρ i`, an equality `i = j` moves a vector of `M i` to `M j` without\nchanging it, `Representation.Equiv.cast` (C).\n\n## ii. Key results\n\n- `Representation.piTprod` : the representation on `⨂[k] i, M i` of a family of representations.\n- `Representation.IntertwiningMap.flip` : an intertwining map on `ρ ⊗ σ` as one on `σ ⊗ ρ`.\n- `Representation.IntertwiningMap.toDualEquiv` : an invariant perfect pairing as an equivalence\n  with a dual representation.\n- `Representation.Equiv.cast` : Mathlib's `LinearEquiv.cast` as an equivalence of representations.\n\n## iii. Table of contents\n\n- A. The representation on a tensor product of a family\n- B. Invariant pairings\n- C. Moving a vector along an equality of indices\n\n## iv. References\n\nNone.",
+   "copyright": "2026 Andrea Pari",
+   "sections": [
+    {
+     "line": 61,
+     "text": "## A. The representation on a tensor product of a family\n\n`piTprod ρ` transforms each factor by its own representation."
+    },
+    {
+     "line": 92,
+     "text": "## B. Invariant pairings\n\n`B.flip` swaps the two factors of an invariant map `B` on `ρ ⊗ σ`. An invariant perfect pairing `B`\nof `ρ` with `σ` reads a vector of `ρ` as a linear form on `σ`, `B.toDualEquiv`. For the pairing\n`u^μ α_μ` of Lorentz vectors with covectors, it sends `u^μ` to the linear form `α_μ ↦ u^μ α_μ`."
+    },
+    {
+     "line": 137,
+     "text": "## C. Moving a vector along an equality of indices\n\nFor a family of representations `ρ i`, an equality `i = j` gives an equivalence of `ρ i` with\n`ρ j`, Mathlib's `LinearEquiv.cast` with the actions kept."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Representation.piTprod",
+     "kind": "def",
+     "line": 76,
+     "doc": "`piTprod ρ` is the representation `g ↦ ⨂ i, ρ i g` on `⨂[k] i, M i`. Each `g` acts on every\nfactor at once.",
+     "statement": "def piTprod (ρ : Π i, Representation k G (M i)) : Representation k G (⨂[k] i, M i)",
+     "sorry": false
+    },
+    {
+     "name": "Representation.piTprod_apply",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "`piTprod ρ g` is Mathlib's `PiTensorProduct.map` of the `ρ i g`.",
+     "statement": "lemma piTprod_apply (ρ : Π i, Representation k G (M i)) (g : G) :\n    piTprod ρ g = PiTensorProduct.map fun i => ρ i g",
+     "sorry": false
+    },
+    {
+     "name": "Representation.piTprod_tprod",
+     "kind": "lemma",
+     "line": 86,
+     "doc": "On a pure tensor, `piTprod ρ g` acts by `ρ i g` on the vector at each index `i`.",
+     "statement": "lemma piTprod_tprod (ρ : Π i, Representation k G (M i)) (g : G) (m : Π i, M i) :\n    piTprod ρ g (⨂ₜ[k] i, m i) = ⨂ₜ[k] i, ρ i g (m i)",
+     "sorry": false
+    },
+    {
+     "name": "Representation.IntertwiningMap.flip",
+     "kind": "def",
+     "line": 110,
+     "doc": "The intertwining map `B` with the two factors of its tensor product swapped,\n`w ⊗ v ↦ B (v ⊗ w)`.",
+     "statement": "noncomputable def IntertwiningMap.flip (B : (ρ.tprod σ).IntertwiningMap τ) :\n    (σ.tprod ρ).IntertwiningMap τ",
+     "sorry": false
+    },
+    {
+     "name": "Representation.IntertwiningMap.flip_tmul",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "`B.flip (w ⊗ v)` is `B (v ⊗ w)`.",
+     "statement": "lemma IntertwiningMap.flip_tmul (B : (ρ.tprod σ).IntertwiningMap τ) (w : W) (v : V) :\n    B.flip (w ⊗ₜ v) = B (v ⊗ₜ w)",
+     "sorry": false
+    },
+    {
+     "name": "Representation.IntertwiningMap.curry_flip",
+     "kind": "lemma",
+     "line": 121,
+     "doc": "Currying `B.flip` gives the flip of the curried `B`.",
+     "statement": "lemma IntertwiningMap.curry_flip (B : (ρ.tprod σ).IntertwiningMap (trivial k G k)) :\n    TensorProduct.curry B.flip.toLinearMap = (TensorProduct.curry B.toLinearMap).flip",
+     "sorry": false
+    },
+    {
+     "name": "Representation.IntertwiningMap.toDualEquiv",
+     "kind": "def",
+     "line": 127,
+     "doc": "A perfect pairing `B` of `ρ` with `σ`, invariant under `G`, as the equivalence\n`v ↦ (w ↦ B (v ⊗ w))` of `ρ` with the dual of `σ`.",
+     "statement": "noncomputable def IntertwiningMap.toDualEquiv (B : (ρ.tprod σ).IntertwiningMap (trivial k G k))\n    [(TensorProduct.curry B.toLinearMap).IsPerfPair] : ρ.Equiv σ.dual",
+     "sorry": false
+    },
+    {
+     "name": "Representation.Equiv.cast",
+     "kind": "def",
+     "line": 153,
+     "doc": "`Representation.Equiv.cast ρ h` is Mathlib's `LinearEquiv.cast h` as an equivalence of the\nrepresentations `ρ i` and `ρ j` of a family, for `h : i = j`.",
+     "statement": "protected def Equiv.cast (ρ : Π i, Representation k G (M i)) {i j : ι} (h : i = j) :\n    (ρ i).Equiv (ρ j)",
+     "sorry": false
+    },
+    {
+     "name": "Representation.Equiv.cast_apply",
+     "kind": "lemma",
+     "line": 159,
+     "doc": "`Representation.Equiv.cast ρ h` is Mathlib's `cast` of the vector.",
+     "statement": "lemma Equiv.cast_apply (ρ : Π i, Representation k G (M i)) {i j : ι} (h : i = j) (x : M i) :\n    Representation.Equiv.cast ρ h x = cast (congrArg M h) x",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/Mathematics/ForMathlib/SchurTriangulation.lean",
    "module": "Physlib.Mathematics.ForMathlib.SchurTriangulation",
    "title": "Schur triangulation",
@@ -5324,6 +5894,60 @@
      "line": 110,
      "doc": "A sesquilinear form is positive-definite exactly when its matrix in a basis is.",
      "statement": "lemma isPosDef_iff_posDef_toMatrix (b : Basis n R M) : B.IsPosDef ↔ (toMatrix₂ b b B).PosDef",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/SimpleFunc.lean",
+   "module": "Physlib.Mathematics.ForMathlib.SimpleFunc",
+   "title": "Real simple approximations",
+   "doc": "A nonnegative measurable real function is the increasing limit of simple functions. Every simple\nfunction is a finite combination of indicators of its level sets.\n\n## i. Overview\n\n`realApprox` applies `ENNReal.toReal` to Mathlib's `SimpleFunc.eapprox` of `ENNReal.ofReal ∘ f`.\n\n## ii. Key results\n\n- `MeasureTheory.SimpleFunc.realApprox` : increasing real simple approximations.\n- `MeasureTheory.SimpleFunc.tendsto_realApprox` : they converge to the function.\n- `MeasureTheory.SimpleFunc.sum_range_mul_indicator` : a simple function is a finite\n  combination of indicators of its level sets.\n\n## iii. Table of contents\n\n- A. Increasing approximations\n- B. Level sets\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. Increasing approximations"
+    },
+    {
+     "line": 62,
+     "text": "## B. Level sets"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "MeasureTheory.SimpleFunc.realApprox",
+     "kind": "def",
+     "line": 48,
+     "doc": "The increasing real simple approximations of a function, the real parts of `eapprox`.",
+     "statement": "noncomputable def realApprox (f : α → ℝ) (n : ℕ) : SimpleFunc α ℝ",
+     "sorry": false
+    },
+    {
+     "name": "MeasureTheory.SimpleFunc.monotone_realApprox",
+     "kind": "lemma",
+     "line": 51,
+     "doc": "",
+     "statement": "lemma monotone_realApprox (f : α → ℝ) : Monotone (realApprox f)",
+     "sorry": false
+    },
+    {
+     "name": "MeasureTheory.SimpleFunc.tendsto_realApprox",
+     "kind": "lemma",
+     "line": 56,
+     "doc": "The real simple approximations of a nonnegative measurable function converge to it.",
+     "statement": "lemma tendsto_realApprox {f : α → ℝ} (hf : Measurable f) {x : α} (h0 : 0 ≤ f x) :\n    Tendsto (realApprox f · x) atTop (𝓝 (f x))",
+     "sorry": false
+    },
+    {
+     "name": "MeasureTheory.SimpleFunc.sum_range_mul_indicator",
+     "kind": "lemma",
+     "line": 66,
+     "doc": "A simple function is the sum over its values of the value times the indicator of its level\nset.",
+     "statement": "lemma sum_range_mul_indicator (f : SimpleFunc α ℝ) (x : α) :\n    ∑ y ∈ f.range, y * (f ⁻¹' {y}).indicator 1 x = f x",
      "sorry": false
     }
    ],
@@ -9201,15 +9825,15 @@
    "file": "Physlib/Mathematics/Tensors/Color.lean",
    "module": "Physlib.Mathematics.Tensors.Color",
    "title": "Colors of tensor indices",
-   "doc": "A color gives the kind of an index of a tensor and whether the index is up or down.\n\n## i. Overview\n\nA color `⟨κ, v⟩` is a kind of index `κ : K` and a variance `v`, `up` or `down`. For Lorentz\ntensors there is one kind, `vec`. The vector index of `v^μ` has color `⟨vec, up⟩` and the\ncovector index of `w_μ` has color `⟨vec, down⟩`. Complex Lorentz tensors have three kinds, one\nfor each of the two types of Weyl spinor index and one for the vector index.\n\nA tensor has one color per index. A species (`Species.lean`) gives each color a space, and a\ntensor is an element of the tensor product of the spaces of its indices. Each index has a color\nrather than a space, so that whether two indices can be contracted is an equation of colors,\n`c j = (c i).dual`, which Lean checks by computation when the colors are known. When two colors\nare equal only through a proof, vectors are moved between their spaces by `S.cast`\n(`Species.lean`, §C).\n\nThe dual of `⟨κ, v⟩` is `⟨κ, v.dual⟩`, the same kind with the other variance. A contraction such\nas `v^μ w_μ` pairs an index of color `c` with an index of color `c.dual`. `Color K` is a structure\nrather than the product `K × Variance`, so that `c.dual` works as dot notation.\n\n## ii. Key results\n\n- `Variance` : the variance of an index, with `Variance.up`, `Variance.down` and\n  `Variance.dual`.\n- `Color` : a kind of index and a variance.\n- `Color.dual` : the dual color, and `Color.dual_dual` : `c.dual.dual = c` by `rfl`.\n\n## iii. Table of contents\n\n- A. Variance\n- B. Colors\n\n## iv. References\n\nThere are no known references for the material in this module.",
+   "doc": "A color gives the kind of an index of a tensor and whether the index is up or down.\n\n## i. Overview\n\nA color `⟨κ, v⟩` is a kind of index `κ : K` and a variance `v`, `up` or `down`. For real Lorentz\ntensors there is one kind, `()`. The vector index of `v^μ` has color `⟨(), up⟩`, written `.up`\n(`Color.up`), and the covector index of `w_μ` has color `⟨(), down⟩`, written `.down`. Complex\nLorentz tensors have three kinds, for vectors and for left- and right-handed Weyl fermions.\n\nA tensor has one color per index. A species (`Species.lean`) gives each color a vector space, and a\ntensor is an element of the tensor product of the vector spaces of its indices. Each index has a\ncolor rather than a vector space, so that the contraction `S.contr c` (`Species.lean`) pairs `V c`\nwith `V c.dual`, and an equation of written-out colors holds by `rfl`. When two colors are equal\nonly through a proof, vectors are moved between their vector spaces by `S.cast` (`Species.lean`,\n§C).\n\nThe dual of `⟨κ, v⟩` is `⟨κ, v.dual⟩`, the same kind with the other variance. A contraction such\nas `v^μ w_μ` pairs an index of color `c` with an index of color `c.dual`. `Color K` is a structure\nrather than the product `K × Variance`, so that a written-out color `⟨κ, up⟩` has the type\n`Color K` and `⟨κ, up⟩.dual` works as dot notation.\n\n## ii. Key results\n\n- `Variance` : the variance of an index, with `Variance.up`, `Variance.down` and\n  `Variance.dual`.\n- `Variance.recUpDown` : `cases v` splits a variance into `up` and `down`.\n- `Color` : a kind of index and a variance.\n- `Color.dual` : the dual color, and `Color.dual_dual` : `c.dual.dual = c` by `rfl`.\n- `Color.dual_mk`, `Variance.dual_up`, `Variance.dual_down` : `simp` computes the dual of a\n  written-out color, `⟨κ, up⟩.dual = ⟨κ, down⟩`.\n- `dualColorUp`, `dualColorDown` : unification hints, so that Lean finds `c` from `c.dual`.\n- `Color.up`, `Color.down` : the two colors of a species with one kind, written `.up` and `.down`.\n\n## iii. Table of contents\n\n- A. Variance\n- B. Colors\n\n## iv. References\n\nThere are no known references for the material in this module.",
    "copyright": "2026 Andrea Pari",
    "sections": [
     {
-     "line": 55,
-     "text": "## A. Variance\n\n`Variance` is two booleans, and `dual` swaps them. So `c.dual.dual` is `c` by definition, also for\na variable color `c`, and the spaces `S.V c.dual.dual` and `S.V c` of a species are the same type."
+     "line": 61,
+     "text": "## A. Variance\n\n`Variance` is two booleans, and `dual` swaps them. So `c.dual.dual` is `c` by definition, also for\na variable color `c`, and the vector spaces `V c.dual.dual` and `V c` of a species are the same\ntype."
     },
     {
-     "line": 90,
+     "line": 115,
      "text": "## B. Colors"
     }
    ],
@@ -9217,7 +9841,7 @@
     {
      "name": "Tensor.Variance",
      "kind": "structure",
-     "line": 65,
+     "line": 72,
      "doc": "The variance of an index, up (contravariant, `v^μ`) or down (covariant, `w_μ`).",
      "statement": "structure Variance where\n  /-- Whether the index is up. -/\n  isUp : Bool\n  /-- Whether the index is down. -/\n  isDown : Bool\n  /-- An index is either up or down. -/\n  ne : isUp ≠ isDown\nderiving DecidableEq",
      "sorry": false
@@ -9225,7 +9849,7 @@
     {
      "name": "Tensor.Variance.up",
      "kind": "abbrev",
-     "line": 78,
+     "line": 85,
      "doc": "An upper index, as in `v^μ`.",
      "statement": "abbrev up : Variance",
      "sorry": false
@@ -9233,7 +9857,7 @@
     {
      "name": "Tensor.Variance.down",
      "kind": "abbrev",
-     "line": 82,
+     "line": 89,
      "doc": "A lower index, as in `w_μ`.",
      "statement": "abbrev down : Variance",
      "sorry": false
@@ -9241,15 +9865,39 @@
     {
      "name": "Tensor.Variance.dual",
      "kind": "abbrev",
-     "line": 86,
-     "doc": "The dual variance, exchanging up and down. It is an abbrev, so that `simp` and `rw` see\n`c.dual.dual` as `c`.",
+     "line": 93,
+     "doc": "The dual variance, exchanging up and down. It is reducible, as is `Color.dual`, so that instance\nsearch and unification see `⟨κ, up⟩.dual` as `⟨κ, down⟩` and `c.dual.dual` as `c`.",
      "statement": "abbrev dual (v : Variance) : Variance",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Variance.recUpDown",
+     "kind": "def",
+     "line": 98,
+     "doc": "Case analysis on a variance, `up` or `down`. It is the eliminator of `cases v` and\n`induction v`, so a lemma over a variable variance is proved from its two cases.",
+     "statement": "def recUpDown {motive : Variance → Sort*} (up : motive Variance.up)\n    (down : motive Variance.down) : (v : Variance) → motive v",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Variance.dual_up",
+     "kind": "lemma",
+     "line": 107,
+     "doc": "The dual of an upper index is a lower index.",
+     "statement": "lemma dual_up : up.dual = down",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Variance.dual_down",
+     "kind": "lemma",
+     "line": 111,
+     "doc": "The dual of a lower index is an upper index.",
+     "statement": "lemma dual_down : down.dual = up",
      "sorry": false
     },
     {
      "name": "Tensor.Color",
      "kind": "structure",
-     "line": 97,
+     "line": 123,
      "doc": "A color `⟨κ, v⟩`, made of a kind of index `κ : K` and its variance `v`.",
      "statement": "structure Color (K : Type) where\n  /-- The kind of index, such as a Lorentz vector index or a left-handed Weyl spinor index. -/\n  kind : K\n  /-- Whether the index is up or down. -/\n  variance : Variance\nderiving DecidableEq",
      "sorry": false
@@ -9257,17 +9905,41 @@
     {
      "name": "Tensor.Color.dual",
      "kind": "abbrev",
-     "line": 105,
-     "doc": "The dual color, with the same kind and the other variance.",
+     "line": 132,
+     "doc": "The dual color, with the same kind and the other variance. It is reducible, as is\n`Variance.dual`, so that instance search and unification see `⟨κ, up⟩.dual` as `⟨κ, down⟩`.",
      "statement": "abbrev Color.dual {K : Type} (c : Color K) : Color K",
      "sorry": false
     },
     {
      "name": "Tensor.Color.dual_dual",
      "kind": "lemma",
-     "line": 108,
+     "line": 135,
      "doc": "Taking the dual twice gives back the color.",
      "statement": "lemma Color.dual_dual {K : Type} (c : Color K) : c.dual.dual = c",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Color.dual_mk",
+     "kind": "lemma",
+     "line": 140,
+     "doc": "The dual of `⟨κ, v⟩` is `⟨κ, v.dual⟩`. With `Variance.dual_up` and `Variance.dual_down`,\n`simp` computes the dual of a written-out color, `⟨κ, up⟩.dual = ⟨κ, down⟩`.",
+     "statement": "lemma Color.dual_mk {K : Type} (κ : K) (v : Variance) :\n    (⟨κ, v⟩ : Color K).dual = ⟨κ, v.dual⟩",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Color.up",
+     "kind": "abbrev",
+     "line": 155,
+     "doc": "The upper color of a species with one kind, `⟨(), up⟩`, written `.up` where a `Color Unit` is\nexpected.",
+     "statement": "abbrev Color.up : Color Unit",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Color.down",
+     "kind": "abbrev",
+     "line": 159,
+     "doc": "The lower color of a species with one kind, `⟨(), down⟩`, written `.down` where a `Color Unit`\nis expected.",
+     "statement": "abbrev Color.down : Color Unit",
      "sorry": false
     }
    ],
@@ -9279,181 +9951,355 @@
    "file": "Physlib/Mathematics/Tensors/Species.lean",
    "module": "Physlib.Mathematics.Tensors.Species",
    "title": "Tensor species",
-   "doc": "A species gives each color of index a space, an action of the symmetry group and a basis. Its\ntensors are built from these.\n\n## i. Overview\n\nA species `S : Species k G K basisIdx` over `k = ℝ` or `ℂ` (`RCLike k`) gives each color `c` a\n`k`-vector space `S.V c`, a representation `S.rep c` of the group `G` on it, and a basis\n`S.basis c`. A tensor of `S` with index colors `c₁, …, cₙ` is an element of `V c₁ ⊗ ⋯ ⊗ V cₙ`,\nwith the action of `G` on each factor.\n\nFor real Lorentz tensors in `1 + d` dimensions, `k = ℝ`, `G` is the Lorentz group, and there is\none kind `vec`, whose basis labels are `basisIdx vec = Fin 1 ⊕ Fin d`. The space of `⟨vec, up⟩`\nis `Vector d`, the vectors with `1 + d` components, with the action `v^μ ↦ Λ^μ_ν v^ν` and the\nstandard basis `e_μ`. The space of `⟨vec, down⟩` is `CoVector d`, also with `1 + d` components,\nwith the action `w_μ ↦ w_ν (Λ⁻¹)^ν_μ` and the dual basis `e^μ`.\n\nEach lower space is given by the species, not built as `Module.Dual` of the upper space, so that\na covector is an element of `CoVector d` itself rather than a linear form on `Vector d`. The bases\nfix the contraction, which identifies `V c.dual` with the dual space of `V c`, and the condition on\nthe species makes this identification respect the group action:\n\n- The contraction `S.contr c : V c ⊗ V c.dual → k` multiplies the components of its two arguments\n  in the bases of `c` and `c.dual` and adds them up, `S.contr c (u ⊗ α) = ∑ μ, u^μ α_μ`. A basis\n  vector has one component equal to `1` and the others `0`, so `S.contr c (e_μ ⊗ e^ν) = δ_μ^ν` and\n  the two bases are dual. Every linear form on `V c` is `u ↦ u^μ α_μ` for exactly one `α`, with\n  `α_μ` its value on `e_μ`, so the contraction identifies `V c.dual` with the dual space of `V c`\n  (`isPerfPair_contr`).\n- The condition on a species (`invariant`) says that the contraction is invariant,\n  `(Λu)^μ (Λα)_μ = u^μ α_μ` for every `Λ : G`. Equivalently `u^μ (Λα)_μ = (Λ⁻¹u)^μ α_μ`\n  (`contr_tmul_rep`), which is how `G` acts on linear forms on `V c`. So the identification\n  respects the action, and `V c.dual` is the dual representation of `V c` (`dualEquiv`).\n\nA repeated index is contracted, so `u^μ α_μ` is `S.contr c (u ⊗ α)`.\n\n## ii. Key results\n\n- `Species` : the data of a tensor species and the condition on it, and\n  `Species.invariant_of_up` : the condition from the upper colors alone.\n- `Species.contr` : the contraction `u^μ α_μ`, with `Species.contr_tmul_eq_sum_basis` : its\n  formula in components, `Species.contr_basis` : the bases are dual, `Species.contr_tmul_symm` :\n  it is symmetric, and `Species.contr_invariant` : it is invariant.\n- `Species.isPerfPair_contr` : the contraction is a perfect pairing, `Species.ext_contr` : a\n  vector of `V c.dual` is determined by its contractions, and `Species.dualEquiv` : `V c.dual` is\n  the dual representation of `V c`.\n- `Species.cast` : a vector moved along an equality of colors, with `Species.cast_rep`,\n  `Species.basis_repr_cast`, `Species.contr_cast_tmul_cast` and\n  `Species.contr_cast_tmul_cast_symm` : this keeps the action, the components and the\n  contraction.\n\n## iii. Table of contents\n\n- A. Species\n- B. The contraction\n- C. Moving a vector along an equality of colors\n\n## iv. References\n\nThere are no known references for the material in this module.",
+   "doc": "A species is a kind of tensor, such as the real Lorentz tensors or the complex Lorentz tensors with\nWeyl spinor indices. It assigns a vector space to each index, says how the group acts on it, and\nsays how an upper index contracts with a lower one.\n\n## i. Overview\n\nEach index of a tensor has a color (`Color.lean`). A species assigns to each color a vector space\nwith an action of the group `G`. For real Lorentz tensors in `1 + d` dimensions, `G` is the Lorentz\ngroup, the vector space of an upper index `v^μ` is `Lorentz.Vector d` and that of a lower index\n`α_μ` is `Lorentz.CoVector d`, and the two contract by `u^μ α_μ` (`Lorentz.Vector.contract`). A\ntensor `T^μ_ν` of this species is an element of `Lorentz.Vector d ⊗ Lorentz.CoVector d`.\n\nThe vector spaces of a species are a family `V : Color K → Type`, and a species `S` stores\n- `S.rep c`, the action of `G` on `V c`, for each color `c`;\n- `S.pairing κ`, an invariant pairing `u ⊗ α ↦ u^μ α_μ` of `V ⟨κ, up⟩` with `V ⟨κ, down⟩`, for each\n  kind `κ`;\n- `S.isPerfPair κ`, the fact that this pairing is perfect.\n\nFrom the pairings the file derives\n- `S.contr c : V c ⊗ V c.dual → k`, the contraction of every color with its dual, which is the\n  pairing at `up` and the pairing with its factors swapped at `down`. A tensor contracts an index\n  of any color with an index of the dual color (A.1).\n- `S.toDual c : V c ≃ Module.Dual k (V c.dual)`, which reads a vector `u` as the linear form\n  `α ↦ u^μ α_μ`, so that Mathlib's linear algebra of dual spaces applies (B).\n\n`S.cast` moves a vector between the vector spaces of two colors that are equal by a proof (C).\n\n## ii. Key results\n\n- `Species` : the representations of the colors and the pairing of each kind of a species.\n- `Species.contr` : the contraction `u^μ α_μ`, a perfect pairing, with\n  `Species.contr_invariant` : it is invariant, and `Species.contr_tmul_symm` : it is symmetric.\n- `Species.isReflexive`, `Species.finite` : the vector space of each color is reflexive and\n  finite-dimensional, by the perfect contraction.\n- `Species.toDual` : a vector as a linear form on the dual color, Mathlib's `Module.Dual`.\n- `Species.cast` : the cast of a vector along an equality of colors.\n\n## iii. Table of contents\n\n- A. Species\n  - A.1. The contraction of a color with its dual\n- B. The dual space\n- C. Casts\n\n## iv. References\n\nThere are no known references for the material in this module.",
    "copyright": "2026 Andrea Pari",
    "sections": [
     {
-     "line": 82,
-     "text": "## A. Species\n\nThe basis of a color `c` is labelled by `basisIdx c.kind`, the values that an index of that kind\nruns over. A color and its dual share labels, as `μ` in `v^μ` and `α_μ`. `basisIdx` is a\nparameter of `Species`.\n\nThe condition is stated at every color, so that lemmas about a general color `c` use it directly.\nAt a lower color it is the condition at the upper color with the factors swapped, and\n`invariant_of_up` proves it from the upper colors."
+     "line": 72,
+     "text": "## A. Species\n\nThe vector spaces are a parameter `V` of the structure, as the factors are for Mathlib's\n`PiTensorProduct`, so lemmas on `Lorentz.Vector d` apply unchanged to the vectors of the real\nLorentz tensors.\n\nA species stores only the independent data, the pairing of each kind. The contraction at every\ncolor, its symmetry and its perfectness at `down` are derived (A.1).\n\nA vector and a covector have different types only when `V` gives their colors different types,\nas `Lorentz.Vector d` and `Lorentz.CoVector d` are. Then a vector is rejected where a covector is\nexpected, and `T^{μν}` where `T^μ_ν` is expected.\n\nImplementation note. A concrete species, such as the real Lorentz tensors, is an `abbrev`, so that\nits operations are those of its vector spaces: its action at `.up` is `Lorentz.Vector.rep`. `simp`\nsees through the `abbrev`, so a general `simp` lemma marks the types it matches `no_index`, as\n`toDual_apply` does. Without it, `simp` skips the lemma at a concrete species with no error. The\nlemmas of a concrete species, such as its contraction, are fully applied, `no_index` and\n`simp low`: the general lemmas apply first, and the lemmas of the concrete species give the result\nin the names of its vector spaces. Through the unification hints of `Color.lean`, a lemma about\n`c` and `c.dual` applies at either color. A lemma whose conclusion does not mention `S`, such as\n`finite`, takes `S` explicitly."
     },
     {
-     "line": 143,
-     "text": "## B. The contraction\n\nThe contraction is not a field of `Species`. It is defined from the bases, as\n`u ⊗ α ↦ ∑ μ, u^μ α_μ`, so the bases of `c` and `c.dual` are dual by definition\n(`contr_basis`). Its invariance is the condition on the species. It is a perfect pairing in\nMathlib's sense, and `dualEquiv` identifies `V c.dual` with Mathlib's dual representation of\n`V c`, so Mathlib's results on duals apply. When an invariant pairing for which the bases are\ndual is already known, `Module.Basis.coordPairing_invariant` gives the condition."
+     "line": 121,
+     "text": "### A.1. The contraction of a color with its dual\n\n`S.contr ⟨κ, up⟩ (u ⊗ₜ α) = S.pairing κ (u ⊗ₜ α)` and\n`S.contr ⟨κ, down⟩ (α ⊗ₜ u) = S.pairing κ (u ⊗ₜ α)`. So the contraction is symmetric by definition,\nand perfect at `down` as the flip of the pairing."
+    },
+    {
+     "line": 157,
+     "text": "## B. The dual space\n\n`S.toDual c : V c ≃ Module.Dual k (V c.dual)` reads a vector `u` as the linear form `α ↦ u^μ α_μ`\non the dual color. It is an equivalence because the contraction is perfect, and it commutes with\nthe action of `G`. A Lorentz vector, for example, is the same as a linear form on covectors. So\n`u^μ α_μ` can be written `S.contr c (u ⊗ₜ α)` or `S.toDual c u α`. Lemmas use the first, which is\nwhat contracting two indices of a tensor produces (`toDual_apply`). The perfect contraction also\nmakes each vector space reflexive and finite-dimensional."
     },
     {
      "line": 219,
-     "text": "## C. Moving a vector along an equality of colors\n\nWhen two colors are equal by computation, as `c.dual.dual` and `c`, their spaces are the same\ntype. When they are equal only through a proof `p : a = a'`, Lean cannot use a vector of `S.V a`\nwhere one of `S.V a'` is expected. This happens for a hypothesis such as `c i = a`, and for the\ncolors `c s` and `c s'` of two indices with `s = s'`. `S.cast p` moves the vector from `S.V a` to\n`S.V a'` without changing it. The lemmas below say that `S.cast` keeps the group action, the\ncomponents and the contraction, so that proofs can remove it."
+     "text": "## C. Casts\n\n`S.cast p` moves a vector from `V a` to `V a'` along a proof `p : a = a'`, for colors equal only\nby a hypothesis, such as `c i = .up` for an index `i` of a tensor. Colors equal by computation, such\nas `c.dual.dual` and `c`, need no cast."
     }
    ],
    "declarations": [
     {
      "name": "Tensor.Species",
      "kind": "structure",
-     "line": 100,
-     "doc": "A tensor species gives each color `c` a space `V c`, a representation `rep c` of `G` on it and\na basis `basis c` labelled by `basisIdx c.kind`, so that a color and its dual share labels. Its one\ncondition, `invariant`, says that the coordinate pairing `u ⊗ α ↦ ∑ μ, u^μ α_μ` of the bases of\n`c` and `c.dual` is invariant.",
-     "statement": "structure Species (k : Type) [RCLike k] (G : Type) [Group G] (K : Type)\n    (basisIdx : K → Type) [∀ κ, Fintype (basisIdx κ)] [∀ κ, DecidableEq (basisIdx κ)] where\n  /-- The vector space of a color. -/\n  V : Color K → Type\n  /-- The vector spaces are additive groups. -/\n  [addCommGroup : ∀ c, AddCommGroup (V c)]\n  /-- The vector spaces are modules over `k`. -/\n  [module : ∀ c, Module k (V c)]\n  /-- The representation of a color. -/\n  rep : (c : Color K) → Representation k G (V c)\n  /-- The basis of a color. -/\n  basis : (c : Color K) → Module.Basis (basisIdx c.kind) k (V c)\n  /-- The coordinate pairing `u ⊗ α ↦ ∑ μ, u^μ α_μ` of the bases of `c` and `c.dual` is\n  invariant, `(Λu)^μ (Λα)_μ = u^μ α_μ`. -/\n  invariant : ∀ c g x y, (basis c).coordPairing (basis c.dual) (rep c g x ⊗ₜ rep c.dual g y) =\n    (basis c).coordPairing (basis c.dual) (x ⊗ₜ y)",
-     "sorry": false
-    },
-    {
-     "name": "Tensor.Species.invariant_of_up",
-     "kind": "lemma",
-     "line": 126,
-     "doc": "The condition `invariant` at every color from the condition at the upper colors. At a lower\ncolor the pairing is the pairing at the dual, upper color with its factors swapped.",
-     "statement": "lemma invariant_of_up {V : Color K → Type} [∀ c, AddCommGroup (V c)] [∀ c, Module k (V c)]\n    (rep : (c : Color K) → Representation k G (V c))\n    (basis : (c : Color K) → Module.Basis (basisIdx c.kind) k (V c))\n    (h : ∀ κ g x y, (basis ⟨κ, .up⟩).coordPairing (basis ⟨κ, .down⟩)\n      (rep ⟨κ, .up⟩ g x ⊗ₜ rep ⟨κ, .down⟩ g y) =\n        (basis ⟨κ, .up⟩).coordPairing (basis ⟨κ, .down⟩) (x ⊗ₜ y)) :\n    ∀ c g x y, (basis c).coordPairing (basis c.dual) (rep c g x ⊗ₜ rep c.dual g y) =\n      (basis c).coordPairing (basis c.dual) (x ⊗ₜ y)",
-     "sorry": false
-    },
-    {
-     "name": "Tensor.Species.finiteDimensional",
-     "kind": "instance",
-     "line": 139,
-     "doc": "The space of each color is finite-dimensional, since it has a finite basis.",
-     "statement": "instance finiteDimensional (S : Species k G K basisIdx) (c : Color K) :\n    FiniteDimensional k (S.V c)",
+     "line": 102,
+     "doc": "A tensor species on the vector spaces `V c` of the colors `c` gives a representation `rep c`\nof `G` on each, and for each kind `κ` the pairing `pairing κ` of `V ⟨κ, up⟩` with `V ⟨κ, down⟩`, an\ninvariant perfect pairing.",
+     "statement": "structure Species (k : Type) [RCLike k] (G : Type) [Group G] (K : Type) (V : Color K → Type)\n    [∀ c, AddCommGroup (V c)] [∀ c, Module k (V c)] where\n  /-- The representation at an index of the color `c`. -/\n  rep : (c : Color K) → Representation k G (V c)\n  /-- The pairing `u ⊗ α ↦ u^μ α_μ` of the upper and lower spaces of the kind `κ`, invariant. -/\n  pairing (κ : K) :\n    ((rep ⟨κ, .up⟩).tprod (rep ⟨κ, .down⟩)).IntertwiningMap (Representation.trivial k G k)\n  /-- The pairing is perfect. -/\n  [isPerfPair : ∀ κ, (TensorProduct.curry (pairing κ).toLinearMap).IsPerfPair]",
      "sorry": false
     },
     {
      "name": "Tensor.Species.contr",
      "kind": "def",
-     "line": 160,
-     "doc": "The invariant contraction `V c ⊗ V c.dual → k`, `u ⊗ α ↦ u^μ α_μ`, the coordinate pairing of\nthe bases. The vector of color `c` is the first factor.",
-     "statement": "noncomputable def contr (c : Color K) :\n    ((S.rep c).tprod (S.rep c.dual)).IntertwiningMap (Representation.trivial k G k)",
+     "line": 133,
+     "doc": "The contraction `u ⊗ α ↦ u^μ α_μ` of `V c` with `V c.dual`: the pairing at `⟨κ, up⟩`, and the\npairing after `α ⊗ u ↦ u ⊗ α` at `⟨κ, down⟩`.",
+     "statement": "noncomputable def contr :\n    (c : Color K) → ((S.rep c).tprod (S.rep c.dual)).IntertwiningMap (Representation.trivial k G k)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.contr_basis",
+     "name": "Tensor.Species.contr_up",
      "kind": "lemma",
-     "line": 166,
-     "doc": "The bases of a color and its dual are dual, `S.contr c (e_μ ⊗ e^ν) = δ_μ^ν`.",
-     "statement": "lemma contr_basis (c : Color K) (μ ν : basisIdx c.kind) :\n    S.contr c (S.basis c μ ⊗ₜ S.basis c.dual ν) = if μ = ν then 1 else 0",
+     "line": 140,
+     "doc": "The contraction at an upper color is the pairing. It is not a `simp` lemma, so that the `simp`\nlemmas on `S.contr` apply at written-out colors.",
+     "statement": "lemma contr_up (κ : K) : S.contr ⟨κ, .up⟩ = S.pairing κ",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.contr_tmul_eq_sum_basis",
+     "name": "Tensor.Species.contr_down_tmul",
      "kind": "lemma",
-     "line": 172,
-     "doc": "The contraction in components, `S.contr c (u ⊗ α) = ∑ μ, u^μ α_μ`.",
-     "statement": "lemma contr_tmul_eq_sum_basis (c : Color K) (x : S.V c) (y : S.V c.dual) :\n    S.contr c (x ⊗ₜ y) = ∑ μ, (S.basis c).repr x μ * (S.basis c.dual).repr y μ",
+     "line": 143,
+     "doc": "The contraction at a lower color is the pairing with its factors swapped.",
+     "statement": "lemma contr_down_tmul (κ : K) (α : V ⟨κ, .down⟩) (u : V ⟨κ, .up⟩) :\n    S.contr ⟨κ, .down⟩ (α ⊗ₜ u) = S.pairing κ (u ⊗ₜ α)",
      "sorry": false
     },
     {
      "name": "Tensor.Species.contr_tmul_symm",
      "kind": "lemma",
-     "line": 178,
-     "doc": "The contraction is symmetric. `u^μ α_μ` at `c` is `α_μ u^μ` at `c.dual`, with the factors\nswapped.",
-     "statement": "lemma contr_tmul_symm (c : Color K) (x : S.V c) (y : S.V c.dual) :\n    S.contr c (x ⊗ₜ[k] y) = S.contr c.dual (y ⊗ₜ[k] x)",
+     "line": 147,
+     "doc": "The contraction is symmetric, `u^μ α_μ = α_μ u^μ`.",
+     "statement": "lemma contr_tmul_symm : ∀ (c : Color K) (u : V c) (α : V c.dual),\n    S.contr c (u ⊗ₜ α) = S.contr c.dual (α ⊗ₜ u)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.isPerfPair_contr",
+     "name": "Tensor.Species.contr_isPerfPair",
      "kind": "instance",
-     "line": 183,
-     "doc": "The contraction is a perfect pairing, so it identifies `V c.dual` with the dual of `V c`.",
-     "statement": "instance isPerfPair_contr (c : Color K) :\n    (TensorProduct.curry (S.contr c).toLinearMap).IsPerfPair",
+     "line": 153,
+     "doc": "The contraction of every color is a perfect pairing.",
+     "statement": "instance contr_isPerfPair : ∀ c, (curry (S.contr c).toLinearMap).IsPerfPair",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.ext_contr",
+     "name": "Tensor.Species.toDual",
+     "kind": "def",
+     "line": 171,
+     "doc": "A vector of the color `c` as a linear form on `c.dual`, `u ↦ (α ↦ u^μ α_μ)`.",
+     "statement": "noncomputable def toDual (c : Color K) : (S.rep c).Equiv (S.rep c.dual).dual",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Species.toDual_apply",
      "kind": "lemma",
-     "line": 190,
-     "doc": "The contraction is nondegenerate in its second argument. Two vectors of `c.dual` with the\nsame contraction against every vector of `c` are equal.",
-     "statement": "lemma ext_contr {c : Color K} {α α' : S.V c.dual}\n    (h : ∀ u, S.contr c (u ⊗ₜ α) = S.contr c (u ⊗ₜ α')) : α = α'",
+     "line": 176,
+     "doc": "`S.toDual c u α` is the contraction `u^μ α_μ`.",
+     "statement": "lemma toDual_apply (c : Color K) (u : V c) (α : V c.dual) :\n    @DFunLike.coe _ _ _ _ (@DFunLike.coe (no_index _) _ _ _ (S.toDual c) u) α =\n      S.contr c (u ⊗ₜ α)",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Species.contr_toDual_symm_tmul",
+     "kind": "lemma",
+     "line": 183,
+     "doc": "Contracting the vector of a linear form `f` on `c.dual` with `α` gives `f α`.",
+     "statement": "lemma contr_toDual_symm_tmul (c : Color K) (f : Module.Dual k (V c.dual)) (α : V c.dual) :\n    @DFunLike.coe (no_index _) (no_index _) _ _ (S.contr c)\n      (no_index ((S.toDual c).symm f ⊗ₜ α)) = f α",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Species.contr_tmul_toDual_symm",
+     "kind": "lemma",
+     "line": 191,
+     "doc": "Contracting `u` with the vector of a linear form `f` on `c` gives `f u`.",
+     "statement": "lemma contr_tmul_toDual_symm (c : Color K) (u : V c) (f : Module.Dual k (V c)) :\n    @DFunLike.coe (no_index _) (no_index _) _ _ (S.contr c)\n      (no_index (u ⊗ₜ (S.toDual c.dual).symm f)) = f u",
      "sorry": false
     },
     {
      "name": "Tensor.Species.contr_invariant",
      "kind": "lemma",
-     "line": 196,
+     "line": 197,
      "doc": "The contraction is invariant, `(Λu)^μ (Λα)_μ = u^μ α_μ` for every `Λ : G`.",
-     "statement": "lemma contr_invariant (c : Color K) (g : G) (x : S.V c) (y : S.V c.dual) :\n    S.contr c (S.rep c g x ⊗ₜ[k] S.rep c.dual g y) = S.contr c (x ⊗ₜ[k] y)",
+     "statement": "lemma contr_invariant (c : Color K) (g : G) (x : V c) (y : V c.dual) :\n    S.contr c (S.rep c g x ⊗ₜ[k] S.rep c.dual g y) = S.contr c (x ⊗ₜ[k] y)",
      "sorry": false
     },
     {
      "name": "Tensor.Species.contr_tmul_rep",
      "kind": "lemma",
-     "line": 201,
+     "line": 202,
      "doc": "Contracting `u` with `Λα` is contracting `Λ⁻¹u` with `α`.",
-     "statement": "lemma contr_tmul_rep (c : Color K) (g : G) (u : S.V c) (α : S.V c.dual) :\n    S.contr c (u ⊗ₜ S.rep c.dual g α) = S.contr c (S.rep c g⁻¹ u ⊗ₜ α)",
+     "statement": "lemma contr_tmul_rep (c : Color K) (g : G) (u : V c) (α : V c.dual) :\n    S.contr c (u ⊗ₜ S.rep c.dual g α) = S.contr c (S.rep c g⁻¹ u ⊗ₜ α)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.dualEquiv",
-     "kind": "def",
-     "line": 207,
-     "doc": "The space of `c.dual` is the dual representation of the space of `c`, a vector `α` read as the\nlinear form `u ↦ u^μ α_μ`.",
-     "statement": "noncomputable def dualEquiv (c : Color K) : (S.rep c.dual).Equiv (S.rep c).dual",
+     "name": "Tensor.Species.isReflexive",
+     "kind": "lemma",
+     "line": 208,
+     "doc": "The vector space of a color is reflexive, by the perfect contraction with its dual.",
+     "statement": "lemma isReflexive (c : Color K) : Module.IsReflexive k (V c)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.dualEquiv_apply",
+     "name": "Tensor.Species.finite",
      "kind": "lemma",
      "line": 213,
-     "doc": "`dualEquiv c α` is the linear form `u ↦ u^μ α_μ`.",
-     "statement": "lemma dualEquiv_apply (c : Color K) (α : S.V c.dual) (u : S.V c) :\n    S.dualEquiv c α u = S.contr c (u ⊗ₜ α)",
+     "doc": "The vector space of a color is finite-dimensional, as it is reflexive.",
+     "statement": "lemma finite (c : Color K) : Module.Finite k (V c)",
      "sorry": false
     },
     {
      "name": "Tensor.Species.cast",
-     "kind": "def",
+     "kind": "abbrev",
+     "line": 231,
+     "doc": "Moving a vector along `a = a'`, `Representation.Equiv.cast` of the representations.",
+     "statement": "protected noncomputable abbrev cast {a a' : Color K} (p : a = a') : (S.rep a).Equiv (S.rep a')",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Species.cast_cast",
+     "kind": "lemma",
      "line": 235,
-     "doc": "Moving a vector along an equality of colors `a = a'`, Mathlib's `LinearEquiv.cast`, as an\nequivalence of representations.",
-     "statement": "protected def cast {a a' : Color K} (p : a = a') : (S.rep a).Equiv (S.rep a')",
+     "doc": "Moving a vector along `a = a'` and then `a' = a''` is moving it along `a = a''`.",
+     "statement": "protected lemma cast_cast {a a' a'' : Color K} (p : a = a') (p' : a' = a'') (v : V a) :\n    S.cast p' (S.cast p v) = S.cast (p.trans p') v",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/Tensors/Tensor.lean",
+   "module": "Physlib.Mathematics.Tensors.Tensor",
+   "title": "Tensors of a species",
+   "doc": "The tensors `Tensor S c` of a species `S` with colors `c : ι → Color K`, and the group action on\nthem index by index.\n\n## i. Overview\n\n`Tensor S c` is the vector space of tensors of a species `S` with one index for each `i : ι`, of\ncolor `c i`. It is built on Mathlib's tensor product `⨂[k] i, V (c i)` of the vector spaces of the\ncolors, for any index type `ι` (A). The file defines\n- `Tensor S c`, a structure around `⨂[k] i, V (c i)`, with its vector space structure (A);\n- `Tensor.rep S c`, the action of `G` that transforms each index by the representation of its\n  color, and the action `Λ • T` (B);\n- `S.pure`, the pure tensors `⨂ₜ i, f i`, a multilinear map from Mathlib's\n  `PiTensorProduct.tprod`, with the action of `G` on them (C).\n\nFor a real Lorentz tensor `T^μ_ν`, the index type has the two elements `μ` and `ν`, with\n`c μ = .up` and `c ν = .down`, and `Tensor S c` is the tensor product of `Lorentz.Vector d` and\n`Lorentz.CoVector d`. A vector `u` and a covector `α` give the pure tensor `u ⊗ α`, and\n`Λ • (u ⊗ α) = Λu ⊗ Λα`. The basis of tensors and the components `T^μ_ν` are in `Basis.lean`.\n\n## ii. Key results\n\n- `Tensor` : the vector space of tensors, with `Tensor.linearEquiv` to `⨂[k] i, V (c i)`.\n- `Tensor.rep` : the group action on tensors.\n- `Species.pure` : a pure tensor, with `Tensor.ext_pure` : linear maps out of tensors that agree on\n  pure tensors are equal, and `Tensor.smul_pure` : the action on a pure tensor.\n\n## iii. Table of contents\n\n- A. Tensors\n- B. The group action\n- C. Pure tensors\n\n## iv. References\n\nNone.",
+   "copyright": "2026 Andrea Pari",
+   "sections": [
+    {
+     "line": 59,
+     "text": "## A. Tensors\n\nA tensor holds only its element of `⨂[k] i, V (c i)`. The species is a parameter of the type,\nsince all tensors of `S` share its representations and pairings, through which `G` acts (B).\n`Tensor S c` is a structure, so that its type records the species: tensors of two species on the\nsame vector spaces have different types. A `def` would unfold to `⨂[k] i, V (c i)`, which does not\nmention `S`, and Lean would accept one as the other. `Tensor.linearEquiv S c` identifies\n`Tensor S c` with `⨂[k] i, V (c i)` for Mathlib's lemmas on the tensor product, and `ext`,\n`ofTensor_add`, `ofTensor_smul` and `toTensor_tprod` relate the two."
+    },
+    {
+     "line": 138,
+     "text": "## B. The group action\n\n`Tensor.rep S c` transforms each index by the representation of its color. It is\n`Representation.piTprod` carried to tensors by `Tensor.linearEquiv` (`ofTensor_smul_eq_piTprod`).\nFor a vector `u` and a covector `α`, `Λ • (u ⊗ α) = Λu ⊗ Λα` (`smul_pure`), in components\n`u^μ α_ν ↦ Λ^μ_ρ u^ρ (Λ⁻¹)^σ_ν α_σ`."
+    },
+    {
+     "line": 176,
+     "text": "## C. Pure tensors\n\nEvery tensor is a sum of scalar multiples of pure tensors `S.pure f`, such as `u ⊗ α`. So linear\nmaps out of tensors are equal if they agree on pure tensors (`ext_pure`), and `induction t` reduces\nto pure tensors (`inductionOn_pure`). `S.pure` is a multilinear map, so Mathlib's lemmas on\nmultilinear maps apply to it. The group acts on a pure tensor vector by vector (`smul_pure`)."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Tensor",
+     "kind": "structure",
+     "line": 76,
+     "doc": "A tensor of a species with colors `c : ι → Color K`, a structure around an element of\n`⨂[k] i, V (c i)`.",
+     "statement": "structure Tensor (S : Tensor.Species k G K V) {ι : Type} (c : ι → Tensor.Color K) : Type where\n  /-- The tensor of an element of `⨂[k] i, V (c i)`. -/\n  toTensor (S) ::\n  /-- The element of `⨂[k] i, V (c i)` of a tensor. -/\n  ofTensor : ⨂[k] i, V (c i)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.cast_apply",
-     "kind": "lemma",
-     "line": 240,
-     "doc": "`S.cast p` is Mathlib's `cast` of the vector.",
-     "statement": "lemma cast_apply {a a' : Color K} (p : a = a') (x : S.V a) :\n    S.cast p x = cast (congrArg S.V p) x",
+     "name": "Tensor.equiv",
+     "kind": "def",
+     "line": 88,
+     "doc": "Tensors as elements of `⨂[k] i, V (c i)`.",
+     "statement": "protected def equiv : Tensor S c ≃ ⨂[k] i, V (c i)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.cast_rep",
-     "kind": "lemma",
-     "line": 244,
-     "doc": "Moving a vector along an equality of colors `a = a'` commutes with the group action.",
-     "statement": "lemma cast_rep {a a' : Color K} (p : a = a') (g : G) (x : S.V a) :\n    S.cast p (S.rep a g x) = S.rep a' g (S.cast p x)",
+     "name": "Tensor.instAddCommGroup",
+     "kind": "instance",
+     "line": 95,
+     "doc": "Tensors add as elements of `⨂[k] i, V (c i)`.",
+     "statement": "instance instAddCommGroup : AddCommGroup (Tensor S c)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.basis_repr_cast",
-     "kind": "lemma",
-     "line": 250,
-     "doc": "Moving a vector along an equality of colors `a = b` keeps its components, with the label cast\nback to a label at `a`.",
-     "statement": "lemma basis_repr_cast {a b : Color K} (p : a = b) (v : S.V a) (μ : basisIdx b.kind) :\n    (S.basis b).repr (S.cast p v) μ =\n      (S.basis a).repr v (cast (congrArg (basisIdx ∘ Color.kind) p.symm) μ)",
+     "name": "Tensor.addEquiv",
+     "kind": "def",
+     "line": 99,
+     "doc": "Tensors as elements of `⨂[k] i, V (c i)`, an additive equivalence.",
+     "statement": "protected def addEquiv : Tensor S c ≃+ ⨂[k] i, V (c i)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.cast_apply_congr",
-     "kind": "lemma",
-     "line": 258,
-     "doc": "For a family `f` of vectors on indices, moving `f s` to the color `b` is moving `f s'`, for\nany index `s'` equal to `s`.",
-     "statement": "lemma cast_apply_congr {ι : Type} {d : ι → Color K} (f : Π s, S.V (d s)) {s s' : ι}\n    (e : s = s') {b : Color K} (p : d s = b) : S.cast p (f s) = S.cast (e ▸ p) (f s')",
+     "name": "Tensor.instModule",
+     "kind": "instance",
+     "line": 104,
+     "doc": "Tensors are a vector space over `k`, as `⨂[k] i, V (c i)` is.",
+     "statement": "noncomputable instance instModule : Module k (Tensor S c)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.contr_cast_tmul_cast",
-     "kind": "lemma",
-     "line": 264,
-     "doc": "The contraction of two vectors does not depend on the colors they are moved to.",
-     "statement": "lemma contr_cast_tmul_cast {d e a b : Color K} (x : S.V d) (y : S.V e) (p : d = a)\n    (q : e = a.dual) (p' : d = b) (q' : e = b.dual) :\n    S.contr a (S.cast p x ⊗ₜ S.cast q y) = S.contr b (S.cast p' x ⊗ₜ S.cast q' y)",
+     "name": "Tensor.linearEquiv",
+     "kind": "def",
+     "line": 108,
+     "doc": "Tensors as elements of `⨂[k] i, V (c i)`, a linear equivalence.",
+     "statement": "noncomputable def linearEquiv : Tensor S c ≃ₗ[k] ⨂[k] i, V (c i)",
      "sorry": false
     },
     {
-     "name": "Tensor.Species.contr_cast_tmul_cast_symm",
+     "name": "Tensor.linearEquiv_apply",
      "kind": "lemma",
-     "line": 272,
-     "doc": "The contraction of two vectors moved along equalities of colors is symmetric,\n`u^μ α_μ = α_μ u^μ`.",
-     "statement": "lemma contr_cast_tmul_cast_symm {d e a b : Color K} (x : S.V d) (y : S.V e) (p : d = a)\n    (q : e = a.dual) (p' : e = b) (q' : d = b.dual) :\n    S.contr a (S.cast p x ⊗ₜ S.cast q y) = S.contr b (S.cast p' y ⊗ₜ S.cast q' x)",
+     "line": 114,
+     "doc": "`Tensor.linearEquiv S c t` is the element `t.ofTensor` of `⨂[k] i, V (c i)`.",
+     "statement": "lemma linearEquiv_apply (t : Tensor S c) : linearEquiv S c t = t.ofTensor",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.linearEquiv_symm_apply",
+     "kind": "lemma",
+     "line": 118,
+     "doc": "`(Tensor.linearEquiv S c).symm x` is the tensor `toTensor S x`.",
+     "statement": "lemma linearEquiv_symm_apply (x : ⨂[k] i, V (c i)) :\n    (linearEquiv S c).symm x = toTensor S x",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.ofTensor_add",
+     "kind": "lemma",
+     "line": 123,
+     "doc": "Tensors add as their elements of `⨂[k] i, V (c i)`.",
+     "statement": "lemma ofTensor_add (t s : Tensor S c) : (t + s).ofTensor = t.ofTensor + s.ofTensor",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.ofTensor_smul",
+     "kind": "lemma",
+     "line": 127,
+     "doc": "Scalars multiply tensors as their elements of `⨂[k] i, V (c i)`.",
+     "statement": "lemma ofTensor_smul (r : k) (t : Tensor S c) : (r • t).ofTensor = r • t.ofTensor",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.toTensor_ofTensor",
+     "kind": "lemma",
+     "line": 131,
+     "doc": "A tensor is the tensor of its element of `⨂[k] i, V (c i)`.",
+     "statement": "lemma toTensor_ofTensor (t : Tensor S c) : toTensor S t.ofTensor = t",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.instFinite",
+     "kind": "instance",
+     "line": 134,
+     "doc": "Tensors on finitely many indices are finite-dimensional.",
+     "statement": "instance instFinite [Finite ι] : Module.Finite k (Tensor S c)",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.rep",
+     "kind": "def",
+     "line": 152,
+     "doc": "The action of the group on tensors, `Representation.piTprod` of the representations of the\ncolors carried to tensors.",
+     "statement": "noncomputable def rep (c : ι → Color K) : Representation k G (Tensor S c)",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.instDistribMulAction",
+     "kind": "instance",
+     "line": 160,
+     "doc": "The action `Λ • T` of the group on tensors, `Tensor.rep S c Λ T`. For a group that Mathlib lets\nact on every complex vector space, such as `Circle`, `unitary ℂ` or `ℂˣ`, `z • T` is Mathlib's\nmultiplication instead, so a species over such a group takes a one-field structure around the\ngroup.",
+     "statement": "noncomputable instance instDistribMulAction :\n    DistribMulAction G (Tensor S c)",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.ofTensor_smul_eq_piTprod",
+     "kind": "lemma",
+     "line": 166,
+     "doc": "The element of `Λ • t` is `Representation.piTprod` applied to `t.ofTensor`.",
+     "statement": "lemma ofTensor_smul_eq_piTprod (g : G) (t : Tensor S c) :\n    (g • t).ofTensor = Representation.piTprod (fun i => S.rep (c i)) g t.ofTensor",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.instSMulCommClass",
+     "kind": "instance",
+     "line": 173,
+     "doc": "The action of the group commutes with the scalars, `Λ • (r • T) = r • (Λ • T)`.",
+     "statement": "instance instSMulCommClass : SMulCommClass G k (Tensor S c)",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.Species.pure",
+     "kind": "def",
+     "line": 190,
+     "doc": "The pure tensor `⨂ₜ i, f i` of vectors `f i` in `V (c i)`, such as `u ⊗ α`, as a multilinear\nmap of the vectors.",
+     "statement": "noncomputable def Species.pure : (Π i, V (c i)) →ₘₗ[k] Tensor S c",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.ofTensor_pure",
+     "kind": "lemma",
+     "line": 195,
+     "doc": "A pure tensor is Mathlib's `⨂ₜ i, f i` in `⨂[k] i, V (c i)`.",
+     "statement": "lemma ofTensor_pure (f : Π i, V (c i)) : (S.pure f).ofTensor = ⨂ₜ[k] i, f i",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.toTensor_tprod",
+     "kind": "lemma",
+     "line": 199,
+     "doc": "The tensor of Mathlib's `⨂ₜ i, f i` is the pure tensor `S.pure f`.",
+     "statement": "lemma toTensor_tprod (f : Π i, V (c i)) : toTensor S (⨂ₜ[k] i, f i) = S.pure f",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.inductionOn_pure",
+     "kind": "lemma",
+     "line": 203,
+     "doc": "Induction on tensors through pure tensors, the default for `induction t`.",
+     "statement": "lemma inductionOn_pure {motive : Tensor S c → Prop} (t : Tensor S c)\n    (pure : ∀ f : Π i, V (c i), motive (S.pure f))\n    (smul : ∀ (r : k) t, motive t → motive (r • t))\n    (add : ∀ t₁ t₂, motive t₁ → motive t₂ → motive (t₁ + t₂)) : motive t",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.ext_pure",
+     "kind": "lemma",
+     "line": 213,
+     "doc": "Two linear maps out of tensors are equal when they agree on pure tensors.",
+     "statement": "lemma ext_pure {E : Type*} [AddCommMonoid E] [Module k E] {f g : Tensor S c →ₗ[k] E}\n    (h : ∀ p : Π i, V (c i), f (S.pure p) = g (S.pure p)) : f = g",
+     "sorry": false
+    },
+    {
+     "name": "Tensor.smul_pure",
+     "kind": "lemma",
+     "line": 221,
+     "doc": "On a pure tensor the group acts on each vector by the representation of its color.",
+     "statement": "lemma smul_pure (g : G) (f : Π i, V (c i)) :\n    g • S.pure f = S.pure fun i => S.rep (c i) g (f i)",
      "sorry": false
     }
    ],

@@ -8,7 +8,7 @@ proof: formalized
 
 # Families of colour and isospin components and their invariants
 
-The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.Invariants.Basic`, [PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean): 35 declarations, 35 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.Invariants.Basic`, [PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean): 35 declarations, 35 with a docstring.
 
 > Families of components moved by the colour or isospin factor, and the contractions their invariants
 > reduce to.
@@ -58,7 +58,7 @@ The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.Invariants.Basic`, [
 > The colour and isospin factors as homomorphisms into `GaugeGroupI`, along which the
 > representation of the gauge group is restricted.
 
-**`StandardModel.GaugeGroupI.ofSU3`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L82).
+**`StandardModel.GaugeGroupI.ofSU3`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L82).
 
 > The colour factor `SU(3)` of the gauge group.
 
@@ -66,7 +66,7 @@ The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.Invariants.Basic`, [
 def GaugeGroupI.ofSU3 : SU 3 →* GaugeGroupI
 ```
 
-**`StandardModel.GaugeGroupI.ofSU2`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L85).
+**`StandardModel.GaugeGroupI.ofSU2`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L85).
 
 > The isospin factor `SU(2)` of the gauge group.
 
@@ -74,7 +74,7 @@ def GaugeGroupI.ofSU3 : SU 3 →* GaugeGroupI
 def GaugeGroupI.ofSU2 : SU 2 →* GaugeGroupI
 ```
 
-**`StandardModel.GaugeGroupI.ofSU3_apply`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L89).
+**`StandardModel.GaugeGroupI.ofSU3_apply`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L89).
 
 > The colour factor sends `U` to `(U, 1, 1)`.
 
@@ -82,7 +82,7 @@ def GaugeGroupI.ofSU2 : SU 2 →* GaugeGroupI
 lemma GaugeGroupI.ofSU3_apply (U : SU 3) : GaugeGroupI.ofSU3 U = (U, 1, 1)
 ```
 
-**`StandardModel.GaugeGroupI.ofSU2_apply`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L93).
+**`StandardModel.GaugeGroupI.ofSU2_apply`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L93).
 
 > The isospin factor sends `V` to `(1, V, 1)`.
 
@@ -94,7 +94,7 @@ lemma GaugeGroupI.ofSU2_apply (V : SU 2) : GaugeGroupI.ofSU2 V = (1, V, 1)
 
 > The invariants reduce to the delta contraction, for colour and for isospin.
 
-**`StandardModel.ColourFundAntiFund.of_law`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L113).
+**`StandardModel.ColourFundAntiFund.of_law`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L113).
 
 > A family `T^a{}_b` with one fundamental and one anti-fundamental colour index: when every
 > colour rotation `U` moves its members by a factor of `U` for the first index and of `conj U`
@@ -108,7 +108,7 @@ lemma of_law (hT : ∀ (U : SU 3) (l : Fin 2 → Fin 3), repGauge (U, 1, 1) (T l
       (liftComponents (T ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.ColourFundAntiFund.sum`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L120).
+**`StandardModel.ColourFundAntiFund.sum`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L120).
 
 > The map of a finite sum of families is equivariant when the map of each family is.
 
@@ -120,7 +120,7 @@ lemma sum {ι : Type} [Fintype ι] {T : ι → (Fin 2 → Fin 3) → B}
       (liftComponents ((fun l => ∑ i, T i l) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.ColourFundAntiFund.deltaContraction`**, a def, [line 128](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L128).
+**`StandardModel.ColourFundAntiFund.deltaContraction`**, a def, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L128).
 
 > The delta contraction `∑ a, T ![a, a]`.
 
@@ -128,7 +128,7 @@ lemma sum {ι : Type} [Fintype ι] {T : ι → (Fin 2 → Fin 3) → B}
 def deltaContraction (T : (Fin 2 → Fin 3) → B) : B
 ```
 
-**`StandardModel.ColourFundAntiFund.deltaContraction_mem_span`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L131).
+**`StandardModel.ColourFundAntiFund.deltaContraction_mem_span`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L131).
 
 > The delta contraction lies in the span of the components.
 
@@ -137,7 +137,7 @@ lemma deltaContraction_mem_span (T : (Fin 2 → Fin 3) → B) :
     deltaContraction T ∈ Submodule.span ℂ (Set.range T)
 ```
 
-**`StandardModel.ColourFundAntiFund.map_deltaContraction`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L136).
+**`StandardModel.ColourFundAntiFund.map_deltaContraction`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L136).
 
 > Any map moving the components by an element of `SU(3)` fixes the delta contraction.
 
@@ -147,7 +147,7 @@ lemma map_deltaContraction {U : SU 3} {f : B →ₗ[ℂ] B} (hf : ∀ l : Fin 2 
     f (deltaContraction T) = deltaContraction T
 ```
 
-**`StandardModel.ColourFundAntiFund.repGauge_deltaContraction`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L143).
+**`StandardModel.ColourFundAntiFund.repGauge_deltaContraction`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L143).
 
 > The delta contraction is colour invariant.
 
@@ -158,7 +158,7 @@ lemma repGauge_deltaContraction
     (U : SU 3) : repGauge (U, 1, 1) (deltaContraction T) = deltaContraction T
 ```
 
-**`StandardModel.ColourFundAntiFund.invariantReductionToSpan`**, a def, [line 152](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L152).
+**`StandardModel.ColourFundAntiFund.invariantReductionToSpan`**, a def, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L152).
 
 > The colour invariants of the component span reduce to the span of the delta
 > contraction.
@@ -171,7 +171,7 @@ noncomputable def invariantReductionToSpan
       (Submodule.span ℂ (Set.range T))
 ```
 
-**`StandardModel.IsospinFundAntiFund.of_law`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L168).
+**`StandardModel.IsospinFundAntiFund.of_law`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L168).
 
 > A family `T^a{}_b` with one fundamental and one anti-fundamental isospin index: when every
 > isospin rotation moves its members as the components of such a tensor, its map out of the
@@ -184,7 +184,7 @@ lemma of_law (hT : ∀ (V : SU 2) (l : Fin 2 → Fin 2), repGauge (1, V, 1) (T l
       (liftComponents (T ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.IsospinFundAntiFund.sum`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L175).
+**`StandardModel.IsospinFundAntiFund.sum`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L175).
 
 > The map of a finite sum of families is equivariant when the map of each family is.
 
@@ -196,7 +196,7 @@ lemma sum {ι : Type} [Fintype ι] {T : ι → (Fin 2 → Fin 2) → B}
       (liftComponents ((fun l => ∑ i, T i l) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.IsospinFundAntiFund.deltaContraction`**, a def, [line 183](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L183).
+**`StandardModel.IsospinFundAntiFund.deltaContraction`**, a def, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L183).
 
 > The delta contraction `T ![0, 0] + T ![1, 1]`.
 
@@ -204,7 +204,7 @@ lemma sum {ι : Type} [Fintype ι] {T : ι → (Fin 2 → Fin 2) → B}
 def deltaContraction (T : (Fin 2 → Fin 2) → B) : B
 ```
 
-**`StandardModel.IsospinFundAntiFund.deltaContraction_eq_sum`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L187).
+**`StandardModel.IsospinFundAntiFund.deltaContraction_eq_sum`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L187).
 
 > The delta contraction is the trace `∑ a, T ![a, a]`.
 
@@ -213,7 +213,7 @@ lemma deltaContraction_eq_sum (T : (Fin 2 → Fin 2) → B) :
     deltaContraction T = ∑ a : Fin 2, T ![a, a]
 ```
 
-**`StandardModel.IsospinFundAntiFund.deltaContraction_mem_span`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L192).
+**`StandardModel.IsospinFundAntiFund.deltaContraction_mem_span`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L192).
 
 > The delta contraction lies in the span of the components.
 
@@ -222,7 +222,7 @@ lemma deltaContraction_mem_span (T : (Fin 2 → Fin 2) → B) :
     deltaContraction T ∈ Submodule.span ℂ (Set.range T)
 ```
 
-**`StandardModel.IsospinFundAntiFund.map_deltaContraction`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L197).
+**`StandardModel.IsospinFundAntiFund.map_deltaContraction`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L197).
 
 > Any map moving the components by an element of `SU(2)` fixes the delta contraction.
 
@@ -232,7 +232,7 @@ lemma map_deltaContraction {V : SU 2} {f : B →ₗ[ℂ] B} (hf : ∀ l : Fin 2 
     f (deltaContraction T) = deltaContraction T
 ```
 
-**`StandardModel.IsospinFundAntiFund.repGauge_deltaContraction`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L204).
+**`StandardModel.IsospinFundAntiFund.repGauge_deltaContraction`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L204).
 
 > The delta contraction is isospin invariant.
 
@@ -243,7 +243,7 @@ lemma repGauge_deltaContraction
     (V : SU 2) : repGauge (1, V, 1) (deltaContraction T) = deltaContraction T
 ```
 
-**`StandardModel.IsospinFundAntiFund.invariantReductionToSpan`**, a def, [line 213](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L213).
+**`StandardModel.IsospinFundAntiFund.invariantReductionToSpan`**, a def, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L213).
 
 > The isospin invariants of the component span reduce to the span of the delta
 > contraction.
@@ -256,7 +256,7 @@ noncomputable def invariantReductionToSpan
       (Submodule.span ℂ (Set.range T))
 ```
 
-**`StandardModel.IsospinFundAntiFund.reducesInvariantsTo_span_deltaContraction`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L224).
+**`StandardModel.IsospinFundAntiFund.reducesInvariantsTo_span_deltaContraction`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L224).
 
 > The isospin invariants of the component span reduce to the line through the delta
 > contraction.
@@ -274,7 +274,7 @@ lemma reducesInvariantsTo_span_deltaContraction
 > Two fundamental or two anti-fundamental isospin indices have the epsilon contraction alone as
 > invariant.
 
-**`StandardModel.IsospinFundFund.of_law`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L249).
+**`StandardModel.IsospinFundFund.of_law`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L249).
 
 > A family `T^{ab}` with two fundamental isospin indices: when every isospin rotation `V` moves
 > its members by one factor of `V` per index, its map out of the tensors of `SU(2)` is equivariant
@@ -287,7 +287,7 @@ lemma of_law (hT : ∀ (V : SU 2) (l : Fin 2 → Fin 2), repGauge (1, V, 1) (T l
       (liftComponents T)
 ```
 
-**`StandardModel.IsospinFundFund.sum`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L256).
+**`StandardModel.IsospinFundFund.sum`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L256).
 
 > The map of a finite sum of families is equivariant when the map of each family is.
 
@@ -299,7 +299,7 @@ lemma sum {ι : Type} [Fintype ι] {T : ι → (Fin 2 → Fin 2) → B}
       (liftComponents fun l => ∑ i, T i l)
 ```
 
-**`StandardModel.IsospinFundFund.epsilonContraction`**, a def, [line 264](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L264).
+**`StandardModel.IsospinFundFund.epsilonContraction`**, a def, [line 264](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L264).
 
 > The epsilon contraction `T ![0, 1] - T ![1, 0]`.
 
@@ -307,7 +307,7 @@ lemma sum {ι : Type} [Fintype ι] {T : ι → (Fin 2 → Fin 2) → B}
 def epsilonContraction (T : (Fin 2 → Fin 2) → B) : B
 ```
 
-**`StandardModel.IsospinFundFund.map_epsilonContraction`**, a lemma, [line 267](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L267).
+**`StandardModel.IsospinFundFund.map_epsilonContraction`**, a lemma, [line 267](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L267).
 
 > Any map moving the components by an element of `SU(2)` fixes the epsilon contraction.
 
@@ -317,7 +317,7 @@ lemma map_epsilonContraction {V : SU 2} {f : B →ₗ[ℂ] B} (hf : ∀ l : Fin 
     f (epsilonContraction T) = epsilonContraction T
 ```
 
-**`StandardModel.IsospinFundFund.repGauge_epsilonContraction`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L274).
+**`StandardModel.IsospinFundFund.repGauge_epsilonContraction`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L274).
 
 > The epsilon contraction is isospin invariant.
 
@@ -328,7 +328,7 @@ lemma repGauge_epsilonContraction
     repGauge (1, V, 1) (epsilonContraction T) = epsilonContraction T
 ```
 
-**`StandardModel.IsospinFundFund.invariantReductionToSpan`**, a def, [line 283](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L283).
+**`StandardModel.IsospinFundFund.invariantReductionToSpan`**, a def, [line 283](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L283).
 
 > The isospin invariants of the component span reduce to the span of the epsilon
 > contraction.
@@ -341,7 +341,7 @@ noncomputable def invariantReductionToSpan
       (Submodule.span ℂ (Set.range T))
 ```
 
-**`StandardModel.IsospinAntiFundAntiFund.of_law`**, a lemma, [line 299](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L299).
+**`StandardModel.IsospinAntiFundAntiFund.of_law`**, a lemma, [line 299](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L299).
 
 > A family `T_{ab}` with two anti-fundamental isospin indices: when every isospin rotation `V`
 > moves its members by one factor of `conj V` per index, its map out of the tensors of `SU(2)` is
@@ -355,7 +355,7 @@ lemma of_law (hT : ∀ (V : SU 2) (l : Fin 2 → Fin 2), repGauge (1, V, 1) (T l
       (liftComponents T)
 ```
 
-**`StandardModel.IsospinAntiFundAntiFund.sum`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L308).
+**`StandardModel.IsospinAntiFundAntiFund.sum`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L308).
 
 > The map of a finite sum of families is equivariant when the map of each family is.
 
@@ -367,7 +367,7 @@ lemma sum {ι : Type} [Fintype ι] {T : ι → (Fin 2 → Fin 2) → B}
       (liftComponents fun l => ∑ i, T i l)
 ```
 
-**`StandardModel.IsospinAntiFundAntiFund.map_epsilonContraction`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L317).
+**`StandardModel.IsospinAntiFundAntiFund.map_epsilonContraction`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L317).
 
 > Any map moving the components by an element of `SU(2)` in the anti-fundamental fixes the
 > epsilon contraction.
@@ -379,7 +379,7 @@ lemma map_epsilonContraction {V : SU 2} {f : B →ₗ[ℂ] B} (hf : ∀ l : Fin 
     f (IsospinFundFund.epsilonContraction T) = IsospinFundFund.epsilonContraction T
 ```
 
-**`StandardModel.IsospinAntiFundAntiFund.repGauge_epsilonContraction`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L326).
+**`StandardModel.IsospinAntiFundAntiFund.repGauge_epsilonContraction`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L326).
 
 > The epsilon contraction is isospin invariant.
 
@@ -391,7 +391,7 @@ lemma repGauge_epsilonContraction
       = IsospinFundFund.epsilonContraction T
 ```
 
-**`StandardModel.IsospinAntiFundAntiFund.invariantReductionToSpan`**, a def, [line 336](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L336).
+**`StandardModel.IsospinAntiFundAntiFund.invariantReductionToSpan`**, a def, [line 336](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L336).
 
 > The isospin invariants of the component span reduce to the span of the epsilon
 > contraction.
@@ -408,7 +408,7 @@ noncomputable def invariantReductionToSpan
 
 > The invariants reduce to the two ways of pairing the four indices by epsilon.
 
-**`StandardModel.IsospinQuadFund.of_law`**, a lemma, [line 360](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L360).
+**`StandardModel.IsospinQuadFund.of_law`**, a lemma, [line 360](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L360).
 
 > A family `T^{abcd}` with four fundamental isospin indices: when every isospin rotation `V`
 > moves its members by one factor of `V` per index, its map out of the tensors of `SU(2)` is
@@ -421,7 +421,7 @@ lemma of_law (hT : ∀ (V : SU 2) (l : Fin 4 → Fin 2), repGauge (1, V, 1) (T l
       (liftComponents T)
 ```
 
-**`StandardModel.IsospinQuadFund.epsilonContraction₁₂`**, a def, [line 368](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L368).
+**`StandardModel.IsospinQuadFund.epsilonContraction₁₂`**, a def, [line 368](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L368).
 
 > The contraction pairing the first index with the second and the third with the
 > fourth.
@@ -430,7 +430,7 @@ lemma of_law (hT : ∀ (V : SU 2) (l : Fin 4 → Fin 2), repGauge (1, V, 1) (T l
 def epsilonContraction₁₂ (T : (Fin 4 → Fin 2) → B) : B
 ```
 
-**`StandardModel.IsospinQuadFund.epsilonContraction₁₃`**, a def, [line 373](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L373).
+**`StandardModel.IsospinQuadFund.epsilonContraction₁₃`**, a def, [line 373](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L373).
 
 > The contraction pairing the first index with the third and the second with the
 > fourth.
@@ -439,7 +439,7 @@ def epsilonContraction₁₂ (T : (Fin 4 → Fin 2) → B) : B
 def epsilonContraction₁₃ (T : (Fin 4 → Fin 2) → B) : B
 ```
 
-**`StandardModel.IsospinQuadFund.reducesInvariantsTo_span_epsilonContractions`**, a lemma, [line 378](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L378).
+**`StandardModel.IsospinQuadFund.reducesInvariantsTo_span_epsilonContractions`**, a lemma, [line 378](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean#L378).
 
 > The isospin invariants of the component span reduce to the span of the two epsilon
 > contractions.
@@ -465,4 +465,4 @@ lemma reducesInvariantsTo_span_epsilonContractions
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Basic.lean)

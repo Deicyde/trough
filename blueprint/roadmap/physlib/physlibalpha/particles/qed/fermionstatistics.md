@@ -8,7 +8,7 @@ proof: formalized
 
 # Spin-statistics of the QED fields
 
-The module `PhyslibAlpha.Particles.QED.FermionStatistics`, [PhyslibAlpha/Particles/QED/FermionStatistics.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean): 10 declarations, 9 with a docstring.
+The module `PhyslibAlpha.Particles.QED.FermionStatistics`, [PhyslibAlpha/Particles/QED/FermionStatistics.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean): 10 declarations, 9 with a docstring.
 
 > The electron jet coordinates anticommute and the photon jet coordinates commute.
 
@@ -41,14 +41,14 @@ The module `PhyslibAlpha.Particles.QED.FermionStatistics`, [PhyslibAlpha/Particl
 
 ## A. Fermionic statistics of the electron jet coordinates
 
-**`QED.Electron.JetAlgebra.ofGenerator_mul_self`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L64).
+**`QED.Electron.JetAlgebra.ofGenerator_mul_self`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L64).
 
 ```lean
 lemma ofGenerator_mul_self (j : JetGenerators) :
     ofGenerator j * ofGenerator j = 0
 ```
 
-**`QED.Electron.JetAlgebra.ofGenerator_anticommute`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L70).
+**`QED.Electron.JetAlgebra.ofGenerator_anticommute`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L70).
 
 > The jet coordinates of the electron anticommute. The electron is a
 > fermion.
@@ -60,7 +60,7 @@ lemma ofGenerator_anticommute (i j : JetGenerators) :
 
 ## B. Fermionic statistics in the QED jet algebra
 
-**`QED.JetAlgebra.ψ_mul_ψ_anticomm`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L91).
+**`QED.JetAlgebra.ψ_mul_ψ_anticomm`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L91).
 
 > The electron jet coordinates anticommute.
 
@@ -69,7 +69,7 @@ lemma ψ_mul_ψ_anticomm (s t : Multiset (Fin 1 ⊕ Fin 3)) (α β : Fin 2 ⊕ F
     ψ s α * ψ t β = -(ψ t β * ψ s α)
 ```
 
-**`QED.JetAlgebra.ψ_mul_barψ_anticomm`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L97).
+**`QED.JetAlgebra.ψ_mul_barψ_anticomm`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L97).
 
 > The electron and conjugate-electron jet coordinates anticommute.
 
@@ -78,7 +78,7 @@ lemma ψ_mul_barψ_anticomm (s t : Multiset (Fin 1 ⊕ Fin 3)) (α β : Fin 2 �
     ψ s α * barψ t β = -(barψ t β * ψ s α)
 ```
 
-**`QED.JetAlgebra.barψ_mul_barψ_anticomm`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L103).
+**`QED.JetAlgebra.barψ_mul_barψ_anticomm`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L103).
 
 > The conjugate-electron jet coordinates anticommute.
 
@@ -87,7 +87,7 @@ lemma barψ_mul_barψ_anticomm (s t : Multiset (Fin 1 ⊕ Fin 3)) (α β : Fin 2
     barψ s α * barψ t β = -(barψ t β * barψ s α)
 ```
 
-**`QED.JetAlgebra.ψ_mul_self`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L110).
+**`QED.JetAlgebra.ψ_mul_self`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L110).
 
 > Pauli exclusion. An electron jet coordinate squares to zero.
 
@@ -96,7 +96,7 @@ lemma ψ_mul_self (s : Multiset (Fin 1 ⊕ Fin 3)) (α : Fin 2 ⊕ Fin 2) :
     ψ s α * ψ s α = 0
 ```
 
-**`QED.JetAlgebra.barψ_mul_self`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L116).
+**`QED.JetAlgebra.barψ_mul_self`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L116).
 
 > Pauli exclusion. A conjugate electron jet coordinate squares to zero.
 
@@ -107,7 +107,7 @@ lemma barψ_mul_self (s : Multiset (Fin 1 ⊕ Fin 3)) (α : Fin 2 ⊕ Fin 2) :
 
 ## C. Bosonic statistics of the photon jet coordinates
 
-**`QED.JetAlgebra.A_mul_A_comm`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L128).
+**`QED.JetAlgebra.A_mul_A_comm`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L128).
 
 > The photon jet coordinates commute among themselves. The photon is a
 > boson.
@@ -117,7 +117,7 @@ lemma A_mul_A_comm (s t : Multiset (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3) 
     A s μ * A t ν = A t ν * A s μ
 ```
 
-**`QED.JetAlgebra.A_mul_ψ_comm`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L134).
+**`QED.JetAlgebra.A_mul_ψ_comm`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L134).
 
 > The photon jet coordinates commute with the electron jet coordinates.
 
@@ -127,7 +127,7 @@ lemma A_mul_ψ_comm (s t : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 3)
     A s μ * ψ t α = ψ t α * A s μ
 ```
 
-**`QED.JetAlgebra.A_mul_barψ_comm`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L141).
+**`QED.JetAlgebra.A_mul_barψ_comm`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean#L141).
 
 > The photon jet coordinates commute with the conjugate electron jet
 > coordinates.
@@ -144,4 +144,4 @@ lemma A_mul_barψ_comm (s t : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 3)
 
 ## Sources
 
-- [PhyslibAlpha/Particles/QED/FermionStatistics.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/QED/FermionStatistics.lean)
+- [PhyslibAlpha/Particles/QED/FermionStatistics.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED/FermionStatistics.lean)

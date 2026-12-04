@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "PhyslibAlpha/ClassicalMechanics/CentralForce/AngularMomentum.lean",
@@ -2139,6 +2139,230 @@
     }
    ],
    "private": 3,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean",
+   "module": "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.InteractionEnergy",
+   "title": "The gravitational interaction energy of two mass densities",
+   "doc": "## i. Overview\n\nFor two mass densities `ρ₁`, `ρ₂` on `Space 3` given by Schwartz maps, the Newtonian\ngravitational interaction energy is\n`W(ρ₁, ρ₂) = ∫ ρ₁(x) Φ₂(x) dx = -G ∫∫ ρ₁(x) ρ₂(y) / ‖x - y‖ dx dy`,\nwhere `Φ₂` is the Newtonian potential of `ρ₂`. The gravitational self-energy of a single density\n`ρ` is `W(ρ, ρ) / 2`.\n\nThis module defines `W` as a bilinear form on Schwartz maps and shows that it is symmetric and\ninvariant under a common translation of both densities. As a consequence the interaction energy\nof a difference of two densities with itself expands as `W(ρ₁, ρ₁) + W(ρ₂, ρ₂) - 2 W(ρ₁, ρ₂)`.\n\n## ii. Key results\n\n- `interactionEnergy` : the gravitational interaction energy of two Schwartz mass densities, as a\n  bilinear form.\n- `interactionEnergy_eq_integral_prod` : the interaction energy as an integral over the kernel\n  `1 / ‖x - y‖` on `Space 3 × Space 3`.\n- `interactionEnergy_comm` : the interaction energy is symmetric.\n- `interactionEnergy_sub_sub` : the interaction energy of a difference with itself.\n- `interactionEnergy_translateSchwartz` : invariance under a common translation.\n\n## iii. Table of contents\n\n- A. The interaction energy\n- B. Symmetry\n- C. The interaction energy of a difference\n- D. Translation invariance\n\n## iv. References\n\n- None.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 56,
+     "text": "## A. The interaction energy"
+    },
+    {
+     "line": 111,
+     "text": "## B. Symmetry"
+    },
+    {
+     "line": 132,
+     "text": "## C. The interaction energy of a difference"
+    },
+    {
+     "line": 146,
+     "text": "## D. Translation invariance"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.integrable_mul_newtonPotential",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "A Schwartz density times a Newtonian potential is integrable.",
+     "statement": "lemma integrable_mul_newtonPotential (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)) :\n    Integrable (fun x : Space 3 => ρ₁ x * newtonPotential G ρ₂ x)",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.interactionEnergy",
+     "kind": "def",
+     "line": 70,
+     "doc": "The Newtonian gravitational interaction energy `W(ρ₁, ρ₂) = ∫ ρ₁(x) Φ₂(x) dx` of two mass\ndensities on `Space 3`, where `Φ₂` is the Newtonian potential of `ρ₂` and `G` is the\ngravitational constant. It is a bilinear form in the two densities.",
+     "statement": "def interactionEnergy (G : ℝ) : LinearMap.BilinForm ℝ 𝓢(Space 3, ℝ)",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.interactionEnergy_apply",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "The interaction energy as an integral of a density against the potential of the other.",
+     "statement": "lemma interactionEnergy_apply (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)) :\n    interactionEnergy G ρ₁ ρ₂ = ∫ x, ρ₁ x * newtonPotential G ρ₂ x",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.interactionEnergy_eq_integral_integral",
+     "kind": "lemma",
+     "line": 92,
+     "doc": "The interaction energy as a double integral over the kernel `1 / ‖x - y‖`.",
+     "statement": "lemma interactionEnergy_eq_integral_integral (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)) :\n    interactionEnergy G ρ₁ ρ₂ = -G * ∫ x, ∫ y, ρ₁ x * (ρ₂ y * ‖x - y‖⁻¹)",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.interactionEnergy_eq_integral_prod",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "The interaction energy as an integral over `Space 3 × Space 3` of the kernel\n`1 / ‖x - y‖`.",
+     "statement": "lemma interactionEnergy_eq_integral_prod (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)) :\n    interactionEnergy G ρ₁ ρ₂ =\n      -G * ∫ p : Space 3 × Space 3, ρ₁ p.1 * ρ₂ p.2 * ‖p.1 - p.2‖⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.interactionEnergy_comm",
+     "kind": "lemma",
+     "line": 118,
+     "doc": "The gravitational interaction energy is symmetric in the two densities.",
+     "statement": "lemma interactionEnergy_comm (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)) :\n    interactionEnergy G ρ₁ ρ₂ = interactionEnergy G ρ₂ ρ₁",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.isSymm_interactionEnergy",
+     "kind": "lemma",
+     "line": 129,
+     "doc": "The gravitational interaction energy is a symmetric bilinear form.",
+     "statement": "lemma isSymm_interactionEnergy (G : ℝ) : (interactionEnergy G).IsSymm",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.interactionEnergy_sub_sub",
+     "kind": "lemma",
+     "line": 140,
+     "doc": "The interaction energy of the difference of two densities with itself:\n`W(ρ₁ - ρ₂, ρ₁ - ρ₂) = W(ρ₁, ρ₁) + W(ρ₂, ρ₂) - 2 W(ρ₁, ρ₂)`.",
+     "statement": "lemma interactionEnergy_sub_sub (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)) :\n    interactionEnergy G (ρ₁ - ρ₂) (ρ₁ - ρ₂) =\n      interactionEnergy G ρ₁ ρ₁ + interactionEnergy G ρ₂ ρ₂ - 2 * interactionEnergy G ρ₁ ρ₂",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.interactionEnergy_translateSchwartz",
+     "kind": "lemma",
+     "line": 153,
+     "doc": "The interaction energy is invariant under a common translation of both densities.",
+     "statement": "lemma interactionEnergy_translateSchwartz (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ))\n    (a : EuclideanSpace ℝ (Fin 3)) :\n    interactionEnergy G (translateSchwartz a ρ₁) (translateSchwartz a ρ₂) =\n      interactionEnergy G ρ₁ ρ₂",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean",
+   "module": "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.NewtonPotential",
+   "title": "The Newtonian potential of a Schwartz mass density",
+   "doc": "## i. Overview\n\nFor a mass density `ρ` on `Space 3` given by a Schwartz map, the Newtonian potential is\n`Φ(x) = -G ∫ ρ(y) / ‖x - y‖ dy`. This module defines `Φ`, shows that it is bounded and hence\ndefines a tempered distribution, and proves Poisson's equation `ΔΦ = 4πGρ` in the weak form:\n`(Δᵈ Φ) η = 4πG ∫ η ρ` for every Schwartz map `η`.\n\nThe proof exchanges the two integrals (Fubini) and applies the Laplacian of the point-source\npotential `‖x - y‖⁻¹`, which is `-4π` times the Dirac delta at `y`.\n\n## ii. Key results\n\n- `newtonPotential` : the Newtonian potential of a Schwartz mass density, linear in the density.\n- `integrable_abs_mul_inv_norm_sub` : `|f(y)| / ‖x - y‖` is integrable for a bounded integrable\n  `f`.\n- `exists_integral_abs_mul_inv_norm_sub_le` : `∫ |ρ(y)| / ‖x - y‖ dy` is bounded uniformly in `x`.\n- `exists_abs_newtonPotential_le` : the Newtonian potential is bounded.\n- `isDistBounded_newtonPotential` : hence it defines a tempered distribution.\n- `newtonPotential_translateSchwartz` : the potential of a translated density.\n- `distLaplacian_newtonPotential_apply` : Poisson's equation in weak form.\n\n## iii. Table of contents\n\n- A. A uniform bound for the potential integral\n- B. The Newtonian potential\n- C. Poisson's equation\n\n## iv. References\n\n- None.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 55,
+     "text": "## A. A uniform bound for the potential integral"
+    },
+    {
+     "line": 119,
+     "text": "## B. The Newtonian potential"
+    },
+    {
+     "line": 204,
+     "text": "## C. Poisson's equation"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.abs_mul_inv_norm_sub_le",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "For `|f| ≤ S`, near `x` the function `|f(y)| / ‖x - y‖` is at most `S / ‖x - y‖`, away from\n`x` it is at most `|f(y)|`.",
+     "statement": "lemma abs_mul_inv_norm_sub_le {f : Space 3 → ℝ} {S : ℝ} (hS : ∀ y, |f y| ≤ S) (x y : Space 3) :\n    |f y| * ‖x - y‖⁻¹ ≤ S * 8 * (‖y - x‖⁻¹ * ((1 + ‖y - x‖) ^ 3)⁻¹) + |f y|",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.integrable_abs_mul_inv_norm_sub",
+     "kind": "lemma",
+     "line": 85,
+     "doc": "For a bounded integrable `f` on `Space 3`, the integrand `|f(y)| / ‖x - y‖` is integrable.",
+     "statement": "lemma integrable_abs_mul_inv_norm_sub {f : Space 3 → ℝ} (hf : Integrable f) {S : ℝ}\n    (hS : ∀ y, |f y| ≤ S) (x : Space 3) :\n    Integrable (fun y => |f y| * ‖x - y‖⁻¹)",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.exists_integral_abs_mul_inv_norm_sub_le",
+     "kind": "lemma",
+     "line": 98,
+     "doc": "For a Schwartz map `ρ` on `Space 3`, the integral `∫ |ρ(y)| / ‖x - y‖ dy` is bounded\nuniformly in `x`.",
+     "statement": "lemma exists_integral_abs_mul_inv_norm_sub_le (ρ : 𝓢(Space 3, ℝ)) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ x : Space 3, ∫ y, |ρ y| * ‖x - y‖⁻¹ ≤ C",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.integrable_mul_inv_norm_sub",
+     "kind": "lemma",
+     "line": 126,
+     "doc": "The integrand of the Newtonian potential is integrable for every `x`.",
+     "statement": "lemma integrable_mul_inv_norm_sub (ρ : 𝓢(Space 3, ℝ)) (x : Space 3) :\n    Integrable (fun y : Space 3 => ρ y * ‖x - y‖⁻¹)",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.newtonPotential",
+     "kind": "def",
+     "line": 132,
+     "doc": "The Newtonian gravitational potential `Φ(x) = -G ∫ ρ(y) / ‖x - y‖ dy` of a mass density\n`ρ` on `Space 3`, with `G` the gravitational constant. It is linear in the density.",
+     "statement": "def newtonPotential (G : ℝ) : 𝓢(Space 3, ℝ) →ₗ[ℝ] Space 3 → ℝ",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.newtonPotential_apply",
+     "kind": "lemma",
+     "line": 141,
+     "doc": "The Newtonian potential evaluated at a point.",
+     "statement": "lemma newtonPotential_apply (G : ℝ) (ρ : 𝓢(Space 3, ℝ)) (x : Space 3) :\n    newtonPotential G ρ x = -G * ∫ y, ρ y * ‖x - y‖⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.measurable_mul_inv_norm_sub",
+     "kind": "lemma",
+     "line": 146,
+     "doc": "The kernel `(x, y) ↦ ρ(y) / ‖x - y‖` is jointly measurable.",
+     "statement": "lemma measurable_mul_inv_norm_sub (ρ : 𝓢(Space 3, ℝ)) :\n    Measurable (fun p : Space 3 × Space 3 => ρ p.2 * ‖p.1 - p.2‖⁻¹)",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.integrable_prod_mul_mul_inv_norm_sub",
+     "kind": "lemma",
+     "line": 152,
+     "doc": "The product kernel `(x, y) ↦ ψ(x) ρ(y) / ‖x - y‖` is integrable for Schwartz maps `ψ` and\n`ρ`. This is what allows the two integrals to be exchanged.",
+     "statement": "lemma integrable_prod_mul_mul_inv_norm_sub (ψ ρ : 𝓢(Space 3, ℝ)) :\n    Integrable (fun p : Space 3 × Space 3 => ψ p.1 * (ρ p.2 * ‖p.1 - p.2‖⁻¹))\n      (volume.prod volume)",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.newtonPotential_translateSchwartz",
+     "kind": "lemma",
+     "line": 171,
+     "doc": "The Newtonian potential of a translated density is the translated potential.",
+     "statement": "lemma newtonPotential_translateSchwartz (G : ℝ) (ρ : 𝓢(Space 3, ℝ))\n    (a : EuclideanSpace ℝ (Fin 3)) (x : Space 3) :\n    newtonPotential G (translateSchwartz a ρ) x =\n      newtonPotential G ρ (x - basis.repr.symm a)",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.exists_abs_newtonPotential_le",
+     "kind": "lemma",
+     "line": 184,
+     "doc": "The Newtonian potential of a Schwartz density is bounded.",
+     "statement": "lemma exists_abs_newtonPotential_le (G : ℝ) (ρ : 𝓢(Space 3, ℝ)) :\n    ∃ B : ℝ, 0 ≤ B ∧ ∀ x : Space 3, |newtonPotential G ρ x| ≤ B",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.isDistBounded_newtonPotential",
+     "kind": "lemma",
+     "line": 195,
+     "doc": "The Newtonian potential of a Schwartz density is bounded, hence defines a distribution.",
+     "statement": "lemma isDistBounded_newtonPotential (G : ℝ) (ρ : 𝓢(Space 3, ℝ)) :\n    IsDistBounded (newtonPotential G ρ)",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.distLaplacian_newtonPotential_apply",
+     "kind": "lemma",
+     "line": 212,
+     "doc": "**Poisson's equation** for the Newtonian potential, in weak form: for a Schwartz mass\ndensity `ρ` and every Schwartz test function `η`, `(Δᵈ Φ) η = 4πG ∫ η ρ`, i.e. `ΔΦ = 4πGρ`.",
+     "statement": "lemma distLaplacian_newtonPotential_apply (G : ℝ) (ρ η : 𝓢(Space 3, ℝ)) :\n    (Δᵈ (distOfFunction (newtonPotential G ρ) (isDistBounded_newtonPotential G ρ))) η =\n      4 * Real.pi * G * ∫ x, η x * ρ x",
+     "sorry": false
+    }
+   ],
+   "private": 0,
    "aliases": 0,
    "informal": 0
   },

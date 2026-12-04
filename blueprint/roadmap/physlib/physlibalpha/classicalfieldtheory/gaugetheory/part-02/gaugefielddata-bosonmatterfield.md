@@ -8,7 +8,7 @@ proof: formalized
 
 # The bosonic matter field of a gauge theory
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonMatterField`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean): 14 declarations, 13 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonMatterField`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean): 14 declarations, 13 with a docstring.
 
 > All the bosonic species of a gauge theory with a common mass weight, as one matter field.
 
@@ -59,7 +59,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonMa
 
 ## A. The bosonic matter field
 
-**`GaugeFieldData.bosonMatterField`**, a def, [line 88](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L88).
+**`GaugeFieldData.bosonMatterField`**, a def, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L88).
 
 > The bosonic matter field of a gauge theory, the direct sum of the bosonic
 > species, valued in `T.BosonModule`, with the Lorentz group, the jets of gauge
@@ -73,7 +73,7 @@ noncomputable def bosonMatterField (w : ℕ) (h : ∀ i, (T.boson i).massWeight 
     G.MatterField
 ```
 
-**`GaugeFieldData.bosonMatterField_massWeight`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L96).
+**`GaugeFieldData.bosonMatterField_massWeight`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L96).
 
 > The bosonic matter field carries the common mass weight of the species.
 
@@ -82,7 +82,7 @@ lemma bosonMatterField_massWeight (w : ℕ) (h : ∀ i, (T.boson i).massWeight =
     (T.bosonMatterField w h).massWeight = w
 ```
 
-**`GaugeFieldData.bosonMatterField_statistic`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L101).
+**`GaugeFieldData.bosonMatterField_statistic`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L101).
 
 > The bosonic matter field is bosonic, as every bosonic species is declared to be.
 
@@ -93,7 +93,7 @@ lemma bosonMatterField_statistic (w : ℕ) (h : ∀ i, (T.boson i).massWeight = 
 
 ### A.1. The transformation data species by species
 
-**`GaugeFieldData.repLorentzBosonModule`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L115).
+**`GaugeFieldData.repLorentzBosonModule`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L115).
 
 > The Lorentz action on the bosonic module, acting species by species. This is the
 > Lorentz representation of the bosonic matter field, typed on `T.BosonModule` itself so
@@ -103,14 +103,14 @@ lemma bosonMatterField_statistic (w : ℕ) (h : ∀ i, (T.boson i).massWeight = 
 noncomputable def repLorentzBosonModule : Representation ℂ SL(2,ℂ) T.BosonModule
 ```
 
-**`GaugeFieldData.repLorentzBosonModule_apply`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L121).
+**`GaugeFieldData.repLorentzBosonModule_apply`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L121).
 
 ```lean
 lemma repLorentzBosonModule_apply (Λ : SL(2,ℂ)) (v : T.BosonModule) (i : T.BosonSpecies) :
     T.repLorentzBosonModule Λ v i = (T.boson i).repLorentz Λ (v i)
 ```
 
-**`GaugeFieldData.repJetBosonModule`**, a def, [line 129](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L129).
+**`GaugeFieldData.repJetBosonModule`**, a def, [line 129](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L129).
 
 > The action of the jets of gauge transformations on the jets of the bosonic
 > module, acting species by species, and typed on `T.BosonModule` itself so that it can
@@ -121,7 +121,7 @@ noncomputable def repJetBosonModule :
     Representation ℂ G.gaugeJetGroup (SpaceTimeAlgebra ⊗[ℂ] T.BosonModule)
 ```
 
-**`GaugeFieldData.lTensor_projBosonValue_repJetBosonModule`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L137).
+**`GaugeFieldData.lTensor_projBosonValue_repJetBosonModule`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L137).
 
 > A bosonic species is a subrepresentation of the jet gauge action on the bosonic
 > module. The projection onto its value space intertwines the two actions on the jets.
@@ -133,7 +133,7 @@ lemma lTensor_projBosonValue_repJetBosonModule (j : T.BosonSpecies) (U : G.gauge
         (LinearMap.lTensor SpaceTimeAlgebra (T.projBosonValue j))
 ```
 
-**`GaugeFieldData.bosonMatterField_repJet`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L144).
+**`GaugeFieldData.bosonMatterField_repJet`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L144).
 
 > The jet gauge action of the bosonic matter field is that of the bosonic module.
 
@@ -142,7 +142,7 @@ lemma bosonMatterField_repJet (w : ℕ) (h : ∀ i, (T.boson i).massWeight = w) 
     (T.bosonMatterField w h).repJet = T.repJetBosonModule
 ```
 
-**`GaugeFieldData.bosonMatterField_repLorentz_apply`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L150).
+**`GaugeFieldData.bosonMatterField_repLorentz_apply`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L150).
 
 > The Lorentz group acts on a bosonic configuration species by species.
 
@@ -153,7 +153,7 @@ lemma bosonMatterField_repLorentz_apply (w : ℕ)
     (T.bosonMatterField w h).repLorentz Λ v i = (T.boson i).repLorentz Λ (v i)
 ```
 
-**`GaugeFieldData.bosonMatterField_repAlgebra_apply`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L156).
+**`GaugeFieldData.bosonMatterField_repAlgebra_apply`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L156).
 
 > The gauge algebra acts on a bosonic configuration species by species.
 
@@ -166,7 +166,7 @@ lemma bosonMatterField_repAlgebra_apply (w : ℕ)
 
 ### A.2. The species as subrepresentations
 
-**`GaugeFieldData.bosonMatterField_repLorentz_inclBosonValue`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L174).
+**`GaugeFieldData.bosonMatterField_repLorentz_inclBosonValue`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L174).
 
 > A bosonic species is a Lorentz subrepresentation of the bosonic matter field.
 > Including a value of one species and then transforming is transforming and then
@@ -181,7 +181,7 @@ lemma bosonMatterField_repLorentz_inclBosonValue (w : ℕ)
       = T.inclBosonValue i ((T.boson i).repLorentz Λ x)
 ```
 
-**`GaugeFieldData.bosonMatterField_repAlgebra_inclBosonValue`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L185).
+**`GaugeFieldData.bosonMatterField_repAlgebra_inclBosonValue`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L185).
 
 > A bosonic species is a subrepresentation of the gauge algebra action on the
 > bosonic matter field, for the same reason. The gauge algebra does not mix the
@@ -195,7 +195,7 @@ lemma bosonMatterField_repAlgebra_inclBosonValue (w : ℕ)
       = T.inclBosonValue i ((T.boson i).repAlgebra c x)
 ```
 
-**`GaugeFieldData.finrank_bosonMatterField`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L196).
+**`GaugeFieldData.finrank_bosonMatterField`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L196).
 
 > The dimension of the bosonic matter field is the sum of the dimensions of the
 > species.
@@ -206,7 +206,7 @@ lemma finrank_bosonMatterField (w : ℕ) (h : ∀ i, (T.boson i).massWeight = w)
       = ∑ i, Module.finrank ℂ (T.BosonValue i)
 ```
 
-**`GaugeFieldData.projBosonField`**, an abbrev, [line 205](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L205).
+**`GaugeFieldData.projBosonField`**, an abbrev, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean#L205).
 
 > The projection of the bosonic matter field onto one species, typed as a map out of
 > `(T.bosonMatterField w h).V` rather than out of `T.BosonModule`. The two are the same
@@ -225,4 +225,4 @@ noncomputable abbrev projBosonField (w : ℕ) (h : ∀ i, (T.boson i).massWeight
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonMatterField.lean)

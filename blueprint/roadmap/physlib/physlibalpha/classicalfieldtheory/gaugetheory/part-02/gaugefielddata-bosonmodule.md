@@ -8,7 +8,7 @@ proof: formalized
 
 # The bosonic module of a gauge theory
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonModule`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean): 5 declarations, 5 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonModule`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean): 5 declarations, 5 with a docstring.
 
 > The value space of all the bosonic species of a gauge theory at once.
 
@@ -53,7 +53,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonMo
 
 ## A. The bosonic module
 
-**`GaugeFieldData.BosonModule`**, an abbrev, [line 81](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L81).
+**`GaugeFieldData.BosonModule`**, an abbrev, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L81).
 
 > The bosonic module of a gauge theory, the product over the bosonic species of their
 > value spaces. One element of it is a value of the entire bosonic content of the theory, the
@@ -68,7 +68,7 @@ abbrev BosonModule : Type
 
 ### A.1. The species projections and inclusions
 
-**`GaugeFieldData.projBosonValue`**, an abbrev, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L90).
+**`GaugeFieldData.projBosonValue`**, an abbrev, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L90).
 
 > The component of a bosonic configuration in one species.
 
@@ -77,7 +77,7 @@ abbrev projBosonValue (i : T.BosonSpecies) :
     T.BosonModule →ₗ[ℂ] T.BosonValue i
 ```
 
-**`GaugeFieldData.inclBosonValue`**, an abbrev, [line 96](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L96).
+**`GaugeFieldData.inclBosonValue`**, an abbrev, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L96).
 
 > The inclusion of one bosonic species into the bosonic module, extending a value
 > of that species by zero in every other.
@@ -87,7 +87,7 @@ abbrev inclBosonValue (i : T.BosonSpecies) :
     T.BosonValue i →ₗ[ℂ] T.BosonModule
 ```
 
-**`GaugeFieldData.sum_inclBosonValue_proj`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L105).
+**`GaugeFieldData.sum_inclBosonValue_proj`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L105).
 
 > A bosonic configuration is the sum of its species components. The product over
 > the species is their direct sum, the species type being finite, so nothing is lost in
@@ -100,7 +100,7 @@ lemma sum_inclBosonValue_proj (v : T.BosonModule) :
 
 ### A.2. The dimension of the bosonic module
 
-**`GaugeFieldData.finrank_bosonModule`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L120).
+**`GaugeFieldData.finrank_bosonModule`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean#L120).
 
 > The dimension of the bosonic module is the sum of the dimensions of the
 > species, each species contributing the number of complex components of its
@@ -117,4 +117,4 @@ lemma finrank_bosonModule :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/BosonModule.lean)

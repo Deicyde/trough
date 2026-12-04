@@ -8,7 +8,7 @@ proof: formalized
 
 # The Higgs field as a matter field
 
-The module `PhyslibAlpha.Particles.StandardModel.HiggsBoson.MatterField`, [PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean): 12 declarations, 12 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.HiggsBoson.MatterField`, [PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean): 12 declarations, 12 with a docstring.
 
 > The Higgs doublet `(1, 2)_{3}` as a matter field of the Standard Model global gauge group.
 
@@ -39,7 +39,7 @@ The module `PhyslibAlpha.Particles.StandardModel.HiggsBoson.MatterField`, [Physl
 
 ## A. The gauge representation
 
-**`StandardModel.HiggsVec.tensorEquiv`**, a def, [line 61](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L61).
+**`StandardModel.HiggsVec.tensorEquiv`**, a def, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L61).
 
 > The Higgs vectors as a Lorentz scalar valued in `ℂ ⊗ ℂ²`.
 
@@ -47,18 +47,18 @@ The module `PhyslibAlpha.Particles.StandardModel.HiggsBoson.MatterField`, [Physl
 noncomputable def tensorEquiv : HiggsVec ≃ₗ[ℂ] ℂ ⊗[ℂ] (Fin 2 → ℂ)
 ```
 
-**`StandardModel.HiggsVec.gaugeRep`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L66).
+**`StandardModel.HiggsVec.gaugeRep`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L66).
 
 > The representation of the global gauge group on the weak index of the Higgs, the
 > fundamental representation of `SU(2)` twisted by the power `3` of the hypercharge.
 
 ```lean
-noncomputable def gaugeRep : globalGaugeGroup.group →ₜ* (Matrix (Fin 2) (Fin 2) ℂ)ˣ
+noncomputable def gaugeRep : globalGaugeGroup.toSubgroup →ₜ* (Matrix (Fin 2) (Fin 2) ℂ)ˣ
 ```
 
 ## B. The matter field
 
-**`StandardModel.HiggsVec.matterField`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L77).
+**`StandardModel.HiggsVec.matterField`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L77).
 
 > The Higgs `(1, 2)_{3}` as a matter field of the Standard Model global gauge group,
 > a Lorentz scalar.
@@ -67,7 +67,7 @@ noncomputable def gaugeRep : globalGaugeGroup.group →ₜ* (Matrix (Fin 2) (Fin
 noncomputable def matterField : globalGaugeGroup.MatterField
 ```
 
-**`StandardModel.HiggsVec.matterField_V`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L82).
+**`StandardModel.HiggsVec.matterField_V`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L82).
 
 > The target space of the matter field is `HiggsVec`.
 
@@ -75,7 +75,7 @@ noncomputable def matterField : globalGaugeGroup.MatterField
 lemma matterField_V : matterField.V = HiggsVec
 ```
 
-**`StandardModel.HiggsVec.matterField_repAlgebra`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L86).
+**`StandardModel.HiggsVec.matterField_repAlgebra`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L86).
 
 > The action of the gauge algebra of the matter field is the action matrix of its matrix
 > representation.
@@ -85,7 +85,7 @@ lemma matterField_repAlgebra (c : globalGaugeGroup.lieSubalgebra) :
     matterField.repAlgebra c = MatrixRep.valEnd tensorEquiv (derivMat gaugeRep c)
 ```
 
-**`StandardModel.HiggsVec.matterField_repLorentz`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L93).
+**`StandardModel.HiggsVec.matterField_repLorentz`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L93).
 
 > The Lorentz action of the matter field is that of the trivial scalar
 > representation.
@@ -96,7 +96,7 @@ lemma matterField_repLorentz :
       MatrixRep.repLorentz tensorEquiv (Representation.trivial ℂ SL(2,ℂ) ℂ)
 ```
 
-**`StandardModel.HiggsVec.matterField_massWeight`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L99).
+**`StandardModel.HiggsVec.matterField_massWeight`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L99).
 
 > The mass weight of the Higgs.
 
@@ -104,7 +104,7 @@ lemma matterField_repLorentz :
 lemma matterField_massWeight : matterField.massWeight = 2
 ```
 
-**`StandardModel.HiggsVec.matterField_statistic`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L103).
+**`StandardModel.HiggsVec.matterField_statistic`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L103).
 
 > The Higgs is bosonic.
 
@@ -112,7 +112,7 @@ lemma matterField_massWeight : matterField.massWeight = 2
 lemma matterField_statistic : matterField.statistic = .bosonic
 ```
 
-**`StandardModel.HiggsVec.matterField_lorentzContinuous`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L106).
+**`StandardModel.HiggsVec.matterField_lorentzContinuous`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L106).
 
 > The Lorentz action of the matter field of the Higgs is continuous.
 
@@ -120,7 +120,7 @@ lemma matterField_statistic : matterField.statistic = .bosonic
 lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 ```
 
-**`StandardModel.HiggsVec.matterField_gaugeLorentzCommute`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L111).
+**`StandardModel.HiggsVec.matterField_gaugeLorentzCommute`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L111).
 
 > The gauge and Lorentz representations of the matter field of the Higgs commute.
 
@@ -128,7 +128,7 @@ lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 lemma matterField_gaugeLorentzCommute : matterField.GaugeLorentzCommute
 ```
 
-**`StandardModel.HiggsVec.matterField_repLorentz_eq`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L115).
+**`StandardModel.HiggsVec.matterField_repLorentz_eq`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L115).
 
 > The Lorentz action of the matter field is trivial.
 
@@ -137,7 +137,7 @@ lemma matterField_repLorentz_eq (Λ : SL(2,ℂ)) :
     (matterField.repLorentz Λ : HiggsVec →ₗ[ℂ] HiggsVec) = LinearMap.id
 ```
 
-**`StandardModel.HiggsVec.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L131).
+**`StandardModel.HiggsVec.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean#L131).
 
 > The action of the gauge group on the matter field of the Higgs, through
 > `gaugeGroupEquiv`, is the action `repGaugeGroupI`.
@@ -158,4 +158,4 @@ lemma matterField_rep_gaugeGroupEquiv (g : GaugeGroupI) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean)
+- [PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson/MatterField.lean)

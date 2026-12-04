@@ -8,7 +8,7 @@ proof: formalized
 
 # Hohmann optimality in the ideal rocket model
 
-The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.Hohmann.Optimality.Fuel`, [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean): 5 declarations, 2 with a docstring.
+The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.Hohmann.Optimality.Fuel`, [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean): 5 declarations, 2 with a docstring.
 
 > Fixed positive exhaust speed transfers the impulse bound to propellant fraction.
 
@@ -27,7 +27,7 @@ The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.Hohmann.Optimality.
 
 ## A. The ideal propellant fraction
 
-**`ClassicalMechanics.HohmannOptimality.idealPropellantFraction`**, a def, [line 43](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L43).
+**`ClassicalMechanics.HohmannOptimality.idealPropellantFraction`**, a def, [line 43](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L43).
 
 > The fraction of initial mass consumed at fixed exhaust speed.
 
@@ -35,21 +35,21 @@ The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.Hohmann.Optimality.
 def idealPropellantFraction (exhaustSpeed deltaV : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.HohmannOptimality.idealPropellantFraction_mono`**, a lemma, [line 46](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L46).
+**`ClassicalMechanics.HohmannOptimality.idealPropellantFraction_mono`**, a lemma, [line 46](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L46).
 
 ```lean
 lemma idealPropellantFraction_mono {ve d₁ d₂ : ℝ} (hExhaustSpeed : 0 < ve) (hd : d₁ ≤ d₂) :
     idealPropellantFraction ve d₁ ≤ idealPropellantFraction ve d₂
 ```
 
-**`ClassicalMechanics.HohmannOptimality.idealPropellantFraction_strict`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L54).
+**`ClassicalMechanics.HohmannOptimality.idealPropellantFraction_strict`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L54).
 
 ```lean
 lemma idealPropellantFraction_strict {ve d₁ d₂ : ℝ} (hExhaustSpeed : 0 < ve) (hd : d₁ < d₂) :
     idealPropellantFraction ve d₁ < idealPropellantFraction ve d₂
 ```
 
-**`ClassicalMechanics.HohmannOptimality.remaining_fraction_two_burns`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L64).
+**`ClassicalMechanics.HohmannOptimality.remaining_fraction_two_burns`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L64).
 
 > Equal exhaust speed makes multiplying burn mass ratios equivalent to using
 > sum delta-v; this is the ONLY fuel interpretation used here.
@@ -59,7 +59,7 @@ lemma remaining_fraction_two_burns (ve d₁ d₂ : ℝ) :
     Real.exp (-d₁/ve)*Real.exp (-d₂/ve) = Real.exp (-(d₁+d₂)/ve)
 ```
 
-**`ClassicalMechanics.HohmannOptimality.newton_arc_ideal_fuel_lower_bound`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L70).
+**`ClassicalMechanics.HohmannOptimality.newton_arc_ideal_fuel_lower_bound`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean#L70).
 
 ```lean
 lemma newton_arc_ideal_fuel_lower_bound (p : Units) (a : KeplerArc p.mu)
@@ -75,4 +75,4 @@ lemma newton_arc_ideal_fuel_lower_bound (p : Units) (a : KeplerArc p.mu)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean)
+- [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality/Fuel.lean)

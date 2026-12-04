@@ -8,7 +8,7 @@ proof: formalized
 
 # The infinitesimal gauge action on the lepton doublet
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.GaugeAlgebraAction`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean): 8 declarations, 6 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.GaugeAlgebraAction`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean): 8 declarations, 6 with a docstring.
 
 > The explicit `(1, 2)_{-3}` action of the gauge algebra on the lepton doublet, and its agreement
 > with the matter field.
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.GaugeAlg
 
 ## A. The action of the gauge algebra
 
-**`StandardModel.LeptonDoubletV.weakEnd`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L65).
+**`StandardModel.LeptonDoubletV.weakEnd`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L65).
 
 > The endomorphism of the lepton doublet defined by a `2 × 2` complex matrix acting on
 > the weak index, with the Weyl factor untouched.
@@ -48,21 +48,21 @@ noncomputable def weakEnd (A : Matrix (Fin 2) (Fin 2) ℂ) :
     LeptonDoubletV →ₗ[ℂ] LeptonDoubletV
 ```
 
-**`StandardModel.LeptonDoubletV.weakEnd_add`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L69).
+**`StandardModel.LeptonDoubletV.weakEnd_add`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L69).
 
 ```lean
 lemma weakEnd_add (A B : Matrix (Fin 2) (Fin 2) ℂ) :
     weakEnd (A + B) = weakEnd A + weakEnd B
 ```
 
-**`StandardModel.LeptonDoubletV.weakEnd_smul`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L73).
+**`StandardModel.LeptonDoubletV.weakEnd_smul`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L73).
 
 ```lean
 lemma weakEnd_smul (z : ℂ) (A : Matrix (Fin 2) (Fin 2) ℂ) :
     weakEnd (z • A) = z • weakEnd A
 ```
 
-**`StandardModel.LeptonDoubletV.actionMatrix`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L80).
+**`StandardModel.LeptonDoubletV.actionMatrix`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L80).
 
 > The matrix of the infinitesimal `(1, 2)_{-3}` action of a gauge algebra element on
 > the weak index, `i` times the weak part shifted by `i` times `-3` the
@@ -72,7 +72,7 @@ lemma weakEnd_smul (z : ℂ) (A : Matrix (Fin 2) (Fin 2) ℂ) :
 noncomputable def actionMatrix (c : GaugeAlgebra) : Matrix (Fin 2) (Fin 2) ℂ
 ```
 
-**`StandardModel.LeptonDoubletV.gaugeAlgebraAction`**, a def, [line 86](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L86).
+**`StandardModel.LeptonDoubletV.gaugeAlgebraAction`**, a def, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L86).
 
 > The infinitesimal action of the gauge algebra on the lepton doublet, the
 > derivative of the `(1, 2)_{-3}` action of the gauge group, real-linear in the
@@ -88,7 +88,7 @@ noncomputable def gaugeAlgebraAction :
 > The action of the Lie algebra of the global gauge group on the matter field of the lepton
 > doublet is the gauge-algebra action, transported along `gaugeAlgebraEquiv`.
 
-**`StandardModel.LeptonDoubletV.derivMat_gaugeRep_gaugeAlgebraEquiv`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L122).
+**`StandardModel.LeptonDoubletV.derivMat_gaugeRep_gaugeAlgebraEquiv`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L122).
 
 > The action matrix of the gauge representation of the lepton doublet on the image of a gauge
 > algebra element under `gaugeAlgebraEquiv` is the action matrix of the gauge algebra.
@@ -98,7 +98,7 @@ lemma derivMat_gaugeRep_gaugeAlgebraEquiv (c : GaugeAlgebra) :
     derivMat gaugeRep (gaugeAlgebraEquiv c) = actionMatrix c
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_repAlgebra_gaugeAlgebraEquiv`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L132).
+**`StandardModel.LeptonDoubletV.matterField_repAlgebra_gaugeAlgebraEquiv`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L132).
 
 > The action of the gauge algebra of the matter field of the lepton doublet, on the
 > image of a gauge algebra element under `gaugeAlgebraEquiv`, is `gaugeAlgebraAction`.
@@ -110,7 +110,7 @@ lemma matterField_repAlgebra_gaugeAlgebraEquiv (c : GaugeAlgebra) :
 
 ## C. The gauge action commutes with the Lorentz action
 
-**`StandardModel.LeptonDoubletV.gaugeAlgebraAction_comm_repLorentzGroup`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L145).
+**`StandardModel.LeptonDoubletV.gaugeAlgebraAction_comm_repLorentzGroup`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean#L145).
 
 > The infinitesimal gauge action on the lepton doublet acts on the weak factor, the
 > Lorentz action on the Weyl factor, so the two commute.
@@ -129,4 +129,4 @@ lemma gaugeAlgebraAction_comm_repLorentzGroup (c : GaugeAlgebra) (Λ : SL(2,ℂ)
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/GaugeAlgebraAction.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The tight binding chain as a finite periodic crystal
 
-The module `PhyslibAlpha.CondensedMatter.Bloch.TightBindingChain`, [PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.CondensedMatter.Bloch.TightBindingChain`, [PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean): 2 declarations, 2 with a docstring.
 
 ## i. Overview
 
@@ -29,7 +29,7 @@ The module `PhyslibAlpha.CondensedMatter.Bloch.TightBindingChain`, [PhyslibAlpha
 
 ## A. The Hamiltonian as a hopping operator
 
-**`CondensedMatter.TightBindingChain.hoppingMatrix`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean#L55).
+**`CondensedMatter.TightBindingChain.hoppingMatrix`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean#L55).
 
 > The hopping matrices of the tight binding chain as a finite periodic crystal with one orbital
 > per cell: `E0` on the site itself and `-t` to each of its two neighbours.
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.CondensedMatter.Bloch.TightBindingChain`, [PhyslibAlpha
 noncomputable def hoppingMatrix (r : Fin T.N) : Matrix (Fin 1) (Fin 1) ℂ
 ```
 
-**`CondensedMatter.TightBindingChain.hopping_hoppingMatrix`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean#L61).
+**`CondensedMatter.TightBindingChain.hopping_hoppingMatrix`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean#L61).
 
 > The Hamiltonian of the tight binding chain, in the coordinates `⟪|x⟩, ψ⟫`, is the hopping
 > operator of the finite periodic crystal with the matrices `hoppingMatrix`.
@@ -62,4 +62,4 @@ lemma hopping_hoppingMatrix (ψ : T.HilbertSpace) :
 
 ## Sources
 
-- [PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean)
+- [PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/Bloch/TightBindingChain.lean)

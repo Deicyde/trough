@@ -8,7 +8,7 @@ proof: formalized
 
 # The complexified Lorentz group acting on Weyl tensors
 
-The module `PhyslibAlpha.Relativity.Bispinors.ComplexifiedAction`, [PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean): 50 declarations, 48 with a docstring.
+The module `PhyslibAlpha.Relativity.Bispinors.ComplexifiedAction`, [PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean): 50 declarations, 48 with a docstring.
 
 > The complex Lorentz tensors with Weyl colours carry an action of `SL(2, ℂ) × SL(2, ℂ)` with the
 > same invariant tensors as `SL(2, ℂ)`.
@@ -80,7 +80,7 @@ The module `PhyslibAlpha.Relativity.Bispinors.ComplexifiedAction`, [PhyslibAlpha
 
 ### A.1. The action of `SL(2, ℂ) × SL(2, ℂ)`
 
-**`complexLorentzTensor.complexifiedFactor`**, a def, [line 124](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L124).
+**`complexLorentzTensor.complexifiedFactor`**, a def, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L124).
 
 > The factor of the complexified Lorentz group `SL(2, ℂ) × SL(2, ℂ)` under which a colour
 > transforms. The undotted colours `upL` and `downL` transform under the first factor `M`. The
@@ -93,7 +93,7 @@ The module `PhyslibAlpha.Relativity.Bispinors.ComplexifiedAction`, [PhyslibAlpha
 def complexifiedFactor : Color → SL(2,ℂ) × SL(2,ℂ) →* SL(2,ℂ)
 ```
 
-**`complexLorentzTensor.complexifiedFactor_τ`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L130).
+**`complexLorentzTensor.complexifiedFactor_τ`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L130).
 
 > A colour and its dual transform under the same factor.
 
@@ -102,7 +102,7 @@ lemma complexifiedFactor_τ (k : Color) :
     complexifiedFactor (complexLorentzTensor.τ k) = complexifiedFactor k
 ```
 
-**`complexLorentzTensor.complexifiedAction`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L137).
+**`complexLorentzTensor.complexifiedAction`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L137).
 
 > The complexified Lorentz group `SL(2, ℂ) × SL(2, ℂ)` acting on the complex Lorentz tensors
 > with Weyl colours: `(M, N)` acts on an undotted index by `M`, on a dotted index by `N`, and on
@@ -113,7 +113,7 @@ noncomputable def complexifiedAction {n : ℕ} (c : Fin n → Color) :
     Representation ℂ (SL(2,ℂ) × SL(2,ℂ)) ℂT(c)
 ```
 
-**`complexLorentzTensor.complexifiedAction_apply`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L144).
+**`complexLorentzTensor.complexifiedAction_apply`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L144).
 
 > An element of `SL(2, ℂ) × SL(2, ℂ)` acts on the index `i` through the factor of its colour.
 
@@ -123,7 +123,7 @@ lemma complexifiedAction_apply (g : SL(2,ℂ) × SL(2,ℂ)) :
       PiTensorProduct.map fun i => complexLorentzTensor.rep (c i) (complexifiedFactor (c i) g)
 ```
 
-**`complexLorentzTensor.basis_repr_complexifiedAction`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L150).
+**`complexLorentzTensor.basis_repr_complexifiedAction`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L150).
 
 > The components of `g • t` under the complexified action.
 
@@ -136,7 +136,7 @@ lemma basis_repr_complexifiedAction (g : SL(2,ℂ) × SL(2,ℂ)) (t : ℂT(c))
       (Tensor.basis c).repr t ψ
 ```
 
-**`complexLorentzTensor.complexifiedAction_prodT`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L160).
+**`complexLorentzTensor.complexifiedAction_prodT`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L160).
 
 > The complexified action acts on a product of tensors factor by factor.
 
@@ -149,7 +149,7 @@ lemma complexifiedAction_prodT {m : ℕ} {c1 : Fin m → Color} (g : SL(2,ℂ) �
 
 ### A.2. The restriction to `SL(2, ℂ)`
 
-**`Lorentz.SL2C.toComplexified`**, a def, [line 179](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L179).
+**`Lorentz.SL2C.toComplexified`**, a def, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L179).
 
 > The complexification `M ↦ (M, M̄)` of `SL(2, ℂ)` into the complexified Lorentz group
 > `SL(2, ℂ) × SL(2, ℂ)`, with `M̄` the entrywise conjugate of `M`.
@@ -158,7 +158,7 @@ lemma complexifiedAction_prodT {m : ℕ} {c1 : Fin m → Color} (g : SL(2,ℂ) �
 def toComplexified : SL(2,ℂ) →* SL(2,ℂ) × SL(2,ℂ)
 ```
 
-**`Lorentz.SL2C.toComplexified_apply`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L183).
+**`Lorentz.SL2C.toComplexified_apply`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L183).
 
 > The complexification of `M` is `(M, M̄)`.
 
@@ -167,7 +167,7 @@ lemma toComplexified_apply (M : SL(2,ℂ)) :
     toComplexified M = (M, SpecialLinearGroup.map (starRingEnd ℂ) M)
 ```
 
-**`Lorentz.SL2C.map_starRingEnd_map_starRingEnd`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L187).
+**`Lorentz.SL2C.map_starRingEnd_map_starRingEnd`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L187).
 
 > Conjugating an element of `SL(2, ℂ)` twice gives it back.
 
@@ -176,7 +176,7 @@ lemma map_starRingEnd_map_starRingEnd (M : SL(2,ℂ)) :
     SpecialLinearGroup.map (starRingEnd ℂ) (SpecialLinearGroup.map (starRingEnd ℂ) M) = M
 ```
 
-**`complexLorentzTensor.complexifiedFactor_toComplexified`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L201).
+**`complexLorentzTensor.complexifiedFactor_toComplexified`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L201).
 
 > Each colour transforms under `M` when restricted along `M ↦ (M, M̄)`.
 
@@ -185,7 +185,7 @@ lemma complexifiedFactor_toComplexified (k : Color) (M : SL(2,ℂ)) :
     complexifiedFactor k (toComplexified M) = M
 ```
 
-**`complexLorentzTensor.complexifiedAction_toComplexified`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L206).
+**`complexLorentzTensor.complexifiedAction_toComplexified`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L206).
 
 > Restricted along `M ↦ (M, M̄)`, the complexified action is the action of `SL(2, ℂ)`.
 
@@ -194,7 +194,7 @@ lemma complexifiedAction_toComplexified (M : SL(2,ℂ)) :
     complexifiedAction c (toComplexified M) = complexLorentzTensor.tensorRep c M
 ```
 
-**`complexLorentzTensor.complexifiedAction_comp_toComplexified`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L213).
+**`complexLorentzTensor.complexifiedAction_comp_toComplexified`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L213).
 
 > Restricted along `M ↦ (M, M̄)`, the complexified action is the action of `SL(2, ℂ)`.
 
@@ -205,7 +205,7 @@ lemma complexifiedAction_comp_toComplexified :
 
 ## B. Undotted indices followed by dotted ones
 
-**`complexLorentzTensor.complexifiedAction_eq_tensorRep_fst`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L226).
+**`complexLorentzTensor.complexifiedAction_eq_tensorRep_fst`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L226).
 
 > On undotted colours the complexified action of `(M, N)` is the action of `M`.
 
@@ -215,7 +215,7 @@ lemma complexifiedAction_eq_tensorRep_fst (hL : ∀ i, cL i = .upL ∨ cL i = .d
     complexifiedAction cL g = complexLorentzTensor.tensorRep cL g.1
 ```
 
-**`complexLorentzTensor.complexifiedAction_eq_tensorRep_snd`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L235).
+**`complexLorentzTensor.complexifiedAction_eq_tensorRep_snd`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L235).
 
 > On dotted colours the complexified action of `(M, N)` is the action of `N̄`, under which a
 > dotted index transforms by `N`.
@@ -227,7 +227,7 @@ lemma complexifiedAction_eq_tensorRep_snd (hR : ∀ i, cR i = .upR ∨ cR i = .d
       complexLorentzTensor.tensorRep cR (SpecialLinearGroup.map (starRingEnd ℂ) g.2)
 ```
 
-**`complexLorentzTensor.complexifiedAction_append_prodT`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L245).
+**`complexLorentzTensor.complexifiedAction_append_prodT`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L245).
 
 > The complexified action on a product of a tensor with undotted indices and one with dotted
 > indices.
@@ -240,7 +240,7 @@ lemma complexifiedAction_append_prodT (hL : ∀ i, cL i = .upL ∨ cL i = .downL
         (complexLorentzTensor.tensorRep cR (SpecialLinearGroup.map (starRingEnd ℂ) g.2) y)
 ```
 
-**`complexLorentzTensor.invariants_complexifiedAction_append`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L257).
+**`complexLorentzTensor.invariants_complexifiedAction_append`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L257).
 
 > The invariants of the complexified action on undotted indices followed by dotted ones are
 > spanned by the products of an invariant tensor of the undotted indices and one of the dotted
@@ -263,7 +263,7 @@ lemma invariants_complexifiedAction_append (hL : ∀ i, cL i = .upL ∨ cL i = .
 > A square-zero matrix `G` with `det (1 + z G) = 1`, such as `E` or `F`, gives the line
 > `z ↦ 1 + z G` in `SL(2, ℂ)`, on which multiplication adds the parameters.
 
-**`Lorentz.SL2C.inv_one_add_smul`**, a lemma, [line 324](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L324).
+**`Lorentz.SL2C.inv_one_add_smul`**, a lemma, [line 324](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L324).
 
 > For a square-zero matrix `G`, the inverse of `1 + z G` is `1 - z G`.
 
@@ -271,7 +271,7 @@ lemma invariants_complexifiedAction_append (hL : ∀ i, cL i = .upL ∨ cL i = .
 lemma inv_one_add_smul (hGG : G * G = 0) (z : ℂ) : (1 + z • G)⁻¹ = 1 + (-z) • G
 ```
 
-**`Lorentz.SL2C.one_add_smul_mul_one_add_smul`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L328).
+**`Lorentz.SL2C.one_add_smul_mul_one_add_smul`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L328).
 
 > For a square-zero matrix `G`, multiplying `1 + a G` and `1 + b G` adds the parameters.
 
@@ -280,7 +280,7 @@ lemma one_add_smul_mul_one_add_smul (hGG : G * G = 0) (a b : ℂ) :
     (1 + a • G) * (1 + b • G) = 1 + (a + b) • G
 ```
 
-**`Lorentz.SL2C.unipotentLine`**, a def, [line 334](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L334).
+**`Lorentz.SL2C.unipotentLine`**, a def, [line 334](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L334).
 
 > The element `1 + z G` of `SL(2, ℂ)`, for a matrix `G` with `det (1 + z G) = 1` for every
 > `z`, such as `E = !![0, 1; 0, 0]` or `F = !![0, 0; 1, 0]`.
@@ -289,19 +289,19 @@ lemma one_add_smul_mul_one_add_smul (hGG : G * G = 0) (a b : ℂ) :
 def unipotentLine (hG : ∀ z : ℂ, (1 + z • G).det = 1) (z : ℂ) : SL(2,ℂ)
 ```
 
-**`Lorentz.SL2C.coe_unipotentLine`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L339).
+**`Lorentz.SL2C.coe_unipotentLine`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L339).
 
 ```lean
 lemma coe_unipotentLine (z : ℂ) : (unipotentLine hG z : Matrix (Fin 2) (Fin 2) ℂ) = 1 + z • G
 ```
 
-**`Lorentz.SL2C.unipotentLine_zero`**, a lemma, [line 343](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L343).
+**`Lorentz.SL2C.unipotentLine_zero`**, a lemma, [line 343](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L343).
 
 ```lean
 lemma unipotentLine_zero : unipotentLine hG 0 = 1
 ```
 
-**`Lorentz.SL2C.unipotentLine_add`**, a lemma, [line 347](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L347).
+**`Lorentz.SL2C.unipotentLine_add`**, a lemma, [line 347](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L347).
 
 > For a square-zero `G`, multiplication on the line `z ↦ 1 + z G` adds the parameters.
 
@@ -317,7 +317,7 @@ lemma unipotentLine_add (hGG : G * G = 0) (a b : ℂ) :
 > times an undotted generator plus `c̄₀` times a dotted one. Along `t ↦ (1 + c₀ t G, 1)` the dotted
 > colours do not move.
 
-**`complexLorentzTensor.undottedGenerator`**, a def, [line 379](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L379).
+**`complexLorentzTensor.undottedGenerator`**, a def, [line 379](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L379).
 
 > The derivative at the identity of the matrices of `t ↦ 1 + t G` on the undotted colours,
 > `G` on `upL` and `-Gᵀ` on `downL`, and zero on the other colours.
@@ -326,7 +326,7 @@ lemma unipotentLine_add (hGG : G * G = 0) (a b : ℂ) :
 def undottedGenerator (G : Matrix (Fin 2) (Fin 2) ℂ) : (k : Color) → basisIdx k → basisIdx k → ℂ
 ```
 
-**`complexLorentzTensor.dottedGenerator`**, a def, [line 386](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L386).
+**`complexLorentzTensor.dottedGenerator`**, a def, [line 386](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L386).
 
 > The derivative at the identity of the matrices of `t ↦ 1 + t G`, for real `G`, on the dotted
 > colours, `G` on `upR` and `-Gᵀ` on `downR`, and zero on the other colours.
@@ -335,7 +335,7 @@ def undottedGenerator (G : Matrix (Fin 2) (Fin 2) ℂ) : (k : Color) → basisId
 def dottedGenerator (G : Matrix (Fin 2) (Fin 2) ℂ) : (k : Color) → basisIdx k → basisIdx k → ℂ
 ```
 
-**`complexLorentzTensor.mul_eq_mul_add_star_mul_zero`**, a lemma, [line 392](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L392).
+**`complexLorentzTensor.mul_eq_mul_add_star_mul_zero`**, a lemma, [line 392](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L392).
 
 > The derivative on `upL`, written against the two generators.
 
@@ -343,7 +343,7 @@ def dottedGenerator (G : Matrix (Fin 2) (Fin 2) ℂ) : (k : Color) → basisIdx 
 lemma mul_eq_mul_add_star_mul_zero (c₀ x : ℂ) : c₀ * x = c₀ * x + star c₀ * 0
 ```
 
-**`complexLorentzTensor.neg_mul_eq_mul_neg_add_star_mul_zero`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L395).
+**`complexLorentzTensor.neg_mul_eq_mul_neg_add_star_mul_zero`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L395).
 
 > The derivative on `downL`, written against the two generators.
 
@@ -351,7 +351,7 @@ lemma mul_eq_mul_add_star_mul_zero (c₀ x : ℂ) : c₀ * x = c₀ * x + star c
 lemma neg_mul_eq_mul_neg_add_star_mul_zero (c₀ x : ℂ) : -c₀ * x = c₀ * -x + star c₀ * 0
 ```
 
-**`complexLorentzTensor.star_mul_eq_mul_zero_add_star_mul`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L399).
+**`complexLorentzTensor.star_mul_eq_mul_zero_add_star_mul`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L399).
 
 > The derivative on `upR`, written against the two generators.
 
@@ -360,7 +360,7 @@ lemma star_mul_eq_mul_zero_add_star_mul {x : ℂ} (hx : star x = x) (c₀ : ℂ)
     star (c₀ * x) = c₀ * 0 + star c₀ * x
 ```
 
-**`complexLorentzTensor.star_neg_mul_eq_mul_zero_add_star_mul_neg`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L405).
+**`complexLorentzTensor.star_neg_mul_eq_mul_zero_add_star_mul_neg`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L405).
 
 > The derivative on `downR`, written against the two generators.
 
@@ -369,7 +369,7 @@ lemma star_neg_mul_eq_mul_zero_add_star_mul_neg {x : ℂ} (hx : star x = x) (c�
     star (-c₀ * x) = c₀ * 0 + star c₀ * -x
 ```
 
-**`complexLorentzTensor.toMatrix_rep_one_add_smul_zero`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L415).
+**`complexLorentzTensor.toMatrix_rep_one_add_smul_zero`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L415).
 
 > At the identity of the line `t ↦ 1 + c₀ t G` the matrix of every colour is the unit
 > matrix.
@@ -381,7 +381,7 @@ lemma toMatrix_rep_one_add_smul_zero (k : Color) (c₀ : ℂ) (p q : basisIdx k)
       if p = q then 1 else 0
 ```
 
-**`complexLorentzTensor.toMatrix_rep_complexifiedFactor_zero`**, a lemma, [line 424](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L424).
+**`complexLorentzTensor.toMatrix_rep_complexifiedFactor_zero`**, a lemma, [line 424](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L424).
 
 > At the identity of the line `t ↦ (1 + c₀ t G, 1)` the matrix of every colour under the
 > complexified action is the unit matrix.
@@ -394,7 +394,7 @@ lemma toMatrix_rep_complexifiedFactor_zero (k : Color) (c₀ : ℂ) (p q : basis
       if p = q then 1 else 0
 ```
 
-**`complexLorentzTensor.hasDerivAt_toMatrix_rep_one_add_smul`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L438).
+**`complexLorentzTensor.hasDerivAt_toMatrix_rep_one_add_smul`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L438).
 
 > Along the line `t ↦ 1 + c₀ t G` of `SL(2, ℂ)`, for a real square-zero `G`, the matrix of a
 > Weyl colour has derivative `c₀` times its undotted generator plus `c̄₀` times its dotted
@@ -408,7 +408,7 @@ lemma hasDerivAt_toMatrix_rep_one_add_smul {k : Color} (hk : k ≠ .up ∧ k ≠
       (c₀ * undottedGenerator G k p q + star c₀ * dottedGenerator G k p q) 0
 ```
 
-**`complexLorentzTensor.hasDerivAt_toMatrix_rep_complexifiedFactor`**, a lemma, [line 472](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L472).
+**`complexLorentzTensor.hasDerivAt_toMatrix_rep_complexifiedFactor`**, a lemma, [line 472](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L472).
 
 > Along the line `t ↦ (1 + c₀ t G, 1)` of the complexified Lorentz group, the matrix of a Weyl
 > colour under the complexified action has derivative `c₀` times its undotted generator at the
@@ -426,7 +426,7 @@ lemma hasDerivAt_toMatrix_rep_complexifiedFactor {k : Color} (hk : k ≠ .up ∧
 
 ### C.3. The derivative argument
 
-**`complexLorentzTensor.sum_undottedGenerator_mul_repr_eq_zero`**, a lemma, [line 511](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L511).
+**`complexLorentzTensor.sum_undottedGenerator_mul_repr_eq_zero`**, a lemma, [line 511](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L511).
 
 > An invariant tensor with Weyl colours is killed by the undotted generator acting on its
 > undotted indices, one at a time. Along the line `t ↦ 1 + c₀ t G` its components are constant,
@@ -441,7 +441,7 @@ lemma sum_undottedGenerator_mul_repr_eq_zero {t : ℂT(c)}
       (Tensor.basis c).repr t (Function.update φ s q) = 0
 ```
 
-**`complexLorentzTensor.complexifiedAction_one_add_smul_one`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L552).
+**`complexLorentzTensor.complexifiedAction_one_add_smul_one`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L552).
 
 > An invariant tensor with Weyl colours is fixed by `(1 + z G, 1)` under the complexified
 > action. Along `s ↦ (1 + s z G, 1)` the derivative of its components at the identity is `z` times
@@ -459,7 +459,7 @@ lemma complexifiedAction_one_add_smul_one {t : ℂT(c)}
 > with Weyl colours is fixed by `(M, 1)` for every `M`. It is fixed by `(M, M̄)`, being invariant,
 > and so by `(1, N) = (N̄, N) (N̄⁻¹, 1)` for every `N` as well.
 
-**`complexLorentzTensor.complexifiedAction_mk_one_apply`**, a lemma, [line 592](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L592).
+**`complexLorentzTensor.complexifiedAction_mk_one_apply`**, a lemma, [line 592](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L592).
 
 > An invariant tensor with Weyl colours is fixed by `(M, 1)` under the complexified action.
 
@@ -469,7 +469,7 @@ lemma complexifiedAction_mk_one_apply (hc : ∀ i, c i ≠ .up ∧ c i ≠ .down
     complexifiedAction c (M, 1) t = t
 ```
 
-**`complexLorentzTensor.invariants_complexifiedAction`**, a lemma, [line 612](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L612).
+**`complexLorentzTensor.invariants_complexifiedAction`**, a lemma, [line 612](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L612).
 
 > The invariant tensors with Weyl colours are the same for `SL(2, ℂ)` and for the complexified
 > Lorentz group `SL(2, ℂ) × SL(2, ℂ)`.
@@ -479,7 +479,7 @@ lemma invariants_complexifiedAction (hc : ∀ i, c i ≠ .up ∧ c i ≠ .down) 
     (complexifiedAction c).invariants = (complexLorentzTensor.tensorRep c).invariants
 ```
 
-**`complexLorentzTensor.invariants_append_eq_map₂_prodT`**, a lemma, [line 630](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L630).
+**`complexLorentzTensor.invariants_append_eq_map₂_prodT`**, a lemma, [line 630](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L630).
 
 > The invariant tensors with undotted indices followed by dotted ones are spanned by the
 > products of an invariant tensor of the undotted indices and one of the dotted indices.
@@ -501,7 +501,7 @@ lemma invariants_append_eq_map₂_prodT (hL : ∀ i, cL i = .upL ∨ cL i = .dow
 > invariant tensor with one left-handed index and one with one right-handed index. The element `-1`
 > negates a single Weyl index, so there are none.
 
-**`complexLorentzTensor.invariants_upL_upR_eq_bot`**, a lemma, [line 656](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L656).
+**`complexLorentzTensor.invariants_upL_upR_eq_bot`**, a lemma, [line 656](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L656).
 
 > The only invariant tensor with a left- and a right-handed Weyl index is zero.
 
@@ -515,7 +515,7 @@ lemma invariants_upL_upR_eq_bot :
 > The dual colours `![.downL, .downR]` are the two indices of `![.upL, .upR]` dualised in turn, so
 > they carry no invariant tensor but zero either (`invariants_tensorRep_eq_bot_of_dual`).
 
-**`Lorentz.reducesInvariantsTo_bot_leftRight`**, a lemma, [line 682](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L682).
+**`Lorentz.reducesInvariantsTo_bot_leftRight`**, a lemma, [line 682](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L682).
 
 > The invariants of the range of an equivariant map out of the tensors with a left- and a
 > right-handed Weyl index, or with their duals, reduce to `⊥`. A Lorentz invariant of
@@ -536,7 +536,7 @@ lemma reducesInvariantsTo_bot_leftRight {k k' : complexLorentzTensor.Color}
 > the Lorentz group, so `ReducesInvariantsTo.biSup` combines the reductions over a finite family of
 > them, and a whole join is discarded from a Lorentz-stable submodule.
 
-**`Lorentz.mem_of_lorentz_invariant_biSup_dualLeftRightWeyl_span`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L713).
+**`Lorentz.mem_of_lorentz_invariant_biSup_dualLeftRightWeyl_span`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L713).
 
 > A finite join of the spans of families with a dual left- and a dual right-handed Weyl index
 > carries no Lorentz invariant modulo a Lorentz-stable submodule. Such a family has no invariant,
@@ -552,7 +552,7 @@ lemma mem_of_lorentz_invariant_biSup_dualLeftRightWeyl_span {ι : Type} [Decidab
     (hinv : ∀ g : SL(2,ℂ), repLorentz g x = x) : x ∈ S
 ```
 
-**`Lorentz.mem_of_lorentz_invariant_iSup_dualLeftRightWeyl_span`**, a lemma, [line 729](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L729).
+**`Lorentz.mem_of_lorentz_invariant_iSup_dualLeftRightWeyl_span`**, a lemma, [line 729](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L729).
 
 > The version of `mem_of_lorentz_invariant_biSup_dualLeftRightWeyl_span` joining over a
 > whole finite index type.
@@ -580,7 +580,7 @@ lemma mem_of_lorentz_invariant_iSup_dualLeftRightWeyl_span {ι : Type} [Fintype 
 
 ### E.1. The Pauli change of indices on tensors
 
-**`complexLorentzTensor.bispinorIdx`**, a def, [line 768](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L768).
+**`complexLorentzTensor.bispinorIdx`**, a def, [line 768](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L768).
 
 > The component indices of a tensor with `n` left-handed Weyl indices followed by `n`
 > right-handed ones, as `n` bispinor indices, the `s`-th left-handed index paired with the `s`-th
@@ -592,7 +592,7 @@ noncomputable def bispinorIdx (n : ℕ) : ComponentIdx (S := complexLorentzTenso
       (Fin n → Fin 2 × Fin 2)
 ```
 
-**`complexLorentzTensor.toMatrix_rep_basisIdxCongr`**, a lemma, [line 775](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L775).
+**`complexLorentzTensor.toMatrix_rep_basisIdxCongr`**, a lemma, [line 775](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L775).
 
 > The matrix entry of a colour, transported along an equality of colours.
 
@@ -604,7 +604,7 @@ lemma toMatrix_rep_basisIdxCongr {k k' : Color} (h : k = k') (g : SL(2,ℂ)) (x 
       (complexLorentzTensor.rep k' g) (basisIdxCongr h x) (basisIdxCongr h y)
 ```
 
-**`complexLorentzTensor.prod_bispinorMatrix_bispinorIdx`**, a lemma, [line 785](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L785).
+**`complexLorentzTensor.prod_bispinorMatrix_bispinorIdx`**, a lemma, [line 785](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L785).
 
 > On `n` bispinor indices, the product of the matrix entries of `g` over the `2 n` Weyl indices
 > is the product of the entries of the bispinor matrix of `g`.
@@ -621,7 +621,7 @@ lemma prod_bispinorMatrix_bispinorIdx (n : ℕ) (g : SL(2,ℂ))
         (φ i) (ψ i)
 ```
 
-**`complexLorentzTensor.pauliTensorMap`**, a def, [line 804](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L804).
+**`complexLorentzTensor.pauliTensorMap`**, a def, [line 804](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L804).
 
 > The change of every four-vector index of a tensor into a bispinor index by the covariant
 > Pauli matrices, `μ ↦ (σ_μ)_{αα̇}`, landing in the tensors with the left-handed Weyl indices of
@@ -632,7 +632,7 @@ noncomputable def pauliTensorMap (n : ℕ) : ℂT(fun _ : Fin n => Color.up) →
     ℂT(Fin.append (fun _ : Fin n => Color.upL) (fun _ : Fin n => Color.upR))
 ```
 
-**`complexLorentzTensor.pauliTensorMap_smul`**, a lemma, [line 810](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L810).
+**`complexLorentzTensor.pauliTensorMap_smul`**, a lemma, [line 810](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L810).
 
 > The Pauli change of indices commutes with `SL(2, ℂ)`.
 
@@ -641,7 +641,7 @@ lemma pauliTensorMap_smul (n : ℕ) (g : SL(2,ℂ)) (t : ℂT(fun _ : Fin n => C
     pauliTensorMap n (g • t) = g • pauliTensorMap n t
 ```
 
-**`complexLorentzTensor.pauliTensorMap_injective`**, a lemma, [line 820](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L820).
+**`complexLorentzTensor.pauliTensorMap_injective`**, a lemma, [line 820](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L820).
 
 > The Pauli change of indices is injective.
 
@@ -649,7 +649,7 @@ lemma pauliTensorMap_smul (n : ℕ) (g : SL(2,ℂ)) (t : ℂT(fun _ : Fin n => C
 lemma pauliTensorMap_injective (n : ℕ) : Function.Injective (pauliTensorMap n)
 ```
 
-**`complexLorentzTensor.pauliTensorMap_mem_invariants`**, a lemma, [line 825](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L825).
+**`complexLorentzTensor.pauliTensorMap_mem_invariants`**, a lemma, [line 825](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L825).
 
 > The Pauli change of indices maps invariant tensors to invariant tensors.
 
@@ -662,7 +662,7 @@ lemma pauliTensorMap_mem_invariants {n : ℕ} {t : ℂT(fun _ : Fin n => Color.u
 
 ### E.2. An odd number of four-vector indices
 
-**`complexLorentzTensor.invariants_up_pow_eq_bot_of_odd`**, a lemma, [line 843](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L843).
+**`complexLorentzTensor.invariants_up_pow_eq_bot_of_odd`**, a lemma, [line 843](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L843).
 
 > There are no invariant tensors with an odd number of four-vector indices but zero. The Pauli
 > change of indices sends them injectively to invariant tensors with `n` left- and `n`
@@ -674,7 +674,7 @@ lemma invariants_up_pow_eq_bot_of_odd {n : ℕ} (hn : Odd n) :
     (complexLorentzTensor.tensorRep (fun _ : Fin n => Color.up)).invariants = ⊥
 ```
 
-**`Lorentz.ComplexVector.reducesInvariantsTo_bot_of_odd`**, a lemma, [line 864](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L864).
+**`Lorentz.ComplexVector.reducesInvariantsTo_bot_of_odd`**, a lemma, [line 864](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean#L864).
 
 > The range of an equivariant map out of the tensors with an odd number of four-vector indices
 > reduces to `⊥`. A Lorentz invariant of `LinearMap.range f ⊔ S`, for `S` a Lorentz-stable
@@ -700,4 +700,4 @@ lemma ComplexVector.reducesInvariantsTo_bot_of_odd {B : Type*} [AddCommGroup B]
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean)
+- [PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/ComplexifiedAction.lean)

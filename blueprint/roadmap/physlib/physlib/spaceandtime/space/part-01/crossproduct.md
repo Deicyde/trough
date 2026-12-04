@@ -1,23 +1,24 @@
 ---
 declaration: module
 origin: cited
-lean: Space.fderiv_cross_commute, Space.time_deriv_cross_commute, Space.inner_cross_self, Space.inner_self_cross
+lean: Space.fderiv_cross_commute, Space.time_deriv_cross_commute, Space.inner_cross_self, Space.inner_self_cross, Space.contDiff_cross
 statement: formalized
 proof: formalized
 ---
 
 # The cross product on Euclidean vectors in three dimensions
 
-The module `Physlib.SpaceAndTime.Space.CrossProduct`, [Physlib/SpaceAndTime/Space/CrossProduct.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/CrossProduct.lean): 4 declarations, 2 with a docstring.
+The module `Physlib.SpaceAndTime.Space.CrossProduct`, [Physlib/SpaceAndTime/Space/CrossProduct.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean): 5 declarations, 3 with a docstring.
 
 ## i. Overview
 
-> In this module we define the cross product on `EuclideanSpace ℝ (Fin 3)`,
-> and prove various properties about it related to time derivatives and inner products.
+> We define the cross product on `EuclideanSpace ℝ (Fin 3)`, prove that it preserves continuous
+> differentiability, and describe its interaction with time derivatives and inner products.
 
 ## ii. Key results
 
 > - `⨯ₑ₃` : The cross product on `EuclideanSpace ℝ (Fin 3)`.
+> - `contDiff_cross` : The pointwise cross product of two `Cⁿ` vector fields is `Cⁿ`.
 > - `time_deriv_cross_commute` : Time derivatives move out of cross products.
 > - `inner_cross_self` : Inner product of a vector with the cross product of another vector
 >   and itself is zero.
@@ -32,7 +33,7 @@ The module `Physlib.SpaceAndTime.Space.CrossProduct`, [Physlib/SpaceAndTime/Spac
 
 ## B. Time derivatives move out of cross products
 
-**`Space.fderiv_cross_commute`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/CrossProduct.lean#L63).
+**`Space.fderiv_cross_commute`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L65).
 
 > Cross product and fderiv commute.
 
@@ -43,7 +44,7 @@ lemma fderiv_cross_commute {t : Time} {s : EuclideanSpace ℝ (Fin 3)}
     = fderiv ℝ (fun t' => s ⨯ₑ₃ (f t')) t 1
 ```
 
-**`Space.time_deriv_cross_commute`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/CrossProduct.lean#L102).
+**`Space.time_deriv_cross_commute`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L104).
 
 > Cross product and time derivative commute.
 
@@ -55,18 +56,31 @@ lemma time_deriv_cross_commute {s : EuclideanSpace ℝ (Fin 3)} {f : Time → Eu
 
 ## C. Inner product of vectors with cross products involving themselves
 
-**`Space.inner_cross_self`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/CrossProduct.lean#L115).
+**`Space.inner_cross_self`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L117).
 
 ```lean
 lemma inner_cross_self (v w : EuclideanSpace ℝ (Fin 3)) :
     inner ℝ v (w ⨯ₑ₃ v) = 0
 ```
 
-**`Space.inner_self_cross`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/CrossProduct.lean#L123).
+**`Space.inner_self_cross`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L125).
 
 ```lean
 lemma inner_self_cross (v w : EuclideanSpace ℝ (Fin 3)) :
     inner ℝ v (v ⨯ₑ₃ w) = 0
+```
+
+## D. Continuous differentiability of cross products
+
+**`Space.contDiff_cross`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L141).
+
+> The pointwise cross product of two `Cⁿ` vector fields is `Cⁿ`.
+
+```lean
+lemma contDiff_cross {X : Type*} [NormedAddCommGroup X] [NormedSpace ℝ X]
+    {n : WithTop ENat} {v w : X → EuclideanSpace ℝ (Fin 3)}
+    (hv : ContDiff ℝ n v) (hw : ContDiff ℝ n w) :
+    ContDiff ℝ n (fun x => v x ⨯ₑ₃ w x)
 ```
 
 ## Depends on
@@ -75,4 +89,4 @@ lemma inner_self_cross (v w : EuclideanSpace ℝ (Fin 3)) :
 
 ## Sources
 
-- [Physlib/SpaceAndTime/Space/CrossProduct.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/SpaceAndTime/Space/CrossProduct.lean)
+- [Physlib/SpaceAndTime/Space/CrossProduct.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean)

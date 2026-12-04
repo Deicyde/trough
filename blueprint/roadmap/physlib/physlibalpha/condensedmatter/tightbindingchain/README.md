@@ -1,6 +1,6 @@
 # TightBindingChain
 
-The folder [PhyslibAlpha/CondensedMatter/TightBindingChain/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/CondensedMatter/TightBindingChain): 22 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/CondensedMatter/TightBindingChain/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain): 22 modules, an article each, in path order with Basic.lean first in its folder.
 
 ## [The open tight binding cube to Energy–position uncertainty in…](part-01/README.md)
 

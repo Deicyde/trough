@@ -8,7 +8,7 @@ proof: formalized
 
 # Commuting and anticommuting polynomials
 
-The module `PhyslibAlpha.Mathematics.ForMathlib.Algebra.Polynomial.Commute`, [PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.Mathematics.ForMathlib.Algebra.Polynomial.Commute`, [PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean): 2 declarations, 2 with a docstring.
 
 > Polynomials over a noncommutative ring commute, or anticommute, when their coefficients do.
 
@@ -33,7 +33,7 @@ The module `PhyslibAlpha.Mathematics.ForMathlib.Algebra.Polynomial.Commute`, [Ph
 
 ## A. Commuting and anticommuting coefficients
 
-**`Polynomial.commute_of_commute_coeff`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean#L52).
+**`Polynomial.commute_of_commute_coeff`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean#L52).
 
 > Two polynomials commute as soon as each coefficient of the one commutes with each
 > coefficient of the other. The coefficients of the two products are the same sums over the
@@ -44,7 +44,7 @@ lemma commute_of_commute_coeff {R : Type*} [Semiring R]
     {p q : Polynomial R} (h : ∀ a b, Commute (p.coeff a) (q.coeff b)) : Commute p q
 ```
 
-**`Polynomial.mul_eq_neg_mul_of_coeff`**, a lemma, [line 62](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean#L62).
+**`Polynomial.mul_eq_neg_mul_of_coeff`**, a lemma, [line 62](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean#L62).
 
 > Two polynomials anticommute as soon as each coefficient of the one anticommutes with
 > each coefficient of the other.
@@ -60,4 +60,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean)
+- [PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/Algebra/Polynomial/Commute.lean)

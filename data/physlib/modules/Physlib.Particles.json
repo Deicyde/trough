@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/Particles/BeyondTheStandardModel/GeorgiGlashow/Basic.lean",
@@ -415,7 +415,7 @@
     {
      "name": "SMRHN.sum_familyUniversal",
      "kind": "lemma",
-     "line": 109,
+     "line": 108,
      "doc": "",
      "statement": "lemma sum_familyUniversal {n : ℕ} (m : ℕ) (S : (SMνCharges 1).Charges) (j : Fin 6) :\n    ∑ i, ((fun a => a ^ m) ∘ toSpecies j (familyUniversal n S)) i =\n    n * (toSpecies j S ⟨0, by simp⟩) ^ m",
      "sorry": false
@@ -423,7 +423,7 @@
     {
      "name": "SMRHN.sum_familyUniversal_one",
      "kind": "lemma",
-     "line": 122,
+     "line": 120,
      "doc": "",
      "statement": "lemma sum_familyUniversal_one {n : ℕ} (S : (SMνCharges 1).Charges) (j : Fin 6) :\n    ∑ i, toSpecies j (familyUniversal n S) i = n * (toSpecies j S ⟨0, by simp⟩)",
      "sorry": false
@@ -431,7 +431,7 @@
     {
      "name": "SMRHN.sum_familyUniversal_two",
      "kind": "lemma",
-     "line": 127,
+     "line": 125,
      "doc": "",
      "statement": "lemma sum_familyUniversal_two {n : ℕ} (S : (SMνCharges 1).Charges)\n    (T : (SMνCharges n).Charges) (j : Fin 6) :\n    ∑ i, (toSpecies j (familyUniversal n S) i * toSpecies j T i) =\n    (toSpecies j S ⟨0, by simp⟩) * ∑ i, toSpecies j T i",
      "sorry": false
@@ -439,7 +439,7 @@
     {
      "name": "SMRHN.sum_familyUniversal_three",
      "kind": "lemma",
-     "line": 138,
+     "line": 135,
      "doc": "",
      "statement": "lemma sum_familyUniversal_three {n : ℕ} (S : (SMνCharges 1).Charges)\n    (T L : (SMνCharges n).Charges) (j : Fin 6) :\n    ∑ i, (toSpecies j (familyUniversal n S) i * toSpecies j T i * toSpecies j L i) =\n    (toSpecies j S ⟨0, by simp⟩) * ∑ i, toSpecies j T i * toSpecies j L i",
      "sorry": false
@@ -447,7 +447,7 @@
     {
      "name": "SMRHN.familyUniversal_accGrav",
      "kind": "lemma",
-     "line": 154,
+     "line": 150,
      "doc": "",
      "statement": "lemma familyUniversal_accGrav (S : (SMνCharges 1).Charges) :\n    accGrav (familyUniversal n S) = n * (accGrav S)",
      "sorry": false
@@ -455,7 +455,7 @@
     {
      "name": "SMRHN.familyUniversal_accSU2",
      "kind": "lemma",
-     "line": 163,
+     "line": 159,
      "doc": "",
      "statement": "lemma familyUniversal_accSU2 (S : (SMνCharges 1).Charges) :\n    accSU2 (familyUniversal n S) = n * (accSU2 S)",
      "sorry": false
@@ -463,7 +463,7 @@
     {
      "name": "SMRHN.familyUniversal_accSU3",
      "kind": "lemma",
-     "line": 171,
+     "line": 167,
      "doc": "",
      "statement": "lemma familyUniversal_accSU3 (S : (SMνCharges 1).Charges) :\n    accSU3 (familyUniversal n S) = n * (accSU3 S)",
      "sorry": false
@@ -471,7 +471,7 @@
     {
      "name": "SMRHN.familyUniversal_accYY",
      "kind": "lemma",
-     "line": 179,
+     "line": 175,
      "doc": "",
      "statement": "lemma familyUniversal_accYY (S : (SMνCharges 1).Charges) :\n    accYY (familyUniversal n S) = n * (accYY S)",
      "sorry": false
@@ -479,7 +479,7 @@
     {
      "name": "SMRHN.familyUniversal_quadBiLin",
      "kind": "lemma",
-     "line": 186,
+     "line": 182,
      "doc": "",
      "statement": "lemma familyUniversal_quadBiLin (S : (SMνCharges 1).Charges) (T : (SMνCharges n).Charges) :\n    quadBiLin (familyUniversal n S) T =\n    S (0 : Fin 6) * ∑ i, Q T i - 2 * S (1 : Fin 6) * ∑ i, U T i + S (2 : Fin 6) *∑ i, D T i -\n    S (3 : Fin 6) * ∑ i, L T i + S (4 : Fin 6) * ∑ i, E T i",
      "sorry": false
@@ -487,7 +487,7 @@
     {
      "name": "SMRHN.familyUniversal_accQuad",
      "kind": "lemma",
-     "line": 196,
+     "line": 192,
      "doc": "",
      "statement": "lemma familyUniversal_accQuad (S : (SMνCharges 1).Charges) :\n    accQuad (familyUniversal n S) = n * (accQuad S)",
      "sorry": false
@@ -495,7 +495,7 @@
     {
      "name": "SMRHN.familyUniversal_cubeTriLin",
      "kind": "lemma",
-     "line": 206,
+     "line": 202,
      "doc": "",
      "statement": "lemma familyUniversal_cubeTriLin (S : (SMνCharges 1).Charges) (T R : (SMνCharges n).Charges) :\n    cubeTriLin (familyUniversal n S) T R = 6 * S (0 : Fin 6) * ∑ i, (Q T i * Q R i) +\n      3 * S (1 : Fin 6) * ∑ i, (U T i * U R i) + 3 * S (2 : Fin 6) * ∑ i, (D T i * D R i)\n      + 2 * S (3 : Fin 6) * ∑ i, (L T i * L R i) +\n      S (4 : Fin 6) * ∑ i, (E T i * E R i) + S (5 : Fin 6) * ∑ i, (N T i * N R i)",
      "sorry": false
@@ -503,7 +503,7 @@
     {
      "name": "SMRHN.familyUniversal_cubeTriLin'",
      "kind": "lemma",
-     "line": 217,
+     "line": 213,
      "doc": "",
      "statement": "lemma familyUniversal_cubeTriLin' (S T : (SMνCharges 1).Charges) (R : (SMνCharges n).Charges) :\n    cubeTriLin (familyUniversal n S) (familyUniversal n T) R =\n      6 * S (0 : Fin 6) * T (0 : Fin 6) * ∑ i, Q R i +\n      3 * S (1 : Fin 6) * T (1 : Fin 6) * ∑ i, U R i\n      + 3 * S (2 : Fin 6) * T (2 : Fin 6) * ∑ i, D R i +\n      2 * S (3 : Fin 6) * T (3 : Fin 6) * ∑ i, L R i +\n      S (4 : Fin 6) * T (4 : Fin 6) * ∑ i, E R i + S (5 : Fin 6) * T (5 : Fin 6) * ∑ i, N R i",
      "sorry": false
@@ -511,7 +511,7 @@
     {
      "name": "SMRHN.familyUniversal_accCube",
      "kind": "lemma",
-     "line": 230,
+     "line": 226,
      "doc": "",
      "statement": "lemma familyUniversal_accCube (S : (SMνCharges 1).Charges) :\n    accCube (familyUniversal n S) = n * (accCube S)",
      "sorry": false

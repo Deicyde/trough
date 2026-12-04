@@ -8,7 +8,7 @@ proof: formalized
 
 # The fermionic matter field of a gauge theory
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionMatterField`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean): 14 declarations, 13 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionMatterField`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean): 14 declarations, 13 with a docstring.
 
 > All the fermionic species of a gauge theory with a common mass weight, as one matter field.
 
@@ -54,7 +54,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Fermion
 
 ## A. The fermionic matter field
 
-**`GaugeFieldData.fermionMatterField`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L83).
+**`GaugeFieldData.fermionMatterField`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L83).
 
 > The fermionic matter field of a gauge theory, the direct sum of the fermionic
 > species, valued in `T.FermionModule`, with the Lorentz group, the jets of gauge
@@ -68,7 +68,7 @@ noncomputable def fermionMatterField (w : ℕ) (h : ∀ i, (T.fermion i).massWei
     G.MatterField
 ```
 
-**`GaugeFieldData.fermionMatterField_massWeight`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L91).
+**`GaugeFieldData.fermionMatterField_massWeight`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L91).
 
 > The fermionic matter field carries the common mass weight of the species.
 
@@ -77,7 +77,7 @@ lemma fermionMatterField_massWeight (w : ℕ) (h : ∀ i, (T.fermion i).massWeig
     (T.fermionMatterField w h).massWeight = w
 ```
 
-**`GaugeFieldData.fermionMatterField_statistic`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L96).
+**`GaugeFieldData.fermionMatterField_statistic`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L96).
 
 > The fermionic matter field is fermionic, as every fermionic species is declared to be.
 
@@ -88,7 +88,7 @@ lemma fermionMatterField_statistic (w : ℕ) (h : ∀ i, (T.fermion i).massWeigh
 
 ### A.1. The transformation data species by species
 
-**`GaugeFieldData.repLorentzFermionModule`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L110).
+**`GaugeFieldData.repLorentzFermionModule`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L110).
 
 > The Lorentz action on the fermionic module, acting species by species. This is the
 > Lorentz representation of the fermionic matter field, typed on `T.FermionModule` itself so
@@ -98,14 +98,14 @@ lemma fermionMatterField_statistic (w : ℕ) (h : ∀ i, (T.fermion i).massWeigh
 noncomputable def repLorentzFermionModule : Representation ℂ SL(2,ℂ) T.FermionModule
 ```
 
-**`GaugeFieldData.repLorentzFermionModule_apply`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L116).
+**`GaugeFieldData.repLorentzFermionModule_apply`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L116).
 
 ```lean
 lemma repLorentzFermionModule_apply (Λ : SL(2,ℂ)) (v : T.FermionModule) (i : T.FermionSpecies) :
     T.repLorentzFermionModule Λ v i = (T.fermion i).repLorentz Λ (v i)
 ```
 
-**`GaugeFieldData.repJetFermionModule`**, a def, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L126).
+**`GaugeFieldData.repJetFermionModule`**, a def, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L126).
 
 > The action of the jets of gauge transformations on the jets of the fermionic
 > module, acting species by species. Like `repLorentzFermionModule` it is typed on
@@ -118,7 +118,7 @@ noncomputable def repJetFermionModule :
     Representation ℂ G.gaugeJetGroup (SpaceTimeAlgebra ⊗[ℂ] T.FermionModule)
 ```
 
-**`GaugeFieldData.lTensor_projFermionValue_repJetFermionModule`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L134).
+**`GaugeFieldData.lTensor_projFermionValue_repJetFermionModule`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L134).
 
 > A fermionic species is a subrepresentation of the jet gauge action on the fermionic
 > module. The projection onto its value space intertwines the two actions on the jets.
@@ -130,7 +130,7 @@ lemma lTensor_projFermionValue_repJetFermionModule (i : T.FermionSpecies) (U : G
         (LinearMap.lTensor SpaceTimeAlgebra (T.projFermionValue i))
 ```
 
-**`GaugeFieldData.fermionMatterField_repJet`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L141).
+**`GaugeFieldData.fermionMatterField_repJet`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L141).
 
 > The jet gauge action of the fermionic matter field is that of the fermionic module.
 
@@ -139,7 +139,7 @@ lemma fermionMatterField_repJet (w : ℕ) (h : ∀ i, (T.fermion i).massWeight =
     (T.fermionMatterField w h).repJet = T.repJetFermionModule
 ```
 
-**`GaugeFieldData.fermionMatterField_repLorentz_apply`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L147).
+**`GaugeFieldData.fermionMatterField_repLorentz_apply`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L147).
 
 > The Lorentz group acts on a fermionic configuration species by species.
 
@@ -150,7 +150,7 @@ lemma fermionMatterField_repLorentz_apply (w : ℕ)
     (T.fermionMatterField w h).repLorentz Λ v i = (T.fermion i).repLorentz Λ (v i)
 ```
 
-**`GaugeFieldData.fermionMatterField_repAlgebra_apply`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L153).
+**`GaugeFieldData.fermionMatterField_repAlgebra_apply`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L153).
 
 > The gauge algebra acts on a fermionic configuration species by species.
 
@@ -163,7 +163,7 @@ lemma fermionMatterField_repAlgebra_apply (w : ℕ)
 
 ### A.2. The species as subrepresentations
 
-**`GaugeFieldData.fermionMatterField_repLorentz_inclFermionValue`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L171).
+**`GaugeFieldData.fermionMatterField_repLorentz_inclFermionValue`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L171).
 
 > A fermionic species is a Lorentz subrepresentation of the fermionic matter field.
 > Including a value of one species and then transforming is transforming and then
@@ -178,7 +178,7 @@ lemma fermionMatterField_repLorentz_inclFermionValue (w : ℕ)
       = T.inclFermionValue i ((T.fermion i).repLorentz Λ x)
 ```
 
-**`GaugeFieldData.fermionMatterField_repAlgebra_inclFermionValue`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L182).
+**`GaugeFieldData.fermionMatterField_repAlgebra_inclFermionValue`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L182).
 
 > A fermionic species is a subrepresentation of the gauge algebra action on the
 > fermionic matter field, for the same reason. The gauge algebra does not mix the
@@ -192,7 +192,7 @@ lemma fermionMatterField_repAlgebra_inclFermionValue (w : ℕ)
       = T.inclFermionValue i ((T.fermion i).repAlgebra c x)
 ```
 
-**`GaugeFieldData.finrank_fermionMatterField`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L193).
+**`GaugeFieldData.finrank_fermionMatterField`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L193).
 
 > The dimension of the fermionic matter field is the sum of the dimensions of the
 > species.
@@ -203,7 +203,7 @@ lemma finrank_fermionMatterField (w : ℕ) (h : ∀ i, (T.fermion i).massWeight 
       = ∑ i, Module.finrank ℂ (T.FermionValue i)
 ```
 
-**`GaugeFieldData.projFermionField`**, an abbrev, [line 202](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L202).
+**`GaugeFieldData.projFermionField`**, an abbrev, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean#L202).
 
 > The projection of the fermionic matter field onto one species, typed as a map out of
 > `(T.fermionMatterField w h).V` rather than out of `T.FermionModule`. The two are the same
@@ -222,4 +222,4 @@ noncomputable abbrev projFermionField (w : ℕ) (h : ∀ i, (T.fermion i).massWe
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeFieldData/FermionMatterField.lean)

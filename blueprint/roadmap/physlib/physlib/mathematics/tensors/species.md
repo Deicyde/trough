@@ -1,63 +1,51 @@
 ---
 declaration: module
 origin: cited
-lean: Tensor.Species, Tensor.Species.invariant_of_up, Tensor.Species.finiteDimensional, Tensor.Species.contr, Tensor.Species.contr_basis, Tensor.Species.contr_tmul_eq_sum_basis, Tensor.Species.contr_tmul_symm, Tensor.Species.isPerfPair_contr
+lean: Tensor.Species, Tensor.Species.contr, Tensor.Species.contr_up, Tensor.Species.contr_down_tmul, Tensor.Species.contr_tmul_symm, Tensor.Species.contr_isPerfPair, Tensor.Species.toDual, Tensor.Species.toDual_apply
 statement: formalized
 proof: formalized
 ---
 
 # Tensor species (Species)
 
-The module `Physlib.Mathematics.Tensors.Species`, [Physlib/Mathematics/Tensors/Species.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean): 20 declarations, 20 with a docstring.
+The module `Physlib.Mathematics.Tensors.Species`, [Physlib/Mathematics/Tensors/Species.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean): 16 declarations, 16 with a docstring.
 
-> A species gives each color of index a space, an action of the symmetry group and a basis. Its
-> tensors are built from these.
+> A species is a kind of tensor, such as the real Lorentz tensors or the complex Lorentz tensors with
+> Weyl spinor indices. It assigns a vector space to each index, says how the group acts on it, and
+> says how an upper index contracts with a lower one.
 
 ## i. Overview
 
-> A species `S : Species k G K basisIdx` over `k = ℝ` or `ℂ` (`RCLike k`) gives each color `c` a
-> `k`-vector space `S.V c`, a representation `S.rep c` of the group `G` on it, and a basis
-> `S.basis c`. A tensor of `S` with index colors `c₁, …, cₙ` is an element of `V c₁ ⊗ ⋯ ⊗ V cₙ`,
-> with the action of `G` on each factor.
+> Each index of a tensor has a color (`Color.lean`). A species assigns to each color a vector space
+> with an action of the group `G`. For real Lorentz tensors in `1 + d` dimensions, `G` is the Lorentz
+> group, the vector space of an upper index `v^μ` is `Lorentz.Vector d` and that of a lower index
+> `α_μ` is `Lorentz.CoVector d`, and the two contract by `u^μ α_μ` (`Lorentz.Vector.contract`). A
+> tensor `T^μ_ν` of this species is an element of `Lorentz.Vector d ⊗ Lorentz.CoVector d`.
 >
-> For real Lorentz tensors in `1 + d` dimensions, `k = ℝ`, `G` is the Lorentz group, and there is
-> one kind `vec`, whose basis labels are `basisIdx vec = Fin 1 ⊕ Fin d`. The space of `⟨vec, up⟩`
-> is `Vector d`, the vectors with `1 + d` components, with the action `v^μ ↦ Λ^μ_ν v^ν` and the
-> standard basis `e_μ`. The space of `⟨vec, down⟩` is `CoVector d`, also with `1 + d` components,
-> with the action `w_μ ↦ w_ν (Λ⁻¹)^ν_μ` and the dual basis `e^μ`.
+> The vector spaces of a species are a family `V : Color K → Type`, and a species `S` stores
+> - `S.rep c`, the action of `G` on `V c`, for each color `c`;
+> - `S.pairing κ`, an invariant pairing `u ⊗ α ↦ u^μ α_μ` of `V ⟨κ, up⟩` with `V ⟨κ, down⟩`, for each
+>   kind `κ`;
+> - `S.isPerfPair κ`, the fact that this pairing is perfect.
 >
-> Each lower space is given by the species, not built as `Module.Dual` of the upper space, so that
-> a covector is an element of `CoVector d` itself rather than a linear form on `Vector d`. The bases
-> fix the contraction, which identifies `V c.dual` with the dual space of `V c`, and the condition on
-> the species makes this identification respect the group action:
+> From the pairings the file derives
+> - `S.contr c : V c ⊗ V c.dual → k`, the contraction of every color with its dual, which is the
+>   pairing at `up` and the pairing with its factors swapped at `down`. A tensor contracts an index
+>   of any color with an index of the dual color (A.1).
+> - `S.toDual c : V c ≃ Module.Dual k (V c.dual)`, which reads a vector `u` as the linear form
+>   `α ↦ u^μ α_μ`, so that Mathlib's linear algebra of dual spaces applies (B).
 >
-> - The contraction `S.contr c : V c ⊗ V c.dual → k` multiplies the components of its two arguments
->   in the bases of `c` and `c.dual` and adds them up, `S.contr c (u ⊗ α) = ∑ μ, u^μ α_μ`. A basis
->   vector has one component equal to `1` and the others `0`, so `S.contr c (e_μ ⊗ e^ν) = δ_μ^ν` and
->   the two bases are dual. Every linear form on `V c` is `u ↦ u^μ α_μ` for exactly one `α`, with
->   `α_μ` its value on `e_μ`, so the contraction identifies `V c.dual` with the dual space of `V c`
->   (`isPerfPair_contr`).
-> - The condition on a species (`invariant`) says that the contraction is invariant,
->   `(Λu)^μ (Λα)_μ = u^μ α_μ` for every `Λ : G`. Equivalently `u^μ (Λα)_μ = (Λ⁻¹u)^μ α_μ`
->   (`contr_tmul_rep`), which is how `G` acts on linear forms on `V c`. So the identification
->   respects the action, and `V c.dual` is the dual representation of `V c` (`dualEquiv`).
->
-> A repeated index is contracted, so `u^μ α_μ` is `S.contr c (u ⊗ α)`.
+> `S.cast` moves a vector between the vector spaces of two colors that are equal by a proof (C).
 
 ## ii. Key results
 
-> - `Species` : the data of a tensor species and the condition on it, and
->   `Species.invariant_of_up` : the condition from the upper colors alone.
-> - `Species.contr` : the contraction `u^μ α_μ`, with `Species.contr_tmul_eq_sum_basis` : its
->   formula in components, `Species.contr_basis` : the bases are dual, `Species.contr_tmul_symm` :
->   it is symmetric, and `Species.contr_invariant` : it is invariant.
-> - `Species.isPerfPair_contr` : the contraction is a perfect pairing, `Species.ext_contr` : a
->   vector of `V c.dual` is determined by its contractions, and `Species.dualEquiv` : `V c.dual` is
->   the dual representation of `V c`.
-> - `Species.cast` : a vector moved along an equality of colors, with `Species.cast_rep`,
->   `Species.basis_repr_cast`, `Species.contr_cast_tmul_cast` and
->   `Species.contr_cast_tmul_cast_symm` : this keeps the action, the components and the
->   contraction.
+> - `Species` : the representations of the colors and the pairing of each kind of a species.
+> - `Species.contr` : the contraction `u^μ α_μ`, a perfect pairing, with
+>   `Species.contr_invariant` : it is invariant, and `Species.contr_tmul_symm` : it is symmetric.
+> - `Species.isReflexive`, `Species.finite` : the vector space of each color is reflexive and
+>   finite-dimensional, by the perfect contraction.
+> - `Species.toDual` : a vector as a linear form on the dual color, Mathlib's `Module.Dual`.
+> - `Species.cast` : the cast of a vector along an equality of colors.
 
 ## iv. References
 
@@ -65,250 +53,205 @@ The module `Physlib.Mathematics.Tensors.Species`, [Physlib/Mathematics/Tensors/S
 
 ## A. Species
 
-> The basis of a color `c` is labelled by `basisIdx c.kind`, the values that an index of that kind
-> runs over. A color and its dual share labels, as `μ` in `v^μ` and `α_μ`. `basisIdx` is a
-> parameter of `Species`.
+> The vector spaces are a parameter `V` of the structure, as the factors are for Mathlib's
+> `PiTensorProduct`, so lemmas on `Lorentz.Vector d` apply unchanged to the vectors of the real
+> Lorentz tensors.
 >
-> The condition is stated at every color, so that lemmas about a general color `c` use it directly.
-> At a lower color it is the condition at the upper color with the factors swapped, and
-> `invariant_of_up` proves it from the upper colors.
+> A species stores only the independent data, the pairing of each kind. The contraction at every
+> color, its symmetry and its perfectness at `down` are derived (A.1).
+>
+> A vector and a covector have different types only when `V` gives their colors different types,
+> as `Lorentz.Vector d` and `Lorentz.CoVector d` are. Then a vector is rejected where a covector is
+> expected, and `T^{μν}` where `T^μ_ν` is expected.
+>
+> Implementation note. A concrete species, such as the real Lorentz tensors, is an `abbrev`, so that
+> its operations are those of its vector spaces: its action at `.up` is `Lorentz.Vector.rep`. `simp`
+> sees through the `abbrev`, so a general `simp` lemma marks the types it matches `no_index`, as
+> `toDual_apply` does. Without it, `simp` skips the lemma at a concrete species with no error. The
+> lemmas of a concrete species, such as its contraction, are fully applied, `no_index` and
+> `simp low`: the general lemmas apply first, and the lemmas of the concrete species give the result
+> in the names of its vector spaces. Through the unification hints of `Color.lean`, a lemma about
+> `c` and `c.dual` applies at either color. A lemma whose conclusion does not mention `S`, such as
+> `finite`, takes `S` explicitly.
 
-**`Tensor.Species`**, a structure, [line 100](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L100).
+**`Tensor.Species`**, a structure, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L102).
 
-> A tensor species gives each color `c` a space `V c`, a representation `rep c` of `G` on it and
-> a basis `basis c` labelled by `basisIdx c.kind`, so that a color and its dual share labels. Its one
-> condition, `invariant`, says that the coordinate pairing `u ⊗ α ↦ ∑ μ, u^μ α_μ` of the bases of
-> `c` and `c.dual` is invariant.
+> A tensor species on the vector spaces `V c` of the colors `c` gives a representation `rep c`
+> of `G` on each, and for each kind `κ` the pairing `pairing κ` of `V ⟨κ, up⟩` with `V ⟨κ, down⟩`, an
+> invariant perfect pairing.
 
 ```lean
-structure Species (k : Type) [RCLike k] (G : Type) [Group G] (K : Type)
-    (basisIdx : K → Type) [∀ κ, Fintype (basisIdx κ)] [∀ κ, DecidableEq (basisIdx κ)] where
-  /-- The vector space of a color. -/
-  V : Color K → Type
-  /-- The vector spaces are additive groups. -/
-  [addCommGroup : ∀ c, AddCommGroup (V c)]
-  /-- The vector spaces are modules over `k`. -/
-  [module : ∀ c, Module k (V c)]
-  /-- The representation of a color. -/
+structure Species (k : Type) [RCLike k] (G : Type) [Group G] (K : Type) (V : Color K → Type)
+    [∀ c, AddCommGroup (V c)] [∀ c, Module k (V c)] where
+  /-- The representation at an index of the color `c`. -/
   rep : (c : Color K) → Representation k G (V c)
-  /-- The basis of a color. -/
-  basis : (c : Color K) → Module.Basis (basisIdx c.kind) k (V c)
-  /-- The coordinate pairing `u ⊗ α ↦ ∑ μ, u^μ α_μ` of the bases of `c` and `c.dual` is
-  invariant, `(Λu)^μ (Λα)_μ = u^μ α_μ`. -/
-  invariant : ∀ c g x y, (basis c).coordPairing (basis c.dual) (rep c g x ⊗ₜ rep c.dual g y) =
-    (basis c).coordPairing (basis c.dual) (x ⊗ₜ y)
+  /-- The pairing `u ⊗ α ↦ u^μ α_μ` of the upper and lower spaces of the kind `κ`, invariant. -/
+  pairing (κ : K) :
+    ((rep ⟨κ, .up⟩).tprod (rep ⟨κ, .down⟩)).IntertwiningMap (Representation.trivial k G k)
+  /-- The pairing is perfect. -/
+  [isPerfPair : ∀ κ, (TensorProduct.curry (pairing κ).toLinearMap).IsPerfPair]
 ```
 
-**`Tensor.Species.invariant_of_up`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L126).
+### A.1. The contraction of a color with its dual
 
-> The condition `invariant` at every color from the condition at the upper colors. At a lower
-> color the pairing is the pairing at the dual, upper color with its factors swapped.
+> `S.contr ⟨κ, up⟩ (u ⊗ₜ α) = S.pairing κ (u ⊗ₜ α)` and
+> `S.contr ⟨κ, down⟩ (α ⊗ₜ u) = S.pairing κ (u ⊗ₜ α)`. So the contraction is symmetric by definition,
+> and perfect at `down` as the flip of the pairing.
+
+**`Tensor.Species.contr`**, a def, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L133).
+
+> The contraction `u ⊗ α ↦ u^μ α_μ` of `V c` with `V c.dual`: the pairing at `⟨κ, up⟩`, and the
+> pairing after `α ⊗ u ↦ u ⊗ α` at `⟨κ, down⟩`.
 
 ```lean
-lemma invariant_of_up {V : Color K → Type} [∀ c, AddCommGroup (V c)] [∀ c, Module k (V c)]
-    (rep : (c : Color K) → Representation k G (V c))
-    (basis : (c : Color K) → Module.Basis (basisIdx c.kind) k (V c))
-    (h : ∀ κ g x y, (basis ⟨κ, .up⟩).coordPairing (basis ⟨κ, .down⟩)
-      (rep ⟨κ, .up⟩ g x ⊗ₜ rep ⟨κ, .down⟩ g y) =
-        (basis ⟨κ, .up⟩).coordPairing (basis ⟨κ, .down⟩) (x ⊗ₜ y)) :
-    ∀ c g x y, (basis c).coordPairing (basis c.dual) (rep c g x ⊗ₜ rep c.dual g y) =
-      (basis c).coordPairing (basis c.dual) (x ⊗ₜ y)
+noncomputable def contr :
+    (c : Color K) → ((S.rep c).tprod (S.rep c.dual)).IntertwiningMap (Representation.trivial k G k)
 ```
 
-**`Tensor.Species.finiteDimensional`**, an instance, [line 139](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L139).
+**`Tensor.Species.contr_up`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L140).
 
-> The space of each color is finite-dimensional, since it has a finite basis.
+> The contraction at an upper color is the pairing. It is not a `simp` lemma, so that the `simp`
+> lemmas on `S.contr` apply at written-out colors.
 
 ```lean
-instance finiteDimensional (S : Species k G K basisIdx) (c : Color K) :
-    FiniteDimensional k (S.V c)
+lemma contr_up (κ : K) : S.contr ⟨κ, .up⟩ = S.pairing κ
 ```
 
-## B. The contraction
+**`Tensor.Species.contr_down_tmul`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L143).
 
-> The contraction is not a field of `Species`. It is defined from the bases, as
-> `u ⊗ α ↦ ∑ μ, u^μ α_μ`, so the bases of `c` and `c.dual` are dual by definition
-> (`contr_basis`). Its invariance is the condition on the species. It is a perfect pairing in
-> Mathlib's sense, and `dualEquiv` identifies `V c.dual` with Mathlib's dual representation of
-> `V c`, so Mathlib's results on duals apply. When an invariant pairing for which the bases are
-> dual is already known, `Module.Basis.coordPairing_invariant` gives the condition.
-
-**`Tensor.Species.contr`**, a def, [line 160](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L160).
-
-> The invariant contraction `V c ⊗ V c.dual → k`, `u ⊗ α ↦ u^μ α_μ`, the coordinate pairing of
-> the bases. The vector of color `c` is the first factor.
+> The contraction at a lower color is the pairing with its factors swapped.
 
 ```lean
-noncomputable def contr (c : Color K) :
-    ((S.rep c).tprod (S.rep c.dual)).IntertwiningMap (Representation.trivial k G k)
+lemma contr_down_tmul (κ : K) (α : V ⟨κ, .down⟩) (u : V ⟨κ, .up⟩) :
+    S.contr ⟨κ, .down⟩ (α ⊗ₜ u) = S.pairing κ (u ⊗ₜ α)
 ```
 
-**`Tensor.Species.contr_basis`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L166).
+**`Tensor.Species.contr_tmul_symm`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L147).
 
-> The bases of a color and its dual are dual, `S.contr c (e_μ ⊗ e^ν) = δ_μ^ν`.
+> The contraction is symmetric, `u^μ α_μ = α_μ u^μ`.
 
 ```lean
-lemma contr_basis (c : Color K) (μ ν : basisIdx c.kind) :
-    S.contr c (S.basis c μ ⊗ₜ S.basis c.dual ν) = if μ = ν then 1 else 0
+lemma contr_tmul_symm : ∀ (c : Color K) (u : V c) (α : V c.dual),
+    S.contr c (u ⊗ₜ α) = S.contr c.dual (α ⊗ₜ u)
 ```
 
-**`Tensor.Species.contr_tmul_eq_sum_basis`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L172).
+**`Tensor.Species.contr_isPerfPair`**, an instance, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L153).
 
-> The contraction in components, `S.contr c (u ⊗ α) = ∑ μ, u^μ α_μ`.
+> The contraction of every color is a perfect pairing.
 
 ```lean
-lemma contr_tmul_eq_sum_basis (c : Color K) (x : S.V c) (y : S.V c.dual) :
-    S.contr c (x ⊗ₜ y) = ∑ μ, (S.basis c).repr x μ * (S.basis c.dual).repr y μ
+instance contr_isPerfPair : ∀ c, (curry (S.contr c).toLinearMap).IsPerfPair
 ```
 
-**`Tensor.Species.contr_tmul_symm`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L178).
+## B. The dual space
 
-> The contraction is symmetric. `u^μ α_μ` at `c` is `α_μ u^μ` at `c.dual`, with the factors
-> swapped.
+> `S.toDual c : V c ≃ Module.Dual k (V c.dual)` reads a vector `u` as the linear form `α ↦ u^μ α_μ`
+> on the dual color. It is an equivalence because the contraction is perfect, and it commutes with
+> the action of `G`. A Lorentz vector, for example, is the same as a linear form on covectors. So
+> `u^μ α_μ` can be written `S.contr c (u ⊗ₜ α)` or `S.toDual c u α`. Lemmas use the first, which is
+> what contracting two indices of a tensor produces (`toDual_apply`). The perfect contraction also
+> makes each vector space reflexive and finite-dimensional.
+
+**`Tensor.Species.toDual`**, a def, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L171).
+
+> A vector of the color `c` as a linear form on `c.dual`, `u ↦ (α ↦ u^μ α_μ)`.
 
 ```lean
-lemma contr_tmul_symm (c : Color K) (x : S.V c) (y : S.V c.dual) :
-    S.contr c (x ⊗ₜ[k] y) = S.contr c.dual (y ⊗ₜ[k] x)
+noncomputable def toDual (c : Color K) : (S.rep c).Equiv (S.rep c.dual).dual
 ```
 
-**`Tensor.Species.isPerfPair_contr`**, an instance, [line 183](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L183).
+**`Tensor.Species.toDual_apply`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L176).
 
-> The contraction is a perfect pairing, so it identifies `V c.dual` with the dual of `V c`.
+> `S.toDual c u α` is the contraction `u^μ α_μ`.
 
 ```lean
-instance isPerfPair_contr (c : Color K) :
-    (TensorProduct.curry (S.contr c).toLinearMap).IsPerfPair
+lemma toDual_apply (c : Color K) (u : V c) (α : V c.dual) :
+    @DFunLike.coe _ _ _ _ (@DFunLike.coe (no_index _) _ _ _ (S.toDual c) u) α =
+      S.contr c (u ⊗ₜ α)
 ```
 
-**`Tensor.Species.ext_contr`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L190).
+**`Tensor.Species.contr_toDual_symm_tmul`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L183).
 
-> The contraction is nondegenerate in its second argument. Two vectors of `c.dual` with the
-> same contraction against every vector of `c` are equal.
+> Contracting the vector of a linear form `f` on `c.dual` with `α` gives `f α`.
 
 ```lean
-lemma ext_contr {c : Color K} {α α' : S.V c.dual}
-    (h : ∀ u, S.contr c (u ⊗ₜ α) = S.contr c (u ⊗ₜ α')) : α = α'
+lemma contr_toDual_symm_tmul (c : Color K) (f : Module.Dual k (V c.dual)) (α : V c.dual) :
+    @DFunLike.coe (no_index _) (no_index _) _ _ (S.contr c)
+      (no_index ((S.toDual c).symm f ⊗ₜ α)) = f α
 ```
 
-**`Tensor.Species.contr_invariant`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L196).
+**`Tensor.Species.contr_tmul_toDual_symm`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L191).
+
+> Contracting `u` with the vector of a linear form `f` on `c` gives `f u`.
+
+```lean
+lemma contr_tmul_toDual_symm (c : Color K) (u : V c) (f : Module.Dual k (V c)) :
+    @DFunLike.coe (no_index _) (no_index _) _ _ (S.contr c)
+      (no_index (u ⊗ₜ (S.toDual c.dual).symm f)) = f u
+```
+
+**`Tensor.Species.contr_invariant`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L197).
 
 > The contraction is invariant, `(Λu)^μ (Λα)_μ = u^μ α_μ` for every `Λ : G`.
 
 ```lean
-lemma contr_invariant (c : Color K) (g : G) (x : S.V c) (y : S.V c.dual) :
+lemma contr_invariant (c : Color K) (g : G) (x : V c) (y : V c.dual) :
     S.contr c (S.rep c g x ⊗ₜ[k] S.rep c.dual g y) = S.contr c (x ⊗ₜ[k] y)
 ```
 
-**`Tensor.Species.contr_tmul_rep`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L201).
+**`Tensor.Species.contr_tmul_rep`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L202).
 
 > Contracting `u` with `Λα` is contracting `Λ⁻¹u` with `α`.
 
 ```lean
-lemma contr_tmul_rep (c : Color K) (g : G) (u : S.V c) (α : S.V c.dual) :
+lemma contr_tmul_rep (c : Color K) (g : G) (u : V c) (α : V c.dual) :
     S.contr c (u ⊗ₜ S.rep c.dual g α) = S.contr c (S.rep c g⁻¹ u ⊗ₜ α)
 ```
 
-**`Tensor.Species.dualEquiv`**, a def, [line 207](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L207).
+**`Tensor.Species.isReflexive`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L208).
 
-> The space of `c.dual` is the dual representation of the space of `c`, a vector `α` read as the
-> linear form `u ↦ u^μ α_μ`.
+> The vector space of a color is reflexive, by the perfect contraction with its dual.
 
 ```lean
-noncomputable def dualEquiv (c : Color K) : (S.rep c.dual).Equiv (S.rep c).dual
+lemma isReflexive (c : Color K) : Module.IsReflexive k (V c)
 ```
 
-**`Tensor.Species.dualEquiv_apply`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L213).
+**`Tensor.Species.finite`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L213).
 
-> `dualEquiv c α` is the linear form `u ↦ u^μ α_μ`.
+> The vector space of a color is finite-dimensional, as it is reflexive.
 
 ```lean
-lemma dualEquiv_apply (c : Color K) (α : S.V c.dual) (u : S.V c) :
-    S.dualEquiv c α u = S.contr c (u ⊗ₜ α)
+lemma finite (c : Color K) : Module.Finite k (V c)
 ```
 
-## C. Moving a vector along an equality of colors
+## C. Casts
 
-> When two colors are equal by computation, as `c.dual.dual` and `c`, their spaces are the same
-> type. When they are equal only through a proof `p : a = a'`, Lean cannot use a vector of `S.V a`
-> where one of `S.V a'` is expected. This happens for a hypothesis such as `c i = a`, and for the
-> colors `c s` and `c s'` of two indices with `s = s'`. `S.cast p` moves the vector from `S.V a` to
-> `S.V a'` without changing it. The lemmas below say that `S.cast` keeps the group action, the
-> components and the contraction, so that proofs can remove it.
+> `S.cast p` moves a vector from `V a` to `V a'` along a proof `p : a = a'`, for colors equal only
+> by a hypothesis, such as `c i = .up` for an index `i` of a tensor. Colors equal by computation, such
+> as `c.dual.dual` and `c`, need no cast.
 
-**`Tensor.Species.cast`**, a def, [line 235](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L235).
+**`Tensor.Species.cast`**, an abbrev, [line 231](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L231).
 
-> Moving a vector along an equality of colors `a = a'`, Mathlib's `LinearEquiv.cast`, as an
-> equivalence of representations.
+> Moving a vector along `a = a'`, `Representation.Equiv.cast` of the representations.
 
 ```lean
-protected def cast {a a' : Color K} (p : a = a') : (S.rep a).Equiv (S.rep a')
+protected noncomputable abbrev cast {a a' : Color K} (p : a = a') : (S.rep a).Equiv (S.rep a')
 ```
 
-**`Tensor.Species.cast_apply`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L240).
+**`Tensor.Species.cast_cast`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean#L235).
 
-> `S.cast p` is Mathlib's `cast` of the vector.
-
-```lean
-lemma cast_apply {a a' : Color K} (p : a = a') (x : S.V a) :
-    S.cast p x = cast (congrArg S.V p) x
-```
-
-**`Tensor.Species.cast_rep`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L244).
-
-> Moving a vector along an equality of colors `a = a'` commutes with the group action.
+> Moving a vector along `a = a'` and then `a' = a''` is moving it along `a = a''`.
 
 ```lean
-lemma cast_rep {a a' : Color K} (p : a = a') (g : G) (x : S.V a) :
-    S.cast p (S.rep a g x) = S.rep a' g (S.cast p x)
-```
-
-**`Tensor.Species.basis_repr_cast`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L250).
-
-> Moving a vector along an equality of colors `a = b` keeps its components, with the label cast
-> back to a label at `a`.
-
-```lean
-lemma basis_repr_cast {a b : Color K} (p : a = b) (v : S.V a) (μ : basisIdx b.kind) :
-    (S.basis b).repr (S.cast p v) μ =
-      (S.basis a).repr v (cast (congrArg (basisIdx ∘ Color.kind) p.symm) μ)
-```
-
-**`Tensor.Species.cast_apply_congr`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L258).
-
-> For a family `f` of vectors on indices, moving `f s` to the color `b` is moving `f s'`, for
-> any index `s'` equal to `s`.
-
-```lean
-lemma cast_apply_congr {ι : Type} {d : ι → Color K} (f : Π s, S.V (d s)) {s s' : ι}
-    (e : s = s') {b : Color K} (p : d s = b) : S.cast p (f s) = S.cast (e ▸ p) (f s')
-```
-
-**`Tensor.Species.contr_cast_tmul_cast`**, a lemma, [line 264](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L264).
-
-> The contraction of two vectors does not depend on the colors they are moved to.
-
-```lean
-lemma contr_cast_tmul_cast {d e a b : Color K} (x : S.V d) (y : S.V e) (p : d = a)
-    (q : e = a.dual) (p' : d = b) (q' : e = b.dual) :
-    S.contr a (S.cast p x ⊗ₜ S.cast q y) = S.contr b (S.cast p' x ⊗ₜ S.cast q' y)
-```
-
-**`Tensor.Species.contr_cast_tmul_cast_symm`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean#L272).
-
-> The contraction of two vectors moved along equalities of colors is symmetric,
-> `u^μ α_μ = α_μ u^μ`.
-
-```lean
-lemma contr_cast_tmul_cast_symm {d e a b : Color K} (x : S.V d) (y : S.V e) (p : d = a)
-    (q : e = a.dual) (p' : e = b) (q' : d = b.dual) :
-    S.contr a (S.cast p x ⊗ₜ S.cast q y) = S.contr b (S.cast p' y ⊗ₜ S.cast q' x)
+protected lemma cast_cast {a a' a'' : Color K} (p : a = a') (p' : a' = a'') (v : V a) :
+    S.cast p' (S.cast p v) = S.cast (p.trans p') v
 ```
 
 ## Depends on
 
-- [The coordinate pairing of two bases](../formathlib/part-01/contraction.md)
+- [Constructions on representations](../formathlib/part-01/representation.md)
 - [Colors of tensor indices](color.md)
 
 ## Sources
 
-- [Physlib/Mathematics/Tensors/Species.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Mathematics/Tensors/Species.lean)
+- [Physlib/Mathematics/Tensors/Species.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Species.lean)

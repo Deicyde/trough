@@ -8,7 +8,7 @@ proof: formalized
 
 # Rational values of the Wigner 3j symbols with general arguments
 
-The module `PhyslibAlpha.QuantumMechanics.AngularMomentum.ThreeJRational`, [PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean): 14 declarations, 11 with a docstring.
+The module `PhyslibAlpha.QuantumMechanics.AngularMomentum.ThreeJRational`, [PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean): 14 declarations, 11 with a docstring.
 
 > The 3j symbols `threeJ` squared, and times their absolute value, as rational numbers, through the
 > rational values of the 3j symbols of a Regge square in `Wigner3jRational`.
@@ -50,7 +50,7 @@ The module `PhyslibAlpha.QuantumMechanics.AngularMomentum.ThreeJRational`, [Phys
 
 ## A. The 3j symbol with general arguments
 
-**`PhyslibAlpha.Sl2.threeJSqQ`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L73).
+**`PhyslibAlpha.Sl2.threeJSqQ`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L73).
 
 > `threeJ j₁ j₂ j₃ m₁ m₂ m₃ ^ 2` over `ℚ` (doubled units).
 
@@ -58,7 +58,7 @@ The module `PhyslibAlpha.QuantumMechanics.AngularMomentum.ThreeJRational`, [Phys
 def threeJSqQ (j₁ j₂ j₃ : ℕ) (m₁ m₂ m₃ : ℤ) : ℚ
 ```
 
-**`PhyslibAlpha.Sl2.threeJSgnSqQ`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L77).
+**`PhyslibAlpha.Sl2.threeJSgnSqQ`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L77).
 
 > `threeJ j₁ j₂ j₃ m₁ m₂ m₃ · |threeJ j₁ j₂ j₃ m₁ m₂ m₃|` over `ℚ` (doubled units).
 
@@ -66,7 +66,7 @@ def threeJSqQ (j₁ j₂ j₃ : ℕ) (m₁ m₂ m₃ : ℤ) : ℚ
 def threeJSgnSqQ (j₁ j₂ j₃ : ℕ) (m₁ m₂ m₃ : ℤ) : ℚ
 ```
 
-**`PhyslibAlpha.Sl2.cast_threeJSqQ`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L83).
+**`PhyslibAlpha.Sl2.cast_threeJSqQ`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L83).
 
 > `threeJSqQ` is the square of the 3j symbol `threeJ`.
 
@@ -74,7 +74,7 @@ def threeJSgnSqQ (j₁ j₂ j₃ : ℕ) (m₁ m₂ m₃ : ℤ) : ℚ
 lemma cast_threeJSqQ : (threeJSqQ j₁ j₂ j₃ m₁ m₂ m₃ : ℝ) = threeJ j₁ j₂ j₃ m₁ m₂ m₃ ^ 2
 ```
 
-**`PhyslibAlpha.Sl2.cast_threeJSgnSqQ`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L90).
+**`PhyslibAlpha.Sl2.cast_threeJSgnSqQ`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L90).
 
 > `threeJSgnSqQ` is the 3j symbol `threeJ` times its absolute value.
 
@@ -84,7 +84,7 @@ lemma cast_threeJSgnSqQ :
       threeJ j₁ j₂ j₃ m₁ m₂ m₃ * |threeJ j₁ j₂ j₃ m₁ m₂ m₃|
 ```
 
-**`PhyslibAlpha.Sl2.threeJ_eq_sign_mul_sqrt`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L100).
+**`PhyslibAlpha.Sl2.threeJ_eq_sign_mul_sqrt`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L100).
 
 > **The 3j symbol from a rational number.** `threeJ = sign(q) √|q|` with
 > `q = threeJSgnSqQ`.
@@ -98,7 +98,7 @@ lemma threeJ_eq_sign_mul_sqrt :
 
 ## B. The Clebsch–Gordan coefficients
 
-**`PhyslibAlpha.Sl2.sq_cgCoefficient`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L122).
+**`PhyslibAlpha.Sl2.sq_cgCoefficient`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L122).
 
 > **Clebsch–Gordan coefficients squared are rational.**
 > `⟨j₁ m₁ j₂ m₂ | J M⟩² = (2J + 1) (j₁ j₂ J; m₁ m₂ -M)²`, in the parameters of
@@ -120,7 +120,7 @@ lemma sq_cgCoefficient {m n : ℕ} (hmn : 0 < m + n) {k l α β : ℕ} (hkm : k 
 
 ## D. Triangle coefficients and the 3j symbols
 
-**`PhyslibAlpha.Sl2.triangleSqQ`**, a def, [line 193](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L193).
+**`PhyslibAlpha.Sl2.triangleSqQ`**, a def, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L193).
 
 > `Δ(j₁ j₂ j₃)² = (j₁+j₂-j₃)! (j₁-j₂+j₃)! (-j₁+j₂+j₃)! / (j₁+j₂+j₃+1)!` in doubled units.
 
@@ -128,7 +128,7 @@ lemma sq_cgCoefficient {m n : ℕ} (hmn : 0 < m + n) {k l α β : ℕ} (hkm : k 
 def triangleSqQ (j₁ j₂ j₃ : ℕ) : ℚ
 ```
 
-**`PhyslibAlpha.Sl2.facPairQ`**, a def, [line 198](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L198).
+**`PhyslibAlpha.Sl2.facPairQ`**, a def, [line 198](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L198).
 
 > `(j - m)! (j + m)!` in doubled units.
 
@@ -136,25 +136,25 @@ def triangleSqQ (j₁ j₂ j₃ : ℕ) : ℚ
 def facPairQ (j : ℕ) (m : ℤ) : ℚ
 ```
 
-**`PhyslibAlpha.Sl2.facPairQ_neg`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L201).
+**`PhyslibAlpha.Sl2.facPairQ_neg`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L201).
 
 ```lean
 lemma facPairQ_neg (j : ℕ) (m : ℤ) : facPairQ j (-m) = facPairQ j m
 ```
 
-**`PhyslibAlpha.Sl2.facPairQ_nonneg`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L204).
+**`PhyslibAlpha.Sl2.facPairQ_nonneg`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L204).
 
 ```lean
 lemma facPairQ_nonneg (j : ℕ) (m : ℤ) : 0 ≤ facPairQ j m
 ```
 
-**`PhyslibAlpha.Sl2.triangleSqQ_nonneg`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L208).
+**`PhyslibAlpha.Sl2.triangleSqQ_nonneg`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L208).
 
 ```lean
 lemma triangleSqQ_nonneg (j₁ j₂ j₃ : ℕ) : 0 ≤ triangleSqQ j₁ j₂ j₃
 ```
 
-**`PhyslibAlpha.Sl2.threeJNumQ`**, a def, [line 213](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L213).
+**`PhyslibAlpha.Sl2.threeJNumQ`**, a def, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L213).
 
 > The 3j symbol without its square root: `(-1)^(R₂₀ + R₁₁)` times the six-factorial sum.
 
@@ -162,7 +162,7 @@ lemma triangleSqQ_nonneg (j₁ j₂ j₃ : ℕ) : 0 ≤ triangleSqQ j₁ j₂ j�
 def threeJNumQ (j₁ j₂ j₃ : ℕ) (m₁ m₂ m₃ : ℤ) : ℚ
 ```
 
-**`PhyslibAlpha.Sl2.threeJRRadQ_reggeJ`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L219).
+**`PhyslibAlpha.Sl2.threeJRRadQ_reggeJ`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L219).
 
 > The radicand of the 3j symbol splits into the triangle coefficient and the factorials of the
 > projections.
@@ -173,7 +173,7 @@ lemma threeJRRadQ_reggeJ {j₁ j₂ j₃ : ℕ} {m₁ m₂ m₃ : ℤ} (h : Adm3
       triangleSqQ j₁ j₂ j₃ * facPairQ j₁ m₁ * facPairQ j₂ m₂ * facPairQ j₃ m₃
 ```
 
-**`PhyslibAlpha.Sl2.threeJ_eq_sqrt_mul`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L228).
+**`PhyslibAlpha.Sl2.threeJ_eq_sqrt_mul`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean#L228).
 
 > `threeJ = √(Δ² (j₁-m₁)!(j₁+m₁)! (j₂-m₂)!(j₂+m₂)! (j₃-m₃)!(j₃+m₃)!) · threeJNumQ`.
 
@@ -191,4 +191,4 @@ lemma threeJ_eq_sqrt_mul {j₁ j₂ j₃ : ℕ} {m₁ m₂ m₃ : ℤ} (h : Adm3
 
 ## Sources
 
-- [PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean)
+- [PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/ThreeJRational.lean)

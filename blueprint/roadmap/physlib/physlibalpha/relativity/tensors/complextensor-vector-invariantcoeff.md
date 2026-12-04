@@ -8,7 +8,7 @@ proof: formalized
 
 # Invariant coefficient tensors of the complex vector representation
 
-The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.InvariantCoeff`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean): 23 declarations, 21 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.InvariantCoeff`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean): 23 declarations, 21 with a docstring.
 
 > Invariant coefficient tensors on spacetime indices, and equivariant maps out of the tensors with
 > `n` four-vector indices.
@@ -63,7 +63,7 @@ The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.InvariantCoeff`
 
 ## A. Coefficient tensors on spacetime indices
 
-**`Lorentz.Invariants.act`**, a def, [line 96](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L96).
+**`Lorentz.Invariants.act`**, a def, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L96).
 
 > The action of a real `4 × 4` matrix on coefficient tensors, one factor per slot:
 > `(act Λ c) a = ∑_d c_d Λ_{a₀ d₀} ⋯`, with `a` free and `d` summed.
@@ -73,7 +73,7 @@ def act (Λ : Matrix (Fin 1 ⊕ Fin 3) (Fin 1 ⊕ Fin 3) ℝ)
     (c : (Fin n → Fin 1 ⊕ Fin 3) → ℂ) (a : Fin n → Fin 1 ⊕ Fin 3) : ℂ
 ```
 
-**`Lorentz.Invariants.IsInvariantCoeff`**, a def, [line 101](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L101).
+**`Lorentz.Invariants.IsInvariantCoeff`**, a def, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L101).
 
 > A coefficient tensor fixed by `act` of the Lorentz matrix of every `g : SL(2,ℂ)`.
 
@@ -83,7 +83,7 @@ def IsInvariantCoeff (c : (Fin n → Fin 1 ⊕ Fin 3) → ℂ) : Prop
 
 ## B. Sums over index vectors
 
-**`Lorentz.sum_pi_fin_two`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L118).
+**`Lorentz.sum_pi_fin_two`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L118).
 
 > A sum over families of two four-vector indices is a double sum.
 
@@ -93,7 +93,7 @@ lemma sum_pi_fin_two {M : Type*} [AddCommMonoid M] (f : (Fin 2 → Fin 1 ⊕ Fin
       = ∑ x : Fin 1 ⊕ Fin 3, ∑ y : Fin 1 ⊕ Fin 3, f ![x, y]
 ```
 
-**`Lorentz.sum_pi_fin_zero`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L130).
+**`Lorentz.sum_pi_fin_zero`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L130).
 
 > A sum over families of no four-vector indices is its single term.
 
@@ -102,7 +102,7 @@ lemma sum_pi_fin_zero {M : Type*} [AddCommMonoid M] (f : (Fin 0 → Fin 1 ⊕ Fi
     ∑ d : Fin 0 → Fin 1 ⊕ Fin 3, f d = f ![]
 ```
 
-**`Lorentz.sum_pi_fin_one`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L137).
+**`Lorentz.sum_pi_fin_one`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L137).
 
 > A sum over families of one four-vector index is a single sum.
 
@@ -111,7 +111,7 @@ lemma sum_pi_fin_one {M : Type*} [AddCommMonoid M] (f : (Fin 1 → Fin 1 ⊕ Fin
     ∑ d : Fin 1 → Fin 1 ⊕ Fin 3, f d = ∑ x : Fin 1 ⊕ Fin 3, f ![x]
 ```
 
-**`Lorentz.vecCons_fin_one_eta`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L146).
+**`Lorentz.vecCons_fin_one_eta`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L146).
 
 > A family of one four-vector index is the tuple of its own entry.
 
@@ -119,7 +119,7 @@ lemma sum_pi_fin_one {M : Type*} [AddCommMonoid M] (f : (Fin 1 → Fin 1 ⊕ Fin
 lemma vecCons_fin_one_eta (l : Fin 1 → Fin 1 ⊕ Fin 3) : ![l 0] = l
 ```
 
-**`Lorentz.sum_pi_fin_three`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L152).
+**`Lorentz.sum_pi_fin_three`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L152).
 
 > A sum over families of three four-vector indices is a triple sum.
 
@@ -131,7 +131,7 @@ lemma sum_pi_fin_three {M : Type*} [AddCommMonoid M] (f : (Fin 3 → Fin 1 ⊕ F
 
 ## C. Coefficient tensors
 
-**`Lorentz.vectorIdx`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L180).
+**`Lorentz.vectorIdx`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L180).
 
 > The component indices of a tensor with `n` contravariant indices, which are labelled by
 > `Fin 1 ⊕ Fin 3` in each slot.
@@ -142,14 +142,14 @@ def vectorIdx (n : ℕ) :
       ≃ (Fin n → Fin 1 ⊕ Fin 3)
 ```
 
-**`Lorentz.vectorIdx_symm_apply`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L185).
+**`Lorentz.vectorIdx_symm_apply`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L185).
 
 ```lean
 lemma vectorIdx_symm_apply (d : Fin n → Fin 1 ⊕ Fin 3) (i : Fin n) :
     (vectorIdx n).symm d i = d i
 ```
 
-**`Lorentz.coeffEquiv`**, a def, [line 190](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L190).
+**`Lorentz.coeffEquiv`**, a def, [line 190](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L190).
 
 > The components of a tensor with `n` contravariant indices, as a coefficient tensor, the
 > component equivalence of the species for the labels `vectorIdx n`.
@@ -159,14 +159,14 @@ noncomputable def coeffEquiv (n : ℕ) :
     ℂT(fun _ : Fin n => Color.up) ≃ₗ[ℂ] ((Fin n → Fin 1 ⊕ Fin 3) → ℂ)
 ```
 
-**`Lorentz.coeffEquiv_apply`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L194).
+**`Lorentz.coeffEquiv_apply`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L194).
 
 ```lean
 lemma coeffEquiv_apply (t : ℂT(fun _ : Fin n => Color.up)) (d : Fin n → Fin 1 ⊕ Fin 3) :
     coeffEquiv n t d = (Tensor.basis _).repr t ((vectorIdx n).symm d)
 ```
 
-**`Lorentz.coeffEquiv_symm_apply`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L199).
+**`Lorentz.coeffEquiv_symm_apply`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L199).
 
 > The tensor with coefficient tensor `c` is the combination of the basis tensors with those
 > coefficients.
@@ -176,7 +176,7 @@ lemma coeffEquiv_symm_apply (c : (Fin n → Fin 1 ⊕ Fin 3) → ℂ) :
     (coeffEquiv n).symm c = ∑ d, c d • Tensor.basis _ ((vectorIdx n).symm d)
 ```
 
-**`Lorentz.permT_coeffEquiv_symm`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L210).
+**`Lorentz.permT_coeffEquiv_symm`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L210).
 
 > Permuting the slots of a tensor by `σ` permutes its coefficient tensor: slot `i` of
 > `permT σ h t` holds slot `σ i` of `t`, so the new coefficient at `d` is the old one at
@@ -189,7 +189,7 @@ lemma permT_coeffEquiv_symm (σ : Equiv.Perm (Fin n))
     permT σ h ((coeffEquiv n).symm c) = (coeffEquiv n).symm fun d => c (d ∘ σ.symm)
 ```
 
-**`Lorentz.coeffEquiv_smul`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L226).
+**`Lorentz.coeffEquiv_smul`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L226).
 
 > The action of `g` on tensors is the action `act` of its Lorentz matrix on coefficient
 > tensors.
@@ -199,7 +199,7 @@ lemma coeffEquiv_smul (g : SL(2,ℂ)) (t : ℂT(fun _ : Fin n => Color.up)) :
     coeffEquiv n (g • t) = act (SL2C.toLorentzGroup g).1 (coeffEquiv n t)
 ```
 
-**`Lorentz.invariant_iff_isInvariantCoeff`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L239).
+**`Lorentz.invariant_iff_isInvariantCoeff`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L239).
 
 > A tensor is invariant exactly when its coefficient tensor is an invariant coefficient
 > tensor.
@@ -211,7 +211,7 @@ lemma invariant_iff_isInvariantCoeff (t : ℂT(fun _ : Fin n => Color.up)) :
 
 ## D. Invariant tensors from invariant coefficient tensors
 
-**`Lorentz.invariants_tensorRep_le_map`**, a lemma, [line 254](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L254).
+**`Lorentz.invariants_tensorRep_le_map`**, a lemma, [line 254](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L254).
 
 > The invariant tensors lie in the image of any submodule `K` of coefficient tensors which
 > contains every invariant coefficient tensor.
@@ -225,7 +225,7 @@ lemma invariants_tensorRep_le_map {n : ℕ} {K : Submodule ℂ ((Fin n → Fin 1
 
 ## E. Maps from components
 
-**`Lorentz.liftComponents_coeffEquiv_symm`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L272).
+**`Lorentz.liftComponents_coeffEquiv_symm`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L272).
 
 > The map of a family contracts the coefficient tensor of its argument with the family.
 
@@ -236,7 +236,7 @@ lemma liftComponents_coeffEquiv_symm (T : (Fin n → Fin 1 ⊕ Fin 3) → B)
       = ∑ d, c d • T d
 ```
 
-**`Lorentz.liftComponents_comp_permT`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L281).
+**`Lorentz.liftComponents_comp_permT`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L281).
 
 > Precomposing the map of a family with the slot permutation `permT σ` reads the family at the
 > permuted index vectors `d ∘ σ`.
@@ -249,7 +249,7 @@ lemma liftComponents_comp_permT (σ : Fin n → Fin n)
       = liftComponents (S := complexLorentzTensor) (c := fun _ : Fin n => .up) fun d => T (d ∘ σ)
 ```
 
-**`Lorentz.liftComponents_comp_permT_eq_neg`**, a lemma, [line 292](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L292).
+**`Lorentz.liftComponents_comp_permT_eq_neg`**, a lemma, [line 292](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L292).
 
 > A family antisymmetric under reading its index vectors through `σ` gives a map
 > antisymmetric under `permT σ`.
@@ -262,7 +262,7 @@ lemma liftComponents_comp_permT_eq_neg (σ : Fin n → Fin n)
       = -liftComponents (S := complexLorentzTensor) (c := fun _ : Fin n => .up) T
 ```
 
-**`Lorentz.liftComponents_comp_permT_eq_self`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L302).
+**`Lorentz.liftComponents_comp_permT_eq_self`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L302).
 
 > A family symmetric under reading its index vectors through `σ` gives a map invariant under
 > `permT σ`.
@@ -275,7 +275,7 @@ lemma liftComponents_comp_permT_eq_self (σ : Fin n → Fin n)
       = liftComponents (S := complexLorentzTensor) (c := fun _ : Fin n => .up) T
 ```
 
-**`Lorentz.isEquivariant_liftComponents_up_iff`**, a lemma, [line 312](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L312).
+**`Lorentz.isEquivariant_liftComponents_up_iff`**, a lemma, [line 312](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L312).
 
 > The map of a family is equivariant exactly when the family obeys the transformation law of
 > the components of a tensor with `n` four-vector indices.
@@ -294,7 +294,7 @@ lemma isEquivariant_liftComponents_up_iff {repLorentz : Representation ℂ SL(2,
 > times a Lorentz-inert element keeps its rank, and a rank-two family times a Lorentz vector is a
 > rank-three family.
 
-**`Lorentz.isEquivariant_liftComponents_up_mul_fixed`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L340).
+**`Lorentz.isEquivariant_liftComponents_up_mul_fixed`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L340).
 
 > Multiplying a Lorentz tensor family by a Lorentz-inert element gives a family of the
 > same rank, the element riding through the transformation law untouched.
@@ -309,7 +309,7 @@ lemma isEquivariant_liftComponents_up_mul_fixed {n : ℕ}
       (liftComponents fun d => T d * y)
 ```
 
-**`Lorentz.isEquivariant_liftComponents_up_mul_vector`**, a lemma, [line 353](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L353).
+**`Lorentz.isEquivariant_liftComponents_up_mul_vector`**, a lemma, [line 353](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean#L353).
 
 > A rank-two family against a Lorentz vector is a rank-three family, the two covector
 > indices of the first factor and the single index of the second make three.
@@ -337,4 +337,4 @@ lemma isEquivariant_liftComponents_up_mul_vector
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean)
+- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/InvariantCoeff.lean)

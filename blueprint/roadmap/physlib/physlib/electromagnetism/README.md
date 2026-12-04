@@ -1,6 +1,6 @@
 # Electromagnetism
 
-The folder [Physlib/Electromagnetism/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism): 1 module, with an article; then 9 folders below it, a page each, 35 modules in all.
+The folder [Physlib/Electromagnetism/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism): 1 module, with an article; then 9 folders below it, a page each, 35 modules in all.
 
 - [A. Electromagnetism](basic.md)
 - [Charge](charge/README.md)

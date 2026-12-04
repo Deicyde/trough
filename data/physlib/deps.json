@@ -1,12 +1,12 @@
 {"stats":
- {"theorems_with_proof": 47368,
-  "theorems": 47368,
-  "requested": 27054,
-  "modules": 1635,
+ {"theorems_with_proof": 48112,
+  "theorems": 48112,
+  "requested": 27474,
+  "modules": 1689,
   "missing": 23,
-  "constants": 61102},
+  "constants": 61994},
  "schema": "trough-physlib-deps/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules":
  {"QuantumInfo.States.Pure.Qubit":
   {"statement": ["QuantumInfo.ForMathlib.HermitianMat.Unitary"],
@@ -1909,6 +1909,20 @@
     "PhyslibAlpha.QuantumMechanics.Hydrogen.Eigenfunctions",
     "PhyslibAlpha.QuantumMechanics.Hydrogen.GreenIdentity",
     "PhyslibAlpha.QuantumMechanics.Hydrogen.PolyBounded"]},
+  "PhyslibAlpha.QuantumMechanics.HilbertSpaces.SpaceD.DirichletDensity":
+  {"statement":
+   ["Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.DirichletSubmodule",
+    "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
+    "Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Module"],
+   "proof":
+   ["Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.DirichletSubmodule",
+    "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
+    "Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.Space.Origin"]},
   "PhyslibAlpha.QuantumMechanics.HilbertSpaces.FiniteTarget.ProductState":
   {"statement":
    ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
@@ -2546,7 +2560,8 @@
    ["PhyslibAlpha.ProbabilisticTheory.StarAlgebra.GNS",
     "PhyslibAlpha.ProbabilisticTheory.StarAlgebra.Lie"],
    "proof":
-   ["PhyslibAlpha.ProbabilisticTheory.CStarAlgebra.Uncertainty",
+   ["Physlib.Mathematics.ForMathlib.PosSemidef",
+    "PhyslibAlpha.ProbabilisticTheory.CStarAlgebra.Uncertainty",
     "PhyslibAlpha.ProbabilisticTheory.StarAlgebra.GNS",
     "PhyslibAlpha.ProbabilisticTheory.StarAlgebra.Lie"]},
   "PhyslibAlpha.ProbabilisticTheory.StarAlgebra.SelfAdjoint":
@@ -3650,6 +3665,8 @@
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.BoundedIntegral",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.ScalarMeasure",
@@ -3659,6 +3676,9 @@
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.BoundedIntegral",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.BoundedIntegralAlgebra",
@@ -3670,6 +3690,8 @@
    ["Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.UnitaryConj",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Conjugation",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.RealAnalytic",
@@ -3682,6 +3704,8 @@
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.UnitaryConj",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Conjugation",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.RealAnalytic",
@@ -3695,13 +3719,16 @@
   {"statement":
    ["Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
-    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic"],
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
-    "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric"]},
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Symmetric"]},
   "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Flow.StoneInvariance":
   {"statement":
    ["PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Basic",
@@ -3739,7 +3766,7 @@
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.StoneUnitaryGroup"]},
   "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Existence.StoneReconstruction":
   {"statement":
-   ["Physlib.QuantumMechanics.Operators.Basic",
+   ["Physlib.QuantumMechanics.Operators.Symmetric",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.CayleySpectralData.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Existence.CandidateGenerator",
@@ -3747,8 +3774,9 @@
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.SelfAdjointSpectralTheorem",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.StoneUnitaryGroup"],
    "proof":
-   ["Physlib.QuantumMechanics.Operators.Basic",
-    "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+   ["Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.AnalyticVector.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.CayleySpectralData.SpecTheorem",
@@ -3809,7 +3837,7 @@
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Existence.GenericGardingKernel",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Existence.IteratedKernelGrowth"]},
   "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Existence.CandidateGenerator":
-  {"statement": ["Physlib.QuantumMechanics.Operators.Basic"], "proof": []},
+  {"statement": ["Physlib.QuantumMechanics.Operators.Symmetric"], "proof": []},
   "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.EssentialSpectrum.Weyl":
   {"statement": ["PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.EssentialSpectrum.Defs"],
    "proof":
@@ -3821,7 +3849,7 @@
   {"statement": ["PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.EssentialSpectrum.Defs"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
-    "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.EssentialSpectrum.Defs"]},
   "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.EssentialSpectrum.Defs":
@@ -3904,10 +3932,12 @@
   {"statement":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Cayley.Basic"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Cayley.Basic"]},
@@ -3930,9 +3960,10 @@
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
-    "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
-    "Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint"]},
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.Symmetric"]},
   "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.BoundedSelfAdjointData":
   {"statement":
    ["PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.Basic",
@@ -3980,6 +4011,7 @@
   {"statement":
    ["Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.AnalyticVector.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.AnalyticVector.Local"],
    "proof":
@@ -3987,27 +4019,31 @@
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.AnalyticVector.Basic",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.AnalyticVector.Local"]},
   "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.AnalyticVector.Local":
   {"statement":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
-    "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.AnalyticVector.Basic"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
     "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.AnalyticVector.Basic"]},
   "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.Unbounded.AnalyticVector.Basic":
   {"statement":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
-    "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint"],
+    "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.Symmetric"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
-    "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric"]},
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Symmetric"]},
   "PhyslibAlpha.ProbabilisticTheory.HilbertSpace.TraceClass.TraceAlgebra":
   {"statement":
    ["PhyslibAlpha.ProbabilisticTheory.HilbertSpace.TraceClass.Banach",
@@ -4725,7 +4761,9 @@
     "PhyslibAlpha.ProbabilisticTheory.StarAlgebra.Observable",
     "PhyslibAlpha.ProbabilisticTheory.StarAlgebra.Statistics"],
    "proof":
-   ["PhyslibAlpha.ProbabilisticTheory.CStarAlgebra.GNS",
+   ["Physlib.Mathematics.ForMathlib.Hermitian",
+    "Physlib.Mathematics.ForMathlib.PosSemidef",
+    "PhyslibAlpha.ProbabilisticTheory.CStarAlgebra.GNS",
     "PhyslibAlpha.ProbabilisticTheory.Channel.Basic",
     "PhyslibAlpha.ProbabilisticTheory.StarAlgebra.Jordan",
     "PhyslibAlpha.ProbabilisticTheory.StarAlgebra.Lie",
@@ -5470,7 +5508,6 @@
     "Physlib.Particles.StandardModel.HiggsBoson.Basic",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Basic",
     "PhyslibAlpha.Mathematics.HomogeneousGenerators",
@@ -5685,7 +5722,6 @@
     "PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.Families.BarHiggs"],
    "proof":
    ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Generators",
@@ -5717,7 +5753,6 @@
    ["Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.CovariantDeriv",
@@ -5745,7 +5780,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -5776,7 +5810,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -5809,7 +5842,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.CovariantDeriv",
@@ -5848,7 +5880,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -6069,7 +6100,6 @@
    ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -6683,7 +6713,6 @@
    ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.Particles.StandardModel.HiggsBoson.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -6695,7 +6724,6 @@
    ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.Particles.StandardModel.HiggsBoson.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -6728,15 +6756,14 @@
   "PhyslibAlpha.Particles.StandardModel.GaugeGroup.LieAlgebra":
   {"statement":
    ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep",
     "PhyslibAlpha.Particles.StandardModel.GaugeAlgebra.Basic",
     "PhyslibAlpha.Particles.StandardModel.GaugeGroup.GlobalGaugeGroup"],
    "proof":
-   ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
@@ -6801,8 +6828,8 @@
     "PhyslibAlpha.Relativity.Tensors.Equivariant"]},
   "PhyslibAlpha.Particles.StandardModel.GaugeGroup.GlobalGaugeGroup":
   {"statement":
-   ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
@@ -6810,7 +6837,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep"],
    "proof":
    ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
@@ -6875,7 +6901,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.GaugeAction",
@@ -6934,7 +6959,6 @@
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -6948,7 +6972,6 @@
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -7001,7 +7024,6 @@
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.LeftHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -7015,7 +7037,6 @@
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.LeftHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -7070,7 +7091,6 @@
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -7084,7 +7104,6 @@
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -7133,7 +7152,6 @@
    ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.LeftHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -7146,7 +7164,6 @@
    ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.LeftHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -7197,7 +7214,6 @@
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -7211,7 +7227,6 @@
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -7413,6 +7428,7 @@
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.MinkowskiMatrix",
     "Physlib.Relativity.SL2C.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.Basic",
     "Physlib.SpaceAndTime.SpaceTime.Derivatives"],
    "proof":
@@ -7901,6 +7917,7 @@
    "proof": ["Physlib.Mathematics.KroneckerDelta.Basic"]},
   "PhyslibAlpha.Mathematics.InvariantReduction": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.HomogeneousGenerators": {"statement": [], "proof": []},
+  "PhyslibAlpha.Mathematics.GraphDivergence": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Geometry.Sphere.Profile":
   {"statement":
    ["Physlib.SpaceAndTime.Space.Basic",
@@ -7938,6 +7955,9 @@
     "PhyslibAlpha.Mathematics.Geometry.Sphere.Polar",
     "PhyslibAlpha.Mathematics.Geometry.Sphere.Profile"]},
   "PhyslibAlpha.Mathematics.Geometry.Simplex": {"statement": [], "proof": []},
+  "PhyslibAlpha.Mathematics.GeneralizedKronecker":
+  {"statement": ["Physlib.Mathematics.KroneckerDelta.Basic"],
+   "proof": ["Physlib.Mathematics.KroneckerDelta.Basic"]},
   "PhyslibAlpha.Mathematics.Fourier.SchwartzDecay":
   {"statement": [], "proof": ["PhyslibAlpha.Mathematics.Distribution.SchwartzPointwise"]},
   "PhyslibAlpha.Mathematics.Fourier.Marginal":
@@ -8020,6 +8040,8 @@
   "PhyslibAlpha.Mathematics.Calculus.SmoothDistance": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Calculus.ParametricIntegral": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Calculus.IteratedFDerivBounds": {"statement": [], "proof": []},
+  "PhyslibAlpha.Mathematics.Calculus.CoordDeriv": {"statement": [], "proof": []},
+  "PhyslibAlpha.Mathematics.Analysis.SecondDifference": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Analysis.RealBounds": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Analysis.Normed.HolderDual": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Analysis.LocalOperator": {"statement": [], "proof": []},
@@ -8100,6 +8122,22 @@
     "Physlib.SpaceAndTime.Time.Derivatives",
     "Physlib.SpaceAndTime.Time.InnerProductSpace",
     "Physlib.SpaceAndTime.TimeAndSpace.Basic"]},
+  "PhyslibAlpha.Cosmology.FLRW.LinearGrowth":
+  {"statement":
+   ["Physlib.Cosmology.FLRW.Basic",
+    "Physlib.Cosmology.FLRW.Solutions",
+    "Physlib.Relativity.SpeedOfLight",
+    "Physlib.SpaceAndTime.Time.Basic",
+    "Physlib.SpaceAndTime.Time.Derivatives",
+    "Physlib.SpaceAndTime.Time.InnerProductSpace"],
+   "proof":
+   ["Physlib.Cosmology.FLRW.Basic",
+    "Physlib.Cosmology.FLRW.MatterContent",
+    "Physlib.Cosmology.FLRW.Solutions",
+    "Physlib.Relativity.SpeedOfLight",
+    "Physlib.SpaceAndTime.Time.Basic",
+    "Physlib.SpaceAndTime.Time.Derivatives",
+    "Physlib.SpaceAndTime.Time.InnerProductSpace"]},
   "PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Width":
   {"statement":
    ["Physlib.CondensedMatter.TightBindingChain.Basic",
@@ -9341,6 +9379,38 @@
     "Physlib.SpaceAndTime.Time.Derivatives",
     "Physlib.SpaceAndTime.Time.InnerProductSpace",
     "PhyslibAlpha.ClassicalMechanics.NortonDome.Sqrt"]},
+  "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.NewtonPotential":
+  {"statement":
+   ["Physlib.Mathematics.Distribution.TemperedDistribution",
+    "Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Derivatives.Laplacian",
+    "Physlib.SpaceAndTime.Space.DistOfFunction",
+    "Physlib.SpaceAndTime.Space.IsDistBounded",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.Space.Translations"],
+   "proof":
+   ["Physlib.Mathematics.Distribution.TemperedDistribution",
+    "Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Derivatives.Laplacian",
+    "Physlib.SpaceAndTime.Space.DistOfFunction",
+    "Physlib.SpaceAndTime.Space.IsDistBounded",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.Space.Norm.Basic",
+    "Physlib.SpaceAndTime.Space.Origin",
+    "Physlib.SpaceAndTime.Space.Translations",
+    "PhyslibAlpha.QuantumMechanics.Hydrogen.PolyBounded"]},
+  "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.InteractionEnergy":
+  {"statement":
+   ["Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.Space.Translations",
+    "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.NewtonPotential"],
+   "proof":
+   ["Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.IsDistBounded",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.Space.Translations",
+    "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.NewtonPotential"]},
   "PhyslibAlpha.ClassicalMechanics.MomentMap.GalileanMassCocycle":
   {"statement":
    ["Physlib.SpaceAndTime.GalileanGroup.Basic",
@@ -10761,12 +10831,12 @@
     "PhyslibAlpha.Mathematics.Order.CausalRelation"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Prod":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Jet",
@@ -10779,12 +10849,12 @@
     "PhyslibAlpha.Mathematics.Modules.ConjModule",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra"],
    "proof":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -10799,12 +10869,12 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Pi":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Jet",
@@ -10816,13 +10886,13 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.InfinitesimalAction",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -10839,15 +10909,15 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep":
   {"statement":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.GaugeJetAction"],
    "proof":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep",
@@ -10855,11 +10925,11 @@
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixExponential"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.LorentzCovariantDeriv":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.CovariantDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.InfinitesimalAction",
@@ -10867,12 +10937,12 @@
     "PhyslibAlpha.Relativity.IsLorentzDeriv",
     "PhyslibAlpha.Relativity.LorentzMix"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.CovariantDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.InfinitesimalAction",
@@ -10882,8 +10952,8 @@
     "PhyslibAlpha.Relativity.LorentzMix"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.JetRep":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -10894,8 +10964,8 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint",
@@ -10911,12 +10981,12 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.InfinitesimalAction":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Star",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -10929,13 +10999,13 @@
     "PhyslibAlpha.Mathematics.Modules.ConjModule",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Star",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -10952,9 +11022,9 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.GaugeJetAction":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -10965,9 +11035,9 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.JetRep"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -10980,10 +11050,10 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.JetCoeffAt":
   {"statement":
-   ["Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Jet",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.JetRep",
@@ -10991,10 +11061,10 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.GaugeAction",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra"],
    "proof":
-   ["Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Jet",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.JetRep",
@@ -11005,11 +11075,11 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.GaugeAction":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Jet",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.JetRep",
@@ -11020,11 +11090,11 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Jet",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.JetRep",
@@ -11036,24 +11106,24 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.Mathematics.Modules.ConjModule",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.Mathematics.Modules.ConjModule",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
@@ -11061,15 +11131,15 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.OneParameter",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra"],
    "proof":
-   ["Physlib.Mathematics.ForMathlib.OneParameterSubgroups.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.ForMathlib.OneParameterSubgroups.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.OneParameter",
@@ -11078,30 +11148,31 @@
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.CovariantDeriv":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Jet"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Jet",
     "PhyslibAlpha.Mathematics.MultisetAntidiagonal"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic":
   {"statement":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"],
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic"],
    "proof":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"]},
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.TotalDeriv":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
@@ -11113,7 +11184,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LorentzAction",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Symbols",
@@ -11124,7 +11194,8 @@
     "PhyslibAlpha.Relativity.IsLorentzDeriv",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
@@ -11137,7 +11208,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LorentzAction",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Symbols",
@@ -11151,7 +11221,8 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Symbols":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -11163,7 +11234,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -11180,7 +11250,8 @@
     "PhyslibAlpha.Relativity.IsLorentzDeriv",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
@@ -11195,7 +11266,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -11214,7 +11284,7 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Lorentz":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep",
     "PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.Basic",
@@ -11222,8 +11292,8 @@
     "PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.HolomorphicPart",
     "PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.Triple"],
    "proof":
-   ["Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.OneParameter",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.DerivRep",
@@ -11236,7 +11306,8 @@
     "PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.Triple"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.FiniteStable":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
@@ -11245,7 +11316,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -11267,7 +11337,8 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.PauliMatrices.SelfAdjoint",
     "Physlib.Relativity.SL2C.Basic",
@@ -11277,7 +11348,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -11300,11 +11370,11 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions":
   {"statement":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.LeftHanded",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SO",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
@@ -11314,10 +11384,10 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.InfinitesimalAction",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep"],
    "proof":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.LeftHanded",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SO",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
@@ -11327,7 +11397,8 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Basic":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -11339,7 +11410,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -11359,7 +11429,8 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -11375,7 +11446,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Truncation",
@@ -11404,7 +11474,8 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization":
   {"statement":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.CovariantDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw",
@@ -11414,7 +11485,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -11425,7 +11495,8 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.CovariantDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
@@ -11435,7 +11506,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -11448,7 +11518,8 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.MassWeight":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -11460,7 +11531,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -11472,7 +11542,8 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -11487,7 +11558,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -11502,7 +11572,8 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LorentzAction":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
@@ -11512,14 +11583,14 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
@@ -11529,7 +11600,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic",
@@ -11537,9 +11607,9 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Sector":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Basic",
@@ -11551,9 +11621,9 @@
     "PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.Compact",
     "PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.ContinuousFamily"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.GaugeAction",
@@ -11568,13 +11638,13 @@
     "PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.ContinuousFamily"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Realization":
   {"statement":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.GaugeAction",
@@ -11585,9 +11655,9 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Basic",
@@ -11595,10 +11665,10 @@
     "PhyslibAlpha.Mathematics.AlgebraRepresentation"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.MassWeight":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -11606,10 +11676,10 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Generators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
@@ -11618,17 +11688,18 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Generators":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
@@ -11637,7 +11708,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -11655,7 +11725,8 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Basic":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
@@ -11664,7 +11735,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -11683,7 +11753,8 @@
     "PhyslibAlpha.Relativity.IsLorentzDeriv",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
@@ -11692,7 +11763,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -11743,7 +11813,8 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.GaugeAction":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -11754,7 +11825,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -11763,7 +11833,8 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -11774,7 +11845,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -11784,7 +11854,8 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.CovariantDeriv":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
@@ -11799,7 +11870,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -11817,7 +11887,8 @@
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
@@ -11835,7 +11906,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -11855,7 +11925,8 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Basic":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
@@ -11863,13 +11934,13 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.Relativity.Tensors.ComplexTensor.Vector.Modules",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
@@ -11877,7 +11948,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic",
     "PhyslibAlpha.Mathematics.AlgebraGeneration",
@@ -11885,9 +11955,9 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.UnitaryJet":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Star",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
@@ -11895,9 +11965,9 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Star",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
@@ -11910,19 +11980,19 @@
   {"statement": [], "proof": ["PhyslibAlpha.Mathematics.InvariantReduction"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic"],
    "proof":
-   ["Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra",
     "PhyslibAlpha.Mathematics.ForMathlib.DataStructures.Matrix.Scalar"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Truncation":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -11931,9 +12001,9 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SymmetrizedMaurerCartan",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -11946,24 +12016,24 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SymmetrizedMaurerCartan":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.MaurerCartan"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.MaurerCartan"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Sp":
-  {"statement": ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"],
-   "proof": ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"]},
+  {"statement": ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"],
+   "proof": ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.TensorSpecies":
   {"statement":
    ["Physlib.Relativity.Tensors.Basic",
@@ -12057,8 +12127,7 @@
     "PhyslibAlpha.Relativity.Tensors.Equivariant"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Invariants.Basic":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
+   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Adjoint",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Algebra",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.TensorSpecies",
@@ -12067,7 +12136,6 @@
    "proof":
    ["Physlib.Relativity.Tensors.Basic",
     "Physlib.Relativity.Tensors.ComponentIdx.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Adjoint",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Algebra",
@@ -12138,89 +12206,89 @@
     "PhyslibAlpha.Mathematics.RepresentationTheory.Invariants"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic"],
    "proof":
-   ["Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SO":
-  {"statement": ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"],
+  {"statement": ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"],
    "proof":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic"],
    "proof":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixExponential",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.MaurerCartan":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.OneParameter":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic"],
    "proof":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra"],
    "proof":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.OneParameter"],
    "proof":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.OneParameter",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.MaurerCartan",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
@@ -12232,29 +12300,27 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix"]},
-  "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic":
-  {"statement": [], "proof": []},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.MaurerCartan"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12263,31 +12329,31 @@
     "PhyslibAlpha.Mathematics.MultisetAntidiagonal"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionModule":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic"],
    "proof":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionMatterField":
   {"statement":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionModule",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.GaugeJetAction",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Pi"],
    "proof":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionModule",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -12295,7 +12361,8 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Pi"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionGenerators":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
@@ -12304,7 +12371,6 @@
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionMatterField",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic",
@@ -12312,7 +12378,8 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Pi",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
@@ -12321,7 +12388,6 @@
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.FermionMatterField",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic",
@@ -12332,31 +12398,31 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonModule":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic"],
    "proof":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonMatterField":
   {"statement":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonModule",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.GaugeJetAction",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Pi"],
    "proof":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonModule",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -12364,7 +12430,8 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Pi"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonGenerators":
   {"statement":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
@@ -12373,7 +12440,6 @@
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonMatterField",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic",
@@ -12381,7 +12447,8 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Pi",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra"],
    "proof":
-   ["Physlib.Mathematics.Modules.ConjModule",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Mathematics.Modules.ConjModule",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
@@ -12390,7 +12457,6 @@
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.BosonMatterField",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.Basic",
@@ -12401,77 +12467,77 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic":
   {"statement":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.InfinitesimalAction"],
    "proof":
-   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.InfinitesimalAction"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.MassWeightPoly":
   {"statement":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.MassDim",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.MassDim",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.MassDim":
   {"statement":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.LorentzAction":
   {"statement":
-   ["Physlib.Relativity.LorentzGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.Relativity.IsLorentzDeriv",
     "PhyslibAlpha.Relativity.Tensors.RealTensor.CoVector.Representation",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.LorentzGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.Relativity.IsLorentzDeriv",
@@ -12479,24 +12545,25 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv":
   {"statement":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.GaugeField":
   {"statement":
-   ["Physlib.Relativity.LorentzGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -12507,7 +12574,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.LorentzAction",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12517,7 +12583,8 @@
     "PhyslibAlpha.Relativity.IsLorentzDeriv",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.LorentzGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -12528,7 +12595,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.LorentzAction",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12539,13 +12605,13 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.GaugeAction":
   {"statement":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12555,13 +12621,13 @@
     "PhyslibAlpha.Relativity.IsLorentzDeriv",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12573,7 +12639,8 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.FieldStrength":
   {"statement":
-   ["Physlib.Relativity.LorentzGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -12586,14 +12653,14 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.LorentzAction",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.LorentzGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
@@ -12607,7 +12674,6 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.LorentzAction",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12618,54 +12684,54 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.Basic":
   {"statement":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic":
   {"statement":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.SymmetricAlgebra",
     "PhyslibAlpha.Relativity.Tensors.RealTensor.CoVector.Representation",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeDerivAlgebra"],
    "proof":
-   ["Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Relativity.Tensors.RealTensor.CoVector.Representation"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Generation":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.CovariantDeriv",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic"],
    "proof":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.CovariantDeriv",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.MultisetAntidiagonal"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw":
   {"statement":
-   ["Physlib.Relativity.LorentzGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.LorentzGroup.Basic",
     "Physlib.Relativity.SL2C.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.CovariantDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Generation",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12674,12 +12740,12 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SymmetrizedMaurerCartan",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Truncation"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.CovariantDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Generation",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12690,10 +12756,10 @@
     "PhyslibAlpha.Mathematics.MultisetAntidiagonal"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.CovariantDeriv":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12701,10 +12767,10 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.MaurerCartan",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Truncation"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
@@ -12714,41 +12780,44 @@
     "PhyslibAlpha.Mathematics.MultisetAntidiagonal"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Classification":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Generation",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Truncation"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.CovariantDeriv",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.GaugeLaw",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Generation",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Truncation",
     "PhyslibAlpha.Mathematics.ForMathlib.Algebra.Polynomial.SumSmulPow"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.AdjointFamily.Bracket":
   {"statement":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic"],
    "proof":
-   ["Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.MultisetAntidiagonal"]},
   "PhyslibAlpha.Basic": {"statement": [], "proof": []},
-  "Physlib.Units.WithDim.Velocity": {"statement": [], "proof": []},
+  "Physlib.Units.WithDim.Velocity":
+  {"statement":
+   ["Physlib.Units.Dimension", "Physlib.Units.LTMCTDimensionBase", "Physlib.Units.WithDim.Basic"],
+   "proof": []},
   "Physlib.Units.WithDim.Speed":
   {"statement":
    ["Physlib.SpaceAndTime.Space.LengthUnit",
@@ -12782,7 +12851,8 @@
   {"statement":
    ["Physlib.Units.Dimension", "Physlib.Units.LTMCTDimensionBase", "Physlib.Units.WithDim.Basic"],
    "proof": []},
-  "Physlib.Units.WithDim.Mass": {"statement": [], "proof": []},
+  "Physlib.Units.WithDim.Mass":
+  {"statement": ["Physlib.Units.LTMCTDimensionBase", "Physlib.Units.WithDim.Basic"], "proof": []},
   "Physlib.Units.WithDim.Energy":
   {"statement":
    ["Physlib.Units.Basic",
@@ -13199,7 +13269,18 @@
     "Physlib.Units.LTMCTDimensionBase",
     "Physlib.Units.PositiveRealUnit"],
    "proof": ["Physlib.Units.Basic", "Physlib.Units.PositiveRealUnit"]},
-  "Physlib.SpaceAndTime.WaveVectorSpace.Fourier":
+  "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.SchwartzMap":
+  {"statement":
+   ["Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
+    "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic"],
+   "proof":
+   ["Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
+    "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic"]},
+  "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic":
   {"statement":
    ["Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Derivatives.Basic",
@@ -13833,17 +13914,24 @@
     "Physlib.SpaceAndTime.Space.Derivatives.Div",
     "Physlib.SpaceAndTime.Space.Derivatives.Grad",
     "Physlib.SpaceAndTime.Space.Derivatives.Laplacian",
-    "Physlib.SpaceAndTime.Space.Module"],
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.Space.Origin",
+    "Physlib.SpaceAndTime.Time.Basic",
+    "Physlib.SpaceAndTime.Time.InnerProductSpace"],
    "proof":
-   ["Physlib.Mathematics.Distribution.TemperedDistribution",
+   ["Physlib.Mathematics.Calculus.ParametricIntegration",
+    "Physlib.Mathematics.Distribution.TemperedDistribution",
     "Physlib.Mathematics.LeviCivita.Basic",
     "Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.CrossProduct",
     "Physlib.SpaceAndTime.Space.Derivatives.Basic",
     "Physlib.SpaceAndTime.Space.Derivatives.Div",
     "Physlib.SpaceAndTime.Space.Derivatives.Grad",
     "Physlib.SpaceAndTime.Space.Derivatives.Laplacian",
     "Physlib.SpaceAndTime.Space.Module",
-    "Physlib.SpaceAndTime.Space.Origin"]},
+    "Physlib.SpaceAndTime.Space.Origin",
+    "Physlib.SpaceAndTime.Time.Basic",
+    "Physlib.SpaceAndTime.Time.InnerProductSpace"]},
   "Physlib.SpaceAndTime.Space.Derivatives.Basic":
   {"statement":
    ["Physlib.Mathematics.Distribution.TemperedDistribution",
@@ -15775,54 +15863,77 @@
     "Physlib.SpaceAndTime.Space.Module",
     "Physlib.SpaceAndTime.Space.Origin"]},
   "Physlib.QuantumMechanics.PlanckConstant": {"statement": [], "proof": []},
+  "Physlib.QuantumMechanics.Operators.UnitaryConj":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap", "Physlib.QuantumMechanics.Operators.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap", "Physlib.QuantumMechanics.Operators.Basic"]},
   "Physlib.QuantumMechanics.Operators.Uncertainty":
   {"statement":
-   ["Physlib.QuantumMechanics.Operators.Basic",
-    "Physlib.QuantumMechanics.Operators.Covariance",
+   ["Physlib.QuantumMechanics.Operators.Covariance",
     "Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue",
-    "Physlib.QuantumMechanics.Operators.StateObservables.Variance"],
+    "Physlib.QuantumMechanics.Operators.StateObservables.Variance",
+    "Physlib.QuantumMechanics.Operators.Symmetric"],
    "proof":
-   ["Physlib.QuantumMechanics.Operators.Basic",
-    "Physlib.QuantumMechanics.Operators.Covariance",
+   ["Physlib.QuantumMechanics.Operators.Covariance",
     "Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue",
-    "Physlib.QuantumMechanics.Operators.StateObservables.Variance"]},
+    "Physlib.QuantumMechanics.Operators.StateObservables.Variance",
+    "Physlib.QuantumMechanics.Operators.Symmetric"]},
+  "Physlib.QuantumMechanics.Operators.Unbounded":
+  {"statement": ["Physlib.QuantumMechanics.Operators.Basic"],
+   "proof":
+   ["Physlib.Mathematics.InnerProductSpace.Submodule", "Physlib.QuantumMechanics.Operators.Basic"]},
+  "Physlib.QuantumMechanics.Operators.Symmetric":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap",
+    "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Unbounded"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap",
+    "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Unbounded"]},
   "Physlib.QuantumMechanics.Operators.StateObservables.Variance":
   {"statement":
-   ["Physlib.QuantumMechanics.Operators.Basic",
-    "Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue",
-    "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector"],
+   ["Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue",
+    "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector",
+    "Physlib.QuantumMechanics.Operators.Symmetric"],
    "proof":
-   ["Physlib.QuantumMechanics.Operators.Basic",
-    "Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue",
-    "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector"]},
+   ["Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue",
+    "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector",
+    "Physlib.QuantumMechanics.Operators.Symmetric"]},
   "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector":
   {"statement": [], "proof": []},
   "Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue":
-  {"statement": ["Physlib.QuantumMechanics.Operators.Basic"],
-   "proof": ["Physlib.QuantumMechanics.Operators.Basic"]},
+  {"statement": ["Physlib.QuantumMechanics.Operators.Symmetric"],
+   "proof": ["Physlib.QuantumMechanics.Operators.Symmetric"]},
   "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric":
   {"statement":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
-    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic"],
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
-    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic"]},
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric"]},
   "Physlib.QuantumMechanics.Operators.SpectralTheory.SpectralMeasure":
   {"statement": [], "proof": []},
   "Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint":
   {"statement":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
-    "Physlib.QuantumMechanics.Operators.Basic",
-    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic"],
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+    "Physlib.QuantumMechanics.Operators.UnitaryConj"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
-    "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric"]},
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric",
+    "Physlib.QuantumMechanics.Operators.UnitaryConj"]},
   "Physlib.QuantumMechanics.Operators.SpectralTheory.Multiplication":
   {"statement":
    ["Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
@@ -15837,15 +15948,40 @@
     "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"]},
-  "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic":
+  "Physlib.QuantumMechanics.Operators.SpectralTheory.KatoRellich":
   {"statement":
-   ["Physlib.Mathematics.ForMathlib.LinearPMap",
-    "Physlib.QuantumMechanics.Operators.Basic",
-    "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector"],
+   ["Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LinearPMap",
     "Physlib.QuantumMechanics.Operators.Basic",
-    "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector"]},
+    "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Symmetric"]},
+  "Physlib.QuantumMechanics.Operators.SpectralTheory.EssentiallySelfAdjoint":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap",
+    "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap",
+    "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.SpectralTheory.Symmetric"]},
+  "Physlib.QuantumMechanics.Operators.SpectralTheory.Basic":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap",
+    "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector",
+    "Physlib.QuantumMechanics.Operators.Unbounded"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap",
+    "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.StateObservables.IsEigenvector",
+    "Physlib.QuantumMechanics.Operators.Unbounded"]},
   "Physlib.QuantumMechanics.Operators.SpaceD.Position":
   {"statement":
    ["Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
@@ -15853,6 +15989,7 @@
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.SpaceD.Multiplication",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module",
     "Physlib.SpaceAndTime.Space.Norm.Regularized",
@@ -15861,7 +15998,7 @@
    ["Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.PolyBddSchwartzSubmodule",
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
-    "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
     "Physlib.QuantumMechanics.Operators.SpaceD.Multiplication",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Derivatives.Basic",
@@ -15875,6 +16012,7 @@
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
     "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"],
    "proof":
@@ -15882,6 +16020,7 @@
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
     "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module",
     "Physlib.SpaceAndTime.Space.Origin"]},
@@ -15891,6 +16030,8 @@
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
     "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "Physlib.QuantumMechanics.PlanckConstant",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Derivatives.Basic",
@@ -15901,6 +16042,8 @@
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
     "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "Physlib.QuantumMechanics.PlanckConstant",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Derivatives.Basic",
@@ -15912,6 +16055,8 @@
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.SpaceD.AngularMomentum",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "Physlib.QuantumMechanics.PlanckConstant",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"],
@@ -15923,6 +16068,8 @@
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.SpaceD.AngularMomentum",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "Physlib.QuantumMechanics.PlanckConstant",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"]},
@@ -15935,6 +16082,8 @@
     "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.SpaceD.Momentum",
     "Physlib.QuantumMechanics.Operators.SpaceD.Position",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "Physlib.QuantumMechanics.PlanckConstant",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"],
@@ -15946,9 +16095,22 @@
     "Physlib.QuantumMechanics.Operators.Commutation",
     "Physlib.QuantumMechanics.Operators.SpaceD.Momentum",
     "Physlib.QuantumMechanics.Operators.SpaceD.Position",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded",
     "Physlib.QuantumMechanics.PlanckConstant",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"]},
+  "Physlib.QuantumMechanics.Operators.SelfAdjoint":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap",
+    "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LinearPMap",
+    "Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded"]},
   "Physlib.QuantumMechanics.Operators.OneDimension.Unbounded":
   {"statement": ["Physlib.QuantumMechanics.HilbertSpaces.OneDimension.Basic"],
    "proof": ["Physlib.QuantumMechanics.HilbertSpaces.OneDimension.Basic"]},
@@ -15995,8 +16157,15 @@
     "Physlib.QuantumMechanics.PlanckConstant"]},
   "Physlib.QuantumMechanics.Operators.Examples": {"statement": [], "proof": []},
   "Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint":
-  {"statement": ["Physlib.QuantumMechanics.Operators.Basic"],
-   "proof": ["Physlib.QuantumMechanics.Operators.Basic"]},
+  {"statement":
+   ["Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded"],
+   "proof":
+   ["Physlib.QuantumMechanics.Operators.Basic",
+    "Physlib.QuantumMechanics.Operators.SelfAdjoint",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
+    "Physlib.QuantumMechanics.Operators.Unbounded"]},
   "Physlib.QuantumMechanics.Operators.Covariance":
   {"statement":
    ["Physlib.QuantumMechanics.Operators.StateObservables.ExpectedValue",
@@ -16087,6 +16256,17 @@
     "Physlib.QuantumMechanics.SpaceDQuantumSystem",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"]},
+  "Physlib.QuantumMechanics.HilbertSpaces.VectorState":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.State.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Basic"],
+   "proof":
+   ["Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.State.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Basic"]},
   "Physlib.QuantumMechanics.HilbertSpaces.TensorProducts.CompleteTensorProduct":
   {"statement": [], "proof": []},
   "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SobolevSubmodule":
@@ -16167,6 +16347,48 @@
   "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic":
   {"statement": ["Physlib.SpaceAndTime.Space.Basic", "Physlib.SpaceAndTime.Space.Module"],
    "proof": ["Physlib.SpaceAndTime.Space.Basic", "Physlib.SpaceAndTime.Space.Module"]},
+  "Physlib.QuantumMechanics.HilbertSpaces.Reversible":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Reversible",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Basic"],
+   "proof": ["Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive"]},
+  "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Phase":
+  {"statement":
+   ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Pauli"],
+   "proof":
+   ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Pauli"]},
+  "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Pauli":
+  {"statement":
+   ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic",
+    "Physlib.Relativity.PauliMatrices.Basic"],
+   "proof":
+   ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic",
+    "Physlib.Relativity.PauliMatrices.Basic"]},
+  "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Hadamard":
+  {"statement":
+   ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Pauli"],
+   "proof":
+   ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Pauli"]},
   "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic":
   {"statement": ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic"],
    "proof": ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic"]},
@@ -16180,8 +16402,39 @@
   {"statement": ["Physlib.QuantumMechanics.HilbertSpaces.OneDimension.Basic"],
    "proof": ["Physlib.QuantumMechanics.HilbertSpaces.OneDimension.Basic"]},
   "Physlib.QuantumMechanics.HilbertSpaces.OneDimension.Basic": {"statement": [], "proof": []},
+  "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators":
+  {"statement": ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic"],
+   "proof": ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic"]},
   "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic": {"statement": [], "proof": []},
-  "Physlib.QuantumMechanics.HilbertSpaces.Basic": {"statement": [], "proof": []},
+  "Physlib.QuantumMechanics.HilbertSpaces.Effect":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Effect",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Complement",
+    "Physlib.ProbabilisticTheory.Effect.Sharp",
+    "Physlib.QuantumMechanics.HilbertSpaces.Basic"],
+   "proof":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Effect",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Complement",
+    "Physlib.QuantumMechanics.HilbertSpaces.Basic"]},
+  "Physlib.QuantumMechanics.HilbertSpaces.DensityOperator":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace"],
+   "proof": []},
+  "Physlib.QuantumMechanics.HilbertSpaces.Basic":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive",
+    "Physlib.ProbabilisticTheory.Channel.Basic"],
+   "proof":
+   ["Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive",
+    "Physlib.ProbabilisticTheory.Channel.Basic"]},
   "Physlib.QuantumMechanics.HarmonicOscillator.OneDimension.TISE":
   {"statement":
    ["Physlib.Mathematics.SpecialFunctions.PhysHermite",
@@ -16232,8 +16485,8 @@
     "Physlib.QuantumMechanics.HarmonicOscillator.LadderOperators",
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.Basic",
     "Physlib.QuantumMechanics.HilbertSpaces.SpaceD.SchwartzSubmodule",
-    "Physlib.QuantumMechanics.Operators.Basic",
     "Physlib.QuantumMechanics.Operators.SpaceD.Momentum",
+    "Physlib.QuantumMechanics.Operators.Symmetric",
     "Physlib.QuantumMechanics.PlanckConstant",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"],
@@ -17302,6 +17555,7 @@
     "Physlib.QFT.PerturbationTheory.FieldStatistics.ExchangeSign",
     "Physlib.QFT.PerturbationTheory.Koszul.KoszulSign",
     "Physlib.QFT.PerturbationTheory.Koszul.KoszulSignInsert",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.Basic",
     "Physlib.Units.WithDim.Momentum"],
    "proof":
@@ -17316,6 +17570,7 @@
     "Physlib.QFT.PerturbationTheory.FieldStatistics.ExchangeSign",
     "Physlib.QFT.PerturbationTheory.Koszul.KoszulSign",
     "Physlib.QFT.PerturbationTheory.Koszul.KoszulSignInsert",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.Basic",
     "Physlib.Units.Dimension",
     "Physlib.Units.LTMCTDimensionBase",
@@ -17363,6 +17618,7 @@
     "Physlib.QFT.PerturbationTheory.FieldSpecification.Basic",
     "Physlib.QFT.PerturbationTheory.FieldSpecification.CrAnFieldOp",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.Basic",
     "Physlib.Units.Dimension",
     "Physlib.Units.LTMCTDimensionBase",
@@ -17383,6 +17639,7 @@
   "Physlib.QFT.PerturbationTheory.FieldSpecification.Basic":
   {"statement":
    ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.Basic",
     "Physlib.Units.Dimension",
     "Physlib.Units.LTMCTDimensionBase",
@@ -17390,6 +17647,7 @@
     "Physlib.Units.WithDim.Momentum"],
    "proof":
    ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
     "Physlib.SpaceAndTime.SpaceTime.Basic",
     "Physlib.Units.Dimension",
     "Physlib.Units.LTMCTDimensionBase",
@@ -17602,6 +17860,7 @@
    "proof":
    ["Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Convex",
     "Physlib.ProbabilisticTheory.Channel.Covariant",
     "Physlib.ProbabilisticTheory.Channel.Reversible",
     "Physlib.ProbabilisticTheory.State.Basic"]},
@@ -17638,16 +17897,14 @@
     "Physlib.ProbabilisticTheory.Effect.Basic",
     "Physlib.ProbabilisticTheory.Effect.Metric",
     "Physlib.ProbabilisticTheory.OrderUnit.Archimedean",
-    "Physlib.ProbabilisticTheory.State.Basic",
-    "Physlib.ProbabilisticTheory.State.Convex"],
+    "Physlib.ProbabilisticTheory.State.Basic"],
    "proof":
    ["Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.Channel.Basic",
     "Physlib.ProbabilisticTheory.Effect.Basic",
     "Physlib.ProbabilisticTheory.Effect.Metric",
     "Physlib.ProbabilisticTheory.OrderUnit.Archimedean",
-    "Physlib.ProbabilisticTheory.State.Basic",
-    "Physlib.ProbabilisticTheory.State.Convex"]},
+    "Physlib.ProbabilisticTheory.State.Basic"]},
   "Physlib.ProbabilisticTheory.State.Local":
   {"statement":
    ["Physlib.ProbabilisticTheory.Basic",
@@ -17679,18 +17936,11 @@
     "Physlib.ProbabilisticTheory.OrderUnit.Archimedean",
     "Physlib.ProbabilisticTheory.State.Basic",
     "Physlib.ProbabilisticTheory.State.Metric"]},
-  "Physlib.ProbabilisticTheory.State.Convex":
+  "Physlib.ProbabilisticTheory.State.Basic":
   {"statement":
    ["Physlib.ProbabilisticTheory.Basic",
-    "Physlib.ProbabilisticTheory.Channel.Convex",
-    "Physlib.ProbabilisticTheory.State.Basic"],
-   "proof":
-   ["Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.Channel.Basic",
-    "Physlib.ProbabilisticTheory.Channel.Convex",
-    "Physlib.ProbabilisticTheory.State.Basic"]},
-  "Physlib.ProbabilisticTheory.State.Basic":
-  {"statement": ["Physlib.ProbabilisticTheory.Basic", "Physlib.ProbabilisticTheory.Channel.Basic"],
+    "Physlib.ProbabilisticTheory.Channel.Convex"],
    "proof": ["Physlib.ProbabilisticTheory.Basic", "Physlib.ProbabilisticTheory.Channel.Basic"]},
   "Physlib.ProbabilisticTheory.OrderUnit.ConeExtension":
   {"statement": ["Physlib.ProbabilisticTheory.Basic", "Physlib.ProbabilisticTheory.OrderUnit.Cone"],
@@ -17783,6 +18033,137 @@
    ["Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.OrderUnit.Basic",
     "Physlib.ProbabilisticTheory.OrderUnit.Cone"]},
+  "Physlib.ProbabilisticTheory.Classical.Reversible":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Reversible",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Koopman",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.PureState",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Reversible",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Dirac",
+    "Physlib.ProbabilisticTheory.Classical.Effect",
+    "Physlib.ProbabilisticTheory.Classical.Koopman",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.PureState",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.State.Basic",
+    "Physlib.ProbabilisticTheory.State.Symmetry"]},
+  "Physlib.ProbabilisticTheory.Classical.PureState":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Dirac",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalState",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Convex",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Dirac",
+    "Physlib.ProbabilisticTheory.Classical.Effect",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalState",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
+  "Physlib.ProbabilisticTheory.Classical.NormalState":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.Mathematics.ForMathlib.SimpleFunc",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Dirac",
+    "Physlib.ProbabilisticTheory.Classical.Effect",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.Mathematics.ForMathlib.SimpleFunc",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Dirac",
+    "Physlib.ProbabilisticTheory.Classical.Effect",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.OrderUnit.Cone",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
+  "Physlib.ProbabilisticTheory.Classical.NormalChannel":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Dirac",
+    "Physlib.ProbabilisticTheory.Classical.Effect",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalState",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Dirac",
+    "Physlib.ProbabilisticTheory.Classical.Effect",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalState",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
+  "Physlib.ProbabilisticTheory.Classical.Measurable":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic"]},
+  "Physlib.ProbabilisticTheory.Classical.Koopman":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalChannel"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalChannel"]},
+  "Physlib.ProbabilisticTheory.Classical.Effect":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Effect.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Effect.Basic"]},
   "Physlib.ProbabilisticTheory.Classical.Dirac":
   {"statement":
    ["Physlib.Mathematics.ForMathlib.LpStarOrder",
@@ -17792,21 +18173,27 @@
     "Physlib.ProbabilisticTheory.Channel.Basic",
     "Physlib.ProbabilisticTheory.Channel.Reversible",
     "Physlib.ProbabilisticTheory.Classical.Basic",
-    "Physlib.ProbabilisticTheory.State.Basic",
-    "Physlib.ProbabilisticTheory.State.Convex"],
+    "Physlib.ProbabilisticTheory.State.Basic"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LpStarOrder",
     "Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Convex",
     "Physlib.ProbabilisticTheory.Classical.Basic",
-    "Physlib.ProbabilisticTheory.State.Basic",
-    "Physlib.ProbabilisticTheory.State.Convex"]},
+    "Physlib.ProbabilisticTheory.Classical.Effect",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
   "Physlib.ProbabilisticTheory.Classical.Basic":
   {"statement":
    ["Physlib.Mathematics.ForMathlib.LpStarOrder",
     "Physlib.ProbabilisticTheory.Basic",
-    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic"],
-   "proof": ["Physlib.Mathematics.ForMathlib.LpStarOrder", "Physlib.ProbabilisticTheory.Basic"]},
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Basic"]},
   "Physlib.ProbabilisticTheory.Channel.Reversible":
   {"statement": ["Physlib.ProbabilisticTheory.Basic", "Physlib.ProbabilisticTheory.Channel.Basic"],
    "proof": ["Physlib.ProbabilisticTheory.Basic", "Physlib.ProbabilisticTheory.Channel.Basic"]},
@@ -17834,7 +18221,43 @@
   "Physlib.ProbabilisticTheory.Channel.Basic":
   {"statement": ["Physlib.ProbabilisticTheory.Basic"],
    "proof": ["Physlib.ProbabilisticTheory.Basic"]},
+  "Physlib.ProbabilisticTheory.CStarAlgebra.Uncertainty":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Centered",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Commutator",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Statistics",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.PosSemidef",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Centered",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Commutator",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Statistics",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
   "Physlib.ProbabilisticTheory.CStarAlgebra.Traciality": {"statement": [], "proof": []},
+  "Physlib.ProbabilisticTheory.CStarAlgebra.Statistics":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Centered",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Moment",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Centered",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Moment",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Reversible",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
   "Physlib.ProbabilisticTheory.CStarAlgebra.State":
   {"statement":
    ["Physlib.ProbabilisticTheory.Basic",
@@ -17851,6 +18274,72 @@
     "Physlib.ProbabilisticTheory.Channel.Basic",
     "Physlib.ProbabilisticTheory.Channel.Reversible",
     "Physlib.ProbabilisticTheory.State.Basic"]},
+  "Physlib.ProbabilisticTheory.CStarAlgebra.Reversible":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Reversible"],
+   "proof":
+   ["Physlib.Mathematics.CStarAlgebra.CompletelyPositiveMap",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Reversible"]},
+  "Physlib.ProbabilisticTheory.CStarAlgebra.Moment":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Centered",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.Exponential",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Centered",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
+  "Physlib.ProbabilisticTheory.CStarAlgebra.Effect":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Sharp"],
+   "proof":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Sharp"]},
+  "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
+    "Physlib.ProbabilisticTheory.Channel.Basic"],
+   "proof":
+   ["Physlib.Mathematics.CStarAlgebra.CompletelyPositiveMap",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
+    "Physlib.ProbabilisticTheory.Channel.Basic"]},
+  "Physlib.ProbabilisticTheory.CStarAlgebra.Commutator":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Centered",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Centered",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
   "Physlib.ProbabilisticTheory.CStarAlgebra.Channel":
   {"statement":
    ["Physlib.ProbabilisticTheory.Basic",
@@ -17860,6 +18349,16 @@
    ["Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
     "Physlib.ProbabilisticTheory.Channel.Basic"]},
+  "Physlib.ProbabilisticTheory.CStarAlgebra.Centered":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
   "Physlib.ProbabilisticTheory.CStarAlgebra.Basic":
   {"statement":
    ["Physlib.ProbabilisticTheory.Basic", "Physlib.ProbabilisticTheory.Channel.Reversible"],
@@ -18655,9 +19154,19 @@
    "proof":
    ["Physlib.Mathematics.InnerProductSpace.Basic",
     "Physlib.Mathematics.VariationalCalculus.IsTestFunction"]},
+  "Physlib.Mathematics.Tensors.Tensor":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.Representation",
+    "Physlib.Mathematics.Tensors.Color",
+    "Physlib.Mathematics.Tensors.Species"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.Representation",
+    "Physlib.Mathematics.Tensors.Color",
+    "Physlib.Mathematics.Tensors.Species"]},
   "Physlib.Mathematics.Tensors.Species":
-  {"statement": ["Physlib.Mathematics.ForMathlib.Contraction", "Physlib.Mathematics.Tensors.Color"],
-   "proof": ["Physlib.Mathematics.ForMathlib.Contraction", "Physlib.Mathematics.Tensors.Color"]},
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.Representation", "Physlib.Mathematics.Tensors.Color"],
+   "proof": ["Physlib.Mathematics.ForMathlib.Representation", "Physlib.Mathematics.Tensors.Color"]},
   "Physlib.Mathematics.Tensors.Color": {"statement": [], "proof": []},
   "Physlib.Mathematics.SpecialFunctions.PhysHermite": {"statement": [], "proof": []},
   "Physlib.Mathematics.SpecialFunctions.EllipticIntegral": {"statement": [], "proof": []},
@@ -18733,8 +19242,13 @@
   "Physlib.Mathematics.ForMathlib.Trigonometry.Tanh": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Trigonometry.SinSq": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.TestFunction": {"statement": [], "proof": []},
+  "Physlib.Mathematics.ForMathlib.SimpleFunc": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.SesquilinearForm": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.SchurTriangulation": {"statement": [], "proof": []},
+  "Physlib.Mathematics.ForMathlib.Representation": {"statement": [], "proof": []},
+  "Physlib.Mathematics.ForMathlib.PosSemidef":
+  {"statement": [], "proof": ["Physlib.Mathematics.ForMathlib.Hermitian"]},
+  "Physlib.Mathematics.ForMathlib.PerfectPairing": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.OrthogonalMatrix": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.OneParameterSubgroups.Unitary":
   {"statement": [], "proof": ["Physlib.Mathematics.ForMathlib.OneParameterSubgroups.Basic"]},
@@ -18751,16 +19265,30 @@
   "Physlib.Mathematics.ForMathlib.LinearMaps": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.IsConst": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Integration.Basic": {"statement": [], "proof": []},
+  "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal"]},
+  "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal":
+  {"statement": ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic"],
+   "proof": ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic"]},
+  "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic":
+  {"statement": [], "proof": ["Physlib.Mathematics.ForMathlib.HilbertSpace.Parseval"]},
+  "Physlib.Mathematics.ForMathlib.HilbertSpace.Parseval": {"statement": [], "proof": []},
+  "Physlib.Mathematics.ForMathlib.Hermitian": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.HasTemperateGrowth": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Fin.Involutions": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Fin": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.FDerivCurry": {"statement": [], "proof": []},
+  "Physlib.Mathematics.ForMathlib.Exponential": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Distribution":
   {"statement": ["Physlib.Mathematics.ForMathlib.TestFunction"], "proof": []},
   "Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace":
   {"statement": [], "proof": ["Physlib.Mathematics.ForMathlib.SchurTriangulation"]},
   "Physlib.Mathematics.ForMathlib.Cutoff": {"statement": [], "proof": []},
-  "Physlib.Mathematics.ForMathlib.Contraction": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.ComplexLinear": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Analytic": {"statement": [], "proof": []},
   "Physlib.Mathematics.Distribution.TemperedDistribution": {"statement": [], "proof": []},
@@ -18802,6 +19330,7 @@
     "Physlib.Mathematics.InnerProductSpace.Adjoint",
     "Physlib.Mathematics.InnerProductSpace.Basic",
     "Physlib.Mathematics.InnerProductSpace.Calculus"]},
+  "Physlib.Mathematics.CStarAlgebra.CompletelyPositiveMap": {"statement": [], "proof": []},
   "Physlib.LatticeQFT.Basic": {"statement": [], "proof": []},
   "Physlib.FluidDynamics.ThermodynamicCauchyFlow.Isentropic":
   {"statement":
@@ -20787,6 +21316,43 @@
     "Physlib.Mathematics.Modules.CrossProduct",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"]},
+  "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Virial":
+  {"statement":
+   ["Physlib.ClassicalMechanics.Force",
+    "Physlib.ClassicalMechanics.PointParticle.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.KineticEnergy",
+    "Physlib.SpaceAndTime.ReferenceFrame"],
+   "proof":
+   ["Physlib.ClassicalMechanics.Force",
+    "Physlib.ClassicalMechanics.PointParticle.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.KineticEnergy",
+    "Physlib.SpaceAndTime.ReferenceFrame"]},
+  "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.MomentOfInertia":
+  {"statement":
+   ["Physlib.ClassicalMechanics.PointParticle.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.KineticEnergy",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Virial",
+    "Physlib.SpaceAndTime.ReferenceFrame"],
+   "proof":
+   ["Physlib.ClassicalMechanics.PointParticle.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.KineticEnergy",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Virial",
+    "Physlib.SpaceAndTime.ReferenceFrame"]},
+  "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.KineticEnergy":
+  {"statement":
+   ["Physlib.ClassicalMechanics.PointParticle.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMass",
+    "Physlib.SpaceAndTime.ReferenceFrame"],
+   "proof":
+   ["Physlib.ClassicalMechanics.PointParticle.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMass",
+    "Physlib.SpaceAndTime.ReferenceFrame"]},
   "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMass":
   {"statement":
    ["Physlib.ClassicalMechanics.Force",
@@ -20807,6 +21373,10 @@
    ["Physlib.ClassicalMechanics.Force",
     "Physlib.ClassicalMechanics.PointParticle.Basic",
     "Physlib.SpaceAndTime.ReferenceFrame"]},
+  "Physlib.ClassicalMechanics.PointParticle.ConfigurationSpace":
+  {"statement":
+   ["Physlib.ClassicalMechanics.ConfigurationSpace.Basic", "Physlib.SpaceAndTime.Space.Basic"],
+   "proof": ["Physlib.SpaceAndTime.Space.Basic"]},
   "Physlib.ClassicalMechanics.PointParticle.Basic":
   {"statement":
    ["Physlib.SpaceAndTime.ReferenceFrame",
@@ -21181,15 +21751,48 @@
     "Physlib.SpaceAndTime.Time.Basic",
     "Physlib.SpaceAndTime.Time.Derivatives",
     "Physlib.SpaceAndTime.Time.InnerProductSpace"]},
+  "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.PotentialEnergy":
+  {"statement":
+   ["Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic",
+    "Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Origin"],
+   "proof":
+   ["Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic",
+    "Physlib.Mathematics.InnerProductSpace.Basic",
+    "Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.Space.Origin"]},
+  "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Lagrangian":
+  {"statement":
+   ["Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic",
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.KineticEnergy",
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.PotentialEnergy",
+    "Physlib.SpaceAndTime.Time.Basic"],
+   "proof":
+   ["Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic",
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.KineticEnergy",
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.PotentialEnergy",
+    "Physlib.Mathematics.InnerProductSpace.Basic",
+    "Physlib.SpaceAndTime.Time.Basic",
+    "Physlib.SpaceAndTime.Time.InnerProductSpace"]},
   "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.KineticEnergy":
   {"statement":
    ["Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
     "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic",
-    "Physlib.Mathematics.InnerProductSpace.Basic"],
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Trajectory",
+    "Physlib.Mathematics.InnerProductSpace.Basic",
+    "Physlib.SpaceAndTime.Time.Basic"],
    "proof":
    ["Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
     "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic",
-    "Physlib.Mathematics.InnerProductSpace.Basic"]},
+    "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Trajectory",
+    "Physlib.Mathematics.InnerProductSpace.Basic",
+    "Physlib.SpaceAndTime.Time.Basic",
+    "Physlib.SpaceAndTime.Time.Derivatives"]},
   "Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic":
   {"statement": ["Physlib.SpaceAndTime.Space.Basic"],
    "proof": ["Physlib.SpaceAndTime.Space.Basic"]},
@@ -21334,7 +21937,9 @@
    ["Physlib.Mathematics.VariationalCalculus.IsTestFunction",
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"]},
-  "Physlib.ClassicalFieldTheory.GaugeTheory.LocalGaugeData.Basic": {"statement": [], "proof": []}},
+  "Physlib.ClassicalFieldTheory.GaugeTheory.LocalGaugeData.Basic": {"statement": [], "proof": []},
+  "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic":
+  {"statement": [], "proof": []}},
  "missing":
  ["a",
   "aLin",

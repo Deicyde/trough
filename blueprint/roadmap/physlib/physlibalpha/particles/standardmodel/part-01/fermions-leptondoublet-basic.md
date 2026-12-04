@@ -8,7 +8,7 @@ proof: formalized
 
 # Lepton doublets (PhyslibAlpha)
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.Basic`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean): 27 declarations, 27 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.Basic`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean): 27 declarations, 27 with a docstring; 2 private, not shown.
 
 > The value space of the lepton doublet `(1, 2)_{-3}`, its Lorentz and gauge actions, their
 > kernel and descent, and the actions and gauge weights on components.
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.Basic`, 
 > The Weyl factor carries the left-handed Lorentz index, while the functions on `Fin 2`
 > carry the weak index.
 
-**`StandardModel.LeptonDoubletV`**, an abbrev, [line 82](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L82).
+**`StandardModel.LeptonDoubletV`**, an abbrev, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L82).
 
 > The target vector space of one Standard Model lepton doublet, a left-handed Weyl spinor
 > tensored with the weak coordinates. It carries the `(1, 2)_{-3}` representation of the
@@ -64,7 +64,7 @@ abbrev LeptonDoubletV : Type
 
 ## B. The basis
 
-**`StandardModel.LeptonDoubletV.basis`**, a def, [line 94](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L94).
+**`StandardModel.LeptonDoubletV.basis`**, a def, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L94).
 
 > A basis on the lepton doublets, the Weyl basis tensored with the coordinate basis of
 > the weak index.
@@ -73,7 +73,7 @@ abbrev LeptonDoubletV : Type
 noncomputable def basis : Module.Basis (Fin 2 × Fin 2) ℂ LeptonDoubletV
 ```
 
-**`StandardModel.LeptonDoubletV.basis_apply`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L98).
+**`StandardModel.LeptonDoubletV.basis_apply`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L98).
 
 > The lepton-doublet basis vector as an explicit spinor–weak tensor.
 
@@ -86,7 +86,7 @@ lemma basis_apply (k j : Fin 2) :
 
 > The Lorentz group acts on the left-handed Weyl factor and leaves the weak index fixed.
 
-**`StandardModel.LeptonDoubletV.repLorentzGroup`**, a def, [line 114](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L114).
+**`StandardModel.LeptonDoubletV.repLorentzGroup`**, a def, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L114).
 
 > The left-handed Lorentz representation on lepton doublets, the left-handed Weyl action on
 > the spinor factor and trivial on the weak index.
@@ -95,7 +95,7 @@ lemma basis_apply (k j : Fin 2) :
 noncomputable def repLorentzGroup : Representation ℂ (SL(2,ℂ)) LeptonDoubletV
 ```
 
-**`StandardModel.LeptonDoubletV.repLorentzGroup_tmul`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L119).
+**`StandardModel.LeptonDoubletV.repLorentzGroup_tmul`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L119).
 
 > The Lorentz action on a pure spinor–weak tensor is the left-handed action on the Weyl
 > factor, the weak index untouched.
@@ -113,7 +113,7 @@ lemma repLorentzGroup_tmul (Λ : SL(2,ℂ)) (s : Fermion.LeftHandedWeyl) (v : Fi
 > The tensor and basis formulas below expose the coefficients used to compare actions and
 > compute the kernel.
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI`**, a def, [line 138](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L138).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI`**, a def, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L138).
 
 > The `(1, 2)_{-3}` action of the unquotiented Standard Model gauge group. The `SU(2)` matrix,
 > scaled by the hypercharge factor `star u ^ 3`, acts on the weak index. Since `u` is unitary,
@@ -123,7 +123,7 @@ lemma repLorentzGroup_tmul (Λ : SL(2,ℂ)) (s : Fermion.LeftHandedWeyl) (v : Fi
 noncomputable def repGaugeGroupI : Representation ℂ GaugeGroupI LeptonDoubletV
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_tmul`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L152).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_tmul`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L152).
 
 > On a pure spinor–weak tensor the `SU(2)` matrix, scaled by the hypercharge factor, acts on
 > the weak index.
@@ -133,7 +133,7 @@ lemma repGaugeGroupI_tmul (g : GaugeGroupI) (v : Fermion.LeftHandedWeyl) (w : Fi
     repGaugeGroupI g (v ⊗ₜ w) = v ⊗ₜ ((star g.toU1.1 ^ 3) • g.toSU2.1).mulVec w
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_apply_basis`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L159).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_apply_basis`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L159).
 
 > The gauge action on the lepton-doublet basis. The spinor index is inert and the weak
 > index transforms by the `SU(2)` matrix, scaled by the hypercharge factor.
@@ -144,7 +144,7 @@ lemma repGaugeGroupI_apply_basis (g : GaugeGroupI) (j : Fin 2 × Fin 2) :
       ∑ w, (star g.toU1.1 ^ 3 * g.toSU2.1 w j.2) • basis (j.1, w)
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_tmul_basis_eq_sum`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L173).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_tmul_basis_eq_sum`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L173).
 
 > Expands the lepton-doublet gauge action on a tensor-product basis vector.
 
@@ -154,7 +154,7 @@ lemma repGaugeGroupI_tmul_basis_eq_sum (g : GaugeGroupI) (k j : Fin 2) :
       ∑ j' : Fin 2, (star g.toU1.1 ^ 3 * g.toSU2.1 j' j) • basis (k, j')
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_eq_iff_mul_eq`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L180).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_eq_iff_mul_eq`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L180).
 
 > Two gauge elements induce the same action exactly when their weak-basis coefficients
 > agree.
@@ -172,7 +172,7 @@ lemma repGaugeGroupI_eq_iff_mul_eq {g₁ g₂ : GaugeGroupI} :
 > `U(1)` phase. Its colour component is unrestricted because the lepton doublet is an
 > `SU(3)` singlet.
 
-**`StandardModel.LeptonDoubletV.mem_repGaugeGroupI_ker_iff_eq`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L205).
+**`StandardModel.LeptonDoubletV.mem_repGaugeGroupI_ker_iff_eq`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L205).
 
 > Characterizes the full-group elements acting trivially on the lepton doublet.
 
@@ -188,7 +188,7 @@ lemma mem_repGaugeGroupI_ker_iff_eq {g : GaugeGroupI} :
 > kernel. For the central `ℤ₆`, the weak central phase and charge `-3` phase combine to a
 > sixth power and therefore act trivially.
 
-**`StandardModel.LeptonDoubletV.gaugeGroup_subgroup_ℤ₆_le_ker_repGaugeGroupI`**, a lemma, [line 247](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L247).
+**`StandardModel.LeptonDoubletV.gaugeGroup_subgroup_ℤ₆_le_ker_repGaugeGroupI`**, a lemma, [line 247](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L247).
 
 > The central `ℤ₆` subgroup acts trivially on `(1, 2)_{-3}`.
 
@@ -197,7 +197,7 @@ lemma gaugeGroup_subgroup_ℤ₆_le_ker_repGaugeGroupI :
     GaugeGroupQuot.subgroup .ℤ₆ ≤ repGaugeGroupI.ker
 ```
 
-**`StandardModel.LeptonDoubletV.gaugeGroup_subgroup_le_ker_repGaugeGroupI`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L261).
+**`StandardModel.LeptonDoubletV.gaugeGroup_subgroup_le_ker_repGaugeGroupI`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L261).
 
 > Every supported quotient subgroup acts trivially on the lepton doublet.
 
@@ -206,7 +206,7 @@ lemma gaugeGroup_subgroup_le_ker_repGaugeGroupI (Q : GaugeGroupQuot) :
     Q.subgroup ≤ repGaugeGroupI.ker
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroup`**, a def, [line 267](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L267).
+**`StandardModel.LeptonDoubletV.repGaugeGroup`**, a def, [line 267](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L267).
 
 > The `(1, 2)_{-3}` representation for every supported global form of the
 > Standard Model gauge group.
@@ -224,7 +224,7 @@ noncomputable def repGaugeGroup : (Q : GaugeGroupQuot) →
 > Dualising inverts and transposes the coefficient matrix, and conjugating stars it. The four
 > combinations below are what a component of a lepton-doublet symbol needs.
 
-**`StandardModel.LeptonDoubletV.repLorentzGroup_apply_basis`**, a lemma, [line 288](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L288).
+**`StandardModel.LeptonDoubletV.repLorentzGroup_apply_basis`**, a lemma, [line 288](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L288).
 
 > The Lorentz action on the lepton-doublet basis. The weak index is inert and the
 > spinor index transforms by the matrix itself.
@@ -234,7 +234,7 @@ lemma repLorentzGroup_apply_basis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 2) :
     repLorentzGroup Λ (basis j) = ∑ β, Λ.1 β j.1 • basis (β, j.2)
 ```
 
-**`StandardModel.LeptonDoubletV.repLorentzGroup_dual_dualBasis`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L314).
+**`StandardModel.LeptonDoubletV.repLorentzGroup_dual_dualBasis`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L314).
 
 > The lepton-doublet coordinate functionals transform contragrediently, by the
 > inverse matrix.
@@ -245,7 +245,7 @@ lemma repLorentzGroup_dual_dualBasis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 2) :
       ∑ β, (Λ⁻¹).1 j.1 β • basis.dualBasis (β, j.2)
 ```
 
-**`StandardModel.LeptonDoubletV.repLorentzGroup_conj_apply_basis`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L327).
+**`StandardModel.LeptonDoubletV.repLorentzGroup_conj_apply_basis`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L327).
 
 > The Lorentz action on the conjugate lepton-doublet basis. The coefficients are the
 > conjugates of those of the lepton-doublet action.
@@ -256,7 +256,7 @@ lemma repLorentzGroup_conj_apply_basis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 2) :
       = ∑ β, star (Λ.1 β j.1) • (Basis.conj basis) (β, j.2)
 ```
 
-**`StandardModel.LeptonDoubletV.repLorentzGroup_conj_dual_dualBasis`**, a lemma, [line 337](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L337).
+**`StandardModel.LeptonDoubletV.repLorentzGroup_conj_dual_dualBasis`**, a lemma, [line 337](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L337).
 
 > The conjugate lepton-doublet coordinate functionals transform by the entrywise
 > conjugate of the inverse matrix.
@@ -267,7 +267,7 @@ lemma repLorentzGroup_conj_dual_dualBasis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 2) 
       ∑ β, star ((Λ⁻¹).1 j.1 β) • (Basis.conj basis).dualBasis (β, j.2)
 ```
 
-**`StandardModel.LeptonDoubletV.repLorentzGroup_neg_one`**, a lemma, [line 351](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L351).
+**`StandardModel.LeptonDoubletV.repLorentzGroup_neg_one`**, a lemma, [line 351](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L351).
 
 > The centre of `SL(2,ℂ)` acts on the lepton-doublet space by `-1`. The value space carries a
 > single Weyl-spinor index, and `-1` is not the identity on a half-integer spin.
@@ -276,7 +276,7 @@ lemma repLorentzGroup_conj_dual_dualBasis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 2) 
 lemma repLorentzGroup_neg_one : repLorentzGroup (-1) = -LinearMap.id
 ```
 
-**`StandardModel.LeptonDoubletV.repLorentzGroup_conj_neg_one`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L361).
+**`StandardModel.LeptonDoubletV.repLorentzGroup_conj_neg_one`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L361).
 
 > The centre acts on the conjugate lepton-doublet space by `-1` as well, conjugation not
 > moving a real sign.
@@ -285,7 +285,7 @@ lemma repLorentzGroup_neg_one : repLorentzGroup (-1) = -LinearMap.id
 lemma repLorentzGroup_conj_neg_one : repLorentzGroup.conj (-1) = -LinearMap.id
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_dual_dualBasis`**, a lemma, [line 371](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L371).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_dual_dualBasis`**, a lemma, [line 371](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L371).
 
 > The lepton-doublet coordinate functionals carry the contragredient gauge action, by the
 > hypercharge and `SU(2)` factors of the inverse group element, transposed.
@@ -296,7 +296,7 @@ lemma repGaugeGroupI_dual_dualBasis (g : GaugeGroupI) (j : Fin 2 × Fin 2) :
       ∑ w, (star (g⁻¹).toU1.1 ^ 3 * (g⁻¹).toSU2.1 j.2 w) • basis.dualBasis (j.1, w)
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_conj_apply_basis`**, a lemma, [line 385](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L385).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_conj_apply_basis`**, a lemma, [line 385](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L385).
 
 > The gauge action on the conjugate lepton-doublet basis has the coefficients of the
 > lepton-doublet action, conjugated.
@@ -307,7 +307,7 @@ lemma repGaugeGroupI_conj_apply_basis (g : GaugeGroupI) (j : Fin 2 × Fin 2) :
       ∑ w, star (star g.toU1.1 ^ 3 * g.toSU2.1 w j.2) • (Basis.conj basis) (j.1, w)
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_conj_dual_dualBasis`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L395).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_conj_dual_dualBasis`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L395).
 
 > The conjugate lepton-doublet coordinate functionals carry the conjugate of the
 > contragredient gauge action.
@@ -325,7 +325,7 @@ lemma repGaugeGroupI_conj_dual_dualBasis (g : GaugeGroupI) (j : Fin 2 × Fin 2) 
 > `LeptonDoubletV.valueGaugeWeight`, and pass to the dual and conjugate-dual coordinate
 > functionals with the expected signs.
 
-**`StandardModel.LeptonDoubletV.valueGaugeWeight`**, a def, [line 421](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L421).
+**`StandardModel.LeptonDoubletV.valueGaugeWeight`**, a def, [line 421](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L421).
 
 > The gauge weight of the lepton-doublet basis, isospin weight and hypercharge
 > `-3`.
@@ -334,7 +334,7 @@ lemma repGaugeGroupI_conj_dual_dualBasis (g : GaugeGroupI) (j : Fin 2 × Fin 2) 
 def valueGaugeWeight (j : Fin 2 × Fin 2) : GaugeWeight
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_gaugeTorusGen_basis`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L426).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_gaugeTorusGen_basis`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L426).
 
 > The gauge torus acts diagonally on the basis of `LeptonDoubletV`, with the weights
 > `LeptonDoubletV.valueGaugeWeight`.
@@ -346,7 +346,7 @@ lemma repGaugeGroupI_gaugeTorusGen_basis (i : Fin 4) (j : Fin 2 × Fin 2) :
         LeptonDoubletV.basis j
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_dual_gaugeTorusGen_coord`**, a lemma, [line 440](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L440).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_dual_gaugeTorusGen_coord`**, a lemma, [line 440](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L440).
 
 > The dual action of the gauge torus on the coordinate functionals of
 > `LeptonDoubletV` negates the weights.
@@ -358,7 +358,7 @@ lemma repGaugeGroupI_dual_gaugeTorusGen_coord (i : Fin 4) (j : Fin 2 × Fin 2) :
         LeptonDoubletV.basis.coord j
 ```
 
-**`StandardModel.LeptonDoubletV.repGaugeGroupI_conj_dual_gaugeTorusGen_coord`**, a lemma, [line 450](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L450).
+**`StandardModel.LeptonDoubletV.repGaugeGroupI_conj_dual_gaugeTorusGen_coord`**, a lemma, [line 450](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean#L450).
 
 > The dual of the conjugate action of the gauge torus on the coordinate functionals
 > of the conjugate of `LeptonDoubletV`. The two negations cancel and the weights are those of
@@ -383,4 +383,4 @@ lemma repGaugeGroupI_conj_dual_gaugeTorusGen_coord (i : Fin 4) (j : Fin 2 × Fin
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/Basic.lean)

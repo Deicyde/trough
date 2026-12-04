@@ -8,7 +8,7 @@ proof: formalized
 
 # The kinetic terms of the fermion sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.MassWeight.KineticFamilies`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean): 21 declarations, 21 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.MassWeight.KineticFamilies`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean): 21 declarations, 21 with a docstring.
 
 > The package that turns a kinetic block of the fermion sector into its kinetic term and the
 > reduction of the block to it.
@@ -58,7 +58,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector
 > `repLorentz_leftComp_deriv_one` and `repLorentz_rightComp_deriv_one`, the derivative slot
 > fundamental and the spinor slot dual.
 
-**`StandardModel.FermionSector.repLorentz_symbol_deriv_one`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L88).
+**`StandardModel.FermionSector.repLorentz_symbol_deriv_one`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L88).
 
 > The Lorentz transformation of a symbol with one covariant derivative. The derivative
 > slot moves by the columns of the Lorentz matrix and the value index by the
@@ -74,7 +74,7 @@ lemma repLorentz_symbol_deriv_one {V : Type} [AddCommGroup V] [Module ℂ V]
       = ∑ ν, (((SL2C.toLorentzGroup Λ).1 ν μ : ℝ) : ℂ) • X ![ν] (rep.dual Λ φ)
 ```
 
-**`StandardModel.FermionSector.repLorentz_component_deriv_one`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L103).
+**`StandardModel.FermionSector.repLorentz_component_deriv_one`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L103).
 
 > The Lorentz transformation of a component of a once-derived symbol, when the
 > coordinate functionals `c` are permuted by the contragredient action with coefficients
@@ -92,7 +92,7 @@ lemma repLorentz_component_deriv_one {V : Type} [AddCommGroup V] [Module ℂ V]
       = ∑ ν, ∑ β, ((((SL2C.toLorentzGroup Λ).1 ν μ : ℝ) : ℂ) * m Λ a β) • X ![ν] (c β)
 ```
 
-**`StandardModel.FermionSector.repLorentz_leftComp_deriv_one`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L119).
+**`StandardModel.FermionSector.repLorentz_leftComp_deriv_one`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L119).
 
 > Every undotted component family carries a four-vector index and a dual undotted
 > spinor index, at one covariant derivative.
@@ -104,7 +104,7 @@ lemma repLorentz_leftComp_deriv_one (i : LeftIdx) :
         leftComp ![ν] i β
 ```
 
-**`StandardModel.FermionSector.repLorentz_rightComp_deriv_one`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L142).
+**`StandardModel.FermionSector.repLorentz_rightComp_deriv_one`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L142).
 
 > Every dotted component family carries a four-vector index and a dual dotted spinor
 > index, at one covariant derivative.
@@ -124,7 +124,7 @@ lemma repLorentz_rightComp_deriv_one (i : RightIdx) :
 > occupies is decided by its variance, the fundamental one going first, so each law comes in
 > two arrangements according to which factor is the barred one.
 
-**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_mul`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L177).
+**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_mul`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L177).
 
 > A product of a component with a fundamental colour index and one with an
 > anti-fundamental colour index carries one colour index of each kind.
@@ -140,7 +140,7 @@ lemma isEquivariant_colourFundAntiFund_mul
       (liftComponents ((fun l : Fin 2 → Fin 3 => A (l 0) * C (l 1)) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_mul_swap`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L192).
+**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_mul_swap`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L192).
 
 > The same with the two factors exchanged, the anti-fundamental one first.
 
@@ -155,7 +155,7 @@ lemma isEquivariant_colourFundAntiFund_mul_swap
       (liftComponents ((fun l : Fin 2 → Fin 3 => A (l 1) * C (l 0)) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_mul`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L208).
+**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_mul`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L208).
 
 > A product of a component with a fundamental isospin index and one with an
 > anti-fundamental isospin index carries one isospin index of each kind.
@@ -171,7 +171,7 @@ lemma isEquivariant_isospinFundAntiFund_mul
       (liftComponents ((fun l : Fin 2 → Fin 2 => A (l 0) * C (l 1)) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_mul_swap`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L223).
+**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_mul_swap`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L223).
 
 > The same with the two factors exchanged, the anti-fundamental one first.
 
@@ -186,7 +186,7 @@ lemma isEquivariant_isospinFundAntiFund_mul_swap
       (liftComponents ((fun l : Fin 2 → Fin 2 => A (l 1) * C (l 0)) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.repGauge_mul_fixed`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L240).
+**`StandardModel.FermionSector.repGauge_mul_fixed`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L240).
 
 > A product of two components that a gauge transformation fixes is fixed by it. This is the form
 > in which a block whose symbols carry no colour, or no isospin, supplies the corresponding
@@ -199,7 +199,7 @@ lemma repGauge_mul_fixed
     repGauge g (a * c) = a * c
 ```
 
-**`StandardModel.FermionSector.repGauge_mul_smul_fixed`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L249).
+**`StandardModel.FermionSector.repGauge_mul_smul_fixed`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L249).
 
 > A product of two components that a gauge transformation scales by reciprocal scalars
 > is fixed by it. This is the form in which the hypercharges of a species and its conjugate
@@ -212,7 +212,7 @@ lemma repGauge_mul_smul_fixed
     repGauge g (a * c) = a * c
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_sum`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L260).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_sum`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L260).
 
 > A finite sum of families carrying one four-vector index and a pair of dual
 > opposite-chirality Weyl indices is such a family again, the colour and isospin
@@ -241,7 +241,7 @@ lemma isEquivariant_upDownRDownL_sum {ι : Type} [Fintype ι]
 > stage. Each step comes with the fact that its contraction lies in the submodule it classifies, which
 > is what carries the invariance of one stage through the stages after it.
 
-**`StandardModel.FermionSector.KineticBlock`**, a structure, [line 296](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L296).
+**`StandardModel.FermionSector.KineticBlock`**, a structure, [line 296](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L296).
 
 > One kinetic block of the fermion sector, together with the three classifications its
 > indices admit. The block is indexed by the derivative direction, the pair of spinor
@@ -285,7 +285,7 @@ structure KineticBlock where
     repGauge ((1, 1, t) : GaugeGroupI) (blk q l c c' w w') = blk q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.KineticBlock.kineticTerm`**, a def, [line 337](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L337).
+**`StandardModel.FermionSector.KineticBlock.kineticTerm`**, a def, [line 337](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L337).
 
 > The kinetic term of a block, the conjugate Pauli contraction of its doubly contracted
 > form, which is `ψ̄ σ̄^μ ∂_μ ψ` with the colour and isospin indices already joined.
@@ -294,7 +294,7 @@ structure KineticBlock where
 noncomputable def kineticTerm : B
 ```
 
-**`StandardModel.FermionSector.KineticBlock.blockSpan`**, a def, [line 341](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L341).
+**`StandardModel.FermionSector.KineticBlock.blockSpan`**, a def, [line 341](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L341).
 
 > The join, over the derivative, spinor and isospin indices, of the colour spans of the
 > block, the span the block submodule is reduced from.
@@ -303,7 +303,7 @@ noncomputable def kineticTerm : B
 noncomputable def blockSpan : Submodule ℂ B
 ```
 
-**`StandardModel.FermionSector.KineticBlock.reducesInvariantsTo`**, a lemma, [line 347](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L347).
+**`StandardModel.FermionSector.KineticBlock.reducesInvariantsTo`**, a lemma, [line 347](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L347).
 
 > The three stages in sequence. The block span reduces to the span of the kinetic term.
 
@@ -312,7 +312,7 @@ lemma reducesInvariantsTo :
     ReducesInvariantsTo (gaugeLorentzMaps repGauge repLorentz) K.blockSpan (ℂ ∙ K.kineticTerm)
 ```
 
-**`StandardModel.FermionSector.KineticBlock.kineticTerm_mem`**, a lemma, [line 372](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L372).
+**`StandardModel.FermionSector.KineticBlock.kineticTerm_mem`**, a lemma, [line 372](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L372).
 
 > The kinetic term lies in any submodule containing every component of the block, since each
 > contraction lies in the span of the objects of the stage before it.
@@ -322,7 +322,7 @@ lemma kineticTerm_mem {V : Submodule ℂ B}
     (hV : ∀ q l c c' w w', K.blk q l c c' w w' ∈ V) : K.kineticTerm ∈ V
 ```
 
-**`StandardModel.FermionSector.KineticBlock.repGauge_su3_kineticTerm`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L387).
+**`StandardModel.FermionSector.KineticBlock.repGauge_su3_kineticTerm`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L387).
 
 > The kinetic term is fixed by the colour factor, since the colour contractions are, and every
 > later stage stays inside their span.
@@ -332,7 +332,7 @@ lemma repGauge_su3_kineticTerm (U : specialUnitaryGroup (Fin 3) ℂ) :
     repGauge ((U, 1, 1) : GaugeGroupI) K.kineticTerm = K.kineticTerm
 ```
 
-**`StandardModel.FermionSector.KineticBlock.repGauge_su2_kineticTerm`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L398).
+**`StandardModel.FermionSector.KineticBlock.repGauge_su2_kineticTerm`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L398).
 
 > The kinetic term is fixed by the isospin factor.
 
@@ -341,7 +341,7 @@ lemma repGauge_su2_kineticTerm (V : specialUnitaryGroup (Fin 2) ℂ) :
     repGauge ((1, V, 1) : GaugeGroupI) K.kineticTerm = K.kineticTerm
 ```
 
-**`StandardModel.FermionSector.KineticBlock.repGauge_u1_kineticTerm`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L405).
+**`StandardModel.FermionSector.KineticBlock.repGauge_u1_kineticTerm`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L405).
 
 > The kinetic term is fixed by the hypercharge factor, the hypercharges of a species and
 > its conjugate cancelling on every component of the block.
@@ -351,7 +351,7 @@ lemma repGauge_u1_kineticTerm (t : unitary ℂ) :
     repGauge ((1, 1, t) : GaugeGroupI) K.kineticTerm = K.kineticTerm
 ```
 
-**`StandardModel.FermionSector.KineticBlock.repGauge_kineticTerm`**, a lemma, [line 421](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L421).
+**`StandardModel.FermionSector.KineticBlock.repGauge_kineticTerm`**, a lemma, [line 421](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L421).
 
 > The kinetic term is gauge invariant. A gauge transformation is the product of its
 > colour, isospin and hypercharge parts, and each fixes it.
@@ -360,7 +360,7 @@ lemma repGauge_u1_kineticTerm (t : unitary ℂ) :
 lemma repGauge_kineticTerm (g : GaugeGroupI) : repGauge g K.kineticTerm = K.kineticTerm
 ```
 
-**`StandardModel.FermionSector.KineticBlock.repLorentz_kineticTerm`**, a lemma, [line 427](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L427).
+**`StandardModel.FermionSector.KineticBlock.repLorentz_kineticTerm`**, a lemma, [line 427](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean#L427).
 
 > The kinetic term is Lorentz invariant, being the conjugate Pauli contraction of a
 > vector dual left-right Weyl family.
@@ -382,4 +382,4 @@ lemma repLorentz_kineticTerm (Λ : SL(2,ℂ)) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticFamilies.lean)

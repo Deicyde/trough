@@ -8,7 +8,9 @@ proof: formalized
 
 # Geometric kinetic energy of the harmonic oscillator
 
-The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.KineticEnergy`, [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean): 12 declarations, 12 with a docstring.
+The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.KineticEnergy`, [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean): 13 declarations, 13 with a docstring.
+
+> The mass metric gives the kinetic energy of a configuration and tangent velocity.
 
 ## i. Overview
 
@@ -36,6 +38,8 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.KineticEnerg
 > - `massRiemannianMetric_pos` : positive definiteness of the mass Riemannian metric.
 > - `geometricKineticEnergy_massMetric_eq` : the metric-induced kinetic energy for
 >   the oscillator mass metric is the mass-scaled coordinate kinetic energy.
+> - `geometricKineticEnergy_eq_kineticEnergy` : kinetic energy along a trajectory agrees with
+>   the kinetic energy of its coordinate curve.
 
 ## iv. References
 
@@ -48,7 +52,7 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.KineticEnerg
 > coordinates. Its positivity, boundedness, and smoothness properties are established here
 > before assembling the Riemannian metric.
 
-**`ClassicalMechanics.HarmonicOscillator.massMetricVal`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L82).
+**`ClassicalMechanics.HarmonicOscillator.massMetricVal`**, a def, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L86).
 
 > The value of the oscillator mass metric at `q`. It is the mass-scaled pullback of the
 > Euclidean inner product along `tangentCoord q`, so
@@ -60,7 +64,7 @@ noncomputable def massMetricVal (S : HarmonicOscillator) (q : ConfigurationSpace
       TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q →L[ℝ] ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.massMetricVal_apply`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L90).
+**`ClassicalMechanics.HarmonicOscillator.massMetricVal_apply`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L94).
 
 > Applying the mass metric value to two tangent vectors gives the mass-scaled Euclidean
 > inner product of their coordinate representatives.
@@ -72,7 +76,7 @@ lemma massMetricVal_apply
     massMetricVal S q v w = S.m * ⟪tangentCoord q v, tangentCoord q w⟫_ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.tangentCoord_ne_zero`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L97).
+**`ClassicalMechanics.HarmonicOscillator.tangentCoord_ne_zero`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L101).
 
 > A nonzero tangent vector has nonzero coordinate representative under `tangentCoord`.
 
@@ -82,7 +86,7 @@ lemma tangentCoord_ne_zero {q : ConfigurationSpace}
     (hv : v ≠ 0) : tangentCoord q v ≠ 0
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.massMetricVal_pos`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L105).
+**`ClassicalMechanics.HarmonicOscillator.massMetricVal_pos`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L109).
 
 > The oscillator mass metric is positive on nonzero tangent vectors.
 
@@ -93,7 +97,7 @@ lemma massMetricVal_pos
     0 < massMetricVal S q v v
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.massMetricVal_isVonNBounded`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L113).
+**`ClassicalMechanics.HarmonicOscillator.massMetricVal_isVonNBounded`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L117).
 
 > The mass metric unit ball is bounded in the model norm.
 
@@ -104,7 +108,7 @@ lemma massMetricVal_isVonNBounded
       {v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q | massMetricVal S q v v < 1}
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.massMetricVal_contMDiff`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L133).
+**`ClassicalMechanics.HarmonicOscillator.massMetricVal_contMDiff`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L137).
 
 > The oscillator mass metric is constant in the global tangent-bundle chart.
 
@@ -128,7 +132,7 @@ lemma massMetricVal_contMDiff (S : HarmonicOscillator) :
 > The pointwise bilinear forms assemble into a `ContMDiffRiemannianMetric` on the oscillator
 > configuration space.
 
-**`ClassicalMechanics.HarmonicOscillator.massRiemannianMetric`**, a def, [line 161](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L161).
+**`ClassicalMechanics.HarmonicOscillator.massRiemannianMetric`**, a def, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L165).
 
 > The mass-scaled Euclidean inner product as a Riemannian metric on the oscillator
 > configuration space.
@@ -145,7 +149,7 @@ noncomputable def massRiemannianMetric (S : HarmonicOscillator) :
 > The geometric kinetic energy is defined directly from the oscillator's mass Riemannian
 > metric.
 
-**`ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L180).
+**`ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy`**, a def, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L184).
 
 > The defining formula for the oscillator geometric kinetic energy.
 
@@ -155,7 +159,7 @@ noncomputable def geometricKineticEnergy
     (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) : ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_eq`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L187).
+**`ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_eq`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L191).
 
 > The geometric kinetic energy is one half the mass Riemannian metric applied to `v`
 > twice.
@@ -172,7 +176,7 @@ lemma geometricKineticEnergy_eq
 
 > The coordinate identities below recover the usual mass-scaled formula for kinetic energy.
 
-**`ClassicalMechanics.HarmonicOscillator.massRiemannianMetric_pos`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L201).
+**`ClassicalMechanics.HarmonicOscillator.massRiemannianMetric_pos`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L205).
 
 > The oscillator mass Riemannian metric is positive definite.
 
@@ -184,7 +188,7 @@ lemma massRiemannianMetric_pos
     0 < S.massRiemannianMetric.inner q v v
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.massRiemannianMetric_inner_apply`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L210).
+**`ClassicalMechanics.HarmonicOscillator.massRiemannianMetric_inner_apply`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L214).
 
 > In the global coordinate, the oscillator mass metric is the mass-scaled Euclidean inner
 > product of coordinate representatives.
@@ -197,7 +201,7 @@ lemma massRiemannianMetric_inner_apply
       S.m * ⟪tangentCoord q v, tangentCoord q w⟫_ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_massMetric_eq`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L219).
+**`ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_massMetric_eq`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L223).
 
 > The metric-induced kinetic energy for the mass metric has the standard
 > harmonic-oscillator coordinate form.
@@ -210,11 +214,20 @@ lemma geometricKineticEnergy_massMetric_eq
       (1 / 2 : ℝ) * S.m * ⟪tangentCoord q v, tangentCoord q v⟫_ℝ
 ```
 
+**`ClassicalMechanics.HarmonicOscillator.geometricKineticEnergy_eq_kineticEnergy`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean#L232).
+
+> Along a trajectory, the mass metric gives the kinetic energy of the coordinate curve.
+
+```lean
+lemma geometricKineticEnergy_eq_kineticEnergy (S : HarmonicOscillator) (γ : Trajectory) (t : Time) :
+    S.geometricKineticEnergy (γ t) (γ.velocity t) = S.kineticEnergy γ.coord t
+```
+
 ## Depends on
 
 - [The Classical Harmonic Oscillator](../basic.md)
-- [Configuration space of the harmonic oscillator](basic.md)
+- [Geometric trajectories of the harmonic oscillator](trajectory.md)
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean)
+- [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean)

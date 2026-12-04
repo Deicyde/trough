@@ -8,7 +8,7 @@ proof: formalized
 
 # The covariant generators by kind and mass weight
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Generators`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean): 46 declarations (1 instance with no name), 35 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Generators`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean): 46 declarations (1 instance with no name), 35 with a docstring.
 
 > The covariant generators of a gauge field theory sorted by kind and mass weight, and the
 > products of them, which span the covariant field algebra.
@@ -62,7 +62,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Loca
 
 ## A. The kinds of covariant generators
 
-**`GaugeFieldData.FieldKind`**, an inductive, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L93).
+**`GaugeFieldData.FieldKind`**, an inductive, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L93).
 
 > The kinds of covariant generators of a gauge field theory.
 
@@ -77,7 +77,7 @@ inductive FieldKind
   deriving DecidableEq
 ```
 
-**An instance with no name**, [line 105](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L105).
+**An instance with no name**, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L105).
 
 > The three kinds exhaust `FieldKind`. The instance is written out rather than derived, as
 > for the earlier Standard Model class of generators, where the deriving handler produced a
@@ -87,7 +87,7 @@ inductive FieldKind
 instance : Fintype FieldKind
 ```
 
-**`GaugeFieldData.kindGenerators`**, a def, [line 114](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L114).
+**`GaugeFieldData.kindGenerators`**, a def, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L114).
 
 > The covariant generators of a given kind, as elements of the covariant field algebra. These
 > are the field-strength tower for `gauge`, the bosonic towers and their conjugates for `scalar`,
@@ -97,7 +97,7 @@ instance : Fintype FieldKind
 noncomputable def kindGenerators : FieldKind → Set T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.covFieldStrength_mem_kindGenerators`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L121).
+**`GaugeFieldData.covFieldStrength_mem_kindGenerators`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L121).
 
 ```lean
 lemma covFieldStrength_mem_kindGenerators (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3)
@@ -105,14 +105,14 @@ lemma covFieldStrength_mem_kindGenerators (l : List (Fin 1 ⊕ Fin 3)) (μ ν : 
     covFieldStrength T l μ ν φ ∈ T.kindGenerators .gauge
 ```
 
-**`GaugeFieldData.covBoson_mem_kindGenerators`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L126).
+**`GaugeFieldData.covBoson_mem_kindGenerators`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L126).
 
 ```lean
 lemma covBoson_mem_kindGenerators (j : T.BosonSpecies) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
     (φ : Module.Dual ℂ (T.BosonValue j)) : covBoson T j l φ ∈ T.kindGenerators .scalar
 ```
 
-**`GaugeFieldData.covConjBoson_mem_kindGenerators`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L130).
+**`GaugeFieldData.covConjBoson_mem_kindGenerators`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L130).
 
 ```lean
 lemma covConjBoson_mem_kindGenerators (j : T.BosonSpecies) {n : ℕ}
@@ -120,7 +120,7 @@ lemma covConjBoson_mem_kindGenerators (j : T.BosonSpecies) {n : ℕ}
     covConjBoson T j l φ ∈ T.kindGenerators .scalar
 ```
 
-**`GaugeFieldData.covFermion_mem_kindGenerators`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L135).
+**`GaugeFieldData.covFermion_mem_kindGenerators`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L135).
 
 ```lean
 lemma covFermion_mem_kindGenerators (i : T.FermionSpecies) {n : ℕ}
@@ -128,7 +128,7 @@ lemma covFermion_mem_kindGenerators (i : T.FermionSpecies) {n : ℕ}
     covFermion T i l φ ∈ T.kindGenerators .fermion
 ```
 
-**`GaugeFieldData.covConjFermion_mem_kindGenerators`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L140).
+**`GaugeFieldData.covConjFermion_mem_kindGenerators`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L140).
 
 ```lean
 lemma covConjFermion_mem_kindGenerators (i : T.FermionSpecies) {n : ℕ}
@@ -138,7 +138,7 @@ lemma covConjFermion_mem_kindGenerators (i : T.FermionSpecies) {n : ℕ}
 
 ## B. The generators of a given kind and mass weight
 
-**`GaugeFieldData.weightedGenerators`**, a def, [line 154](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L154).
+**`GaugeFieldData.weightedGenerators`**, a def, [line 154](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L154).
 
 > The covariant generators of kind `k` and mass weight `w`. The field-strength tower
 > `∇_l F_μν` has weight `4 + 2 |l|`, and the tower of `n` covariant derivatives of a species of
@@ -148,7 +148,7 @@ lemma covConjFermion_mem_kindGenerators (i : T.FermionSpecies) {n : ℕ}
 noncomputable def weightedGenerators : FieldKind → ℕ → Set T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.covFieldStrength_mem_weightedGenerators`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L163).
+**`GaugeFieldData.covFieldStrength_mem_weightedGenerators`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L163).
 
 ```lean
 lemma covFieldStrength_mem_weightedGenerators (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3)
@@ -156,7 +156,7 @@ lemma covFieldStrength_mem_weightedGenerators (l : List (Fin 1 ⊕ Fin 3)) (μ �
     covFieldStrength T l μ ν φ ∈ T.weightedGenerators .gauge (4 + 2 * l.length)
 ```
 
-**`GaugeFieldData.covBoson_mem_weightedGenerators`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L169).
+**`GaugeFieldData.covBoson_mem_weightedGenerators`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L169).
 
 ```lean
 lemma covBoson_mem_weightedGenerators (j : T.BosonSpecies) {n : ℕ}
@@ -164,7 +164,7 @@ lemma covBoson_mem_weightedGenerators (j : T.BosonSpecies) {n : ℕ}
     covBoson T j l φ ∈ T.weightedGenerators .scalar ((T.boson j).massWeight + 2 * n)
 ```
 
-**`GaugeFieldData.covConjBoson_mem_weightedGenerators`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L175).
+**`GaugeFieldData.covConjBoson_mem_weightedGenerators`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L175).
 
 ```lean
 lemma covConjBoson_mem_weightedGenerators (j : T.BosonSpecies) {n : ℕ}
@@ -172,7 +172,7 @@ lemma covConjBoson_mem_weightedGenerators (j : T.BosonSpecies) {n : ℕ}
     covConjBoson T j l φ ∈ T.weightedGenerators .scalar ((T.boson j).massWeight + 2 * n)
 ```
 
-**`GaugeFieldData.covFermion_mem_weightedGenerators`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L181).
+**`GaugeFieldData.covFermion_mem_weightedGenerators`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L181).
 
 ```lean
 lemma covFermion_mem_weightedGenerators (i : T.FermionSpecies) {n : ℕ}
@@ -180,7 +180,7 @@ lemma covFermion_mem_weightedGenerators (i : T.FermionSpecies) {n : ℕ}
     covFermion T i l φ ∈ T.weightedGenerators .fermion ((T.fermion i).massWeight + 2 * n)
 ```
 
-**`GaugeFieldData.covConjFermion_mem_weightedGenerators`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L187).
+**`GaugeFieldData.covConjFermion_mem_weightedGenerators`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L187).
 
 ```lean
 lemma covConjFermion_mem_weightedGenerators (i : T.FermionSpecies) {n : ℕ}
@@ -190,7 +190,7 @@ lemma covConjFermion_mem_weightedGenerators (i : T.FermionSpecies) {n : ℕ}
 
 ### B.1. Case analysis
 
-**`GaugeFieldData.weightedGenerators_cases`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L202).
+**`GaugeFieldData.weightedGenerators_cases`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L202).
 
 > Case analysis on the covariant generators of a given kind and mass weight.
 
@@ -214,7 +214,7 @@ lemma weightedGenerators_cases {P : FieldKind → ℕ → T.LocalCovFieldAlgebra
     P k w b
 ```
 
-**`GaugeFieldData.mem_kindGenerators_of_mem_weightedGenerators`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L236).
+**`GaugeFieldData.mem_kindGenerators_of_mem_weightedGenerators`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L236).
 
 > A generator of kind `k` and some mass weight is a generator of kind `k`.
 
@@ -223,7 +223,7 @@ lemma mem_kindGenerators_of_mem_weightedGenerators {k : FieldKind} {w : ℕ}
     {b : T.LocalCovFieldAlgebra} (hb : b ∈ T.weightedGenerators k w) : b ∈ T.kindGenerators k
 ```
 
-**`GaugeFieldData.exists_mem_weightedGenerators`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L246).
+**`GaugeFieldData.exists_mem_weightedGenerators`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L246).
 
 > Every generator of kind `k` has a mass weight.
 
@@ -234,7 +234,7 @@ lemma exists_mem_weightedGenerators {k : FieldKind} {b : T.LocalCovFieldAlgebra}
 
 ### B.2. Bounds on the mass weights
 
-**`GaugeFieldData.four_le_of_mem_weightedGenerators_gauge`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L271).
+**`GaugeFieldData.four_le_of_mem_weightedGenerators_gauge`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L271).
 
 > A gauge generator has mass weight at least four.
 
@@ -243,7 +243,7 @@ lemma four_le_of_mem_weightedGenerators_gauge {w : ℕ} {b : T.LocalCovFieldAlge
     (hb : b ∈ T.weightedGenerators .gauge w) : 4 ≤ w
 ```
 
-**`GaugeFieldData.le_of_mem_weightedGenerators_scalar`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L280).
+**`GaugeFieldData.le_of_mem_weightedGenerators_scalar`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L280).
 
 > A scalar generator has mass weight at least any lower bound on the mass weights of the
 > bosonic species.
@@ -253,7 +253,7 @@ lemma le_of_mem_weightedGenerators_scalar {m w : ℕ} {b : T.LocalCovFieldAlgebr
     (hm : ∀ j, m ≤ (T.boson j).massWeight) (hb : b ∈ T.weightedGenerators .scalar w) : m ≤ w
 ```
 
-**`GaugeFieldData.le_of_mem_weightedGenerators_fermion`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L289).
+**`GaugeFieldData.le_of_mem_weightedGenerators_fermion`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L289).
 
 > A fermionic generator has mass weight at least any lower bound on the mass weights of the
 > fermionic species.
@@ -264,7 +264,7 @@ lemma le_of_mem_weightedGenerators_fermion {m w : ℕ} {b : T.LocalCovFieldAlgeb
     m ≤ w
 ```
 
-**`GaugeFieldData.HasPositiveMassWeights`**, a def, [line 299](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L299).
+**`GaugeFieldData.HasPositiveMassWeights`**, a def, [line 299](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L299).
 
 > Every species has positive mass weight.
 
@@ -272,7 +272,7 @@ lemma le_of_mem_weightedGenerators_fermion {m w : ℕ} {b : T.LocalCovFieldAlgeb
 def HasPositiveMassWeights : Prop
 ```
 
-**`GaugeFieldData.pos_of_mem_weightedGenerators`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L303).
+**`GaugeFieldData.pos_of_mem_weightedGenerators`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L303).
 
 > When every species has positive mass weight, so does every generator.
 
@@ -283,7 +283,7 @@ lemma pos_of_mem_weightedGenerators (hpos : T.HasPositiveMassWeights) {k : Field
 
 ## C. The actions on the generators
 
-**`GaugeFieldData.repJet_mem_weightedGenerators`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L318).
+**`GaugeFieldData.repJet_mem_weightedGenerators`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L318).
 
 > A jet carries a covariant generator to a generator of the same kind and mass weight.
 
@@ -293,7 +293,7 @@ lemma repJet_mem_weightedGenerators (U : G.gaugeJetGroup) {k : FieldKind} {w : �
     LocalCovFieldAlgebra.repJet T U b ∈ T.weightedGenerators k w
 ```
 
-**`GaugeFieldData.repLorentzGroup_mem_span_weightedGenerators`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L344).
+**`GaugeFieldData.repLorentzGroup_mem_span_weightedGenerators`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L344).
 
 > A Lorentz transformation carries a covariant generator to a combination of generators of
 > the same kind and mass weight.
@@ -307,7 +307,7 @@ lemma repLorentzGroup_mem_span_weightedGenerators (hGL : T.GaugeLorentzCompatibl
 
 ## D. Products of generators
 
-**`GaugeFieldData.weightedMonomials`**, a def, [line 390](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L390).
+**`GaugeFieldData.weightedMonomials`**, a def, [line 390](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L390).
 
 > The products of covariant generators with set of kinds `A` and total mass weight `w`. A
 > product `b₁ ⋯ bₘ` is recorded as the list of its factors, each with its kind `kᵢ` and mass
@@ -318,13 +318,13 @@ lemma repLorentzGroup_mem_span_weightedGenerators (hGL : T.GaugeLorentzCompatibl
 def weightedMonomials (A : Finset FieldKind) (w : ℕ) : Set T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.one_mem_weightedMonomials`**, a lemma, [line 396](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L396).
+**`GaugeFieldData.one_mem_weightedMonomials`**, a lemma, [line 396](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L396).
 
 ```lean
 lemma one_mem_weightedMonomials : (1 : T.LocalCovFieldAlgebra) ∈ T.weightedMonomials ∅ 0
 ```
 
-**`GaugeFieldData.mem_weightedMonomials_singleton`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L400).
+**`GaugeFieldData.mem_weightedMonomials_singleton`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L400).
 
 > A generator of kind `k` and mass weight `w` is a product with kinds `{k}` and weight `w`.
 
@@ -333,7 +333,7 @@ lemma mem_weightedMonomials_singleton {k : FieldKind} {w : ℕ} {b : T.LocalCovF
     (hb : b ∈ T.weightedGenerators k w) : b ∈ T.weightedMonomials {k} w
 ```
 
-**`GaugeFieldData.mul_mem_weightedMonomials`**, a lemma, [line 407](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L407).
+**`GaugeFieldData.mul_mem_weightedMonomials`**, a lemma, [line 407](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L407).
 
 > The product of two products of generators has the union of their sets of kinds and the
 > sum of their mass weights.
@@ -344,7 +344,7 @@ lemma mul_mem_weightedMonomials {A B : Finset FieldKind} {v w : ℕ}
     (hy : y ∈ T.weightedMonomials B w) : x * y ∈ T.weightedMonomials (A ∪ B) (v + w)
 ```
 
-**`GaugeFieldData.eq_one_of_mem_weightedMonomials_empty`**, a lemma, [line 418](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L418).
+**`GaugeFieldData.eq_one_of_mem_weightedMonomials_empty`**, a lemma, [line 418](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L418).
 
 > The only product of generators with no kinds is the empty product, of weight zero.
 
@@ -353,7 +353,7 @@ lemma eq_one_of_mem_weightedMonomials_empty {w : ℕ} {x : T.LocalCovFieldAlgebr
     (hx : x ∈ T.weightedMonomials ∅ w) : w = 0 ∧ x = 1
 ```
 
-**`GaugeFieldData.eq_one_of_mem_weightedMonomials_zero`**, a lemma, [line 427](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L427).
+**`GaugeFieldData.eq_one_of_mem_weightedMonomials_zero`**, a lemma, [line 427](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L427).
 
 > A product of generators all of whose weights are positive has weight zero only when it is
 > the empty product.
@@ -366,7 +366,7 @@ lemma eq_one_of_mem_weightedMonomials_zero (hpos : T.HasPositiveMassWeights)
 
 ### D.1. The products span the covariant field algebra
 
-**`GaugeFieldData.mem_span_weightedMonomials`**, a lemma, [line 446](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L446).
+**`GaugeFieldData.mem_span_weightedMonomials`**, a lemma, [line 446](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L446).
 
 > Every element of the covariant field algebra is a combination of products of generators.
 > This is the generation principle in the form used for the mass weights and the sectors.
@@ -378,7 +378,7 @@ lemma mem_span_weightedMonomials (x : T.LocalCovFieldAlgebra) :
 
 ### D.2. Maps preserving the products
 
-**`GaugeFieldData.map_list_prod_mem_span_weightedMonomials`**, a lemma, [line 496](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L496).
+**`GaugeFieldData.map_list_prod_mem_span_weightedMonomials`**, a lemma, [line 496](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L496).
 
 > A unital multiplicative linear map carrying every generator into the span of the generators
 > of the same kind and mass weight carries a product of generators into the span of the products
@@ -396,7 +396,7 @@ lemma map_list_prod_mem_span_weightedMonomials
       (T.weightedMonomials (L.map Prod.fst).toFinset (L.map fun p => p.2.1).sum)
 ```
 
-**`GaugeFieldData.map_mem_span_weightedMonomials`**, a lemma, [line 524](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L524).
+**`GaugeFieldData.map_mem_span_weightedMonomials`**, a lemma, [line 524](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L524).
 
 > A unital multiplicative linear map carrying every generator into the span of the generators
 > of the same kind and mass weight preserves the span of the products of any given kinds and
@@ -412,7 +412,7 @@ lemma map_mem_span_weightedMonomials {f : T.LocalCovFieldAlgebra →ₗ[ℂ] T.L
     f x ∈ Submodule.span ℂ (T.weightedMonomials A w)
 ```
 
-**`GaugeFieldData.repJet_mem_span_weightedMonomials`**, a lemma, [line 536](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L536).
+**`GaugeFieldData.repJet_mem_span_weightedMonomials`**, a lemma, [line 536](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L536).
 
 > The jet gauge group preserves the span of the products of any given kinds and weight.
 
@@ -422,18 +422,18 @@ lemma repJet_mem_span_weightedMonomials (U : G.gaugeJetGroup) {A : Finset FieldK
     LocalCovFieldAlgebra.repJet T U x ∈ Submodule.span ℂ (T.weightedMonomials A w)
 ```
 
-**`GaugeFieldData.repValue_mem_span_weightedMonomials`**, a lemma, [line 546](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L546).
+**`GaugeFieldData.repValue_mem_span_weightedMonomials`**, a lemma, [line 546](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L546).
 
 > The ordinary gauge group preserves the span of the products of any given kinds and
 > weight.
 
 ```lean
-lemma repValue_mem_span_weightedMonomials (g : G.group) {A : Finset FieldKind} {w : ℕ}
+lemma repValue_mem_span_weightedMonomials (g : G.toSubgroup) {A : Finset FieldKind} {w : ℕ}
     {x : T.LocalCovFieldAlgebra} (hx : x ∈ Submodule.span ℂ (T.weightedMonomials A w)) :
     LocalCovFieldAlgebra.repValue T g x ∈ Submodule.span ℂ (T.weightedMonomials A w)
 ```
 
-**`GaugeFieldData.repLorentzGroup_mem_span_weightedMonomials`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L552).
+**`GaugeFieldData.repLorentzGroup_mem_span_weightedMonomials`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L552).
 
 > The Lorentz group preserves the span of the products of any given kinds and weight.
 
@@ -448,7 +448,7 @@ lemma repLorentzGroup_mem_span_weightedMonomials (hGL : T.GaugeLorentzCompatible
 
 ### E.1. Commutation and anticommutation by kind
 
-**`GaugeFieldData.commute_of_mem_kindGenerators`**, a lemma, [line 570](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L570).
+**`GaugeFieldData.commute_of_mem_kindGenerators`**, a lemma, [line 570](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L570).
 
 > A gauge or scalar generator is central in the covariant field algebra.
 
@@ -458,7 +458,7 @@ lemma commute_of_mem_kindGenerators {k : FieldKind} (hk : k ≠ .fermion)
     Commute b x
 ```
 
-**`GaugeFieldData.anticomm_of_mem_kindGenerators_fermion`**, a lemma, [line 586](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L586).
+**`GaugeFieldData.anticomm_of_mem_kindGenerators_fermion`**, a lemma, [line 586](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L586).
 
 > Two fermionic generators anticommute.
 
@@ -468,7 +468,7 @@ lemma anticomm_of_mem_kindGenerators_fermion {a b : T.LocalCovFieldAlgebra}
     a * b = -(b * a)
 ```
 
-**`GaugeFieldData.anticomm_of_mem_span_kindGenerators_fermion`**, a lemma, [line 598](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L598).
+**`GaugeFieldData.anticomm_of_mem_span_kindGenerators_fermion`**, a lemma, [line 598](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L598).
 
 > Any two combinations of fermionic generators anticommute.
 
@@ -480,7 +480,7 @@ lemma anticomm_of_mem_span_kindGenerators_fermion {x y : T.LocalCovFieldAlgebra}
 
 ### E.2. The sign of an exchange from the mass weights
 
-**`GaugeFieldData.HasMassWeightParity`**, a def, [line 621](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L621).
+**`GaugeFieldData.HasMassWeightParity`**, a def, [line 621](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L621).
 
 > The mass weights of the species have the parity of their statistics, odd for the fermionic
 > species and even for the bosonic ones.
@@ -489,7 +489,7 @@ lemma anticomm_of_mem_span_kindGenerators_fermion {x y : T.LocalCovFieldAlgebra}
 def HasMassWeightParity : Prop
 ```
 
-**`GaugeFieldData.even_of_mem_weightedGenerators`**, a lemma, [line 625](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L625).
+**`GaugeFieldData.even_of_mem_weightedGenerators`**, a lemma, [line 625](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L625).
 
 > Under `HasMassWeightParity`, a gauge or scalar generator has even mass weight.
 
@@ -499,7 +499,7 @@ lemma even_of_mem_weightedGenerators (hpar : T.HasMassWeightParity) {k : FieldKi
     (hb : b ∈ T.weightedGenerators k w) : Even w
 ```
 
-**`GaugeFieldData.odd_of_mem_weightedGenerators_fermion`**, a lemma, [line 640](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L640).
+**`GaugeFieldData.odd_of_mem_weightedGenerators_fermion`**, a lemma, [line 640](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L640).
 
 > Under `HasMassWeightParity`, a fermionic generator has odd mass weight.
 
@@ -508,7 +508,7 @@ lemma odd_of_mem_weightedGenerators_fermion (hpar : T.HasMassWeightParity) {w : 
     {b : T.LocalCovFieldAlgebra} (hb : b ∈ T.weightedGenerators .fermion w) : Odd w
 ```
 
-**`GaugeFieldData.mul_eq_smul_mul_of_mem_weightedGenerators`**, a lemma, [line 648](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L648).
+**`GaugeFieldData.mul_eq_smul_mul_of_mem_weightedGenerators`**, a lemma, [line 648](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L648).
 
 > Under `HasMassWeightParity`, two generators of mass weights `v` and `w` exchange up to the
 > sign `(-1) ^ (v * w)`, which is `-1` exactly when both are fermionic.
@@ -520,7 +520,7 @@ lemma mul_eq_smul_mul_of_mem_weightedGenerators (hpar : T.HasMassWeightParity)
     b * b' = ((-1 : ℂ) ^ (v * w)) • (b' * b)
 ```
 
-**`GaugeFieldData.mul_list_prod_eq_smul`**, a lemma, [line 668](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L668).
+**`GaugeFieldData.mul_list_prod_eq_smul`**, a lemma, [line 668](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L668).
 
 > Under `HasMassWeightParity`, a generator of mass weight `v` moves past a product of
 > generators of weight `w` up to the sign `(-1) ^ (v * w)`.
@@ -534,7 +534,7 @@ lemma mul_list_prod_eq_smul (hpar : T.HasMassWeightParity) {k : FieldKind} {v : 
       = ((-1 : ℂ) ^ (v * (L.map fun p => p.2.1).sum)) • ((L.map fun p => p.2.2).prod * b)
 ```
 
-**`GaugeFieldData.mul_eq_smul_mul_of_mem_weightedMonomials`**, a lemma, [line 692](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L692).
+**`GaugeFieldData.mul_eq_smul_mul_of_mem_weightedMonomials`**, a lemma, [line 692](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L692).
 
 > Under `HasMassWeightParity`, two products of generators of mass weights `v` and `w`
 > exchange up to the sign `(-1) ^ (v * w)`.
@@ -546,7 +546,7 @@ lemma mul_eq_smul_mul_of_mem_weightedMonomials (hpar : T.HasMassWeightParity)
     x * y = ((-1 : ℂ) ^ (v * w)) • (y * x)
 ```
 
-**`GaugeFieldData.mul_eq_smul_mul_of_mem_span_weightedMonomials`**, a lemma, [line 722](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L722).
+**`GaugeFieldData.mul_eq_smul_mul_of_mem_span_weightedMonomials`**, a lemma, [line 722](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean#L722).
 
 > Under `HasMassWeightParity`, combinations of products of generators of mass weights `v`
 > and `w` exchange up to the sign `(-1) ^ (v * w)`. The fermion parity is the parity of the
@@ -566,4 +566,4 @@ lemma mul_eq_smul_mul_of_mem_span_weightedMonomials (hpar : T.HasMassWeightParit
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Generators.lean)

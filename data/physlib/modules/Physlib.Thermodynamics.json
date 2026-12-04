@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/Thermodynamics/Basic.lean",
@@ -44,6 +44,14 @@
      "line": 75,
      "doc": "Adiabatic relation in product form:\nIf S(Ua,Va,N) = S(Ub,Vb,N) with N fixed,\nthen (Ua/Ub)^c * (Va/Vb) = 1.",
      "statement": "theorem adiabatic_relation_UaUbVaVb\n    {s0 U0 V0 N0 c R : ℝ}\n    {Ua Ub Va Vb N : ℝ}\n    (hUa : 0 < Ua) (hUb : 0 < Ub)\n    (hVa : 0 < Va) (hVb : 0 < Vb)\n    (hN : 0 < N)\n    (hU0 : 0 < U0) (hV0 : 0 < V0)\n    (hR : 0 < R)\n    (hS :\n      entropy c R s0 U0 V0 N0 Ua Va N =\n      entropy c R s0 U0 V0 N0 Ub Vb N) :\n    (Real.rpow (Ua / Ub) c) * (Va / Vb) = 1",
+     "sorry": false
+    },
+    {
+     "name": "adiabatic_relation_Ua_mul_Va_eq_Ub_mul_Vb",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "Adiabatic relation in conserved form:\nIf S(Ua,Va,N) = S(Ub,Vb,N) with N fixed,\nthen Ua^c * Va = Ub^c * Vb, that is `U ^ c * V` is constant along an adiabat.",
+     "statement": "lemma adiabatic_relation_Ua_mul_Va_eq_Ub_mul_Vb\n    {s0 U0 V0 N0 c R : ℝ}\n    {Ua Ub Va Vb N : ℝ}\n    (hUa : 0 < Ua) (hUb : 0 < Ub)\n    (hVa : 0 < Va) (hVb : 0 < Vb)\n    (hN : 0 < N)\n    (hU0 : 0 < U0) (hV0 : 0 < V0)\n    (hR : 0 < R)\n    (hS :\n      entropy c R s0 U0 V0 N0 Ua Va N =\n      entropy c R s0 U0 V0 N0 Ub Vb N) :\n    Ua ^ c * Va = Ub ^ c * Vb",
      "sorry": false
     }
    ],

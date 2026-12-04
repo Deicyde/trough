@@ -1,7 +1,7 @@
 {
  "repo": "leanprover-community/physlib",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
- "date": "2026-11-26T15:16:14Z",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "date": "2026-12-04T05:47:57Z",
  "toolchain": "v4.36.0",
  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
  "mathlib_version": "v4.36.0",
@@ -91,7 +91,10 @@
    "MicroHamiltonian.β_eq_deriv_S_U",
    "adiabatic_relation_log",
    "adiabatic_relation_UaUbVaVb",
-   "UnitSystem.ext"
+   "UnitSystem.ext",
+   "ProbabilisticTheory.State.robertson_det",
+   "ProbabilisticTheory.State.robertson_schrodinger",
+   "ProbabilisticTheory.State.robertson"
   ],
   "QuantumInfo": [
    "CPTPMap.emulates_self",
@@ -523,20 +526,20 @@
   ]
  },
  "counts": {
-  "declarations_Physlib": 11090,
-  "declarations_PhyslibAlpha": 13847,
+  "declarations_Physlib": 11441,
+  "declarations_PhyslibAlpha": 13916,
   "declarations_QuantumInfo": 2117,
-  "documented_Physlib": 5652,
-  "documented_PhyslibAlpha": 10398,
+  "documented_Physlib": 5964,
+  "documented_PhyslibAlpha": 10465,
   "documented_QuantumInfo": 903,
-  "files_Physlib": 705,
-  "files_PhyslibAlpha": 849,
+  "files_Physlib": 752,
+  "files_PhyslibAlpha": 856,
   "files_QuantumInfo": 81,
-  "instances_Physlib": 484,
-  "instances_PhyslibAlpha": 278,
+  "instances_Physlib": 497,
+  "instances_PhyslibAlpha": 277,
   "instances_QuantumInfo": 94,
   "private_Physlib": 124,
-  "private_PhyslibAlpha": 221,
+  "private_PhyslibAlpha": 234,
   "private_QuantumInfo": 354
  }
 }

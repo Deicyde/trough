@@ -8,7 +8,7 @@ proof: formalized
 
 # Families of adjoint components and their invariants
 
-The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.Invariants.Adjoint`, [PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean): 33 declarations, 33 with a docstring; 1 private, not shown.
+The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.Invariants.Adjoint`, [PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean): 33 declarations, 33 with a docstring; 1 private, not shown.
 
 > Families of components with colour or isospin adjoint indices, and the trace contraction their
 > invariants reduce to.
@@ -54,7 +54,7 @@ The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.Invariants.Adjoint`,
 > The Gell-Mann and Pauli matrices are the generalized Gell-Mann matrices up to a relabelling, so
 > the Standard Model adjoint matrices are the matrices of the adjoint action.
 
-**`StandardModel.su3LabelFun`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L82).
+**`StandardModel.su3LabelFun`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L82).
 
 > The labels of the Gell-Mann matrices of `su(3)` as generalized Gell-Mann labels. They are the
 > symmetric and antisymmetric matrices of the planes `(0, 1)`, `(0, 2)` and `(1, 2)`, and the two
@@ -64,7 +64,7 @@ The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.Invariants.Adjoint`,
 def su3LabelFun : Fin 8 → GellMann.Index 3
 ```
 
-**`StandardModel.su3Label`**, a def, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L93).
+**`StandardModel.su3Label`**, a def, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L93).
 
 > The relabelling of the Gell-Mann matrices of `su(3)` by generalized Gell-Mann labels.
 
@@ -72,7 +72,7 @@ def su3LabelFun : Fin 8 → GellMann.Index 3
 noncomputable def su3Label : Fin 8 ≃ GellMann.Index 3
 ```
 
-**`StandardModel.su2LabelFun`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L97).
+**`StandardModel.su2LabelFun`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L97).
 
 > The labels of the Pauli matrices of `su(2)` as generalized Gell-Mann labels.
 
@@ -80,7 +80,7 @@ noncomputable def su3Label : Fin 8 ≃ GellMann.Index 3
 def su2LabelFun : Fin 3 → GellMann.Index 2
 ```
 
-**`StandardModel.su2Label`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L103).
+**`StandardModel.su2Label`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L103).
 
 > The relabelling of the Pauli matrices of `su(2)` by generalized Gell-Mann labels.
 
@@ -88,7 +88,7 @@ def su2LabelFun : Fin 3 → GellMann.Index 2
 noncomputable def su2Label : Fin 3 ≃ GellMann.Index 2
 ```
 
-**`StandardModel.su3Label_apply`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L108).
+**`StandardModel.su3Label_apply`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L108).
 
 > The relabelling of the Gell-Mann matrices is `su3LabelFun`.
 
@@ -96,7 +96,7 @@ noncomputable def su2Label : Fin 3 ≃ GellMann.Index 2
 lemma su3Label_apply (a : Fin 8) : su3Label a = su3LabelFun a
 ```
 
-**`StandardModel.su2Label_apply`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L112).
+**`StandardModel.su2Label_apply`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L112).
 
 > The relabelling of the Pauli matrices is `su2LabelFun`.
 
@@ -104,7 +104,7 @@ lemma su3Label_apply (a : Fin 8) : su3Label a = su3LabelFun a
 lemma su2Label_apply (i : Fin 3) : su2Label i = su2LabelFun i
 ```
 
-**`StandardModel.gellMannMatrix_eq_matrix`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L115).
+**`StandardModel.gellMannMatrix_eq_matrix`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L115).
 
 > The Gell-Mann matrices of `su(3)` are the generalized Gell-Mann matrices.
 
@@ -113,7 +113,7 @@ lemma gellMannMatrix_eq_matrix (a : Fin 8) :
     gellMannMatrix a = GellMann.matrix (su3Label a)
 ```
 
-**`StandardModel.pauliMatrix_inr_eq_matrix`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L128).
+**`StandardModel.pauliMatrix_inr_eq_matrix`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L128).
 
 > The Pauli matrices are the generalized Gell-Mann matrices of `su(2)`.
 
@@ -122,7 +122,7 @@ lemma pauliMatrix_inr_eq_matrix (i : Fin 3) :
     pauliMatrix (Sum.inr i) = GellMann.matrix (su2Label i)
 ```
 
-**`StandardModel.su3AdjointMatrix_eq_adjMatrix`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L146).
+**`StandardModel.su3AdjointMatrix_eq_adjMatrix`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L146).
 
 > The adjoint matrix of `SU(3)` is the matrix of the adjoint action in the Gell-Mann
 > basis.
@@ -132,7 +132,7 @@ lemma su3AdjointMatrix_eq_adjMatrix (U : SU 3) (a b : Fin 8) :
     ((su3AdjointMatrix U a b : ℝ) : ℂ) = adjMatrix U (su3Label a) (su3Label b)
 ```
 
-**`StandardModel.su2AdjointMatrix_eq_adjMatrix`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L153).
+**`StandardModel.su2AdjointMatrix_eq_adjMatrix`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L153).
 
 > The adjoint matrix of `SU(2)` is the matrix of the adjoint action in the Pauli basis.
 
@@ -146,7 +146,7 @@ lemma su2AdjointMatrix_eq_adjMatrix (U : SU 2) (i j : Fin 3) :
 > A family indexed by the Standard Model labels of the adjoint index and moved by the Standard Model
 > adjoint matrices is, after relabelling, a family moved by the matrices of the adjoint action.
 
-**`StandardModel.relabelAdjIdx`**, a def, [line 175](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L175).
+**`StandardModel.relabelAdjIdx`**, a def, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L175).
 
 > The component indices of a tensor with one adjoint index of `SU(N)`, as a label in `ι`
 > through the relabelling `e` of the Gell-Mann labels.
@@ -155,7 +155,7 @@ lemma su2AdjointMatrix_eq_adjMatrix (U : SU 2) (i j : Fin 3) :
 noncomputable def relabelAdjIdx : ComponentIdx (S := suTensor N) ![.adj] ≃ ι
 ```
 
-**`StandardModel.relabelAdjPairIdx`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L180).
+**`StandardModel.relabelAdjPairIdx`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L180).
 
 > The component indices of a tensor with two adjoint indices of `SU(N)`, as a pair of labels in
 > `ι` through the relabelling `e` of the Gell-Mann labels.
@@ -164,7 +164,7 @@ noncomputable def relabelAdjIdx : ComponentIdx (S := suTensor N) ![.adj] ≃ ι
 noncomputable def relabelAdjPairIdx : ComponentIdx (S := suTensor N) ![.adj, .adj] ≃ (Fin 2 → ι)
 ```
 
-**`StandardModel.liftComponents_relabelAdj_smul_of_law`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L188).
+**`StandardModel.liftComponents_relabelAdj_smul_of_law`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L188).
 
 > A linear map moving a family with one adjoint label by the Standard Model adjoint matrix of
 > `U` intertwines the map of the relabelled family with the action of `U`.
@@ -175,7 +175,7 @@ lemma liftComponents_relabelAdj_smul_of_law (T : ι → B) {f : B →ₗ[ℂ] B}
     f (liftComponents (T ∘ relabelAdjIdx e) t) = liftComponents (T ∘ relabelAdjIdx e) (U • t)
 ```
 
-**`StandardModel.liftComponents_relabelAdjPair_smul_of_law`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L198).
+**`StandardModel.liftComponents_relabelAdjPair_smul_of_law`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L198).
 
 > A linear map moving a family with two adjoint labels by the Standard Model adjoint matrix of
 > `U` on each label intertwines the map of the relabelled family with the action of `U`.
@@ -188,7 +188,7 @@ lemma liftComponents_relabelAdjPair_smul_of_law (T : (Fin 2 → ι) → B) {f : 
       = liftComponents (T ∘ relabelAdjPairIdx e) (U • t)
 ```
 
-**`StandardModel.liftComponents_relabelAdjPair_two_smul_adjUnitTensor`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L210).
+**`StandardModel.liftComponents_relabelAdjPair_two_smul_adjUnitTensor`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L210).
 
 > The map of the relabelled family sends twice the unit tensor to the trace contraction.
 
@@ -202,7 +202,7 @@ lemma liftComponents_relabelAdjPair_two_smul_adjUnitTensor (T : (Fin 2 → ι) �
 > A family with one colour adjoint index has no invariant, and one with two has the trace
 > contraction alone.
 
-**`StandardModel.ColourAdj.of_law`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L238).
+**`StandardModel.ColourAdj.of_law`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L238).
 
 > A family `T^a` with one `su(3)` adjoint index: when every colour rotation `U` moves its
 > members by the adjoint matrix of `U`, the summed index first, the map of the relabelled family
@@ -215,7 +215,7 @@ lemma of_law (hT : ∀ (U : SU 3) (l : Fin 8),
       (liftComponents (T ∘ relabelAdjIdx su3Label))
 ```
 
-**`StandardModel.ColourAdj.isStableUnder_span`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L246).
+**`StandardModel.ColourAdj.isStableUnder_span`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L246).
 
 > The span of the components is stable under the colour factor.
 
@@ -227,7 +227,7 @@ lemma isStableUnder_span
       (Submodule.span ℂ (Set.range T))
 ```
 
-**`StandardModel.ColourAdj.reducesInvariantsTo_bot`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L256).
+**`StandardModel.ColourAdj.reducesInvariantsTo_bot`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L256).
 
 > A colour invariant of the span of the components joined with a stable submodule lies in
 > that submodule. An adjoint index contributes nothing to the invariants.
@@ -240,7 +240,7 @@ lemma reducesInvariantsTo_bot
       (Submodule.span ℂ (Set.range T)) ⊥
 ```
 
-**`StandardModel.ColourAdjAdj.of_law`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L274).
+**`StandardModel.ColourAdjAdj.of_law`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L274).
 
 > A family `T^{ab}` with two `su(3)` adjoint indices: when every colour rotation `U` moves its
 > members by one factor of the adjoint matrix of `U` per index, the summed index first, the map
@@ -254,7 +254,7 @@ lemma of_law (hT : ∀ (U : SU 3) (l : Fin 2 → Fin 8), repGauge (U, 1, 1) (T l
       (liftComponents (T ∘ relabelAdjPairIdx su3Label))
 ```
 
-**`StandardModel.ColourAdjAdj.traceContraction`**, a def, [line 282](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L282).
+**`StandardModel.ColourAdjAdj.traceContraction`**, a def, [line 282](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L282).
 
 > The trace contraction `∑ a, T ![a, a]` of the two adjoint indices.
 
@@ -262,7 +262,7 @@ lemma of_law (hT : ∀ (U : SU 3) (l : Fin 2 → Fin 8), repGauge (U, 1, 1) (T l
 def traceContraction (T : (Fin 2 → Fin 8) → B) : B
 ```
 
-**`StandardModel.ColourAdjAdj.map_traceContraction`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L286).
+**`StandardModel.ColourAdjAdj.map_traceContraction`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L286).
 
 > Any map moving the components by the adjoint matrix of an element of `SU(3)` fixes the
 > trace contraction.
@@ -273,7 +273,7 @@ lemma map_traceContraction {U : SU 3} {f : B →ₗ[ℂ] B} (hf : ∀ l : Fin 2 
     f (traceContraction T) = traceContraction T
 ```
 
-**`StandardModel.ColourAdjAdj.isStableUnder_span`**, a lemma, [line 294](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L294).
+**`StandardModel.ColourAdjAdj.isStableUnder_span`**, a lemma, [line 294](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L294).
 
 > The span of the components is stable under the colour factor.
 
@@ -285,7 +285,7 @@ lemma isStableUnder_span
       (Submodule.span ℂ (Set.range T))
 ```
 
-**`StandardModel.ColourAdjAdj.reducesInvariantsTo_span_traceContraction`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L304).
+**`StandardModel.ColourAdjAdj.reducesInvariantsTo_span_traceContraction`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L304).
 
 > The colour invariants of the span of the components reduce to the line through the trace
 > contraction.
@@ -302,7 +302,7 @@ lemma reducesInvariantsTo_span_traceContraction
 
 > The isospin twins of the families of section C.
 
-**`StandardModel.IsospinAdj.of_law`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L331).
+**`StandardModel.IsospinAdj.of_law`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L331).
 
 > A family `T^a` with one `su(2)` adjoint index: when every isospin rotation `U` moves its
 > members by the adjoint matrix of `U`, the summed index first, the map of the relabelled family
@@ -315,7 +315,7 @@ lemma of_law (hT : ∀ (U : SU 2) (l : Fin 3),
       (liftComponents (T ∘ relabelAdjIdx su2Label))
 ```
 
-**`StandardModel.IsospinAdj.isStableUnder_span`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L339).
+**`StandardModel.IsospinAdj.isStableUnder_span`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L339).
 
 > The span of the components is stable under the isospin factor.
 
@@ -327,7 +327,7 @@ lemma isStableUnder_span
       (Submodule.span ℂ (Set.range T))
 ```
 
-**`StandardModel.IsospinAdj.reducesInvariantsTo_bot`**, a lemma, [line 349](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L349).
+**`StandardModel.IsospinAdj.reducesInvariantsTo_bot`**, a lemma, [line 349](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L349).
 
 > An isospin invariant of the span of the components joined with a stable submodule lies in
 > that submodule. An adjoint index contributes nothing to the invariants.
@@ -340,7 +340,7 @@ lemma reducesInvariantsTo_bot
       (Submodule.span ℂ (Set.range T)) ⊥
 ```
 
-**`StandardModel.IsospinAdjAdj.of_law`**, a lemma, [line 367](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L367).
+**`StandardModel.IsospinAdjAdj.of_law`**, a lemma, [line 367](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L367).
 
 > A family `T^{ab}` with two `su(2)` adjoint indices: when every isospin rotation `U` moves its
 > members by one factor of the adjoint matrix of `U` per index, the summed index first, the map
@@ -354,7 +354,7 @@ lemma of_law (hT : ∀ (U : SU 2) (l : Fin 2 → Fin 3), repGauge (1, U, 1) (T l
       (liftComponents (T ∘ relabelAdjPairIdx su2Label))
 ```
 
-**`StandardModel.IsospinAdjAdj.traceContraction`**, a def, [line 375](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L375).
+**`StandardModel.IsospinAdjAdj.traceContraction`**, a def, [line 375](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L375).
 
 > The trace contraction `∑ a, T ![a, a]` of the two adjoint indices.
 
@@ -362,7 +362,7 @@ lemma of_law (hT : ∀ (U : SU 2) (l : Fin 2 → Fin 3), repGauge (1, U, 1) (T l
 def traceContraction (T : (Fin 2 → Fin 3) → B) : B
 ```
 
-**`StandardModel.IsospinAdjAdj.map_traceContraction`**, a lemma, [line 379](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L379).
+**`StandardModel.IsospinAdjAdj.map_traceContraction`**, a lemma, [line 379](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L379).
 
 > Any map moving the components by the adjoint matrix of an element of `SU(2)` fixes the
 > trace contraction.
@@ -373,7 +373,7 @@ lemma map_traceContraction {U : SU 2} {f : B →ₗ[ℂ] B} (hf : ∀ l : Fin 2 
     f (traceContraction T) = traceContraction T
 ```
 
-**`StandardModel.IsospinAdjAdj.isStableUnder_span`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L387).
+**`StandardModel.IsospinAdjAdj.isStableUnder_span`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L387).
 
 > The span of the components is stable under the isospin factor.
 
@@ -385,7 +385,7 @@ lemma isStableUnder_span
       (Submodule.span ℂ (Set.range T))
 ```
 
-**`StandardModel.IsospinAdjAdj.reducesInvariantsTo_span_traceContraction`**, a lemma, [line 397](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L397).
+**`StandardModel.IsospinAdjAdj.reducesInvariantsTo_span_traceContraction`**, a lemma, [line 397](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L397).
 
 > The isospin invariants of the span of the components reduce to the line through the trace
 > contraction.
@@ -406,7 +406,7 @@ lemma reducesInvariantsTo_span_traceContraction
 > to say not at all, so its law is stated directly as `∀ l, f (T l) = T l`. The trace contraction
 > is the one component of the family, and every map fixing the components fixes it.
 
-**`StandardModel.HyperchargeAdjAdj.traceContraction`**, a def, [line 425](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L425).
+**`StandardModel.HyperchargeAdjAdj.traceContraction`**, a def, [line 425](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L425).
 
 > The trace contraction: the Kronecker contraction of the two `u(1)` indices, which is the one
 > component of the family.
@@ -415,7 +415,7 @@ lemma reducesInvariantsTo_span_traceContraction
 def traceContraction (T : (Fin 2 → Fin 1) → B) : B
 ```
 
-**`StandardModel.HyperchargeAdjAdj.map_traceContraction`**, a lemma, [line 428](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L428).
+**`StandardModel.HyperchargeAdjAdj.map_traceContraction`**, a lemma, [line 428](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean#L428).
 
 > Any map fixing the components fixes the trace contraction.
 
@@ -433,4 +433,4 @@ lemma map_traceContraction {T : (Fin 2 → Fin 1) → B} {f : B →ₗ[ℂ] B}
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean)
+- [PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants/Adjoint.lean)

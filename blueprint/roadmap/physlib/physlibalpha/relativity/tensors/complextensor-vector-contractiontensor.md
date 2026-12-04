@@ -8,7 +8,7 @@ proof: formalized
 
 # The contraction tensors of four four-vector indices
 
-The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.ContractionTensor`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean): 24 declarations, 24 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.ContractionTensor`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean): 24 declarations, 24 with a docstring.
 
 > The Lorentz invariants of four four-vector indices are spanned by the three pairings of the
 > metric and the Levi-Civita symbol.
@@ -83,7 +83,7 @@ The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.ContractionTens
 > `contractionCoeff` holds the four coefficient tensors and `contractionTensor` the four tensors
 > with those coefficients, in that order.
 
-**`Lorentz.RankFour.contractionCoeff`**, a def, [line 118](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L118).
+**`Lorentz.RankFour.contractionCoeff`**, a def, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L118).
 
 > The four coefficient tensors, the three metric pairings, then the Levi-Civita symbol.
 
@@ -91,7 +91,7 @@ The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.ContractionTens
 def contractionCoeff : Fin 4 → (Fin 4 → Fin 1 ⊕ Fin 3) → ℤ
 ```
 
-**`Lorentz.RankFour.contractionTensor`**, a def, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L126).
+**`Lorentz.RankFour.contractionTensor`**, a def, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L126).
 
 > The four invariant tensors with four contravariant indices, `η_{μν} η_{ρσ}`,
 > `η_{μρ} η_{νσ}`, `η_{μσ} η_{νρ}` and `ε_{μνρσ}`.
@@ -100,7 +100,7 @@ def contractionCoeff : Fin 4 → (Fin 4 → Fin 1 ⊕ Fin 3) → ℤ
 noncomputable def contractionTensor (i : Fin 4) : ℂT(fun _ : Fin 4 => Color.up)
 ```
 
-**`Lorentz.RankFour.liftComponents_contractionTensor`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L131).
+**`Lorentz.RankFour.liftComponents_contractionTensor`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L131).
 
 > `liftComponents T` sends each invariant tensor to the contraction of `T` with its
 > coefficients.
@@ -121,7 +121,7 @@ lemma liftComponents_contractionTensor (T : (Fin 4 → Fin 1 ⊕ Fin 3) → B) (
 > and `det Λ = 1` here: the only use of the determinant, and the reason there are four invariants
 > and not three, a reflection having `det = -1`. `sum_pi_four` is bookkeeping.
 
-**`Lorentz.RankFour.sum_pi_four`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L150).
+**`Lorentz.RankFour.sum_pi_four`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L150).
 
 > A sum over index vectors is a fourfold sum over directions.
 
@@ -132,7 +132,7 @@ lemma sum_pi_four {M : Type*} [AddCommMonoid M] (F : (Fin 4 → Fin 1 ⊕ Fin 3)
         ∑ w : Fin 1 ⊕ Fin 3, F ![x, y, z, w]
 ```
 
-**`Lorentz.RankFour.act_outerPair`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L169).
+**`Lorentz.RankFour.act_outerPair`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L169).
 
 > The pairing of slots `(0,1)` and `(2,3)` is fixed, by two copies of
 > `LorentzGroup.sum_minkowskiMatrixZ_mul`.
@@ -143,7 +143,7 @@ lemma act_outerPair (Λ : LorentzGroup 3) (a : Fin 4 → Fin 1 ⊕ Fin 3) :
       = ((minkowskiMatrixZ (a 0) (a 1) * minkowskiMatrixZ (a 2) (a 3) : ℤ) : ℂ)
 ```
 
-**`Lorentz.RankFour.act_outerPair_comp`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L191).
+**`Lorentz.RankFour.act_outerPair_comp`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L191).
 
 > The same for the slots permuted by `σ`, by renaming the summation variable.
 
@@ -156,7 +156,7 @@ lemma act_outerPair_comp (σ : Equiv.Perm (Fin 4)) (Λ : LorentzGroup 3)
         * minkowskiMatrixZ (a (σ 2)) (a (σ 3)) : ℤ) : ℂ)
 ```
 
-**`Lorentz.RankFour.act_leviCivitaSymbol`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L207).
+**`Lorentz.RankFour.act_leviCivitaSymbol`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L207).
 
 > The symbol is fixed by a Lorentz matrix of determinant `1`; in general it picks up `det Λ`,
 > by `sum_leviCivitaSymbol_mul_prod`.
@@ -167,7 +167,7 @@ lemma act_leviCivitaSymbol (Λ : LorentzGroup 3) (hΛ : Λ.1.det = 1) (a : Fin 4
       = ((leviCivitaSymbol fun μ => a (finSumFinEquiv μ) : ℤ) : ℂ)
 ```
 
-**`Lorentz.RankFour.isInvariantCoeff_contractionCoeff`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L223).
+**`Lorentz.RankFour.isInvariantCoeff_contractionCoeff`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L223).
 
 > The four coefficient tensors are invariant.
 
@@ -178,7 +178,7 @@ lemma isInvariantCoeff_contractionCoeff (i : Fin 4) :
 
 ## E. The four tensors are Lorentz invariant
 
-**`Lorentz.RankFour.contractionTensor_invariant`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L242).
+**`Lorentz.RankFour.contractionTensor_invariant`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L242).
 
 > Each of the four tensors is Lorentz invariant, its coefficient tensor being invariant.
 
@@ -196,7 +196,7 @@ lemma contractionTensor_invariant (i : Fin 4) (g : SL(2,ℂ)) :
 > span. Neither equivariance of `f` nor any structure on `B` beyond a complex module is used; the
 > two remaining images may still be dependent or zero.
 
-**`Lorentz.RankFour.isReindexing_swap_two_three`**, a lemma, [line 265](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L265).
+**`Lorentz.RankFour.isReindexing_swap_two_three`**, a lemma, [line 265](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L265).
 
 > Exchanging the last two of four contravariant slots is a reindexing.
 
@@ -206,7 +206,7 @@ lemma isReindexing_swap_two_three :
       ⇑(Equiv.swap (2 : Fin 4) 3)
 ```
 
-**`Lorentz.RankFour.permT_swap_two_three_contractionTensor_zero`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L271).
+**`Lorentz.RankFour.permT_swap_two_three_contractionTensor_zero`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L271).
 
 > `η_{μν} η_{ρσ}` is unchanged by exchanging its last two slots.
 
@@ -215,7 +215,7 @@ lemma permT_swap_two_three_contractionTensor_zero :
     Tensor.permT _ isReindexing_swap_two_three (contractionTensor 0) = contractionTensor 0
 ```
 
-**`Lorentz.RankFour.permT_swap_two_three_contractionTensor_one`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L278).
+**`Lorentz.RankFour.permT_swap_two_three_contractionTensor_one`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L278).
 
 > Exchanging the last two slots of `η_{μρ} η_{νσ}` gives `η_{μσ} η_{νρ}`.
 
@@ -224,7 +224,7 @@ lemma permT_swap_two_three_contractionTensor_one :
     Tensor.permT _ isReindexing_swap_two_three (contractionTensor 1) = contractionTensor 2
 ```
 
-**`Lorentz.RankFour.apply_contractionTensor_zero_of_antisymm`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L287).
+**`Lorentz.RankFour.apply_contractionTensor_zero_of_antisymm`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L287).
 
 > A map antisymmetric in the last two slots sends `η_{μν} η_{ρσ}` to zero.
 
@@ -234,7 +234,7 @@ lemma apply_contractionTensor_zero_of_antisymm
     f (contractionTensor 0) = 0
 ```
 
-**`Lorentz.RankFour.apply_contractionTensor_two_of_antisymm`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L300).
+**`Lorentz.RankFour.apply_contractionTensor_two_of_antisymm`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L300).
 
 > A map antisymmetric in the last two slots sends `η_{μσ} η_{νρ}` to minus the image of
 > `η_{μρ} η_{νσ}`.
@@ -245,7 +245,7 @@ lemma apply_contractionTensor_two_of_antisymm
     f (contractionTensor 2) = -f (contractionTensor 1)
 ```
 
-**`Lorentz.RankFour.span_range_contractionTensor_of_antisymm`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L309).
+**`Lorentz.RankFour.span_range_contractionTensor_of_antisymm`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L309).
 
 > For a map antisymmetric in the last two slots, the images of the four invariant tensors
 > span the same as the images of `η_{μρ} η_{νσ}` and `ε_{μνρσ}`.
@@ -265,7 +265,7 @@ lemma span_range_contractionTensor_of_antisymm
 > its last two slots it sends `η_{μρ} η_{νσ}` to zero as well: in both a symmetric pair of slots
 > is contracted against an antisymmetric one. As in F nothing beyond a complex module is used.
 
-**`Lorentz.RankFour.isReindexing_swap_zero_one`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L342).
+**`Lorentz.RankFour.isReindexing_swap_zero_one`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L342).
 
 > Exchanging the first two of four contravariant slots is a reindexing.
 
@@ -275,7 +275,7 @@ lemma isReindexing_swap_zero_one :
       ⇑(Equiv.swap (0 : Fin 4) 1)
 ```
 
-**`Lorentz.RankFour.permT_swap_zero_one_contractionTensor_one`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L348).
+**`Lorentz.RankFour.permT_swap_zero_one_contractionTensor_one`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L348).
 
 > Exchanging the first two slots of `η_{μρ} η_{νσ}` gives `η_{μσ} η_{νρ}`.
 
@@ -284,7 +284,7 @@ lemma permT_swap_zero_one_contractionTensor_one :
     Tensor.permT _ isReindexing_swap_zero_one (contractionTensor 1) = contractionTensor 2
 ```
 
-**`Lorentz.RankFour.permT_swap_zero_one_contractionTensor_three`**, a lemma, [line 355](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L355).
+**`Lorentz.RankFour.permT_swap_zero_one_contractionTensor_three`**, a lemma, [line 355](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L355).
 
 > Exchanging the first two slots negates `ε_{μνρσ}`.
 
@@ -293,7 +293,7 @@ lemma permT_swap_zero_one_contractionTensor_three :
     Tensor.permT _ isReindexing_swap_zero_one (contractionTensor 3) = -contractionTensor 3
 ```
 
-**`Lorentz.RankFour.apply_contractionTensor_one_of_symm_of_antisymm`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L370).
+**`Lorentz.RankFour.apply_contractionTensor_one_of_symm_of_antisymm`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L370).
 
 > A map symmetric in the first two slots and antisymmetric in the last two sends
 > `η_{μρ} η_{νσ}` to zero.
@@ -305,7 +305,7 @@ lemma apply_contractionTensor_one_of_symm_of_antisymm
     f (contractionTensor 1) = 0
 ```
 
-**`Lorentz.RankFour.apply_contractionTensor_three_of_symm`**, a lemma, [line 383](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L383).
+**`Lorentz.RankFour.apply_contractionTensor_three_of_symm`**, a lemma, [line 383](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L383).
 
 > A map symmetric in the first two slots sends `ε_{μνρσ}` to zero.
 
@@ -321,7 +321,7 @@ lemma apply_contractionTensor_three_of_symm
 > nonzero, so the four coefficient tensors, and with them the four tensors, are linearly
 > independent.
 
-**`Lorentz.RankFour.linearIndependent_contractionCoeff`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L405).
+**`Lorentz.RankFour.linearIndependent_contractionCoeff`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L405).
 
 > The four coefficient tensors are linearly independent.
 
@@ -330,7 +330,7 @@ lemma linearIndependent_contractionCoeff :
     LinearIndependent ℂ fun i d => ((contractionCoeff i d : ℤ) : ℂ)
 ```
 
-**`Lorentz.RankFour.linearIndependent_contractionTensor`**, a lemma, [line 431](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L431).
+**`Lorentz.RankFour.linearIndependent_contractionTensor`**, a lemma, [line 431](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L431).
 
 > The four tensors are linearly independent.
 
@@ -350,7 +350,7 @@ lemma linearIndependent_contractionTensor : LinearIndependent ℂ contractionTen
 > tensors `contractionTensor i` span them. With them comes the reduction of the invariants of
 > `LinearMap.range f ⊔ S` to the span of the four images `f (contractionTensor i)`.
 
-**`complexLorentzTensor.invariants_up_pow_four_eq_span_range_contractionTensor`**, a lemma, [line 452](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L452).
+**`complexLorentzTensor.invariants_up_pow_four_eq_span_range_contractionTensor`**, a lemma, [line 452](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L452).
 
 > The invariant tensors with four four-vector indices are the span of the four
 > `contractionTensor i`.
@@ -361,7 +361,7 @@ lemma _root_.complexLorentzTensor.invariants_up_pow_four_eq_span_range_contracti
       Submodule.span ℂ (Set.range contractionTensor)
 ```
 
-**`Lorentz.ComplexVector.reducesInvariantsTo_span_contractionTensor`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L477).
+**`Lorentz.ComplexVector.reducesInvariantsTo_span_contractionTensor`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean#L477).
 
 > The invariants of the range of `f` reduce to the span of the images of the four invariant
 > tensors.
@@ -386,4 +386,4 @@ lemma _root_.Lorentz.ComplexVector.reducesInvariantsTo_span_contractionTensor
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean)
+- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/ContractionTensor.lean)

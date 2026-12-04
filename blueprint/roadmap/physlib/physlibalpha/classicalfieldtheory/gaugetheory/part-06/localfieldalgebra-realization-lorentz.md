@@ -8,7 +8,7 @@ proof: formalized
 
 # Reynolds elements for SL(2, ℂ)
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Lorentz`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean): 23 declarations, 23 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Lorentz`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean): 23 declarations, 23 with a docstring.
 
 > A continuous finite-dimensional representation of `SL(2, ℂ)` has a Reynolds element.
 
@@ -59,7 +59,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Real
 
 ## A. The global gauge group SL(n, ℂ)
 
-**`GlobalGaugeGroup.SL`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L95).
+**`GlobalGaugeGroup.SL`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L95).
 
 > The global gauge group `SL(n, ℂ)`, the complex `n × n` matrices of determinant one.
 
@@ -67,16 +67,16 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Real
 def SL (n : ℕ) : GlobalGaugeGroup (Fin n)
 ```
 
-**`GlobalGaugeGroup.mem_SL_iff`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L106).
+**`GlobalGaugeGroup.mem_SL_iff`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L108).
 
 > An invertible matrix lies in `SL(n, ℂ)` exactly when it has determinant one.
 
 ```lean
 lemma mem_SL_iff {n : ℕ} {g : GL (Fin n) ℂ} :
-    g ∈ (SL n).group ↔ (g : Matrix (Fin n) (Fin n) ℂ).det = 1
+    g ∈ (SL n).toSubgroup ↔ (g : Matrix (Fin n) (Fin n) ℂ).det = 1
 ```
 
-**`GlobalGaugeGroup.mem_lieAlgebra_SL`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L111).
+**`GlobalGaugeGroup.mem_lieAlgebra_SL`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L113).
 
 > A traceless matrix is a generator of `SL(n, ℂ)`, since `det (exp (t X)) = exp (t tr X) = 1`.
 
@@ -85,7 +85,7 @@ lemma mem_lieAlgebra_SL {n : ℕ} {X : Matrix (Fin n) (Fin n) ℂ} (htr : X.trac
     X ∈ (SL n).lieAlgebra
 ```
 
-**`GlobalGaugeGroup.mem_lieSubalgebra_SL`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L119).
+**`GlobalGaugeGroup.mem_lieSubalgebra_SL`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L121).
 
 > A traceless matrix lies in the Lie algebra of `SL(n, ℂ)`.
 
@@ -94,17 +94,17 @@ lemma mem_lieSubalgebra_SL {n : ℕ} {X : Matrix (Fin n) (Fin n) ℂ} (htr : X.t
     X ∈ (SL n).lieSubalgebra
 ```
 
-**`GlobalGaugeGroup.SL.toSpecialLinearGroup`**, a def, [line 125](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L125).
+**`GlobalGaugeGroup.SL.toSpecialLinearGroup`**, a def, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L127).
 
 > The elements of `SL(n, ℂ)` as a global gauge group are those of Mathlib's special linear
 > group.
 
 ```lean
 noncomputable def SL.toSpecialLinearGroup (n : ℕ) :
-    (SL n).group ≃* SpecialLinearGroup (Fin n) ℂ
+    (SL n).toSubgroup ≃* SpecialLinearGroup (Fin n) ℂ
 ```
 
-**`GlobalGaugeGroup.continuous_SL_toSpecialLinearGroup`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L136).
+**`GlobalGaugeGroup.continuous_SL_toSpecialLinearGroup`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L138).
 
 > The identification of the two forms of `SL(n, ℂ)` is continuous.
 
@@ -116,7 +116,7 @@ lemma continuous_SL_toSpecialLinearGroup (n : ℕ) : Continuous (SL.toSpecialLin
 
 ### B.1. Products and polynomials
 
-**`Submodule.mul_mem_span_sub_one`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L155).
+**`Submodule.mul_mem_span_sub_one`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L157).
 
 > The span of `σ h - 1`, for a monoid homomorphism `σ` into an algebra, is closed under
 > multiplication, since `(σ g - 1) (σ h - 1) = (σ (g h) - 1) - (σ g - 1) - (σ h - 1)`.
@@ -127,7 +127,7 @@ lemma mul_mem_span_sub_one {H : Type*} [Monoid H] (σ : H →* A) {a b : A}
     a * b ∈ span K (Set.range fun h => σ h - 1)
 ```
 
-**`Submodule.aeval_sub_algebraMap_coeff_zero_mem`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L172).
+**`Submodule.aeval_sub_algebraMap_coeff_zero_mem`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L174).
 
 > In a subspace closed under multiplication, a polynomial in an element `x` of it differs from
 > its constant term by an element of it.
@@ -138,7 +138,7 @@ lemma aeval_sub_algebraMap_coeff_zero_mem {S : Submodule K A}
     aeval x q - algebraMap K A (q.coeff 0) ∈ S
 ```
 
-**`Commute.aeval_right`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L190).
+**`Commute.aeval_right`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L192).
 
 > An element commuting with `b` commutes with every polynomial in `b`.
 
@@ -148,7 +148,7 @@ lemma aeval_right {a b : A} (h : Commute a b) (p : K[X]) : Commute a (aeval b p)
 
 ### B.2. Derivatives
 
-**`Submodule.mem_of_hasDerivAt`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L209).
+**`Submodule.mem_of_hasDerivAt`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L211).
 
 > A closed subspace containing every difference `f t - f 0` contains the derivative of `f`
 > at `0`, the limit of the difference quotients.
@@ -159,7 +159,7 @@ lemma mem_of_hasDerivAt {E : Type*} [NormedAddCommGroup E] [NormedSpace ℂ E]
     (hf : HasDerivAt f f' 0) (hmem : ∀ t, f t - f 0 ∈ S) : f' ∈ S
 ```
 
-**`GlobalGaugeGroup.derivRep_mem_span`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L225).
+**`GlobalGaugeGroup.derivRep_mem_span`**, a lemma, [line 227](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L227).
 
 > The derivative of a representation along a generator lies in the span of the operators
 > `ρ g - 1`, as the limit of the difference quotients `(ρ (exp (t X)) - 1) / t`.
@@ -174,7 +174,7 @@ lemma derivRep_mem_span (X : G.lieSubalgebra) :
 
 ### C.1. The derivative on all matrices
 
-**`GlobalGaugeGroup.SL.tracelessPart`**, a def, [line 254](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L254).
+**`GlobalGaugeGroup.SL.tracelessPart`**, a def, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L256).
 
 > The traceless part `X - (tr X / 2) 1` of a `2 × 2` complex matrix, as a homomorphism of real
 > Lie algebras into the Lie algebra of `SL(2, ℂ)`.
@@ -183,7 +183,7 @@ lemma derivRep_mem_span (X : G.lieSubalgebra) :
 noncomputable def SL.tracelessPart : Matrix (Fin 2) (Fin 2) ℂ →ₗ⁅ℝ⁆ (SL 2).lieSubalgebra
 ```
 
-**`GlobalGaugeGroup.SL.tracelessPart_of_trace_eq_zero`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L272).
+**`GlobalGaugeGroup.SL.tracelessPart_of_trace_eq_zero`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L274).
 
 > The traceless part of a traceless matrix is the matrix itself.
 
@@ -192,7 +192,7 @@ lemma SL.tracelessPart_of_trace_eq_zero {X : Matrix (Fin 2) (Fin 2) ℂ} (htr : 
     SL.tracelessPart X = ⟨X, mem_lieSubalgebra_SL htr⟩
 ```
 
-**`GlobalGaugeGroup.SL.derivRepMatrix`**, a def, [line 281](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L281).
+**`GlobalGaugeGroup.SL.derivRepMatrix`**, a def, [line 283](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L283).
 
 > The derivative of a continuous representation of `SL(2, ℂ)`, extended to all `2 × 2` complex
 > matrices through their traceless part.
@@ -201,7 +201,7 @@ lemma SL.tracelessPart_of_trace_eq_zero {X : Matrix (Fin 2) (Fin 2) ℂ} (htr : 
 noncomputable def SL.derivRepMatrix : Matrix (Fin 2) (Fin 2) ℂ →ₗ⁅ℝ⁆ E →L[ℂ] E
 ```
 
-**`GlobalGaugeGroup.SL.derivRepMatrix_mem_span`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L285).
+**`GlobalGaugeGroup.SL.derivRepMatrix_mem_span`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L287).
 
 > The derivative lies in the span of the operators `ρ g - 1`.
 
@@ -211,33 +211,33 @@ lemma SL.derivRepMatrix_mem_span (X : Matrix (Fin 2) (Fin 2) ℂ) :
       Submodule.span ℂ (Set.range fun g => ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) - 1)
 ```
 
-**`GlobalGaugeGroup.SL.apply_eq_exp_derivRepMatrix`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L291).
+**`GlobalGaugeGroup.SL.apply_eq_exp_derivRepMatrix`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L293).
 
 > The representation maps `exp X`, for a traceless `X`, to `exp (dρ X)`.
 
 ```lean
-lemma SL.apply_eq_exp_derivRepMatrix {g : (SL 2).group} {X : Matrix (Fin 2) (Fin 2) ℂ}
+lemma SL.apply_eq_exp_derivRepMatrix {g : (SL 2).toSubgroup} {X : Matrix (Fin 2) (Fin 2) ℂ}
     (htr : X.trace = 0) (hg : ((g : GL (Fin 2) ℂ) : Matrix (Fin 2) (Fin 2) ℂ) = exp X) :
     ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) = exp (SL.derivRepMatrix ρ X)
 ```
 
 ### C.2. Generation by exponentials
 
-**`GlobalGaugeGroup.SL.induction`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L306).
+**`GlobalGaugeGroup.SL.induction`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L308).
 
 > An induction principle for `SL(2, ℂ)`. A property of group elements which holds for every
 > exponential of a traceless matrix and is stable under products holds for every element.
 
 ```lean
-lemma SL.induction {p : (SL 2).group → Prop}
-    (hexp : ∀ (g : (SL 2).group) (X : Matrix (Fin 2) (Fin 2) ℂ), X.trace = 0 →
+lemma SL.induction {p : (SL 2).toSubgroup → Prop}
+    (hexp : ∀ (g : (SL 2).toSubgroup) (X : Matrix (Fin 2) (Fin 2) ℂ), X.trace = 0 →
       ((g : GL (Fin 2) ℂ) : Matrix (Fin 2) (Fin 2) ℂ) = exp X → p g)
-    (hmul : ∀ g h, p g → p h → p (g * h)) (g : (SL 2).group) : p g
+    (hmul : ∀ g h, p g → p h → p (g * h)) (g : (SL 2).toSubgroup) : p g
 ```
 
 ### C.3. The projection onto the invariants
 
-**`GlobalGaugeGroup.SL.apply_eq_self_of_sl2`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L338).
+**`GlobalGaugeGroup.SL.apply_eq_self_of_sl2`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L340).
 
 > A vector killed by the holomorphic and antiholomorphic images of the standard `sl₂` triple is
 > invariant under the representation.
@@ -247,11 +247,11 @@ lemma SL.apply_eq_self_of_sl2 {w : E}
     (hL : ∀ X ∈ ({sl2E, sl2F, sl2H} : Set (Matrix (Fin 2) (Fin 2) ℂ)),
       (SL.derivRepMatrix ρ).holPart X w = 0)
     (hR : ∀ X ∈ ({sl2E, sl2F, sl2H} : Set (Matrix (Fin 2) (Fin 2) ℂ)),
-      (SL.derivRepMatrix ρ).antiholPart X w = 0) (g : (SL 2).group) :
+      (SL.derivRepMatrix ρ).antiholPart X w = 0) (g : (SL 2).toSubgroup) :
     ((ρ g : (E →L[ℂ] E)ˣ) : E →L[ℂ] E) w = w
 ```
 
-**`GlobalGaugeGroup.SL.apply_eq_zero_of_mem_maxGenEigenspace`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L364).
+**`GlobalGaugeGroup.SL.apply_eq_zero_of_mem_maxGenEigenspace`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L366).
 
 > A vector in the generalized kernel of the Casimir of a map preserving brackets and real
 > multiples is killed by the images of the standard `sl₂` triple.
@@ -263,7 +263,7 @@ lemma SL.apply_eq_zero_of_mem_maxGenEigenspace {φ : Matrix (Fin 2) (Fin 2) ℂ 
     ∀ X ∈ ({sl2E, sl2F, sl2H} : Set (Matrix (Fin 2) (Fin 2) ℂ)), φ X w = 0
 ```
 
-**`GlobalGaugeGroup.SL.exists_sub_one_mem_span`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L380).
+**`GlobalGaugeGroup.SL.exists_sub_one_mem_span`**, a lemma, [line 382](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L382).
 
 > A continuous finite-dimensional representation of `SL(2, ℂ)` has an operator in
 > `1 + span {ρ g - 1}` with image in the invariants, the product `q_L(C_L) q_R(C_R)` of the
@@ -278,28 +278,28 @@ lemma SL.exists_sub_one_mem_span :
 
 ## D. Reynolds elements for SL(2, ℂ)
 
-**`Representation.coordRepSL`**, a def, [line 440](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L440).
+**`Representation.coordRepSL`**, a def, [line 442](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L442).
 
 > The coordinate form of a continuous finite-dimensional subrepresentation of `SL(2, ℂ)`, as a
 > continuous homomorphism from `SL(2, ℂ)` as a global gauge group into the invertible operators.
 
 ```lean
 noncomputable def coordRepSL (hW : ContinuousMatrixCoeff W) :
-    (SL 2).group →ₜ* ((Fin (Module.finrank ℂ W.toSubmodule) → ℂ) →L[ℂ]
+    (SL 2).toSubgroup →ₜ* ((Fin (Module.finrank ℂ W.toSubmodule) → ℂ) →L[ℂ]
       (Fin (Module.finrank ℂ W.toSubmodule) → ℂ))ˣ
 ```
 
-**`Representation.coordRepSL_apply`**, a lemma, [line 455](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L455).
+**`Representation.coordRepSL_apply`**, a lemma, [line 457](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L457).
 
 > The coordinate form on `SL(2, ℂ)` as a global gauge group is that on Mathlib's special linear
 > group.
 
 ```lean
-lemma coordRepSL_apply (hW : ContinuousMatrixCoeff W) (g : (SL 2).group) :
+lemma coordRepSL_apply (hW : ContinuousMatrixCoeff W) (g : (SL 2).toSubgroup) :
     ((coordRepSL W hW g : (_ →L[ℂ] _)ˣ) : _ →L[ℂ] _) = coordRep W (SL.toSpecialLinearGroup 2 g)
 ```
 
-**`Representation.exists_isReynolds_of_specialLinearGroup`**, a lemma, [line 461](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L461).
+**`Representation.exists_isReynolds_of_specialLinearGroup`**, a lemma, [line 463](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean#L463).
 
 > A representation of `SL(2, ℂ)` which is continuous on a finite-dimensional
 > subrepresentation has a Reynolds element on it.
@@ -318,9 +318,9 @@ lemma exists_isReynolds_of_specialLinearGroup (hW : ContinuousMatrixCoeff W) :
 
 ## Proof depends on
 
-- [Lie's Trace Formula](../../../../physlib/mathematics/formathlib/part-01/datastructures-matrix-lietrace.md)
+- [Lie's Trace Formula](../../../../physlib/mathematics/formathlib/part-02/datastructures-matrix-lietrace.md)
 - [Generation of SL(2, ℂ) by exponentials](../../../mathematics/part-02/representationtheory/sl2-exponential.md)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Lorentz.lean)

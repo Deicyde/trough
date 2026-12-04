@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Distribution to TauCeti
+# Calculus to TauCeti
 
+- [Calculus](calculus/README.md)
+- [Convex](convex/README.md)
 - [Distribution](distribution/README.md)
 - [ForMathlib](formathlib/README.md)
 - [Fourier](fourier/README.md)

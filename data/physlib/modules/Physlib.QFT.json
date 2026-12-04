@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/QFT/AnomalyCancellation/Basic.lean",
@@ -878,7 +878,7 @@
      "text": "## The basis of the creation and annihilation free-algebra."
     },
     {
-     "line": 244,
+     "line": 243,
      "text": "## Some useful multi-linear maps."
     }
    ],
@@ -1094,7 +1094,7 @@
     {
      "name": "FieldSpecification.FieldOpFreeAlgebra.ofListBasis_eq_ofList",
      "kind": "lemma",
-     "line": 220,
+     "line": 219,
      "doc": "",
      "statement": "lemma ofListBasis_eq_ofList (φs : List 𝓕.CrAnFieldOp) :\n    ofCrAnListFBasis φs = ofCrAnListF φs",
      "sorry": false
@@ -1102,7 +1102,7 @@
     {
      "name": "FieldSpecification.FieldOpFreeAlgebra.ofCrAnListF_injective",
      "kind": "lemma",
-     "line": 239,
+     "line": 238,
      "doc": "",
      "statement": "lemma ofCrAnListF_injective : Function.Injective (ofCrAnListF (𝓕 := 𝓕))",
      "sorry": false
@@ -1110,7 +1110,7 @@
     {
      "name": "FieldSpecification.FieldOpFreeAlgebra.mulLinearMap",
      "kind": "def",
-     "line": 251,
+     "line": 250,
      "doc": "The bi-linear map associated with multiplication in `FieldOpFreeAlgebra`.",
      "statement": "noncomputable def mulLinearMap : FieldOpFreeAlgebra 𝓕 →ₗ[ℂ] FieldOpFreeAlgebra 𝓕 →ₗ[ℂ]\n    FieldOpFreeAlgebra 𝓕",
      "sorry": false
@@ -1118,7 +1118,7 @@
     {
      "name": "FieldSpecification.FieldOpFreeAlgebra.mulLinearMap_apply",
      "kind": "lemma",
-     "line": 265,
+     "line": 264,
      "doc": "",
      "statement": "lemma mulLinearMap_apply (a b : FieldOpFreeAlgebra 𝓕) :\n    mulLinearMap a b = a * b",
      "sorry": false
@@ -1126,7 +1126,7 @@
     {
      "name": "FieldSpecification.FieldOpFreeAlgebra.smulLinearMap",
      "kind": "def",
-     "line": 269,
+     "line": 268,
      "doc": "The linear map associated with scalar-multiplication in `FieldOpFreeAlgebra`.",
      "statement": "noncomputable def smulLinearMap (c : ℂ) : FieldOpFreeAlgebra 𝓕 →ₗ[ℂ] FieldOpFreeAlgebra 𝓕",
      "sorry": false
@@ -10737,7 +10737,7 @@
     {
      "name": "PureU1.BasisLinear.asCharges_ne_castSucc",
      "kind": "lemma",
-     "line": 42,
+     "line": 41,
      "doc": "",
      "statement": "lemma asCharges_ne_castSucc {k j : Fin n} (h : k ≠ j) :\n    asCharges k j.castSucc = 0",
      "sorry": false
@@ -10745,7 +10745,7 @@
     {
      "name": "PureU1.BasisLinear.asLinSols",
      "kind": "def",
-     "line": 50,
+     "line": 49,
      "doc": "The basis elements as `LinSols`.",
      "statement": "def asLinSols (j : Fin n) : (PureU1 n.succ).LinSols",
      "sorry": false
@@ -10753,7 +10753,7 @@
     {
      "name": "PureU1.BasisLinear.sum_of_vectors",
      "kind": "lemma",
-     "line": 70,
+     "line": 69,
      "doc": "",
      "statement": "lemma sum_of_vectors {n : ℕ} (f : Fin k → (PureU1 n).LinSols) (j : Fin n) :\n    (∑ i : Fin k, (f i)).1 j = (∑ i : Fin k, (f i).1 j)",
      "sorry": false
@@ -10761,7 +10761,7 @@
     {
      "name": "PureU1.BasisLinear.coordinateMap",
      "kind": "def",
-     "line": 77,
+     "line": 76,
      "doc": "The coordinate map for the basis.",
      "statement": "def coordinateMap : (PureU1 n.succ).LinSols ≃ₗ[ℚ] Fin n →₀ ℚ",
      "sorry": false
@@ -10769,7 +10769,7 @@
     {
      "name": "PureU1.BasisLinear.asBasis",
      "kind": "def",
-     "line": 116,
+     "line": 115,
      "doc": "The basis of `LinSols`.",
      "statement": "def asBasis : Basis (Fin n) ℚ ((PureU1 n.succ).LinSols)",
      "sorry": false
@@ -10777,7 +10777,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 120,
+     "line": 119,
      "doc": "The module over `ℚ` defined by linear solutions to the pure `U(1)` ACCs is finite.",
      "statement": "instance : Module.Finite ℚ ((PureU1 n.succ).LinSols)",
      "sorry": false
@@ -10785,7 +10785,7 @@
     {
      "name": "PureU1.BasisLinear.finrank_AnomalyFreeLinear",
      "kind": "lemma",
-     "line": 124,
+     "line": 123,
      "doc": "The module of solutions to the linear pure-U(1) acc has rank equal to `n`.",
      "statement": "lemma finrank_AnomalyFreeLinear :\n    Module.finrank ℚ (((PureU1 n.succ).LinSols)) = n",
      "sorry": false

@@ -8,7 +8,7 @@ proof: formalized
 
 # The covariant derivative of a matter family
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.CovariantDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean): 44 declarations, 27 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.CovariantDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean): 44 declarations, 27 with a docstring; 2 private, not shown.
 
 > The covariant derivative tower of a family of matter symbols in an algebra of symbols.
 
@@ -56,7 +56,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.CovariantD
 
 ## A. The dual representation coefficients and gauge tensors in a representation
 
-**`GlobalGaugeGroup.repCoeff`**, a def, [line 94](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L94).
+**`GlobalGaugeGroup.repCoeff`**, a def, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L94).
 
 > The base-point Taylor coefficient of the representation. It includes the constant
 > vector into `V`-valued jets, acts by `rep U`, differentiates `x` times and evaluates at
@@ -68,7 +68,7 @@ noncomputable def repCoeff (rep : Representation ℂ G.gaugeJetGroup (SpaceTimeA
     (U : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fin 3)) : V →ₗ[ℂ] V
 ```
 
-**`GlobalGaugeGroup.repDualCoeff`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L103).
+**`GlobalGaugeGroup.repDualCoeff`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L103).
 
 > The physicists' `∂_x (rep U)^i_j|₀` acting on the complex dual index of a
 > matter-field symbol, the transpose of `repCoeff`. This is the analogue of
@@ -82,7 +82,7 @@ noncomputable def repDualCoeff (rep : Representation ℂ G.gaugeJetGroup (SpaceT
     Module.Dual ℂ V →ₗ[ℂ] Module.Dual ℂ V
 ```
 
-**`GlobalGaugeGroup.jetEval_rep_of_smul`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L111).
+**`GlobalGaugeGroup.jetEval_rep_of_smul`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L111).
 
 > For a fibrewise representation, evaluating the transform of a jet at the base point
 > is the zeroth Taylor coefficient of the transform of its base-point value. The jet
@@ -96,7 +96,7 @@ lemma jetEval_rep_of_smul (rep : Representation ℂ G.gaugeJetGroup (SpaceTimeAl
     jetEval (rep U z) = repCoeff rep U 0 (jetEval z)
 ```
 
-**`GlobalGaugeGroup.repCoeff_zero_mul`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L126).
+**`GlobalGaugeGroup.repCoeff_zero_mul`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L126).
 
 > The zeroth Taylor coefficients of a fibrewise representation are multiplicative, so they
 > form a representation of the jet gauge group on the value space.
@@ -117,7 +117,7 @@ lemma repCoeff_zero_mul (rep : Representation ℂ G.gaugeJetGroup (SpaceTimeAlge
 > the complex duals indexing the matter families. For a matter field it is
 > `MatterField.repAlgebra`, the derivative of the group representation.
 
-**`GlobalGaugeGroup.tensorAction`**, a def, [line 157](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L157).
+**`GlobalGaugeGroup.tensorAction`**, a def, [line 157](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L157).
 
 > The action of an adjoint-valued field on a matter field at the tensor level. It is
 > multiplication in `B` on the first factors and the ℂ-linear infinitesimal action `act`
@@ -129,7 +129,7 @@ noncomputable def tensorAction (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] 
     (B ⊗[ℝ] G.lieSubalgebra) →ₗ[ℝ] (B ⊗[ℂ] V) →ₗ[ℂ] B ⊗[ℂ] V
 ```
 
-**`GlobalGaugeGroup.tensorAction_tmul`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L172).
+**`GlobalGaugeGroup.tensorAction_tmul`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L172).
 
 ```lean
 lemma tensorAction_tmul (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V) (b₁ b₂ : B)
@@ -137,7 +137,7 @@ lemma tensorAction_tmul (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V) (b�
     tensorAction act (b₁ ⊗ₜ[ℝ] c) (b₂ ⊗ₜ[ℂ] v) = (b₁ * b₂) ⊗ₜ[ℂ] act c v
 ```
 
-**`GlobalGaugeGroup.tensorAction_map_left`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L176).
+**`GlobalGaugeGroup.tensorAction_map_left`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L176).
 
 ```lean
 lemma tensorAction_map_left (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V) (Φ : B →ₗ[ℂ] B)
@@ -148,7 +148,7 @@ lemma tensorAction_map_left (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V) 
       (TensorProduct.map Φ LinearMap.id) (tensorAction act s t)
 ```
 
-**`GlobalGaugeGroup.tensorAction_one_left`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L191).
+**`GlobalGaugeGroup.tensorAction_one_left`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L191).
 
 ```lean
 lemma tensorAction_one_left (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V) (c : G.lieSubalgebra)
@@ -157,7 +157,7 @@ lemma tensorAction_one_left (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V) 
       (TensorProduct.map LinearMap.id (act c)) t
 ```
 
-**`GlobalGaugeGroup.tensorAction_map_right_antidiagonal`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L202).
+**`GlobalGaugeGroup.tensorAction_map_right_antidiagonal`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L202).
 
 > `tensorAction` under an antidiagonal pair of transport families. If the
 > `V`-transports intertwine `act` with the `G.lieSubalgebra`-transports as an
@@ -176,7 +176,7 @@ lemma tensorAction_map_right_antidiagonal (act : G.lieSubalgebra →ₗ[ℝ] V �
       (TensorProduct.map LinearMap.id (Tv x)) (tensorAction act s t)
 ```
 
-**`GlobalGaugeGroup.dualPairEquivC`**, a def, [line 233](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L233).
+**`GlobalGaugeGroup.dualPairEquivC`**, a def, [line 233](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L233).
 
 > The canonical equivalence between matter fields `B ⊗[ℂ] V` and their component
 > families `φ ↦ F^φ` over the complex dual — `dualPairEquiv` for a general
@@ -186,14 +186,14 @@ lemma tensorAction_map_right_antidiagonal (act : G.lieSubalgebra →ₗ[ℝ] V �
 noncomputable def dualPairEquivC : (B ⊗[ℂ] V) ≃ₗ[ℂ] (Module.Dual ℂ V →ₗ[ℂ] B)
 ```
 
-**`GlobalGaugeGroup.dualPairEquivC_tmul`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L239).
+**`GlobalGaugeGroup.dualPairEquivC_tmul`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L239).
 
 ```lean
 lemma dualPairEquivC_tmul (b : B) (v : V) (φ : Module.Dual ℂ V) :
     dualPairEquivC (b ⊗ₜ[ℂ] v) φ = φ v • b
 ```
 
-**`GlobalGaugeGroup.dualPairEquivC_map_left`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L243).
+**`GlobalGaugeGroup.dualPairEquivC_map_left`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L243).
 
 ```lean
 lemma dualPairEquivC_map_left (Φ : B →ₗ[ℂ] B) (t : B ⊗[ℂ] V)
@@ -202,7 +202,7 @@ lemma dualPairEquivC_map_left (Φ : B →ₗ[ℂ] B) (t : B ⊗[ℂ] V)
       Φ (dualPairEquivC t φ)
 ```
 
-**`GlobalGaugeGroup.dualPairEquivC_map_right`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L251).
+**`GlobalGaugeGroup.dualPairEquivC_map_right`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L251).
 
 ```lean
 lemma dualPairEquivC_map_right (T : V →ₗ[ℂ] V) (t : B ⊗[ℂ] V)
@@ -211,7 +211,7 @@ lemma dualPairEquivC_map_right (T : V →ₗ[ℂ] V) (t : B ⊗[ℂ] V)
       dualPairEquivC t (T.dualMap φ)
 ```
 
-**`GlobalGaugeGroup.symm_comp_left_C`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L259).
+**`GlobalGaugeGroup.symm_comp_left_C`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L259).
 
 ```lean
 lemma symm_comp_left_C (Φ : B →ₗ[ℂ] B) (g : Module.Dual ℂ V →ₗ[ℂ] B) :
@@ -219,7 +219,7 @@ lemma symm_comp_left_C (Φ : B →ₗ[ℂ] B) (g : Module.Dual ℂ V →ₗ[ℂ]
       (TensorProduct.map Φ LinearMap.id) (dualPairEquivC.symm g)
 ```
 
-**`GlobalGaugeGroup.symm_comp_right_C`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L268).
+**`GlobalGaugeGroup.symm_comp_right_C`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L268).
 
 ```lean
 lemma symm_comp_right_C (T : V →ₗ[ℂ] V) (g : Module.Dual ℂ V →ₗ[ℂ] B) :
@@ -227,7 +227,7 @@ lemma symm_comp_right_C (T : V →ₗ[ℂ] V) (g : Module.Dual ℂ V →ₗ[ℂ]
       (TensorProduct.map LinearMap.id T) (dualPairEquivC.symm g)
 ```
 
-**`GlobalGaugeGroup.actionFam`**, a def, [line 281](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L281).
+**`GlobalGaugeGroup.actionFam`**, a def, [line 281](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L281).
 
 > The action of an adjoint-indexed component family on a matter one, through the
 > infinitesimal action `act`. Both are assembled into fields, acted on by `tensorAction`
@@ -240,7 +240,7 @@ noncomputable def actionFam (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V)
     Module.Dual ℂ V →ₗ[ℂ] B
 ```
 
-**`GlobalGaugeGroup.actionFam_add_left`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L286).
+**`GlobalGaugeGroup.actionFam_add_left`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L286).
 
 ```lean
 lemma actionFam_add_left (f₁ f₂ : Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] B)
@@ -248,7 +248,7 @@ lemma actionFam_add_left (f₁ f₂ : Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ
     actionFam act (f₁ + f₂) g = actionFam act f₁ g + actionFam act f₂ g
 ```
 
-**`GlobalGaugeGroup.actionFam_add_right`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L291).
+**`GlobalGaugeGroup.actionFam_add_right`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L291).
 
 ```lean
 lemma actionFam_add_right (f : Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] B)
@@ -256,21 +256,21 @@ lemma actionFam_add_right (f : Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] B)
     actionFam act f (g₁ + g₂) = actionFam act f g₁ + actionFam act f g₂
 ```
 
-**`GlobalGaugeGroup.actionFam_zero_left`**, a lemma, [line 296](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L296).
+**`GlobalGaugeGroup.actionFam_zero_left`**, a lemma, [line 296](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L296).
 
 ```lean
 lemma actionFam_zero_left (g : Module.Dual ℂ V →ₗ[ℂ] B) :
     actionFam act 0 g = 0
 ```
 
-**`GlobalGaugeGroup.actionFam_zero_right`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L300).
+**`GlobalGaugeGroup.actionFam_zero_right`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L300).
 
 ```lean
 lemma actionFam_zero_right (f : Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] B) :
     actionFam act f 0 = 0
 ```
 
-**`GlobalGaugeGroup.actionFam_sum_left`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L304).
+**`GlobalGaugeGroup.actionFam_sum_left`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L304).
 
 ```lean
 lemma actionFam_sum_left (S : Multiset (Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] B))
@@ -278,7 +278,7 @@ lemma actionFam_sum_left (S : Multiset (Module.Dual ℝ G.lieSubalgebra →ₗ[�
     actionFam act S.sum g = (S.map fun f => actionFam act f g).sum
 ```
 
-**`GlobalGaugeGroup.actionFam_sum_right`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L311).
+**`GlobalGaugeGroup.actionFam_sum_right`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L311).
 
 ```lean
 lemma actionFam_sum_right (f : Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] B)
@@ -286,7 +286,7 @@ lemma actionFam_sum_right (f : Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] B)
     actionFam act f S.sum = (S.map fun g => actionFam act f g).sum
 ```
 
-**`GlobalGaugeGroup.repGauge_actionFam`**, a lemma, [line 323](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L323).
+**`GlobalGaugeGroup.repGauge_actionFam`**, a lemma, [line 323](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L323).
 
 > The gauge transformation of the action of an affinely-transforming
 > adjoint-indexed family on a linearly-transforming matter family. It is the action of the
@@ -308,7 +308,7 @@ lemma repGauge_actionFam
       actionFam act f' g' φ + g' (φ ∘ₗ act cf)
 ```
 
-**`GlobalGaugeGroup.actionFamConv`**, a def, [line 372](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L372).
+**`GlobalGaugeGroup.actionFamConv`**, a def, [line 372](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L372).
 
 > The derived action family `A_ρ · F`, the `s`-derivative of the action of the
 > gauge field on a matter family, given by the Leibniz convolution of the derivative
@@ -322,7 +322,7 @@ noncomputable def actionFamConv
     (s : Multiset (Fin 1 ⊕ Fin 3)) : Module.Dual ℂ V →ₗ[ℂ] B
 ```
 
-**`GlobalGaugeGroup.covDerivAction`**, a def, [line 384](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L384).
+**`GlobalGaugeGroup.covDerivAction`**, a def, [line 384](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L384).
 
 > The covariant derivative `∇_ρ F = [∂_ρ F] + A_ρ · F` of a matter family of
 > derivative symbols, in the single direction `ρ`, the extra derivative on the symbol
@@ -338,7 +338,7 @@ noncomputable def covDerivAction
     (ρ : Fin 1 ⊕ Fin 3) (s : Multiset (Fin 1 ⊕ Fin 3)) : Module.Dual ℂ V →ₗ[ℂ] B
 ```
 
-**`GlobalGaugeGroup.covDerivAction_apply`**, a lemma, [line 392](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L392).
+**`GlobalGaugeGroup.covDerivAction_apply`**, a lemma, [line 392](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L392).
 
 ```lean
 lemma covDerivAction_apply
@@ -349,7 +349,7 @@ lemma covDerivAction_apply
     covDerivAction A act F ρ s φ = F (ρ ::ₘ s) φ + actionFamConv A act ρ F s φ
 ```
 
-**`GlobalGaugeGroup.covDerivIter`**, a def, [line 405](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L405).
+**`GlobalGaugeGroup.covDerivIter`**, a def, [line 405](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L405).
 
 > The iterated covariant derivative `∇_{l 0} ⋯ ∇_{l (n-1)} F` of a matter family
 > along an ordered tuple of directions. Covariant derivatives do not commute (their
@@ -367,7 +367,7 @@ noncomputable def covDerivIter
       Multiset (Fin 1 ⊕ Fin 3) → Module.Dual ℂ V →ₗ[ℂ] B
 ```
 
-**`GlobalGaugeGroup.covDerivIter_zero`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L415).
+**`GlobalGaugeGroup.covDerivIter_zero`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L415).
 
 ```lean
 lemma covDerivIter_zero (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V)
@@ -376,7 +376,7 @@ lemma covDerivIter_zero (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V)
     covDerivIter A act F 0 l = F
 ```
 
-**`GlobalGaugeGroup.covDerivIter_succ`**, a lemma, [line 421](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L421).
+**`GlobalGaugeGroup.covDerivIter_succ`**, a lemma, [line 421](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L421).
 
 ```lean
 lemma covDerivIter_succ (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V)
@@ -394,7 +394,7 @@ lemma covDerivIter_succ (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V)
 > *subalgebras*, not linear spans — `∇_ρ F − ∂_ρ F` is a sum of products `A · F`,
 > which lies in the algebra generated by the symbols but not in their linear span.
 
-**`GlobalGaugeGroup.dualPairEquiv_symm_eq_sum`**, a lemma, [line 441](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L441).
+**`GlobalGaugeGroup.dualPairEquiv_symm_eq_sum`**, a lemma, [line 441](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L441).
 
 > Decomposition of an assembled adjoint-indexed family along a basis of the gauge
 > algebra, as the components against the dual basis, tensored with the basis vectors.
@@ -406,7 +406,7 @@ lemma dualPairEquiv_symm_eq_sum {ι : Type*} [Fintype ι]
     dualPairEquiv.symm g = ∑ i, g (bW.coord i) ⊗ₜ[ℝ] bW i
 ```
 
-**`GlobalGaugeGroup.dualPairEquivC_symm_eq_sum`**, a lemma, [line 465](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L465).
+**`GlobalGaugeGroup.dualPairEquivC_symm_eq_sum`**, a lemma, [line 465](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L465).
 
 > Decomposition of an assembled matter family along a basis of the value space.
 
@@ -416,7 +416,7 @@ lemma dualPairEquivC_symm_eq_sum {ι : Type*} [Fintype ι] (bW : Module.Basis ι
     dualPairEquivC.symm g = ∑ i, g (bW.coord i) ⊗ₜ[ℂ] bW i
 ```
 
-**`GlobalGaugeGroup.actionFam_apply_mem`**, a lemma, [line 489](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L489).
+**`GlobalGaugeGroup.actionFam_apply_mem`**, a lemma, [line 489](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L489).
 
 > The value of an action of families lies in any subalgebra containing the values
 > of both families, since the action is a finite sum of products of components.
@@ -428,7 +428,7 @@ lemma actionFam_apply_mem {act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V} {P
     actionFam act f g φ ∈ P
 ```
 
-**`GlobalGaugeGroup.covDerivIter_succ_sub`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L532).
+**`GlobalGaugeGroup.covDerivIter_succ_sub`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L532).
 
 > One step of the unitriangular expansion. The difference between a covariant symbol with
 > `n + 1` directions and the plain symbol of the same total order is the difference one step
@@ -445,7 +445,7 @@ lemma covDerivIter_succ_sub (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V)
         actionFamConv A act (l 0) (covDerivIter A act F n fun i => l i.succ) s φ
 ```
 
-**`GlobalGaugeGroup.covDerivIter_sub_mem`**, a lemma, [line 547](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L547).
+**`GlobalGaugeGroup.covDerivIter_sub_mem`**, a lemma, [line 547](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L547).
 
 > Unitriangularity of the covariant matter tower. The covariant and plain
 > derivative symbols of a matter family differ by an element of the subalgebra
@@ -465,7 +465,7 @@ lemma covDerivIter_sub_mem (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V)
             t.card < n + s.card ∧ b = F t χ})
 ```
 
-**`GlobalGaugeGroup.covDerivIter_mem_adjoin_symbols`**, a lemma, [line 588](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L588).
+**`GlobalGaugeGroup.covDerivIter_mem_adjoin_symbols`**, a lemma, [line 588](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L588).
 
 > Every derivative symbol of the covariant tower is a polynomial in the gauge-field
 > symbols and the matter symbols.
@@ -482,7 +482,7 @@ lemma covDerivIter_mem_adjoin_symbols (act : G.lieSubalgebra →ₗ[ℝ] V →�
           b = F s φ})
 ```
 
-**`GlobalGaugeGroup.adjoin_symbols_eq_adjoin_covDerivIter`**, a lemma, [line 614](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L614).
+**`GlobalGaugeGroup.adjoin_symbols_eq_adjoin_covDerivIter`**, a lemma, [line 614](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L614).
 
 > The span lemma. The algebra of symbols generated by the gauge field together
 > with a matter family's derivative symbols equals the one generated by the gauge
@@ -505,7 +505,7 @@ lemma adjoin_symbols_eq_adjoin_covDerivIter (act : G.lieSubalgebra →ₗ[ℝ] V
           b = covDerivIter A act F n l 0 φ})
 ```
 
-**`GlobalGaugeGroup.apply_mem_of_covDerivIter_mem`**, a lemma, [line 667](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L667).
+**`GlobalGaugeGroup.apply_mem_of_covDerivIter_mem`**, a lemma, [line 667](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L667).
 
 > A derivative symbol of a matter family lies in every subalgebra containing the gauge-field
 > symbols and the covariant tower of the family. This is the span lemma
@@ -527,7 +527,7 @@ lemma apply_mem_of_covDerivIter_mem (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[
 > action is a finite sum of products of components, so only multiplicativity is needed;
 > no derivative operator on the target is involved.
 
-**`GlobalGaugeGroup.actionFam_map`**, a lemma, [line 698](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L698).
+**`GlobalGaugeGroup.actionFam_map`**, a lemma, [line 698](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L698).
 
 > The action of an adjoint-indexed family on a matter family is natural in the
 > algebra.
@@ -539,7 +539,7 @@ lemma actionFam_map (act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[ℂ] V)
     actionFam act (Φ.restrictScalars ℝ ∘ₗ f) (Φ ∘ₗ g) = Φ ∘ₗ actionFam act f g
 ```
 
-**`GlobalGaugeGroup.actionFamConv_map`**, a lemma, [line 712](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L712).
+**`GlobalGaugeGroup.actionFamConv_map`**, a lemma, [line 712](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L712).
 
 > The derived action family is natural in the algebra.
 
@@ -553,7 +553,7 @@ lemma actionFamConv_map
       = Φ ∘ₗ actionFamConv A act ρ F s
 ```
 
-**`GlobalGaugeGroup.covDerivAction_map`**, a lemma, [line 729](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L729).
+**`GlobalGaugeGroup.covDerivAction_map`**, a lemma, [line 729](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L729).
 
 > The covariant derivative of a matter family is natural in the algebra.
 
@@ -567,7 +567,7 @@ lemma covDerivAction_map
       = Φ ∘ₗ covDerivAction A act F ρ s
 ```
 
-**`GlobalGaugeGroup.covDerivIter_map`**, a lemma, [line 741](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L741).
+**`GlobalGaugeGroup.covDerivIter_map`**, a lemma, [line 741](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L741).
 
 > The iterated covariant derivative of a matter family is natural in the algebra. The
 > image of the tower is the tower of the image families, at every ordered tuple of
@@ -590,7 +590,7 @@ lemma covDerivIter_map
 > multiplication by the gauge-field symbols passes to the tower. Two such properties matter:
 > the mass weight, and anticommutation with a fixed element.
 
-**`GlobalGaugeGroup.actionFam_apply_mem_submodule`**, a lemma, [line 773](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L773).
+**`GlobalGaugeGroup.actionFam_apply_mem_submodule`**, a lemma, [line 773](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L773).
 
 > The action pairing of two families lands in any submodule containing the products of
 > their components, since expanded in bases it is a finite sum of scalar multiples of them.
@@ -602,7 +602,7 @@ lemma actionFam_apply_mem_submodule {act : G.lieSubalgebra →ₗ[ℝ] V →ₗ[
     actionFam act f g φ ∈ M
 ```
 
-**`GlobalGaugeGroup.covDerivIter_mem_massWeightEigenspace`**, a lemma, [line 787](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L787).
+**`GlobalGaugeGroup.covDerivIter_mem_massWeightEigenspace`**, a lemma, [line 787](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L787).
 
 > The mass weight of a matter covariant tower. If the gauge-field symbols `∂_p A_μ` have
 > weight `2 * (1 + |p|)` and the bare family has weight `c + 2 * |t|` at the derivative
@@ -623,7 +623,7 @@ lemma covDerivIter_mem_massWeightEigenspace (act : G.lieSubalgebra →ₗ[ℝ] V
     covDerivIter A act F n l s φ ∈ massWeightEigenspace P (c + 2 * n + 2 * Multiset.card s)
 ```
 
-**`GlobalGaugeGroup.covDerivIter_mem_anticommuteSubmodule`**, a lemma, [line 822](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L822).
+**`GlobalGaugeGroup.covDerivIter_mem_anticommuteSubmodule`**, a lemma, [line 822](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean#L822).
 
 > Anything commuting with every gauge-field symbol and anticommuting with every bare symbol
 > of the family anticommutes with every symbol of its covariant tower, since each term of the
@@ -647,4 +647,4 @@ lemma covDerivIter_mem_anticommuteSubmodule (act : G.lieSubalgebra →ₗ[ℝ] V
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/CovariantDeriv.lean)

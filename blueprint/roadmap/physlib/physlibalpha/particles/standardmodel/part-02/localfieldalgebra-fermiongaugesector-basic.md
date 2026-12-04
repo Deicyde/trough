@@ -8,7 +8,7 @@ proof: formalized
 
 # The mixed gauge-fermion sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionGaugeSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean): 6 declarations, 6 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionGaugeSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean): 6 declarations, 6 with a docstring.
 
 > The gauge-fermion sector of the Standard Model's covariant field algebra, as a join of products.
 
@@ -51,7 +51,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionGaugeS
 
 ## A. The gauge and fermion algebras commute
 
-**`StandardModel.LocalCovFieldAlgebra.commute_of_mem_gaugeAlgebra_of_mem_fermionAlgebra`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L79).
+**`StandardModel.LocalCovFieldAlgebra.commute_of_mem_gaugeAlgebra_of_mem_fermionAlgebra`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L79).
 
 > The gauge algebra and the fermion algebra commute element-wise. Every generator of
 > the gauge algebra commutes with every generator of the fermion algebra by the
@@ -64,7 +64,7 @@ lemma commute_of_mem_gaugeAlgebra_of_mem_fermionAlgebra {x y : fieldData.LocalCo
     Commute x y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.fermionMassWeight_mul_gaugeMassWeight_le`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L120).
+**`StandardModel.LocalCovFieldAlgebra.fermionMassWeight_mul_gaugeMassWeight_le`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L120).
 
 > The fermion sector's mass-weight submodules and the gauge sector's mass-weight
 > submodules commute past each other, in the order needed by
@@ -78,7 +78,7 @@ lemma fermionMassWeight_mul_gaugeMassWeight_le (a b : ℕ) :
 
 ## B. The mixed gauge-fermion sector
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_fermion_le`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L139).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_fermion_le`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L139).
 
 > The mixed gauge-fermion sector decomposition. The weight-`w` piece of the
 > `{gauge, fermion}` sector lies in the join, over the splittings of `w` into two
@@ -92,7 +92,7 @@ lemma sectorMassWeight_gauge_fermion_le (w : ℕ) :
         GaugeSector.massWeightSubmodule p.1 * FermionSector.massWeightSubmodule p.2
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_fermion_eq_bot_of_lt_seven`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L158).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_fermion_eq_bot_of_lt_seven`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L158).
 
 > The mixed gauge-fermion sector vanishes below weight `7`. A non-zero gauge
 > weight is at least `4` and a non-zero fermion weight is at least `3`, so no
@@ -103,7 +103,7 @@ lemma sectorMassWeight_gauge_fermion_eq_bot_of_lt_seven {w : ℕ} (hw : w < 7) :
     fieldData.sectorMassWeight {FieldKind.gauge, FieldKind.fermion} w = ⊥
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_fermion_eight`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L181).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_fermion_eight`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L181).
 
 > The mixed gauge-fermion sector vanishes at weight `8`. The only splittings of
 > `8` into two non-zero parts with a non-zero gauge weight and a non-zero fermion
@@ -115,7 +115,7 @@ lemma sectorMassWeight_gauge_fermion_eight :
     fieldData.sectorMassWeight {FieldKind.gauge, FieldKind.fermion} 8 = ⊥
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_fermion_seven`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L205).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_fermion_seven`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean#L205).
 
 > The mixed gauge-fermion sector at weight `7` is exactly the product of the
 > underived field-strength submodule with the underived fermion submodule, the only
@@ -140,4 +140,4 @@ lemma sectorMassWeight_gauge_fermion_seven :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/Basic.lean)

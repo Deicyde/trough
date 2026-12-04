@@ -8,7 +8,7 @@ proof: formalized
 
 # The mixed gauge-Higgs sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeHiggsSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean): 8 declarations, 8 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeHiggsSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean): 8 declarations, 8 with a docstring.
 
 > The gauge-Higgs sector of the Standard Model's covariant field algebra, as a join of products.
 
@@ -46,7 +46,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeHiggsSec
 
 ## A. The mixed gauge-Higgs sector
 
-**`StandardModel.LocalCovFieldAlgebra.commute_of_mem_gaugeAlgebra_of_mem_higgsAlgebra`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L71).
+**`StandardModel.LocalCovFieldAlgebra.commute_of_mem_gaugeAlgebra_of_mem_higgsAlgebra`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L71).
 
 > The gauge algebra and the Higgs algebra commute element-wise.
 
@@ -56,7 +56,7 @@ lemma commute_of_mem_gaugeAlgebra_of_mem_higgsAlgebra {x y : fieldData.LocalCovF
     Commute x y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.higgsMassWeight_mul_gaugeMassWeight_le`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L93).
+**`StandardModel.LocalCovFieldAlgebra.higgsMassWeight_mul_gaugeMassWeight_le`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L93).
 
 > The Higgs and gauge mass-weight submodules commute past each other.
 
@@ -66,7 +66,7 @@ lemma higgsMassWeight_mul_gaugeMassWeight_le (a b : ℕ) :
       ≤ GaugeSector.massWeightSubmodule b * ScalarSector.massWeightSubmodule a
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_le`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L103).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_le`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L103).
 
 > The mixed gauge-Higgs sector decomposition.
 
@@ -77,7 +77,7 @@ lemma sectorMassWeight_gauge_higgs_le (w : ℕ) :
         GaugeSector.massWeightSubmodule p.1 * ScalarSector.massWeightSubmodule p.2
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_eq_bot_of_lt_six`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L120).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_eq_bot_of_lt_six`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L120).
 
 > The mixed gauge-Higgs sector vanishes below weight `6`.
 
@@ -86,7 +86,7 @@ lemma sectorMassWeight_gauge_higgs_eq_bot_of_lt_six {w : ℕ} (hw : w < 6) :
     fieldData.sectorMassWeight {FieldKind.gauge, FieldKind.scalar} w = ⊥
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_seven`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L140).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_seven`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L140).
 
 > The mixed gauge-Higgs sector vanishes at weight `7`, since both a gauge weight and a
 > Higgs weight are even, so they cannot sum to an odd number.
@@ -96,7 +96,7 @@ lemma sectorMassWeight_gauge_higgs_seven :
     fieldData.sectorMassWeight {FieldKind.gauge, FieldKind.scalar} 7 = ⊥
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_six`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L162).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_six`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L162).
 
 > The mixed gauge-Higgs sector at weight `6` is exactly the product of the
 > underived field strength with the underived Higgs, the only surviving splitting being
@@ -108,7 +108,7 @@ lemma sectorMassWeight_gauge_higgs_six :
       = GaugeSector.derivSubmodule 0 * ScalarSector.derivSubmodule 0
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mul_le_sectorMassWeight_gauge_higgs`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L201).
+**`StandardModel.LocalCovFieldAlgebra.mul_le_sectorMassWeight_gauge_higgs`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L201).
 
 > A product of a gauge-weight piece and a Higgs-weight piece lands in the mixed
 > sector of the total weight.
@@ -122,7 +122,7 @@ lemma mul_le_sectorMassWeight_gauge_higgs {a b w : ℕ}
     X * Y ≤ fieldData.sectorMassWeight {FieldKind.gauge, FieldKind.scalar} w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_eight`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L221).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_gauge_higgs_eight`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean#L221).
 
 > The mixed gauge-Higgs sector at weight `8`. The surviving splittings are
 > `4 + 4` and `6 + 2`, giving the field strength against the weight-four Higgs terms
@@ -150,4 +150,4 @@ lemma sectorMassWeight_gauge_higgs_eight :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/Basic.lean)

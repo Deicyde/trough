@@ -8,7 +8,7 @@ proof: formalized
 
 # The sectors of a gauge field theory
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Sector`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean): 61 declarations, 56 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Sector`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean): 61 declarations, 56 with a docstring.
 
 > The covariant field algebra is spanned by sectors labelled by the kinds of field they contain.
 
@@ -84,7 +84,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Loca
 
 ### A.1. Products of generators with a given set of kinds
 
-**`GaugeFieldData.sectorMonomials`**, an abbrev, [line 124](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L124).
+**`GaugeFieldData.sectorMonomials`**, an abbrev, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L124).
 
 > The products of covariant generators whose set of kinds is exactly `A`, of any mass
 > weight. The empty product `1` is the only one for `A = ∅`.
@@ -93,13 +93,13 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Loca
 abbrev sectorMonomials (A : Finset FieldKind) : Set T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.one_mem_sectorMonomials_empty`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L127).
+**`GaugeFieldData.one_mem_sectorMonomials_empty`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L127).
 
 ```lean
 lemma one_mem_sectorMonomials_empty : (1 : T.LocalCovFieldAlgebra) ∈ T.sectorMonomials ∅
 ```
 
-**`GaugeFieldData.mem_sectorMonomials_singleton`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L133).
+**`GaugeFieldData.mem_sectorMonomials_singleton`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L133).
 
 > A generator of kind `k` is a product of generators with set of kinds `{k}`.
 
@@ -108,7 +108,7 @@ lemma mem_sectorMonomials_singleton {k : FieldKind} {b : T.LocalCovFieldAlgebra}
     (hb : b ∈ T.kindGenerators k) : b ∈ T.sectorMonomials {k}
 ```
 
-**`GaugeFieldData.mul_mem_sectorMonomials`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L139).
+**`GaugeFieldData.mul_mem_sectorMonomials`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L139).
 
 > The product of two products of generators has the union of their sets of kinds.
 
@@ -118,7 +118,7 @@ lemma mul_mem_sectorMonomials {A B : Finset FieldKind} {x y : T.LocalCovFieldAlg
     x * y ∈ T.sectorMonomials (A ∪ B)
 ```
 
-**`GaugeFieldData.sectorMonomials_empty`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L147).
+**`GaugeFieldData.sectorMonomials_empty`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L147).
 
 > The only product of generators with no kinds is the empty product.
 
@@ -126,7 +126,7 @@ lemma mul_mem_sectorMonomials {A B : Finset FieldKind} {x y : T.LocalCovFieldAlg
 lemma sectorMonomials_empty : T.sectorMonomials ∅ = {1}
 ```
 
-**`GaugeFieldData.mul_mem_span_sectorMonomials`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L159).
+**`GaugeFieldData.mul_mem_span_sectorMonomials`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L159).
 
 > Multiplication carries the spans of the products with sets of kinds `A` and `B` into the
 > span of the products with set of kinds `A ∪ B`.
@@ -140,7 +140,7 @@ lemma mul_mem_span_sectorMonomials {A B : Finset FieldKind} {x y : T.LocalCovFie
 
 ### A.2. The sector of a set of kinds
 
-**`GaugeFieldData.sector`**, a def, [line 179](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L179).
+**`GaugeFieldData.sector`**, a def, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L179).
 
 > The sector of a set `A` of kinds, the span of the products of covariant generators whose set
 > of kinds is exactly `A`. It is a non-unital subalgebra since `A ∪ A = A`. For nonempty `A` it
@@ -150,14 +150,14 @@ lemma mul_mem_span_sectorMonomials {A B : Finset FieldKind} {x y : T.LocalCovFie
 noncomputable def sector (A : Finset FieldKind) : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.mem_sector_iff`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L184).
+**`GaugeFieldData.mem_sector_iff`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L184).
 
 ```lean
 lemma mem_sector_iff {A : Finset FieldKind} {x : T.LocalCovFieldAlgebra} :
     x ∈ T.sector A ↔ x ∈ Submodule.span ℂ (T.sectorMonomials A)
 ```
 
-**`GaugeFieldData.mem_sector_of_mem_kindGenerators`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L188).
+**`GaugeFieldData.mem_sector_of_mem_kindGenerators`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L188).
 
 > A generator of kind `k` lies in the sector of `{k}`.
 
@@ -166,7 +166,7 @@ lemma mem_sector_of_mem_kindGenerators {k : FieldKind} {b : T.LocalCovFieldAlgeb
     (hb : b ∈ T.kindGenerators k) : b ∈ T.sector {k}
 ```
 
-**`GaugeFieldData.mul_mem_sector`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L193).
+**`GaugeFieldData.mul_mem_sector`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L193).
 
 > Multiplication carries the sectors of `A` and `B` into the sector of `A ∪ B`.
 
@@ -175,7 +175,7 @@ lemma mul_mem_sector {A B : Finset FieldKind} {x y : T.LocalCovFieldAlgebra}
     (hx : x ∈ T.sector A) (hy : y ∈ T.sector B) : x * y ∈ T.sector (A ∪ B)
 ```
 
-**`GaugeFieldData.mem_sector_empty_iff`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L198).
+**`GaugeFieldData.mem_sector_empty_iff`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L198).
 
 > The sector of the empty set of kinds is the constants.
 
@@ -186,7 +186,7 @@ lemma mem_sector_empty_iff {x : T.LocalCovFieldAlgebra} :
 
 ### A.3. The seven named sectors
 
-**`GaugeFieldData.gaugeSector`**, an abbrev, [line 213](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L213).
+**`GaugeFieldData.gaugeSector`**, an abbrev, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L213).
 
 > The pure gauge sector, of the polynomials in the field strength `F_μν` and its covariant
 > derivatives alone. It contains the Yang-Mills term `tr F_μν F^μν`, the theta term
@@ -196,7 +196,7 @@ lemma mem_sector_empty_iff {x : T.LocalCovFieldAlgebra} :
 noncomputable abbrev gaugeSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.scalarSector`**, an abbrev, [line 219](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L219).
+**`GaugeFieldData.scalarSector`**, an abbrev, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L219).
 
 > The pure scalar sector, of the polynomials in the bosonic matter fields, their conjugates
 > and their covariant derivatives alone. It contains the kinetic term `(∇_μ φ)† ∇^μ φ` and the
@@ -206,7 +206,7 @@ noncomputable abbrev gaugeSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgebr
 noncomputable abbrev scalarSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.fermionSector`**, an abbrev, [line 225](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L225).
+**`GaugeFieldData.fermionSector`**, an abbrev, [line 225](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L225).
 
 > The pure fermion sector, of the polynomials in the fermionic matter fields, their
 > conjugates and their covariant derivatives alone. It contains the kinetic term
@@ -216,7 +216,7 @@ noncomputable abbrev scalarSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgeb
 noncomputable abbrev fermionSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.yukawaSector`**, an abbrev, [line 231](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L231).
+**`GaugeFieldData.yukawaSector`**, an abbrev, [line 231](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L231).
 
 > The Yukawa sector, of the products containing fermions and scalars but no field strength.
 > It contains the Yukawa couplings `ψ̄ φ ψ`, the Weinberg operator `L L φ φ` and the current
@@ -226,7 +226,7 @@ noncomputable abbrev fermionSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlge
 noncomputable abbrev yukawaSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.gaugeHiggsSector`**, an abbrev, [line 236](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L236).
+**`GaugeFieldData.gaugeHiggsSector`**, an abbrev, [line 236](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L236).
 
 > The gauge-Higgs sector, of the products containing field strengths and scalars but no
 > fermions. It contains the terms `(φ† φ) tr F_μν F^μν` and `φ† F_μν F̃^μν φ`.
@@ -235,7 +235,7 @@ noncomputable abbrev yukawaSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgeb
 noncomputable abbrev gaugeHiggsSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.fermionGaugeSector`**, an abbrev, [line 241](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L241).
+**`GaugeFieldData.fermionGaugeSector`**, an abbrev, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L241).
 
 > The fermion-gauge sector, of the products containing fermions and field strengths but no
 > scalars. It contains the dipole terms `ψ̄ σ^μν F_μν ψ` and the terms `ψ̄ γ^μ ∇^ν F_μν ψ`.
@@ -244,7 +244,7 @@ noncomputable abbrev gaugeHiggsSector : NonUnitalSubalgebra ℂ T.LocalCovFieldA
 noncomputable abbrev fermionGaugeSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.mixedSector`**, an abbrev, [line 246](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L246).
+**`GaugeFieldData.mixedSector`**, an abbrev, [line 246](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L246).
 
 > The mixed sector, of the products containing fermions, field strengths and scalars. It
 > contains the dipole terms `ψ̄ σ^μν φ F_μν ψ`.
@@ -255,7 +255,7 @@ noncomputable abbrev mixedSector : NonUnitalSubalgebra ℂ T.LocalCovFieldAlgebr
 
 ## B. Stability under the gauge and Lorentz groups
 
-**`GaugeFieldData.map_mem_sector`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L259).
+**`GaugeFieldData.map_mem_sector`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L259).
 
 > A unital multiplicative linear map carrying every generator into the span of the generators
 > of the same kind and mass weight preserves every sector.
@@ -269,7 +269,7 @@ lemma map_mem_sector {f : T.LocalCovFieldAlgebra →ₗ[ℂ] T.LocalCovFieldAlge
     f x ∈ T.sector A
 ```
 
-**`GaugeFieldData.repJet_mem_sector`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L273).
+**`GaugeFieldData.repJet_mem_sector`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L273).
 
 > The jet gauge group preserves every sector.
 
@@ -279,16 +279,16 @@ lemma repJet_mem_sector (U : G.gaugeJetGroup) {A : Finset FieldKind}
     LocalCovFieldAlgebra.repJet T U x ∈ T.sector A
 ```
 
-**`GaugeFieldData.repValue_mem_sector`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L282).
+**`GaugeFieldData.repValue_mem_sector`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L282).
 
 > The ordinary gauge group preserves every sector.
 
 ```lean
-lemma repValue_mem_sector (g : G.group) {A : Finset FieldKind} {x : T.LocalCovFieldAlgebra}
+lemma repValue_mem_sector (g : G.toSubgroup) {A : Finset FieldKind} {x : T.LocalCovFieldAlgebra}
     (hx : x ∈ T.sector A) : repValue T g x ∈ T.sector A
 ```
 
-**`GaugeFieldData.repLorentzGroup_mem_sector`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L287).
+**`GaugeFieldData.repLorentzGroup_mem_sector`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L287).
 
 > The Lorentz group preserves every sector.
 
@@ -298,31 +298,31 @@ lemma repLorentzGroup_mem_sector (hGL : T.GaugeLorentzCompatible) (Λ : SL(2,ℂ
     LocalCovFieldAlgebra.repLorentzGroup T hGL Λ x ∈ T.sector A
 ```
 
-**`GaugeFieldData.repGaugeLorentz_mem_sector`**, a lemma, [line 296](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L296).
+**`GaugeFieldData.repGaugeLorentz_mem_sector`**, a lemma, [line 296](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L296).
 
 > The joint action of the gauge and Lorentz groups preserves every sector.
 
 ```lean
-lemma repGaugeLorentz_mem_sector (hC : T.GaugeLorentzCommute) (q : G.group × SL(2,ℂ))
+lemma repGaugeLorentz_mem_sector (hC : T.GaugeLorentzCommute) (q : G.toSubgroup × SL(2,ℂ))
     {A : Finset FieldKind}
     {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sector A) :
     repGaugeLorentz T hC q x ∈ T.sector A
 ```
 
-**`GaugeFieldData.asAlgebraHom_repGaugeLorentz_mem_sector`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L304).
+**`GaugeFieldData.asAlgebraHom_repGaugeLorentz_mem_sector`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L304).
 
 > Every element of the monoid algebra of `G × SL(2,ℂ)` preserves every sector.
 
 ```lean
 lemma asAlgebraHom_repGaugeLorentz_mem_sector (hC : T.GaugeLorentzCommute)
-    (r : MonoidAlgebra ℂ (G.group × SL(2,ℂ)))
+    (r : MonoidAlgebra ℂ (G.toSubgroup × SL(2,ℂ)))
     {A : Finset FieldKind} {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sector A) :
     (repGaugeLorentz T hC).asAlgebraHom r x ∈ T.sector A
 ```
 
 ## C. The sectors span the covariant field algebra
 
-**`GaugeFieldData.mem_span_iUnion_sectorMonomials`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L326).
+**`GaugeFieldData.mem_span_iUnion_sectorMonomials`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L326).
 
 > Every element of the covariant field algebra is a combination of products of generators.
 
@@ -331,7 +331,7 @@ lemma mem_span_iUnion_sectorMonomials (x : T.LocalCovFieldAlgebra) :
     x ∈ Submodule.span ℂ (⋃ A, T.sectorMonomials A)
 ```
 
-**`GaugeFieldData.exists_eq_sum_sector`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L333).
+**`GaugeFieldData.exists_eq_sum_sector`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L333).
 
 > Every element of the covariant field algebra is a sum of one element from the sector of
 > each set of kinds, the sector of `∅` supplying the constants. The decomposition is not
@@ -342,7 +342,7 @@ lemma exists_eq_sum_sector (x : T.LocalCovFieldAlgebra) :
     ∃ y : Finset FieldKind → T.LocalCovFieldAlgebra, (∀ A, y A ∈ T.sector A) ∧ x = ∑ A, y A
 ```
 
-**`GaugeFieldData.exists_eq_smul_one_add_sum_sector`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L362).
+**`GaugeFieldData.exists_eq_smul_one_add_sum_sector`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L362).
 
 > Every element of the covariant field algebra is a constant plus a sum of one element from
 > each of the seven nonempty sectors, `x = c • 1 + ∑_{A ≠ ∅} x_A`.
@@ -360,7 +360,7 @@ lemma exists_eq_smul_one_add_sum_sector (x : T.LocalCovFieldAlgebra) :
 
 ## D. The sectors at a fixed mass weight
 
-**`GaugeFieldData.sectorMassWeight`**, a def, [line 377](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L377).
+**`GaugeFieldData.sectorMassWeight`**, a def, [line 377](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L377).
 
 > The weight-`w` piece of the sector of `A`, the span of the products of covariant generators
 > with set of kinds `A` and total mass weight `w`.
@@ -370,7 +370,7 @@ noncomputable def sectorMassWeight (A : Finset FieldKind) (w : ℕ) :
     Submodule ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.mem_sectorMassWeight_of_mem_weightedMonomials`**, a lemma, [line 382](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L382).
+**`GaugeFieldData.mem_sectorMassWeight_of_mem_weightedMonomials`**, a lemma, [line 382](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L382).
 
 > A product of generators lies in the weight piece of its sector given by its weight.
 
@@ -379,7 +379,7 @@ lemma mem_sectorMassWeight_of_mem_weightedMonomials {A : Finset FieldKind} {w : 
     {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.weightedMonomials A w) : x ∈ T.sectorMassWeight A w
 ```
 
-**`GaugeFieldData.mem_sector_of_mem_sectorMassWeight`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L387).
+**`GaugeFieldData.mem_sector_of_mem_sectorMassWeight`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L387).
 
 > The weight pieces of a sector lie in the sector.
 
@@ -388,7 +388,7 @@ lemma mem_sector_of_mem_sectorMassWeight {A : Finset FieldKind} {w : ℕ}
     {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sectorMassWeight A w) : x ∈ T.sector A
 ```
 
-**`GaugeFieldData.mul_mem_sectorMassWeight`**, a lemma, [line 393](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L393).
+**`GaugeFieldData.mul_mem_sectorMassWeight`**, a lemma, [line 393](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L393).
 
 > Multiplication carries the weight-`v` piece of the sector of `A` and the weight-`w` piece of
 > the sector of `B` into the weight-`v + w` piece of the sector of `A ∪ B`.
@@ -399,17 +399,17 @@ lemma mul_mem_sectorMassWeight {A B : Finset FieldKind} {v w : ℕ} {x y : T.Loc
     x * y ∈ T.sectorMassWeight (A ∪ B) (v + w)
 ```
 
-**`GaugeFieldData.repValue_mem_sectorMassWeight`**, a lemma, [line 404](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L404).
+**`GaugeFieldData.repValue_mem_sectorMassWeight`**, a lemma, [line 404](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L404).
 
 > The gauge group preserves the weight pieces of every sector.
 
 ```lean
-lemma repValue_mem_sectorMassWeight (g : G.group) {A : Finset FieldKind} {w : ℕ}
+lemma repValue_mem_sectorMassWeight (g : G.toSubgroup) {A : Finset FieldKind} {w : ℕ}
     {x : T.LocalCovFieldAlgebra} (hx : x ∈ T.sectorMassWeight A w) :
     repValue T g x ∈ T.sectorMassWeight A w
 ```
 
-**`GaugeFieldData.repLorentzGroup_mem_sectorMassWeight`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L410).
+**`GaugeFieldData.repLorentzGroup_mem_sectorMassWeight`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L410).
 
 > The Lorentz group preserves the weight pieces of every sector.
 
@@ -422,7 +422,7 @@ lemma repLorentzGroup_mem_sectorMassWeight (hGL : T.GaugeLorentzCompatible) (Λ 
 
 ### D.1. The weight components of the sectors
 
-**`GaugeFieldData.sectorMassWeight_le_massWeightSubmodule`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L426).
+**`GaugeFieldData.sectorMassWeight_le_massWeightSubmodule`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L426).
 
 > Under `IsMassWeightPoly P`, the weight pieces of a sector lie in the weight pieces of the
 > covariant field algebra.
@@ -433,7 +433,7 @@ lemma sectorMassWeight_le_massWeightSubmodule (hP : LocalCovFieldAlgebra.IsMassW
     T.sectorMassWeight A w ≤ LocalCovFieldAlgebra.massWeightSubmodule P w
 ```
 
-**`GaugeFieldData.massWeightComponent_mem_sectorMassWeight`**, a lemma, [line 435](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L435).
+**`GaugeFieldData.massWeightComponent_mem_sectorMassWeight`**, a lemma, [line 435](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L435).
 
 > Under `IsMassWeightPoly P`, the weight-`k` component of an element of the sector of `A`
 > lies in the weight-`k` piece of that sector. On a product of generators the component is the
@@ -445,7 +445,7 @@ lemma massWeightComponent_mem_sectorMassWeight (hP : LocalCovFieldAlgebra.IsMass
     LocalCovFieldAlgebra.massWeightComponent P k x ∈ T.sectorMassWeight A k
 ```
 
-**`GaugeFieldData.massWeightComponent_mem_sector`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L453).
+**`GaugeFieldData.massWeightComponent_mem_sector`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L453).
 
 > Under `IsMassWeightPoly P`, taking a weight component preserves every sector.
 
@@ -455,7 +455,7 @@ lemma massWeightComponent_mem_sector (hP : LocalCovFieldAlgebra.IsMassWeightPoly
     LocalCovFieldAlgebra.massWeightComponent P k x ∈ T.sector A
 ```
 
-**`GaugeFieldData.sectorMassWeight_eq_inf`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L460).
+**`GaugeFieldData.sectorMassWeight_eq_inf`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L460).
 
 > Under `IsMassWeightPoly P`, the weight-`w` piece of the sector of `A` is the intersection of
 > the sector with the weight-`w` piece of the covariant field algebra.
@@ -467,7 +467,7 @@ lemma sectorMassWeight_eq_inf (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)
       = (T.sector A).toSubmodule ⊓ LocalCovFieldAlgebra.massWeightSubmodule P w
 ```
 
-**`GaugeFieldData.massWeightSubmodule_eq_iSup_sectorMassWeight`**, a lemma, [line 473](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L473).
+**`GaugeFieldData.massWeightSubmodule_eq_iSup_sectorMassWeight`**, a lemma, [line 473](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L473).
 
 > Under `IsMassWeightPoly P`, the weight-`w` piece of the covariant field algebra is the join
 > over the sets of kinds of the weight-`w` pieces of the sectors, every product of generators
@@ -481,7 +481,7 @@ lemma massWeightSubmodule_eq_iSup_sectorMassWeight (hP : LocalCovFieldAlgebra.Is
 
 ### D.2. Vanishing at low weight
 
-**`GaugeFieldData.sectorMassWeight_empty_of_ne_zero`**, a lemma, [line 490](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L490).
+**`GaugeFieldData.sectorMassWeight_empty_of_ne_zero`**, a lemma, [line 490](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L490).
 
 > At a non-zero weight the sector of `∅` has no weight piece, since its only product is the empty
 > one, of weight zero.
@@ -491,7 +491,7 @@ lemma sectorMassWeight_empty_of_ne_zero {w : ℕ} (hw : w ≠ 0) :
     T.sectorMassWeight ∅ w = ⊥
 ```
 
-**`GaugeFieldData.sum_le_sum_of_forall_le`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L498).
+**`GaugeFieldData.sum_le_sum_of_forall_le`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L498).
 
 > If every factor of a product of generators of kind `k` has weight at least `m k`, the
 > product has weight at least the sum of `m` over its set of kinds.
@@ -502,7 +502,7 @@ lemma sum_le_sum_of_forall_le (m : FieldKind → ℕ)
     ∑ k ∈ (L.map Prod.fst).toFinset, m k ≤ (L.map fun p => p.2.1).sum
 ```
 
-**`GaugeFieldData.sectorMassWeight_eq_bot_of_lt`**, a lemma, [line 515](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L515).
+**`GaugeFieldData.sectorMassWeight_eq_bot_of_lt`**, a lemma, [line 515](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L515).
 
 > If the generators of each kind `k ∈ A` have mass weight at least `m k`, the sector of `A`
 > vanishes at every weight below `∑ k ∈ A, m k`.
@@ -515,7 +515,7 @@ lemma sectorMassWeight_eq_bot_of_lt {A : Finset FieldKind} {w : ℕ} {m : FieldK
 
 ### D.3. Sectors of two kinds
 
-**`GaugeFieldData.kindWeight`**, a def, [line 534](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L534).
+**`GaugeFieldData.kindWeight`**, a def, [line 534](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L534).
 
 > The total mass weight of the factors of kind `c` in a product of generators.
 
@@ -523,14 +523,14 @@ lemma sectorMassWeight_eq_bot_of_lt {A : Finset FieldKind} {w : ℕ} {m : FieldK
 def kindWeight (c : FieldKind) (L : List (FieldKind × ℕ × T.LocalCovFieldAlgebra)) : ℕ
 ```
 
-**`GaugeFieldData.kindWeight_nil`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L537).
+**`GaugeFieldData.kindWeight_nil`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L537).
 
 ```lean
 lemma kindWeight_nil (c : FieldKind) :
     kindWeight c ([] : List (FieldKind × ℕ × T.LocalCovFieldAlgebra)) = 0
 ```
 
-**`GaugeFieldData.kindWeight_cons_of_eq`**, a lemma, [line 540](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L540).
+**`GaugeFieldData.kindWeight_cons_of_eq`**, a lemma, [line 540](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L540).
 
 ```lean
 lemma kindWeight_cons_of_eq {c : FieldKind} {q : FieldKind × ℕ × T.LocalCovFieldAlgebra}
@@ -538,7 +538,7 @@ lemma kindWeight_cons_of_eq {c : FieldKind} {q : FieldKind × ℕ × T.LocalCovF
     kindWeight c (q :: L) = q.2.1 + kindWeight c L
 ```
 
-**`GaugeFieldData.kindWeight_cons_of_ne`**, a lemma, [line 545](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L545).
+**`GaugeFieldData.kindWeight_cons_of_ne`**, a lemma, [line 545](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L545).
 
 ```lean
 lemma kindWeight_cons_of_ne {c : FieldKind} {q : FieldKind × ℕ × T.LocalCovFieldAlgebra}
@@ -546,7 +546,7 @@ lemma kindWeight_cons_of_ne {c : FieldKind} {q : FieldKind × ℕ × T.LocalCovF
     kindWeight c (q :: L) = kindWeight c L
 ```
 
-**`GaugeFieldData.kindWeight_ne_zero`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L552).
+**`GaugeFieldData.kindWeight_ne_zero`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L552).
 
 > When every species has positive mass weight, a kind present in a product carries a
 > non-zero part of its weight.
@@ -558,7 +558,7 @@ lemma kindWeight_ne_zero (hpos : T.HasPositiveMassWeights) {c : FieldKind}
     (hc : c ∈ (L.map Prod.fst).toFinset) : kindWeight c L ≠ 0
 ```
 
-**`GaugeFieldData.kindWeight_add`**, a lemma, [line 570](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L570).
+**`GaugeFieldData.kindWeight_add`**, a lemma, [line 570](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L570).
 
 > Over a product realising only two kinds, the two kind weights add up to the total
 > weight.
@@ -570,7 +570,7 @@ lemma kindWeight_add {c₁ c₂ : FieldKind} (hne : c₁ ≠ c₂)
     kindWeight c₁ L + kindWeight c₂ L = (L.map fun p => p.2.1).sum
 ```
 
-**`GaugeFieldData.list_prod_mem_mul_of_forall_kind`**, a lemma, [line 590](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L590).
+**`GaugeFieldData.list_prod_mem_mul_of_forall_kind`**, a lemma, [line 590](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L590).
 
 > A product of generators of two kinds is a product of an element of weight `kindWeight c₁`
 > from a family of submodules dominating the first kind's sector and an element of weight
@@ -591,7 +591,7 @@ lemma list_prod_mem_mul_of_forall_kind {c₁ c₂ : FieldKind} (hne : c₁ ≠ c
     (L.map fun p => p.2.2).prod ∈ M₁ (kindWeight c₁ L) * M₂ (kindWeight c₂ L)
 ```
 
-**`GaugeFieldData.sectorMassWeight_pair_le`**, a lemma, [line 637](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L637).
+**`GaugeFieldData.sectorMassWeight_pair_le`**, a lemma, [line 637](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L637).
 
 > The weight-`w` piece of the sector of two kinds is contained in the join, over the
 > splittings of `w` into two non-zero parts, of the products of submodule families dominating
@@ -612,7 +612,7 @@ lemma sectorMassWeight_pair_le (hpos : T.HasPositiveMassWeights) {c₁ c₂ : Fi
 
 ### D.4. Algebras generated by one kind
 
-**`GaugeFieldData.adjoin_le_sector_sup_sector_empty`**, a lemma, [line 669](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L669).
+**`GaugeFieldData.adjoin_le_sector_sup_sector_empty`**, a lemma, [line 669](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L669).
 
 > The algebra generated by generators of one kind `k` lies in the sector of `{k}` plus the
 > constants.
@@ -624,7 +624,7 @@ lemma adjoin_le_sector_sup_sector_empty {k : FieldKind} {s : Set T.LocalCovField
       ≤ (T.sector {k}).toSubmodule ⊔ (T.sector ∅).toSubmodule
 ```
 
-**`GaugeFieldData.sectorMassWeight_le_inf`**, a lemma, [line 695](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L695).
+**`GaugeFieldData.sectorMassWeight_le_inf`**, a lemma, [line 695](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L695).
 
 > Under `IsMassWeightPoly P`, the weight-`w` piece of the sector of `A` lies in every
 > subalgebra containing the generators of the kinds in `A`, intersected with the weight-`w`
@@ -638,7 +638,7 @@ lemma sectorMassWeight_le_inf (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)
       ≤ Subalgebra.toSubmodule S ⊓ LocalCovFieldAlgebra.massWeightSubmodule P w
 ```
 
-**`GaugeFieldData.inf_massWeightSubmodule_le_sectorMassWeight`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L713).
+**`GaugeFieldData.inf_massWeightSubmodule_le_sectorMassWeight`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L713).
 
 > Under `IsMassWeightPoly P`, at a non-zero weight `w` the weight-`w` piece of the algebra
 > generated by generators of one kind `k` lies in the weight-`w` piece of the sector of `{k}`,
@@ -656,7 +656,7 @@ lemma inf_massWeightSubmodule_le_sectorMassWeight (hP : LocalCovFieldAlgebra.IsM
 
 ### E.1. Stable subspaces containing a finite family
 
-**`GaugeFieldData.exists_isContinuousFamily_forall_mem_span`**, a lemma, [line 737](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L737).
+**`GaugeFieldData.exists_isContinuousFamily_forall_mem_span`**, a lemma, [line 737](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L737).
 
 > The elements `a i`, for `i ∈ s`, lie in the span of one finite family on which the gauge and
 > Lorentz groups act with continuous coefficients.
@@ -670,7 +670,7 @@ lemma exists_isContinuousFamily_forall_mem_span (hGL : T.GaugeLorentzCompatible)
       Representation.IsContinuousFamily (LocalCovFieldAlgebra.repLorentzGroup T hGL) v
 ```
 
-**`GaugeFieldData.exists_subrepresentation_forall_mem`**, a lemma, [line 767](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L767).
+**`GaugeFieldData.exists_subrepresentation_forall_mem`**, a lemma, [line 767](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L767).
 
 > A finite family of elements of the covariant field algebra lies in one finite-dimensional
 > subrepresentation of the joint action of the gauge and Lorentz groups, on which both groups
@@ -683,27 +683,27 @@ lemma exists_subrepresentation_forall_mem (hL : T.LorentzContinuous) (hC : T.Gau
     (a : ι → T.LocalCovFieldAlgebra) :
     ∃ W : Subrepresentation (repGaugeLorentz T hC), (∀ i, a i ∈ W.toSubmodule) ∧
       FiniteDimensional ℂ W.toSubmodule ∧
-      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.group SL(2,ℂ))) ∧
-      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.group SL(2,ℂ)))
+      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.toSubgroup SL(2,ℂ))) ∧
+      Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.toSubgroup SL(2,ℂ)))
 ```
 
-**`GaugeFieldData.exists_isReynolds_repGaugeLorentz`**, a lemma, [line 793](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L793).
+**`GaugeFieldData.exists_isReynolds_repGaugeLorentz`**, a lemma, [line 793](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L793).
 
 > For a compact gauge group, the joint action of the gauge and Lorentz groups has a Reynolds
 > element on every finite-dimensional subrepresentation with continuous matrix coefficients.
 
 ```lean
-lemma exists_isReynolds_repGaugeLorentz [CompactSpace G.group]
+lemma exists_isReynolds_repGaugeLorentz [CompactSpace G.toSubgroup]
     (hC : T.GaugeLorentzCommute)
     (W : Subrepresentation (repGaugeLorentz T hC)) [FiniteDimensional ℂ W.toSubmodule]
-    (h₁ : Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.group SL(2,ℂ))))
-    (h₂ : Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.group SL(2,ℂ)))) :
+    (h₁ : Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inl G.toSubgroup SL(2,ℂ))))
+    (h₂ : Representation.ContinuousMatrixCoeff (W.comp (MonoidHom.inr G.toSubgroup SL(2,ℂ)))) :
     ∃ r, (repGaugeLorentz T hC).IsReynolds W.toSubmodule r
 ```
 
 ### E.2. Invariant sector components
 
-**`GaugeFieldData.exists_eq_sum_sector_of_mem_invariants`**, a lemma, [line 817](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L817).
+**`GaugeFieldData.exists_eq_sum_sector_of_mem_invariants`**, a lemma, [line 817](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L817).
 
 > An element of the covariant field algebra invariant under the gauge and Lorentz groups is a
 > sum of one element from the sector of each set of kinds, every one of them invariant under
@@ -712,7 +712,7 @@ lemma exists_isReynolds_repGaugeLorentz [CompactSpace G.group]
 > unique, since the covariant field algebra is not free on its generators.
 
 ```lean
-lemma exists_eq_sum_sector_of_mem_invariants [CompactSpace G.group]
+lemma exists_eq_sum_sector_of_mem_invariants [CompactSpace G.toSubgroup]
     (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)
     {x : T.LocalCovFieldAlgebra} (h₁ : x ∈ (repValue T).invariants)
     (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :
@@ -722,7 +722,7 @@ lemma exists_eq_sum_sector_of_mem_invariants [CompactSpace G.group]
       x = ∑ A, y A
 ```
 
-**`GaugeFieldData.exists_eq_smul_one_add_sum_sector_of_mem_invariants`**, a lemma, [line 853](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L853).
+**`GaugeFieldData.exists_eq_smul_one_add_sum_sector_of_mem_invariants`**, a lemma, [line 853](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L853).
 
 > An element of the covariant field algebra invariant under the gauge and Lorentz groups is a
 > constant plus a sum of one element from each of the seven nonempty sectors,
@@ -736,7 +736,7 @@ lemma exists_eq_sum_sector_of_mem_invariants [CompactSpace G.group]
 > direct.
 
 ```lean
-lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants [CompactSpace G.group]
+lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants [CompactSpace G.toSubgroup]
     (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)
     {x : T.LocalCovFieldAlgebra} (h₁ : x ∈ (repValue T).invariants)
     (h₂ : x ∈ (LocalCovFieldAlgebra.repLorentzGroup T hC.gaugeLorentzCompatible).invariants) :
@@ -754,14 +754,14 @@ lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants [CompactSpace G.group]
 > these projections, never an expansion of `x` in products of generators, which would not be
 > unique.
 
-**`GaugeFieldData.exists_eq_sum_sector_of_mem_invariants_massWeightLE`**, a lemma, [line 880](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L880).
+**`GaugeFieldData.exists_eq_sum_sector_of_mem_invariants_massWeightLE`**, a lemma, [line 880](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L880).
 
 > Under `IsMassWeightPoly P`, an invariant element of mass weight at most `w` is a sum of one
 > element from the sector of each set of kinds, every one of them of mass weight at most `w` and
 > invariant under the gauge and Lorentz groups.
 
 ```lean
-lemma exists_eq_sum_sector_of_mem_invariants_massWeightLE [CompactSpace G.group]
+lemma exists_eq_sum_sector_of_mem_invariants_massWeightLE [CompactSpace G.toSubgroup]
     (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)
     (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)
     {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w)
@@ -773,7 +773,7 @@ lemma exists_eq_sum_sector_of_mem_invariants_massWeightLE [CompactSpace G.group]
       x = ∑ A, y A
 ```
 
-**`GaugeFieldData.exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeightLE`**, a lemma, [line 916](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L916).
+**`GaugeFieldData.exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeightLE`**, a lemma, [line 916](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L916).
 
 > Under `IsMassWeightPoly P`, an invariant element of mass weight at most `w` is a constant
 > plus a sum of one element from each of the seven nonempty sectors,
@@ -784,7 +784,7 @@ lemma exists_eq_sum_sector_of_mem_invariants_massWeightLE [CompactSpace G.group]
 
 ```lean
 lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeightLE
-    [CompactSpace G.group] (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)
+    [CompactSpace G.toSubgroup] (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)
     (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)
     {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmoduleLE P w)
     (h₁ : x ∈ (repValue T).invariants)
@@ -795,14 +795,14 @@ lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeightLE
       x = c • 1 + ∑ A ∈ Finset.univ.erase ∅, y A
 ```
 
-**`GaugeFieldData.exists_eq_sum_sector_of_mem_invariants_massWeight`**, a lemma, [line 933](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L933).
+**`GaugeFieldData.exists_eq_sum_sector_of_mem_invariants_massWeight`**, a lemma, [line 933](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L933).
 
 > Under `IsMassWeightPoly P`, an invariant element of mass weight `w` is a sum of one element
 > from the sector of each set of kinds, every one of them of mass weight `w` and invariant under
 > the gauge and Lorentz groups.
 
 ```lean
-lemma exists_eq_sum_sector_of_mem_invariants_massWeight [CompactSpace G.group]
+lemma exists_eq_sum_sector_of_mem_invariants_massWeight [CompactSpace G.toSubgroup]
     (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)
     (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)
     {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmodule P w)
@@ -814,7 +814,7 @@ lemma exists_eq_sum_sector_of_mem_invariants_massWeight [CompactSpace G.group]
       x = ∑ A, y A
 ```
 
-**`GaugeFieldData.exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeight`**, a lemma, [line 957](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L957).
+**`GaugeFieldData.exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeight`**, a lemma, [line 957](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean#L957).
 
 > Under `IsMassWeightPoly P`, an invariant element of mass weight `w` is a constant plus a sum
 > of one element from each of the seven nonempty sectors, `x = c • 1 + ∑_{A ≠ ∅} x_A`, every
@@ -823,7 +823,7 @@ lemma exists_eq_sum_sector_of_mem_invariants_massWeight [CompactSpace G.group]
 
 ```lean
 lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeight
-    [CompactSpace G.group] (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)
+    [CompactSpace G.toSubgroup] (hP : LocalCovFieldAlgebra.IsMassWeightPoly P)
     (hL : T.LorentzContinuous) (hC : T.GaugeLorentzCommute)
     {w : ℕ} {x : T.LocalCovFieldAlgebra} (hx : x ∈ LocalCovFieldAlgebra.massWeightSubmodule P w)
     (h₁ : x ∈ (repValue T).invariants)
@@ -845,4 +845,4 @@ lemma exists_eq_smul_one_add_sum_sector_of_mem_invariants_massWeight
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Sector.lean)

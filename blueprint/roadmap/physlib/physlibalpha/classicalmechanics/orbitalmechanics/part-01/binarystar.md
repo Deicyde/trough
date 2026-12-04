@@ -8,7 +8,7 @@ proof: formalized
 
 # The Newtonian two-body reduction
 
-The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.BinaryStar`, [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean): 8 declarations, 8 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.BinaryStar`, [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean): 8 declarations, 8 with a docstring; 2 private, not shown.
 
 > The center of mass and relative displacement of two stars in an inertial frame.
 
@@ -37,7 +37,7 @@ The module `PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.BinaryStar`, [Physl
 
 ## A. The center of mass of a binary
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_two_particles`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L65).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_two_particles`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L65).
 
 > The center of mass of two labelled particles, in the system's frame coordinates.
 
@@ -47,7 +47,7 @@ lemma centerOfMass_eq_of_two_particles (t : ℝ) :
       ((e 0).mass.val • (e 0).pos t + (e 1).mass.val • (e 1).pos t)
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.positions_eq_centerOfMass_relativePosition`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L74).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.positions_eq_centerOfMass_relativePosition`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L74).
 
 > The two positions are recovered from their center of mass and relative displacement.
 > Each offset from the center of mass is weighted by the other particle's mass.
@@ -62,7 +62,7 @@ lemma positions_eq_centerOfMass_relativePosition (t : ℝ) :
 
 ## B. Relative motion under gravity
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_deriv_relativePosition_of_gravity`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L110).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_deriv_relativePosition_of_gravity`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L110).
 
 > At a collision-free time the relative displacement of two mutually gravitating particles
 > satisfies the Kepler equation with gravitational parameter `G` times their total mass.
@@ -78,7 +78,7 @@ lemma hasDerivAt_deriv_relativePosition_of_gravity
 
 ## C. Kepler's second law
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySpecificAngularMomentum`**, a def, [line 151](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L151).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySpecificAngularMomentum`**, a def, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L151).
 
 > The signed angular momentum per unit reduced mass of the relative motion.
 
@@ -86,7 +86,7 @@ lemma hasDerivAt_deriv_relativePosition_of_gravity
 def binarySpecificAngularMomentum (t : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea`**, a def, [line 159](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L159).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea`**, a def, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L159).
 
 > The signed area swept by the relative displacement over the oriented time interval.
 
@@ -94,7 +94,7 @@ def binarySpecificAngularMomentum (t : ℝ) : ℝ
 def binarySignedSweptArea (u v : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySpecificAngularMomentum_eq_of_gravity`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L194).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySpecificAngularMomentum_eq_of_gravity`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L194).
 
 > The signed specific angular momentum is constant on a collision-free interval.
 
@@ -104,7 +104,7 @@ lemma binarySpecificAngularMomentum_eq_of_gravity {a b t : ℝ}
     system.binarySpecificAngularMomentum e t = system.binarySpecificAngularMomentum e a
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea_eq_of_gravity`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L206).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea_eq_of_gravity`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L206).
 
 > On a collision-free interval, the area swept per unit time is half the signed specific
 > angular momentum.
@@ -116,7 +116,7 @@ lemma binarySignedSweptArea_eq_of_gravity {a b u v : ℝ}
       (v - u) * (system.binarySpecificAngularMomentum e a / 2)
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea_eq_of_eq_duration`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L222).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea_eq_of_eq_duration`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean#L222).
 
 > Kepler's second law for a binary. Equal time intervals of the same collision-free motion
 > sweep out equal signed areas.
@@ -136,4 +136,4 @@ lemma binarySignedSweptArea_eq_of_eq_duration {a b u v u' v' : ℝ}
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean)
+- [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean)

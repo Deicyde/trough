@@ -1,8 +1,8 @@
 # Units
 
-The folder [Physlib/Units/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Units): 16 modules, an article each, in path order with Basic.lean first in its folder; then 1 folder below it, a page each, 23 modules in all.
+The folder [Physlib/Units/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Units): 16 modules, an article each, in path order with Basic.lean first in its folder; then 1 folder below it, a page each, 25 modules in all.
 
-The repository's API map for this folder, *Units* ([Physlib/Units/API-map.md](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Units/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Units* ([Physlib/Units/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Units/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -48,7 +48,7 @@ The repository's API map for this folder, *Units* ([Physlib/Units/API-map.md](ht
 >
 > ### Named quantities
 >
-> The base quantities themselves are the subject of the APIs for time \{6}, space \{7} and temperature \{8}, and of the mass and charge modules. Area has dimension length squared, with the square metre, square foot, square mile, are, hectare and acre, their values in SI units, and one acre equal to 43560 square feet. [\[54\]](withdim/area.md) Speed has dimension length over time, with the metre per second, mile per hour, kilometre per hour and knot, their values in SI units, and the conversions between them. [\[55\]](withdim/speed.md) Energy has dimension mass times length squared over time squared, with the joule, electronvolt, calorie and kilowatt hour. [\[56\]](withdim/energy.md) Pressure has dimension mass over length over time squared, with the pascal, millimetre of mercury, bar, standard atmosphere, torr and pound per square inch. [\[57\]](withdim/pressure.md) Momentum has dimension mass times length over time and takes values in d spatial components: it is the three-momentum rather than the four-momentum. [\[58\]](withdim/momentum.md) …
+> The base quantities themselves are the subject of the APIs for time \{6}, space \{7} and temperature \{8}, and of the mass and charge modules. Area has dimension length squared, with the square metre, square foot, square mile, are, hectare and acre, their values in SI units, and one acre equal to 43560 square feet. [\[54\]](withdim/area.md) Speed has dimension length over time, with the metre per second, mile per hour, kilometre per hour and knot, their values in SI units, and the conversions between them. [\[55\]](withdim/speed.md) Energy has dimension mass times length squared over time squared, with the joule, electronvolt, calorie and kilowatt hour. [\[56\]](withdim/energy.md) Pressure has dimension mass over length over time squared, with the pascal, millimetre of mercury, bar, standard atmosphere, torr and pound per square inch. [\[57\]](withdim/pressure.md) Momentum has dimension mass times length over time and takes values in d spatial components: it is the three-momentum rather than the four-momentum. [\[58\]](withdim/momentum.md) The mass of a particle is a named dimension-carrying quantity in the manner of momentum, a real number with the dimension of mass, and so is its velocity in d spatial dimensions, with the dimension of a length over a time. [\[78\]](withdim/mass.md)[\[79\]](withdim/velocity.md)
 >
 > ### Physical constants
 >

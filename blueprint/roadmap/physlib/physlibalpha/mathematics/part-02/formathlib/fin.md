@@ -8,7 +8,7 @@ proof: formalized
 
 # Peeling the first slot off a sum over tuples
 
-The module `PhyslibAlpha.Mathematics.ForMathlib.Fin`, [PhyslibAlpha/Mathematics/ForMathlib/Fin.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/Fin.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.Mathematics.ForMathlib.Fin`, [PhyslibAlpha/Mathematics/ForMathlib/Fin.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/Fin.lean): 2 declarations, 2 with a docstring.
 
 > Sums over tuples of indices, split into the first slot and the remaining ones.
 
@@ -35,7 +35,7 @@ The module `PhyslibAlpha.Mathematics.ForMathlib.Fin`, [PhyslibAlpha/Mathematics/
 
 ## A. Splitting off the first slot
 
-**`Physlib.Fin.sum_pi_succ_prod_smul`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/Fin.lean#L54).
+**`Physlib.Fin.sum_pi_succ_prod_smul`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/Fin.lean#L54).
 
 > A sum over tuples of indices, weighted by one scalar factor per slot, split into the
 > first slot and the remaining ones.
@@ -47,7 +47,7 @@ lemma sum_pi_succ_prod_smul {R M ι : Type*} [CommSemiring R] [AddCommMonoid M] 
       ∑ b : ι, ∑ p : Fin n → ι, (c 0 b * ∏ i, c i.succ (p i)) • X (Fin.cons b p)
 ```
 
-**`Physlib.Fin.sum_fin_two_arrow`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/Fin.lean#L65).
+**`Physlib.Fin.sum_fin_two_arrow`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/Fin.lean#L65).
 
 > A sum over functions from `Fin 2` is a double sum.
 
@@ -62,4 +62,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/ForMathlib/Fin.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/ForMathlib/Fin.lean)
+- [PhyslibAlpha/Mathematics/ForMathlib/Fin.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/ForMathlib/Fin.lean)

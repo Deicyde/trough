@@ -8,7 +8,7 @@ proof: formalized
 
 # The metrics are the unique invariant tensors with two indices of one colour
 
-The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Metrics.Basic`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean): 9 declarations, 9 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Metrics.Basic`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean): 9 declarations, 9 with a docstring.
 
 > Up to scale, the metric of a colour is the only invariant tensor with two indices of that colour.
 
@@ -44,7 +44,7 @@ The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Metrics.Basic`, [Physl
 
 ## A. The invariant tensors with two indices of one colour
 
-**`complexLorentzTensor.invariants_pair_eq_span_metricTensor`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L74).
+**`complexLorentzTensor.invariants_pair_eq_span_metricTensor`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L74).
 
 > The invariant tensors with two indices of one colour are the line through the metric of that
 > colour. A tensor with two indices comes from the tensor square of the representation of the
@@ -58,7 +58,7 @@ lemma _root_.complexLorentzTensor.invariants_pair_eq_span_metricTensor
 
 ## B. The reduction to the metric
 
-**`Lorentz.invariantReductionToMetricTensor`**, a def, [line 105](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L105).
+**`Lorentz.invariantReductionToMetricTensor`**, a def, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L105).
 
 > For an equivariant map `f` out of `ℂT[k, k]`, the Lorentz invariants of the range of `f`
 > reduce to the span of the image `f (metricTensor k)` of the metric.
@@ -74,7 +74,7 @@ noncomputable def invariantReductionToMetricTensor {k : complexLorentzTensor.Col
 
 ### C.1. The metric with constant colours
 
-**`Lorentz.RankTwo.isReindexing_up_up`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L130).
+**`Lorentz.RankTwo.isReindexing_up_up`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L130).
 
 > Relabelling the colours `![.up, .up]` of two indices as `fun _ => .up`.
 
@@ -83,7 +83,7 @@ lemma isReindexing_up_up :
     IsReindexing ![Color.up, Color.up] (fun _ : Fin 2 => Color.up) id
 ```
 
-**`Lorentz.RankTwo.metric`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L136).
+**`Lorentz.RankTwo.metric`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L136).
 
 > The metric `η` on two contravariant indices, with its colours relabelled from
 > `![.up, .up]` to `fun _ => .up`.
@@ -92,7 +92,7 @@ lemma isReindexing_up_up :
 noncomputable def metric : ℂT(fun _ : Fin 2 => Color.up)
 ```
 
-**`Lorentz.RankTwo.metric_invariant`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L140).
+**`Lorentz.RankTwo.metric_invariant`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L140).
 
 > The metric is Lorentz invariant.
 
@@ -100,7 +100,7 @@ noncomputable def metric : ℂT(fun _ : Fin 2 => Color.up)
 lemma metric_invariant (g : SL(2,ℂ)) : g • metric = metric
 ```
 
-**`Lorentz.RankTwo.coeffEquiv_symm_minkowskiMatrixZ`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L144).
+**`Lorentz.RankTwo.coeffEquiv_symm_minkowskiMatrixZ`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L144).
 
 > The coefficient tensor of the metric is the Minkowski metric.
 
@@ -109,7 +109,7 @@ lemma coeffEquiv_symm_minkowskiMatrixZ :
     (coeffEquiv 2).symm (fun d => ((minkowskiMatrixZ (d 0) (d 1) : ℤ) : ℂ)) = metric
 ```
 
-**`Lorentz.RankTwo.liftComponents_metric`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L156).
+**`Lorentz.RankTwo.liftComponents_metric`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L156).
 
 > `liftComponents T` sends the metric to the contraction `η_{μν} T^{μν}`.
 
@@ -121,7 +121,7 @@ lemma liftComponents_metric (T : (Fin 2 → Fin 1 ⊕ Fin 3) → B) :
 
 ### C.2. The invariant tensors
 
-**`complexLorentzTensor.invariants_up_pow_two_eq_span_metric`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L169).
+**`complexLorentzTensor.invariants_up_pow_two_eq_span_metric`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L169).
 
 > The invariant tensors with two four-vector indices of constant colours are the line through
 > the metric, the reindexing of the line through `η`.
@@ -133,7 +133,7 @@ lemma _root_.complexLorentzTensor.invariants_up_pow_two_eq_span_metric :
 
 ### C.3. The invariants of an equivariant map
 
-**`Lorentz.ComplexVector.reducesInvariantsTo_span_metric`**, a lemma, [line 186](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L186).
+**`Lorentz.ComplexVector.reducesInvariantsTo_span_metric`**, a lemma, [line 186](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean#L186).
 
 > The invariants of the range of `f` reduce to the line through the image `f metric` of the
 > metric. A Lorentz invariant of `LinearMap.range f ⊔ S`, for `S` a Lorentz-stable submodule, is
@@ -159,4 +159,4 @@ lemma _root_.Lorentz.ComplexVector.reducesInvariantsTo_span_metric
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean)
+- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean)

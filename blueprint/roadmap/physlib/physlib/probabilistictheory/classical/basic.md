@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: ProbabilisticTheory.classical, ProbabilisticTheory.Classical.toSelfAdjoint, ProbabilisticTheory.Classical.instFunLike, ProbabilisticTheory.Classical.ofReal_apply, ProbabilisticTheory.Classical.zero_apply, ProbabilisticTheory.Classical.one_apply, ProbabilisticTheory.Classical.add_apply, ProbabilisticTheory.Classical.sub_apply
+lean: ProbabilisticTheory.classical, ProbabilisticTheory.Classical.toSelfAdjoint, ProbabilisticTheory.Classical.instFunLike, ProbabilisticTheory.Classical.ofReal_apply, ProbabilisticTheory.Classical.le_def, ProbabilisticTheory.Classical.mem_effect_iff, ProbabilisticTheory.Classical.sq_nonneg', ProbabilisticTheory.Classical.isLUB_range_of_apply
 statement: formalized
 proof: formalized
 ---
 
 # Classical probabilistic theories
 
-The module `Physlib.ProbabilisticTheory.Classical.Basic`, [Physlib/ProbabilisticTheory/Classical/Basic.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean): 14 declarations (1 instance with no name), 8 with a docstring.
+The module `Physlib.ProbabilisticTheory.Classical.Basic`, [Physlib/ProbabilisticTheory/Classical/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean): 17 declarations (9 instances with no name), 9 with a docstring.
 
 > In a classical system every observable has a definite value in each configuration.
 
@@ -27,12 +27,16 @@ The module `Physlib.ProbabilisticTheory.Classical.Basic`, [Physlib/Probabilistic
 > - `ProbabilisticTheory.classical` : the classical theory of a closed algebra of bounded functions.
 > - `ProbabilisticTheory.Classical.instFunLike` : the value of an observable in a configuration.
 > - `ProbabilisticTheory.Classical.le_def` : observables are ordered by their values.
+> - `ProbabilisticTheory.Classical.mem_effect_iff` : effects are observables with values between `0`
+>   and `1`.
+> - `ProbabilisticTheory.Classical.isLUB_range_of_apply` : the pointwise supremum of a family of
+>   observables is their least upper bound.
 
 ## iv. References
 
 ## A. The classical theory
 
-**`ProbabilisticTheory.classical`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L51).
+**`ProbabilisticTheory.classical`**, a def, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L57).
 
 > The classical theory whose observables are the real functions in a closed algebra `S` of
 > bounded functions.
@@ -44,7 +48,7 @@ noncomputable def classical {X : Type*} (S : StarSubalgebra ℂ (lp (fun _ : X �
 
 ## B. Values of observables
 
-**`ProbabilisticTheory.Classical.toSelfAdjoint`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L65).
+**`ProbabilisticTheory.Classical.toSelfAdjoint`**, a def, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L71).
 
 > An observable as a real function in `S`.
 
@@ -52,7 +56,7 @@ noncomputable def classical {X : Type*} (S : StarSubalgebra ℂ (lp (fun _ : X �
 def toSelfAdjoint : Observables (classical S) ≃ selfAdjoint S
 ```
 
-**An instance with no name**, [line 69](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L69).
+**An instance with no name**, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L75).
 
 > Observables multiply value by value.
 
@@ -60,7 +64,7 @@ def toSelfAdjoint : Observables (classical S) ≃ selfAdjoint S
 noncomputable instance : CommRing (Observables (classical S))
 ```
 
-**`ProbabilisticTheory.Classical.instFunLike`**, an instance, [line 76](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L76).
+**`ProbabilisticTheory.Classical.instFunLike`**, an instance, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L82).
 
 > The value of an observable in a configuration.
 
@@ -68,7 +72,7 @@ noncomputable instance : CommRing (Observables (classical S))
 noncomputable instance instFunLike : FunLike (Observables (classical S)) X ℝ
 ```
 
-**`ProbabilisticTheory.Classical.ofReal_apply`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L85).
+**`ProbabilisticTheory.Classical.ofReal_apply`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L91).
 
 > The function of an observable takes real values.
 
@@ -77,53 +81,55 @@ lemma ofReal_apply (f : Observables (classical S)) (x : X) :
     (f x : ℂ) = ((toSelfAdjoint f).1 : lp (fun _ : X ↦ ℂ) ∞) x
 ```
 
-**`ProbabilisticTheory.Classical.zero_apply`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L89).
+**An instance with no name**, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L95).
 
 ```lean
-lemma zero_apply (x : X) : (0 : Observables (classical S)) x = 0
+instance : IsZeroApply (Observables (classical S))
 ```
 
-**`ProbabilisticTheory.Classical.one_apply`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L91).
+**An instance with no name**, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L97).
 
 ```lean
-lemma one_apply (x : X) : (1 : Observables (classical S)) x = 1
+instance : IsOneApply (Observables (classical S))
 ```
 
-**`ProbabilisticTheory.Classical.add_apply`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L93).
+**An instance with no name**, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L99).
 
 ```lean
-lemma add_apply (f g : Observables (classical S)) (x : X) : (f + g) x = f x + g x
+instance : IsAddApply (Observables (classical S))
 ```
 
-**`ProbabilisticTheory.Classical.sub_apply`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L95).
+**An instance with no name**, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L101).
 
 ```lean
-lemma sub_apply (f g : Observables (classical S)) (x : X) : (f - g) x = f x - g x
+instance : IsSubApply (Observables (classical S))
 ```
 
-**`ProbabilisticTheory.Classical.smul_apply`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L97).
+**An instance with no name**, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L103).
 
 ```lean
-lemma smul_apply (c : ℝ) (f : Observables (classical S)) (x : X) :
-    (c • f) x = c * f x
+instance : IsNegApply (Observables (classical S))
 ```
 
-**`ProbabilisticTheory.Classical.mul_apply`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L102).
-
-> The product of two observables multiplies their values.
+**An instance with no name**, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L105).
 
 ```lean
-lemma mul_apply (f g : Observables (classical S)) (x : X) : (f * g) x = f x * g x
+instance : IsSMulApply ℝ (Observables (classical S))
 ```
 
-**`ProbabilisticTheory.Classical.pow_apply`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L106).
+**An instance with no name**, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L108).
 
 ```lean
-lemma pow_apply (f : Observables (classical S)) (n : ℕ) (x : X) :
-    (f ^ n) x = f x ^ n
+instance : IsMulApply (Observables (classical S))
 ```
 
-**`ProbabilisticTheory.Classical.le_def`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L111).
+**An instance with no name**, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L112).
+
+```lean
+instance : IsPowApply ℕ (Observables (classical S))
+```
+
+**`ProbabilisticTheory.Classical.le_def`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L116).
 
 > Observables are ordered by their values.
 
@@ -131,7 +137,16 @@ lemma pow_apply (f : Observables (classical S)) (n : ℕ) (x : X) :
 lemma le_def {f g : Observables (classical S)} : f ≤ g ↔ ∀ x, f x ≤ g x
 ```
 
-**`ProbabilisticTheory.Classical.sq_nonneg'`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean#L115).
+**`ProbabilisticTheory.Classical.mem_effect_iff`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L120).
+
+> The effects of a classical theory are the observables with values between `0` and `1`.
+
+```lean
+lemma mem_effect_iff {f : Observables (classical S)} :
+    f ∈ Effect (classical S) ↔ ∀ x, f x ∈ Icc 0 1
+```
+
+**`ProbabilisticTheory.Classical.sq_nonneg'`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L125).
 
 > The square of an observable is positive.
 
@@ -139,11 +154,22 @@ lemma le_def {f g : Observables (classical S)} : f ≤ g ↔ ∀ x, f x ≤ g x
 lemma sq_nonneg' (f : Observables (classical S)) : 0 ≤ f ^ 2
 ```
 
+**`ProbabilisticTheory.Classical.isLUB_range_of_apply`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean#L129).
+
+> The pointwise supremum of a family of observables is their least upper bound.
+
+```lean
+lemma isLUB_range_of_apply {ι : Type*} {f : ι → Observables (classical S)}
+    {g : Observables (classical S)}
+    (h : ∀ x, IsLUB (range (f · x)) (g x)) : IsLUB (range f) g
+```
+
 ## Depends on
 
 - [The pointwise star order on bounded functions](../../mathematics/formathlib/part-01/lpstarorder.md)
 - [The observables of a C⋆-algebra (Physlib)](../cstaralgebra/basic.md)
+- [Effects (Physlib)](../effect/basic.md)
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/Classical/Basic.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ProbabilisticTheory/Classical/Basic.lean)
+- [Physlib/ProbabilisticTheory/Classical/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Basic.lean)

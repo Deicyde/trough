@@ -8,7 +8,7 @@ proof: formalized
 
 # Fibrewise actions on `V`-valued jets
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.JetRep`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean): 18 declarations, 18 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.JetRep`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean): 18 declarations, 18 with a docstring.
 
 > Actions on the jets of a field that commute with multiplication by scalar jets, their
 > coefficients and their conjugates.
@@ -49,7 +49,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.JetR
 
 ## A. Fibrewise actions and their coefficients
 
-**`FieldDerivSpace.rep_tmul_of_smul_comm`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L82).
+**`FieldDerivSpace.rep_tmul_of_smul_comm`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L82).
 
 > A fibrewise action is determined by its values on constant jets. If the gauge
 > action commutes with multiplication by scalar jets — the statement that it acts on the
@@ -65,7 +65,7 @@ lemma rep_tmul_of_smul_comm
     rep U (f ⊗ₜ[ℂ] v) = f • rep U (jetOfConstant v)
 ```
 
-**`FieldDerivSpace.lift_mul_tmul`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L95).
+**`FieldDerivSpace.lift_mul_tmul`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L95).
 
 > The canonical evaluation is a right module map. Writing `ev` for the canonical
 > `SpaceTimeAlgebra ⊗ End V → (V →ₗ SpaceTimeAlgebra ⊗ V)`, `g ⊗ T ↦ (v ↦ g ⊗ₜ T v)`, multiplying on
@@ -80,7 +80,7 @@ lemma lift_mul_tmul (x : SpaceTimeAlgebra ⊗[ℂ] Module.End ℂ V)
         (TensorProduct.mk ℂ SpaceTimeAlgebra V)) x (T v)
 ```
 
-**`FieldDerivSpace.rep_lift_of_smul_comm`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L115).
+**`FieldDerivSpace.rep_lift_of_smul_comm`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L115).
 
 > A fibrewise action is the `SpaceTimeAlgebra`-linear extension of its coefficient. If the
 > element `x` of `SpaceTimeAlgebra ⊗ End V` records `rep U` on constant jets, then `rep U` agrees
@@ -101,7 +101,7 @@ lemma rep_lift_of_smul_comm
         (TensorProduct.mk ℂ SpaceTimeAlgebra V)) (x * y) v
 ```
 
-**`FieldDerivSpace.coeff_mul_of_smul_comm`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L142).
+**`FieldDerivSpace.coeff_mul_of_smul_comm`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L142).
 
 > The coefficient of a fibrewise action is multiplicative. Recording `rep` on
 > constant jets as a family `c` in `SpaceTimeAlgebra ⊗ End V`, group multiplication becomes
@@ -123,7 +123,7 @@ lemma coeff_mul_of_smul_comm
       = rep (U * W) (jetOfConstant v)
 ```
 
-**`FieldDerivSpace.symbolAction_mul`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L164).
+**`FieldDerivSpace.symbolAction_mul`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L164).
 
 > The symbol action of a coefficient is an anti-homomorphism. Let `Θ` send a
 > coefficient `g ⊗ T` in `SpaceTimeAlgebra ⊗ End V` to the endomorphism `jetRingAction g ⊗ Tᵀ` of
@@ -144,7 +144,7 @@ lemma symbolAction_mul
     Θ (x * y) = Θ y ∘ₗ Θ x
 ```
 
-**`FieldDerivSpace.lift_congr_leftComm`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L193).
+**`FieldDerivSpace.lift_congr_leftComm`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L193).
 
 > The coefficient of a linear map, canonically. For finite-dimensional `V` the canonical
 > `SpaceTimeAlgebra ⊗ (V →ₗ W) → (V →ₗ SpaceTimeAlgebra ⊗ W)` is inverted by reassociating the
@@ -165,7 +165,7 @@ lemma lift_congr_leftComm [Module.Free ℂ V] [Module.Finite ℂ V]
 
 ## B. The conjugate jet action
 
-**`FieldDerivSpace.repConj`**, a def, [line 238](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L238).
+**`FieldDerivSpace.repConj`**, a def, [line 238](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L238).
 
 > The conjugate jet action. Given a gauge action on the jets of a `V`-valued field,
 > this is the induced action on the jets of the conjugate field.
@@ -188,7 +188,7 @@ noncomputable def repConj (rep : Representation ℂ G (SpaceTimeAlgebra ⊗[ℂ]
     Representation ℂ G (SpaceTimeAlgebra ⊗[ℂ] ConjModule V)
 ```
 
-**`FieldDerivSpace.tensorEquiv_congr_conjEquiv_smul`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L251).
+**`FieldDerivSpace.tensorEquiv_congr_conjEquiv_smul`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L251).
 
 > The identification conjugates the jet-ring action. Carrying a `V`-valued jet over
 > to the conjugate side turns multiplication by `star χ` into multiplication by `χ`, and the
@@ -204,7 +204,7 @@ lemma tensorEquiv_congr_conjEquiv_smul (χ : SpaceTimeAlgebra) (y : SpaceTimeAlg
           (conjEquiv (k := ℂ) (M := SpaceTimeAlgebra ⊗[ℂ] V) y)
 ```
 
-**`FieldDerivSpace.repConj_apply_conjEquiv`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L272).
+**`FieldDerivSpace.repConj_apply_conjEquiv`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L272).
 
 > The conjugate jet action is the original one, read through the identification. On
 > a jet carried over to the conjugate side, `repConj rep U` is `rep U` applied on the
@@ -222,7 +222,7 @@ lemma repConj_apply_conjEquiv (rep : Representation ℂ G (SpaceTimeAlgebra ⊗[
         (conjEquiv (k := ℂ) (M := SpaceTimeAlgebra ⊗[ℂ] V) (rep U y))
 ```
 
-**`FieldDerivSpace.repConj_smul_comm`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L295).
+**`FieldDerivSpace.repConj_smul_comm`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L295).
 
 > The conjugate jet action is fibrewise-linear whenever the original is. This is
 > what lets the coefficient machinery of `coeff_mul_of_smul_comm` be instantiated at
@@ -237,7 +237,7 @@ lemma repConj_smul_comm
     repConj rep U (χ • z) = χ • repConj rep U z
 ```
 
-**`FieldDerivSpace.lTensor_conjEquiv_naturality`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L316).
+**`FieldDerivSpace.lTensor_conjEquiv_naturality`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L316).
 
 > The identification of the conjugate of the jets with the jets of the conjugate is
 > natural in the value space. A linear map of value spaces acts on either side by the same
@@ -255,7 +255,7 @@ lemma lTensor_conjEquiv_naturality (f : V →ₗ[ℂ] W) (y : SpaceTimeAlgebra �
             ((LinearMap.lTensor SpaceTimeAlgebra f) y))
 ```
 
-**`FieldDerivSpace.lTensor_comp_repConj`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L338).
+**`FieldDerivSpace.lTensor_comp_repConj`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L338).
 
 > The conjugate jet action is natural in the value space. A linear map of value
 > spaces intertwining two fibrewise jet actions intertwines the actions on the jets of the
@@ -274,7 +274,7 @@ lemma lTensor_comp_repConj (repV : Representation ℂ G (SpaceTimeAlgebra ⊗[�
 
 ## C. The coefficient as a matrix of power series
 
-**`FieldDerivSpace.lift_injective`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L366).
+**`FieldDerivSpace.lift_injective`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L366).
 
 > The coefficient is determined by its action on constants. For finite-dimensional `V` the
 > canonical evaluation `SpaceTimeAlgebra ⊗ (V →ₗ W) → (V →ₗ SpaceTimeAlgebra ⊗ W)` is injective.
@@ -288,7 +288,7 @@ lemma lift_injective [Module.Free ℂ V] [Module.Finite ℂ V]
       (TensorProduct.mk ℂ SpaceTimeAlgebra W)) y v) : x = y
 ```
 
-**`FieldDerivSpace.jetCoeff`**, a def, [line 390](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L390).
+**`FieldDerivSpace.jetCoeff`**, a def, [line 390](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L390).
 
 > The coefficient of a fibrewise gauge action. For finite-dimensional `V`, the
 > restriction of `rep U` to constant jets is an element of `SpaceTimeAlgebra ⊗ End V` — a matrix of
@@ -300,7 +300,7 @@ noncomputable def jetCoeff [Module.Free ℂ V] [Module.Finite ℂ V]
     SpaceTimeAlgebra ⊗[ℂ] Module.End ℂ V
 ```
 
-**`FieldDerivSpace.jetCoeff_spec`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L398).
+**`FieldDerivSpace.jetCoeff_spec`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L398).
 
 > The coefficient reproduces `rep U` on constant jets.
 
@@ -319,7 +319,7 @@ lemma jetCoeff_spec [Module.Free ℂ V] [Module.Finite ℂ V]
 > postcomposition with `f` and `SpaceTimeAlgebra ⊗ End W` by precomposition. The two images agree, and
 > that single identity is what carries the gauge action across a map of value spaces.
 
-**`FieldDerivSpace.lift_lTensor_llcomp`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L422).
+**`FieldDerivSpace.lift_lTensor_llcomp`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L422).
 
 > Postcomposing a coefficient with `f` evaluates as applying `f` to the value.
 
@@ -333,7 +333,7 @@ lemma lift_lTensor_llcomp (f : V →ₗ[ℂ] W) (x : SpaceTimeAlgebra ⊗[ℂ] M
           (TensorProduct.mk ℂ SpaceTimeAlgebra V)) x v)
 ```
 
-**`FieldDerivSpace.lift_lTensor_lcomp`**, a lemma, [line 435](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L435).
+**`FieldDerivSpace.lift_lTensor_lcomp`**, a lemma, [line 435](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L435).
 
 > Precomposing a coefficient with `f` evaluates as evaluating at the image of the
 > argument.
@@ -347,7 +347,7 @@ lemma lift_lTensor_lcomp (f : V →ₗ[ℂ] W) (y : SpaceTimeAlgebra ⊗[ℂ] Mo
         (TensorProduct.mk ℂ SpaceTimeAlgebra W)) y (f v)
 ```
 
-**`FieldDerivSpace.jetCoeff_naturality`**, a lemma, [line 451](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L451).
+**`FieldDerivSpace.jetCoeff_naturality`**, a lemma, [line 451](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean#L451).
 
 > The coefficient of a fibrewise action is natural in the value space. If `f` maps
 > the values of one field to the values of another and intertwines their jet actions, then
@@ -375,4 +375,4 @@ lemma jetCoeff_naturality [Module.Free ℂ V] [Module.Finite ℂ V]
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/JetRep.lean)

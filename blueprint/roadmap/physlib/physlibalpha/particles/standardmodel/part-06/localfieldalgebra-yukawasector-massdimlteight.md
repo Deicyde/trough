@@ -8,7 +8,7 @@ proof: formalized
 
 # The Yukawa invariants below mass weight eight
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.MassDimLTEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean): 5 declarations, 5 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.MassDimLTEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean): 5 declarations, 5 with a docstring; 2 private, not shown.
 
 > No gauge- and Lorentz-invariant Yukawa term of the covariant field algebra sits below weight eight.
 
@@ -71,7 +71,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.
 > underived ones. Each of the four has exactly one fermion factor, so section A gives all of
 > them the sign `-1`, the join included, and the invariant is left in `S`.
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_higgs_fermion_five_sup`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L126).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_higgs_fermion_five_sup`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L126).
 
 > Mass weight five carries no Lorentz invariant modulo a Lorentz-stable submodule. A
 > Lorentz invariant of `fieldData.sectorMassWeight {scalar, fermion} 5 ⊔ S` lies in `S`. The
@@ -86,7 +86,7 @@ lemma mem_of_lorentz_invariant_sectorMassWeight_higgs_fermion_five_sup
     (hL : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_higgs_fermion_seven_sup`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L140).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_higgs_fermion_seven_sup`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L140).
 
 > Mass weight seven carries no Lorentz invariant modulo a Lorentz-stable submodule. A
 > Lorentz invariant of `fieldData.sectorMassWeight {scalar, fermion} 7 ⊔ S` lies in `S`. Each of the
@@ -115,7 +115,7 @@ lemma mem_of_lorentz_invariant_sectorMassWeight_higgs_fermion_seven_sup
 > be present with a non-zero weight and the sector is already trivial at weight zero; the
 > scalars, which are what force `0 < w` there, never appear.
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_higgs_fermion_lt_eight_sup`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L173).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_higgs_fermion_lt_eight_sup`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L173).
 
 > Below mass weight eight the Yukawa sector carries no Lorentz invariant. A Lorentz
 > invariant of `fieldData.sectorMassWeight {scalar, fermion} w ⊔ S` for `w < 8` lies in `S`. Weights
@@ -131,7 +131,7 @@ lemma mem_of_lorentz_invariant_sectorMassWeight_higgs_fermion_lt_eight_sup (w : 
     (hL : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_higgs_fermion_lt_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L195).
+**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_higgs_fermion_lt_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L195).
 
 > The classification below mass weight eight as an equivalence, in the shape of the
 > gauge-sector statement `mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff`.
@@ -152,7 +152,7 @@ lemma mem_sectorMassWeight_higgs_fermion_lt_eight_sup_and_gauge_lorentz_invarian
           ∧ x = y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_higgs_fermion_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L216).
+**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_higgs_fermion_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean#L216).
 
 > The same classification without the existential. Below mass weight eight an element of
 > `fieldData.sectorMassWeight {scalar, fermion} w ⊔ S` fixed by both groups is an element of
@@ -182,4 +182,4 @@ lemma mem_sectorMassWeight_higgs_fermion_lt_eight_sup_and_gauge_lorentz_invarian
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimLTEight.lean)

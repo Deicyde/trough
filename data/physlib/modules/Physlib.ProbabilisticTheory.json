@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/ProbabilisticTheory/Basic.lean",
@@ -44,19 +44,23 @@
    "file": "Physlib/ProbabilisticTheory/Channel/Basic.lean",
    "module": "Physlib.ProbabilisticTheory.Channel.Basic",
    "title": "Channels between observable spaces",
-   "doc": "Channels preserve positivity and the certain outcome between observable spaces.\n\n## i. Overview\n\nIn the order-unit-space model used here, a channel is a positive unital transformation: it sends\nobservables to observables without turning a possible outcome negative, and it leaves the certain\noutcome certain. This covers time evolution, noise, and measurements whose outcomes are discarded\nusing only ordered real observables and a certain outcome. For quantum systems with a specified\ncomposite structure, physical channels normally require the stronger condition of complete\npositivity, which is not expressible using the order-unit structure alone.\n\nA channel `Φ : Channel P Q` is a unital positive linear map from\n`P.Observables` to `Q.Observables`.\n\n## ii. Key results\n\n- `Channel` : channels between observable spaces.\n- `Channel.id`, `Channel.comp` : the identity and composition of channels.\n- `Channel.ofLinearMap` : bundle a linear map after checking positivity and unitality.\n\n## iii. Table of contents\n\n- A. Channels between observable spaces\n\n## iv. References",
+   "doc": "Channels preserve positivity and the certain outcome between observable spaces.\n\n## i. Overview\n\nIn the order-unit-space model used here, a channel is a positive unital transformation: it sends\nobservables to observables without turning a possible outcome negative, and it leaves the certain\noutcome certain. This covers time evolution, noise, and measurements whose outcomes are discarded\nusing only ordered real observables and a certain outcome. For quantum systems with a specified\ncomposite structure, physical channels normally require the stronger condition of complete\npositivity, which is not expressible using the order-unit structure alone.\n\nA channel `Φ : Channel P Q` is a unital positive linear map from\n`P.Observables` to `Q.Observables`.\n\n## ii. Key results\n\n- `Channel` : channels between observable spaces.\n- `Channel.id`, `Channel.comp` : the identity and composition of channels.\n- `Channel.IsNormal` : normal channels preserve suprema of increasing sequences.\n- `Channel.ofLinearMap` : bundle a linear map after checking positivity and unitality.\n\n## iii. Table of contents\n\n- A. Channels between observable spaces\n- B. Normal channels\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 44,
+     "line": 46,
      "text": "## A. Channels between observable spaces"
+    },
+    {
+     "line": 135,
+     "text": "## B. Normal channels"
     }
    ],
    "declarations": [
     {
      "name": "Channel",
      "kind": "structure",
-     "line": 47,
+     "line": 49,
      "doc": "A channel preserves positivity and the certain outcome between observable spaces.",
      "statement": "structure Channel (P Q : ProbabilisticTheory) extends P.Observables →ₚ[ℝ] Q.Observables where\n  /-- The certain outcome is sent to the certain outcome. -/\n  map_one' : toFun 1 = 1",
      "sorry": false
@@ -64,7 +68,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 55,
+     "line": 57,
      "doc": "",
      "statement": "instance : FunLike (Channel P Q) P.Observables Q.Observables",
      "sorry": false
@@ -72,7 +76,7 @@
     {
      "name": "Channel.ext",
      "kind": "lemma",
-     "line": 64,
+     "line": 66,
      "doc": "",
      "statement": "lemma ext {f g : Channel P Q} (h : ∀ x, f x = g x) : f = g",
      "sorry": false
@@ -80,7 +84,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 66,
+     "line": 68,
      "doc": "",
      "statement": "instance : AddMonoidHomClass (Channel P Q) P.Observables Q.Observables",
      "sorry": false
@@ -88,7 +92,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 70,
+     "line": 72,
      "doc": "",
      "statement": "instance : LinearMapClass (Channel P Q) ℝ P.Observables Q.Observables",
      "sorry": false
@@ -96,7 +100,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 74,
+     "line": 76,
      "doc": "",
      "statement": "instance : OrderHomClass (Channel P Q) P.Observables Q.Observables",
      "sorry": false
@@ -104,7 +108,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 77,
+     "line": 79,
      "doc": "",
      "statement": "instance : OneHomClass (Channel P Q) P.Observables Q.Observables",
      "sorry": false
@@ -112,7 +116,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 80,
+     "line": 82,
      "doc": "",
      "statement": "instance : Coe (Channel P Q) (P.Observables →ₚ[ℝ] Q.Observables)",
      "sorry": false
@@ -120,7 +124,7 @@
     {
      "name": "Channel.toPositiveLinearMap_apply",
      "kind": "lemma",
-     "line": 83,
+     "line": 85,
      "doc": "",
      "statement": "lemma toPositiveLinearMap_apply (f : Channel P Q) (x : P.Observables) :\n    f.toPositiveLinearMap x = f x",
      "sorry": false
@@ -128,7 +132,7 @@
     {
      "name": "Channel.toPositiveLinearMap_injective",
      "kind": "lemma",
-     "line": 87,
+     "line": 89,
      "doc": "Channels are determined by their underlying positive linear map.",
      "statement": "lemma toPositiveLinearMap_injective :\n    Function.Injective (toPositiveLinearMap (P := P) (Q := Q))",
      "sorry": false
@@ -136,7 +140,7 @@
     {
      "name": "Channel.toLinearMap_injective",
      "kind": "lemma",
-     "line": 92,
+     "line": 94,
      "doc": "Channels are determined by their underlying linear map.",
      "statement": "lemma toLinearMap_injective : Function.Injective (fun f : Channel P Q => f.toLinearMap)",
      "sorry": false
@@ -144,7 +148,7 @@
     {
      "name": "Channel.id",
      "kind": "def",
-     "line": 96,
+     "line": 98,
      "doc": "The identity as a channel.",
      "statement": "def id (P : ProbabilisticTheory) : Channel P P",
      "sorry": false
@@ -152,7 +156,7 @@
     {
      "name": "Channel.comp",
      "kind": "def",
-     "line": 101,
+     "line": 103,
      "doc": "The composition of channels.",
      "statement": "def comp (g : Channel Q R) (f : Channel P Q) : Channel P R",
      "sorry": false
@@ -160,7 +164,7 @@
     {
      "name": "Channel.id_apply",
      "kind": "lemma",
-     "line": 105,
+     "line": 107,
      "doc": "",
      "statement": "lemma id_apply (x : P.Observables) : Channel.id P x = x",
      "sorry": false
@@ -168,7 +172,7 @@
     {
      "name": "Channel.comp_apply",
      "kind": "lemma",
-     "line": 107,
+     "line": 109,
      "doc": "",
      "statement": "lemma comp_apply (g : Channel Q R) (f : Channel P Q) (x : P.Observables) :\n    g.comp f x = g (f x)",
      "sorry": false
@@ -176,7 +180,7 @@
     {
      "name": "Channel.comp_id",
      "kind": "lemma",
-     "line": 110,
+     "line": 112,
      "doc": "",
      "statement": "lemma comp_id (f : Channel P Q) : f.comp (.id P) = f",
      "sorry": false
@@ -184,7 +188,7 @@
     {
      "name": "Channel.id_comp",
      "kind": "lemma",
-     "line": 112,
+     "line": 114,
      "doc": "",
      "statement": "lemma id_comp (f : Channel P Q) : (Channel.id Q).comp f = f",
      "sorry": false
@@ -192,7 +196,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 115,
+     "line": 117,
      "doc": "Channels on an observable space form a monoid under composition.",
      "statement": "instance : Monoid (Channel P P)",
      "sorry": false
@@ -200,7 +204,7 @@
     {
      "name": "Channel.ofLinearMap",
      "kind": "def",
-     "line": 123,
+     "line": 125,
      "doc": "Bundle a linear map after proving only positivity and preservation of `1`.",
      "statement": "def ofLinearMap (f : P.Observables →ₗ[ℝ] Q.Observables) (hpos : ∀ x, 0 ≤ x → 0 ≤ f x)\n    (hone : f 1 = 1) : Channel P Q",
      "sorry": false
@@ -208,9 +212,25 @@
     {
      "name": "Channel.ofPositiveLinearMap",
      "kind": "def",
-     "line": 129,
+     "line": 131,
      "doc": "Bundle a positive linear map after proving only that it preserves `1`.",
      "statement": "def ofPositiveLinearMap (f : P.Observables →ₚ[ℝ] Q.Observables) (hone : f 1 = 1) : Channel P Q",
+     "sorry": false
+    },
+    {
+     "name": "Channel.IsNormal",
+     "kind": "def",
+     "line": 138,
+     "doc": "A channel is normal when it preserves suprema of increasing sequences.",
+     "statement": "def IsNormal (φ : Channel P Q) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Channel.IsNormal.comp",
+     "kind": "lemma",
+     "line": 143,
+     "doc": "The composition of normal channels is normal.",
+     "statement": "lemma IsNormal.comp {φ : Channel P Q} {ψ : Channel Q R} (hφ : φ.IsNormal)\n    (hψ : ψ.IsNormal) : (ψ.comp φ).IsNormal",
      "sorry": false
     }
    ],
@@ -222,23 +242,27 @@
    "file": "Physlib/ProbabilisticTheory/Channel/Convex.lean",
    "module": "Physlib.ProbabilisticTheory.Channel.Convex",
    "title": "Convex spaces of channels",
-   "doc": "Random choice between channels and convexity of the resulting space of linear maps.\n\n## i. Overview\n\nA random choice between two channels is again a channel: their convex combination preserves\npositivity and the certain outcome. Channels therefore form a convex set inside the real\nlinear maps between their observable spaces. States inherit this construction as channels\ninto ℝ.\n\n## ii. Key results\n\n- `Channel.mix` : choose between two channels with a specified probability.\n- `Channel.channelSpace_convex` : channels form a convex set of linear maps.\n- `Channel.mem_openSegment_iff_exists_mix` : genuine mixtures describe open segments.\n\n## iii. Table of contents\n\n- A. Mixing channels\n- B. The convex channel space\n\n## iv. References",
+   "doc": "Random choice between channels and convexity of the resulting space of linear maps.\n\n## i. Overview\n\nA random choice between two channels is again a channel: their convex combination preserves\npositivity and the certain outcome. Channels therefore form a convex set inside the real\nlinear maps between their observable spaces. States inherit this construction as channels\ninto ℝ.\n\nA channel is extreme when it is no genuine mixture of two other channels. It cannot be built by\ntossing a coin between two different devices, so it adds no randomness of its own.\n\n## ii. Key results\n\n- `Channel.mix` : choose between two channels with a specified probability.\n- `Channel.channelSpace_convex` : channels form a convex set of linear maps.\n- `Channel.mem_openSegment_iff_exists_mix` : genuine mixtures describe open segments.\n- `Channel.IsExtreme` : extreme channels are extreme points of the channel space.\n- `Channel.isExtreme_iff_forall_mix_eq` : a channel is extreme exactly when every genuine\n  mixture giving it is trivial.\n\n## iii. Table of contents\n\n- A. Mixing channels\n- B. The convex channel space\n- C. Extreme channels\n\n## iv. References\n\n* None.",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 47,
+     "line": 56,
      "text": "## A. Mixing channels"
     },
     {
-     "line": 69,
+     "line": 78,
      "text": "## B. The convex channel space"
+    },
+    {
+     "line": 101,
+     "text": "## C. Extreme channels"
     }
    ],
    "declarations": [
     {
      "name": "Channel.mix",
      "kind": "def",
-     "line": 50,
+     "line": 59,
      "doc": "Choose the first channel with probability `t` and the second with probability `1 - t`.",
      "statement": "def mix (Φ Ψ : Channel P Q) (t : unitInterval) : Channel P Q",
      "sorry": false
@@ -246,7 +270,7 @@
     {
      "name": "Channel.mix_apply",
      "kind": "lemma",
-     "line": 57,
+     "line": 66,
      "doc": "A channel mixture acts by the corresponding convex combination of outputs.",
      "statement": "lemma mix_apply (Φ Ψ : Channel P Q) (t : unitInterval) (A : P.Observables) :\n    mix Φ Ψ t A = (t : ℝ) • Φ A + (1 - (t : ℝ)) • Ψ A",
      "sorry": false
@@ -254,7 +278,7 @@
     {
      "name": "Channel.toLinearMap_mix",
      "kind": "lemma",
-     "line": 61,
+     "line": 70,
      "doc": "The linear map of a channel mixture is the same convex combination of linear maps.",
      "statement": "lemma toLinearMap_mix (Φ Ψ : Channel P Q) (t : unitInterval) :\n    (mix Φ Ψ t).toLinearMap = (t : ℝ) • Φ.toLinearMap + (1 - (t : ℝ)) • Ψ.toLinearMap",
      "sorry": false
@@ -262,7 +286,7 @@
     {
      "name": "Channel.mix_symm",
      "kind": "lemma",
-     "line": 65,
+     "line": 74,
      "doc": "Swapping the channels swaps their probabilities.",
      "statement": "lemma mix_symm (Φ Ψ : Channel P Q) (t : unitInterval) : mix Φ Ψ t = mix Ψ Φ (σ t)",
      "sorry": false
@@ -270,7 +294,7 @@
     {
      "name": "Channel.channelSpace",
      "kind": "def",
-     "line": 72,
+     "line": 81,
      "doc": "Channels viewed as a subset of the real linear maps between observable spaces.",
      "statement": "def channelSpace : Set (P.Observables →ₗ[ℝ] Q.Observables)",
      "sorry": false
@@ -278,7 +302,7 @@
     {
      "name": "Channel.channelSpace_convex",
      "kind": "lemma",
-     "line": 76,
+     "line": 85,
      "doc": "Channels form a convex set in the space of real linear maps.",
      "statement": "lemma channelSpace_convex : Convex ℝ (channelSpace (P := P) (Q := Q))",
      "sorry": false
@@ -286,9 +310,25 @@
     {
      "name": "Channel.mem_openSegment_iff_exists_mix",
      "kind": "lemma",
-     "line": 84,
+     "line": 93,
      "doc": "Open segments between channels consist exactly of their genuine mixtures.",
      "statement": "lemma mem_openSegment_iff_exists_mix (Φ Ψ Χ : Channel P Q) :\n    Φ.toLinearMap ∈ openSegment ℝ Ψ.toLinearMap Χ.toLinearMap ↔\n      ∃ t : unitInterval, 0 < t ∧ t < 1 ∧ mix Ψ Χ t = Φ",
+     "sorry": false
+    },
+    {
+     "name": "Channel.IsExtreme",
+     "kind": "def",
+     "line": 104,
+     "doc": "A channel is extreme when it is an extreme point of the channel space.",
+     "statement": "def IsExtreme (Φ : Channel P Q) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Channel.isExtreme_iff_forall_mix_eq",
+     "kind": "lemma",
+     "line": 108,
+     "doc": "A channel `Φ` is extreme exactly when every genuine mixture of `Ψ` and `Χ` giving `Φ` has\n`Ψ = Φ`.",
+     "statement": "lemma isExtreme_iff_forall_mix_eq {Φ : Channel P Q} :\n    Φ.IsExtreme ↔ ∀ Ψ Χ t, 0 < t → t < 1 → mix Ψ Χ t = Φ → Ψ = Φ",
      "sorry": false
     }
    ],
@@ -424,35 +464,35 @@
    "file": "Physlib/ProbabilisticTheory/Channel/Reversible.lean",
    "module": "Physlib.ProbabilisticTheory.Channel.Reversible",
    "title": "Reversible transformations of observables",
-   "doc": "Reversible transformations of observables, their group structure and transport of group actions.\n\n## i. Overview\n\nTime evolution, spatial symmetries and changes of reference frame all have something in common:\nthey transform observables in a way that can be undone.\n\nThis motivates reversible transformations, defined as unital linear order isomorphisms of\nobservable spaces. They form a group. A group representation by\nreversible transformations describes symmetries or reversible dynamics. For example, time evolution\nis represented by the additive group of real numbers. A reversible transformation also transports a\ngroup action from one observable space to another by conjugation.\n\n## ii. Key results\n\n- `Reversible`: Reversible transformations, i.e. unital linear order isomorphisms of\n  observable spaces.\n- `Reversible.toChannelHom`: Reversible transformations embed in the monoid of channels.\n- `Reversible.transport`: Transport of a group action along a reversible transformation.\n\n## iii. Table of contents\n\n- A. Reversible transformations\n  - A.1. Definition\n  - A.2. Group structure\n  - A.3. As channels\n- B. Transport of group actions\n  - B.1. Conjugation\n  - B.2. Transported actions\n\n## iv. References",
+   "doc": "Reversible transformations of observables, their group structure and transport of group actions.\n\n## i. Overview\n\nTime evolution, spatial symmetries and changes of reference frame all have something in common:\nthey transform observables in a way that can be undone.\n\nThis motivates reversible transformations, defined as unital linear order isomorphisms of\nobservable spaces. They form a group. A group representation by\nreversible transformations describes symmetries or reversible dynamics. For example, time evolution\nis represented by the additive group of real numbers. A reversible transformation also transports a\ngroup action from one observable space to another by conjugation.\n\n## ii. Key results\n\n- `Reversible`: Reversible transformations, i.e. unital linear order isomorphisms of\n  observable spaces.\n- `Reversible.toChannelHom`: Reversible transformations embed in the monoid of channels.\n- `Reversible.isNormal_toChannel`: Reversible transformations are normal channels.\n- `Reversible.transport`: Transport of a group action along a reversible transformation.\n\n## iii. Table of contents\n\n- A. Reversible transformations\n  - A.1. Definition\n  - A.2. Group structure\n  - A.3. As channels\n- B. Transport of group actions\n  - B.1. Conjugation\n  - B.2. Transported actions\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 52,
+     "line": 53,
      "text": "## A. Reversible transformations"
     },
     {
-     "line": 54,
+     "line": 55,
      "text": "### A.1. Definition"
     },
     {
-     "line": 80,
+     "line": 81,
      "text": "### A.2. Group structure"
     },
     {
-     "line": 131,
+     "line": 134,
      "text": "### A.3. As channels"
     },
     {
-     "line": 149,
+     "line": 175,
      "text": "## B. Transport of group actions"
     },
     {
-     "line": 151,
+     "line": 177,
      "text": "### B.1. Conjugation"
     },
     {
-     "line": 159,
+     "line": 185,
      "text": "### B.2. Transported actions"
     }
    ],
@@ -460,7 +500,7 @@
     {
      "name": "ProbabilisticTheory.Reversible",
      "kind": "structure",
-     "line": 58,
+     "line": 59,
      "doc": "A reversible transformation between observable spaces: a linear bijection that preserves and\nreflects the order and preserves the order unit. Both it and its inverse are channels.",
      "statement": "structure ProbabilisticTheory.Reversible (P Q : ProbabilisticTheory)\n    extends P.Observables ≃ₗ[ℝ] Q.Observables where\n  /-- The equivalence preserves and reflects the order. -/\n  map_le_map_iff' : ∀ {x y : P.Observables}, toLinearEquiv x ≤ toLinearEquiv y ↔ x ≤ y\n  /-- The order unit is preserved. -/\n  map_one' : toLinearEquiv 1 = 1",
      "sorry": false
@@ -468,7 +508,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 69,
+     "line": 70,
      "doc": "",
      "statement": "instance : FunLike (Reversible P Q) P.Observables Q.Observables",
      "sorry": false
@@ -476,7 +516,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.ext",
      "kind": "lemma",
-     "line": 78,
+     "line": 79,
      "doc": "",
      "statement": "lemma ext {e f : Reversible P Q} (h : ∀ x, e x = f x) : e = f",
      "sorry": false
@@ -484,7 +524,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.refl",
      "kind": "def",
-     "line": 83,
+     "line": 84,
      "doc": "The identity reversible transformation.",
      "statement": "def refl (P : ProbabilisticTheory) : Reversible P P",
      "sorry": false
@@ -492,7 +532,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.symm",
      "kind": "def",
-     "line": 89,
+     "line": 90,
      "doc": "The inverse of a reversible transformation.",
      "statement": "def symm (e : Reversible P Q) : Reversible Q P",
      "sorry": false
@@ -500,7 +540,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.trans",
      "kind": "def",
-     "line": 96,
+     "line": 97,
      "doc": "Composition of reversible transformations, applying `e₁` before `e₂`.",
      "statement": "def trans (e₁ : Reversible P Q) (e₂ : Reversible Q R) : Reversible P R",
      "sorry": false
@@ -508,7 +548,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.refl_apply",
      "kind": "lemma",
-     "line": 104,
+     "line": 105,
      "doc": "",
      "statement": "lemma refl_apply (x : P.Observables) : refl P x = x",
      "sorry": false
@@ -516,7 +556,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.symm_apply_apply",
      "kind": "lemma",
-     "line": 106,
+     "line": 107,
      "doc": "",
      "statement": "lemma symm_apply_apply (e : Reversible P Q) (x : P.Observables) : e.symm (e x) = x",
      "sorry": false
@@ -524,15 +564,23 @@
     {
      "name": "ProbabilisticTheory.Reversible.apply_symm_apply",
      "kind": "lemma",
-     "line": 109,
+     "line": 110,
      "doc": "",
      "statement": "lemma apply_symm_apply (e : Reversible P Q) (y : Q.Observables) : e (e.symm y) = y",
      "sorry": false
     },
     {
+     "name": "ProbabilisticTheory.Reversible.symm_symm",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "",
+     "statement": "lemma symm_symm (e : Reversible P Q) : e.symm.symm = e",
+     "sorry": false
+    },
+    {
      "name": "ProbabilisticTheory.Reversible.trans_apply",
      "kind": "lemma",
-     "line": 112,
+     "line": 115,
      "doc": "",
      "statement": "lemma trans_apply (e₁ : Reversible P Q) (e₂ : Reversible Q R) (x : P.Observables) :\n    e₁.trans e₂ x = e₂ (e₁ x)",
      "sorry": false
@@ -540,7 +588,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.automorphismGroup",
      "kind": "instance",
-     "line": 116,
+     "line": 119,
      "doc": "Reversible transformations of a single space form a group under composition.",
      "statement": "instance automorphismGroup : Group (Reversible P P)",
      "sorry": false
@@ -548,7 +596,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.mul_apply",
      "kind": "lemma",
-     "line": 125,
+     "line": 128,
      "doc": "",
      "statement": "lemma mul_apply (f g : Reversible P P) (x : P.Observables) : (f * g) x = f (g x)",
      "sorry": false
@@ -556,7 +604,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.one_apply",
      "kind": "lemma",
-     "line": 127,
+     "line": 130,
      "doc": "",
      "statement": "lemma one_apply (x : P.Observables) : (1 : Reversible P P) x = x",
      "sorry": false
@@ -564,15 +612,23 @@
     {
      "name": "ProbabilisticTheory.Reversible.inv_apply",
      "kind": "lemma",
-     "line": 129,
+     "line": 132,
      "doc": "",
      "statement": "lemma inv_apply (f : Reversible P P) (x : P.Observables) : f⁻¹ x = f.symm x",
      "sorry": false
     },
     {
+     "name": "ProbabilisticTheory.Reversible.ofChannels",
+     "kind": "def",
+     "line": 137,
+     "doc": "Two inverse channels define a reversible transformation.",
+     "statement": "def ofChannels (f : Channel P Q) (g : Channel Q P)\n    (hgf : Function.LeftInverse g f) (hfg : Function.RightInverse g f) : Reversible P Q",
+     "sorry": false
+    },
+    {
      "name": "ProbabilisticTheory.Reversible.toChannel",
      "kind": "def",
-     "line": 134,
+     "line": 150,
      "doc": "A reversible transformation regarded as a channel.",
      "statement": "def toChannel (e : Reversible P Q) : Channel P Q",
      "sorry": false
@@ -580,15 +636,31 @@
     {
      "name": "ProbabilisticTheory.Reversible.toChannel_apply",
      "kind": "lemma",
-     "line": 138,
+     "line": 154,
      "doc": "",
      "statement": "lemma toChannel_apply (e : Reversible P Q) (x : P.Observables) : e.toChannel x = e x",
      "sorry": false
     },
     {
+     "name": "ProbabilisticTheory.Reversible.toOrderIso",
+     "kind": "def",
+     "line": 157,
+     "doc": "A reversible transformation as an order isomorphism.",
+     "statement": "def toOrderIso (e : Reversible P Q) : P.Observables ≃o Q.Observables",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Reversible.isNormal_toChannel",
+     "kind": "lemma",
+     "line": 161,
+     "doc": "A reversible transformation preserves least upper bounds, so its channel is normal.",
+     "statement": "lemma isNormal_toChannel (e : Reversible P Q) : e.toChannel.IsNormal",
+     "sorry": false
+    },
+    {
      "name": "ProbabilisticTheory.Reversible.toChannelHom",
      "kind": "def",
-     "line": 141,
+     "line": 167,
      "doc": "Regarding reversible transformations as channels is a homomorphism of monoids.",
      "statement": "def toChannelHom : Reversible P P →* Channel P P",
      "sorry": false
@@ -596,7 +668,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.toChannelHom_apply",
      "kind": "lemma",
-     "line": 146,
+     "line": 172,
      "doc": "",
      "statement": "lemma toChannelHom_apply (e : Reversible P P) (x : P.Observables) :\n    toChannelHom e x = e x",
      "sorry": false
@@ -604,7 +676,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.conj",
      "kind": "def",
-     "line": 154,
+     "line": 180,
      "doc": "Conjugation transports reversible dynamics between observable spaces.",
      "statement": "def conj (e : Reversible P Q) : Reversible P P →* Reversible Q Q",
      "sorry": false
@@ -612,7 +684,7 @@
     {
      "name": "ProbabilisticTheory.Reversible.transport",
      "kind": "def",
-     "line": 162,
+     "line": 188,
      "doc": "Transport a group action between observable spaces along a reversible transformation.",
      "statement": "def transport (ρ : G →* Reversible P P) (e : Reversible P Q) :\n    G →* Reversible Q Q",
      "sorry": false
@@ -626,15 +698,15 @@
    "file": "Physlib/ProbabilisticTheory/Classical/Basic.lean",
    "module": "Physlib.ProbabilisticTheory.Classical.Basic",
    "title": "Classical probabilistic theories",
-   "doc": "In a classical system every observable has a definite value in each configuration.\n\n## i. Overview\n\nAn observable of a classical system with configurations `X` is a bounded real function on `X`.\nA closed algebra `S` of bounded functions fixes which functions count as observables. On a\nmeasurable space these are the bounded measurable functions.\n\nThe observables in `S` form the probabilistic theory `classical S`. Observables add, multiply and\ncompare value by value. Their algebra is commutative, which is characteristic of classical\nsystems.\n\n## ii. Key results\n\n- `ProbabilisticTheory.classical` : the classical theory of a closed algebra of bounded functions.\n- `ProbabilisticTheory.Classical.instFunLike` : the value of an observable in a configuration.\n- `ProbabilisticTheory.Classical.le_def` : observables are ordered by their values.\n\n## iii. Table of contents\n\n- A. The classical theory\n- B. Values of observables\n\n## iv. References",
+   "doc": "In a classical system every observable has a definite value in each configuration.\n\n## i. Overview\n\nAn observable of a classical system with configurations `X` is a bounded real function on `X`.\nA closed algebra `S` of bounded functions fixes which functions count as observables. On a\nmeasurable space these are the bounded measurable functions.\n\nThe observables in `S` form the probabilistic theory `classical S`. Observables add, multiply and\ncompare value by value. Their algebra is commutative, which is characteristic of classical\nsystems.\n\n## ii. Key results\n\n- `ProbabilisticTheory.classical` : the classical theory of a closed algebra of bounded functions.\n- `ProbabilisticTheory.Classical.instFunLike` : the value of an observable in a configuration.\n- `ProbabilisticTheory.Classical.le_def` : observables are ordered by their values.\n- `ProbabilisticTheory.Classical.mem_effect_iff` : effects are observables with values between `0`\n  and `1`.\n- `ProbabilisticTheory.Classical.isLUB_range_of_apply` : the pointwise supremum of a family of\n  observables is their least upper bound.\n\n## iii. Table of contents\n\n- A. The classical theory\n- B. Values of observables\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 47,
+     "line": 53,
      "text": "## A. The classical theory"
     },
     {
-     "line": 62,
+     "line": 68,
      "text": "## B. Values of observables"
     }
    ],
@@ -642,7 +714,7 @@
     {
      "name": "ProbabilisticTheory.classical",
      "kind": "def",
-     "line": 51,
+     "line": 57,
      "doc": "The classical theory whose observables are the real functions in a closed algebra `S` of\nbounded functions.",
      "statement": "noncomputable def classical {X : Type*} (S : StarSubalgebra ℂ (lp (fun _ : X ↦ ℂ) ∞))\n    [IsClosed (S : Set (lp (fun _ : X ↦ ℂ) ∞))] : ProbabilisticTheory",
      "sorry": false
@@ -650,7 +722,7 @@
     {
      "name": "ProbabilisticTheory.Classical.toSelfAdjoint",
      "kind": "def",
-     "line": 65,
+     "line": 71,
      "doc": "An observable as a real function in `S`.",
      "statement": "def toSelfAdjoint : Observables (classical S) ≃ selfAdjoint S",
      "sorry": false
@@ -658,7 +730,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 69,
+     "line": 75,
      "doc": "Observables multiply value by value.",
      "statement": "noncomputable instance : CommRing (Observables (classical S))",
      "sorry": false
@@ -666,7 +738,7 @@
     {
      "name": "ProbabilisticTheory.Classical.instFunLike",
      "kind": "instance",
-     "line": 76,
+     "line": 82,
      "doc": "The value of an observable in a configuration.",
      "statement": "noncomputable instance instFunLike : FunLike (Observables (classical S)) X ℝ",
      "sorry": false
@@ -674,81 +746,105 @@
     {
      "name": "ProbabilisticTheory.Classical.ofReal_apply",
      "kind": "lemma",
-     "line": 85,
+     "line": 91,
      "doc": "The function of an observable takes real values.",
      "statement": "lemma ofReal_apply (f : Observables (classical S)) (x : X) :\n    (f x : ℂ) = ((toSelfAdjoint f).1 : lp (fun _ : X ↦ ℂ) ∞) x",
      "sorry": false
     },
     {
-     "name": "ProbabilisticTheory.Classical.zero_apply",
-     "kind": "lemma",
-     "line": 89,
-     "doc": "",
-     "statement": "lemma zero_apply (x : X) : (0 : Observables (classical S)) x = 0",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.Classical.one_apply",
-     "kind": "lemma",
-     "line": 91,
-     "doc": "",
-     "statement": "lemma one_apply (x : X) : (1 : Observables (classical S)) x = 1",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.Classical.add_apply",
-     "kind": "lemma",
-     "line": 93,
-     "doc": "",
-     "statement": "lemma add_apply (f g : Observables (classical S)) (x : X) : (f + g) x = f x + g x",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.Classical.sub_apply",
-     "kind": "lemma",
+     "name": "",
+     "kind": "instance",
      "line": 95,
      "doc": "",
-     "statement": "lemma sub_apply (f g : Observables (classical S)) (x : X) : (f - g) x = f x - g x",
+     "statement": "instance : IsZeroApply (Observables (classical S))",
      "sorry": false
     },
     {
-     "name": "ProbabilisticTheory.Classical.smul_apply",
-     "kind": "lemma",
+     "name": "",
+     "kind": "instance",
      "line": 97,
      "doc": "",
-     "statement": "lemma smul_apply (c : ℝ) (f : Observables (classical S)) (x : X) :\n    (c • f) x = c * f x",
+     "statement": "instance : IsOneApply (Observables (classical S))",
      "sorry": false
     },
     {
-     "name": "ProbabilisticTheory.Classical.mul_apply",
-     "kind": "lemma",
-     "line": 102,
-     "doc": "The product of two observables multiplies their values.",
-     "statement": "lemma mul_apply (f g : Observables (classical S)) (x : X) : (f * g) x = f x * g x",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.Classical.pow_apply",
-     "kind": "lemma",
-     "line": 106,
+     "name": "",
+     "kind": "instance",
+     "line": 99,
      "doc": "",
-     "statement": "lemma pow_apply (f : Observables (classical S)) (n : ℕ) (x : X) :\n    (f ^ n) x = f x ^ n",
+     "statement": "instance : IsAddApply (Observables (classical S))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 101,
+     "doc": "",
+     "statement": "instance : IsSubApply (Observables (classical S))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 103,
+     "doc": "",
+     "statement": "instance : IsNegApply (Observables (classical S))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 105,
+     "doc": "",
+     "statement": "instance : IsSMulApply ℝ (Observables (classical S))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 108,
+     "doc": "",
+     "statement": "instance : IsMulApply (Observables (classical S))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 112,
+     "doc": "",
+     "statement": "instance : IsPowApply ℕ (Observables (classical S))",
      "sorry": false
     },
     {
      "name": "ProbabilisticTheory.Classical.le_def",
      "kind": "lemma",
-     "line": 111,
+     "line": 116,
      "doc": "Observables are ordered by their values.",
      "statement": "lemma le_def {f g : Observables (classical S)} : f ≤ g ↔ ∀ x, f x ≤ g x",
      "sorry": false
     },
     {
+     "name": "ProbabilisticTheory.Classical.mem_effect_iff",
+     "kind": "lemma",
+     "line": 120,
+     "doc": "The effects of a classical theory are the observables with values between `0` and `1`.",
+     "statement": "lemma mem_effect_iff {f : Observables (classical S)} :\n    f ∈ Effect (classical S) ↔ ∀ x, f x ∈ Icc 0 1",
+     "sorry": false
+    },
+    {
      "name": "ProbabilisticTheory.Classical.sq_nonneg'",
      "kind": "lemma",
-     "line": 115,
+     "line": 125,
      "doc": "The square of an observable is positive.",
      "statement": "lemma sq_nonneg' (f : Observables (classical S)) : 0 ≤ f ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isLUB_range_of_apply",
+     "kind": "lemma",
+     "line": 129,
+     "doc": "The pointwise supremum of a family of observables is their least upper bound.",
+     "statement": "lemma isLUB_range_of_apply {ι : Type*} {f : ι → Observables (classical S)}\n    {g : Observables (classical S)}\n    (h : ∀ x, IsLUB (range (f · x)) (g x)) : IsLUB (range f) g",
      "sorry": false
     }
    ],
@@ -760,27 +856,31 @@
    "file": "Physlib/ProbabilisticTheory/Classical/Dirac.lean",
    "module": "Physlib.ProbabilisticTheory.Classical.Dirac",
    "title": "Dirac states",
-   "doc": "A classical system in a definite configuration is in a pure state.\n\n## i. Overview\n\nThe Dirac state at a configuration `x` assigns to each observable its value at `x`. It describes\na classical system whose configuration is known exactly, so every observable has vanishing\nvariance. Conversely, a state in which every observable has vanishing variance around its value\nat `x` is the Dirac state at `x`. Dirac states are therefore pure.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.dirac` : the Dirac state at a configuration.\n- `ProbabilisticTheory.Classical.eq_dirac_iff` : the Dirac state is the state in which every\n  observable has a sharp value.\n- `ProbabilisticTheory.Classical.isPure_dirac` : Dirac states are pure.\n\n## iii. Table of contents\n\n- A. Dirac states\n- B. Sharp values\n- C. Purity\n\n## iv. References",
+   "doc": "A classical system in a definite configuration is in a pure state.\n\n## i. Overview\n\nThe Dirac state at a configuration `x` assigns to each observable its value at `x`. It describes\na classical system whose configuration is known exactly, so every observable has vanishing\nvariance. Conversely, a state in which every observable has vanishing variance around its value\nat `x` is the Dirac state at `x`. Dirac states are therefore pure.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.dirac` : the Dirac state at a configuration.\n- `ProbabilisticTheory.Classical.eq_dirac_iff` : the Dirac state is the state in which every\n  observable has a sharp value.\n- `ProbabilisticTheory.Classical.isPure_dirac` : Dirac states are pure.\n- `ProbabilisticTheory.Classical.isNormal_dirac` : Dirac states of the measurable theory are\n  normal.\n- `ProbabilisticTheory.Classical.dirac_injective` : different configurations give different Dirac\n  states.\n\n## iii. Table of contents\n\n- A. Dirac states\n- B. Sharp values\n- C. Purity\n- D. Dirac states of the measurable theory\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 51,
+     "line": 56,
      "text": "## A. Dirac states"
     },
     {
-     "line": 70,
+     "line": 75,
      "text": "## B. Sharp values"
     },
     {
-     "line": 91,
+     "line": 96,
      "text": "## C. Purity"
+    },
+    {
+     "line": 110,
+     "text": "## D. Dirac states of the measurable theory"
     }
    ],
    "declarations": [
     {
      "name": "ProbabilisticTheory.Classical.eval",
      "kind": "def",
-     "line": 55,
+     "line": 60,
      "doc": "Reading off the value of each quantity in the configuration `x`.",
      "statement": "noncomputable def eval (x : X) : S →ₚ[ℂ] ℂ",
      "sorry": false
@@ -788,7 +888,7 @@
     {
      "name": "ProbabilisticTheory.Classical.dirac",
      "kind": "def",
-     "line": 63,
+     "line": 68,
      "doc": "The Dirac state at a configuration `x` evaluates observables at `x`.",
      "statement": "noncomputable def dirac (x : X) : State (classical S)",
      "sorry": false
@@ -796,7 +896,7 @@
     {
      "name": "ProbabilisticTheory.Classical.dirac_apply",
      "kind": "lemma",
-     "line": 68,
+     "line": 73,
      "doc": "The Dirac state at `x` assigns each observable its value at `x`.",
      "statement": "lemma dirac_apply (x : X) (f : Observables (classical S)) : dirac S x f = f x",
      "sorry": false
@@ -804,7 +904,7 @@
     {
      "name": "ProbabilisticTheory.Classical.sq_apply_le_apply_sq",
      "kind": "lemma",
-     "line": 75,
+     "line": 80,
      "doc": "The square of the mean is at most the mean of the square.",
      "statement": "lemma sq_apply_le_apply_sq (ω : State (classical S)) (f : Observables (classical S)) :\n    ω f ^ 2 ≤ ω (f ^ 2)",
      "sorry": false
@@ -812,7 +912,7 @@
     {
      "name": "ProbabilisticTheory.Classical.eq_dirac_iff",
      "kind": "lemma",
-     "line": 85,
+     "line": 90,
      "doc": "The Dirac state at `x` is the state in which every observable has the sharp value it takes\nat `x`.",
      "statement": "lemma eq_dirac_iff {ω : State (classical S)} {x : X} :\n    ω = dirac S x ↔ ∀ f, ω ((f - f x • 1) ^ 2) = 0",
      "sorry": false
@@ -820,15 +920,697 @@
     {
      "name": "ProbabilisticTheory.Classical.isPure_dirac",
      "kind": "lemma",
-     "line": 94,
+     "line": 99,
      "doc": "A classical system in a definite configuration is in a pure state.",
      "statement": "lemma isPure_dirac (x : X) : (dirac S x).IsPure",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isNormal_dirac",
+     "kind": "lemma",
+     "line": 115,
+     "doc": "Dirac states are normal.",
+     "statement": "lemma isNormal_dirac (x : X) : (dirac _ x : State (measurable X)).IsNormal",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.dirac_injective",
+     "kind": "lemma",
+     "line": 119,
+     "doc": "Different configurations give different Dirac states.",
+     "statement": "lemma dirac_injective [MeasurableSingletonClass X] :\n    Function.Injective (dirac _ : X → State (measurable X))",
      "sorry": false
     }
    ],
    "private": 0,
    "aliases": 0,
    "informal": 1
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/Classical/Effect.lean",
+   "module": "Physlib.ProbabilisticTheory.Classical.Effect",
+   "title": "Effects of classical theories",
+   "doc": "The indicator of an event is the effect with value `1` on the event and `0` outside.\n\n## i. Overview\n\nThe effects of a classical theory are the observables with values between `0` and `1`. Each event\ngives such an effect, its indicator. For a sequence of disjoint events the partial sums of the\nindicators increase to the indicator of the union.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.indicator` : the indicator effect of an event.\n- `ProbabilisticTheory.Classical.isLUB_sum_indicator` : the partial sums of the indicators of\n  disjoint events increase to the indicator of their union.\n\n## iii. Table of contents\n\n- A. Indicators of events\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 44,
+     "text": "## A. Indicators of events"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.Classical.indicator",
+     "kind": "def",
+     "line": 47,
+     "doc": "The indicator effect of an event `s`, with value `1` in `s` and `0` outside.",
+     "statement": "noncomputable def indicator (s : Event X) : Effect (measurable X)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.coe_indicator",
+     "kind": "lemma",
+     "line": 53,
+     "doc": "",
+     "statement": "lemma coe_indicator (s : Event X) :\n    ⇑(indicator s : Observables (measurable X)) = (s : Set X).indicator 1",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.indicator_empty",
+     "kind": "lemma",
+     "line": 57,
+     "doc": "The impossible event has the impossible effect.",
+     "statement": "lemma indicator_empty : indicator (∅ : Event X) = 0",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.indicator_top",
+     "kind": "lemma",
+     "line": 61,
+     "doc": "The certain event has the certain effect.",
+     "statement": "lemma indicator_top : indicator (⊤ : Event X) = 1",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.hasSum_indicator",
+     "kind": "lemma",
+     "line": 66,
+     "doc": "In each configuration the indicators of countably many disjoint events sum to the indicator\nof their union.",
+     "statement": "lemma hasSum_indicator {ι : Type*} [Countable ι] {s : ι → Event X}\n    (hd : Pairwise (Disjoint on fun i ↦ (s i : Set X))) (x : X) :\n    HasSum (fun i ↦ (indicator (s i) : Observables (measurable X)) x)\n      ((indicator (Event.iUnion s) : Observables (measurable X)) x)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isLUB_sum_indicator",
+     "kind": "lemma",
+     "line": 76,
+     "doc": "The partial sums of the indicators of disjoint events increase to the indicator of their\nunion.",
+     "statement": "lemma isLUB_sum_indicator {s : ℕ → Event X} (hd : Pairwise (Disjoint on fun n ↦ (s n : Set X))) :\n    IsLUB (range fun N ↦ ∑ n ∈ Finset.range N, (indicator (s n) : Observables (measurable X)))\n      (indicator (Event.iUnion s) : Observables (measurable X))",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/Classical/Koopman.lean",
+   "module": "Physlib.ProbabilisticTheory.Classical.Koopman",
+   "title": "Koopman channels",
+   "doc": "A deterministic change of the configuration acts on observables by composition.\n\n## i. Overview\n\nA measurable map `φ` sends the configuration `y` of one system to the configuration `φ y` of\nanother. An observable `f` of the second system then reads `f (φ y)`, so `φ` gives the channel\n`f ↦ f ∘ φ`. This is the Koopman channel of `φ`. It is the channel of the deterministic Markov\nkernel of `φ`.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.koopman` : the channel `f ↦ f ∘ φ` of a measurable map `φ`.\n- `ProbabilisticTheory.Classical.ofKernel_deterministic` : it is the channel of the deterministic\n  Markov kernel of `φ`.\n\n## iii. Table of contents\n\n- A. Koopman channels\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 46,
+     "text": "## A. Koopman channels"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.Classical.koopman",
+     "kind": "def",
+     "line": 49,
+     "doc": "The Koopman channel of a measurable map `φ` of configurations turns `f` into `f ∘ φ`.",
+     "statement": "noncomputable def koopman (φ : Y → X) (hφ : Measurable φ) : Channel (measurable X) (measurable Y)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.coe_koopman",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "",
+     "statement": "lemma coe_koopman (φ : Y → X) (hφ : Measurable φ) (f : Observables (measurable X)) :\n    ⇑(koopman φ hφ f) = f ∘ φ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofKernel_deterministic",
+     "kind": "lemma",
+     "line": 74,
+     "doc": "The Koopman channel of `φ` is the channel of the deterministic Markov kernel of `φ`.",
+     "statement": "lemma ofKernel_deterministic (φ : Y → X) (hφ : Measurable φ) :\n    ofKernel (Kernel.deterministic φ hφ) = koopman φ hφ",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/Classical/Measurable.lean",
+   "module": "Physlib.ProbabilisticTheory.Classical.Measurable",
+   "title": "The measurable classical theory",
+   "doc": "The observables of a classical system on a measurable space are its bounded measurable functions.\n\n## i. Overview\n\nOn a measurable space `X` of configurations the observables are the bounded measurable real\nfunctions. They form the classical theory `measurable X`. Its events are the measurable sets of\nconfigurations.\n\nCountably many observables bounded above have a pointwise supremum, which is again an\nobservable. Their least upper bound is exactly this pointwise supremum.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.measurable` : the classical theory of bounded measurable\n  observables.\n- `ProbabilisticTheory.Classical.Event` : the events, measurable sets of configurations.\n- `ProbabilisticTheory.Classical.Event.iUnion` : the union of countably many events.\n- `ProbabilisticTheory.Classical.ofFun` : a bounded measurable real function as an observable.\n- `ProbabilisticTheory.Classical.isLUB_range_apply` : the least upper bound of countably many\n  observables is their pointwise supremum.\n\n## iii. Table of contents\n\n- A. Observables of a measurable space\n- B. Suprema of countable families\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 50,
+     "text": "## A. Observables of a measurable space"
+    },
+    {
+     "line": 88,
+     "text": "## B. Suprema of countable families"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.Classical.measurable",
+     "kind": "abbrev",
+     "line": 54,
+     "doc": "The classical theory whose observables are the bounded measurable functions of the\nconfiguration.",
+     "statement": "noncomputable abbrev measurable (X : Type*) [MeasurableSpace X] : ProbabilisticTheory",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.Event",
+     "kind": "abbrev",
+     "line": 58,
+     "doc": "An event is a measurable set of configurations.",
+     "statement": "abbrev Event (X : Type*) [MeasurableSpace X] : Type _",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.Event.iUnion",
+     "kind": "def",
+     "line": 63,
+     "doc": "The union of countably many events.",
+     "statement": "def Event.iUnion {ι : Sort*} [Countable ι] (s : ι → Event X) : Event X",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.Event.coe_iUnion",
+     "kind": "lemma",
+     "line": 66,
+     "doc": "",
+     "statement": "lemma Event.coe_iUnion {ι : Sort*} [Countable ι] (s : ι → Event X) :\n    (Event.iUnion s : Set X) = ⋃ i, (s i : Set X)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.measurable_coe",
+     "kind": "lemma",
+     "line": 70,
+     "doc": "The value of an observable depends measurably on the configuration.",
+     "statement": "lemma measurable_coe (f : Observables (measurable X)) : Measurable f",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.exists_abs_le",
+     "kind": "lemma",
+     "line": 74,
+     "doc": "The values of an observable are bounded.",
+     "statement": "lemma exists_abs_le (f : Observables (measurable X)) : ∃ C, ∀ x, |f x| ≤ C",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofFun",
+     "kind": "def",
+     "line": 79,
+     "doc": "A bounded measurable real function as an observable.",
+     "statement": "noncomputable def ofFun (f : X → ℝ) (hf : Measurable f) (hb : ∃ C, ∀ x, |f x| ≤ C) :\n    Observables (measurable X)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.coe_ofFun",
+     "kind": "lemma",
+     "line": 86,
+     "doc": "",
+     "statement": "lemma coe_ofFun (f : X → ℝ) (hf : Measurable f) (hb) : ⇑(ofFun f hf hb) = f",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.exists_isLUB_range_apply",
+     "kind": "lemma",
+     "line": 93,
+     "doc": "The pointwise supremum of countably many observables bounded above is again an observable.",
+     "statement": "lemma exists_isLUB_range_apply {f : ι → Observables (measurable X)} {g : Observables (measurable X)}\n    (hfg : ∀ i, f i ≤ g) : ∃ s : Observables (measurable X), ∀ x, IsLUB (range (f · x)) (s x)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isLUB_range_apply",
+     "kind": "lemma",
+     "line": 104,
+     "doc": "The least upper bound of countably many observables is their pointwise supremum.",
+     "statement": "lemma isLUB_range_apply {f : ι → Observables (measurable X)} {g : Observables (measurable X)}\n    (h : IsLUB (range f) g) (x : X) : IsLUB (range (f · x)) (g x)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/Classical/NormalChannel.lean",
+   "module": "Physlib.ProbabilisticTheory.Classical.NormalChannel",
+   "title": "Normal classical channels",
+   "doc": "The normal channels between classical systems are the Markov kernels between their\nconfiguration spaces.\n\n## i. Overview\n\nA Markov kernel `κ` describes a random change of the configuration. For a system that starts at\n`x` it gives the probability distribution `κ x` of the new configuration. This distribution\ndepends measurably on `x`.\n\nA Markov kernel gives the normal channel that turns an observable `f` into its expected value\n`x ↦ ∫ f d(κ x)` after the change. Every normal channel arises this way from a unique Markov\nkernel.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.ofKernel` : the channel of a Markov kernel.\n- `ProbabilisticTheory.Classical.toKernel` : the Markov kernel of a normal channel.\n- `ProbabilisticTheory.Classical.kernelEquiv` : normal channels are Markov kernels.\n\n## iii. Table of contents\n\n- A. Channels of Markov kernels\n- B. Markov kernels of normal channels\n- C. Normal channels are Markov kernels\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 54,
+     "text": "## A. Channels of Markov kernels"
+    },
+    {
+     "line": 100,
+     "text": "## B. Markov kernels of normal channels"
+    },
+    {
+     "line": 127,
+     "text": "## C. Normal channels are Markov kernels"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.Classical.average",
+     "kind": "def",
+     "line": 57,
+     "doc": "The average `x ↦ ∫ f d(κ x)` of an observable against a Markov kernel.",
+     "statement": "noncomputable def average (f : Observables (measurable X)) : Observables (measurable Y)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofKernel",
+     "kind": "def",
+     "line": 67,
+     "doc": "The channel of a Markov kernel `κ` turns each observable into its average against `κ`.",
+     "statement": "noncomputable def ofKernel : Channel (measurable X) (measurable Y)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofKernel_apply",
+     "kind": "lemma",
+     "line": 90,
+     "doc": "",
+     "statement": "lemma ofKernel_apply (f : Observables (measurable X)) (x : Y) :\n    ofKernel κ f x = ∫ y, f y ∂(κ x)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isNormal_ofKernel",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "The channel of a Markov kernel is normal.",
+     "statement": "lemma isNormal_ofKernel : (ofKernel κ).IsNormal",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isNormal_dirac_comap",
+     "kind": "lemma",
+     "line": 106,
+     "doc": "A normal channel turns each Dirac state into a normal state.",
+     "statement": "lemma isNormal_dirac_comap (x : Y) : ((dirac _ x).comap K).IsNormal",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.toKernel",
+     "kind": "def",
+     "line": 111,
+     "doc": "The Markov kernel of a normal channel `K` gives at `x` the probability distribution of the\nstate `f ↦ K f x`.",
+     "statement": "noncomputable def toKernel : Kernel Y X",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.toKernel_apply",
+     "kind": "lemma",
+     "line": 119,
+     "doc": "",
+     "statement": "lemma toKernel_apply (s : Event X) (x : Y) :\n    toKernel K hK x s = ENNReal.ofReal (K (indicator s) x)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 123,
+     "doc": "",
+     "statement": "instance : IsMarkovKernel (toKernel K hK)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofKernel_toKernel",
+     "kind": "lemma",
+     "line": 130,
+     "doc": "A normal channel is the channel of its Markov kernel.",
+     "statement": "lemma ofKernel_toKernel : ofKernel (toKernel K hK) = K",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.toKernel_ofKernel",
+     "kind": "lemma",
+     "line": 137,
+     "doc": "A Markov kernel is the kernel of its channel.",
+     "statement": "lemma toKernel_ofKernel :\n    toKernel (ofKernel κ) (isNormal_ofKernel κ) = κ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.kernelEquiv",
+     "kind": "def",
+     "line": 145,
+     "doc": "The normal channels between two classical systems are the Markov kernels between their\nconfiguration spaces.",
+     "statement": "noncomputable def kernelEquiv : {K : Channel (measurable X) (measurable Y) // K.IsNormal} ≃\n    {κ : Kernel Y X // IsMarkovKernel κ}",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/Classical/NormalState.lean",
+   "module": "Physlib.ProbabilisticTheory.Classical.NormalState",
+   "title": "Normal classical states",
+   "doc": "The normal states of a classical system are the probability distributions of its configuration.\n\n## i. Overview\n\nA probability distribution `μ` on the configuration space gives the normal state\n`f ↦ ∫ f dμ`. Every normal state arises this way from a unique distribution.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.ofDistribution` : the state of a probability distribution.\n- `ProbabilisticTheory.Classical.ext_of_isNormal` : normal states are determined by the\n  probabilities of events.\n- `ProbabilisticTheory.Classical.distribution` : the probability distribution of a normal\n  state.\n- `ProbabilisticTheory.Classical.distributionEquiv` : normal states are probability\n  distributions.\n\n## iii. Table of contents\n\n- A. States of probability distributions\n- B. Normal states are determined by events\n- C. Probability distributions of normal states\n- D. Normal states are probability distributions\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 51,
+     "text": "## A. States of probability distributions"
+    },
+    {
+     "line": 98,
+     "text": "## B. Normal states are determined by events"
+    },
+    {
+     "line": 145,
+     "text": "## C. Probability distributions of normal states"
+    },
+    {
+     "line": 186,
+     "text": "## D. Normal states are probability distributions"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.Classical.integrable",
+     "kind": "lemma",
+     "line": 54,
+     "doc": "Every observable is integrable for a finite measure on configurations.",
+     "statement": "lemma integrable (f : Observables (measurable X)) (μ : Measure X) [IsFiniteMeasure μ] :\n    Integrable f μ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofDistribution",
+     "kind": "def",
+     "line": 60,
+     "doc": "The state of a probability distribution `μ` assigns each observable its average.",
+     "statement": "noncomputable def ofDistribution (μ : Measure X) [IsProbabilityMeasure μ] :\n    State (measurable X)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofDistribution_apply",
+     "kind": "lemma",
+     "line": 72,
+     "doc": "",
+     "statement": "lemma ofDistribution_apply (f : Observables (measurable X)) :\n    ofDistribution μ f = ∫ x, f x ∂μ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofDistribution_indicator",
+     "kind": "lemma",
+     "line": 76,
+     "doc": "The average of the indicator of an event is the probability of the event.",
+     "statement": "lemma ofDistribution_indicator (s : Event X) :\n    ofDistribution μ (indicator s) = μ.real s",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofDistribution_dirac",
+     "kind": "lemma",
+     "line": 81,
+     "doc": "A distribution concentrated at one configuration gives the Dirac state there.",
+     "statement": "lemma ofDistribution_dirac (x : X) :\n    ofDistribution (Measure.dirac x) = dirac _ x",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isNormal_ofDistribution",
+     "kind": "lemma",
+     "line": 87,
+     "doc": "The state of a probability distribution is normal by monotone convergence.",
+     "statement": "lemma isNormal_ofDistribution : (ofDistribution μ).IsNormal",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.approx",
+     "kind": "def",
+     "line": 101,
+     "doc": "The increasing approximation of an observable by observables with finitely many values.",
+     "statement": "noncomputable def approx (f : Observables (measurable X)) (n : ℕ) : Observables (measurable X)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.monotone_approx",
+     "kind": "lemma",
+     "line": 105,
+     "doc": "",
+     "statement": "lemma monotone_approx (f : Observables (measurable X)) : Monotone (approx f)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isLUB_approx",
+     "kind": "lemma",
+     "line": 110,
+     "doc": "A positive observable is the supremum of its increasing approximations.",
+     "statement": "lemma isLUB_approx {f : Observables (measurable X)} (hf : 0 ≤ f) :\n    IsLUB (Set.range (approx f)) f",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.apply_approx_eq",
+     "kind": "lemma",
+     "line": 121,
+     "doc": "States with the same probabilities of events agree on the approximations of an observable,\nwhich are finite combinations of indicators.",
+     "statement": "lemma apply_approx_eq {φ ψ : State (measurable X)}\n    (h : ∀ s : Event X, φ (indicator s) = ψ (indicator s))\n    (f : Observables (measurable X)) (n : ℕ) :\n    φ (approx f n) = ψ (approx f n)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ext_of_isNormal",
+     "kind": "lemma",
+     "line": 135,
+     "doc": "Normal states that assign the same probabilities to all events are equal.",
+     "statement": "lemma ext_of_isNormal {φ ψ : State (measurable X)} (hφ : φ.IsNormal) (hψ : ψ.IsNormal)\n    (h : ∀ s : Event X, φ (indicator s) = ψ (indicator s)) : φ = ψ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofReal_apply_indicator_iUnion",
+     "kind": "lemma",
+     "line": 151,
+     "doc": "A normal state assigns countably additive probabilities to disjoint events.",
+     "statement": "lemma ofReal_apply_indicator_iUnion {s : ℕ → Event X}\n    (hd : Pairwise (Function.onFun Disjoint (Subtype.val ∘ s))) :\n    ENNReal.ofReal (ω (indicator (Event.iUnion s))) =\n      ∑' n, ENNReal.ofReal (ω (indicator (s n)))",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.distribution",
+     "kind": "def",
+     "line": 165,
+     "doc": "The probability distribution of a normal state gives each event its probability in the\nstate.",
+     "statement": "noncomputable def distribution : Measure X",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.distribution_apply",
+     "kind": "lemma",
+     "line": 172,
+     "doc": "",
+     "statement": "lemma distribution_apply (s : Event X) :\n    distribution ω hω s = ENNReal.ofReal (ω (indicator s))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 176,
+     "doc": "",
+     "statement": "instance : IsProbabilityMeasure (distribution ω hω)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.measureReal_distribution",
+     "kind": "lemma",
+     "line": 181,
+     "doc": "The probability of an event in the distribution of a normal state is its probability in the\nstate.",
+     "statement": "lemma measureReal_distribution (s : Event X) :\n    (distribution ω hω).real s = ω (indicator s)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofDistribution_distribution",
+     "kind": "lemma",
+     "line": 189,
+     "doc": "A normal state is the average over its distribution.",
+     "statement": "lemma ofDistribution_distribution : ofDistribution (distribution ω hω) = ω",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.distribution_ofDistribution",
+     "kind": "lemma",
+     "line": 195,
+     "doc": "The distribution of the state of a probability distribution is the distribution itself.",
+     "statement": "lemma distribution_ofDistribution :\n    distribution (ofDistribution μ) (isNormal_ofDistribution μ) = μ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.distributionEquiv",
+     "kind": "def",
+     "line": 203,
+     "doc": "The normal states of a classical system are the probability distributions of its\nconfiguration. Every normal state is the mixture `f ↦ ∫ f(x) dμ(x)` of Dirac states with\nexactly one probability distribution `μ`.",
+     "statement": "noncomputable def distributionEquiv :\n    {ω : State (measurable X) // ω.IsNormal} ≃ ProbabilityMeasure X",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofDistribution_injective",
+     "kind": "lemma",
+     "line": 211,
+     "doc": "Different probability distributions give different states.",
+     "statement": "lemma ofDistribution_injective {ν : Measure X} [IsProbabilityMeasure ν]\n    (h : ofDistribution μ = ofDistribution ν) : μ = ν",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/Classical/PureState.lean",
+   "module": "Physlib.ProbabilisticTheory.Classical.PureState",
+   "title": "Pure classical states",
+   "doc": "The probability distributions of pure classical states.\n\n## i. Overview\n\nPure classical states are the Dirac states, the distributions whose probability mass is\nconcentrated at a single point.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.isZeroOneMeasure_of_isPure` : the distribution of a pure normal\n  state only takes the values `0` and `1`.\n- `ProbabilisticTheory.Classical.configurationEquiv` : on a standard Borel space the configurations\n  are the pure normal states.\n\n## iii. Table of contents\n\n- A. Conditioning\n- B. Configurations are the pure normal states\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 44,
+     "text": "## A. Conditioning"
+    },
+    {
+     "line": 74,
+     "text": "## B. Configurations are the pure normal states"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.Classical.cond_eq_of_isPure",
+     "kind": "lemma",
+     "line": 47,
+     "doc": "The conditioned distribution of a pure state equals the original distribution.",
+     "statement": "lemma cond_eq_of_isPure (h : (ofDistribution μ).IsPure) {s : Set X} (hs : MeasurableSet s)\n    (h0 : μ s ≠ 0) (h1 : μ sᶜ ≠ 0) : μ[|s] = μ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isZeroOneMeasure_of_isPure",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "The distribution of a pure state only takes the values `0` and `1`.",
+     "statement": "lemma isZeroOneMeasure_of_isPure (h : (ofDistribution μ).IsPure) : IsZeroOneMeasure μ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.exists_dirac_eq_of_isPure",
+     "kind": "lemma",
+     "line": 79,
+     "doc": "On a standard Borel space every pure normal state is a Dirac state.",
+     "statement": "lemma exists_dirac_eq_of_isPure {ω : State (measurable X)}\n    (hω : ω.IsNormal) (h : ω.IsPure) : ∃ x, dirac _ x = ω",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.configurationEquiv",
+     "kind": "def",
+     "line": 91,
+     "doc": "On a standard Borel configuration space the configurations of a classical system are its\npure normal states.",
+     "statement": "noncomputable def configurationEquiv :\n    X ≃ {ω : State (measurable X) // ω.IsNormal ∧ ω.IsPure}",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/Classical/Reversible.lean",
+   "module": "Physlib.ProbabilisticTheory.Classical.Reversible",
+   "title": "Reversible classical dynamics",
+   "doc": "The reversible transformations of a classical system are the measurable bijections of its\nconfiguration space.\n\n## i. Overview\n\nA measurable bijection `φ` gives the reversible transformation `f ↦ f ∘ φ`. Conversely every\nreversible transformation `T` arises this way. `T` pulls pure normal states back to pure normal\nstates. On a standard Borel space these are the Dirac states, so `T` moves configurations by a\nmeasurable bijection.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.ofMeasurableEquiv` : the reversible transformation of a\n  measurable bijection.\n- `ProbabilisticTheory.Classical.toMeasurableEquiv` : the measurable bijection of a reversible\n  transformation.\n- `ProbabilisticTheory.Classical.reversibleEquiv` : reversible transformations are measurable\n  bijections.\n\n## iii. Table of contents\n\n- A. From measurable bijections to reversible transformations\n- B. From reversible transformations to measurable bijections\n- C. Reversible transformations are measurable bijections\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 54,
+     "text": "## A. From measurable bijections to reversible transformations"
+    },
+    {
+     "line": 78,
+     "text": "## B. From reversible transformations to measurable bijections"
+    },
+    {
+     "line": 123,
+     "text": "## C. Reversible transformations are measurable bijections"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.Classical.ofMeasurableEquiv",
+     "kind": "def",
+     "line": 57,
+     "doc": "The reversible transformation of a measurable bijection `φ` turns `f` into `f ∘ φ`.",
+     "statement": "noncomputable def ofMeasurableEquiv (φ : Y ≃ᵐ X) : Reversible (measurable X) (measurable Y)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.coe_ofMeasurableEquiv",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "",
+     "statement": "lemma coe_ofMeasurableEquiv (φ : Y ≃ᵐ X) (f : Observables (measurable X)) :\n    ⇑(ofMeasurableEquiv φ f) = f ∘ φ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.ofMeasurableEquiv_trans",
+     "kind": "lemma",
+     "line": 73,
+     "doc": "Moving configurations along `φ` and then `ψ` acts on observables by `ψ` and then `φ`.",
+     "statement": "lemma ofMeasurableEquiv_trans (φ : Z ≃ᵐ Y) (ψ : Y ≃ᵐ X) :\n    ofMeasurableEquiv (φ.trans ψ) = (ofMeasurableEquiv ψ).trans (ofMeasurableEquiv φ)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.pureNormalEquiv",
+     "kind": "def",
+     "line": 84,
+     "doc": "`T` pulls the pure normal states of `Y` back to the pure normal states of `X`.",
+     "statement": "noncomputable def pureNormalEquiv : {ω : State (measurable Y) // ω.IsNormal ∧ ω.IsPure} ≃\n    {ω : State (measurable X) // ω.IsNormal ∧ ω.IsPure}",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.toEquiv",
+     "kind": "def",
+     "line": 98,
+     "doc": "The bijection of configurations of `T`: it moves the Dirac state at `y` to the Dirac state at\n`toEquiv T y`.",
+     "statement": "noncomputable def toEquiv : Y ≃ X",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.apply_eq_comp",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "`T` composes each observable with its bijection of configurations.",
+     "statement": "lemma apply_eq_comp (f : Observables (measurable X)) : ⇑(T f) = f ∘ toEquiv T",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.measurable_toEquiv",
+     "kind": "lemma",
+     "line": 108,
+     "doc": "",
+     "statement": "lemma measurable_toEquiv : Measurable (toEquiv T)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.toMeasurableEquiv",
+     "kind": "def",
+     "line": 118,
+     "doc": "The measurable bijection of configurations of a reversible transformation. Its inverse is the\nbijection of the inverse transformation.",
+     "statement": "noncomputable def toMeasurableEquiv : Y ≃ᵐ X",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.reversibleEquiv",
+     "kind": "def",
+     "line": 126,
+     "doc": "On standard Borel spaces the reversible transformations are the measurable bijections.",
+     "statement": "noncomputable def reversibleEquiv : Reversible (measurable X) (measurable Y) ≃ (Y ≃ᵐ X)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
   },
   {
    "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Basic.lean",
@@ -889,6 +1671,48 @@
      "line": 105,
      "doc": "The real numbers are the observables of the quantum system with algebra `ℂ`.",
      "statement": "noncomputable def realEquivComplex : Reversible real (ofCStarAlgebra ℂ)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Centered.lean",
+   "module": "Physlib.ProbabilisticTheory.CStarAlgebra.Centered",
+   "title": "Centered observables",
+   "doc": "An observable minus its mean in a state.\n\n## i. Overview\n\nA state `ω` gives each observable `a` its mean `ω a`. The centered observable `a - ω a` describes\nthe fluctuation of `a` around this mean and has mean zero. Central moments, covariances and\nuncertainty relations are built from centered observables.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State.centered` : an observable minus its mean.\n\n## iii. Table of contents\n\n- A. Centered observables\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 41,
+     "text": "## A. Centered observables"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.State.centered",
+     "kind": "def",
+     "line": 44,
+     "doc": "The observable `a` minus its mean in the state `ω`.",
+     "statement": "noncomputable def centered (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) : selfAdjoint 𝒜",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.apply_centered",
+     "kind": "lemma",
+     "line": 49,
+     "doc": "A centered observable has mean zero.",
+     "statement": "lemma apply_centered (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) : ω (ω.centered a) = 0",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.coe_centered",
+     "kind": "lemma",
+     "line": 53,
+     "doc": "The centered observable as an operator.",
+     "statement": "lemma coe_centered (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) :\n    (ω.centered a : 𝒜) = a - (ω a : ℂ) • 1",
      "sorry": false
     }
    ],
@@ -1024,6 +1848,456 @@
      "doc": "Extending a composite channel agrees with composing the extensions.",
      "statement": "lemma extend_comp (Ψ : Channel (ofCStarAlgebra ℬ) (ofCStarAlgebra 𝒞))\n    (Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)) :\n    (Ψ.comp Φ).extend = Ψ.extend.comp Φ.extend",
      "sorry": false
+    },
+    {
+     "name": "Channel.extend_id",
+     "kind": "lemma",
+     "line": 171,
+     "doc": "The extended identity channel is the identity on all operators.",
+     "statement": "lemma extend_id : (Channel.id (ofCStarAlgebra 𝒜)).extend = PositiveLinearMap.id ℂ 𝒜",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Commutator.lean",
+   "module": "Physlib.ProbabilisticTheory.CStarAlgebra.Commutator",
+   "title": "Commutators of observables",
+   "doc": "The commutator observable and its expectation in a state.\n\n## i. Overview\n\nThe commutator of two observables is skew-adjoint, so `-i ⁅a, b⁆` is again an observable.\nHalf its expectation is the imaginary part of the expectation of `a b`.\n\n## ii. Key results\n\n- `ProbabilisticTheory.commutatorObservable` : the observable `-i ⁅a, b⁆`.\n- `ProbabilisticTheory.State.commutatorMatrix` : the matrix of half the commutator expectations.\n\n## iii. Table of contents\n\n- A. The commutator observable\n- B. Commutators in a state\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 40,
+     "text": "## A. The commutator observable"
+    },
+    {
+     "line": 69,
+     "text": "## B. Commutators in a state"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.commutatorObservable",
+     "kind": "def",
+     "line": 43,
+     "doc": "The observable `-i ⁅a, b⁆` of two observables `a` and `b`.",
+     "statement": "noncomputable def commutatorObservable (a b : (ofCStarAlgebra 𝒜).Observables) :\n    (ofCStarAlgebra 𝒜).Observables",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.coe_commutatorObservable",
+     "kind": "lemma",
+     "line": 51,
+     "doc": "The commutator observable as an operator.",
+     "statement": "lemma coe_commutatorObservable (a b : (ofCStarAlgebra 𝒜).Observables) :\n    (commutatorObservable a b : 𝒜) = -(Complex.I • ⁅(a : 𝒜), (b : 𝒜)⁆)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.commutatorObservable_swap",
+     "kind": "lemma",
+     "line": 56,
+     "doc": "Swapping the observables changes the sign of the commutator observable.",
+     "statement": "lemma commutatorObservable_swap (a b : (ofCStarAlgebra 𝒜).Observables) :\n    commutatorObservable b a = -commutatorObservable a b",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.commutatorObservable_self",
+     "kind": "lemma",
+     "line": 64,
+     "doc": "An observable commutes with itself.",
+     "statement": "lemma commutatorObservable_self (a : (ofCStarAlgebra 𝒜).Observables) :\n    commutatorObservable a a = 0",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.commutatorMatrix",
+     "kind": "def",
+     "line": 74,
+     "doc": "The commutator matrix of a family of observables with entries `ω ⁅aᵢ, aⱼ⁆ / 2i`.",
+     "statement": "noncomputable def commutatorMatrix (ω : (ofCStarAlgebra 𝒜).State) {ι : Type*}\n    (a : ι → selfAdjoint 𝒜) : Matrix ι ι ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.commutatorObservable_centered",
+     "kind": "lemma",
+     "line": 79,
+     "doc": "Centering does not change the commutator observable.",
+     "statement": "lemma commutatorObservable_centered (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjoint 𝒜) :\n    commutatorObservable (ω.centered a) (ω.centered b) = commutatorObservable a b",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.im_extend_mul",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "The imaginary part of the value of `ω` on a product of observables is half the value on the\ncommutator observable `-i ⁅a, b⁆`.",
+     "statement": "lemma im_extend_mul (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjoint 𝒜) :\n    (ω.extend ((a : 𝒜) * b)).im = ω (commutatorObservable a b) / 2",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean",
+   "module": "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive",
+   "title": "Completely positive channels",
+   "doc": "A channel between C⋆-algebras is completely positive when it stays positive on matrices of\noperators.\n\n## i. Overview\n\nA channel between C⋆-algebras extends to a positive map of all operators. It is completely\npositive when this extension, applied entry by entry, keeps positive `k × k` matrices of\noperators positive for every `k`.\n\n## ii. Key results\n\n- `Channel.IsCompletelyPositive` : a channel is completely positive.\n- `Channel.completelyPositiveEquiv` : completely positive channels are the same as unital\n  completely positive maps of all operators.\n- `Channel.isCompletelyPositive_ofStarAlgHom` : a unital star homomorphism is a completely\n  positive channel.\n- `Channel.IsCompletelyPositive.kadison_schwarz` : the Kadison–Schwarz inequality for\n  completely positive channels.\n- `Channel.completelyPositive` : the completely positive channels of a C⋆-algebra form a monoid\n  under composition.\n\n## iii. Table of contents\n\n- A. Completely positive channels\n- B. Star homomorphisms\n- C. Composition\n- D. The Kadison–Schwarz inequality\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 57,
+     "text": "## A. Completely positive channels"
+    },
+    {
+     "line": 86,
+     "text": "## B. Star homomorphisms"
+    },
+    {
+     "line": 108,
+     "text": "## C. Composition"
+    },
+    {
+     "line": 128,
+     "text": "## D. The Kadison–Schwarz inequality"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Channel.IsCompletelyPositive",
+     "kind": "def",
+     "line": 61,
+     "doc": "A channel is completely positive when its extension to all operators keeps positive `k × k`\nmatrices of operators positive for every `k`.",
+     "statement": "def IsCompletelyPositive (Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Channel.IsCompletelyPositive.toCompletelyPositiveMap",
+     "kind": "def",
+     "line": 65,
+     "doc": "The completely positive map of all operators of a completely positive channel.",
+     "statement": "noncomputable def IsCompletelyPositive.toCompletelyPositiveMap\n    {Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)} (h : Φ.IsCompletelyPositive) :\n    𝒜 →CP ℬ",
+     "sorry": false
+    },
+    {
+     "name": "Channel.completelyPositiveEquiv",
+     "kind": "def",
+     "line": 73,
+     "doc": "Completely positive channels are the same as unital completely positive maps of all\noperators.",
+     "statement": "noncomputable def completelyPositiveEquiv :\n    {Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ) // Φ.IsCompletelyPositive} ≃\n      {f : 𝒜 →CP ℬ // f 1 = 1}",
+     "sorry": false
+    },
+    {
+     "name": "Channel.ofStarAlgHom",
+     "kind": "def",
+     "line": 89,
+     "doc": "The channel of a unital star homomorphism `π` applies `π` to every observable.",
+     "statement": "noncomputable def ofStarAlgHom (π : 𝒜 →⋆ₐ[ℂ] ℬ) : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)",
+     "sorry": false
+    },
+    {
+     "name": "Channel.coe_ofStarAlgHom_apply",
+     "kind": "lemma",
+     "line": 93,
+     "doc": "",
+     "statement": "lemma coe_ofStarAlgHom_apply (π : 𝒜 →⋆ₐ[ℂ] ℬ) (A : selfAdjoint 𝒜) :\n    (ofStarAlgHom π A : ℬ) = π A",
+     "sorry": false
+    },
+    {
+     "name": "Channel.extend_ofStarAlgHom_apply",
+     "kind": "lemma",
+     "line": 98,
+     "doc": "The channel of a star homomorphism extends back to the star homomorphism.",
+     "statement": "lemma extend_ofStarAlgHom_apply (π : 𝒜 →⋆ₐ[ℂ] ℬ) (a : 𝒜) : (ofStarAlgHom π).extend a = π a",
+     "sorry": false
+    },
+    {
+     "name": "Channel.isCompletelyPositive_ofStarAlgHom",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "The channel of a unital star homomorphism is completely positive.",
+     "statement": "lemma isCompletelyPositive_ofStarAlgHom (π : 𝒜 →⋆ₐ[ℂ] ℬ) :\n    (ofStarAlgHom π).IsCompletelyPositive",
+     "sorry": false
+    },
+    {
+     "name": "Channel.isCompletelyPositive_id",
+     "kind": "lemma",
+     "line": 111,
+     "doc": "The identity channel is completely positive.",
+     "statement": "lemma isCompletelyPositive_id : (Channel.id (ofCStarAlgebra 𝒜)).IsCompletelyPositive",
+     "sorry": false
+    },
+    {
+     "name": "Channel.IsCompletelyPositive.comp",
+     "kind": "lemma",
+     "line": 115,
+     "doc": "The composite of two completely positive channels is completely positive.",
+     "statement": "lemma IsCompletelyPositive.comp {Ψ : Channel (ofCStarAlgebra ℬ) (ofCStarAlgebra 𝒞)}\n    {Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)} (hΨ : Ψ.IsCompletelyPositive)\n    (hΦ : Φ.IsCompletelyPositive) : (Ψ.comp Φ).IsCompletelyPositive",
+     "sorry": false
+    },
+    {
+     "name": "Channel.completelyPositive",
+     "kind": "def",
+     "line": 123,
+     "doc": "The completely positive channels of a C⋆-algebra form a monoid under composition.",
+     "statement": "def completelyPositive : Submonoid (Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra 𝒜))",
+     "sorry": false
+    },
+    {
+     "name": "Channel.IsCompletelyPositive.kadison_schwarz",
+     "kind": "lemma",
+     "line": 131,
+     "doc": "A completely positive channel satisfies the Kadison–Schwarz inequality on all operators.",
+     "statement": "lemma IsCompletelyPositive.kadison_schwarz {Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)}\n    (hΦ : Φ.IsCompletelyPositive) (a : 𝒜) :\n    star (Φ.extend a) * Φ.extend a ≤ Φ.extend (star a * a)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean",
+   "module": "Physlib.ProbabilisticTheory.CStarAlgebra.Effect",
+   "title": "Effects of a C⋆-algebra",
+   "doc": "The sharp effects of a C⋆-algebra are exactly its projections.\n\n## i. Overview\n\nAn effect is an observable between `0` and the order unit `1`. The effects form a convex set and\nthe sharp effects are its extreme points. They are no nontrivial mixtures of other effects.\n\nIn a C⋆-algebra the sharp effects are exactly the projections, the elements `P` with\n`P = P⋆ = P²`.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Effect.ofProjection` : a projection as an effect.\n- `ProbabilisticTheory.Effect.isSharp_iff_isStarProjection` : an effect is sharp exactly when it\n  is a projection.\n- `ProbabilisticTheory.Effect.projectionOrderIso` : the sharp effects are exactly the projections.\n\n## iii. Table of contents\n\n- A. Projections as effects\n- B. Sharp effects are projections\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 51,
+     "text": "## A. Projections as effects"
+    },
+    {
+     "line": 61,
+     "text": "## B. Sharp effects are projections"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.Effect.ofProjection",
+     "kind": "def",
+     "line": 54,
+     "doc": "A projection `P` as an effect.",
+     "statement": "def ofProjection {P : 𝒜} (hP : IsStarProjection P) : Effect (ofCStarAlgebra 𝒜)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Effect.coe_ofProjection",
+     "kind": "lemma",
+     "line": 58,
+     "doc": "",
+     "statement": "lemma coe_ofProjection {P : 𝒜} (hP : IsStarProjection P) :\n    (ofProjection hP : 𝒜) = P",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Effect.mem_nonneg_inter_closedBall_iff",
+     "kind": "lemma",
+     "line": 64,
+     "doc": "An element lies in the positive part of the unit ball exactly when it is an effect.",
+     "statement": "lemma mem_nonneg_inter_closedBall_iff (x : selfAdjoint 𝒜) :\n    (x : 𝒜) ∈ {a : 𝒜 | 0 ≤ a} ∩ closedBall 0 1 ↔ x ∈ Effect (ofCStarAlgebra 𝒜)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Effect.image_coe_eq_nonneg_inter_closedBall",
+     "kind": "lemma",
+     "line": 72,
+     "doc": "The effects are the positive part of the unit ball.",
+     "statement": "lemma image_coe_eq_nonneg_inter_closedBall :\n    (selfAdjoint.submodule ℝ 𝒜).subtype '' Effect (ofCStarAlgebra 𝒜) =\n      {a : 𝒜 | 0 ≤ a} ∩ closedBall 0 1",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Effect.isSharp_iff_isStarProjection",
+     "kind": "lemma",
+     "line": 83,
+     "doc": "An effect of a C⋆-algebra is sharp exactly when it is a projection.",
+     "statement": "lemma isSharp_iff_isStarProjection (e : Effect (ofCStarAlgebra 𝒜)) :\n    IsSharp e ↔ IsStarProjection (e : 𝒜)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Effect.isSharp_ofProjection",
+     "kind": "lemma",
+     "line": 95,
+     "doc": "The effect of a projection is sharp.",
+     "statement": "lemma isSharp_ofProjection {P : 𝒜} (hP : IsStarProjection P) : IsSharp (ofProjection hP)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Effect.projectionOrderIso",
+     "kind": "def",
+     "line": 99,
+     "doc": "The sharp effects of a C⋆-algebra are exactly its projections.",
+     "statement": "def projectionOrderIso :\n    {P : 𝒜 // IsStarProjection P} ≃o {e : Effect (ofCStarAlgebra 𝒜) // IsSharp e}",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean",
+   "module": "Physlib.ProbabilisticTheory.CStarAlgebra.Moment",
+   "title": "Moments of observables",
+   "doc": "The moments of an observable in a state, and the characteristic function they come from.\n\n## i. Overview\n\nA state `ω` gives each observable `a` its moments `ω (aⁿ)`. The first moment is the mean `ω a`.\nThe central moments are the moments of the centered observable `a - ω a`.\n\nEvery observable `a` generates the unitary one-parameter group `t ↦ exp (i t a)`. The\ncharacteristic function of `a` in `ω` is `t ↦ ω (exp (i t a))`. Its `n`-th derivative at `0` is\n`iⁿ` times the `n`-th moment.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State.moment`, `ProbabilisticTheory.State.centralMoment` : the moments and\n  the central moments of an observable.\n- `ProbabilisticTheory.State.charFun` : the characteristic function of an observable.\n- `ProbabilisticTheory.State.iteratedDeriv_charFun_zero` : the derivatives of the characteristic\n  function at `0` are the moments.\n\n## iii. Table of contents\n\n- A. Moments\n- B. The characteristic function\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 53,
+     "text": "## A. Moments"
+    },
+    {
+     "line": 80,
+     "text": "## B. The characteristic function"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.State.moment",
+     "kind": "def",
+     "line": 56,
+     "doc": "The `n`-th moment of an observable, the value of `ω` on its `n`-th power.",
+     "statement": "noncomputable def moment (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) (n : ℕ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.centralMoment",
+     "kind": "def",
+     "line": 60,
+     "doc": "The `n`-th central moment of an observable, the moment of its centered observable.",
+     "statement": "noncomputable def centralMoment (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) (n : ℕ) :\n    ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.coe_moment",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "The moments are the values of `ω` on the powers of the observable.",
+     "statement": "lemma coe_moment (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) (n : ℕ) :\n    (ω.moment a n : ℂ) = ω.extend ((a : 𝒜) ^ n)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.moment_one",
+     "kind": "lemma",
+     "line": 71,
+     "doc": "The first moment is the mean.",
+     "statement": "lemma moment_one (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) : ω.moment a 1 = ω a",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.centralMoment_one",
+     "kind": "lemma",
+     "line": 76,
+     "doc": "The first central moment vanishes.",
+     "statement": "lemma centralMoment_one (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) :\n    ω.centralMoment a 1 = 0",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.charFun",
+     "kind": "def",
+     "line": 83,
+     "doc": "The characteristic function `t ↦ ω (exp (i t a))` of an observable `a` in the state `ω`.",
+     "statement": "noncomputable def charFun (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) (t : ℝ) : ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.iteratedDeriv_charFun_zero",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "The `n`-th derivative of the characteristic function at `0` is `iⁿ` times the `n`-th\nmoment.",
+     "statement": "lemma iteratedDeriv_charFun_zero (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) (n : ℕ) :\n    iteratedDeriv n (ω.charFun a) 0 = Complex.I ^ n * ω.moment a n",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Reversible.lean",
+   "module": "Physlib.ProbabilisticTheory.CStarAlgebra.Reversible",
+   "title": "Reversible transformations of C⋆-algebras",
+   "doc": "Reversible transformations that are completely positive in both directions are ⋆-isomorphisms.\n\n## i. Overview\n\nA reversible transformation can be undone by another transformation. If both are completely\npositive it is a ⋆-isomorphism of the operator algebras. Every ⋆-isomorphism is such a\ntransformation.\n\n## ii. Key results\n\n- `Channel.starAlgEquivOfInverse` : the ⋆-isomorphism of a completely positive channel with a\n  completely positive inverse.\n- `Channel.completelyPositiveReversibleEquiv` : reversible transformations that are completely\n  positive in both directions are the ⋆-isomorphisms.\n- `Channel.completelyPositiveUnitsEquiv` : the invertible completely positive channels of a system\n  are its ⋆-automorphisms.\n\n## iii. Table of contents\n\n- A. Undoing a channel on all operators\n- B. Channels with completely positive inverses\n- C. Reversible transformations and ⋆-isomorphisms\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 53,
+     "text": "## A. Undoing a channel on all operators"
+    },
+    {
+     "line": 60,
+     "text": "## B. Channels with completely positive inverses"
+    },
+    {
+     "line": 94,
+     "text": "## C. Reversible transformations and ⋆-isomorphisms"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Channel.extend_leftInverse_apply",
+     "kind": "lemma",
+     "line": 56,
+     "doc": "If `Ψ` undoes `Φ` on observables then their extensions cancel on all operators.",
+     "statement": "lemma extend_leftInverse_apply (h : Ψ.comp Φ = id _) (a : 𝒜) :\n    Ψ.extend (Φ.extend a) = a",
+     "sorry": false
+    },
+    {
+     "name": "Channel.extend_star_mul_self_of_inverse",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "The Kadison–Schwarz inequalities for a channel and its inverse give equality on `a⋆ a`.",
+     "statement": "lemma extend_star_mul_self_of_inverse\n    (hΦ : Φ.IsCompletelyPositive) (hΨ : Ψ.IsCompletelyPositive)\n    (h₁ : Ψ.comp Φ = id _) (h₂ : Φ.comp Ψ = id _) (a : 𝒜) :\n    Φ.extend (star a * a) = star (Φ.extend a) * Φ.extend a",
+     "sorry": false
+    },
+    {
+     "name": "Channel.starAlgEquivOfInverse",
+     "kind": "def",
+     "line": 75,
+     "doc": "The ⋆-isomorphism of a completely positive channel with a completely positive inverse.",
+     "statement": "noncomputable def starAlgEquivOfInverse (hΦ : Φ.IsCompletelyPositive)\n    (hΨ : Ψ.IsCompletelyPositive) (h₁ : Ψ.comp Φ = id _) (h₂ : Φ.comp Ψ = id _) :\n    𝒜 ≃⋆ₐ[ℂ] ℬ",
+     "sorry": false
+    },
+    {
+     "name": "Channel.starAlgEquivOfInverse_apply",
+     "kind": "lemma",
+     "line": 90,
+     "doc": "The ⋆-isomorphism of a channel with a completely positive inverse is its extension.",
+     "statement": "lemma starAlgEquivOfInverse_apply (hΦ : Φ.IsCompletelyPositive) (hΨ : Ψ.IsCompletelyPositive)\n    (h₁ : Ψ.comp Φ = id _) (h₂ : Φ.comp Ψ = id _) (a : 𝒜) :\n    starAlgEquivOfInverse hΦ hΨ h₁ h₂ a = Φ.extend a",
+     "sorry": false
+    },
+    {
+     "name": "Channel.leftInverse_ofStarAlgHom_symm",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "The channel of the inverse of a ⋆-isomorphism undoes the channel of the ⋆-isomorphism.",
+     "statement": "lemma leftInverse_ofStarAlgHom_symm (E : 𝒜 ≃⋆ₐ[ℂ] ℬ) :\n    Function.LeftInverse (ofStarAlgHom E.symm.toStarAlgHom) (ofStarAlgHom E.toStarAlgHom)",
+     "sorry": false
+    },
+    {
+     "name": "Channel.reversibleOfStarAlgEquiv",
+     "kind": "def",
+     "line": 103,
+     "doc": "A ⋆-isomorphism as a reversible transformation of observables.",
+     "statement": "noncomputable def reversibleOfStarAlgEquiv (E : 𝒜 ≃⋆ₐ[ℂ] ℬ) :\n    Reversible (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)",
+     "sorry": false
+    },
+    {
+     "name": "Channel.completelyPositiveReversibleEquiv",
+     "kind": "def",
+     "line": 110,
+     "doc": "Reversible transformations that are completely positive in both directions are the\n⋆-isomorphisms.",
+     "statement": "noncomputable def completelyPositiveReversibleEquiv :\n    {e : Reversible (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ) //\n      e.toChannel.IsCompletelyPositive ∧ e.symm.toChannel.IsCompletelyPositive} ≃\n      (𝒜 ≃⋆ₐ[ℂ] ℬ)",
+     "sorry": false
+    },
+    {
+     "name": "Channel.completelyPositiveUnitsEquiv",
+     "kind": "def",
+     "line": 122,
+     "doc": "The invertible completely positive channels of a system are its ⋆-automorphisms.",
+     "statement": "noncomputable def completelyPositiveUnitsEquiv :\n    (completelyPositive (𝒜 := 𝒜))ˣ ≃* (𝒜 ≃⋆ₐ[ℂ] 𝒜)",
+     "sorry": false
     }
    ],
    "private": 0,
@@ -1034,23 +2308,27 @@
    "file": "Physlib/ProbabilisticTheory/CStarAlgebra/State.lean",
    "module": "Physlib.ProbabilisticTheory.CStarAlgebra.State",
    "title": "States of a C⋆-algebra",
-   "doc": "States inherit complex extension from channels and can be characterized by traciality.\n\n## i. Overview\n\nA state assigns real expectation values to self-adjoint operators, the observables.\nEvery operator has a decomposition into self-adjoint parts, its real and imaginary part.\nApplying states onto these two parts is a unique extension to a complex-linear map and vice versa.\nTherefore complex-linear maps are in bijection with their restriction to self-adjoint operators.\n\nA state is a channel into ℝ. The scalar identification\n`realEquivComplex` lets it inherit complex extension from the channel construction.\nA tracial state assigns the same expectation to the positive observables `a⋆a` and `aa⋆`.\nEquivalently its complex extension is cyclic on products.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State.extend` : complex expectation values on all operators.\n- `ProbabilisticTheory.State.complexEquiv` : states correspond to normalized positive\n  complex-linear functionals.\n- `ProbabilisticTheory.State.extend_comap` : extension respects state pullback.\n- `ProbabilisticTheory.State.IsTracial` : equality of expectations on `a⋆a` and `aa⋆`.\n- `ProbabilisticTheory.State.isTracial_iff_extend_map_mul_comm` : traciality is equivalent to\n  cyclicity of the complex extension.\n\n## iii. Table of contents\n\n- A. States on all operators\n- B. Tracial states\n\n## iv. References",
+   "doc": "States inherit complex extension from channels and can be characterized by traciality.\n\n## i. Overview\n\nA state assigns real expectation values to self-adjoint operators, the observables.\nEvery operator has a decomposition into self-adjoint parts, its real and imaginary part.\nApplying states onto these two parts is a unique extension to a complex-linear map and vice versa.\nTherefore complex-linear maps are in bijection with their restriction to self-adjoint operators.\n\nA state is a channel into ℝ. The scalar identification\n`realEquivComplex` lets it inherit complex extension from the channel construction.\nA tracial state assigns the same expectation to the positive observables `a⋆a` and `aa⋆`.\nEquivalently its complex extension is cyclic on products.\n\nThe values `ω (aᵢ aⱼ)` of a state on products of observables form a positive semidefinite matrix,\nsince `ω (b⋆ b)` is nonnegative for every linear combination `b` of the observables `aᵢ`.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State.extend` : complex expectation values on all operators.\n- `ProbabilisticTheory.State.complexEquiv` : states correspond to normalized positive\n  complex-linear functionals.\n- `ProbabilisticTheory.State.extend_comap` : extension respects state pullback.\n- `ProbabilisticTheory.State.posSemidef_extend_mul` : the values `ω (aᵢ aⱼ)` on products of\n  observables form a positive semidefinite matrix.\n- `ProbabilisticTheory.State.IsTracial` : equality of expectations on `a⋆a` and `aa⋆`.\n- `ProbabilisticTheory.State.isTracial_iff_extend_map_mul_comm` : traciality is equivalent to\n  cyclicity of the complex extension.\n\n## iii. Table of contents\n\n- A. States on all operators\n- B. Products of observables\n- C. Tracial states\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 57,
+     "line": 63,
      "text": "## A. States on all operators"
     },
     {
-     "line": 90,
-     "text": "## B. Tracial states"
+     "line": 96,
+     "text": "## B. Products of observables"
+    },
+    {
+     "line": 117,
+     "text": "## C. Tracial states"
     }
    ],
    "declarations": [
     {
      "name": "ProbabilisticTheory.State.extend",
      "kind": "def",
-     "line": 60,
+     "line": 66,
      "doc": "Extend the expectation values of observables to all operators.",
      "statement": "noncomputable def extend (ω : (ofCStarAlgebra 𝒜).State) : 𝒜 →ₚ[ℂ] ℂ",
      "sorry": false
@@ -1058,7 +2336,7 @@
     {
      "name": "ProbabilisticTheory.State.extend_apply",
      "kind": "lemma",
-     "line": 65,
+     "line": 71,
      "doc": "Extension preserves the expectation value of every observable.",
      "statement": "lemma extend_apply (ω : (ofCStarAlgebra 𝒜).State) (A : selfAdjoint 𝒜) :\n    ω.extend (A : 𝒜) = (ω A : ℂ)",
      "sorry": false
@@ -1066,7 +2344,7 @@
     {
      "name": "ProbabilisticTheory.State.extend_one",
      "kind": "lemma",
-     "line": 71,
+     "line": 77,
      "doc": "The extended state is normalized.",
      "statement": "lemma extend_one (ω : (ofCStarAlgebra 𝒜).State) : ω.extend 1 = 1",
      "sorry": false
@@ -1074,7 +2352,7 @@
     {
      "name": "ProbabilisticTheory.State.extend_comap",
      "kind": "lemma",
-     "line": 75,
+     "line": 81,
      "doc": "Extending a pulled-back state agrees with composing the extensions.",
      "statement": "lemma extend_comap (Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ))\n    (ω : (ofCStarAlgebra ℬ).State) : (ω.comap Φ).extend = ω.extend.comp Φ.extend",
      "sorry": false
@@ -1082,15 +2360,31 @@
     {
      "name": "ProbabilisticTheory.State.complexEquiv",
      "kind": "def",
-     "line": 81,
+     "line": 87,
      "doc": "States of a quantum system are the same as normalized positive functionals on all its\noperators.",
      "statement": "noncomputable def complexEquiv (𝒜 : Type*) [CStarAlgebra 𝒜] [PartialOrder 𝒜]\n    [StarOrderedRing 𝒜] : (ofCStarAlgebra 𝒜).State ≃ {f : 𝒜 →ₚ[ℂ] ℂ // f 1 = 1}",
      "sorry": false
     },
     {
+     "name": "ProbabilisticTheory.State.extend_mul_swap",
+     "kind": "lemma",
+     "line": 99,
+     "doc": "Swapping two observables conjugates the value of `ω` on their product.",
+     "statement": "lemma extend_mul_swap (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjoint 𝒜) :\n    ω.extend ((b : 𝒜) * a) = star (ω.extend ((a : 𝒜) * b))",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.posSemidef_extend_mul",
+     "kind": "lemma",
+     "line": 105,
+     "doc": "The values `ω (aᵢ aⱼ)` of a state on products of observables form a positive semidefinite\nmatrix.",
+     "statement": "lemma posSemidef_extend_mul (ω : (ofCStarAlgebra 𝒜).State) {ι : Type*} (a : ι → selfAdjoint 𝒜) :\n    (Matrix.of fun i j ↦ ω.extend ((a i : 𝒜) * a j)).PosSemidef",
+     "sorry": false
+    },
+    {
      "name": "ProbabilisticTheory.State.IsTracial",
      "kind": "def",
-     "line": 93,
+     "line": 120,
      "doc": "A state is tracial when `a⋆a` and `aa⋆` have the same expectation for every operator `a`.",
      "statement": "def IsTracial (ω : (ofCStarAlgebra 𝒜).State) : Prop",
      "sorry": false
@@ -1098,7 +2392,7 @@
     {
      "name": "ProbabilisticTheory.State.isTracial_iff_extend_map_mul_comm",
      "kind": "lemma",
-     "line": 97,
+     "line": 124,
      "doc": "A state is tracial exactly when its complex extension is cyclic on products.",
      "statement": "lemma isTracial_iff_extend_map_mul_comm (ω : (ofCStarAlgebra 𝒜).State) :\n    ω.IsTracial ↔ ∀ a b : 𝒜, ω.extend (a * b) = ω.extend (b * a)",
      "sorry": false
@@ -1106,7 +2400,7 @@
     {
      "name": "ProbabilisticTheory.State.IsTracial.map_mul_comm",
      "kind": "lemma",
-     "line": 107,
+     "line": 134,
      "doc": "A tracial state does not see the order of a product.",
      "statement": "lemma IsTracial.map_mul_comm {ω : (ofCStarAlgebra 𝒜).State} (h : ω.IsTracial) (a b : 𝒜) :\n    ω.extend (a * b) = ω.extend (b * a)",
      "sorry": false
@@ -1114,7 +2408,7 @@
     {
      "name": "ProbabilisticTheory.State.IsTracial.map_commutator",
      "kind": "lemma",
-     "line": 112,
+     "line": 139,
      "doc": "A tracial state vanishes on commutators.",
      "statement": "lemma IsTracial.map_commutator {ω : (ofCStarAlgebra 𝒜).State} (h : ω.IsTracial) (a b : 𝒜) :\n    ω.extend (a * b - b * a) = 0",
      "sorry": false
@@ -1122,7 +2416,7 @@
     {
      "name": "ProbabilisticTheory.State.IsTracial.map_conj",
      "kind": "lemma",
-     "line": 117,
+     "line": 144,
      "doc": "A tracial state is invariant under the change of frame `x ↦ u * x * u⋆` by a unitary.",
      "statement": "lemma IsTracial.map_conj {ω : (ofCStarAlgebra 𝒜).State} (h : ω.IsTracial) (u : unitary 𝒜)\n    (x : 𝒜) : ω.extend (u * x * star (u : 𝒜)) = ω.extend x",
      "sorry": false
@@ -1130,9 +2424,107 @@
     {
      "name": "ProbabilisticTheory.State.isTracial_iff_star_mul_self_eq_mul_star_self",
      "kind": "lemma",
-     "line": 122,
+     "line": 149,
      "doc": "A state is tracial if and only if `ω (a⋆ * a) = ω (a * a⋆)` for all `a`.",
      "statement": "lemma isTracial_iff_star_mul_self_eq_mul_star_self (ω : (ofCStarAlgebra 𝒜).State) :\n    ω.IsTracial ↔ ∀ a : 𝒜, ω.extend (star a * a) = ω.extend (a * star a)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Statistics.lean",
+   "module": "Physlib.ProbabilisticTheory.CStarAlgebra.Statistics",
+   "title": "Statistics of states",
+   "doc": "The covariance and the variance of observables in a state of a C⋆-algebra.\n\n## i. Overview\n\nThe covariance of two observables `a` and `b` in a state `ω` is the real part of\n`ω ((a - ω a) (b - ω b))`. For a family of observables the covariances form the covariance matrix,\nwhich is positive semidefinite. The variance of an observable is its second central moment.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State.covariance` : the covariance of two observables.\n- `ProbabilisticTheory.State.posSemidef_covarianceMatrix` : the covariance matrix of a family of\n  observables is positive semidefinite.\n- `ProbabilisticTheory.State.variance` : the variance of an observable.\n- `ProbabilisticTheory.State.variance_nonneg` : the variance is nonnegative.\n- `ProbabilisticTheory.State.variance_eq_sub` : the variance is the second moment minus the square\n  of the first moment.\n\n## iii. Table of contents\n\n- A. Covariance and variance\n- B. Symmetry and positivity of covariance\n- C. Properties of variance\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 51,
+     "text": "## A. Covariance and variance"
+    },
+    {
+     "line": 66,
+     "text": "## B. Symmetry and positivity of covariance"
+    },
+    {
+     "line": 85,
+     "text": "## C. Properties of variance"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.State.covariance",
+     "kind": "def",
+     "line": 54,
+     "doc": "The covariance of two observables in the state `ω`.",
+     "statement": "noncomputable def covariance (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjoint 𝒜) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.covarianceMatrix",
+     "kind": "def",
+     "line": 58,
+     "doc": "The covariance matrix of a family of observables.",
+     "statement": "noncomputable def covarianceMatrix (ω : (ofCStarAlgebra 𝒜).State) {ι : Type*}\n    (a : ι → selfAdjoint 𝒜) : Matrix ι ι ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.variance",
+     "kind": "def",
+     "line": 63,
+     "doc": "The variance of an observable, its second central moment.",
+     "statement": "noncomputable def variance (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.covariance_comm",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "The covariance is symmetric.",
+     "statement": "lemma covariance_comm (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjoint 𝒜) :\n    ω.covariance a b = ω.covariance b a",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.posSemidef_covarianceMatrix",
+     "kind": "lemma",
+     "line": 74,
+     "doc": "The covariance matrix of a family of observables is positive semidefinite.",
+     "statement": "lemma posSemidef_covarianceMatrix (ω : (ofCStarAlgebra 𝒜).State) {ι : Type*}\n    (a : ι → selfAdjoint 𝒜) : (ω.covarianceMatrix a).PosSemidef",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.coe_variance",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "The variance is the value of `ω` on the square of the centered observable.",
+     "statement": "lemma coe_variance (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) :\n    (ω.variance a : ℂ) = ω.extend ((ω.centered a : 𝒜) * ω.centered a)",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.variance_eq_covariance",
+     "kind": "lemma",
+     "line": 93,
+     "doc": "The variance is the covariance of an observable with itself.",
+     "statement": "lemma variance_eq_covariance (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) :\n    ω.variance a = ω.covariance a a",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.variance_nonneg",
+     "kind": "lemma",
+     "line": 98,
+     "doc": "The variance is nonnegative.",
+     "statement": "lemma variance_nonneg (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) : 0 ≤ ω.variance a",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.variance_eq_sub",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "The variance is the second moment minus the square of the first moment.",
+     "statement": "lemma variance_eq_sub (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) :\n    ω.variance a = ω.moment a 2 - ω.moment a 1 ^ 2",
      "sorry": false
     }
    ],
@@ -1165,6 +2557,68 @@
    "private": 0,
    "aliases": 0,
    "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean",
+   "module": "Physlib.ProbabilisticTheory.CStarAlgebra.Uncertainty",
+   "title": "Uncertainty relations",
+   "doc": "Noncommuting observables cannot have arbitrarily small fluctuations in the same state.\n\n## i. Overview\n\nFor a family of observables `aᵢ` in a state `ω` the values `ω ((aᵢ - ω aᵢ) (aⱼ - ω aⱼ))` form a\npositive semidefinite matrix. Its real part is the covariance matrix `Σ`. Its imaginary part is the\ncommutator matrix `Ω` with entries `ω ⁅aᵢ, aⱼ⁆ / 2i`. Positivity of `Σ + i Ω` is the uncertainty\nrelation of the family and gives `|det Ω| ≤ det Σ`. For two observables it is the\nRobertson–Schrödinger relation `Cov(a, b)² + |ω ⁅a, b⁆|² / 4 ≤ Var a · Var b`. Dropping the\ncovariance leaves the Robertson relation `|ω ⁅a, b⁆|² / 4 ≤ Var a · Var b`.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State.covarianceMatrix_add_commutatorMatrix` : `Σ + i Ω` is the matrix of\n  values of `ω` on products of centered observables.\n- `ProbabilisticTheory.State.posSemidef_covarianceMatrix_add_commutatorMatrix` : the uncertainty\n  relation for a family of observables.\n- `ProbabilisticTheory.State.robertson_det` : `|det Ω| ≤ det Σ`.\n- `ProbabilisticTheory.State.robertson_schrodinger` : the Robertson–Schrödinger relation.\n- `ProbabilisticTheory.State.robertson` : the Robertson relation.\n\n## iii. Table of contents\n\n- A. An uncertainty relation for a family of observables\n- B. Two observables\n\n## iv. References\n\n* H. P. Robertson, The Uncertainty Principle (1929). [ref: robertson1929uncertainty]\n* E. Schrödinger, Zum Heisenbergschen Unschärfeprinzip (1930). [ref: schrodinger1930heisenberg]\n* H. P. Robertson, An Indeterminacy Relation for Several Observables and Its Classical\n  Interpretation (1934). [ref: robertson1934indeterminacy]\n* R. Simon, N. Mukunda, B. Dutta, Quantum-noise matrix for multimode systems: U(n) invariance,\n  squeezing, and normal forms (1994). [ref: simon1994quantum]",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 64,
+     "text": "## A. An uncertainty relation for a family of observables"
+    },
+    {
+     "line": 89,
+     "text": "## B. Two observables"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.State.covarianceMatrix_add_commutatorMatrix",
+     "kind": "lemma",
+     "line": 67,
+     "doc": "`Σ + i Ω` is the matrix of values of `ω` on products of centered observables.",
+     "statement": "lemma covarianceMatrix_add_commutatorMatrix (ω : (ofCStarAlgebra 𝒜).State) {ι : Type*}\n    (a : ι → selfAdjoint 𝒜) :\n    (ω.covarianceMatrix a).map Complex.ofReal +\n        Complex.I • (ω.commutatorMatrix a).map Complex.ofReal =\n      Matrix.of fun i j ↦ ω.extend ((ω.centered (a i) : 𝒜) * ω.centered (a j))",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.posSemidef_covarianceMatrix_add_commutatorMatrix",
+     "kind": "lemma",
+     "line": 77,
+     "doc": "The uncertainty relation for a family of observables: `Σ + i Ω` is positive semidefinite.",
+     "statement": "lemma posSemidef_covarianceMatrix_add_commutatorMatrix (ω : (ofCStarAlgebra 𝒜).State)\n    {ι : Type*} (a : ι → selfAdjoint 𝒜) :\n    ((ω.covarianceMatrix a).map Complex.ofReal +\n      Complex.I • (ω.commutatorMatrix a).map Complex.ofReal).PosSemidef",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.robertson_det",
+     "kind": "theorem",
+     "line": 85,
+     "doc": "The Robertson relation for several observables `|det Ω| ≤ det Σ`.",
+     "statement": "theorem robertson_det (ω : (ofCStarAlgebra 𝒜).State) {ι : Type*} [Fintype ι] [DecidableEq ι]\n    (a : ι → selfAdjoint 𝒜) : |(ω.commutatorMatrix a).det| ≤ (ω.covarianceMatrix a).det",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.robertson_schrodinger",
+     "kind": "theorem",
+     "line": 92,
+     "doc": "The Robertson–Schrödinger relation `Cov(a, b)² + |ω ⁅a, b⁆|² / 4 ≤ Var a · Var b`.",
+     "statement": "theorem robertson_schrodinger (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjoint 𝒜) :\n    ω.covariance a b ^ 2 + ω (commutatorObservable a b) ^ 2 / 4 ≤\n      ω.variance a * ω.variance b",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.robertson",
+     "kind": "theorem",
+     "line": 104,
+     "doc": "The Robertson relation `|ω ⁅a, b⁆|² / 4 ≤ Var a · Var b`.",
+     "statement": "theorem robertson (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjoint 𝒜) :\n    ω (commutatorObservable a b) ^ 2 / 4 ≤ ω.variance a * ω.variance b",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 1
   },
   {
    "file": "Physlib/ProbabilisticTheory/Effect/Basic.lean",
@@ -2584,23 +4038,27 @@
    "file": "Physlib/ProbabilisticTheory/State/Basic.lean",
    "module": "Physlib.ProbabilisticTheory.State.Basic",
    "title": "States",
-   "doc": "## i. Overview\n\nA state assigns each observable its expectation value. It is a channel into the real numbers:\npositive (`0 ≤ A ⟹ 0 ≤ ω A`) and normalized so the certain outcome reads `ω 1 = 1`. In quantum\nmechanics, `ω A = tr(ρA)` for a density matrix `ρ`.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State` : normalized real expectation functionals on observables.\n- `ProbabilisticTheory.State.comap` : pull back a state by evaluating observables through a\n  channel.\n\n## iii. Table of contents\n\n- A. States\n- B. Transporting states along channels\n\n## iv. References",
+   "doc": "## i. Overview\n\nA state assigns each observable its expectation value. It is a channel into the real numbers:\npositive (`0 ≤ A ⟹ 0 ≤ ω A`) and normalized so the certain outcome reads `ω 1 = 1`. In quantum\nmechanics, `ω A = tr(ρA)` for a density matrix `ρ`.\n\nA state is pure when it is no genuine mixture of two other states.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State` : normalized real expectation functionals on observables.\n- `ProbabilisticTheory.State.comap` : pull back a state by evaluating observables through a\n  channel.\n- `ProbabilisticTheory.State.IsPure` : a state which is no genuine mixture of two other states.\n\n## iii. Table of contents\n\n- A. States\n- B. Transporting states along channels\n- C. Pure states\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 36,
+     "line": 40,
      "text": "## A. States"
     },
     {
-     "line": 64,
+     "line": 68,
      "text": "## B. Transporting states along channels"
+    },
+    {
+     "line": 81,
+     "text": "## C. Pure states"
     }
    ],
    "declarations": [
     {
      "name": "ProbabilisticTheory.State",
      "kind": "abbrev",
-     "line": 43,
+     "line": 47,
      "doc": "States assign normalized real expectation values to observables.",
      "statement": "abbrev ProbabilisticTheory.State (P : ProbabilisticTheory)",
      "sorry": false
@@ -2608,7 +4066,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 49,
+     "line": 53,
      "doc": "",
      "statement": "instance : FunLike P.State P.Observables ℝ",
      "sorry": false
@@ -2616,7 +4074,7 @@
     {
      "name": "ProbabilisticTheory.State.toPositiveLinearMap",
      "kind": "abbrev",
-     "line": 53,
+     "line": 57,
      "doc": "The real positive functional underlying a state.",
      "statement": "abbrev toPositiveLinearMap (ω : P.State) : P.Observables →ₚ[ℝ] ℝ",
      "sorry": false
@@ -2624,7 +4082,7 @@
     {
      "name": "ProbabilisticTheory.State.toLinearMap",
      "kind": "abbrev",
-     "line": 57,
+     "line": 61,
      "doc": "The real linear functional underlying a state.",
      "statement": "abbrev toLinearMap (ω : P.State) : P.Observables →ₗ[ℝ] ℝ",
      "sorry": false
@@ -2632,7 +4090,7 @@
     {
      "name": "ProbabilisticTheory.State.toPositiveLinearMap_apply",
      "kind": "lemma",
-     "line": 61,
+     "line": 65,
      "doc": "",
      "statement": "lemma toPositiveLinearMap_apply (ω : P.State) (A : P.Observables) :\n    ω.toPositiveLinearMap A = ω A",
      "sorry": false
@@ -2640,7 +4098,7 @@
     {
      "name": "ProbabilisticTheory.State.comap",
      "kind": "def",
-     "line": 71,
+     "line": 75,
      "doc": "Pull back a state by applying the channel before evaluating each observable.",
      "statement": "def comap (ω : Q.State) (f : Channel P Q) : P.State",
      "sorry": false
@@ -2648,139 +4106,17 @@
     {
      "name": "ProbabilisticTheory.State.comap_apply",
      "kind": "lemma",
-     "line": 74,
+     "line": 78,
      "doc": "",
      "statement": "lemma comap_apply (ω : Q.State) (f : Channel P Q) (x : P.Observables) :\n    ω.comap f x = ω (f x)",
-     "sorry": false
-    }
-   ],
-   "private": 0,
-   "aliases": 0,
-   "informal": 0
-  },
-  {
-   "file": "Physlib/ProbabilisticTheory/State/Convex.lean",
-   "module": "Physlib.ProbabilisticTheory.State.Convex",
-   "title": "Convex state spaces",
-   "doc": "Convexity of the state space and its pure and mixed states.\n\n## i. Overview\n\nStates mix: a probabilistic combination of two states is again a state, and the state space\nembeds convexly into the algebraic dual. A pure state is one that's never a genuine mixture of\ntwo others, an extreme point of that convex set. A mixed state is one that is a mixture.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State.mix` : randomize between two states with a given probability.\n- `ProbabilisticTheory.State.stateSpace_convex` : the state space is convex in the algebraic dual.\n- `ProbabilisticTheory.State.IsPure` : pure states are extreme points of the state space.\n- `ProbabilisticTheory.State.isPure_iff_forall_mix_eq` : a pure state admits only trivial\n  genuine mixtures.\n- `ProbabilisticTheory.State.isMixed_iff_exists_mem_openSegment` : mixed states lie between\n  two other states.\n\n## iii. Table of contents\n\n- A. Mixing states\n- B. The state space\n- C. Pure and mixed states\n\n## iv. References",
-   "copyright": "2026 Tom Ole Diem",
-   "sections": [
-    {
-     "line": 50,
-     "text": "## A. Mixing states"
-    },
-    {
-     "line": 74,
-     "text": "## B. The state space"
-    },
-    {
-     "line": 88,
-     "text": "## C. Pure and mixed states"
-    }
-   ],
-   "declarations": [
-    {
-     "name": "ProbabilisticTheory.State.mix",
-     "kind": "abbrev",
-     "line": 58,
-     "doc": "Randomize between two states with probability `t` of choosing the first, so\n`t • ω + σ t • φ` with `σ t = 1 - t`.",
-     "statement": "abbrev mix (ω φ : P.State) (t : unitInterval) : P.State",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.mix_apply",
-     "kind": "lemma",
-     "line": 62,
-     "doc": "Evaluation of a mixture is the pointwise convex combination.",
-     "statement": "lemma mix_apply (ω φ : P.State) (t : unitInterval) (A : P.Observables) :\n    mix ω φ t A = (t : ℝ) * ω A + (1 - (t : ℝ)) * φ A",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.toLinearMap_mix",
-     "kind": "lemma",
-     "line": 66,
-     "doc": "The underlying linear map of a mixture is the corresponding combination of linear maps.",
-     "statement": "lemma toLinearMap_mix (ω φ : P.State) (t : unitInterval) :\n    (mix ω φ t).toLinearMap = (t : ℝ) • ω.toLinearMap + (1 - (t : ℝ)) • φ.toLinearMap",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.mix_symm",
-     "kind": "lemma",
-     "line": 71,
-     "doc": "Swapping the two states swaps the weights: `σ` is the symmetry of the interval.",
-     "statement": "lemma mix_symm (ω φ : P.State) (t : unitInterval) : mix ω φ t = mix φ ω (σ t)",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.stateSpace",
-     "kind": "abbrev",
-     "line": 81,
-     "doc": "States embedded into the algebraic dual.",
-     "statement": "abbrev stateSpace : Set (P.Observables →ₗ[ℝ] ℝ)",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.stateSpace_convex",
-     "kind": "lemma",
-     "line": 85,
-     "doc": "The state space is convex in the algebraic dual.",
-     "statement": "lemma stateSpace_convex : Convex ℝ (stateSpace (P := P))",
      "sorry": false
     },
     {
      "name": "ProbabilisticTheory.State.IsPure",
-     "kind": "def",
-     "line": 95,
-     "doc": "A state is pure when it is an extreme point of the state space.",
-     "statement": "def IsPure (ω : P.State) : Prop",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.IsMixed",
-     "kind": "def",
-     "line": 98,
-     "doc": "A state is mixed when it isn't pure.",
-     "statement": "def IsMixed (ω : P.State) : Prop",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.isPure_iff_forall_mem_openSegment",
-     "kind": "lemma",
-     "line": 101,
-     "doc": "A state is pure exactly when any open segment containing it has both endpoints equal to it.",
-     "statement": "lemma isPure_iff_forall_mem_openSegment {ω : P.State} :\n    ω.IsPure ↔ ∀ φ ψ : P.State,\n      ω.toLinearMap ∈ openSegment ℝ φ.toLinearMap ψ.toLinearMap → φ = ω ∧ ψ = ω",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.isMixed_iff_exists_mem_openSegment",
-     "kind": "lemma",
-     "line": 109,
-     "doc": "A state is mixed exactly when it lies in an open segment with a different endpoint.",
-     "statement": "lemma isMixed_iff_exists_mem_openSegment {ω : P.State} :\n    ω.IsMixed ↔ ∃ φ ψ : P.State,\n      ω.toLinearMap ∈ openSegment ℝ φ.toLinearMap ψ.toLinearMap ∧ (φ ≠ ω ∨ ψ ≠ ω)",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.mem_openSegment_iff_exists_mix",
-     "kind": "lemma",
-     "line": 115,
-     "doc": "Open segments between states consist exactly of their genuine mixtures.",
-     "statement": "lemma mem_openSegment_iff_exists_mix (ω φ ψ : P.State) :\n    ω.toLinearMap ∈ openSegment ℝ φ.toLinearMap ψ.toLinearMap ↔\n      ∃ t : unitInterval, 0 < t ∧ t < 1 ∧ mix φ ψ t = ω",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.isPure_iff_forall_mix_eq",
-     "kind": "lemma",
-     "line": 121,
-     "doc": "A state is pure exactly when every genuine binary mixture producing it is trivial.",
-     "statement": "lemma isPure_iff_forall_mix_eq {ω : P.State} :\n    ω.IsPure ↔ ∀ φ ψ t, 0 < t → t < 1 → mix φ ψ t = ω → φ = ω ∧ ψ = ω",
-     "sorry": false
-    },
-    {
-     "name": "ProbabilisticTheory.State.apply_eq_zero_of_mix_eq",
-     "kind": "lemma",
-     "line": 128,
-     "doc": "A positive observable with vanishing expectation in a genuine mixture vanishes in both\ncomponents.",
-     "statement": "lemma apply_eq_zero_of_mix_eq {ω φ ψ : P.State} {t : unitInterval} (ht0 : 0 < t) (ht1 : t < 1)\n    (h : mix φ ψ t = ω) {A : P.Observables} (hA : 0 ≤ A) (hωA : ω A = 0) :\n    φ A = 0 ∧ ψ A = 0",
+     "kind": "abbrev",
+     "line": 88,
+     "doc": "A state is pure when it is no genuine mixture of two other states.",
+     "statement": "abbrev IsPure (ω : P.State) : Prop",
      "sorry": false
     }
    ],
@@ -3374,23 +4710,27 @@
    "file": "Physlib/ProbabilisticTheory/State/Symmetry.lean",
    "module": "Physlib.ProbabilisticTheory.State.Symmetry",
    "title": "States under symmetries",
-   "doc": "Reversible changes of observables act on states by inverse pullback.\n\n## i. Overview\n\nA state is invariant under a group action when every transformation leaves it fixed.\nPullback along an intertwining channel preserves this invariance.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State.reversible_smul_apply` : evaluation after a reversible action.\n- `ProbabilisticTheory.State.IsInvariant` : states fixed by a group action.\n- `ProbabilisticTheory.State.IsInvariant.comap` : pullback preserves invariant states.\n\n## iii. Table of contents\n\n- A. Reversible action\n- B. Invariant states\n\n## iv. References",
+   "doc": "Reversible changes of observables act on states by inverse pullback.\n\n## i. Overview\n\nA state is invariant under a group action when every transformation leaves it fixed.\nPullback along an intertwining channel preserves this invariance.\n\n## ii. Key results\n\n- `ProbabilisticTheory.State.reversible_smul_apply` : evaluation after a reversible action.\n- `ProbabilisticTheory.State.IsInvariant` : states fixed by a group action.\n- `ProbabilisticTheory.State.IsInvariant.comap` : pullback preserves invariant states.\n- `ProbabilisticTheory.State.IsPure.comap` : reversible transformations preserve pure states.\n\n## iii. Table of contents\n\n- A. Reversible action\n- B. Invariant states\n- C. Pure states\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 44,
+     "line": 46,
      "text": "## A. Reversible action"
     },
     {
-     "line": 55,
+     "line": 57,
      "text": "## B. Invariant states"
+    },
+    {
+     "line": 74,
+     "text": "## C. Pure states"
     }
    ],
    "declarations": [
     {
      "name": "ProbabilisticTheory.State.instMulActionReversible",
      "kind": "instance",
-     "line": 47,
+     "line": 49,
      "doc": "The action on states induced by the inverse of a reversible transformation.",
      "statement": "instance instMulActionReversible : MulAction (Reversible P P) P.State",
      "sorry": false
@@ -3398,7 +4738,7 @@
     {
      "name": "ProbabilisticTheory.State.reversible_smul_apply",
      "kind": "lemma",
-     "line": 52,
+     "line": 54,
      "doc": "",
      "statement": "lemma reversible_smul_apply (φ : Reversible P P) (ω : P.State) (x : P.Observables) :\n    (φ • ω) x = ω (φ.symm x)",
      "sorry": false
@@ -3406,7 +4746,7 @@
     {
      "name": "ProbabilisticTheory.State.IsInvariant",
      "kind": "def",
-     "line": 58,
+     "line": 60,
      "doc": "A state is invariant when every transformation of the group action fixes it.",
      "statement": "def IsInvariant (ω : P.State) (ρ : G →* Reversible P P) : Prop",
      "sorry": false
@@ -3414,9 +4754,17 @@
     {
      "name": "ProbabilisticTheory.State.IsInvariant.comap",
      "kind": "lemma",
-     "line": 61,
+     "line": 63,
      "doc": "Pulling back an invariant state along an intertwining channel preserves invariance.",
      "statement": "lemma IsInvariant.comap {ρ : G →* Reversible P P} {σ : G →* Reversible Q Q}\n    {Φ : Channel P Q} {ω : Q.State} (hω : ω.IsInvariant σ)\n    (h : Φ.IsIntertwining ρ σ) : (ω.comap Φ).IsInvariant ρ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.State.IsPure.comap",
+     "kind": "lemma",
+     "line": 77,
+     "doc": "Pullback along a reversible transformation maps pure states to pure states.",
+     "statement": "lemma IsPure.comap {ω : Q.State} (h : ω.IsPure) (e : Reversible P Q) :\n    (ω.comap e.toChannel).IsPure",
      "sorry": false
     }
    ],

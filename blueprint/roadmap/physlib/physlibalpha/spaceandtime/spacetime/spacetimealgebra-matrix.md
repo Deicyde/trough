@@ -8,7 +8,7 @@ proof: formalized
 
 # Matrices over the jet ring
 
-The module `PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix`, [PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean): 38 declarations, 36 with a docstring.
+The module `PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix`, [PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean): 38 declarations, 36 with a docstring.
 
 > Matrices of jets, their derivatives and Taylor coefficients, and the Euler (radial) transport.
 
@@ -53,7 +53,7 @@ The module `PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix`, [Physl
 
 ## A. The Euler operator and the Euler transport
 
-**`SpaceTimeAlgebra.mapMatrix_constantCoeff_star`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L80).
+**`SpaceTimeAlgebra.mapMatrix_constantCoeff_star`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L80).
 
 > Entrywise evaluation at the base point commutes with the conjugate transpose.
 
@@ -64,7 +64,7 @@ lemma mapMatrix_constantCoeff_star {n : Type} [Fintype n] [DecidableEq n]
       star ((constantCoeff : SpaceTimeAlgebra →+* ℂ).mapMatrix A)
 ```
 
-**`SpaceTimeAlgebra.coeff_sum_X_smul_map_pderiv`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L89).
+**`SpaceTimeAlgebra.coeff_sum_X_smul_map_pderiv`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L89).
 
 > The Euler operator on matrices of jets acts entrywise on Taylor coefficients as
 > multiplication by the total degree.
@@ -76,7 +76,7 @@ lemma coeff_sum_X_smul_map_pderiv {κ : Type}
       ((Finsupp.degree p : ℕ) : ℂ) * coeff p (M i j)
 ```
 
-**`SpaceTimeAlgebra.coeff_mul_apply_congr_left`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L102).
+**`SpaceTimeAlgebra.coeff_mul_apply_congr_left`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L102).
 
 > Multiplying on the left by a matrix of jets vanishing at the base point raises degrees, so
 > the Taylor coefficient of `R M` in degree `|p|` only depends on the coefficients of `M` of
@@ -91,7 +91,7 @@ lemma coeff_mul_apply_congr_left {κ : Type} [Fintype κ] {R : Matrix κ κ Spac
     coeff p ((R * M) i j) = coeff p ((R * N) i j)
 ```
 
-**`SpaceTimeAlgebra.coeff_mul_apply_congr_right`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L119).
+**`SpaceTimeAlgebra.coeff_mul_apply_congr_right`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L119).
 
 > Multiplying on the right by a matrix of jets vanishing at the base point raises degrees.
 > The transpose of `coeff_mul_apply_congr_left`.
@@ -105,7 +105,7 @@ lemma coeff_mul_apply_congr_right {κ : Type} [Fintype κ] {B : Matrix κ κ Spa
     coeff p ((M * B) i j) = coeff p ((N * B) i j)
 ```
 
-**`SpaceTimeAlgebra.matrix_eq_zero_of_euler_eq_mul_add_mul`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L133).
+**`SpaceTimeAlgebra.matrix_eq_zero_of_euler_eq_mul_add_mul`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L133).
 
 > The vanishing principle for the Euler operator. A matrix of jets vanishing at the
 > base point and satisfying `E W = A W + W B` with `A`, `B` vanishing at the base point
@@ -121,7 +121,7 @@ lemma matrix_eq_zero_of_euler_eq_mul_add_mul {κ : Type} [Fintype κ]
     W = 0
 ```
 
-**`SpaceTimeAlgebra.eulerStep`**, a def, [line 176](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L176).
+**`SpaceTimeAlgebra.eulerStep`**, a def, [line 176](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L176).
 
 > One step of the Euler recursion for the radial system `E U = R U`. It is the identity
 > plus `R M` with each Taylor coefficient of degree `n > 0` divided by `n`, and the Euler
@@ -132,7 +132,7 @@ noncomputable def eulerStep {κ : Type} [Fintype κ] [DecidableEq κ]
     (R M : Matrix κ κ SpaceTimeAlgebra) : Matrix κ κ SpaceTimeAlgebra
 ```
 
-**`SpaceTimeAlgebra.coeff_eulerStep_apply`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L182).
+**`SpaceTimeAlgebra.coeff_eulerStep_apply`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L182).
 
 > The Taylor coefficients of one step of the Euler recursion.
 
@@ -143,7 +143,7 @@ lemma coeff_eulerStep_apply {κ : Type} [Fintype κ] [DecidableEq κ]
       if p = 0 then 0 else ((Finsupp.degree p : ℕ) : ℂ)⁻¹ * coeff p ((R * M) i j)
 ```
 
-**`SpaceTimeAlgebra.exists_matrix_eulerTransport`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L192).
+**`SpaceTimeAlgebra.exists_matrix_eulerTransport`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L192).
 
 > The Euler (radial) transport of a jet matrix `R` vanishing at the base point,
 > a fundamental solution of the radial system `E U = R U` based at the identity,
@@ -156,7 +156,7 @@ lemma exists_matrix_eulerTransport {κ : Type} [Fintype κ] [DecidableEq κ]
       ∑ ρ, (X ρ : SpaceTimeAlgebra) • U.map (pderiv ρ) = R * U
 ```
 
-**`SpaceTimeAlgebra.map_pderiv_sum_X_smul_map_pderiv`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L239).
+**`SpaceTimeAlgebra.map_pderiv_sum_X_smul_map_pderiv`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L239).
 
 > The formal derivative `∂_μ` and the Euler operator `E` on matrices of jets commute up to
 > `∂_μ` itself, `∂_μ (E M) = E (∂_μ M) + ∂_μ M`, since `∂_μ x_ρ = δ_{μρ}`.
@@ -170,7 +170,7 @@ lemma map_pderiv_sum_X_smul_map_pderiv {κ : Type} (μ : Fin 1 ⊕ Fin 3)
 
 ## B. The Euler vanishing principle by degree on matrices
 
-**`SpaceTimeAlgebra.coeff_entry_eq_zero_of_map_pderiv_eq_mul`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L260).
+**`SpaceTimeAlgebra.coeff_entry_eq_zero_of_map_pderiv_eq_mul`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L260).
 
 > The matrix form of `coeff_eq_zero_of_pderiv_eq_mul`. The entries of a matrix of power
 > series satisfying `∂_ρ A = X_ρ A`, with the `X_ρ` vanishing below degree `n`, have no
@@ -186,7 +186,7 @@ lemma coeff_entry_eq_zero_of_map_pderiv_eq_mul {κ : Type} [Fintype κ] {n : ℕ
     coeff p (A i j) = 0
 ```
 
-**`SpaceTimeAlgebra.matrix_map_truncation_eq_one`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L274).
+**`SpaceTimeAlgebra.matrix_map_truncation_eq_one`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L274).
 
 > A matrix of power series with identity value and no coefficients in nonzero degree up
 > to `n` truncates to the identity.
@@ -203,7 +203,7 @@ lemma matrix_map_truncation_eq_one {κ : Type} [Fintype κ] [DecidableEq κ] {n 
 
 ## C. Unitarity, determinant and Maurer–Cartan matrix of the Euler transport
 
-**`SpaceTimeAlgebra.matrix_map_pderiv_mul`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L304).
+**`SpaceTimeAlgebra.matrix_map_pderiv_mul`**, a lemma, [line 304](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L304).
 
 > The entrywise Leibniz rule for matrix products of jets.
 
@@ -213,7 +213,7 @@ lemma matrix_map_pderiv_mul {κ : Type} [Fintype κ] (ρ : Fin 1 ⊕ Fin 3)
     (M * N).map (pderiv ρ) = M.map (pderiv ρ) * N + M * N.map (pderiv ρ)
 ```
 
-**`SpaceTimeAlgebra.sum_X_smul_map_pderiv_mul`**, a lemma, [line 313](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L313).
+**`SpaceTimeAlgebra.sum_X_smul_map_pderiv_mul`**, a lemma, [line 313](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L313).
 
 > The Euler operator on matrices of jets is a derivation.
 
@@ -225,7 +225,7 @@ lemma sum_X_smul_map_pderiv_mul {κ : Type} [Fintype κ]
         M * ∑ ρ, (X ρ : SpaceTimeAlgebra) • N.map (pderiv ρ)
 ```
 
-**`SpaceTimeAlgebra.sum_X_smul_map_pderiv_star`**, a lemma, [line 323](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L323).
+**`SpaceTimeAlgebra.sum_X_smul_map_pderiv_star`**, a lemma, [line 323](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L323).
 
 > The Euler operator commutes with the conjugate transpose.
 
@@ -236,7 +236,7 @@ lemma sum_X_smul_map_pderiv_star {κ : Type}
       star (∑ ρ, (X ρ : SpaceTimeAlgebra) • M.map (pderiv ρ))
 ```
 
-**`SpaceTimeAlgebra.sum_X_smul_map_pderiv_one`**, a lemma, [line 332](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L332).
+**`SpaceTimeAlgebra.sum_X_smul_map_pderiv_one`**, a lemma, [line 332](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L332).
 
 > The Euler operator kills the identity matrix.
 
@@ -245,7 +245,7 @@ lemma sum_X_smul_map_pderiv_one {κ : Type} [DecidableEq κ] :
     ∑ ρ, (X ρ : SpaceTimeAlgebra) • (1 : Matrix κ κ SpaceTimeAlgebra).map (pderiv ρ) = 0
 ```
 
-**`SpaceTimeAlgebra.eulerTransport_mul_star`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L341).
+**`SpaceTimeAlgebra.eulerTransport_mul_star`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L341).
 
 > A fundamental solution of the radial system `E U = R U` based at the identity is
 > unitary when `R` is anti-hermitian. `U U† − 1` vanishes at the base point and
@@ -260,7 +260,7 @@ lemma eulerTransport_mul_star {κ : Type} [Fintype κ] [DecidableEq κ]
     U * star U = 1
 ```
 
-**`SpaceTimeAlgebra.sum_X_smul_mcMatrix_of_eulerTransport`**, a lemma, [line 368](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L368).
+**`SpaceTimeAlgebra.sum_X_smul_mcMatrix_of_eulerTransport`**, a lemma, [line 368](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L368).
 
 > The radial Maurer–Cartan component of a unitary fundamental solution of the radial
 > system `E V = −i P V` is `P`, `∑_μ x_μ · i (∂_μ V) V† = P`.
@@ -272,7 +272,7 @@ lemma sum_X_smul_mcMatrix_of_eulerTransport {κ : Type} [Fintype κ] [DecidableE
     ∑ μ, (X μ : SpaceTimeAlgebra) • (Complex.I • (V.map (pderiv μ) * star V)) = P
 ```
 
-**`SpaceTimeAlgebra.sum_X_smul_map_pderiv_mul_inv_of_eulerTransport`**, a lemma, [line 383](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L383).
+**`SpaceTimeAlgebra.sum_X_smul_map_pderiv_mul_inv_of_eulerTransport`**, a lemma, [line 383](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L383).
 
 > The radial component of the Maurer–Cartan matrix of an invertible solution `V` of the
 > radial system `E V = R V` is `R`, `∑_μ x_μ (∂_μ V) V⁻¹ = R`.
@@ -284,7 +284,7 @@ lemma sum_X_smul_map_pderiv_mul_inv_of_eulerTransport {κ : Type} [Fintype κ] [
     ∑ μ, (X μ : SpaceTimeAlgebra) • (V.map (pderiv μ) * W) = R
 ```
 
-**`SpaceTimeAlgebra.euler_map_pderiv_mul_inv_of_eulerTransport`**, a lemma, [line 393](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L393).
+**`SpaceTimeAlgebra.euler_map_pderiv_mul_inv_of_eulerTransport`**, a lemma, [line 393](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L393).
 
 > The Maurer–Cartan matrix `ω = (∂_μ V) V⁻¹` of an invertible solution `V` of the radial
 > system `E V = R V` solves the linear radial system `E ω + ω = ∂_μ R + R ω − ω R`. This is
@@ -300,7 +300,7 @@ lemma euler_map_pderiv_mul_inv_of_eulerTransport {κ : Type} [Fintype κ] [Decid
       R.map (pderiv μ) + (R * (V.map (pderiv μ) * W) - V.map (pderiv μ) * W * R)
 ```
 
-**`SpaceTimeAlgebra.eulerTransport_det`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L422).
+**`SpaceTimeAlgebra.eulerTransport_det`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L422).
 
 > A fundamental solution of the radial system `E U = R U` based at the identity has
 > determinant one when `R` is traceless. By Jacobi's formula the determinant is killed
@@ -319,7 +319,7 @@ lemma eulerTransport_det {κ : Type} [Fintype κ] [DecidableEq κ]
 
 ## D. The Leibniz rule at the base point for matrices of power series
 
-**`SpaceTimeAlgebra.matrix_multiset_sum_apply`**, a lemma, [line 458](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L458).
+**`SpaceTimeAlgebra.matrix_multiset_sum_apply`**, a lemma, [line 458](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L458).
 
 > The entry of a multiset sum of matrices is the multiset sum of the entries.
 
@@ -329,7 +329,7 @@ lemma matrix_multiset_sum_apply {κ α : Type*} [AddCommMonoid α]
     m.sum i j = (m.map fun A => A i j).sum
 ```
 
-**`SpaceTimeAlgebra.matrix_constantCoeff_iteratedPDeriv_mul`**, a lemma, [line 469](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L469).
+**`SpaceTimeAlgebra.matrix_constantCoeff_iteratedPDeriv_mul`**, a lemma, [line 469](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L469).
 
 > The matrix Leibniz rule at the base point. The base-point Taylor coefficients of a
 > product of matrices of jets are the antidiagonal convolution of the base-point
@@ -344,7 +344,7 @@ lemma matrix_constantCoeff_iteratedPDeriv_mul {κ : Type} [Fintype κ]
             (N.map fun f => constantCoeff (iteratedPDeriv p.2 f))).sum
 ```
 
-**`SpaceTimeAlgebra.map_coeff_mul`**, a lemma, [line 485](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L485).
+**`SpaceTimeAlgebra.map_coeff_mul`**, a lemma, [line 485](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L485).
 
 > The Taylor coefficients of a product of matrices of jets are the antidiagonal
 > convolution of the Taylor coefficients of the factors.
@@ -356,7 +356,7 @@ lemma map_coeff_mul {κ : Type} [Fintype κ] (M N : Matrix κ κ SpaceTimeAlgebr
       ∑ x ∈ Finset.antidiagonal p, M.map (coeff x.1) * N.map (coeff x.2)
 ```
 
-**`SpaceTimeAlgebra.matrix_constantCoeff_iteratedPDeriv_commutator`**, a lemma, [line 495](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L495).
+**`SpaceTimeAlgebra.matrix_constantCoeff_iteratedPDeriv_commutator`**, a lemma, [line 495](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L495).
 
 > The matrix Leibniz rule at the base point for a commutator. The base-point Taylor
 > coefficients of `M N − N M` are sums of commutators of base-point Taylor coefficients.
@@ -374,7 +374,7 @@ lemma matrix_constantCoeff_iteratedPDeriv_commutator {κ : Type} [Fintype κ]
 
 ## E. Conjugation and derivatives of matrices of jets
 
-**`SpaceTimeAlgebra.star_map_pderiv`**, a lemma, [line 525](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L525).
+**`SpaceTimeAlgebra.star_map_pderiv`**, a lemma, [line 525](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L525).
 
 > The entrywise derivative commutes with the conjugate transpose.
 
@@ -383,7 +383,7 @@ lemma star_map_pderiv (μ : Fin 1 ⊕ Fin 3) (A : Matrix κ κ SpaceTimeAlgebra)
     star (A.map (pderiv μ)) = (star A).map (pderiv μ)
 ```
 
-**`SpaceTimeAlgebra.map_pderiv_sub`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L532).
+**`SpaceTimeAlgebra.map_pderiv_sub`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L532).
 
 > The entrywise derivative of a difference.
 
@@ -392,7 +392,7 @@ lemma map_pderiv_sub (μ : Fin 1 ⊕ Fin 3) (M N : Matrix κ κ SpaceTimeAlgebra
     (M - N).map (pderiv μ) = M.map (pderiv μ) - N.map (pderiv μ)
 ```
 
-**`SpaceTimeAlgebra.map_pderiv_of_mul_eq_one`**, a lemma, [line 539](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L539).
+**`SpaceTimeAlgebra.map_pderiv_of_mul_eq_one`**, a lemma, [line 539](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L539).
 
 > The entrywise derivative of the inverse `V` of a matrix of jets `U`, through the
 > differentiated relation `U V = 1`, `∂_μ V = −V (∂_μ U) V`.
@@ -403,7 +403,7 @@ lemma map_pderiv_of_mul_eq_one [Fintype κ] [DecidableEq κ] (μ : Fin 1 ⊕ Fin
     V.map (pderiv μ) = -(V * U.map (pderiv μ) * V)
 ```
 
-**`SpaceTimeAlgebra.map_pderiv_star_of_unitary`**, a lemma, [line 554](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L554).
+**`SpaceTimeAlgebra.map_pderiv_star_of_unitary`**, a lemma, [line 554](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L554).
 
 > The entrywise derivative of the conjugate transpose of a unitary matrix, through the
 > differentiated unitarity relation.
@@ -415,7 +415,7 @@ lemma map_pderiv_star_of_unitary [Fintype κ] [DecidableEq κ] (μ : Fin 1 ⊕ F
     (star U).map (pderiv μ) = -(star U * U.map (pderiv μ) * star U)
 ```
 
-**`SpaceTimeAlgebra.map_pderiv_conj_of_mul_eq_one`**, a lemma, [line 563](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L563).
+**`SpaceTimeAlgebra.map_pderiv_conj_of_mul_eq_one`**, a lemma, [line 563](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L563).
 
 > The derivative of the conjugate `V A U` of a matrix of jets by an invertible matrix of
 > jets `U` with inverse `V`, in terms of the Maurer–Cartan matrix `ω = (∂_μ U) V`,
@@ -429,7 +429,7 @@ lemma map_pderiv_conj_of_mul_eq_one [Fintype κ] [DecidableEq κ] (μ : Fin 1 �
       (U.map (pderiv μ) * V * A - A * (U.map (pderiv μ) * V))) * U
 ```
 
-**`SpaceTimeAlgebra.map_pderiv_mul_mul_mul`**, a lemma, [line 574](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L574).
+**`SpaceTimeAlgebra.map_pderiv_mul_mul_mul`**, a lemma, [line 574](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L574).
 
 > The cocycle law of Maurer–Cartan matrices, for invertible matrices of jets `U₁`, `U₂`
 > with inverses `V₁`, `V₂`, `∂_μ (U₁ U₂) (V₂ V₁) = (∂_μ U₁) V₁ + U₁ ((∂_μ U₂) V₂) V₁`.
@@ -441,7 +441,7 @@ lemma map_pderiv_mul_mul_mul [Fintype κ] [DecidableEq κ] (μ : Fin 1 ⊕ Fin 3
       U₁.map (pderiv μ) * V₁ + U₁ * (U₂.map (pderiv μ) * V₂) * V₁
 ```
 
-**`SpaceTimeAlgebra.map_pderiv_commutator`**, a lemma, [line 584](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L584).
+**`SpaceTimeAlgebra.map_pderiv_commutator`**, a lemma, [line 584](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L584).
 
 > The derivative of a commutator of matrices of jets.
 
@@ -451,7 +451,7 @@ lemma map_pderiv_commutator [Fintype κ] (μ : Fin 1 ⊕ Fin 3) (A B : Matrix κ
       + (A * B.map (pderiv μ) - B.map (pderiv μ) * A)
 ```
 
-**`SpaceTimeAlgebra.map_pderiv_mapMatrix_C`**, a lemma, [line 591](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L591).
+**`SpaceTimeAlgebra.map_pderiv_mapMatrix_C`**, a lemma, [line 591](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L591).
 
 > A constant matrix of jets has vanishing derivatives.
 
@@ -460,7 +460,7 @@ lemma map_pderiv_mapMatrix_C [Fintype κ] [DecidableEq κ] (μ : Fin 1 ⊕ Fin 3
     (A : Matrix κ κ ℂ) : ((C : ℂ →+* SpaceTimeAlgebra).mapMatrix A).map (pderiv μ) = 0
 ```
 
-**`SpaceTimeAlgebra.star_mcMatrix`**, a lemma, [line 597](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L597).
+**`SpaceTimeAlgebra.star_mcMatrix`**, a lemma, [line 597](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L597).
 
 > The Maurer–Cartan matrix `i (∂_μ U) U†` of a unitary matrix of jets is hermitian.
 
@@ -473,7 +473,7 @@ lemma star_mcMatrix [Fintype κ] [DecidableEq κ] (μ : Fin 1 ⊕ Fin 3)
 
 ## F. Invertible matrices of jets
 
-**`SpaceTimeAlgebra.unitsEval`**, a def, [line 618](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L618).
+**`SpaceTimeAlgebra.unitsEval`**, a def, [line 618](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L618).
 
 > Evaluation of an invertible matrix of jets at the base point, entrywise.
 
@@ -481,14 +481,14 @@ lemma star_mcMatrix [Fintype κ] [DecidableEq κ] (μ : Fin 1 ⊕ Fin 3)
 noncomputable def unitsEval : (Matrix κ κ SpaceTimeAlgebra)ˣ →* (Matrix κ κ ℂ)ˣ
 ```
 
-**`SpaceTimeAlgebra.unitsEval_val`**, a lemma, [line 622](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L622).
+**`SpaceTimeAlgebra.unitsEval_val`**, a lemma, [line 622](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L622).
 
 ```lean
 lemma unitsEval_val (U : (Matrix κ κ SpaceTimeAlgebra)ˣ) :
     (unitsEval U : Matrix κ κ ℂ) = (constantCoeff : SpaceTimeAlgebra →+* ℂ).mapMatrix U
 ```
 
-**`SpaceTimeAlgebra.unitsOfConstant`**, a def, [line 626](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L626).
+**`SpaceTimeAlgebra.unitsOfConstant`**, a def, [line 626](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L626).
 
 > An invertible matrix as a constant invertible matrix of jets, entrywise.
 
@@ -496,7 +496,7 @@ lemma unitsEval_val (U : (Matrix κ κ SpaceTimeAlgebra)ˣ) :
 noncomputable def unitsOfConstant : (Matrix κ κ ℂ)ˣ →* (Matrix κ κ SpaceTimeAlgebra)ˣ
 ```
 
-**`SpaceTimeAlgebra.unitsOfConstant_val`**, a lemma, [line 630](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L630).
+**`SpaceTimeAlgebra.unitsOfConstant_val`**, a lemma, [line 630](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L630).
 
 ```lean
 lemma unitsOfConstant_val (g : (Matrix κ κ ℂ)ˣ) :
@@ -504,7 +504,7 @@ lemma unitsOfConstant_val (g : (Matrix κ κ ℂ)ˣ) :
       (C : ℂ →+* SpaceTimeAlgebra).mapMatrix g
 ```
 
-**`SpaceTimeAlgebra.unitsEval_unitsOfConstant`**, a lemma, [line 635](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L635).
+**`SpaceTimeAlgebra.unitsEval_unitsOfConstant`**, a lemma, [line 635](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean#L635).
 
 > A constant invertible matrix of jets evaluates to itself at the base point.
 
@@ -522,4 +522,4 @@ lemma unitsEval_unitsOfConstant (g : (Matrix κ κ ℂ)ˣ) : unitsEval (unitsOfC
 
 ## Sources
 
-- [PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean)
+- [PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean)

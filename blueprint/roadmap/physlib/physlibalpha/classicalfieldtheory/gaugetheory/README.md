@@ -1,6 +1,6 @@
 # GaugeTheory
 
-The folder [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory): 82 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory): 81 modules, an article each, in path order with Basic.lean first in its folder.
 
 ## [The gauge-boson field of a… to The field data of a gauge theory](part-01/README.md)
 
@@ -20,7 +20,7 @@ The folder [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/](https://github.com/l
 - [The mass-weight polynomial on the gauge-boson jet algebra](part-01/gaugeboson-localgaugefieldalgebra-massweightpoly.md)
 - [The field data of a gauge theory](part-01/gaugefielddata-basic.md)
 
-## [The bosonic generators of a… to The Lie algebra of a global…](part-02/README.md)
+## [The bosonic generators of a… to The adjoint action of a global…](part-02/README.md)
 
 - [The bosonic generators of a gauge theory](part-02/gaugefielddata-bosongenerators.md)
 - [The bosonic matter field of a gauge theory](part-02/gaugefielddata-bosonmatterfield.md)
@@ -28,7 +28,6 @@ The folder [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/](https://github.com/l
 - [The fermionic generators of a gauge theory](part-02/gaugefielddata-fermiongenerators.md)
 - [The fermionic matter field of a gauge theory](part-02/gaugefielddata-fermionmatterfield.md)
 - [The fermionic module of a gauge theory](part-02/gaugefielddata-fermionmodule.md)
-- [Global gauge groups](part-02/globalgaugegroup-basic.md)
 - [The Taylor coefficients of the adjoint action](part-02/globalgaugegroup-adjointcoeff.md)
 - [The jet gauge group of a global gauge group](part-02/globalgaugegroup-gaugejetgroup.md)
 - [The jet operations of a global gauge group](part-02/globalgaugegroup-jetoperations.md)
@@ -42,10 +41,10 @@ The folder [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/](https://github.com/l
 - [The global gauge group U(1)](part-02/globalgaugegroup-u1.md)
 - [The gauge jets of unitary gauge groups](part-02/globalgaugegroup-unitaryjet.md)
 - [The Lie algebra of a global gauge group](part-02/globalgaugegroup-liealgebra-basic.md)
+- [The adjoint action of a global gauge group on its Lie algebra](part-02/globalgaugegroup-liealgebra-adjoint.md)
 
-## [The adjoint action of a global… to The eigenspaces of the elements…](part-03/README.md)
+## [The Lie algebra jets of a… to The eigenspaces of the elements…](part-03/README.md)
 
-- [The adjoint action of a global gauge group on its Lie algebra](part-03/globalgaugegroup-liealgebra-adjoint.md)
 - [The Lie algebra jets of a global gauge group](part-03/globalgaugegroup-liealgebra-jet.md)
 - [One-parameter subgroups of a global gauge group](part-03/globalgaugegroup-liealgebra-oneparameter.md)
 - [The adjoint representation of `SU(N)`](part-03/globalgaugegroup-su-adjoint.md)

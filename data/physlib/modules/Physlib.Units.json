@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/Units/Basic.lean",
@@ -4096,7 +4096,16 @@
    "doc": "In this module we define the type `Mass`, which represents the mass of a particle,\nin an arbitrary (but given) set of units.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [],
-   "declarations": [],
+   "declarations": [
+    {
+     "name": "Mass",
+     "kind": "abbrev",
+     "line": 23,
+     "doc": "The mass of a particle in an arbitrary, but given, set of units: a real number carrying the\ndimension of mass.",
+     "statement": "abbrev Mass : Type",
+     "sorry": false
+    }
+   ],
    "private": 0,
    "aliases": 0,
    "informal": 0
@@ -4320,7 +4329,16 @@
    "doc": "In this module we define the type `Velocity`, which represents the velocity of a particle\nin `d`-dimensional space, in an arbitrary (but given) set of units.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [],
-   "declarations": [],
+   "declarations": [
+    {
+     "name": "Velocity",
+     "kind": "abbrev",
+     "line": 24,
+     "doc": "The velocity of a particle in `d`-dimensional space in an arbitrary, but given, set of units:\n`d` real components carrying the dimension of a length over a time. In `(3+1)d` space time this\nis the `3`-velocity, not the `4`-velocity.",
+     "statement": "abbrev Velocity (d : ℕ := 3) : Type",
+     "sorry": false
+    }
+   ],
    "private": 0,
    "aliases": 0,
    "informal": 0

@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge weight decomposition of the fermion mass-weight submodules
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.MassWeight.GaugeWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean): 43 declarations, 43 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.MassWeight.GaugeWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean): 43 declarations, 43 with a docstring.
 
 > The gauge-singlet content of the fermion sector up to mass weight eight, the mass and kinetic
 > pairings of each species with its conjugate.
@@ -44,7 +44,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector
 > The fermion mass-weight submodules that are products of two towers carry the product of the
 > gauge weight decompositions of their factors.
 
-**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightSix`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L70).
+**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightSix`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L70).
 
 > Weight six is the products of two underived fermion towers.
 
@@ -53,7 +53,7 @@ noncomputable def massWeightSubmoduleGaugeWeightSix :
     GaugeWeightDecomposition repGauge (massWeightSubmodule 6)
 ```
 
-**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightEight`**, a def, [line 78](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L78).
+**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightEight`**, a def, [line 78](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L78).
 
 > Weight eight is the kinetic sector, an underived tower against a once-derived one.
 
@@ -64,7 +64,7 @@ noncomputable def massWeightSubmoduleGaugeWeightEight :
 
 ## B. The weight-zero pieces
 
-**`StandardModel.FermionSector.zero_not_mem_fermionGaugeWeights`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L94).
+**`StandardModel.FermionSector.zero_not_mem_fermionGaugeWeights`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L94).
 
 > Every gauge weight carried by a fermion symbol has nonzero hypercharge, since each of the
 > ten species has a fixed nonzero hypercharge, independent of colour, isospin and
@@ -75,7 +75,7 @@ noncomputable def massWeightSubmoduleGaugeWeightEight :
 lemma zero_not_mem_fermionGaugeWeights : (0 : GaugeWeight) ∉ fermionGaugeWeights
 ```
 
-**`StandardModel.FermionSector.derivSubmoduleGaugeWeight_piece_zero`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L102).
+**`StandardModel.FermionSector.derivSubmoduleGaugeWeight_piece_zero`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L102).
 
 > The weight-zero piece of the fermion derivative submodules is trivial. Unlike
 > the gauge sector, no single fermion symbol is a gauge singlet, since every one of the
@@ -96,7 +96,7 @@ lemma derivSubmoduleGaugeWeight_piece_zero (n : ℕ) :
 > and discarding the non-conjugate pairings, whose hypercharges never cancel, takes the
 > infrastructure developed here.
 
-**`StandardModel.FermionSector.piece_sup_mul`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L121).
+**`StandardModel.FermionSector.piece_sup_mul`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L121).
 
 > If the left factor of a product decomposition is a join `VA ⊔ VB`, its weight-`w`
 > piece splits along the join.
@@ -111,7 +111,7 @@ lemma piece_sup_mul {VA VB VC : Submodule ℂ fieldData.LocalCovFieldAlgebra}
         ⊔ (GaugeWeightDecomposition.mul (d := dB) (d' := dC)).piece w
 ```
 
-**`StandardModel.FermionSector.piece_mul_sup`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L137).
+**`StandardModel.FermionSector.piece_mul_sup`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L137).
 
 > If the right factor of a product decomposition is a join `VA ⊔ VB`, its weight-`w`
 > piece splits along the join.
@@ -126,7 +126,7 @@ lemma piece_mul_sup {VA VB VC : Submodule ℂ fieldData.LocalCovFieldAlgebra}
         ⊔ (GaugeWeightDecomposition.mul (d := dC) (d' := dB)).piece w
 ```
 
-**`StandardModel.FermionSector.mul_piece_zero_eq_bot_of_hypercharge`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L154).
+**`StandardModel.FermionSector.mul_piece_zero_eq_bot_of_hypercharge`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L154).
 
 > Two decompositions with constant, non-cancelling hypercharge across their whole
 > supports have a trivial product at weight zero, since a weight from one can never cancel
@@ -140,7 +140,7 @@ lemma mul_piece_zero_eq_bot_of_hypercharge {V V' : Submodule ℂ fieldData.Local
     (GaugeWeightDecomposition.mul (d := dV) (d' := dV')).piece 0 = ⊥
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightD_hc`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L175).
+**`StandardModel.FermionSector.rangeGaugeWeightD_hc`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L175).
 
 > The `d` symbols carry hypercharge `2` (the negative of the down-singlet's `-2`),
 > independent of colour and family.
@@ -150,7 +150,7 @@ lemma rangeGaugeWeightD_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin 3)
     ∀ w ∈ (rangeGaugeWeightD f l).supp, w.2.2.2 = 2
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarD_hc`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L184).
+**`StandardModel.FermionSector.rangeGaugeWeightBarD_hc`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L184).
 
 > The `bard` symbols carry hypercharge `-2`, independent of colour and family.
 
@@ -159,7 +159,7 @@ lemma rangeGaugeWeightBarD_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin
     ∀ w ∈ (rangeGaugeWeightBarD f l).supp, w.2.2.2 = -2
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightU_hc`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L193).
+**`StandardModel.FermionSector.rangeGaugeWeightU_hc`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L193).
 
 > The `u` symbols carry hypercharge `-4`, independent of colour and family.
 
@@ -168,7 +168,7 @@ lemma rangeGaugeWeightU_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin 3)
     ∀ w ∈ (rangeGaugeWeightU f l).supp, w.2.2.2 = -4
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarU_hc`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L202).
+**`StandardModel.FermionSector.rangeGaugeWeightBarU_hc`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L202).
 
 > The `baru` symbols carry hypercharge `4`, independent of colour and family.
 
@@ -177,7 +177,7 @@ lemma rangeGaugeWeightBarU_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin
     ∀ w ∈ (rangeGaugeWeightBarU f l).supp, w.2.2.2 = 4
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightQ_hc`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L212).
+**`StandardModel.FermionSector.rangeGaugeWeightQ_hc`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L212).
 
 > The `Q` symbols carry hypercharge `-1`, independent of colour, isospin and
 > family.
@@ -187,7 +187,7 @@ lemma rangeGaugeWeightQ_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin 3)
     ∀ w ∈ (rangeGaugeWeightQ f l).supp, w.2.2.2 = -1
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarQ_hc`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L222).
+**`StandardModel.FermionSector.rangeGaugeWeightBarQ_hc`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L222).
 
 > The `barQ` symbols carry hypercharge `1`, independent of colour, isospin and
 > family.
@@ -197,7 +197,7 @@ lemma rangeGaugeWeightBarQ_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin
     ∀ w ∈ (rangeGaugeWeightBarQ f l).supp, w.2.2.2 = 1
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightL_hc`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L231).
+**`StandardModel.FermionSector.rangeGaugeWeightL_hc`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L231).
 
 > The `L` symbols carry hypercharge `3`, independent of isospin and family.
 
@@ -206,7 +206,7 @@ lemma rangeGaugeWeightL_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin 3)
     ∀ w ∈ (rangeGaugeWeightL f l).supp, w.2.2.2 = 3
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarL_hc`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L240).
+**`StandardModel.FermionSector.rangeGaugeWeightBarL_hc`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L240).
 
 > The `barL` symbols carry hypercharge `-3`, independent of isospin and family.
 
@@ -215,7 +215,7 @@ lemma rangeGaugeWeightBarL_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin
     ∀ w ∈ (rangeGaugeWeightBarL f l).supp, w.2.2.2 = -3
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightE_hc`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L249).
+**`StandardModel.FermionSector.rangeGaugeWeightE_hc`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L249).
 
 > The `e` symbols carry hypercharge `6`, independent of family.
 
@@ -224,7 +224,7 @@ lemma rangeGaugeWeightE_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin 3)
     ∀ w ∈ (rangeGaugeWeightE f l).supp, w.2.2.2 = 6
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarE_hc`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L258).
+**`StandardModel.FermionSector.rangeGaugeWeightBarE_hc`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L258).
 
 > The `bare` symbols carry hypercharge `-6`, independent of family.
 
@@ -233,7 +233,7 @@ lemma rangeGaugeWeightBarE_hc {n : ℕ} (f : Fin 3) (l : Fin n → Fin 1 ⊕ Fin
     ∀ w ∈ (rangeGaugeWeightBarE f l).supp, w.2.2.2 = -6
 ```
 
-**`StandardModel.FermionSector.speciesGaugeWeight`**, a def, [line 270](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L270).
+**`StandardModel.FermionSector.speciesGaugeWeight`**, a def, [line 270](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L270).
 
 > The gauge weight decomposition of one family's full set of symbols at fixed
 > derivative slots, matching the recipe of `derivSubmodule` itself, the join of the
@@ -249,7 +249,7 @@ noncomputable def speciesGaugeWeight (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 
         LinearMap.range (e f l) ⊔ LinearMap.range (bare f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightD_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L298).
+**`StandardModel.FermionSector.rangeGaugeWeightD_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L298).
 
 > Against the full symbol set of a family, the `d` symbols reach gauge weight zero only
 > with the `bard` symbols, the hypercharges of every other species not cancelling theirs.
@@ -263,7 +263,7 @@ lemma rangeGaugeWeightD_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' : Fi
         (d' := rangeGaugeWeightBarD f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarD_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L316).
+**`StandardModel.FermionSector.rangeGaugeWeightBarD_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L316).
 
 > Against the full symbol set of a family, the `bard` symbols reach gauge weight zero only
 > with the `d` symbols, the hypercharges of every other species not cancelling theirs.
@@ -277,7 +277,7 @@ lemma rangeGaugeWeightBarD_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' :
         (d' := rangeGaugeWeightD f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightU_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 334](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L334).
+**`StandardModel.FermionSector.rangeGaugeWeightU_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 334](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L334).
 
 > Against the full symbol set of a family, the `u` symbols reach gauge weight zero only
 > with the `baru` symbols, the hypercharges of every other species not cancelling theirs.
@@ -291,7 +291,7 @@ lemma rangeGaugeWeightU_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' : Fi
         (d' := rangeGaugeWeightBarU f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarU_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 352](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L352).
+**`StandardModel.FermionSector.rangeGaugeWeightBarU_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 352](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L352).
 
 > Against the full symbol set of a family, the `baru` symbols reach gauge weight zero only
 > with the `u` symbols, the hypercharges of every other species not cancelling theirs.
@@ -305,7 +305,7 @@ lemma rangeGaugeWeightBarU_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' :
         (d' := rangeGaugeWeightU f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightQ_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L370).
+**`StandardModel.FermionSector.rangeGaugeWeightQ_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L370).
 
 > Against the full symbol set of a family, the `Q` symbols reach gauge weight zero only
 > with the `barQ` symbols, the hypercharges of every other species not cancelling theirs.
@@ -319,7 +319,7 @@ lemma rangeGaugeWeightQ_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' : Fi
         (d' := rangeGaugeWeightBarQ f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarQ_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 388](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L388).
+**`StandardModel.FermionSector.rangeGaugeWeightBarQ_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 388](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L388).
 
 > Against the full symbol set of a family, the `barQ` symbols reach gauge weight zero only
 > with the `Q` symbols, the hypercharges of every other species not cancelling theirs.
@@ -333,7 +333,7 @@ lemma rangeGaugeWeightBarQ_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' :
         (d' := rangeGaugeWeightQ f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightL_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 406](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L406).
+**`StandardModel.FermionSector.rangeGaugeWeightL_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 406](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L406).
 
 > Against the full symbol set of a family, the `L` symbols reach gauge weight zero only
 > with the `barL` symbols, the hypercharges of every other species not cancelling theirs.
@@ -347,7 +347,7 @@ lemma rangeGaugeWeightL_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' : Fi
         (d' := rangeGaugeWeightBarL f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarL_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 424](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L424).
+**`StandardModel.FermionSector.rangeGaugeWeightBarL_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 424](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L424).
 
 > Against the full symbol set of a family, the `barL` symbols reach gauge weight zero only
 > with the `L` symbols, the hypercharges of every other species not cancelling theirs.
@@ -361,7 +361,7 @@ lemma rangeGaugeWeightBarL_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' :
         (d' := rangeGaugeWeightL f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightE_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 442](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L442).
+**`StandardModel.FermionSector.rangeGaugeWeightE_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 442](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L442).
 
 > Against the full symbol set of a family, the `e` symbols reach gauge weight zero only
 > with the `bare` symbols, the hypercharges of every other species not cancelling theirs.
@@ -375,7 +375,7 @@ lemma rangeGaugeWeightE_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' : Fi
         (d' := rangeGaugeWeightBarE f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarE_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L460).
+**`StandardModel.FermionSector.rangeGaugeWeightBarE_mul_speciesGaugeWeight_piece_zero`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L460).
 
 > Against the full symbol set of a family, the `bare` symbols reach gauge weight zero only
 > with the `e` symbols, the hypercharges of every other species not cancelling theirs.
@@ -389,7 +389,7 @@ lemma rangeGaugeWeightBarE_mul_speciesGaugeWeight_piece_zero {n m : ℕ} (f f' :
         (d' := rangeGaugeWeightE f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.speciesGaugeWeight_mul_piece_zero`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L479).
+**`StandardModel.FermionSector.speciesGaugeWeight_mul_piece_zero`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L479).
 
 > The weight-zero piece of the product of two families' full symbol sets collapses
 > to the ten conjugate pairings, since every other combination of species has hypercharges
@@ -423,7 +423,7 @@ lemma speciesGaugeWeight_mul_piece_zero {n m : ℕ} (f f' : Fin 3) (l : Fin n �
             (d' := rangeGaugeWeightE f' l')).piece 0
 ```
 
-**`StandardModel.FermionSector.iSup_fin_zero_eq`**, a lemma, [line 517](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L517).
+**`StandardModel.FermionSector.iSup_fin_zero_eq`**, a lemma, [line 517](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L517).
 
 > The zero-index derivative slot collapses a supremum over it to its value, as there
 > is nothing to derive with respect to.
@@ -433,7 +433,7 @@ lemma iSup_fin_zero_eq {α : Type} [CompleteLattice α] (F : (Fin 0 → Fin 1 �
     ⨆ l, F l = F ![]
 ```
 
-**`StandardModel.FermionSector.derivSubmodule_zero_eq`**, a lemma, [line 523](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L523).
+**`StandardModel.FermionSector.derivSubmodule_zero_eq`**, a lemma, [line 523](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L523).
 
 > The underived derivative submodule as a join over families alone, the trivial
 > derivative slot dropped.
@@ -453,7 +453,7 @@ lemma derivSubmodule_zero_eq :
         LinearMap.range (bare f ![]))
 ```
 
-**`StandardModel.FermionSector.derivSubmodule_one_eq`**, a lemma, [line 540](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L540).
+**`StandardModel.FermionSector.derivSubmodule_one_eq`**, a lemma, [line 540](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L540).
 
 > The once-derived derivative submodule as a join over families and the single derivative
 > slot.
@@ -473,7 +473,7 @@ lemma derivSubmodule_one_eq :
         LinearMap.range (bare f' l'))
 ```
 
-**`StandardModel.FermionSector.derivSubmodule_zero_mul_derivSubmodule_zero`**, a lemma, [line 554](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L554).
+**`StandardModel.FermionSector.derivSubmodule_zero_mul_derivSubmodule_zero`**, a lemma, [line 554](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L554).
 
 > The product of two underived derivative submodules as a join over pairs of families.
 
@@ -502,7 +502,7 @@ lemma derivSubmodule_zero_mul_derivSubmodule_zero : derivSubmodule 0 * derivSubm
         LinearMap.range (bare f' ![]))
 ```
 
-**`StandardModel.FermionSector.derivSubmodule_zero_mul_derivSubmodule_one`**, a lemma, [line 581](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L581).
+**`StandardModel.FermionSector.derivSubmodule_zero_mul_derivSubmodule_one`**, a lemma, [line 581](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L581).
 
 > The product of an underived and a once-derived derivative submodule as a join over pairs of
 > families and the derivative slot.
@@ -532,7 +532,7 @@ lemma derivSubmodule_zero_mul_derivSubmodule_one : derivSubmodule 0 * derivSubmo
         LinearMap.range (bare f' l'))
 ```
 
-**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightSix_piece_zero`**, a lemma, [line 612](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L612).
+**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightSix_piece_zero`**, a lemma, [line 612](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L612).
 
 > The weight-zero piece at mass weight six, written out in the mass terms
 > themselves, the join, over pairs of families, of the ten ways to pair each
@@ -565,7 +565,7 @@ lemma massWeightSubmoduleGaugeWeightSix_piece_zero :
               (d' := rangeGaugeWeightE f' ![])).piece 0
 ```
 
-**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightEight_piece_zero`**, a lemma, [line 653](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L653).
+**`StandardModel.FermionSector.massWeightSubmoduleGaugeWeightEight_piece_zero`**, a lemma, [line 653](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L653).
 
 > The weight-zero piece at mass weight eight, written out in the kinetic terms
 > themselves, the join, over pairs of families and a once-derived slot, of the ten
@@ -611,7 +611,7 @@ lemma massWeightSubmoduleGaugeWeightEight_piece_zero :
 > modulo `S` an invariant lies in the weight-zero piece, and the weight-zero piece of a single
 > tower is trivial (`derivSubmoduleGaugeWeight_piece_zero`).
 
-**`StandardModel.FermionSector.mem_of_invariant_of_mem_derivSubmodule_sup`**, a lemma, [line 712](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L712).
+**`StandardModel.FermionSector.mem_of_invariant_of_mem_derivSubmodule_sup`**, a lemma, [line 712](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L712).
 
 > A gauge-invariant element of `derivSubmodule n ⊔ S`, for any submodule `S` closed under
 > the gauge action, already lies in `S`. The fermionic part carries no gauge singlet, since
@@ -626,7 +626,7 @@ lemma mem_of_invariant_of_mem_derivSubmodule_sup {n : ℕ}
     (hinv : ∀ g : GaugeGroupI, repGauge g x = x) : x ∈ S
 ```
 
-**`StandardModel.FermionSector.mem_of_mem_massWeightSubmoduleOne_sup`**, a lemma, [line 723](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L723).
+**`StandardModel.FermionSector.mem_of_mem_massWeightSubmoduleOne_sup`**, a lemma, [line 723](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L723).
 
 > Mass weight one contributes nothing to a join, since the submodule is trivial, so no invariance
 > hypothesis is needed.
@@ -636,7 +636,7 @@ lemma mem_of_mem_massWeightSubmoduleOne_sup {S : Submodule ℂ fieldData.LocalCo
     {x : fieldData.LocalCovFieldAlgebra} (hx : x ∈ massWeightSubmodule 1 ⊔ S) : x ∈ S
 ```
 
-**`StandardModel.FermionSector.mem_of_mem_massWeightSubmoduleTwo_sup`**, a lemma, [line 729](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L729).
+**`StandardModel.FermionSector.mem_of_mem_massWeightSubmoduleTwo_sup`**, a lemma, [line 729](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L729).
 
 > Mass weight two contributes nothing to a join, since the submodule is trivial, so no invariance
 > hypothesis is needed.
@@ -646,7 +646,7 @@ lemma mem_of_mem_massWeightSubmoduleTwo_sup {S : Submodule ℂ fieldData.LocalCo
     {x : fieldData.LocalCovFieldAlgebra} (hx : x ∈ massWeightSubmodule 2 ⊔ S) : x ∈ S
 ```
 
-**`StandardModel.FermionSector.mem_of_mem_massWeightSubmoduleFour_sup`**, a lemma, [line 735](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L735).
+**`StandardModel.FermionSector.mem_of_mem_massWeightSubmoduleFour_sup`**, a lemma, [line 735](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L735).
 
 > Mass weight four contributes nothing to a join, since the submodule is trivial, so no
 > invariance hypothesis is needed.
@@ -656,7 +656,7 @@ lemma mem_of_mem_massWeightSubmoduleFour_sup {S : Submodule ℂ fieldData.LocalC
     {x : fieldData.LocalCovFieldAlgebra} (hx : x ∈ massWeightSubmodule 4 ⊔ S) : x ∈ S
 ```
 
-**`StandardModel.FermionSector.mem_of_invariant_of_mem_massWeightSubmoduleThree_sup`**, a lemma, [line 742](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L742).
+**`StandardModel.FermionSector.mem_of_invariant_of_mem_massWeightSubmoduleThree_sup`**, a lemma, [line 742](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L742).
 
 > A gauge-invariant element of `massWeightSubmodule 3 ⊔ S`, for `S` closed under the
 > gauge action, lies in `S`, since mass weight three is the underived fermion towers, which carry
@@ -670,7 +670,7 @@ lemma mem_of_invariant_of_mem_massWeightSubmoduleThree_sup
     (hinv : ∀ g : GaugeGroupI, repGauge g x = x) : x ∈ S
 ```
 
-**`StandardModel.FermionSector.mem_of_invariant_of_mem_massWeightSubmoduleFive_sup`**, a lemma, [line 753](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L753).
+**`StandardModel.FermionSector.mem_of_invariant_of_mem_massWeightSubmoduleFive_sup`**, a lemma, [line 753](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L753).
 
 > A gauge-invariant element of `massWeightSubmodule 5 ⊔ S`, for `S` closed under the
 > gauge action, lies in `S`, since mass weight five is the once-derived fermion towers, which carry
@@ -684,7 +684,7 @@ lemma mem_of_invariant_of_mem_massWeightSubmoduleFive_sup
     (hinv : ∀ g : GaugeGroupI, repGauge g x = x) : x ∈ S
 ```
 
-**`StandardModel.FermionSector.mem_of_invariant_of_mem_massWeightSubmoduleSeven_sup`**, a lemma, [line 764](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L764).
+**`StandardModel.FermionSector.mem_of_invariant_of_mem_massWeightSubmoduleSeven_sup`**, a lemma, [line 764](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean#L764).
 
 > A gauge-invariant element of `massWeightSubmodule 7 ⊔ S`, for `S` closed under the
 > gauge action, lies in `S`, since mass weight seven is the twice-derived fermion towers, which
@@ -705,4 +705,4 @@ lemma mem_of_invariant_of_mem_massWeightSubmoduleSeven_sup
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/GaugeWeight.lean)

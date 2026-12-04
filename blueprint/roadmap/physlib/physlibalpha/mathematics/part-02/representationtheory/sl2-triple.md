@@ -8,7 +8,7 @@ proof: formalized
 
 # The standard sl₂ triple
 
-The module `PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.Triple`, [PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean): 15 declarations, 15 with a docstring.
+The module `PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.Triple`, [PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean): 15 declarations, 15 with a docstring.
 
 > The matrices `e`, `f`, `h` of `sl(2, ℂ)`, and the vanishing of their images on the generalized
 > kernel of the Casimir.
@@ -40,7 +40,7 @@ The module `PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.Triple`, [PhyslibA
 
 ## A. Operators satisfying the sl₂ relations
 
-**`Module.End.apply_eq_zero_of_sl2_relations`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L67).
+**`Module.End.apply_eq_zero_of_sl2_relations`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L67).
 
 > Three endomorphisms `H`, `E`, `F` satisfying the `sl₂` relations all vanish on the generalized
 > kernel of their Casimir `H² + 2H + 4FE`.
@@ -52,7 +52,7 @@ lemma apply_eq_zero_of_sl2_relations {H E F : Module.End ℂ V} (hHE : H * E - E
     E v = 0 ∧ F v = 0 ∧ H v = 0
 ```
 
-**`Module.End.toContinuousLinearMap_symm_apply`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L86).
+**`Module.End.toContinuousLinearMap_symm_apply`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L86).
 
 > The linear map underlying a continuous linear map on a finite-dimensional space acts as it
 > does.
@@ -65,7 +65,7 @@ lemma toContinuousLinearMap_symm_apply {E : Type*} [NormedAddCommGroup E] [Norme
 
 ## B. The standard sl₂ triple
 
-**`Matrix.sl2E`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L102).
+**`Matrix.sl2E`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L102).
 
 > The raising element `e` of the standard `sl₂` triple of `2 × 2` matrices.
 
@@ -73,7 +73,7 @@ lemma toContinuousLinearMap_symm_apply {E : Type*} [NormedAddCommGroup E] [Norme
 def sl2E : Matrix (Fin 2) (Fin 2) ℂ
 ```
 
-**`Matrix.sl2F`**, a def, [line 105](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L105).
+**`Matrix.sl2F`**, a def, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L105).
 
 > The lowering element `f` of the standard `sl₂` triple of `2 × 2` matrices.
 
@@ -81,7 +81,7 @@ def sl2E : Matrix (Fin 2) (Fin 2) ℂ
 def sl2F : Matrix (Fin 2) (Fin 2) ℂ
 ```
 
-**`Matrix.sl2H`**, a def, [line 108](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L108).
+**`Matrix.sl2H`**, a def, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L108).
 
 > The Cartan element `h` of the standard `sl₂` triple of `2 × 2` matrices.
 
@@ -89,7 +89,7 @@ def sl2F : Matrix (Fin 2) (Fin 2) ℂ
 def sl2H : Matrix (Fin 2) (Fin 2) ℂ
 ```
 
-**`Matrix.lie_sl2H_sl2E`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L111).
+**`Matrix.lie_sl2H_sl2E`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L111).
 
 > The bracket `[h, e] = 2 e`.
 
@@ -97,7 +97,7 @@ def sl2H : Matrix (Fin 2) (Fin 2) ℂ
 lemma lie_sl2H_sl2E : ⁅sl2H, sl2E⁆ = ((2 : ℝ) : ℂ) • sl2E
 ```
 
-**`Matrix.lie_sl2H_sl2F`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L117).
+**`Matrix.lie_sl2H_sl2F`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L117).
 
 > The bracket `[h, f] = -2 f`.
 
@@ -105,7 +105,7 @@ lemma lie_sl2H_sl2E : ⁅sl2H, sl2E⁆ = ((2 : ℝ) : ℂ) • sl2E
 lemma lie_sl2H_sl2F : ⁅sl2H, sl2F⁆ = ((-2 : ℝ) : ℂ) • sl2F
 ```
 
-**`Matrix.lie_sl2E_sl2F`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L123).
+**`Matrix.lie_sl2E_sl2F`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L123).
 
 > The bracket `[e, f] = h`.
 
@@ -113,7 +113,7 @@ lemma lie_sl2H_sl2F : ⁅sl2H, sl2F⁆ = ((-2 : ℝ) : ℂ) • sl2F
 lemma lie_sl2E_sl2F : ⁅sl2E, sl2F⁆ = sl2H
 ```
 
-**`Matrix.eq_sl2_of_trace_eq_zero`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L128).
+**`Matrix.eq_sl2_of_trace_eq_zero`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L128).
 
 > A traceless `2 × 2` matrix is a complex combination of the standard `sl₂` triple.
 
@@ -124,7 +124,7 @@ lemma eq_sl2_of_trace_eq_zero {X : Matrix (Fin 2) (Fin 2) ℂ} (htr : X.trace = 
 
 ## C. Images of the triple
 
-**`Matrix.sl2Casimir`**, a def, [line 149](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L149).
+**`Matrix.sl2Casimir`**, a def, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L149).
 
 > The Casimir `H² + 2H + 4FE` of the images `H`, `E`, `F` of the standard `sl₂` triple under a
 > map `φ` into an algebra.
@@ -133,7 +133,7 @@ lemma eq_sl2_of_trace_eq_zero {X : Matrix (Fin 2) (Fin 2) ℂ} (htr : X.trace = 
 def sl2Casimir (φ : Matrix (Fin 2) (Fin 2) ℂ → B) : B
 ```
 
-**`Matrix.sl2_relations`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L154).
+**`Matrix.sl2_relations`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L154).
 
 > The images of the standard `sl₂` triple under a map preserving brackets and real multiples
 > satisfy the `sl₂` relations.
@@ -146,7 +146,7 @@ lemma sl2_relations {φ : Matrix (Fin 2) (Fin 2) ℂ → B} (hlie : ∀ X Y, ⁅
       φ sl2E * φ sl2F - φ sl2F * φ sl2E = φ sl2H
 ```
 
-**`Matrix.sl2Casimir_mem`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L168).
+**`Matrix.sl2Casimir_mem`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L168).
 
 > The Casimir of a map whose values lie in a subspace closed under multiplication lies in that
 > subspace.
@@ -156,7 +156,7 @@ lemma sl2Casimir_mem {φ : Matrix (Fin 2) (Fin 2) ℂ → B} {S : Submodule ℂ 
     (hS : ∀ a ∈ S, ∀ b ∈ S, a * b ∈ S) (hφ : ∀ X, φ X ∈ S) : sl2Casimir φ ∈ S
 ```
 
-**`Matrix.commute_sl2Casimir`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L175).
+**`Matrix.commute_sl2Casimir`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L175).
 
 > The Casimirs of two maps with commuting values commute.
 
@@ -165,7 +165,7 @@ lemma commute_sl2Casimir {φ χ : Matrix (Fin 2) (Fin 2) ℂ → B}
     (h : ∀ X Y, Commute (φ X) (χ Y)) : Commute (sl2Casimir φ) (sl2Casimir χ)
 ```
 
-**`Matrix.apply_eq_zero_of_sl2`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L185).
+**`Matrix.apply_eq_zero_of_sl2`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L185).
 
 > A map from `2 × 2` matrices, additive and scaling each matrix by some complex number, which
 > kills a vector on the standard `sl₂` triple, kills it on every traceless matrix.
@@ -178,7 +178,7 @@ lemma apply_eq_zero_of_sl2 {V : Type*} [AddCommGroup V] [Module ℂ V]
     φ X v = 0
 ```
 
-**`Matrix.apply_eq_zero_of_mem_maxGenEigenspace_sl2Casimir`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L198).
+**`Matrix.apply_eq_zero_of_mem_maxGenEigenspace_sl2Casimir`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean#L198).
 
 > On the generalized kernel of the Casimir of a map preserving brackets and real multiples, the
 > images of the standard `sl₂` triple vanish.
@@ -201,4 +201,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean)
+- [PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2/Triple.lean)

@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "modules": [
   {
    "file": "Physlib/Relativity/Bispinors/Basic.lean",
@@ -235,23 +235,23 @@
      "text": "## Tensorial structure\n\nThe tensorial structure on the type\n`Fin 1 ⊕ Fin 3 → Matrix (Fin 2) (Fin 2) ℂ`\nand properties thereof."
     },
     {
-     "line": 94,
+     "line": 93,
      "text": "## Pauli matrices as a tensor"
     },
     {
-     "line": 278,
+     "line": 277,
      "text": "## Variations of the pauli tensor"
     },
     {
-     "line": 305,
+     "line": 304,
      "text": "## Different forms"
     },
     {
-     "line": 395,
+     "line": 394,
      "text": "## Index dualization"
     },
     {
-     "line": 460,
+     "line": 459,
      "text": "## Group actions"
     }
    ],
@@ -259,7 +259,7 @@
     {
      "name": "PauliMatrix.indexEquiv",
      "kind": "def",
-     "line": 48,
+     "line": 47,
      "doc": "The equivalence between the type of indices of a [.up, .upL, .upR] tensor and\n`(Fin 1 ⊕ Fin 3) × Fin 2 × Fin 2`.",
      "statement": "def indexEquiv : ComponentIdx (S := complexLorentzTensor) ![.up, .upL, .upR] ≃\n    (Fin 1 ⊕ Fin 3) × Fin 2 × Fin 2",
      "sorry": false
@@ -267,7 +267,7 @@
     {
      "name": "PauliMatrix.tensorial",
      "kind": "instance",
-     "line": 57,
+     "line": 56,
      "doc": "",
      "statement": "instance tensorial : TensorSpecies.Tensorial complexLorentzTensor\n    ![.up, .upL, .upR] (Fin 1 ⊕ Fin 3 → Matrix (Fin 2) (Fin 2) ℂ)",
      "sorry": false
@@ -275,7 +275,7 @@
     {
      "name": "PauliMatrix.toTensor_symm_apply",
      "kind": "lemma",
-     "line": 73,
+     "line": 72,
      "doc": "",
      "statement": "lemma toTensor_symm_apply (p : ℂT[.up, .upL, .upR]) :\n    (toTensor (self := tensorial)).symm p =\n    ((Equiv.piCongrRight fun _ => Equiv.curry _ _ _) <|\n    (Equiv.curry _ _ _) <|\n    Equiv.piCongrLeft' _ indexEquiv <|\n    Finsupp.equivFunOnFinite <|\n    (Tensor.basis (S := complexLorentzTensor) _).repr p)",
      "sorry": false
@@ -283,7 +283,7 @@
     {
      "name": "PauliMatrix.toTensor_symm_basis",
      "kind": "lemma",
-     "line": 81,
+     "line": 80,
      "doc": "",
      "statement": "lemma toTensor_symm_basis (b : ComponentIdx (S := complexLorentzTensor) ![.up, .upL, .upR]) :\n    (toTensor (self := tensorial)).symm (Tensor.basis ![Color.up, Color.upL, Color.upR] b) =\n    fun μ α β => if indexEquiv b = (μ, α, β) then 1 else 0",
      "sorry": false
@@ -291,7 +291,7 @@
     {
      "name": "PauliMatrix.toTensor_basis_expand",
      "kind": "lemma",
-     "line": 104,
+     "line": 103,
      "doc": "",
      "statement": "lemma toTensor_basis_expand : σ^^^ =\n    Tensor.basis ![Color.up, Color.upL, Color.upR]\n      (fun | 0 => (Sum.inl 0 : Fin 1 ⊕ Fin 3) | 1 => (0 : Fin 2) | 2 => (0 : Fin 2))\n    + Tensor.basis ![Color.up, Color.upL, Color.upR]\n      (fun | 0 => (Sum.inl 0 : Fin 1 ⊕ Fin 3) | 1 => (1 : Fin 2) | 2 => (1 : Fin 2))\n    + Tensor.basis ![Color.up, Color.upL, Color.upR]\n      (fun | 0 => (Sum.inr 0 : Fin 1 ⊕ Fin 3) | 1 => (0 : Fin 2) | 2 => (1 : Fin 2))\n    + Tensor.basis ![Color.up, Color.upL, Color.upR]\n      (fun | 0 => (Sum.inr 0 : Fin 1 ⊕ Fin 3) | 1 => (1 : Fin 2) | 2 => (0 : Fin 2))\n    - I • Tensor.basis ![Color.up, Color.upL, Color.upR]\n      (fun | 0 => (Sum.inr 1 : Fin 1 ⊕ Fin 3) | 1 => (0 : Fin 2) | 2 => (1 : Fin 2))\n    + I • Tensor.basis ![Color.up, Color.upL, Color.upR]\n      (fun | 0 => (Sum.inr 1 : Fin 1 ⊕ Fin 3) | 1 => (1 : Fin 2) | 2 => (0 : Fin 2))\n    + Tensor.basis ![Color.up, Color.upL, Color.upR]\n      (fun | 0 => (Sum.inr 2 : Fin 1 ⊕ Fin 3) | 1 => (0 : Fin 2) | 2 => (0 : Fin 2))\n    - Tensor.basis ![Color.up, Color.upL, Color.upR]\n      (fun | 0 => (Sum.inr 2 : Fin 1 ⊕ Fin 3) | 1 => (1 : Fin 2) | 2 => (1 : Fin 2))",
      "sorry": false
@@ -299,7 +299,7 @@
     {
      "name": "PauliMatrix.toTensor_eq_pauli",
      "kind": "lemma",
-     "line": 127,
+     "line": 126,
      "doc": "",
      "statement": "lemma toTensor_eq_pauli :\n    σ^^^ = fromConstTriple (S := complexLorentzTensor)\n      (c1 := Color.up) (c2 := Color.upL) (c3 := Color.upR) ComplexVector.pauli",
      "sorry": false
@@ -307,7 +307,7 @@
     {
      "name": "PauliMatrix.pauliContrComponent",
      "kind": "def",
-     "line": 140,
+     "line": 139,
      "doc": "Gaussian integer components of the contravariant Pauli four-vector.",
      "statement": "def pauliContrComponent (mu : Fin 1 ⊕ Fin 3) (a b : Fin 2) : GaussianInt",
      "sorry": false
@@ -315,7 +315,7 @@
     {
      "name": "PauliMatrix.pauliContrDownComponent",
      "kind": "def",
-     "line": 149,
+     "line": 148,
      "doc": "Gaussian integer components of the contravariant conjugate Pauli four-vector.",
      "statement": "def pauliContrDownComponent (mu : Fin 1 ⊕ Fin 3) (a b : Fin 2) : GaussianInt",
      "sorry": false
@@ -323,7 +323,7 @@
     {
      "name": "PauliMatrix.toTensor_eq_ofGaussianInt",
      "kind": "lemma",
-     "line": 157,
+     "line": 156,
      "doc": "",
      "statement": "lemma toTensor_eq_ofGaussianInt : σ^^^ = ofGaussianInt (fun b =>\n    pauliContrComponent (b 0) (b 1) (b 2))",
      "sorry": false
@@ -331,7 +331,7 @@
     {
      "name": "PauliMatrix.toTensor_dualLeft_eq_ofGaussianInt",
      "kind": "lemma",
-     "line": 174,
+     "line": 173,
      "doc": "Gaussian integer components of `σ^^^` after dualizing its left-handed Weyl index.",
      "statement": "lemma toTensor_dualLeft_eq_ofGaussianInt :\n    {σ^^^ | μ τ(α) β}ᵀ =\n      ofGaussianInt (fun b =>\n        ∑ x : Fin 2, pauliContrComponent (b 0) x (b 2) *\n          (if x.val = 0 ∧ Fin.val (b 1) = 1 then 1 else\n            if Fin.val (b 1) = 0 ∧ x.val = 1 then -1 else 0))",
      "sorry": false
@@ -339,7 +339,7 @@
     {
      "name": "PauliMatrix.toTensor_dualWeyl_eq_ofGaussianInt",
      "kind": "lemma",
-     "line": 194,
+     "line": 193,
      "doc": "Gaussian integer components of `σ^^^` after dualizing both Weyl indices.",
      "statement": "lemma toTensor_dualWeyl_eq_ofGaussianInt :\n    {σ^^^ | μ τ(α) τ(β)}ᵀ =\n      ofGaussianInt (fun b =>\n        pauliContrDownComponent (b 0) (b 2) (b 1))",
      "sorry": false
@@ -347,7 +347,7 @@
     {
      "name": "PauliMatrix.toTensor_dualLorentz_eq_ofGaussianInt",
      "kind": "lemma",
-     "line": 213,
+     "line": 212,
      "doc": "Gaussian integer components of `σ^^^` after dualizing its Lorentz index.",
      "statement": "lemma toTensor_dualLorentz_eq_ofGaussianInt :\n    {σ^^^ | τ(μ) α β}ᵀ =\n      ofGaussianInt (fun b => pauliContrDownComponent (b 0) (b 1) (b 2))",
      "sorry": false
@@ -355,7 +355,7 @@
     {
      "name": "PauliMatrix.toTensor_dualLorentzLeft_eq_ofGaussianInt",
      "kind": "lemma",
-     "line": 231,
+     "line": 230,
      "doc": "Gaussian integer components of `σ^^^` after dualizing its Lorentz and left-handed Weyl\nindices.",
      "statement": "lemma toTensor_dualLorentzLeft_eq_ofGaussianInt :\n    {σ^^^ | τ(μ) τ(α) β}ᵀ = ofGaussianInt (fun b =>\n      ∑ x : Fin 2, pauliContrDownComponent (b 0) x (b 2) *\n        (if x.val = 0 ∧ Fin.val (b 1) = 1 then 1 else\n          if Fin.val (b 1) = 0 ∧ x.val = 1 then -1 else 0))",
      "sorry": false
@@ -363,7 +363,7 @@
     {
      "name": "PauliMatrix.toTensor_dualAll_eq_ofGaussianInt",
      "kind": "lemma",
-     "line": 251,
+     "line": 250,
      "doc": "Gaussian integer components of `σ^^^` after dualizing all three indices.",
      "statement": "lemma toTensor_dualAll_eq_ofGaussianInt :\n    {σ^^^ | τ(μ) τ(α) τ(β)}ᵀ =\n      ofGaussianInt (fun b => pauliContrComponent (b 0) (b 2) (b 1))",
      "sorry": false
@@ -371,7 +371,7 @@
     {
      "name": "PauliMatrix.smul_eq_self",
      "kind": "lemma",
-     "line": 269,
+     "line": 268,
      "doc": "",
      "statement": "lemma smul_eq_self (Λ : SL(2,ℂ)) : Λ • pauliMatrix = pauliMatrix",
      "sorry": false
@@ -379,7 +379,7 @@
     {
      "name": "PauliMatrix.toTensor_smul_eq_self",
      "kind": "lemma",
-     "line": 274,
+     "line": 273,
      "doc": "",
      "statement": "lemma toTensor_smul_eq_self (Λ : SL(2,ℂ)) : Λ • σ^^^ = σ^^^",
      "sorry": false
@@ -387,7 +387,7 @@
     {
      "name": "PauliMatrix.pauliCo",
      "kind": "abbrev",
-     "line": 285,
+     "line": 284,
      "doc": "The Pauli matrices as the complex Lorentz tensor `σ_μ^α^{dot β}`.",
      "statement": "abbrev pauliCo : ℂT[.down, .upL, .upR]",
      "sorry": false
@@ -395,7 +395,7 @@
     {
      "name": "PauliMatrix.pauliCoDown",
      "kind": "abbrev",
-     "line": 292,
+     "line": 291,
      "doc": "The Pauli matrices as the complex Lorentz tensor `σ_μ_{dot β}_α`.",
      "statement": "abbrev pauliCoDown : ℂT[.down, .downR, .downL]",
      "sorry": false
@@ -403,7 +403,7 @@
     {
      "name": "PauliMatrix.pauliContrDown",
      "kind": "abbrev",
-     "line": 299,
+     "line": 298,
      "doc": "The Pauli matrices as the complex Lorentz tensor `σ^μ_{dot β}_α`.",
      "statement": "abbrev pauliContrDown : ℂT[.up, .downR, .downL]",
      "sorry": false
@@ -411,7 +411,7 @@
     {
      "name": "PauliMatrix.pauliCo_eq_ofGaussianInt",
      "kind": "lemma",
-     "line": 311,
+     "line": 310,
      "doc": "",
      "statement": "lemma pauliCo_eq_ofGaussianInt : pauliCo = ofGaussianInt (fun b =>\n    pauliContrDownComponent (b 0) (b 1) (b 2))",
      "sorry": false
@@ -419,7 +419,7 @@
     {
      "name": "PauliMatrix.pauliCoDown_eq_ofGaussianInt",
      "kind": "lemma",
-     "line": 331,
+     "line": 330,
      "doc": "",
      "statement": "lemma pauliCoDown_eq_ofGaussianInt : pauliCoDown = ofGaussianInt (fun b =>\n    pauliContrComponent (b 0) (b 1) (b 2))",
      "sorry": false
@@ -427,7 +427,7 @@
     {
      "name": "PauliMatrix.pauliContrDown_ofGaussianInt",
      "kind": "lemma",
-     "line": 363,
+     "line": 362,
      "doc": "",
      "statement": "lemma pauliContrDown_ofGaussianInt : pauliContrDown = ofGaussianInt (fun b =>\n    pauliContrDownComponent (b 0) (b 1) (b 2))",
      "sorry": false
@@ -435,7 +435,7 @@
     {
      "name": "PauliMatrix.toTensor_dualWeyl_eq_pauliContrDown",
      "kind": "lemma",
-     "line": 402,
+     "line": 401,
      "doc": "Dualizing both Weyl indices of `σ^^^` gives `σ^__`.",
      "statement": "lemma toTensor_dualWeyl_eq_pauliContrDown :\n    ({σ^^^ | μ τ(α) τ(β) = σ^__ | μ β α}ᵀ : Prop)",
      "sorry": false
@@ -443,7 +443,7 @@
     {
      "name": "PauliMatrix.toTensor_dualAll_eq_pauliCoDown",
      "kind": "lemma",
-     "line": 409,
+     "line": 408,
      "doc": "Dualizing all three indices of `σ^^^` gives `σ___`.",
      "statement": "lemma toTensor_dualAll_eq_pauliCoDown :\n    ({σ^^^ | τ(μ) τ(α) τ(β) = σ___ | μ β α}ᵀ : Prop)",
      "sorry": false
@@ -451,7 +451,7 @@
     {
      "name": "PauliMatrix.pauliDual_eq_pauliCo",
      "kind": "lemma",
-     "line": 416,
+     "line": 415,
      "doc": "Lowering the Lorentz index of `σ^^^` with `τ` gives `σ_^^`.",
      "statement": "lemma pauliDual_eq_pauliCo :\n    ({σ^^^ | τ(μ) α β = σ_^^ | μ α β}ᵀ : Prop)",
      "sorry": false
@@ -459,7 +459,7 @@
     {
      "name": "PauliMatrix.pauliContrDownDual_eq_pauliCoDown",
      "kind": "lemma",
-     "line": 423,
+     "line": 422,
      "doc": "Lowering the Lorentz index of `σ^__` with `τ` gives `σ___`.",
      "statement": "lemma pauliContrDownDual_eq_pauliCoDown :\n    ({σ^__ | τ(μ) β α = σ___ | μ β α}ᵀ : Prop)",
      "sorry": false
@@ -467,7 +467,7 @@
     {
      "name": "PauliMatrix.smul_pauliCo",
      "kind": "lemma",
-     "line": 467,
+     "line": 466,
      "doc": "The tensor `pauliCo` is invariant under the action of `SL(2,ℂ)`.",
      "statement": "lemma smul_pauliCo (g : SL(2,ℂ)) : g • pauliCo = pauliCo",
      "sorry": false
@@ -475,7 +475,7 @@
     {
      "name": "PauliMatrix.smul_pauliCoDown",
      "kind": "lemma",
-     "line": 473,
+     "line": 472,
      "doc": "The tensor `pauliCoDown` is invariant under the action of `SL(2,ℂ)`.",
      "statement": "lemma smul_pauliCoDown (g : SL(2,ℂ)) : g • pauliCoDown = pauliCoDown",
      "sorry": false
@@ -483,7 +483,7 @@
     {
      "name": "PauliMatrix.smul_pauliContrDown",
      "kind": "lemma",
-     "line": 479,
+     "line": 478,
      "doc": "The tensor `pauliContrDown` is invariant under the action of `SL(2,ℂ)`.",
      "statement": "lemma smul_pauliContrDown (g : SL(2,ℂ)) : g • pauliContrDown = pauliContrDown",
      "sorry": false
@@ -4180,27 +4180,43 @@
    "file": "Physlib/Relativity/LorentzAlgebra/Basis.lean",
    "module": "Physlib.Relativity.LorentzAlgebra.Basis",
    "title": "Generators of the Lorentz algebra",
-   "doc": "Standard boost and rotation generators and the tangent of a finite boost curve.\n\n## i. Overview\n\nThis file defines the 6 standard generators of the Lorentz algebra so(1,3) :\n- **Boost generators** K₀, K₁, K₂: Generate Lorentz transformations (velocity changes)\n- **Rotation generators** J₀, J₁, J₂: Generate spatial rotations\n\nThese generators form a basis for the 6-dimensional Lie algebra so(1,3), though the full\nbasis structure (linear independence and spanning) is not yet proven here.\n\n- `boostGenerator i`: Infinitesimal boost in the i-th spatial direction. The native\n  boost curve parametrized by rapidity has tangent `-boostGenerator i` at zero.\n- `rotationGenerator i`: Infinitesimal rotation about the i-th axis following the\n  right-hand rule. Exponentiating this generator produces spatial rotations.\n\nEach generator satisfies the Lorentz algebra condition: Aᵀ η = -η A, where η is the\nMinkowski metric with signature (+,-,-,-).\n\nThe boost generators are symmetric matrices with non-zero entries only in the time-space\nblock, while rotation generators are antisymmetric matrices acting only on spatial indices.\n\nTODO can be completed by proving linear independence and spanning of these\n6 generators, then constructing a formal `Basis (Fin 2 × Fin 3) ℝ lorentzAlgebra`.\n\n## ii. Key results\n\n- `boostGenerator_mem` and `rotationGenerator_mem`: the generators lie in the Lorentz algebra.\n- `hasDerivAt_boost_tanh_zero`: the rapidity boost curve has tangent the negative boost generator.\n\n## iii. Table of contents\n\n- A. Generator definitions\n- B. Algebraic properties\n- C. Rapidity derivatives\n\n## iv. References\n\n* Weinberg, The Quantum Theory of Fields, Vol 1, Section 2.7. [ref: weinberg_qft1]\n* Peskin & Schroeder, An Introduction to QFT, Appendix A. [ref: peskin_schroeder_qft]",
+   "doc": "Standard boost and rotation generators, the formal basis of `lorentzAlgebra`, its commutation\nrelations, and the tangent of a finite boost curve.\n\n## i. Overview\n\nThis file defines the 6 standard generators of the Lorentz algebra `so(1,3)`:\n- **Boost generators** `K₀, K₁, K₂`: Generate Lorentz transformations (velocity changes)\n- **Rotation generators** `J₀, J₁, J₂`: Generate spatial rotations\n\nThese 6 generators are orthogonal under the matrix trace form `Tr(A B)` (with values `+2` on\nboosts and `-2` on rotations), are linearly independent, and span `lorentzAlgebra`. They therefore\nform a formal `Module.Basis (Fin 2 × Fin 3) ℝ lorentzAlgebra`, establishing that\n`Module.finrank ℝ lorentzAlgebra = 6`.\n\n- `boostGenerator i` (bundled as `boost i`): Infinitesimal boost in the `i`-th spatial direction.\n  The native boost curve parametrized by rapidity has tangent `-boostGenerator i` at zero.\n- `rotationGenerator i` (bundled as `rotation i`): Infinitesimal rotation about the `i`-th axis\n  following the right-hand rule. Exponentiating this generator produces spatial rotations.\n\nEach generator satisfies the Lorentz algebra condition `Aᵀ η = -η A`, where `η` is the\nMinkowski metric with signature `(+,-,-,-)`. The boost generators are symmetric matrices with\nnon-zero entries only in the time-space block, while the rotation generators are antisymmetric\nmatrices acting only on spatial indices. In `lorentzAlgebra`, they satisfy the canonical `so(1,3)`\nLie bracket relations `[Jᵢ, Jᵢ₊₁] = Jᵢ₊₂`, `[Jᵢ, Kᵢ] = 0`, `[Jᵢ, Kᵢ₊₁] = Kᵢ₊₂`,\n`[Jᵢ, Kᵢ₊₂] = -Kᵢ₊₁`, and `[Kᵢ, Kᵢ₊₁] = -Jᵢ₊₂` (indices modulo `3`).\n\n## ii. Key results\n\n- `boostGenerator_mem` and `rotationGenerator_mem`: the generators lie in the Lorentz algebra.\n- `hasDerivAt_boost_tanh_zero`: the rapidity boost curve has tangent the negative boost generator.\n- `basis`: the formal `Module.Basis (Fin 2 × Fin 3) ℝ lorentzAlgebra` formed by the 3 boost and\n  3 rotation generators.\n- `finrank_eq`: `Module.finrank ℝ lorentzAlgebra = 6`.\n- `lie_rotation_rotation`, `lie_rotation_boost_self`, `lie_rotation_boost_succ`,\n  `lie_rotation_boost_add_two`, `lie_boost_boost`: the `so(1,3)` commutation relations.\n\n## iii. Table of contents\n\n- A. Generator definitions\n- B. Algebraic properties\n- C. Rapidity derivatives\n- D. Basis and dimension of the Lorentz algebra\n  - D.1. Bundled generators and trace orthogonality\n  - D.2. Linear independence, spanning, and the formal basis\n- E. Lie bracket commutation relations\n\n## iv. References\n\n* Weinberg, The Quantum Theory of Fields, Vol 1, Section 2.7. [ref: weinberg_qft1]\n* Peskin & Schroeder, An Introduction to QFT, Appendix A. [ref: peskin_schroeder_qft]",
    "copyright": "2024 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 65,
+     "line": 76,
      "text": "## A. Generator definitions"
     },
     {
-     "line": 119,
+     "line": 130,
      "text": "## B. Algebraic properties"
     },
     {
-     "line": 163,
+     "line": 174,
      "text": "## C. Rapidity derivatives"
+    },
+    {
+     "line": 196,
+     "text": "## D. Basis and dimension of the Lorentz algebra"
+    },
+    {
+     "line": 198,
+     "text": "### D.1. Bundled generators and trace orthogonality"
+    },
+    {
+     "line": 258,
+     "text": "### D.2. Linear independence, spanning, and the formal basis"
+    },
+    {
+     "line": 360,
+     "text": "## E. Lie bracket commutation relations"
     }
    ],
    "declarations": [
     {
      "name": "lorentzAlgebra.boostGenerator",
      "kind": "def",
-     "line": 82,
+     "line": 93,
      "doc": "The boost generator K_i in the Lorentz algebra so(1,3).\n\nThis matrix generates infinitesimal Lorentz boosts in the i-th spatial direction.\nThe matrix has non-zero entries only at positions (0, i+1) and (i+1, 0) with value 1,\nwhere we use the index convention 0 = time, 1,2,3 = space.\n\n## Properties\n- Symmetric: K_iᵀ = K_i\n- Traceless: tr(K_i) = 0\n- Satisfies Lorentz algebra condition: K_iᵀ η = -η K_i\n\n## Physical Meaning\nThe native boost curve `LorentzGroup.boost i (Real.tanh r)` has tangent `-K_i` at\nrapidity zero, as proved by `hasDerivAt_boost_tanh_zero`.",
      "statement": "def boostGenerator (i : Fin 3) : Matrix (Fin 1 ⊕ Fin 3) (Fin 1 ⊕ Fin 3) ℝ",
      "sorry": false
@@ -4208,7 +4224,7 @@
     {
      "name": "lorentzAlgebra.rotationGenerator",
      "kind": "def",
-     "line": 106,
+     "line": 117,
      "doc": "The rotation generator J_i in the Lorentz algebra so(1,3).\n\nThis matrix generates infinitesimal rotations about the i-th axis following the right-hand rule.\nThe matrix acts only on spatial indices in the antisymmetric pattern characteristic of\nangular momentum generators.\n\n## Properties\n- Antisymmetric: J_iᵀ = -J_i\n- Traceless: tr(J_i) = 0\n- Satisfies Lorentz algebra condition: J_iᵀ η = -η J_i\n\n## Structure\n- J_0 (rotation about x-axis) : Acts on (y,z) components\n- J_1 (rotation about y-axis) : Acts on (z,x) components\n- J_2 (rotation about z-axis) : Acts on (x,y) components\n\n## Physical Meaning\nExponentiating θ·J_i produces a finite rotation by angle θ about axis i.",
      "statement": "def rotationGenerator (i : Fin 3) : Matrix (Fin 1 ⊕ Fin 3) (Fin 1 ⊕ Fin 3) ℝ",
      "sorry": false
@@ -4216,7 +4232,7 @@
     {
      "name": "lorentzAlgebra.boostGenerator_mem",
      "kind": "lemma",
-     "line": 122,
+     "line": 133,
      "doc": "The boost generator K_i is in the Lorentz algebra.",
      "statement": "lemma boostGenerator_mem (i : Fin 3) : boostGenerator i ∈ lorentzAlgebra",
      "sorry": false
@@ -4224,7 +4240,7 @@
     {
      "name": "lorentzAlgebra.rotationGenerator_mem",
      "kind": "lemma",
-     "line": 129,
+     "line": 140,
      "doc": "The rotation generator J_i is in the Lorentz algebra.",
      "statement": "lemma rotationGenerator_mem (i : Fin 3) : rotationGenerator i ∈ lorentzAlgebra",
      "sorry": false
@@ -4232,7 +4248,7 @@
     {
      "name": "lorentzAlgebra.boostGenerator_transpose",
      "kind": "lemma",
-     "line": 137,
+     "line": 148,
      "doc": "The boost generators are symmetric.",
      "statement": "lemma boostGenerator_transpose (i : Fin 3) :\n    (boostGenerator i)ᵀ = boostGenerator i",
      "sorry": false
@@ -4240,7 +4256,7 @@
     {
      "name": "lorentzAlgebra.boostGenerator_trace",
      "kind": "lemma",
-     "line": 144,
+     "line": 155,
      "doc": "The boost generators are traceless.",
      "statement": "lemma boostGenerator_trace (i : Fin 3) :\n    Matrix.trace (boostGenerator i) = 0",
      "sorry": false
@@ -4248,7 +4264,7 @@
     {
      "name": "lorentzAlgebra.rotationGenerator_transpose",
      "kind": "lemma",
-     "line": 150,
+     "line": 161,
      "doc": "The rotation generators are antisymmetric.",
      "statement": "lemma rotationGenerator_transpose (i : Fin 3) :\n    (rotationGenerator i)ᵀ = -rotationGenerator i",
      "sorry": false
@@ -4256,7 +4272,7 @@
     {
      "name": "lorentzAlgebra.rotationGenerator_trace",
      "kind": "lemma",
-     "line": 157,
+     "line": 168,
      "doc": "The rotation generators are traceless.",
      "statement": "lemma rotationGenerator_trace (i : Fin 3) :\n    Matrix.trace (rotationGenerator i) = 0",
      "sorry": false
@@ -4264,9 +4280,217 @@
     {
      "name": "lorentzAlgebra.hasDerivAt_boost_tanh_zero",
      "kind": "lemma",
-     "line": 167,
+     "line": 178,
      "doc": "The tangent at zero of the finite boost curve parametrized by rapidity\nis the negative of the named boost generator.",
      "statement": "lemma hasDerivAt_boost_tanh_zero (i : Fin 3) :\n    HasDerivAt (fun r : ℝ => (LorentzGroup.boost i (Real.tanh r) (Real.abs_tanh_lt_one r)).1)\n      (-boostGenerator i) 0",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.boost",
+     "kind": "def",
+     "line": 201,
+     "doc": "The boost generator `Kᵢ` bundled as an element of `lorentzAlgebra`.",
+     "statement": "def boost (i : Fin 3) : lorentzAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.boost_val",
+     "kind": "lemma",
+     "line": 206,
+     "doc": "The underlying matrix of `boost i` is `boostGenerator i`.",
+     "statement": "lemma boost_val (i : Fin 3) : (boost i).1 = boostGenerator i",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.rotation",
+     "kind": "def",
+     "line": 209,
+     "doc": "The rotation generator `Jᵢ` bundled as an element of `lorentzAlgebra`.",
+     "statement": "def rotation (i : Fin 3) : lorentzAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.rotation_val",
+     "kind": "lemma",
+     "line": 214,
+     "doc": "The underlying matrix of `rotation i` is `rotationGenerator i`.",
+     "statement": "lemma rotation_val (i : Fin 3) : (rotation i).1 = rotationGenerator i",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.generator",
+     "kind": "def",
+     "line": 219,
+     "doc": "The six standard generators of `lorentzAlgebra`, indexed by `Fin 2 × Fin 3`:\n`(0, i)` indexes the boost generator `boost i` and `(1, i)` indexes the rotation\ngenerator `rotation i`.",
+     "statement": "def generator (p : Fin 2 × Fin 3) : lorentzAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.generator_boost",
+     "kind": "lemma",
+     "line": 226,
+     "doc": "The `(0, i)` generator is `boost i`.",
+     "statement": "lemma generator_boost (i : Fin 3) : generator (0, i) = boost i",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.generator_rotation",
+     "kind": "lemma",
+     "line": 230,
+     "doc": "The `(1, i)` generator is `rotation i`.",
+     "statement": "lemma generator_rotation (i : Fin 3) : generator (1, i) = rotation i",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.trace_boostGenerator_mul_boostGenerator",
+     "kind": "lemma",
+     "line": 233,
+     "doc": "Trace orthogonality of boost generators: `Tr(Kᵢ Kⱼ) = 2 δᵢⱼ`.",
+     "statement": "lemma trace_boostGenerator_mul_boostGenerator (i j : Fin 3) :\n    Matrix.trace (boostGenerator i * boostGenerator j) = if i = j then 2 else 0",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.trace_rotationGenerator_mul_rotationGenerator",
+     "kind": "lemma",
+     "line": 240,
+     "doc": "Trace orthogonality of rotation generators: `Tr(Jᵢ Jⱼ) = -2 δᵢⱼ`.",
+     "statement": "lemma trace_rotationGenerator_mul_rotationGenerator (i j : Fin 3) :\n    Matrix.trace (rotationGenerator i * rotationGenerator j) = if i = j then -2 else 0",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.trace_boostGenerator_mul_rotationGenerator",
+     "kind": "lemma",
+     "line": 247,
+     "doc": "Boost and rotation generators are orthogonal under the matrix trace: `Tr(Kᵢ Jⱼ) = 0`.",
+     "statement": "lemma trace_boostGenerator_mul_rotationGenerator (i j : Fin 3) :\n    Matrix.trace (boostGenerator i * rotationGenerator j) = 0",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.trace_rotationGenerator_mul_boostGenerator",
+     "kind": "lemma",
+     "line": 254,
+     "doc": "Rotation and boost generators are orthogonal under the matrix trace: `Tr(Jᵢ Kⱼ) = 0`.",
+     "statement": "lemma trace_rotationGenerator_mul_boostGenerator (i j : Fin 3) :\n    Matrix.trace (rotationGenerator i * boostGenerator j) = 0",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.eq_sum_generators",
+     "kind": "lemma",
+     "line": 263,
+     "doc": "Every element of `lorentzAlgebra` expands explicitly in the six boost and rotation\ngenerators, with boost coefficients `A_{0, i}` and rotation coefficients `A_{i+2, i+1}`\n(spatial indices modulo `3`).",
+     "statement": "lemma eq_sum_generators (A : lorentzAlgebra) :\n    A = ∑ i : Fin 3, A.1 (Sum.inl 0) (Sum.inr i) • boost i +\n      ∑ i : Fin 3, A.1 (Sum.inr (i + 2)) (Sum.inr (i + 1)) • rotation i",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.linearIndependent_generator",
+     "kind": "lemma",
+     "line": 280,
+     "doc": "The six standard generators of `lorentzAlgebra` are linearly independent over `ℝ`.",
+     "statement": "lemma linearIndependent_generator : LinearIndependent ℝ generator",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.span_generator_eq_top",
+     "kind": "lemma",
+     "line": 305,
+     "doc": "The six standard generators span `lorentzAlgebra`.",
+     "statement": "lemma span_generator_eq_top : Submodule.span ℝ (Set.range generator) = ⊤",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.basis",
+     "kind": "def",
+     "line": 316,
+     "doc": "The formal basis of `lorentzAlgebra` over `ℝ` formed by the three boost generators\n`boost i` (at index `(0, i)`) and three rotation generators `rotation i` (at index `(1, i)`).",
+     "statement": "noncomputable def basis : Module.Basis (Fin 2 × Fin 3) ℝ lorentzAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.basis_apply",
+     "kind": "lemma",
+     "line": 321,
+     "doc": "Evaluating `basis` at `p` returns `generator p`.",
+     "statement": "lemma basis_apply (p : Fin 2 × Fin 3) : basis p = generator p",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.basis_boost",
+     "kind": "lemma",
+     "line": 325,
+     "doc": "The `(0, i)` basis vector is the boost generator `boost i`.",
+     "statement": "lemma basis_boost (i : Fin 3) : basis (0, i) = boost i",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.basis_rotation",
+     "kind": "lemma",
+     "line": 329,
+     "doc": "The `(1, i)` basis vector is the rotation generator `rotation i`.",
+     "statement": "lemma basis_rotation (i : Fin 3) : basis (1, i) = rotation i",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.basis_repr_boost",
+     "kind": "lemma",
+     "line": 333,
+     "doc": "The boost coordinate of `A : lorentzAlgebra` in `basis` is the matrix entry `A_{0, i}`.",
+     "statement": "lemma basis_repr_boost (A : lorentzAlgebra) (i : Fin 3) :\n    basis.repr A (0, i) = A.1 (Sum.inl 0) (Sum.inr i)",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.basis_repr_rotation",
+     "kind": "lemma",
+     "line": 345,
+     "doc": "The rotation coordinate of `A : lorentzAlgebra` in `basis` is the matrix entry\n`A_{i+2, i+1}` (spatial indices modulo `3`).",
+     "statement": "lemma basis_repr_rotation (A : lorentzAlgebra) (i : Fin 3) :\n    basis.repr A (1, i) = A.1 (Sum.inr (i + 2)) (Sum.inr (i + 1))",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.finrank_eq",
+     "kind": "lemma",
+     "line": 356,
+     "doc": "The Lorentz algebra `so(1,3)` has real dimension `6`.",
+     "statement": "lemma finrank_eq : Module.finrank ℝ lorentzAlgebra = 6",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.lie_rotation_rotation",
+     "kind": "lemma",
+     "line": 364,
+     "doc": "The rotation generators satisfy the `so(3)` commutation relations\n`[Jᵢ, Jᵢ₊₁] = Jᵢ₊₂` (indices modulo `3`).",
+     "statement": "lemma lie_rotation_rotation (i : Fin 3) :\n    ⁅rotation i, rotation (i + 1)⁆ = rotation (i + 2)",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.lie_rotation_boost_self",
+     "kind": "lemma",
+     "line": 373,
+     "doc": "A rotation generator commutes with the boost generator along the same axis:\n`[Jᵢ, Kᵢ] = 0`.",
+     "statement": "lemma lie_rotation_boost_self (i : Fin 3) :\n    ⁅rotation i, boost i⁆ = 0",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.lie_rotation_boost_succ",
+     "kind": "lemma",
+     "line": 383,
+     "doc": "Boost generators transform as a spatial vector under rotations:\n`[Jᵢ, Kᵢ₊₁] = Kᵢ₊₂` (indices modulo `3`).",
+     "statement": "lemma lie_rotation_boost_succ (i : Fin 3) :\n    ⁅rotation i, boost (i + 1)⁆ = boost (i + 2)",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.lie_rotation_boost_add_two",
+     "kind": "lemma",
+     "line": 393,
+     "doc": "Boost generators transform as a spatial vector under rotations:\n`[Jᵢ, Kᵢ₊₂] = -Kᵢ₊₁` (indices modulo `3`).",
+     "statement": "lemma lie_rotation_boost_add_two (i : Fin 3) :\n    ⁅rotation i, boost (i + 2)⁆ = -boost (i + 1)",
+     "sorry": false
+    },
+    {
+     "name": "lorentzAlgebra.lie_boost_boost",
+     "kind": "lemma",
+     "line": 403,
+     "doc": "The commutator of two distinct boost generators is a negative rotation generator:\n`[Kᵢ, Kᵢ₊₁] = -Jᵢ₊₂` (indices modulo `3`).",
+     "statement": "lemma lie_boost_boost (i : Fin 3) :\n    ⁅boost i, boost (i + 1)⁆ = -rotation (i + 2)",
      "sorry": false
     }
    ],
@@ -4910,7 +5134,7 @@
      "kind": "lemma",
      "line": 50,
      "doc": "",
-     "statement": "lemma boost_toCoord_eq (i : Fin d) (β : ℝ) (hβ : |β| < 1) (p : Vector d) :\n    (boost i β hβ • p) = fun j =>\n      match j with\n      | Sum.inl 0 => γ β * (p (Sum.inl 0) - β * p (Sum.inr i))\n      | Sum.inr j =>\n        if j = i then γ β * (p (Sum.inr i) - β * p (Sum.inl 0))\n        else p (Sum.inr j)",
+     "statement": "lemma boost_toCoord_eq (i : Fin d) (β : ℝ) (hβ : |β| < 1) (p : Vector d) :\n    (boost i β hβ • p) = ⟨fun j =>\n      match j with\n      | Sum.inl 0 => γ β * (p (Sum.inl 0) - β * p (Sum.inr i))\n      | Sum.inr j =>\n        if j = i then γ β * (p (Sum.inr i) - β * p (Sum.inl 0))\n        else p (Sum.inr j)⟩",
      "sorry": false
     }
    ],
@@ -5422,7 +5646,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_apply_mul_one_plus_contr",
      "kind": "lemma",
-     "line": 228,
+     "line": 223,
      "doc": "",
      "statement": "lemma generalizedBoost_apply_mul_one_plus_contr (u v : Velocity d) (x : Vector d) :\n    (1 + ⟪u, v.1⟫ₘ) • generalizedBoost u v • x = (1 + ⟪u, v.1⟫ₘ) • x +\n    (2 * ⟪x, u⟫ₘ * (1 + ⟪u, v.1⟫ₘ)) • v - ⟪x, u + v⟫ₘ • (u + v)",
      "sorry": false
@@ -5430,7 +5654,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_apply_expand",
      "kind": "lemma",
-     "line": 250,
+     "line": 245,
      "doc": "",
      "statement": "lemma generalizedBoost_apply_expand (u v : Velocity d) (x : Vector d) :\n    generalizedBoost u v • x = x + (2 * ⟪x, u⟫ₘ) • v.1 -\n      (⟪x, u + v⟫ₘ / (1 + ⟪u, v.1⟫ₘ)) • (u.1 + v.1)",
      "sorry": false
@@ -5438,7 +5662,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_apply_fst",
      "kind": "lemma",
-     "line": 259,
+     "line": 254,
      "doc": "",
      "statement": "lemma generalizedBoost_apply_fst (u v : Velocity d) :\n    generalizedBoost u v • u.1 = v.1",
      "sorry": false
@@ -5446,7 +5670,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_apply_snd",
      "kind": "lemma",
-     "line": 267,
+     "line": 262,
      "doc": "",
      "statement": "lemma generalizedBoost_apply_snd (u v : Velocity d) :\n    generalizedBoost u v • v.1 = (2 * ⟪u, v.1⟫ₘ) • ↑v - ↑u",
      "sorry": false
@@ -5454,7 +5678,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_self",
      "kind": "lemma",
-     "line": 279,
+     "line": 274,
      "doc": "This lemma states that for a given four-velocity `u`, the general boost\ntransformation `genBoost u u` is equal to the identity linear map `LinearMap.id`.",
      "statement": "lemma generalizedBoost_self (u : Velocity d) :\n    generalizedBoost u u = 1",
      "sorry": false
@@ -5462,7 +5686,7 @@
     {
      "name": "LorentzGroup.genearlizedBoost_apply_basis",
      "kind": "lemma",
-     "line": 284,
+     "line": 279,
      "doc": "",
      "statement": "lemma genearlizedBoost_apply_basis (u v : Velocity d) (μ : Fin 1 ⊕ Fin d) :\n    generalizedBoost u v • (Vector.basis μ) =\n    Vector.basis μ + (2 * η μ μ * u.1 μ) • v - (η μ μ * (u.1 μ + v.1 μ)\n      / (1 + ⟪u.1, v.1⟫ₘ)) • (u.1 + v.1)",
      "sorry": false
@@ -5470,7 +5694,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_apply_eq_minkowskiProduct",
      "kind": "lemma",
-     "line": 291,
+     "line": 286,
      "doc": "",
      "statement": "lemma generalizedBoost_apply_eq_minkowskiProduct (u v : Velocity d) (μ ν : Fin 1 ⊕ Fin d) :\n    (generalizedBoost u v).1 μ ν = η μ μ * (⟪Vector.basis μ, Vector.basis ν⟫ₘ + 2 *\n    ⟪Vector.basis ν, u⟫ₘ * ⟪Vector.basis μ, v.1⟫ₘ\n    - ⟪Vector.basis μ, u + v⟫ₘ * ⟪Vector.basis ν, u + v⟫ₘ / (1 + ⟪u.1, v⟫ₘ))",
      "sorry": false
@@ -5478,7 +5702,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_apply_eq_toCoord",
      "kind": "lemma",
-     "line": 315,
+     "line": 310,
      "doc": "",
      "statement": "lemma generalizedBoost_apply_eq_toCoord (u v : Velocity d) (μ ν : Fin 1 ⊕ Fin d) :\n    (generalizedBoost u v).1 μ ν = ((1 : Matrix (Fin 1 ⊕ Fin d) (Fin 1 ⊕ Fin d) ℝ) μ ν +\n    2 * η ν ν * u.1 ν * v.1 μ\n    - η ν ν * (u.1 μ + v.1 μ) * (u.1 ν + v.1 ν) / (1 + ⟪u.1, v⟫ₘ))",
      "sorry": false
@@ -5486,7 +5710,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_continuous_snd",
      "kind": "lemma",
-     "line": 330,
+     "line": 325,
      "doc": "",
      "statement": "lemma generalizedBoost_continuous_snd (u : Velocity d) : Continuous (generalizedBoost u)",
      "sorry": false
@@ -5494,7 +5718,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_continuous_fst",
      "kind": "lemma",
-     "line": 339,
+     "line": 334,
      "doc": "",
      "statement": "lemma generalizedBoost_continuous_fst (u : Velocity d) : Continuous (generalizedBoost · u)",
      "sorry": false
@@ -5502,7 +5726,7 @@
     {
      "name": "LorentzGroup.id_joined_generalizedBoost",
      "kind": "lemma",
-     "line": 347,
+     "line": 342,
      "doc": "",
      "statement": "lemma id_joined_generalizedBoost (u v : Velocity d) : Joined 1 (generalizedBoost u v)",
      "sorry": false
@@ -5510,7 +5734,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_in_connected_component_of_id",
      "kind": "lemma",
-     "line": 353,
+     "line": 348,
      "doc": "",
      "statement": "lemma generalizedBoost_in_connected_component_of_id (u v : Velocity d) :\n    generalizedBoost u v ∈ connectedComponent 1",
      "sorry": false
@@ -5518,7 +5742,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_isProper",
      "kind": "lemma",
-     "line": 357,
+     "line": 352,
      "doc": "",
      "statement": "lemma generalizedBoost_isProper (u v : Velocity d) : IsProper (generalizedBoost u v)",
      "sorry": false
@@ -5526,7 +5750,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_isOrthochronous",
      "kind": "lemma",
-     "line": 361,
+     "line": 356,
      "doc": "",
      "statement": "lemma generalizedBoost_isOrthochronous (u v : Velocity d) :\n    IsOrthochronous (generalizedBoost u v)",
      "sorry": false
@@ -5534,7 +5758,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_mem_restricted",
      "kind": "lemma",
-     "line": 366,
+     "line": 361,
      "doc": "",
      "statement": "lemma generalizedBoost_mem_restricted (u v : Velocity d) :\n    generalizedBoost u v ∈ LorentzGroup.restricted d",
      "sorry": false
@@ -5542,7 +5766,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_inv",
      "kind": "lemma",
-     "line": 373,
+     "line": 368,
      "doc": "",
      "statement": "lemma generalizedBoost_inv (u v : Velocity d) :\n    (generalizedBoost u v)⁻¹ = generalizedBoost v u",
      "sorry": false
@@ -5550,7 +5774,7 @@
     {
      "name": "LorentzGroup.generalizedBoost_timeComponent_eq",
      "kind": "lemma",
-     "line": 386,
+     "line": 381,
      "doc": "The time component of a generalised boost.",
      "statement": "lemma generalizedBoost_timeComponent_eq (u v : Velocity d) :\n    (generalizedBoost u v).1 (Sum.inl 0) (Sum.inl 0) = 1 +\n    ‖u.1.timeComponent • v.1.spatialPart -\n      v.1.timeComponent • u.1.spatialPart‖ ^ 2 / (1 + ⟪u.1, v.1⟫ₘ)",
      "sorry": false
@@ -6214,7 +6438,7 @@
      "kind": "lemma",
      "line": 40,
      "doc": "",
-     "statement": "lemma toVector_eq_fun {d : ℕ} (Λ : LorentzGroup d) :\n    toVector Λ = (fun i => Λ.1 i (Sum.inl 0))",
+     "statement": "lemma toVector_eq_fun {d : ℕ} (Λ : LorentzGroup d) :\n    toVector Λ = ⟨fun i => Λ.1 i (Sum.inl 0)⟩",
      "sorry": false
     },
     {
@@ -15157,44 +15381,56 @@
   {
    "file": "Physlib/Relativity/Tensors/RealTensor/CoVector/Basic.lean",
    "module": "Physlib.Relativity.Tensors.RealTensor.CoVector.Basic",
-   "title": "Lorentz co vectors",
-   "doc": "In this module we define Lorentz vectors as real Lorentz tensors with a single up index.\nWe create an API around Lorentz vectors to make working with them as easy as possible.",
+   "title": "Lorentz covectors",
+   "doc": "The real Lorentz covectors `α_μ` in `1 + d` dimensions, as a structure around their components.\n\n## i. Overview\n\n`Lorentz.CoVector d` is a one-field structure around the components `Fin 1 ⊕ Fin d → ℝ` of a\ncovector with a lower index, so that a covector is not a vector (`Lorentz.Vector d`). It is a real\nvector space, a normed space and an inner product space through its components (A). Its standard\nbasis is labelled by `Fin 1 ⊕ Fin d` (B).\n\n## ii. Key results\n\n- `Lorentz.CoVector` : a real Lorentz covector, a structure around its components.\n- `Lorentz.CoVector.basis` : the standard basis.\n\n## iii. Table of contents\n\n- A. The vector space\n- B. The basis\n\n## iv. References\n\nThere are no known references for the material in this module.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 142,
-     "text": "## Basis"
+     "line": 51,
+     "text": "## A. The vector space"
+    },
+    {
+     "line": 180,
+     "text": "## B. The basis"
     }
    ],
    "declarations": [
     {
      "name": "Lorentz.CoVector",
-     "kind": "def",
-     "line": 33,
+     "kind": "structure",
+     "line": 58,
      "doc": "Real covariant Lorentz vector.",
-     "statement": "def CoVector (d : ℕ := 3)",
+     "statement": "structure CoVector (d : ℕ := 3) where\n  /-- The components of the covector. -/\n  val : Fin 1 ⊕ Fin d → ℝ",
      "sorry": false
     },
     {
      "name": "",
      "kind": "instance",
-     "line": 40,
+     "line": 64,
      "doc": "",
-     "statement": "instance {d} : AddCommMonoid (CoVector d)",
+     "statement": "instance {d} : CoeFun (CoVector d) (fun _ => Fin 1 ⊕ Fin d → ℝ)",
      "sorry": false
     },
     {
-     "name": "",
-     "kind": "instance",
-     "line": 43,
+     "name": "Lorentz.CoVector.eq_of_apply_eq",
+     "kind": "lemma",
+     "line": 68,
      "doc": "",
-     "statement": "instance {d} : Module ℝ (CoVector d)",
+     "statement": "lemma eq_of_apply_eq {d : ℕ} {v w : CoVector d} (h : ∀ i, v i = w i) : v = w",
+     "sorry": false
+    },
+    {
+     "name": "Lorentz.CoVector.valEquiv",
+     "kind": "def",
+     "line": 72,
+     "doc": "The equivalence between `CoVector d` and its components `Fin 1 ⊕ Fin d → ℝ`.",
+     "statement": "def valEquiv (d : ℕ) : CoVector d ≃ (Fin 1 ⊕ Fin d → ℝ)",
      "sorry": false
     },
     {
      "name": "",
      "kind": "instance",
-     "line": 46,
+     "line": 78,
      "doc": "",
      "statement": "instance {d} : AddCommGroup (CoVector d)",
      "sorry": false
@@ -15202,7 +15438,39 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 49,
+     "line": 80,
+     "doc": "",
+     "statement": "instance {d} : Module ℝ (CoVector d)",
+     "sorry": false
+    },
+    {
+     "name": "Lorentz.CoVector.valLinearEquiv",
+     "kind": "def",
+     "line": 83,
+     "doc": "The linear equivalence between `CoVector d` and its components `Fin 1 ⊕ Fin d → ℝ`.",
+     "statement": "def valLinearEquiv (d : ℕ) : CoVector d ≃ₗ[ℝ] (Fin 1 ⊕ Fin d → ℝ)",
+     "sorry": false
+    },
+    {
+     "name": "Lorentz.CoVector.valLinearEquiv_apply",
+     "kind": "lemma",
+     "line": 87,
+     "doc": "",
+     "statement": "lemma valLinearEquiv_apply {d : ℕ} (v : CoVector d) : valLinearEquiv d v = v.val",
+     "sorry": false
+    },
+    {
+     "name": "Lorentz.CoVector.valLinearEquiv_symm_apply",
+     "kind": "lemma",
+     "line": 90,
+     "doc": "",
+     "statement": "lemma valLinearEquiv_symm_apply {d : ℕ} (f : Fin 1 ⊕ Fin d → ℝ) :\n    (valLinearEquiv d).symm f = ⟨f⟩",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 93,
      "doc": "",
      "statement": "instance {d} : FiniteDimensional ℝ (CoVector d)",
      "sorry": false
@@ -15210,23 +15478,15 @@
     {
      "name": "Lorentz.CoVector.equivEuclid",
      "kind": "def",
-     "line": 53,
+     "line": 97,
      "doc": "The equivalence between `CoVector d` and `EuclideanSpace ℝ (Fin 1 ⊕ Fin d)`.",
      "statement": "def equivEuclid (d : ℕ) :\n    CoVector d ≃ₗ[ℝ] EuclideanSpace ℝ (Fin 1 ⊕ Fin d)",
      "sorry": false
     },
     {
-     "name": "Lorentz.CoVector.eq_of_apply_eq",
-     "kind": "lemma",
-     "line": 58,
-     "doc": "",
-     "statement": "lemma eq_of_apply_eq {d : ℕ} {v w : CoVector d} (h : ∀ i, v i = w i) : v = w",
-     "sorry": false
-    },
-    {
      "name": "",
      "kind": "instance",
-     "line": 63,
+     "line": 101,
      "doc": "",
      "statement": "instance (d : ℕ) : Norm (CoVector d)",
      "sorry": false
@@ -15234,7 +15494,7 @@
     {
      "name": "Lorentz.CoVector.norm_eq_equivEuclid",
      "kind": "lemma",
-     "line": 66,
+     "line": 104,
      "doc": "",
      "statement": "lemma norm_eq_equivEuclid (d : ℕ) (v : CoVector d) :\n    ‖v‖ = ‖equivEuclid d v‖",
      "sorry": false
@@ -15242,7 +15502,7 @@
     {
      "name": "Lorentz.CoVector.isNormedAddCommGroup",
      "kind": "instance",
-     "line": 69,
+     "line": 107,
      "doc": "",
      "statement": "instance isNormedAddCommGroup (d : ℕ) : NormedAddCommGroup (CoVector d)",
      "sorry": false
@@ -15250,7 +15510,7 @@
     {
      "name": "Lorentz.CoVector.isNormedSpace",
      "kind": "instance",
-     "line": 84,
+     "line": 122,
      "doc": "",
      "statement": "instance isNormedSpace (d : ℕ) : NormedSpace ℝ (CoVector d)",
      "sorry": false
@@ -15258,7 +15518,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 91,
+     "line": 129,
      "doc": "",
      "statement": "instance (d : ℕ) : Inner ℝ (CoVector d)",
      "sorry": false
@@ -15266,7 +15526,7 @@
     {
      "name": "Lorentz.CoVector.inner_eq_equivEuclid",
      "kind": "lemma",
-     "line": 94,
+     "line": 132,
      "doc": "",
      "statement": "lemma inner_eq_equivEuclid (d : ℕ) (v w : CoVector d) :\n    ⟪v, w⟫_ℝ = ⟪equivEuclid d v, equivEuclid d w⟫_ℝ",
      "sorry": false
@@ -15274,7 +15534,7 @@
     {
      "name": "Lorentz.CoVector.innerProductSpace",
      "kind": "instance",
-     "line": 98,
+     "line": 136,
      "doc": "The Euclidean inner product structure on `CoVector`.",
      "statement": "instance innerProductSpace (d : ℕ) : InnerProductSpace ℝ (CoVector d)",
      "sorry": false
@@ -15282,23 +15542,15 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 113,
-     "doc": "The instance of a `ChartedSpace` on `Vector d`.",
+     "line": 151,
+     "doc": "The instance of a `ChartedSpace` on `CoVector d`.",
      "statement": "instance : ChartedSpace (CoVector d) (CoVector d)",
-     "sorry": false
-    },
-    {
-     "name": "",
-     "kind": "instance",
-     "line": 115,
-     "doc": "",
-     "statement": "instance {d} : CoeFun (CoVector d) (fun _ => Fin 1 ⊕ Fin d → ℝ)",
      "sorry": false
     },
     {
      "name": "Lorentz.CoVector.apply_smul",
      "kind": "lemma",
-     "line": 119,
+     "line": 154,
      "doc": "",
      "statement": "lemma apply_smul {d : ℕ} (c : ℝ) (v : CoVector d) (i : Fin 1 ⊕ Fin d) :\n    (c • v) i = c * v i",
      "sorry": false
@@ -15306,7 +15558,7 @@
     {
      "name": "Lorentz.CoVector.apply_add",
      "kind": "lemma",
-     "line": 123,
+     "line": 158,
      "doc": "",
      "statement": "lemma apply_add {d : ℕ} (v w : CoVector d) (i : Fin 1 ⊕ Fin d) :\n    (v + w) i = v i + w i",
      "sorry": false
@@ -15314,7 +15566,7 @@
     {
      "name": "Lorentz.CoVector.apply_sub",
      "kind": "lemma",
-     "line": 127,
+     "line": 162,
      "doc": "",
      "statement": "lemma apply_sub {d : ℕ} (v w : CoVector d) (i : Fin 1 ⊕ Fin d) :\n    (v - w) i = v i - w i",
      "sorry": false
@@ -15322,7 +15574,7 @@
     {
      "name": "Lorentz.CoVector.apply_sum",
      "kind": "lemma",
-     "line": 131,
+     "line": 166,
      "doc": "",
      "statement": "lemma apply_sum {d : ℕ} {ι : Type} [Fintype ι] (f : ι → CoVector d) (i : Fin 1 ⊕ Fin d) :\n    (∑ j, f j) i = ∑ j, f j i",
      "sorry": false
@@ -15330,7 +15582,7 @@
     {
      "name": "Lorentz.CoVector.neg_apply",
      "kind": "lemma",
-     "line": 135,
+     "line": 173,
      "doc": "",
      "statement": "lemma neg_apply {d : ℕ} (v : CoVector d) (i : Fin 1 ⊕ Fin d) :\n    (-v) i = - v i",
      "sorry": false
@@ -15338,7 +15590,7 @@
     {
      "name": "Lorentz.CoVector.zero_apply",
      "kind": "lemma",
-     "line": 139,
+     "line": 177,
      "doc": "",
      "statement": "lemma zero_apply {d : ℕ} (i : Fin 1 ⊕ Fin d) :\n    (0 : CoVector d) i = 0",
      "sorry": false
@@ -15346,15 +15598,15 @@
     {
      "name": "Lorentz.CoVector.basis",
      "kind": "def",
-     "line": 149,
-     "doc": "The basis on `Vector d` indexed by `Fin 1 ⊕ Fin d`.",
+     "line": 187,
+     "doc": "The basis on `CoVector d` indexed by `Fin 1 ⊕ Fin d`.",
      "statement": "def basis {d : ℕ} : Basis (Fin 1 ⊕ Fin d) ℝ (CoVector d)",
      "sorry": false
     },
     {
      "name": "Lorentz.CoVector.basis_apply",
      "kind": "lemma",
-     "line": 153,
+     "line": 191,
      "doc": "",
      "statement": "lemma basis_apply {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) :\n    basis μ ν = if μ = ν then 1 else 0",
      "sorry": false
@@ -15362,7 +15614,7 @@
     {
      "name": "Lorentz.CoVector.basis_repr_apply",
      "kind": "lemma",
-     "line": 160,
+     "line": 195,
      "doc": "",
      "statement": "lemma basis_repr_apply {d : ℕ} (p : CoVector d) (μ : Fin 1 ⊕ Fin d) :\n    basis.repr p μ = p μ",
      "sorry": false
@@ -15370,7 +15622,7 @@
     {
      "name": "Lorentz.CoVector.map_apply_eq_basis_mulVec",
      "kind": "lemma",
-     "line": 165,
+     "line": 199,
      "doc": "",
      "statement": "lemma map_apply_eq_basis_mulVec {d : ℕ} (f : CoVector d →ₗ[ℝ] CoVector d) (p : CoVector d) :\n    (f p) = (LinearMap.toMatrix basis basis) f *ᵥ p",
      "sorry": false
@@ -15406,7 +15658,7 @@
      "kind": "lemma",
      "line": 48,
      "doc": "",
-     "statement": "lemma rep_apply_eq_mulVec (d : ℕ) (Λ : LorentzGroup d) (v : CoVector d) :\n    rep Λ v = (LorentzGroup.transpose Λ⁻¹) *ᵥ v",
+     "statement": "lemma rep_apply_eq_mulVec (d : ℕ) (Λ : LorentzGroup d) (v : CoVector d) :\n    (rep Λ v).val = (LorentzGroup.transpose Λ⁻¹) *ᵥ v.val",
      "sorry": false
     },
     {
@@ -15452,7 +15704,7 @@
     {
      "name": "Lorentz.CoVector.rep_surjective",
      "kind": "lemma",
-     "line": 74,
+     "line": 72,
      "doc": "",
      "statement": "lemma rep_surjective (d : ℕ) (Λ : LorentzGroup d) : Function.Surjective (rep Λ)",
      "sorry": false
@@ -15460,7 +15712,7 @@
     {
      "name": "Lorentz.CoVector.rep_bijective",
      "kind": "lemma",
-     "line": 80,
+     "line": 75,
      "doc": "",
      "statement": "lemma rep_bijective (d : ℕ) (Λ : LorentzGroup d) : Function.Bijective (rep Λ)",
      "sorry": false
@@ -15512,7 +15764,7 @@
      "kind": "lemma",
      "line": 64,
      "doc": "",
-     "statement": "lemma toTensor_symm_apply {d : ℕ} (p : ℝT[d, .down]) :\n    (toTensor (self := tensorial)).symm p =\n    (Equiv.piCongrLeft' _ indexEquiv <|\n    Finsupp.equivFunOnFinite <|\n    (Tensor.basis (S := (realLorentzTensor d)) _).repr p)",
+     "statement": "lemma toTensor_symm_apply {d : ℕ} (p : ℝT[d, .down]) :\n    (toTensor (self := tensorial)).symm p =\n    ⟨Equiv.piCongrLeft' _ indexEquiv <|\n    Finsupp.equivFunOnFinite <|\n    (Tensor.basis (S := (realLorentzTensor d)) _).repr p⟩",
      "sorry": false
     },
     {
@@ -15576,7 +15828,7 @@
      "kind": "lemma",
      "line": 156,
      "doc": "",
-     "statement": "lemma smul_eq_mulVec {d} (Λ : LorentzGroup d) (p : CoVector d) :\n    Λ • p = (LorentzGroup.transpose Λ⁻¹).1 *ᵥ p",
+     "statement": "lemma smul_eq_mulVec {d} (Λ : LorentzGroup d) (p : CoVector d) :\n    Λ • p = ⟨(LorentzGroup.transpose Λ⁻¹).1 *ᵥ p.val⟩",
      "sorry": false
     },
     {
@@ -15598,7 +15850,7 @@
     {
      "name": "Lorentz.CoVector.smul_zero",
      "kind": "lemma",
-     "line": 172,
+     "line": 173,
      "doc": "",
      "statement": "lemma smul_zero {d : ℕ} (Λ : LorentzGroup d) :\n    Λ • (0 : CoVector d) = 0",
      "sorry": false
@@ -15606,7 +15858,7 @@
     {
      "name": "Lorentz.CoVector.smul_neg",
      "kind": "lemma",
-     "line": 176,
+     "line": 178,
      "doc": "",
      "statement": "lemma smul_neg {d : ℕ} (Λ : LorentzGroup d) (p : CoVector d) :\n    Λ • (-p) = - (Λ • p)",
      "sorry": false
@@ -15614,7 +15866,7 @@
     {
      "name": "Lorentz.CoVector.actionCLM",
      "kind": "def",
-     "line": 181,
+     "line": 184,
      "doc": "The Lorentz action on vectors as a continuous linear map.",
      "statement": "def actionCLM {d : ℕ} (Λ : LorentzGroup d) :\n    CoVector d →L[ℝ] CoVector d",
      "sorry": false
@@ -15622,7 +15874,7 @@
     {
      "name": "Lorentz.CoVector.actionCLM_apply",
      "kind": "lemma",
-     "line": 190,
+     "line": 193,
      "doc": "",
      "statement": "lemma actionCLM_apply {d : ℕ} (Λ : LorentzGroup d) (p : CoVector d) :\n    actionCLM Λ p = Λ • p",
      "sorry": false
@@ -15630,7 +15882,7 @@
     {
      "name": "Lorentz.CoVector.smul_basis",
      "kind": "lemma",
-     "line": 193,
+     "line": 196,
      "doc": "",
      "statement": "lemma smul_basis {d : ℕ} (Λ : LorentzGroup d) (μ : Fin 1 ⊕ Fin d) :\n    Λ • basis μ = ∑ ν, Λ⁻¹.1 μ ν • basis ν",
      "sorry": false
@@ -16104,21 +16356,21 @@
      "kind": "lemma",
      "line": 101,
      "doc": "",
-     "statement": "lemma Vector.contract_basis_right (φ : Vector d) (μ : Fin 1 ⊕ Fin d) :\n    Vector.contract (φ ⊗ₜ basis μ) = φ μ",
+     "statement": "lemma Vector.contract_basis_right (φ : Vector d) (μ : Fin 1 ⊕ Fin d) :\n    Vector.contract (φ ⊗ₜ CoVector.basis μ) = φ μ",
      "sorry": false
     },
     {
      "name": "Lorentz.CoVector.contract_basis_right",
      "kind": "lemma",
-     "line": 104,
+     "line": 105,
      "doc": "",
-     "statement": "lemma CoVector.contract_basis_right (ψ : CoVector d) (μ : Fin 1 ⊕ Fin d) :\n    CoVector.contract (ψ ⊗ₜ basis μ) = ψ μ",
+     "statement": "lemma CoVector.contract_basis_right (ψ : CoVector d) (μ : Fin 1 ⊕ Fin d) :\n    CoVector.contract (ψ ⊗ₜ Vector.basis μ) = ψ μ",
      "sorry": false
     },
     {
      "name": "Lorentz.Vector.contract_eq_coVector_contract",
      "kind": "lemma",
-     "line": 107,
+     "line": 109,
      "doc": "",
      "statement": "lemma Vector.contract_eq_coVector_contract (φ : Vector d) (ψ : CoVector d) :\n    Vector.contract (φ ⊗ₜ ψ) = CoVector.contract (ψ ⊗ₜ φ)",
      "sorry": false
@@ -16126,7 +16378,7 @@
     {
      "name": "Lorentz.Vector.contract_rep",
      "kind": "lemma",
-     "line": 111,
+     "line": 113,
      "doc": "",
      "statement": "lemma Vector.contract_rep (Λ : LorentzGroup d) (φ : Vector d) (ψ : CoVector d) :\n    Vector.contract ((Vector.rep Λ φ) ⊗ₜ (CoVector.rep Λ ψ)) = Vector.contract (φ ⊗ₜ ψ)",
      "sorry": false
@@ -16134,7 +16386,7 @@
     {
      "name": "Lorentz.CoVector.contract_rep",
      "kind": "lemma",
-     "line": 115,
+     "line": 117,
      "doc": "",
      "statement": "lemma CoVector.contract_rep (Λ : LorentzGroup d) (φ : CoVector d) (ψ : Vector d) :\n    CoVector.contract ((CoVector.rep Λ φ) ⊗ₜ (Vector.rep Λ ψ)) = CoVector.contract (φ ⊗ₜ ψ)",
      "sorry": false
@@ -16172,15 +16424,15 @@
      "text": "## C. Compatibility with permutations: `permT`\n\nWe first show that complexification is compatible with permutation of tensor\nslots. On colours this is encoded in the `IsReindexing` predicate, and on tensors\nby the operator `permT`."
     },
     {
-     "line": 459,
+     "line": 458,
      "text": "### D. Compatibility with tensor products: `prodT`"
     },
     {
-     "line": 547,
+     "line": 546,
      "text": "### E. Compatibility with contraction: `contrT`"
     },
     {
-     "line": 624,
+     "line": 623,
      "text": "### F. Compatibility with evaluation: `evalT`"
     }
    ],
@@ -16420,7 +16672,7 @@
     {
      "name": "realLorentzTensor.permT_toComplex",
      "kind": "lemma",
-     "line": 441,
+     "line": 440,
      "doc": "The map `toComplex` commutes with permT.",
      "statement": "lemma permT_toComplex {n m : ℕ}\n    {c : Fin n → realLorentzTensor.Color}\n    {c1 : Fin m → realLorentzTensor.Color}\n    {σ : Fin m → Fin n} (h : IsReindexing c c1 σ) (t : ℝT(3, c)) :\n    toComplex (permT (S := realLorentzTensor) σ h t)\n      =\n    permT (S := complexLorentzTensor) σ (isReindexing_colorToComplex (c := c) (c1 := c1) h)\n      (toComplex (c := c) t)",
      "sorry": false
@@ -16428,7 +16680,7 @@
     {
      "name": "realLorentzTensor.colorToComplex_append",
      "kind": "lemma",
-     "line": 467,
+     "line": 466,
      "doc": "`colorToComplex` commutes with `Fin.append` (as functions).",
      "statement": "lemma colorToComplex_append {n m : ℕ}\n    (c : Fin n → realLorentzTensor.Color) (c1 : Fin m → realLorentzTensor.Color) :\n    (colorToComplex ∘ Fin.append c c1) = Fin.append (colorToComplex ∘ c) (colorToComplex ∘ c1)",
      "sorry": false
@@ -16436,7 +16688,7 @@
     {
      "name": "realLorentzTensor.isReindexing_prodTColorToComplex",
      "kind": "lemma",
-     "line": 473,
+     "line": 472,
      "doc": "",
      "statement": "lemma isReindexing_prodTColorToComplex {n m : ℕ}\n    {c : Fin n → realLorentzTensor.Color} {c1 : Fin m → realLorentzTensor.Color} :\n    IsReindexing (Fin.append (colorToComplex ∘ c) (colorToComplex ∘ c1))\n      (colorToComplex ∘ Fin.append c c1)\n      (id : Fin (n + m) → Fin (n + m))",
      "sorry": false
@@ -16444,7 +16696,7 @@
     {
      "name": "realLorentzTensor.prodTColorToComplex",
      "kind": "def",
-     "line": 482,
+     "line": 481,
      "doc": "`prodT` on the complex side, with colors written as `colorToComplex ∘ Fin.append ...`.\nThis is `prodT` followed by a cast using `colorToComplex_append`.",
      "statement": "noncomputable def prodTColorToComplex {n m : ℕ}\n    {c : Fin n → realLorentzTensor.Color} {c1 : Fin m → realLorentzTensor.Color} :\n    ℂT(colorToComplex ∘ c) → ℂT(colorToComplex ∘ c1) → ℂT(colorToComplex ∘ Fin.append c c1)",
      "sorry": false
@@ -16452,7 +16704,7 @@
     {
      "name": "realLorentzTensor.complexify_prod",
      "kind": "lemma",
-     "line": 506,
+     "line": 505,
      "doc": "`complexify` commutes with `prod` of component indices.",
      "statement": "lemma complexify_prod {n m : ℕ}\n    {c : Fin n → realLorentzTensor.Color} {c1 : Fin m → realLorentzTensor.Color}\n    (b : ComponentIdx (S := realLorentzTensor) c)\n    (b1 : ComponentIdx (S := realLorentzTensor) c1) :\n    ComponentIdx.complexify (c := Fin.append c c1) (ComponentIdx.prod.symm (b, b1))\n      =\n    cast (congr_arg ComponentIdx (colorToComplex_append c c1).symm)\n      (ComponentIdx.prod.symm (ComponentIdx.complexify (c := c) b,\n        ComponentIdx.complexify (c := c1) b1))",
      "sorry": false
@@ -16460,7 +16712,7 @@
     {
      "name": "realLorentzTensor.prodT_toComplex",
      "kind": "lemma",
-     "line": 523,
+     "line": 522,
      "doc": "The map `toComplex` commutes with prodT.",
      "statement": "lemma prodT_toComplex {n m : ℕ}\n    {c : Fin n → realLorentzTensor.Color}\n    {c1 : Fin m → realLorentzTensor.Color}\n    (t : ℝT(3, c)) (t1 : ℝT(3, c1)) :\n    toComplex (c := Fin.append c c1) (prodT (S := realLorentzTensor) t t1)\n      =\n    prodTColorToComplex (c := c) (c1 := c1)\n      (toComplex (c := c) t) (toComplex (c := c1) t1)",
      "sorry": false
@@ -16468,7 +16720,7 @@
     {
      "name": "realLorentzTensor.tau_colorToComplex",
      "kind": "lemma",
-     "line": 555,
+     "line": 554,
      "doc": "`τ` commutes with `colorToComplex` on the Lorentz `up/down` colors.",
      "statement": "lemma tau_colorToComplex (x : realLorentzTensor.Color) :\n    (complexLorentzTensor).τ (colorToComplex x) = colorToComplex ((realLorentzTensor).τ x)",
      "sorry": false
@@ -16476,7 +16728,7 @@
     {
      "name": "realLorentzTensor.ComponentIdx.complexify_comp_succSuccAbove",
      "kind": "lemma",
-     "line": 564,
+     "line": 563,
      "doc": "`complexify` commutes with precomposition by `succSuccAbove`.\nWe use `fun k => b (Fin.succSuccAbove i j k)` and direct application\n`(ComponentIdx.complexify b) (Fin.succSuccAbove i j m)` rather than composition so that\ndependent `ComponentIdx` types unify correctly (avoiding `Function.comp` type mismatch).",
      "statement": "lemma ComponentIdx.complexify_comp_succSuccAbove\n    {n : ℕ} {c : Fin (n + 1 + 1) → realLorentzTensor.Color}\n    {i j : Fin (n + 1 + 1)} (b : ComponentIdx (S := realLorentzTensor) c) (m : Fin n) :\n    (ComponentIdx.complexify (c := c ∘ Fin.succSuccAbove i j)\n      (fun k => b (Fin.succSuccAbove i j k))) m =\n    (ComponentIdx.complexify (c := c) b) (Fin.succSuccAbove i j m)",
      "sorry": false
@@ -16484,7 +16736,7 @@
     {
      "name": "realLorentzTensor.toComplex_contrP_basisVector",
      "kind": "lemma",
-     "line": 574,
+     "line": 573,
      "doc": "For a real basis vector, `toComplex(contrP(basisVector c b))` equals\n`contrP(basisVector (colorToComplex ∘ c) (complexify b))` (complex species).",
      "statement": "lemma toComplex_contrP_basisVector {n : ℕ} {c : Fin (n + 1 + 1) → realLorentzTensor.Color}\n    {i j : Fin (n + 1 + 1)} (h : i ≠ j ∧ (realLorentzTensor).τ (c i) = c j)\n    (b : ComponentIdx (S := realLorentzTensor) c) :\n    toComplex (c := c ∘ Fin.succSuccAbove i j)\n      (Pure.contrP (S := realLorentzTensor) i j h (Pure.basisVector c b))\n      =\n    Pure.contrP (S := complexLorentzTensor) i j\n      (by\n        simpa [Function.comp_apply] using And.intro h.1\n          (by simpa [tau_colorToComplex] using congrArg colorToComplex h.2))\n      (Pure.basisVector (colorToComplex ∘ c) (ComponentIdx.complexify b))",
      "sorry": false
@@ -16492,7 +16744,7 @@
     {
      "name": "realLorentzTensor.contrT_toComplex",
      "kind": "lemma",
-     "line": 602,
+     "line": 601,
      "doc": "The map `toComplex` commutes with `contrT`.",
      "statement": "lemma contrT_toComplex {n : ℕ}\n    {c : Fin (n + 1 + 1) → realLorentzTensor.Color} {i j : Fin (n + 1 + 1)}\n    (h : i ≠ j ∧ (realLorentzTensor).τ (c i) = c j) (t : ℝT(3, c)) :\n    toComplex (c := c ∘ Fin.succSuccAbove i j) (contrT (S := realLorentzTensor) n i j h t)\n      =\n    contrT (S := complexLorentzTensor) n i j (by\n        simpa [Function.comp_apply] using\n          And.intro h.1 (by\n            simpa [tau_colorToComplex] using congrArg colorToComplex h.2))\n      (toComplex (c := c) t)",
      "sorry": false
@@ -16500,7 +16752,7 @@
     {
      "name": "realLorentzTensor.ComponentIdx.complexify_comp_succAbove",
      "kind": "lemma",
-     "line": 632,
+     "line": 631,
      "doc": "`complexify` commutes with precomposition by `succAbove`.",
      "statement": "lemma ComponentIdx.complexify_comp_succAbove\n    {n : ℕ} {c : Fin (n + 1) → realLorentzTensor.Color} (i : Fin (n + 1))\n    (b : ComponentIdx (S := realLorentzTensor) c) (m : Fin n) :\n    (ComponentIdx.complexify (c := c ∘ i.succAbove) (fun k => b (i.succAbove k))) m =\n    (ComponentIdx.complexify (c := c) b) (i.succAbove m)",
      "sorry": false
@@ -16508,7 +16760,7 @@
     {
      "name": "realLorentzTensor.evalIdxToComplex",
      "kind": "def",
-     "line": 640,
+     "line": 639,
      "doc": "Convert an evaluation index from the real basis index to the complex basis index.",
      "statement": "noncomputable def evalIdxToComplex {n : ℕ}\n    {c : Fin (n + 1) → realLorentzTensor.Color} (i : Fin (n + 1))\n    (b : Fin 1 ⊕ Fin 3) : complexLorentzTensor.basisIdx ((colorToComplex ∘ c) i)",
      "sorry": false
@@ -16516,7 +16768,7 @@
     {
      "name": "realLorentzTensor.evalTColorToComplex",
      "kind": "def",
-     "line": 647,
+     "line": 646,
      "doc": "`evalT` on the complex side, but with output colors as `colorToComplex ∘ (c ∘ i.succAbove)`.\nImplemented via `permT (σ := id) (by simp)` as a transport.",
      "statement": "noncomputable def evalTColorToComplex {n : ℕ}\n    {c : Fin (n + 1) → realLorentzTensor.Color} (i : Fin (n + 1))\n    (b : Fin 1 ⊕ Fin 3) :\n    ℂT(colorToComplex ∘ c) → ℂT(colorToComplex ∘ (c ∘ i.succAbove))",
      "sorry": false
@@ -16524,7 +16776,7 @@
     {
      "name": "realLorentzTensor.toComplex_evalP_basisVector",
      "kind": "lemma",
-     "line": 662,
+     "line": 661,
      "doc": "For a real basis vector, `toComplex(evalP(basisVector c b))` equals\n`evalP(basisVector (colorToComplex ∘ c) (complexify b))` (complex species).",
      "statement": "lemma toComplex_evalP_basisVector {n : ℕ} {c : Fin (n + 1) → realLorentzTensor.Color}\n    (i : Fin (n + 1)) (b : Fin 1 ⊕ Fin 3)\n    (b' : ComponentIdx (S := realLorentzTensor) c) :\n    toComplex (c := c ∘ i.succAbove)\n      (Pure.evalP (S := realLorentzTensor) i b (Pure.basisVector c b'))\n      =\n    permT (S := complexLorentzTensor) (σ := (id : Fin n → Fin n))\n      (by simp [Function.comp_apply])\n      (Pure.evalP (S := complexLorentzTensor) i (evalIdxToComplex (c := c) i b)\n        (Pure.basisVector (colorToComplex ∘ c) (ComponentIdx.complexify b')))",
      "sorry": false
@@ -16532,7 +16784,7 @@
     {
      "name": "realLorentzTensor.evalT_toComplex",
      "kind": "lemma",
-     "line": 693,
+     "line": 692,
      "doc": "The map `toComplex` commutes with `evalT`.",
      "statement": "lemma evalT_toComplex {n : ℕ}\n    {c : Fin (n + 1) → realLorentzTensor.Color}\n    (i : Fin (n + 1)) (b : Fin 1 ⊕ Fin 3) (t : ℝT(3, c)) :\n    toComplex (c := c ∘ i.succAbove)\n        ((TensorSpecies.Tensor.evalT (S := realLorentzTensor) (c := c) i b) t)\n      =\n    evalTColorToComplex (c := c) i b (toComplex (c := c) t)",
      "sorry": false
@@ -16689,60 +16941,72 @@
   {
    "file": "Physlib/Relativity/Tensors/RealTensor/Vector/Basic.lean",
    "module": "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
-   "title": "Lorentz Vectors",
-   "doc": "In this module we define Lorentz vectors as real Lorentz tensors with a single up index.\nWe create an API around Lorentz vectors to make working with them as easy as possible.",
+   "title": "Lorentz vectors",
+   "doc": "The real Lorentz vectors `v^μ` in `1 + d` dimensions, as a structure around their components.\n\n## i. Overview\n\n`Lorentz.Vector d` is a one-field structure around the components `Fin 1 ⊕ Fin d → ℝ` of a vector\nwith an upper index, so that a vector is not a covector (`Lorentz.CoVector d`). It is a real vector\nspace, a normed space and an inner product space through its components (A). Its standard basis\nis labelled by `Fin 1 ⊕ Fin d` (B). The spatial part and the time component are continuous linear\nmaps (C, D). The vector space is a smooth manifold (E). The inner product is the Euclidean one of\nthe components, not the Minkowski product (F).\n\n## ii. Key results\n\n- `Lorentz.Vector` : a real Lorentz vector, a structure around its components.\n- `Lorentz.Vector.basis` : the standard basis.\n- `Lorentz.Vector.spatialPart`, `Lorentz.Vector.timeComponent` : the spatial and time components.\n\n## iii. Table of contents\n\n- A. The vector space\n- B. The basis\n- C. The spatial part\n- D. The temporal component\n- E. Smoothness\n- F. The Euclidean inner product\n\n## iv. References\n\nThere are no known references for the material in this module.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 278,
-     "text": "## Basis"
+     "line": 58,
+     "text": "## A. The vector space"
     },
     {
-     "line": 327,
-     "text": "## C. The Spatial part"
+     "line": 318,
+     "text": "## B. The basis"
     },
     {
-     "line": 376,
-     "text": "## The Temporal component"
+     "line": 363,
+     "text": "## C. The spatial part"
     },
     {
-     "line": 428,
-     "text": "## Smoothness"
+     "line": 412,
+     "text": "## D. The temporal component"
     },
     {
-     "line": 438,
-     "text": "## Properties of the inner product (note not the Minkowski product)"
+     "line": 464,
+     "text": "## E. Smoothness"
+    },
+    {
+     "line": 474,
+     "text": "## F. The Euclidean inner product"
     }
    ],
    "declarations": [
     {
      "name": "Lorentz.Vector",
-     "kind": "def",
-     "line": 33,
+     "kind": "structure",
+     "line": 65,
      "doc": "Real contravariant Lorentz vector.",
-     "statement": "def Vector (d : ℕ := 3)",
+     "statement": "structure Vector (d : ℕ := 3) where\n  /-- The components of the vector. -/\n  val : Fin 1 ⊕ Fin d → ℝ",
      "sorry": false
     },
     {
      "name": "",
      "kind": "instance",
-     "line": 42,
+     "line": 71,
      "doc": "",
-     "statement": "instance {d} : AddCommMonoid (Vector d)",
+     "statement": "instance {d} : CoeFun (Vector d) (fun _ => Fin 1 ⊕ Fin d → ℝ)",
      "sorry": false
     },
     {
-     "name": "",
-     "kind": "instance",
-     "line": 45,
+     "name": "Lorentz.Vector.eq_of_apply_eq",
+     "kind": "lemma",
+     "line": 75,
      "doc": "",
-     "statement": "instance {d} : Module ℝ (Vector d)",
+     "statement": "lemma eq_of_apply_eq {d : ℕ} {v w : Vector d} (h : ∀ i, v i = w i) : v = w",
+     "sorry": false
+    },
+    {
+     "name": "Lorentz.Vector.valEquiv",
+     "kind": "def",
+     "line": 79,
+     "doc": "The equivalence between `Vector d` and its components `Fin 1 ⊕ Fin d → ℝ`.",
+     "statement": "def valEquiv (d : ℕ) : Vector d ≃ (Fin 1 ⊕ Fin d → ℝ)",
      "sorry": false
     },
     {
      "name": "",
      "kind": "instance",
-     "line": 48,
+     "line": 85,
      "doc": "",
      "statement": "instance {d} : AddCommGroup (Vector d)",
      "sorry": false
@@ -16750,7 +17014,39 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 51,
+     "line": 87,
+     "doc": "",
+     "statement": "instance {d} : Module ℝ (Vector d)",
+     "sorry": false
+    },
+    {
+     "name": "Lorentz.Vector.valLinearEquiv",
+     "kind": "def",
+     "line": 90,
+     "doc": "The linear equivalence between `Vector d` and its components `Fin 1 ⊕ Fin d → ℝ`.",
+     "statement": "def valLinearEquiv (d : ℕ) : Vector d ≃ₗ[ℝ] (Fin 1 ⊕ Fin d → ℝ)",
+     "sorry": false
+    },
+    {
+     "name": "Lorentz.Vector.valLinearEquiv_apply",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "",
+     "statement": "lemma valLinearEquiv_apply {d : ℕ} (v : Vector d) : valLinearEquiv d v = v.val",
+     "sorry": false
+    },
+    {
+     "name": "Lorentz.Vector.valLinearEquiv_symm_apply",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "",
+     "statement": "lemma valLinearEquiv_symm_apply {d : ℕ} (f : Fin 1 ⊕ Fin d → ℝ) :\n    (valLinearEquiv d).symm f = ⟨f⟩",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 100,
      "doc": "",
      "statement": "instance {d} : FiniteDimensional ℝ (Vector d)",
      "sorry": false
@@ -16758,7 +17054,7 @@
     {
      "name": "Lorentz.Vector.equivEuclid",
      "kind": "def",
-     "line": 55,
+     "line": 104,
      "doc": "The equivalence between `Vector d` and `EuclideanSpace ℝ (Fin 1 ⊕ Fin d)`.",
      "statement": "def equivEuclid (d : ℕ) :\n    Vector d ≃ₗ[ℝ] EuclideanSpace ℝ (Fin 1 ⊕ Fin d)",
      "sorry": false
@@ -16766,23 +17062,15 @@
     {
      "name": "Lorentz.Vector.equivEuclid_apply",
      "kind": "lemma",
-     "line": 60,
+     "line": 109,
      "doc": "",
      "statement": "lemma equivEuclid_apply (d : ℕ) (v : Vector d) (i : Fin 1 ⊕ Fin d) :\n    equivEuclid d v i = v i",
      "sorry": false
     },
     {
-     "name": "Lorentz.Vector.eq_of_apply_eq",
-     "kind": "lemma",
-     "line": 64,
-     "doc": "",
-     "statement": "lemma eq_of_apply_eq {d : ℕ} {v w : Vector d} (h : ∀ i, v i = w i) : v = w",
-     "sorry": false
-    },
-    {
      "name": "",
      "kind": "instance",
-     "line": 69,
+     "line": 112,
      "doc": "",
      "statement": "instance (d : ℕ) : Norm (Vector d)",
      "sorry": false
@@ -16790,7 +17078,7 @@
     {
      "name": "Lorentz.Vector.norm_eq_equivEuclid",
      "kind": "lemma",
-     "line": 72,
+     "line": 115,
      "doc": "",
      "statement": "lemma norm_eq_equivEuclid (d : ℕ) (v : Vector d) :\n    ‖v‖ = ‖equivEuclid d v‖",
      "sorry": false
@@ -16798,7 +17086,7 @@
     {
      "name": "Lorentz.Vector.abs_component_le_norm",
      "kind": "lemma",
-     "line": 76,
+     "line": 119,
      "doc": "",
      "statement": "lemma abs_component_le_norm {d : ℕ} (v : Vector d) (i : Fin 1 ⊕ Fin d) :\n    |v i| ≤ ‖v‖",
      "sorry": false
@@ -16806,7 +17094,7 @@
     {
      "name": "Lorentz.Vector.isNormedAddCommGroup",
      "kind": "instance",
-     "line": 84,
+     "line": 127,
      "doc": "",
      "statement": "instance isNormedAddCommGroup (d : ℕ) : NormedAddCommGroup (Vector d)",
      "sorry": false
@@ -16814,7 +17102,7 @@
     {
      "name": "Lorentz.Vector.isNormedSpace",
      "kind": "instance",
-     "line": 98,
+     "line": 141,
      "doc": "",
      "statement": "instance isNormedSpace (d : ℕ) : NormedSpace ℝ (Vector d)",
      "sorry": false
@@ -16822,7 +17110,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 104,
+     "line": 147,
      "doc": "",
      "statement": "instance (d : ℕ) : Inner ℝ (Vector d)",
      "sorry": false
@@ -16830,7 +17118,7 @@
     {
      "name": "Lorentz.Vector.inner_eq_equivEuclid",
      "kind": "lemma",
-     "line": 107,
+     "line": 150,
      "doc": "",
      "statement": "lemma inner_eq_equivEuclid (d : ℕ) (v w : Vector d) :\n    ⟪v, w⟫_ℝ = ⟪equivEuclid d v, equivEuclid d w⟫_ℝ",
      "sorry": false
@@ -16838,7 +17126,7 @@
     {
      "name": "Lorentz.Vector.innerProductSpace",
      "kind": "instance",
-     "line": 111,
+     "line": 154,
      "doc": "The Euclidean inner product structure on `CoVector`.",
      "statement": "instance innerProductSpace (d : ℕ) : InnerProductSpace ℝ (Vector d)",
      "sorry": false
@@ -16846,7 +17134,7 @@
     {
      "name": "Lorentz.Vector.inner_eq_sum",
      "kind": "lemma",
-     "line": 126,
+     "line": 169,
      "doc": "The inner product on `Vector d` as a sum over components.",
      "statement": "lemma inner_eq_sum {d : ℕ} (v w : Vector d) : ⟪v, w⟫_ℝ = ∑ μ, v μ * w μ",
      "sorry": false
@@ -16854,23 +17142,15 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 131,
+     "line": 174,
      "doc": "The instance of a `ChartedSpace` on `Vector d`.",
      "statement": "instance : ChartedSpace (Vector d) (Vector d)",
      "sorry": false
     },
     {
-     "name": "",
-     "kind": "instance",
-     "line": 133,
-     "doc": "",
-     "statement": "instance {d} : CoeFun (Vector d) (fun _ => Fin 1 ⊕ Fin d → ℝ)",
-     "sorry": false
-    },
-    {
      "name": "Lorentz.Vector.ext_of_apply",
      "kind": "lemma",
-     "line": 136,
+     "line": 176,
      "doc": "",
      "statement": "lemma ext_of_apply {d} {v w : Vector d} (h : ∀ i, v i = w i) : v = w",
      "sorry": false
@@ -16878,7 +17158,7 @@
     {
      "name": "Lorentz.Vector.apply_smul",
      "kind": "lemma",
-     "line": 142,
+     "line": 182,
      "doc": "",
      "statement": "lemma apply_smul {d : ℕ} (c : ℝ) (v : Vector d) (i : Fin 1 ⊕ Fin d) :\n    (c • v) i = c * v i",
      "sorry": false
@@ -16886,7 +17166,7 @@
     {
      "name": "Lorentz.Vector.apply_add",
      "kind": "lemma",
-     "line": 146,
+     "line": 186,
      "doc": "",
      "statement": "lemma apply_add {d : ℕ} (v w : Vector d) (i : Fin 1 ⊕ Fin d) :\n    (v + w) i = v i + w i",
      "sorry": false
@@ -16894,7 +17174,7 @@
     {
      "name": "Lorentz.Vector.apply_sub",
      "kind": "lemma",
-     "line": 150,
+     "line": 190,
      "doc": "",
      "statement": "lemma apply_sub {d : ℕ} (v w : Vector d) (i : Fin 1 ⊕ Fin d) :\n    (v - w) i = v i - w i",
      "sorry": false
@@ -16902,7 +17182,7 @@
     {
      "name": "Lorentz.Vector.apply_sum",
      "kind": "lemma",
-     "line": 153,
+     "line": 193,
      "doc": "",
      "statement": "lemma apply_sum {d : ℕ} {ι : Type} [Fintype ι] (f : ι → Vector d) (i : Fin 1 ⊕ Fin d) :\n    (∑ j, f j) i = ∑ j, f j i",
      "sorry": false
@@ -16910,7 +17190,7 @@
     {
      "name": "Lorentz.Vector.neg_apply",
      "kind": "lemma",
-     "line": 173,
+     "line": 213,
      "doc": "",
      "statement": "lemma neg_apply {d : ℕ} (v : Vector d) (i : Fin 1 ⊕ Fin d) :\n    (-v) i = - v i",
      "sorry": false
@@ -16918,7 +17198,7 @@
     {
      "name": "Lorentz.Vector.zero_apply",
      "kind": "lemma",
-     "line": 177,
+     "line": 217,
      "doc": "",
      "statement": "lemma zero_apply {d : ℕ} (i : Fin 1 ⊕ Fin d) :\n    (0 : Vector d) i = 0",
      "sorry": false
@@ -16926,7 +17206,7 @@
     {
      "name": "Lorentz.Vector.coordCLM",
      "kind": "def",
-     "line": 181,
+     "line": 221,
      "doc": "The continuous linear map from a Lorentz vector to one of its coordinates.",
      "statement": "def coordCLM {d : ℕ} (i : Fin 1 ⊕ Fin d) : Vector d →L[ℝ] ℝ",
      "sorry": false
@@ -16934,7 +17214,7 @@
     {
      "name": "Lorentz.Vector.coordCLM_apply",
      "kind": "lemma",
-     "line": 186,
+     "line": 226,
      "doc": "",
      "statement": "lemma coordCLM_apply {d : ℕ} (i : Fin 1 ⊕ Fin d) (v : Vector d) :\n    coordCLM i v = v i",
      "sorry": false
@@ -16942,7 +17222,7 @@
     {
      "name": "Lorentz.Vector.coord_continuous",
      "kind": "lemma",
-     "line": 190,
+     "line": 230,
      "doc": "",
      "statement": "lemma coord_continuous {d : ℕ} (i : Fin 1 ⊕ Fin d) :\n    Continuous (fun v : Vector d => v i)",
      "sorry": false
@@ -16950,7 +17230,7 @@
     {
      "name": "Lorentz.Vector.coord_contDiff",
      "kind": "lemma",
-     "line": 195,
+     "line": 235,
      "doc": "",
      "statement": "lemma coord_contDiff {n} {d : ℕ} (i : Fin 1 ⊕ Fin d) :\n    ContDiff ℝ n (fun v : Vector d => v i)",
      "sorry": false
@@ -16958,7 +17238,7 @@
     {
      "name": "Lorentz.Vector.coord_differentiable",
      "kind": "lemma",
-     "line": 200,
+     "line": 240,
      "doc": "",
      "statement": "lemma coord_differentiable {d : ℕ} (i : Fin 1 ⊕ Fin d) :\n    Differentiable ℝ (fun v : Vector d => v i)",
      "sorry": false
@@ -16966,7 +17246,7 @@
     {
      "name": "Lorentz.Vector.coord_differentiableAt",
      "kind": "lemma",
-     "line": 205,
+     "line": 245,
      "doc": "",
      "statement": "lemma coord_differentiableAt {d : ℕ} (i : Fin 1 ⊕ Fin d) (v : Vector d) :\n    DifferentiableAt ℝ (fun v : Vector d => v i) v",
      "sorry": false
@@ -16974,7 +17254,7 @@
     {
      "name": "Lorentz.Vector.euclidCLE",
      "kind": "def",
-     "line": 210,
+     "line": 250,
      "doc": "The continuous linear equivalence between `Vector d` and Euclidean space.",
      "statement": "def euclidCLE (d : ℕ) : Vector d ≃L[ℝ] EuclideanSpace ℝ (Fin 1 ⊕ Fin d)",
      "sorry": false
@@ -16982,7 +17262,7 @@
     {
      "name": "Lorentz.Vector.equivPi",
      "kind": "def",
-     "line": 214,
+     "line": 254,
      "doc": "The continuous linear equivalence between `Vector d` and the corresponding `Pi` type.",
      "statement": "def equivPi (d : ℕ) :\n    Vector d ≃L[ℝ] Π (_ : Fin 1 ⊕ Fin d), ℝ",
      "sorry": false
@@ -16990,7 +17270,7 @@
     {
      "name": "Lorentz.Vector.equivPi_apply",
      "kind": "lemma",
-     "line": 219,
+     "line": 259,
      "doc": "",
      "statement": "lemma equivPi_apply {d : ℕ} (v : Vector d) (i : Fin 1 ⊕ Fin d) :\n    equivPi d v i = v i",
      "sorry": false
@@ -16998,7 +17278,7 @@
     {
      "name": "Lorentz.Vector.continuous_of_apply",
      "kind": "lemma",
-     "line": 223,
+     "line": 263,
      "doc": "",
      "statement": "lemma continuous_of_apply {d : ℕ} {α : Type*} [TopologicalSpace α]\n    (f : α → Vector d)\n    (h : ∀ i : Fin 1 ⊕ Fin d, Continuous (fun x => f x i)) :\n    Continuous f",
      "sorry": false
@@ -17006,7 +17286,7 @@
     {
      "name": "Lorentz.Vector.differentiable_apply",
      "kind": "lemma",
-     "line": 233,
+     "line": 273,
      "doc": "",
      "statement": "lemma differentiable_apply {d : ℕ} {α : Type*} [NormedAddCommGroup α] [NormedSpace ℝ α]\n    (f : α → Vector d) :\n    (∀ i : Fin 1 ⊕ Fin d, Differentiable ℝ (fun x => f x i)) ↔ Differentiable ℝ f",
      "sorry": false
@@ -17014,7 +17294,7 @@
     {
      "name": "Lorentz.Vector.contDiff_apply",
      "kind": "lemma",
-     "line": 246,
+     "line": 286,
      "doc": "",
      "statement": "lemma contDiff_apply {n : WithTop ℕ∞} {d : ℕ} {α : Type*}\n    [NormedAddCommGroup α] [NormedSpace ℝ α]\n    (f : α → Vector d) :\n    (∀ i : Fin 1 ⊕ Fin d, ContDiff ℝ n (fun x => f x i)) ↔ ContDiff ℝ n f",
      "sorry": false
@@ -17022,7 +17302,7 @@
     {
      "name": "Lorentz.Vector.fderiv_apply",
      "kind": "lemma",
-     "line": 262,
+     "line": 302,
      "doc": "",
      "statement": "lemma fderiv_apply {d : ℕ} {α : Type*}\n    [NormedAddCommGroup α] [NormedSpace ℝ α]\n    (f : α → Vector d) (h : Differentiable ℝ f)\n    (x : α) (dt : α) (ν : Fin 1 ⊕ Fin d) :\n    fderiv ℝ f x dt ν = fderiv ℝ (fun y => f y ν) x dt",
      "sorry": false
@@ -17030,7 +17310,7 @@
     {
      "name": "Lorentz.Vector.fderiv_coord",
      "kind": "lemma",
-     "line": 273,
+     "line": 313,
      "doc": "",
      "statement": "lemma fderiv_coord {d : ℕ} (μ : Fin 1 ⊕ Fin d) (x : Vector d) :\n    fderiv ℝ (fun v : Vector d => v μ) x = coordCLM μ",
      "sorry": false
@@ -17038,7 +17318,7 @@
     {
      "name": "Lorentz.Vector.basis",
      "kind": "def",
-     "line": 285,
+     "line": 325,
      "doc": "The basis on `Vector d` indexed by `Fin 1 ⊕ Fin d`.",
      "statement": "def basis {d : ℕ} : Basis (Fin 1 ⊕ Fin d) ℝ (Vector d)",
      "sorry": false
@@ -17046,7 +17326,7 @@
     {
      "name": "Lorentz.Vector.basis_apply",
      "kind": "lemma",
-     "line": 289,
+     "line": 329,
      "doc": "",
      "statement": "lemma basis_apply {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) :\n    basis μ ν = if μ = ν then 1 else 0",
      "sorry": false
@@ -17054,7 +17334,7 @@
     {
      "name": "Lorentz.Vector.basis_repr_apply",
      "kind": "lemma",
-     "line": 296,
+     "line": 333,
      "doc": "",
      "statement": "lemma basis_repr_apply {d : ℕ} (p : Vector d) (μ : Fin 1 ⊕ Fin d) :\n    basis.repr p μ = p μ",
      "sorry": false
@@ -17062,7 +17342,7 @@
     {
      "name": "Lorentz.Vector.map_apply_eq_basis_mulVec",
      "kind": "lemma",
-     "line": 301,
+     "line": 337,
      "doc": "",
      "statement": "lemma map_apply_eq_basis_mulVec {d : ℕ} (f : Vector d →ₗ[ℝ] Vector d) (p : Vector d) :\n    (f p) = (LinearMap.toMatrix basis basis) f *ᵥ p",
      "sorry": false
@@ -17070,7 +17350,7 @@
     {
      "name": "Lorentz.Vector.sum_basis_eq_zero_iff",
      "kind": "lemma",
-     "line": 305,
+     "line": 341,
      "doc": "",
      "statement": "lemma sum_basis_eq_zero_iff {d : ℕ} (f : Fin 1 ⊕ Fin d → ℝ) :\n    (∑ μ, f μ • basis μ) = 0 ↔ ∀ μ, f μ = 0",
      "sorry": false
@@ -17078,7 +17358,7 @@
     {
      "name": "Lorentz.Vector.sum_inl_inr_basis_eq_zero_iff",
      "kind": "lemma",
-     "line": 315,
+     "line": 351,
      "doc": "",
      "statement": "lemma sum_inl_inr_basis_eq_zero_iff {d : ℕ} (f₀ : ℝ) (f : Fin d → ℝ) :\n    f₀ • basis (Sum.inl 0) + (∑ i, f i • basis (Sum.inr i)) = 0 ↔\n    f₀ = 0 ∧ ∀ i, f i = 0",
      "sorry": false
@@ -17086,7 +17366,7 @@
     {
      "name": "Lorentz.Vector.spatialPart",
      "kind": "abbrev",
-     "line": 335,
+     "line": 371,
      "doc": "Extract spatial components from a Lorentz vector,\nreturning them as a vector in Euclidean space.",
      "statement": "abbrev spatialPart {d : ℕ} (v : Vector d) : EuclideanSpace ℝ (Fin d)",
      "sorry": false
@@ -17094,7 +17374,7 @@
     {
      "name": "Lorentz.Vector.spatialPart_apply_eq_toCoord",
      "kind": "lemma",
-     "line": 338,
+     "line": 374,
      "doc": "",
      "statement": "lemma spatialPart_apply_eq_toCoord {d : ℕ} (v : Vector d) (i : Fin d) :\n    spatialPart v i = v (Sum.inr i)",
      "sorry": false
@@ -17102,7 +17382,7 @@
     {
      "name": "Lorentz.Vector.spatialPart_basis_sum_inr",
      "kind": "lemma",
-     "line": 341,
+     "line": 377,
      "doc": "",
      "statement": "lemma spatialPart_basis_sum_inr {d : ℕ} (i : Fin d) (j : Fin d) :\n    spatialPart (basis (Sum.inr i)) j =\n      (Finsupp.single (Sum.inr i : Fin 1 ⊕ Fin d) 1) (Sum.inr j)",
      "sorry": false
@@ -17110,7 +17390,7 @@
     {
      "name": "Lorentz.Vector.spatialPart_basis_sum_inl",
      "kind": "lemma",
-     "line": 348,
+     "line": 384,
      "doc": "",
      "statement": "lemma spatialPart_basis_sum_inl {d : ℕ} (i : Fin d) :\n    spatialPart (basis (Sum.inl 0)) i = 0",
      "sorry": false
@@ -17118,7 +17398,7 @@
     {
      "name": "Lorentz.Vector.spatialCLM",
      "kind": "def",
-     "line": 352,
+     "line": 388,
      "doc": "The spatial part of a Lorentz vector as a continuous linear map.",
      "statement": "def spatialCLM (d : ℕ) : Vector d →L[ℝ] EuclideanSpace ℝ (Fin d)",
      "sorry": false
@@ -17126,7 +17406,7 @@
     {
      "name": "Lorentz.Vector.spatialCLM_apply_eq_spatialPart",
      "kind": "lemma",
-     "line": 358,
+     "line": 394,
      "doc": "",
      "statement": "lemma spatialCLM_apply_eq_spatialPart {d : ℕ} (v : Vector d) (i : Fin d) :\n    spatialCLM d v i = spatialPart v i",
      "sorry": false
@@ -17134,7 +17414,7 @@
     {
      "name": "Lorentz.Vector.spatialCLM_basis_sum_inl",
      "kind": "lemma",
-     "line": 362,
+     "line": 398,
      "doc": "",
      "statement": "lemma spatialCLM_basis_sum_inl {d : ℕ} :\n    spatialCLM d (basis (Sum.inl 0)) = 0",
      "sorry": false
@@ -17142,7 +17422,7 @@
     {
      "name": "Lorentz.Vector.spatialCLM_basis_sum_inr",
      "kind": "lemma",
-     "line": 368,
+     "line": 404,
      "doc": "",
      "statement": "lemma spatialCLM_basis_sum_inr {d : ℕ} (i : Fin d) :\n    spatialCLM d (basis (Sum.inr i)) = EuclideanSpace.basisFun (Fin d) ℝ i",
      "sorry": false
@@ -17150,7 +17430,7 @@
     {
      "name": "Lorentz.Vector.timeComponent",
      "kind": "abbrev",
-     "line": 383,
+     "line": 419,
      "doc": "Extract time component from a Lorentz vector",
      "statement": "abbrev timeComponent {d : ℕ} (v : Vector d) : ℝ",
      "sorry": false
@@ -17158,7 +17438,7 @@
     {
      "name": "Lorentz.Vector.timeComponent_basis_sum_inr",
      "kind": "lemma",
-     "line": 386,
+     "line": 422,
      "doc": "",
      "statement": "lemma timeComponent_basis_sum_inr {d : ℕ} (i : Fin d) :\n    timeComponent (basis (Sum.inr i)) = 0",
      "sorry": false
@@ -17166,7 +17446,7 @@
     {
      "name": "Lorentz.Vector.timeComponent_basis_sum_inl",
      "kind": "lemma",
-     "line": 389,
+     "line": 425,
      "doc": "",
      "statement": "lemma timeComponent_basis_sum_inl {d : ℕ} :\n    timeComponent (d := d) (basis (Sum.inl 0)) = 1",
      "sorry": false
@@ -17174,7 +17454,7 @@
     {
      "name": "Lorentz.Vector.temporalCLM",
      "kind": "def",
-     "line": 393,
+     "line": 429,
      "doc": "The temporal part of a Lorentz vector as a continuous linear map.",
      "statement": "def temporalCLM (d : ℕ) : Vector d →L[ℝ] ℝ",
      "sorry": false
@@ -17182,7 +17462,7 @@
     {
      "name": "Lorentz.Vector.temporalCLM_apply_eq_timeComponent",
      "kind": "lemma",
-     "line": 399,
+     "line": 435,
      "doc": "",
      "statement": "lemma temporalCLM_apply_eq_timeComponent {d : ℕ} (v : Vector d) :\n    temporalCLM d v = timeComponent v",
      "sorry": false
@@ -17190,7 +17470,7 @@
     {
      "name": "Lorentz.Vector.temporalCLM_basis_sum_inr",
      "kind": "lemma",
-     "line": 403,
+     "line": 439,
      "doc": "",
      "statement": "lemma temporalCLM_basis_sum_inr {d : ℕ} (i : Fin d) :\n    temporalCLM d (basis (Sum.inr i)) = 0",
      "sorry": false
@@ -17198,7 +17478,7 @@
     {
      "name": "Lorentz.Vector.temporalCLM_basis_sum_inl",
      "kind": "lemma",
-     "line": 408,
+     "line": 444,
      "doc": "",
      "statement": "lemma temporalCLM_basis_sum_inl {d : ℕ} :\n    temporalCLM d (basis (Sum.inl 0)) = 1",
      "sorry": false
@@ -17206,7 +17486,7 @@
     {
      "name": "Lorentz.Vector.ofTemporalComponent",
      "kind": "def",
-     "line": 414,
+     "line": 450,
      "doc": "The continuous linear map corresponding to the creation of a\nLorentz Vector with only a non-zero temporal component.",
      "statement": "def ofTemporalComponent {d : ℕ} : ℝ →L[ℝ] Vector d",
      "sorry": false
@@ -17214,7 +17494,7 @@
     {
      "name": "Lorentz.Vector.ofSpatialComponent",
      "kind": "def",
-     "line": 421,
+     "line": 457,
      "doc": "The continuous linear map corresponding to the creation of a\nLorentz Vector with only non-zero spatial components.",
      "statement": "def ofSpatialComponent {d : ℕ} : EuclideanSpace ℝ (Fin d) →L[ℝ] Vector d",
      "sorry": false
@@ -17222,7 +17502,7 @@
     {
      "name": "Lorentz.Vector.asSmoothManifold",
      "kind": "def",
-     "line": 436,
+     "line": 472,
      "doc": "The structure of a smooth manifold on Vector .",
      "statement": "def asSmoothManifold (d : ℕ) : ModelWithCorners ℝ (Vector d) (Vector d)",
      "sorry": false
@@ -17230,7 +17510,7 @@
     {
      "name": "Lorentz.Vector.basis_inner",
      "kind": "lemma",
-     "line": 445,
+     "line": 481,
      "doc": "",
      "statement": "lemma basis_inner {d : ℕ} (μ : Fin 1 ⊕ Fin d) (p : Lorentz.Vector d) :\n    ⟪Lorentz.Vector.basis μ, p⟫_ℝ = p μ",
      "sorry": false
@@ -17238,7 +17518,7 @@
     {
      "name": "Lorentz.Vector.inner_basis",
      "kind": "lemma",
-     "line": 449,
+     "line": 485,
      "doc": "",
      "statement": "lemma inner_basis {d : ℕ} (p : Lorentz.Vector d) (μ : Fin 1 ⊕ Fin d) :\n    ⟪p, Lorentz.Vector.basis μ⟫_ℝ = p μ",
      "sorry": false
@@ -17246,7 +17526,7 @@
     {
      "name": "Lorentz.Vector.eq_zero_of_timeComponent_of_spatialPart",
      "kind": "lemma",
-     "line": 454,
+     "line": 490,
      "doc": "A vector with zero time component and zero spatial part is zero.",
      "statement": "lemma eq_zero_of_timeComponent_of_spatialPart {d : ℕ} {u : Vector d} (h0 : u.timeComponent = 0)\n    (hs : u.spatialPart = 0) : u = 0",
      "sorry": false
@@ -17254,7 +17534,7 @@
     {
      "name": "Lorentz.Vector.apply_inr_eq_zero_of_norm_spatialPart",
      "kind": "lemma",
-     "line": 464,
+     "line": 500,
      "doc": "The spatial components of a vector whose spatial part has zero norm vanish.",
      "statement": "lemma apply_inr_eq_zero_of_norm_spatialPart {d : ℕ} {u : Vector d} (h : ‖u.spatialPart‖ = 0)\n    (i : Fin d) : u (Sum.inr i) = 0",
      "sorry": false
@@ -18614,7 +18894,7 @@
      "kind": "lemma",
      "line": 45,
      "doc": "",
-     "statement": "lemma rep_apply_eq_mulVec (d : ℕ) (Λ : LorentzGroup d) (v : Vector d) :\n    rep Λ v = Λ *ᵥ v",
+     "statement": "lemma rep_apply_eq_mulVec (d : ℕ) (Λ : LorentzGroup d) (v : Vector d) :\n    (rep Λ v).val = Λ *ᵥ v.val",
      "sorry": false
     },
     {
@@ -18710,7 +18990,7 @@
      "text": "## The action of the Lorentz group"
     },
     {
-     "line": 220,
+     "line": 223,
      "text": "## B. The continuous action of the Lorentz group"
     }
    ],
@@ -18736,7 +19016,7 @@
      "kind": "lemma",
      "line": 65,
      "doc": "",
-     "statement": "lemma toTensor_symm_apply {d : ℕ} (p : ℝT[d, .up]) :\n    (toTensor (self := tensorial)).symm p =\n    (Equiv.piCongrLeft' _ indexEquiv <|\n    Finsupp.equivFunOnFinite <|\n    (Tensor.basis (S := (realLorentzTensor d)) _).repr p)",
+     "statement": "lemma toTensor_symm_apply {d : ℕ} (p : ℝT[d, .up]) :\n    (toTensor (self := tensorial)).symm p =\n    ⟨Equiv.piCongrLeft' _ indexEquiv <|\n    Finsupp.equivFunOnFinite <|\n    (Tensor.basis (S := (realLorentzTensor d)) _).repr p⟩",
      "sorry": false
     },
     {
@@ -18816,7 +19096,7 @@
      "kind": "lemma",
      "line": 186,
      "doc": "",
-     "statement": "lemma smul_eq_mulVec {d} (Λ : LorentzGroup d) (p : Vector d) :\n    Λ • p = Λ.1 *ᵥ p",
+     "statement": "lemma smul_eq_mulVec {d} (Λ : LorentzGroup d) (p : Vector d) :\n    Λ • p = ⟨Λ.1 *ᵥ p.val⟩",
      "sorry": false
     },
     {
@@ -18838,7 +19118,7 @@
     {
      "name": "Lorentz.Vector.smul_zero",
      "kind": "lemma",
-     "line": 201,
+     "line": 202,
      "doc": "",
      "statement": "lemma smul_zero {d : ℕ} (Λ : LorentzGroup d) :\n    Λ • (0 : Vector d) = 0",
      "sorry": false
@@ -18846,7 +19126,7 @@
     {
      "name": "Lorentz.Vector.smul_neg",
      "kind": "lemma",
-     "line": 205,
+     "line": 207,
      "doc": "",
      "statement": "lemma smul_neg {d : ℕ} (Λ : LorentzGroup d) (p : Vector d) :\n    Λ • (-p) = - (Λ • p)",
      "sorry": false
@@ -18854,7 +19134,7 @@
     {
      "name": "Lorentz.Vector.neg_smul",
      "kind": "lemma",
-     "line": 209,
+     "line": 212,
      "doc": "",
      "statement": "lemma neg_smul {d} (Λ : LorentzGroup d) (p : Vector d) :\n    (-Λ) • p = - (Λ • p)",
      "sorry": false
@@ -18862,7 +19142,7 @@
     {
      "name": "LorentzGroup.eq_of_action_vector_eq",
      "kind": "lemma",
-     "line": 214,
+     "line": 217,
      "doc": "",
      "statement": "lemma _root_.LorentzGroup.eq_of_action_vector_eq {d : ℕ}\n    {Λ Λ' : LorentzGroup d} (h : ∀ p : Vector d, Λ • p = Λ' • p) :\n    Λ = Λ'",
      "sorry": false
@@ -18870,7 +19150,7 @@
     {
      "name": "Lorentz.Vector.actionCLM",
      "kind": "def",
-     "line": 227,
+     "line": 230,
      "doc": "The Lorentz action on vectors as a continuous linear map.",
      "statement": "def actionCLM {d : ℕ} (Λ : LorentzGroup d) :\n    Vector d →L[ℝ] Vector d",
      "sorry": false
@@ -18878,7 +19158,7 @@
     {
      "name": "Lorentz.Vector.actionCLM_apply",
      "kind": "lemma",
-     "line": 237,
+     "line": 240,
      "doc": "",
      "statement": "lemma actionCLM_apply {d : ℕ} (Λ : LorentzGroup d) (p : Vector d) :\n    actionCLM Λ p = Λ • p",
      "sorry": false
@@ -18886,7 +19166,7 @@
     {
      "name": "Lorentz.Vector.actionCLM_injective",
      "kind": "lemma",
-     "line": 240,
+     "line": 243,
      "doc": "",
      "statement": "lemma actionCLM_injective {d : ℕ} (Λ : LorentzGroup d) :\n    Function.Injective (actionCLM Λ)",
      "sorry": false
@@ -18894,7 +19174,7 @@
     {
      "name": "Lorentz.Vector.actionCLM_surjective",
      "kind": "lemma",
-     "line": 245,
+     "line": 248,
      "doc": "",
      "statement": "lemma actionCLM_surjective {d : ℕ} (Λ : LorentzGroup d) :\n    Function.Surjective (actionCLM Λ)",
      "sorry": false
@@ -18902,7 +19182,7 @@
     {
      "name": "Lorentz.Vector.smul_basis",
      "kind": "lemma",
-     "line": 251,
+     "line": 254,
      "doc": "",
      "statement": "lemma smul_basis {d : ℕ} (Λ : LorentzGroup d) (μ : Fin 1 ⊕ Fin d) :\n    Λ • basis μ = ∑ ν, Λ.1 ν μ • basis ν",
      "sorry": false

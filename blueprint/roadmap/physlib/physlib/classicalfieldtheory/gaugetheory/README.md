@@ -1,8 +1,8 @@
 # GaugeTheory
 
-The folder [Physlib/ClassicalFieldTheory/GaugeTheory/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalFieldTheory/GaugeTheory): 1 module, with an article.
+The folder [Physlib/ClassicalFieldTheory/GaugeTheory/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory): 2 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Gauge theory* ([Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Gauge theory* ([Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -28,6 +28,10 @@ The repository's API map for this folder, *Gauge theory* ([Physlib/ClassicalFiel
 >
 > In electromagnetism the gauge field is the electromagnetic potential \{1}, a Lorentz-vector-valued field on spacetime, and its field strength is built from that potential. [\[2\]](../../electromagnetism/kinematics/empotential.md)[\[3\]](../../electromagnetism/kinematics/fieldstrength.md) A gauge transformation shifts the potential by the gradient of a scalar \{2}, and the pure-gauge potential is the shift of zero. [\[4\]](../../electromagnetism/kinematics/gaugetransformation.md) Gauge transformations leave the field strength invariant. [\[5\]](../../electromagnetism/kinematics/gaugetransformation.md) In particular a pure-gauge potential has vanishing field strength, and this relies on raising the index of the gradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field strength. [\[6\]](../../electromagnetism/kinematics/gaugetransformation.md) Gauge transformations compose: the trivial shift is the identity and successive shifts add. [\[7\]](../../electromagnetism/kinematics/gaugetransformation.md) They commute with the action of the Lorentz group. [\[8\]](../../electromagnetism/kinematics/gaugetransformation.md)
 >
+> #### Global gauge groups
+>
+> We define a global gauge group of a gauge theory as a closed group of invertible complex matrices, a matrix Lie group, whose elements are the global gauge transformations. [\[16\]](globalgaugegroup-basic.md) A group cut out of the matrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed submonoid those conditions define. For unitary conditions an invertible matrix lies in the group exactly when it satisfies them. [\[17\]](globalgaugegroup-basic.md)
+>
 > #### The Standard Model gauge group
 >
 > The Standard Model gauge group \{3} is SU(3) × SU(2) × U(1), with its projections onto the three factors and a central discrete subgroup of sixth roots of unity. [\[1\]](../../particles/standardmodel/gaugegroup/basic.md)
@@ -44,6 +48,10 @@ Its references:
 > - \{4\} Wikipedia, Gauge theory, https://en.wikipedia.org/wiki/Gauge\_theory
 > - \{5\} Physlib GitHub issue #859, https://github.com/leanprover-community/physlib/issues/859
 
-Modules in [LocalGaugeData/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData):
+Modules in [GlobalGaugeGroup/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup):
+
+- [Global gauge groups](globalgaugegroup-basic.md)
+
+Modules in [LocalGaugeData/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData):
 
 - [Local gauge data](localgaugedata-basic.md)

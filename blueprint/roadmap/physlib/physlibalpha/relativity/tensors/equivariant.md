@@ -8,7 +8,7 @@ proof: formalized
 
 # Equivariant maps out of the tensors of a species
 
-The module `PhyslibAlpha.Relativity.Tensors.Equivariant`, [PhyslibAlpha/Relativity/Tensors/Equivariant.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean): 76 declarations, 71 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.Equivariant`, [PhyslibAlpha/Relativity/Tensors/Equivariant.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean): 76 declarations, 71 with a docstring.
 
 > Families of vectors carrying tensor indices, and how their invariants come from invariant tensors.
 
@@ -89,7 +89,7 @@ The module `PhyslibAlpha.Relativity.Tensors.Equivariant`, [PhyslibAlpha/Relativi
 
 ## A. Equivariant maps and the tensors as a representation
 
-**`TensorSpecies.IsEquivariant`**, a structure, [line 131](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L131).
+**`TensorSpecies.IsEquivariant`**, a structure, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L131).
 
 > A linear map `f` from the tensors of the species `S` with index colors `c` to a
 > representation `ρ` of the group of the species, which is equivariant, that is, it intertwines
@@ -102,7 +102,7 @@ structure IsEquivariant (S : TensorSpecies k C G V basisIdx rep b) {n : ℕ} (c 
   equivariant : ∀ (g : G) (t : S.Tensor c), f (g • t) = ρ g (f t)
 ```
 
-**`TensorSpecies.smul_basis_eq_sum`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L140).
+**`TensorSpecies.smul_basis_eq_sum`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L140).
 
 > The action of `g` on a basis tensor. The coefficient of `e_ψ` in `g • e_φ` is the product over
 > the indices of the matrix entries of `g` in the color of that index.
@@ -115,7 +115,7 @@ lemma smul_basis_eq_sum {n : ℕ} (c : Fin n → C) (g : G) (φ : ComponentIdx (
         Tensor.basis (S := S) c ψ
 ```
 
-**`TensorSpecies.basis_repr_smul`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L161).
+**`TensorSpecies.basis_repr_smul`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L161).
 
 > The components of `g • t`, the matrix of products of the matrix entries of `g`, one factor
 > per index, applied to the components of `t`.
@@ -128,7 +128,7 @@ lemma basis_repr_smul {n : ℕ} (c : Fin n → C) (g : G) (t : S.Tensor c)
         (Tensor.basis c).repr t ψ
 ```
 
-**`TensorSpecies.tensorRep`**, a def, [line 178](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L178).
+**`TensorSpecies.tensorRep`**, a def, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L178).
 
 > The action of the group on the tensors with index colors `c`, as a representation.
 
@@ -136,14 +136,14 @@ lemma basis_repr_smul {n : ℕ} (c : Fin n → C) (g : G) (t : S.Tensor c)
 noncomputable def tensorRep {n : ℕ} (c : Fin n → C) : Representation k G (S.Tensor c)
 ```
 
-**`TensorSpecies.tensorRep_apply`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L184).
+**`TensorSpecies.tensorRep_apply`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L184).
 
 ```lean
 lemma tensorRep_apply {n : ℕ} {c : Fin n → C} (g : G) (t : S.Tensor c) :
     S.tensorRep c g t = g • t
 ```
 
-**`TensorSpecies.tensorRep_eq_prod_smul`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L189).
+**`TensorSpecies.tensorRep_eq_prod_smul`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L189).
 
 > When `g` acts on the representation of each colour `a` by a scalar `s a`, it acts on the
 > tensors with colours `c` by the product of the scalars of their colours.
@@ -153,7 +153,7 @@ lemma tensorRep_eq_prod_smul {g : G} {s : C → k} (hs : ∀ (a : C) (v : V a), 
     {n : ℕ} (c : Fin n → C) : S.tensorRep c g = (∏ i, s (c i)) • LinearMap.id
 ```
 
-**`TensorSpecies.invariants_tensorRep_eq_span_singleton`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L204).
+**`TensorSpecies.invariants_tensorRep_eq_span_singleton`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L204).
 
 > The invariant tensors are the line through an invariant tensor `t₀` when every invariant
 > tensor is a multiple of it.
@@ -165,7 +165,7 @@ lemma invariants_tensorRep_eq_span_singleton {n : ℕ} {c : Fin n → C} {t₀ :
     (S.tensorRep c).invariants = k ∙ t₀
 ```
 
-**`TensorSpecies.invariants_tensorRep_eq_bot`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L213).
+**`TensorSpecies.invariants_tensorRep_eq_bot`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L213).
 
 > There are no invariant tensors but zero when every invariant tensor vanishes.
 
@@ -174,7 +174,7 @@ lemma invariants_tensorRep_eq_bot {n : ℕ} {c : Fin n → C}
     (h : ∀ t : S.Tensor c, (∀ g : G, g • t = t) → t = 0) : (S.tensorRep c).invariants = ⊥
 ```
 
-**`TensorSpecies.IsEquivariant.isStableUnder_range`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L224).
+**`TensorSpecies.IsEquivariant.isStableUnder_range`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L224).
 
 > The range of an equivariant map is stable under the group.
 
@@ -182,7 +182,7 @@ lemma invariants_tensorRep_eq_bot {n : ℕ} {c : Fin n → C}
 lemma isStableUnder_range : IsStableUnder (fun g : G => ρ g) (LinearMap.range f)
 ```
 
-**`TensorSpecies.IsEquivariant.rep_map_of_invariant`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L230).
+**`TensorSpecies.IsEquivariant.rep_map_of_invariant`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L230).
 
 > The image of an invariant tensor under an equivariant map is invariant.
 
@@ -191,7 +191,7 @@ lemma rep_map_of_invariant {t : S.Tensor c} (ht : ∀ g : G, g • t = t) (g : G
     ρ g (f t) = f t
 ```
 
-**`TensorSpecies.IsEquivariant.sum`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L235).
+**`TensorSpecies.IsEquivariant.sum`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L235).
 
 > A sum of equivariant maps is equivariant.
 
@@ -200,7 +200,7 @@ lemma sum {ι : Type*} (s : Finset ι) {F : ι → S.Tensor c →ₗ[k] B}
     (hF : ∀ i ∈ s, S.IsEquivariant c ρ (F i)) : S.IsEquivariant c ρ (∑ i ∈ s, F i)
 ```
 
-**`TensorSpecies.IsEquivariant.comp`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L243).
+**`TensorSpecies.IsEquivariant.comp`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L243).
 
 > Composing with a linear map that intertwines `ρ` with `ρ'` keeps a map equivariant.
 
@@ -210,7 +210,7 @@ lemma comp {B' : Type*} [AddCommGroup B'] [Module k B'] {ρ' : Representation k 
     S.IsEquivariant c ρ' (σ ∘ₗ f)
 ```
 
-**`TensorSpecies.IsEquivariant.sub`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L251).
+**`TensorSpecies.IsEquivariant.sub`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L251).
 
 > A difference of equivariant maps is equivariant.
 
@@ -221,7 +221,7 @@ lemma sub {f' : S.Tensor c →ₗ[k] B} (hf' : S.IsEquivariant c ρ f') :
 
 ## B. Reynolds elements for the tensors
 
-**`TensorSpecies.HasReynolds`**, a def, [line 275](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L275).
+**`TensorSpecies.HasReynolds`**, a def, [line 275](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L275).
 
 > The tensors of `S` with index colors `c` have a Reynolds element: an element of the group
 > algebra, with coefficients summing to one, which maps every tensor to an invariant tensor.
@@ -230,7 +230,7 @@ lemma sub {f' : S.Tensor c →ₗ[k] B} (hf' : S.IsEquivariant c ρ f') :
 def HasReynolds (S : TensorSpecies ℂ C G V basisIdx rep b) {n : ℕ} (c : Fin n → C) : Prop
 ```
 
-**`TensorSpecies.HasReynolds.of_comp`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L282).
+**`TensorSpecies.HasReynolds.of_comp`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L282).
 
 > The tensors have a Reynolds element when they have one for the action restricted along a
 > surjective homomorphism `φ` onto the group of the species.
@@ -240,7 +240,7 @@ lemma HasReynolds.of_comp {H : Type*} [Group H] {φ : H →* G} (hφ : Function.
     (h : ∃ r, Representation.IsReynolds ((S.tensorRep c).comp φ) ⊤ r) : S.HasReynolds c
 ```
 
-**`TensorSpecies.continuousMatrixCoeff_top_comp`**, a lemma, [line 288](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L288).
+**`TensorSpecies.continuousMatrixCoeff_top_comp`**, a lemma, [line 288](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L288).
 
 > The action on the tensors, restricted along `φ : H →* G`, has continuous matrix coefficients
 > when the matrix entries of every color are continuous on `H`.
@@ -254,7 +254,7 @@ lemma continuousMatrixCoeff_top_comp {H : Type*} [Group H] [TopologicalSpace H] 
 
 ## C. Invariants in the range come from invariant tensors
 
-**`TensorSpecies.IsEquivariant.exists_invariant_eq_of_mem_range`**, a lemma, [line 313](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L313).
+**`TensorSpecies.IsEquivariant.exists_invariant_eq_of_mem_range`**, a lemma, [line 313](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L313).
 
 > An invariant in the range of `f` is the image of an invariant tensor, the Reynolds element
 > applied to any preimage.
@@ -265,7 +265,7 @@ lemma exists_invariant_eq_of_mem_range (hc : S.HasReynolds c) {x : B}
     ∃ t : S.Tensor c, (∀ g : G, g • t = t) ∧ f t = x
 ```
 
-**`TensorSpecies.IsEquivariant.exists_invariant_add_of_mem_sup`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L325).
+**`TensorSpecies.IsEquivariant.exists_invariant_add_of_mem_sup`**, a lemma, [line 325](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L325).
 
 > An invariant of `LinearMap.range f ⊔ W`, for `W` a stable submodule, is the image of an
 > invariant tensor plus an element of `W`.
@@ -277,7 +277,7 @@ lemma exists_invariant_add_of_mem_sup (hc : S.HasReynolds c) (W : Submodule ℂ 
     ∃ t : S.Tensor c, (∀ g : G, g • t = t) ∧ ∃ y ∈ W, x = f t + y
 ```
 
-**`TensorSpecies.IsEquivariant.reducesInvariantsTo_map`**, a lemma, [line 346](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L346).
+**`TensorSpecies.IsEquivariant.reducesInvariantsTo_map`**, a lemma, [line 346](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L346).
 
 > When every invariant tensor of `S.Tensor c` lies in `I`, the invariants of the range of `f`
 > reduce to the image of `I`.
@@ -288,7 +288,7 @@ lemma reducesInvariantsTo_map (hc : S.HasReynolds c) {I : Submodule ℂ (S.Tenso
     ReducesInvariantsTo (fun g : G => ρ g) (LinearMap.range f) (I.map f)
 ```
 
-**`TensorSpecies.IsEquivariant.reducesInvariantsTo_span`**, a lemma, [line 356](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L356).
+**`TensorSpecies.IsEquivariant.reducesInvariantsTo_span`**, a lemma, [line 356](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L356).
 
 > When the invariant tensors are the span of `s`, the invariants of the range of `f` reduce to
 > the span of the image of `s`.
@@ -299,7 +299,7 @@ lemma reducesInvariantsTo_span (hc : S.HasReynolds c) {s : Set (S.Tensor c)}
     ReducesInvariantsTo (fun g : G => ρ g) (LinearMap.range f) (Submodule.span ℂ (f '' s))
 ```
 
-**`TensorSpecies.IsEquivariant.reducesInvariantsTo_bot`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L364).
+**`TensorSpecies.IsEquivariant.reducesInvariantsTo_bot`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L364).
 
 > When the only invariant tensor of `S.Tensor c` is zero, the range of `f` reduces to `⊥`.
 
@@ -308,7 +308,7 @@ lemma reducesInvariantsTo_bot (hc : S.HasReynolds c) (h : (S.tensorRep c).invari
     ReducesInvariantsTo (fun g : G => ρ g) (LinearMap.range f) ⊥
 ```
 
-**`TensorSpecies.IsEquivariant.eq_zero_of_invariant`**, a lemma, [line 372](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L372).
+**`TensorSpecies.IsEquivariant.eq_zero_of_invariant`**, a lemma, [line 372](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L372).
 
 > When the only invariant tensor of `S.Tensor c` is zero, so is every invariant in the range
 > of `f`.
@@ -318,7 +318,7 @@ lemma eq_zero_of_invariant (hc : S.HasReynolds c) (h : (S.tensorRep c).invariant
     {x : B} (hx : x ∈ LinearMap.range f) (hinv : ∀ g : G, ρ g x = x) : x = 0
 ```
 
-**`TensorSpecies.IsEquivariant.invariantReductionToSpan`**, a def, [line 380](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L380).
+**`TensorSpecies.IsEquivariant.invariantReductionToSpan`**, a def, [line 380](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L380).
 
 > When the invariant tensors of `S.Tensor c` are the line through `t₀`, the invariants of the
 > range of `f` reduce to the span of `f t₀`.
@@ -329,7 +329,7 @@ noncomputable def invariantReductionToSpan (hc : S.HasReynolds c) {t₀ : S.Tens
     InvariantReductionToSpan (fun g : G => ρ g) (LinearMap.range f)
 ```
 
-**`TensorSpecies.IsEquivariant.invariantReductionToSpanOfEq`**, a def, [line 394](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L394).
+**`TensorSpecies.IsEquivariant.invariantReductionToSpanOfEq`**, a def, [line 394](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L394).
 
 > The reduction of `invariantReductionToSpan`, stated for a submodule `V` equal to the range of
 > `f` and with the spanning vector given by any expression `v` for `f t₀`.
@@ -341,7 +341,7 @@ noncomputable def invariantReductionToSpanOfEq (hc : S.HasReynolds c) {t₀ : S.
     InvariantReductionToSpan (fun g : G => ρ g) V
 ```
 
-**`TensorSpecies.HasReynolds.invariants_inf_range_eq_map`**, a lemma, [line 411](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L411).
+**`TensorSpecies.HasReynolds.invariants_inf_range_eq_map`**, a lemma, [line 411](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L411).
 
 > With a Reynolds element, the invariants in the range of an intertwining map `f` out of the
 > tensors are the images of the invariant tensors.
@@ -352,7 +352,7 @@ lemma HasReynolds.invariants_inf_range_eq_map (hc : S.HasReynolds c)
     ρ.invariants ⊓ f.range.toSubmodule = (S.tensorRep c).invariants.map f.toLinearMap
 ```
 
-**`TensorSpecies.HasReynolds.invariants_inf_range_eq_span`**, a lemma, [line 418](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L418).
+**`TensorSpecies.HasReynolds.invariants_inf_range_eq_span`**, a lemma, [line 418](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L418).
 
 > The invariants in the range of an intertwining map `f` out of the tensors are the line through
 > `f t₀` when the invariant tensors are the line through `t₀`.
@@ -363,7 +363,7 @@ lemma HasReynolds.invariants_inf_range_eq_span (hc : S.HasReynolds c) {t₀ : S.
     ρ.invariants ⊓ f.range.toSubmodule = ℂ ∙ f t₀
 ```
 
-**`TensorSpecies.HasReynolds.invariants_inf_range_eq_bot`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L426).
+**`TensorSpecies.HasReynolds.invariants_inf_range_eq_bot`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L426).
 
 > The invariants in the range of an intertwining map `f` out of the tensors are zero when there
 > are no invariant tensors but zero.
@@ -376,7 +376,7 @@ lemma HasReynolds.invariants_inf_range_eq_bot (hc : S.HasReynolds c)
 
 ## D. Maps from components
 
-**`TensorSpecies.liftComponents`**, a def, [line 451](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L451).
+**`TensorSpecies.liftComponents`**, a def, [line 451](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L451).
 
 > A family `T` indexed by the component indices, lifted along the tensor basis to the linear map
 > out of `S.Tensor c` sending each basis tensor to the matching component `T φ`.
@@ -385,14 +385,14 @@ lemma HasReynolds.invariants_inf_range_eq_bot (hc : S.HasReynolds c)
 noncomputable def liftComponents (T : ComponentIdx (S := S) c → B) : S.Tensor c →ₗ[k] B
 ```
 
-**`TensorSpecies.liftComponents_basis`**, a lemma, [line 455](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L455).
+**`TensorSpecies.liftComponents_basis`**, a lemma, [line 455](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L455).
 
 ```lean
 lemma liftComponents_basis (T : ComponentIdx (S := S) c → B) (φ : ComponentIdx (S := S) c) :
     liftComponents T (Tensor.basis c φ) = T φ
 ```
 
-**`TensorSpecies.range_liftComponents`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L460).
+**`TensorSpecies.range_liftComponents`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L460).
 
 > The range of `liftComponents T` is the span of the components.
 
@@ -401,7 +401,7 @@ lemma range_liftComponents (T : ComponentIdx (S := S) c → B) :
     LinearMap.range (liftComponents T) = Submodule.span k (Set.range T)
 ```
 
-**`TensorSpecies.range_liftComponents_comp`**, a lemma, [line 466](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L466).
+**`TensorSpecies.range_liftComponents_comp`**, a lemma, [line 466](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L466).
 
 > The range of the map of a family relabelled by an equivalence `e` is the span of the
 > family.
@@ -411,7 +411,7 @@ lemma range_liftComponents_comp {ι : Type*} (e : ComponentIdx (S := S) c ≃ ι
     LinearMap.range (liftComponents (T ∘ e)) = Submodule.span k (Set.range T)
 ```
 
-**`TensorSpecies.liftComponents_mem`**, a lemma, [line 471](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L471).
+**`TensorSpecies.liftComponents_mem`**, a lemma, [line 471](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L471).
 
 > The image of `liftComponents T` lies in every submodule containing the components.
 
@@ -420,7 +420,7 @@ lemma liftComponents_mem (T : ComponentIdx (S := S) c → B) {M : Submodule k B}
     (hT : ∀ φ, T φ ∈ M) (t : S.Tensor c) : liftComponents T t ∈ M
 ```
 
-**`TensorSpecies.liftComponents_comp_mem_span`**, a lemma, [line 481](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L481).
+**`TensorSpecies.liftComponents_comp_mem_span`**, a lemma, [line 481](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L481).
 
 > The image of the map of a family relabelled by an equivalence `e` lies in the span of the
 > family.
@@ -430,7 +430,7 @@ lemma liftComponents_comp_mem_span {ι : Type*} (e : ComponentIdx (S := S) c ≃
     (t : S.Tensor c) : liftComponents (T ∘ e) t ∈ Submodule.span k (Set.range T)
 ```
 
-**`TensorSpecies.liftComponents_comp_mem`**, a lemma, [line 488](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L488).
+**`TensorSpecies.liftComponents_comp_mem`**, a lemma, [line 488](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L488).
 
 > The image of the map of a relabelled family lies in every submodule containing the
 > family.
@@ -440,7 +440,7 @@ lemma liftComponents_comp_mem {ι : Type*} (e : ComponentIdx (S := S) c ≃ ι) 
     {M : Submodule k B} (hT : ∀ l, T l ∈ M) (t : S.Tensor c) : liftComponents (T ∘ e) t ∈ M
 ```
 
-**`TensorSpecies.liftComponents_sum`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L493).
+**`TensorSpecies.liftComponents_sum`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L493).
 
 > `liftComponents` of a sum of families is the sum of the maps.
 
@@ -449,7 +449,7 @@ lemma liftComponents_sum {α : Type*} (s : Finset α) (T : α → ComponentIdx (
     liftComponents (fun φ => ∑ i ∈ s, T i φ) = ∑ i ∈ s, liftComponents (T i)
 ```
 
-**`TensorSpecies.liftComponents_sub`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L498).
+**`TensorSpecies.liftComponents_sub`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L498).
 
 > `liftComponents` of a difference of families is the difference of the maps.
 
@@ -458,7 +458,7 @@ lemma liftComponents_sub (T T' : ComponentIdx (S := S) c → B) :
     liftComponents (fun φ => T φ - T' φ) = liftComponents T - liftComponents T'
 ```
 
-**`TensorSpecies.comp_liftComponents`**, a lemma, [line 504](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L504).
+**`TensorSpecies.comp_liftComponents`**, a lemma, [line 504](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L504).
 
 > A linear map applied after `liftComponents T` is `liftComponents` of its values on the
 > components.
@@ -469,7 +469,7 @@ lemma comp_liftComponents {B' : Type*} [AddCommGroup B'] [Module k B'] (σ : B �
     σ ∘ₗ liftComponents T = liftComponents fun φ => σ (T φ)
 ```
 
-**`TensorSpecies.map_liftComponents`**, a lemma, [line 511](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L511).
+**`TensorSpecies.map_liftComponents`**, a lemma, [line 511](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L511).
 
 > A linear map applied to `liftComponents T t` is `liftComponents` of its values on the
 > components, applied to `t`.
@@ -480,7 +480,7 @@ lemma map_liftComponents {B' : Type*} [AddCommGroup B'] [Module k B'] (σ : B �
     σ (liftComponents T t) = liftComponents (fun φ => σ (T φ)) t
 ```
 
-**`TensorSpecies.liftComponents_comp_sum`**, a lemma, [line 517](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L517).
+**`TensorSpecies.liftComponents_comp_sum`**, a lemma, [line 517](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L517).
 
 > `liftComponents` of a sum of relabelled families is the sum of the maps.
 
@@ -490,7 +490,7 @@ lemma liftComponents_comp_sum {ι α : Type*} (e : ComponentIdx (S := S) c ≃ �
     liftComponents ((fun l => ∑ i ∈ s, T i l) ∘ e) = ∑ i ∈ s, liftComponents (T i ∘ e)
 ```
 
-**`TensorSpecies.liftComponents_comp_sub`**, a lemma, [line 523](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L523).
+**`TensorSpecies.liftComponents_comp_sub`**, a lemma, [line 523](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L523).
 
 > `liftComponents` of a difference of relabelled families is the difference of the maps.
 
@@ -499,7 +499,7 @@ lemma liftComponents_comp_sub {ι : Type*} (e : ComponentIdx (S := S) c ≃ ι) 
     liftComponents ((fun l => T l - T' l) ∘ e) = liftComponents (T ∘ e) - liftComponents (T' ∘ e)
 ```
 
-**`TensorSpecies.map_liftComponents_comp`**, a lemma, [line 529](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L529).
+**`TensorSpecies.map_liftComponents_comp`**, a lemma, [line 529](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L529).
 
 > A linear map applied to the map of a relabelled family is the map of its values on the
 > family.
@@ -510,7 +510,7 @@ lemma map_liftComponents_comp {ι : Type*} {B' : Type*} [AddCommGroup B'] [Modul
     σ (liftComponents (T ∘ e) t) = liftComponents ((fun l => σ (T l)) ∘ e) t
 ```
 
-**`TensorSpecies.liftComponents_smul_of_law`**, a lemma, [line 536](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L536).
+**`TensorSpecies.liftComponents_smul_of_law`**, a lemma, [line 536](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L536).
 
 > A linear map moving the components as `g` moves the basis tensors intertwines
 > `liftComponents T` with the action of `g`.
@@ -523,7 +523,7 @@ lemma liftComponents_smul_of_law (T : ComponentIdx (S := S) c → B) {σ : B →
     σ (liftComponents T t) = liftComponents T (g • t)
 ```
 
-**`TensorSpecies.isEquivariant_liftComponents_iff`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L552).
+**`TensorSpecies.isEquivariant_liftComponents_iff`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L552).
 
 > The map of a family is equivariant exactly when the components are moved as the basis
 > tensors are, with one matrix entry of `g` per index and the summed index first in each
@@ -536,7 +536,7 @@ lemma isEquivariant_liftComponents_iff {ρ : Representation k G B}
       = ∑ ψ, (∏ i, LinearMap.toMatrix (b (c i)) (b (c i)) (rep (c i) g) (ψ i) (φ i)) • T ψ
 ```
 
-**`TensorSpecies.isEquivariant_liftComponents_sum`**, a lemma, [line 564](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L564).
+**`TensorSpecies.isEquivariant_liftComponents_sum`**, a lemma, [line 564](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L564).
 
 > The map of a finite sum of families is equivariant when the map of each family is.
 
@@ -549,7 +549,7 @@ lemma isEquivariant_liftComponents_sum {ρ : Representation k G B} {α : Type*} 
 
 ## E. Invariant tensors with two and three indices
 
-**`TensorSpecies.Tensor.fromPairT_injective`**, a lemma, [line 590](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L590).
+**`TensorSpecies.Tensor.fromPairT_injective`**, a lemma, [line 590](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L590).
 
 > A tensor with two indices determines the element of `V c1 ⊗ V c2` it comes from.
 
@@ -558,7 +558,7 @@ lemma fromPairT_injective {c1 c2 : C} :
     Function.Injective (fromPairT (S := S) (c1 := c1) (c2 := c2))
 ```
 
-**`TensorSpecies.Tensor.fromPairT_surjective`**, a lemma, [line 599](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L599).
+**`TensorSpecies.Tensor.fromPairT_surjective`**, a lemma, [line 599](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L599).
 
 > Every tensor with two indices comes from `V c1 ⊗ V c2`, since the basis tensors do.
 
@@ -567,7 +567,7 @@ lemma fromPairT_surjective {c1 c2 : C} :
     Function.Surjective (fromPairT (S := S) (c1 := c1) (c2 := c2))
 ```
 
-**`TensorSpecies.Tensor.fromTripleT_injective`**, a lemma, [line 611](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L611).
+**`TensorSpecies.Tensor.fromTripleT_injective`**, a lemma, [line 611](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L611).
 
 > A tensor with three indices determines the element of `V c1 ⊗ (V c2 ⊗ V c3)` it comes
 > from.
@@ -577,7 +577,7 @@ lemma fromTripleT_injective {c1 c2 c3 : C} :
     Function.Injective (fromTripleT (S := S) (c1 := c1) (c2 := c2) (c3 := c3))
 ```
 
-**`TensorSpecies.Tensor.fromTripleT_surjective`**, a lemma, [line 622](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L622).
+**`TensorSpecies.Tensor.fromTripleT_surjective`**, a lemma, [line 622](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L622).
 
 > Every tensor with three indices comes from `V c1 ⊗ (V c2 ⊗ V c3)`, since the basis tensors
 > do.
@@ -587,7 +587,7 @@ lemma fromTripleT_surjective {c1 c2 c3 : C} :
     Function.Surjective (fromTripleT (S := S) (c1 := c1) (c2 := c2) (c3 := c3))
 ```
 
-**`TensorSpecies.invariants_eq_map_of_equiv`**, a lemma, [line 646](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L646).
+**`TensorSpecies.invariants_eq_map_of_equiv`**, a lemma, [line 646](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L646).
 
 > For a linear equivalence `e` onto the tensors intertwining `σ` with the action on tensors, the
 > invariants of `σ` are the images of the invariant tensors under `e⁻¹`.
@@ -599,7 +599,7 @@ lemma invariants_eq_map_of_equiv {W : Type*} [AddCommGroup W] [Module k W]
     σ.invariants = (S.tensorRep c).invariants.map (e.symm : S.Tensor c →ₗ[k] W)
 ```
 
-**`TensorSpecies.invariants_tensorRep_eq_map_of_equiv`**, a lemma, [line 660](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L660).
+**`TensorSpecies.invariants_tensorRep_eq_map_of_equiv`**, a lemma, [line 660](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L660).
 
 > For a linear equivalence `e` onto the tensors intertwining `σ` with the action on tensors, the
 > invariant tensors are the images under `e` of the invariants of `σ`.
@@ -611,7 +611,7 @@ lemma invariants_tensorRep_eq_map_of_equiv {W : Type*} [AddCommGroup W] [Module 
     (S.tensorRep c).invariants = σ.invariants.map (e : W →ₗ[k] S.Tensor c)
 ```
 
-**`TensorSpecies.fromPairTEquiv`**, a def, [line 675](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L675).
+**`TensorSpecies.fromPairTEquiv`**, a def, [line 675](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L675).
 
 > The tensors with two indices as the tensor product of the two representations.
 
@@ -619,14 +619,14 @@ lemma invariants_tensorRep_eq_map_of_equiv {W : Type*} [AddCommGroup W] [Module 
 noncomputable def fromPairTEquiv {c1 c2 : C} : V c1 ⊗[k] V c2 ≃ₗ[k] S.Tensor ![c1, c2]
 ```
 
-**`TensorSpecies.fromPairTEquiv_apply`**, a lemma, [line 679](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L679).
+**`TensorSpecies.fromPairTEquiv_apply`**, a lemma, [line 679](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L679).
 
 ```lean
 lemma fromPairTEquiv_apply {c1 c2 : C} (x : V c1 ⊗[k] V c2) :
     fromPairTEquiv (S := S) x = Tensor.fromPairT x
 ```
 
-**`TensorSpecies.fromPairTEquiv_tprod`**, a lemma, [line 684](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L684).
+**`TensorSpecies.fromPairTEquiv_tprod`**, a lemma, [line 684](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L684).
 
 > `fromPairTEquiv` intertwines the tensor product of the two representations with the action on
 > tensors.
@@ -636,7 +636,7 @@ lemma fromPairTEquiv_tprod {c1 c2 : C} (g : G) (x : V c1 ⊗[k] V c2) :
     fromPairTEquiv (S := S) (((rep c1).tprod (rep c2)) g x) = g • fromPairTEquiv x
 ```
 
-**`TensorSpecies.invariants_tprod_eq_span_singleton`**, a lemma, [line 690](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L690).
+**`TensorSpecies.invariants_tprod_eq_span_singleton`**, a lemma, [line 690](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L690).
 
 > The invariants of the tensor product of two representations are the line through `v` when the
 > invariant tensors with two indices are the line through `fromPairT v`.
@@ -647,7 +647,7 @@ lemma invariants_tprod_eq_span_singleton {c1 c2 : C} {v : V c1 ⊗[k] V c2}
     ((rep c1).tprod (rep c2)).invariants = k ∙ v
 ```
 
-**`TensorSpecies.fromTripleTEquiv`**, a def, [line 698](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L698).
+**`TensorSpecies.fromTripleTEquiv`**, a def, [line 698](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L698).
 
 > The tensors with three indices as the tensor product of the three representations.
 
@@ -656,14 +656,14 @@ noncomputable def fromTripleTEquiv {c1 c2 c3 : C} :
     V c1 ⊗[k] (V c2 ⊗[k] V c3) ≃ₗ[k] S.Tensor ![c1, c2, c3]
 ```
 
-**`TensorSpecies.fromTripleTEquiv_apply`**, a lemma, [line 704](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L704).
+**`TensorSpecies.fromTripleTEquiv_apply`**, a lemma, [line 704](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L704).
 
 ```lean
 lemma fromTripleTEquiv_apply {c1 c2 c3 : C} (x : V c1 ⊗[k] (V c2 ⊗[k] V c3)) :
     fromTripleTEquiv (S := S) x = Tensor.fromTripleT x
 ```
 
-**`TensorSpecies.fromTripleTEquiv_tprod`**, a lemma, [line 709](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L709).
+**`TensorSpecies.fromTripleTEquiv_tprod`**, a lemma, [line 709](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L709).
 
 > `fromTripleTEquiv` intertwines the tensor product of the three representations with the action
 > on tensors.
@@ -674,7 +674,7 @@ lemma fromTripleTEquiv_tprod {c1 c2 c3 : C} (g : G) (x : V c1 ⊗[k] (V c2 ⊗[k
       = g • fromTripleTEquiv x
 ```
 
-**`TensorSpecies.pairIdx`**, a def, [line 715](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L715).
+**`TensorSpecies.pairIdx`**, a def, [line 715](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L715).
 
 > The component indices of a tensor with two indices, as the pair of their labels.
 
@@ -682,7 +682,7 @@ lemma fromTripleTEquiv_tprod {c1 c2 c3 : C} (g : G) (x : V c1 ⊗[k] (V c2 ⊗[k
 def pairIdx {c1 c2 : C} : ComponentIdx (S := S) ![c1, c2] ≃ basisIdx c1 × basisIdx c2
 ```
 
-**`TensorSpecies.isEquivariant_liftComponents_pair`**, a lemma, [line 725](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L725).
+**`TensorSpecies.isEquivariant_liftComponents_pair`**, a lemma, [line 725](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L725).
 
 > The map of a family `T x y` with two indices is equivariant when each index is moved by the
 > matrix of `g` in its colour, the summed index first in each factor.
@@ -696,7 +696,7 @@ lemma isEquivariant_liftComponents_pair {c1 c2 : C} {B : Type*} [AddCommGroup B]
     S.IsEquivariant ![c1, c2] ρ (liftComponents ((fun p => T p.1 p.2) ∘ pairIdx))
 ```
 
-**`TensorSpecies.range_liftComponents_pair`**, a lemma, [line 737](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L737).
+**`TensorSpecies.range_liftComponents_pair`**, a lemma, [line 737](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L737).
 
 > The range of the map of a family `T x y` with two indices is the span of its members.
 
@@ -707,7 +707,7 @@ lemma range_liftComponents_pair {c1 c2 : C} {B : Type*} [AddCommGroup B] [Module
       = Submodule.span k (Set.range fun m : basisIdx c1 × basisIdx c2 => T m.1 m.2)
 ```
 
-**`TensorSpecies.invariants_tensorRep_pair_eq_span`**, a lemma, [line 745](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L745).
+**`TensorSpecies.invariants_tensorRep_pair_eq_span`**, a lemma, [line 745](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L745).
 
 > The invariant tensors with two indices are the line through `fromPairT v` when the invariants
 > of the tensor product of the two representations are the line through `v`.
@@ -718,7 +718,7 @@ lemma invariants_tensorRep_pair_eq_span {c1 c2 : C} {v : V c1 ⊗[k] V c2}
     (S.tensorRep ![c1, c2]).invariants = k ∙ Tensor.fromPairT v
 ```
 
-**`TensorSpecies.invariants_tensorRep_pair_eq_bot`**, a lemma, [line 754](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L754).
+**`TensorSpecies.invariants_tensorRep_pair_eq_bot`**, a lemma, [line 754](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L754).
 
 > There are no invariant tensors with two indices but zero when the tensor product of the two
 > representations has none.
@@ -728,7 +728,7 @@ lemma invariants_tensorRep_pair_eq_bot {c1 c2 : C} (h : ((rep c1).tprod (rep c2)
     (S.tensorRep ![c1, c2]).invariants = ⊥
 ```
 
-**`TensorSpecies.invariants_tensorRep_triple_eq_span`**, a lemma, [line 761](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L761).
+**`TensorSpecies.invariants_tensorRep_triple_eq_span`**, a lemma, [line 761](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L761).
 
 > The invariant tensors with three indices are the line through `fromTripleT v` when the
 > invariants of the tensor product of the three representations are the line through `v`.
@@ -751,7 +751,7 @@ lemma invariants_tensorRep_triple_eq_span {c1 c2 c3 : C} {v : V c1 ⊗[k] (V c2 
 
 ### F.1. Reindexing
 
-**`TensorSpecies.isReindexing_append_three`**, a lemma, [line 800](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L800).
+**`TensorSpecies.isReindexing_append_three`**, a lemma, [line 800](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L800).
 
 > The colours `Fin.append ![c1] (Fin.append ![c2] ![c3])` of the tensors of a product of three
 > tensorial types are the plain list `![c1, c2, c3]`.
@@ -761,7 +761,7 @@ lemma isReindexing_append_three (c1 c2 c3 : C) :
     IsReindexing (Fin.append ![c1] (Fin.append ![c2] ![c3])) ![c1, c2, c3] id
 ```
 
-**`TensorSpecies.permTEquiv`**, a def, [line 805](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L805).
+**`TensorSpecies.permTEquiv`**, a def, [line 805](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L805).
 
 > The reindexing `permT σ h` as a linear equivalence.
 
@@ -770,7 +770,7 @@ noncomputable def permTEquiv {m : ℕ} {c1 : Fin m → C} {σ : Fin m → Fin n}
     (h : IsReindexing c c1 σ) : S.Tensor c ≃ₗ[k] S.Tensor c1
 ```
 
-**`TensorSpecies.invariants_tensorRep_eq_map_permT`**, a lemma, [line 813](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L813).
+**`TensorSpecies.invariants_tensorRep_eq_map_permT`**, a lemma, [line 813](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L813).
 
 > Reindexing carries the invariant tensors onto the invariant tensors.
 
@@ -780,7 +780,7 @@ lemma invariants_tensorRep_eq_map_permT {m : ℕ} {c1 : Fin m → C} {σ : Fin m
     (S.tensorRep c1).invariants = (S.tensorRep c).invariants.map (Tensor.permT σ h)
 ```
 
-**`TensorSpecies.invariants_tensorRep_eq_span_of_permT`**, a lemma, [line 821](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L821).
+**`TensorSpecies.invariants_tensorRep_eq_span_of_permT`**, a lemma, [line 821](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L821).
 
 > A spanning set of the invariant tensors is carried by a reindexing to one of the reindexed
 > invariant tensors.
@@ -792,7 +792,7 @@ lemma invariants_tensorRep_eq_span_of_permT {m : ℕ} {c1 : Fin m → C} {σ : F
     (S.tensorRep c1).invariants = Submodule.span k (Tensor.permT σ h '' s)
 ```
 
-**`TensorSpecies.invariants_tensorRep_eq_bot_of_permT`**, a lemma, [line 828](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L828).
+**`TensorSpecies.invariants_tensorRep_eq_bot_of_permT`**, a lemma, [line 828](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L828).
 
 > A reindexing of colours with no invariant tensors but zero has none either.
 
@@ -804,7 +804,7 @@ lemma invariants_tensorRep_eq_bot_of_permT {m : ℕ} {c1 : Fin m → C} {σ : Fi
 
 ### F.2. Components
 
-**`TensorSpecies.componentEquiv`**, a def, [line 842](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L842).
+**`TensorSpecies.componentEquiv`**, a def, [line 842](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L842).
 
 > The components of a tensor, as a function of labels `ι` matched with the component indices
 > by `e`.
@@ -814,14 +814,14 @@ noncomputable def componentEquiv {ι : Type*} (e : ComponentIdx (S := S) c ≃ �
     S.Tensor c ≃ₗ[k] (ι → k)
 ```
 
-**`TensorSpecies.componentEquiv_apply`**, a lemma, [line 846](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L846).
+**`TensorSpecies.componentEquiv_apply`**, a lemma, [line 846](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L846).
 
 ```lean
 lemma componentEquiv_apply {ι : Type*} (e : ComponentIdx (S := S) c ≃ ι) (t : S.Tensor c)
     (a : ι) : componentEquiv e t a = (Tensor.basis c).repr t (e.symm a)
 ```
 
-**`TensorSpecies.componentEquiv_smul`**, a lemma, [line 851](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L851).
+**`TensorSpecies.componentEquiv_smul`**, a lemma, [line 851](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L851).
 
 > The components of `g • t` are those of `t` moved by `A g`, when `A g` is the product of the
 > matrix entries of `g`, one factor per index.
@@ -834,7 +834,7 @@ lemma componentEquiv_smul {ι : Type*} [Fintype ι] (e : ComponentIdx (S := S) c
     componentEquiv e (g • t) = fun a => ∑ a', componentEquiv e t a' * A g a a'
 ```
 
-**`TensorSpecies.invariants_tensorRep_eq_map_componentEquiv`**, a lemma, [line 864](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L864).
+**`TensorSpecies.invariants_tensorRep_eq_map_componentEquiv`**, a lemma, [line 864](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L864).
 
 > The invariant tensors are the images of the coefficient functions fixed by every `A g`, for
 > `A g` the matrix of `g` on the components. A classification of these coefficient functions,
@@ -852,7 +852,7 @@ lemma invariants_tensorRep_eq_map_componentEquiv {ι : Type*} [Fintype ι]
 
 ### F.3. Dualisation
 
-**`TensorSpecies.invariants_tensorRep_update_eq_map_toDualMapAtIndex`**, a lemma, [line 895](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L895).
+**`TensorSpecies.invariants_tensorRep_update_eq_map_toDualMapAtIndex`**, a lemma, [line 895](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L895).
 
 > Dualising the index `i` carries the invariant tensors onto those with the colour of `i`
 > dualised.
@@ -864,7 +864,7 @@ lemma invariants_tensorRep_update_eq_map_toDualMapAtIndex (i : Fin n) :
         (S.tensorRep c).invariants
 ```
 
-**`TensorSpecies.invariants_tensorRep_eq_bot_of_dual`**, a lemma, [line 909](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L909).
+**`TensorSpecies.invariants_tensorRep_eq_bot_of_dual`**, a lemma, [line 909](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L909).
 
 > Dualising an index of colours with no invariant tensors but zero leaves none, the colours
 > of the result given up to pointwise equality as `c'`.
@@ -884,7 +884,7 @@ lemma invariants_tensorRep_eq_bot_of_dual {c' : Fin n → C} (i : Fin n)
 > tensors, their bases and their components are those of `S`, and `h` acts on the index `i` of a
 > tensor with colours `c` as `φ (c i) h` does in `S`.
 
-**`TensorSpecies.restrict`**, a def, [line 939](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L939).
+**`TensorSpecies.restrict`**, a def, [line 939](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L939).
 
 > The species `S` for the group `H`, with the representation of each colour `c` pulled back
 > along a homomorphism `φ c : H →* G`, the same for a colour and its dual.
@@ -895,7 +895,7 @@ def restrict (S : TensorSpecies k C G V basisIdx rep b) {H : Type} [Group H] (φ
     TensorSpecies k C H V basisIdx (fun c => (rep c).comp (φ c)) b
 ```
 
-**`TensorSpecies.restrict_tensorRep_apply`**, a lemma, [line 958](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L958).
+**`TensorSpecies.restrict_tensorRep_apply`**, a lemma, [line 958](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean#L958).
 
 > An element `h` acts on the tensors of the restricted species as `φ (c i) h` acts on the index
 > `i` in `S`.
@@ -918,4 +918,4 @@ lemma restrict_tensorRep_apply (S : TensorSpecies k C G V basisIdx rep b) {H : T
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/Equivariant.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Relativity/Tensors/Equivariant.lean)
+- [PhyslibAlpha/Relativity/Tensors/Equivariant.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/Equivariant.lean)

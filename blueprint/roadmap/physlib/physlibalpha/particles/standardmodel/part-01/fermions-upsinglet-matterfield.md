@@ -8,7 +8,7 @@ proof: formalized
 
 # The up-type singlet as a matter field
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.UpSinglet.MatterField`, [PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean): 15 declarations, 15 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.UpSinglet.MatterField`, [PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean): 15 declarations, 15 with a docstring.
 
 > The up-type singlet `(3, 1)_{4}` as a matter field of the Standard Model global
 > gauge group.
@@ -42,7 +42,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.UpSinglet.MatterField`
 
 > The target space is normed by the largest modulus of its coordinates in its basis.
 
-**`StandardModel.UpSinglet.instNormedAddCommGroup`**, a def, [line 67](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L67).
+**`StandardModel.UpSinglet.instNormedAddCommGroup`**, a def, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L67).
 
 > The norm on the up-type singlets, the largest modulus of the coordinates in its
 > basis.
@@ -51,7 +51,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.UpSinglet.MatterField`
 noncomputable def instNormedAddCommGroup : NormedAddCommGroup UpSinglet
 ```
 
-**`StandardModel.UpSinglet.instNormedSpace`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L75).
+**`StandardModel.UpSinglet.instNormedSpace`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L75).
 
 > The up-type singlets as a normed space over `ℂ`.
 
@@ -61,7 +61,7 @@ noncomputable def instNormedSpace : NormedSpace ℂ UpSinglet
 
 ## B. The gauge representation
 
-**`StandardModel.UpSinglet.tensorEquiv`**, a def, [line 87](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L87).
+**`StandardModel.UpSinglet.tensorEquiv`**, a def, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L87).
 
 > The up-type singlets as a right-handed Weyl spinor with a colour index.
 
@@ -69,7 +69,7 @@ noncomputable def instNormedSpace : NormedSpace ℂ UpSinglet
 noncomputable def tensorEquiv : UpSinglet ≃ₗ[ℂ] Fermion.RightHandedWeyl ⊗[ℂ] (Fin 3 → ℂ)
 ```
 
-**`StandardModel.UpSinglet.tensorEquiv_symm_tmul`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L92).
+**`StandardModel.UpSinglet.tensorEquiv_symm_tmul`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L92).
 
 > The inverse of the identification `tensorEquiv` on a pure tensor.
 
@@ -78,18 +78,18 @@ lemma tensorEquiv_symm_tmul (s : Fermion.RightHandedWeyl) (w : Fin 3 → ℂ) :
     tensorEquiv.symm (s ⊗ₜ[ℂ] w) = ⟨s ⊗ₜ[ℂ] (WithLp.toLp 2 w)⟩
 ```
 
-**`StandardModel.UpSinglet.gaugeRep`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L97).
+**`StandardModel.UpSinglet.gaugeRep`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L97).
 
 > The representation of the global gauge group on the colour index of the up-type singlet,
 > the fundamental representation of `SU(3)` twisted by the power `4` of the hypercharge.
 
 ```lean
-noncomputable def gaugeRep : globalGaugeGroup.group →ₜ* (Matrix (Fin 3) (Fin 3) ℂ)ˣ
+noncomputable def gaugeRep : globalGaugeGroup.toSubgroup →ₜ* (Matrix (Fin 3) (Fin 3) ℂ)ˣ
 ```
 
 ## C. The matter field
 
-**`StandardModel.UpSinglet.matterField`**, a def, [line 108](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L108).
+**`StandardModel.UpSinglet.matterField`**, a def, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L108).
 
 > The up-type singlet `(3, 1)_{4}` as a matter field of the Standard Model global
 > gauge group, with its right-handed Lorentz action.
@@ -98,7 +98,7 @@ noncomputable def gaugeRep : globalGaugeGroup.group →ₜ* (Matrix (Fin 3) (Fin
 noncomputable def matterField : globalGaugeGroup.MatterField
 ```
 
-**`StandardModel.UpSinglet.matterField_V`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L114).
+**`StandardModel.UpSinglet.matterField_V`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L114).
 
 > The target space of the matter field is the up-type singlets.
 
@@ -106,7 +106,7 @@ noncomputable def matterField : globalGaugeGroup.MatterField
 lemma matterField_V : matterField.V = UpSinglet
 ```
 
-**`StandardModel.UpSinglet.matterField_repAlgebra`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L118).
+**`StandardModel.UpSinglet.matterField_repAlgebra`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L118).
 
 > The action of the gauge algebra of the matter field is the action matrix of its matrix
 > representation.
@@ -116,7 +116,7 @@ lemma matterField_repAlgebra (c : globalGaugeGroup.lieSubalgebra) :
     matterField.repAlgebra c = MatrixRep.valEnd tensorEquiv (derivMat gaugeRep c)
 ```
 
-**`StandardModel.UpSinglet.matterField_repLorentz`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L125).
+**`StandardModel.UpSinglet.matterField_repLorentz`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L125).
 
 > The Lorentz action of the matter field is that of the right-handed Weyl
 > spinor.
@@ -126,7 +126,7 @@ lemma matterField_repLorentz :
     matterField.repLorentz = MatrixRep.repLorentz tensorEquiv Fermion.RightHandedWeyl.rep
 ```
 
-**`StandardModel.UpSinglet.matterField_massWeight`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L130).
+**`StandardModel.UpSinglet.matterField_massWeight`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L130).
 
 > The mass weight of the up-type singlet.
 
@@ -134,7 +134,7 @@ lemma matterField_repLorentz :
 lemma matterField_massWeight : matterField.massWeight = 3
 ```
 
-**`StandardModel.UpSinglet.matterField_statistic`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L134).
+**`StandardModel.UpSinglet.matterField_statistic`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L134).
 
 > The up-type singlet is fermionic.
 
@@ -142,7 +142,7 @@ lemma matterField_massWeight : matterField.massWeight = 3
 lemma matterField_statistic : matterField.statistic = .fermionic
 ```
 
-**`StandardModel.UpSinglet.matterField_lorentzContinuous`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L137).
+**`StandardModel.UpSinglet.matterField_lorentzContinuous`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L137).
 
 > The Lorentz action of the matter field of the up-type quark singlet is continuous.
 
@@ -150,7 +150,7 @@ lemma matterField_statistic : matterField.statistic = .fermionic
 lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 ```
 
-**`StandardModel.UpSinglet.matterField_gaugeLorentzCommute`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L142).
+**`StandardModel.UpSinglet.matterField_gaugeLorentzCommute`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L142).
 
 > The gauge and Lorentz representations of the matter field of the up-type quark singlet
 > commute.
@@ -159,7 +159,7 @@ lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 lemma matterField_gaugeLorentzCommute : matterField.GaugeLorentzCommute
 ```
 
-**`StandardModel.UpSinglet.matterField_repLorentz_eq`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L146).
+**`StandardModel.UpSinglet.matterField_repLorentz_eq`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L146).
 
 > The Lorentz action of the matter field is the right-handed Lorentz action.
 
@@ -169,7 +169,7 @@ lemma matterField_repLorentz_eq (Λ : SL(2,ℂ)) :
       repLorentzGroup Λ
 ```
 
-**`StandardModel.UpSinglet.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L164).
+**`StandardModel.UpSinglet.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean#L164).
 
 > The action of the gauge group on the matter field of the up-type singlet,
 > through `gaugeGroupEquiv`, is the action `repGaugeGroupI`.
@@ -190,4 +190,4 @@ lemma matterField_rep_gaugeGroupEquiv (g : GaugeGroupI) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/MatterField.lean)

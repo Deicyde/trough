@@ -8,7 +8,7 @@ proof: formalized
 
 # The kinetic term (TemperedDistributional/Dynamics/KineticTerm)
 
-The module `Physlib.Electromagnetism.TemperedDistributional.Dynamics.KineticTerm`, [Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean): 6 declarations, 1 with a docstring.
+The module `Physlib.Electromagnetism.TemperedDistributional.Dynamics.KineticTerm`, [Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean): 6 declarations, 1 with a docstring.
 
 ## i. Overview
 
@@ -35,7 +35,7 @@ The module `Physlib.Electromagnetism.TemperedDistributional.Dynamics.KineticTerm
 > For distributions we define the gradient of the kinetic term directly
 > using `ElectromagneticPotential.gradKineticTerm_eq_sum_sum` as the defining formula.
 
-**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm`**, a def, [line 64](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L64).
+**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm`**, a def, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L64).
 
 > The gradient of the kinetic term for an Electromagnetic potential which
 > is a distribution.
@@ -45,58 +45,58 @@ noncomputable def gradKineticTerm {d} (𝓕 : FreeSpace) :
     TempDistElectromagneticPotential d →ₗ[ℝ] (SpaceTime d) →d[ℝ] Lorentz.Vector d
 ```
 
-**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_eq_sum_sum`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L95).
+**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_eq_sum_sum`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L95).
 
 ```lean
 lemma gradKineticTerm_eq_sum_sum {d} {𝓕 : FreeSpace}
     (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :
     A.gradKineticTerm 𝓕 ε = ∑ ν, ∑ μ,
-        (1 / (𝓕.μ₀) * (η μ μ * η ν ν * distDeriv μ (distDeriv μ A) ε ν -
-        distDeriv μ (distDeriv ν A) ε μ)) • Lorentz.Vector.basis ν
+        (1 / (𝓕.μ₀) * (η μ μ * η ν ν * derivOfTempDist μ (derivOfTempDist μ A) ε ν -
+        derivOfTempDist μ (derivOfTempDist ν A) ε μ)) • Lorentz.Vector.basis ν
 ```
 
-**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_eq_fieldStrength`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L101).
+**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_eq_fieldStrength`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L101).
 
 ```lean
 lemma gradKineticTerm_eq_fieldStrength {d} {𝓕 : FreeSpace} (A : TempDistElectromagneticPotential d)
     (ε : 𝓢(SpaceTime d, ℝ)) :
     A.gradKineticTerm 𝓕 ε = ∑ ν, (1/𝓕.μ₀ * η ν ν) •
     (∑ μ, ((Vector.basis.tensorProduct Vector.basis).repr
-      (distDeriv μ (A.fieldStrength) ε) (μ, ν))) • Lorentz.Vector.basis ν
+      (derivOfTempDist μ (A.fieldStrength) ε) (μ, ν))) • Lorentz.Vector.basis ν
 ```
 
-**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_sum_inl_eq`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L122).
+**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_sum_inl_eq`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L122).
 
 ```lean
 lemma gradKineticTerm_sum_inl_eq {d} {𝓕 : FreeSpace}
     (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) :
     A.gradKineticTerm 𝓕 ε (Sum.inl 0) =  (1/(𝓕.μ₀ * 𝓕.c) *
-   (tempDistTimeSlice 𝓕.c).symm (Space.distSpaceDiv (A.electricField 𝓕.c)) ε)
+   (timeSliceOfTempDist 𝓕.c).symm (Space.distSpaceDiv (A.electricField 𝓕.c)) ε)
 ```
 
-**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_sum_inr_eq`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L143).
+**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_sum_inr_eq`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L143).
 
 ```lean
 lemma gradKineticTerm_sum_inr_eq {d} {𝓕 : FreeSpace}
     (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) (i : Fin d) :
     A.gradKineticTerm 𝓕 ε (Sum.inr i) =
-    (𝓕.μ₀⁻¹ * (1 / 𝓕.c ^ 2 * (tempDistTimeSlice 𝓕.c).symm
+    (𝓕.μ₀⁻¹ * (1 / 𝓕.c ^ 2 * (timeSliceOfTempDist 𝓕.c).symm
       (Space.distTimeDeriv (A.electricField 𝓕.c)) ε i -
       ∑ j, ((PiLp.basisFun 2 ℝ (Fin d)).tensorProduct (PiLp.basisFun 2 ℝ (Fin d))).repr
-        ((tempDistTimeSlice 𝓕.c).symm (Space.distSpaceDeriv j
+        ((timeSliceOfTempDist 𝓕.c).symm (Space.distSpaceDeriv j
           (A.magneticFieldMatrix 𝓕.c)) ε) (j, i)))
 ```
 
 ### A.1. The gradient of the kinetic term as a tensor
 
-**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_eq_distTensorDeriv`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L177).
+**`Electromagnetism.TempDistElectromagneticPotential.gradKineticTerm_eq_distTensorDeriv`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean#L178).
 
 ```lean
 lemma gradKineticTerm_eq_distTensorDeriv {d} {𝓕 : FreeSpace}
     (A : TempDistElectromagneticPotential d) (ε : 𝓢(SpaceTime d, ℝ)) (ν : Fin 1 ⊕ Fin d) :
     A.gradKineticTerm 𝓕 ε ν = η ν ν * ((Tensorial.toTensor (M := Lorentz.Vector d)).symm
     (permT id (IsReindexing.auto) {(1/ 𝓕.μ₀ : ℝ) •
-    distTensorDeriv A.fieldStrength ε | κ κ ν'}ᵀ)) ν
+    derivOfDistTensor A.fieldStrength ε | κ κ ν'}ᵀ)) ν
 ```
 
 ## Depends on
@@ -107,4 +107,4 @@ lemma gradKineticTerm_eq_distTensorDeriv {d} {𝓕 : FreeSpace}
 
 ## Sources
 
-- [Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean)
+- [Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean)

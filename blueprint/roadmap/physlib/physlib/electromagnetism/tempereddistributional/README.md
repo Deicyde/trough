@@ -1,6 +1,6 @@
 # TemperedDistributional
 
-The folder [Physlib/Electromagnetism/TemperedDistributional/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional): 10 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Electromagnetism/TemperedDistributional/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional): 10 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [The Electromagnetic Potential (TemperedDistributional/Basic)](basic.md)
 - [The Electric Field (TemperedDistributional/ElectricField)](electricfield.md)
@@ -9,7 +9,7 @@ The folder [Physlib/Electromagnetism/TemperedDistributional/](https://github.com
 - [The Scalar Potential (TemperedDistributional/ScalarPotential)](scalarpotential.md)
 - [The vector Potential (TemperedDistributional/VectorPotential)](vectorpotential.md)
 
-Modules in [Dynamics/](https://github.com/leanprover-community/physlib/tree/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/Dynamics):
+Modules in [Dynamics/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/Dynamics):
 
 - [The Lorentz Current Density (TemperedDistributional/Dynamics/CurrentDensity)](dynamics-currentdensity.md)
 - [Extrema of the Lagrangian density (TemperedDistributional/Dynamics/IsExtrema)](dynamics-isextrema.md)

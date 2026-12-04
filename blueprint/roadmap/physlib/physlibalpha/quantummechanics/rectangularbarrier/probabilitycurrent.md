@@ -8,7 +8,7 @@ proof: formalized
 
 # Stationary probability current at a rectangular barrier
 
-The module `PhyslibAlpha.QuantumMechanics.RectangularBarrier.ProbabilityCurrent`, [PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean): 7 declarations, 7 with a docstring; 6 private, not shown.
+The module `PhyslibAlpha.QuantumMechanics.RectangularBarrier.ProbabilityCurrent`, [PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean): 7 declarations, 7 with a docstring; 6 private, not shown.
 
 > Conservation of the one-dimensional current across both barrier interfaces.
 
@@ -34,7 +34,7 @@ The module `PhyslibAlpha.QuantumMechanics.RectangularBarrier.ProbabilityCurrent`
 
 ## A. Probability current and stationary waves
 
-**`QuantumMechanics.RectangularBarrier.probabilityCurrent`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L60).
+**`QuantumMechanics.RectangularBarrier.probabilityCurrent`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L60).
 
 > The probability current along the real spatial coordinate, with the
 > particle mass of the rectangular barrier and the reduced Planck constant.
@@ -43,7 +43,7 @@ The module `PhyslibAlpha.QuantumMechanics.RectangularBarrier.ProbabilityCurrent`
 def probabilityCurrent (Q : RectangularBarrier) (ψ : ℝ → ℂ) (x : ℝ) : ℝ
 ```
 
-**`QuantumMechanics.RectangularBarrier.IsStationaryWave`**, a structure, [line 66](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L66).
+**`QuantumMechanics.RectangularBarrier.IsStationaryWave`**, a structure, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L66).
 
 > A globally continuously differentiable stationary wave of energy `E`.
 > The second derivative obeys the Schrödinger equation on each open region
@@ -59,7 +59,7 @@ structure IsStationaryWave (Q : RectangularBarrier) (E : ℝ) (ψ : ℝ → ℂ)
 
 ## B. Conservation across the interfaces
 
-**`QuantumMechanics.RectangularBarrier.probabilityCurrent_eq`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L99).
+**`QuantumMechanics.RectangularBarrier.probabilityCurrent_eq`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L99).
 
 > For a stationary wave of a rectangular barrier, the probability current
 > is independent of position, including at both interfaces.
@@ -72,7 +72,7 @@ lemma probabilityCurrent_eq {Q : RectangularBarrier} {E : ℝ} {ψ : ℝ → ℂ
 
 ## C. Exterior plane waves and flux balance
 
-**`QuantumMechanics.RectangularBarrier.planeWave`**, a def, [line 135](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L135).
+**`QuantumMechanics.RectangularBarrier.planeWave`**, a def, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L135).
 
 > The plane wave with wave number `k` at position `x`.
 
@@ -80,7 +80,7 @@ lemma probabilityCurrent_eq {Q : RectangularBarrier} {E : ℝ} {ψ : ℝ → ℂ
 def planeWave (k x : ℝ) : ℂ
 ```
 
-**`QuantumMechanics.RectangularBarrier.probabilityCurrent_two_plane_waves`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L155).
+**`QuantumMechanics.RectangularBarrier.probabilityCurrent_two_plane_waves`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L155).
 
 > The current of two counterpropagating plane waves is the difference of their currents.
 
@@ -90,7 +90,7 @@ lemma probabilityCurrent_two_plane_waves (Q : RectangularBarrier) (k : ℝ) (A B
       ((ℏ : ℝ) / Q.m * k) * (‖A‖ ^ 2 - ‖B‖ ^ 2)
 ```
 
-**`QuantumMechanics.RectangularBarrier.incident_norm_sq_eq`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L176).
+**`QuantumMechanics.RectangularBarrier.incident_norm_sq_eq`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L176).
 
 > For a stationary wave with a left incident wave and no right incident wave, the incident
 > squared amplitude equals the sum of the reflected and transmitted squared amplitudes.
@@ -102,7 +102,7 @@ lemma incident_norm_sq_eq (hψ : Q.IsStationaryWave E ψ) (hk : 0 < k)
     ‖A‖ ^ 2 = ‖B‖ ^ 2 + ‖C‖ ^ 2
 ```
 
-**`QuantumMechanics.RectangularBarrier.reflection_add_transmission_eq_one`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L197).
+**`QuantumMechanics.RectangularBarrier.reflection_add_transmission_eq_one`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean#L197).
 
 > The reflection and transmission coefficients for a nonzero incident wave sum to one.
 
@@ -119,4 +119,4 @@ lemma reflection_add_transmission_eq_one (hψ : Q.IsStationaryWave E ψ) (hk : 0
 
 ## Sources
 
-- [PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean)
+- [PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/RectangularBarrier/ProbabilityCurrent.lean)

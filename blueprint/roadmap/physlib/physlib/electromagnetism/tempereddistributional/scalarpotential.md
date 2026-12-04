@@ -8,7 +8,7 @@ proof: formalized
 
 # The Scalar Potential (TemperedDistributional/ScalarPotential)
 
-The module `Physlib.Electromagnetism.TemperedDistributional.ScalarPotential`, [Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.Electromagnetism.TemperedDistributional.ScalarPotential`, [Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean): 1 declaration, 1 with a docstring.
 
 ## i. Overview
 
@@ -32,7 +32,7 @@ The module `Physlib.Electromagnetism.TemperedDistributional.ScalarPotential`, [P
 
 ## A. Scalar potential for distributions
 
-**`Electromagnetism.TempDistElectromagneticPotential.scalarPotential`**, a def, [line 61](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean#L61).
+**`Electromagnetism.TempDistElectromagneticPotential.scalarPotential`**, a def, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean#L61).
 
 > The scalar potential of an electromagnetic potential which is a distribution.
 
@@ -48,4 +48,4 @@ noncomputable def scalarPotential {d} (c : SpeedOfLight) :
 
 ## Sources
 
-- [Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean)
+- [Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean)

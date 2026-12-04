@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "d6a3586eb33124da3d6740c9e609d8adbf87e651",
+ "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
  "api_maps": [
   {
    "file": "Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md",
@@ -9,7 +9,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Geometric formulation\n\nGeometrically a gauge theory is described in terms of a principal bundle with the gauge group as its fiber, and the gauge field is a connection on this principal bundle. [TODO]\n\n### Local formulation\n\nDespite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Gauge fields are connections on\nprincipal bundles. [TODO] Progress on this API is tracked in a GitHub issue {5}."
+     "text": "### Geometric formulation\n\nGeometrically a gauge theory is described in terms of a principal bundle with the gauge group as its fiber, and the gauge field is a connection on this principal bundle. [TODO]\n\n### Local formulation\n\nDespite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one\nhas to make regarding for example the regularity of the fields associated with the principal bundle.\n\nWe first introduce a general concept called *local gauge data*, which abstractly encapsulates\nall the information needed to describe gauge transformations and gauge fields at a\nsingle spacetime point.\n\n#### Local gauge data\n\nIf one only cares about local gauge transformations, one can ask what data is needed at a point x.\nLet G be the gauge group and 𝔤 its Lie algebra. A local Lagrangian sees a gauge transformation only\nthrough its action on the fields and finitely many of their derivatives at x, and so only through\nthe Taylor series of the gauge transformation at x. If every smooth function is an allowed gauge\ntransformation, Borel's theorem shows that every Taylor series compatible with G arises, convergent\nor not. These Taylor series, the jets at x, form a group G_J, and their infinitesimal counterparts a\nLie algebra 𝔤_J over ℝ.\n\nSo at x, a gauge transformation is replaced by its jet U ∈ G_J, and an infinitesimal gauge\ntransformation by a jet a ∈ 𝔤_J. The data needed at x is whatever enters the transformation laws. A\ngauge field A_μ is Lie algebra valued, and under U it transforms as A_μ ↦ Ad_U A_μ + θ_μ(U). Here\nAd_U is the adjoint action, U A_μ U⁻¹ for a matrix group, and θ_μ(U) = i (∂_μ U) U⁻¹ is the\nMaurer–Cartan form, the inhomogeneous term that makes A_μ a gauge field rather than a matter field.\nA Lagrangian also involves derivatives of the gauge field, as in the field strength\nF_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆ with ⁅A, B⁆ = i (AB − BA), so one needs the spacetime\nderivatives ∂_μ of Lie algebra jets, together with multiplication by a coordinate x_μ to build jets\nwith prescribed derivatives. Finally, a jet can be evaluated at x, giving U(x) ∈ G and a(x) ∈ 𝔤, and\na global gauge transformation g ∈ G, or c ∈ 𝔤, gives a constant jet. We define *local gauge data* to\nbe exactly this information: G, 𝔤, G_J, 𝔤_J and these operations, subject to the rules that make the\ntransformation laws consistent. Among them are the Leibniz rules\n∂_μ ⁅a, b⁆ = ⁅∂_μ a, b⁆ + ⁅a, ∂_μ b⁆ and ∂_μ (x_ν a) = x_ν ∂_μ a + δ_μν a; the cocycle law\nθ_μ(UV) = θ_μ(U) + Ad_U θ_μ(V), which says that transforming A_μ by V and then by U is the same as\ntransforming by UV; and ∂_μ θ_ν(U) − ∂_ν θ_μ(U) + ⁅θ_μ(U), θ_ν(U)⁆ = 0, which says that a pure-gauge\nfield has vanishing field strength. [9]\n\nEvery g ∈ G is the value at x of its constant jet, so evaluation G_J → G is surjective and the\ninclusion of constants G → G_J is injective; the same holds for 𝔤_J → 𝔤 and 𝔤 → 𝔤_J. [10] Applied to\nconstant jets, the rules for G_J and 𝔤_J show that Ad_g is a Lie algebra automorphism of 𝔤 for every\ng ∈ G, and that ∂_μ commutes with Ad_g. [11]\n\nFor a multiset s of directions, the iterated derivative ∂_s applies ∂_μ once for each μ in s. It\nsatisfies ∂_(s + t) = ∂_s ∂_t and the iterated Leibniz rule ∂_s ⁅a, b⁆ = Σ ⁅∂_s₁ a, ∂_s₂ b⁆, the sum\nrunning over the ways of splitting s as s₁ + s₂. If s is non-empty then ∂_s c = 0 for every constant\nc ∈ 𝔤, and ∂_s commutes with Ad_g for g ∈ G. [12] The value (∂_s (x_μ a))(x) is the number of times\nμ occurs in s, multiplied by (∂_(s − μ) a)(x). [13]\n\nA morphism of local gauge data consists of maps G → G', 𝔤 → 𝔤', G_J → G'_J and 𝔤_J → 𝔤'_J compatible\nwith all of the operations above. It intertwines Ad on 𝔤 and 𝔤', and commutes with ∂_s. [14]\nMorphisms have identities and compose. [15] A homomorphism of Lie groups induces a morphism of local\ngauge data. [TODO]\n\n#### The abelian theory\n\nIn electromagnetism the gauge field is the electromagnetic potential {1}, a Lorentz-vector-valued\nfield on spacetime, and its field strength is built from that potential. [2][3] A gauge\ntransformation shifts the potential by the gradient of a scalar {2}, and the pure-gauge potential is\nthe shift of zero. [4] Gauge transformations leave the field strength invariant. [5] In particular a\npure-gauge potential has vanishing field strength, and this relies on raising the index of the\ngradient with the Minkowski metric: the bare gradient of a scalar can have nonzero field\nstrength. [6] Gauge transformations compose: the trivial shift is the identity and successive shifts\nadd. [7] They commute with the action of the Lorentz group. [8]\n\n#### Global gauge groups\n\nWe define a global gauge group of a gauge theory as a closed group of invertible complex matrices,\na matrix Lie group, whose elements are the global gauge transformations. [16] A group cut out of the\nmatrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed\nsubmonoid those conditions define. For unitary conditions an invertible matrix lies in the group\nexactly when it satisfies them. [17]\n\n#### The Standard Model gauge group\n\nThe Standard Model gauge group {3} is SU(3) × SU(2) × U(1), with its projections onto the three\nfactors and a central discrete subgroup of sixth roots of unity. [1]\n\n#### The non-abelian theory\n\nA general gauge theory {4} admits an arbitrary Lie group as its structure group. [TODO] Its gauge\nfield takes values in the Lie algebra of that group. [TODO] Matter fields carry a gauge-covariant\nderivative with a definite transformation law. [TODO] The gauge field has a Yang–Mills\ncurvature. [TODO] That curvature transforms covariantly under gauge transformations. [TODO]\nThe Yang–Mills action yields the Yang–Mills field equations. [TODO] A gauge field determines\nparallel transport along paths and holonomy around loops. [TODO] Gauge fields are connections on\nprincipal bundles. [TODO] Progress on this API is tracked in a GitHub issue {5}."
     }
    ],
    "lean": {
@@ -128,6 +128,20 @@
      "names": [
       "LocalGaugeData.Hom.id",
       "LocalGaugeData.Hom.comp"
+     ]
+    },
+    "16": {
+     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
+     "names": [
+      "GlobalGaugeGroup"
+     ]
+    },
+    "17": {
+     "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
+     "names": [
+      "GlobalGaugeGroup.ofSubmonoid",
+      "GlobalGaugeGroup.mem_ofSubmonoid_iff",
+      "GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem"
      ]
     }
    },
@@ -340,7 +354,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "A damped harmonic oscillator {1}{2} is specified by its mass, its spring constant and its damping\ncoefficient. [1] Its equation of motion, for a trajectory from time {3} into one-dimensional\nEuclidean space, is m ẍ + γ ẋ + k x = 0. [2] The force on the mass is −k x − γ ẋ, and the equation\nof motion is Newton's second law for that force. [3] With no damping the system is the undamped\nharmonic oscillator, and the two equations of motion agree. [6]\n\nThe kinetic energy is ½ m ‖ẋ‖², that of the underlying undamped oscillator. [10] The potential\nenergy is ½ k ‖x‖². [11] Along a solution the mechanical energy dissipates at the rate −γ ‖ẋ‖², and\nstrictly decreases whenever the velocity is nonzero and the damping is positive. [4]\n\nThe discriminant γ² − 4 m k classifies the motion: it is underdamped when the discriminant is\nnegative, critically damped when it vanishes, and overdamped when it is positive, and each regime\nhas a decay rate γ/(2m) and an angular frequency. [5] The initial conditions of the oscillator are\nan initial position and an initial velocity. [7] The trajectory with those initial conditions has a\nclosed form appropriate to the damping regime — trigonometric, polynomial or hyperbolic, each\nmultiplied by an exponential decay. [8] That trajectory satisfies the equation of motion. [9] It is\nthe unique solution of the equation of motion with the given initial conditions. [14]\n\nThe Caldirola–Kanai Lagrangian is the undamped Lagrangian multiplied by the growing exponential\nexp(γ t / m). [12] Its variational gradient reduces to the Euler–Lagrange equations, and vanishes\nexactly on solutions of the equation of motion. [13] This Lagrangian goes back to Caldirola {4} and\nKanai {5}."
+     "text": "A damped harmonic oscillator {1}{2} is specified by its mass, its spring constant and its damping\ncoefficient. [1] Its equation of motion, for a trajectory from time {3} into one-dimensional\nEuclidean space, is m ẍ + γ ẋ + k x = 0. [2] The force on the mass is −k x − γ ẋ, and the equation\nof motion is Newton's second law for that force. [3] With no damping the system is the undamped\nharmonic oscillator, and the two equations of motion agree. [6]\n\nThe kinetic energy is ½ m ‖ẋ‖², that of the underlying undamped oscillator. [10] The potential\nenergy is ½ k ‖x‖². [11] Along a smooth solution the energy changes at the rate −γ ‖ẋ‖², which is\nstrictly negative when the velocity is nonzero and the damping is positive. Between two times the\nenergy change equals the integral of this rate. Consequently the energy is nonincreasing and, at\nnonnegative times, is bounded above by its initial value. [4]\n\nThe discriminant γ² − 4 m k classifies the motion: it is underdamped when the discriminant is\nnegative, critically damped when it vanishes, and overdamped when it is positive, and each regime\nhas a decay rate γ/(2m) and an angular frequency. [5] The initial conditions of the oscillator are\nan initial position and an initial velocity. [7] The trajectory with those initial conditions has a\nclosed form appropriate to the damping regime — trigonometric, polynomial or hyperbolic, each\nmultiplied by an exponential decay. [8] That trajectory satisfies the equation of motion. [9] It is\nthe unique solution of the equation of motion with the given initial conditions. [14]\n\nThe Caldirola–Kanai Lagrangian is the undamped Lagrangian multiplied by the growing exponential\nexp(γ t / m). [12] Its variational gradient reduces to the Euler–Lagrange equations, and vanishes\nexactly on solutions of the equation of motion. [13] This Lagrangian goes back to Caldirola {4} and\nKanai {5}."
     }
    ],
    "lean": {
@@ -367,7 +381,10 @@
      "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
      "names": [
       "energy_dissipation_rate",
-      "energy_not_conserved"
+      "energy_not_conserved",
+      "energy_balance",
+      "energy_antitone",
+      "energy_le_initial"
      ]
     },
     "5": {
@@ -455,7 +472,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Phase space and observables\n\nA configuration space Q is a smooth manifold without boundary {1}. [1] For finite-dimensional Q,\nits canonical Hamiltonian phase space is the cotangent bundle T*Q: a state consists of a\nconfiguration q and a momentum covector at q. [16] This space carries a canonical symplectic form,\nindependently of the choice of Hamiltonian {6}. [TODO] In the coordinate formulation on a complete\nreal inner-product space X, states are pairs (p, q) in X × X, and observables are real-valued\nfunctions f(p, q), with momentum first. [2] Identifying the cotangent phase space of a Euclidean\nconfiguration space with this coordinate representation uses the inner product to represent\ncovectors as momentum vectors. [17]\n\n### Hamiltonians and Hamiltonian trajectories\n\nA Hamiltonian system consists of a phase space and a smooth real-valued Hamiltonian, possibly\ntime-dependent and defined on an open domain. [18] The phase space describes kinematics; choosing the\nHamiltonian specifies dynamics through the symplectic form {2}{6}. [TODO] In coordinates, curves\np(t) and q(t) satisfy Hamilton's equations q̇ = ∇ₚH and ṗ = −∇qH exactly when the Hamilton\nequation operator vanishes. [3] The symplectic definition of Hamiltonian trajectories agrees with\nthese coordinate equations. [TODO] For a smooth Hamiltonian and a smooth phase-space curve, the\nvariational gradient of the action ∫ (⟨p, q̇⟩ − H(t, p, q)) dt is that operator. [4]\n\nFor a finite-dimensional real normed configuration space E, an open domain U in E* × E and a\nsmooth Hamiltonian H on Time × U determine a Hamiltonian system on U with the canonical symplectic\nform; E* denotes the continuous dual, containing the momenta {6}. [TODO]\n\nTaking E = ℝ, positive mass m and spring constant k gives the harmonic-oscillator Hamiltonian\nH(p, q) = p²/(2m) + k q²/2, which is smooth on the whole phase space. [12] Taking E = ℝ³, positive\nmass m and a radial potential V smooth at positive radii gives the central-force Hamiltonian\nH(p, q) = ‖p‖²/(2m) + V(‖q‖), smooth on the open domain U = {(p, q) | q ≠ 0}. [14] Using the\nEuclidean inner product to identify momenta with vectors, both are Hamiltonian systems obtained\nby the preceding construction. [TODO]\n\nThe Legendre map sends a velocity v to its conjugate momentum p = ∂L/∂v. If this map has a smooth\ninverse over time and configuration space, the Hamiltonian H(t, p, q) = p(v) − L(t, q, v), with\nv recovered from (t, p, q), gives the equivalent Hamiltonian description of a Lagrangian system\n{5}{6}. [TODO]\n\n### Poisson brackets and observable evolution\n\nThe coordinate Poisson bracket is {f, g} = ⟨∇qf, ∇ₚg⟩ − ⟨∇ₚf, ∇qg⟩. [2] It is antisymmetric,\nbilinear and satisfies the Leibniz rule, with the differentiability assumptions needed for the\ngradient rules. [5] Along a differentiable solution of Hamilton's equations, a time-independent\nobservable differentiable at the current state satisfies d f(p(t), q(t))/dt = {f, H(t)}(p(t), q(t)).\n[6] The canonical coordinate relations are {qᵢ, pⱼ} = δᵢⱼ, {qᵢ, qⱼ} = {pᵢ, pⱼ} = 0, and smooth\nobservables satisfy the Jacobi identity. [TODO]\n\n### Symmetries and conserved quantities\n\nFor a time-independent differentiable observable along a differentiable Hamiltonian trajectory,\na vanishing Poisson bracket with the Hamiltonian implies zero time derivative. [6] A smooth\nautonomous Hamiltonian Poisson-commutes with itself and has zero time derivative along its\nHamiltonian trajectories. [5][6] These quantities are constant on connected time intervals,\ngiving energy conservation in the autonomous case. [20]\n\nOn a finite-dimensional real symplectic vector space, an affine infinitesimally symplectic Lie\nalgebra action has a moment map whose components generate the action's vector fields through\ntheir symplectic gradients. [7] If an autonomous Hamiltonian is invariant under a generator, the\ncorresponding moment-map component is constant along its Hamiltonian trajectories. [8]\n\n### Integrability\n\nFor an autonomous Hamiltonian on a 2d-dimensional Euclidean phase space, Liouville integrability\non an open dense domain U consists of d smooth observables, including the Hamiltonian, that\npairwise Poisson-commute and whose phase-space gradients are linearly independent on U. [9] Each\nhas zero time derivative along a differentiable Hamiltonian trajectory at times when the state\nlies in U. [10] With one degree of freedom, the Hamiltonian alone gives integrability on any open\ndense domain where it is smooth and its phase-space gradient is nonzero. [11] The Liouville–Arnold\ntheorem identifies compact connected regular common level sets as invariant tori and supplies\nlocal action–angle coordinates {6}. [TODO]\n\n### Existing examples and their connections\n\nThe harmonic oscillator {3} and simple pendulum {4} have explicit canonical momenta and\nHamiltonians, with Hamiltonian, Newtonian and variational descriptions agreeing for smooth\ntrajectories. The pendulum is expressed using a real lift of its angle. [12][13]\n\nThree-dimensional central-force systems have Hamiltonians smooth away from the centre. [14]\nThey define Hamiltonian systems on this domain. [19]\nTheir angular-momentum observables L² and Lz Poisson-commute with each other and with the\nHamiltonian away from the centre. [15] Their functional independence on a suitable open dense\ndomain gives central-force Liouville integrability. [TODO]\n\nA point particle of positive mass m in a Euclidean configuration space with a smooth potential V\nhas Lagrangian L(q, v) = m ‖v‖²/2 − V(q) and Hamiltonian H(p, q) = ‖p‖²/(2m) + V(q), linked by\nthe momentum p = m v. [TODO]"
+     "text": "### Phase space and observables\n\nA configuration space Q is a smooth manifold without boundary {1}. [1] For finite-dimensional Q,\nits canonical Hamiltonian phase space is the cotangent bundle T*Q: a state consists of a\nconfiguration q and a momentum covector at q. [16] This space carries a canonical symplectic form,\nindependently of the choice of Hamiltonian {6}. [TODO] In the coordinate formulation on a complete\nreal inner-product space X, states are pairs (p, q) in X × X, and observables are real-valued\nfunctions f(p, q), with momentum first. [2] Identifying the cotangent phase space of a Euclidean\nconfiguration space with this coordinate representation uses the inner product to represent\ncovectors as momentum vectors. [17]\n\n### Hamiltonians and Hamiltonian trajectories\n\nA Hamiltonian system consists of a phase space and a smooth real-valued Hamiltonian, possibly\ntime-dependent and defined on an open domain. [18] The phase space describes kinematics; choosing the\nHamiltonian specifies dynamics through the symplectic form {2}{6}. [TODO] In coordinates, curves\np(t) and q(t) satisfy Hamilton's equations q̇ = ∇ₚH and ṗ = −∇qH exactly when the Hamilton\nequation operator vanishes. [3] The symplectic definition of Hamiltonian trajectories agrees with\nthese coordinate equations. [TODO] For a smooth Hamiltonian and a smooth phase-space curve, the\nvariational gradient of the action ∫ (⟨p, q̇⟩ − H(t, p, q)) dt is that operator. [4]\n\nFor a finite-dimensional real normed configuration space E, an open domain U in E* × E and a\nsmooth Hamiltonian H on Time × U determine a Hamiltonian system on U with the canonical symplectic\nform; E* denotes the continuous dual, containing the momenta {6}. [TODO]\n\nTaking E = ℝ, positive mass m and spring constant k gives the harmonic-oscillator Hamiltonian\nH(p, q) = p²/(2m) + k q²/2, which is smooth on the whole phase space. [12] Taking E = ℝ³, positive\nmass m and a radial potential V smooth at positive radii gives the central-force Hamiltonian\nH(p, q) = ‖p‖²/(2m) + V(‖q‖), smooth on the open domain U = {(p, q) | q ≠ 0}. [14] Using the\nEuclidean inner product to identify momenta with vectors, both are Hamiltonian systems obtained\nby the preceding construction. [TODO]\n\nThe Legendre map sends a velocity v to its conjugate momentum p = ∂L/∂v. If this map has a smooth\ninverse over time and configuration space, the Hamiltonian H(t, p, q) = p(v) − L(t, q, v), with\nv recovered from (t, p, q), gives the equivalent Hamiltonian description of a Lagrangian system\n{5}{6}. [TODO]\n\n### Poisson brackets and observable evolution\n\nThe coordinate Poisson bracket is {f, g} = ⟨∇qf, ∇ₚg⟩ − ⟨∇ₚf, ∇qg⟩. [2] It is antisymmetric,\nbilinear and satisfies the Leibniz rule, with the differentiability assumptions needed for the\ngradient rules. [5] Along a differentiable solution of Hamilton's equations, a time-independent\nobservable differentiable at the current state satisfies d f(p(t), q(t))/dt = {f, H(t)}(p(t), q(t)).\n[6] For a Euclidean phase space indexed by finitely many coordinates with decidable equality,\nthe canonical relations {qᵢ, pⱼ} = δᵢⱼ and {qᵢ, qⱼ} = {pᵢ, pⱼ} = 0 hold at every point,\nwith momentum as the first phase-space argument and position second. [21] For sufficiently smooth\nobservables, the Jacobi identity holds. [TODO]\n\n### Symmetries and conserved quantities\n\nFor a time-independent differentiable observable along a differentiable Hamiltonian trajectory,\na vanishing Poisson bracket with the Hamiltonian implies zero time derivative. [6] A smooth\nautonomous Hamiltonian Poisson-commutes with itself and has zero time derivative along its\nHamiltonian trajectories. [5][6] These quantities are constant on connected time intervals,\ngiving energy conservation in the autonomous case. [20]\n\nOn a finite-dimensional real symplectic vector space, an affine infinitesimally symplectic Lie\nalgebra action has a moment map whose components generate the action's vector fields through\ntheir symplectic gradients. [7] If an autonomous Hamiltonian is invariant under a generator, the\ncorresponding moment-map component is constant along its Hamiltonian trajectories. [8]\n\n### Integrability\n\nFor an autonomous Hamiltonian on a 2d-dimensional Euclidean phase space, Liouville integrability\non an open dense domain U consists of d smooth observables, including the Hamiltonian, that\npairwise Poisson-commute and whose phase-space gradients are linearly independent on U. [9] Each\nhas zero time derivative along a differentiable Hamiltonian trajectory at times when the state\nlies in U. [10] With one degree of freedom, the Hamiltonian alone gives integrability on any open\ndense domain where it is smooth and its phase-space gradient is nonzero. [11] The Liouville–Arnold\ntheorem identifies compact connected regular common level sets as invariant tori and supplies\nlocal action–angle coordinates {6}. [TODO]\n\n### Existing examples and their connections\n\nThe harmonic oscillator {3} and simple pendulum {4} have explicit canonical momenta and\nHamiltonians, with Hamiltonian, Newtonian and variational descriptions agreeing for smooth\ntrajectories. The pendulum is expressed using a real lift of its angle. [12][13]\n\nThree-dimensional central-force systems have Hamiltonians smooth away from the centre. [14]\nThey define Hamiltonian systems on this domain. [19]\nTheir angular-momentum observables L² and Lz Poisson-commute with each other and with the\nHamiltonian away from the centre. [15] Their functional independence on a suitable open dense\ndomain gives central-force Liouville integrability. [TODO]\n\nA point particle of positive mass m in a Euclidean configuration space with a smooth potential V\nhas Lagrangian L(q, v) = m ‖v‖²/2 − V(q) and Hamiltonian H(p, q) = ‖p‖²/(2m) + V(q), linked by\nthe momentum p = m v. [TODO]"
     }
    ],
    "lean": {
@@ -570,7 +587,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### The configuration space\n\nThe configuration space of the classical harmonic oscillator, in the geometric setting of Terek {1},\ncarries a single global coordinate valued in one-dimensional Euclidean space; two configurations are\nequal when their coordinates are, and a configuration can be applied like a function to read off its\ncoordinate. [1] The configuration space carries the topology induced by its global coordinate, and\nis equivalent and homeomorphic to the Euclidean model, which transports Hausdorffness and second\ncountability across. [2]\n\nThe configuration space is a smooth manifold, charted by a single global chart, and that chart is an\nanalytic diffeomorphism onto the Euclidean model. [3] Each tangent space is a finite-dimensional\nnormed real vector space, with a chart-induced continuous linear equivalence to the Euclidean\ncoordinate model. [4] The configuration space maps to the actual position of the particle in\nphysical space {2}, by reading off the underlying coordinate. [5]\n\n### Trajectories and kinetic energy\n\nA trajectory of the oscillator is a curve from time {3} into the configuration space, with its\ncoordinate curve and its curve of positions in physical space. [6] A trajectory is smooth exactly\nwhen its coordinate curve is, and likewise differentiable; the geometric velocity is a tangent\nvector, and it is the time derivative of the coordinate curve. [7]\n\nThe configuration space carries the oscillator's mass Riemannian metric, the mass-scaled Euclidean\ninner product in global tangent coordinates, which is positive definite and computable in\ncoordinates. [8] The geometric kinetic energy of a tangent vector v is ½ g(v, v) for that metric g,\nand recovers the standard mass-scaled coordinate expression ½ m ‖v‖². [9]"
+     "text": "### The configuration space\n\nThe configuration space of the classical harmonic oscillator, in the geometric setting of Terek {1},\ncarries a single global coordinate valued in one-dimensional Euclidean space; two configurations are\nequal when their coordinates are, and a configuration can be applied like a function to read off its\ncoordinate. [1] The configuration space carries the topology induced by its global coordinate, and\nis equivalent and homeomorphic to the Euclidean model, which transports Hausdorffness and second\ncountability across. [2]\n\nThe configuration space is a smooth manifold, charted by a single global chart, and that chart is an\nanalytic diffeomorphism onto the Euclidean model. [3] Each tangent space is a finite-dimensional\nnormed real vector space, with a chart-induced continuous linear equivalence to the Euclidean\ncoordinate model. [4] The configuration space maps to the actual position of the particle in\nphysical space {2}, by reading off the underlying coordinate. [5]\n\n### Trajectories and energy\n\nA trajectory of the oscillator is a curve from time {3} into the configuration space, with its\ncoordinate curve and its curve of positions in physical space. [6] A trajectory is smooth exactly\nwhen its coordinate curve is, and likewise differentiable; the geometric velocity is a tangent\nvector, and it is the time derivative of the coordinate curve. [7]\n\nThe configuration space carries the oscillator's mass Riemannian metric, the mass-scaled Euclidean\ninner product in global tangent coordinates, which is positive definite and computable in\ncoordinates. [8] The geometric kinetic energy of a tangent vector v is ½ g(v, v) for that metric g,\nand recovers the standard mass-scaled coordinate expression ½ m ‖v‖². [9]\nAlong a trajectory γ, evaluating this metric energy at the velocity at time t gives the kinetic\nenergy of the coordinate curve `γ.coord` at t. [10]\n\nFor a configuration q, let r be the distance from its physical position `q.toSpace` to the\nequilibrium position at the origin. The spring potential energy is ½ k r², where k is the spring\nconstant. Since r equals the norm of the global coordinate `q.val`, this energy agrees with the\ncoordinate potential energy at `q.val`. [11]\n\n### The Lagrangian\n\nThe map taking a tangent vector at q to its position and velocity coordinates is jointly smooth\non the tangent bundle. [12] At each such vector the geometric Lagrangian is kinetic energy minus\nspring potential energy. In these coordinates it agrees with the oscillator's coordinate\nLagrangian at every time. Composing the smooth coordinate Lagrangian at time zero with the\nposition and velocity map gives smoothness of the geometric Lagrangian on the tangent bundle. [13]"
     }
    ],
    "lean": {
@@ -649,6 +666,33 @@
       "geometricKineticEnergy",
       "geometricKineticEnergy_eq",
       "geometricKineticEnergy_massMetric_eq"
+     ]
+    },
+    "10": {
+     "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean",
+     "names": [
+      "geometricKineticEnergy_eq_kineticEnergy"
+     ]
+    },
+    "11": {
+     "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean",
+     "names": [
+      "geometricPotentialEnergy",
+      "geometricPotentialEnergy_eq_potentialEnergy"
+     ]
+    },
+    "12": {
+     "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean",
+     "names": [
+      "contMDiff_tangentCoord"
+     ]
+    },
+    "13": {
+     "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean",
+     "names": [
+      "geometricLagrangian",
+      "geometricLagrangian_eq_lagrangian",
+      "contMDiff_geometricLagrangian"
      ]
     }
    },
@@ -968,7 +1012,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Particles and forces in an inertial frame\n\nA particle has a constant positive mass and a position that depends on time. In an inertial\nframe the position is twice differentiable. Its first derivative is the velocity and its\nsecond derivative is the acceleration. [1]\n\nA Newtonian system collects the particles and the forces acting on them in one inertial\nframe. Each force has a time-dependent vector value and a target particle. An internal force\nalso has a source particle distinct from its target. The net force on a particle is the sum\nof all internal and external forces on that target, counting each occurrence. [2][3]\n\nNewton's second law identifies this net force with the particle's mass times its acceleration.\nNewton's third law pairs each internal force with its reverse, which swaps the source and\ntarget and negates the force. The two occur with the same multiplicity, so the sum of all\ninternal forces vanishes at each time {1}. [2][4]\n\n### Total quantities and the center of mass\n\nSumming the particle masses gives the total mass M. Summing their momenta gives the total\nmomentum P(t), and summing their individual kinetic energies gives the total kinetic energy.\nThe net external force sums just the forces applied from outside the system. [5]\n\nFor positive M, the center of mass R(t) is the mass-weighted average of the particle positions\nand its velocity is R′(t) = P(t) / M. [6] If the collection of external forces is empty, the\ncenter of mass moves at constant velocity. Its position at any time t is\nR(t) = R(t₀) + (t − t₀) P(t₀) / M for any reference time t₀ {1}. [7]\n\n### An isolated binary star\n\nConsider two stars of masses m₀ and m₁ at positions x₀(t) and x₁(t), interacting only\nthrough gravity. The gravitational forces on the two stars are equal and opposite. [8]\nTheir center of mass R(t) = (m₀ x₀(t) + m₁ x₁(t)) / M, where M = m₀ + m₁, moves at\nconstant velocity because there are no external forces. [7][9] Let G be the gravitational constant and\nr(t) = x₁(t) − x₀(t) the relative displacement. Whenever r(t) ≠ 0, the relative motion\nsatisfies the inverse-square equation r″(t) = −G M r(t) / ‖r(t)‖³ {1}. [10]"
+     "text": "### Particles and forces in an inertial frame\n\nA particle has a constant positive mass and a position that depends on time. In an inertial\nframe the position is twice differentiable. Its first derivative is the velocity and its\nsecond derivative is the acceleration. [1]\n\nA Newtonian system collects the particles and the forces acting on them in one inertial\nframe. Each force has a time-dependent vector value and a target particle. An internal force\nalso has a source particle distinct from its target. The net force on a particle is the sum\nof all internal and external forces on that target, counting each occurrence. [2][3]\n\nNewton's second law identifies this net force with the particle's mass times its acceleration.\nNewton's third law pairs each internal force with its reverse, which swaps the source and\ntarget and negates the force. The two occur with the same multiplicity, so the sum of all\ninternal forces vanishes at each time {1}. [2][4]\n\n### Total quantities and the center of mass\n\nSumming the particle masses gives the total mass M. Summing their momenta gives the total\nmomentum P(t). The net external force sums the forces applied from outside the system. [5]\n\nThe total kinetic energy is the sum of the individual particle kinetic energies. It splits into\nthe translational kinetic energy of the center of mass and the kinetic energy of the particles\nrelative to it. [13]\n\nFor positive M, the center of mass R(t) is the mass-weighted average of the particle positions\nand its velocity is R′(t) = P(t) / M. [6] If the collection of external forces is empty, the\ncenter of mass moves at constant velocity. Its position at any time t is\nR(t) = R(t₀) + (t − t₀) P(t₀) / M for any reference time t₀ {1}. [7]\n\n### Instantaneous virial identity\n\nThe scalar virial G(t) is the sum of each position paired with its momentum.\nIts time derivative is 2 T + W, where T is total kinetic energy and W is the sum of\npositions paired with the net forces on the particles. [11]\n\nThe mass-weighted squared radius I(t) is the sum of mᵢ ‖rᵢ(t)‖². It satisfies I′ = 2 G and the Lagrange-Jacobi identity\nI″ = 4 T + 2 W in arbitrary spatial dimension. [12]\n\n### An isolated binary star\n\nConsider two stars of masses m₀ and m₁ at positions x₀(t) and x₁(t), interacting only\nthrough gravity. The gravitational forces on the two stars are equal and opposite. [8]\nTheir center of mass R(t) = (m₀ x₀(t) + m₁ x₁(t)) / M, where M = m₀ + m₁, moves at\nconstant velocity because there are no external forces. [7][9] Let G be the gravitational constant and\nr(t) = x₁(t) − x₀(t) the relative displacement. Whenever r(t) ≠ 0, the relative motion\nsatisfies the inverse-square equation r″(t) = −G M r(t) / ‖r(t)‖³ {1}. [10]"
     }
    ],
    "lean": {
@@ -1187,7 +1231,8 @@
     "12": {
      "file": "Physlib/Cosmology/FLRW/MatterContent.lean",
      "names": [
-      "barotropicPressure",
+      "CosmicFluid.EquationOfState",
+      "deriv_of_continuityEquation_eos",
       "deriv_of_continuityEquation_barotropic",
       "density_scaling",
       "continuityEquation_of_scaling",
@@ -1201,7 +1246,7 @@
      "names": [
       "firstOrderFriedmann_iff_lambdaFluid",
       "secondOrderFriedmann_iff_lambdaFluid",
-      "cosmologicalConstantPressure_eq_barotropic"
+      "equationOfState_cosmologicalConstant"
      ]
     },
     "14": {
@@ -2214,7 +2259,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Unbounded operators\n\nAn operator on a Hilbert space is a partially defined linear map. It has a dense domain when its\ndomain is a dense subspace, and it is unbounded, in the technical sense used here, when it is\ndensely defined and closable. [1] It is symmetric when the inner-product pairing is symmetric on its\ndomain, which happens exactly when the pairing of each vector with its own image is real. [2]\nSymmetry is stable under sums, powers and closures, and a self-adjoint operator is symmetric and\nclosed. [3] An operator is essentially self-adjoint when its closure is self-adjoint; such an\noperator is unbounded, and its closure is its only self-adjoint extension. [4]\n\nThe adjoint is antitone and conjugate-linear in non-zero scalars, the sum of two adjoints is a\nrestriction of the adjoint of the sum, and likewise for compositions; the adjoint of an unbounded\noperator is again unbounded, and its second adjoint is its closure. [5] A symmetric densely defined\noperator for which T + i and T - i both have the whole space as range is self-adjoint. [6]\nConjugation by a unitary preserves formal adjoints, dense domains and surjectivity of T - z. [7] The\nstandard examples separating the classes of symmetric, essentially self-adjoint and self-adjoint\noperators make the distinction between symmetry and self-adjointness visible. [TODO] These\ndefinitions follow the standard treatments of unbounded operators by Hall {1}, Reed and Simon {2},\nand Schmüdgen {3}. The spectrum, the resolvent, the numerical range and spectral measures of these\noperators belong to spectral theory {4}.\n\n### Multiplication operators\n\nA complex function on space {5} gives a multiplication operator on the Hilbert space on space {6},\ndefined on its maximal domain, the vectors whose product with the function is still\nsquare-integrable; for an almost everywhere strongly measurable multiplier the operator is densely\ndefined. [8] For a bounded multiplier the domain is the whole\nspace, and for a multiplier of temperate growth it contains the Schwartz maps. [9] The adjoint of a\nmultiplication operator is multiplication by the conjugate function, so a real multiplier gives a\nself-adjoint operator; multiplication operators are closed and unbounded. [10] They behave\npredictably under scalar multiples, sums and composition. [11]\n\n### Position and momentum\n\nEach component of the position operator is multiplication by a coordinate, first on Schwartz maps\nand then as a partially defined operator on the Hilbert space, where it is densely defined,\nself-adjoint and unbounded. [12] Multiplication by a power of the radius, and by its smooth\nregularization, supplies the multipliers of central potentials; the product stays square-integrable\nunder an explicit condition, and the regularized operators converge to the unregularized one. [13]\n\nEach component of the momentum operator is -iℏ∂ᵢ, first on Schwartz maps and then as a partially\ndefined operator, which is densely defined, symmetric and unbounded on the Schwartz submodule; the\nmomentum squared acts on the same domain. [14] On the Sobolev space H¹ the momentum operator is\nself-adjoint, and not merely symmetric, and likewise the momentum squared on H². [TODO]\n\n### Commutation relations\n\nPosition and momentum satisfy the canonical commutation relation [xᵢ, pⱼ] = iℏ δᵢⱼ on Schwartz maps,\nand Leibniz rules reduce a commutator of products to commutators of the factors. [15] The position\ncomponents commute among themselves, as do the momentum components, and the commutator of a position\ncomponent with the momentum squared is 2iℏ pᵢ. [16] A regularized power of the radius commutes with\nitself and with each position component, and its commutators with a momentum component and with the\nmomentum squared are explicit. [17]\n\n### Angular momentum\n\nThe components 𝐋ᵢⱼ = xᵢpⱼ - xⱼpᵢ of the angular momentum operator and the scalar 𝐋² act on Schwartz\nmaps; the components are antisymmetric in the two indices and vanish for a repeated index, and the\none-, two- and three-dimensional cases each have their own description. [18] Position and momentum\ntransform as vectors under the angular momenta, which close into the Lie algebra of rotations. [19]\nThe scalar 𝐋² commutes with every angular momentum component, with the momentum squared and with any\nregularized power of the radius. [20]\n\nEach angular momentum component acts on the Hilbert space with dense Schwartz domain, agrees almost\neverywhere with its action on Schwartz maps, preserves the Schwartz submodule, and is symmetric and\nclosable. [21] Angular momentum squared acts on the Hilbert space with invariant dense Schwartz\ndomain, equals half the sum of the squares of the components, and is symmetric and closable. [22] In\nthree dimensions the right-handed Cartesian components act on the invariant Schwartz domain, satisfy\nthe Levi-Civita and cyclic commutation relations, and their three squares sum to angular momentum\nsquared. [23] The ladder operators L± = Lx ± i Ly act on Schwartz maps and on the Hilbert space with\ninvariant dense Schwartz domain, where [Lz, L±] = ±ℏ L± and [L², L±] = 0. [24]\n\nAngular momentum extends from its Schwartz domain to self-adjoint operators on the Hilbert space,\nwhose spectra consist of the eigenvalues ℏ² l (l + 1) of the scalar and ℏ m of a chosen component,\nwith the spherical harmonics as the corresponding eigenfunctions. [TODO]\n\n### Statistics of observables\n\nThe expectation value of an observable T in a state ψ is ⟨T⟩ = re ⟪ψ, T ψ⟫, and the centered vector\nis T ψ - ⟨T⟩ψ; for a symmetric operator the pairing is already real. [25] The variance is ‖T ψ -\n⟨T⟩ψ‖², given for a unit vector and a symmetric operator by the second-order formula ⟨T²⟩ - ⟨T⟩²,\nand the standard deviation is its square root; for a unit vector the variance vanishes exactly when\nthe vector is an eigenvector. [26] A vector is an eigenvector of a partially defined operator when\nit is a non-zero element of the domain sent to a multiple of itself. [27] The covariance of two\nobservables in a state is symmetric and reduces to the variance on a single observable. [28]\n\nThe product of the standard deviations of two observables is at least half the size of their\nexpected commutator, in both the Robertson and the Robertson-Schrödinger forms, stated for both a\ncentered and a raw commutator identity. [29] In particular position and momentum obey the Heisenberg\nuncertainty relation: in any unit state of a common domain the product of their standard deviations\nis at least ℏ/2. [TODO]\n\nThese are the textbook notions of Sakurai and Napolitano {7}, Griffiths and Schroeter {8}, and\nHall {1}. The uncertainty bounds go back to Robertson {9} and Schrödinger {10}."
+     "text": "### Unbounded operators\n\nAn operator on a Hilbert space is a partially defined linear map. It has a dense domain when its\ndomain is a dense subspace. [1]\nThe adjoint is antitone and conjugate-linear in non-zero scalars, the sum of two adjoints is a\nrestriction of the adjoint of the sum, and likewise for compositions. [2]\nAn operator is unbounded, in the technical sense used here, when it is densely defined and closable;\nthe adjoint of an unbounded operator is again unbounded, and its second adjoint is its closure. [3]\nIt is symmetric when the inner-product pairing is symmetric on its domain, which happens exactly\nwhen the pairing of each vector with its own image is real. [4] Symmetry is stable under sums,\npowers and closures. [5] A self-adjoint operator is symmetric and closed. [6] A symmetric densely\ndefined operator for which T + i and T - i both have the whole space as range is self-adjoint. [7]\nAn operator is essentially self-adjoint when its closure is self-adjoint; such an operator\nis unbounded, and its closure is its only self-adjoint extension. [8]\nConjugation by a unitary preserves formal adjoints, dense domains and surjectivity of T - z. [9] The\nstandard examples separating the classes of symmetric, essentially self-adjoint and self-adjoint\noperators make the distinction between symmetry and self-adjointness visible. [TODO] These\ndefinitions follow the standard treatments of unbounded operators by Hall {1}, Reed and Simon {2},\nand Schmüdgen {3}. The spectrum, the resolvent, the numerical range and spectral measures of these\noperators belong to spectral theory {4}.\n\n### Multiplication operators\n\nA complex function on space {5} gives a multiplication operator on the Hilbert space on space {6},\ndefined on its maximal domain, the vectors whose product with the function is still\nsquare-integrable; for an almost everywhere strongly measurable multiplier the operator is densely\ndefined. [10] For a bounded multiplier the domain is the whole\nspace, and for a multiplier of temperate growth it contains the Schwartz maps. [11] The adjoint of a\nmultiplication operator is multiplication by the conjugate function, so a real multiplier gives a\nself-adjoint operator; multiplication operators are closed and unbounded. [12] They behave\npredictably under scalar multiples, sums and composition. [13]\n\n### Position and momentum\n\nEach component of the position operator is multiplication by a coordinate, first on Schwartz maps\nand then as a partially defined operator on the Hilbert space, where it is densely defined,\nself-adjoint and unbounded. [14] Multiplication by a power of the radius, and by its smooth\nregularization, supplies the multipliers of central potentials; the product stays square-integrable\nunder an explicit condition, and the regularized operators converge to the unregularized one. [15]\n\nEach component of the momentum operator is -iℏ∂ᵢ, first on Schwartz maps and then as a partially\ndefined operator, which is densely defined, symmetric and unbounded on the Schwartz submodule; the\nmomentum squared acts on the same domain. [16] On the Sobolev space H¹ the momentum operator is\nself-adjoint, and not merely symmetric, and likewise the momentum squared on H². [TODO]\n\n### Commutation relations\n\nPosition and momentum satisfy the canonical commutation relation [xᵢ, pⱼ] = iℏ δᵢⱼ on Schwartz maps,\nand Leibniz rules reduce a commutator of products to commutators of the factors. [17] The position\ncomponents commute among themselves, as do the momentum components, and the commutator of a position\ncomponent with the momentum squared is 2iℏ pᵢ. [18] A regularized power of the radius commutes with\nitself and with each position component, and its commutators with a momentum component and with the\nmomentum squared are explicit. [19]\n\n### Angular momentum\n\nThe components 𝐋ᵢⱼ = xᵢpⱼ - xⱼpᵢ of the angular momentum operator and the scalar 𝐋² act on Schwartz\nmaps; the components are antisymmetric in the two indices and vanish for a repeated index, and the\none-, two- and three-dimensional cases each have their own description. [20] Position and momentum\ntransform as vectors under the angular momenta, which close into the Lie algebra of rotations. [21]\nThe scalar 𝐋² commutes with every angular momentum component, with the momentum squared and with any\nregularized power of the radius. [22]\n\nEach angular momentum component acts on the Hilbert space with dense Schwartz domain, agrees almost\neverywhere with its action on Schwartz maps, preserves the Schwartz submodule, and is symmetric and\nclosable. [23] Angular momentum squared acts on the Hilbert space with invariant dense Schwartz\ndomain, equals half the sum of the squares of the components, and is symmetric and closable. [24] In\nthree dimensions the right-handed Cartesian components act on the invariant Schwartz domain, satisfy\nthe Levi-Civita and cyclic commutation relations, and their three squares sum to angular momentum\nsquared. [25] The ladder operators L± = Lx ± i Ly act on Schwartz maps and on the Hilbert space with\ninvariant dense Schwartz domain, where [Lz, L±] = ±ℏ L± and [L², L±] = 0. [26]\n\nAngular momentum extends from its Schwartz domain to self-adjoint operators on the Hilbert space,\nwhose spectra consist of the eigenvalues ℏ² l (l + 1) of the scalar and ℏ m of a chosen component,\nwith the spherical harmonics as the corresponding eigenfunctions. [TODO]\n\n### Statistics of observables\n\nThe expectation value of an observable T in a state ψ is ⟨T⟩ = re ⟪ψ, T ψ⟫, and the centered vector\nis T ψ - ⟨T⟩ψ; for a symmetric operator the pairing is already real. [27] The variance is ‖T ψ -\n⟨T⟩ψ‖², given for a unit vector and a symmetric operator by the second-order formula ⟨T²⟩ - ⟨T⟩²,\nand the standard deviation is its square root; for a unit vector the variance vanishes exactly when\nthe vector is an eigenvector. [28] A vector is an eigenvector of a partially defined operator when\nit is a non-zero element of the domain sent to a multiple of itself. [29] The covariance of two\nobservables in a state is symmetric and reduces to the variance on a single observable. [30]\n\nThe product of the standard deviations of two observables is at least half the size of their\nexpected commutator, in both the Robertson and the Robertson-Schrödinger forms, stated for both a\ncentered and a raw commutator identity. [31] In particular position and momentum obey the Heisenberg\nuncertainty relation: in any unit state of a common domain the product of their standard deviations\nis at least ℏ/2. [TODO]\n\nThese are the textbook notions of Sakurai and Napolitano {7}, Griffiths and Schroeter {8}, and\nHall {1}. The uncertainty bounds go back to Robertson {9} and Schrödinger {10}."
     }
    ],
    "lean": {
@@ -2222,7 +2267,6 @@
      "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
      "names": [
       "HasDenseDomain",
-      "IsUnbounded",
       "isClosable_of_continuous",
       "IsClosed.continuous_of_isClosed_domain"
      ]
@@ -2230,22 +2274,46 @@
     "2": {
      "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
      "names": [
+      "adjoint_smul",
+      "adjoint_neg",
+      "adjoint_antitone",
+      "adjoint_add_le_add_adjoint",
+      "adjoint_compRestricted_le_compRestricted_adjoint"
+     ]
+    },
+    "3": {
+     "file": "Physlib/QuantumMechanics/Operators/Unbounded.lean",
+     "names": [
+      "IsUnbounded",
+      "IsUnbounded.adjoint",
+      "IsUnbounded.adjoint_closure_eq_adjoint",
+      "IsUnbounded.adjoint_adjoint_eq_closure"
+     ]
+    },
+    "4": {
+     "file": "Physlib/QuantumMechanics/Operators/Symmetric.lean",
+     "names": [
       "IsSymmetric",
       "isSymmetric_iff_inner_map_self_real"
      ]
     },
-    "3": {
-     "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
+    "5": {
+     "file": "Physlib/QuantumMechanics/Operators/Symmetric.lean",
      "names": [
       "IsSymmetric.isClosable",
       "IsSymmetric.closure",
       "IsSymmetric.add",
-      "IsSymmetric.pow",
+      "IsSymmetric.pow"
+     ]
+    },
+    "6": {
+     "file": "Physlib/QuantumMechanics/Operators/SelfAdjoint.lean",
+     "names": [
       "IsSelfAdjoint.isSymmetric",
       "IsSelfAdjoint.isClosed"
      ]
     },
-    "4": {
+    "8": {
      "file": "Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean",
      "names": [
       "IsEssentiallySelfAdjoint",
@@ -2254,38 +2322,18 @@
       "IsSymmetric.isEssentiallySelfAdjoint_iff"
      ]
     },
-    "5": {
-     "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
-     "names": [
-      "adjoint_smul",
-      "adjoint_neg",
-      "adjoint_antitone",
-      "adjoint_add_le_add_adjoint",
-      "adjoint_compRestricted_le_compRestricted_adjoint",
-      "IsUnbounded.adjoint",
-      "IsUnbounded.adjoint_closure_eq_adjoint",
-      "IsUnbounded.adjoint_adjoint_eq_closure"
-     ]
-    },
-    "6": {
-     "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
-     "names": [
-      "IsSymmetric.isSelfAdjoint_of_range_eq_top",
-      "IsSymmetric.isSelfAdjoint_iff"
-     ]
-    },
-    "7": {
-     "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
+    "9": {
+     "file": "Physlib/QuantumMechanics/Operators/UnitaryConj.lean",
      "names": [
       "unitaryConj",
       "mem_unitaryConj_domain_iff",
       "unitaryConj_apply",
       "IsFormalAdjoint.unitaryConj",
-      "HasDenseDomain.unitaryConj_dense_domain",
+      "HasDenseDomain.unitaryConj",
       "unitaryConj_sub_smul_surjective"
      ]
     },
-    "8": {
+    "10": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Multiplication.lean",
      "names": [
       "mulOperator",
@@ -2295,7 +2343,7 @@
       "mulOperator_hasDenseDomain"
      ]
     },
-    "9": {
+    "11": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Multiplication.lean",
      "names": [
       "mulOperator_domain_eq_top",
@@ -2304,7 +2352,7 @@
       "mulOperator_domain_ge_of_hasTemperateGrowth"
      ]
     },
-    "10": {
+    "12": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Multiplication.lean",
      "names": [
       "mulOperator_adjoint_eq_conj",
@@ -2314,7 +2362,7 @@
       "mulOperator_isClosed"
      ]
     },
-    "11": {
+    "13": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Multiplication.lean",
      "names": [
       "mulOperator_const_smul_eq",
@@ -2324,7 +2372,7 @@
       "mulOperator_smul_ge"
      ]
     },
-    "12": {
+    "14": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Position.lean",
      "names": [
       "positionCLM",
@@ -2338,7 +2386,7 @@
       "positionOperator_isUnbounded"
      ]
     },
-    "13": {
+    "15": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Position.lean",
      "names": [
       "radiusRegPowCLM",
@@ -2355,7 +2403,7 @@
       "radiusPowOperator_domain_ge"
      ]
     },
-    "14": {
+    "16": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean",
      "names": [
       "momentumCLM",
@@ -2371,7 +2419,7 @@
       "momentumSqOperator_domain_eq"
      ]
     },
-    "15": {
+    "17": {
      "file": "Physlib/QuantumMechanics/Operators/Commutation.lean",
      "names": [
       "leibniz_lie",
@@ -2384,7 +2432,7 @@
       "position_commutation_momentum_momentum"
      ]
     },
-    "16": {
+    "18": {
      "file": "Physlib/QuantumMechanics/Operators/Commutation.lean",
      "names": [
       "position_commutation_position",
@@ -2394,7 +2442,7 @@
       "position_commutation_momentumSqr"
      ]
     },
-    "17": {
+    "19": {
      "file": "Physlib/QuantumMechanics/Operators/Commutation.lean",
      "names": [
       "position_commutation_radiusRegPow",
@@ -2404,7 +2452,7 @@
       "radiusRegPow_commutation_momentumSqr"
      ]
     },
-    "18": {
+    "20": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum.lean",
      "names": [
       "angularMomentumCLM",
@@ -2420,7 +2468,7 @@
       "angularMomentumOperator3D"
      ]
     },
-    "19": {
+    "21": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum.lean",
      "names": [
       "angularMomentum_commutation_position",
@@ -2428,7 +2476,7 @@
       "angularMomentum_commutation_angularMomentum"
      ]
     },
-    "20": {
+    "22": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum.lean",
      "names": [
       "angularMomentumSqr_commutation_angularMomentum",
@@ -2438,7 +2486,7 @@
       "angularMomentum_commutation_radiusRegPow"
      ]
     },
-    "21": {
+    "23": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum.lean",
      "names": [
       "angularMomentumOperator",
@@ -2452,7 +2500,7 @@
       "angularMomentumOperator_isUnbounded"
      ]
     },
-    "22": {
+    "24": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum.lean",
      "names": [
       "angularMomentumSqOperator",
@@ -2466,7 +2514,7 @@
       "angularMomentumSqOperator_isUnbounded"
      ]
     },
-    "23": {
+    "25": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum/DimThree.lean",
      "names": [
       "angularMomentumDimThreeOperator",
@@ -2481,7 +2529,7 @@
       "angularMomentumSqOperator_commutation_dimThree"
      ]
     },
-    "24": {
+    "26": {
      "file": "Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum/DimThree.lean",
      "names": [
       "angularMomentumRaisingCLM",
@@ -2498,7 +2546,7 @@
       "angularMomentumSqOperator_commutation_lowering"
      ]
     },
-    "25": {
+    "27": {
      "file": "Physlib/QuantumMechanics/Operators/StateObservables/ExpectedValue.lean",
      "names": [
       "expectedValue",
@@ -2509,7 +2557,7 @@
       "inner_centered_state_eq_zero"
      ]
     },
-    "26": {
+    "28": {
      "file": "Physlib/QuantumMechanics/Operators/StateObservables/Variance.lean",
      "names": [
       "variance",
@@ -2522,7 +2570,7 @@
       "standardDeviation_eq_zero_iff_isEigenvector"
      ]
     },
-    "27": {
+    "29": {
      "file": "Physlib/QuantumMechanics/Operators/StateObservables/IsEigenvector.lean",
      "names": [
       "IsEigenvector",
@@ -2530,7 +2578,7 @@
       "IsEigenvector.ne_zero"
      ]
     },
-    "28": {
+    "30": {
      "file": "Physlib/QuantumMechanics/Operators/Covariance.lean",
      "names": [
       "covariance",
@@ -2539,7 +2587,7 @@
       "covariance_self_eq_variance"
      ]
     },
-    "29": {
+    "31": {
      "file": "Physlib/QuantumMechanics/Operators/Uncertainty.lean",
      "names": [
       "centeredCommutatorExpectation",
@@ -2889,6 +2937,19 @@
     "2": "S. Pancharatnam, *Generalized theory of interference, and its applications*, Proc. Indian Acad. Sci. A 44, 247 (1956).",
     "3": "M. V. Berry, *Quantal phase factors accompanying adiabatic changes*, Proc. R. Soc. London A 392, 45 (1984)."
    }
+  },
+  {
+   "file": "Physlib/QuantumMechanics/RectangularBarrier/API-map.md",
+   "folder": "Physlib/QuantumMechanics/RectangularBarrier",
+   "title": "Rectangular potential barrier",
+   "content": [
+    {
+     "heading": "Content (Alpha)",
+     "text": "### Barrier and stationary current\n\nA rectangular barrier has positive particle mass, ordered interfaces, and a potential equal to its\nheight between the interfaces and zero outside. [1] The probability current of a stationary wave\nis the reduced Planck constant divided by the particle mass, multiplied by the imaginary part of\nthe conjugate wavefunction times its spatial derivative. [2] A stationary wave is continuously\ndifferentiable across the interfaces and satisfies the time-independent Schrödinger equation in\neach open region. [3] Its current is equal at any two positions, including positions on opposite\nsides of the barrier. [4]\n\n### Reflection and transmission\n\nFor a stationary wave incident from the left, the net current on the left is the incident current\nminus the reflected current; on the right, it is the transmitted current. [5][6] If the exterior\nwave number is positive, the wave has the stated plane-wave forms outside the barrier, and the\nincident amplitude is nonzero, current conservation gives the incident squared modulus as the\nsum of the reflected and transmitted squared moduli: $|A|^2=|B|^2+|C|^2$, where\n$|A|^2=A\\overline{A}$, and likewise for $B$ and $C$. Dividing by $|A|^2$ gives the reflection\nand transmission fractions summing to one. [7]"
+    }
+   ],
+   "lean": {},
+   "references": {}
   },
   {
    "file": "Physlib/Relativity/Fermions/Dirac/API-map.md",
@@ -4711,21 +4772,21 @@
      "file": "Physlib/SpaceAndTime/SpaceTime/Derivatives.lean",
      "names": [
       "deriv",
-      "tensorDeriv"
+      "derivOfTensor"
      ]
     },
     "5": {
      "file": "Physlib/SpaceAndTime/SpaceTime/Derivatives.lean",
      "names": [
-      "manifoldDeriv",
-      "manifoldDeriv_eq"
+      "derivOfManifold",
+      "derivOfManifold_eq"
      ]
     },
     "6": {
      "file": "Physlib/SpaceAndTime/SpaceTime/Derivatives.lean",
      "names": [
-      "distDeriv",
-      "distTensorDeriv"
+      "derivOfDist",
+      "derivOfDistTensor"
      ]
     },
     "7": {
@@ -4762,7 +4823,8 @@
      "names": [
       "timeSlice",
       "timeSliceLinearEquiv",
-      "distTimeSlice"
+      "timeSliceOfDist",
+      "timeSliceOfTempDist"
      ]
     }
    },
@@ -4969,7 +5031,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Wavevectors and their basic structure\n\nA wavevector is identified by its $d$ real coordinates. [1]\nWavevector space has a distinguished zero and is a vector space over the reals:\nwavevectors may be added, subtracted and multiplied by real numbers. [2]\nIt has both a norm and inner product structure with which it is isometric\nto standard $d$-dimensional Euclidean space. [3]\nIt has an orthonormal set of basis vectors, and for each basis vector\nthere is a corresponding coordinate function given by orthogonal projection. [4]\nWavevectors carry units of inverse-length and are rescaled\nunder a change of inverse-length unit. [TODO]\n\n### Derivatives\n\nFunctions from wavevector space into a normed space can be differentiated along\nthe coordinate directions; the partial derivatives satisfy the usual linearity properties,\nproduct rule and power rule. [5]\nThe gradient, divergence, laplacian and curl are defined for functions of wavevector. [TODO]\n\n### Duality with Space\n\nThere is a natural pairing of wavevector space with spatial displacements in Space {1}:\nfor a given wavevector $k$ and point in space $x$ the pairing $k\\cdot x = \\sum_i k_ix^i$\ngives the phase difference relative to some fixed reference point. [6]\nFixing a wavevector $k$ gives its dual functional $x \\mapsto k\\cdot x$ on space and similarly\nfixing a displacement $x$ gives its dual functional $k \\mapsto k\\cdot x$ on wavevector space. [7]\nChanging the reference point changes the phase at all points in space by the same amount. [TODO]\n\n### Fourier transforms\n\nThe Fourier transform (FT) takes a suitably nice function of space to a function of wavevector,\nresolving its spatial dependence into plane-wave components; the inverse Fourier transform (IFT)\nreconstructs the spatial function from those components. [8]\nUnder suitable regularity and integrability assumptions,\nthe FT maps derivatives with respect to space to multiplication by wavevector and *vice versa* [9],\nthe FT and IFT are in fact left and right inverses with a consistent choice of normalization [10],\nand the FT and IFT are continuously differentiable [11].\n\nBoth FT and IFT preserve inner products up to a constant normalization factor. [TODO]"
+     "text": "### Wavevectors and their basic structure\n\nA wavevector is identified by its $d$ real coordinates. [1]\nWavevector space has a distinguished zero and is a vector space over the reals:\nwavevectors may be added, subtracted and multiplied by real numbers. [2]\nIt has both a norm and inner product structure with which it is isometric\nto standard $d$-dimensional Euclidean space. [3]\nIt has an orthonormal set of basis vectors, and for each basis vector\nthere is a corresponding coordinate function given by orthogonal projection. [4]\nWavevectors carry units of inverse-length and are rescaled\nunder a change of inverse-length unit. [TODO]\n\n### Derivatives\n\nFunctions from wavevector space into a normed space can be differentiated along\nthe coordinate directions; the partial derivatives satisfy the usual linearity properties,\nproduct rule and power rule. [5]\nThe gradient, divergence, laplacian and curl are defined for functions of wavevector. [TODO]\n\n### Duality with Space\n\nThere is a natural pairing of wavevector space with spatial displacements in Space {1}:\nfor a given wavevector $k$ and point in space $x$ the pairing $k\\cdot x = \\sum_i k_ix^i$\ngives the phase difference relative to some fixed reference point. [6]\nFixing a wavevector $k$ gives its dual functional $x \\mapsto k\\cdot x$ on space and similarly\nfixing a displacement $x$ gives its dual functional $k \\mapsto k\\cdot x$ on wavevector space. [7]\nChanging the reference point changes the phase at all points in space by the same amount. [TODO]\n\n### Fourier transforms\n\nThe Fourier transform (FT) takes a suitably nice function of space to a function of wavevector,\nresolving its spatial dependence into plane-wave components; the inverse Fourier transform (IFT)\nreconstructs the spatial function from those components. [8]\nUnder suitable regularity and integrability assumptions,\nthe FT maps derivatives with respect to space to multiplication by wavevector and *vice versa* [9],\nthe FT and IFT are in fact left and right inverses with a consistent choice of normalization [10],\nand the FT and IFT are continuously differentiable [11].\nThe FT and IFT between Schwartz spaces are continuous linear maps, and together comprise\na continuous linear equivalence when the target space is complete. [12]\n\nThe FT and IFT between $L^2$ spaces are continuous linear maps and preserve inner products up\nto a multiplicative constant. [TODO]\nFor a certain choice of parameter the transforms are linear isometries. [TODO]"
     }
    ],
    "lean": {
@@ -5025,15 +5087,8 @@
       "Space.dual"
      ]
     },
-    "8": {
-     "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
-     "names": [
-      "fourierIntegral",
-      "fourierIntegralInv"
-     ]
-    },
     "9": {
-     "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
+     "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
      "names": [
       "fderiv_fourierIntegral",
       "fderiv_fourierIntegralInv",
@@ -5046,12 +5101,20 @@
      ]
     },
     "11": {
-     "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier.lean",
+     "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
      "names": [
       "differentiable_fourierIntegral",
       "differentiable_fourierIntegralInv",
       "contDiff_fourierIntegral",
       "contDiff_fourierIntegralInv"
+     ]
+    },
+    "12": {
+     "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/SchwartzMap.lean",
+     "names": [
+      "fourierSchwartz",
+      "fourierSchwartzInv",
+      "fourierSchwartzEquiv"
      ]
     }
    },
@@ -5331,7 +5394,7 @@
    "content": [
     {
      "heading": "Content (Alpha)",
-     "text": "### Dimensions\n\nA dimension assigns a rational exponent to each base dimension, and two dimensions with the same\nexponents are equal. [1] Dimensions form a commutative group with a rational power operation.\n[2] The exponents of a product, of the unit, of an inverse, of a quotient and of a natural power\nfollow from the exponents of the factors. [3] Each base dimension has its base vector, whose\nexponents are one at that base dimension and zero elsewhere. [4] The vocabulary of base\nquantity, derived quantity and quantity dimension is that of ISO/IEC 80000-1 {1} and of the\nInternational vocabulary of metrology {2}. The design of this API is discussed on the Lean\nZulip {3}.\n\nA change of base-dimension set is a monoid homomorphism of dimensions, either an injective\nembedding of one set into another or a surjective reduction of a richer set onto a coarser one,\nso a relabelling that does not preserve products, inverses and rational powers is not\nexpressible. [5]\n\n### The LTMCT and ISQ base sets\n\nThe LTMCT set has five base dimensions, length, time, mass, charge and temperature, whose\ninitials give the name, each with its exponent projection. [6] A dimension over this set is\nbuilt from its five exponents. [7] Each of the five exponents of a product, a unit, an inverse,\na quotient and a natural power follows from those of the factors. [8] The generators L𝓭, T𝓭,\nM𝓭, C𝓭 and Θ𝓭 are the base vectors of the five base dimensions. [9]\n\nThe International System of Quantities has seven base quantities. [10] In it electric charge is\nderived as current times time, with exponent one in current and in time and zero in mass. [11]\nAmount of substance and luminous intensity are base dimensions of their own, distinct from the\ntrivial dimension. [12]\n\nA faithful embedding carries the LTMCT base dimensions into the ISQ set, sending the charge\ngenerator to the derived ISQ charge. [13] A reduction runs the other way, reading electric\ncurrent as charge per time and forgetting amount of substance and luminous intensity. [14] The\nreduction is a retraction of the embedding, and the composite in the other order is not the\nidentity. [15]\n\n### Unit choices and the change of unit\n\nA unit choice fixes one unit for each of the five LTMCT base quantities, with the SI choice of\nmetre, second, kilogram, coulomb and kelvin. [16] The SI unit choice over the five LTMCT base\nquantities is computable, its base units being given without axioms. [TODO] A second unit\nchoice rescales each SI base unit by a distinct prime, which serves to refute dimensional\ncorrectness. [17]\n\nThe factor by which a quantity of a given dimension rescales under a change of unit choice is a\nmonoid homomorphism from dimensions to the positive reals. [18] It is one on the trivial\ndimension and on a unit system paired with itself. [19] It is strictly positive and nonzero,\ncomposes along a chain of three unit choices, and inverts when the two choices are swapped. [20]\nScaling by it is injective. [21] The factor is also available as a strictly positive real, that\nis as a unit of the non-negative reals, and it is by this that dimension-carrying quantities are\nscaled: no change of unit scales by zero, so the positive reals suffice, and taking them lets a\ntype whose elements are strictly positive carry a dimension at all. [71] This is the classical\nlaw for the change of a quantity under a change of unit {4}.\n\n### Unit systems over a general base set\n\nThe change-of-unit law holds once for a general set of base dimensions and specialises to the\nLTMCT set and to the ISQ set without being restated. A magnitude layer assigns a positive real\nto each base dimension, with nonzero ratios. [26] On it the scaling homomorphism is the product\nover the base dimensions of the unit ratio raised to the corresponding exponent, and it is\ntransitive. [27] A catalogue names a type of admissible units and a magnitude for each base\ndimension, and a unit system chooses exactly one unit per base dimension. [28] A unit system\nprojects onto the magnitude layer. [29] The five-field LTMCT unit choice is equivalent to a unit\nsystem over the LTMCT base dimensions, and its scaling law is the generic product specialised to\nthat set. [30][31]\n\nUnits of electric current, of amount of substance and of luminous intensity are each a positive\nmagnitude, with a quotient by another unit of the same kind. [32][33] The coherent SI units are\nthe ampere, the mole and the candela. [34] These unit types carry the same rescaling operation\nas the other five, so that a decimal multiple such as the milliampere exists. [37][38] A unit\nchoice over the seven ISQ base quantities fixes one unit for each, with the coherent SI choice\nof metre, kilogram, second, ampere, kelvin, mole and candela. [35] Its scaling factor is the\ngeneric product over the ISQ base quantities. [36] The SI base units are those of the SI\nBrochure {5}.\n\n### Dimension-carrying and unit-dependent types\n\nA type may carry a dimension, and the stronger notion is a type carrying a dimension on which\nthe positive reals act. [22] A function from unit choices to a dimension-carrying type has a\ndimension when it rescales by the factor of that dimension under every change of unit. [23] The\nfunctions with this property form a subtype carrying a scalar action. [24] For each fixed unit\nchoice, a value of a dimension-carrying type is equivalent to a quantity given in every unit\nsystem, and reading that quantity back in the same unit choice returns the value. [25]\n\nA unit-dependent type comes with a transformation of its elements under a change of unit, which\ncomposes along a chain of unit choices and is trivial on an unchanged choice. [39] Stronger\nversions require that transformation to commute with a scalar action, to be linear, or to be\nlinear and continuous. [40] The transformation is then an equivalence, a linear map, a linear\nequivalence, a continuous linear map or a continuous linear equivalence. [41] The unit choices\nthemselves and every dimension-carrying type are unit-dependent. [42] Carrying a dimension is\nenough for that on its own, whereas compatibility of the transformation with a non-negative\nscalar is meaningful only when such a scalar acts, and so is asked for separately. [72] Function\ntypes are unit-dependent, with the transformation acting on the argument, on the value, or on\nboth. [43]\n\nA quantity or a statement is dimensionally correct when it is unchanged by a change of unit\nsystem; for functions this unfolds into conditions acting on the argument, on the value and on\nboth. [44] The dimension-preserving product of two dimension-carrying types scales as the\nproduct of their dimensions. [45] The elements of a unit-dependent type that scale according to\na prescribed dimension form a subset which itself carries that dimension. [46]\n\n### Dimension-tagged values\n\nValues of an underlying type may be tagged with a dimension over any set of base dimensions.\n[47] The tagged type inherits zero, addition, negation and subtraction, each computed on the\nunderlying value. [48] It inherits the order relations and the action of the positive reals.\n[49] Multiplying or dividing real-valued tagged quantities multiplies or divides the underlying\nvalues and combines the dimensions in the same way. [50] Over the LTMCT base dimensions a tagged\ntype carries its dimension, and its transformation under a change of unit is scalar\nmultiplication by the scaling factor. [51] A tagged quantity of trivial dimension is unchanged\nby a change of unit. [52] A cast moves a tagged quantity between two tags whose dimensions are\nequal, with the equality discharged automatically. [53] A quantity whose elements are strictly\npositive is regarded as a dimension-tagged real by recording its magnitude, with the dimension\nread off its type so that the two cannot drift apart, and tagging it commutes both with a\nrescaling and with a change of unit. [73]\n\nAt a fixed numerical unit representation, tagged values form a real module without replacing the\nexisting additive operations or the action of the nonnegative reals. [68] They also form a\nnormed space, and explicit coordinate equivalences transport functions and their Fréchet\nderivatives. [69] The tagged type inherits further structure from its underlying type:\nmultiplicative and other non-additive algebraic structure, the rest of the order structure, and\ntopological structure. [TODO]\n\n### Named quantities\n\nThe base quantities themselves are the subject of the APIs for time {6}, space {7} and\ntemperature {8}, and of the mass and charge modules.\nArea has dimension length squared, with the square metre, square foot, square mile, are, hectare\nand acre, their values in SI units, and one acre equal to 43560 square feet. [54] Speed has\ndimension length over time, with the metre per second, mile per hour, kilometre per hour and\nknot, their values in SI units, and the conversions between them. [55] Energy\nhas dimension mass times length squared over time squared, with the joule, electronvolt, calorie\nand kilowatt hour. [56] Pressure has dimension mass over length over time squared, with the\npascal, millimetre of mercury, bar, standard atmosphere, torr and pound per square inch. [57]\nMomentum has dimension mass times length over time and takes values in d spatial components:\nit is the three-momentum rather than the four-momentum. [58] The mass of a particle is a named\ndimension-carrying quantity in the manner of momentum, and so is its velocity in d spatial\ndimensions. [TODO]\n\n### Physical constants\n\nA physical constant is not a unit: it is a definite physical quantity, fixed once and for all,\nand the number recording it is determined by the unit system in which it is read. It is\ntherefore recorded as a quantity given in every unit system rather than placed among the units\nof the quantity it measures. The speed of light is such a constant. Its type consists of\nstrictly positive reals, which is why it needs the scaling by a strictly positive factor, and it\ncarries the dimension of a length over a time; its value in our world is exactly 299792458\nmetres per second. [74][75] The Boltzmann constant is recorded in the same way, with the dimension\nof an energy over a temperature and an exact value in our world. [77] Newton's constant and\nPlanck's constant are to be recorded in the same way. [TODO] There are units in which the speed\nof light and the Boltzmann constant are both one. [76] In Planck units Newton's constant and the\nreduced Planck constant are one as well. [TODO]\n\n### Calculus and dimensional correctness\n\nThe derivative of a dimensionally correct differentiable function is dimensionally correct, and\nthe derivative at a rescaled point is the explicitly rescaled derivative. [59] The equation\ngiving the derivative in a fixed direction as a quantity of the dimension of the target divided\nby the dimension of the source is dimensionally correct. [60] A measure on a dimension-carrying\ntype is unit-dependent, and the integral of a function whose dimension is that of its values\ndivided by the dimension of the measure has the dimension of the values. [61]\n\n### Examples\n\nA length of 400 metres converts to miles. [62] The relations E = m c^2 and F = m a, stated over\ndimension-tagged reals, are dimensionally correct. [63] A speed as distance over time, an\nexpression of mixed dimension in mass, temperature, current, length and time, and the cosine of\nan angular frequency times a time are each dimensionally correct. [64] The relation E = m c is\nnot dimensionally correct: a change of unit breaks it. [65] The version of E = m c^2 written with\nthe speed of light in an explicit unit system holds in SI units and, by transport, in every unit\nsystem. [66]\n\nThe equality of a length with a speed times a time holds propositionally rather than\ndefinitionally, so the two tagged types are bridged by a cast, and the same comparison works\nover a set of base dimensions with no physical unit system, namely bits and symbols. [67]\n\nThe harmonic oscillator carries its mass and spring constant with their physical dimensions.\nIts potential energy is assembled from dimension-tagged quantities, agrees in coordinates with\nthe numerical oscillator, and has its derivative from the generic transport of derivatives.\n[70]"
+     "text": "### Dimensions\n\nA dimension assigns a rational exponent to each base dimension, and two dimensions with the same\nexponents are equal. [1] Dimensions form a commutative group with a rational power operation.\n[2] The exponents of a product, of the unit, of an inverse, of a quotient and of a natural power\nfollow from the exponents of the factors. [3] Each base dimension has its base vector, whose\nexponents are one at that base dimension and zero elsewhere. [4] The vocabulary of base\nquantity, derived quantity and quantity dimension is that of ISO/IEC 80000-1 {1} and of the\nInternational vocabulary of metrology {2}. The design of this API is discussed on the Lean\nZulip {3}.\n\nA change of base-dimension set is a monoid homomorphism of dimensions, either an injective\nembedding of one set into another or a surjective reduction of a richer set onto a coarser one,\nso a relabelling that does not preserve products, inverses and rational powers is not\nexpressible. [5]\n\n### The LTMCT and ISQ base sets\n\nThe LTMCT set has five base dimensions, length, time, mass, charge and temperature, whose\ninitials give the name, each with its exponent projection. [6] A dimension over this set is\nbuilt from its five exponents. [7] Each of the five exponents of a product, a unit, an inverse,\na quotient and a natural power follows from those of the factors. [8] The generators L𝓭, T𝓭,\nM𝓭, C𝓭 and Θ𝓭 are the base vectors of the five base dimensions. [9]\n\nThe International System of Quantities has seven base quantities. [10] In it electric charge is\nderived as current times time, with exponent one in current and in time and zero in mass. [11]\nAmount of substance and luminous intensity are base dimensions of their own, distinct from the\ntrivial dimension. [12]\n\nA faithful embedding carries the LTMCT base dimensions into the ISQ set, sending the charge\ngenerator to the derived ISQ charge. [13] A reduction runs the other way, reading electric\ncurrent as charge per time and forgetting amount of substance and luminous intensity. [14] The\nreduction is a retraction of the embedding, and the composite in the other order is not the\nidentity. [15]\n\n### Unit choices and the change of unit\n\nA unit choice fixes one unit for each of the five LTMCT base quantities, with the SI choice of\nmetre, second, kilogram, coulomb and kelvin. [16] The SI unit choice over the five LTMCT base\nquantities is computable, its base units being given without axioms. [TODO] A second unit\nchoice rescales each SI base unit by a distinct prime, which serves to refute dimensional\ncorrectness. [17]\n\nThe factor by which a quantity of a given dimension rescales under a change of unit choice is a\nmonoid homomorphism from dimensions to the positive reals. [18] It is one on the trivial\ndimension and on a unit system paired with itself. [19] It is strictly positive and nonzero,\ncomposes along a chain of three unit choices, and inverts when the two choices are swapped. [20]\nScaling by it is injective. [21] The factor is also available as a strictly positive real, that\nis as a unit of the non-negative reals, and it is by this that dimension-carrying quantities are\nscaled: no change of unit scales by zero, so the positive reals suffice, and taking them lets a\ntype whose elements are strictly positive carry a dimension at all. [71] This is the classical\nlaw for the change of a quantity under a change of unit {4}.\n\n### Unit systems over a general base set\n\nThe change-of-unit law holds once for a general set of base dimensions and specialises to the\nLTMCT set and to the ISQ set without being restated. A magnitude layer assigns a positive real\nto each base dimension, with nonzero ratios. [26] On it the scaling homomorphism is the product\nover the base dimensions of the unit ratio raised to the corresponding exponent, and it is\ntransitive. [27] A catalogue names a type of admissible units and a magnitude for each base\ndimension, and a unit system chooses exactly one unit per base dimension. [28] A unit system\nprojects onto the magnitude layer. [29] The five-field LTMCT unit choice is equivalent to a unit\nsystem over the LTMCT base dimensions, and its scaling law is the generic product specialised to\nthat set. [30][31]\n\nUnits of electric current, of amount of substance and of luminous intensity are each a positive\nmagnitude, with a quotient by another unit of the same kind. [32][33] The coherent SI units are\nthe ampere, the mole and the candela. [34] These unit types carry the same rescaling operation\nas the other five, so that a decimal multiple such as the milliampere exists. [37][38] A unit\nchoice over the seven ISQ base quantities fixes one unit for each, with the coherent SI choice\nof metre, kilogram, second, ampere, kelvin, mole and candela. [35] Its scaling factor is the\ngeneric product over the ISQ base quantities. [36] The SI base units are those of the SI\nBrochure {5}.\n\n### Dimension-carrying and unit-dependent types\n\nA type may carry a dimension, and the stronger notion is a type carrying a dimension on which\nthe positive reals act. [22] A function from unit choices to a dimension-carrying type has a\ndimension when it rescales by the factor of that dimension under every change of unit. [23] The\nfunctions with this property form a subtype carrying a scalar action. [24] For each fixed unit\nchoice, a value of a dimension-carrying type is equivalent to a quantity given in every unit\nsystem, and reading that quantity back in the same unit choice returns the value. [25]\n\nA unit-dependent type comes with a transformation of its elements under a change of unit, which\ncomposes along a chain of unit choices and is trivial on an unchanged choice. [39] Stronger\nversions require that transformation to commute with a scalar action, to be linear, or to be\nlinear and continuous. [40] The transformation is then an equivalence, a linear map, a linear\nequivalence, a continuous linear map or a continuous linear equivalence. [41] The unit choices\nthemselves and every dimension-carrying type are unit-dependent. [42] Carrying a dimension is\nenough for that on its own, whereas compatibility of the transformation with a non-negative\nscalar is meaningful only when such a scalar acts, and so is asked for separately. [72] Function\ntypes are unit-dependent, with the transformation acting on the argument, on the value, or on\nboth. [43]\n\nA quantity or a statement is dimensionally correct when it is unchanged by a change of unit\nsystem; for functions this unfolds into conditions acting on the argument, on the value and on\nboth. [44] The dimension-preserving product of two dimension-carrying types scales as the\nproduct of their dimensions. [45] The elements of a unit-dependent type that scale according to\na prescribed dimension form a subset which itself carries that dimension. [46]\n\n### Dimension-tagged values\n\nValues of an underlying type may be tagged with a dimension over any set of base dimensions.\n[47] The tagged type inherits zero, addition, negation and subtraction, each computed on the\nunderlying value. [48] It inherits the order relations and the action of the positive reals.\n[49] Multiplying or dividing real-valued tagged quantities multiplies or divides the underlying\nvalues and combines the dimensions in the same way. [50] Over the LTMCT base dimensions a tagged\ntype carries its dimension, and its transformation under a change of unit is scalar\nmultiplication by the scaling factor. [51] A tagged quantity of trivial dimension is unchanged\nby a change of unit. [52] A cast moves a tagged quantity between two tags whose dimensions are\nequal, with the equality discharged automatically. [53] A quantity whose elements are strictly\npositive is regarded as a dimension-tagged real by recording its magnitude, with the dimension\nread off its type so that the two cannot drift apart, and tagging it commutes both with a\nrescaling and with a change of unit. [73]\n\nAt a fixed numerical unit representation, tagged values form a real module without replacing the\nexisting additive operations or the action of the nonnegative reals. [68] They also form a\nnormed space, and explicit coordinate equivalences transport functions and their Fréchet\nderivatives. [69] The tagged type inherits further structure from its underlying type:\nmultiplicative and other non-additive algebraic structure, the rest of the order structure, and\ntopological structure. [TODO]\n\n### Named quantities\n\nThe base quantities themselves are the subject of the APIs for time {6}, space {7} and\ntemperature {8}, and of the mass and charge modules.\nArea has dimension length squared, with the square metre, square foot, square mile, are, hectare\nand acre, their values in SI units, and one acre equal to 43560 square feet. [54] Speed has\ndimension length over time, with the metre per second, mile per hour, kilometre per hour and\nknot, their values in SI units, and the conversions between them. [55] Energy\nhas dimension mass times length squared over time squared, with the joule, electronvolt, calorie\nand kilowatt hour. [56] Pressure has dimension mass over length over time squared, with the\npascal, millimetre of mercury, bar, standard atmosphere, torr and pound per square inch. [57]\nMomentum has dimension mass times length over time and takes values in d spatial components:\nit is the three-momentum rather than the four-momentum. [58] The mass of a particle is a named\ndimension-carrying quantity in the manner of momentum, a real number with the dimension of\nmass, and so is its velocity in d spatial dimensions, with the dimension of a length over a\ntime. [78][79]\n\n### Physical constants\n\nA physical constant is not a unit: it is a definite physical quantity, fixed once and for all,\nand the number recording it is determined by the unit system in which it is read. It is\ntherefore recorded as a quantity given in every unit system rather than placed among the units\nof the quantity it measures. The speed of light is such a constant. Its type consists of\nstrictly positive reals, which is why it needs the scaling by a strictly positive factor, and it\ncarries the dimension of a length over a time; its value in our world is exactly 299792458\nmetres per second. [74][75] The Boltzmann constant is recorded in the same way, with the dimension\nof an energy over a temperature and an exact value in our world. [77] Newton's constant and\nPlanck's constant are to be recorded in the same way. [TODO] There are units in which the speed\nof light and the Boltzmann constant are both one. [76] In Planck units Newton's constant and the\nreduced Planck constant are one as well. [TODO]\n\n### Calculus and dimensional correctness\n\nThe derivative of a dimensionally correct differentiable function is dimensionally correct, and\nthe derivative at a rescaled point is the explicitly rescaled derivative. [59] The equation\ngiving the derivative in a fixed direction as a quantity of the dimension of the target divided\nby the dimension of the source is dimensionally correct. [60] A measure on a dimension-carrying\ntype is unit-dependent, and the integral of a function whose dimension is that of its values\ndivided by the dimension of the measure has the dimension of the values. [61]\n\n### Examples\n\nA length of 400 metres converts to miles. [62] The relations E = m c^2 and F = m a, stated over\ndimension-tagged reals, are dimensionally correct. [63] A speed as distance over time, an\nexpression of mixed dimension in mass, temperature, current, length and time, and the cosine of\nan angular frequency times a time are each dimensionally correct. [64] The relation E = m c is\nnot dimensionally correct: a change of unit breaks it. [65] The version of E = m c^2 written with\nthe speed of light in an explicit unit system holds in SI units and, by transport, in every unit\nsystem. [66]\n\nThe equality of a length with a speed times a time holds propositionally rather than\ndefinitionally, so the two tagged types are bridged by a cast, and the same comparison works\nover a set of base dimensions with no physical unit system, namely bits and symbols. [67]\n\nThe harmonic oscillator carries its mass and spring constant with their physical dimensions.\nIts potential energy is assembled from dimension-tagged quantities, agrees in coordinates with\nthe numerical oscillator, and has its derivative from the generic transport of derivatives.\n[70]"
     }
    ],
    "lean": {
@@ -6014,6 +6077,18 @@
       "BoltzmannConstant.instHasDim",
       "boltzmannConstant",
       "boltzmannConstant_in_SI"
+     ]
+    },
+    "78": {
+     "file": "Physlib/Units/WithDim/Mass.lean",
+     "names": [
+      "Mass"
+     ]
+    },
+    "79": {
+     "file": "Physlib/Units/WithDim/Velocity.lean",
+     "names": [
+      "Velocity"
      ]
     }
    },

@@ -8,7 +8,7 @@ proof: formalized
 
 # The quark doublet as a matter field
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.MatterField`, [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean): 18 declarations, 18 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.MatterField`, [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean): 18 declarations, 18 with a docstring.
 
 > The quark doublet `(3, 2)_1` as a matter field of the Standard Model global gauge group.
 
@@ -43,7 +43,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.MatterFie
 
 > The target space is normed by the largest modulus of its coordinates in its basis.
 
-**`StandardModel.QuarkDoublet.instNormedAddCommGroup`**, a def, [line 71](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L71).
+**`StandardModel.QuarkDoublet.instNormedAddCommGroup`**, a def, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L71).
 
 > The norm on the quark doublets, the largest modulus of the coordinates in its
 > basis.
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.MatterFie
 noncomputable def instNormedAddCommGroup : NormedAddCommGroup QuarkDoublet
 ```
 
-**`StandardModel.QuarkDoublet.instNormedSpace`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L79).
+**`StandardModel.QuarkDoublet.instNormedSpace`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L79).
 
 > The quark doublets as a normed space over `ℂ`.
 
@@ -62,7 +62,7 @@ noncomputable def instNormedSpace : NormedSpace ℂ QuarkDoublet
 
 ## B. The gauge representation
 
-**`StandardModel.QuarkDoublet.tensorEquiv`**, a def, [line 91](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L91).
+**`StandardModel.QuarkDoublet.tensorEquiv`**, a def, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L91).
 
 > The quark doublets as a left-handed Weyl spinor with a combined colour and weak index.
 
@@ -71,7 +71,7 @@ noncomputable def tensorEquiv :
     QuarkDoublet ≃ₗ[ℂ] Fermion.LeftHandedWeyl ⊗[ℂ] (Fin 3 × Fin 2 → ℂ)
 ```
 
-**`StandardModel.QuarkDoublet.tensorEquiv_mk`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L99).
+**`StandardModel.QuarkDoublet.tensorEquiv_mk`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L99).
 
 > The identification `tensorEquiv` on a pure tensor.
 
@@ -81,7 +81,7 @@ lemma tensorEquiv_mk (s : Fermion.LeftHandedWeyl) (c : EuclideanSpace ℂ (Fin 3
     tensorEquiv ⟨(s ⊗ₜ[ℂ] c) ⊗ₜ[ℂ] w⟩ = s ⊗ₜ[ℂ] colourWeakEquiv (c ⊗ₜ[ℂ] w)
 ```
 
-**`StandardModel.QuarkDoublet.tensorEquiv_symm_tmul`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L104).
+**`StandardModel.QuarkDoublet.tensorEquiv_symm_tmul`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L104).
 
 > The inverse of the identification `tensorEquiv` on a pure tensor.
 
@@ -91,7 +91,7 @@ lemma tensorEquiv_symm_tmul (s : Fermion.LeftHandedWeyl) (c : EuclideanSpace ℂ
     tensorEquiv.symm (s ⊗ₜ[ℂ] colourWeakEquiv (c ⊗ₜ[ℂ] w)) = ⟨(s ⊗ₜ[ℂ] c) ⊗ₜ[ℂ] w⟩
 ```
 
-**`StandardModel.QuarkDoublet.linearMap_ext_mk`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L111).
+**`StandardModel.QuarkDoublet.linearMap_ext_mk`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L111).
 
 > Two linear maps on the quark doublets are equal when they agree on the elements built from
 > pure tensors.
@@ -103,7 +103,7 @@ lemma linearMap_ext_mk {f g : QuarkDoublet →ₗ[ℂ] QuarkDoublet}
     f = g
 ```
 
-**`StandardModel.QuarkDoublet.gaugeRep`**, a def, [line 124](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L124).
+**`StandardModel.QuarkDoublet.gaugeRep`**, a def, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L124).
 
 > The representation of the global gauge group on the colour and weak index of the quark
 > doublet, the Kronecker product of the fundamental representations of `SU(3)` and `SU(2)`
@@ -111,12 +111,12 @@ lemma linearMap_ext_mk {f g : QuarkDoublet →ₗ[ℂ] QuarkDoublet}
 
 ```lean
 noncomputable def gaugeRep :
-    globalGaugeGroup.group →ₜ* (Matrix (Fin 3 × Fin 2) (Fin 3 × Fin 2) ℂ)ˣ
+    globalGaugeGroup.toSubgroup →ₜ* (Matrix (Fin 3 × Fin 2) (Fin 3 × Fin 2) ℂ)ˣ
 ```
 
 ## C. The matter field
 
-**`StandardModel.QuarkDoublet.matterField`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L136).
+**`StandardModel.QuarkDoublet.matterField`**, a def, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L136).
 
 > The quark doublet `(3, 2)_1` as a matter field of the Standard Model global gauge
 > group, with its left-handed Lorentz action.
@@ -125,7 +125,7 @@ noncomputable def gaugeRep :
 noncomputable def matterField : globalGaugeGroup.MatterField
 ```
 
-**`StandardModel.QuarkDoublet.matterField_V`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L141).
+**`StandardModel.QuarkDoublet.matterField_V`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L141).
 
 > The target space of the matter field is the quark doublets.
 
@@ -133,7 +133,7 @@ noncomputable def matterField : globalGaugeGroup.MatterField
 lemma matterField_V : matterField.V = QuarkDoublet
 ```
 
-**`StandardModel.QuarkDoublet.matterField_repAlgebra`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L145).
+**`StandardModel.QuarkDoublet.matterField_repAlgebra`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L145).
 
 > The action of the gauge algebra of the matter field is the action matrix of its matrix
 > representation.
@@ -143,7 +143,7 @@ lemma matterField_repAlgebra (c : globalGaugeGroup.lieSubalgebra) :
     matterField.repAlgebra c = MatrixRep.valEnd tensorEquiv (derivMat gaugeRep c)
 ```
 
-**`StandardModel.QuarkDoublet.matterField_repLorentz`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L152).
+**`StandardModel.QuarkDoublet.matterField_repLorentz`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L152).
 
 > The Lorentz action of the matter field is that of the left-handed Weyl
 > spinor.
@@ -153,7 +153,7 @@ lemma matterField_repLorentz :
     matterField.repLorentz = MatrixRep.repLorentz tensorEquiv Fermion.LeftHandedWeyl.rep
 ```
 
-**`StandardModel.QuarkDoublet.matterField_massWeight`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L157).
+**`StandardModel.QuarkDoublet.matterField_massWeight`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L157).
 
 > The mass weight of the quark doublet.
 
@@ -161,7 +161,7 @@ lemma matterField_repLorentz :
 lemma matterField_massWeight : matterField.massWeight = 3
 ```
 
-**`StandardModel.QuarkDoublet.matterField_statistic`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L161).
+**`StandardModel.QuarkDoublet.matterField_statistic`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L161).
 
 > The quark doublet is fermionic.
 
@@ -169,7 +169,7 @@ lemma matterField_massWeight : matterField.massWeight = 3
 lemma matterField_statistic : matterField.statistic = .fermionic
 ```
 
-**`StandardModel.QuarkDoublet.matterField_lorentzContinuous`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L164).
+**`StandardModel.QuarkDoublet.matterField_lorentzContinuous`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L164).
 
 > The Lorentz action of the matter field of the quark doublet is continuous.
 
@@ -177,7 +177,7 @@ lemma matterField_statistic : matterField.statistic = .fermionic
 lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 ```
 
-**`StandardModel.QuarkDoublet.matterField_gaugeLorentzCommute`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L168).
+**`StandardModel.QuarkDoublet.matterField_gaugeLorentzCommute`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L168).
 
 > The gauge and Lorentz representations of the matter field of the quark doublet commute.
 
@@ -185,7 +185,7 @@ lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 lemma matterField_gaugeLorentzCommute : matterField.GaugeLorentzCommute
 ```
 
-**`StandardModel.QuarkDoublet.matterField_repLorentz_eq`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L172).
+**`StandardModel.QuarkDoublet.matterField_repLorentz_eq`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L172).
 
 > The Lorentz action of the matter field is the left-handed Lorentz action.
 
@@ -197,7 +197,7 @@ lemma matterField_repLorentz_eq (Λ : SL(2,ℂ)) :
 
 ## D. The action of matrices on the combined index
 
-**`StandardModel.QuarkDoublet.valEnd_smul_kronecker`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L191).
+**`StandardModel.QuarkDoublet.valEnd_smul_kronecker`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L191).
 
 > The action of a scaled Kronecker product of a colour matrix and a weak matrix on the
 > quark doublets, through the identification `tensorEquiv`, is the action of the two matrices on the
@@ -213,7 +213,7 @@ lemma valEnd_smul_kronecker (z : ℂ) (A : Matrix (Fin 3) (Fin 3) ℂ)
 
 ## E. The action of the gauge group
 
-**`StandardModel.QuarkDoublet.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L220).
+**`StandardModel.QuarkDoublet.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean#L220).
 
 > The action of the gauge group on the matter field of the quark doublet,
 > through `gaugeGroupEquiv`, is the action `repGaugeGroupI`.
@@ -234,4 +234,4 @@ lemma matterField_rep_gaugeGroupEquiv (g : GaugeGroupI) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/MatterField.lean)

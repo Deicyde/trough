@@ -8,7 +8,7 @@ proof: formalized
 
 # The Standard Model gauge homomorphism into SU(5)
 
-The module `PhyslibAlpha.Particles.BeyondTheStandardModel.GeorgiGlashow.StandardModelHom`, [PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean): 8 declarations, 7 with a docstring; 4 private, not shown.
+The module `PhyslibAlpha.Particles.BeyondTheStandardModel.GeorgiGlashow.StandardModelHom`, [PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean): 8 declarations, 7 with a docstring; 4 private, not shown.
 
 > The weak and colour factors act on complementary subspaces of the Georgi–Glashow fundamental
 > representation.
@@ -36,7 +36,7 @@ The module `PhyslibAlpha.Particles.BeyondTheStandardModel.GeorgiGlashow.Standard
 
 ## A. The Standard Model gauge homomorphism
 
-**`GeorgiGlashow.standardModelBlocks`**, a def, [line 57](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L57).
+**`GeorgiGlashow.standardModelBlocks`**, a def, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L57).
 
 > The gauge transformation on the weak doublet and the colour triplet, in block coordinates.
 
@@ -45,7 +45,7 @@ noncomputable def standardModelBlocks (g : StandardModel.GaugeGroupI) :
     Matrix (Fin 2 ⊕ Fin 3) (Fin 2 ⊕ Fin 3) ℂ
 ```
 
-**`GeorgiGlashow.standardModelHom`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L90).
+**`GeorgiGlashow.standardModelHom`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L90).
 
 > The Georgi–Glashow homomorphism from the unquotiented Standard Model gauge group to `SU(5)`.
 > The first two coordinates carry weak isospin and the last three carry colour.
@@ -55,7 +55,7 @@ noncomputable def standardModelHom :
     StandardModel.GaugeGroupI →* specialUnitaryGroup (Fin 5) ℂ
 ```
 
-**`GeorgiGlashow.standardModelHom_val`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L107).
+**`GeorgiGlashow.standardModelHom_val`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L107).
 
 > In the weak and colour basis the homomorphism has two diagonal blocks.
 
@@ -66,7 +66,7 @@ lemma standardModelHom_val (g : StandardModel.GaugeGroupI) :
 
 ## B. The kernel and the quotient embedding
 
-**`GeorgiGlashow.standardModelHom_gaugeGroupℤ₆OfRoot`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L145).
+**`GeorgiGlashow.standardModelHom_gaugeGroupℤ₆OfRoot`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L145).
 
 > Each central sixth root of unity acts trivially on the weak and colour blocks.
 
@@ -75,7 +75,7 @@ lemma standardModelHom_gaugeGroupℤ₆OfRoot (α : rootsOfUnity 6 ℂ) :
     standardModelHom (gaugeGroupℤ₆OfRoot α) = 1
 ```
 
-**`GeorgiGlashow.standardModelHom_ker`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L162).
+**`GeorgiGlashow.standardModelHom_ker`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L162).
 
 > The kernel of the Georgi–Glashow homomorphism is the central `ℤ₆` of the Standard Model.
 
@@ -83,7 +83,7 @@ lemma standardModelHom_gaugeGroupℤ₆OfRoot (α : rootsOfUnity 6 ℂ) :
 lemma standardModelHom_ker : standardModelHom.ker = gaugeGroupℤ₆SubGroup
 ```
 
-**`GeorgiGlashow.standardModelQuotientHom`**, a def, [line 170](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L170).
+**`GeorgiGlashow.standardModelQuotientHom`**, a def, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L170).
 
 > The homomorphism of the Standard Model gauge group modulo `ℤ₆` into `SU(5)`.
 
@@ -91,14 +91,14 @@ lemma standardModelHom_ker : standardModelHom.ker = gaugeGroupℤ₆SubGroup
 noncomputable def standardModelQuotientHom : GaugeGroupℤ₆ →* specialUnitaryGroup (Fin 5) ℂ
 ```
 
-**`GeorgiGlashow.standardModelQuotientHom_mk`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L174).
+**`GeorgiGlashow.standardModelQuotientHom_mk`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L174).
 
 ```lean
 lemma standardModelQuotientHom_mk (g : GaugeGroupI) :
     standardModelQuotientHom (GaugeGroupℤ₆.mk g) = standardModelHom g
 ```
 
-**`GeorgiGlashow.standardModelQuotientHom_injective`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L178).
+**`GeorgiGlashow.standardModelQuotientHom_injective`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean#L178).
 
 > The induced homomorphism embeds the quotient gauge group in `SU(5)`.
 
@@ -112,4 +112,4 @@ lemma standardModelQuotientHom_injective : Function.Injective standardModelQuoti
 
 ## Sources
 
-- [PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean)
+- [PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean)

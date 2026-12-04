@@ -8,7 +8,7 @@ proof: formalized
 
 # Conditions for the reduction of invariants
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean): 16 declarations (4 instances with no name), 12 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean): 16 declarations (4 instances with no name), 12 with a docstring.
 
 > Compactness of the gauge group, continuity of the Lorentz representations and commutation of the
 > gauge and Lorentz actions.
@@ -20,11 +20,11 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Real
 > conditions on a gauge theory.
 >
 > The gauge group must be compact, so that it has a normalized Haar measure. This is
-> `CompactSpace G.group`, for the topology of `G.group` as a subspace of `GL(κ, ℂ)`. A global
-> gauge group made of unitary matrices is compact, being closed in the compact unitary group, and
-> this covers `SU(n)`, `U(1)`, `SO(n)` and `Sp(n)`. The product of two compact global gauge groups
-> is compact, being the continuous image of the product of the two groups. So the gauge group of
-> the Standard Model is compact by these instances.
+> `CompactSpace G.toSubgroup`, for the topology of `G.toSubgroup` as a subspace of `GL(κ, ℂ)`. A
+> global gauge group made of unitary matrices is compact, being closed in the compact unitary group,
+> and this covers `SU(n)`, `U(1)`, `SO(n)` and `Sp(n)`. The product of two compact global gauge
+> groups is compact, being the continuous image of the product of the two groups. So the gauge group
+> of the Standard Model is compact by these instances.
 >
 > The Lorentz representation of every species must be continuous, in the sense that its matrix
 > coefficients `Λ ↦ φ (ρ(Λ) v)` are continuous on `SL(2,ℂ)`. The gauge representation of a matter
@@ -64,7 +64,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Real
 
 ### A.1. Global gauge groups of unitary matrices
 
-**`GlobalGaugeGroup.isCompact_unitaryGroup`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L103).
+**`GlobalGaugeGroup.isCompact_unitaryGroup`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L103).
 
 > The unitary matrices form a compact set, being closed with entries of modulus at most one.
 
@@ -72,45 +72,45 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Real
 lemma isCompact_unitaryGroup : IsCompact (unitaryGroup κ ℂ : Set (Matrix κ κ ℂ))
 ```
 
-**`GlobalGaugeGroup.compactSpace_ofSubmonoid`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L111).
+**`GlobalGaugeGroup.compactSpace_ofSubmonoid`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L111).
 
 > The global gauge group of a closed submonoid of unitary matrices is compact.
 
 ```lean
 lemma compactSpace_ofSubmonoid {S : Submonoid (Matrix κ κ ℂ)}
     (hS : IsClosed (S : Set (Matrix κ κ ℂ))) (hU : S ≤ unitaryGroup κ ℂ) :
-    CompactSpace (ofSubmonoid S hS).group
+    CompactSpace (ofSubmonoid S hS).toSubgroup
 ```
 
 ### A.2. The groups SU(n), U(1), SO(n) and Sp(n)
 
-**An instance with no name**, [line 123](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L123).
+**An instance with no name**, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L123).
 
 ```lean
-instance (n : ℕ) : CompactSpace (SU n).group
+instance (n : ℕ) : CompactSpace (SU n).toSubgroup
 ```
 
-**An instance with no name**, [line 125](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L125).
+**An instance with no name**, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L125).
 
 ```lean
-instance : CompactSpace U1.group
+instance : CompactSpace U1.toSubgroup
 ```
 
-**An instance with no name**, [line 127](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L127).
+**An instance with no name**, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L127).
 
 ```lean
-instance (n : ℕ) : CompactSpace (SO n).group
+instance (n : ℕ) : CompactSpace (SO n).toSubgroup
 ```
 
-**An instance with no name**, [line 130](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L130).
+**An instance with no name**, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L130).
 
 ```lean
-instance (n : ℕ) : CompactSpace (Sp n).group
+instance (n : ℕ) : CompactSpace (Sp n).toSubgroup
 ```
 
 ### A.3. Products
 
-**`GlobalGaugeGroup.continuous_prodGroupHom`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L145).
+**`GlobalGaugeGroup.continuous_prodGroupHom`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L145).
 
 > The pair `(g₁, g₂)` depends continuously on its factors as the block-diagonal matrix
 > `diag(g₁, g₂)` of the product.
@@ -119,32 +119,32 @@ instance (n : ℕ) : CompactSpace (Sp n).group
 lemma continuous_prodGroupHom : Continuous (prodGroupHom G₁ G₂)
 ```
 
-**`GlobalGaugeGroup.compactSpace_prod`**, an instance, [line 164](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L164).
+**`GlobalGaugeGroup.compactSpace_prod`**, an instance, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L165).
 
 > The product of two compact global gauge groups is compact.
 
 ```lean
-instance compactSpace_prod [CompactSpace G₁.group] [CompactSpace G₂.group] :
-    CompactSpace (G₁.prod G₂).group
+instance compactSpace_prod [CompactSpace G₁.toSubgroup] [CompactSpace G₂.toSubgroup] :
+    CompactSpace (G₁.prod G₂).toSubgroup
 ```
 
 ## B. Conditions on matter fields
 
 ### B.1. Continuity of the gauge representation
 
-**`GlobalGaugeGroup.MatterField.continuous_rep_apply`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L184).
+**`GlobalGaugeGroup.MatterField.continuous_rep_apply`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L185).
 
 > The matrix coefficients `g ↦ φ (ρ(g) v)` of the gauge representation of a matter field are
 > continuous.
 
 ```lean
 lemma continuous_rep_apply (v : M.V) (φ : Module.Dual ℂ M.V) :
-    Continuous fun g : G.group => φ ((M.rep g : M.V →L[ℂ] M.V) v)
+    Continuous fun g : G.toSubgroup => φ ((M.rep g : M.V →L[ℂ] M.V) v)
 ```
 
 ### B.2. Continuity of the Lorentz representation
 
-**`GlobalGaugeGroup.MatterField.LorentzContinuous`**, a def, [line 198](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L198).
+**`GlobalGaugeGroup.MatterField.LorentzContinuous`**, a def, [line 199](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L199).
 
 > The Lorentz representation of a matter field is continuous, meaning that its matrix coefficients
 > `Λ ↦ φ (ρ(Λ) v)` are continuous on `SL(2,ℂ)`. As the value space is finite-dimensional, this is
@@ -156,7 +156,7 @@ def LorentzContinuous : Prop
 
 ### B.3. Matter fields of matrix representations
 
-**`GlobalGaugeGroup.MatterField.ofMatrixRep_gaugeLorentzCommute`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L214).
+**`GlobalGaugeGroup.MatterField.ofMatrixRep_gaugeLorentzCommute`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L215).
 
 > The gauge and Lorentz representations of the matter field of a matrix representation
 > commute, since they act on different tensor factors.
@@ -165,7 +165,7 @@ def LorentzContinuous : Prop
 lemma ofMatrixRep_gaugeLorentzCommute : (ofMatrixRep e ρ repL w σ).GaugeLorentzCommute
 ```
 
-**`GlobalGaugeGroup.MatterField.ofMatrixRep_lorentzContinuous`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L219).
+**`GlobalGaugeGroup.MatterField.ofMatrixRep_lorentzContinuous`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L220).
 
 > The Lorentz representation of the matter field of a matrix representation is continuous
 > when the representation on the Lorentz factor has continuous matrix coefficients.
@@ -178,7 +178,7 @@ lemma ofMatrixRep_lorentzContinuous
 
 ### B.4. Continuity of the Weyl representations
 
-**`continuous_specialLinearGroup_apply`**, a lemma, [line 248](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L248).
+**`continuous_specialLinearGroup_apply`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L249).
 
 > The entries of an element of `SL(2,ℂ)` are continuous.
 
@@ -187,7 +187,7 @@ lemma continuous_specialLinearGroup_apply (i j : Fin 2) :
     Continuous fun Λ : SL(2,ℂ) => (Λ : Matrix (Fin 2) (Fin 2) ℂ) i j
 ```
 
-**`Fermion.LeftHandedWeyl.continuous_rep_apply`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L256).
+**`Fermion.LeftHandedWeyl.continuous_rep_apply`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L257).
 
 > The matrix coefficients `Λ ↦ ψ (ρ(Λ) s)` of the left-handed Weyl representation are
 > continuous.
@@ -197,7 +197,7 @@ lemma LeftHandedWeyl.continuous_rep_apply (s : LeftHandedWeyl) (ψ : Module.Dual
     Continuous fun Λ : SL(2,ℂ) => ψ (LeftHandedWeyl.rep Λ s)
 ```
 
-**`Fermion.RightHandedWeyl.continuous_rep_apply`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L271).
+**`Fermion.RightHandedWeyl.continuous_rep_apply`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L272).
 
 > The matrix coefficients `Λ ↦ ψ (ρ(Λ) s)` of the right-handed Weyl representation are
 > continuous.
@@ -210,7 +210,7 @@ lemma RightHandedWeyl.continuous_rep_apply (s : RightHandedWeyl)
 
 ## C. Conditions on a field datum
 
-**`GaugeFieldData.LorentzContinuous`**, a def, [line 299](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L299).
+**`GaugeFieldData.LorentzContinuous`**, a def, [line 300](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean#L300).
 
 > The Lorentz representation of every species of the datum is continuous.
 
@@ -232,4 +232,4 @@ def LorentzContinuous : Prop
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Conditions.lean)

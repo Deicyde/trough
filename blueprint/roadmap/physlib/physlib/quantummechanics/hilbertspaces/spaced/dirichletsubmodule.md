@@ -8,7 +8,7 @@ proof: formalized
 
 # Dirichlet submodule
 
-The module `Physlib.QuantumMechanics.HilbertSpaces.SpaceD.DirichletSubmodule`, [Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean): 4 declarations, 2 with a docstring.
+The module `Physlib.QuantumMechanics.HilbertSpaces.SpaceD.DirichletSubmodule`, [Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean): 4 declarations, 2 with a docstring.
 
 ## i. Overview
 
@@ -30,7 +30,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.SpaceD.DirichletSubmodule`, [
 
 ## A. Definitions
 
-**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSchwartzMap`**, a def, [line 53](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean#L53).
+**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSchwartzMap`**, a def, [line 53](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean#L53).
 
 > The Schwartz maps which vanish on `frontier Ω`.
 
@@ -38,7 +38,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.SpaceD.DirichletSubmodule`, [
 def DirichletSchwartzMap : Submodule ℂ 𝓢(Space d, ℂ)
 ```
 
-**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn`**, an abbrev, [line 61](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean#L61).
+**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn`**, an abbrev, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean#L61).
 
 > The submodule of the Hilbert space on `Ω` consisting of the equivalence classes
 > of Schwartz maps which vanish on `frontier Ω`.
@@ -47,7 +47,7 @@ def DirichletSchwartzMap : Submodule ℂ 𝓢(Space d, ℂ)
 abbrev DirichletSubmoduleOn : Submodule ℂ (SpaceDHilbertSpaceOn Ω μ)
 ```
 
-**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.mem_iff`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean#L67).
+**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.mem_iff`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean#L67).
 
 ```lean
 lemma mem_iff {ψ : SpaceDHilbertSpaceOn Ω μ} :
@@ -57,7 +57,7 @@ lemma mem_iff {ψ : SpaceDHilbertSpaceOn Ω μ} :
 
 ## B. Contained in SchwartzSubmoduleOn
 
-**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.le_schwartzSubmoduleOn`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean#L76).
+**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.le_schwartzSubmoduleOn`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean#L76).
 
 ```lean
 lemma le_schwartzSubmoduleOn : DirichletSubmoduleOn Ω μ ≤ SchwartzSubmoduleOn Ω μ
@@ -71,4 +71,4 @@ lemma le_schwartzSubmoduleOn : DirichletSubmoduleOn Ω μ ≤ SchwartzSubmoduleO
 
 ## Sources
 
-- [Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean at d6a3586e](https://github.com/leanprover-community/physlib/blob/d6a3586eb33124da3d6740c9e609d8adbf87e651/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean)
+- [Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean)
