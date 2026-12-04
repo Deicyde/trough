@@ -2,8 +2,14 @@
 navigation: transparent
 ---
 
-# Split, cograph and threshold… to Weight shifting and extremal…
+# The Robertson–Seymour graph… to Weight shifting and extremal…
 
+- [The Robertson–Seymour graph minor theorem](robertson-seymour-graph-minor.md)
+- [Roman's Zarankiewicz bound and extremal incidence designs](zarankiewicz.md)
+- [Sabidussi's compatibility conjecture for Eulerian multigraphs](sabidussi.md)
+- [The sharp finite-field Nikodym exponent](nikodym.md)
+- [Shelah's bound for the Hales–Jewett numbers](shelah-hales-jewett.md)
+- [The smallest critical set in a Latin square](latin-quarter.md)
 - [Split, cograph and threshold graph structures](structural-graph-classes.md)
 - [Strict Beck–Fiala rounding for incidence matrices](beck-fiala-matrix.md)
 - [Superexponential lower bounds for multicolor triangle Ramsey numbers](multicolor-triangle-ramsey.md)

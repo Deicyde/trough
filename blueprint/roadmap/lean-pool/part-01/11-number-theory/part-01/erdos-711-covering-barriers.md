@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves two lower bounds for the divisor-multiplicity sums in the three-path reflection method. For sufficiently large N, the results hold for every finite cover of (N/2, N] and give exponential corrections with exponents two thirds and one half, respectively.
 
-*Quoted from the card [LeanPool/projects/erdos-711-covering-barriers.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/erdos-711-covering-barriers.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [bb99e52c](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/erdos-711-covering-barriers.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/erdos-711-covering-barriers.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [bb99e52c](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`Erdos711.Barriers.barrier1_unabsorbed_two_thirds`](https://leanpool.github.io/lean-pool/LeanPool/Erdos711/Barriers.html#Erdos711.Barriers.barrier1_unabsorbed_two_thirds) (theorem; a main declaration), declared in [LeanPool/Erdos711/Barriers.lean, line 1741](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/Erdos711/Barriers.lean#L1741): “Proves the two-thirds exponent obstruction for unabsorbed bounds over an arbitrary cover.”
-- [`Erdos711.Barriers.barrier2a_absorbed_half`](https://leanpool.github.io/lean-pool/LeanPool/Erdos711/Barriers.html#Erdos711.Barriers.barrier2a_absorbed_half) (theorem; a main declaration), declared in [LeanPool/Erdos711/Barriers.lean, line 1804](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/Erdos711/Barriers.lean#L1804): “Proves the one-half exponent obstruction for absorbed bounds over an arbitrary cover.”
+- [`Erdos711.Barriers.barrier1_unabsorbed_two_thirds`](https://leanpool.github.io/lean-pool/LeanPool/Erdos711/Barriers.html#Erdos711.Barriers.barrier1_unabsorbed_two_thirds) (theorem; a main declaration), declared in [LeanPool/Erdos711/Barriers.lean, line 1741](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Erdos711/Barriers.lean#L1741): “Proves the two-thirds exponent obstruction for unabsorbed bounds over an arbitrary cover.”
+- [`Erdos711.Barriers.barrier2a_absorbed_half`](https://leanpool.github.io/lean-pool/LeanPool/Erdos711/Barriers.html#Erdos711.Barriers.barrier2a_absorbed_half) (theorem; a main declaration), declared in [LeanPool/Erdos711/Barriers.lean, line 1804](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Erdos711/Barriers.lean#L1804): “Proves the one-half exponent obstruction for absorbed bounds over an arbitrary cover.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 11B75, 11N37, 05C70.
-- In Lean Pool: [LeanPool/Erdos711](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/Erdos711), from the card [LeanPool/projects/erdos-711-covering-barriers.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/erdos-711-covering-barriers.yaml).
+- In Lean Pool: [LeanPool/Erdos711](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Erdos711), from the card [LeanPool/projects/erdos-711-covering-barriers.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/erdos-711-covering-barriers.yaml).
 
 ## Sources
 
-- [Lean Pool at bb99e52c: LeanPool/projects/erdos-711-covering-barriers.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/erdos-711-covering-barriers.yaml)
-- [Lean Pool at bb99e52c: LeanPool/Erdos711](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/Erdos711)
+- [Lean Pool at babbe95b: LeanPool/projects/erdos-711-covering-barriers.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/erdos-711-covering-barriers.yaml)
+- [Lean Pool at babbe95b: LeanPool/Erdos711](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Erdos711)

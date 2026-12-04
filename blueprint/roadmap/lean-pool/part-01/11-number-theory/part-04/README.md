@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Serre's mass formula for… to Weierstrass models and singular…
+# Rational approximations to… to Verified bounded-height…
 
+- [Rational approximations to exponentials of algebraic numbers](exp-alpha-irrationality.md)
+- [The Riemann hypothesis and GRH for Dirichlet L-functions](generalized-riemann-hypothesis.md)
+- [Rowland's prime-generating recurrence](rowland-primes.md)
+- [Roy's strong six exponentials theorem](roy-strong-six.md)
+- [Selberg Sieve](selberg-sieve4.md)
 - [Serre's mass formula for totally ramified local-field extensions](serre-mass-formula.md)
 - [Sharp asymptotic bounds for runs of multiples in finite sets](runs-of-multiples.md)
 - [Sharp Five-Distance and Sup-Norm Gap Theorems](five-distance-sharp.md)
@@ -19,4 +24,3 @@ navigation: transparent
 - [The Three-Gap (Steinhaus) Theorem](three-gap-theorem.md)
 - [The transcendence of π](istranscendentalpi.md)
 - [Verified bounded-height rational-point search on hyperelliptic curves](ratpoints.md)
-- [Weierstrass models and singular points for Tate's algorithm](ec-tate-lean.md)

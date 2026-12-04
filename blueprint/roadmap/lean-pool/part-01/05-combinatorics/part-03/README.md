@@ -2,8 +2,13 @@
 navigation: transparent
 ---
 
-# Known Bounds for the… to The smallest critical set in a…
+# The Hajnal–Szemerédi theorem on… to Reservoir and book calculus for…
 
+- [The Hajnal–Szemerédi theorem on equitable vertex colourings](hajnal-szemeredi.md)
+- [Hard-sphere Mayer NBC identity and fork-packing volume bound](hs-virial-nbc-identity.md)
+- [Häggkvist–Janssen list edge colouring of complete graphs](list-edge-coloring-complete.md)
+- [Independent domination in graphs with bounded maximum degree](independent-domination-ckko.md)
+- [Kahn–Kalai expectation-threshold theorem](kahn-kalai.md)
 - [Known Bounds for the Hadwiger-Nelson Problem](hadwiger-nelson-bounds.md)
 - [Kolokolnikov's ACMAX conjecture](acmax-conjecture.md)
 - [The Last Exception for Two-Colour Rado Numbers](rado-numbers-last-exception.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [Planar separators and nested dissection](planar-separator.md)
 - [Pólya's enumeration theorem](polya-enumeration-theorem.md)
 - [Reservoir and book calculus for greedy Ramsey arguments](ramsey-reservoir.md)
-- [The Robertson–Seymour graph minor theorem](robertson-seymour-graph-minor.md)
-- [Sabidussi's compatibility conjecture for Eulerian multigraphs](sabidussi.md)
-- [The sharp finite-field Nikodym exponent](nikodym.md)
-- [Shelah's bound for the Hales–Jewett numbers](shelah-hales-jewett.md)
-- [The smallest critical set in a Latin square](latin-quarter.md)

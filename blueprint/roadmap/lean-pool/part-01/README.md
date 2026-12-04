@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# MSC2020 classes 03 to 34
+# MSC2020 classes 03 to 33
 
 - [Mathematical logic and foundations](03-mathematical-logic-and-foundations/README.md)
 - [Combinatorics](05-combinatorics/README.md)
@@ -15,6 +15,7 @@ navigation: transparent
 - [Associative rings and algebras](16-associative-rings-and-algebras/README.md)
 - [Nonassociative rings and algebras](17-nonassociative-rings-and-algebras/README.md)
 - [Category theory; homological algebra](18-category-theory/README.md)
+- [K-theory](19-k-theory/README.md)
 - [Group theory and generalizations](20-group-theory-and-generalizations/README.md)
 - [Topological groups, Lie groups](22-topological-groups/README.md)
 - [Real functions](26-real-functions/README.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Potential theory](31-potential-theory/README.md)
 - [Several complex variables and analytic spaces](32-several-complex-variables-and-analytic-spaces/README.md)
 - [Special functions](33-special-functions/README.md)
-- [Ordinary differential equations](34-ordinary-differential-equations/README.md)

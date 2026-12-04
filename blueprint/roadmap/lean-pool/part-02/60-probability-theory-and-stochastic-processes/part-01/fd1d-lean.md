@@ -10,7 +10,7 @@ proof: formalized
 
 > Constructs a measurable hierarchical policy for fully dynamic matching of uniformly arriving demand and replenishment on the unit interval. Proves logarithmic-over-inventory bounds for long-run root-mean-square distance from every initial inventory and for initialized finite-horizon expected average cost.
 
-*Quoted from the card [LeanPool/projects/fd1d-lean.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/fd1d-lean.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [bb99e52c](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/fd1d-lean.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/fd1d-lean.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [bb99e52c](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`FD1D.V5.Palomar.optimalDynamicMatchingUpperBound`](https://leanpool.github.io/lean-pool/LeanPool/FullyDynamicMatching/FD1D/V5/PaperStatements.html#FD1D.V5.Palomar.optimalDynamicMatchingUpperBound) (theorem; a main declaration), declared in [LeanPool/FullyDynamicMatching/FD1D/V5/PaperStatements.lean, line 136](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/FullyDynamicMatching/FD1D/V5/PaperStatements.lean#L136): “For every inventory size m at least two, an online policy has long-run RMS cost at most (72000/log 2) log(m+1)/m from every initial inventory, and the same expected-average-cost bound after initialization for horizons at least 2m².”
+- [`FD1D.V5.Palomar.optimalDynamicMatchingUpperBound`](https://leanpool.github.io/lean-pool/LeanPool/FullyDynamicMatching/FD1D/V5/PaperStatements.html#FD1D.V5.Palomar.optimalDynamicMatchingUpperBound) (theorem; a main declaration), declared in [LeanPool/FullyDynamicMatching/FD1D/V5/PaperStatements.lean, line 136](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/FullyDynamicMatching/FD1D/V5/PaperStatements.lean#L136): “For every inventory size m at least two, an online policy has long-run RMS cost at most (72000/log 2) log(m+1)/m from every initial inventory, and the same expected-average-cost bound after initialization for horizons at least 2m².”
 
 ## Project
 
@@ -29,9 +29,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 60J20, 90B15.
-- In Lean Pool: [LeanPool/FullyDynamicMatching](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/FullyDynamicMatching), from the card [LeanPool/projects/fd1d-lean.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/fd1d-lean.yaml).
+- In Lean Pool: [LeanPool/FullyDynamicMatching](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/FullyDynamicMatching), from the card [LeanPool/projects/fd1d-lean.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/fd1d-lean.yaml).
 
 ## Sources
 
-- [Lean Pool at bb99e52c: LeanPool/projects/fd1d-lean.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/fd1d-lean.yaml)
-- [Lean Pool at bb99e52c: LeanPool/FullyDynamicMatching](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/FullyDynamicMatching)
+- [Lean Pool at babbe95b: LeanPool/projects/fd1d-lean.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/fd1d-lean.yaml)
+- [Lean Pool at babbe95b: LeanPool/FullyDynamicMatching](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/FullyDynamicMatching)

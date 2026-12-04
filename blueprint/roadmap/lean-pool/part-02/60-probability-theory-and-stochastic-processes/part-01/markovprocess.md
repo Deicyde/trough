@@ -10,7 +10,7 @@ proof: formalized
 
 > A Lean formalization of continuous-path Markov processes associated with conservative Feller transition semigroups on nonempty locally compact Polish spaces. A uniform Kolmogorov displacement-moment bound yields a unique measurable kernel from each starting point to continuous-path space, with the prescribed finite-dimensional distributions. The library also develops strong Markov properties, generators and resolvents, stopping and killing, and Brownian motion as an example.
 
-*Quoted from the card [LeanPool/projects/markovprocess.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/markovprocess.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [bb99e52c](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/markovprocess.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/markovprocess.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [bb99e52c](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`MarkovProcess.existsUnique_continuousProcess`](https://leanpool.github.io/lean-pool/LeanPool/MarkovProcess/MarkovProcess/Main.html#MarkovProcess.existsUnique_continuousProcess) (theorem; a main declaration), declared in [LeanPool/MarkovProcess/MarkovProcess/Main.lean, line 410](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/MarkovProcess/MarkovProcess/Main.lean#L410): “A conservative Feller transition semigroup on a nonempty locally compact Polish space satisfying the Kolmogorov moment criterion determines a unique continuous-path Markov kernel with its prescribed finite-dimensional distributions.”
+- [`MarkovProcess.existsUnique_continuousProcess`](https://leanpool.github.io/lean-pool/LeanPool/MarkovProcess/MarkovProcess/Main.html#MarkovProcess.existsUnique_continuousProcess) (theorem; a main declaration), declared in [LeanPool/MarkovProcess/MarkovProcess/Main.lean, line 410](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/MarkovProcess/MarkovProcess/Main.lean#L410): “A conservative Feller transition semigroup on a nonempty locally compact Polish space satisfying the Kolmogorov moment criterion determines a unique continuous-path Markov kernel with its prescribed finite-dimensional distributions.”
 
 ## Project
 
@@ -29,9 +29,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 60J25, 60J35, 60G17.
-- In Lean Pool: [LeanPool/MarkovProcess](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/MarkovProcess), from the card [LeanPool/projects/markovprocess.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/markovprocess.yaml).
+- In Lean Pool: [LeanPool/MarkovProcess](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/MarkovProcess), from the card [LeanPool/projects/markovprocess.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/markovprocess.yaml).
 
 ## Sources
 
-- [Lean Pool at bb99e52c: LeanPool/projects/markovprocess.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/markovprocess.yaml)
-- [Lean Pool at bb99e52c: LeanPool/MarkovProcess](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/MarkovProcess)
+- [Lean Pool at babbe95b: LeanPool/projects/markovprocess.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/markovprocess.yaml)
+- [Lean Pool at babbe95b: LeanPool/MarkovProcess](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/MarkovProcess)

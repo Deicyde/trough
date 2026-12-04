@@ -1,20 +1,22 @@
 # Number theory
 
-The Lean Pool projects whose card's first MSC2020 code is in class 11, Number theory: 76 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 11, Number theory: 81 articles, one per card.
 
-## [A 4AP-free permutation of the… to Euler's pentagonal number…](part-01/README.md)
+## [A 4AP-free permutation of the… to The Erdős–Graham–Ruzsa–Straus…](part-01/README.md)
 
 - [A 4AP-free permutation of the positive integers](part-01/four-ap-free-permutation.md)
 - [A Conditional Sieve Criterion for Twin Primes via Krafft Geometry](part-01/krafftsieve.md)
 - [A Detailed Proof of the Chudnovsky Formula](part-01/chudnovsky.md)
 - [A sharp 5/8 bound for Erdős Problem 865](part-01/erdos865.md)
 - [A tight bound for Green's arithmetic triangle removal lemma in vector spaces](part-01/arithmetic-triangle-removal-in-vector-spaces.md)
-- [ABC implies that Ramanujan's tau function misses almost all primes](part-01/ramanujan-tau-misses-primes.md)
+- [ABC and Proposition54 imply that Ramanujan's tau function misses almost all primes](part-01/ramanujan-tau-misses-primes.md)
 - [Almost all primes are partially regular](part-01/partial-regularity.md)
+- [The Bhargava–Hanke 290 theorem](part-01/bhargava-hanke-290.md)
 - [Carlet's Kasami cyclic-additive conjecture](part-01/kasami-cyclic-additive.md)
 - [Cauchy–Schwarz covering barriers for Erdős problem 711](part-01/erdos-711-covering-barriers.md)
 - [Chabauty–Coleman bounds for odd-degree hyperelliptic curves](part-01/hyperelliptic-chabauty-coleman.md)
 - [Champernowne normality in every base](part-01/champernowne-normality.md)
+- [Collatz dynamics, stopping times, and cycle bounds](part-01/collatz-dynamics.md)
 - [Convex geometry and the Erdős–Ginzburg–Ziv problem](part-01/egz-formal-proof.md)
 - [Dead Ends in Square-Free Digit Walks](part-01/dead-ends.md)
 - [Density-One GKP Divisibility and Its Carry-Language Characterization](part-01/gkp-density-one.md)
@@ -22,17 +24,18 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [Erdős Problem \#137: powerful products of consecutive integers](part-01/erdos137.md)
 - [Erdős Problem \#367](part-01/erdos367.md)
 - [The Erdős–Graham–Ruzsa–Straus two-prime theorem](part-01/egrs75.md)
-- [Euler's pentagonal number theorem](part-01/pentagonal-number-theorem.md)
-- [Euler's pentagonal number theorem, two independent proofs, and the Jacobi triple product](part-01/pentagonal-number-theorem-analytic.md)
 
-## [Eventually greedy best Egyptian… to Linear independence of 1…](part-02/README.md)
+## [Euler's pentagonal number… to Lehmer's Polynomial and the E10…](part-02/README.md)
 
+- [Euler's pentagonal number theorem](part-02/pentagonal-number-theorem.md)
+- [Euler's pentagonal number theorem, two independent proofs, and the Jacobi triple product](part-02/pentagonal-number-theorem-analytic.md)
 - [Eventually greedy best Egyptian underapproximations](part-02/egyptian-underapproximations.md)
 - [Every Pisot number is a two-sided limit of Salem numbers](part-02/salem-theorem.md)
 - [Exact odd-prime distributions of central-binomial valuations](part-02/odd-prime-valuation-distribution.md)
 - [Exceptional Set in the abc Conjecture](part-02/abc-exceptions.md)
 - [Fermat's Last Theorem for regular primes](part-02/flt-regular.md)
 - [FLT Eichler-Shimura](part-02/flt-eichler-shimura.md)
+- [The four exponentials theorem in transcendence degree one](part-02/four-exponentials-trdeg-one.md)
 - [Galois groups of quadratic polynomial iterates](part-02/quadratic-iterates.md)
 - [The Hasse–Minkowski theorem over ℚ](part-02/hasse-minkowski.md)
 - [Improved long gaps between consecutive primes](part-02/long-gaps-between-primes.md)
@@ -44,12 +47,12 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [Kloosterman–Weil bounds via Carlitz and Stepanov](part-02/kloosterman-weil.md)
 - [The Komlós and Beck–Fiala bounds with constant 36](part-02/komlos.md)
 - [Lehmer's Polynomial and the E10 Coxeter Element](part-02/lehmer-e10.md)
-- [Leo Moser's finite distinct-subset-sums inequality](part-02/erdos-moser-distinct-subset-sums.md)
-- [Li's criterion for the Riemann Hypothesis](part-02/li-criterion-rh-equivalence-lean.md)
-- [Linear independence of 1, zeta(2), and zeta(3)](part-02/zeta2-zeta3-linear-independence.md)
 
-## [Markoff mod p to Selberg Sieve](part-03/README.md)
+## [Leo Moser's finite… to The Ramanujan-Nagell theorem](part-03/README.md)
 
+- [Leo Moser's finite distinct-subset-sums inequality](part-03/erdos-moser-distinct-subset-sums.md)
+- [Li's criterion for the Riemann Hypothesis](part-03/li-criterion-rh-equivalence-lean.md)
+- [Linear independence of 1, zeta(2), and zeta(3)](part-03/zeta2-zeta3-linear-independence.md)
 - [Markoff mod p](part-03/markoff-modp.md)
 - [Minimum modulus for the unique multiset-sum problem](part-03/min-modulus-unique-multiset-sum.md)
 - [Modular forms and the generalized residue theorem](part-03/leanmodularforms.md)
@@ -67,12 +70,14 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [Primitive Sets Above x (Erdos Problem 1196)](part-03/erdos1196.md)
 - [Quadratic-order prime classification](part-03/singular-moduli.md)
 - [The Ramanujan-Nagell theorem](part-03/ramanujan-nagell.md)
-- [Rowland's prime-generating recurrence](part-03/rowland-primes.md)
-- [Roy's strong six exponentials theorem](part-03/roy-strong-six.md)
-- [Selberg Sieve](part-03/selberg-sieve4.md)
 
-## [Serre's mass formula for… to Weierstrass models and singular…](part-04/README.md)
+## [Rational approximations to… to Verified bounded-height…](part-04/README.md)
 
+- [Rational approximations to exponentials of algebraic numbers](part-04/exp-alpha-irrationality.md)
+- [The Riemann hypothesis and GRH for Dirichlet L-functions](part-04/generalized-riemann-hypothesis.md)
+- [Rowland's prime-generating recurrence](part-04/rowland-primes.md)
+- [Roy's strong six exponentials theorem](part-04/roy-strong-six.md)
+- [Selberg Sieve](part-04/selberg-sieve4.md)
 - [Serre's mass formula for totally ramified local-field extensions](part-04/serre-mass-formula.md)
 - [Sharp asymptotic bounds for runs of multiples in finite sets](part-04/runs-of-multiples.md)
 - [Sharp Five-Distance and Sup-Norm Gap Theorems](part-04/five-distance-sharp.md)
@@ -88,4 +93,7 @@ The Lean Pool projects whose card's first MSC2020 code is in class 11, Number th
 - [The Three-Gap (Steinhaus) Theorem](part-04/three-gap-theorem.md)
 - [The transcendence of π](part-04/istranscendentalpi.md)
 - [Verified bounded-height rational-point search on hyperelliptic curves](part-04/ratpoints.md)
-- [Weierstrass models and singular points for Tate's algorithm](part-04/ec-tate-lean.md)
+
+## [Weierstrass models and singular…](part-05/README.md)
+
+- [Weierstrass models and singular points for Tate's algorithm](part-05/ec-tate-lean.md)

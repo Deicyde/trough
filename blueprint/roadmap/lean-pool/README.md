@@ -1,14 +1,14 @@
 # Lean Pool
 
-[Lean Pool](https://github.com/LeanPool/lean-pool) keeps Lean projects that are outside Mathlib's scope. As its README describes, each is imported from a permissively licensed repository into a directory of its own, brought to Lean Pool's Lean and Mathlib, and merged once it passes Lean Pool's CI and an LLM review. This chapter maps its 423 projects at commit [bb99e52c](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122) (2026-11-27), built with Lean v4.36.0 and Mathlib at [fc4f59e5](https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842). Each project has a card, `LeanPool/projects/<slug>.yaml`, with its title, summary, authors, sources, license, provenance, MSC2020 classes and main results, each a Lean declaration with an informal statement. There is a section per top-level MSC2020 class, the class of the first code a card lists (43 sections), and an article per card, titled by the card's title. An article quotes the card's summary, names its authors, links its sources and the project's own repository, gives its provenance and license, and lists its main results.
+[Lean Pool](https://github.com/LeanPool/lean-pool) keeps Lean projects that are outside Mathlib's scope. As its README describes, each is imported from a permissively licensed repository into a directory of its own, brought to Lean Pool's Lean and Mathlib, and merged once it passes Lean Pool's CI and an LLM review. This chapter maps its 463 projects at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20) (2026-12-04), built with Lean v4.36.0 and Mathlib at [fc4f59e5](https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842). Each project has a card, `LeanPool/projects/<slug>.yaml`, with its title, summary, authors, sources, license, provenance, MSC2020 classes and main results, each a Lean declaration with an informal statement. There is a section per top-level MSC2020 class, the class of the first code a card lists (44 sections), and an article per card, titled by the card's title. An article quotes the card's summary, names its authors, links its sources and the project's own repository, gives its provenance and license, and lists its main results.
 
-The cards list 1,950 main results, 971 of them among the cards' main declarations, whose names Lean Pool's CI checks with `#check`. No Lean is run for this chapter: each main result's declaration is looked for in its project's files by reading the source text, following `namespace`, `section` and `end`, and a name counts only when a declaration command names it in full under the namespaces it sits in, in one file of the project. The scan finds 1,940 of the 1,950 declarations, and 970 of the 971 main declarations. A found declaration links its page in Lean Pool's [documentation](https://leanpool.github.io/lean-pool/), which Lean Pool rebuilds daily from its main branch, and its line at the pinned commit; a main result the scan does not find keeps its informal statement and says so. Articles show no Lean signatures and have no dependencies, as edges between declarations need Lean.
+The cards list 2,137 main results, 1,152 of them among the cards' main declarations, whose names Lean Pool's CI checks with `#check`. No Lean is run for this chapter: each main result's declaration is looked for in its project's files by reading the source text, following `namespace`, `section` and `end`, and a name counts only when a declaration command names it in full under the namespaces it sits in, in one file of the project. The scan finds 2,127 of the 2,137 declarations, and 1,151 of the 1,152 main declarations. A found declaration links its page in Lean Pool's [documentation](https://leanpool.github.io/lean-pool/), which Lean Pool rebuilds daily from its main branch, and its line at the pinned commit; a main result the scan does not find keeps its informal statement and says so. Articles show no Lean signatures and have no dependencies, as edges between declarations need Lean.
 
-A card's provenance says who wrote the project's Lean proofs, in the words of Lean Pool's contributing guide: “human” (“written by people”), “AI” (“mostly produced by an AI system”) or “mix” (“both contributed substantially”). Of the cards, 285 say AI, 75 human and 63 mix.
+A card's provenance says who wrote the project's Lean proofs, in the words of Lean Pool's contributing guide: “human” (“written by people”), “AI” (“mostly produced by an AI system”) or “mix” (“both contributed substantially”). Of the cards, 321 say AI, 75 human and 67 mix.
 
-The quoted text is the cards', in Lean Pool's repository under the Apache-2.0 license, as written, except that a < before a letter, or an & that would start a character reference, which the site cannot show as text, is set in code. Each article names the project's authors and shows these fields of its card's source, where the card has them: the DOI, arXiv id and URL, and a paper, manuscript, proof or problem page, each linked; the citation; the mathematical source, background and notes, quoted; and the project's repository and commit. A card may hold other source fields, which are not shown. Of the projects, 53 were published under the MIT license, and Lean Pool redistributes them under Apache-2.0; where Lean Pool's notice file keeps a copyright line or a note for one, its article quotes it.
+The quoted text is the cards', in Lean Pool's repository under the Apache-2.0 license, as written, except that a < before a letter, or an & that would start a character reference, which the site cannot show as text, is set in code. Each article names the project's authors and shows these fields of its card's source, where the card has them: the DOI, arXiv id and URL, and a paper, manuscript, proof or problem page, each linked; the citation; the mathematical source, background and notes, quoted; and the project's repository and commit. A card may hold other source fields, which are not shown. Of the projects, 56 were published under the MIT license, and Lean Pool redistributes them under Apache-2.0; where Lean Pool's notice file keeps a copyright line or a note for one, its article quotes it.
 
-## [MSC2020 classes 03 to 34](part-01/README.md)
+## [MSC2020 classes 03 to 33](part-01/README.md)
 
 - [Mathematical logic and foundations](part-01/03-mathematical-logic-and-foundations/README.md)
 - [Combinatorics](part-01/05-combinatorics/README.md)
@@ -21,6 +21,7 @@ The quoted text is the cards', in Lean Pool's repository under the Apache-2.0 li
 - [Associative rings and algebras](part-01/16-associative-rings-and-algebras/README.md)
 - [Nonassociative rings and algebras](part-01/17-nonassociative-rings-and-algebras/README.md)
 - [Category theory; homological algebra](part-01/18-category-theory/README.md)
+- [K-theory](part-01/19-k-theory/README.md)
 - [Group theory and generalizations](part-01/20-group-theory-and-generalizations/README.md)
 - [Topological groups, Lie groups](part-01/22-topological-groups/README.md)
 - [Real functions](part-01/26-real-functions/README.md)
@@ -29,10 +30,10 @@ The quoted text is the cards', in Lean Pool's repository under the Apache-2.0 li
 - [Potential theory](part-01/31-potential-theory/README.md)
 - [Several complex variables and analytic spaces](part-01/32-several-complex-variables-and-analytic-spaces/README.md)
 - [Special functions](part-01/33-special-functions/README.md)
-- [Ordinary differential equations](part-01/34-ordinary-differential-equations/README.md)
 
-## [MSC2020 classes 35 to 90](part-02/README.md)
+## [MSC2020 classes 34 to 81](part-02/README.md)
 
+- [Ordinary differential equations](part-02/34-ordinary-differential-equations/README.md)
 - [Partial differential equations](part-02/35-partial-differential-equations/README.md)
 - [Dynamical systems and ergodic theory](part-02/37-dynamical-systems-and-ergodic-theory/README.md)
 - [Sequences, series, summability](part-02/40-sequences/README.md)
@@ -52,10 +53,10 @@ The quoted text is the cards', in Lean Pool's repository under the Apache-2.0 li
 - [Computer science](part-02/68-computer-science/README.md)
 - [Mechanics of particles and systems](part-02/70-mechanics-of-particles-and-systems/README.md)
 - [Quantum theory](part-02/81-quantum-theory/README.md)
-- [Operations research, mathematical programming](part-02/90-operations-research/README.md)
 
-## [MSC2020 classes 91 to 94](part-03/README.md)
+## [MSC2020 classes 90 to 94](part-03/README.md)
 
+- [Operations research, mathematical programming](part-03/90-operations-research/README.md)
 - [Game theory, economics, finance, and other social and behavioral sciences](part-03/91-game-theory/README.md)
 - [Systems theory; control](part-03/93-systems-theory/README.md)
 - [Information and communication theory, circuits](part-03/94-information-and-communication-theory/README.md)

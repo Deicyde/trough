@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Passive catalytic register… to Verified worst-case…
+# Optimal mean comparison count… to Verified worst-case…
 
+- [Optimal mean comparison count for ordinary Shellsort](shellsort-mean-comparisons.md)
+- [Parikh's theorem and a certified semilinear grammar compiler](parikh.md)
 - [Passive catalytic register programs over finite fields and commutative rings](catalytic-registers.md)
 - [Polynomial lower bounds for high-dimensional Steiner spanners](high-dimensional-steiner-spanners.md)
 - [Polynomial-factor hardness of the closest vector problem](gap-cvp.md)

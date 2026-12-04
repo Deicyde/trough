@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes polynomial-factor NP-hardness of the closest vector problem through an explicit reduction from 3-SAT. The development also derives NP-hardness of binary nearest codeword, binary syndrome decoding, and finite p-norm variants of GapCVP. It includes machine-level polynomial-time bounds, binary encodings, affine systems, Reed--Solomon-style interpolation, and the lattice and coding-theory reductions needed by the final results.
 
-*Quoted from the card [LeanPool/projects/gap-cvp.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/gap-cvp.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [bb99e52c](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/gap-cvp.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/gap-cvp.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
 
 ## Depends on
 
@@ -18,12 +18,12 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 4 main results, each with its informal statement quoted from the card. The scan finds 4 of their declarations in the project's files at commit [bb99e52c](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 4 main results, each with its informal statement quoted from the card. The scan finds 4 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`GapCVP.Comparator.gapCVP400IsNPHard`](https://leanpool.github.io/lean-pool/LeanPool/GapCVP/Part18.html#GapCVP.Comparator.gapCVP400IsNPHard) (theorem; a main declaration), declared in [LeanPool/GapCVP/Part18.lean, line 746](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/GapCVP/Part18.lean#L746): “GapCVP in the Euclidean norm with approximation factor n^(1/400), where n is the lattice dimension, is NP-hard as a promise problem: every NP language reduces in polynomial time to the promise problem on encoded well-formed instances (positive dimension, nonsingular integer basis, positive rational radius) with an integer target, whose YES instances have a lattice vector within the radius of the target and whose NO instances have every lattice vector at distance greater than n^(1/400) times the radius.”
-- [`GapCVP.Comparator.binaryNearestCodewordIsNPHard`](https://leanpool.github.io/lean-pool/LeanPool/GapCVP/Part18.html#GapCVP.Comparator.binaryNearestCodewordIsNPHard) (theorem), declared in [LeanPool/GapCVP/Part18.lean, line 750](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/GapCVP/Part18.lean#L750): “Binary nearest codeword is NP-hard as a promise problem.”
-- [`GapCVP.Comparator.binarySyndromeDecodingIsNPHard`](https://leanpool.github.io/lean-pool/LeanPool/GapCVP/Part18.html#GapCVP.Comparator.binarySyndromeDecodingIsNPHard) (theorem), declared in [LeanPool/GapCVP/Part18.lean, line 757](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/GapCVP/Part18.lean#L757): “Binary syndrome decoding is NP-hard as a promise problem.”
-- [`GapCVP.Comparator.finitePNormGapCVPIsNPHard`](https://leanpool.github.io/lean-pool/LeanPool/GapCVP/Part18.html#GapCVP.Comparator.finitePNormGapCVPIsNPHard) (theorem), declared in [LeanPool/GapCVP/Part18.lean, line 764](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/GapCVP/Part18.lean#L764): “For every rational p at least one, the finite p-norm version of GapCVP is NP-hard as a promise problem.”
+- [`GapCVP.Comparator.gapCVP400IsNPHard`](https://leanpool.github.io/lean-pool/LeanPool/GapCVP/Part18.html#GapCVP.Comparator.gapCVP400IsNPHard) (theorem; a main declaration), declared in [LeanPool/GapCVP/Part18.lean, line 746](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GapCVP/Part18.lean#L746): “GapCVP in the Euclidean norm with approximation factor n^(1/400), where n is the lattice dimension, is NP-hard as a promise problem: every NP language reduces in polynomial time to the promise problem on encoded well-formed instances (positive dimension, nonsingular integer basis, positive rational radius) with an integer target, whose YES instances have a lattice vector within the radius of the target and whose NO instances have every lattice vector at distance greater than n^(1/400) times the radius.”
+- [`GapCVP.Comparator.binaryNearestCodewordIsNPHard`](https://leanpool.github.io/lean-pool/LeanPool/GapCVP/Part18.html#GapCVP.Comparator.binaryNearestCodewordIsNPHard) (theorem), declared in [LeanPool/GapCVP/Part18.lean, line 750](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GapCVP/Part18.lean#L750): “Binary nearest codeword is NP-hard as a promise problem.”
+- [`GapCVP.Comparator.binarySyndromeDecodingIsNPHard`](https://leanpool.github.io/lean-pool/LeanPool/GapCVP/Part18.html#GapCVP.Comparator.binarySyndromeDecodingIsNPHard) (theorem), declared in [LeanPool/GapCVP/Part18.lean, line 757](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GapCVP/Part18.lean#L757): “Binary syndrome decoding is NP-hard as a promise problem.”
+- [`GapCVP.Comparator.finitePNormGapCVPIsNPHard`](https://leanpool.github.io/lean-pool/LeanPool/GapCVP/Part18.html#GapCVP.Comparator.finitePNormGapCVPIsNPHard) (theorem), declared in [LeanPool/GapCVP/Part18.lean, line 764](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GapCVP/Part18.lean#L764): “For every rational p at least one, the finite p-norm version of GapCVP is NP-hard as a promise problem.”
 
 ## Project
 
@@ -33,9 +33,9 @@ The card lists 4 main results, each with its informal statement quoted from the 
 - Provenance: mix, which in Lean Pool's terms means people and AI “both contributed substantially” to its Lean proofs.
 - License: Apache-2.0.
 - MSC2020: 68Q17, 68Q25, 11H06, 94B35.
-- In Lean Pool: [LeanPool/GapCVP](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/GapCVP), from the card [LeanPool/projects/gap-cvp.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/gap-cvp.yaml).
+- In Lean Pool: [LeanPool/GapCVP](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GapCVP), from the card [LeanPool/projects/gap-cvp.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/gap-cvp.yaml).
 
 ## Sources
 
-- [Lean Pool at bb99e52c: LeanPool/projects/gap-cvp.yaml](https://github.com/LeanPool/lean-pool/blob/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/projects/gap-cvp.yaml)
-- [Lean Pool at bb99e52c: LeanPool/GapCVP](https://github.com/LeanPool/lean-pool/tree/bb99e52c3f05626056b5718b442ec2f84ece1122/LeanPool/GapCVP)
+- [Lean Pool at babbe95b: LeanPool/projects/gap-cvp.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/gap-cvp.yaml)
+- [Lean Pool at babbe95b: LeanPool/GapCVP](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GapCVP)

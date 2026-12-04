@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# MSC2020 classes 35 to 90
+# MSC2020 classes 34 to 81
 
+- [Ordinary differential equations](34-ordinary-differential-equations/README.md)
 - [Partial differential equations](35-partial-differential-equations/README.md)
 - [Dynamical systems and ergodic theory](37-dynamical-systems-and-ergodic-theory/README.md)
 - [Sequences, series, summability](40-sequences/README.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Computer science](68-computer-science/README.md)
 - [Mechanics of particles and systems](70-mechanics-of-particles-and-systems/README.md)
 - [Quantum theory](81-quantum-theory/README.md)
-- [Operations research, mathematical programming](90-operations-research/README.md)
