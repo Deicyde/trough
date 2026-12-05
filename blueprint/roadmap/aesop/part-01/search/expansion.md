@@ -7,9 +7,9 @@ proof: formalized
 
 # Expansion
 
-`Aesop.Search.Expansion`, in [Aesop/Search/Expansion.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean), by Jannis Limperg.
+`Aesop.Search.Expansion`, in [Aesop/Search/Expansion.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean), by Jannis Limperg.
 
-`Aesop.RuleResult` (inductive type, [line 25](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L25))
+`Aesop.RuleResult` (inductive type, [line 25](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L25))
 
 ```lean
 inductive RuleResult
@@ -18,19 +18,19 @@ inductive RuleResult
   | failed
 ```
 
-`Aesop.RuleResult.toEmoji` (definition, [line 32](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L32))
+`Aesop.RuleResult.toEmoji` (definition, [line 32](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L32))
 
 ```lean
 def toEmoji : RuleResult → String
 ```
 
-`Aesop.RuleResult.isSuccessful` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L37))
+`Aesop.RuleResult.isSuccessful` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L37))
 
 ```lean
 def isSuccessful
 ```
 
-`Aesop.SafeRuleResult` (inductive type, [line 43](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L43))
+`Aesop.SafeRuleResult` (inductive type, [line 43](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L43))
 
 ```lean
 inductive SafeRuleResult
@@ -38,19 +38,19 @@ inductive SafeRuleResult
   | postponed (result : PostponedSafeRule)
 ```
 
-`Aesop.SafeRuleResult.toEmoji` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L49))
+`Aesop.SafeRuleResult.toEmoji` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L49))
 
 ```lean
 def toEmoji : SafeRuleResult → String
 ```
 
-`Aesop.SafeRuleResult.isSuccessfulOrPostponed` (definition, [line 53](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L53))
+`Aesop.SafeRuleResult.isSuccessfulOrPostponed` (definition, [line 53](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L53))
 
 ```lean
 def isSuccessfulOrPostponed
 ```
 
-`Aesop.runRegularRuleTac` (definition, [line 59](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L59))
+`Aesop.runRegularRuleTac` (definition, [line 59](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L59))
 
 ```lean
 def runRegularRuleTac (goal : Goal) (tac : RuleTac) (ruleName : RuleName)
@@ -59,21 +59,21 @@ def runRegularRuleTac (goal : Goal) (tac : RuleTac) (ruleName : RuleName)
     (options : Options') : BaseM (Except Exception RuleTacOutput)
 ```
 
-`Aesop.addRapps` (definition, [line 72](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L72))
+`Aesop.addRapps` (definition, [line 72](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L72))
 
 ```lean
 def addRapps (parentRef : GoalRef) (rule : RegularRule)
     (rapps : Array RuleApplication) : SearchM Q RuleResult
 ```
 
-`Aesop.withRuleTraceNode` (definition, [line 110](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L110))
+`Aesop.withRuleTraceNode` (definition, [line 110](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L110))
 
 ```lean
 def withRuleTraceNode (ruleName : RuleName)
     (toEmoji : α → String) (suffix : String) (k : SearchM Q α) : SearchM Q α
 ```
 
-`Aesop.runRegularRuleCore` (definition, [line 118](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L118))
+`Aesop.runRegularRuleCore` (definition, [line 118](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L118))
 
 ```lean
 def runRegularRuleCore (parentRef : GoalRef) (rule : RegularRule)
@@ -82,21 +82,21 @@ def runRegularRuleCore (parentRef : GoalRef) (rule : RegularRule)
     SearchM Q (Option RuleTacOutput)
 ```
 
-`Aesop.runSafeRule` (definition, [line 136](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L136))
+`Aesop.runSafeRule` (definition, [line 136](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L136))
 
 ```lean
 def runSafeRule (parentRef : GoalRef) (matchResult : IndexMatchResult SafeRule) :
     SearchM Q SafeRuleResult
 ```
 
-`Aesop.runUnsafeRule` (definition, [line 160](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L160))
+`Aesop.runUnsafeRule` (definition, [line 160](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L160))
 
 ```lean
 def runUnsafeRule (parentRef : GoalRef)
     (matchResult : IndexMatchResult UnsafeRule) : SearchM Q RuleResult
 ```
 
-`Aesop.SafeRulesResult` (inductive type, [line 171](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L171))
+`Aesop.SafeRulesResult` (inductive type, [line 171](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L171))
 
 ```lean
 inductive SafeRulesResult
@@ -106,33 +106,33 @@ inductive SafeRulesResult
   | skipped
 ```
 
-`Aesop.SafeRulesResult.toEmoji` (definition, [line 177](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L177))
+`Aesop.SafeRulesResult.toEmoji` (definition, [line 177](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L177))
 
 ```lean
 def SafeRulesResult.toEmoji : SafeRulesResult → String
 ```
 
-`Aesop.runFirstSafeRule` (definition, [line 183](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L183))
+`Aesop.runFirstSafeRule` (definition, [line 183](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L183))
 
 ```lean
 def runFirstSafeRule (gref : GoalRef) : SearchM Q SafeRulesResult
 ```
 
-`Aesop.applyPostponedSafeRule` (definition, [line 202](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L202))
+`Aesop.applyPostponedSafeRule` (definition, [line 202](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L202))
 
 ```lean
 def applyPostponedSafeRule (r : PostponedSafeRule) (parentRef : GoalRef) :
     SearchM Q RuleResult
 ```
 
-`Aesop.runFirstUnsafeRule` (definition, [line 207](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L207))
+`Aesop.runFirstUnsafeRule` (definition, [line 207](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L207))
 
 ```lean
 partial def runFirstUnsafeRule (postponedSafeRules : Array PostponedSafeRule)
     (parentRef : GoalRef) : SearchM Q RuleResult
 ```
 
-`Aesop.expandGoal` (definition, [line 232](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean#L232))
+`Aesop.expandGoal` (definition, [line 232](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean#L232))
 
 ```lean
 def expandGoal (gref : GoalRef) : SearchM Q RuleResult
@@ -146,5 +146,5 @@ def expandGoal (gref : GoalRef) : SearchM Q RuleResult
 
 ## Sources
 
-- [Aesop/Search/Expansion.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion.lean)
+- [Aesop/Search/Expansion.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Search.Expansion.json)

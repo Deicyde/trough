@@ -7,9 +7,9 @@ proof: formalized
 
 # Simp
 
-`Aesop.Search.Expansion.Simp`, in [Aesop/Search/Expansion/Simp.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion/Simp.lean), by Jannis Limperg.
+`Aesop.Search.Expansion.Simp`, in [Aesop/Search/Expansion/Simp.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Simp.lean), by Jannis Limperg.
 
-`Aesop.SimpResult` (inductive type, [line 17](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion/Simp.lean#L17))
+`Aesop.SimpResult` (inductive type, [line 17](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Simp.lean#L17))
 
 ```lean
 inductive SimpResult
@@ -18,13 +18,13 @@ inductive SimpResult
   | simplified (newGoal : MVarId) (usedTheorems : UsedSimps)
 ```
 
-`Aesop.SimpResult.newGoal?` (definition, [line 24](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion/Simp.lean#L24))
+`Aesop.SimpResult.newGoal?` (definition, [line 24](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Simp.lean#L24))
 
 ```lean
 def newGoal? : SimpResult → Option MVarId
 ```
 
-`Aesop.addLetDeclsToSimpTheorems` (definition, [line 43](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion/Simp.lean#L43))
+`Aesop.addLetDeclsToSimpTheorems` (definition, [line 43](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Simp.lean#L43))
 
 > Add all `let` hypotheses in the local context as `simp` theorems.
 >
@@ -41,14 +41,14 @@ def newGoal? : SimpResult → Option MVarId
 def addLetDeclsToSimpTheorems (ctx : Simp.Context) : MetaM Simp.Context
 ```
 
-`Aesop.addLetDeclsToSimpTheoremsUnlessZetaDelta` (definition, [line 53](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion/Simp.lean#L53))
+`Aesop.addLetDeclsToSimpTheoremsUnlessZetaDelta` (definition, [line 53](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Simp.lean#L53))
 
 ```lean
 def addLetDeclsToSimpTheoremsUnlessZetaDelta (ctx : Simp.Context) :
     MetaM Simp.Context
 ```
 
-`Aesop.simpGoal` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion/Simp.lean#L60))
+`Aesop.simpGoal` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Simp.lean#L60))
 
 ```lean
 def simpGoal (mvarId : MVarId) (ctx : Simp.Context)
@@ -57,7 +57,7 @@ def simpGoal (mvarId : MVarId) (ctx : Simp.Context)
     (stats : Simp.Stats := {}) : MetaM SimpResult
 ```
 
-`Aesop.simpGoalWithAllHypotheses` (definition, [line 77](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion/Simp.lean#L77))
+`Aesop.simpGoalWithAllHypotheses` (definition, [line 77](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Simp.lean#L77))
 
 ```lean
 def simpGoalWithAllHypotheses (mvarId : MVarId) (ctx : Simp.Context)
@@ -66,7 +66,7 @@ def simpGoalWithAllHypotheses (mvarId : MVarId) (ctx : Simp.Context)
     MetaM SimpResult
 ```
 
-`Aesop.simpAll` (definition, [line 92](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion/Simp.lean#L92))
+`Aesop.simpAll` (definition, [line 92](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Simp.lean#L92))
 
 ```lean
 def simpAll (mvarId : MVarId) (ctx : Simp.Context)
@@ -80,5 +80,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Search/Expansion/Simp.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Expansion/Simp.lean)
+- [Aesop/Search/Expansion/Simp.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Expansion/Simp.lean)
 - [Declaration ledger](../../../../../sources/aesop/Aesop.Search.Expansion.Simp.json)

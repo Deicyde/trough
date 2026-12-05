@@ -7,9 +7,9 @@ proof: formalized
 
 # Member
 
-`Aesop.RuleSet.Member`, in [Aesop/RuleSet/Member.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Member.lean), by Jannis Limperg.
+`Aesop.RuleSet.Member`, in [Aesop/RuleSet/Member.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Member.lean), by Jannis Limperg.
 
-`Aesop.BaseRuleSetMember` (inductive type, [line 14](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Member.lean#L14))
+`Aesop.BaseRuleSetMember` (inductive type, [line 14](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Member.lean#L14))
 
 ```lean
 inductive BaseRuleSetMember
@@ -23,13 +23,13 @@ inductive BaseRuleSetMember
   deriving Inhabited
 ```
 
-`Aesop.BaseRuleSetMember.name` (definition, [line 24](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Member.lean#L24))
+`Aesop.BaseRuleSetMember.name` (definition, [line 24](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Member.lean#L24))
 
 ```lean
 def BaseRuleSetMember.name : BaseRuleSetMember → RuleName
 ```
 
-`Aesop.GlobalRuleSetMember` (inductive type, [line 33](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Member.lean#L33))
+`Aesop.GlobalRuleSetMember` (inductive type, [line 33](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Member.lean#L33))
 
 ```lean
 inductive GlobalRuleSetMember
@@ -38,13 +38,13 @@ inductive GlobalRuleSetMember
   deriving Inhabited
 ```
 
-`Aesop.GlobalRuleSetMember.name` (definition, [line 38](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Member.lean#L38))
+`Aesop.GlobalRuleSetMember.name` (definition, [line 38](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Member.lean#L38))
 
 ```lean
 def GlobalRuleSetMember.name : GlobalRuleSetMember → RuleName
 ```
 
-`Aesop.LocalRuleSetMember` (inductive type, [line 42](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Member.lean#L42))
+`Aesop.LocalRuleSetMember` (inductive type, [line 42](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Member.lean#L42))
 
 ```lean
 inductive LocalRuleSetMember
@@ -53,13 +53,13 @@ inductive LocalRuleSetMember
   deriving Inhabited
 ```
 
-`Aesop.LocalRuleSetMember.name` (definition, [line 47](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Member.lean#L47))
+`Aesop.LocalRuleSetMember.name` (definition, [line 47](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Member.lean#L47))
 
 ```lean
 def LocalRuleSetMember.name : LocalRuleSetMember → RuleName
 ```
 
-`Aesop.LocalRuleSetMember.toGlobalRuleSetMember?` (definition, [line 51](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Member.lean#L51))
+`Aesop.LocalRuleSetMember.toGlobalRuleSetMember?` (definition, [line 51](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Member.lean#L51))
 
 ```lean
 def LocalRuleSetMember.toGlobalRuleSetMember? :
@@ -72,5 +72,5 @@ def LocalRuleSetMember.toGlobalRuleSetMember? :
 
 ## Sources
 
-- [Aesop/RuleSet/Member.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Member.lean)
+- [Aesop/RuleSet/Member.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Member.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.RuleSet.Member.json)

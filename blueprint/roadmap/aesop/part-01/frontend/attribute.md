@@ -7,9 +7,9 @@ proof: formalized
 
 # Attribute
 
-`Aesop.Frontend.Attribute`, in [Aesop/Frontend/Attribute.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Attribute.lean), by Jannis Limperg.
+`Aesop.Frontend.Attribute`, in [Aesop/Frontend/Attribute.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Attribute.lean), by Jannis Limperg.
 
-`Aesop.Frontend.AttrConfig` (structure, [line 29](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Attribute.lean#L29))
+`Aesop.Frontend.AttrConfig` (structure, [line 29](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Attribute.lean#L29))
 
 ```lean
 structure AttrConfig where
@@ -17,7 +17,7 @@ structure AttrConfig where
   deriving Inhabited
 ```
 
-`Aesop.Frontend.AttrConfig.«elab»` (definition, [line 35](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Attribute.lean#L35))
+`Aesop.Frontend.AttrConfig.«elab»` (definition, [line 35](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Attribute.lean#L35))
 
 ```lean
 def «elab» (stx : Syntax) : TermElabM AttrConfig
@@ -33,5 +33,5 @@ def «elab» (stx : Syntax) : TermElabM AttrConfig
 
 ## Sources
 
-- [Aesop/Frontend/Attribute.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Attribute.lean)
+- [Aesop/Frontend/Attribute.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Attribute.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Frontend.Attribute.json)

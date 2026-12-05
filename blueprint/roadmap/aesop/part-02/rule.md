@@ -7,11 +7,11 @@ proof: formalized
 
 # Rule
 
-`Aesop.Rule`, in [Aesop/Rule.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean), by Jannis Limperg, Asta Halkjær From.
+`Aesop.Rule`, in [Aesop/Rule.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean), by Jannis Limperg, Asta Halkjær From.
 
 > ### Normalisation Rules
 
-`Aesop.NormRuleInfo` (structure, [line 19](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L19))
+`Aesop.NormRuleInfo` (structure, [line 19](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L19))
 
 ```lean
 structure NormRuleInfo where
@@ -19,19 +19,19 @@ structure NormRuleInfo where
   deriving Inhabited
 ```
 
-`Aesop.NormRule` (abbreviation, [line 32](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L32))
+`Aesop.NormRule` (abbreviation, [line 32](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L32))
 
 ```lean
 abbrev NormRule
 ```
 
-`Aesop.defaultNormPenalty` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L37))
+`Aesop.defaultNormPenalty` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L37))
 
 ```lean
 def defaultNormPenalty : Int
 ```
 
-`Aesop.defaultSimpRulePriority` (definition, [line 39](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L39))
+`Aesop.defaultSimpRulePriority` (definition, [line 39](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L39))
 
 ```lean
 def defaultSimpRulePriority : Int
@@ -39,7 +39,7 @@ def defaultSimpRulePriority : Int
 
 > ### Safe and Almost Safe Rules
 
-`Aesop.Safety` (inductive type, [line 44](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L44))
+`Aesop.Safety` (inductive type, [line 44](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L44))
 
 ```lean
 inductive Safety
@@ -48,7 +48,7 @@ inductive Safety
   deriving Inhabited
 ```
 
-`Aesop.SafeRuleInfo` (structure, [line 58](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L58))
+`Aesop.SafeRuleInfo` (structure, [line 58](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L58))
 
 ```lean
 structure SafeRuleInfo where
@@ -57,13 +57,13 @@ structure SafeRuleInfo where
   deriving Inhabited
 ```
 
-`Aesop.SafeRule` (abbreviation, [line 72](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L72))
+`Aesop.SafeRule` (abbreviation, [line 72](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L72))
 
 ```lean
 abbrev SafeRule
 ```
 
-`Aesop.defaultSafePenalty` (definition, [line 77](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L77))
+`Aesop.defaultSafePenalty` (definition, [line 77](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L77))
 
 ```lean
 def defaultSafePenalty : Int
@@ -71,7 +71,7 @@ def defaultSafePenalty : Int
 
 > ### Unsafe Rules
 
-`Aesop.UnsafeRuleInfo` (structure, [line 82](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L82))
+`Aesop.UnsafeRuleInfo` (structure, [line 82](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L82))
 
 ```lean
 structure UnsafeRuleInfo where
@@ -79,13 +79,13 @@ structure UnsafeRuleInfo where
   deriving Inhabited
 ```
 
-`Aesop.UnsafeRule` (abbreviation, [line 97](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L97))
+`Aesop.UnsafeRule` (abbreviation, [line 97](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L97))
 
 ```lean
 abbrev UnsafeRule
 ```
 
-`Aesop.defaultSuccessProbability` (definition, [line 102](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L102))
+`Aesop.defaultSuccessProbability` (definition, [line 102](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L102))
 
 ```lean
 def defaultSuccessProbability : Percent
@@ -93,7 +93,7 @@ def defaultSuccessProbability : Percent
 
 > ### Regular Rules
 
-`Aesop.RegularRule` (inductive type, [line 107](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L107))
+`Aesop.RegularRule` (inductive type, [line 107](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L107))
 
 ```lean
 inductive RegularRule
@@ -102,43 +102,43 @@ inductive RegularRule
   deriving Inhabited, BEq
 ```
 
-`Aesop.RegularRule.successProbability` (definition, [line 119](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L119))
+`Aesop.RegularRule.successProbability` (definition, [line 119](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L119))
 
 ```lean
 def successProbability : RegularRule → Percent
 ```
 
-`Aesop.RegularRule.isSafe` (definition, [line 123](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L123))
+`Aesop.RegularRule.isSafe` (definition, [line 123](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L123))
 
 ```lean
 def isSafe : RegularRule → Bool
 ```
 
-`Aesop.RegularRule.isUnsafe` (definition, [line 127](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L127))
+`Aesop.RegularRule.isUnsafe` (definition, [line 127](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L127))
 
 ```lean
 def isUnsafe : RegularRule → Bool
 ```
 
-`Aesop.RegularRule.withRule` (definition, [line 132](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L132))
+`Aesop.RegularRule.withRule` (definition, [line 132](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L132))
 
 ```lean
 def withRule (f : ∀ {α}, Rule α → β) : RegularRule → β
 ```
 
-`Aesop.RegularRule.name` (definition, [line 136](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L136))
+`Aesop.RegularRule.name` (definition, [line 136](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L136))
 
 ```lean
 def name (r : RegularRule) : RuleName
 ```
 
-`Aesop.RegularRule.indexingMode` (definition, [line 139](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L139))
+`Aesop.RegularRule.indexingMode` (definition, [line 139](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L139))
 
 ```lean
 def indexingMode (r : RegularRule) : IndexingMode
 ```
 
-`Aesop.RegularRule.tac` (definition, [line 142](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L142))
+`Aesop.RegularRule.tac` (definition, [line 142](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L142))
 
 ```lean
 def tac (r : RegularRule) : RuleTacDescr
@@ -146,7 +146,7 @@ def tac (r : RegularRule) : RuleTacDescr
 
 > ### Normalisation Simp Rules
 
-`Aesop.NormSimpRule` (structure, [line 155](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L155))
+`Aesop.NormSimpRule` (structure, [line 155](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L155))
 
 > A global rule for the norm simplifier. Each `SimpEntry` represents a member
 > of the simp set, e.g. a declaration whose type is an equality or a smart
@@ -159,7 +159,7 @@ structure NormSimpRule where
   deriving Inhabited
 ```
 
-`Aesop.LocalNormSimpRule` (structure, [line 174](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L174))
+`Aesop.LocalNormSimpRule` (structure, [line 174](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L174))
 
 > A local rule for the norm simplifier.
 
@@ -170,13 +170,13 @@ structure LocalNormSimpRule where
   deriving Inhabited
 ```
 
-`Aesop.LocalNormSimpRule.name` (definition, [line 187](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L187))
+`Aesop.LocalNormSimpRule.name` (definition, [line 187](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L187))
 
 ```lean
 def name (r : LocalNormSimpRule) : RuleName
 ```
 
-`Aesop.UnfoldRule` (structure, [line 193](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L193))
+`Aesop.UnfoldRule` (structure, [line 193](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L193))
 
 ```lean
 structure UnfoldRule where
@@ -185,7 +185,7 @@ structure UnfoldRule where
   deriving Inhabited
 ```
 
-`Aesop.UnfoldRule.name` (definition, [line 206](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean#L206))
+`Aesop.UnfoldRule.name` (definition, [line 206](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean#L206))
 
 ```lean
 def name (r : UnfoldRule) : RuleName
@@ -197,5 +197,5 @@ def name (r : UnfoldRule) : RuleName
 
 ## Sources
 
-- [Aesop/Rule.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule.lean)
+- [Aesop/Rule.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule.lean)
 - [Declaration ledger](../../../sources/aesop/Aesop.Rule.json)

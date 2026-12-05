@@ -7,9 +7,9 @@ proof: formalized
 
 # RuleTac
 
-`Aesop.RuleTac`, in [Aesop/RuleTac.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac.lean), by Jannis Limperg.
+`Aesop.RuleTac`, in [Aesop/RuleTac.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac.lean), by Jannis Limperg.
 
-`Aesop.RuleTacDescr.run` (definition, [line 22](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac.lean#L22))
+`Aesop.RuleTacDescr.run` (definition, [line 22](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac.lean#L22))
 
 ```lean
 protected def run : RuleTacDescr → RuleTac
@@ -25,5 +25,5 @@ protected def run : RuleTacDescr → RuleTac
 
 ## Sources
 
-- [Aesop/RuleTac.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac.lean)
+- [Aesop/RuleTac.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac.lean)
 - [Declaration ledger](../../../sources/aesop/Aesop.RuleTac.json)

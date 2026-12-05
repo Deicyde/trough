@@ -7,9 +7,9 @@ proof: formalized
 
 # Init
 
-`Aesop.Frontend.Extension.Init`, in [Aesop/Frontend/Extension/Init.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Extension/Init.lean), by Jannis Limperg.
+`Aesop.Frontend.Extension.Init`, in [Aesop/Frontend/Extension/Init.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Extension/Init.lean), by Jannis Limperg.
 
-`Aesop.RuleSetExtension` (abbreviation, [line 20](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Extension/Init.lean#L20))
+`Aesop.RuleSetExtension` (abbreviation, [line 20](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Extension/Init.lean#L20))
 
 > An environment extension containing an Aesop rule set. Each rule set has its
 > own extension.
@@ -18,7 +18,7 @@ proof: formalized
 abbrev RuleSetExtension
 ```
 
-`Aesop.DeclaredRuleSets` (structure, [line 26](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Extension/Init.lean#L26))
+`Aesop.DeclaredRuleSets` (structure, [line 26](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Extension/Init.lean#L26))
 
 > Structure containing information about all declared Aesop rule sets.
 
@@ -37,13 +37,13 @@ structure DeclaredRuleSets where
   deriving Inhabited
 ```
 
-`Aesop.getDeclaredRuleSets` (definition, [line 45](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Extension/Init.lean#L45))
+`Aesop.getDeclaredRuleSets` (definition, [line 45](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Extension/Init.lean#L45))
 
 ```lean
 def getDeclaredRuleSets : IO (Std.HashMap RuleSetName (RuleSetExtension × Name × Name))
 ```
 
-`Aesop.getDefaultRuleSetNames` (definition, [line 48](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Extension/Init.lean#L48))
+`Aesop.getDefaultRuleSetNames` (definition, [line 48](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Extension/Init.lean#L48))
 
 ```lean
 def getDefaultRuleSetNames : IO (Std.HashSet Name)
@@ -55,5 +55,5 @@ def getDefaultRuleSetNames : IO (Std.HashSet Name)
 
 ## Sources
 
-- [Aesop/Frontend/Extension/Init.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Extension/Init.lean)
+- [Aesop/Frontend/Extension/Init.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Extension/Init.lean)
 - [Declaration ledger](../../../../../sources/aesop/Aesop.Frontend.Extension.Init.json)

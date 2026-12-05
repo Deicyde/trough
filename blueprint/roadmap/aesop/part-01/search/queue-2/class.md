@@ -7,9 +7,9 @@ proof: formalized
 
 # Class
 
-`Aesop.Search.Queue.Class`, in [Aesop/Search/Queue/Class.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Queue/Class.lean), by Jannis Limperg.
+`Aesop.Search.Queue.Class`, in [Aesop/Search/Queue/Class.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Queue/Class.lean), by Jannis Limperg.
 
-`Aesop.Queue` (class, [line 16](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Queue/Class.lean#L16))
+`Aesop.Queue` (class, [line 16](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Queue/Class.lean#L16))
 
 ```lean
 class Queue (Q : Type) where
@@ -18,7 +18,7 @@ class Queue (Q : Type) where
   popGoal : Q → BaseIO (Option GoalRef × Q)
 ```
 
-`Aesop.Queue.init'` (definition, [line 23](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Queue/Class.lean#L23))
+`Aesop.Queue.init'` (definition, [line 23](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Queue/Class.lean#L23))
 
 ```lean
 def init' [Queue Q] (grefs : Array GoalRef) : BaseIO Q
@@ -30,5 +30,5 @@ def init' [Queue Q] (grefs : Array GoalRef) : BaseIO Q
 
 ## Sources
 
-- [Aesop/Search/Queue/Class.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Search/Queue/Class.lean)
+- [Aesop/Search/Queue/Class.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Search/Queue/Class.lean)
 - [Declaration ledger](../../../../../sources/aesop/Aesop.Search.Queue.Class.json)

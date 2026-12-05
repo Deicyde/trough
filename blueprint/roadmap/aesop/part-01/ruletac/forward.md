@@ -7,9 +7,9 @@ proof: formalized
 
 # RuleTac/Forward
 
-`Aesop.RuleTac.Forward`, in [Aesop/RuleTac/Forward.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean), by Jannis Limperg.
+`Aesop.RuleTac.Forward`, in [Aesop/RuleTac/Forward.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean), by Jannis Limperg.
 
-`Aesop.RuleTac.ForwardM.Context` (structure, [line 22](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L22))
+`Aesop.RuleTac.ForwardM.Context` (structure, [line 22](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L22))
 
 ```lean
 structure ForwardM.Context where
@@ -18,7 +18,7 @@ structure ForwardM.Context where
   deriving Inhabited
 ```
 
-`Aesop.RuleTac.ForwardM.State` (structure, [line 27](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L27))
+`Aesop.RuleTac.ForwardM.State` (structure, [line 27](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L27))
 
 ```lean
 structure ForwardM.State where
@@ -27,20 +27,20 @@ structure ForwardM.State where
   deriving Inhabited
 ```
 
-`Aesop.RuleTac.ForwardM` (abbreviation, [line 32](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L32))
+`Aesop.RuleTac.ForwardM` (abbreviation, [line 32](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L32))
 
 ```lean
 abbrev ForwardM
 ```
 
-`Aesop.RuleTac.makeForwardHypProofs` (definition, [line 34](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L34))
+`Aesop.RuleTac.makeForwardHypProofs` (definition, [line 34](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L34))
 
 ```lean
 partial def makeForwardHypProofs (e : Expr) (patSubst? : Option Substitution)
     (immediate : UnorderedArraySet PremiseIndex) : ForwardM Unit
 ```
 
-`Aesop.RuleTac.makeForwardHypProofs'` (definition, [line 116](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L116))
+`Aesop.RuleTac.makeForwardHypProofs'` (definition, [line 116](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L116))
 
 ```lean
 def makeForwardHypProofs' (e : Expr)
@@ -48,14 +48,14 @@ def makeForwardHypProofs' (e : Expr)
     (immediate : UnorderedArraySet PremiseIndex) : ForwardM Unit
 ```
 
-`Aesop.RuleTac.assertForwardHyp` (definition, [line 125](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L125))
+`Aesop.RuleTac.assertForwardHyp` (definition, [line 125](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L125))
 
 ```lean
 def assertForwardHyp (goal : MVarId) (hyp : Hypothesis) (depth : Nat) :
     ScriptM (FVarId × MVarId)
 ```
 
-`Aesop.RuleTac.applyForwardRule` (definition, [line 146](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L146))
+`Aesop.RuleTac.applyForwardRule` (definition, [line 146](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L146))
 
 ```lean
 def applyForwardRule (goal : MVarId) (e : Expr)
@@ -65,41 +65,41 @@ def applyForwardRule (goal : MVarId) (e : Expr)
     ScriptM Subgoal
 ```
 
-`Aesop.RuleTac.forwardExpr` (definition, [line 183](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L183))
+`Aesop.RuleTac.forwardExpr` (definition, [line 183](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L183))
 
 ```lean
 def forwardExpr (e : Expr) (immediate : UnorderedArraySet PremiseIndex)
     (clear : Bool) : RuleTac
 ```
 
-`Aesop.RuleTac.forwardConst` (definition, [line 192](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L192))
+`Aesop.RuleTac.forwardConst` (definition, [line 192](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L192))
 
 ```lean
 def forwardConst (decl : Name) (immediate : UnorderedArraySet PremiseIndex)
     (clear : Bool) : RuleTac
 ```
 
-`Aesop.RuleTac.forwardTerm` (definition, [line 197](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L197))
+`Aesop.RuleTac.forwardTerm` (definition, [line 197](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L197))
 
 ```lean
 def forwardTerm (stx : Term) (immediate : UnorderedArraySet PremiseIndex)
     (clear : Bool) : RuleTac
 ```
 
-`Aesop.RuleTac.forward` (definition, [line 203](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L203))
+`Aesop.RuleTac.forward` (definition, [line 203](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L203))
 
 ```lean
 def forward (t : RuleTerm) (immediate : UnorderedArraySet PremiseIndex)
     (clear : Bool) : RuleTac
 ```
 
-`Aesop.RuleTac.forwardMatches` (definition, [line 209](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L209))
+`Aesop.RuleTac.forwardMatches` (definition, [line 209](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L209))
 
 ```lean
 def forwardMatches (ms : Array ForwardRuleMatch) : RuleTac
 ```
 
-`Aesop.RuleTac.forwardMatch` (definition, [line 235](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean#L235))
+`Aesop.RuleTac.forwardMatch` (definition, [line 235](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean#L235))
 
 ```lean
 def forwardMatch (m : ForwardRuleMatch) : RuleTac
@@ -111,5 +111,5 @@ def forwardMatch (m : ForwardRuleMatch) : RuleTac
 
 ## Sources
 
-- [Aesop/RuleTac/Forward.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Forward.lean)
+- [Aesop/RuleTac/Forward.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Forward.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.RuleTac.Forward.json)

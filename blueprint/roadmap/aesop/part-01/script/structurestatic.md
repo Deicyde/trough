@@ -7,43 +7,43 @@ proof: formalized
 
 # StructureStatic
 
-`Aesop.Script.StructureStatic`, in [Aesop/Script/StructureStatic.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureStatic.lean).
+`Aesop.Script.StructureStatic`, in [Aesop/Script/StructureStatic.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureStatic.lean).
 
-`Aesop.Script.StaticStructureM.State` (structure, [line 16](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureStatic.lean#L16))
+`Aesop.Script.StaticStructureM.State` (structure, [line 16](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureStatic.lean#L16))
 
 ```lean
 structure State where
   perfect : Bool := true
 ```
 
-`Aesop.Script.StaticStructureM.Context` (structure, [line 19](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureStatic.lean#L19))
+`Aesop.Script.StaticStructureM.Context` (structure, [line 19](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureStatic.lean#L19))
 
 ```lean
 structure Context where
   steps : Std.HashMap MVarId (Nat × Step)
 ```
 
-`Aesop.Script.StaticStructureM` (abbreviation, [line 24](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureStatic.lean#L24))
+`Aesop.Script.StaticStructureM` (abbreviation, [line 24](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureStatic.lean#L24))
 
 ```lean
 abbrev StaticStructureM
 ```
 
-`Aesop.Script.StaticStructureM.run` (definition, [line 27](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureStatic.lean#L27))
+`Aesop.Script.StaticStructureM.run` (definition, [line 27](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureStatic.lean#L27))
 
 ```lean
 protected def StaticStructureM.run (script : UScript) (x : StaticStructureM α) :
     CoreM (α × Bool)
 ```
 
-`Aesop.Script.structureStaticCore` (definition, [line 39](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureStatic.lean#L39))
+`Aesop.Script.structureStaticCore` (definition, [line 39](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureStatic.lean#L39))
 
 ```lean
 partial def structureStaticCore (tacticState : TacticState) (script : UScript) :
     CoreM (UScript × Bool)
 ```
 
-`Aesop.Script.UScript.toSScriptStatic` (definition, [line 72](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureStatic.lean#L72))
+`Aesop.Script.UScript.toSScriptStatic` (definition, [line 72](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureStatic.lean#L72))
 
 ```lean
 def UScript.toSScriptStatic (tacticState : TacticState) (uscript : UScript) :
@@ -56,5 +56,5 @@ def UScript.toSScriptStatic (tacticState : TacticState) (uscript : UScript) :
 
 ## Sources
 
-- [Aesop/Script/StructureStatic.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureStatic.lean)
+- [Aesop/Script/StructureStatic.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureStatic.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Script.StructureStatic.json)

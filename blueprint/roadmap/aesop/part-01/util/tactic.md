@@ -7,9 +7,9 @@ proof: formalized
 
 # Util/Tactic
 
-`Aesop.Util.Tactic`, in [Aesop/Util/Tactic.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/Tactic.lean), by Jannis Limperg.
+`Aesop.Util.Tactic`, in [Aesop/Util/Tactic.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Tactic.lean), by Jannis Limperg.
 
-`Aesop.replaceFVar` (definition, [line 26](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/Tactic.lean#L26))
+`Aesop.replaceFVar` (definition, [line 26](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Tactic.lean#L26))
 
 > A `MetaM` version of the `replace` tactic. If `fvarId` refers to the
 > hypothesis `h`, this tactic asserts a new hypothesis `h : type` with proof
@@ -24,7 +24,7 @@ def replaceFVar (goal : MVarId) (fvarId : FVarId) (type : Expr) (proof : Expr) :
     MetaM (MVarId × FVarId × Bool)
 ```
 
-`Aesop.introsUnfolding` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/Tactic.lean#L37))
+`Aesop.introsUnfolding` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Tactic.lean#L37))
 
 > Introduce as many binders as possible while unfolding definitions with the
 > ambient transparency.
@@ -39,5 +39,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Util/Tactic.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/Tactic.lean)
+- [Aesop/Util/Tactic.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Tactic.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Util.Tactic.json)

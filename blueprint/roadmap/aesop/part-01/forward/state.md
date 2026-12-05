@@ -7,9 +7,9 @@ proof: formalized
 
 # Forward/State
 
-`Aesop.Forward.State`, in [Aesop/Forward/State.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean), by Xavier Généreux, Jannis Limperg.
+`Aesop.Forward.State`, in [Aesop/Forward/State.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean), by Xavier Généreux, Jannis Limperg.
 
-`Aesop.RawHyp` (inductive type, [line 38](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L38))
+`Aesop.RawHyp` (inductive type, [line 38](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L38))
 
 > A hypothesis that has not yet been matched against a premise, or a rule
 > pattern substitution.
@@ -23,7 +23,7 @@ inductive RawHyp where
   deriving Inhabited, BEq, Hashable
 ```
 
-`Aesop.Hyp` (structure, [line 52](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L52))
+`Aesop.Hyp` (structure, [line 52](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L52))
 
 > A hypothesis that was matched against a premise, or a rule pattern
 > substitution.
@@ -38,7 +38,7 @@ structure Hyp where
   deriving Inhabited
 ```
 
-`Aesop.Hyp.containsHyp` (definition, [line 77](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L77))
+`Aesop.Hyp.containsHyp` (definition, [line 77](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L77))
 
 > Returns `true` if `h` is the hyp `fvarId` or is a pattern substitution
 > containing `fvarId`.
@@ -47,7 +47,7 @@ structure Hyp where
 def containsHyp (fvarId : FVarId) (h : Hyp) : Bool
 ```
 
-`Aesop.Hyp.isPatSubst` (definition, [line 81](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L81))
+`Aesop.Hyp.isPatSubst` (definition, [line 81](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L81))
 
 > Does this `Hyp` represent a pattern substitution?
 
@@ -55,7 +55,7 @@ def containsHyp (fvarId : FVarId) (h : Hyp) : Bool
 def isPatSubst (h : Hyp) : Bool
 ```
 
-`Aesop.InstMap` (structure, [line 90](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L90))
+`Aesop.InstMap` (structure, [line 90](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L90))
 
 > Partial matches associated with a particular slot instantiation. An entry
 > `s ↦ e ↦ (ms, hs)` indicates that for the instantiation `e` of slot `s`, we have
@@ -67,7 +67,7 @@ structure InstMap where
   deriving Inhabited
 ```
 
-`Aesop.InstMap.find?` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L114))
+`Aesop.InstMap.find?` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L114))
 
 > Returns the set of matches and hypotheses associated with a slot `slot`
 > with instantiation `inst`.
@@ -77,7 +77,7 @@ def find? (imap : InstMap) (slot : SlotIndex) (inst : Expr) :
     MetaM (Option (PHashSet Match × PHashSet Hyp))
 ```
 
-`Aesop.InstMap.findD` (definition, [line 122](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L122))
+`Aesop.InstMap.findD` (definition, [line 122](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L122))
 
 > Returns the set of matches and hypotheses associated with a slot `slot`
 > with instantiation `inst`, or `(∅, ∅)` if `slot` and `inst` do not have any
@@ -88,7 +88,7 @@ def findD (imap : InstMap) (slot : SlotIndex) (inst : Expr) :
     MetaM (PHashSet Match × PHashSet Hyp)
 ```
 
-`Aesop.InstMap.modify` (definition, [line 129](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L129))
+`Aesop.InstMap.modify` (definition, [line 129](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L129))
 
 > Applies a transformation to the data associated with `slot` and `inst`.
 > If there is no such data, the transformation is applied to `(∅, ∅)`. Returns the
@@ -100,7 +100,7 @@ def modify (imap : InstMap) (slot : SlotIndex) (inst : Expr)
     MetaM (InstMap × α)
 ```
 
-`Aesop.InstMap.insertHyp` (definition, [line 157](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L157))
+`Aesop.InstMap.insertHyp` (definition, [line 157](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L157))
 
 > Inserts a hyp associated with slot `slot` and instantiation `inst`.
 > The hyp must be a valid assignment for the slot's premise. Returns `true` if
@@ -111,7 +111,7 @@ def insertHyp (imap : InstMap) (slot : SlotIndex) (inst : Expr) (hyp : Hyp) :
     MetaM (InstMap × Bool)
 ```
 
-`Aesop.InstMap.insertMatchCore` (definition, [line 168](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L168))
+`Aesop.InstMap.insertMatchCore` (definition, [line 168](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L168))
 
 > Inserts a match associated with slot `slot` and instantiation `inst`.
 > The match's level must be `slot`. Returns `true` if the match was not previously
@@ -122,7 +122,7 @@ def insertMatchCore (imap : InstMap) (slot : SlotIndex) (inst : Expr)
     (m : Match) : MetaM (InstMap × Bool)
 ```
 
-`Aesop.InstMap.insertMatch` (definition, [line 180](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L180))
+`Aesop.InstMap.insertMatch` (definition, [line 180](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L180))
 
 > Inserts a match. The match `m` is associated with the slot given by its
 > level (i.e., the maximal slot for which `m` contains a hypothesis) and the
@@ -134,7 +134,7 @@ def insertMatch (imap : InstMap) (var : PremiseIndex) (m : Match) :
     BaseM (InstMap × Bool)
 ```
 
-`Aesop.InstMap.modifyMapsForSlotsFrom` (definition, [line 187](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L187))
+`Aesop.InstMap.modifyMapsForSlotsFrom` (definition, [line 187](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L187))
 
 > Modify the maps for slot `slot` and all later slots.
 
@@ -144,7 +144,7 @@ def modifyMapsForSlotsFrom (imap : InstMap) (slot : SlotIndex)
     InstMap
 ```
 
-`Aesop.InstMap.eraseHyp` (definition, [line 203](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L203))
+`Aesop.InstMap.eraseHyp` (definition, [line 203](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L203))
 
 > Remove `hyp` from `slot` and all later slots. For each mapping
 > `s ↦ e ↦ (ms, hs)` in `imap`, if `s ≥ slot`, then `hyp` is removed from `hs` and
@@ -155,7 +155,7 @@ def eraseHyp (imap : InstMap) (hyp : FVarId) (slot : SlotIndex) :
     InstMap
 ```
 
-`Aesop.InstMap.erasePatSubst` (definition, [line 213](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L213))
+`Aesop.InstMap.erasePatSubst` (definition, [line 213](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L213))
 
 > Remove the pattern substitution `subst` from `slot` and all later slots.
 > For each mapping `s ↦ e ↦ (ms, hs)` in `imap`, if `s ≥ slot`, then `subst` is
@@ -166,7 +166,7 @@ def erasePatSubst (imap : InstMap) (subst : Substitution) (slot : SlotIndex) :
     InstMap
 ```
 
-`Aesop.InstMap.stats` (definition, [line 224](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L224))
+`Aesop.InstMap.stats` (definition, [line 224](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L224))
 
 > Extract stats from an `InstMap`.
 
@@ -174,7 +174,7 @@ def erasePatSubst (imap : InstMap) (subst : Substitution) (slot : SlotIndex) :
 def stats (imap : InstMap) : Array ForwardInstantiationStats
 ```
 
-`Aesop.VariableMap` (structure, [line 236](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L236))
+`Aesop.VariableMap` (structure, [line 236](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L236))
 
 > Map from variables to the matches and hypotheses of slots whose types
 > contain the variables.
@@ -185,7 +185,7 @@ structure VariableMap where
   deriving Inhabited
 ```
 
-`Aesop.VariableMap.find?` (definition, [line 249](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L249))
+`Aesop.VariableMap.find?` (definition, [line 249](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L249))
 
 > Get the `InstMap` associated with a variable.
 
@@ -193,7 +193,7 @@ structure VariableMap where
 def find? (vmap : VariableMap) (var : PremiseIndex) : Option InstMap
 ```
 
-`Aesop.VariableMap.find` (definition, [line 253](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L253))
+`Aesop.VariableMap.find` (definition, [line 253](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L253))
 
 > Get the `InstMap` associated with a variable, or an empty `InstMap`.
 
@@ -201,7 +201,7 @@ def find? (vmap : VariableMap) (var : PremiseIndex) : Option InstMap
 def find (vmap : VariableMap) (var : PremiseIndex) : InstMap
 ```
 
-`Aesop.VariableMap.modifyM` (definition, [line 259](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L259))
+`Aesop.VariableMap.modifyM` (definition, [line 259](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L259))
 
 > Modify the `InstMap` associated to variable `var`. If no such `InstMap`
 > exists, the function `f` is applied to the empty `InstMap` and the result is
@@ -212,14 +212,14 @@ def modifyM [Monad m] (vmap : VariableMap) (var : PremiseIndex)
     (f : InstMap → m (InstMap × α)) : m (VariableMap × α)
 ```
 
-`Aesop.VariableMap.modify` (definition, [line 270](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L270))
+`Aesop.VariableMap.modify` (definition, [line 270](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L270))
 
 ```lean
 def modify (vmap : VariableMap) (var : PremiseIndex) (f : InstMap → InstMap × α) :
     VariableMap × α
 ```
 
-`Aesop.VariableMap.addHyp` (definition, [line 278](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L278))
+`Aesop.VariableMap.addHyp` (definition, [line 278](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L278))
 
 > Add a hypothesis `hyp`. Precondition: `hyp` matches the premise of slot
 > `slot` with substitution `hyp.subst` (and hence `hyp.subst` contains a mapping
@@ -230,7 +230,7 @@ def modify (vmap : VariableMap) (var : PremiseIndex) (f : InstMap → InstMap ×
 def addHyp (vmap : VariableMap) (slot : Slot) (hyp : Hyp) : BaseM (VariableMap × Bool)
 ```
 
-`Aesop.VariableMap.addMatch` (definition, [line 289](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L289))
+`Aesop.VariableMap.addMatch` (definition, [line 289](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L289))
 
 > Add a match `m`. Precondition: `nextSlot` is the slot with index
 > `m.level + 1`. Returns `true` if the variable map changed.
@@ -240,7 +240,7 @@ def addMatch (vmap : VariableMap) (nextSlot : Slot) (m : Match) :
     BaseM (VariableMap × Bool)
 ```
 
-`Aesop.VariableMap.eraseHyp` (definition, [line 297](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L297))
+`Aesop.VariableMap.eraseHyp` (definition, [line 297](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L297))
 
 > Remove a hyp from `slot` and all later slots.
 
@@ -249,7 +249,7 @@ def eraseHyp (vmap : VariableMap) (hyp : FVarId) (slot : SlotIndex) :
     VariableMap
 ```
 
-`Aesop.VariableMap.erasePatSubst` (definition, [line 302](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L302))
+`Aesop.VariableMap.erasePatSubst` (definition, [line 302](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L302))
 
 > Remove the pattern substitution `subst` from `slot` and all later slots.
 
@@ -258,7 +258,7 @@ def erasePatSubst (vmap : VariableMap) (subst : Substitution) (slot : SlotIndex)
     VariableMap
 ```
 
-`Aesop.VariableMap.findMatches` (definition, [line 309](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L309))
+`Aesop.VariableMap.findMatches` (definition, [line 309](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L309))
 
 > Find matches in slot `slot - 1` whose substitutions are compatible with
 > `subst`. Preconditions: `slot.index` is nonzero, `slot.common` is nonempty and
@@ -269,7 +269,7 @@ def findMatches (vmap : VariableMap) (slot : Slot) (subst : Substitution) :
     BaseM (Std.HashSet Match)
 ```
 
-`Aesop.VariableMap.findHyps` (definition, [line 336](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L336))
+`Aesop.VariableMap.findHyps` (definition, [line 336](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L336))
 
 > Find hyps in `slot` whose substitutions are compatible with `subst`.
 > Precondition: `slot.common` is nonempty and each variable contained in it is
@@ -280,7 +280,7 @@ def findHyps (vmap : VariableMap) (slot : Slot) (subst : Substitution) :
     BaseM (Std.HashSet Hyp)
 ```
 
-`Aesop.VariableMap.stats` (definition, [line 358](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L358))
+`Aesop.VariableMap.stats` (definition, [line 358](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L358))
 
 > Extract stats from a `VariableMap`.
 
@@ -288,7 +288,7 @@ def findHyps (vmap : VariableMap) (slot : Slot) (subst : Substitution) :
 def stats (vmap : VariableMap) : Array ForwardInstantiationStats
 ```
 
-`Aesop.ClusterState` (structure, [line 367](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L367))
+`Aesop.ClusterState` (structure, [line 367](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L367))
 
 > Structure representing the state of a slot cluster. …
 
@@ -314,7 +314,7 @@ structure ClusterState where
   slotQueues_size : slotQueues.size = slots.size
 ```
 
-`Aesop.ClusterState.slot!` (definition, [line 405](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L405))
+`Aesop.ClusterState.slot!` (definition, [line 405](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L405))
 
 > Get the slot with the given index. Panic if the index is invalid.
 
@@ -322,7 +322,7 @@ structure ClusterState where
 def slot! (cs : ClusterState) (slot : SlotIndex) : Slot
 ```
 
-`Aesop.ClusterState.findSlot?` (definition, [line 409](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L409))
+`Aesop.ClusterState.findSlot?` (definition, [line 409](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L409))
 
 > Get the slot with the given premise index.
 
@@ -330,7 +330,7 @@ def slot! (cs : ClusterState) (slot : SlotIndex) : Slot
 def findSlot? (cs : ClusterState) (i : PremiseIndex) : Option Slot
 ```
 
-`Aesop.ClusterState.matchPremise?` (definition, [line 414](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L414))
+`Aesop.ClusterState.matchPremise?` (definition, [line 414](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L414))
 
 > Match hypothesis `hyp` against the slot with index `slot` in `cs` (which
 > must be a valid index).
@@ -341,7 +341,7 @@ def matchPremise? (premises : Array MVarId) (lmvarIds : Array LMVarId)
     BaseM (Option Substitution)
 ```
 
-`Aesop.ClusterState.AddM.Context` (structure, [line 457](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L457))
+`Aesop.ClusterState.AddM.Context` (structure, [line 457](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L457))
 
 > Context for the `AddM` monad.
 
@@ -354,7 +354,7 @@ structure AddM.Context where
   premiseLMVars : Array LMVarId
 ```
 
-`Aesop.ClusterState.AddM` (abbreviation, [line 467](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L467))
+`Aesop.ClusterState.AddM` (abbreviation, [line 467](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L467))
 
 > A monad for operations that add hyps or matches to a cluster state. The
 > monad's state is an array of complete matches discovered while adding
@@ -364,7 +364,7 @@ structure AddM.Context where
 abbrev AddM
 ```
 
-`Aesop.ClusterState.AddM.run` (definition, [line 470](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L470))
+`Aesop.ClusterState.AddM.run` (definition, [line 470](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L470))
 
 > Run an `AddM` action.
 
@@ -373,7 +373,7 @@ def AddM.run (premiseMVars : Array MVarId) (premiseLMVars : Array LMVarId)
     (x : AddM α) : BaseM (α × Array Match)
 ```
 
-`Aesop.ClusterState.addMatch` (definition, [line 476](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L476))
+`Aesop.ClusterState.addMatch` (definition, [line 476](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L476))
 
 > Add a match to the cluster state.
 
@@ -381,7 +381,7 @@ def AddM.run (premiseMVars : Array MVarId) (premiseLMVars : Array LMVarId)
 partial def addMatch (cs : ClusterState) (m : Match) : AddM ClusterState
 ```
 
-`Aesop.ClusterState.addHyp` (definition, [line 503](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L503))
+`Aesop.ClusterState.addHyp` (definition, [line 503](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L503))
 
 > Add a hypothesis to the cluster state. `hyp.subst` must be the substitution
 > that results from applying `h` to `slot`.
@@ -391,7 +391,7 @@ partial def addHyp (cs : ClusterState) (slot : Slot) (h : Hyp) :
     AddM ClusterState
 ```
 
-`Aesop.ClusterState.addRawHyp` (definition, [line 523](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L523))
+`Aesop.ClusterState.addRawHyp` (definition, [line 523](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L523))
 
 > Add a hypothesis or pattern substitution to the cluster state.
 
@@ -400,7 +400,7 @@ partial def addRawHyp (h : RawHyp) (slot : Slot) (cs : ClusterState) :
     AddM ClusterState
 ```
 
-`Aesop.ClusterState.addQueuedRawHyps` (definition, [line 538](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L538))
+`Aesop.ClusterState.addQueuedRawHyps` (definition, [line 538](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L538))
 
 > Insert the raw hyps from `slot`'s queue into the variable map.
 
@@ -409,7 +409,7 @@ partial def addQueuedRawHyps (slot : Slot) (cs : ClusterState) :
     AddM ClusterState
 ```
 
-`Aesop.ClusterState.enqueueRawHyp` (definition, [line 551](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L551))
+`Aesop.ClusterState.enqueueRawHyp` (definition, [line 551](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L551))
 
 > Add a hypothesis or pattern substitution to the queue for its slot.
 
@@ -418,7 +418,7 @@ def enqueueRawHyp (h : RawHyp) (pi : PremiseIndex) (cs : ClusterState) :
     ClusterState
 ```
 
-`Aesop.ClusterState.eraseEnqueuedRawHyp` (definition, [line 565](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L565))
+`Aesop.ClusterState.eraseEnqueuedRawHyp` (definition, [line 565](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L565))
 
 > Erase a `RawHyp` from the slot queue of the given slot.
 
@@ -427,7 +427,7 @@ def eraseEnqueuedRawHyp (h : RawHyp) (slot : Slot) (cs : ClusterState) :
     ClusterState
 ```
 
-`Aesop.ClusterState.eraseHyp` (definition, [line 579](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L579))
+`Aesop.ClusterState.eraseHyp` (definition, [line 579](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L579))
 
 > Erase a hypothesis from the cluster state's variable map.
 
@@ -436,7 +436,7 @@ def eraseHyp (h : FVarId) (pi : PremiseIndex) (cs : ClusterState) :
     ClusterState
 ```
 
-`Aesop.ClusterState.erasePatSubst` (definition, [line 594](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L594))
+`Aesop.ClusterState.erasePatSubst` (definition, [line 594](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L594))
 
 > Erase a pattern substitution from the cluster state.
 
@@ -445,7 +445,7 @@ def erasePatSubst (subst : Substitution) (pi : PremiseIndex) (cs : ClusterState)
     ClusterState
 ```
 
-`Aesop.ClusterState.update` (definition, [line 609](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L609))
+`Aesop.ClusterState.update` (definition, [line 609](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L609))
 
 > Update a cluster change, adding any enqueued hypotheses. This may result in
 > new complete matches.
@@ -454,7 +454,7 @@ def erasePatSubst (subst : Substitution) (pi : PremiseIndex) (cs : ClusterState)
 def update (cs : ClusterState) : AddM ClusterState
 ```
 
-`Aesop.ClusterState.stats` (definition, [line 615](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L615))
+`Aesop.ClusterState.stats` (definition, [line 615](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L615))
 
 > Extract stats from a `ClusterState`.
 
@@ -462,7 +462,7 @@ def update (cs : ClusterState) : AddM ClusterState
 def stats (cs : ClusterState) : ForwardClusterStateStats
 ```
 
-`Aesop.PatSubstSource` (inductive type, [line 623](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L623))
+`Aesop.PatSubstSource` (inductive type, [line 623](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L623))
 
 > The source of a pattern substitution. The same substitution can have
 > multiple sources.
@@ -476,7 +476,7 @@ inductive PatSubstSource
   deriving Inhabited, Hashable, BEq
 ```
 
-`Aesop.RuleState` (structure, [line 634](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L634))
+`Aesop.RuleState` (structure, [line 634](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L634))
 
 > Forward state for one rule. Updates are lazy: when adding a hyp or pattern
 > subst to the rule, it is initially only enqueued in the cluster states. The
@@ -496,7 +496,7 @@ structure RuleState where
   deriving Inhabited
 ```
 
-`Aesop.ForwardRule.initialRuleState` (definition, [line 652](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L652))
+`Aesop.ForwardRule.initialRuleState` (definition, [line 652](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L652))
 
 > The initial (empty) rule state for a given forward rule.
 
@@ -504,7 +504,7 @@ structure RuleState where
 def ForwardRule.initialRuleState (r : ForwardRule) : RuleState
 ```
 
-`Aesop.RuleState.enqueueRawHyp` (definition, [line 669](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L669))
+`Aesop.RuleState.enqueueRawHyp` (definition, [line 669](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L669))
 
 > Add a hypothesis or pattern substitution to the rule state. The
 > hypothesis's type does not necessarily need to match the given premise. If it
@@ -514,7 +514,7 @@ def ForwardRule.initialRuleState (r : ForwardRule) : RuleState
 def enqueueRawHyp (hyp : RawHyp) (pi : PremiseIndex) (rs : RuleState) : RuleState
 ```
 
-`Aesop.RuleState.erasePatSubst` (definition, [line 673](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L673))
+`Aesop.RuleState.erasePatSubst` (definition, [line 673](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L673))
 
 > Erase a pattern substitution that was obtained from the given source.
 
@@ -523,7 +523,7 @@ def erasePatSubst (subst : Substitution) (source : PatSubstSource)
     (rs : RuleState) : RuleState
 ```
 
-`Aesop.RuleState.eraseHyp` (definition, [line 694](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L694))
+`Aesop.RuleState.eraseHyp` (definition, [line 694](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L694))
 
 > Erase a hypothesis from the rule state.
 
@@ -531,7 +531,7 @@ def erasePatSubst (subst : Substitution) (source : PatSubstSource)
 def eraseHyp (h : FVarId) (pi : PremiseIndex) (rs : RuleState) : RuleState
 ```
 
-`Aesop.RuleState.update` (definition, [line 700](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L700))
+`Aesop.RuleState.update` (definition, [line 700](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L700))
 
 > Add any enqueued hyps to the rule state, potentially generating new
 > complete matches in the process.
@@ -540,7 +540,7 @@ def eraseHyp (h : FVarId) (pi : PremiseIndex) (rs : RuleState) : RuleState
 def update (goal : MVarId) (rs : RuleState) : BaseM (RuleState × Array ForwardRuleMatch)
 ```
 
-`Aesop.RuleState.stats` (definition, [line 758](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L758))
+`Aesop.RuleState.stats` (definition, [line 758](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L758))
 
 > Extract stats from a `RuleState`.
 
@@ -548,7 +548,7 @@ def update (goal : MVarId) (rs : RuleState) : BaseM (RuleState × Array ForwardR
 def stats (rs : RuleState) : ForwardRuleStateStats
 ```
 
-`Aesop.ForwardState` (structure, [line 766](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L766))
+`Aesop.ForwardState` (structure, [line 766](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L766))
 
 > State representing the non-complete matches of a given set of forward rules
 > in a given local context.
@@ -570,7 +570,7 @@ structure ForwardState where
  deriving Inhabited
 ```
 
-`Aesop.ForwardState.enqueueHyp` (definition, [line 806](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L806))
+`Aesop.ForwardState.enqueueHyp` (definition, [line 806](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L806))
 
 > Add a hypothesis to the forward state. If `fs` represents a local context
 > `lctx`, then `fs.addHyp h ms` represents `lctx` with `h` added. `ms` must
@@ -581,7 +581,7 @@ def enqueueHyp (h : FVarId) (ms : Array (ForwardRule × PremiseIndex))
     (fs : ForwardState) : ForwardState
 ```
 
-`Aesop.ForwardState.enqueuePatSubst` (definition, [line 817](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L817))
+`Aesop.ForwardState.enqueuePatSubst` (definition, [line 817](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L817))
 
 > Add a pattern substitution to the forward state.
 
@@ -590,7 +590,7 @@ def enqueuePatSubst (r : ForwardRule) (patSubst : Substitution)
     (source : PatSubstSource) (fs : ForwardState) : ForwardState
 ```
 
-`Aesop.ForwardState.enqueuePatSubsts` (definition, [line 836](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L836))
+`Aesop.ForwardState.enqueuePatSubsts` (definition, [line 836](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L836))
 
 > Add multiple pattern substitutions to the forward state.
 
@@ -600,7 +600,7 @@ def enqueuePatSubsts (source : PatSubstSource)
     (fs : ForwardState) : ForwardState
 ```
 
-`Aesop.ForwardState.enqueueHypWithPatSubsts` (definition, [line 844](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L844))
+`Aesop.ForwardState.enqueueHypWithPatSubsts` (definition, [line 844](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L844))
 
 > Add a hypothesis and to the forward state, along with any rule pattern
 > substitutions obtained from it.
@@ -612,7 +612,7 @@ def enqueueHypWithPatSubsts (h : FVarId)
     ForwardState
 ```
 
-`Aesop.ForwardState.erasePatSubsts` (definition, [line 852](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L852))
+`Aesop.ForwardState.erasePatSubsts` (definition, [line 852](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L852))
 
 > Erase pattern substitutions with the given source.
 
@@ -621,7 +621,7 @@ def erasePatSubsts (source : PatSubstSource) (fs : ForwardState) :
     ForwardState
 ```
 
-`Aesop.ForwardState.eraseHyp` (definition, [line 864](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L864))
+`Aesop.ForwardState.eraseHyp` (definition, [line 864](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L864))
 
 > Remove a hypothesis from the forward state. If `fs` represents a local
 > context `lctx`, then `fs.eraseHyp h` represents `lctx` with `h` removed.
@@ -630,7 +630,7 @@ def erasePatSubsts (source : PatSubstSource) (fs : ForwardState) :
 def eraseHyp (h : FVarId) (fs : ForwardState) : ForwardState
 ```
 
-`Aesop.ForwardState.eraseTargetPatSubsts` (definition, [line 875](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L875))
+`Aesop.ForwardState.eraseTargetPatSubsts` (definition, [line 875](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L875))
 
 > Erase all pattern substitutions whose source is the target.
 
@@ -638,7 +638,7 @@ def eraseHyp (h : FVarId) (fs : ForwardState) : ForwardState
 def eraseTargetPatSubsts (fs : ForwardState) : ForwardState
 ```
 
-`Aesop.ForwardState.enqueueTargetPatSubsts` (definition, [line 881](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L881))
+`Aesop.ForwardState.enqueueTargetPatSubsts` (definition, [line 881](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L881))
 
 > Update the pattern substitutions after the goal's target changed.
 > `goal` is the new goal. `newPatSubsts` are the new target's pattern
@@ -649,7 +649,7 @@ def enqueueTargetPatSubsts (newPatSubsts : Array (ForwardRule × Substitution))
     (fs : ForwardState) : ForwardState
 ```
 
-`Aesop.ForwardState.update` (definition, [line 891](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L891))
+`Aesop.ForwardState.update` (definition, [line 891](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L891))
 
 > Update the forward state. This applies any previously enqueued changes to
 > all rule states, potentially generating new complete matches in the process.
@@ -660,7 +660,7 @@ def update (goal : MVarId) (fs : ForwardState) (phase? : Option PhaseName) :
     BaseM (ForwardState × Array ForwardRuleMatch)
 ```
 
-`Aesop.ForwardState.stats` (definition, [line 916](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean#L916))
+`Aesop.ForwardState.stats` (definition, [line 916](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean#L916))
 
 > Extract stats from a `ForwardState`.
 
@@ -675,5 +675,5 @@ def stats (fs : ForwardState) : ForwardStateStats
 
 ## Sources
 
-- [Aesop/Forward/State.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/State.lean)
+- [Aesop/Forward/State.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/State.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Forward.State.json)

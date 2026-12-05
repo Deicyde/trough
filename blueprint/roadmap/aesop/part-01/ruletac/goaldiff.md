@@ -7,9 +7,9 @@ proof: formalized
 
 # GoalDiff
 
-`Aesop.RuleTac.GoalDiff`, in [Aesop/RuleTac/GoalDiff.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean), by Jannis Limperg.
+`Aesop.RuleTac.GoalDiff`, in [Aesop/RuleTac/GoalDiff.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean), by Jannis Limperg.
 
-`Aesop.GoalDiff` (structure, [line 45](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean#L45))
+`Aesop.GoalDiff` (structure, [line 45](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean#L45))
 
 > A representation of the differences between two goals. Each Aesop rule produces
 > a `GoalDiff` between the goal on which the rule was run (the 'old goal') and
@@ -47,33 +47,33 @@ structure GoalDiff where
   deriving Inhabited
 ```
 
-`Aesop.isGoalDiffDefeqExpr` (definition, [line 64](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean#L64))
+`Aesop.isGoalDiffDefeqExpr` (definition, [line 64](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean#L64))
 
 ```lean
 def isGoalDiffDefeqExpr (oldExpr newExpr : Expr) : MetaM Bool
 ```
 
-`Aesop.isGoalDiffDefeqTarget` (definition, [line 69](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean#L69))
+`Aesop.isGoalDiffDefeqTarget` (definition, [line 69](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean#L69))
 
 ```lean
 def isGoalDiffDefeqTarget (oldGoal newGoal : MVarId) : MetaM Bool
 ```
 
-`Aesop.isGoalDiffDefeqLDecl` (definition, [line 73](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean#L73))
+`Aesop.isGoalDiffDefeqLDecl` (definition, [line 73](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean#L73))
 
 ```lean
 def isGoalDiffDefeqLDecl (oldLDecl newLDecl : LocalDecl) :
     MetaM Bool
 ```
 
-`Aesop.getNewFVars` (definition, [line 82](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean#L82))
+`Aesop.getNewFVars` (definition, [line 82](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean#L82))
 
 ```lean
 def getNewFVars (newGoal : MVarId) (oldLCtx newLCtx : LocalContext) :
     MetaM (Std.HashSet FVarId)
 ```
 
-`Aesop.diffGoals` (definition, [line 98](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean#L98))
+`Aesop.diffGoals` (definition, [line 98](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean#L98))
 
 > Diff two goals.
 
@@ -81,7 +81,7 @@ def getNewFVars (newGoal : MVarId) (oldLCtx newLCtx : LocalContext) :
 def diffGoals (oldGoal newGoal : MVarId) : BaseM GoalDiff
 ```
 
-`Aesop.GoalDiff.comp` (definition, [line 121](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean#L121))
+`Aesop.GoalDiff.comp` (definition, [line 121](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean#L121))
 
 > If `diff₁` is the difference between goals `g₁` and `g₂` and `diff₂` is the
 > difference between `g₂` and `g₃`, then `diff₁.comp diff₂` is the difference
@@ -95,14 +95,14 @@ def diffGoals (oldGoal newGoal : MVarId) : BaseM GoalDiff
 def comp (diff₁ diff₂ : GoalDiff) : GoalDiff
 ```
 
-`Aesop.GoalDiff.checkCore` (definition, [line 138](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean#L138))
+`Aesop.GoalDiff.checkCore` (definition, [line 138](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean#L138))
 
 ```lean
 def checkCore (diff : GoalDiff) (old new : MVarId) :
     BaseM (Option MessageData)
 ```
 
-`Aesop.GoalDiff.check` (definition, [line 204](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean#L204))
+`Aesop.GoalDiff.check` (definition, [line 204](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean#L204))
 
 ```lean
 def check (diff : GoalDiff) (old new : MVarId) :
@@ -115,5 +115,5 @@ def check (diff : GoalDiff) (old new : MVarId) :
 
 ## Sources
 
-- [Aesop/RuleTac/GoalDiff.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/GoalDiff.lean)
+- [Aesop/RuleTac/GoalDiff.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/GoalDiff.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.RuleTac.GoalDiff.json)

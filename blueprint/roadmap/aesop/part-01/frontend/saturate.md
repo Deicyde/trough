@@ -7,67 +7,67 @@ proof: formalized
 
 # Frontend/Saturate
 
-`Aesop.Frontend.Saturate`, in [Aesop/Frontend/Saturate.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean), by Jannis Limperg.
+`Aesop.Frontend.Saturate`, in [Aesop/Frontend/Saturate.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean), by Jannis Limperg.
 
-`Aesop.ElabM.runForwardElab` (definition, [line 27](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L27))
+`Aesop.ElabM.runForwardElab` (definition, [line 27](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L27))
 
 ```lean
 def _root_.Aesop.ElabM.runForwardElab (goal : MVarId) (x : ElabM α) :
     TermElabM α
 ```
 
-`Aesop.Frontend.mkForwardOptions` (definition, [line 31](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L31))
+`Aesop.Frontend.mkForwardOptions` (definition, [line 31](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L31))
 
 ```lean
 def mkForwardOptions (maxDepth? : Option Nat) (traceScript : Bool) :
     CoreM Options'
 ```
 
-`Aesop.Frontend.elabGlobalRuleSets` (definition, [line 35](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L35))
+`Aesop.Frontend.elabGlobalRuleSets` (definition, [line 35](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L35))
 
 ```lean
 def elabGlobalRuleSets (rsNames : Array Ident) :
     CoreM (Array (GlobalRuleSet × Name × Name))
 ```
 
-`Aesop.Frontend.elabForwardRule` (definition, [line 40](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L40))
+`Aesop.Frontend.elabForwardRule` (definition, [line 40](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L40))
 
 ```lean
 def elabForwardRule (term : Term) : ElabM LocalRuleSetMember
 ```
 
-`Aesop.Frontend.mkHypForwardRule` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L49))
+`Aesop.Frontend.mkHypForwardRule` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L49))
 
 ```lean
 def mkHypForwardRule (fvarId : FVarId) : ElabM LocalRuleSetMember
 ```
 
-`Aesop.Frontend.isImplication` (definition, [line 53](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L53))
+`Aesop.Frontend.isImplication` (definition, [line 53](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L53))
 
 ```lean
 def isImplication (e : Expr) : MetaM Bool
 ```
 
-`Aesop.Frontend.mkHypImplicationRule?` (definition, [line 57](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L57))
+`Aesop.Frontend.mkHypImplicationRule?` (definition, [line 57](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L57))
 
 ```lean
 def mkHypImplicationRule? (fvarId : FVarId) :
     ElabM (Option LocalRuleSetMember)
 ```
 
-`Aesop.Frontend.addLocalImplications` (definition, [line 67](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L67))
+`Aesop.Frontend.addLocalImplications` (definition, [line 67](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L67))
 
 ```lean
 def addLocalImplications (rs : LocalRuleSet) : ElabM LocalRuleSet
 ```
 
-`Aesop.Frontend.elabAdditionalForwardRules` (definition, [line 77](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L77))
+`Aesop.Frontend.elabAdditionalForwardRules` (definition, [line 77](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L77))
 
 ```lean
 def elabAdditionalForwardRules (rs : LocalRuleSet) (rules : Array (TSyntax ``additionalRule)) : ElabM LocalRuleSet
 ```
 
-`Aesop.Frontend.elabForwardRuleSetCore` (definition, [line 90](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L90))
+`Aesop.Frontend.elabForwardRuleSetCore` (definition, [line 90](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L90))
 
 ```lean
 def elabForwardRuleSetCore (rsNames : Array Ident)
@@ -75,7 +75,7 @@ def elabForwardRuleSetCore (rsNames : Array Ident)
     (options : Options') : ElabM LocalRuleSet
 ```
 
-`Aesop.Frontend.elabForwardRuleSet` (definition, [line 97](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L97))
+`Aesop.Frontend.elabForwardRuleSet` (definition, [line 97](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L97))
 
 ```lean
 def elabForwardRuleSet (rsNames? : Option (TSyntax ``usingRuleSets))
@@ -83,7 +83,7 @@ def elabForwardRuleSet (rsNames? : Option (TSyntax ``usingRuleSets))
     ElabM LocalRuleSet
 ```
 
-`Aesop.Frontend.evalSaturateCore` (definition, [line 110](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L110))
+`Aesop.Frontend.evalSaturateCore` (definition, [line 110](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L110))
 
 ```lean
 def evalSaturateCore (stx : Syntax) (depth? : Option (TSyntax `num))
@@ -92,13 +92,13 @@ def evalSaturateCore (stx : Syntax) (depth? : Option (TSyntax `num))
     TacticM Unit
 ```
 
-`Aesop.Frontend.evalSaturate` (definition, [line 129](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L129))
+`Aesop.Frontend.evalSaturate` (definition, [line 129](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L129))
 
 ```lean
 def evalSaturate : Tactic
 ```
 
-`Aesop.Frontend.evalSaturate?` (definition, [line 135](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean#L135))
+`Aesop.Frontend.evalSaturate?` (definition, [line 135](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean#L135))
 
 ```lean
 def evalSaturate? : Tactic
@@ -113,5 +113,5 @@ def evalSaturate? : Tactic
 
 ## Sources
 
-- [Aesop/Frontend/Saturate.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Frontend/Saturate.lean)
+- [Aesop/Frontend/Saturate.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Frontend/Saturate.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Frontend.Saturate.json)

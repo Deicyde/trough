@@ -7,9 +7,9 @@ proof: formalized
 
 # Descr
 
-`Aesop.RuleTac.Descr`, in [Aesop/RuleTac/Descr.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Descr.lean).
+`Aesop.RuleTac.Descr`, in [Aesop/RuleTac/Descr.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Descr.lean).
 
-`Aesop.RuleTacDescr` (inductive type, [line 13](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Descr.lean#L13))
+`Aesop.RuleTacDescr` (inductive type, [line 13](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Descr.lean#L13))
 
 ```lean
 inductive RuleTacDescr
@@ -29,7 +29,7 @@ inductive RuleTacDescr
   deriving Inhabited
 ```
 
-`Aesop.RuleTacDescr.forwardRuleMatches?` (definition, [line 31](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Descr.lean#L31))
+`Aesop.RuleTacDescr.forwardRuleMatches?` (definition, [line 31](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Descr.lean#L31))
 
 ```lean
 def forwardRuleMatches? : RuleTacDescr → Option (Array ForwardRuleMatch)
@@ -43,5 +43,5 @@ def forwardRuleMatches? : RuleTacDescr → Option (Array ForwardRuleMatch)
 
 ## Sources
 
-- [Aesop/RuleTac/Descr.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Descr.lean)
+- [Aesop/RuleTac/Descr.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Descr.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.RuleTac.Descr.json)

@@ -7,9 +7,9 @@ proof: formalized
 
 # StructureDynamic
 
-`Aesop.Script.StructureDynamic`, in [Aesop/Script/StructureDynamic.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean), by Jannis Limperg.
+`Aesop.Script.StructureDynamic`, in [Aesop/Script/StructureDynamic.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean), by Jannis Limperg.
 
-`Aesop.Script.DynStructureM.Context` (structure, [line 30](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean#L30))
+`Aesop.Script.DynStructureM.Context` (structure, [line 30](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean#L30))
 
 ```lean
 structure Context where
@@ -22,14 +22,14 @@ structure Context where
   deriving Inhabited
 ```
 
-`Aesop.Script.DynStructureM.State` (structure, [line 39](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean#L39))
+`Aesop.Script.DynStructureM.State` (structure, [line 39](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean#L39))
 
 ```lean
 structure State where
   perfect : Bool := true
 ```
 
-`Aesop.Script.DynStructureM.Context.updateMVarIds` (definition, [line 48](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean#L48))
+`Aesop.Script.DynStructureM.Context.updateMVarIds` (definition, [line 48](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean#L48))
 
 > Given a bijective map `map` from new `MVarId`s to old `MVarId`s, update the
 > `steps` of the context `c` such that each entry whose key is an old `MVarId` `m`
@@ -41,20 +41,20 @@ def Context.updateMVarIds (c : Context) (map : Std.HashMap MVarId MVarId) :
     Context
 ```
 
-`Aesop.Script.DynStructureM` (abbreviation, [line 59](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean#L59))
+`Aesop.Script.DynStructureM` (abbreviation, [line 59](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean#L59))
 
 ```lean
 abbrev DynStructureM
 ```
 
-`Aesop.Script.DynStructureM.run` (definition, [line 62](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean#L62))
+`Aesop.Script.DynStructureM.run` (definition, [line 62](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean#L62))
 
 ```lean
 def DynStructureM.run (x : DynStructureM α) (script : UScript) :
     MetaM (α × Bool)
 ```
 
-`Aesop.Script.withUpdatedMVarIds` (definition, [line 71](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean#L71))
+`Aesop.Script.withUpdatedMVarIds` (definition, [line 71](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean#L71))
 
 ```lean
 def withUpdatedMVarIds
@@ -63,7 +63,7 @@ def withUpdatedMVarIds
     (onSuccess : DynStructureM α) : DynStructureM α
 ```
 
-`Aesop.Script.DynStructureResult` (structure, [line 79](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean#L79))
+`Aesop.Script.DynStructureResult` (structure, [line 79](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean#L79))
 
 ```lean
 structure DynStructureResult where
@@ -71,14 +71,14 @@ structure DynStructureResult where
   postState : Meta.SavedState
 ```
 
-`Aesop.Script.structureDynamicCore` (definition, [line 83](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean#L83))
+`Aesop.Script.structureDynamicCore` (definition, [line 83](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean#L83))
 
 ```lean
 partial def structureDynamicCore (preState : Meta.SavedState) (preGoal : MVarId)
     (uscript : UScript) : MetaM (Option (UScript × Bool))
 ```
 
-`Aesop.Script.UScript.toSScriptDynamic` (definition, [line 162](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean#L162))
+`Aesop.Script.UScript.toSScriptDynamic` (definition, [line 162](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean#L162))
 
 ```lean
 def UScript.toSScriptDynamic (preState : Meta.SavedState) (preGoal : MVarId)
@@ -92,5 +92,5 @@ def UScript.toSScriptDynamic (preState : Meta.SavedState) (preGoal : MVarId)
 
 ## Sources
 
-- [Aesop/Script/StructureDynamic.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Script/StructureDynamic.lean)
+- [Aesop/Script/StructureDynamic.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/StructureDynamic.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Script.StructureDynamic.json)

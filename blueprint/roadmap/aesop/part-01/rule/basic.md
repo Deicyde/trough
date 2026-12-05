@@ -7,9 +7,9 @@ proof: formalized
 
 # Rule/Basic
 
-`Aesop.Rule.Basic`, in [Aesop/Rule/Basic.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Basic.lean), by Jannis Limperg.
+`Aesop.Rule.Basic`, in [Aesop/Rule/Basic.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Basic.lean), by Jannis Limperg.
 
-`Aesop.Rule` (structure, [line 16](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Basic.lean#L16))
+`Aesop.Rule` (structure, [line 16](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Basic.lean#L16))
 
 ```lean
 structure Rule (α : Type) where
@@ -21,31 +21,31 @@ structure Rule (α : Type) where
   deriving Inhabited
 ```
 
-`Aesop.Rule.compareByPriority` (definition, [line 35](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Basic.lean#L35))
+`Aesop.Rule.compareByPriority` (definition, [line 35](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Basic.lean#L35))
 
 ```lean
 def compareByPriority [Ord α] (r s : Rule α) : Ordering
 ```
 
-`Aesop.Rule.compareByName` (definition, [line 38](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Basic.lean#L38))
+`Aesop.Rule.compareByName` (definition, [line 38](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Basic.lean#L38))
 
 ```lean
 def compareByName (r s : Rule α) : Ordering
 ```
 
-`Aesop.Rule.compareByPriorityThenName` (definition, [line 41](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Basic.lean#L41))
+`Aesop.Rule.compareByPriorityThenName` (definition, [line 41](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Basic.lean#L41))
 
 ```lean
 def compareByPriorityThenName [Ord α] (r s : Rule α) : Ordering
 ```
 
-`Aesop.Rule.map` (definition, [line 45](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Basic.lean#L45))
+`Aesop.Rule.map` (definition, [line 45](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Basic.lean#L45))
 
 ```lean
 protected def map (f : α → β) (r : Rule α) : Rule β
 ```
 
-`Aesop.Rule.mapM` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Basic.lean#L49))
+`Aesop.Rule.mapM` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Basic.lean#L49))
 
 ```lean
 protected def mapM [Monad m] (f : α → m β) (r : Rule α) : m (Rule β)
@@ -57,5 +57,5 @@ protected def mapM [Monad m] (f : α → m β) (r : Rule α) : m (Rule β)
 
 ## Sources
 
-- [Aesop/Rule/Basic.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Basic.lean)
+- [Aesop/Rule/Basic.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Basic.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Rule.Basic.json)

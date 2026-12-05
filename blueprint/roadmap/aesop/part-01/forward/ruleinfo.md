@@ -7,9 +7,9 @@ proof: formalized
 
 # RuleInfo
 
-`Aesop.Forward.RuleInfo`, in [Aesop/Forward/RuleInfo.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/RuleInfo.lean), by Xavier Généreux, Jannis Limperg.
+`Aesop.Forward.RuleInfo`, in [Aesop/Forward/RuleInfo.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/RuleInfo.lean), by Xavier Généreux, Jannis Limperg.
 
-`Aesop.Slot` (structure, [line 29](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/RuleInfo.lean#L29))
+`Aesop.Slot` (structure, [line 29](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/RuleInfo.lean#L29))
 
 > A slot represents a maximal premise of a forward rule, i.e. a premise with
 > no forward dependencies. The goal of forward reasoning is to assign a
@@ -44,7 +44,7 @@ structure Slot where
   deriving Inhabited
 ```
 
-`Aesop.ForwardRuleInfo` (structure, [line 58](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/RuleInfo.lean#L58))
+`Aesop.ForwardRuleInfo` (structure, [line 58](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/RuleInfo.lean#L58))
 
 > Information about the decomposed type of a forward rule.
 
@@ -66,7 +66,7 @@ structure ForwardRuleInfo where
   deriving Inhabited
 ```
 
-`Aesop.ForwardRuleInfo.isConstant` (definition, [line 78](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/RuleInfo.lean#L78))
+`Aesop.ForwardRuleInfo.isConstant` (definition, [line 78](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/RuleInfo.lean#L78))
 
 > Is this rule a constant rule (i.e., does it have neither premises nor a rule
 > pattern)? Note: the rule may still have instance arguments.
@@ -75,7 +75,7 @@ structure ForwardRuleInfo where
 def isConstant (r : ForwardRuleInfo) : Bool
 ```
 
-`Aesop.ForwardRuleInfo.ofExpr` (definition, [line 82](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/RuleInfo.lean#L82))
+`Aesop.ForwardRuleInfo.ofExpr` (definition, [line 82](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/RuleInfo.lean#L82))
 
 > Construct a `ForwardRuleInfo` for the theorem `thm`.
 
@@ -92,5 +92,5 @@ def ofExpr (thm : Expr) (rulePattern? : Option RulePattern)
 
 ## Sources
 
-- [Aesop/Forward/RuleInfo.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/RuleInfo.lean)
+- [Aesop/Forward/RuleInfo.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/RuleInfo.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Forward.RuleInfo.json)

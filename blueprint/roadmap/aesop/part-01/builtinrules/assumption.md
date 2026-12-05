@@ -7,9 +7,9 @@ proof: formalized
 
 # Assumption
 
-`Aesop.BuiltinRules.Assumption`, in [Aesop/BuiltinRules/Assumption.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BuiltinRules/Assumption.lean), by Jannis Limperg.
+`Aesop.BuiltinRules.Assumption`, in [Aesop/BuiltinRules/Assumption.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BuiltinRules/Assumption.lean), by Jannis Limperg.
 
-`Aesop.BuiltinRules.assumption` (definition, [line 18](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BuiltinRules/Assumption.lean#L18))
+`Aesop.BuiltinRules.assumption` (definition, [line 18](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BuiltinRules/Assumption.lean#L18))
 
 ```lean
 meta def assumption : RuleTac
@@ -25,5 +25,5 @@ meta def assumption : RuleTac
 
 ## Sources
 
-- [Aesop/BuiltinRules/Assumption.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BuiltinRules/Assumption.lean)
+- [Aesop/BuiltinRules/Assumption.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BuiltinRules/Assumption.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.BuiltinRules.Assumption.json)

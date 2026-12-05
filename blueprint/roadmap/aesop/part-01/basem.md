@@ -7,9 +7,9 @@ proof: formalized
 
 # BaseM
 
-`Aesop.BaseM`, in [Aesop/BaseM.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BaseM.lean), by Jannis Limperg.
+`Aesop.BaseM`, in [Aesop/BaseM.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BaseM.lean), by Jannis Limperg.
 
-`Aesop.BaseM.State` (structure, [line 20](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BaseM.lean#L20))
+`Aesop.BaseM.State` (structure, [line 20](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BaseM.lean#L20))
 
 > State of the `BaseM` monad.
 
@@ -22,7 +22,7 @@ structure BaseM.State where
   deriving Inhabited
 ```
 
-`Aesop.BaseM` (abbreviation, [line 32](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BaseM.lean#L32))
+`Aesop.BaseM` (abbreviation, [line 32](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BaseM.lean#L32))
 
 > Aesop's base monad. Contains no interesting data, only various caches and
 > stats.
@@ -31,7 +31,7 @@ structure BaseM.State where
 abbrev BaseM
 ```
 
-`Aesop.BaseM.run` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BaseM.lean#L37))
+`Aesop.BaseM.run` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BaseM.lean#L37))
 
 > Run a `BaseM` action.
 
@@ -46,5 +46,5 @@ protected def run (x : BaseM α) (stats : Stats := ∅) : MetaM (α × Stats)
 
 ## Sources
 
-- [Aesop/BaseM.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BaseM.lean)
+- [Aesop/BaseM.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BaseM.lean)
 - [Declaration ledger](../../../sources/aesop/Aesop.BaseM.json)

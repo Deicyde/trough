@@ -7,9 +7,9 @@ proof: formalized
 
 # Builder/Basic
 
-`Aesop.Builder.Basic`, in [Aesop/Builder/Basic.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean), by Jannis Limperg.
+`Aesop.Builder.Basic`, in [Aesop/Builder/Basic.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean), by Jannis Limperg.
 
-`Aesop.RuleBuilderOptions` (structure, [line 20](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L20))
+`Aesop.RuleBuilderOptions` (structure, [line 20](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L20))
 
 > Options for the builders. Most options are only relevant for certain builders.
 
@@ -27,13 +27,13 @@ structure RuleBuilderOptions where
   deriving Inhabited
 ```
 
-`Aesop.RuleBuilderOptions.default` (definition, [line 34](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L34))
+`Aesop.RuleBuilderOptions.default` (definition, [line 34](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L34))
 
 ```lean
 protected def default : RuleBuilderOptions
 ```
 
-`Aesop.CoreRuleBuilderOutput` (structure, [line 42](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L42))
+`Aesop.CoreRuleBuilderOutput` (structure, [line 42](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L42))
 
 ```lean
 structure CoreRuleBuilderOutput where
@@ -45,7 +45,7 @@ structure CoreRuleBuilderOutput where
   pattern? : Option RulePattern
 ```
 
-`Aesop.PhaseSpec` (inductive type, [line 50](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L50))
+`Aesop.PhaseSpec` (inductive type, [line 50](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L50))
 
 ```lean
 inductive PhaseSpec
@@ -55,13 +55,13 @@ inductive PhaseSpec
   deriving Inhabited
 ```
 
-`Aesop.PhaseSpec.phase` (definition, [line 58](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L58))
+`Aesop.PhaseSpec.phase` (definition, [line 58](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L58))
 
 ```lean
 def phase : PhaseSpec → PhaseName
 ```
 
-`Aesop.PhaseSpec.toRule` (definition, [line 63](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L63))
+`Aesop.PhaseSpec.toRule` (definition, [line 63](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L63))
 
 ```lean
 def toRule (phase : PhaseSpec) (ruleExprName : Name) (builder : BuilderName)
@@ -69,7 +69,7 @@ def toRule (phase : PhaseSpec) (ruleExprName : Name) (builder : BuilderName)
     (pattern? : Option RulePattern) : BaseRuleSetMember
 ```
 
-`Aesop.RuleBuilderInput` (structure, [line 88](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L88))
+`Aesop.RuleBuilderInput` (structure, [line 88](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L88))
 
 ```lean
 structure RuleBuilderInput where
@@ -79,26 +79,26 @@ structure RuleBuilderInput where
   deriving Inhabited
 ```
 
-`Aesop.RuleBuilderInput.phaseName` (definition, [line 96](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L96))
+`Aesop.RuleBuilderInput.phaseName` (definition, [line 96](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L96))
 
 ```lean
 def phaseName (input : RuleBuilderInput) : PhaseName
 ```
 
-`Aesop.RuleBuilder` (abbreviation, [line 102](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L102))
+`Aesop.RuleBuilder` (abbreviation, [line 102](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L102))
 
 ```lean
 abbrev RuleBuilder
 ```
 
-`Aesop.elabGlobalRuleIdent` (definition, [line 105](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L105))
+`Aesop.elabGlobalRuleIdent` (definition, [line 105](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L105))
 
 ```lean
 def elabGlobalRuleIdent (builderName : BuilderName) (term : Term) :
     TermElabM Name
 ```
 
-`Aesop.elabInductiveRuleIdent` (definition, [line 112](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean#L112))
+`Aesop.elabInductiveRuleIdent` (definition, [line 112](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean#L112))
 
 ```lean
 def elabInductiveRuleIdent (builderName : BuilderName) (term : Term) (md : TransparencyMode) :
@@ -112,5 +112,5 @@ def elabInductiveRuleIdent (builderName : BuilderName) (term : Term) (md : Trans
 
 ## Sources
 
-- [Aesop/Builder/Basic.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Basic.lean)
+- [Aesop/Builder/Basic.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Basic.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Builder.Basic.json)

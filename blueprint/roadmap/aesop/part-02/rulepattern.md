@@ -7,9 +7,9 @@ proof: formalized
 
 # Aesop/RulePattern
 
-`Aesop.RulePattern`, in [Aesop/RulePattern.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RulePattern.lean), by Jannis Limperg.
+`Aesop.RulePattern`, in [Aesop/RulePattern.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RulePattern.lean), by Jannis Limperg.
 
-`Aesop.RulePattern` (structure, [line 31](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RulePattern.lean#L31))
+`Aesop.RulePattern` (structure, [line 31](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RulePattern.lean#L31))
 
 > A rule pattern. For a rule of type `∀ (x₀ : T₀) ... (xₙ : Tₙ), U`, a valid rule
 > pattern is an expression `p` such that `x₀ : T₁, ..., xₙ : Tₙ ⊢ p : P`. Let
@@ -50,26 +50,26 @@ structure RulePattern where
   deriving Inhabited
 ```
 
-`Aesop.RulePattern.boundPremises` (definition, [line 56](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RulePattern.lean#L56))
+`Aesop.RulePattern.boundPremises` (definition, [line 56](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RulePattern.lean#L56))
 
 ```lean
 def boundPremises (pat : RulePattern) : Array Nat
 ```
 
-`Aesop.RulePattern.«open»` (definition, [line 64](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RulePattern.lean#L64))
+`Aesop.RulePattern.«open»` (definition, [line 64](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RulePattern.lean#L64))
 
 ```lean
 def «open» (pat : RulePattern) :
     MetaM (Array MVarId × Array LMVarId × Expr)
 ```
 
-`Aesop.RulePattern.«match»` (definition, [line 72](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RulePattern.lean#L72))
+`Aesop.RulePattern.«match»` (definition, [line 72](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RulePattern.lean#L72))
 
 ```lean
 def «match» (e : Expr) (pat : RulePattern) : BaseM (Option Substitution)
 ```
 
-`Aesop.RulePattern.«elab»` (definition, [line 95](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RulePattern.lean#L95))
+`Aesop.RulePattern.«elab»` (definition, [line 95](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RulePattern.lean#L95))
 
 ```lean
 def «elab» (stx : Term) (rule : Expr) : TermElabM RulePattern
@@ -81,5 +81,5 @@ def «elab» (stx : Term) (rule : Expr) : TermElabM RulePattern
 
 ## Sources
 
-- [Aesop/RulePattern.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RulePattern.lean)
+- [Aesop/RulePattern.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RulePattern.lean)
 - [Declaration ledger](../../../sources/aesop/Aesop.RulePattern.json)

@@ -7,9 +7,9 @@ proof: formalized
 
 # RuleSet
 
-`Aesop.RuleSet`, in [Aesop/RuleSet.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean), by Jannis Limperg.
+`Aesop.RuleSet`, in [Aesop/RuleSet.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean), by Jannis Limperg.
 
-`Aesop.BaseRuleSet` (structure, [line 33](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L33))
+`Aesop.BaseRuleSet` (structure, [line 33](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L33))
 
 > The Aesop-specific parts of an Aesop rule set. A `BaseRuleSet` stores global
 > Aesop rules, e.g. safe and unsafe rules. It does not store simp theorems for
@@ -70,7 +70,7 @@ structure BaseRuleSet where
   deriving Inhabited
 ```
 
-`Aesop.GlobalRuleSet` (structure, [line 92](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L92))
+`Aesop.GlobalRuleSet` (structure, [line 92](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L92))
 
 > A global Aesop rule set. When we tag a declaration with `@[aesop]`, it is stored
 > in one or more of these rule sets. Internally, a `GlobalRuleSet` is composed of
@@ -90,7 +90,7 @@ structure GlobalRuleSet extends BaseRuleSet where
   deriving Inhabited
 ```
 
-`Aesop.LocalRuleSet` (structure, [line 108](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L108))
+`Aesop.LocalRuleSet` (structure, [line 108](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L108))
 
 > The rule set used by an Aesop tactic call. A local rule set is produced by
 > combining several global rule sets and possibly adding or erasing some
@@ -123,168 +123,168 @@ structure LocalRuleSet extends BaseRuleSet where
   localNormSimpRules : Array LocalNormSimpRule
 ```
 
-`Aesop.GlobalRuleSet.onBaseM` (definition, [line 139](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L139))
+`Aesop.GlobalRuleSet.onBaseM` (definition, [line 139](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L139))
 
 ```lean
 def onBaseM [Monad m] (f : BaseRuleSet → m (BaseRuleSet × α))
     (rs : GlobalRuleSet) : m (GlobalRuleSet × α)
 ```
 
-`Aesop.GlobalRuleSet.onBase` (definition, [line 146](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L146))
+`Aesop.GlobalRuleSet.onBase` (definition, [line 146](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L146))
 
 ```lean
 def onBase (f : BaseRuleSet → BaseRuleSet × α) (rs : GlobalRuleSet) :
     GlobalRuleSet × α
 ```
 
-`Aesop.GlobalRuleSet.modifyBaseM` (definition, [line 151](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L151))
+`Aesop.GlobalRuleSet.modifyBaseM` (definition, [line 151](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L151))
 
 ```lean
 def modifyBaseM [Monad m] (f : BaseRuleSet → m BaseRuleSet)
     (rs : GlobalRuleSet) : m GlobalRuleSet
 ```
 
-`Aesop.GlobalRuleSet.modifyBase` (definition, [line 156](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L156))
+`Aesop.GlobalRuleSet.modifyBase` (definition, [line 156](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L156))
 
 ```lean
 def modifyBase (f : BaseRuleSet → BaseRuleSet) (rs : GlobalRuleSet) :
     GlobalRuleSet
 ```
 
-`Aesop.LocalRuleSet.onBaseM` (definition, [line 166](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L166))
+`Aesop.LocalRuleSet.onBaseM` (definition, [line 166](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L166))
 
 ```lean
 def onBaseM [Monad m] (f : BaseRuleSet → m (BaseRuleSet × α))
     (rs : LocalRuleSet) : m (LocalRuleSet × α)
 ```
 
-`Aesop.LocalRuleSet.onBase` (definition, [line 172](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L172))
+`Aesop.LocalRuleSet.onBase` (definition, [line 172](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L172))
 
 ```lean
 def onBase (f : BaseRuleSet → (BaseRuleSet × α)) (rs : LocalRuleSet) :
     LocalRuleSet × α
 ```
 
-`Aesop.LocalRuleSet.modifyBaseM` (definition, [line 176](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L176))
+`Aesop.LocalRuleSet.modifyBaseM` (definition, [line 176](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L176))
 
 ```lean
 def modifyBaseM [Monad m] (f : BaseRuleSet → m BaseRuleSet) (rs : LocalRuleSet) :
     m LocalRuleSet
 ```
 
-`Aesop.LocalRuleSet.modifyBase` (definition, [line 180](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L180))
+`Aesop.LocalRuleSet.modifyBase` (definition, [line 180](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L180))
 
 ```lean
 def modifyBase (f : BaseRuleSet → BaseRuleSet) (rs : LocalRuleSet) :
     LocalRuleSet
 ```
 
-`Aesop.BaseRuleSet.trace` (definition, [line 187](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L187))
+`Aesop.BaseRuleSet.trace` (definition, [line 187](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L187))
 
 ```lean
 def BaseRuleSet.trace (rs : BaseRuleSet) (traceOpt : TraceOption) :
     CoreM Unit
 ```
 
-`Aesop.GlobalRuleSet.trace` (definition, [line 209](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L209))
+`Aesop.GlobalRuleSet.trace` (definition, [line 209](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L209))
 
 ```lean
 def GlobalRuleSet.trace (rs : GlobalRuleSet) (traceOpt : TraceOption) :
     CoreM Unit
 ```
 
-`Aesop.LocalRuleSet.trace` (definition, [line 218](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L218))
+`Aesop.LocalRuleSet.trace` (definition, [line 218](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L218))
 
 ```lean
 def LocalRuleSet.trace (rs : LocalRuleSet) (traceOpt : TraceOption) :
     CoreM Unit
 ```
 
-`Aesop.BaseRuleSet.empty` (definition, [line 235](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L235))
+`Aesop.BaseRuleSet.empty` (definition, [line 235](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L235))
 
 ```lean
 def BaseRuleSet.empty : BaseRuleSet
 ```
 
-`Aesop.GlobalRuleSet.empty` (definition, [line 241](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L241))
+`Aesop.GlobalRuleSet.empty` (definition, [line 241](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L241))
 
 ```lean
 def GlobalRuleSet.empty : GlobalRuleSet
 ```
 
-`Aesop.LocalRuleSet.empty` (definition, [line 247](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L247))
+`Aesop.LocalRuleSet.empty` (definition, [line 247](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L247))
 
 ```lean
 def LocalRuleSet.empty : LocalRuleSet
 ```
 
-`Aesop.BaseRuleSet.contains` (definition, [line 265](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L265))
+`Aesop.BaseRuleSet.contains` (definition, [line 265](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L265))
 
 ```lean
 def BaseRuleSet.contains (rs : BaseRuleSet) (n : RuleName) : Bool
 ```
 
-`Aesop.GlobalRuleSet.contains` (definition, [line 272](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L272))
+`Aesop.GlobalRuleSet.contains` (definition, [line 272](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L272))
 
 ```lean
 def GlobalRuleSet.contains (rs : GlobalRuleSet) (n : RuleName) : Bool
 ```
 
-`Aesop.LocalRuleSet.containsGlobalSimpTheorem` (definition, [line 277](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L277))
+`Aesop.LocalRuleSet.containsGlobalSimpTheorem` (definition, [line 277](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L277))
 
 ```lean
 def LocalRuleSet.containsGlobalSimpTheorem (rs : LocalRuleSet) (decl : Name) :
     Bool
 ```
 
-`Aesop.LocalRuleSet.contains` (definition, [line 282](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L282))
+`Aesop.LocalRuleSet.contains` (definition, [line 282](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L282))
 
 ```lean
 def LocalRuleSet.contains (rs : LocalRuleSet) (n : RuleName) : Bool
 ```
 
-`Aesop.BaseRuleSet.merge` (definition, [line 290](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L290))
+`Aesop.BaseRuleSet.merge` (definition, [line 290](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L290))
 
 ```lean
 def BaseRuleSet.merge (rs₁ rs₂ : BaseRuleSet) : BaseRuleSet
 ```
 
-`Aesop.BaseRuleSet.add` (definition, [line 314](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L314))
+`Aesop.BaseRuleSet.add` (definition, [line 314](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L314))
 
 ```lean
 def BaseRuleSet.add (rs : BaseRuleSet) (r : BaseRuleSetMember) :
     BaseRuleSet
 ```
 
-`Aesop.LocalRuleSet.add` (definition, [line 366](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L366))
+`Aesop.LocalRuleSet.add` (definition, [line 366](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L366))
 
 ```lean
 def LocalRuleSet.add (rs : LocalRuleSet) :
     LocalRuleSetMember → LocalRuleSet
 ```
 
-`Aesop.BaseRuleSet.erase` (definition, [line 382](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L382))
+`Aesop.BaseRuleSet.erase` (definition, [line 382](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L382))
 
 ```lean
 def BaseRuleSet.erase (rs : BaseRuleSet) (f : RuleFilter) :
     BaseRuleSet × Bool
 ```
 
-`Aesop.GlobalRuleSet.erase` (definition, [line 408](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L408))
+`Aesop.GlobalRuleSet.erase` (definition, [line 408](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L408))
 
 ```lean
 def GlobalRuleSet.erase (rs : GlobalRuleSet) (f : RuleFilter) :
     GlobalRuleSet × Bool
 ```
 
-`Aesop.LocalRuleSet.erase` (definition, [line 417](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L417))
+`Aesop.LocalRuleSet.erase` (definition, [line 417](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L417))
 
 ```lean
 def LocalRuleSet.erase (rs : LocalRuleSet) (f : RuleFilter) :
     LocalRuleSet × Bool
 ```
 
-`Aesop.LocalRuleSet.applicableNormalizationRulesWith` (definition, [line 473](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L473))
+`Aesop.LocalRuleSet.applicableNormalizationRulesWith` (definition, [line 473](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L473))
 
 ```lean
 def applicableNormalizationRulesWith (rs : LocalRuleSet)
@@ -292,14 +292,14 @@ def applicableNormalizationRulesWith (rs : LocalRuleSet)
     (include? : NormRule → Bool) : BaseM (Array (IndexMatchResult NormRule))
 ```
 
-`Aesop.LocalRuleSet.applicableNormalizationRules` (definition, [line 483](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L483))
+`Aesop.LocalRuleSet.applicableNormalizationRules` (definition, [line 483](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L483))
 
 ```lean
 def applicableNormalizationRules (rs : LocalRuleSet) (fms : ForwardRuleMatches)
     (goal : MVarId) : BaseM (Array (IndexMatchResult NormRule))
 ```
 
-`Aesop.LocalRuleSet.applicableUnsafeRulesWith` (definition, [line 487](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L487))
+`Aesop.LocalRuleSet.applicableUnsafeRulesWith` (definition, [line 487](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L487))
 
 ```lean
 def applicableUnsafeRulesWith (rs : LocalRuleSet) (fms : ForwardRuleMatches)
@@ -307,14 +307,14 @@ def applicableUnsafeRulesWith (rs : LocalRuleSet) (fms : ForwardRuleMatches)
     BaseM (Array (IndexMatchResult UnsafeRule))
 ```
 
-`Aesop.LocalRuleSet.applicableUnsafeRules` (definition, [line 497](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L497))
+`Aesop.LocalRuleSet.applicableUnsafeRules` (definition, [line 497](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L497))
 
 ```lean
 def applicableUnsafeRules (rs : LocalRuleSet) (fms : ForwardRuleMatches)
     (goal : MVarId) : BaseM (Array (IndexMatchResult UnsafeRule))
 ```
 
-`Aesop.LocalRuleSet.applicableSafeRulesWith` (definition, [line 501](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L501))
+`Aesop.LocalRuleSet.applicableSafeRulesWith` (definition, [line 501](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L501))
 
 ```lean
 def applicableSafeRulesWith (rs : LocalRuleSet) (fms : ForwardRuleMatches)
@@ -322,14 +322,14 @@ def applicableSafeRulesWith (rs : LocalRuleSet) (fms : ForwardRuleMatches)
     BaseM (Array (IndexMatchResult SafeRule))
 ```
 
-`Aesop.LocalRuleSet.applicableSafeRules` (definition, [line 511](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L511))
+`Aesop.LocalRuleSet.applicableSafeRules` (definition, [line 511](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L511))
 
 ```lean
 def applicableSafeRules (rs : LocalRuleSet) (fms : ForwardRuleMatches)
     (goal : MVarId) : BaseM (Array (IndexMatchResult SafeRule))
 ```
 
-`Aesop.LocalRuleSet.applicableForwardRulesWith` (definition, [line 515](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L515))
+`Aesop.LocalRuleSet.applicableForwardRulesWith` (definition, [line 515](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L515))
 
 ```lean
 def applicableForwardRulesWith (rs : LocalRuleSet) (e : Expr)
@@ -337,46 +337,46 @@ def applicableForwardRulesWith (rs : LocalRuleSet) (e : Expr)
     MetaM (Array (ForwardRule × PremiseIndex))
 ```
 
-`Aesop.LocalRuleSet.applicableForwardRules` (definition, [line 530](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L530))
+`Aesop.LocalRuleSet.applicableForwardRules` (definition, [line 530](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L530))
 
 ```lean
 def applicableForwardRules (rs : LocalRuleSet) (e : Expr) :
     MetaM (Array (ForwardRule × PremiseIndex))
 ```
 
-`Aesop.LocalRuleSet.constForwardRuleMatches` (definition, [line 534](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L534))
+`Aesop.LocalRuleSet.constForwardRuleMatches` (definition, [line 534](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L534))
 
 ```lean
 def constForwardRuleMatches (rs : LocalRuleSet) : Array ForwardRuleMatch
 ```
 
-`Aesop.LocalRuleSet.forwardRulePatternSubstsInExpr` (definition, [line 544](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L544))
+`Aesop.LocalRuleSet.forwardRulePatternSubstsInExpr` (definition, [line 544](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L544))
 
 ```lean
 def forwardRulePatternSubstsInExpr (rs : LocalRuleSet) (e : Expr) :
     BaseM (Array (ForwardRule × Substitution))
 ```
 
-`Aesop.LocalRuleSet.forwardRulePatternSubstsInLocalDecl` (definition, [line 554](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L554))
+`Aesop.LocalRuleSet.forwardRulePatternSubstsInLocalDecl` (definition, [line 554](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L554))
 
 ```lean
 def forwardRulePatternSubstsInLocalDecl (rs : LocalRuleSet) (ldecl : LocalDecl) :
     BaseM (Array (ForwardRule × Substitution))
 ```
 
-`Aesop.LocalRuleSet.unindex` (definition, [line 567](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L567))
+`Aesop.LocalRuleSet.unindex` (definition, [line 567](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L567))
 
 ```lean
 def unindex (rs : LocalRuleSet) (p : RuleName → Bool) : LocalRuleSet
 ```
 
-`Aesop.unindexPredicate?` (definition, [line 578](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L578))
+`Aesop.unindexPredicate?` (definition, [line 578](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L578))
 
 ```lean
 def unindexPredicate? (options : Options') : Option (RuleName → Bool)
 ```
 
-`Aesop.mkLocalRuleSet` (definition, [line 584](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean#L584))
+`Aesop.mkLocalRuleSet` (definition, [line 584](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean#L584))
 
 ```lean
 def mkLocalRuleSet (rss : Array (GlobalRuleSet × Name × Name))
@@ -393,5 +393,5 @@ def mkLocalRuleSet (rss : Array (GlobalRuleSet × Name × Name))
 
 ## Sources
 
-- [Aesop/RuleSet.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet.lean)
+- [Aesop/RuleSet.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet.lean)
 - [Declaration ledger](../../../sources/aesop/Aesop.RuleSet.json)

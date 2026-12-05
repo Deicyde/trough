@@ -7,9 +7,9 @@ proof: formalized
 
 # Index/Forward
 
-`Aesop.Index.Forward`, in [Aesop/Index/Forward.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index/Forward.lean), by Xavier Généreux, Jannis Limperg.
+`Aesop.Index.Forward`, in [Aesop/Index/Forward.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index/Forward.lean), by Xavier Généreux, Jannis Limperg.
 
-`Aesop.ForwardIndex` (structure, [line 20](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index/Forward.lean#L20))
+`Aesop.ForwardIndex` (structure, [line 20](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index/Forward.lean#L20))
 
 > Index for forward rules.
 
@@ -27,7 +27,7 @@ structure ForwardIndex where
   deriving Inhabited
 ```
 
-`Aesop.ForwardIndex.trace` (definition, [line 38](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index/Forward.lean#L38))
+`Aesop.ForwardIndex.trace` (definition, [line 38](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index/Forward.lean#L38))
 
 > Trace the rules contained in `idx` if `traceOpt` is enabled.
 
@@ -35,7 +35,7 @@ structure ForwardIndex where
 protected def trace (traceOpt : TraceOption) (idx : ForwardIndex) : CoreM Unit
 ```
 
-`Aesop.ForwardIndex.merge` (definition, [line 48](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index/Forward.lean#L48))
+`Aesop.ForwardIndex.merge` (definition, [line 48](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index/Forward.lean#L48))
 
 > Merge two indices.
 
@@ -43,7 +43,7 @@ protected def trace (traceOpt : TraceOption) (idx : ForwardIndex) : CoreM Unit
 def merge (idx₁ idx₂ : ForwardIndex) : ForwardIndex
 ```
 
-`Aesop.ForwardIndex.insert` (definition, [line 54](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index/Forward.lean#L54))
+`Aesop.ForwardIndex.insert` (definition, [line 54](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index/Forward.lean#L54))
 
 > Insert a forward rule into the `ForwardIndex`.
 
@@ -51,7 +51,7 @@ def merge (idx₁ idx₂ : ForwardIndex) : ForwardIndex
 def insert (r : ForwardRule) (idx : ForwardIndex) : ForwardIndex
 ```
 
-`Aesop.ForwardIndex.get` (definition, [line 74](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index/Forward.lean#L74))
+`Aesop.ForwardIndex.get` (definition, [line 74](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index/Forward.lean#L74))
 
 > Get the forward rules whose maximal premises likely unify with `e`.
 > Each returned pair `(r, i)` contains a rule `r` and the index `i` of the premise
@@ -62,7 +62,7 @@ def get (idx : ForwardIndex) (e : Expr) :
     MetaM (Array (ForwardRule × PremiseIndex))
 ```
 
-`Aesop.ForwardIndex.getRuleWithName?` (definition, [line 79](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index/Forward.lean#L79))
+`Aesop.ForwardIndex.getRuleWithName?` (definition, [line 79](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index/Forward.lean#L79))
 
 > Get the forward rule with the given rule name.
 
@@ -70,7 +70,7 @@ def get (idx : ForwardIndex) (e : Expr) :
 def getRuleWithName? (n : RuleName) (idx : ForwardIndex) : Option ForwardRule
 ```
 
-`Aesop.ForwardIndex.getConstRuleMatches` (definition, [line 85](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index/Forward.lean#L85))
+`Aesop.ForwardIndex.getConstRuleMatches` (definition, [line 85](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index/Forward.lean#L85))
 
 > Get forward rule matches for the constant forward rules (i.e., those with no
 > premises and no rule pattern). Accordingly, the returned matches contain no
@@ -86,5 +86,5 @@ def getConstRuleMatches (idx : ForwardIndex) : Array ForwardRuleMatch
 
 ## Sources
 
-- [Aesop/Index/Forward.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index/Forward.lean)
+- [Aesop/Index/Forward.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index/Forward.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Index.Forward.json)

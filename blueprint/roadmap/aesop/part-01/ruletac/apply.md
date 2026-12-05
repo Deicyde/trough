@@ -7,9 +7,9 @@ proof: formalized
 
 # RuleTac/Apply
 
-`Aesop.RuleTac.Apply`, in [Aesop/RuleTac/Apply.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Apply.lean), by Jannis Limperg.
+`Aesop.RuleTac.Apply`, in [Aesop/RuleTac/Apply.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Apply.lean), by Jannis Limperg.
 
-`Aesop.RuleTac.applyExpr'` (definition, [line 21](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Apply.lean#L21))
+`Aesop.RuleTac.applyExpr'` (definition, [line 21](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Apply.lean#L21))
 
 ```lean
 def applyExpr' (goal : MVarId) (e : Expr) (eStx : Term)
@@ -17,7 +17,7 @@ def applyExpr' (goal : MVarId) (e : Expr) (eStx : Term)
     BaseM RuleApplication
 ```
 
-`Aesop.RuleTac.applyExpr` (definition, [line 47](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Apply.lean#L47))
+`Aesop.RuleTac.applyExpr` (definition, [line 47](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Apply.lean#L47))
 
 ```lean
 def applyExpr (goal : MVarId) (e : Expr) (eStx : Term)
@@ -25,26 +25,26 @@ def applyExpr (goal : MVarId) (e : Expr) (eStx : Term)
     BaseM RuleTacOutput
 ```
 
-`Aesop.RuleTac.applyConst` (definition, [line 68](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Apply.lean#L68))
+`Aesop.RuleTac.applyConst` (definition, [line 68](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Apply.lean#L68))
 
 ```lean
 def applyConst (decl : Name) (md : TransparencyMode) :
     RuleTac
 ```
 
-`Aesop.RuleTac.applyTerm` (definition, [line 73](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Apply.lean#L73))
+`Aesop.RuleTac.applyTerm` (definition, [line 73](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Apply.lean#L73))
 
 ```lean
 def applyTerm (stx : Term) (md : TransparencyMode) : RuleTac
 ```
 
-`Aesop.RuleTac.apply` (definition, [line 78](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Apply.lean#L78))
+`Aesop.RuleTac.apply` (definition, [line 78](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Apply.lean#L78))
 
 ```lean
 def apply (t : RuleTerm) (md : TransparencyMode) : RuleTac
 ```
 
-`Aesop.RuleTac.applyConsts` (definition, [line 85](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Apply.lean#L85))
+`Aesop.RuleTac.applyConsts` (definition, [line 85](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Apply.lean#L85))
 
 ```lean
 def applyConsts (decls : Array Name) (md : TransparencyMode) :
@@ -60,5 +60,5 @@ def applyConsts (decls : Array Name) (md : TransparencyMode) :
 
 ## Sources
 
-- [Aesop/RuleTac/Apply.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Apply.lean)
+- [Aesop/RuleTac/Apply.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Apply.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.RuleTac.Apply.json)

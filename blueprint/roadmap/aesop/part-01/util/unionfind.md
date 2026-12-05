@@ -7,9 +7,9 @@ proof: formalized
 
 # UnionFind
 
-`Aesop.Util.UnionFind`, in [Aesop/Util/UnionFind.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean), by Jannis Limperg.
+`Aesop.Util.UnionFind`, in [Aesop/Util/UnionFind.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean), by Jannis Limperg.
 
-`Aesop.UnionFind` (structure, [line 14](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean#L14))
+`Aesop.UnionFind` (structure, [line 14](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean#L14))
 
 ```lean
 structure UnionFind (α) [BEq α] [Hashable α] where
@@ -20,49 +20,49 @@ structure UnionFind (α) [BEq α] [Hashable α] where
   deriving Inhabited
 ```
 
-`Aesop.UnionFind.size` (definition, [line 28](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean#L28))
+`Aesop.UnionFind.size` (definition, [line 28](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean#L28))
 
 ```lean
 def size (u : UnionFind α) : Nat
 ```
 
-`Aesop.UnionFind.add` (definition, [line 31](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean#L31))
+`Aesop.UnionFind.add` (definition, [line 31](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean#L31))
 
 ```lean
 def add (x : α) (u : UnionFind α) : UnionFind α
 ```
 
-`Aesop.UnionFind.addArray` (definition, [line 39](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean#L39))
+`Aesop.UnionFind.addArray` (definition, [line 39](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean#L39))
 
 ```lean
 def addArray (xs : Array α) (u : UnionFind α) : UnionFind α
 ```
 
-`Aesop.UnionFind.ofArray` (definition, [line 42](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean#L42))
+`Aesop.UnionFind.ofArray` (definition, [line 42](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean#L42))
 
 ```lean
 def ofArray (xs : Array α) : UnionFind α
 ```
 
-`Aesop.UnionFind.find?` (definition, [line 57](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean#L57))
+`Aesop.UnionFind.find?` (definition, [line 57](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean#L57))
 
 ```lean
 partial def find? (x : α) (u : UnionFind α) : Option USize × UnionFind α
 ```
 
-`Aesop.UnionFind.merge` (opaque constant, [line 87](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean#L87))
+`Aesop.UnionFind.merge` (opaque constant, [line 87](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean#L87))
 
 ```lean
 opaque merge (x y : α) : UnionFind α → UnionFind α
 ```
 
-`Aesop.UnionFind.sets` (definition, [line 89](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean#L89))
+`Aesop.UnionFind.sets` (definition, [line 89](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean#L89))
 
 ```lean
 def sets {α : Type v} [BEq α] [Hashable α] (u : UnionFind α) : Array (Array α) × UnionFind α
 ```
 
-`Aesop.cluster` (definition, [line 105](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean#L105))
+`Aesop.cluster` (definition, [line 105](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean#L105))
 
 > Cluster the `as` according to which `bs` are associated to them by `f`. Two
 > members `a₁, a₂` of `as` are put in the same cluster iff `f a₁ ∩ f a₂ ≠ ∅`.
@@ -78,5 +78,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Util/UnionFind.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnionFind.lean)
+- [Aesop/Util/UnionFind.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnionFind.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Util.UnionFind.json)

@@ -7,39 +7,39 @@ proof: formalized
 
 # RuleSet/Name
 
-`Aesop.RuleSet.Name`, in [Aesop/RuleSet/Name.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Name.lean), by Jannis Limperg.
+`Aesop.RuleSet.Name`, in [Aesop/RuleSet/Name.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Name.lean), by Jannis Limperg.
 
-`Aesop.RuleSetName` (abbreviation, [line 15](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Name.lean#L15))
+`Aesop.RuleSetName` (abbreviation, [line 15](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Name.lean#L15))
 
 ```lean
 abbrev RuleSetName
 ```
 
-`Aesop.defaultRuleSetName` (definition, [line 17](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Name.lean#L17))
+`Aesop.defaultRuleSetName` (definition, [line 17](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Name.lean#L17))
 
 ```lean
 def defaultRuleSetName : RuleSetName
 ```
 
-`Aesop.builtinRuleSetName` (definition, [line 19](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Name.lean#L19))
+`Aesop.builtinRuleSetName` (definition, [line 19](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Name.lean#L19))
 
 ```lean
 def builtinRuleSetName : RuleSetName
 ```
 
-`Aesop.localRuleSetName` (definition, [line 21](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Name.lean#L21))
+`Aesop.localRuleSetName` (definition, [line 21](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Name.lean#L21))
 
 ```lean
 def localRuleSetName : RuleSetName
 ```
 
-`Aesop.builtinRuleSetNames` (definition, [line 23](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Name.lean#L23))
+`Aesop.builtinRuleSetNames` (definition, [line 23](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Name.lean#L23))
 
 ```lean
 def builtinRuleSetNames : Array RuleSetName
 ```
 
-`Aesop.RuleSetName.isReserved` (definition, [line 26](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Name.lean#L26))
+`Aesop.RuleSetName.isReserved` (definition, [line 26](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Name.lean#L26))
 
 ```lean
 def RuleSetName.isReserved (n : RuleSetName) : Bool
@@ -51,5 +51,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/RuleSet/Name.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleSet/Name.lean)
+- [Aesop/RuleSet/Name.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleSet/Name.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.RuleSet.Name.json)

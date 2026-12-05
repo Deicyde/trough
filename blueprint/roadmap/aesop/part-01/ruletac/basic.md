@@ -7,9 +7,9 @@ proof: formalized
 
 # Rule Tactic Types
 
-`Aesop.RuleTac.Basic`, in [Aesop/RuleTac/Basic.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean), by Jannis Limperg.
+`Aesop.RuleTac.Basic`, in [Aesop/RuleTac/Basic.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean), by Jannis Limperg.
 
-`Aesop.RuleTacInput` (structure, [line 25](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L25))
+`Aesop.RuleTacInput` (structure, [line 25](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L25))
 
 > Input for a rule tactic.
 
@@ -37,7 +37,7 @@ structure RuleTacInput where
   deriving Inhabited
 ```
 
-`Aesop.Subgoal` (structure, [line 48](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L48))
+`Aesop.Subgoal` (structure, [line 48](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L48))
 
 > A subgoal produced by a rule.
 
@@ -53,19 +53,19 @@ structure Subgoal where
   deriving Inhabited
 ```
 
-`Aesop.Subgoal.mvarId` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L60))
+`Aesop.Subgoal.mvarId` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L60))
 
 ```lean
 def mvarId (g : Subgoal) : MVarId
 ```
 
-`Aesop.mvarIdToSubgoal` (definition, [line 65](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L65))
+`Aesop.mvarIdToSubgoal` (definition, [line 65](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L65))
 
 ```lean
 def mvarIdToSubgoal (parentMVarId mvarId : MVarId) : BaseM Subgoal
 ```
 
-`Aesop.RuleApplication` (structure, [line 81](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L81))
+`Aesop.RuleApplication` (structure, [line 81](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L81))
 
 > A single rule application, representing the application of a tactic to the input
 > goal. Must accurately report the following information:
@@ -87,14 +87,14 @@ structure RuleApplication where
   successProbability? : Option Percent
 ```
 
-`Aesop.RuleApplication.check` (definition, [line 89](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L89))
+`Aesop.RuleApplication.check` (definition, [line 89](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L89))
 
 ```lean
 def check (r : RuleApplication) (input : RuleTacInput) :
     BaseM (Option MessageData)
 ```
 
-`Aesop.RuleTacOutput` (structure, [line 104](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L104))
+`Aesop.RuleTacOutput` (structure, [line 104](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L104))
 
 > The result of a rule tactic is a list of rule applications.
 
@@ -104,7 +104,7 @@ structure RuleTacOutput where
   deriving Inhabited
 ```
 
-`Aesop.RuleTac` (definition, [line 111](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L111))
+`Aesop.RuleTac` (definition, [line 111](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L111))
 
 > A `RuleTac` is the tactic that is run when a rule is applied to a goal.
 
@@ -112,7 +112,7 @@ structure RuleTacOutput where
 def RuleTac
 ```
 
-`Aesop.SingleRuleTac` (definition, [line 119](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L119))
+`Aesop.SingleRuleTac` (definition, [line 119](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L119))
 
 > A `RuleTac` which generates only a single `RuleApplication`.
 
@@ -120,25 +120,25 @@ def RuleTac
 def SingleRuleTac
 ```
 
-`Aesop.SingleRuleTac.toRuleTac` (definition, [line 124](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L124))
+`Aesop.SingleRuleTac.toRuleTac` (definition, [line 124](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L124))
 
 ```lean
 def SingleRuleTac.toRuleTac (t : SingleRuleTac) : RuleTac
 ```
 
-`Aesop.RuleTac.ofSingleRuleTac` (definition, [line 130](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L130))
+`Aesop.RuleTac.ofSingleRuleTac` (definition, [line 130](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L130))
 
 ```lean
 def RuleTac.ofSingleRuleTac
 ```
 
-`Aesop.RuleTac.ofTacticSyntax` (definition, [line 132](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L132))
+`Aesop.RuleTac.ofTacticSyntax` (definition, [line 132](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L132))
 
 ```lean
 def RuleTac.ofTacticSyntax (t : RuleTacInput → MetaM Syntax.Tactic) : RuleTac
 ```
 
-`Aesop.TacGen` (abbreviation, [line 157](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L157))
+`Aesop.TacGen` (abbreviation, [line 157](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L157))
 
 > A tactic generator is a special sort of rule tactic, intended for use with
 > generative machine learning methods. It generates zero or more tactics
@@ -155,13 +155,13 @@ abbrev TacGen
 
 > # Rule Tactic Descriptions
 
-`Aesop.CasesPattern` (definition, [line 161](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L161))
+`Aesop.CasesPattern` (definition, [line 161](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L161))
 
 ```lean
 def CasesPattern
 ```
 
-`Aesop.CasesTarget` (inductive type, [line 164](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean#L164))
+`Aesop.CasesTarget` (inductive type, [line 164](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean#L164))
 
 ```lean
 inductive CasesTarget
@@ -180,5 +180,5 @@ inductive CasesTarget
 
 ## Sources
 
-- [Aesop/RuleTac/Basic.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Basic.lean)
+- [Aesop/RuleTac/Basic.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Basic.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.RuleTac.Basic.json)

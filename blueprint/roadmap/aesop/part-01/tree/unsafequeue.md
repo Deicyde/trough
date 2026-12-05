@@ -7,9 +7,9 @@ proof: formalized
 
 # UnsafeQueue
 
-`Aesop.Tree.UnsafeQueue`, in [Aesop/Tree/UnsafeQueue.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean), by Jannis Limperg.
+`Aesop.Tree.UnsafeQueue`, in [Aesop/Tree/UnsafeQueue.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean), by Jannis Limperg.
 
-`Aesop.PostponedSafeRule` (structure, [line 17](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean#L17))
+`Aesop.PostponedSafeRule` (structure, [line 17](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean#L17))
 
 ```lean
 structure PostponedSafeRule where
@@ -18,13 +18,13 @@ structure PostponedSafeRule where
   deriving Inhabited
 ```
 
-`Aesop.PostponedSafeRule.toUnsafeRule` (definition, [line 24](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean#L24))
+`Aesop.PostponedSafeRule.toUnsafeRule` (definition, [line 24](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean#L24))
 
 ```lean
 def toUnsafeRule (r : PostponedSafeRule) : UnsafeRule
 ```
 
-`Aesop.UnsafeQueueEntry` (inductive type, [line 30](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean#L30))
+`Aesop.UnsafeQueueEntry` (inductive type, [line 30](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean#L30))
 
 ```lean
 inductive UnsafeQueueEntry
@@ -33,32 +33,32 @@ inductive UnsafeQueueEntry
   deriving Inhabited
 ```
 
-`Aesop.UnsafeQueueEntry.successProbability` (definition, [line 42](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean#L42))
+`Aesop.UnsafeQueueEntry.successProbability` (definition, [line 42](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean#L42))
 
 ```lean
 def successProbability : UnsafeQueueEntry → Percent
 ```
 
-`Aesop.UnsafeQueueEntry.name` (definition, [line 46](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean#L46))
+`Aesop.UnsafeQueueEntry.name` (definition, [line 46](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean#L46))
 
 ```lean
 def name : UnsafeQueueEntry → RuleName
 ```
 
-`Aesop.UnsafeQueue` (definition, [line 58](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean#L58))
+`Aesop.UnsafeQueue` (definition, [line 58](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean#L58))
 
 ```lean
 def UnsafeQueue
 ```
 
-`Aesop.UnsafeQueue.initial` (definition, [line 70](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean#L70))
+`Aesop.UnsafeQueue.initial` (definition, [line 70](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean#L70))
 
 ```lean
 def initial (postponedSafeRules : Array PostponedSafeRule)
     (unsafeRules : Array (IndexMatchResult UnsafeRule)) : UnsafeQueue
 ```
 
-`Aesop.UnsafeQueue.entriesToMessageData` (definition, [line 78](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean#L78))
+`Aesop.UnsafeQueue.entriesToMessageData` (definition, [line 78](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean#L78))
 
 ```lean
 def entriesToMessageData (q : UnsafeQueue) : Array MessageData
@@ -71,5 +71,5 @@ def entriesToMessageData (q : UnsafeQueue) : Array MessageData
 
 ## Sources
 
-- [Aesop/Tree/UnsafeQueue.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/UnsafeQueue.lean)
+- [Aesop/Tree/UnsafeQueue.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/UnsafeQueue.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Tree.UnsafeQueue.json)

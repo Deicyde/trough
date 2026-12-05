@@ -7,9 +7,9 @@ proof: formalized
 
 # Types
 
-`Aesop.Forward.Match.Types`, in [Aesop/Forward/Match/Types.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match/Types.lean).
+`Aesop.Forward.Match.Types`, in [Aesop/Forward/Match/Types.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match/Types.lean).
 
-`Aesop.Match` (structure, [line 15](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match/Types.lean#L15))
+`Aesop.Match` (structure, [line 15](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match/Types.lean#L15))
 
 > A match associates hypotheses to (a prefix of) the slots of a slot
 > cluster.
@@ -36,7 +36,7 @@ structure Match where
   deriving Inhabited
 ```
 
-`Aesop.Match.equiv` (definition, [line 52](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match/Types.lean#L52))
+`Aesop.Match.equiv` (definition, [line 52](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match/Types.lean#L52))
 
 > Two matches are equivalent if (a) they have the same level; (b) for each
 > premise that appears in a slot greater than the matches' level, their
@@ -55,7 +55,7 @@ structure Match where
 protected def equiv (m₁ m₂ : Match) : Bool
 ```
 
-`Aesop.CompleteMatch` (structure, [line 82](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match/Types.lean#L82))
+`Aesop.CompleteMatch` (structure, [line 82](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match/Types.lean#L82))
 
 > A complete match contains complete matches for each slot cluster. This means
 > there is one match for each slot cluster and each such match contains a
@@ -67,7 +67,7 @@ structure CompleteMatch where
   deriving Inhabited, BEq, Hashable
 ```
 
-`Aesop.ForwardRuleMatch` (structure, [line 96](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match/Types.lean#L96))
+`Aesop.ForwardRuleMatch` (structure, [line 96](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match/Types.lean#L96))
 
 > An entry in the forward state queues. Represents a complete match.
 
@@ -80,7 +80,7 @@ structure ForwardRuleMatch where
   deriving Inhabited, BEq, Hashable
 ```
 
-`Aesop.ForwardRuleMatch.ord` (instance, [line 108](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match/Types.lean#L108))
+`Aesop.ForwardRuleMatch.ord` (instance, [line 108](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match/Types.lean#L108))
 
 > Compare two queue entries by rule priority, rule name and the expressions
 > contained in the match. Higher-priority rules are considered less (since the
@@ -90,7 +90,7 @@ structure ForwardRuleMatch where
 protected instance ord : Ord ForwardRuleMatch
 ```
 
-`Aesop.ForwardRuleMatch.le` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match/Types.lean#L114))
+`Aesop.ForwardRuleMatch.le` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match/Types.lean#L114))
 
 ```lean
 protected def le (m₁ m₂ : ForwardRuleMatch) : Bool
@@ -102,5 +102,5 @@ protected def le (m₁ m₂ : ForwardRuleMatch) : Bool
 
 ## Sources
 
-- [Aesop/Forward/Match/Types.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match/Types.lean)
+- [Aesop/Forward/Match/Types.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match/Types.lean)
 - [Declaration ledger](../../../../../sources/aesop/Aesop.Forward.Match.Types.json)

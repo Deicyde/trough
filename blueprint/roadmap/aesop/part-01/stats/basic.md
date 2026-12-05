@@ -7,9 +7,9 @@ proof: formalized
 
 # Stats/Basic
 
-`Aesop.Stats.Basic`, in [Aesop/Stats/Basic.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean), by Jannis Limperg.
+`Aesop.Stats.Basic`, in [Aesop/Stats/Basic.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean), by Jannis Limperg.
 
-`Aesop.ForwardInstantiationStats` (structure, [line 18](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L18))
+`Aesop.ForwardInstantiationStats` (structure, [line 18](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L18))
 
 ```lean
 structure ForwardInstantiationStats where
@@ -18,7 +18,7 @@ structure ForwardInstantiationStats where
   deriving Inhabited, ToJson
 ```
 
-`Aesop.ForwardClusterStateStats` (structure, [line 23](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L23))
+`Aesop.ForwardClusterStateStats` (structure, [line 23](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L23))
 
 ```lean
 structure ForwardClusterStateStats where
@@ -27,7 +27,7 @@ structure ForwardClusterStateStats where
   deriving Inhabited, ToJson
 ```
 
-`Aesop.ForwardRuleStateStats` (structure, [line 28](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L28))
+`Aesop.ForwardRuleStateStats` (structure, [line 28](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L28))
 
 ```lean
 structure ForwardRuleStateStats where
@@ -36,7 +36,7 @@ structure ForwardRuleStateStats where
   deriving Inhabited, ToJson
 ```
 
-`Aesop.ForwardStateStats` (structure, [line 33](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L33))
+`Aesop.ForwardStateStats` (structure, [line 33](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L33))
 
 ```lean
 structure ForwardStateStats where
@@ -44,7 +44,7 @@ structure ForwardStateStats where
   deriving Inhabited, ToJson
 ```
 
-`Aesop.GoalKind` (inductive type, [line 37](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L37))
+`Aesop.GoalKind` (inductive type, [line 37](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L37))
 
 ```lean
 inductive GoalKind
@@ -53,7 +53,7 @@ inductive GoalKind
   deriving Inhabited, ToJson
 ```
 
-`Aesop.GoalStats` (structure, [line 42](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L42))
+`Aesop.GoalStats` (structure, [line 42](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L42))
 
 ```lean
 structure GoalStats where
@@ -68,7 +68,7 @@ structure GoalStats where
   deriving Inhabited, ToJson
 ```
 
-`Aesop.RuleStats` (structure, [line 53](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L53))
+`Aesop.RuleStats` (structure, [line 53](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L53))
 
 ```lean
 structure RuleStats where
@@ -78,7 +78,7 @@ structure RuleStats where
   deriving Inhabited, ToJson
 ```
 
-`Aesop.ScriptGenerated.Method` (inductive type, [line 68](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L68))
+`Aesop.ScriptGenerated.Method` (inductive type, [line 68](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L68))
 
 ```lean
 inductive ScriptGenerated.Method where
@@ -87,7 +87,7 @@ inductive ScriptGenerated.Method where
   deriving Inhabited, ToJson
 ```
 
-`Aesop.ScriptGenerated` (structure, [line 78](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L78))
+`Aesop.ScriptGenerated` (structure, [line 78](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L78))
 
 ```lean
 structure ScriptGenerated where
@@ -97,13 +97,13 @@ structure ScriptGenerated where
   deriving Inhabited, ToJson
 ```
 
-`Aesop.ScriptGenerated.toString` (definition, [line 86](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L86))
+`Aesop.ScriptGenerated.toString` (definition, [line 86](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L86))
 
 ```lean
 protected def toString (g : ScriptGenerated) : String
 ```
 
-`Aesop.Stats` (structure, [line 91](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L91))
+`Aesop.Stats` (structure, [line 91](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L91))
 
 ```lean
 structure Stats where
@@ -120,13 +120,13 @@ structure Stats where
   deriving Inhabited
 ```
 
-`Aesop.Stats.empty` (definition, [line 106](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L106))
+`Aesop.Stats.empty` (definition, [line 106](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L106))
 
 ```lean
 protected def empty : Stats
 ```
 
-`Aesop.RuleStatsTotals` (structure, [line 115](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L115))
+`Aesop.RuleStatsTotals` (structure, [line 115](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L115))
 
 ```lean
 structure RuleStatsTotals where
@@ -148,19 +148,19 @@ structure RuleStatsTotals where
   elapsedFailed : Nanos
 ```
 
-`Aesop.RuleStatsTotals.empty` (definition, [line 135](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L135))
+`Aesop.RuleStatsTotals.empty` (definition, [line 135](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L135))
 
 ```lean
 protected def empty : RuleStatsTotals
 ```
 
-`Aesop.RuleStatsTotals.compareByTotalElapsed` (definition, [line 144](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L144))
+`Aesop.RuleStatsTotals.compareByTotalElapsed` (definition, [line 144](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L144))
 
 ```lean
 def compareByTotalElapsed : (x y : RuleStatsTotals) → Ordering
 ```
 
-`Aesop.Stats.ruleStatsTotals` (definition, [line 152](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L152))
+`Aesop.Stats.ruleStatsTotals` (definition, [line 152](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L152))
 
 ```lean
 def ruleStatsTotals (p : Stats)
@@ -168,7 +168,7 @@ def ruleStatsTotals (p : Stats)
     Std.HashMap DisplayRuleName RuleStatsTotals
 ```
 
-`Aesop.sortRuleStatsTotals` (definition, [line 169](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L169))
+`Aesop.sortRuleStatsTotals` (definition, [line 169](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L169))
 
 ```lean
 def _root_.Aesop.sortRuleStatsTotals
@@ -176,19 +176,19 @@ def _root_.Aesop.sortRuleStatsTotals
     Array (DisplayRuleName × RuleStatsTotals)
 ```
 
-`Aesop.Stats.trace` (definition, [line 178](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L178))
+`Aesop.Stats.trace` (definition, [line 178](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L178))
 
 ```lean
 def trace (p : Stats) (opt : TraceOption) : CoreM Unit
 ```
 
-`Aesop.StatsRef` (abbreviation, [line 202](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L202))
+`Aesop.StatsRef` (abbreviation, [line 202](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L202))
 
 ```lean
 abbrev StatsRef
 ```
 
-`Aesop.MonadStats` (class, [line 204](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L204))
+`Aesop.MonadStats` (class, [line 204](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L204))
 
 ```lean
 class MonadStats (m) extends MonadOptions m where
@@ -199,62 +199,62 @@ class MonadStats (m) extends MonadOptions m where
     λ f => modifyGetStats λ s => ((), f s)
 ```
 
-`Aesop.enableStatsCollection` (definition, [line 231](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L231))
+`Aesop.enableStatsCollection` (definition, [line 231](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L231))
 
 ```lean
 def enableStatsCollection [MonadOptions m] : m Bool
 ```
 
-`Aesop.enableStatsTracing` (definition, [line 235](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L235))
+`Aesop.enableStatsTracing` (definition, [line 235](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L235))
 
 ```lean
 def enableStatsTracing [MonadOptions m] : m Bool
 ```
 
-`Aesop.enableStatsFile` (definition, [line 239](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L239))
+`Aesop.enableStatsFile` (definition, [line 239](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L239))
 
 ```lean
 def enableStatsFile [MonadOptions m] : m Bool
 ```
 
-`Aesop.enableStats` (definition, [line 243](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L243))
+`Aesop.enableStats` (definition, [line 243](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L243))
 
 ```lean
 def enableStats [MonadOptions m] : m Bool
 ```
 
-`Aesop.profiling` (definition, [line 249](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L249))
+`Aesop.profiling` (definition, [line 249](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L249))
 
 ```lean
 def profiling (recordStats : Stats → α → Nanos → Stats) (x : m α) : m α
 ```
 
-`Aesop.profilingRuleSelection` (definition, [line 258](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L258))
+`Aesop.profilingRuleSelection` (definition, [line 258](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L258))
 
 ```lean
 def profilingRuleSelection : m α → m α
 ```
 
-`Aesop.profilingRule` (definition, [line 263](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L263))
+`Aesop.profilingRule` (definition, [line 263](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L263))
 
 ```lean
 def profilingRule (rule : DisplayRuleName) (wasSuccessful : α → Bool) :
     m α → m α
 ```
 
-`Aesop.profilingForwardState` (definition, [line 270](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L270))
+`Aesop.profilingForwardState` (definition, [line 270](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L270))
 
 ```lean
 def profilingForwardState : m α → m α
 ```
 
-`Aesop.modifyStatsIfEnabled` (definition, [line 274](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L274))
+`Aesop.modifyStatsIfEnabled` (definition, [line 274](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L274))
 
 ```lean
 def modifyStatsIfEnabled (f : Stats → Stats) : m Unit
 ```
 
-`Aesop.recordScriptGenerated` (definition, [line 278](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean#L278))
+`Aesop.recordScriptGenerated` (definition, [line 278](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean#L278))
 
 ```lean
 def recordScriptGenerated (x : ScriptGenerated) : m Unit
@@ -268,5 +268,5 @@ def recordScriptGenerated (x : ScriptGenerated) : m Unit
 
 ## Sources
 
-- [Aesop/Stats/Basic.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Stats/Basic.lean)
+- [Aesop/Stats/Basic.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Stats/Basic.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Stats.Basic.json)

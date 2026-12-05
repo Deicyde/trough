@@ -7,28 +7,28 @@ proof: formalized
 
 # Builder/Forward
 
-`Aesop.Builder.Forward`, in [Aesop/Builder/Forward.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Forward.lean), by Jannis Limperg.
+`Aesop.Builder.Forward`, in [Aesop/Builder/Forward.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Forward.lean), by Jannis Limperg.
 
-`Aesop.RuleBuilderOptions.forwardTransparency` (definition, [line 19](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Forward.lean#L19))
+`Aesop.RuleBuilderOptions.forwardTransparency` (definition, [line 19](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Forward.lean#L19))
 
 ```lean
 def forwardTransparency (opts : RuleBuilderOptions) : TransparencyMode
 ```
 
-`Aesop.RuleBuilderOptions.forwardIndexTransparency` (definition, [line 22](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Forward.lean#L22))
+`Aesop.RuleBuilderOptions.forwardIndexTransparency` (definition, [line 22](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Forward.lean#L22))
 
 ```lean
 def forwardIndexTransparency (opts : RuleBuilderOptions) : TransparencyMode
 ```
 
-`Aesop.RuleBuilder.getForwardIndexingMode` (definition, [line 29](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Forward.lean#L29))
+`Aesop.RuleBuilder.getForwardIndexingMode` (definition, [line 29](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Forward.lean#L29))
 
 ```lean
 def getForwardIndexingMode (type : Expr)
     (immediate : UnorderedArraySet PremiseIndex) : MetaM IndexingMode
 ```
 
-`Aesop.RuleBuilder.getImmediatePremises` (definition, [line 45](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Forward.lean#L45))
+`Aesop.RuleBuilder.getImmediatePremises` (definition, [line 45](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Forward.lean#L45))
 
 ```lean
 def getImmediatePremises  (type : Expr) (pat? : Option RulePattern) :
@@ -72,7 +72,7 @@ def getImmediatePremises  (type : Expr) (pat? : Option RulePattern) :
             unseen
 ```
 
-`Aesop.RuleBuilder.forwardCore₂` (definition, [line 95](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Forward.lean#L95))
+`Aesop.RuleBuilder.forwardCore₂` (definition, [line 95](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Forward.lean#L95))
 
 ```lean
 def forwardCore₂ (t : ElabRuleTerm) (immediate? : Option (Array Name))
@@ -80,7 +80,7 @@ def forwardCore₂ (t : ElabRuleTerm) (immediate? : Option (Array Name))
     MetaM ForwardRule
 ```
 
-`Aesop.RuleBuilder.forwardCore` (definition, [line 124](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Forward.lean#L124))
+`Aesop.RuleBuilder.forwardCore` (definition, [line 124](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Forward.lean#L124))
 
 ```lean
 def forwardCore (t : ElabRuleTerm) (immediate? : Option (Array Name))
@@ -88,7 +88,7 @@ def forwardCore (t : ElabRuleTerm) (immediate? : Option (Array Name))
     MetaM LocalRuleSetMember
 ```
 
-`Aesop.RuleBuilder.forward` (definition, [line 148](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Forward.lean#L148))
+`Aesop.RuleBuilder.forward` (definition, [line 148](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Forward.lean#L148))
 
 ```lean
 def forward (isDestruct : Bool) : RuleBuilder
@@ -100,5 +100,5 @@ def forward (isDestruct : Bool) : RuleBuilder
 
 ## Sources
 
-- [Aesop/Builder/Forward.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Builder/Forward.lean)
+- [Aesop/Builder/Forward.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder/Forward.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Builder.Forward.json)

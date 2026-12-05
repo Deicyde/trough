@@ -7,9 +7,9 @@ proof: formalized
 
 # Rule/Forward
 
-`Aesop.Rule.Forward`, in [Aesop/Rule/Forward.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Forward.lean), by Xavier Généreux, Jannis Limperg.
+`Aesop.Rule.Forward`, in [Aesop/Rule/Forward.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Forward.lean), by Xavier Généreux, Jannis Limperg.
 
-`Aesop.ForwardRulePriority` (inductive type, [line 21](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Forward.lean#L21))
+`Aesop.ForwardRulePriority` (inductive type, [line 21](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Forward.lean#L21))
 
 > The priority of a forward rule.
 
@@ -23,7 +23,7 @@ inductive ForwardRulePriority : Type where
   deriving Inhabited, BEq
 ```
 
-`Aesop.ForwardRulePriority.penalty?` (definition, [line 32](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Forward.lean#L32))
+`Aesop.ForwardRulePriority.penalty?` (definition, [line 32](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Forward.lean#L32))
 
 > If a `ForwardRulePriority` contains a penalty, extract it.
 
@@ -31,7 +31,7 @@ inductive ForwardRulePriority : Type where
 def penalty? : ForwardRulePriority → Option Int
 ```
 
-`Aesop.ForwardRulePriority.successProbability?` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Forward.lean#L37))
+`Aesop.ForwardRulePriority.successProbability?` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Forward.lean#L37))
 
 > If a `ForwardRulePriority` contains a success probability, extract it.
 
@@ -39,7 +39,7 @@ def penalty? : ForwardRulePriority → Option Int
 def successProbability? : ForwardRulePriority → Option Percent
 ```
 
-`Aesop.ForwardRulePriority.compare` (definition, [line 44](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Forward.lean#L44))
+`Aesop.ForwardRulePriority.compare` (definition, [line 44](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Forward.lean#L44))
 
 > Compare two rule priorities. Less means higher priority ('better').
 > Norm/safe rules have higher priority than unsafe rules. Among norm/safe rules,
@@ -49,7 +49,7 @@ def successProbability? : ForwardRulePriority → Option Percent
 protected def compare : (p₁ p₂ : ForwardRulePriority) → Ordering
 ```
 
-`Aesop.ForwardRule` (structure, [line 61](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Forward.lean#L61))
+`Aesop.ForwardRule` (structure, [line 61](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Forward.lean#L61))
 
 > A forward rule.
 
@@ -64,7 +64,7 @@ structure ForwardRule extends ForwardRuleInfo where
   deriving Inhabited
 ```
 
-`Aesop.ForwardRule.destruct` (definition, [line 85](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Forward.lean#L85))
+`Aesop.ForwardRule.destruct` (definition, [line 85](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Forward.lean#L85))
 
 > Is this rule a `destruct` rule (i.e., should we clear matched hyps)?
 
@@ -80,5 +80,5 @@ def destruct (r : ForwardRule) : Bool
 
 ## Sources
 
-- [Aesop/Rule/Forward.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Forward.lean)
+- [Aesop/Rule/Forward.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Forward.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Rule.Forward.json)

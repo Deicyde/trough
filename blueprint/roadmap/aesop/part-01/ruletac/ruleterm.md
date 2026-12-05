@@ -7,9 +7,9 @@ proof: formalized
 
 # RuleTerm
 
-`Aesop.RuleTac.RuleTerm`, in [Aesop/RuleTac/RuleTerm.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/RuleTerm.lean).
+`Aesop.RuleTac.RuleTerm`, in [Aesop/RuleTac/RuleTerm.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/RuleTerm.lean).
 
-`Aesop.RuleTerm` (inductive type, [line 11](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/RuleTerm.lean#L11))
+`Aesop.RuleTerm` (inductive type, [line 11](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/RuleTerm.lean#L11))
 
 ```lean
 inductive RuleTerm
@@ -18,7 +18,7 @@ inductive RuleTerm
   deriving Inhabited
 ```
 
-`Aesop.ElabRuleTerm` (inductive type, [line 21](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/RuleTerm.lean#L21))
+`Aesop.ElabRuleTerm` (inductive type, [line 21](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/RuleTerm.lean#L21))
 
 ```lean
 inductive ElabRuleTerm
@@ -27,31 +27,31 @@ inductive ElabRuleTerm
   deriving Inhabited
 ```
 
-`Aesop.ElabRuleTerm.expr` (definition, [line 33](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/RuleTerm.lean#L33))
+`Aesop.ElabRuleTerm.expr` (definition, [line 33](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/RuleTerm.lean#L33))
 
 ```lean
 def expr : ElabRuleTerm → MetaM Expr
 ```
 
-`Aesop.ElabRuleTerm.scope` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/RuleTerm.lean#L37))
+`Aesop.ElabRuleTerm.scope` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/RuleTerm.lean#L37))
 
 ```lean
 def scope : ElabRuleTerm → ScopeName
 ```
 
-`Aesop.ElabRuleTerm.name` (definition, [line 41](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/RuleTerm.lean#L41))
+`Aesop.ElabRuleTerm.name` (definition, [line 41](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/RuleTerm.lean#L41))
 
 ```lean
 def name : ElabRuleTerm → MetaM Name
 ```
 
-`Aesop.ElabRuleTerm.toRuleTerm` (definition, [line 45](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/RuleTerm.lean#L45))
+`Aesop.ElabRuleTerm.toRuleTerm` (definition, [line 45](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/RuleTerm.lean#L45))
 
 ```lean
 def toRuleTerm : ElabRuleTerm → RuleTerm
 ```
 
-`Aesop.ElabRuleTerm.ofElaboratedTerm` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/RuleTerm.lean#L49))
+`Aesop.ElabRuleTerm.ofElaboratedTerm` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/RuleTerm.lean#L49))
 
 ```lean
 def ofElaboratedTerm (tm : Term) (expr : Expr) : ElabRuleTerm
@@ -63,5 +63,5 @@ def ofElaboratedTerm (tm : Term) (expr : Expr) : ElabRuleTerm
 
 ## Sources
 
-- [Aesop/RuleTac/RuleTerm.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/RuleTerm.lean)
+- [Aesop/RuleTac/RuleTerm.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/RuleTerm.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.RuleTac.RuleTerm.json)

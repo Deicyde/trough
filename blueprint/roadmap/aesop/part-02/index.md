@@ -7,9 +7,9 @@ proof: formalized
 
 # Index
 
-`Aesop.Index`, in [Aesop/Index.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean), by Jannis Limperg.
+`Aesop.Index`, in [Aesop/Index.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean), by Jannis Limperg.
 
-`Aesop.Index` (structure, [line 23](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean#L23))
+`Aesop.Index` (structure, [line 23](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean#L23))
 
 ```lean
 structure Index (α : Type) where
@@ -19,45 +19,45 @@ structure Index (α : Type) where
   deriving Inhabited
 ```
 
-`Aesop.Index.trace` (definition, [line 33](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean#L33))
+`Aesop.Index.trace` (definition, [line 33](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean#L33))
 
 ```lean
 def trace [ToString (Rule α)] (ri : Index α) (traceOpt : TraceOption) :
     CoreM Unit
 ```
 
-`Aesop.Index.merge` (definition, [line 54](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean#L54))
+`Aesop.Index.merge` (definition, [line 54](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean#L54))
 
 ```lean
 def merge (ri₁ ri₂ : Index α) : Index α
 ```
 
-`Aesop.Index.add` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean#L60))
+`Aesop.Index.add` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean#L60))
 
 ```lean
 partial def add (r : Rule α) (imode : IndexingMode) (ri : Index α) :
     Index α
 ```
 
-`Aesop.Index.unindex` (definition, [line 73](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean#L73))
+`Aesop.Index.unindex` (definition, [line 73](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean#L73))
 
 ```lean
 def unindex (ri : Index α) (p : Rule α → Bool) : Index α
 ```
 
-`Aesop.Index.foldM` (definition, [line 84](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean#L84))
+`Aesop.Index.foldM` (definition, [line 84](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean#L84))
 
 ```lean
 def foldM [Monad m] (ri : Index α) (f : σ → Rule α → m σ) (init : σ) : m σ
 ```
 
-`Aesop.Index.fold` (definition, [line 93](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean#L93))
+`Aesop.Index.fold` (definition, [line 93](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean#L93))
 
 ```lean
 def fold (ri : Index α) (f : σ → Rule α → σ) (init : σ) : σ
 ```
 
-`Aesop.Index.applicableRules` (definition, [line 138](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean#L138))
+`Aesop.Index.applicableRules` (definition, [line 138](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean#L138))
 
 ```lean
 def applicableRules (ri : Index α) (goal : MVarId)
@@ -74,5 +74,5 @@ def applicableRules (ri : Index α) (goal : MVarId)
 
 ## Sources
 
-- [Aesop/Index.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Index.lean)
+- [Aesop/Index.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Index.lean)
 - [Declaration ledger](../../../sources/aesop/Aesop.Index.json)

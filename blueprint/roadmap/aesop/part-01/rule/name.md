@@ -7,9 +7,9 @@ proof: formalized
 
 # Rule/Name
 
-`Aesop.Rule.Name`, in [Aesop/Rule/Name.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean), by Jannis Limperg.
+`Aesop.Rule.Name`, in [Aesop/Rule/Name.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean), by Jannis Limperg.
 
-`Aesop.PhaseName` (inductive type, [line 17](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean#L17))
+`Aesop.PhaseName` (inductive type, [line 17](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean#L17))
 
 ```lean
 inductive PhaseName
@@ -19,7 +19,7 @@ inductive PhaseName
   deriving Inhabited, BEq, Hashable, ToJson
 ```
 
-`Aesop.ScopeName` (inductive type, [line 39](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean#L39))
+`Aesop.ScopeName` (inductive type, [line 39](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean#L39))
 
 ```lean
 inductive ScopeName
@@ -28,7 +28,7 @@ inductive ScopeName
   deriving Inhabited, BEq, Hashable, ToJson
 ```
 
-`Aesop.BuilderName` (inductive type, [line 59](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean#L59))
+`Aesop.BuilderName` (inductive type, [line 59](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean#L59))
 
 ```lean
 inductive BuilderName
@@ -43,7 +43,7 @@ inductive BuilderName
   deriving Inhabited, BEq, Hashable, ToJson
 ```
 
-`Aesop.RuleName` (structure, [line 94](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean#L94))
+`Aesop.RuleName` (structure, [line 94](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean#L94))
 
 ```lean
 structure RuleName where
@@ -57,25 +57,25 @@ structure RuleName where
   deriving Inhabited
 ```
 
-`Aesop.RuleName.compare` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean#L114))
+`Aesop.RuleName.compare` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean#L114))
 
 ```lean
 protected def compare : (_ _ : RuleName) → Ordering
 ```
 
-`Aesop.RuleName.quickCompare` (definition, [line 120](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean#L120))
+`Aesop.RuleName.quickCompare` (definition, [line 120](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean#L120))
 
 ```lean
 protected def quickCompare (n₁ n₂ : RuleName) : Ordering
 ```
 
-`Aesop.getRuleNameForExpr` (definition, [line 144](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean#L144))
+`Aesop.getRuleNameForExpr` (definition, [line 144](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean#L144))
 
 ```lean
 def getRuleNameForExpr : Expr → MetaM Name
 ```
 
-`Aesop.DisplayRuleName` (inductive type, [line 150](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean#L150))
+`Aesop.DisplayRuleName` (inductive type, [line 150](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean#L150))
 
 ```lean
 inductive DisplayRuleName
@@ -91,5 +91,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Rule/Name.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Rule/Name.lean)
+- [Aesop/Rule/Name.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Rule/Name.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Rule.Name.json)

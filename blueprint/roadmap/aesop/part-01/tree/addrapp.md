@@ -7,9 +7,9 @@ proof: formalized
 
 # AddRapp
 
-`Aesop.Tree.AddRapp`, in [Aesop/Tree/AddRapp.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean), by Jannis Limperg.
+`Aesop.Tree.AddRapp`, in [Aesop/Tree/AddRapp.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean), by Jannis Limperg.
 
-`Aesop.AddRapp` (structure, [line 21](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean#L21))
+`Aesop.AddRapp` (structure, [line 21](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean#L21))
 
 ```lean
 structure AddRapp extends RuleApplication where
@@ -18,27 +18,27 @@ structure AddRapp extends RuleApplication where
   successProbability : Percent
 ```
 
-`Aesop.AddRapp.consumedForwardRuleMatches` (definition, [line 28](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean#L28))
+`Aesop.AddRapp.consumedForwardRuleMatches` (definition, [line 28](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean#L28))
 
 ```lean
 def consumedForwardRuleMatches (r : AddRapp) : Array ForwardRuleMatch
 ```
 
-`Aesop.findPathForAssignedMVars` (definition, [line 33](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean#L33))
+`Aesop.findPathForAssignedMVars` (definition, [line 33](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean#L33))
 
 ```lean
 def findPathForAssignedMVars (assignedMVars : UnorderedArraySet MVarId)
     (start : GoalRef) : TreeM (Array RappRef × Std.HashSet GoalId)
 ```
 
-`Aesop.getGoalsToCopy` (definition, [line 65](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean#L65))
+`Aesop.getGoalsToCopy` (definition, [line 65](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean#L65))
 
 ```lean
 def getGoalsToCopy (assignedMVars : UnorderedArraySet MVarId)
     (start : GoalRef) : TreeM (Array GoalRef)
 ```
 
-`Aesop.copyGoals` (definition, [line 87](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean#L87))
+`Aesop.copyGoals` (definition, [line 87](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean#L87))
 
 ```lean
 unsafe def copyGoals (assignedMVars : UnorderedArraySet MVarId)
@@ -47,7 +47,7 @@ unsafe def copyGoals (assignedMVars : UnorderedArraySet MVarId)
     TreeM (Array Goal)
 ```
 
-`Aesop.makeInitialGoal` (definition, [line 127](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean#L127))
+`Aesop.makeInitialGoal` (definition, [line 127](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean#L127))
 
 ```lean
 def makeInitialGoal (goal : Subgoal) (mvars : UnorderedArraySet MVarId)
@@ -58,13 +58,13 @@ def makeInitialGoal (goal : Subgoal) (mvars : UnorderedArraySet MVarId)
     (successProbability : Percent) (origin : GoalOrigin) : TreeM Goal
 ```
 
-`Aesop.addRappUnsafe` (definition, [line 158](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean#L158))
+`Aesop.addRappUnsafe` (definition, [line 158](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean#L158))
 
 ```lean
 unsafe def addRappUnsafe (r : AddRapp) : TreeM RappRef
 ```
 
-`Aesop.addRapp` (opaque constant, [line 321](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean#L321))
+`Aesop.addRapp` (opaque constant, [line 321](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean#L321))
 
 > Adds a new rapp and its subgoals. If the rapp assigns mvars, all relevant
 > goals containing these mvars are copied as children of the rapp as well. If
@@ -87,5 +87,5 @@ opaque addRapp : AddRapp → TreeM RappRef
 
 ## Sources
 
-- [Aesop/Tree/AddRapp.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/AddRapp.lean)
+- [Aesop/Tree/AddRapp.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/AddRapp.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Tree.AddRapp.json)

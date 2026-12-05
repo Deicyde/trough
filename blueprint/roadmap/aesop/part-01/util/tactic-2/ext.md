@@ -7,9 +7,9 @@ proof: formalized
 
 # Tactic/Ext
 
-`Aesop.Util.Tactic.Ext`, in [Aesop/Util/Tactic/Ext.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/Tactic/Ext.lean), by Jannis Limperg.
+`Aesop.Util.Tactic.Ext`, in [Aesop/Util/Tactic/Ext.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Tactic/Ext.lean), by Jannis Limperg.
 
-`Aesop.ExtResult` (structure, [line 18](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/Tactic/Ext.lean#L18))
+`Aesop.ExtResult` (structure, [line 18](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Tactic/Ext.lean#L18))
 
 ```lean
 structure ExtResult where
@@ -18,13 +18,13 @@ structure ExtResult where
   goals : Array (MVarId × Array FVarId)
 ```
 
-`Aesop.straightLineExt` (definition, [line 23](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/Tactic/Ext.lean#L23))
+`Aesop.straightLineExt` (definition, [line 23](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Tactic/Ext.lean#L23))
 
 ```lean
 partial def straightLineExt (goal : MVarId) : MetaM ExtResult
 ```
 
-`Aesop.straightLineExtProgress` (definition, [line 48](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/Tactic/Ext.lean#L48))
+`Aesop.straightLineExtProgress` (definition, [line 48](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Tactic/Ext.lean#L48))
 
 ```lean
 def straightLineExtProgress (goal : MVarId) : MetaM ExtResult
@@ -40,5 +40,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Util/Tactic/Ext.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/Tactic/Ext.lean)
+- [Aesop/Util/Tactic/Ext.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Tactic/Ext.lean)
 - [Declaration ledger](../../../../../sources/aesop/Aesop.Util.Tactic.Ext.json)

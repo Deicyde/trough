@@ -7,9 +7,9 @@ proof: formalized
 
 # ForwardRuleMatches
 
-`Aesop.Tree.Data.ForwardRuleMatches`, in [Aesop/Tree/Data/ForwardRuleMatches.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean), by Jannis Limperg.
+`Aesop.Tree.Data.ForwardRuleMatches`, in [Aesop/Tree/Data/ForwardRuleMatches.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean), by Jannis Limperg.
 
-`Aesop.ForwardRuleMatches` (structure, [line 20](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L20))
+`Aesop.ForwardRuleMatches` (structure, [line 20](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L20))
 
 > Sets of complete matches for norm/safe/unsafe rules.
 
@@ -24,7 +24,7 @@ structure ForwardRuleMatches where
   deriving Inhabited
 ```
 
-`Aesop.ForwardRuleMatches.empty` (definition, [line 32](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L32))
+`Aesop.ForwardRuleMatches.empty` (definition, [line 32](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L32))
 
 > Empty `ForwardRuleMatches`.
 
@@ -32,7 +32,7 @@ structure ForwardRuleMatches where
 protected def empty : ForwardRuleMatches
 ```
 
-`Aesop.ForwardRuleMatches.insert` (definition, [line 41](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L41))
+`Aesop.ForwardRuleMatches.insert` (definition, [line 41](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L41))
 
 > Add a complete match.
 
@@ -41,7 +41,7 @@ def insert (m : ForwardRuleMatch) (ms : ForwardRuleMatches) :
     ForwardRuleMatches
 ```
 
-`Aesop.ForwardRuleMatches.insertMany` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L49))
+`Aesop.ForwardRuleMatches.insertMany` (definition, [line 49](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L49))
 
 > Add several complete matches.
 
@@ -50,7 +50,7 @@ def insertMany (ms : Array ForwardRuleMatch) (ms' : ForwardRuleMatches) :
     ForwardRuleMatches
 ```
 
-`Aesop.ForwardRuleMatches.erase` (definition, [line 54](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L54))
+`Aesop.ForwardRuleMatches.erase` (definition, [line 54](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L54))
 
 > Erase a complete match.
 
@@ -59,7 +59,7 @@ def erase (m : ForwardRuleMatch) (ms : ForwardRuleMatches) :
     ForwardRuleMatches
 ```
 
-`Aesop.ForwardRuleMatches.eraseMany` (definition, [line 62](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L62))
+`Aesop.ForwardRuleMatches.eraseMany` (definition, [line 62](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L62))
 
 > Erase several complete matches.
 
@@ -68,7 +68,7 @@ def eraseMany (ms : Array ForwardRuleMatch) (ms' : ForwardRuleMatches) :
     ForwardRuleMatches
 ```
 
-`Aesop.ForwardRuleMatches.ofArray` (definition, [line 67](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L67))
+`Aesop.ForwardRuleMatches.ofArray` (definition, [line 67](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L67))
 
 > Build a `ForwardRuleMatches` structure containing the matches from `ms`.
 
@@ -76,7 +76,7 @@ def eraseMany (ms : Array ForwardRuleMatch) (ms' : ForwardRuleMatches) :
 def ofArray (ms : Array ForwardRuleMatch) : ForwardRuleMatches
 ```
 
-`Aesop.ForwardRuleMatches.eraseHyps` (definition, [line 71](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L71))
+`Aesop.ForwardRuleMatches.eraseHyps` (definition, [line 71](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L71))
 
 > Erase matches containing any of the hypotheses `hs` from `ms`.
 
@@ -85,7 +85,7 @@ def eraseHyps (hs : Std.HashSet FVarId) (ms : ForwardRuleMatches) :
     ForwardRuleMatches
 ```
 
-`Aesop.ForwardRuleMatches.eraseHyp` (definition, [line 83](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L83))
+`Aesop.ForwardRuleMatches.eraseHyp` (definition, [line 83](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L83))
 
 > Erase matches containing the hypothesis `h` from `ms`.
 
@@ -93,7 +93,7 @@ def eraseHyps (hs : Std.HashSet FVarId) (ms : ForwardRuleMatches) :
 def eraseHyp (h : FVarId) (ms : ForwardRuleMatches) : ForwardRuleMatches
 ```
 
-`Aesop.ForwardRuleMatches.update` (definition, [line 92](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L92))
+`Aesop.ForwardRuleMatches.update` (definition, [line 92](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L92))
 
 > Update the `ForwardRuleMatches` of a goal so that they are suitable for a
 > child goal. `newMatches` are new forward rule matches obtained by updating the
@@ -109,7 +109,7 @@ def update (newMatches : Array ForwardRuleMatch)
     (forwardRuleMatches : ForwardRuleMatches) : ForwardRuleMatches
 ```
 
-`Aesop.ForwardRuleMatches.normRules` (definition, [line 105](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L105))
+`Aesop.ForwardRuleMatches.normRules` (definition, [line 105](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L105))
 
 > Get the norm rules corresponding to the norm rule matches.
 
@@ -117,7 +117,7 @@ def update (newMatches : Array ForwardRuleMatch)
 def normRules (ms : ForwardRuleMatches) : Array NormRule
 ```
 
-`Aesop.ForwardRuleMatches.safeRules` (definition, [line 109](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L109))
+`Aesop.ForwardRuleMatches.safeRules` (definition, [line 109](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L109))
 
 > Get the safe rules corresponding to the safe rule matches.
 
@@ -125,7 +125,7 @@ def normRules (ms : ForwardRuleMatches) : Array NormRule
 def safeRules (ms : ForwardRuleMatches) : Array SafeRule
 ```
 
-`Aesop.ForwardRuleMatches.unsafeRules` (definition, [line 113](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L113))
+`Aesop.ForwardRuleMatches.unsafeRules` (definition, [line 113](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L113))
 
 > Get the unsafe rules corresponding to the unsafe rule matches.
 
@@ -133,7 +133,7 @@ def safeRules (ms : ForwardRuleMatches) : Array SafeRule
 def unsafeRules (ms : ForwardRuleMatches) : Array UnsafeRule
 ```
 
-`Aesop.ForwardRuleMatches.size` (definition, [line 117](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean#L117))
+`Aesop.ForwardRuleMatches.size` (definition, [line 117](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean#L117))
 
 > `O(n)` Number of matches in `ms`.
 
@@ -147,5 +147,5 @@ def size (ms : ForwardRuleMatches) : Nat
 
 ## Sources
 
-- [Aesop/Tree/Data/ForwardRuleMatches.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/Data/ForwardRuleMatches.lean)
+- [Aesop/Tree/Data/ForwardRuleMatches.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean)
 - [Declaration ledger](../../../../../sources/aesop/Aesop.Tree.Data.ForwardRuleMatches.json)

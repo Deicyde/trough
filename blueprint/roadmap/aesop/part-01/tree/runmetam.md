@@ -7,7 +7,7 @@ proof: formalized
 
 # RunMetaM
 
-`Aesop.Tree.RunMetaM`, in [Aesop/Tree/RunMetaM.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean), by Jannis Limperg.
+`Aesop.Tree.RunMetaM`, in [Aesop/Tree/RunMetaM.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean), by Jannis Limperg.
 
 > The following functions let us run MetaM actions in the context of a rapp or
 > goal. Rapps save the metavariable context in which they were run by storing a
@@ -26,76 +26,76 @@ proof: formalized
 > once the tactic exits. As a result, rules which modify the environment are
 > likely to fail.
 
-`Aesop.Rapp.runMetaM'` (definition, [line 47](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L47))
+`Aesop.Rapp.runMetaM'` (definition, [line 47](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L47))
 
 ```lean
 def Rapp.runMetaM' (x : m α) (r : Rapp) : m α
 ```
 
-`Aesop.Rapp.runMetaM` (definition, [line 50](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L50))
+`Aesop.Rapp.runMetaM` (definition, [line 50](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L50))
 
 ```lean
 def Rapp.runMetaM (x : m α) (r : Rapp) : m (α × Meta.SavedState)
 ```
 
-`Aesop.Rapp.runMetaMModifying` (definition, [line 53](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L53))
+`Aesop.Rapp.runMetaMModifying` (definition, [line 53](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L53))
 
 ```lean
 def Rapp.runMetaMModifying (x : m α) (r : Rapp) : m (α × Rapp)
 ```
 
-`Aesop.RappRef.runMetaMModifying` (definition, [line 57](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L57))
+`Aesop.RappRef.runMetaMModifying` (definition, [line 57](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L57))
 
 ```lean
 def RappRef.runMetaMModifying (x : m α) (rref : RappRef) : m α
 ```
 
-`Aesop.Goal.runMetaMInPostNormState'` (definition, [line 62](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L62))
+`Aesop.Goal.runMetaMInPostNormState'` (definition, [line 62](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L62))
 
 ```lean
 def Goal.runMetaMInPostNormState' [MonadError m] (x : MVarId → m α) (g : Goal) :
     m α
 ```
 
-`Aesop.Goal.runMetaMInPostNormState` (definition, [line 68](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L68))
+`Aesop.Goal.runMetaMInPostNormState` (definition, [line 68](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L68))
 
 ```lean
 def Goal.runMetaMInPostNormState [MonadError m] (x : MVarId → m α) (g : Goal) :
     m (α × Meta.SavedState)
 ```
 
-`Aesop.Goal.runMetaMInParentState'` (definition, [line 72](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L72))
+`Aesop.Goal.runMetaMInParentState'` (definition, [line 72](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L72))
 
 ```lean
 def Goal.runMetaMInParentState' (x : m α) (g : Goal) : m α
 ```
 
-`Aesop.Goal.runMetaMInParentState` (definition, [line 82](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L82))
+`Aesop.Goal.runMetaMInParentState` (definition, [line 82](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L82))
 
 ```lean
 def Goal.runMetaMInParentState (x : m α) (g : Goal) : m (α × Meta.SavedState)
 ```
 
-`Aesop.Goal.runMetaMModifyingParentState` (definition, [line 85](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L85))
+`Aesop.Goal.runMetaMModifyingParentState` (definition, [line 85](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L85))
 
 ```lean
 def Goal.runMetaMModifyingParentState (x : m α) (g : Goal) : m α
 ```
 
-`Aesop.Rapp.runMetaMInParentState` (definition, [line 90](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L90))
+`Aesop.Rapp.runMetaMInParentState` (definition, [line 90](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L90))
 
 ```lean
 def Rapp.runMetaMInParentState (x : m α) (r : Rapp) :
     m (α × Meta.SavedState)
 ```
 
-`Aesop.Rapp.runMetaMInParentState'` (definition, [line 94](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L94))
+`Aesop.Rapp.runMetaMInParentState'` (definition, [line 94](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L94))
 
 ```lean
 def Rapp.runMetaMInParentState' (x : m α) (r : Rapp) : m α
 ```
 
-`Aesop.Rapp.runMetaMModifyingParentState` (definition, [line 97](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean#L97))
+`Aesop.Rapp.runMetaMModifyingParentState` (definition, [line 97](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean#L97))
 
 ```lean
 def Rapp.runMetaMModifyingParentState (x : m α) (r : Rapp) : m α
@@ -107,5 +107,5 @@ def Rapp.runMetaMModifyingParentState (x : m α) (r : Rapp) : m α
 
 ## Sources
 
-- [Aesop/Tree/RunMetaM.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Tree/RunMetaM.lean)
+- [Aesop/Tree/RunMetaM.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/RunMetaM.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Tree.RunMetaM.json)

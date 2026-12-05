@@ -7,9 +7,9 @@ proof: formalized
 
 # Public
 
-`Aesop.Options.Public`, in [Aesop/Options/Public.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Options/Public.lean).
+`Aesop.Options.Public`, in [Aesop/Options/Public.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Options/Public.lean).
 
-`Aesop.Strategy` (inductive type, [line 16](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Options/Public.lean#L16))
+`Aesop.Strategy` (inductive type, [line 16](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Options/Public.lean#L16))
 
 > Search strategies which Aesop can use.
 
@@ -34,7 +34,7 @@ inductive Strategy
   deriving Inhabited, BEq, Repr
 ```
 
-`Aesop.Options` (structure, [line 38](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Options/Public.lean#L38))
+`Aesop.Options` (structure, [line 38](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Options/Public.lean#L38))
 
 > Options which modify the behaviour of the `aesop` tactic.
 
@@ -154,5 +154,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Options/Public.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Options/Public.lean)
+- [Aesop/Options/Public.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Options/Public.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Options.Public.json)

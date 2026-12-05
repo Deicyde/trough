@@ -7,9 +7,9 @@ proof: formalized
 
 # UnorderedArraySet
 
-`Aesop.Util.UnorderedArraySet`, in [Aesop/Util/UnorderedArraySet.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean), by Jannis Limperg.
+`Aesop.Util.UnorderedArraySet`, in [Aesop/Util/UnorderedArraySet.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean), by Jannis Limperg.
 
-`Aesop.UnorderedArraySet` (structure, [line 17](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L17))
+`Aesop.UnorderedArraySet` (structure, [line 17](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L17))
 
 ```lean
 structure UnorderedArraySet (α) [BEq α] where
@@ -18,7 +18,7 @@ structure UnorderedArraySet (α) [BEq α] where
   deriving Inhabited
 ```
 
-`Aesop.UnorderedArraySet.empty` (definition, [line 27](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L27))
+`Aesop.UnorderedArraySet.empty` (definition, [line 27](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L27))
 
 > O(1)
 
@@ -26,7 +26,7 @@ structure UnorderedArraySet (α) [BEq α] where
 protected def empty : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.singleton` (definition, [line 34](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L34))
+`Aesop.UnorderedArraySet.singleton` (definition, [line 34](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L34))
 
 > O(1)
 
@@ -34,7 +34,7 @@ protected def empty : UnorderedArraySet α
 protected def singleton (a : α) : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.insert` (definition, [line 38](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L38))
+`Aesop.UnorderedArraySet.insert` (definition, [line 38](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L38))
 
 > O(n)
 
@@ -42,7 +42,7 @@ protected def singleton (a : α) : UnorderedArraySet α
 def insert (x : α) : UnorderedArraySet α → UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.ofDeduplicatedArray` (definition, [line 42](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L42))
+`Aesop.UnorderedArraySet.ofDeduplicatedArray` (definition, [line 42](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L42))
 
 > Precondition: `xs` contains no duplicates.
 
@@ -50,7 +50,7 @@ def insert (x : α) : UnorderedArraySet α → UnorderedArraySet α
 protected def ofDeduplicatedArray (xs : Array α) : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.ofSortedArray` (definition, [line 46](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L46))
+`Aesop.UnorderedArraySet.ofSortedArray` (definition, [line 46](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L46))
 
 > Precondition: `xs` is sorted.
 
@@ -58,7 +58,7 @@ protected def ofDeduplicatedArray (xs : Array α) : UnorderedArraySet α
 protected def ofSortedArray (xs : Array α) : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.ofArray` (definition, [line 51](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L51))
+`Aesop.UnorderedArraySet.ofArray` (definition, [line 51](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L51))
 
 > O(n*log(n))
 
@@ -67,7 +67,7 @@ protected def ofArray [ord : Ord α] (xs : Array α) :
     UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.ofArraySlow` (definition, [line 56](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L56))
+`Aesop.UnorderedArraySet.ofArraySlow` (definition, [line 56](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L56))
 
 > O(n^2)
 
@@ -75,25 +75,25 @@ protected def ofArray [ord : Ord α] (xs : Array α) :
 protected def ofArraySlow (xs : Array α) : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.ofHashSet` (definition, [line 59](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L59))
+`Aesop.UnorderedArraySet.ofHashSet` (definition, [line 59](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L59))
 
 ```lean
 protected def ofHashSet [Hashable α] (xs : Std.HashSet α) : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.ofPersistentHashSet` (definition, [line 62](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L62))
+`Aesop.UnorderedArraySet.ofPersistentHashSet` (definition, [line 62](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L62))
 
 ```lean
 protected def ofPersistentHashSet [Hashable α] (xs : PersistentHashSet α) : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.toArray` (definition, [line 65](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L65))
+`Aesop.UnorderedArraySet.toArray` (definition, [line 65](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L65))
 
 ```lean
 protected def toArray (s : UnorderedArraySet α) : Array α
 ```
 
-`Aesop.UnorderedArraySet.erase` (definition, [line 69](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L69))
+`Aesop.UnorderedArraySet.erase` (definition, [line 69](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L69))
 
 > O(n)
 
@@ -101,7 +101,7 @@ protected def toArray (s : UnorderedArraySet α) : Array α
 def erase (x : α) (s : UnorderedArraySet α) : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.filterM` (definition, [line 73](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L73))
+`Aesop.UnorderedArraySet.filterM` (definition, [line 73](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L73))
 
 > O(n)
 
@@ -110,7 +110,7 @@ def filterM [Monad m] (p : α → m Bool) (s : UnorderedArraySet α) :
     m (UnorderedArraySet α)
 ```
 
-`Aesop.UnorderedArraySet.filter` (definition, [line 78](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L78))
+`Aesop.UnorderedArraySet.filter` (definition, [line 78](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L78))
 
 > O(n)
 
@@ -118,7 +118,7 @@ def filterM [Monad m] (p : α → m Bool) (s : UnorderedArraySet α) :
 def filter (p : α → Bool) (s : UnorderedArraySet α) : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.merge` (definition, [line 82](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L82))
+`Aesop.UnorderedArraySet.merge` (definition, [line 82](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L82))
 
 > O(n*m)
 
@@ -126,7 +126,7 @@ def filter (p : α → Bool) (s : UnorderedArraySet α) : UnorderedArraySet α
 def merge (s t : UnorderedArraySet α) : UnorderedArraySet α
 ```
 
-`Aesop.UnorderedArraySet.contains` (definition, [line 89](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L89))
+`Aesop.UnorderedArraySet.contains` (definition, [line 89](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L89))
 
 > O(n)
 
@@ -134,7 +134,7 @@ def merge (s t : UnorderedArraySet α) : UnorderedArraySet α
 def contains (x : α) (s : UnorderedArraySet α) : Bool
 ```
 
-`Aesop.UnorderedArraySet.foldM` (definition, [line 93](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L93))
+`Aesop.UnorderedArraySet.foldM` (definition, [line 93](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L93))
 
 > O(n)
 
@@ -143,7 +143,7 @@ def foldM [Monad m] (f : σ → α → m σ) (init : σ) (s : UnorderedArraySet 
     m σ
 ```
 
-`Aesop.UnorderedArraySet.fold` (definition, [line 101](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L101))
+`Aesop.UnorderedArraySet.fold` (definition, [line 101](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L101))
 
 > O(n)
 
@@ -151,14 +151,14 @@ def foldM [Monad m] (f : σ → α → m σ) (init : σ) (s : UnorderedArraySet 
 def fold (f : σ → α → σ) (init : σ) (s : UnorderedArraySet α) : σ
 ```
 
-`Aesop.UnorderedArraySet.partition` (definition, [line 104](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L104))
+`Aesop.UnorderedArraySet.partition` (definition, [line 104](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L104))
 
 ```lean
 def partition (f : α → Bool) (s : UnorderedArraySet α) :
     (UnorderedArraySet α × UnorderedArraySet α)
 ```
 
-`Aesop.UnorderedArraySet.size` (definition, [line 110](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L110))
+`Aesop.UnorderedArraySet.size` (definition, [line 110](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L110))
 
 > O(1)
 
@@ -166,7 +166,7 @@ def partition (f : α → Bool) (s : UnorderedArraySet α) :
 def size (s : UnorderedArraySet α) : Nat
 ```
 
-`Aesop.UnorderedArraySet.isEmpty` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L114))
+`Aesop.UnorderedArraySet.isEmpty` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L114))
 
 > O(1)
 
@@ -174,7 +174,7 @@ def size (s : UnorderedArraySet α) : Nat
 def isEmpty (s : UnorderedArraySet α) : Bool
 ```
 
-`Aesop.UnorderedArraySet.anyM` (definition, [line 118](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L118))
+`Aesop.UnorderedArraySet.anyM` (definition, [line 118](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L118))
 
 > O(n)
 
@@ -183,7 +183,7 @@ def anyM [Monad m] (p : α → m Bool) (s : UnorderedArraySet α) (start := 0)
     (stop := s.size) : m Bool
 ```
 
-`Aesop.UnorderedArraySet.any` (definition, [line 123](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L123))
+`Aesop.UnorderedArraySet.any` (definition, [line 123](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L123))
 
 > O(n)
 
@@ -192,7 +192,7 @@ def any (p : α → Bool) (s : UnorderedArraySet α) (start := 0) (stop := s.siz
     Bool
 ```
 
-`Aesop.UnorderedArraySet.allM` (definition, [line 128](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L128))
+`Aesop.UnorderedArraySet.allM` (definition, [line 128](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L128))
 
 > O(n)
 
@@ -201,7 +201,7 @@ def allM [Monad m] (p : α → m Bool) (s : UnorderedArraySet α) (start := 0)
     (stop := s.size) : m Bool
 ```
 
-`Aesop.UnorderedArraySet.all` (definition, [line 133](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean#L133))
+`Aesop.UnorderedArraySet.all` (definition, [line 133](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean#L133))
 
 > O(n)
 
@@ -216,5 +216,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Util/UnorderedArraySet.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/UnorderedArraySet.lean)
+- [Aesop/Util/UnorderedArraySet.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/UnorderedArraySet.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Util.UnorderedArraySet.json)

@@ -7,9 +7,9 @@ proof: formalized
 
 # EqualUpToIds
 
-`Aesop.Util.EqualUpToIds`, in [Aesop/Util/EqualUpToIds.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean), by Jannis Limperg.
+`Aesop.Util.EqualUpToIds`, in [Aesop/Util/EqualUpToIds.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean), by Jannis Limperg.
 
-`Aesop.EqualUpToIdsM.Context` (structure, [line 22](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L22))
+`Aesop.EqualUpToIdsM.Context` (structure, [line 22](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L22))
 
 ```lean
 structure Context where
@@ -24,7 +24,7 @@ structure Context where
   allowAssignmentDiff : Bool
 ```
 
-`Aesop.EqualUpToIdsM.State` (structure, [line 33](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L33))
+`Aesop.EqualUpToIdsM.State` (structure, [line 33](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L33))
 
 ```lean
 structure State where
@@ -40,13 +40,13 @@ structure State where
   rightUnassignedMVarValues : Std.HashMap MVarId Expr := {}
 ```
 
-`Aesop.EqualUpToIdsM` (abbreviation, [line 48](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L48))
+`Aesop.EqualUpToIdsM` (abbreviation, [line 48](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L48))
 
 ```lean
 abbrev EqualUpToIdsM
 ```
 
-`Aesop.EqualUpToIdsM.run'` (definition, [line 57](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L57))
+`Aesop.EqualUpToIdsM.run'` (definition, [line 57](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L57))
 
 ```lean
 protected def EqualUpToIdsM.run' (x : EqualUpToIdsM α)
@@ -55,7 +55,7 @@ protected def EqualUpToIdsM.run' (x : EqualUpToIdsM α)
     MetaM (α × EqualUpToIdsM.State)
 ```
 
-`Aesop.EqualUpToIdsM.run` (definition, [line 63](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L63))
+`Aesop.EqualUpToIdsM.run` (definition, [line 63](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L63))
 
 ```lean
 protected def EqualUpToIdsM.run (x : EqualUpToIdsM α)
@@ -63,45 +63,45 @@ protected def EqualUpToIdsM.run (x : EqualUpToIdsM α)
     (allowAssignmentDiff : Bool) : MetaM α
 ```
 
-`Aesop.EqualUpToIds.readCommonMCtx?` (definition, [line 71](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L71))
+`Aesop.EqualUpToIds.readCommonMCtx?` (definition, [line 71](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L71))
 
 ```lean
 def readCommonMCtx? : EqualUpToIdsM (Option MetavarContext)
 ```
 
-`Aesop.EqualUpToIds.readMCtx₁` (definition, [line 75](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L75))
+`Aesop.EqualUpToIds.readMCtx₁` (definition, [line 75](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L75))
 
 ```lean
 def readMCtx₁ : EqualUpToIdsM MetavarContext
 ```
 
-`Aesop.EqualUpToIds.readMCtx₂` (definition, [line 79](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L79))
+`Aesop.EqualUpToIds.readMCtx₂` (definition, [line 79](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L79))
 
 ```lean
 def readMCtx₂ : EqualUpToIdsM MetavarContext
 ```
 
-`Aesop.EqualUpToIds.readAllowAssignmentDiff` (definition, [line 83](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L83))
+`Aesop.EqualUpToIds.readAllowAssignmentDiff` (definition, [line 83](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L83))
 
 ```lean
 def readAllowAssignmentDiff : EqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.equalCommonLMVars?` (definition, [line 87](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L87))
+`Aesop.EqualUpToIds.equalCommonLMVars?` (definition, [line 87](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L87))
 
 ```lean
 def equalCommonLMVars? (lmvarId₁ lmvarId₂ : LMVarId) :
     EqualUpToIdsM (Option Bool)
 ```
 
-`Aesop.EqualUpToIds.equalCommonMVars?` (definition, [line 98](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L98))
+`Aesop.EqualUpToIds.equalCommonMVars?` (definition, [line 98](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L98))
 
 ```lean
 def equalCommonMVars? (mvarId₁ mvarId₂ : MVarId) :
     EqualUpToIdsM (Option Bool)
 ```
 
-`Aesop.EqualUpToIds.GoalContext` (structure, [line 108](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L108))
+`Aesop.EqualUpToIds.GoalContext` (structure, [line 108](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L108))
 
 ```lean
 structure GoalContext where
@@ -112,7 +112,7 @@ structure GoalContext where
   equalFVarIds : Std.HashMap FVarId FVarId := {}
 ```
 
-`Aesop.EqualUpToIds.MVarValue` (inductive type, [line 115](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L115))
+`Aesop.EqualUpToIds.MVarValue` (inductive type, [line 115](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L115))
 
 ```lean
 inductive MVarValue where
@@ -121,44 +121,44 @@ inductive MVarValue where
   | delayedAssignment (da : DelayedMetavarAssignment)
 ```
 
-`Aesop.EqualUpToIds.Unsafe.levelsEqualUpToIdsCore` (definition, [line 129](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L129))
+`Aesop.EqualUpToIds.Unsafe.levelsEqualUpToIdsCore` (definition, [line 129](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L129))
 
 ```lean
 unsafe def levelsEqualUpToIdsCore (l₁ l₂ : Level) : EqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.Unsafe.levelsEqualUpToIdsCore'` (definition, [line 136](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L136))
+`Aesop.EqualUpToIds.Unsafe.levelsEqualUpToIdsCore'` (definition, [line 136](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L136))
 
 ```lean
 unsafe def levelsEqualUpToIdsCore' : Level → Level → EqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.levelsEqualUpToIdsCore` (opaque constant, [line 159](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L159))
+`Aesop.EqualUpToIds.levelsEqualUpToIdsCore` (opaque constant, [line 159](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L159))
 
 ```lean
 opaque levelsEqualUpToIdsCore (l₁ l₂ : Level) : EqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.ExprsEqualUpToIdsM` (abbreviation, [line 166](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L166))
+`Aesop.EqualUpToIds.ExprsEqualUpToIdsM` (abbreviation, [line 166](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L166))
 
 ```lean
 abbrev ExprsEqualUpToIdsM
 ```
 
-`Aesop.EqualUpToIds.Unsafe.exprsEqualUpToIdsCore₁` (definition, [line 174](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L174))
+`Aesop.EqualUpToIds.Unsafe.exprsEqualUpToIdsCore₁` (definition, [line 174](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L174))
 
 ```lean
 unsafe def exprsEqualUpToIdsCore₁ (e₁ e₂ : Expr) :
     ReaderT GoalContext EqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.Unsafe.exprsEqualUpToIdsCore₂` (definition, [line 181](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L181))
+`Aesop.EqualUpToIds.Unsafe.exprsEqualUpToIdsCore₂` (definition, [line 181](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L181))
 
 ```lean
 unsafe def exprsEqualUpToIdsCore₂ (e₁ e₂ : Expr) : ExprsEqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.Unsafe.exprsEqualUpToIdsCore₃` (definition, [line 203](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L203))
+`Aesop.EqualUpToIds.Unsafe.exprsEqualUpToIdsCore₃` (definition, [line 203](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L203))
 
 ```lean
 unsafe def exprsEqualUpToIdsCore₃ : Expr → Expr → ExprsEqualUpToIdsM Bool
@@ -208,14 +208,14 @@ unsafe def exprsEqualUpToIdsCore₃ : Expr → Expr → ExprsEqualUpToIdsM Bool
   | _, _ => return false
 ```
 
-`Aesop.EqualUpToIds.Unsafe.localDeclsEqualUpToIdsCore` (definition, [line 290](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L290))
+`Aesop.EqualUpToIds.Unsafe.localDeclsEqualUpToIdsCore` (definition, [line 290](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L290))
 
 ```lean
 unsafe def localDeclsEqualUpToIdsCore (ldecl₁ ldecl₂ : LocalDecl) :
     ReaderT GoalContext EqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.Unsafe.localContextsEqualUpToIdsCore` (definition, [line 305](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L305))
+`Aesop.EqualUpToIds.Unsafe.localContextsEqualUpToIdsCore` (definition, [line 305](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L305))
 
 ```lean
 unsafe def localContextsEqualUpToIdsCore (lctx₁ lctx₂ : LocalContext)
@@ -223,34 +223,34 @@ unsafe def localContextsEqualUpToIdsCore (lctx₁ lctx₂ : LocalContext)
     EqualUpToIdsM (Option GoalContext)
 ```
 
-`Aesop.EqualUpToIds.Unsafe.unassignedMVarsEqualUpToIdsCore` (definition, [line 332](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L332))
+`Aesop.EqualUpToIds.Unsafe.unassignedMVarsEqualUpToIdsCore` (definition, [line 332](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L332))
 
 ```lean
 unsafe def unassignedMVarsEqualUpToIdsCore (mvarId₁ mvarId₂ : MVarId) :
     EqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.exprsEqualUpToIdsCore` (opaque constant, [line 368](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L368))
+`Aesop.EqualUpToIds.exprsEqualUpToIdsCore` (opaque constant, [line 368](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L368))
 
 ```lean
 opaque exprsEqualUpToIdsCore (e₁ e₂ : Expr) : ReaderT GoalContext EqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.unassignedMVarsEqualUpToIdsCore` (opaque constant, [line 371](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L371))
+`Aesop.EqualUpToIds.unassignedMVarsEqualUpToIdsCore` (opaque constant, [line 371](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L371))
 
 ```lean
 opaque unassignedMVarsEqualUpToIdsCore (mvarId₁ mvarId₂ : MVarId) :
     EqualUpToIdsM Bool
 ```
 
-`Aesop.EqualUpToIds.tacticStatesEqualUpToIdsCore` (definition, [line 375](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L375))
+`Aesop.EqualUpToIds.tacticStatesEqualUpToIdsCore` (definition, [line 375](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L375))
 
 ```lean
 def tacticStatesEqualUpToIdsCore (goals₁ goals₂ : Array MVarId) :
     EqualUpToIdsM Bool
 ```
 
-`Aesop.exprsEqualUpToIds` (definition, [line 386](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L386))
+`Aesop.exprsEqualUpToIds` (definition, [line 386](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L386))
 
 ```lean
 def exprsEqualUpToIds (mctx₁ mctx₂ : MetavarContext)
@@ -259,14 +259,14 @@ def exprsEqualUpToIds (mctx₁ mctx₂ : MetavarContext)
     (allowAssignmentDiff := false) : MetaM Bool
 ```
 
-`Aesop.exprsEqualUpToIds'` (definition, [line 394](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L394))
+`Aesop.exprsEqualUpToIds'` (definition, [line 394](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L394))
 
 ```lean
 def exprsEqualUpToIds' (e₁ e₂ : Expr) (allowAssignmentDiff := false) :
     MetaM Bool
 ```
 
-`Aesop.unassignedMVarsEqualUptoIds` (definition, [line 402](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L402))
+`Aesop.unassignedMVarsEqualUptoIds` (definition, [line 402](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L402))
 
 ```lean
 def unassignedMVarsEqualUptoIds (commonMCtx? : Option MetavarContext)
@@ -274,7 +274,7 @@ def unassignedMVarsEqualUptoIds (commonMCtx? : Option MetavarContext)
     (allowAssignmentDiff := false) : MetaM Bool
 ```
 
-`Aesop.unassignedMVarsEqualUptoIds'` (definition, [line 408](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L408))
+`Aesop.unassignedMVarsEqualUptoIds'` (definition, [line 408](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L408))
 
 ```lean
 def unassignedMVarsEqualUptoIds' (commonMCtx? : Option MetavarContext)
@@ -283,7 +283,7 @@ def unassignedMVarsEqualUptoIds' (commonMCtx? : Option MetavarContext)
     MetaM (Bool × EqualUpToIdsM.State)
 ```
 
-`Aesop.tacticStatesEqualUpToIds` (definition, [line 415](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L415))
+`Aesop.tacticStatesEqualUpToIds` (definition, [line 415](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L415))
 
 ```lean
 def tacticStatesEqualUpToIds (commonMCtx? : Option MetavarContext)
@@ -291,7 +291,7 @@ def tacticStatesEqualUpToIds (commonMCtx? : Option MetavarContext)
     (allowAssignmentDiff := false) : MetaM Bool
 ```
 
-`Aesop.tacticStatesEqualUpToIds'` (definition, [line 421](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean#L421))
+`Aesop.tacticStatesEqualUpToIds'` (definition, [line 421](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean#L421))
 
 ```lean
 def tacticStatesEqualUpToIds' (commonMCtx? : Option MetavarContext)
@@ -306,5 +306,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Util/EqualUpToIds.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/EqualUpToIds.lean)
+- [Aesop/Util/EqualUpToIds.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Util.EqualUpToIds.json)

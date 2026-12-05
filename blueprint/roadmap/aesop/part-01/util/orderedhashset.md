@@ -7,9 +7,9 @@ proof: formalized
 
 # OrderedHashSet
 
-`Aesop.Util.OrderedHashSet`, in [Aesop/Util/OrderedHashSet.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean).
+`Aesop.Util.OrderedHashSet`, in [Aesop/Util/OrderedHashSet.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean).
 
-`Aesop.OrderedHashSet` (structure, [line 12](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L12))
+`Aesop.OrderedHashSet` (structure, [line 12](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L12))
 
 > A hash set that preserves the order of insertions.
 
@@ -20,58 +20,58 @@ structure OrderedHashSet (α) [BEq α] [Hashable α] where
   deriving Inhabited
 ```
 
-`Aesop.OrderedHashSet.emptyWithCapacity` (definition, [line 24](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L24))
+`Aesop.OrderedHashSet.emptyWithCapacity` (definition, [line 24](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L24))
 
 ```lean
 def emptyWithCapacity (n : Nat) : OrderedHashSet α
 ```
 
-`Aesop.OrderedHashSet.insert` (definition, [line 28](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L28))
+`Aesop.OrderedHashSet.insert` (definition, [line 28](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L28))
 
 ```lean
 def insert (x : α) (s : OrderedHashSet α) : OrderedHashSet α
 ```
 
-`Aesop.OrderedHashSet.insertMany` (definition, [line 36](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L36))
+`Aesop.OrderedHashSet.insertMany` (definition, [line 36](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L36))
 
 ```lean
 def insertMany [ForIn Id ρ α] (xs : ρ) (s : OrderedHashSet α) :
     OrderedHashSet α
 ```
 
-`Aesop.OrderedHashSet.ofArray` (definition, [line 43](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L43))
+`Aesop.OrderedHashSet.ofArray` (definition, [line 43](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L43))
 
 ```lean
 def ofArray (xs : Array α) : OrderedHashSet α
 ```
 
-`Aesop.OrderedHashSet.contains` (definition, [line 46](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L46))
+`Aesop.OrderedHashSet.contains` (definition, [line 46](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L46))
 
 ```lean
 def contains (x : α) (s : OrderedHashSet α) : Bool
 ```
 
-`Aesop.OrderedHashSet.foldlM` (definition, [line 56](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L56))
+`Aesop.OrderedHashSet.foldlM` (definition, [line 56](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L56))
 
 ```lean
 def foldlM [Monad m] (f : β → α → m β) (init : β)
     (s : OrderedHashSet α) : m β
 ```
 
-`Aesop.OrderedHashSet.foldl` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L60))
+`Aesop.OrderedHashSet.foldl` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L60))
 
 ```lean
 def foldl (f : β → α → β) (init : β) (s : OrderedHashSet α) : β
 ```
 
-`Aesop.OrderedHashSet.foldrM` (definition, [line 64](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L64))
+`Aesop.OrderedHashSet.foldrM` (definition, [line 64](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L64))
 
 ```lean
 def foldrM [Monad m] (f : α → β → m β) (init : β)
     (s : OrderedHashSet α) : m β
 ```
 
-`Aesop.OrderedHashSet.foldr` (definition, [line 68](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean#L68))
+`Aesop.OrderedHashSet.foldr` (definition, [line 68](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean#L68))
 
 ```lean
 def foldr (f : α → β → β) (init : β) (s : OrderedHashSet α) : β
@@ -83,5 +83,5 @@ Its statements use no other Aesop module's declarations.
 
 ## Sources
 
-- [Aesop/Util/OrderedHashSet.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Util/OrderedHashSet.lean)
+- [Aesop/Util/OrderedHashSet.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/OrderedHashSet.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Util.OrderedHashSet.json)

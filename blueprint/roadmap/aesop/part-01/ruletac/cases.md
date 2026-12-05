@@ -7,15 +7,15 @@ proof: formalized
 
 # RuleTac/Cases
 
-`Aesop.RuleTac.Cases`, in [Aesop/RuleTac/Cases.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Cases.lean), by Jannis Limperg.
+`Aesop.RuleTac.Cases`, in [Aesop/RuleTac/Cases.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Cases.lean), by Jannis Limperg.
 
-`Aesop.CasesPattern.toExpr` (definition, [line 19](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Cases.lean#L19))
+`Aesop.CasesPattern.toExpr` (definition, [line 19](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Cases.lean#L19))
 
 ```lean
 def CasesPattern.toExpr (p : CasesPattern) : MetaM Expr
 ```
 
-`Aesop.CasesTarget'` (inductive type, [line 23](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Cases.lean#L23))
+`Aesop.CasesTarget'` (inductive type, [line 23](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Cases.lean#L23))
 
 ```lean
 inductive CasesTarget' where
@@ -23,13 +23,13 @@ inductive CasesTarget' where
   | patterns (ps : Array (Expr × Meta.SavedState))
 ```
 
-`Aesop.CasesTarget.toCasesTarget'` (definition, [line 27](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Cases.lean#L27))
+`Aesop.CasesTarget.toCasesTarget'` (definition, [line 27](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Cases.lean#L27))
 
 ```lean
 def CasesTarget.toCasesTarget' : CasesTarget → MetaM CasesTarget'
 ```
 
-`Aesop.RuleTac.cases` (definition, [line 39](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Cases.lean#L39))
+`Aesop.RuleTac.cases` (definition, [line 39](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Cases.lean#L39))
 
 ```lean
 partial def cases (target : CasesTarget) (md : TransparencyMode)
@@ -48,5 +48,5 @@ partial def cases (target : CasesTarget) (md : TransparencyMode)
 
 ## Sources
 
-- [Aesop/RuleTac/Cases.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/RuleTac/Cases.lean)
+- [Aesop/RuleTac/Cases.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/RuleTac/Cases.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.RuleTac.Cases.json)

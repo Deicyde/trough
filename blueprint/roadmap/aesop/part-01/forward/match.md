@@ -7,9 +7,9 @@ proof: formalized
 
 # Match
 
-`Aesop.Forward.Match`, in [Aesop/Forward/Match.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean), by Xavier Généreux, Jannis Limperg.
+`Aesop.Forward.Match`, in [Aesop/Forward/Match.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean), by Xavier Généreux, Jannis Limperg.
 
-`Aesop.elabForwardRuleTerm` (definition, [line 25](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L25))
+`Aesop.elabForwardRuleTerm` (definition, [line 25](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L25))
 
 > Elaborate the term of a forward rule in the current goal.
 
@@ -17,7 +17,7 @@ proof: formalized
 def elabForwardRuleTerm (goal : MVarId) : RuleTerm → MetaM Expr
 ```
 
-`Aesop.Match.initial` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L37))
+`Aesop.Match.initial` (definition, [line 37](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L37))
 
 > Create a one-element match. `subst` is the substitution that results from
 > matching a hypothesis against slot 0, or from a pattern substitution.
@@ -30,7 +30,7 @@ def initial (subst : Substitution) (isPatSubst : Bool)
     (forwardDeps conclusionDeps : Array PremiseIndex) : Match
 ```
 
-`Aesop.Match.addHypOrPatSubst` (definition, [line 50](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L50))
+`Aesop.Match.addHypOrPatSubst` (definition, [line 50](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L50))
 
 > Add a hyp or pattern substitution to the match. `subst` is the substitution
 > that results from matching a hypothesis against slot `m.level + 1`, or from the
@@ -43,7 +43,7 @@ def addHypOrPatSubst (subst : Substitution) (isPatSubst : Bool)
     (forwardDeps : Array PremiseIndex) (m : Match) : Match
 ```
 
-`Aesop.Match.containsHyp` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L60))
+`Aesop.Match.containsHyp` (definition, [line 60](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L60))
 
 > Returns `true` if the match contains the given hyp.
 
@@ -51,7 +51,7 @@ def addHypOrPatSubst (subst : Substitution) (isPatSubst : Bool)
 def containsHyp (hyp : FVarId) (m : Match) : Bool
 ```
 
-`Aesop.Match.containsPatSubst` (definition, [line 64](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L64))
+`Aesop.Match.containsPatSubst` (definition, [line 64](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L64))
 
 > Returns `true` if the match contains the given pattern substitution.
 
@@ -59,7 +59,7 @@ def containsHyp (hyp : FVarId) (m : Match) : Bool
 def containsPatSubst (subst : Substitution) (m : Match) : Bool
 ```
 
-`Aesop.CompleteMatch.reconstructArgs` (definition, [line 74](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L74))
+`Aesop.CompleteMatch.reconstructArgs` (definition, [line 74](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L74))
 
 > Given a complete match `m` for `r`, get arguments to `r` contained in the
 > match's slots and substitution. For non-immediate arguments, we return `none`.
@@ -70,14 +70,14 @@ def reconstructArgs (r : ForwardRule) (m : CompleteMatch) :
     Array (Option Expr) × Array (Option Level)
 ```
 
-`Aesop.CompleteMatch.toMessageData` (definition, [line 89](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L89))
+`Aesop.CompleteMatch.toMessageData` (definition, [line 89](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L89))
 
 ```lean
 protected def toMessageData (r : ForwardRule) (m : CompleteMatch) :
     MessageData
 ```
 
-`Aesop.ForwardRuleMatch.foldHypsM` (definition, [line 101](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L101))
+`Aesop.ForwardRuleMatch.foldHypsM` (definition, [line 101](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L101))
 
 > Fold over the hypotheses contained in a match.
 
@@ -86,7 +86,7 @@ def foldHypsM [Monad M] (f : σ → FVarId → M σ) (init : σ)
     (m : ForwardRuleMatch) : M σ
 ```
 
-`Aesop.ForwardRuleMatch.foldHyps` (definition, [line 110](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L110))
+`Aesop.ForwardRuleMatch.foldHyps` (definition, [line 110](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L110))
 
 > Fold over the hypotheses contained in a match.
 
@@ -94,7 +94,7 @@ def foldHypsM [Monad M] (f : σ → FVarId → M σ) (init : σ)
 def foldHyps (f : σ → FVarId → σ) (init : σ) (m : ForwardRuleMatch) : σ
 ```
 
-`Aesop.ForwardRuleMatch.anyHyp` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L114))
+`Aesop.ForwardRuleMatch.anyHyp` (definition, [line 114](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L114))
 
 > Returns `true` if any hypothesis contained in `m` satisfies `f`.
 
@@ -102,7 +102,7 @@ def foldHyps (f : σ → FVarId → σ) (init : σ) (m : ForwardRuleMatch) : σ
 def anyHyp (m : ForwardRuleMatch) (f : FVarId → Bool) : Bool
 ```
 
-`Aesop.ForwardRuleMatch.getPropHyps` (definition, [line 122](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L122))
+`Aesop.ForwardRuleMatch.getPropHyps` (definition, [line 122](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L122))
 
 > Get the hypotheses from the match whose types are propositions.
 
@@ -110,7 +110,7 @@ def anyHyp (m : ForwardRuleMatch) (f : FVarId → Bool) : Bool
 def getPropHyps (m : ForwardRuleMatch) : MetaM (Array FVarId)
 ```
 
-`Aesop.ForwardRuleMatch.getProof` (definition, [line 127](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L127))
+`Aesop.ForwardRuleMatch.getProof` (definition, [line 127](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L127))
 
 > Construct the proof of the new hypothesis represented by `m`.
 
@@ -118,7 +118,7 @@ def getPropHyps (m : ForwardRuleMatch) : MetaM (Array FVarId)
 def getProof (goal : MVarId) (m : ForwardRuleMatch) : MetaM (Option Expr)
 ```
 
-`Aesop.ForwardRuleMatch.apply` (definition, [line 168](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L168))
+`Aesop.ForwardRuleMatch.apply` (definition, [line 168](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L168))
 
 > Apply a forward rule match to a goal. This adds the hypothesis corresponding
 > to the match to the local context. Returns the new goal, the added hypothesis
@@ -132,7 +132,7 @@ def apply (goal : MVarId) (m : ForwardRuleMatch) (skipExistingProps : Bool) :
     ScriptT BaseM (Option (MVarId × FVarId × Array FVarId))
 ```
 
-`Aesop.forwardRuleMatchesToNormRules?` (definition, [line 218](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L218))
+`Aesop.forwardRuleMatchesToNormRules?` (definition, [line 218](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L218))
 
 > Convert forward rule matches to norm rules. Fails if any of the matches is
 > not a norm rule match.
@@ -142,7 +142,7 @@ def forwardRuleMatchesToNormRules? (ms : Array ForwardRuleMatch) :
     Option (Array NormRule)
 ```
 
-`Aesop.forwardRuleMatchesToSafeRules?` (definition, [line 225](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L225))
+`Aesop.forwardRuleMatchesToSafeRules?` (definition, [line 225](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L225))
 
 > Convert forward rule matches to safe rules. Fails if any of the matches is
 > not a safe rule match.
@@ -152,7 +152,7 @@ def forwardRuleMatchesToSafeRules? (ms : Array ForwardRuleMatch) :
     Option (Array SafeRule)
 ```
 
-`Aesop.forwardRuleMatchesToUnsafeRules?` (definition, [line 232](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean#L232))
+`Aesop.forwardRuleMatchesToUnsafeRules?` (definition, [line 232](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean#L232))
 
 > Convert forward rule matches to unsafe rules. Fails if any of the matches
 > is not an unsafe rule match.
@@ -171,5 +171,5 @@ def forwardRuleMatchesToUnsafeRules? (ms : Array ForwardRuleMatch) :
 
 ## Sources
 
-- [Aesop/Forward/Match.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Forward/Match.lean)
+- [Aesop/Forward/Match.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Forward/Match.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.Forward.Match.json)

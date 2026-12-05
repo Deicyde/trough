@@ -7,9 +7,9 @@ proof: formalized
 
 # Rfl
 
-`Aesop.BuiltinRules.Rfl`, in [Aesop/BuiltinRules/Rfl.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BuiltinRules/Rfl.lean), by Jannis Limperg.
+`Aesop.BuiltinRules.Rfl`, in [Aesop/BuiltinRules/Rfl.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BuiltinRules/Rfl.lean), by Jannis Limperg.
 
-`Aesop.BuiltinRules.rfl` (definition, [line 17](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BuiltinRules/Rfl.lean#L17))
+`Aesop.BuiltinRules.rfl` (definition, [line 17](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BuiltinRules/Rfl.lean#L17))
 
 ```lean
 meta def rfl : RuleTac
@@ -21,5 +21,5 @@ meta def rfl : RuleTac
 
 ## Sources
 
-- [Aesop/BuiltinRules/Rfl.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/BuiltinRules/Rfl.lean)
+- [Aesop/BuiltinRules/Rfl.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BuiltinRules/Rfl.lean)
 - [Declaration ledger](../../../../sources/aesop/Aesop.BuiltinRules.Rfl.json)

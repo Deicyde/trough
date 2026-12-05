@@ -7,15 +7,15 @@ proof: formalized
 
 # Aesop/Saturate
 
-`Aesop.Saturate`, in [Aesop/Saturate.lean](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean), by Jannis Limperg.
+`Aesop.Saturate`, in [Aesop/Saturate.lean](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean), by Jannis Limperg.
 
-`Aesop.isForwardOrDestructRuleName` (definition, [line 23](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L23))
+`Aesop.isForwardOrDestructRuleName` (definition, [line 23](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L23))
 
 ```lean
 def isForwardOrDestructRuleName (n : RuleName) : Bool
 ```
 
-`Aesop.SaturateM.Context` (structure, [line 26](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L26))
+`Aesop.SaturateM.Context` (structure, [line 26](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L26))
 
 ```lean
 structure SaturateM.Context where
@@ -23,50 +23,50 @@ structure SaturateM.Context where
   deriving Inhabited
 ```
 
-`Aesop.SaturateM` (abbreviation, [line 30](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L30))
+`Aesop.SaturateM` (abbreviation, [line 30](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L30))
 
 ```lean
 abbrev SaturateM
 ```
 
-`Aesop.SaturateM.run` (definition, [line 34](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L34))
+`Aesop.SaturateM.run` (definition, [line 34](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L34))
 
 ```lean
 def run (options : Aesop.Options') (x : SaturateM α) : MetaM (α × Stats)
 ```
 
-`Aesop.getSingleGoal` (definition, [line 40](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L40))
+`Aesop.getSingleGoal` (definition, [line 40](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L40))
 
 ```lean
 def getSingleGoal [Monad m] [MonadError m] (o : RuleTacOutput) :
     m (GoalDiff × Meta.SavedState × Option (Array Script.LazyStep))
 ```
 
-`Aesop.saturateCore` (definition, [line 51](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L51))
+`Aesop.saturateCore` (definition, [line 51](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L51))
 
 ```lean
 partial def saturateCore (rs : LocalRuleSet) (goal : MVarId) : SaturateM MVarId
 ```
 
-`Aesop.Stateful.saturateCore` (definition, [line 129](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L129))
+`Aesop.Stateful.saturateCore` (definition, [line 129](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L129))
 
 ```lean
 partial def saturateCore (rs : LocalRuleSet) (goal : MVarId) : SaturateM MVarId
 ```
 
-`Aesop.saturateMain'` (definition, [line 186](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L186))
+`Aesop.saturateMain'` (definition, [line 186](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L186))
 
 ```lean
 def saturateMain' (rs : LocalRuleSet) (goal : MVarId) : SaturateM MVarId
 ```
 
-`Aesop.saturateMain` (definition, [line 213](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L213))
+`Aesop.saturateMain` (definition, [line 213](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L213))
 
 ```lean
 def saturateMain (rs : LocalRuleSet) (goal : MVarId) : SaturateM MVarId
 ```
 
-`Aesop.saturate` (definition, [line 218](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean#L218))
+`Aesop.saturate` (definition, [line 218](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean#L218))
 
 ```lean
 def saturate (rs : LocalRuleSet) (goal : MVarId) (options : Aesop.Options') :
@@ -85,5 +85,5 @@ def saturate (rs : LocalRuleSet) (goal : MVarId) (options : Aesop.Options') :
 
 ## Sources
 
-- [Aesop/Saturate.lean at 637fdbb8](https://github.com/leanprover-community/aesop/blob/637fdbb8689a3387a82568b07355231f892144d7/Aesop/Saturate.lean)
+- [Aesop/Saturate.lean at b6c08e4a](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Saturate.lean)
 - [Declaration ledger](../../../sources/aesop/Aesop.Saturate.json)
