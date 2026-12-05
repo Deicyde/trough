@@ -1,0 +1,26 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Fields.Binary.BF128Ghash.Fast.Defs",
+ "file": "CompPoly/Fields/Binary/BF128Ghash/Fast/Defs.lean",
+ "public": [
+  {"name": "BF128Ghash.Fast.FastBF128Ghash", "kind": "structure", "line": 82},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.zero", "kind": "def", "line": 94},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.one", "kind": "def", "line": 97},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.add", "kind": "def", "line": 100},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.reduce", "kind": "def", "line": 105},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.mul", "kind": "def", "line": 113},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.square", "kind": "def", "line": 136},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.powTwoPow", "kind": "def", "line": 140},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.inv", "kind": "def", "line": 146},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.npowGo", "kind": "def", "line": 164},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.npow", "kind": "def", "line": 172},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.ofNat", "kind": "def", "line": 175},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.toNat", "kind": "def", "line": 178}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

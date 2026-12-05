@@ -1,0 +1,26 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Fields.Binary.BF64.Fast.Kernel",
+ "file": "CompPoly/Fields/Binary/BF64/Fast/Kernel.lean",
+ "public": [
+  {"name": "BF64.Fast.bf64FoldNat", "kind": "def", "line": 38},
+  {"name": "BF64.Fast.bf64ReduceNat", "kind": "def", "line": 42},
+  {"name": "BF64.Fast.bf64FoldNat_lt", "kind": "theorem", "line": 50},
+  {"name": "BF64.Fast.bf64FoldNat_mod_two_pow_64", "kind": "theorem", "line": 60},
+  {"name": "BF64.Fast.bf64FoldNat_shiftRight_64", "kind": "theorem", "line": 65},
+  {"name": "BF64.Fast.carryLessMulNat_0x1B", "kind": "theorem", "line": 73},
+  {"name": "BF64.Fast.toNat_foldLo", "kind": "theorem", "line": 82},
+  {"name": "BF64.Fast.toNat_foldHi", "kind": "theorem", "line": 90},
+  {"name": "BF64.Fast.toNat_reduce", "kind": "theorem", "line": 98},
+  {"name": "BF64.Fast.toNat_mul", "kind": "theorem", "line": 119},
+  {"name": "BF64.Fast.spread_halves", "kind": "theorem", "line": 130},
+  {"name": "BF64.Fast.toNat_square", "kind": "theorem", "line": 146},
+  {"name": "BF64.Fast.square_eq_mul", "kind": "theorem", "line": 151}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

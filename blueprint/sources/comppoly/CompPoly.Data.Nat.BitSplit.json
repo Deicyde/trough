@@ -1,0 +1,14 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Data.Nat.BitSplit",
+ "file": "CompPoly/Data/Nat/BitSplit.lean",
+ "public": [
+  {"name": "Nat.mod_two_pow_xor_shiftRight_shiftLeft", "kind": "theorem", "line": 23}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -2,7 +2,7 @@
 
 30 modules under `CompPoly/Univariate/Roots/`, with 393 public declarations.
 
-These modules declare nothing public by name, so they have no article: [`CompPoly.Univariate.Roots.LasVegas`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Roots/LasVegas.lean), [`CompPoly.Univariate.Roots.Shoup`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Roots/Shoup.lean) and [`CompPoly.Univariate.Roots.SmoothSubgroup`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Roots/SmoothSubgroup.lean).
+These modules declare nothing public by name, so they have no article: [`CompPoly.Univariate.Roots.LasVegas`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Roots/LasVegas.lean), [`CompPoly.Univariate.Roots.Shoup`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Roots/Shoup.lean) and [`CompPoly.Univariate.Roots.SmoothSubgroup`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Roots/SmoothSubgroup.lean).
 
 - [Finite-Field Root Backend](backend.md)
 - [Finite-Field Root Contexts](context.md)

@@ -7,13 +7,13 @@ proof: formalized
 
 # Frobenius Divisors with One Root are Linear
 
-`CompPoly.Univariate.Roots.Shoup.FrobeniusLinear`, in [CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean), by Valerii Huhnin.
+`CompPoly.Univariate.Roots.Shoup.FrobeniusLinear`, in [CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean), by Valerii Huhnin.
 
 > This file contains the field-theoretic bridge used by the Shoup trace splitter:
 > a nonzero divisor of `X^q - X` over `GF(q)` with exactly one field root is a
 > represented nonconstant linear factor.
 
-`CompPoly.CPolynomial.Roots.FiniteField.isRepresentedLinearFactor_of_dvd_frobenius_unique_root` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean#L39))
+`CompPoly.CPolynomial.Roots.FiniteField.isRepresentedLinearFactor_of_dvd_frobenius_unique_root` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean#L39))
 
 > A nonzero divisor of `X^q - X` with exactly one field root is represented as a
 > linear factor.
@@ -35,5 +35,5 @@ theorem isRepresentedLinearFactor_of_dvd_frobenius_unique_root {F : Type*}
 
 ## Sources
 
-- [CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean)
+- [CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Roots/Shoup/FrobeniusLinear.lean)
 - [Declaration ledger](../../../../../../sources/comppoly/CompPoly.Univariate.Roots.Shoup.FrobeniusLinear.json)

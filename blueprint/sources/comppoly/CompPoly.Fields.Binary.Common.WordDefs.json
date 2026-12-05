@@ -1,0 +1,19 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Fields.Binary.Common.WordDefs",
+ "file": "CompPoly/Fields/Binary/Common/WordDefs.lean",
+ "public": [
+  {"name": "BinaryField.bmul64", "kind": "def", "line": 70},
+  {"name": "BinaryField.swapBits", "kind": "def", "line": 94},
+  {"name": "BinaryField.rev64", "kind": "def", "line": 98},
+  {"name": "BinaryField.bmul64Hi", "kind": "def", "line": 108},
+  {"name": "BinaryField.spread32", "kind": "def", "line": 114},
+  {"name": "BinaryField.lowWord", "kind": "def", "line": 128}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -7,13 +7,13 @@ proof: formalized
 
 # Diagonal Modular Equation Solver Context
 
-`CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.ModularEquation`, in [CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean), by Valerii Huhnin.
+`CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.ModularEquation`, in [CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean), by Valerii Huhnin.
 
 > Umbrella module for the diagonal modular-equation solver: definitions,
 > soundness, the completeness development, and the production
 > `ModularSolutionBasisContext` instance backed by the X-adic PM-basis.
 
-`CompPoly.PolynomialMatrix.Approximant.modularSolutionBasisContextViaPMBasis` (definition, [line 31](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean#L31))
+`CompPoly.PolynomialMatrix.Approximant.modularSolutionBasisContextViaPMBasis` (definition, [line 31](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean#L31))
 
 > Diagonal modular-equation solution-basis context obtained from the
 > exact-nullspace lift and an X-adic PM-basis context.
@@ -35,5 +35,5 @@ def modularSolutionBasisContextViaPMBasis
 
 ## Sources
 
-- [CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean)
+- [CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/LinearAlgebra/PolynomialMatrix/Approximant/ModularEquation.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.LinearAlgebra.PolynomialMatrix.Approximant.ModularEquation.json)

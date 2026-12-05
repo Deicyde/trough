@@ -7,7 +7,7 @@ proof: formalized
 
 # Serialization of bivariate polynomials
 
-`CompPoly.Bivariate.Bytes`, in [CompPoly/Bivariate/Bytes.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Bivariate/Bytes.lean), by Derek Sorensen.
+`CompPoly.Bivariate.Bytes`, in [CompPoly/Bivariate/Bytes.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Bivariate/Bytes.lean), by Derek Sorensen.
 
 > `CBivariate R` is `CPolynomial (CPolynomial R)`, so its self-delimiting encoding is the
 > univariate one nested: a `u64` count of `Y`-coefficients, each a `u64` count of
@@ -15,7 +15,7 @@ proof: formalized
 > univariate codec at coefficient type `CPolynomial R`, which is what the delimited-codec design
 > exists for.
 
-`CompPoly.CBivariate.encode_eq` (theorem, [line 30](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Bivariate/Bytes.lean#L30))
+`CompPoly.CBivariate.encode_eq` (theorem, [line 30](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Bivariate/Bytes.lean#L30))
 
 ```lean
 theorem encode_eq [DelimitedCodec R] (p : CBivariate R) :
@@ -33,5 +33,5 @@ theorem encode_eq [DelimitedCodec R] (p : CBivariate R) :
 
 ## Sources
 
-- [CompPoly/Bivariate/Bytes.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Bivariate/Bytes.lean)
+- [CompPoly/Bivariate/Bytes.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Bivariate/Bytes.lean)
 - [Declaration ledger](../../../sources/comppoly/CompPoly.Bivariate.Bytes.json)

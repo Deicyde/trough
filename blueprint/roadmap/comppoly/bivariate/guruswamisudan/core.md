@@ -7,7 +7,7 @@ proof: formalized
 
 # Guruswami-Sudan Core
 
-`CompPoly.Bivariate.GuruswamiSudan.Core`, in [CompPoly/Bivariate/GuruswamiSudan/Core.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Bivariate/GuruswamiSudan/Core.lean), by Valerii Huhnin.
+`CompPoly.Bivariate.GuruswamiSudan.Core`, in [CompPoly/Bivariate/GuruswamiSudan/Core.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Bivariate/GuruswamiSudan/Core.lean), by Valerii Huhnin.
 
 > End-to-end executable CompPoly Guruswami-Sudan polynomial core, following the
 > interpolation-and-root-finding decomposition of [GS99].
@@ -17,7 +17,7 @@ proof: formalized
 > * [Guruswami, V., and Sudan, M., *Improved decoding of Reed-Solomon and
 >     algebraic-geometry codes*][GS99]
 
-`CompPoly.GuruswamiSudan.gsCore` (definition, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Bivariate/GuruswamiSudan/Core.lean#L29))
+`CompPoly.GuruswamiSudan.gsCore` (definition, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Bivariate/GuruswamiSudan/Core.lean#L29))
 
 > Run interpolation, then bounded-degree root finding, using explicit backends.
 
@@ -35,5 +35,5 @@ def gsCore {F : Type*} [Field F] [BEq F] [LawfulBEq F] [DecidableEq F]
 
 ## Sources
 
-- [CompPoly/Bivariate/GuruswamiSudan/Core.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Bivariate/GuruswamiSudan/Core.lean)
+- [CompPoly/Bivariate/GuruswamiSudan/Core.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Bivariate/GuruswamiSudan/Core.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Bivariate.GuruswamiSudan.Core.json)

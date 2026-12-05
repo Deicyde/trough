@@ -2,7 +2,7 @@
 
 15 modules under `CompPoly/Univariate/Roots/LasVegas/`, with 256 public declarations.
 
-These modules declare nothing public by name, so they have no article: [`CompPoly.Univariate.Roots.LasVegas.Correctness`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Roots/LasVegas/Correctness.lean) and [`CompPoly.Univariate.Roots.LasVegas.Probability`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Roots/LasVegas/Probability.lean).
+These modules declare nothing public by name, so they have no article: [`CompPoly.Univariate.Roots.LasVegas.Correctness`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Roots/LasVegas/Correctness.lean) and [`CompPoly.Univariate.Roots.LasVegas.Probability`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Roots/LasVegas/Probability.lean).
 
 - [Las Vegas Linear-Factor Splitting](basic.md)
 - [Correctness](correctness/README.md)

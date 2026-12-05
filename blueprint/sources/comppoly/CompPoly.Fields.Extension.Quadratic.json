@@ -1,0 +1,21 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Fields.Extension.Quadratic",
+ "file": "CompPoly/Fields/Extension/Quadratic.lean",
+ "public": [
+  {"name": "CompPoly.Extension.Ext.conjQuad", "kind": "def", "line": 47},
+  {"name": "CompPoly.Extension.Ext.normQuad", "kind": "def", "line": 54},
+  {"name": "CompPoly.Extension.Ext.invQuad", "kind": "def", "line": 64},
+  {"name": "CompPoly.Extension.Ext.mul_conjQuad", "kind": "theorem", "line": 73},
+  {"name": "CompPoly.Extension.Ext.invQuad_eq", "kind": "theorem", "line": 88},
+  {"name": "CompPoly.Extension.Ext.mul_invQuad", "kind": "theorem", "line": 105},
+  {"name": "CompPoly.Extension.Ext.eq_zero_of_conjQuad_eq_zero", "kind": "theorem", "line": 112},
+  {"name": "CompPoly.Extension.Ext.invQuad_zero", "kind": "theorem", "line": 131}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

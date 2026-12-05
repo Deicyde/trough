@@ -1,0 +1,22 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Fields.Binary.BF64.Fast.Defs",
+ "file": "CompPoly/Fields/Binary/BF64/Fast/Defs.lean",
+ "public": [
+  {"name": "BF64.Fast.foldLo", "kind": "def", "line": 39},
+  {"name": "BF64.Fast.foldHi", "kind": "def", "line": 43},
+  {"name": "BF64.Fast.reduce", "kind": "def", "line": 46},
+  {"name": "BF64.Fast.mul", "kind": "def", "line": 49},
+  {"name": "BF64.Fast.square", "kind": "def", "line": 54},
+  {"name": "BF64.Fast.powTwoPow", "kind": "def", "line": 57},
+  {"name": "BF64.Fast.inv", "kind": "def", "line": 63},
+  {"name": "BF64.Fast.npowGo", "kind": "def", "line": 79},
+  {"name": "BF64.Fast.npow", "kind": "def", "line": 87}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

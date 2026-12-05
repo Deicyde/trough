@@ -7,7 +7,7 @@ proof: formalized
 
 # Word-sized divsteps: runtime definitions (zero-import)
 
-`CompPoly.Fields.Montgomery.DivstepDefs`, in [CompPoly/Fields/Montgomery/DivstepDefs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/DivstepDefs.lean), by Georgios Raikos.
+`CompPoly.Fields.Montgomery.DivstepDefs`, in [CompPoly/Fields/Montgomery/DivstepDefs.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/DivstepDefs.lean), by Georgios Raikos.
 
 > The word-sized divstep loop of the Pornin binary-GCD inversion
 > ([eprint 2020/972](https://eprint.iacr.org/2020/972)) and its bit-length helper. Both act on
@@ -17,7 +17,7 @@ proof: formalized
 > This module has zero imports, for `precompileModules` consumers. The proof side is
 > `Montgomery/Divstep`.
 
-`Montgomery.gcdBitLen` (definition, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/DivstepDefs.lean#L25))
+`Montgomery.gcdBitLen` (definition, [line 25](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/DivstepDefs.lean#L25))
 
 > Bit length of a word.
 
@@ -25,7 +25,7 @@ proof: formalized
 def gcdBitLen (x : UInt64) : Nat
 ```
 
-`Montgomery.gcdInner` (definition, [line 38](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/DivstepDefs.lean#L38))
+`Montgomery.gcdInner` (definition, [line 38](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/DivstepDefs.lean#L38))
 
 > The word-sized divstep loop, accumulating the transition matrix; `b` must be odd.
 
@@ -40,5 +40,5 @@ Its statements use no other CompPoly module's declarations.
 
 ## Sources
 
-- [CompPoly/Fields/Montgomery/DivstepDefs.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/DivstepDefs.lean)
+- [CompPoly/Fields/Montgomery/DivstepDefs.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/DivstepDefs.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Fields.Montgomery.DivstepDefs.json)

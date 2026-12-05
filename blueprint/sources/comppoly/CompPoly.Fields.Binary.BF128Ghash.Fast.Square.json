@@ -1,0 +1,15 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Fields.Binary.BF128Ghash.Fast.Square",
+ "file": "CompPoly/Fields/Binary/BF128Ghash/Fast/Square.lean",
+ "public": [
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.toNat_square", "kind": "theorem", "line": 75},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.square_eq_mul", "kind": "theorem", "line": 80}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

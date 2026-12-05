@@ -1,0 +1,17 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Multilinear.ArrayKernels",
+ "file": "CompPoly/Multilinear/ArrayKernels.lean",
+ "public": [
+  {"name": "CompPoly.CMlPolynomialEval.evalMleFold", "kind": "def", "line": 57},
+  {"name": "CompPoly.CMlPolynomialEval.lagrangeBasisFast", "kind": "def", "line": 94},
+  {"name": "CompPoly.CMlPolynomialEval.evalMleFold_eq_evalMle", "kind": "theorem", "line": 182},
+  {"name": "CompPoly.CMlPolynomialEval.lagrangeBasisFast_eq_lagrangeBasis", "kind": "theorem", "line": 277}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

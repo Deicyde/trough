@@ -7,7 +7,7 @@ proof: formalized
 
 # Fast inversion for four-limb Montgomery fields
 
-`CompPoly.Fields.Montgomery.Native64x4Inv`, in [CompPoly/Fields/Montgomery/Native64x4Inv.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean), by Georgios Raikos.
+`CompPoly.Fields.Montgomery.Native64x4Inv`, in [CompPoly/Fields/Montgomery/Native64x4Inv.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean), by Georgios Raikos.
 
 > Correctness of the checked inversion of `Montgomery/Native64x4InvDefs`: `invGcdRaw`
 > computes the field inverse and `FastField.invGcd` is its proof-carrying wrapper.  The
@@ -16,7 +16,7 @@ proof: formalized
 
 > ## Order from the borrow chain
 
-`Montgomery.Native64x4.subLimbs_borrow_eq_one_iff` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L29))
+`Montgomery.Native64x4.subLimbs_borrow_eq_one_iff` (theorem, [line 29](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L29))
 
 > The final borrow decides the numeric order.
 
@@ -27,7 +27,7 @@ theorem subLimbs_borrow_eq_one_iff {a b : Limbs4} {d0 d1 d2 d3 bo : UInt64}
 
 > ## Five-word specifications
 
-`Montgomery.Native64x4.mulWord_spec` (theorem, [line 42](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L42))
+`Montgomery.Native64x4.mulWord_spec` (theorem, [line 42](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L42))
 
 > `mulWord` is the exact five-word product.
 
@@ -38,7 +38,7 @@ theorem mulWord_spec (x : Limbs4) (k : UInt64) :
         2 ^ 256 * w4.toNat = x.toNat * k.toNat
 ```
 
-`Montgomery.Native64x4.add5_spec` (theorem, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L56))
+`Montgomery.Native64x4.add5_spec` (theorem, [line 56](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L56))
 
 > `add5` is the exact five-word sum with a one-bit carry.
 
@@ -56,7 +56,7 @@ theorem add5_spec (a0 a1 a2 a3 a4 b0 b1 b2 b3 b4 : UInt64) :
 
 > ## Mac-width safety of the candidate
 
-`Montgomery.Native64x4.lincombTail_lt` (theorem, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L79))
+`Montgomery.Native64x4.lincombTail_lt` (theorem, [line 79](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L79))
 
 > The Montgomery linear combination stays canonical for magnitudes below the modulus.
 
@@ -68,7 +68,7 @@ theorem lincombTail_lt {q uS vS : Limbs4} {negInv F G : UInt64} (hq0 : 0 < q.toN
     (lincombTail q negInv uS vS F G).toNat < q.toNat
 ```
 
-`Montgomery.Native64x4.gcdLinearCombMontyRed_lt` (theorem, [line 119](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L119))
+`Montgomery.Native64x4.gcdLinearCombMontyRed_lt` (theorem, [line 119](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L119))
 
 > The Montgomery lincomb stays canonical for canonical inputs.
 
@@ -80,7 +80,7 @@ theorem gcdLinearCombMontyRed_lt {q : Limbs4} {negInv : UInt64} {u v : Limbs4} {
     (gcdLinearCombMontyRed q negInv u v f g).toNat < q.toNat
 ```
 
-`Montgomery.Native64x4.gcdMainLoop_bounded` (theorem, [line 149](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L149))
+`Montgomery.Native64x4.gcdMainLoop_bounded` (theorem, [line 149](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L149))
 
 > The main loop keeps the Montgomery pair canonical.
 
@@ -93,7 +93,7 @@ theorem gcdMainLoop_bounded {q : Limbs4} {negInv : UInt64} {rounds : ℕ}
     U.toNat < q.toNat ∧ V.toNat < q.toNat
 ```
 
-`Montgomery.Native64x4.gcdFinalChunks_lt` (theorem, [line 199](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L199))
+`Montgomery.Native64x4.gcdFinalChunks_lt` (theorem, [line 199](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L199))
 
 > The final chunks stay canonical for canonical inputs.
 
@@ -105,7 +105,7 @@ theorem gcdFinalChunks_lt {q : Limbs4} {negInv : UInt64} {finalRounds : ℕ}
     (gcdFinalChunks q negInv finalRounds a u b v).toNat < q.toNat
 ```
 
-`Montgomery.Native64x4.gcdInvCandidate_lt` (theorem, [line 227](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L227))
+`Montgomery.Native64x4.gcdInvCandidate_lt` (theorem, [line 227](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L227))
 
 > The candidate is canonical.
 
@@ -116,7 +116,7 @@ theorem gcdInvCandidate_lt {modulus : ℕ} [P : GcdData modulus] {q x : Limbs4}
     (gcdInvCandidate modulus q negInv x).toNat < q.toNat
 ```
 
-`Montgomery.Native64x4.gcdInvCandidate_lt_modulus` (theorem, [line 251](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L251))
+`Montgomery.Native64x4.gcdInvCandidate_lt_modulus` (theorem, [line 251](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L251))
 
 > With the class data, the candidate is canonical for any input.
 
@@ -127,7 +127,7 @@ theorem gcdInvCandidate_lt_modulus [GcdData modulus] (x : Limbs4) :
 
 > ## The Fermat fallback and the checked raw inversion
 
-`Montgomery.Native64x4.montPow_eq_mul_pow` (theorem, [line 271](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L271))
+`Montgomery.Native64x4.montPow_eq_mul_pow` (theorem, [line 271](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L271))
 
 > `montPow` computes `acc · xⁿ`.
 
@@ -136,7 +136,7 @@ theorem montPow_eq_mul_pow (acc x : FastField modulus) (n : ℕ) :
     montPow P.modulusLimbs P.montgomeryNegInv acc.val x.val n = (acc * x ^ n).val
 ```
 
-`Montgomery.Native64x4.montPow_eq_inv` (theorem, [line 298](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L298))
+`Montgomery.Native64x4.montPow_eq_inv` (theorem, [line 298](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L298))
 
 > The `montPow` fallback computes the field inverse.
 
@@ -146,7 +146,7 @@ theorem montPow_eq_inv (x : FastField modulus) :
       = (x⁻¹).val
 ```
 
-`Montgomery.Native64x4.invGcdRaw_eq_inv` (theorem, [line 342](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L342))
+`Montgomery.Native64x4.invGcdRaw_eq_inv` (theorem, [line 342](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L342))
 
 > `invGcdRaw` computes the field inverse.
 
@@ -158,7 +158,7 @@ theorem invGcdRaw_eq_inv [GcdData modulus] (x : FastField modulus) :
 
 > ## The proof-carrying wrapper
 
-`Montgomery.Native64x4.FastField.invGcd` (definition, [line 357](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L357))
+`Montgomery.Native64x4.FastField.invGcd` (definition, [line 357](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L357))
 
 > The proof-carrying wrapper of the checked inversion `invGcdRaw`.
 
@@ -166,7 +166,7 @@ theorem invGcdRaw_eq_inv [GcdData modulus] (x : FastField modulus) :
 def invGcd [GcdData modulus] (x : FastField modulus) : FastField modulus
 ```
 
-`Montgomery.Native64x4.FastField.invGcd_eq_inv` (theorem, [line 364](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L364))
+`Montgomery.Native64x4.FastField.invGcd_eq_inv` (theorem, [line 364](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean#L364))
 
 > `invGcd` agrees with the `Field` inverse.
 
@@ -186,5 +186,5 @@ theorem invGcd_eq_inv [GcdData modulus] (x : FastField modulus) :
 
 ## Sources
 
-- [CompPoly/Fields/Montgomery/Native64x4Inv.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Inv.lean)
+- [CompPoly/Fields/Montgomery/Native64x4Inv.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Inv.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Fields.Montgomery.Native64x4Inv.json)

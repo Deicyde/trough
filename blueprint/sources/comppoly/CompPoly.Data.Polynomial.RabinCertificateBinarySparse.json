@@ -1,0 +1,27 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Data.Polynomial.RabinCertificateBinarySparse",
+ "file": "CompPoly/Data/Polynomial/RabinCertificateBinarySparse.lean",
+ "public": [
+  {"name": "CompPoly.RabinCert.BinarySparse.modulus", "kind": "def", "line": 81},
+  {"name": "CompPoly.RabinCert.BinarySparse.forceNat", "kind": "def", "line": 87},
+  {"name": "CompPoly.RabinCert.BinarySparse.spreadBits", "kind": "def", "line": 93},
+  {"name": "CompPoly.RabinCert.BinarySparse.addShifts", "kind": "def", "line": 103},
+  {"name": "CompPoly.RabinCert.BinarySparse.reduceHigh", "kind": "def", "line": 109},
+  {"name": "CompPoly.RabinCert.BinarySparse.sqMod", "kind": "def", "line": 113},
+  {"name": "CompPoly.RabinCert.BinarySparse.frobIter", "kind": "def", "line": 117},
+  {"name": "CompPoly.RabinCert.BinarySparse.isInverse", "kind": "def", "line": 122},
+  {"name": "CompPoly.RabinCert.BinarySparse.coversPrimeFactors", "kind": "def", "line": 127},
+  {"name": "CompPoly.RabinCert.BinarySparse.check", "kind": "def", "line": 137},
+  {"name": "CompPoly.RabinCert.BinarySparse.degree_modulus", "kind": "theorem", "line": 186},
+  {"name": "CompPoly.RabinCert.BinarySparse.natDegree_modulus", "kind": "theorem", "line": 192},
+  {"name": "CompPoly.RabinCert.BinarySparse.monic_modulus", "kind": "theorem", "line": 197},
+  {"name": "CompPoly.RabinCert.BinarySparse.irreducible_of_check", "kind": "theorem", "line": 502}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -2,13 +2,13 @@
 
 101 modules under `CompPoly/Univariate/`, with 1,508 public declarations.
 
-These modules declare nothing public by name, so they have no article: [`CompPoly.Univariate.BatchEval`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/BatchEval.lean), [`CompPoly.Univariate.ManyEval`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/ManyEval.lean), [`CompPoly.Univariate.Raw`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Raw.lean), [`CompPoly.Univariate.Roots`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/Roots.lean) and [`CompPoly.Univariate.ToPoly`](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/ToPoly.lean).
+These modules declare nothing public by name, so they have no article: [`CompPoly.Univariate.BatchEval`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/BatchEval.lean), [`CompPoly.Univariate.ManyEval`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/ManyEval.lean), [`CompPoly.Univariate.Raw`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Raw.lean), [`CompPoly.Univariate.Roots`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/Roots.lean) and [`CompPoly.Univariate.ToPoly`](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/ToPoly.lean).
 
-Its [README](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Univariate/README.md) opens:
+Its [README](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Univariate/README.md) opens:
 
-> Formally verified computable univariate polynomials for [CompPoly](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/README.md), built on array-backed coefficient representation.
+> Formally verified computable univariate polynomials for [CompPoly](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/README.md), built on array-backed coefficient representation.
 
-The docstrings, Lean statements and README text are quoted from [Verified-zkEVM/CompPoly](https://github.com/Verified-zkEVM/CompPoly) at commit [bb05e501](https://github.com/Verified-zkEVM/CompPoly/tree/bb05e501d920b77a95e1621e6815a71ed007fd97), under its Apache-2.0 license.
+The docstrings, Lean statements and README text are quoted from [Verified-zkEVM/CompPoly](https://github.com/Verified-zkEVM/CompPoly) at commit [46a6c395](https://github.com/Verified-zkEVM/CompPoly/tree/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3), under its Apache-2.0 license.
 
 ## [Barycentric Interpolation to Reed-Solomon Codes](part-01/README.md)
 

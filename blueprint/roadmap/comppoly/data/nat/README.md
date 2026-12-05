@@ -1,5 +1,6 @@
 # Nat
 
-1 module under `CompPoly/Data/Nat/`, with 93 public declarations.
+2 modules under `CompPoly/Data/Nat/`, with 94 public declarations.
 
+- [Splitting a natural number at a bit](bitsplit.md)
 - [Bit operations on natural numbers](bitwise.md)

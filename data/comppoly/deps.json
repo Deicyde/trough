@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 12982,
-  "theorems": 12982,
-  "statement_edges": 1415,
-  "requested": 7327,
-  "proof_edges": 690,
+ {"theorems_with_proof": 13583,
+  "theorems": 13583,
+  "statement_edges": 1450,
+  "requested": 6798,
+  "proof_edges": 703,
   "private": 0,
-  "modules": 402,
+  "modules": 417,
   "missing": 0},
  "schema": "trough-library-deps/v1",
- "rev": "bb05e501d920b77a95e1621e6815a71ed007fd97",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
  "private": [],
  "modules":
  {"CompPoly.Univariate.Vanishing":
@@ -984,6 +984,7 @@
   "CompPoly.Multilinear.Basic":
   {"statement": ["CompPoly.Data.Nat.Bitwise", "CompPoly.Data.Vector.Basic"],
    "proof": ["CompPoly.Data.Fin.BigOperators", "CompPoly.Data.List.Lemmas"]},
+  "CompPoly.Multilinear.ArrayKernels": {"statement": ["CompPoly.Multilinear.Basic"], "proof": []},
   "CompPoly.LinearAlgebra.TensorProduct.Basis": {"statement": [], "proof": []},
   "CompPoly.LinearAlgebra.PolynomialMatrix.StrassenCorrectness":
   {"statement":
@@ -1493,6 +1494,9 @@
   "CompPoly.Fields.Montgomery.Basic": {"statement": [], "proof": []},
   "CompPoly.Fields.Mersenne31.Fast":
   {"statement": ["CompPoly.Fields.Basic", "CompPoly.Fields.Mersenne31.Basic"], "proof": []},
+  "CompPoly.Fields.Mersenne31.CircleFold":
+  {"statement": ["CompPoly.Fields.Mersenne31.Basic", "CompPoly.Fields.Mersenne31.Circle"],
+   "proof": []},
   "CompPoly.Fields.Mersenne31.Circle":
   {"statement": ["CompPoly.Fields.Mersenne31.Basic"], "proof": []},
   "CompPoly.Fields.Mersenne31.Bytes":
@@ -1598,11 +1602,15 @@
   "CompPoly.Fields.Goldilocks.Basic":
   {"statement": ["CompPoly.Fields.Basic"], "proof": ["CompPoly.Fields.PrattCertificate"]},
   "CompPoly.Fields.Goldilocks": {"statement": [], "proof": []},
+  "CompPoly.Fields.Extension.Quadratic":
+  {"statement": ["CompPoly.Fields.Extension.Arithmetic"],
+   "proof": ["CompPoly.Fields.Extension.Bridge"]},
   "CompPoly.Fields.Extension.Field":
   {"statement":
    ["CompPoly.Fields.Extension.Arithmetic",
     "CompPoly.Fields.Extension.Bridge",
-    "CompPoly.Fields.Extension.Defs"],
+    "CompPoly.Fields.Extension.Defs",
+    "CompPoly.Fields.Extension.Quadratic"],
    "proof": ["CompPoly.Fields.Extension.Cardinality"]},
   "CompPoly.Fields.Extension.Defs":
   {"statement": ["CompPoly.Fields.Extension.Arithmetic"], "proof": []},
@@ -1776,6 +1784,13 @@
   {"statement":
    ["CompPoly.Data.RingTheory.AlgebraTower", "CompPoly.Fields.Binary.Tower.Abstract.Core"],
    "proof": []},
+  "CompPoly.Fields.Binary.Common.WordDefs": {"statement": [], "proof": []},
+  "CompPoly.Fields.Binary.Common.Word":
+  {"statement":
+   ["CompPoly.Fields.Binary.Common.CarryLessNat", "CompPoly.Fields.Binary.Common.WordDefs"],
+   "proof": []},
+  "CompPoly.Fields.Binary.Common.CarryLessNat":
+  {"statement": ["CompPoly.Fields.Binary.Common.Arithmetic"], "proof": []},
   "CompPoly.Fields.Binary.Common.Arithmetic": {"statement": [], "proof": []},
   "CompPoly.Fields.Binary.Common":
   {"statement": ["CompPoly.Fields.Binary.Common.Arithmetic"],
@@ -1784,17 +1799,38 @@
   "CompPoly.Fields.Binary.BF64.Reduce":
   {"statement":
    ["CompPoly.Fields.Binary.BF64.Basic",
+    "CompPoly.Fields.Binary.BF64.Fast.Kernel",
     "CompPoly.Fields.Binary.Common",
     "CompPoly.Fields.Binary.Common.Arithmetic"],
-   "proof": ["CompPoly.Data.RingTheory.CanonicalEuclideanDomain"]},
+   "proof":
+   ["CompPoly.Data.RingTheory.CanonicalEuclideanDomain",
+    "CompPoly.Fields.Binary.Common.CarryLessNat"]},
   "CompPoly.Fields.Binary.BF64.Impl":
   {"statement":
    ["CompPoly.Fields.Binary.BF64.Basic",
+    "CompPoly.Fields.Binary.BF64.Fast.Defs",
     "CompPoly.Fields.Binary.BF64.Reduce",
     "CompPoly.Fields.Binary.Common",
     "CompPoly.Fields.Binary.Common.Arithmetic"],
-   "proof": []},
+   "proof":
+   ["CompPoly.Fields.Binary.BF64.Fast.Kernel", "CompPoly.Fields.Binary.Common.CarryLessNat"]},
+  "CompPoly.Fields.Binary.BF64.Fast.Kernel":
+  {"statement":
+   ["CompPoly.Fields.Binary.BF64.Fast.Defs",
+    "CompPoly.Fields.Binary.Common.CarryLessNat",
+    "CompPoly.Fields.Binary.Common.WordDefs"],
+   "proof": ["CompPoly.Data.Nat.BitSplit", "CompPoly.Fields.Binary.Common.Word"]},
+  "CompPoly.Fields.Binary.BF64.Fast.Defs":
+  {"statement": ["CompPoly.Fields.Binary.Common.WordDefs"], "proof": []},
   "CompPoly.Fields.Binary.BF64.Ext3":
+  {"statement":
+   ["CompPoly.Fields.Binary.BF64.Impl",
+    "CompPoly.Fields.Extension.Arithmetic",
+    "CompPoly.Fields.Extension.Bridge",
+    "CompPoly.Fields.Extension.Defs",
+    "CompPoly.Fields.Extension.Field"],
+   "proof": ["CompPoly.Fields.Extension.Cardinality"]},
+  "CompPoly.Fields.Binary.BF64.Ext2":
   {"statement":
    ["CompPoly.Fields.Binary.BF64.Impl",
     "CompPoly.Fields.Extension.Arithmetic",
@@ -1818,31 +1854,57 @@
   "CompPoly.Fields.Binary.BF64.BaseCertificate":
   {"statement": ["CompPoly.Data.Polynomial.RabinCertificateBinary"], "proof": []},
   "CompPoly.Fields.Binary.BF64": {"statement": [], "proof": []},
-  "CompPoly.Fields.Binary.BF128Ghash.XPowTwoPowModCertificate":
-  {"statement":
-   ["CompPoly.Fields.Binary.BF128Ghash.Prelude",
-    "CompPoly.Fields.Binary.Common",
-    "CompPoly.Fields.Binary.Common.Arithmetic"],
-   "proof": []},
-  "CompPoly.Fields.Binary.BF128Ghash.XPowTwoPowGcdCertificate":
-  {"statement":
-   ["CompPoly.Fields.Binary.BF128Ghash.Prelude",
-    "CompPoly.Fields.Binary.Common",
-    "CompPoly.Fields.Binary.Common.Arithmetic"],
-   "proof":
-   ["CompPoly.Data.RingTheory.CanonicalEuclideanDomain",
-    "CompPoly.Fields.Binary.BF128Ghash.XPowTwoPowModCertificate"]},
   "CompPoly.Fields.Binary.BF128Ghash.Prelude":
   {"statement": ["CompPoly.Fields.Binary.Common", "CompPoly.Fields.Binary.Common.Arithmetic"],
-   "proof": ["CompPoly.Data.RingTheory.CanonicalEuclideanDomain"]},
+   "proof": []},
   "CompPoly.Fields.Binary.BF128Ghash.Impl":
   {"statement":
    ["CompPoly.Fields.Binary.BF128Ghash.Arithmetic",
     "CompPoly.Fields.Binary.BF128Ghash.Basic",
+    "CompPoly.Fields.Binary.BF128Ghash.Fast.Defs",
     "CompPoly.Fields.Binary.BF128Ghash.Prelude",
     "CompPoly.Fields.Binary.Common",
     "CompPoly.Fields.Binary.Common.Arithmetic"],
-   "proof": ["CompPoly.Data.Nat.Bitwise", "CompPoly.Data.RingTheory.CanonicalEuclideanDomain"]},
+   "proof":
+   ["CompPoly.Data.Nat.Bitwise",
+    "CompPoly.Data.RingTheory.CanonicalEuclideanDomain",
+    "CompPoly.Fields.Binary.BF128Ghash.Fast.Square"]},
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.WordMul":
+  {"statement":
+   ["CompPoly.Fields.Binary.Common.CarryLessNat",
+    "CompPoly.Fields.Binary.Common.Word",
+    "CompPoly.Fields.Binary.Common.WordDefs"],
+   "proof": []},
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Square":
+  {"statement":
+   ["CompPoly.Fields.Binary.BF128Ghash.Fast.Defs",
+    "CompPoly.Fields.Binary.BF128Ghash.Fast.Kernel",
+    "CompPoly.Fields.Binary.Common.CarryLessNat"],
+   "proof": ["CompPoly.Fields.Binary.Common.Word", "CompPoly.Fields.Binary.Common.WordDefs"]},
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Kernel":
+  {"statement":
+   ["CompPoly.Fields.Binary.BF128Ghash.Fast.Defs", "CompPoly.Fields.Binary.Common.CarryLessNat"],
+   "proof":
+   ["CompPoly.Data.Nat.BitSplit",
+    "CompPoly.Fields.Binary.Common.Word",
+    "CompPoly.Fields.Binary.Common.WordDefs"]},
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Defs":
+  {"statement": ["CompPoly.Fields.Binary.Common.WordDefs"], "proof": []},
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Bytes":
+  {"statement":
+   ["CompPoly.Data.Bytes.Codec",
+    "CompPoly.Data.Classes.CanonicalNat",
+    "CompPoly.Fields.Binary.BF128Ghash.Arithmetic",
+    "CompPoly.Fields.Binary.BF128Ghash.Bytes",
+    "CompPoly.Fields.Binary.BF128Ghash.Fast.Basic",
+    "CompPoly.Fields.Binary.BF128Ghash.Fast.Defs"],
+   "proof": ["CompPoly.Data.Bytes.CanonicalNat", "CompPoly.Data.Bytes.LittleEndian"]},
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Basic":
+  {"statement":
+   ["CompPoly.Fields.Binary.BF128Ghash.Arithmetic",
+    "CompPoly.Fields.Binary.BF128Ghash.Fast.Defs",
+    "CompPoly.Fields.Binary.BF128Ghash.Impl"],
+   "proof": ["CompPoly.Fields.Binary.BF128Ghash.Fast.Kernel"]},
   "CompPoly.Fields.Binary.BF128Ghash.Bytes":
   {"statement":
    ["CompPoly.Data.Bytes.Codec",
@@ -1851,14 +1913,14 @@
    "proof": ["CompPoly.Data.Bytes.CanonicalNat", "CompPoly.Data.Bytes.LittleEndian"]},
   "CompPoly.Fields.Binary.BF128Ghash.Basic":
   {"statement": ["CompPoly.Fields.Binary.BF128Ghash.Prelude"],
-   "proof":
-   ["CompPoly.Data.Polynomial.Frobenius",
-    "CompPoly.Data.RingTheory.CanonicalEuclideanDomain",
-    "CompPoly.Fields.Binary.BF128Ghash.XPowTwoPowGcdCertificate",
-    "CompPoly.Fields.Binary.BF128Ghash.XPowTwoPowModCertificate",
-    "CompPoly.Fields.Binary.Common"]},
+   "proof": ["CompPoly.Data.Polynomial.RabinCertificateBinarySparse"]},
   "CompPoly.Fields.Binary.BF128Ghash.Arithmetic":
-  {"statement": ["CompPoly.Fields.Binary.Common.Arithmetic"], "proof": []},
+  {"statement":
+   ["CompPoly.Fields.Binary.BF128Ghash.Fast.Defs",
+    "CompPoly.Fields.Binary.BF128Ghash.Fast.Kernel",
+    "CompPoly.Fields.Binary.Common.Arithmetic"],
+   "proof":
+   ["CompPoly.Fields.Binary.BF128Ghash.Fast.Square", "CompPoly.Fields.Binary.Common.CarryLessNat"]},
   "CompPoly.Fields.Binary.Aes.Ghash":
   {"statement":
    ["CompPoly.Fields.Binary.Aes.Arithmetic",
@@ -2002,6 +2064,9 @@
    ["CompPoly.Data.RingTheory.AlgebraTower", "CompPoly.Data.RingTheory.AlgebraTower.Coordinates"],
    "proof": []},
   "CompPoly.Data.RingTheory.AlgebraTower": {"statement": [], "proof": []},
+  "CompPoly.Data.Polynomial.RabinCertificateBinarySparse":
+  {"statement": ["CompPoly.Data.Polynomial.RabinCertificateBinary"],
+   "proof": ["CompPoly.Data.Nat.BitSplit", "CompPoly.Data.Polynomial.Rabin"]},
   "CompPoly.Data.Polynomial.RabinCertificateBinary":
   {"statement": [],
    "proof":
@@ -2018,6 +2083,7 @@
   "CompPoly.Data.Polynomial.Frobenius": {"statement": [], "proof": ["CompPoly.Data.Nat.Bitwise"]},
   "CompPoly.Data.Option.Lemmas": {"statement": [], "proof": []},
   "CompPoly.Data.Nat.Bitwise": {"statement": [], "proof": ["CompPoly.Data.Fin.BigOperators"]},
+  "CompPoly.Data.Nat.BitSplit": {"statement": [], "proof": []},
   "CompPoly.Data.MvPolynomial.Notation": {"statement": [], "proof": []},
   "CompPoly.Data.List.Lemmas": {"statement": [], "proof": []},
   "CompPoly.Data.Fin.BigOperators": {"statement": [], "proof": []},
@@ -2917,6 +2983,7 @@
   "CompPoly.Data.Fin.BigOperators",
   "CompPoly.Data.List.Lemmas",
   "CompPoly.Data.MvPolynomial.Notation",
+  "CompPoly.Data.Nat.BitSplit",
   "CompPoly.Data.Nat.Bitwise",
   "CompPoly.Data.Option.Lemmas",
   "CompPoly.Data.Polynomial.Frobenius",
@@ -2924,6 +2991,7 @@
   "CompPoly.Data.Polynomial.Rabin",
   "CompPoly.Data.Polynomial.RabinCertificate",
   "CompPoly.Data.Polynomial.RabinCertificateBinary",
+  "CompPoly.Data.Polynomial.RabinCertificateBinarySparse",
   "CompPoly.Data.RingTheory.AlgebraTower",
   "CompPoly.Data.RingTheory.AlgebraTower.Basis",
   "CompPoly.Data.RingTheory.AlgebraTower.Coordinates",
@@ -2961,19 +3029,29 @@
   "CompPoly.Fields.Binary.BF128Ghash.Arithmetic",
   "CompPoly.Fields.Binary.BF128Ghash.Basic",
   "CompPoly.Fields.Binary.BF128Ghash.Bytes",
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Basic",
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Bytes",
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Defs",
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Kernel",
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.Square",
+  "CompPoly.Fields.Binary.BF128Ghash.Fast.WordMul",
   "CompPoly.Fields.Binary.BF128Ghash.Impl",
   "CompPoly.Fields.Binary.BF128Ghash.Prelude",
-  "CompPoly.Fields.Binary.BF128Ghash.XPowTwoPowGcdCertificate",
-  "CompPoly.Fields.Binary.BF128Ghash.XPowTwoPowModCertificate",
   "CompPoly.Fields.Binary.BF64",
   "CompPoly.Fields.Binary.BF64.BaseCertificate",
   "CompPoly.Fields.Binary.BF64.Basic",
   "CompPoly.Fields.Binary.BF64.Bytes",
+  "CompPoly.Fields.Binary.BF64.Ext2",
   "CompPoly.Fields.Binary.BF64.Ext3",
+  "CompPoly.Fields.Binary.BF64.Fast.Defs",
+  "CompPoly.Fields.Binary.BF64.Fast.Kernel",
   "CompPoly.Fields.Binary.BF64.Impl",
   "CompPoly.Fields.Binary.BF64.Reduce",
   "CompPoly.Fields.Binary.Common",
   "CompPoly.Fields.Binary.Common.Arithmetic",
+  "CompPoly.Fields.Binary.Common.CarryLessNat",
+  "CompPoly.Fields.Binary.Common.Word",
+  "CompPoly.Fields.Binary.Common.WordDefs",
   "CompPoly.Fields.Binary.Tower.Abstract.Algebra",
   "CompPoly.Fields.Binary.Tower.Abstract.Basis",
   "CompPoly.Fields.Binary.Tower.Abstract.Core",
@@ -3009,6 +3087,7 @@
   "CompPoly.Fields.Extension.Cardinality",
   "CompPoly.Fields.Extension.Defs",
   "CompPoly.Fields.Extension.Field",
+  "CompPoly.Fields.Extension.Quadratic",
   "CompPoly.Fields.Goldilocks",
   "CompPoly.Fields.Goldilocks.Basic",
   "CompPoly.Fields.Goldilocks.Bytes",
@@ -3032,6 +3111,7 @@
   "CompPoly.Fields.Mersenne31.Basic",
   "CompPoly.Fields.Mersenne31.Bytes",
   "CompPoly.Fields.Mersenne31.Circle",
+  "CompPoly.Fields.Mersenne31.CircleFold",
   "CompPoly.Fields.Mersenne31.Fast",
   "CompPoly.Fields.Montgomery.Basic",
   "CompPoly.Fields.Montgomery.Divstep",
@@ -3103,6 +3183,7 @@
   "CompPoly.LinearAlgebra.PolynomialMatrix.ShiftedReduction",
   "CompPoly.LinearAlgebra.PolynomialMatrix.StrassenCorrectness",
   "CompPoly.LinearAlgebra.TensorProduct.Basis",
+  "CompPoly.Multilinear.ArrayKernels",
   "CompPoly.Multilinear.Basic",
   "CompPoly.Multilinear.Bytes",
   "CompPoly.Multilinear.Equiv",

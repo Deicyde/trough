@@ -1,0 +1,18 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CompPoly",
+ "repo": "Verified-zkEVM/CompPoly",
+ "rev": "46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3",
+ "module": "CompPoly.Fields.Binary.BF128Ghash.Fast.Bytes",
+ "file": "CompPoly/Fields/Binary/BF128Ghash/Fast/Bytes.lean",
+ "public": [
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.canonicalNat_bound", "kind": "theorem", "line": 32},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.canonicalNat_toNat", "kind": "theorem", "line": 34},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.byteCodec_width", "kind": "theorem", "line": 37},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.toList_toBytes_toConcrete", "kind": "theorem", "line": 46},
+  {"name": "BF128Ghash.Fast.FastBF128Ghash.toByteArray_toConcrete", "kind": "theorem", "line": 57}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

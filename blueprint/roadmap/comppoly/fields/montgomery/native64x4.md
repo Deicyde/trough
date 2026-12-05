@@ -7,7 +7,7 @@ proof: formalized
 
 # Native Montgomery arithmetic over four 64-bit limbs
 
-`CompPoly.Fields.Montgomery.Native64x4`, in [CompPoly/Fields/Montgomery/Native64x4.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean), by Georgios Raikos.
+`CompPoly.Fields.Montgomery.Native64x4`, in [CompPoly/Fields/Montgomery/Native64x4.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean), by Georgios Raikos.
 
 > Raw word operations for prime moduli below `2 ^ 256`, represented as four 64-bit limbs
 > (`Limbs4`); the definitions live in the zero-import module `Montgomery/Native64x4Defs`.  Each
@@ -23,7 +23,7 @@ proof: formalized
 
 > ## Word-level specifications
 
-`Montgomery.Native64x4.adc_spec` (theorem, [line 72](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L72))
+`Montgomery.Native64x4.adc_spec` (theorem, [line 72](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L72))
 
 > Add-with-carry, existential form: the exact sum identity with a one-bit carry.
 
@@ -33,7 +33,7 @@ theorem adc_spec (x y c : UInt64) (hc : c.toNat ≤ 1) :
       s.toNat + 2 ^ 64 * co.toNat = x.toNat + y.toNat + c.toNat ∧ co.toNat ≤ 1
 ```
 
-`Montgomery.Native64x4.sbb_spec` (theorem, [line 91](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L91))
+`Montgomery.Native64x4.sbb_spec` (theorem, [line 91](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L91))
 
 > Subtract-with-borrow, existential form: the exact difference identity with a one-bit
 > borrow.
@@ -44,7 +44,7 @@ theorem sbb_spec (x y b : UInt64) (hb : b.toNat ≤ 1) :
       d.toNat + y.toNat + b.toNat = x.toNat + 2 ^ 64 * bo.toNat ∧ bo.toNat ≤ 1
 ```
 
-`Montgomery.Native64x4.mulHi_spec` (theorem, [line 117](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L117))
+`Montgomery.Native64x4.mulHi_spec` (theorem, [line 117](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L117))
 
 > The low and high words recompose the exact `64 × 64` product.
 
@@ -53,7 +53,7 @@ theorem mulHi_spec (a b : UInt64) :
     (a * b).toNat + 2 ^ 64 * (mulHi a b).toNat = a.toNat * b.toNat
 ```
 
-`Montgomery.Native64x4.mac_spec` (theorem, [line 186](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L186))
+`Montgomery.Native64x4.mac_spec` (theorem, [line 186](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L186))
 
 > Multiply-accumulate, existential form: `t + a * b + c` never overflows two words.
 
@@ -63,7 +63,7 @@ theorem mac_spec (t a b c : UInt64) :
       lo.toNat + 2 ^ 64 * hi.toNat = t.toNat + a.toNat * b.toNat + c.toNat
 ```
 
-`Montgomery.Native64x4.montM_toNat` (theorem, [line 213](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L213))
+`Montgomery.Native64x4.montM_toNat` (theorem, [line 213](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L213))
 
 > The Montgomery multiplier agrees with its natural-number specification.
 
@@ -74,25 +74,25 @@ theorem montM_toNat (s negInv : UInt64) :
 
 > ## Four-limb values
 
-`Montgomery.Native64x4.Limbs4.zero_toNat` (theorem, [line 221](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L221))
+`Montgomery.Native64x4.Limbs4.zero_toNat` (theorem, [line 221](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L221))
 
 ```lean
 theorem zero_toNat : zero.toNat = 0
 ```
 
-`Montgomery.Native64x4.Limbs4.one_toNat` (theorem, [line 223](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L223))
+`Montgomery.Native64x4.Limbs4.one_toNat` (theorem, [line 223](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L223))
 
 ```lean
 theorem one_toNat : one.toNat = 1
 ```
 
-`Montgomery.Native64x4.Limbs4.ofNat_toNat` (theorem, [line 225](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L225))
+`Montgomery.Native64x4.Limbs4.ofNat_toNat` (theorem, [line 225](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L225))
 
 ```lean
 theorem ofNat_toNat (n : ℕ) : (ofNat n).toNat = n % 2 ^ 256
 ```
 
-`Montgomery.Native64x4.Limbs4.toNat_lt` (theorem, [line 230](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L230))
+`Montgomery.Native64x4.Limbs4.toNat_lt` (theorem, [line 230](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L230))
 
 > A four-limb value is below `2 ^ 256`.
 
@@ -100,7 +100,7 @@ theorem ofNat_toNat (n : ℕ) : (ofNat n).toNat = n % 2 ^ 256
 theorem toNat_lt (x : Limbs4) : x.toNat < 2 ^ 256
 ```
 
-`Montgomery.Native64x4.Limbs4.toNat_mod` (theorem, [line 239](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L239))
+`Montgomery.Native64x4.Limbs4.toNat_mod` (theorem, [line 239](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L239))
 
 > The low limb of a value is its residue modulo `2 ^ 64`.
 
@@ -108,7 +108,7 @@ theorem toNat_lt (x : Limbs4) : x.toNat < 2 ^ 256
 theorem toNat_mod (x : Limbs4) : x.toNat % 2 ^ 64 = x.l0.toNat
 ```
 
-`Montgomery.Native64x4.Limbs4.ext_of_toNat` (theorem, [line 245](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L245))
+`Montgomery.Native64x4.Limbs4.ext_of_toNat` (theorem, [line 245](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L245))
 
 > Limb vectors are determined by their value.
 
@@ -118,7 +118,7 @@ theorem ext_of_toNat {x y : Limbs4} (h : x.toNat = y.toNat) : x = y
 
 > ### Chain lemmas
 
-`Montgomery.Native64x4.carry_chain_sum` (theorem, [line 270](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L270))
+`Montgomery.Native64x4.carry_chain_sum` (theorem, [line 270](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L270))
 
 > Weighted telescoping of a four-step carry chain.
 
@@ -133,7 +133,7 @@ theorem carry_chain_sum {x0 x1 x2 x3 y0 y1 y2 y3 s0 s1 s2 s3 cin c0 c1 c2 c3 : �
         (y0 + 2 ^ 64 * y1 + 2 ^ 128 * y2 + 2 ^ 192 * y3) + cin
 ```
 
-`Montgomery.Native64x4.borrow_chain_sum` (theorem, [line 281](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L281))
+`Montgomery.Native64x4.borrow_chain_sum` (theorem, [line 281](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L281))
 
 > Weighted telescoping of a four-step borrow chain.
 
@@ -152,7 +152,7 @@ theorem borrow_chain_sum {x0 x1 x2 x3 y0 y1 y2 y3 m0 m1 m2 m3 bin b0 b1 b2 b3 : 
 
 > ## Limbwise addition and subtraction
 
-`Montgomery.Native64x4.addLimbs_spec` (theorem, [line 327](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L327))
+`Montgomery.Native64x4.addLimbs_spec` (theorem, [line 327](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L327))
 
 > The limbwise sum and the top carry recompose the sum of the inputs.
 
@@ -162,7 +162,7 @@ theorem addLimbs_spec (a b : Limbs4) :
       (⟨s0, s1, s2, s3⟩ : Limbs4).toNat + 2 ^ 256 * c.toNat = a.toNat + b.toNat
 ```
 
-`Montgomery.Native64x4.subLimbs_spec` (theorem, [line 343](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L343))
+`Montgomery.Native64x4.subLimbs_spec` (theorem, [line 343](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L343))
 
 > The limbwise difference and the final borrow recompose the difference of the inputs.
 
@@ -174,7 +174,7 @@ theorem subLimbs_spec (a b : Limbs4) :
 
 > ## Conditional subtraction
 
-`Montgomery.Native64x4.condSub_toNat` (theorem, [line 361](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L361))
+`Montgomery.Native64x4.condSub_toNat` (theorem, [line 361](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L361))
 
 > `condSub` subtracts the modulus exactly when the input is at least the modulus.
 
@@ -183,7 +183,7 @@ theorem condSub_toNat (q t : Limbs4) :
     (condSub q t).toNat = if t.toNat < q.toNat then t.toNat else t.toNat - q.toNat
 ```
 
-`Montgomery.Native64x4.condSub_lt` (theorem, [line 375](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L375))
+`Montgomery.Native64x4.condSub_lt` (theorem, [line 375](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L375))
 
 > `condSub` returns a canonical representative for inputs below `2 * q`.
 
@@ -192,7 +192,7 @@ theorem condSub_lt (q t : Limbs4) (h : t.toNat < 2 * q.toNat) :
     (condSub q t).toNat < q.toNat
 ```
 
-`Montgomery.Native64x4.condSubWide_toNat` (theorem, [line 382](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L382))
+`Montgomery.Native64x4.condSubWide_toNat` (theorem, [line 382](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L382))
 
 > `condSubWide` subtracts the modulus exactly when an accumulator below `2 * q` is at least
 > the modulus.
@@ -202,7 +202,7 @@ theorem condSubWide_toNat (q : Limbs4) (t : State5) (h : t.toNat < 2 * q.toNat) 
     (condSubWide q t).toNat = if t.toNat < q.toNat then t.toNat else t.toNat - q.toNat
 ```
 
-`Montgomery.Native64x4.condSubWide_lt` (theorem, [line 405](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L405))
+`Montgomery.Native64x4.condSubWide_lt` (theorem, [line 405](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L405))
 
 > `condSubWide` returns a canonical representative for accumulators below `2 * q`.
 
@@ -213,7 +213,7 @@ theorem condSubWide_lt (q : Limbs4) (t : State5) (h : t.toNat < 2 * q.toNat) :
 
 > ## Field operations
 
-`Montgomery.Native64x4.add_toNat` (theorem, [line 413](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L413))
+`Montgomery.Native64x4.add_toNat` (theorem, [line 413](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L413))
 
 > Modular addition is correct for canonical inputs of any modulus.
 
@@ -222,14 +222,14 @@ theorem add_toNat (q a b : Limbs4) (haq : a.toNat < q.toNat) (hbq : b.toNat < q.
     (add q a b).toNat = (a.toNat + b.toNat) % q.toNat
 ```
 
-`Montgomery.Native64x4.add_lt` (theorem, [line 436](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L436))
+`Montgomery.Native64x4.add_lt` (theorem, [line 436](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L436))
 
 ```lean
 theorem add_lt (q a b : Limbs4) (haq : a.toNat < q.toNat) (hbq : b.toNat < q.toNat) :
     (add q a b).toNat < q.toNat
 ```
 
-`Montgomery.Native64x4.sub_toNat` (theorem, [line 442](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L442))
+`Montgomery.Native64x4.sub_toNat` (theorem, [line 442](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L442))
 
 > Modular subtraction is correct for canonical inputs of any modulus.
 
@@ -238,14 +238,14 @@ theorem sub_toNat (q a b : Limbs4) (haq : a.toNat < q.toNat) (hbq : b.toNat < q.
     (sub q a b).toNat = (a.toNat + (q.toNat - b.toNat)) % q.toNat
 ```
 
-`Montgomery.Native64x4.sub_lt` (theorem, [line 458](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L458))
+`Montgomery.Native64x4.sub_lt` (theorem, [line 458](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L458))
 
 ```lean
 theorem sub_lt (q a b : Limbs4) (haq : a.toNat < q.toNat) (hbq : b.toNat < q.toNat) :
     (sub q a b).toNat < q.toNat
 ```
 
-`Montgomery.Native64x4.neg_toNat` (theorem, [line 464](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L464))
+`Montgomery.Native64x4.neg_toNat` (theorem, [line 464](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L464))
 
 > Modular negation is correct for canonical inputs of any modulus.
 
@@ -254,7 +254,7 @@ theorem neg_toNat (q a : Limbs4) (haq : a.toNat < q.toNat) :
     (neg q a).toNat = (q.toNat - a.toNat) % q.toNat
 ```
 
-`Montgomery.Native64x4.neg_lt` (theorem, [line 470](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean#L470))
+`Montgomery.Native64x4.neg_lt` (theorem, [line 470](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean#L470))
 
 ```lean
 theorem neg_lt (q a : Limbs4) (haq : a.toNat < q.toNat) : (neg q a).toNat < q.toNat
@@ -266,5 +266,5 @@ theorem neg_lt (q a : Limbs4) (haq : a.toNat < q.toNat) : (neg q a).toNat < q.to
 
 ## Sources
 
-- [CompPoly/Fields/Montgomery/Native64x4.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4.lean)
+- [CompPoly/Fields/Montgomery/Native64x4.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Fields.Montgomery.Native64x4.json)

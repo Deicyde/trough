@@ -7,9 +7,9 @@ proof: formalized
 
 # Shifted Row Reduction Contexts
 
-`CompPoly.LinearAlgebra.PolynomialMatrix.ShiftedReduction`, in [CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean), by Valerii Huhnin.
+`CompPoly.LinearAlgebra.PolynomialMatrix.ShiftedReduction`, in [CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean), by Valerii Huhnin.
 
-`CompPoly.PolynomialMatrix.ShiftedRowReducerContext` (structure, [line 21](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean#L21))
+`CompPoly.PolynomialMatrix.ShiftedRowReducerContext` (structure, [line 21](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean#L21))
 
 > Executable shifted row-reduction backend over `F[X]`.
 
@@ -50,5 +50,5 @@ structure ShiftedRowReducerContext
 
 ## Sources
 
-- [CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean)
+- [CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/LinearAlgebra/PolynomialMatrix/ShiftedReduction.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.LinearAlgebra.PolynomialMatrix.ShiftedReduction.json)

@@ -7,7 +7,7 @@ proof: formalized
 
 # `Ext6` as a computable model of `GaloisField KoalaBear.fieldSize 6`
 
-`CompPoly.Fields.KoalaBear.Ext6.GaloisField`, in [CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean), by Derek Sorensen.
+`CompPoly.Fields.KoalaBear.Ext6.GaloisField`, in [CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean), by Derek Sorensen.
 
 > Mathlib's `GaloisField p n` is the abstract field of order `p^n`, defined as a splitting field and
 > therefore noncomputable. Downstream developments that only need "the field of order `p^6`" state
@@ -33,7 +33,7 @@ proof: formalized
 > The same one-liner works for any `Ext P` with a cardinality lemma in hand; `card_ext` in
 > `CompPoly/Fields/Extension/Field.lean` supplies it generically.
 
-`KoalaBear.ext6AlgEquivGaloisField` (definition, [line 50](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean#L50))
+`KoalaBear.ext6AlgEquivGaloisField` (definition, [line 50](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean#L50))
 
 > **`Ext6` is a computable model of `GaloisField KoalaBear.fieldSize 6`**, the abstract field of
 > order `p^6 ≈ 2^186`.
@@ -52,5 +52,5 @@ noncomputable def ext6AlgEquivGaloisField :
 
 ## Sources
 
-- [CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean)
+- [CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/KoalaBear/Ext6/GaloisField.lean)
 - [Declaration ledger](../../../../../sources/comppoly/CompPoly.Fields.KoalaBear.Ext6.GaloisField.json)

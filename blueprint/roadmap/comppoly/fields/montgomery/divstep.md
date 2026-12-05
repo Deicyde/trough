@@ -7,13 +7,13 @@ proof: formalized
 
 # Word-sized divsteps: coefficient bounds
 
-`CompPoly.Fields.Montgomery.Divstep`, in [CompPoly/Fields/Montgomery/Divstep.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Divstep.lean), by Georgios Raikos.
+`CompPoly.Fields.Montgomery.Divstep`, in [CompPoly/Fields/Montgomery/Divstep.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Divstep.lean), by Georgios Raikos.
 
 > Unfolding lemmas for `gcdInner` of `Montgomery/DivstepDefs`, and the bound on the entries of
 > its transition matrix. A chunk of at most 31 divsteps keeps `|f| + |g| ≤ 2^31` in each row.
 > The linear combinations of the multi-limb inversion runtimes require that bound.
 
-`Montgomery.gcdInner_zero` (theorem, [line 23](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Divstep.lean#L23))
+`Montgomery.gcdInner_zero` (theorem, [line 23](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Divstep.lean#L23))
 
 > Unfolding of the empty divstep run.
 
@@ -22,7 +22,7 @@ theorem gcdInner_zero (a b : UInt64) (f0 g0 f1 g1 : Int) :
     gcdInner 0 a b f0 g0 f1 g1 = (a, b, f0, g0, f1, g1)
 ```
 
-`Montgomery.gcdInner_succ` (theorem, [line 27](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Divstep.lean#L27))
+`Montgomery.gcdInner_succ` (theorem, [line 27](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Divstep.lean#L27))
 
 > Unfolding of one divstep.
 
@@ -37,7 +37,7 @@ theorem gcdInner_succ (rounds : Nat) (a b : UInt64) (f0 g0 f1 g1 : Int) :
         gcdInner rounds ((a - b) >>> 1) b (f0 - f1) (g0 - g1) (f1 * 2) (g1 * 2)
 ```
 
-`Montgomery.gcdInner_natAbs_le` (theorem, [line 44](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Divstep.lean#L44))
+`Montgomery.gcdInner_natAbs_le` (theorem, [line 44](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Divstep.lean#L44))
 
 > Transition entries at most double per divstep.
 
@@ -50,7 +50,7 @@ theorem gcdInner_natAbs_le {rounds : Nat} {a b a' b' : UInt64}
       f1'.natAbs + g1'.natAbs ≤ 2 ^ rounds * n
 ```
 
-`Montgomery.gcdInner_natAbs_le_31` (theorem, [line 74](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Divstep.lean#L74))
+`Montgomery.gcdInner_natAbs_le_31` (theorem, [line 74](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Divstep.lean#L74))
 
 > Chunks of at most 31 divsteps satisfy the linear-combination bound.
 
@@ -67,5 +67,5 @@ theorem gcdInner_natAbs_le_31 {rounds : Nat} (h31 : rounds ≤ 31) {a b a' b' : 
 
 ## Sources
 
-- [CompPoly/Fields/Montgomery/Divstep.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Divstep.lean)
+- [CompPoly/Fields/Montgomery/Divstep.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Divstep.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Fields.Montgomery.Divstep.json)

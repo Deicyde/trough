@@ -7,7 +7,7 @@ proof: formalized
 
 # Correctness of four-limb CIOS Montgomery multiplication
 
-`CompPoly.Fields.Montgomery.Native64x4Mul`, in [CompPoly/Fields/Montgomery/Native64x4Mul.lean](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean), by Georgios Raikos.
+`CompPoly.Fields.Montgomery.Native64x4Mul`, in [CompPoly/Fields/Montgomery/Native64x4Mul.lean](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean), by Georgios Raikos.
 
 > A round accumulates `a * bi` exactly (`mulAccum_spec`) and cancels the low limb against a
 > multiple of the modulus (`mulReduce_spec`); folding four rounds gives
@@ -21,7 +21,7 @@ proof: formalized
 
 > ### Arithmetic helpers
 
-`Montgomery.Native64x4.sum4_mul` (theorem, [line 33](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L33))
+`Montgomery.Native64x4.sum4_mul` (theorem, [line 33](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L33))
 
 > Scalar multiplication distributes over a limb recomposition.
 
@@ -31,7 +31,7 @@ theorem sum4_mul (a0 a1 a2 a3 b : ℕ) :
       a0 * b + 2 ^ 64 * (a1 * b) + 2 ^ 128 * (a2 * b) + 2 ^ 192 * (a3 * b)
 ```
 
-`Montgomery.Native64x4.mul_sum4` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L39))
+`Montgomery.Native64x4.mul_sum4` (theorem, [line 39](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L39))
 
 > Scalar multiplication distributes over a limb recomposition, from the left.
 
@@ -43,13 +43,13 @@ theorem mul_sum4 (b a0 a1 a2 a3 : ℕ) :
 
 > ### The accumulator
 
-`Montgomery.Native64x4.State5.zero_toNat` (theorem, [line 65](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L65))
+`Montgomery.Native64x4.State5.zero_toNat` (theorem, [line 65](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L65))
 
 ```lean
 theorem State5.zero_toNat : State5.zero.toNat = 0
 ```
 
-`Montgomery.Native64x4.State5.toNat_eq` (theorem, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L69))
+`Montgomery.Native64x4.State5.toNat_eq` (theorem, [line 69](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L69))
 
 > The value of an accumulator in terms of its limbs.
 
@@ -61,7 +61,7 @@ theorem State5.toNat_eq (t : State5) :
 
 > ### The accumulation step
 
-`Montgomery.Native64x4.mulAccum_spec` (theorem, [line 77](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L77))
+`Montgomery.Native64x4.mulAccum_spec` (theorem, [line 77](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L77))
 
 > `mulAccum` adds `a * bi` to the accumulator exactly, with a one-bit carry limb.
 
@@ -73,7 +73,7 @@ theorem mulAccum_spec (a : Limbs4) (bi : UInt64) (t : State5) :
 
 > ### The reduction step
 
-`Montgomery.Native64x4.mulReduce_spec` (theorem, [line 98](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L98))
+`Montgomery.Native64x4.mulReduce_spec` (theorem, [line 98](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L98))
 
 > `mulReduce` adds the multiple of the modulus that cancels the low limb, so dropping that
 > limb divides by `2 ^ 64` exactly.
@@ -87,7 +87,7 @@ theorem mulReduce_spec (q : Limbs4) (negInv : UInt64) (s : State6) (hs5 : s.t5.t
 
 > ### The round invariant
 
-`Montgomery.Native64x4.mulRound_spec` (theorem, [line 128](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L128))
+`Montgomery.Native64x4.mulRound_spec` (theorem, [line 128](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L128))
 
 > The CIOS round invariant: one round accumulates `a * bi` and cancels the low limb against
 > a multiple `m` of the modulus; the accumulator stays below `2 * q`.
@@ -104,7 +104,7 @@ theorem mulRound_spec (q a : Limbs4) (negInv bi : UInt64) (t : State5)
 
 > ### The four-round fold
 
-`Montgomery.Native64x4.mul_spec` (theorem, [line 174](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L174))
+`Montgomery.Native64x4.mul_spec` (theorem, [line 174](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean#L174))
 
 > Montgomery multiplication is canonical and computes `a * b * (2 ^ 256)⁻¹ mod q`.
 
@@ -126,5 +126,5 @@ theorem mul_spec (q : Limbs4) (negInv : UInt64) (a b : Limbs4)
 
 ## Sources
 
-- [CompPoly/Fields/Montgomery/Native64x4Mul.lean at bb05e501](https://github.com/Verified-zkEVM/CompPoly/blob/bb05e501d920b77a95e1621e6815a71ed007fd97/CompPoly/Fields/Montgomery/Native64x4Mul.lean)
+- [CompPoly/Fields/Montgomery/Native64x4Mul.lean at 46a6c395](https://github.com/Verified-zkEVM/CompPoly/blob/46a6c395945ff6db6b6cb4879d501cc3b7f7f5b3/CompPoly/Fields/Montgomery/Native64x4Mul.lean)
 - [Declaration ledger](../../../../sources/comppoly/CompPoly.Fields.Montgomery.Native64x4Mul.json)
