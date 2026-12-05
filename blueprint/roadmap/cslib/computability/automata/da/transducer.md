@@ -7,7 +7,7 @@ proof: formalized
 
 # Sequential and subsequential transducers
 
-`Cslib.Computability.Automata.DA.Transducer`, in [Cslib/Computability/Automata/DA/Transducer.lean](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean), by Christian Reitwiessner.
+`Cslib.Computability.Automata.DA.Transducer`, in [Cslib/Computability/Automata/DA/Transducer.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean), by Christian Reitwiessner.
 
 > A sequential transducer is a deterministic automaton that emits a word per transition.
 > A subsequential transducer can also output a final word at the end of the input. The output on a
@@ -44,7 +44,7 @@ proof: formalized
 >
 > * [S. Mihov and K. U. Schulz, *Finite-State Techniques*, Chapter 5][MihovSchulz2019]
 
-`Cslib.Automata.SequentialTransducer` (structure, [line 58](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L58))
+`Cslib.Automata.SequentialTransducer` (structure, [line 58](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L58))
 
 > A deterministic automaton that emits a word on each transition.
 
@@ -54,7 +54,7 @@ structure SequentialTransducer (State InSymbol OutSymbol : Type*) extends DA Sta
   emit (s : State) (c : InSymbol) : List OutSymbol
 ```
 
-`Cslib.Automata.SubsequentialTransducer` (structure, [line 63](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L63))
+`Cslib.Automata.SubsequentialTransducer` (structure, [line 63](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L63))
 
 > A sequential transducer that emits a final word at the end of the input.
 
@@ -65,7 +65,7 @@ structure SubsequentialTransducer (State InSymbol OutSymbol : Type*)
   finalOut (s : State) : List OutSymbol
 ```
 
-`Cslib.Automata.SequentialTransducer.toSubsequential` (definition, [line 74](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L74))
+`Cslib.Automata.SequentialTransducer.toSubsequential` (definition, [line 74](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L74))
 
 > Regard a sequential transducer as subsequential by emitting nothing at end of input.
 
@@ -74,7 +74,7 @@ def toSubsequential (transducer : SequentialTransducer State InSymbol OutSymbol)
     SubsequentialTransducer State InSymbol OutSymbol
 ```
 
-`Cslib.Automata.SubsequentialTransducer.OutputBoundedBy` (definition, [line 87](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L87))
+`Cslib.Automata.SubsequentialTransducer.OutputBoundedBy` (definition, [line 87](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L87))
 
 > Every transition output and every final output has length at most `m`. The input `none`
 > stands for the end of the input, where the final output is emitted.
@@ -83,7 +83,7 @@ def toSubsequential (transducer : SequentialTransducer State InSymbol OutSymbol)
 def OutputBoundedBy (m : ℕ) : Prop
 ```
 
-`Cslib.Automata.SubsequentialTransducer.exists_outputBoundedBy_of_finite` (theorem, [line 92](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L92))
+`Cslib.Automata.SubsequentialTransducer.exists_outputBoundedBy_of_finite` (theorem, [line 92](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L92))
 
 > A transducer with finitely many states and input symbols has a uniform bound on the length
 > of its transition and final outputs.
@@ -93,7 +93,7 @@ theorem exists_outputBoundedBy_of_finite [Finite State] [Finite InSymbol] :
     ∃ m, transducer.OutputBoundedBy m
 ```
 
-`Cslib.Automata.SubsequentialTransducer.evalFrom` (definition, [line 100](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L100))
+`Cslib.Automata.SubsequentialTransducer.evalFrom` (definition, [line 100](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L100))
 
 > The output of `transducer` on an input word when starting from state `q`.
 
@@ -102,7 +102,7 @@ def evalFrom (transducer : SubsequentialTransducer State InSymbol OutSymbol) (q 
     List InSymbol → List OutSymbol
 ```
 
-`Cslib.Automata.SubsequentialTransducer.evalFrom_unique` (theorem, [line 106](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L106))
+`Cslib.Automata.SubsequentialTransducer.evalFrom_unique` (theorem, [line 106](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L106))
 
 > The defining equations of `evalFrom` uniquely determine it.
 
@@ -113,7 +113,7 @@ theorem evalFrom_unique {spec : State → List InSymbol → List OutSymbol}
     transducer.evalFrom = spec
 ```
 
-`Cslib.Automata.SubsequentialTransducer.eval` (abbreviation, [line 116](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L116))
+`Cslib.Automata.SubsequentialTransducer.eval` (abbreviation, [line 116](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L116))
 
 > The output on a complete input word.
 
@@ -121,7 +121,7 @@ theorem evalFrom_unique {spec : State → List InSymbol → List OutSymbol}
 abbrev eval (transducer : SubsequentialTransducer State InSymbol OutSymbol)
 ```
 
-`Cslib.Automata.SequentialTransducer.evalFrom` (abbreviation, [line 134](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L134))
+`Cslib.Automata.SequentialTransducer.evalFrom` (abbreviation, [line 134](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L134))
 
 > The concatenated transition outputs of `transducer` on an input word when starting from
 > state `q`.
@@ -130,7 +130,7 @@ abbrev eval (transducer : SubsequentialTransducer State InSymbol OutSymbol)
 abbrev evalFrom (transducer : SequentialTransducer State InSymbol OutSymbol)
 ```
 
-`Cslib.Automata.SequentialTransducer.evalFrom_unique` (theorem, [line 138](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L138))
+`Cslib.Automata.SequentialTransducer.evalFrom_unique` (theorem, [line 138](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L138))
 
 > The defining equations of `evalFrom` uniquely determine it.
 
@@ -141,7 +141,7 @@ theorem evalFrom_unique {spec : State → List InSymbol → List OutSymbol}
     transducer.evalFrom = spec
 ```
 
-`Cslib.Automata.SequentialTransducer.eval` (abbreviation, [line 145](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean#L145))
+`Cslib.Automata.SequentialTransducer.eval` (abbreviation, [line 145](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean#L145))
 
 > The concatenated transition outputs from the start state.
 
@@ -156,5 +156,5 @@ abbrev eval (transducer : SequentialTransducer State InSymbol OutSymbol)
 
 ## Sources
 
-- [Cslib/Computability/Automata/DA/Transducer.lean at 8b510d01](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Automata/DA/Transducer.lean)
+- [Cslib/Computability/Automata/DA/Transducer.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Automata/DA/Transducer.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Computability.Automata.DA.Transducer.json)

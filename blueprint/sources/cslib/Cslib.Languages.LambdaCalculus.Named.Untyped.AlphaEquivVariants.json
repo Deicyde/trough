@@ -1,0 +1,20 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "module": "Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquivVariants",
+ "file": "Cslib/Languages/LambdaCalculus/Named/Untyped/AlphaEquivVariants.lean",
+ "public": [
+  {"name": "Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivPFresh", "kind": "inductive", "line": 80},
+  {"name": "Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivP1", "kind": "inductive", "line": 98},
+  {"name": "Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivR", "kind": "inductive", "line": 113},
+  {"name": "Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquivRFresh", "kind": "inductive", "line": 133},
+  {"name": "Cslib.LambdaCalculus.Named.Untyped.Term.alphaEquivPFresh_of_alphaEquiv", "kind": "lemma", "line": 153},
+  {"name": "Cslib.LambdaCalculus.Named.Untyped.Term.alphaEquiv_of_alphaEquivPFresh", "kind": "lemma", "line": 166},
+  {"name": "Cslib.LambdaCalculus.Named.Untyped.Term.alphaEquiv_iff_alphaEquivPFresh", "kind": "theorem", "line": 177}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

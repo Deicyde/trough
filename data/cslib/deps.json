@@ -1,14 +1,14 @@
 {"stats":
- {"theorems_with_proof": 12119,
-  "theorems": 12119,
-  "statement_edges": 904,
-  "requested": 5193,
-  "proof_edges": 266,
+ {"theorems_with_proof": 12350,
+  "theorems": 12350,
+  "statement_edges": 914,
+  "requested": 5306,
+  "proof_edges": 276,
   "private": 59,
-  "modules": 327,
+  "modules": 332,
   "missing": 0},
  "schema": "trough-library-deps/v1",
- "rev": "8b510d014295ed2c2334a379a7c96561a1603dc4",
+ "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
  "private":
  ["HuntingtonAlgebra.bot_sup",
   "HuntingtonAlgebra.bot_sup_bot",
@@ -281,19 +281,29 @@
     "Cslib.Languages.Mech.Common.Basic",
     "Cslib.Languages.Mech.Common.Expr.Basic"],
    "proof": []},
-  "Cslib.Languages.LambdaCalculus.Named.Untyped.Properties":
-  {"statement":
-   ["Cslib.Foundations.Data.HasFresh",
-    "Cslib.Foundations.Syntax.HasAlphaEquiv",
-    "Cslib.Foundations.Syntax.HasSubstitution",
-    "Cslib.Languages.LambdaCalculus.Named.Untyped.Basic"],
-   "proof": []},
+  "Cslib.Languages.LambdaCalculus.Named.Untyped.Rename":
+  {"statement": ["Cslib.Languages.LambdaCalculus.Named.Untyped.Basic"], "proof": []},
   "Cslib.Languages.LambdaCalculus.Named.Untyped.Basic":
   {"statement":
    ["Cslib.Foundations.Data.HasFresh",
     "Cslib.Foundations.Syntax.HasAlphaEquiv",
     "Cslib.Foundations.Syntax.HasSubstitution"],
    "proof": []},
+  "Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquivVariants":
+  {"statement":
+   ["Cslib.Foundations.Data.HasFresh",
+    "Cslib.Foundations.Syntax.HasAlphaEquiv",
+    "Cslib.Languages.LambdaCalculus.Named.Untyped.Basic"],
+   "proof":
+   ["Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquiv",
+    "Cslib.Languages.LambdaCalculus.Named.Untyped.Rename"]},
+  "Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquiv":
+  {"statement":
+   ["Cslib.Foundations.Data.HasFresh",
+    "Cslib.Foundations.Syntax.HasAlphaEquiv",
+    "Cslib.Foundations.Syntax.HasSubstitution",
+    "Cslib.Languages.LambdaCalculus.Named.Untyped.Basic"],
+   "proof": ["Cslib.Languages.LambdaCalculus.Named.Untyped.Rename"]},
   "Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.StrongNorm":
   {"statement":
    ["Cslib.Foundations.Data.HasFresh",
@@ -717,6 +727,11 @@
   {"statement":
    ["Cslib.Foundations.RelationAlgebra.Basic", "Cslib.Foundations.RelationAlgebra.Hom"],
    "proof": []},
+  "Cslib.Foundations.RelationAlgebra.IntegralCycles":
+  {"statement":
+   ["Cslib.Foundations.RelationAlgebra.AtomStructure",
+    "Cslib.Foundations.RelationAlgebra.IntegralAtomStructure"],
+   "proof": []},
   "Cslib.Foundations.RelationAlgebra.IntegralAtomStructure":
   {"statement":
    ["Cslib.Foundations.RelationAlgebra.AtomStructure", "Cslib.Foundations.RelationAlgebra.Basic"],
@@ -1040,6 +1055,18 @@
     "Cslib.Computability.Machines.Turing.MultiTape.Space"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic":
   {"statement": ["Cslib.Computability.Machines.Turing.MultiTape.Configuration"], "proof": []},
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Nat":
+  {"statement":
+   ["Cslib.Computability.Encoding.Basic",
+    "Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
+   "proof":
+   ["Cslib.Computability.Automata.DA.Basic",
+    "Cslib.Computability.Automata.DA.Transducer",
+    "Cslib.Computability.Machines.Turing.MultiTape.Combinators.AlmostConstant",
+    "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic",
+    "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases",
+    "Cslib.Computability.Machines.Turing.MultiTape.Transducer",
+    "Cslib.Foundations.Semantics.FLTS.Basic"]},
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases":
   {"statement":
    ["Cslib.Computability.Encoding.Basic",
@@ -1059,6 +1086,11 @@
     "Cslib.Computability.Automata.DA.Transducer",
     "Cslib.Computability.Machines.Turing.MultiTape.Transducer",
     "Cslib.Foundations.Semantics.FLTS.Basic"]},
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic":
+  {"statement":
+   ["Cslib.Computability.Encoding.Basic",
+    "Cslib.Computability.Machines.Turing.MultiTape.Deterministic"],
+   "proof": []},
   "Cslib.Computability.Machines.Turing.MultiTape.Deterministic":
   {"statement":
    ["Cslib.Computability.Machines.Turing.MultiTape.Configuration",
@@ -1834,7 +1866,7 @@
     "Cslib.Logics.Modal.Semantics"],
    "proof": []}},
  "missing": [],
- "lean_githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+ "lean_githash": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
  "built":
  ["Cslib.Algorithms.CCS.VendingMachine",
   "Cslib.Algorithms.Lean.MergeSort.MergeSort",
@@ -1946,8 +1978,10 @@
   "Cslib.Computability.Machines.Turing.MultiTape.ConfigBound",
   "Cslib.Computability.Machines.Turing.MultiTape.Configuration",
   "Cslib.Computability.Machines.Turing.MultiTape.Deterministic",
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic",
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Delimit",
   "Cslib.Computability.Machines.Turing.MultiTape.Encodings.HeadCases",
+  "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Nat",
   "Cslib.Computability.Machines.Turing.MultiTape.Nondeterministic",
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ClearWork",
   "Cslib.Computability.Machines.Turing.MultiTape.Plumbing.ExtendTapes",
@@ -2050,6 +2084,7 @@
   "Cslib.Foundations.RelationAlgebra.Hom",
   "Cslib.Foundations.RelationAlgebra.Integral",
   "Cslib.Foundations.RelationAlgebra.IntegralAtomStructure",
+  "Cslib.Foundations.RelationAlgebra.IntegralCycles",
   "Cslib.Foundations.RelationAlgebra.Pi",
   "Cslib.Foundations.RelationAlgebra.Relativization",
   "Cslib.Foundations.RelationAlgebra.Representation",
@@ -2124,8 +2159,10 @@
   "Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.Properties",
   "Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.StandardReduction",
   "Cslib.Languages.LambdaCalculus.LocallyNameless.Untyped.StrongNorm",
+  "Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquiv",
+  "Cslib.Languages.LambdaCalculus.Named.Untyped.AlphaEquivVariants",
   "Cslib.Languages.LambdaCalculus.Named.Untyped.Basic",
-  "Cslib.Languages.LambdaCalculus.Named.Untyped.Properties",
+  "Cslib.Languages.LambdaCalculus.Named.Untyped.Rename",
   "Cslib.Languages.Mech.Choreography.Basic",
   "Cslib.Languages.Mech.Common.Basic",
   "Cslib.Languages.Mech.Common.Expr.Basic",

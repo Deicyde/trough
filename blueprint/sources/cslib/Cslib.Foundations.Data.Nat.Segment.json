@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "CSLib",
  "repo": "leanprover/cslib",
- "rev": "8b510d014295ed2c2334a379a7c96561a1603dc4",
+ "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
  "module": "Cslib.Foundations.Data.Nat.Segment",
  "file": "Cslib/Foundations/Data/Nat/Segment.lean",
  "public": [

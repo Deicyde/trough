@@ -7,7 +7,7 @@ proof: formalized
 
 # Choreography
 
-`Cslib.Languages.Mech.Choreography.Basic`, in [Cslib/Languages/Mech/Choreography/Basic.lean](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Choreography/Basic.lean), by Fabrizio Montesi.
+`Cslib.Languages.Mech.Choreography.Basic`, in [Cslib/Languages/Mech/Choreography/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Choreography/Basic.lean), by Fabrizio Montesi.
 
 > A choreography defines the collective behaviour of a system of communicating participants
 > (processes) [Montesi2023].
@@ -36,7 +36,7 @@ proof: formalized
 
 > ## Syntax of choreographies
 
-`Cslib.Languages.Mech.Prefix` (inductive type, [line 55](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Choreography/Basic.lean#L55))
+`Cslib.Languages.Mech.Prefix` (inductive type, [line 55](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Choreography/Basic.lean#L55))
 
 > Choreographic prefix.
 
@@ -50,7 +50,7 @@ inductive Prefix (Pid : Type u) (S : Sig.{u, v, w} Pid) (SelLabel : Type*) where
   | sel (p : Pid) (q : Pid) (l : SelLabel)
 ```
 
-`Cslib.Languages.Mech.Choreography` (inductive type, [line 64](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Choreography/Basic.lean#L64))
+`Cslib.Languages.Mech.Choreography` (inductive type, [line 64](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Choreography/Basic.lean#L64))
 
 > Choreographies.
 
@@ -69,7 +69,7 @@ inductive Choreography (Pid : Type u) (S : Sig.{u, v, w} Pid) (SelLabel ProcName
   | call (proc : ProcName) (ps : List Pid)
 ```
 
-`Cslib.Languages.Mech.Prefix.pn` (definition, [line 126](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Choreography/Basic.lean#L126))
+`Cslib.Languages.Mech.Prefix.pn` (definition, [line 126](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Choreography/Basic.lean#L126))
 
 > Process names in a prefix.
 
@@ -77,7 +77,7 @@ inductive Choreography (Pid : Type u) (S : Sig.{u, v, w} Pid) (SelLabel ProcName
 def Prefix.pn : Prefix Pid S SelLabel → Finset Pid
 ```
 
-`Cslib.Languages.Mech.Choreography.pn` (definition, [line 131](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Choreography/Basic.lean#L131))
+`Cslib.Languages.Mech.Choreography.pn` (definition, [line 131](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Choreography/Basic.lean#L131))
 
 > Process names in a choreography.
 
@@ -92,5 +92,5 @@ def Choreography.pn : Choreography Pid S SelLabel ProcName → Finset Pid
 
 ## Sources
 
-- [Cslib/Languages/Mech/Choreography/Basic.lean at 8b510d01](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Choreography/Basic.lean)
+- [Cslib/Languages/Mech/Choreography/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Choreography/Basic.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Languages.Mech.Choreography.Basic.json)

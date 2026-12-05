@@ -1,0 +1,26 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "module": "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Nat",
+ "file": "Cslib/Computability/Machines/Turing/MultiTape/Encodings/Nat.lean",
+ "public": [
+  {"name": "Cslib.Encoding.bitsSucc", "kind": "def", "line": 50},
+  {"name": "Cslib.Encoding.length_bitsSucc_le", "kind": "theorem", "line": 55},
+  {"name": "Cslib.Encoding.bitsSucc_encNat", "kind": "theorem", "line": 59},
+  {"name": "Cslib.Encoding.bitsPred", "kind": "def", "line": 77},
+  {"name": "Cslib.Encoding.length_bitsPred_le", "kind": "theorem", "line": 83},
+  {"name": "Cslib.Encoding.bitsPred_encNat", "kind": "theorem", "line": 87},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_bitsSucc", "kind": "theorem", "line": 125},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_succ", "kind": "theorem", "line": 131},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_bitsPred", "kind": "theorem", "line": 170},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_pred", "kind": "theorem", "line": 177},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_div_two", "kind": "theorem", "line": 182},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_bodd", "kind": "theorem", "line": 189},
+  {"name": "Turing.MultiTapeTM.computableInTimeAndSpace_nat_decide_eq_zero", "kind": "theorem", "line": 198}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

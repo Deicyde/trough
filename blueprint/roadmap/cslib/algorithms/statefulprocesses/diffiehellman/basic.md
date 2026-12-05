@@ -7,7 +7,7 @@ proof: formalized
 
 # Diffie-Hellman Key Exchange in Stateful Processes (testbed)
 
-`Cslib.Algorithms.StatefulProcesses.DiffieHellman.Basic`, in [Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean), by Fabrizio Montesi.
+`Cslib.Algorithms.StatefulProcesses.DiffieHellman.Basic`, in [Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean), by Fabrizio Montesi.
 
 > This module formalises the Diffie-Hellman key exchange protocol in `StatefulProcesses`.
 >
@@ -41,7 +41,7 @@ proof: formalized
 
 > ## Basics
 
-`Cslib.Algorithms.StatefulProcesses.DiffieHellman.shared_secret_eq` (theorem, [line 55](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L55))
+`Cslib.Algorithms.StatefulProcesses.DiffieHellman.shared_secret_eq` (theorem, [line 55](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L55))
 
 > The two participants compute the same shared key.
 
@@ -52,7 +52,7 @@ theorem shared_secret_eq (p : ℕ) (g : ZMod p) (a b : ℕ) :
 
 > ## Behaviour
 
-`Cslib.Algorithms.StatefulProcesses.DiffieHellman.aliceProc` (definition, [line 65](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L65))
+`Cslib.Algorithms.StatefulProcesses.DiffieHellman.aliceProc` (definition, [line 65](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L65))
 
 > Alice's program, the initiator. It sends `g ^ a` to `bob`, receives Bob's public value in
 > `peerPub`, and stores the shared key in `key`. The private exponent `a` is a local variable.
@@ -62,7 +62,7 @@ def aliceProc (bob : Pid) (g : ZMod p) (a : L.Var ℕ) (peerPub key : L.Var (ZMo
     Process Pid L SelLabel ProcName
 ```
 
-`Cslib.Algorithms.StatefulProcesses.DiffieHellman.bobProc` (definition, [line 74](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L74))
+`Cslib.Algorithms.StatefulProcesses.DiffieHellman.bobProc` (definition, [line 74](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L74))
 
 > Bob's program, the responder. It receives Alice's public value in `peerPub`, sends `g ^ b` to
 > `alice`, and stores the shared key in `key`. The private exponent `b` is a local variable.
@@ -72,7 +72,7 @@ def bobProc (alice : Pid) (g : ZMod p) (b : L.Var ℕ) (peerPub key : L.Var (ZMo
     Process Pid L SelLabel ProcName
 ```
 
-`Cslib.Algorithms.StatefulProcesses.DiffieHellman.aliceProc₁` (definition, [line 82](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L82))
+`Cslib.Algorithms.StatefulProcesses.DiffieHellman.aliceProc₁` (definition, [line 82](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L82))
 
 > Alice's program after its first communication.
 
@@ -81,7 +81,7 @@ def aliceProc₁ (bob : Pid) (a : L.Var ℕ) (peerPub key : L.Var (ZMod p)) :
     Process Pid L SelLabel ProcName
 ```
 
-`Cslib.Algorithms.StatefulProcesses.DiffieHellman.aliceProc₂` (definition, [line 87](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L87))
+`Cslib.Algorithms.StatefulProcesses.DiffieHellman.aliceProc₂` (definition, [line 87](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L87))
 
 > Alice's program after both communications.
 
@@ -89,7 +89,7 @@ def aliceProc₁ (bob : Pid) (a : L.Var ℕ) (peerPub key : L.Var (ZMod p)) :
 def aliceProc₂ (a : L.Var ℕ) (peerPub key : L.Var (ZMod p)) : Process Pid L SelLabel ProcName
 ```
 
-`Cslib.Algorithms.StatefulProcesses.DiffieHellman.bobProc₁` (definition, [line 91](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L91))
+`Cslib.Algorithms.StatefulProcesses.DiffieHellman.bobProc₁` (definition, [line 91](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L91))
 
 > Bob's program after its first communication.
 
@@ -98,7 +98,7 @@ def bobProc₁ (alice : Pid) (g : ZMod p) (b : L.Var ℕ) (peerPub key : L.Var (
     Process Pid L SelLabel ProcName
 ```
 
-`Cslib.Algorithms.StatefulProcesses.DiffieHellman.bobProc₂` (definition, [line 96](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L96))
+`Cslib.Algorithms.StatefulProcesses.DiffieHellman.bobProc₂` (definition, [line 96](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L96))
 
 > Bob's program after both communications.
 
@@ -108,7 +108,7 @@ def bobProc₂ (b : L.Var ℕ) (peerPub key : L.Var (ZMod p)) : Process Pid L Se
 
 > ## The protocol
 
-`Cslib.Algorithms.StatefulProcesses.DiffieHellman.net` (definition, [line 107](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L107))
+`Cslib.Algorithms.StatefulProcesses.DiffieHellman.net` (definition, [line 107](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean#L107))
 
 > The protocol between Alice (`alice`) and Bob (`bob`), whose local signatures are `S alice` and
 > `S bob`. Alice's private exponent is in `a`, she receives Bob's public value in `y`, and she stores
@@ -126,5 +126,5 @@ def net (g : ZMod p) (alice bob : Pid) (a : S.Var alice ℕ) (y aliceKey : S.Var
 
 ## Sources
 
-- [Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean at 8b510d01](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean)
+- [Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Algorithms/StatefulProcesses/DiffieHellman/Basic.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Algorithms.StatefulProcesses.DiffieHellman.Basic.json)

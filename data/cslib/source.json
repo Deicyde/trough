@@ -1,8 +1,8 @@
 {
  "repo": "leanprover/cslib",
- "rev": "8b510d014295ed2c2334a379a7c96561a1603dc4",
- "date": "2026-11-28T15:27:57Z",
- "toolchain": "v4.37.0-rc1",
- "mathlib": "c3e54abe1031ad2c00d9423afce9afacd1d77263",
+ "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "date": "2026-12-05T07:12:02Z",
+ "toolchain": "v4.37.0-rc2",
+ "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
  "license": "Apache-2.0"
 }

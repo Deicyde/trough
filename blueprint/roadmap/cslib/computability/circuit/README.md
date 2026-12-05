@@ -1,6 +1,6 @@
 # Circuit
 
-23 modules under `Cslib/Computability/Circuit/`, with 384 public declarations.
+23 modules under `Cslib/Computability/Circuit/`, with 387 public declarations.
 
 - [Circuits](basic.md)
 - [Boolean](boolean/README.md)

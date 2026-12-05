@@ -7,7 +7,7 @@ proof: formalized
 
 # Turing machine simulation of finite sequential and subsequential transducers
 
-`Cslib.Computability.Machines.Turing.MultiTape.Transducer`, in [Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean), by Christian Reitwiessner.
+`Cslib.Computability.Machines.Turing.MultiTape.Transducer`, in [Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean), by Christian Reitwiessner.
 
 > A function on Boolean words computed by a finite sequential or
 > subsequential transducer is computable by a multitape Turing machine in zero work space
@@ -39,7 +39,7 @@ proof: formalized
 >   `Turing.MultiTapeTM.computableInTimeAndSpace_of_sequential` derives the same bound for
 >   sequential transducers by adding empty final output.
 
-`Turing.MultiTapeTM.emitChunk` (definition, [line 57](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L57))
+`Turing.MultiTapeTM.emitChunk` (definition, [line 57](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L57))
 
 > A TM `Action` to output the words emitted by a transducer symbol by symbol:
 > If `i` is in range, emit symbol `i` of `out` while holding the input head still. Otherwise,
@@ -50,7 +50,7 @@ def emitChunk {m : ℕ} (out : List Symbol) (i : Fin (m + 1)) (q : State) (move 
     (next : Option State) : Action 0 Symbol (State × Fin (m + 1))
 ```
 
-`Turing.MultiTapeTM.ofSubsequential` (definition, [line 97](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L97))
+`Turing.MultiTapeTM.ofSubsequential` (definition, [line 97](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L97))
 
 > Compile a subsequential transducer to a machine with zero work tapes. The machine emits
 > `finalOut q` at end of input in state `q`. For correct simulation, `m` must bound the length of
@@ -61,7 +61,7 @@ def ofSubsequential (transducer : SubsequentialTransducer State Symbol Symbol) (
     MultiTapeTM 0 Symbol (State × Fin (m + 1))
 ```
 
-`Turing.MultiTapeTM.transducerCfg` (definition, [line 105](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L105))
+`Turing.MultiTapeTM.transducerCfg` (definition, [line 105](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L105))
 
 > A configuration between output chunks, with the counter reset to zero.
 
@@ -70,7 +70,7 @@ def transducerCfg (q : State) (pos : Fin (input.length + 2)) (written : List Sym
     Cfg 0 Symbol (State × Fin (m + 1)) input
 ```
 
-`Turing.MultiTapeTM.transducerHaltCfg` (definition, [line 111](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L111))
+`Turing.MultiTapeTM.transducerHaltCfg` (definition, [line 111](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L111))
 
 > The halted configuration at the end of the input with `written` on the output tape.
 
@@ -78,7 +78,7 @@ def transducerCfg (q : State) (pos : Fin (input.length + 2)) (written : List Sym
 def transducerHaltCfg (written : List Symbol) : Cfg 0 Symbol (State × Fin (m + 1)) input
 ```
 
-`Turing.MultiTapeTM.runFrom_ofSubsequential_tr` (theorem, [line 115](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L115))
+`Turing.MultiTapeTM.runFrom_ofSubsequential_tr` (theorem, [line 115](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L115))
 
 > A transition consumes one input symbol and appends its output chunk.
 
@@ -93,7 +93,7 @@ theorem runFrom_ofSubsequential_tr (q : State) (a : Symbol)
         (written ++ transducer.emit q a)
 ```
 
-`Turing.MultiTapeTM.runFrom_ofSubsequential` (theorem, [line 135](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L135))
+`Turing.MultiTapeTM.runFrom_ofSubsequential` (theorem, [line 135](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L135))
 
 > Reading the rest of the input appends its output, including the final output, in one step
 > per input and output symbol plus one step to halt.
@@ -107,7 +107,7 @@ theorem runFrom_ofSubsequential (hbound : transducer.OutputBoundedBy m)
       transducerHaltCfg (written ++ transducer.evalFrom q w)
 ```
 
-`Turing.MultiTapeTM.computesInTimeAndSpace_ofSubsequential` (theorem, [line 161](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L161))
+`Turing.MultiTapeTM.computesInTimeAndSpace_ofSubsequential` (theorem, [line 161](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L161))
 
 > The compiled machine computes the transducer output in at most one step per input and
 > output symbol plus one, using zero work space.
@@ -119,7 +119,7 @@ theorem computesInTimeAndSpace_ofSubsequential
       (w.length + (transducer.eval w).length + 1) 0
 ```
 
-`Turing.MultiTapeTM.computableInTimeAndSpace_of_subsequential` (theorem, [line 176](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L176))
+`Turing.MultiTapeTM.computableInTimeAndSpace_of_subsequential` (theorem, [line 176](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L176))
 
 > A function on binary words realized by a finite subsequential transducer is computable
 > in time linear in the input and output lengths and in zero work space.
@@ -132,7 +132,7 @@ theorem computableInTimeAndSpace_of_subsequential {State : Type} [Finite State]
       (fun w => w.length + (f w).length + 1) (fun _ => 0)
 ```
 
-`Turing.MultiTapeTM.computableInTimeAndSpace_of_sequential` (theorem, [line 187](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L187))
+`Turing.MultiTapeTM.computableInTimeAndSpace_of_sequential` (theorem, [line 187](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean#L187))
 
 > A function realized by a finite sequential transducer has the same time and space bounds
 > as its subsequential extension with empty final output.
@@ -152,5 +152,5 @@ theorem computableInTimeAndSpace_of_sequential {State : Type} [Finite State]
 
 ## Sources
 
-- [Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean at 8b510d01](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean)
+- [Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Computability/Machines/Turing/MultiTape/Transducer.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Computability.Machines.Turing.MultiTape.Transducer.json)

@@ -7,7 +7,7 @@ proof: formalized
 
 # Networks of stateful processes and their semantics
 
-`Cslib.Languages.StatefulProcesses.Network`, in [Cslib/Languages/StatefulProcesses/Network.lean](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean), by Fabrizio Montesi.
+`Cslib.Languages.StatefulProcesses.Network`, in [Cslib/Languages/StatefulProcesses/Network.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean), by Fabrizio Montesi.
 
 > This module defines networks (maps from process names to process terms), as well as their symbolic
 > and concrete operational semantics.
@@ -27,7 +27,7 @@ proof: formalized
 
 > ## Networks and their symbolic semantics
 
-`Cslib.StatefulProcesses.Network` (abbreviation, [line 42](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean#L42))
+`Cslib.StatefulProcesses.Network` (abbreviation, [line 42](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean#L42))
 
 > A network maps each participant to a process over its local signature.
 
@@ -35,7 +35,7 @@ proof: formalized
 abbrev Network (Pid : Type u) (S : Sig.{u, v, w} Pid) (SelLabel ProcName : Type*)
 ```
 
-`Cslib.StatefulProcesses.Network.TrLabel` (inductive type, [line 48](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean#L48))
+`Cslib.StatefulProcesses.Network.TrLabel` (inductive type, [line 48](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean#L48))
 
 > Symbolic transition labels for networks.
 
@@ -46,7 +46,7 @@ inductive Network.TrLabel (Pid : Type u) (S : Sig.{u, v, w} Pid) (SelLabel : Typ
   | sel (p q : Pid) (l : SelLabel)
 ```
 
-`Cslib.StatefulProcesses.Network.Tr` (inductive type, [line 56](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean#L56))
+`Cslib.StatefulProcesses.Network.Tr` (inductive type, [line 56](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean#L56))
 
 > Symbolic transition relation. Communication connects matching value types.
 
@@ -72,7 +72,7 @@ inductive Network.Tr : Network Pid S SelLabel ProcName → TrLabel Pid S SelLabe
       Tr n (.sel p q l) n'
 ```
 
-`Cslib.StatefulProcesses.Network.lts` (definition, [line 77](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean#L77))
+`Cslib.StatefulProcesses.Network.lts` (definition, [line 77](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean#L77))
 
 > Symbolic LTS of networks.
 
@@ -80,7 +80,7 @@ inductive Network.Tr : Network Pid S SelLabel ProcName → TrLabel Pid S SelLabe
 def Network.lts : LTS (Network Pid S SelLabel ProcName) (Network.TrLabel Pid S SelLabel)
 ```
 
-`Cslib.StatefulProcesses.Cfg` (structure, [line 81](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean#L81))
+`Cslib.StatefulProcesses.Cfg` (structure, [line 81](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean#L81))
 
 > Configurations consist of a network and a local store for every participant.
 
@@ -92,7 +92,7 @@ structure Cfg (Pid : Type u) (S : Sig.{u, v, w} Pid) (SelLabel ProcName : Type*)
   store : S.Store
 ```
 
-`Cslib.StatefulProcesses.Cfg.TrLabel` (inductive type, [line 88](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean#L88))
+`Cslib.StatefulProcesses.Cfg.TrLabel` (inductive type, [line 88](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean#L88))
 
 > Observable labels, including the type and value of each communicated message.
 
@@ -103,7 +103,7 @@ inductive Cfg.TrLabel (Pid SelLabel : Type*)
   | sel (p q : Pid) (l : SelLabel)
 ```
 
-`Cslib.StatefulProcesses.Cfg.Tr` (inductive type, [line 94](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean#L94))
+`Cslib.StatefulProcesses.Cfg.Tr` (inductive type, [line 94](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean#L94))
 
 > Concrete transitions evaluate local expressions in the acting participant's store.
 
@@ -140,7 +140,7 @@ inductive Cfg.Tr :
       (hstore : cfg'.store = cfg.store) : Tr cfg (.sel p q l) cfg'
 ```
 
-`Cslib.StatefulProcesses.Cfg.lts` (definition, [line 126](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean#L126))
+`Cslib.StatefulProcesses.Cfg.lts` (definition, [line 126](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean#L126))
 
 > Concrete LTS of configurations.
 
@@ -155,5 +155,5 @@ def Cfg.lts : LTS (Cfg Pid S SelLabel ProcName) (Cfg.TrLabel.{w} Pid SelLabel)
 
 ## Sources
 
-- [Cslib/Languages/StatefulProcesses/Network.lean at 8b510d01](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Network.lean)
+- [Cslib/Languages/StatefulProcesses/Network.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Network.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Languages.StatefulProcesses.Network.json)

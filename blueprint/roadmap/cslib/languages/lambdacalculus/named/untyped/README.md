@@ -1,6 +1,8 @@
 # Untyped
 
-2 modules under `Cslib/Languages/LambdaCalculus/Named/Untyped/`, with 46 public declarations.
+4 modules under `Cslib/Languages/LambdaCalculus/Named/Untyped/`, with 82 public declarations.
 
+- [Properties of α-equivalence](alphaequiv.md)
+- [Variants of α-equivalence](alphaequivvariants.md)
 - [λ-calculus (Named/Untyped/Basic)](basic.md)
-- [λ-calculus (Properties)](properties.md)
+- [Properties of rename and permute](rename.md)

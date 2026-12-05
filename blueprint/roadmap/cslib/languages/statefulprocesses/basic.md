@@ -7,7 +7,7 @@ proof: formalized
 
 # Stateful Processes
 
-`Cslib.Languages.StatefulProcesses.Basic`, in [Cslib/Languages/StatefulProcesses/Basic.lean](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Basic.lean), by Fabrizio Montesi.
+`Cslib.Languages.StatefulProcesses.Basic`, in [Cslib/Languages/StatefulProcesses/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Basic.lean), by Fabrizio Montesi.
 
 > The language of Stateful Processes (SP for short), a process calculus
 > where processes communicate via message passing [Montesi2023]. Stateful processes or similar
@@ -41,7 +41,7 @@ proof: formalized
 
 > ## Syntax of process terms
 
-`Cslib.StatefulProcesses.Prefix` (inductive type, [line 61](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Basic.lean#L61))
+`Cslib.StatefulProcesses.Prefix` (inductive type, [line 61](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Basic.lean#L61))
 
 > A prefix of a stateful process.
 
@@ -57,7 +57,7 @@ inductive Prefix (Pid : Type u) (L : LocalSig.{v, w}) (SelLabel : Type*)
   | sendLabel (p : Pid) (l : SelLabel)
 ```
 
-`Cslib.StatefulProcesses.Process` (inductive type, [line 72](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Basic.lean#L72))
+`Cslib.StatefulProcesses.Process` (inductive type, [line 72](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Basic.lean#L72))
 
 > Processes with typed local computations.
 
@@ -79,7 +79,7 @@ inductive Process (Pid : Type u) (L : LocalSig.{v, w}) (SelLabel ProcName : Type
 
 > ## Semantics
 
-`Cslib.StatefulProcesses.Act` (inductive type, [line 152](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Basic.lean#L152))
+`Cslib.StatefulProcesses.Act` (inductive type, [line 152](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Basic.lean#L152))
 
 > Symbolic actions.
 
@@ -94,7 +94,7 @@ inductive Act (Pid : Type u) (L : LocalSig.{v, w}) (SelLabel : Type*)
   | condElse {α : Type w} [inst : HasTrue α] (e : L.Expr α)
 ```
 
-`Cslib.StatefulProcesses.Act.isInternal` (definition, [line 162](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Basic.lean#L162))
+`Cslib.StatefulProcesses.Act.isInternal` (definition, [line 162](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Basic.lean#L162))
 
 > An action is internal if it is not meant to interact with another process.
 
@@ -102,7 +102,7 @@ inductive Act (Pid : Type u) (L : LocalSig.{v, w}) (SelLabel : Type*)
 def Act.isInternal : Act Pid L SelLabel → Bool
 ```
 
-`Cslib.StatefulProcesses.Prefix.toAct` (abbreviation, [line 167](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Basic.lean#L167))
+`Cslib.StatefulProcesses.Prefix.toAct` (abbreviation, [line 167](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Basic.lean#L167))
 
 > Transforms a `Prefix` into an `Act`.
 
@@ -110,7 +110,7 @@ def Act.isInternal : Act Pid L SelLabel → Bool
 abbrev Prefix.toAct : Prefix Pid L SelLabel → Act Pid L SelLabel
 ```
 
-`Cslib.StatefulProcesses.Process.Tr` (inductive type, [line 175](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Basic.lean#L175))
+`Cslib.StatefulProcesses.Process.Tr` (inductive type, [line 175](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Basic.lean#L175))
 
 > Symbolic transition relation for processes.
 > Do not use this directly, use `Process.lts` instead.
@@ -125,7 +125,7 @@ inductive Process.Tr :
   | recvLabel (h : (l, pr) ∈ branches): Tr (recvLabel p branches) (.recvLabel p l) pr
 ```
 
-`Cslib.StatefulProcesses.Process.lts` (definition, [line 184](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Basic.lean#L184))
+`Cslib.StatefulProcesses.Process.lts` (definition, [line 184](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Basic.lean#L184))
 
 > Symbolic LTS of processes.
 
@@ -142,5 +142,5 @@ def Process.lts :
 
 ## Sources
 
-- [Cslib/Languages/StatefulProcesses/Basic.lean at 8b510d01](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/StatefulProcesses/Basic.lean)
+- [Cslib/Languages/StatefulProcesses/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/StatefulProcesses/Basic.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Languages.StatefulProcesses.Basic.json)

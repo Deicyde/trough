@@ -1,12 +1,12 @@
 # Foundations
 
-94 modules under `Cslib/Foundations/`, with 1,696 public declarations.
+95 modules under `Cslib/Foundations/`, with 1,748 public declarations.
 
-Its [README](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/README.md) opens:
+Its [README](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/README.md) opens:
 
 > This directory covers **common foundations** for the rest of CSLib and downstream developments. As such, it acts as its fulcrum of integration through common concepts and APIs. This directory includes also additional results about foundational data objects defined in Mathlib, such as `Nat` and `Set`.
 
-The docstrings, Lean statements and README text are quoted from [leanprover/cslib](https://github.com/leanprover/cslib) at commit [8b510d01](https://github.com/leanprover/cslib/tree/8b510d014295ed2c2334a379a7c96561a1603dc4), under its Apache-2.0 license.
+The docstrings, Lean statements and README text are quoted from [leanprover/cslib](https://github.com/leanprover/cslib) at commit [63e8565c](https://github.com/leanprover/cslib/tree/63e8565ceb0f89a64f8323371b8d014c39eadd7a), under its Apache-2.0 license.
 
 - [Combinatorics](combinatorics/README.md)
 - [Control](control/README.md)

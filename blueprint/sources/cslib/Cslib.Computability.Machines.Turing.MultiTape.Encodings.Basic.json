@@ -1,0 +1,15 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "CSLib",
+ "repo": "leanprover/cslib",
+ "rev": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+ "module": "Cslib.Computability.Machines.Turing.MultiTape.Encodings.Basic",
+ "file": "Cslib/Computability/Machines/Turing/MultiTape/Encodings/Basic.lean",
+ "public": [
+  {"name": "Turing.MultiTapeTM.ComputesFunInTimeAndSpace.of_realizes", "kind": "theorem", "line": 40},
+  {"name": "Turing.MultiTapeTM.ComputableInTimeAndSpace.of_realizes", "kind": "theorem", "line": 48}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

@@ -1,13 +1,13 @@
 ---
 catalog: module
-lean: Cslib.LambdaCalculus.Named.Untyped.Term, Cslib.LambdaCalculus.Named.Untyped.Term.fv, Cslib.LambdaCalculus.Named.Untyped.Term.bv, Cslib.LambdaCalculus.Named.Untyped.Term.vars, Cslib.LambdaCalculus.Named.Untyped.Term.rename, Cslib.LambdaCalculus.Named.Untyped.Term.rename_eq_sizeOf, Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv, Cslib.LambdaCalculus.Named.Untyped.Term.instHasAlphaEquivTerm, Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv_def, Cslib.LambdaCalculus.Named.Untyped.Term.Subst, Cslib.LambdaCalculus.Named.Untyped.Term.subst, Cslib.LambdaCalculus.Named.Untyped.Term.instHasSubstitutionTerm, Cslib.LambdaCalculus.Named.Untyped.Term.subst_def, Cslib.LambdaCalculus.Named.Untyped.Term.Context, Cslib.LambdaCalculus.Named.Untyped.Term.Context.fill, Cslib.LambdaCalculus.Named.Untyped.Term.Context.vars
+lean: Cslib.LambdaCalculus.Named.Untyped.Term, Cslib.LambdaCalculus.Named.Untyped.Term.induction_by_sizeOf, Cslib.LambdaCalculus.Named.Untyped.Term.fv, Cslib.LambdaCalculus.Named.Untyped.Term.bv, Cslib.LambdaCalculus.Named.Untyped.Term.vars, Cslib.LambdaCalculus.Named.Untyped.Term.vars_eq_fv_union_bv, Cslib.LambdaCalculus.Named.Untyped.Term.rename, Cslib.LambdaCalculus.Named.Untyped.Term.permute, Cslib.LambdaCalculus.Named.Untyped.Term.swap, Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv, Cslib.LambdaCalculus.Named.Untyped.Term.instHasAlphaEquivTerm, Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv_def, Cslib.LambdaCalculus.Named.Untyped.Term.Subst, Cslib.LambdaCalculus.Named.Untyped.Term.rename_eq_sizeOf, Cslib.LambdaCalculus.Named.Untyped.Term.subst, Cslib.LambdaCalculus.Named.Untyped.Term.instHasSubstitutionTerm, Cslib.LambdaCalculus.Named.Untyped.Term.subst_def, Cslib.LambdaCalculus.Named.Untyped.Term.Context, Cslib.LambdaCalculus.Named.Untyped.Term.Context.fill, Cslib.LambdaCalculus.Named.Untyped.Term.Context.vars
 statement: formalized
 proof: formalized
 ---
 
 # λ-calculus (Named/Untyped/Basic)
 
-`Cslib.Languages.LambdaCalculus.Named.Untyped.Basic`, in [Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean), by Fabrizio Montesi, Haoxuan Yin.
+`Cslib.Languages.LambdaCalculus.Named.Untyped.Basic`, in [Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean), by Fabrizio Montesi, Haoxuan Yin.
 
 > The untyped λ-calculus, with a named representation of variables. This file contains the definitions
 > of α-equivalence and capture-avoiding substitution.
@@ -16,9 +16,11 @@ proof: formalized
 >
 > * [H. Barendregt, *Introduction to Lambda Calculus*][Barendregt1984]
 > * Definition of α-equivalence [M. Gabbay and A. Pitts, *A New Approach to Abstract Syntax with
-> Variable Binding*][Gabbay2002]
+>   Variable Binding*][Gabbay2002]
+> * [Roy L. Crole, *Alpha equivalence equalities*][Crole2012] - the `AlphaEquiv` definition
+>   corresponds to Definition 3.1 (∼p) in this paper
 
-`Cslib.LambdaCalculus.Named.Untyped.Term` (inductive type, [line 37](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L37))
+`Cslib.LambdaCalculus.Named.Untyped.Term` (inductive type, [line 38](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L38))
 
 > Syntax of terms.
 
@@ -30,7 +32,17 @@ inductive Term (Var : Type u) : Type u where
 deriving DecidableEq
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.fv` (definition, [line 47](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L47))
+`Cslib.LambdaCalculus.Named.Untyped.Term.induction_by_sizeOf` (theorem, [line 48](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L48))
+
+> Strong induction on the size of a term.
+
+```lean
+theorem induction_by_sizeOf {C : Term Var → Prop}
+    (step : ∀ m : Term Var, (∀ m1 : Term Var, sizeOf m1 < sizeOf m → C m1) → C m) :
+    ∀ m : Term Var, C m
+```
+
+`Cslib.LambdaCalculus.Named.Untyped.Term.fv` (definition, [line 55](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L55))
 
 > Free variables.
 
@@ -38,7 +50,7 @@ deriving DecidableEq
 def fv : Term Var → Finset Var
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.bv` (definition, [line 54](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L54))
+`Cslib.LambdaCalculus.Named.Untyped.Term.bv` (definition, [line 62](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L62))
 
 > Bound variables.
 
@@ -46,7 +58,7 @@ def fv : Term Var → Finset Var
 def bv : Term Var → Finset Var
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.vars` (definition, [line 61](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L61))
+`Cslib.LambdaCalculus.Named.Untyped.Term.vars` (definition, [line 69](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L69))
 
 > Variable names (free and bound) in a term.
 
@@ -54,7 +66,15 @@ def bv : Term Var → Finset Var
 def vars : Term Var → Finset Var
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.rename` (definition, [line 69](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L69))
+`Cslib.LambdaCalculus.Named.Untyped.Term.vars_eq_fv_union_bv` (theorem, [line 75](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L75))
+
+> A variable in a term is either free or bound.
+
+```lean
+theorem vars_eq_fv_union_bv {m : Term Var} : m.vars = m.fv ∪ m.bv
+```
+
+`Cslib.LambdaCalculus.Named.Untyped.Term.rename` (definition, [line 81](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L81))
 
 > Variable renaming, applying to both free and bound variables.
 > `m.rename x y` changes all occurrences of `x` into `y` in `m`.
@@ -63,17 +83,37 @@ def vars : Term Var → Finset Var
 def rename (m : Term Var) (x y : Var) : Term Var
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.rename_eq_sizeOf` (theorem, [line 78](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L78))
+`Cslib.LambdaCalculus.Named.Untyped.Term.permute` (definition, [line 91](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L91))
 
-> Renaming preserves size.
+> The action `π · E` of a permutation on a term, as used in [Crole2012].
+>
+> Since some lemmas in section 6 are proven for general permutations, we have to introduce
+> this notion here as well and derive the special case using `swap` accordingly.
 
 ```lean
-theorem rename_eq_sizeOf {m : Term Var} {x y : Var} : sizeOf (m.rename x y) = sizeOf m
+def permute (m : Term Var) (π : Equiv.Perm Var) : Term Var
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv` (inductive type, [line 82](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L82))
+`Cslib.LambdaCalculus.Named.Untyped.Term.swap` (definition, [line 102](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L102))
 
-> α-equivalence.
+> The action of the transposition `(x y)` on a term: simultaneously swaps all occurrences
+> of `x` and `y`. Corresponds to `(x y) · E` in [Crole2012] (Section 2).
+>
+> `swap` is one special case of a permutation: the transposition that exchanges exactly two atoms
+> a and b and fixes everything else.
+
+```lean
+def swap (m : Term Var) (x y : Var) : Term Var
+```
+
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv` (inductive type, [line 110](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L110))
+
+> **Definition 3.1** [Crole2012]: `∼p` - α-equivalence via permutation (swapping) with
+> non-occurrence side condition.
+>
+> This definition is analogous to the definition of α-equivalence for λ-expressions in
+> [Gabbay2002] (Section 2, page 3). The `abs` rule uses the `rename` operation, which
+> coincides with `swap` when the witness variable `y` does not occur in the term.
 
 ```lean
 inductive AlphaEquiv : Term Var → Term Var → Prop where
@@ -83,7 +123,7 @@ inductive AlphaEquiv : Term Var → Term Var → Prop where
   | app {m1 n1 m2 n2} : AlphaEquiv m1 n1 → AlphaEquiv m2 n2 → AlphaEquiv (app m1 m2) (app n1 n2)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.instHasAlphaEquivTerm` (instance, [line 89](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L89))
+`Cslib.LambdaCalculus.Named.Untyped.Term.instHasAlphaEquivTerm` (instance, [line 117](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L117))
 
 > Instance for the notation `m =α n`.
 
@@ -91,7 +131,7 @@ inductive AlphaEquiv : Term Var → Term Var → Prop where
 instance instHasAlphaEquivTerm : HasAlphaEquiv (Term Var)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv_def` (theorem, [line 95](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L95))
+`Cslib.LambdaCalculus.Named.Untyped.Term.AlphaEquiv_def` (theorem, [line 122](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L122))
 
 > Allow grind to recognise the notation of α-equivalence.
 
@@ -99,7 +139,7 @@ instance instHasAlphaEquivTerm : HasAlphaEquiv (Term Var)
 theorem AlphaEquiv_def (m n : Term Var) : m =α n ↔ AlphaEquiv m n
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.Subst` (inductive type, [line 99](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L99))
+`Cslib.LambdaCalculus.Named.Untyped.Term.Subst` (inductive type, [line 126](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L126))
 
 > Capture-avoiding substitution, as an inference system.
 
@@ -113,34 +153,42 @@ inductive Subst : Term Var → Var → Term Var → Term Var → Prop where
   | alpha {m m' r r' n n' x} : m =α m' → r =α r' → n =α n' → Subst m x r n → m'.Subst x r' n'
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.subst` (definition, [line 110](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L110))
+`Cslib.LambdaCalculus.Named.Untyped.Term.rename_eq_sizeOf` (theorem, [line 136](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L136))
+
+> Renaming preserves size.
+
+```lean
+theorem rename_eq_sizeOf {m : Term Var} {x y : Var} : sizeOf (m.rename x y) = sizeOf m
+```
+
+`Cslib.LambdaCalculus.Named.Untyped.Term.subst` (definition, [line 142](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L142))
 
 > Capture-avoiding substitution. `m.subst x r` replaces the free occurrences of variable `x`
 > in `m` with `r`.
 
 ```lean
-def subst (m : Term Var) (x : Var) (r : Term Var) :
+def subst [HasFresh Var] (m : Term Var) (x : Var) (r : Term Var) :
     Term Var
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.instHasSubstitutionTerm` (instance, [line 127](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L127))
+`Cslib.LambdaCalculus.Named.Untyped.Term.instHasSubstitutionTerm` (instance, [line 159](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L159))
 
 > `Term.subst` is a substitution for λ-terms. Gives access to the notation `m[x := n]`.
 
 ```lean
-instance instHasSubstitutionTerm :
+instance instHasSubstitutionTerm [HasFresh Var] :
     HasSubstitution (Term Var) Var (Term Var)
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.subst_def` (theorem, [line 133](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L133))
+`Cslib.LambdaCalculus.Named.Untyped.Term.subst_def` (theorem, [line 165](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L165))
 
 > Allow grind to recognise the notation of substitution.
 
 ```lean
-theorem subst_def (m r : Term Var) (x : Var) : m[x := r] = m.subst x r
+theorem subst_def [HasFresh Var] (m r : Term Var) (x : Var) : m[x := r] = m.subst x r
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.Context` (inductive type, [line 137](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L137))
+`Cslib.LambdaCalculus.Named.Untyped.Term.Context` (inductive type, [line 169](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L169))
 
 > Contexts.
 
@@ -153,7 +201,7 @@ inductive Context (Var : Type u) : Type u where
 deriving DecidableEq
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.Context.fill` (definition, [line 145](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L145))
+`Cslib.LambdaCalculus.Named.Untyped.Term.Context.fill` (definition, [line 177](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L177))
 
 > Replaces the hole in a `Context` with a `Term`.
 
@@ -161,7 +209,7 @@ deriving DecidableEq
 def Context.fill (c : Context Var) (m : Term Var) : Term Var
 ```
 
-`Cslib.LambdaCalculus.Named.Untyped.Term.Context.vars` (definition, [line 153](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L153))
+`Cslib.LambdaCalculus.Named.Untyped.Term.Context.vars` (definition, [line 185](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean#L185))
 
 > Variables (both free and bound) in a context.
 
@@ -177,5 +225,5 @@ def Context.vars : Context Var → Finset Var
 
 ## Sources
 
-- [Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean at 8b510d01](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean)
+- [Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/LambdaCalculus/Named/Untyped/Basic.lean)
 - [Declaration ledger](../../../../../../sources/cslib/Cslib.Languages.LambdaCalculus.Named.Untyped.Basic.json)

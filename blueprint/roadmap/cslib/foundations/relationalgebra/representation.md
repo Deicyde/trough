@@ -7,7 +7,7 @@ proof: formalized
 
 # Representable relation algebras
 
-`Cslib.Foundations.RelationAlgebra.Representation`, in [Cslib/Foundations/RelationAlgebra/Representation.lean](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/RelationAlgebra/Representation.lean), by Chris Henson.
+`Cslib.Foundations.RelationAlgebra.Representation`, in [Cslib/Foundations/RelationAlgebra/Representation.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Representation.lean), by Chris Henson.
 
 > One of the primary notions of interest in the study of relation algebras is the notion of
 > *representation* by a relation algebra of concrete relations.
@@ -19,7 +19,7 @@ proof: formalized
 > with the classification and conditions for the representation of a relation algebra thus being a
 > matter of much interest.
 
-`Cslib.RelationAlgebra.Representation` (structure, [line 37](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/RelationAlgebra/Representation.lean#L37))
+`Cslib.RelationAlgebra.Representation` (structure, [line 37](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Representation.lean#L37))
 
 > A representation of a relation algebra is an injective morphism into a product of relations.
 
@@ -30,7 +30,7 @@ structure Representation where
   injective : Function.Injective hom
 ```
 
-`Cslib.RelationAlgebra.Representable` (definition, [line 44](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/RelationAlgebra/Representation.lean#L44))
+`Cslib.RelationAlgebra.Representable` (definition, [line 44](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Representation.lean#L44))
 
 > A relation algebra is representable if a `Representation` exists.
 
@@ -38,7 +38,7 @@ structure Representation where
 def Representable : Prop
 ```
 
-`Cslib.RelationAlgebra.Representation.compInjective` (definition, [line 47](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/RelationAlgebra/Representation.lean#L47))
+`Cslib.RelationAlgebra.Representation.compInjective` (definition, [line 47](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Representation.lean#L47))
 
 > Representations can be precomposed with injective homomorphisms.
 
@@ -47,7 +47,7 @@ def Representation.compInjective (r : Representation α₂ ι β) (f : RelationA
     (hf : Function.Injective f) : Representation α₁ ι β
 ```
 
-`Cslib.RelationAlgebra.Representation.compEquiv` (definition, [line 53](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/RelationAlgebra/Representation.lean#L53))
+`Cslib.RelationAlgebra.Representation.compEquiv` (definition, [line 53](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Representation.lean#L53))
 
 > Representations can be precomposed with equivalences.
 
@@ -56,7 +56,7 @@ def Representation.compEquiv (r : Representation α₂ ι β) (e : RelationAlgeb
     Representation α₁ ι β
 ```
 
-`Cslib.RelationAlgebra.Representable.of_injective` (theorem, [line 57](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/RelationAlgebra/Representation.lean#L57))
+`Cslib.RelationAlgebra.Representable.of_injective` (theorem, [line 57](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Representation.lean#L57))
 
 > A relation algebra that embeds into a representable relation algebra is representable.
 
@@ -65,7 +65,7 @@ theorem Representable.of_injective (f : RelationAlgebraHom α α₁) (hf : Funct
     (h : Representable α₁) : Representable α
 ```
 
-`Cslib.RelationAlgebra.Representable.of_equiv` (theorem, [line 63](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/RelationAlgebra/Representation.lean#L63))
+`Cslib.RelationAlgebra.Representable.of_equiv` (theorem, [line 63](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Representation.lean#L63))
 
 > Representability is preserved by equivalence.
 
@@ -74,7 +74,7 @@ theorem Representable.of_equiv (e : RelationAlgebraEquiv α α₁) (h : Represen
     Representable α
 ```
 
-`Cslib.RelationAlgebraEquiv.representable_iff` (theorem, [line 67](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/RelationAlgebra/Representation.lean#L67))
+`Cslib.RelationAlgebraEquiv.representable_iff` (theorem, [line 67](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Representation.lean#L67))
 
 ```lean
 theorem _root_.Cslib.RelationAlgebraEquiv.representable_iff (e : RelationAlgebraEquiv α α₁) :
@@ -87,5 +87,5 @@ theorem _root_.Cslib.RelationAlgebraEquiv.representable_iff (e : RelationAlgebra
 
 ## Sources
 
-- [Cslib/Foundations/RelationAlgebra/Representation.lean at 8b510d01](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Foundations/RelationAlgebra/Representation.lean)
+- [Cslib/Foundations/RelationAlgebra/Representation.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Foundations/RelationAlgebra/Representation.lean)
 - [Declaration ledger](../../../../sources/cslib/Cslib.Foundations.RelationAlgebra.Representation.json)

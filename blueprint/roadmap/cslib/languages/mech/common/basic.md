@@ -7,7 +7,7 @@ proof: formalized
 
 # Signatures and variables for local computation
 
-`Cslib.Languages.Mech.Common.Basic`, in [Cslib/Languages/Mech/Common/Basic.lean](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Common/Basic.lean), by Fabrizio Montesi.
+`Cslib.Languages.Mech.Common.Basic`, in [Cslib/Languages/Mech/Common/Basic.lean](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Common/Basic.lean), by Fabrizio Montesi.
 
 > Choreographic programming and associated languages (like process calculi for modelling distributed
 > protocol implementations) are typically defined abstracting from how processes locally compute and
@@ -50,7 +50,7 @@ proof: formalized
 
 > ## Local signatures
 
-`Cslib.Mech.LocalSig` (structure, [line 61](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Common/Basic.lean#L61))
+`Cslib.Mech.LocalSig` (structure, [line 61](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Common/Basic.lean#L61))
 
 > A local signature, specifying variable names with their types.
 
@@ -64,7 +64,7 @@ structure LocalSig.{u, v} where
   VarType : VarName → Type v
 ```
 
-`Cslib.Mech.LocalSig.Var` (structure, [line 74](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Common/Basic.lean#L74))
+`Cslib.Mech.LocalSig.Var` (structure, [line 74](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Common/Basic.lean#L74))
 
 > A variable of type `α` under the local signature `L`.
 
@@ -76,7 +76,7 @@ structure Var (L : LocalSig.{u, v}) (α : Type v) : Type u where
   has_type : L.VarType name = α
 ```
 
-`Cslib.Mech.LocalSig.Var.Type` (abbreviation, [line 81](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Common/Basic.lean#L81))
+`Cslib.Mech.LocalSig.Var.Type` (abbreviation, [line 81](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Common/Basic.lean#L81))
 
 > The type `α` of a variable `x : L.Var α`.
 
@@ -84,7 +84,7 @@ structure Var (L : LocalSig.{u, v}) (α : Type v) : Type u where
 abbrev Var.Type {L : LocalSig} {α} (_ : L.Var α)
 ```
 
-`Cslib.Mech.LocalSig.Var.name_ne_of_type_ne` (theorem, [line 84](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Common/Basic.lean#L84))
+`Cslib.Mech.LocalSig.Var.name_ne_of_type_ne` (theorem, [line 84](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Common/Basic.lean#L84))
 
 > Variables of different types necessarily have different names.
 
@@ -95,7 +95,7 @@ theorem Var.name_ne_of_type_ne {L : LocalSig} {α β} (h : α ≠ β) (x : L.Var
 
 > ## Signatures of networks
 
-`Cslib.Mech.Sig` (abbreviation, [line 94](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Common/Basic.lean#L94))
+`Cslib.Mech.Sig` (abbreviation, [line 94](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Common/Basic.lean#L94))
 
 > The signature of a network, which assigns a local signature to each process.
 
@@ -103,7 +103,7 @@ theorem Var.name_ne_of_type_ne {L : LocalSig} {α β} (h : α ≠ β) (x : L.Var
 abbrev Sig.{u,v,w} (Pid : Type u)
 ```
 
-`Cslib.Mech.Sig.Var` (abbreviation, [line 99](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Common/Basic.lean#L99))
+`Cslib.Mech.Sig.Var` (abbreviation, [line 99](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Common/Basic.lean#L99))
 
 > A variable of type `α` of process `p`.
 
@@ -117,5 +117,5 @@ Its statements use no other CSLib module's declarations.
 
 ## Sources
 
-- [Cslib/Languages/Mech/Common/Basic.lean at 8b510d01](https://github.com/leanprover/cslib/blob/8b510d014295ed2c2334a379a7c96561a1603dc4/Cslib/Languages/Mech/Common/Basic.lean)
+- [Cslib/Languages/Mech/Common/Basic.lean at 63e8565c](https://github.com/leanprover/cslib/blob/63e8565ceb0f89a64f8323371b8d014c39eadd7a/Cslib/Languages/Mech/Common/Basic.lean)
 - [Declaration ledger](../../../../../sources/cslib/Cslib.Languages.Mech.Common.Basic.json)
