@@ -7,9 +7,9 @@ proof: formalized
 
 # TypeClass
 
-`Batteries.Linter.TypeClass`, in [Batteries/Linter/TypeClass.lean](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/TypeClass.lean), by Gabriel Ebner.
+`Batteries.Linter.TypeClass`, in [Batteries/Linter/TypeClass.lean](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/TypeClass.lean), by Gabriel Ebner.
 
-`Batteries.Linter.impossibleInstance` (definition, [line 24](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/TypeClass.lean#L24))
+`Batteries.Linter.impossibleInstance` (definition, [line 24](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/TypeClass.lean#L24))
 
 > Lints for instances with arguments that cannot be filled in, like
 > ```
@@ -20,7 +20,7 @@ proof: formalized
 def impossibleInstance : Linter
 ```
 
-`Batteries.Linter.nonClassInstance` (definition, [line 49](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/TypeClass.lean#L49))
+`Batteries.Linter.nonClassInstance` (definition, [line 49](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/TypeClass.lean#L49))
 
 > A linter for checking if any declaration whose type is not a class is marked as an instance.
 
@@ -30,13 +30,13 @@ def nonClassInstance : Linter
 
 > Deprecated aliases for the former `Batteries.Tactic.Lint` namespace.
 
-`Batteries.Tactic.Lint.impossibleInstance` (alias, [line 65](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/TypeClass.lean#L65))
+`Batteries.Tactic.Lint.impossibleInstance` (alias, [line 65](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/TypeClass.lean#L65))
 
 ```lean
 alias impossibleInstance
 ```
 
-`Batteries.Tactic.Lint.nonClassInstance` (alias, [line 67](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/TypeClass.lean#L67))
+`Batteries.Tactic.Lint.nonClassInstance` (alias, [line 67](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/TypeClass.lean#L67))
 
 ```lean
 alias nonClassInstance
@@ -48,5 +48,5 @@ alias nonClassInstance
 
 ## Sources
 
-- [Batteries/Linter/TypeClass.lean at dd0900df](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/TypeClass.lean)
+- [Batteries/Linter/TypeClass.lean at 647da92a](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/TypeClass.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Linter.TypeClass.json)

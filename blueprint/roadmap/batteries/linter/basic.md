@@ -7,7 +7,7 @@ proof: formalized
 
 # Basic linter types and attributes
 
-`Batteries.Linter.Basic`, in [Batteries/Linter/Basic.lean](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean), by Floris van Doorn, Robert Y. Lewis, Gabriel Ebner.
+`Batteries.Linter.Basic`, in [Batteries/Linter/Basic.lean](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean), by Floris van Doorn, Robert Y. Lewis, Gabriel Ebner.
 
 > This file defines the basic types and attributes used by the linting
 > framework.  A linter essentially consists of a function
@@ -20,7 +20,7 @@ proof: formalized
 >  * `@[nolint linterName]` omits the tagged declaration from being checked by
 >    the linter with name `linterName`.
 
-`Batteries.Linter.seesBodiesOf` (definition, [line 42](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L42))
+`Batteries.Linter.seesBodiesOf` (definition, [line 42](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L42))
 
 > Whether elaborating the imported module `i` could see the bodies of the definitions of the
 > imported module `j`: `i` is `j`, or is not a `module` file, or reaches `j` through a chain of
@@ -30,7 +30,7 @@ proof: formalized
 def seesBodiesOf (env : Environment) (i j : ModuleIdx) : Bool
 ```
 
-`Lean.Environment.isAutoDecl` (definition, [line 68](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L68))
+`Lean.Environment.isAutoDecl` (definition, [line 68](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L68))
 
 > Returns true if `decl` is an automatically generated declaration.
 >
@@ -41,7 +41,7 @@ def seesBodiesOf (env : Environment) (i j : ModuleIdx) : Bool
 def _root_.Lean.Environment.isAutoDecl (env : Environment) (decl : Name) : Bool
 ```
 
-`Batteries.Linter.isAutoDecl` (definition, [line 119](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L119))
+`Batteries.Linter.isAutoDecl` (definition, [line 119](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L119))
 
 > Returns true if `decl` is an automatically generated declaration.
 >
@@ -54,7 +54,7 @@ def _root_.Lean.Environment.isAutoDecl (env : Environment) (decl : Name) : Bool
 def isAutoDecl {m} [Monad m] [MonadEnv m] (decl : Name) : m Bool
 ```
 
-`Lean.Environment.isPrivateOrAutoDecl` (definition, [line 128](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L128))
+`Lean.Environment.isPrivateOrAutoDecl` (definition, [line 128](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L128))
 
 > Returns true if `decl` is a private or automatically generated declaration.
 >
@@ -64,7 +64,7 @@ def isAutoDecl {m} [Monad m] [MonadEnv m] (decl : Name) : m Bool
 def _root_.Lean.Environment.isPrivateOrAutoDecl (env : Environment) (decl : Name) : Bool
 ```
 
-`Batteries.Linter.isPrivateOrAutoDecl` (definition, [line 140](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L140))
+`Batteries.Linter.isPrivateOrAutoDecl` (definition, [line 140](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L140))
 
 > Returns true if `decl` is a private or automatically generated declaration.
 >
@@ -77,7 +77,7 @@ def _root_.Lean.Environment.isPrivateOrAutoDecl (env : Environment) (decl : Name
 def isPrivateOrAutoDecl {m} [Monad m] [MonadEnv m] (decl : Name) : m Bool
 ```
 
-`Batteries.Linter` (structure, [line 144](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L144))
+`Batteries.Linter` (structure, [line 144](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L144))
 
 > A linting test for the `#lint` command.
 
@@ -104,7 +104,7 @@ structure _root_.Batteries.Linter where
   isLocal := false
 ```
 
-`Batteries.Linter.NamedLinter` (structure, [line 166](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L166))
+`Batteries.Linter.NamedLinter` (structure, [line 166](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L166))
 
 > A `NamedLinter` is a linter associated to a particular declaration.
 
@@ -116,7 +116,7 @@ structure NamedLinter extends Linter where
   declName : Name
 ```
 
-`Batteries.Linter.getLinter` (definition, [line 173](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L173))
+`Batteries.Linter.getLinter` (definition, [line 173](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L173))
 
 > Gets a linter by declaration name.
 
@@ -124,7 +124,7 @@ structure NamedLinter extends Linter where
 def getLinter (name declName : Name) : CoreM NamedLinter
 ```
 
-`Batteries.Linter.shouldBeLinted` (definition, [line 248](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L248))
+`Batteries.Linter.shouldBeLinted` (definition, [line 248](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L248))
 
 > Returns true if `decl` should be checked
 > using `linter`, i.e., if there is no `nolint` attribute.
@@ -135,7 +135,7 @@ def shouldBeLinted [Monad m] [MonadEnv m] (linter : Name) (decl : Name) : m Bool
 
 > Deprecated aliases for the former `Batteries.Tactic.Lint` namespace.
 
-`Batteries.Tactic.Lint.Linter` (abbreviation, [line 259](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L259))
+`Batteries.Tactic.Lint.Linter` (abbreviation, [line 259](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L259))
 
 > Deprecated alias of `Batteries.Linter`.
 
@@ -143,7 +143,7 @@ def shouldBeLinted [Monad m] [MonadEnv m] (linter : Name) (decl : Name) : m Bool
 abbrev Linter
 ```
 
-`Batteries.Tactic.Lint.NamedLinter` (abbreviation, [line 263](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L263))
+`Batteries.Tactic.Lint.NamedLinter` (abbreviation, [line 263](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L263))
 
 > Deprecated alias of `Batteries.Linter.NamedLinter`.
 
@@ -151,103 +151,103 @@ abbrev Linter
 abbrev NamedLinter
 ```
 
-`Batteries.Tactic.Lint.Linter.mk` (alias, [line 266](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L266))
+`Batteries.Tactic.Lint.Linter.mk` (alias, [line 266](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L266))
 
 ```lean
 alias Linter.mk
 ```
 
-`Batteries.Tactic.Lint.Linter.test` (alias, [line 268](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L268))
+`Batteries.Tactic.Lint.Linter.test` (alias, [line 268](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L268))
 
 ```lean
 alias Linter.test
 ```
 
-`Batteries.Tactic.Lint.Linter.noErrorsFound` (alias, [line 270](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L270))
+`Batteries.Tactic.Lint.Linter.noErrorsFound` (alias, [line 270](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L270))
 
 ```lean
 alias Linter.noErrorsFound
 ```
 
-`Batteries.Tactic.Lint.Linter.errorsFound` (alias, [line 272](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L272))
+`Batteries.Tactic.Lint.Linter.errorsFound` (alias, [line 272](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L272))
 
 ```lean
 alias Linter.errorsFound
 ```
 
-`Batteries.Tactic.Lint.Linter.isFast` (alias, [line 274](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L274))
+`Batteries.Tactic.Lint.Linter.isFast` (alias, [line 274](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L274))
 
 ```lean
 alias Linter.isFast
 ```
 
-`Batteries.Tactic.Lint.Linter.isLocal` (alias, [line 276](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L276))
+`Batteries.Tactic.Lint.Linter.isLocal` (alias, [line 276](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L276))
 
 ```lean
 alias Linter.isLocal
 ```
 
-`Batteries.Tactic.Lint.NamedLinter.mk` (alias, [line 278](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L278))
+`Batteries.Tactic.Lint.NamedLinter.mk` (alias, [line 278](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L278))
 
 ```lean
 alias NamedLinter.mk
 ```
 
-`Batteries.Tactic.Lint.NamedLinter.toLinter` (alias, [line 280](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L280))
+`Batteries.Tactic.Lint.NamedLinter.toLinter` (alias, [line 280](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L280))
 
 ```lean
 alias NamedLinter.toLinter
 ```
 
-`Batteries.Tactic.Lint.NamedLinter.name` (alias, [line 282](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L282))
+`Batteries.Tactic.Lint.NamedLinter.name` (alias, [line 282](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L282))
 
 ```lean
 alias NamedLinter.name
 ```
 
-`Batteries.Tactic.Lint.NamedLinter.declName` (alias, [line 284](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L284))
+`Batteries.Tactic.Lint.NamedLinter.declName` (alias, [line 284](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L284))
 
 ```lean
 alias NamedLinter.declName
 ```
 
-`Batteries.Tactic.Lint.isAutoDecl` (alias, [line 286](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L286))
+`Batteries.Tactic.Lint.isAutoDecl` (alias, [line 286](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L286))
 
 ```lean
 alias isAutoDecl
 ```
 
-`Batteries.Tactic.Lint.isPrivateOrAutoDecl` (alias, [line 288](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L288))
+`Batteries.Tactic.Lint.isPrivateOrAutoDecl` (alias, [line 288](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L288))
 
 ```lean
 alias isPrivateOrAutoDecl
 ```
 
-`Batteries.Tactic.Lint.getLinter` (alias, [line 290](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L290))
+`Batteries.Tactic.Lint.getLinter` (alias, [line 290](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L290))
 
 ```lean
 alias getLinter
 ```
 
-`Batteries.Tactic.Lint.batteriesLinterExt` (alias, [line 292](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L292))
+`Batteries.Tactic.Lint.batteriesLinterExt` (alias, [line 292](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L292))
 
 ```lean
 alias batteriesLinterExt
 ```
 
-`Batteries.Tactic.Lint.nolintAttr` (alias, [line 294](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L294))
+`Batteries.Tactic.Lint.nolintAttr` (alias, [line 294](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L294))
 
 ```lean
 alias nolintAttr
 ```
 
-`Batteries.Tactic.Lint.shouldBeLinted` (alias, [line 296](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L296))
+`Batteries.Tactic.Lint.shouldBeLinted` (alias, [line 296](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L296))
 
 ```lean
 alias shouldBeLinted
 ```
 
-`Batteries.Tactic.Lint.seesBodiesOf` (alias, [line 298](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean#L298))
+`Batteries.Tactic.Lint.seesBodiesOf` (alias, [line 298](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean#L298))
 
 ```lean
 alias seesBodiesOf
@@ -259,5 +259,5 @@ Its statements use no other Batteries module's declarations.
 
 ## Sources
 
-- [Batteries/Linter/Basic.lean at dd0900df](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Basic.lean)
+- [Batteries/Linter/Basic.lean at 647da92a](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Basic.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Linter.Basic.json)

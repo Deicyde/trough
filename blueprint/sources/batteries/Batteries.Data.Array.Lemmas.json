@@ -2,7 +2,7 @@
  "schema": "trough-ledger/v1",
  "library": "Batteries",
  "repo": "leanprover-community/batteries",
- "rev": "dd0900df51045e7d9be143ed167c9d200bcf2b45",
+ "rev": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
  "module": "Batteries.Data.Array.Lemmas",
  "file": "Batteries/Data/Array/Lemmas.lean",
  "public": [
@@ -11,11 +11,12 @@
   {"name": "Array.toList_erase", "kind": "theorem", "line": 34},
   {"name": "Array.size_eraseIdxIfInBounds", "kind": "theorem", "line": 39},
   {"name": "Array.toList_drop", "kind": "theorem", "line": 43},
-  {"name": "Array.extract_empty_of_start_eq_stop", "kind": "theorem", "line": 57},
-  {"name": "Array.extract_append_of_stop_le_size_left", "kind": "theorem", "line": 60},
-  {"name": "Array.extract_append_of_size_left_le_start", "kind": "theorem", "line": 63},
-  {"name": "Array.extract_eq_of_size_le_stop", "kind": "theorem", "line": 67},
-  {"name": "Array.toList_swapIfInBounds", "kind": "theorem", "line": 71}
+  {"name": "Array.back_push", "kind": "theorem", "line": 49},
+  {"name": "Array.extract_empty_of_start_eq_stop", "kind": "theorem", "line": 62},
+  {"name": "Array.extract_append_of_stop_le_size_left", "kind": "theorem", "line": 65},
+  {"name": "Array.extract_append_of_size_left_le_start", "kind": "theorem", "line": 68},
+  {"name": "Array.extract_eq_of_size_le_stop", "kind": "theorem", "line": 72},
+  {"name": "Array.toList_swapIfInBounds", "kind": "theorem", "line": 76}
  ],
  "private": [],
  "missing": [],

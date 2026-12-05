@@ -7,7 +7,7 @@ proof: formalized
 
 # Linter frontend and commands
 
-`Batteries.Linter.Frontend`, in [Batteries/Linter/Frontend.lean](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean), by Floris van Doorn, Robert Y. Lewis, Gabriel Ebner.
+`Batteries.Linter.Frontend`, in [Batteries/Linter/Frontend.lean](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean), by Floris van Doorn, Robert Y. Lewis, Gabriel Ebner.
 
 > This file defines the linter commands which spot common mistakes in the code.
 > * `#lint`: check all declarations in the current file
@@ -49,7 +49,7 @@ proof: formalized
 >
 > sanity check, lint, cleanup, command, tactic
 
-`Batteries.Linter.LintVerbosity` (inductive type, [line 62](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L62))
+`Batteries.Linter.LintVerbosity` (inductive type, [line 62](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L62))
 
 > Verbosity for the linter output.
 
@@ -64,7 +64,7 @@ inductive LintVerbosity
   deriving Inhabited, DecidableEq, Repr
 ```
 
-`Batteries.Linter.getChecks` (definition, [line 79](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L79))
+`Batteries.Linter.getChecks` (definition, [line 79](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L79))
 
 > `getChecks slow runOnly runAlways` produces a list of linters.
 > `runOnly` is an optional list of names that should resolve to declarations with type `NamedLinter`.
@@ -80,7 +80,7 @@ def getChecks (slow : Bool) (runOnly : Option (List Name)) (runAlways : Option (
     CoreM (Array NamedLinter)
 ```
 
-`Batteries.Linter.traceLintCore` (definition, [line 102](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L102))
+`Batteries.Linter.traceLintCore` (definition, [line 102](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L102))
 
 > Traces via `IO.println` if `inIO` is `true`, and via `trace[...]` otherwise. It seems that
 > `trace` messages in a running `CoreM` are not propagated through to `IO` in the current setup. We
@@ -93,7 +93,7 @@ def getChecks (slow : Bool) (runOnly : Option (List Name)) (runAlways : Option (
 def traceLintCore (msg : String) (inIO : Bool) : CoreM Unit
 ```
 
-`Batteries.Linter.traceLint` (definition, [line 114](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L114))
+`Batteries.Linter.traceLint` (definition, [line 114](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L114))
 
 > Traces via `IO.println` if `inIO` is `true`, and via `trace[...]` otherwise. Prepends
 > `currentModule` and `linter` (if present).
@@ -105,7 +105,7 @@ def traceLint (msg : String) (inIO : Bool) (currentModule linterName : Option Na
     CoreM Unit
 ```
 
-`Batteries.Linter.lintBatchSize` (definition, [line 127](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L127))
+`Batteries.Linter.lintBatchSize` (definition, [line 127](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L127))
 
 > The number of declarations that a lint worker takes at a time. A larger batch means fewer updates
 > to the shared job counter. A smaller batch spreads the work more evenly across the workers at the
@@ -116,7 +116,7 @@ def traceLint (msg : String) (inIO : Bool) (currentModule linterName : Option Na
 def lintBatchSize : Nat
 ```
 
-`Batteries.Linter.mapOnWorkers` (definition, [line 135](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L135))
+`Batteries.Linter.mapOnWorkers` (definition, [line 135](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L135))
 
 > Maps `f` over `jobs` on at most `numWorkers` workers (at least one), and returns the results in
 > no fixed order. Each worker takes the next job that no worker has taken, until no jobs remain.
@@ -127,7 +127,7 @@ def lintBatchSize : Nat
 def mapOnWorkers (jobs : Array α) (numWorkers : Nat) (f : α → CoreM β) : CoreM (Array β)
 ```
 
-`Batteries.Linter.lintDecl` (definition, [line 156](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L156))
+`Batteries.Linter.lintDecl` (definition, [line 156](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L156))
 
 > Runs `linter` on `decl` with separate Core and Meta state, a distinct name generator, and its own
 > heartbeat budget. An exception from the linter becomes a `LINTER FAILED` message, except for an
@@ -137,7 +137,7 @@ def mapOnWorkers (jobs : Array α) (numWorkers : Nat) (f : α → CoreM β) : Co
 def lintDecl (linter : NamedLinter) (decl : Name) (inIO : Bool) : CoreM (Option MessageData)
 ```
 
-`Batteries.Linter.lintCore` (definition, [line 185](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L185))
+`Batteries.Linter.lintCore` (definition, [line 185](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L185))
 
 > Runs the linters on the declarations in parallel, and returns the failures of each linter as a map
 > from declaration to message. A linter skips a declaration whose `nolint` attribute names it.
@@ -155,7 +155,7 @@ def lintCore (decls : Array Name) (linters : Array NamedLinter)
     CoreM (Array (NamedLinter × Std.HashMap Name MessageData))
 ```
 
-`Batteries.Linter.sortResults` (definition, [line 250](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L250))
+`Batteries.Linter.sortResults` (definition, [line 250](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L250))
 
 > Sorts a map with declaration keys as names by line number.
 
@@ -163,7 +163,7 @@ def lintCore (decls : Array Name) (linters : Array NamedLinter)
 def sortResults (results : Std.HashMap Name α) : CoreM <| Array (Name × α)
 ```
 
-`Batteries.Linter.printWarning` (definition, [line 258](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L258))
+`Batteries.Linter.printWarning` (definition, [line 258](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L258))
 
 > Formats a linter warning as `#check` command with comment.
 
@@ -172,7 +172,7 @@ def printWarning (declName : Name) (warning : MessageData) (useErrorFormat : Boo
   (filePath : System.FilePath := default) : CoreM MessageData
 ```
 
-`Batteries.Linter.printWarnings` (definition, [line 269](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L269))
+`Batteries.Linter.printWarnings` (definition, [line 269](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L269))
 
 > Formats a map of linter warnings using `print_warning`, sorted by line number.
 
@@ -181,7 +181,7 @@ def printWarnings (results : Std.HashMap Name MessageData) (filePath : System.Fi
     (useErrorFormat : Bool := false) : CoreM MessageData
 ```
 
-`Batteries.Linter.groupedByFilename` (definition, [line 279](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L279))
+`Batteries.Linter.groupedByFilename` (definition, [line 279](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L279))
 
 > Formats a map of linter warnings grouped by filename with `-- filename` comments.
 > The first `drop_fn_chars` characters are stripped from the filename.
@@ -191,7 +191,7 @@ def groupedByFilename (results : Std.HashMap Name MessageData) (useErrorFormat :
     CoreM MessageData
 ```
 
-`Batteries.Linter.formatLinterResults` (definition, [line 302](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L302))
+`Batteries.Linter.formatLinterResults` (definition, [line 302](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L302))
 
 > Formats the linter results as Lean code with comments and `#check` commands.
 
@@ -205,7 +205,7 @@ def formatLinterResults
     CoreM MessageData
 ```
 
-`Batteries.Linter.getDeclsInCurrModule` (definition, [line 334](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L334))
+`Batteries.Linter.getDeclsInCurrModule` (definition, [line 334](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L334))
 
 > Get the list of declarations in the current module.
 
@@ -213,7 +213,7 @@ def formatLinterResults
 def getDeclsInCurrModule : CoreM (Array Name)
 ```
 
-`Batteries.Linter.getAllDecls` (definition, [line 338](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L338))
+`Batteries.Linter.getAllDecls` (definition, [line 338](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L338))
 
 > Get the list of all declarations in the environment.
 
@@ -221,7 +221,7 @@ def getDeclsInCurrModule : CoreM (Array Name)
 def getAllDecls : CoreM (Array Name)
 ```
 
-`Batteries.Linter.getDeclsInPackage` (definition, [line 342](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L342))
+`Batteries.Linter.getDeclsInPackage` (definition, [line 342](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L342))
 
 > Get the list of all declarations in the specified package.
 
@@ -231,7 +231,7 @@ def getDeclsInPackage (pkg : Name) : CoreM (Array Name)
 
 > Deprecated aliases for the former `Batteries.Tactic.Lint` namespace.
 
-`Batteries.Tactic.Lint.LintVerbosity` (abbreviation, [line 420](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L420))
+`Batteries.Tactic.Lint.LintVerbosity` (abbreviation, [line 420](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L420))
 
 > Deprecated alias of `Batteries.Linter.LintVerbosity`.
 
@@ -239,115 +239,115 @@ def getDeclsInPackage (pkg : Name) : CoreM (Array Name)
 abbrev LintVerbosity
 ```
 
-`Batteries.Tactic.Lint.LintVerbosity.low` (alias, [line 423](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L423))
+`Batteries.Tactic.Lint.LintVerbosity.low` (alias, [line 423](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L423))
 
 ```lean
 alias LintVerbosity.low
 ```
 
-`Batteries.Tactic.Lint.LintVerbosity.medium` (alias, [line 425](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L425))
+`Batteries.Tactic.Lint.LintVerbosity.medium` (alias, [line 425](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L425))
 
 ```lean
 alias LintVerbosity.medium
 ```
 
-`Batteries.Tactic.Lint.LintVerbosity.high` (alias, [line 427](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L427))
+`Batteries.Tactic.Lint.LintVerbosity.high` (alias, [line 427](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L427))
 
 ```lean
 alias LintVerbosity.high
 ```
 
-`Batteries.Tactic.Lint.getChecks` (alias, [line 429](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L429))
+`Batteries.Tactic.Lint.getChecks` (alias, [line 429](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L429))
 
 ```lean
 alias getChecks
 ```
 
-`Batteries.Tactic.Lint.lintBatchSize` (alias, [line 431](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L431))
+`Batteries.Tactic.Lint.lintBatchSize` (alias, [line 431](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L431))
 
 ```lean
 alias lintBatchSize
 ```
 
-`Batteries.Tactic.Lint.mapOnWorkers` (alias, [line 433](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L433))
+`Batteries.Tactic.Lint.mapOnWorkers` (alias, [line 433](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L433))
 
 ```lean
 alias mapOnWorkers
 ```
 
-`Batteries.Tactic.Lint.lintDecl` (alias, [line 435](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L435))
+`Batteries.Tactic.Lint.lintDecl` (alias, [line 435](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L435))
 
 ```lean
 alias lintDecl
 ```
 
-`Batteries.Tactic.Lint.lintCore` (alias, [line 437](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L437))
+`Batteries.Tactic.Lint.lintCore` (alias, [line 437](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L437))
 
 ```lean
 alias lintCore
 ```
 
-`Batteries.Tactic.Lint.sortResults` (alias, [line 439](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L439))
+`Batteries.Tactic.Lint.sortResults` (alias, [line 439](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L439))
 
 ```lean
 alias sortResults
 ```
 
-`Batteries.Tactic.Lint.printWarning` (alias, [line 441](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L441))
+`Batteries.Tactic.Lint.printWarning` (alias, [line 441](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L441))
 
 ```lean
 alias printWarning
 ```
 
-`Batteries.Tactic.Lint.printWarnings` (alias, [line 443](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L443))
+`Batteries.Tactic.Lint.printWarnings` (alias, [line 443](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L443))
 
 ```lean
 alias printWarnings
 ```
 
-`Batteries.Tactic.Lint.groupedByFilename` (alias, [line 445](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L445))
+`Batteries.Tactic.Lint.groupedByFilename` (alias, [line 445](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L445))
 
 ```lean
 alias groupedByFilename
 ```
 
-`Batteries.Tactic.Lint.formatLinterResults` (alias, [line 447](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L447))
+`Batteries.Tactic.Lint.formatLinterResults` (alias, [line 447](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L447))
 
 ```lean
 alias formatLinterResults
 ```
 
-`Batteries.Tactic.Lint.getDeclsInCurrModule` (alias, [line 449](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L449))
+`Batteries.Tactic.Lint.getDeclsInCurrModule` (alias, [line 449](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L449))
 
 ```lean
 alias getDeclsInCurrModule
 ```
 
-`Batteries.Tactic.Lint.getAllDecls` (alias, [line 451](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L451))
+`Batteries.Tactic.Lint.getAllDecls` (alias, [line 451](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L451))
 
 ```lean
 alias getAllDecls
 ```
 
-`Batteries.Tactic.Lint.getDeclsInPackage` (alias, [line 453](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L453))
+`Batteries.Tactic.Lint.getDeclsInPackage` (alias, [line 453](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L453))
 
 ```lean
 alias getDeclsInPackage
 ```
 
-`Batteries.Tactic.Lint.inProject` (alias, [line 455](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L455))
+`Batteries.Tactic.Lint.inProject` (alias, [line 455](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L455))
 
 ```lean
 alias inProject
 ```
 
-`Batteries.Tactic.Lint.traceLintCore` (alias, [line 457](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L457))
+`Batteries.Tactic.Lint.traceLintCore` (alias, [line 457](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L457))
 
 ```lean
 alias traceLintCore
 ```
 
-`Batteries.Tactic.Lint.traceLint` (alias, [line 459](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean#L459))
+`Batteries.Tactic.Lint.traceLint` (alias, [line 459](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean#L459))
 
 ```lean
 alias traceLint
@@ -359,5 +359,5 @@ alias traceLint
 
 ## Sources
 
-- [Batteries/Linter/Frontend.lean at dd0900df](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Frontend.lean)
+- [Batteries/Linter/Frontend.lean at 647da92a](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Frontend.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Linter.Frontend.json)

@@ -1,0 +1,19 @@
+{
+ "schema": "trough-ledger/v1",
+ "library": "Batteries",
+ "repo": "leanprover-community/batteries",
+ "rev": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
+ "module": "Batteries.Data.Array.QSort",
+ "file": "Batteries/Data/Array/QSort.lean",
+ "public": [
+  {"name": "Array.qsort_perm", "kind": "theorem", "line": 208},
+  {"name": "Array.size_qsort", "kind": "theorem", "line": 215},
+  {"name": "Array.mem_qsort", "kind": "theorem", "line": 219},
+  {"name": "Array.getElem_qsort_of_lt_or_gt", "kind": "theorem", "line": 224},
+  {"name": "Array.qsort_sorted", "kind": "theorem", "line": 244},
+  {"name": "Array.pairwise_qsort", "kind": "theorem", "line": 260}
+ ],
+ "private": [],
+ "missing": [],
+ "unread": "Unnamed instances, the names an `alias ⟨…⟩` command gives, and the names Lean generates for a declaration (constructors, recursors, derived instances) are not read from the source, so they are not listed."
+}

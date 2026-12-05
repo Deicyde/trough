@@ -7,17 +7,20 @@ proof: formalized
 
 # Match
 
-`Batteries.CodeAction.Match`, in [Batteries/CodeAction/Match.lean](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/CodeAction/Match.lean), by Moritz Roos.
+`Batteries.CodeAction.Match`, in [Batteries/CodeAction/Match.lean](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/CodeAction/Match.lean), by Moritz Roos.
 
-`Batteries.CodeAction.isMatchTerm` (definition, [line 22](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/CodeAction/Match.lean#L22))
+`Batteries.CodeAction.isMatchTerm` (definition, [line 25](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/CodeAction/Match.lean#L25))
 
 > Filter for the info-nodes to find the match-nodes.
+>
+> Only considers `match` terms with original source info, so macro-generated
+> matches (e.g. from `@fun` or equation compilers) are ignored.
 
 ```lean
 def isMatchTerm : Info → Bool
 ```
 
-`Batteries.CodeAction.getMatchHeaderRange?` (definition, [line 27](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/CodeAction/Match.lean#L27))
+`Batteries.CodeAction.getMatchHeaderRange?` (definition, [line 31](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/CodeAction/Match.lean#L31))
 
 > Returns the String.range that encompasses `match e (with)`.
 
@@ -25,7 +28,7 @@ def isMatchTerm : Info → Bool
 def getMatchHeaderRange? (matchStx : Syntax) : Option Lean.Syntax.Range
 ```
 
-`Batteries.CodeAction.findAllInfos` (definition, [line 48](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/CodeAction/Match.lean#L48))
+`Batteries.CodeAction.findAllInfos` (definition, [line 52](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/CodeAction/Match.lean#L52))
 
 > Flattens an Infotree into an array of Info-nodes that fulfill p.
 
@@ -33,7 +36,7 @@ def getMatchHeaderRange? (matchStx : Syntax) : Option Lean.Syntax.Range
 partial def findAllInfos (p : Info → Bool) (t : InfoTree) : Array Info
 ```
 
-`Batteries.CodeAction.hasImplicitNonparArg` (definition, [line 62](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/CodeAction/Match.lean#L62))
+`Batteries.CodeAction.hasImplicitNonparArg` (definition, [line 66](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/CodeAction/Match.lean#L66))
 
 > Computes for a constructor, if it makes sense to use `@constr` in a match, by determining
 > if it has any non-parameter implicit arguments.
@@ -42,7 +45,7 @@ partial def findAllInfos (p : Info → Bool) (t : InfoTree) : Array Info
 def hasImplicitNonparArg (ctor : Name) (env : Environment) : Bool
 ```
 
-`Batteries.CodeAction.patternFromConstructor` (definition, [line 73](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/CodeAction/Match.lean#L73))
+`Batteries.CodeAction.patternFromConstructor` (definition, [line 77](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/CodeAction/Match.lean#L77))
 
 > From a constructor-name e.g. `Option.some` construct the corresponding match pattern, e.g.
 > `.some val`. We implement special cases for `Nat` and `List`, `Option` and `Bool` to e.g.
@@ -53,7 +56,7 @@ def patternFromConstructor (ctor : Name) (env : Environment) (suffix : String)
     (explicitArgsOnly : Bool) (ctor_hasImplicitNonparArg : Bool): Option String
 ```
 
-`Batteries.CodeAction.matchExpand` (definition, [line 186](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/CodeAction/Match.lean#L186))
+`Batteries.CodeAction.matchExpand` (definition, [line 190](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/CodeAction/Match.lean#L190))
 
 > Invoking tactic code action `Generate a list of alternatives for this match.` in the
 > following:
@@ -119,5 +122,5 @@ def matchExpand : CommandCodeAction
 
 ## Sources
 
-- [Batteries/CodeAction/Match.lean at dd0900df](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/CodeAction/Match.lean)
+- [Batteries/CodeAction/Match.lean at 647da92a](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/CodeAction/Match.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.CodeAction.Match.json)

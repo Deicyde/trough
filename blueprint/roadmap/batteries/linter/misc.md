@@ -7,11 +7,11 @@ proof: formalized
 
 # Various linters
 
-`Batteries.Linter.Misc`, in [Batteries/Linter/Misc.lean](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean), by Floris van Doorn, Robert Y. Lewis, Arthur Paulino, Gabriel Ebner.
+`Batteries.Linter.Misc`, in [Batteries/Linter/Misc.lean](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean), by Floris van Doorn, Robert Y. Lewis, Arthur Paulino, Gabriel Ebner.
 
 > This file defines several small linters.
 
-`Batteries.Linter.unusedArguments` (definition, [line 30](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L30))
+`Batteries.Linter.unusedArguments` (definition, [line 30](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L30))
 
 > A linter for checking for unused arguments. We skip all declarations that contain `sorry` in
 > their value, and allow arguments starting with `_` to be unused.
@@ -20,7 +20,7 @@ proof: formalized
 def unusedArguments : Linter
 ```
 
-`Batteries.Linter.docBlame` (definition, [line 84](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L84))
+`Batteries.Linter.docBlame` (definition, [line 84](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L84))
 
 > A linter for checking definition doc strings.
 
@@ -28,7 +28,7 @@ def unusedArguments : Linter
 def docBlame : Linter
 ```
 
-`Batteries.Linter.docBlameThm` (definition, [line 112](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L112))
+`Batteries.Linter.docBlameThm` (definition, [line 112](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L112))
 
 > A linter for checking theorem doc strings.
 
@@ -36,7 +36,7 @@ def docBlame : Linter
 def docBlameThm : Linter
 ```
 
-`Batteries.Linter.checkType` (definition, [line 142](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L142))
+`Batteries.Linter.checkType` (definition, [line 142](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L142))
 
 > A linter for checking whether statements of declarations are well-typed, with the
 > elaborator's type checker `Meta.check` (at `.all` transparency) rather than the kernel.
@@ -52,7 +52,7 @@ def docBlameThm : Linter
 def checkType : Linter
 ```
 
-`Batteries.Linter.synTaut` (definition, [line 159](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L159))
+`Batteries.Linter.synTaut` (definition, [line 159](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L159))
 
 > A linter for checking that declarations aren't syntactic tautologies.
 > Checks whether a lemma is a declaration of the form `∀ a b ... z, e₁ = e₂`
@@ -65,7 +65,7 @@ def checkType : Linter
 def synTaut : Linter
 ```
 
-`Batteries.Linter.findUnusedHaves` (definition, [line 184](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L184))
+`Batteries.Linter.findUnusedHaves` (definition, [line 184](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L184))
 
 > Return a list of unused `let_fun` terms in an expression that introduce proofs.
 
@@ -73,7 +73,7 @@ def synTaut : Linter
 def findUnusedHaves (_ : Expr) : MetaM (Array MessageData)
 ```
 
-`Batteries.Linter.unusedHavesSuffices` (definition, [line 204](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L204))
+`Batteries.Linter.unusedHavesSuffices` (definition, [line 204](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L204))
 
 > A linter for checking that declarations don't have unused term mode have statements.
 
@@ -81,7 +81,7 @@ def findUnusedHaves (_ : Expr) : MetaM (Array MessageData)
 def unusedHavesSuffices : Linter
 ```
 
-`Batteries.Linter.explicitVarsOfIff` (definition, [line 231](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L231))
+`Batteries.Linter.explicitVarsOfIff` (definition, [line 231](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L231))
 
 > A linter for checking if variables appearing on both sides of an iff are explicit. Ideally, such
 > variables should be implicit instead.
@@ -92,49 +92,49 @@ def explicitVarsOfIff : Linter
 
 > Deprecated aliases for the former `Batteries.Tactic.Lint` namespace.
 
-`Batteries.Tactic.Lint.checkType` (alias, [line 257](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L257))
+`Batteries.Tactic.Lint.checkType` (alias, [line 257](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L257))
 
 ```lean
 alias checkType
 ```
 
-`Batteries.Tactic.Lint.docBlame` (alias, [line 259](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L259))
+`Batteries.Tactic.Lint.docBlame` (alias, [line 259](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L259))
 
 ```lean
 alias docBlame
 ```
 
-`Batteries.Tactic.Lint.docBlameThm` (alias, [line 261](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L261))
+`Batteries.Tactic.Lint.docBlameThm` (alias, [line 261](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L261))
 
 ```lean
 alias docBlameThm
 ```
 
-`Batteries.Tactic.Lint.explicitVarsOfIff` (alias, [line 263](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L263))
+`Batteries.Tactic.Lint.explicitVarsOfIff` (alias, [line 263](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L263))
 
 ```lean
 alias explicitVarsOfIff
 ```
 
-`Batteries.Tactic.Lint.findUnusedHaves` (alias, [line 265](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L265))
+`Batteries.Tactic.Lint.findUnusedHaves` (alias, [line 265](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L265))
 
 ```lean
 alias findUnusedHaves
 ```
 
-`Batteries.Tactic.Lint.synTaut` (alias, [line 267](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L267))
+`Batteries.Tactic.Lint.synTaut` (alias, [line 267](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L267))
 
 ```lean
 alias synTaut
 ```
 
-`Batteries.Tactic.Lint.unusedArguments` (alias, [line 269](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L269))
+`Batteries.Tactic.Lint.unusedArguments` (alias, [line 269](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L269))
 
 ```lean
 alias unusedArguments
 ```
 
-`Batteries.Tactic.Lint.unusedHavesSuffices` (alias, [line 271](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean#L271))
+`Batteries.Tactic.Lint.unusedHavesSuffices` (alias, [line 271](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean#L271))
 
 ```lean
 alias unusedHavesSuffices
@@ -146,5 +146,5 @@ alias unusedHavesSuffices
 
 ## Sources
 
-- [Batteries/Linter/Misc.lean at dd0900df](https://github.com/leanprover-community/batteries/blob/dd0900df51045e7d9be143ed167c9d200bcf2b45/Batteries/Linter/Misc.lean)
+- [Batteries/Linter/Misc.lean at 647da92a](https://github.com/leanprover-community/batteries/blob/647da92a5d4481809bf0f1d3fbe6165a219efbe2/Batteries/Linter/Misc.lean)
 - [Declaration ledger](../../../sources/batteries/Batteries.Linter.Misc.json)
