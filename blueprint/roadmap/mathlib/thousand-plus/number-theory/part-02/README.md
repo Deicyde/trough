@@ -1,5 +1,6 @@
-# Minkowski's theorem to Zeckendorf's theorem
+# Mahler's theorem to Zeckendorf's theorem
 
+- [Mahler's theorem](mahlers-theorem.md)
 - [Minkowski's theorem](../../../hundred-theorems/part-02/minkowskis-fundamental-theorem.md)
 - [Niven's theorem](nivens-theorem.md)
 - [Ostrowski's theorem](ostrowskis-theorem.md)

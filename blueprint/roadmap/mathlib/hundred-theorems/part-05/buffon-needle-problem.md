@@ -14,15 +14,18 @@ BuffonsNeedle.buffon_short.{u_1} {Ω : Type u_1} [MeasureTheory.MeasureSpace Ω]
   (h : l ≤ d) : ∫ (x : Ω), BuffonsNeedle.N l B x = 2 * l * (d * Real.pi)⁻¹
 ```
 
-`BuffonsNeedle.buffon_long`: Buffon's Needle, the long case (`d ≤ l`)
+`BuffonsNeedle.buffon_long`: Buffon's Needle, the long case (`d ≤ l`).
+
+Formally, this theorem applies in the case of a short needle (`l < d`) as well,
+but this works only because of Mathlib's conventions about junk values
+(e.g., `Real.arcsin 2 = π / 2`).
 
 ```lean
 BuffonsNeedle.buffon_long.{u_1} {Ω : Type u_1} [MeasureTheory.MeasureSpace Ω] (d l : ℝ) (hd : 0 < d)
   (hl : 0 < l) (B : Ω → ℝ × ℝ) (hBₘ : Measurable B)
   (hB :
     MeasureTheory.pdf.IsUniform B (Set.Icc (-d / 2) (d / 2) ×ˢ Set.Icc 0 Real.pi)
-      MeasureTheory.volume MeasureTheory.volume)
-  (h : d ≤ l) :
+      MeasureTheory.volume MeasureTheory.volume) :
   ∫ (x : Ω), BuffonsNeedle.N l B x =
     2 * l / (d * Real.pi) - 2 / (d * Real.pi) * (√(l ^ 2 - d ^ 2) + d * Real.arcsin (d / l)) + 1
 ```
@@ -41,13 +44,13 @@ BuffonsNeedle.buffon_long.{u_1} {Ω : Type u_1} [MeasureTheory.MeasureSpace Ω] 
 - [Compactness in terms of filters](../../overview/topology/general-topology/part-01/compactness-in-terms-of-filters.md)
 - [Euclidean domain](../../overview/general-algebra/divisibility-in-integral-domains/euclidean-domain.md)
 - [Fubini's theorem](../../overview/analysis/measures-and-integral-calculus/part-02/fubinis-theorem.md)
-- [The Triangle Inequality](the-triangle-inequality.md)
+- [The Triangle Inequality](../part-04/the-triangle-inequality.md)
 - [Topological ring](../../overview/topology/topological-algebra/topological-ring.md)
 
 ## Sources
 
 - [Mathlib documentation: `BuffonsNeedle.buffon_short`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/BuffonsNeedle.html#BuffonsNeedle.buffon_short)
-- [Source of `BuffonsNeedle.buffon_short` in Archive/Wiedijk100Theorems/BuffonsNeedle.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Archive/Wiedijk100Theorems/BuffonsNeedle.lean#L246)
+- [Source of `BuffonsNeedle.buffon_short` in Archive/Wiedijk100Theorems/BuffonsNeedle.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Archive/Wiedijk100Theorems/BuffonsNeedle.lean#L329)
 - [Mathlib documentation: `BuffonsNeedle.buffon_long`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/BuffonsNeedle.html#BuffonsNeedle.buffon_long)
-- [Source of `BuffonsNeedle.buffon_long` in Archive/Wiedijk100Theorems/BuffonsNeedle.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Archive/Wiedijk100Theorems/BuffonsNeedle.lean#L327)
-- [Freek Wiedijk's 100 theorems, no. 99](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L510)
+- [Source of `BuffonsNeedle.buffon_long` in Archive/Wiedijk100Theorems/BuffonsNeedle.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Archive/Wiedijk100Theorems/BuffonsNeedle.lean#L297)
+- [Freek Wiedijk's 100 theorems, no. 99](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L510)

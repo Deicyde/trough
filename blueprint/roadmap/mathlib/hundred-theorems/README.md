@@ -1,6 +1,6 @@
 # Freek Wiedijk's 100 theorems
 
-Freek Wiedijk's list of 100 famous theorems, with Mathlib's formalizations ([docs/100.yaml](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml)). Mathlib does not have 21 of its 100 items; they have no article here.
+Freek Wiedijk's list of 100 famous theorems, with Mathlib's formalizations ([docs/100.yaml](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml)). Mathlib does not have 18 of its 100 items; they have no article here.
 
 ## [Theorems 1 to 27](part-01/README.md)
 
@@ -25,7 +25,7 @@ Freek Wiedijk's list of 100 famous theorems, with Mathlib's formalizations ([doc
 - [26. Leibniz’s Series for Pi](part-01/leibnizs-series-for-pi.md)
 - [27. Sum of the Angles of a Triangle](part-01/sum-of-the-angles-of-a-triangle.md)
 
-## [Theorems 30 to 57](part-02/README.md)
+## [Theorems 30 to 55](part-02/README.md)
 
 - [30. The Ballot Problem](part-02/the-ballot-problem.md)
 - [33. Fermat’s Last Theorem](part-02/fermats-last-theorem.md)
@@ -44,12 +44,14 @@ Freek Wiedijk's list of 100 famous theorems, with Mathlib's formalizations ([doc
 - [49. The Cayley-Hamilton Theorem](../overview/linear-algebra/endomorphism-polynomials/cayley-hamilton-theorem.md)
 - [51. Wilson’s Lemma](part-02/wilsons-lemma.md)
 - [52. The Number of Subsets of a Set](part-02/the-number-of-subsets-of-a-set.md)
+- [53. Pi is Transcendental](part-02/pi-is-transcendental.md)
 - [54. Königsberg Bridges Problem](part-02/konigsberg-bridges-problem.md)
 - [55. Product of Segments of Chords](part-02/product-of-segments-of-chords.md)
-- [57. Heron’s Formula](part-02/herons-formula.md)
 
-## [Theorems 58 to 78](part-03/README.md)
+## [Theorems 56 to 75](part-03/README.md)
 
+- [56. The Hermite-Lindemann Transcendence Theorem](part-03/the-hermite-lindemann-transcendence-theorem.md)
+- [57. Heron’s Formula](part-03/herons-formula.md)
 - [58. Formula for the Number of Combinations](part-03/formula-for-the-number-of-combinations.md)
 - [59. The Laws of Large Numbers](../overview/probability-theory/convergence-of-a-sequence-of-random-variables/strong-law-of-large-numbers.md)
 - [60. Bezout’s Theorem](part-03/bezouts-theorem.md)
@@ -59,6 +61,7 @@ Freek Wiedijk's list of 100 famous theorems, with Mathlib's formalizations ([doc
 - [64. L’Hopital’s Rule](part-03/lhopitals-rule.md)
 - [65. Isosceles Triangle Theorem](part-03/isosceles-triangle-theorem.md)
 - [66. Sum of a Geometric Series](part-03/sum-of-a-geometric-series.md)
+- [67. e is Transcendental](part-03/e-is-transcendental.md)
 - [68. Sum of an arithmetic series](part-03/sum-of-an-arithmetic-series.md)
 - [69. Greatest Common Divisor Algorithm](part-03/greatest-common-divisor-algorithm.md)
 - [70. The Perfect Number Theorem](part-03/the-perfect-number-theorem.md)
@@ -67,12 +70,12 @@ Freek Wiedijk's list of 100 famous theorems, with Mathlib's formalizations ([doc
 - [73. Ascending or Descending Sequences (Erdős–Szekeres Theorem)](part-03/ascending-or-descending-sequences-erdos-szekeres.md)
 - [74. The Principle of Mathematical Induction](../overview/general-algebra/numbers/natural-number.md)
 - [75. The Mean Value Theorem](part-03/the-mean-value-theorem.md)
-- [76. Fourier Series](part-03/fourier-series.md)
-- [77. Sum of kth powers](part-03/sum-of-kth-powers.md)
+
+## [Theorems 76 to 98](part-04/README.md)
+
+- [76. Fourier Series](part-04/fourier-series.md)
+- [77. Sum of kth powers](part-04/sum-of-kth-powers.md)
 - [78. The Cauchy-Schwarz Inequality](../overview/analysis/hilbert-spaces/cauchy-schwarz-inequality.md)
-
-## [Theorems 79 to 100](part-04/README.md)
-
 - [79. The Intermediate Value Theorem](../overview/topology/topological-algebra/intermediate-value-theorem.md)
 - [80. The Fundamental Theorem of Arithmetic](part-04/the-fundamental-theorem-of-arithmetic.md)
 - [81. Divergence of the Prime Reciprocal Series](part-04/divergence-of-the-prime-reciprocal-series.md)
@@ -90,5 +93,8 @@ Freek Wiedijk's list of 100 famous theorems, with Mathlib's formalizations ([doc
 - [96. Principle of Inclusion/Exclusion](part-04/principle-of-inclusion-exclusion.md)
 - [97. Cramer’s Rule](part-04/cramers-rule.md)
 - [98. Bertrand’s Postulate](part-04/bertrands-postulate.md)
-- [99. Buffon Needle Problem](part-04/buffon-needle-problem.md)
-- [100. Descartes Rule of Signs](part-04/descartes-rule-of-signs.md)
+
+## [Theorems 99 to 100](part-05/README.md)
+
+- [99. Buffon Needle Problem](part-05/buffon-needle-problem.md)
+- [100. Descartes Rule of Signs](part-05/descartes-rule-of-signs.md)

@@ -17,5 +17,5 @@ SchwartzMap.fderivCLM.{u_2, u_4, u_7} (𝕜 : Type u_2) (E : Type u_4) (F : Type
 ## Sources
 
 - [Mathlib documentation: `SchwartzMap.fderivCLM`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.html#SchwartzMap.fderivCLM)
-- [Source of `SchwartzMap.fderivCLM` in Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean#L87)
-- [Mathlib undergraduate list: Distribution calculus › Spaces $\mathcal{S}(\R^d)$](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L608)
+- [Source of `SchwartzMap.fderivCLM` in Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean#L87)
+- [Mathlib undergraduate list: Distribution calculus › Spaces $\mathcal{S}(\R^d)$](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L608)

@@ -27,8 +27,8 @@ mellinInv_mellin_eq.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℂ
 ## Sources
 
 - [Mathlib documentation: `mellinInv_mellin_eq`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/MellinInversion.html#mellinInv_mellin_eq)
-- [Source of `mellinInv_mellin_eq` in Mathlib/Analysis/MellinInversion.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/MellinInversion.lean#L92)
-- [1000+ theorems list: Q6813106](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L3562)
+- [Source of `mellinInv_mellin_eq` in Mathlib/Analysis/MellinInversion.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/MellinInversion.lean#L92)
+- [1000+ theorems list: Q6813106](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L3563)
 - [1000+ theorems project: Q6813106](https://1000-plus.github.io/all.html?length=-1#Q6813106)
 - [Wikipedia: Mellin inversion theorem](https://en.wikipedia.org/wiki/Mellin_inversion_theorem)
 - [Wikidata: Q6813106](https://www.wikidata.org/wiki/Q6813106)

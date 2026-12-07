@@ -20,9 +20,11 @@ deriv_comp.{u, u_1} {𝕜 : Type u} [NontriviallyNormedField 𝕜] (x : 𝕜) {�
 
 - [Derivative at a point](derivative-at-a-point.md)
 - [Finite set](../../../overview/data-structures/sets/finite-set.md)
+- [Hausdorff space](../../../overview/topology/general-topology/part-01/hausdorff-space.md)
+- [Topological ring](../../../overview/topology/topological-algebra/topological-ring.md)
 
 ## Sources
 
 - [Mathlib documentation: `deriv_comp`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Deriv/Comp.html#deriv_comp)
-- [Source of `deriv_comp` in Mathlib/Analysis/Calculus/Deriv/Comp.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Calculus/Deriv/Comp.lean#L299)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L316)
+- [Source of `deriv_comp` in Mathlib/Analysis/Calculus/Deriv/Comp.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/Deriv/Comp.lean#L297)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L316)

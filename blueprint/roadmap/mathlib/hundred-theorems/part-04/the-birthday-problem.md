@@ -31,7 +31,7 @@ Theorems100.birthday_measure : MeasureTheory.volume {f | Function.Injective f} <
 ## Sources
 
 - [Mathlib documentation: `Theorems100.birthday`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/BirthdayProblem.html#Theorems100.birthday)
-- [Source of `Theorems100.birthday` in Archive/Wiedijk100Theorems/BirthdayProblem.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Archive/Wiedijk100Theorems/BirthdayProblem.lean#L29)
+- [Source of `Theorems100.birthday` in Archive/Wiedijk100Theorems/BirthdayProblem.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Archive/Wiedijk100Theorems/BirthdayProblem.lean#L29)
 - [Mathlib documentation: `Theorems100.birthday_measure`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/BirthdayProblem.html#Theorems100.birthday_measure)
-- [Source of `Theorems100.birthday_measure` in Archive/Wiedijk100Theorems/BirthdayProblem.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Archive/Wiedijk100Theorems/BirthdayProblem.lean#L48)
-- [Freek Wiedijk's 100 theorems, no. 93](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L478)
+- [Source of `Theorems100.birthday_measure` in Archive/Wiedijk100Theorems/BirthdayProblem.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Archive/Wiedijk100Theorems/BirthdayProblem.lean#L48)
+- [Freek Wiedijk's 100 theorems, no. 93](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L478)

@@ -20,10 +20,10 @@ IsCoercive.continuousLinearEquivOfBilin.{u} {V : Type u} [NormedAddCommGroup V]
 ## Sources
 
 - [Mathlib documentation: `IsCoercive.continuousLinearEquivOfBilin`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/LaxMilgram.html#IsCoercive.continuousLinearEquivOfBilin)
-- [Source of `IsCoercive.continuousLinearEquivOfBilin` in Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean#L100)
-- [Mathlib overview: Analysis › Hilbert spaces](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L304)
-- [Mathlib undergraduate list: Topology › Hilbert spaces](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L449)
-- [1000+ theorems list: Q9993851](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L4039)
+- [Source of `IsCoercive.continuousLinearEquivOfBilin` in Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean#L99)
+- [Mathlib overview: Analysis › Hilbert spaces](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L304)
+- [Mathlib undergraduate list: Topology › Hilbert spaces](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L449)
+- [1000+ theorems list: Q9993851](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L4040)
 - [1000+ theorems project: Q9993851](https://1000-plus.github.io/all.html?length=-1#Q9993851)
 - [Wikipedia: Lax–Milgram theorem](https://en.wikipedia.org/wiki/Lax%E2%80%93Milgram_theorem)
 - [Wikidata: Q9993851](https://www.wikidata.org/wiki/Q9993851)

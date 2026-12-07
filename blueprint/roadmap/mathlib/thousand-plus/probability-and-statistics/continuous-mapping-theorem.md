@@ -28,8 +28,8 @@ MeasureTheory.TendstoInDistribution.continuous_comp.{u_1, u_2, u_3, u_5, u_6} {Î
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.TendstoInDistribution.continuous_comp`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/ConvergenceInDistribution.html#MeasureTheory.TendstoInDistribution.continuous_comp)
-- [Source of `MeasureTheory.TendstoInDistribution.continuous_comp` in Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean#L136)
-- [1000+ theorems list: Q5165492](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L3077)
+- [Source of `MeasureTheory.TendstoInDistribution.continuous_comp` in Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Function/ConvergenceInDistribution.lean#L136)
+- [1000+ theorems list: Q5165492](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L3078)
 - [1000+ theorems project: Q5165492](https://1000-plus.github.io/all.html?length=-1#Q5165492)
 - [Wikipedia: Continuous mapping theorem](https://en.wikipedia.org/wiki/Continuous_mapping_theorem)
 - [Wikidata: Q5165492](https://www.wikidata.org/wiki/Q5165492)

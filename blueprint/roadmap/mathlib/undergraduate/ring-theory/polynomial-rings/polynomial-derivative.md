@@ -14,5 +14,5 @@ Polynomial.derivative.{u} {R : Type u} [Semiring R] : Polynomial R →ₗ[R] Pol
 ## Sources
 
 - [Mathlib documentation: `Polynomial.derivative`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/Derivative.html#Polynomial.derivative)
-- [Source of `Polynomial.derivative` in Mathlib/Algebra/Polynomial/Derivative.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/Polynomial/Derivative.lean#L51)
-- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L167)
+- [Source of `Polynomial.derivative` in Mathlib/Algebra/Polynomial/Derivative.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/Polynomial/Derivative.lean#L50)
+- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L167)

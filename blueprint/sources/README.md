@@ -4,7 +4,7 @@ Trough reads these sources. The catalog of libraries is `catalog/libraries.toml`
 
 ## Mathlib's curated lists
 
-- `data/mathlib/yaml/`: docs/overview.yaml, docs/undergrad.yaml, docs/100.yaml and docs/1000.yaml from [leanprover-community/mathlib4 at e5c22707](https://github.com/leanprover-community/mathlib4/tree/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs), Apache-2.0.
+- `data/mathlib/yaml/`: docs/overview.yaml, docs/undergrad.yaml, docs/100.yaml and docs/1000.yaml from [leanprover-community/mathlib4 at 475d1b91](https://github.com/leanprover-community/mathlib4/tree/475d1b919b5edd716dfb8217c4495a632616e700/docs), Apache-2.0.
 - `data/mathlib/concept-deps.json`: each listed declaration's kind, docstring, signature and nearest listed dependencies, written by `lean/ConceptDeps.lean` in GitHub Actions.
 - `data/thousand-plus.json`: subject classification and Wikipedia pages of the 1000+ theorems, from [1000-plus/1000-plus.github.io](https://github.com/1000-plus/1000-plus.github.io) at 8e04b97d, released into the public domain.
 

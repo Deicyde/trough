@@ -30,5 +30,5 @@ intervalIntegral.integral_deriv_smul_comp.{u_1} {a b : ℝ} {E : Type u_1} [Norm
 ## Sources
 
 - [Mathlib documentation: `intervalIntegral.integral_deriv_smul_comp`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.html#intervalIntegral.integral_deriv_smul_comp)
-- [Source of `intervalIntegral.integral_deriv_smul_comp` in Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean#L309)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Integration](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L343)
+- [Source of `intervalIntegral.integral_deriv_smul_comp` in Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean#L309)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Integration](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L343)

@@ -15,6 +15,6 @@ Real.arcsin : ℝ → ℝ
 ## Sources
 
 - [Mathlib documentation: `Real.arcsin`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.html#Real.arcsin)
-- [Source of `Real.arcsin` in Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean#L33)
-- [Mathlib overview: Analysis › Special functions](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L332)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Elementary functions (trigonometric, rational, $\exp$, $\log$, etc)](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L337)
+- [Source of `Real.arcsin` in Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean#L32)
+- [Mathlib overview: Analysis › Special functions](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L332)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Elementary functions (trigonometric, rational, $\exp$, $\log$, etc)](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L337)

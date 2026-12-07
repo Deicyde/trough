@@ -1,6 +1,6 @@
 # Number theory
 
-## [Beatty's theorem to Mahler's theorem](part-01/README.md)
+## [Beatty's theorem to Lucas's theorem](part-01/README.md)
 
 - [Beatty's theorem](part-01/beattys-theorem.md)
 - [Bertrand's postulate](../../hundred-theorems/part-04/bertrands-postulate.md)
@@ -20,11 +20,12 @@
 - [Fundamental theorem of arithmetic](../../hundred-theorems/part-04/the-fundamental-theorem-of-arithmetic.md)
 - [Glaisher's theorem](part-01/glaishers-theorem.md)
 - [Lagrange's four-square theorem](../../overview/general-algebra/number-theory/sum-of-four-squares.md)
+- [Lindemann–Weierstrass theorem](../../hundred-theorems/part-03/the-hermite-lindemann-transcendence-theorem.md)
 - [Lucas's theorem](part-01/lucass-theorem.md)
-- [Mahler's theorem](part-01/mahlers-theorem.md)
 
-## [Minkowski's theorem to Zeckendorf's theorem](part-02/README.md)
+## [Mahler's theorem to Zeckendorf's theorem](part-02/README.md)
 
+- [Mahler's theorem](part-02/mahlers-theorem.md)
 - [Minkowski's theorem](../../hundred-theorems/part-02/minkowskis-fundamental-theorem.md)
 - [Niven's theorem](part-02/nivens-theorem.md)
 - [Ostrowski's theorem](part-02/ostrowskis-theorem.md)

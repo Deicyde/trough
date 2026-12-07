@@ -48,7 +48,7 @@ B_{10} = \tfrac5{66},\quad B_{12} = -\tfrac{691}{2730},\quad B_{14} = \tfrac76.$
   [$B_n = 0$ for every odd $n > 1$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bernoulli.html#bernoulli_eq_zero_of_odd).
 - **Sums of powers.** For natural numbers $n$ and $p$,
   [Faulhaber's formula](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bernoulli.html#sum_range_pow) expresses the
-  [sum of $p$th powers](../../../hundred-theorems/part-03/sum-of-kth-powers.md) as a
+  [sum of $p$th powers](../../../hundred-theorems/part-04/sum-of-kth-powers.md) as a
   polynomial in $n$ of degree $p + 1$ (with the convention $0^0 = 1$):
 
   $$\sum_{k=0}^{n-1} k^p = \frac{1}{p+1}\sum_{i=0}^{p} \binom{p+1}{i} B_i\, n^{p+1-i}.$$
@@ -128,5 +128,5 @@ assumes $k \ne 0$.
 ## Sources
 
 - [Mathlib documentation: `bernoulli`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bernoulli.html#bernoulli)
-- [Source of `bernoulli` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/NumberTheory/Bernoulli.lean#L208)
-- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L148)
+- [Source of `bernoulli` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/Bernoulli.lean#L204)
+- [Mathlib overview: General algebra › Number theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L148)

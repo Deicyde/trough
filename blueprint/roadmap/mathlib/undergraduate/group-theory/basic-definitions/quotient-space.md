@@ -130,9 +130,9 @@ product formula for orbits and stabilizers assumes that the group is finite.
 ## Sources
 
 - [Mathlib documentation: `MulAction.orbitEquivQuotientStabilizer`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/GroupAction/Quotient.html#MulAction.orbitEquivQuotientStabilizer)
-- [Source of `MulAction.orbitEquivQuotientStabilizer` in Mathlib/GroupTheory/GroupAction/Quotient.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/GroupTheory/GroupAction/Quotient.lean#L171)
-- [Mathlib undergraduate list: Group Theory › Basic definitions](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L90)
-- [1000+ theorems list: Q288465](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L352)
+- [Source of `MulAction.orbitEquivQuotientStabilizer` in Mathlib/GroupTheory/GroupAction/Quotient.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/GroupAction/Quotient.lean#L171)
+- [Mathlib undergraduate list: Group Theory › Basic definitions](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L90)
+- [1000+ theorems list: Q288465](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L352)
 - [1000+ theorems project: Q288465](https://1000-plus.github.io/all.html?length=-1#Q288465)
 - [Wikipedia: Orbit-stabilizer theorem](https://en.wikipedia.org/wiki/Orbit-stabilizer_theorem)
 - [Wikidata: Q288465](https://www.wikidata.org/wiki/Q288465)

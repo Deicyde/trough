@@ -30,9 +30,9 @@ banach_steinhaus.{u_1, u_2, u_3, u_4, u_5} {E : Type u_1} {F : Type u_2} {𝕜 :
 ## Sources
 
 - [Mathlib documentation: `banach_steinhaus`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/BanachSteinhaus.html#banach_steinhaus)
-- [Source of `banach_steinhaus` in Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean#L35)
-- [Mathlib overview: Analysis › Normed vector spaces/Banach spaces](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L285)
-- [1000+ theorems list: Q1426292](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1685)
+- [Source of `banach_steinhaus` in Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean#L35)
+- [Mathlib overview: Analysis › Normed vector spaces/Banach spaces](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L285)
+- [1000+ theorems list: Q1426292](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1685)
 - [1000+ theorems project: Q1426292](https://1000-plus.github.io/all.html?length=-1#Q1426292)
 - [Wikipedia: Banach–Steinhaus theorem](https://en.wikipedia.org/wiki/Banach%E2%80%93Steinhaus_theorem)
 - [Wikidata: Q1426292](https://www.wikidata.org/wiki/Q1426292)

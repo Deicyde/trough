@@ -1,5 +1,7 @@
-# Theorems 58 to 78
+# Theorems 56 to 75
 
+- [56. The Hermite-Lindemann Transcendence Theorem](the-hermite-lindemann-transcendence-theorem.md)
+- [57. Heron’s Formula](herons-formula.md)
 - [58. Formula for the Number of Combinations](formula-for-the-number-of-combinations.md)
 - [59. The Laws of Large Numbers](../../overview/probability-theory/convergence-of-a-sequence-of-random-variables/strong-law-of-large-numbers.md)
 - [60. Bezout’s Theorem](bezouts-theorem.md)
@@ -9,6 +11,7 @@
 - [64. L’Hopital’s Rule](lhopitals-rule.md)
 - [65. Isosceles Triangle Theorem](isosceles-triangle-theorem.md)
 - [66. Sum of a Geometric Series](sum-of-a-geometric-series.md)
+- [67. e is Transcendental](e-is-transcendental.md)
 - [68. Sum of an arithmetic series](sum-of-an-arithmetic-series.md)
 - [69. Greatest Common Divisor Algorithm](greatest-common-divisor-algorithm.md)
 - [70. The Perfect Number Theorem](the-perfect-number-theorem.md)
@@ -17,6 +20,3 @@
 - [73. Ascending or Descending Sequences (Erdős–Szekeres Theorem)](ascending-or-descending-sequences-erdos-szekeres.md)
 - [74. The Principle of Mathematical Induction](../../overview/general-algebra/numbers/natural-number.md)
 - [75. The Mean Value Theorem](the-mean-value-theorem.md)
-- [76. Fourier Series](fourier-series.md)
-- [77. Sum of kth powers](sum-of-kth-powers.md)
-- [78. The Cauchy-Schwarz Inequality](../../overview/analysis/hilbert-spaces/cauchy-schwarz-inequality.md)

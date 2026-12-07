@@ -32,5 +32,5 @@ QuadraticForm.sigPos_of_equiv_weightedSumSquares.{u_2, u_4, u_5} {M : Type u_2} 
 ## Sources
 
 - [Mathlib documentation: `QuadraticForm.sigPos_of_equiv_weightedSumSquares`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/QuadraticForm/Signature.html#QuadraticForm.sigPos_of_equiv_weightedSumSquares)
-- [Source of `QuadraticForm.sigPos_of_equiv_weightedSumSquares` in Mathlib/LinearAlgebra/QuadraticForm/Signature.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/LinearAlgebra/QuadraticForm/Signature.lean#L239)
-- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L210)
+- [Source of `QuadraticForm.sigPos_of_equiv_weightedSumSquares` in Mathlib/LinearAlgebra/QuadraticForm/Signature.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/QuadraticForm/Signature.lean#L239)
+- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L210)

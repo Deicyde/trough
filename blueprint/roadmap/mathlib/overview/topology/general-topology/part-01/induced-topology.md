@@ -17,6 +17,6 @@ TopologicalSpace.induced.{u_1, u_2} {X : Type u_1} {Y : Type u_2} (f : X → Y)
 ## Sources
 
 - [Mathlib documentation: `TopologicalSpace.induced`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Induced.html#TopologicalSpace.induced)
-- [Source of `TopologicalSpace.induced` in Mathlib/Topology/Defs/Induced.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Topology/Defs/Induced.lean#L60)
-- [Mathlib overview: Topology › General topology](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L220)
-- [Mathlib undergraduate list: Topology › Topology and Metric Spaces](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L406)
+- [Source of `TopologicalSpace.induced` in Mathlib/Topology/Defs/Induced.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Topology/Defs/Induced.lean#L60)
+- [Mathlib overview: Topology › General topology](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L220)
+- [Mathlib undergraduate list: Topology › Topology and Metric Spaces](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L406)

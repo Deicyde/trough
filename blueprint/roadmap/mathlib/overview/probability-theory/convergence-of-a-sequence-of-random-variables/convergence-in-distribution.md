@@ -21,5 +21,5 @@ MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto.{u_1, u_2} 
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/ProbabilityMeasure.html#MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto)
-- [Source of `MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto` in Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean#L364)
-- [Mathlib overview: Probability Theory › Convergence of a sequence of random variables](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L417)
+- [Source of `MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto` in Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean#L362)
+- [Mathlib overview: Probability Theory › Convergence of a sequence of random variables](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L417)

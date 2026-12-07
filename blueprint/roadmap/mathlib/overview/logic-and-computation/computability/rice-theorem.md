@@ -18,9 +18,9 @@ ComputablePred.rice (C : Set (ℕ →. ℕ)) (h : ComputablePred fun c => c.eval
 ## Sources
 
 - [Mathlib documentation: `ComputablePred.rice`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Halting.html#ComputablePred.rice)
-- [Source of `ComputablePred.rice` in Mathlib/Computability/Halting.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Computability/Halting.lean#L31)
-- [Mathlib overview: Logic and computation › Computability](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L608)
-- [1000+ theorems list: Q1893717](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1927)
+- [Source of `ComputablePred.rice` in Mathlib/Computability/Halting.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Computability/Halting.lean#L31)
+- [Mathlib overview: Logic and computation › Computability](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L608)
+- [1000+ theorems list: Q1893717](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1928)
 - [1000+ theorems project: Q1893717](https://1000-plus.github.io/all.html?length=-1#Q1893717)
 - [Wikipedia: Rice's theorem](https://en.wikipedia.org/wiki/Rice's_theorem)
 - [Wikidata: Q1893717](https://www.wikidata.org/wiki/Q1893717)

@@ -30,5 +30,5 @@ Liouville.transcendental {x : ℝ} (lx : Liouville x) : Transcendental ℤ x
 ## Sources
 
 - [Mathlib documentation: `Liouville.transcendental`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Transcendental/Liouville/Basic.html#Liouville.transcendental)
-- [Source of `Liouville.transcendental` in Mathlib/NumberTheory/Transcendental/Liouville/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/NumberTheory/Transcendental/Liouville/Basic.lean#L178)
-- [Freek Wiedijk's 100 theorems, no. 18](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L91)
+- [Source of `Liouville.transcendental` in Mathlib/NumberTheory/Transcendental/Liouville/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/Transcendental/Liouville/Basic.lean#L177)
+- [Freek Wiedijk's 100 theorems, no. 18](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L91)

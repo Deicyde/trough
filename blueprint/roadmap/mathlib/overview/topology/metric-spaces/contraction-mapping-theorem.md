@@ -29,10 +29,10 @@ ContractingWith.exists_fixedPoint.{u_1} {α : Type u_1} [EMetricSpace α] {K : N
 ## Sources
 
 - [Mathlib documentation: `ContractingWith.exists_fixedPoint`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Contracting.html#ContractingWith.exists_fixedPoint)
-- [Source of `ContractingWith.exists_fixedPoint` in Mathlib/Topology/MetricSpace/Contracting.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Topology/MetricSpace/Contracting.lean#L90)
-- [Mathlib overview: Topology › Metric spaces](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L266)
-- [Mathlib undergraduate list: Topology › Topology and Metric Spaces](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L421)
-- [1000+ theorems list: Q220680](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L239)
+- [Source of `ContractingWith.exists_fixedPoint` in Mathlib/Topology/MetricSpace/Contracting.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Topology/MetricSpace/Contracting.lean#L90)
+- [Mathlib overview: Topology › Metric spaces](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L266)
+- [Mathlib undergraduate list: Topology › Topology and Metric Spaces](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L421)
+- [1000+ theorems list: Q220680](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L239)
 - [1000+ theorems project: Q220680](https://1000-plus.github.io/all.html?length=-1#Q220680)
 - [Wikipedia: Banach fixed-point theorem](https://en.wikipedia.org/wiki/Banach_fixed-point_theorem)
 - [Wikidata: Q220680](https://www.wikidata.org/wiki/Q220680)

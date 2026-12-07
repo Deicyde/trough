@@ -25,5 +25,5 @@ FiniteDimensional.of_isCompact_closedBall.{u, u_1} (𝕜 : Type u) [Nontrivially
 ## Sources
 
 - [Mathlib documentation: `FiniteDimensional.of_isCompact_closedBall`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Module/FiniteDimension.html#FiniteDimensional.of_isCompact_closedBall)
-- [Source of `FiniteDimensional.of_isCompact_closedBall` in Mathlib/Analysis/Normed/Module/FiniteDimension.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Normed/Module/FiniteDimension.lean#L479)
-- [Mathlib undergraduate list: Topology › Normed vector spaces on $\R$ and $\C$](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L435)
+- [Source of `FiniteDimensional.of_isCompact_closedBall` in Mathlib/Analysis/Normed/Module/FiniteDimension.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Normed/Module/FiniteDimension.lean#L461)
+- [Mathlib undergraduate list: Topology › Normed vector spaces on $\R$ and $\C$](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L435)

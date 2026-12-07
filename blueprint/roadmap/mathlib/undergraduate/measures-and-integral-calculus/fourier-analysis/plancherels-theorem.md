@@ -27,9 +27,9 @@ SchwartzMap.integral_inner_fourier_fourier.{u_3, u_4} {V : Type u_3} [NormedAddC
 ## Sources
 
 - [Mathlib documentation: `SchwartzMap.integral_inner_fourier_fourier`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.html#SchwartzMap.integral_inner_fourier_fourier)
-- [Source of `SchwartzMap.integral_inner_fourier_fourier` in Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean#L305)
-- [Mathlib undergraduate list: Measures and integral calculus › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L540)
-- [1000+ theorems list: Q2096184](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L2020)
+- [Source of `SchwartzMap.integral_inner_fourier_fourier` in Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean#L339)
+- [Mathlib undergraduate list: Measures and integral calculus › Fourier analysis](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L540)
+- [1000+ theorems list: Q2096184](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2021)
 - [1000+ theorems project: Q2096184](https://1000-plus.github.io/all.html?length=-1#Q2096184)
 - [Wikipedia: Plancherel theorem](https://en.wikipedia.org/wiki/Plancherel_theorem)
 - [Wikidata: Q2096184](https://www.wikidata.org/wiki/Q2096184)

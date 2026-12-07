@@ -24,7 +24,7 @@ Finset.mem_powersetCard.{u_1} {α : Type u_1} {n : ℕ} {s t : Finset α} :
 ## Sources
 
 - [Mathlib documentation: `Finset.card_powersetCard`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Finset/Powerset.html#Finset.card_powersetCard)
-- [Source of `Finset.card_powersetCard` in Mathlib/Data/Finset/Powerset.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Data/Finset/Powerset.lean#L209)
+- [Source of `Finset.card_powersetCard` in Mathlib/Data/Finset/Powerset.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Data/Finset/Powerset.lean#L207)
 - [Mathlib documentation: `Finset.mem_powersetCard`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Finset/Powerset.html#Finset.mem_powersetCard)
-- [Source of `Finset.mem_powersetCard` in Mathlib/Data/Finset/Powerset.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Data/Finset/Powerset.lean#L201)
-- [Freek Wiedijk's 100 theorems, no. 58](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L297)
+- [Source of `Finset.mem_powersetCard` in Mathlib/Data/Finset/Powerset.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Data/Finset/Powerset.lean#L199)
+- [Freek Wiedijk's 100 theorems, no. 58](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L295)

@@ -1,5 +1,8 @@
-# Theorems 79 to 100
+# Theorems 76 to 98
 
+- [76. Fourier Series](fourier-series.md)
+- [77. Sum of kth powers](sum-of-kth-powers.md)
+- [78. The Cauchy-Schwarz Inequality](../../overview/analysis/hilbert-spaces/cauchy-schwarz-inequality.md)
 - [79. The Intermediate Value Theorem](../../overview/topology/topological-algebra/intermediate-value-theorem.md)
 - [80. The Fundamental Theorem of Arithmetic](the-fundamental-theorem-of-arithmetic.md)
 - [81. Divergence of the Prime Reciprocal Series](divergence-of-the-prime-reciprocal-series.md)
@@ -17,5 +20,3 @@
 - [96. Principle of Inclusion/Exclusion](principle-of-inclusion-exclusion.md)
 - [97. Cramer’s Rule](cramers-rule.md)
 - [98. Bertrand’s Postulate](bertrands-postulate.md)
-- [99. Buffon Needle Problem](buffon-needle-problem.md)
-- [100. Descartes Rule of Signs](descartes-rule-of-signs.md)

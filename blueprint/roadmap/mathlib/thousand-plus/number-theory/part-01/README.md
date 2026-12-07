@@ -1,4 +1,4 @@
-# Beatty's theorem to Mahler's theorem
+# Beatty's theorem to Lucas's theorem
 
 - [Beatty's theorem](beattys-theorem.md)
 - [Bertrand's postulate](../../../hundred-theorems/part-04/bertrands-postulate.md)
@@ -18,5 +18,5 @@
 - [Fundamental theorem of arithmetic](../../../hundred-theorems/part-04/the-fundamental-theorem-of-arithmetic.md)
 - [Glaisher's theorem](glaishers-theorem.md)
 - [Lagrange's four-square theorem](../../../overview/general-algebra/number-theory/sum-of-four-squares.md)
+- [Lindemann–Weierstrass theorem](../../../hundred-theorems/part-03/the-hermite-lindemann-transcendence-theorem.md)
 - [Lucas's theorem](lucass-theorem.md)
-- [Mahler's theorem](mahlers-theorem.md)

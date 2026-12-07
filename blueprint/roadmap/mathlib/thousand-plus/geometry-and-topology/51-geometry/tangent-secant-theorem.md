@@ -28,8 +28,8 @@ EuclideanGeometry.Sphere.dist_sq_eq_mul_dist_of_tangent_and_secant.{u_1, u_2} {V
 ## Sources
 
 - [Mathlib documentation: `EuclideanGeometry.Sphere.dist_sq_eq_mul_dist_of_tangent_and_secant`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Sphere/Power.html#EuclideanGeometry.Sphere.dist_sq_eq_mul_dist_of_tangent_and_secant)
-- [Source of `EuclideanGeometry.Sphere.dist_sq_eq_mul_dist_of_tangent_and_secant` in Mathlib/Geometry/Euclidean/Sphere/Power.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Geometry/Euclidean/Sphere/Power.lean#L298)
-- [1000+ theorems list: Q2267175](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L2144)
+- [Source of `EuclideanGeometry.Sphere.dist_sq_eq_mul_dist_of_tangent_and_secant` in Mathlib/Geometry/Euclidean/Sphere/Power.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Euclidean/Sphere/Power.lean#L295)
+- [1000+ theorems list: Q2267175](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2145)
 - [1000+ theorems project: Q2267175](https://1000-plus.github.io/all.html?length=-1#Q2267175)
 - [Wikipedia: Tangent-secant theorem](https://en.wikipedia.org/wiki/Tangent-secant_theorem)
 - [Wikidata: Q2267175](https://www.wikidata.org/wiki/Q2267175)

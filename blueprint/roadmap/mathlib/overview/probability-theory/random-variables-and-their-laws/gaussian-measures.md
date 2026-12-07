@@ -17,5 +17,5 @@ ProbabilityTheory.IsGaussian.{u_1} {E : Type u_1} [TopologicalSpace E] [AddCommM
 ## Sources
 
 - [Mathlib documentation: `ProbabilityTheory.IsGaussian`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Distributions/Gaussian/Basic.html#ProbabilityTheory.IsGaussian)
-- [Source of `ProbabilityTheory.IsGaussian` in Mathlib/Probability/Distributions/Gaussian/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Probability/Distributions/Gaussian/Basic.lean#L43)
-- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L412)
+- [Source of `ProbabilityTheory.IsGaussian` in Mathlib/Probability/Distributions/Gaussian/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Probability/Distributions/Gaussian/Basic.lean#L43)
+- [Mathlib overview: Probability Theory › Random variables and their laws](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L412)

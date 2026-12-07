@@ -30,5 +30,5 @@ First, recall the definitions of a filtration, an adapted process, a (sub)martin
 - [Stopped process](part-02/def-stoppedprocess.md)
 - [Submartingale.stoppedProcess](part-02/lem-submartingale-stoppedprocess.md)
 - [Hitting time](part-02/def-hittingafter.md)
-- [Hitting time](../../../../mathlib/overview/probability-theory/stochastic-processes/hitting-time.md)
+- [hittingBtwn](part-02/def-hittingbtwn.md)
 - [isStoppingTime_hittingBtwn](part-02/lem-isstoppingtime-hittingbtwn.md)

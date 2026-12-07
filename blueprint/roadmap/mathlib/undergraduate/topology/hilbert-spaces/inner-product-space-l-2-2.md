@@ -16,5 +16,5 @@ MeasureTheory.L2.innerProductSpace.{u_1, u_2, u_4} {α : Type u_1} {E : Type u_2
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.L2.innerProductSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/L2Space.html#MeasureTheory.L2.innerProductSpace)
-- [Source of `MeasureTheory.L2.innerProductSpace` in Mathlib/MeasureTheory/Function/L2Space.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Function/L2Space.lean#L191)
-- [Mathlib undergraduate list: Topology › Hilbert spaces](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L444)
+- [Source of `MeasureTheory.L2.innerProductSpace` in Mathlib/MeasureTheory/Function/L2Space.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Function/L2Space.lean#L192)
+- [Mathlib undergraduate list: Topology › Hilbert spaces](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L444)

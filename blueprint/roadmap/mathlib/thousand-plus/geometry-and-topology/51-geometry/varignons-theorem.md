@@ -20,8 +20,8 @@ midpoint_midpoint_midpoint_rotate.{u_1, u_2, u_4} (R : Type u_1) {V : Type u_2} 
 ## Sources
 
 - [Mathlib documentation: `midpoint_midpoint_midpoint_rotate`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/Midpoint.html#midpoint_midpoint_midpoint_rotate)
-- [Source of `midpoint_midpoint_midpoint_rotate` in Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean#L239)
-- [1000+ theorems list: Q1896455](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1931)
+- [Source of `midpoint_midpoint_midpoint_rotate` in Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean#L239)
+- [1000+ theorems list: Q1896455](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1932)
 - [1000+ theorems project: Q1896455](https://1000-plus.github.io/all.html?length=-1#Q1896455)
 - [Wikipedia: Varignon's theorem](https://en.wikipedia.org/wiki/Varignon's_theorem)
 - [Wikidata: Q1896455](https://www.wikidata.org/wiki/Q1896455)

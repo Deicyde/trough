@@ -39,6 +39,7 @@ The 1000+ list (Q1137206) also cites `taylor_mean_remainder_cauchy`.
 - [Derivative at a point](../differentiability/derivative-at-a-point.md)
 - [Field $\R$ of real numbers](../../ring-theory/field-theory/field-r-of-real-numbers.md)
 - [Generating sets](../../linear-algebra/fundamentals/generating-sets.md)
+- [Hausdorff space](../../../overview/topology/general-topology/part-01/hausdorff-space.md)
 - [Ordered ring](../../../overview/general-algebra/rings/ordered-ring.md)
 - [Polynomial functions](../elementary-functions-trigonometric-rational-exp/polynomial-functions.md)
 - [Topological ring](../../../overview/topology/topological-algebra/topological-ring.md)
@@ -47,10 +48,10 @@ The 1000+ list (Q1137206) also cites `taylor_mean_remainder_cauchy`.
 ## Sources
 
 - [Mathlib documentation: `taylor_mean_remainder_lagrange`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Taylor.html#taylor_mean_remainder_lagrange)
-- [Source of `taylor_mean_remainder_lagrange` in Mathlib/Analysis/Calculus/Taylor.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Calculus/Taylor.lean#L322)
-- [Mathlib undergraduate list: Single Variable Real Analysis › Taylor-like theorems](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L327)
-- [Freek Wiedijk's 100 theorems, no. 35](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L183)
-- [1000+ theorems list: Q1137206](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1402)
+- [Source of `taylor_mean_remainder_lagrange` in Mathlib/Analysis/Calculus/Taylor.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/Taylor.lean#L319)
+- [Mathlib undergraduate list: Single Variable Real Analysis › Taylor-like theorems](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L327)
+- [Freek Wiedijk's 100 theorems, no. 35](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L183)
+- [1000+ theorems list: Q1137206](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1402)
 - [1000+ theorems project: Q1137206](https://1000-plus.github.io/all.html?length=-1#Q1137206)
 - [Wikipedia: Taylor's theorem](https://en.wikipedia.org/wiki/Taylor's_theorem)
 - [Wikidata: Q1137206](https://www.wikidata.org/wiki/Q1137206)

@@ -65,5 +65,5 @@ Mathlib bundles a presheafed space as an object of the category of topological s
 ## Sources
 
 - [Mathlib documentation: `AlgebraicGeometry.PresheafedSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/RingedSpace/PresheafedSpace.html#AlgebraicGeometry.PresheafedSpace)
-- [Source of `AlgebraicGeometry.PresheafedSpace` in Mathlib/Geometry/RingedSpace/PresheafedSpace.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Geometry/RingedSpace/PresheafedSpace.lean#L44)
-- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L13)
+- [Source of `AlgebraicGeometry.PresheafedSpace` in Mathlib/Geometry/RingedSpace/PresheafedSpace.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/RingedSpace/PresheafedSpace.lean#L43)
+- [Mathlib overview: General algebra › Category theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L13)

@@ -16,5 +16,5 @@ Real.measureSpace : MeasureTheory.MeasureSpace ℝ
 ## Sources
 
 - [Mathlib documentation: `Real.measureSpace`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Haar/OfBasis.html#Real.measureSpace)
-- [Source of `Real.measureSpace` in Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean#L320)
-- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L343)
+- [Source of `Real.measureSpace` in Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean#L155)
+- [Mathlib overview: Analysis › Measures and integral calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L343)

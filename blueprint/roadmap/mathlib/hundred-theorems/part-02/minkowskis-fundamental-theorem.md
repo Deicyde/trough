@@ -36,9 +36,9 @@ MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure.{u_1}
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Group/GeometryOfNumbers.html#MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure)
-- [Source of `MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure` in Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean#L63)
-- [Freek Wiedijk's 100 theorems, no. 40](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L210)
-- [1000+ theorems list: Q1097021](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1353)
+- [Source of `MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure` in Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean#L62)
+- [Freek Wiedijk's 100 theorems, no. 40](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L210)
+- [1000+ theorems list: Q1097021](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1353)
 - [1000+ theorems project: Q1097021](https://1000-plus.github.io/all.html?length=-1#Q1097021)
 - [Wikipedia: Minkowski's theorem](https://en.wikipedia.org/wiki/Minkowski's_theorem)
 - [Wikidata: Q1097021](https://www.wikidata.org/wiki/Q1097021)

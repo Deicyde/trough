@@ -54,10 +54,10 @@ MeasureTheory.tendsto_lintegral_nn_filter_of_le_const.{u_1, u_2} {Ω : Type u_1}
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.FiniteMeasure.tendsto_lintegral_nn_of_le_const`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/FiniteMeasure.html#MeasureTheory.FiniteMeasure.tendsto_lintegral_nn_of_le_const)
-- [Source of `MeasureTheory.FiniteMeasure.tendsto_lintegral_nn_of_le_const` in Mathlib/MeasureTheory/Measure/FiniteMeasure.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Measure/FiniteMeasure.lean#L630)
+- [Source of `MeasureTheory.FiniteMeasure.tendsto_lintegral_nn_of_le_const` in Mathlib/MeasureTheory/Measure/FiniteMeasure.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Measure/FiniteMeasure.lean#L627)
 - [Mathlib documentation: `MeasureTheory.tendsto_lintegral_nn_filter_of_le_const`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.html#MeasureTheory.tendsto_lintegral_nn_filter_of_le_const)
-- [Source of `MeasureTheory.tendsto_lintegral_nn_filter_of_le_const` in Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean#L51)
-- [1000+ theorems list: Q1067156X](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1306)
+- [Source of `MeasureTheory.tendsto_lintegral_nn_filter_of_le_const` in Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Measure/HasOuterApproxClosed.lean#L51)
+- [1000+ theorems list: Q1067156X](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1306)
 - [1000+ theorems project: Q1067156X](https://1000-plus.github.io/all.html?length=-1#Q1067156)
 - [Wikipedia: Bounded convergence theorem](https://en.wikipedia.org/wiki/Bounded_convergence_theorem)
 - [Wikidata: Q1067156](https://www.wikidata.org/wiki/Q1067156)

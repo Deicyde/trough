@@ -1,14 +1,10 @@
 # Hitting time
 
-Hitting time: given a stochastic process `u` and a set `s`, `hittingBtwn u s n m` is
-the first time `u` is in `s` after time `n` and before time `m` (if `u` does not hit `s`
-after time `n` and before `m` then the hitting time is simply `m`).
-
-The hitting time is a stopping time if the process is strongly adapted and discrete.
+The infimum of times `t ∈ [t₀, t₁]` such that `f t ∈ A`, or `t₁` if there are none.
 
 ```lean
-MeasureTheory.hittingBtwn.{u_1, u_2, u_3} {Ω : Type u_1} {β : Type u_2} {ι : Type u_3} [Preorder ι]
-  [InfSet ι] (u : ι → Ω → β) (s : Set β) (n m : ι) : Ω → ι
+Function.hittingBtwn.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Preorder ι] [InfSet ι] (f : ι → E)
+  (A : Set E) (t₀ t₁ : ι) : ι
 ```
 
 ## Depends on
@@ -17,6 +13,6 @@ MeasureTheory.hittingBtwn.{u_1, u_2, u_3} {Ω : Type u_1} {β : Type u_2} {ι : 
 
 ## Sources
 
-- [Mathlib documentation: `MeasureTheory.hittingBtwn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Process/HittingTime.html#MeasureTheory.hittingBtwn)
-- [Source of `MeasureTheory.hittingBtwn` in Mathlib/Probability/Process/HittingTime.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Probability/Process/HittingTime.lean#L51)
-- [Mathlib overview: Probability Theory › Stochastic Processes](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L426)
+- [Mathlib documentation: `Function.hittingBtwn`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Dynamics/HittingTime.html#Function.hittingBtwn)
+- [Source of `Function.hittingBtwn` in Mathlib/Dynamics/HittingTime.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Dynamics/HittingTime.lean#L44)
+- [Mathlib overview: Probability Theory › Stochastic Processes](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L426)

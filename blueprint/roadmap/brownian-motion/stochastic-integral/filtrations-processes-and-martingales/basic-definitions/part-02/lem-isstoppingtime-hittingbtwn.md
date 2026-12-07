@@ -11,7 +11,7 @@ The hitting time $\tau_{B, t_0, t_1}$ of a measurable set by an adapted process 
 
 ## Depends on
 
-- [Hitting time](../../../../../mathlib/overview/probability-theory/stochastic-processes/hitting-time.md)
+- [hittingBtwn](def-hittingbtwn.md)
 - [Stopping time](../../../../../mathlib/overview/probability-theory/stochastic-processes/stopping-time.md)
 
 ## Lean

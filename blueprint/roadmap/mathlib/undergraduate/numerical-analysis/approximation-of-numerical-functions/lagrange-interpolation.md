@@ -19,6 +19,6 @@ Lagrange.interpolate.{u_1, u_2} {F : Type u_1} [Field F] {ι : Type u_2} [Decida
 ## Sources
 
 - [Mathlib documentation: `Lagrange.interpolate`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Lagrange.html#Lagrange.interpolate)
-- [Source of `Lagrange.interpolate` in Mathlib/LinearAlgebra/Lagrange.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/LinearAlgebra/Lagrange.lean#L295)
-- [Mathlib undergraduate list: Numerical Analysis › Approximation of numerical functions](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L666)
-- [Mathlib undergraduate list: Numerical Analysis › Approximation of numerical functions](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L667)
+- [Source of `Lagrange.interpolate` in Mathlib/LinearAlgebra/Lagrange.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/Lagrange.lean#L294)
+- [Mathlib undergraduate list: Numerical Analysis › Approximation of numerical functions](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L666)
+- [Mathlib undergraduate list: Numerical Analysis › Approximation of numerical functions](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L667)

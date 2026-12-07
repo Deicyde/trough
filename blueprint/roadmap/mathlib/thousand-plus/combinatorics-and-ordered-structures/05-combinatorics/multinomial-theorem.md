@@ -17,8 +17,8 @@ Finset.sum_pow_eq_sum_piAntidiag_of_commute.{u_1, u_2} {α : Type u_1} {R : Type
 ## Sources
 
 - [Mathlib documentation: `Finset.sum_pow_eq_sum_piAntidiag_of_commute`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Choose/Multinomial.html#Finset.sum_pow_eq_sum_piAntidiag_of_commute)
-- [Source of `Finset.sum_pow_eq_sum_piAntidiag_of_commute` in Mathlib/Data/Nat/Choose/Multinomial.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Data/Nat/Choose/Multinomial.lean#L269)
-- [1000+ theorems list: Q619985](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L635)
+- [Source of `Finset.sum_pow_eq_sum_piAntidiag_of_commute` in Mathlib/Data/Nat/Choose/Multinomial.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Data/Nat/Choose/Multinomial.lean#L268)
+- [1000+ theorems list: Q619985](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L635)
 - [1000+ theorems project: Q619985](https://1000-plus.github.io/all.html?length=-1#Q619985)
 - [Wikipedia: Multinomial theorem](https://en.wikipedia.org/wiki/Multinomial_theorem)
 - [Wikidata: Q619985](https://www.wikidata.org/wiki/Q619985)

@@ -99,7 +99,7 @@ $\mathbb{Z}_p$.
 
 The field $\mathbb{Q}_p$ of [$p$-adic numbers](p-adic-number.md) is obtained from
 $\mathbb{Z}_p$ by inverting $p$. Continuous functions on $\mathbb{Z}_p$ are described by
-[Mahler's theorem](../../../thousand-plus/number-theory/part-01/mahlers-theorem.md), which expands them in binomial
+[Mahler's theorem](../../../thousand-plus/number-theory/part-02/mahlers-theorem.md), which expands them in binomial
 coefficients. The [ring of Witt vectors](../number-theory/ring-of-witt-vectors.md) of the field with $p$
 elements is isomorphic to $\mathbb{Z}_p$, and the Witt vector construction generalizes
 $\mathbb{Z}_p$ to other perfect fields of characteristic $p$. The ring of integers of a
@@ -134,5 +134,5 @@ recorded as typeclass instances.
 ## Sources
 
 - [Mathlib documentation: `PadicInt`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Padics/PadicIntegers.html#PadicInt)
-- [Source of `PadicInt` in Mathlib/NumberTheory/Padics/PadicIntegers.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/NumberTheory/Padics/PadicIntegers.lean#L70)
-- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L29)
+- [Source of `PadicInt` in Mathlib/NumberTheory/Padics/PadicIntegers.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/Padics/PadicIntegers.lean#L69)
+- [Mathlib overview: General algebra › Numbers](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L29)

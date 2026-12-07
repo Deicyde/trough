@@ -19,6 +19,6 @@ Distribution.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E
 ## Sources
 
 - [Mathlib documentation: `Distribution`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/Distribution.html#Distribution)
-- [Source of `Distribution` in Mathlib/Analysis/Distribution/Distribution.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Distribution/Distribution.lean#L161)
-- [Mathlib overview: Analysis › Distribution theory](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L381)
-- [Mathlib undergraduate list: Distribution calculus › Distributions on $\R^d$](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L596)
+- [Source of `Distribution` in Mathlib/Analysis/Distribution/Distribution.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Distribution/Distribution.lean#L161)
+- [Mathlib overview: Analysis › Distribution theory](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L381)
+- [Mathlib undergraduate list: Distribution calculus › Distributions on $\R^d$](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L596)

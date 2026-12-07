@@ -26,8 +26,8 @@ isInteger_of_is_root_of_monic.{u_1, u_2} {A : Type u_1} {K : Type u_2} [CommRing
 ## Sources
 
 - [Mathlib documentation: `isInteger_of_is_root_of_monic`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/RationalRoot.html#isInteger_of_is_root_of_monic)
-- [Source of `isInteger_of_is_root_of_monic` in Mathlib/RingTheory/Polynomial/RationalRoot.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RingTheory/Polynomial/RationalRoot.lean#L110)
-- [1000+ theorems list: Q180345X](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L98)
+- [Source of `isInteger_of_is_root_of_monic` in Mathlib/RingTheory/Polynomial/RationalRoot.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/Polynomial/RationalRoot.lean#L109)
+- [1000+ theorems list: Q180345X](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L98)
 - [1000+ theorems project: Q180345X](https://1000-plus.github.io/all.html?length=-1#Q180345)
 - [Wikipedia: Integral root theorem](https://en.wikipedia.org/wiki/Integral_root_theorem)
 - [Wikidata: Q180345](https://www.wikidata.org/wiki/Q180345)

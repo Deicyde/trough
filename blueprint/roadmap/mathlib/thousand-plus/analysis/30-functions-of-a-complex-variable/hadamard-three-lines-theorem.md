@@ -31,8 +31,8 @@ Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip.{u_1} 
 ## Sources
 
 - [Mathlib documentation: `Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Hadamard.html#Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip)
-- [Source of `Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip` in Mathlib/Analysis/Complex/Hadamard.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Complex/Hadamard.lean#L585)
-- [1000+ theorems list: Q3527250](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L2592)
+- [Source of `Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip` in Mathlib/Analysis/Complex/Hadamard.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Complex/Hadamard.lean#L584)
+- [1000+ theorems list: Q3527250](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2593)
 - [1000+ theorems project: Q3527250](https://1000-plus.github.io/all.html?length=-1#Q3527250)
 - [Wikipedia: Hadamard three-lines theorem](https://en.wikipedia.org/wiki/Hadamard_three-lines_theorem)
 - [Wikidata: Q3527250](https://www.wikidata.org/wiki/Q3527250)

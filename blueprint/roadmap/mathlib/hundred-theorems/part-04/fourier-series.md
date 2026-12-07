@@ -44,7 +44,7 @@ AddCircle.hasSum_fourier_series_L2 {T : ℝ} [hT : Fact (0 < T)]
 ## Sources
 
 - [Mathlib documentation: `AddCircle.fourierCoeff`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#AddCircle.fourierCoeff)
-- [Source of `AddCircle.fourierCoeff` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Fourier/AddCircle.lean#L300)
+- [Source of `AddCircle.fourierCoeff` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Fourier/AddCircle.lean#L299)
 - [Mathlib documentation: `AddCircle.hasSum_fourier_series_L2`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#AddCircle.hasSum_fourier_series_L2)
-- [Source of `AddCircle.hasSum_fourier_series_L2` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Fourier/AddCircle.lean#L436)
-- [Freek Wiedijk's 100 theorems, no. 76](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L383)
+- [Source of `AddCircle.hasSum_fourier_series_L2` in Mathlib/Analysis/Fourier/AddCircle.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Fourier/AddCircle.lean#L434)
+- [Freek Wiedijk's 100 theorems, no. 76](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L383)

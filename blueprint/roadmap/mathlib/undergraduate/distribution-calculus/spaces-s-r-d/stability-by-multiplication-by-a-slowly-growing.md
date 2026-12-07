@@ -15,6 +15,7 @@ SchwartzMap.bilinLeftCLM.{u_2, u_4, u_5, u_6, u_7} {𝕜 : Type u_2} {D : Type u
 ## Depends on
 
 - [Associative algebra over a commutative ring](../../../overview/general-algebra/algebras-over-a-ring/associative-algebra-over-a-commutative-ring.md)
+- [Completeness](../../../overview/topology/uniform-notions/completeness.md)
 - [Hausdorff space](../../../overview/topology/general-topology/part-01/hausdorff-space.md)
 - [Schwartz space](../../../overview/analysis/distribution-theory/schwartz-space.md)
 - [Topological module](../../../overview/topology/topological-algebra/topological-module.md)
@@ -22,5 +23,5 @@ SchwartzMap.bilinLeftCLM.{u_2, u_4, u_5, u_6, u_7} {𝕜 : Type u_2} {D : Type u
 ## Sources
 
 - [Mathlib documentation: `SchwartzMap.bilinLeftCLM`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/SchwartzSpace/Basic.html#SchwartzMap.bilinLeftCLM)
-- [Source of `SchwartzMap.bilinLeftCLM` in Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean#L679)
-- [Mathlib undergraduate list: Distribution calculus › Spaces $\mathcal{S}(\R^d)$](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L609)
+- [Source of `SchwartzMap.bilinLeftCLM` in Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean#L675)
+- [Mathlib undergraduate list: Distribution calculus › Spaces $\mathcal{S}(\R^d)$](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L609)

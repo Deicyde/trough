@@ -22,9 +22,9 @@ Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect {n : ℕ} (ev : Ev
 ## Sources
 
 - [Mathlib documentation: `Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/PerfectNumbers.html#Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect)
-- [Source of `Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect` in Archive/Wiedijk100Theorems/PerfectNumbers.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Archive/Wiedijk100Theorems/PerfectNumbers.lean#L74)
-- [Freek Wiedijk's 100 theorems, no. 70](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L354)
-- [1000+ theorems list: Q18206266](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L4182)
+- [Source of `Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect` in Archive/Wiedijk100Theorems/PerfectNumbers.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Archive/Wiedijk100Theorems/PerfectNumbers.lean#L74)
+- [Freek Wiedijk's 100 theorems, no. 70](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L354)
+- [1000+ theorems list: Q18206266](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L4183)
 - [1000+ theorems project: Q18206266](https://1000-plus.github.io/all.html?length=-1#Q18206266)
 - [Wikipedia: Euclid–Euler theorem](https://en.wikipedia.org/wiki/Euclid%E2%80%93Euler_theorem)
 - [Wikidata: Q18206266](https://www.wikidata.org/wiki/Q18206266)

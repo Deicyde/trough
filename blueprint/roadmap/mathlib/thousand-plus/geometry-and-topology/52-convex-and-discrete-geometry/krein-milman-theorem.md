@@ -33,8 +33,8 @@ closure_convexHull_extremePoints.{u_1} {E : Type u_1} [AddCommGroup E] [_root_.M
 ## Sources
 
 - [Mathlib documentation: `closure_convexHull_extremePoints`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/KreinMilman.html#closure_convexHull_extremePoints)
-- [Source of `closure_convexHull_extremePoints` in Mathlib/Analysis/Convex/KreinMilman.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Convex/KreinMilman.lean#L93)
-- [1000+ theorems list: Q642620](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L658)
+- [Source of `closure_convexHull_extremePoints` in Mathlib/Analysis/Convex/KreinMilman.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Convex/KreinMilman.lean#L93)
+- [1000+ theorems list: Q642620](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L658)
 - [1000+ theorems project: Q642620](https://1000-plus.github.io/all.html?length=-1#Q642620)
 - [Wikipedia: Krein–Milman theorem](https://en.wikipedia.org/wiki/Krein%E2%80%93Milman_theorem)
 - [Wikidata: Q642620](https://www.wikidata.org/wiki/Q642620)

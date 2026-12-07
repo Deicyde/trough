@@ -110,5 +110,5 @@ over any nontrivial ring, and irreducibility is stated over $\mathbb{Q}$.
 ## Sources
 
 - [Mathlib documentation: `Complex.isPrimitiveRoot_iff`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/RootsOfUnity/Complex.html#Complex.isPrimitiveRoot_iff)
-- [Source of `Complex.isPrimitiveRoot_iff` in Mathlib/RingTheory/RootsOfUnity/Complex.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RingTheory/RootsOfUnity/Complex.lean#L99)
-- [Mathlib undergraduate list: Group Theory › Abelian group](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L97)
+- [Source of `Complex.isPrimitiveRoot_iff` in Mathlib/RingTheory/RootsOfUnity/Complex.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/RootsOfUnity/Complex.lean#L98)
+- [Mathlib undergraduate list: Group Theory › Abelian group](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L97)

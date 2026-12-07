@@ -52,5 +52,5 @@ Mathlib works in more generality than this article: $R$ is a commutative semirin
 ## Sources
 
 - [Mathlib documentation: `Algebra.TensorProduct.instAlgebra`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/TensorProduct/Basic.html#Algebra.TensorProduct.instAlgebra)
-- [Source of `Algebra.TensorProduct.instAlgebra` in Mathlib/RingTheory/TensorProduct/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/RingTheory/TensorProduct/Basic.lean#L246)
-- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L113)
+- [Source of `Algebra.TensorProduct.instAlgebra` in Mathlib/RingTheory/TensorProduct/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/RingTheory/TensorProduct/Basic.lean#L245)
+- [Mathlib overview: General algebra › Algebras over a ring](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L113)

@@ -31,9 +31,9 @@ EuclideanDomain.dvd_gcd.{u} {R : Type u} [EuclideanDomain R] [DecidableEq R] {a 
 ## Sources
 
 - [Mathlib documentation: `EuclideanDomain.gcd`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/EuclideanDomain/Defs.html#EuclideanDomain.gcd)
-- [Source of `EuclideanDomain.gcd` in Mathlib/Algebra/EuclideanDomain/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/EuclideanDomain/Defs.lean#L178)
+- [Source of `EuclideanDomain.gcd` in Mathlib/Algebra/EuclideanDomain/Defs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/EuclideanDomain/Defs.lean#L177)
 - [Mathlib documentation: `EuclideanDomain.gcd_dvd`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/EuclideanDomain/Basic.html#EuclideanDomain.gcd_dvd)
-- [Source of `EuclideanDomain.gcd_dvd` in Mathlib/Algebra/EuclideanDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/EuclideanDomain/Basic.lean#L139)
+- [Source of `EuclideanDomain.gcd_dvd` in Mathlib/Algebra/EuclideanDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/EuclideanDomain/Basic.lean#L138)
 - [Mathlib documentation: `EuclideanDomain.dvd_gcd`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/EuclideanDomain/Basic.html#EuclideanDomain.dvd_gcd)
-- [Source of `EuclideanDomain.dvd_gcd` in Mathlib/Algebra/EuclideanDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/EuclideanDomain/Basic.lean#L159)
-- [Freek Wiedijk's 100 theorems, no. 69](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L347)
+- [Source of `EuclideanDomain.dvd_gcd` in Mathlib/Algebra/EuclideanDomain/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/EuclideanDomain/Basic.lean#L158)
+- [Freek Wiedijk's 100 theorems, no. 69](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L347)

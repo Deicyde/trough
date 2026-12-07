@@ -26,10 +26,10 @@ ImplicitFunctionData.implicitFunction.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1}
 ## Sources
 
 - [Mathlib documentation: `ImplicitFunctionData.implicitFunction`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Implicit.html#ImplicitFunctionData.implicitFunction)
-- [Source of `ImplicitFunctionData.implicitFunction` in Mathlib/Analysis/Calculus/Implicit.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Calculus/Implicit.lean#L155)
-- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L317)
-- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L474)
-- [1000+ theorems list: Q848375](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L963)
+- [Source of `ImplicitFunctionData.implicitFunction` in Mathlib/Analysis/Calculus/Implicit.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/Implicit.lean#L154)
+- [Mathlib overview: Analysis › Differentiability](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L317)
+- [Mathlib undergraduate list: Multivariable calculus › Differential calculus](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L474)
+- [1000+ theorems list: Q848375](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L963)
 - [1000+ theorems project: Q848375](https://1000-plus.github.io/all.html?length=-1#Q848375)
 - [Wikipedia: Implicit function theorem](https://en.wikipedia.org/wiki/Implicit_function_theorem)
 - [Wikidata: Q848375](https://www.wikidata.org/wiki/Q848375)

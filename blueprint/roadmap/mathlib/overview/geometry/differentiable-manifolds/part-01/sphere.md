@@ -32,5 +32,5 @@ EuclideanSpace.instIsManifoldSphere.{u_1} {E : Type u_1} [NormedAddCommGroup E]
 ## Sources
 
 - [Mathlib documentation: `EuclideanSpace.instIsManifoldSphere`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Instances/Sphere.html#EuclideanSpace.instIsManifoldSphere)
-- [Source of `EuclideanSpace.instIsManifoldSphere` in Mathlib/Geometry/Manifold/Instances/Sphere.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Geometry/Manifold/Instances/Sphere.lean#L384)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L460)
+- [Source of `EuclideanSpace.instIsManifoldSphere` in Mathlib/Geometry/Manifold/Instances/Sphere.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Manifold/Instances/Sphere.lean#L381)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L460)

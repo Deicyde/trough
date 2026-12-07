@@ -34,8 +34,8 @@ MeasureTheory.tendstoUniformlyOn_of_ae_tendsto.{u_1, u_2, u_3} {α : Type u_1} {
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.tendstoUniformlyOn_of_ae_tendsto`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/Egorov.html#MeasureTheory.tendstoUniformlyOn_of_ae_tendsto)
-- [Source of `MeasureTheory.tendstoUniformlyOn_of_ae_tendsto` in Mathlib/MeasureTheory/Function/Egorov.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Function/Egorov.lean#L233)
-- [1000+ theorems list: Q1191709](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1513)
+- [Source of `MeasureTheory.tendstoUniformlyOn_of_ae_tendsto` in Mathlib/MeasureTheory/Function/Egorov.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Function/Egorov.lean#L232)
+- [1000+ theorems list: Q1191709](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1513)
 - [1000+ theorems project: Q1191709](https://1000-plus.github.io/all.html?length=-1#Q1191709)
 - [Wikipedia: Egorov's theorem](https://en.wikipedia.org/wiki/Egorov's_theorem)
 - [Wikidata: Q1191709](https://www.wikidata.org/wiki/Q1191709)

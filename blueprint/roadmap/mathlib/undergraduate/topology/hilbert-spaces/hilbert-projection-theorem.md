@@ -31,9 +31,9 @@ exists_norm_eq_iInf_of_complete_convex.{u_3} {F : Type u_3} [NormedAddCommGroup 
 ## Sources
 
 - [Mathlib documentation: `exists_norm_eq_iInf_of_complete_convex`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Projection/Minimal.html#exists_norm_eq_iInf_of_complete_convex)
-- [Source of `exists_norm_eq_iInf_of_complete_convex` in Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean#L36)
-- [Mathlib undergraduate list: Topology › Hilbert spaces](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L438)
-- [1000+ theorems list: Q3527215](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L2549)
+- [Source of `exists_norm_eq_iInf_of_complete_convex` in Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean#L36)
+- [Mathlib undergraduate list: Topology › Hilbert spaces](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L438)
+- [1000+ theorems list: Q3527215](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L2550)
 - [1000+ theorems project: Q3527215](https://1000-plus.github.io/all.html?length=-1#Q3527215)
 - [Wikipedia: Hilbert projection theorem](https://en.wikipedia.org/wiki/Hilbert_projection_theorem)
 - [Wikidata: Q3527215](https://www.wikidata.org/wiki/Q3527215)

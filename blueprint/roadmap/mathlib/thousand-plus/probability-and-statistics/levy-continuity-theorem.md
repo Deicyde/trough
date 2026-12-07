@@ -36,8 +36,8 @@ MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun.{u_1} {E : Type u_1
 ## Sources
 
 - [Mathlib documentation: `MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/LevyConvergence.html#MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun)
-- [Source of `MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun` in Mathlib/MeasureTheory/Measure/LevyConvergence.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/Measure/LevyConvergence.lean#L214)
-- [1000+ theorems list: Q1966978](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1964)
+- [Source of `MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun` in Mathlib/MeasureTheory/Measure/LevyConvergence.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/Measure/LevyConvergence.lean#L214)
+- [1000+ theorems list: Q1966978](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1965)
 - [1000+ theorems project: Q1966978](https://1000-plus.github.io/all.html?length=-1#Q1966978)
 - [Wikipedia: Lévy continuity theorem](https://en.wikipedia.org/wiki/L%C3%A9vy_continuity_theorem)
 - [Wikidata: Q1966978](https://www.wikidata.org/wiki/Q1966978)

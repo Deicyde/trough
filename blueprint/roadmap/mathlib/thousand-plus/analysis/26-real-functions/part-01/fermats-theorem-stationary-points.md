@@ -28,10 +28,10 @@ IsLocalExtr.fderiv_eq_zero.{u} {E : Type u} [NormedAddCommGroup E] [NormedSpace 
 ## Sources
 
 - [Mathlib documentation: `IsLocalExtr.deriv_eq_zero`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LocalExtr/Basic.html#IsLocalExtr.deriv_eq_zero)
-- [Source of `IsLocalExtr.deriv_eq_zero` in Mathlib/Analysis/Calculus/LocalExtr/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Calculus/LocalExtr/Basic.lean#L260)
+- [Source of `IsLocalExtr.deriv_eq_zero` in Mathlib/Analysis/Calculus/LocalExtr/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/LocalExtr/Basic.lean#L259)
 - [Mathlib documentation: `IsLocalExtr.fderiv_eq_zero`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LocalExtr/Basic.html#IsLocalExtr.fderiv_eq_zero)
-- [Source of `IsLocalExtr.fderiv_eq_zero` in Mathlib/Analysis/Calculus/LocalExtr/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Calculus/LocalExtr/Basic.lean#L200)
-- [1000+ theorems list: Q727102](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L792)
+- [Source of `IsLocalExtr.fderiv_eq_zero` in Mathlib/Analysis/Calculus/LocalExtr/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Calculus/LocalExtr/Basic.lean#L199)
+- [1000+ theorems list: Q727102](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L792)
 - [1000+ theorems project: Q727102](https://1000-plus.github.io/all.html?length=-1#Q727102)
 - [Wikipedia: Fermat's theorem (stationary points)](https://en.wikipedia.org/wiki/Fermat's_theorem_%28stationary_points%29)
 - [Wikidata: Q727102](https://www.wikidata.org/wiki/Q727102)

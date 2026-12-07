@@ -28,8 +28,8 @@ EuclideanGeometry.Sphere.thales_theorem.{u_1, u_2} {V : Type u_1} {P : Type u_2}
 ## Sources
 
 - [Mathlib documentation: `EuclideanGeometry.Sphere.thales_theorem`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Angle/Sphere.html#EuclideanGeometry.Sphere.thales_theorem)
-- [Source of `EuclideanGeometry.Sphere.thales_theorem` in Mathlib/Geometry/Euclidean/Angle/Sphere.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Geometry/Euclidean/Angle/Sphere.lean#L107)
-- [1000+ theorems list: Q285719](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L343)
+- [Source of `EuclideanGeometry.Sphere.thales_theorem` in Mathlib/Geometry/Euclidean/Angle/Sphere.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Euclidean/Angle/Sphere.lean#L106)
+- [1000+ theorems list: Q285719](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L343)
 - [1000+ theorems project: Q285719](https://1000-plus.github.io/all.html?length=-1#Q285719)
 - [Wikipedia: Thales's theorem](https://en.wikipedia.org/wiki/Thales's_theorem)
 - [Wikidata: Q285719](https://www.wikidata.org/wiki/Q285719)

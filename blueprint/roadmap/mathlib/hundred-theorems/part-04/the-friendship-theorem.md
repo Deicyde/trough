@@ -31,9 +31,9 @@ Theorems100.friendship_theorem.{u} {V : Type u} [Fintype V] {G : SimpleGraph V}
 ## Sources
 
 - [Mathlib documentation: `Theorems100.friendship_theorem`](https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/FriendshipGraphs.html#Theorems100.friendship_theorem)
-- [Source of `Theorems100.friendship_theorem` in Archive/Wiedijk100Theorems/FriendshipGraphs.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Archive/Wiedijk100Theorems/FriendshipGraphs.lean#L325)
-- [Freek Wiedijk's 100 theorems, no. 83](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L425)
-- [1000+ theorems list: Q5504427](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L3246)
+- [Source of `Theorems100.friendship_theorem` in Archive/Wiedijk100Theorems/FriendshipGraphs.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Archive/Wiedijk100Theorems/FriendshipGraphs.lean#L325)
+- [Freek Wiedijk's 100 theorems, no. 83](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L425)
+- [1000+ theorems list: Q5504427](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L3247)
 - [1000+ theorems project: Q5504427](https://1000-plus.github.io/all.html?length=-1#Q5504427)
 - [Wikipedia: Friendship theorem](https://en.wikipedia.org/wiki/Friendship_theorem)
 - [Wikidata: Q5504427](https://www.wikidata.org/wiki/Q5504427)

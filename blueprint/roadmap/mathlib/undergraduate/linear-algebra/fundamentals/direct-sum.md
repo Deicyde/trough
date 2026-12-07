@@ -4,7 +4,6 @@ The `DirectSum` formed by a collection of additive submonoids (or subgroups, or 
 `M` is said to be internal if the canonical map `(⨁ i, A i) →+ M` is bijective.
 
 For the alternate statement in terms of independence and spanning, see
-`DirectSum.subgroup_isInternal_iff_iSupIndep_and_supr_eq_top` and
 `DirectSum.isInternal_submodule_iff_iSupIndep_and_iSup_eq_top`.
 
 ```lean
@@ -20,5 +19,5 @@ DirectSum.IsInternal.{v, u_1, u_2} {ι : Type v} {M : Type u_1} {S : Type u_2} [
 ## Sources
 
 - [Mathlib documentation: `DirectSum.IsInternal`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/DirectSum/Basic.html#DirectSum.IsInternal)
-- [Source of `DirectSum.IsInternal` in Mathlib/Algebra/DirectSum/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/DirectSum/Basic.lean#L433)
-- [Mathlib undergraduate list: Linear algebra › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L12)
+- [Source of `DirectSum.IsInternal` in Mathlib/Algebra/DirectSum/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/DirectSum/Basic.lean#L433)
+- [Mathlib undergraduate list: Linear algebra › Fundamentals](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L12)

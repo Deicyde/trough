@@ -30,8 +30,8 @@ Convex.helly_theorem.{u_1, u_2, u_3} {ι : Type u_1} {𝕜 : Type u_2} {E : Type
 ## Sources
 
 - [Mathlib documentation: `Convex.helly_theorem`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Radon.html#Convex.helly_theorem)
-- [Source of `Convex.helly_theorem` in Mathlib/Analysis/Convex/Radon.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Convex/Radon.lean#L141)
-- [1000+ theorems list: Q1632433](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1815)
+- [Source of `Convex.helly_theorem` in Mathlib/Analysis/Convex/Radon.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Convex/Radon.lean#L141)
+- [1000+ theorems list: Q1632433](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1816)
 - [1000+ theorems project: Q1632433](https://1000-plus.github.io/all.html?length=-1#Q1632433)
 - [Wikipedia: Helly's theorem](https://en.wikipedia.org/wiki/Helly's_theorem)
 - [Wikidata: Q1632433](https://www.wikidata.org/wiki/Q1632433)

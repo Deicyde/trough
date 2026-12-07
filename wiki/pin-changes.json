@@ -592,5 +592,17 @@
   "article_id": "af_222b23db214606a5c411f6a0",
   "mathlib_rev": "e5c22707fb09aec4979c1180a35373a7ad3c365a",
   "change": "lean:Complex.exp_nat_mul is deprecated: it now cites lean:Complex.exp_natCast_mul"
+ },
+ {
+  "file": "decomposition-into-cycles-with-disjoint-support.md",
+  "article_id": "af_714377bb7665902543fcc564",
+  "mathlib_rev": "475d1b919b5edd716dfb8217c4495a632616e700",
+  "change": "lean:Equiv.Perm.support is deprecated: it now cites lean:Equiv.Perm.supportFinset"
+ },
+ {
+  "file": "decomposition-into-cycles-with-disjoint-support.md",
+  "article_id": "af_714377bb7665902543fcc564",
+  "mathlib_rev": "475d1b919b5edd716dfb8217c4495a632616e700",
+  "change": "lean:Equiv.Perm.IsCycle.two_le_card_support is deprecated: it now cites lean:Equiv.Perm.IsCycle.two_le_card_supportFinset"
  }
 ]

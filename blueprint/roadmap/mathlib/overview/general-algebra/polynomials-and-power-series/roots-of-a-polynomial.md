@@ -87,7 +87,7 @@ polynomial without roots in its coefficient field acquires them in a larger fiel
 [splitting field](../field-theory/splitting-field.md) it splits completely. A nonzero
 polynomial over a field is [separable](separable-polynomial.md) exactly when it
 has no repeated roots in such a field. For real polynomials,
-[Descartes' rule of signs](../../../hundred-theorems/part-04/descartes-rule-of-signs.md)
+[Descartes' rule of signs](../../../hundred-theorems/part-05/descartes-rule-of-signs.md)
 bounds the number of positive roots. For nonconstant complex polynomials, the
 [Gauss–Lucas theorem](../../../thousand-plus/analysis/30-functions-of-a-complex-variable/gauss-lucas-theorem.md)
 places the roots of the derivative in the convex hull of the roots.
@@ -127,6 +127,6 @@ product of constants and monic linear factors.
 ## Sources
 
 - [Mathlib documentation: `Polynomial.roots`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/Roots.html#Polynomial.roots)
-- [Source of `Polynomial.roots` in Mathlib/Algebra/Polynomial/Roots.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/Polynomial/Roots.lean#L53)
-- [Mathlib overview: General algebra › Polynomials and power series](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L97)
-- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L163)
+- [Source of `Polynomial.roots` in Mathlib/Algebra/Polynomial/Roots.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/Polynomial/Roots.lean#L53)
+- [Mathlib overview: General algebra › Polynomials and power series](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L97)
+- [Mathlib undergraduate list: Ring Theory › Polynomial rings](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L163)

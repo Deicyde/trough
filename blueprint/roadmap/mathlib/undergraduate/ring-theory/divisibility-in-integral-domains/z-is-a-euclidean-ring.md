@@ -14,5 +14,5 @@ Int.euclideanDomain : EuclideanDomain ℤ
 ## Sources
 
 - [Mathlib documentation: `Int.euclideanDomain`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/EuclideanDomain/Int.html#Int.euclideanDomain)
-- [Source of `Int.euclideanDomain` in Mathlib/Algebra/EuclideanDomain/Int.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Algebra/EuclideanDomain/Int.lean#L25)
-- [Mathlib undergraduate list: Ring Theory › Divisibility in integral domains](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L151)
+- [Source of `Int.euclideanDomain` in Mathlib/Algebra/EuclideanDomain/Int.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Algebra/EuclideanDomain/Int.lean#L25)
+- [Mathlib undergraduate list: Ring Theory › Divisibility in integral domains](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L151)

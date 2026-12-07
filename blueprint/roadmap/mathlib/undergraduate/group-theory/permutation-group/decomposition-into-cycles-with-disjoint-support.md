@@ -11,7 +11,7 @@ its conjugacy class) to questions about single cycles.
 ## Definitions
 
 Let $X$ be a finite set and $\sigma$ a permutation of $X$. The
-[support of $\sigma$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Support/Finset/Basic.html#Equiv.Perm.support) is the set of points that
+[support of $\sigma$](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Support/Finset/Basic.html#Equiv.Perm.supportFinset) is the set of points that
 $\sigma$ moves, that is, the $x$ with $\sigma(x) \neq x$. Two points lie in the
 same cycle of $\sigma$ if some integer power of $\sigma$ carries one to the
 other. A permutation [is a cycle](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Cycle/Basic.html#Equiv.Perm.IsCycle) if it moves at least
@@ -117,7 +117,7 @@ uniqueness statement is what makes this usable: it shows that the
 list, and the cycle type is defined from that set. Disjointness is defined
 pointwise, so it makes sense for permutations of infinite types as well. Fixed
 points are not counted as cycles of length $1$, since a cycle must move
-[at least two points](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Cycle/Basic.html#Equiv.Perm.IsCycle.two_le_card_support); the cycle
+[at least two points](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Cycle/Basic.html#Equiv.Perm.IsCycle.two_le_card_supportFinset); the cycle
 type therefore lists only lengths of $2$ or more, and the identity has empty
 cycle type. The statements above on the sum of the cycle type, the order and
 the sign are proved in Mathlib by the induction principle on disjoint cycles.
@@ -133,5 +133,5 @@ the sign are proved in Mathlib by the induction principle on disjoint cycles.
 ## Sources
 
 - [Mathlib documentation: `Equiv.Perm.truncCycleFactors`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Cycle/Factors.html#Equiv.Perm.truncCycleFactors)
-- [Source of `Equiv.Perm.truncCycleFactors` in Mathlib/GroupTheory/Perm/Cycle/Factors.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/GroupTheory/Perm/Cycle/Factors.lean#L464)
-- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L101)
+- [Source of `Equiv.Perm.truncCycleFactors` in Mathlib/GroupTheory/Perm/Cycle/Factors.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/GroupTheory/Perm/Cycle/Factors.lean#L500)
+- [Mathlib undergraduate list: Group Theory › Permutation group](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L101)

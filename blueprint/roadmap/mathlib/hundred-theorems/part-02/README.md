@@ -1,4 +1,4 @@
-# Theorems 30 to 57
+# Theorems 30 to 55
 
 - [30. The Ballot Problem](the-ballot-problem.md)
 - [33. Fermat’s Last Theorem](fermats-last-theorem.md)
@@ -17,6 +17,6 @@
 - [49. The Cayley-Hamilton Theorem](../../overview/linear-algebra/endomorphism-polynomials/cayley-hamilton-theorem.md)
 - [51. Wilson’s Lemma](wilsons-lemma.md)
 - [52. The Number of Subsets of a Set](the-number-of-subsets-of-a-set.md)
+- [53. Pi is Transcendental](pi-is-transcendental.md)
 - [54. Königsberg Bridges Problem](konigsberg-bridges-problem.md)
 - [55. Product of Segments of Chords](product-of-segments-of-chords.md)
-- [57. Heron’s Formula](herons-formula.md)

@@ -19,9 +19,9 @@ Its statement uses no other concept on these lists.
 ## Sources
 
 - [Mathlib documentation: `Function.Embedding.schroeder_bernstein`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/SchroederBernstein.html#Function.Embedding.schroeder_bernstein)
-- [Source of `Function.Embedding.schroeder_bernstein` in Mathlib/SetTheory/Cardinal/SchroederBernstein.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/SetTheory/Cardinal/SchroederBernstein.lean#L93)
-- [Freek Wiedijk's 100 theorems, no. 25](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L123)
-- [1000+ theorems list: Q1033910](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1212)
+- [Source of `Function.Embedding.schroeder_bernstein` in Mathlib/SetTheory/Cardinal/SchroederBernstein.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/SetTheory/Cardinal/SchroederBernstein.lean#L92)
+- [Freek Wiedijk's 100 theorems, no. 25](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L123)
+- [1000+ theorems list: Q1033910](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1212)
 - [1000+ theorems project: Q1033910](https://1000-plus.github.io/all.html?length=-1#Q1033910)
 - [Wikipedia: Cantor–Bernstein–Schroeder theorem](https://en.wikipedia.org/wiki/Cantor%E2%80%93Bernstein%E2%80%93Schroeder_theorem)
 - [Wikidata: Q1033910](https://www.wikidata.org/wiki/Q1033910)

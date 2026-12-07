@@ -47,8 +47,8 @@ baby version: for compact manifolds; embedding into some *n*.
 ## Sources
 
 - [Mathlib documentation: `exists_embedding_euclidean_of_compact`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/WhitneyEmbedding.html#exists_embedding_euclidean_of_compact)
-- [Source of `exists_embedding_euclidean_of_compact` in Mathlib/Geometry/Manifold/WhitneyEmbedding.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Geometry/Manifold/WhitneyEmbedding.lean#L129)
-- [1000+ theorems list: Q1306095](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1592)
+- [Source of `exists_embedding_euclidean_of_compact` in Mathlib/Geometry/Manifold/WhitneyEmbedding.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Manifold/WhitneyEmbedding.lean#L129)
+- [1000+ theorems list: Q1306095](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1592)
 - [1000+ theorems project: Q1306095](https://1000-plus.github.io/all.html?length=-1#Q1306095)
 - [Wikipedia: Whitney embedding theorem](https://en.wikipedia.org/wiki/Whitney_embedding_theorem)
 - [Wikidata: Q1306095](https://www.wikidata.org/wiki/Q1306095)

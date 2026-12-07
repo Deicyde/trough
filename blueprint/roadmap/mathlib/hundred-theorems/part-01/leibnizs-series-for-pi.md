@@ -23,5 +23,5 @@ Real.tendsto_sum_pi_div_four :
 ## Sources
 
 - [Mathlib documentation: `Real.tendsto_sum_pi_div_four`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Real/Pi/Leibniz.html#Real.tendsto_sum_pi_div_four)
-- [Source of `Real.tendsto_sum_pi_div_four` in Mathlib/Analysis/Real/Pi/Leibniz.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Real/Pi/Leibniz.lean#L25)
-- [Freek Wiedijk's 100 theorems, no. 26](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L127)
+- [Source of `Real.tendsto_sum_pi_div_four` in Mathlib/Analysis/Real/Pi/Leibniz.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Real/Pi/Leibniz.lean#L25)
+- [Freek Wiedijk's 100 theorems, no. 26](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L127)

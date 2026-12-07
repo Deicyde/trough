@@ -24,8 +24,8 @@ char_dvd_card_solutions_of_sum_lt.{u_1, u_2, u_3} {K : Type u_1} {σ : Type u_2}
 ## Sources
 
 - [Mathlib documentation: `char_dvd_card_solutions_of_sum_lt`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/ChevalleyWarning.html#char_dvd_card_solutions_of_sum_lt)
-- [Source of `char_dvd_card_solutions_of_sum_lt` in Mathlib/FieldTheory/ChevalleyWarning.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/FieldTheory/ChevalleyWarning.lean#L104)
-- [1000+ theorems list: Q720469](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L783)
+- [Source of `char_dvd_card_solutions_of_sum_lt` in Mathlib/FieldTheory/ChevalleyWarning.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/FieldTheory/ChevalleyWarning.lean#L103)
+- [1000+ theorems list: Q720469](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L783)
 - [1000+ theorems project: Q720469](https://1000-plus.github.io/all.html?length=-1#Q720469)
 - [Wikipedia: Chevalley–Warning theorem](https://en.wikipedia.org/wiki/Chevalley%E2%80%93Warning_theorem)
 - [Wikidata: Q720469](https://www.wikidata.org/wiki/Q720469)

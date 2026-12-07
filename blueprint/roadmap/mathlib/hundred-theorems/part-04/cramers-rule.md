@@ -16,5 +16,5 @@ Matrix.mulVec_cramer.{v, w} {n : Type v} {α : Type w} [DecidableEq n] [Fintype 
 ## Sources
 
 - [Mathlib documentation: `Matrix.mulVec_cramer`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Adjugate.html#Matrix.mulVec_cramer)
-- [Source of `Matrix.mulVec_cramer` in Mathlib/LinearAlgebra/Matrix/Adjugate.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/LinearAlgebra/Matrix/Adjugate.lean#L279)
-- [Freek Wiedijk's 100 theorems, no. 97](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L502)
+- [Source of `Matrix.mulVec_cramer` in Mathlib/LinearAlgebra/Matrix/Adjugate.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/Matrix/Adjugate.lean#L276)
+- [Freek Wiedijk's 100 theorems, no. 97](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L502)

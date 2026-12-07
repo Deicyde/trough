@@ -43,7 +43,7 @@ sum_Ico_pow (n p : ℕ) :
 ## Sources
 
 - [Mathlib documentation: `sum_range_pow`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bernoulli.html#sum_range_pow)
-- [Source of `sum_range_pow` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/NumberTheory/Bernoulli.lean#L324)
+- [Source of `sum_range_pow` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/Bernoulli.lean#L320)
 - [Mathlib documentation: `sum_Ico_pow`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bernoulli.html#sum_Ico_pow)
-- [Source of `sum_Ico_pow` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/NumberTheory/Bernoulli.lean#L389)
-- [Freek Wiedijk's 100 theorems, no. 77](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L389)
+- [Source of `sum_Ico_pow` in Mathlib/NumberTheory/Bernoulli.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/NumberTheory/Bernoulli.lean#L385)
+- [Freek Wiedijk's 100 theorems, no. 77](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L389)

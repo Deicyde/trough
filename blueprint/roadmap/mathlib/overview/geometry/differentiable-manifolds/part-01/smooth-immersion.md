@@ -35,5 +35,5 @@ Manifold.IsImmersion.{u, u_1, u_2, u_7, u_9, u_11, u_13} {𝕜 : Type u_1} [Nont
 ## Sources
 
 - [Mathlib documentation: `Manifold.IsImmersion`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Immersion.html#Manifold.IsImmersion)
-- [Source of `Manifold.IsImmersion` in Mathlib/Geometry/Manifold/Immersion.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Geometry/Manifold/Immersion.lean#L790)
-- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L442)
+- [Source of `Manifold.IsImmersion` in Mathlib/Geometry/Manifold/Immersion.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Geometry/Manifold/Immersion.lean#L790)
+- [Mathlib overview: Geometry › Differentiable manifolds](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L442)

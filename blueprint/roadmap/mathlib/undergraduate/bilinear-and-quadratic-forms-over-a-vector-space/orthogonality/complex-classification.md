@@ -25,5 +25,5 @@ QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed.{u_2, u_3} {K : Type 
 ## Sources
 
 - [Mathlib documentation: `QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.html#QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed)
-- [Source of `QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed` in Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean#L50)
-- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/undergrad.yaml#L212)
+- [Source of `QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed` in Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean#L49)
+- [Mathlib undergraduate list: Bilinear and Quadratic Forms Over a Vector Space › Orthogonality](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/undergrad.yaml#L212)

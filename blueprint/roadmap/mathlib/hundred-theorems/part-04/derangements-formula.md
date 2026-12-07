@@ -31,7 +31,7 @@ numDerangements_sum (n : ℕ) :
 ## Sources
 
 - [Mathlib documentation: `card_derangements_eq_numDerangements`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Derangements/Finite.html#card_derangements_eq_numDerangements)
-- [Source of `card_derangements_eq_numDerangements` in Mathlib/Combinatorics/Derangements/Finite.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Combinatorics/Derangements/Finite.lean#L102)
+- [Source of `card_derangements_eq_numDerangements` in Mathlib/Combinatorics/Derangements/Finite.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Combinatorics/Derangements/Finite.lean#L101)
 - [Mathlib documentation: `numDerangements_sum`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Derangements/Finite.html#numDerangements_sum)
-- [Source of `numDerangements_sum` in Mathlib/Combinatorics/Derangements/Finite.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Combinatorics/Derangements/Finite.lean#L107)
-- [Freek Wiedijk's 100 theorems, no. 88](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/100.yaml#L451)
+- [Source of `numDerangements_sum` in Mathlib/Combinatorics/Derangements/Finite.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Combinatorics/Derangements/Finite.lean#L106)
+- [Freek Wiedijk's 100 theorems, no. 88](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/100.yaml#L451)

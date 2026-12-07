@@ -29,8 +29,8 @@ Convex.radon_partition.{u_1, u_2, u_3} {ι : Type u_1} {𝕜 : Type u_2} {E : Ty
 ## Sources
 
 - [Mathlib documentation: `Convex.radon_partition`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Radon.html#Convex.radon_partition)
-- [Source of `Convex.radon_partition` in Mathlib/Analysis/Convex/Radon.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Analysis/Convex/Radon.lean#L42)
-- [1000+ theorems list: Q1471282](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L1713)
+- [Source of `Convex.radon_partition` in Mathlib/Analysis/Convex/Radon.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Analysis/Convex/Radon.lean#L42)
+- [1000+ theorems list: Q1471282](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L1713)
 - [1000+ theorems project: Q1471282](https://1000-plus.github.io/all.html?length=-1#Q1471282)
 - [Wikipedia: Radon's theorem](https://en.wikipedia.org/wiki/Radon's_theorem)
 - [Wikidata: Q1471282](https://www.wikidata.org/wiki/Q1471282)

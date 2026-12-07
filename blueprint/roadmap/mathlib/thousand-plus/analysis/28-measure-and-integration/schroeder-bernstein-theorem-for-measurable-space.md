@@ -16,8 +16,8 @@ MeasurableEmbedding.schroederBernstein.{u_1, u_2} {α : Type u_1} {β : Type u_2
 ## Sources
 
 - [Mathlib documentation: `MeasurableEmbedding.schroederBernstein`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/MeasurableSpace/Embedding.html#MeasurableEmbedding.schroederBernstein)
-- [Source of `MeasurableEmbedding.schroederBernstein` in Mathlib/MeasureTheory/MeasurableSpace/Embedding.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/MeasureTheory/MeasurableSpace/Embedding.lean#L725)
-- [1000+ theorems list: Q7432915](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L3785)
+- [Source of `MeasurableEmbedding.schroederBernstein` in Mathlib/MeasureTheory/MeasurableSpace/Embedding.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/MeasureTheory/MeasurableSpace/Embedding.lean#L724)
+- [1000+ theorems list: Q7432915](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L3786)
 - [1000+ theorems project: Q7432915](https://1000-plus.github.io/all.html?length=-1#Q7432915)
 - [Wikipedia: Schroeder–Bernstein theorem for measurable spaces](https://en.wikipedia.org/wiki/Schroeder%E2%80%93Bernstein_theorem_for_measurable_spaces)
 - [Wikidata: Q7432915](https://www.wikidata.org/wiki/Q7432915)

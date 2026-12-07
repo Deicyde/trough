@@ -15,8 +15,8 @@ ProbabilityTheory.cond_eq_inv_mul_cond_mul.{u_1} {Ω : Type u_1} {m : Measurable
 ## Sources
 
 - [Mathlib documentation: `ProbabilityTheory.cond_eq_inv_mul_cond_mul`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/ConditionalProbability.html#ProbabilityTheory.cond_eq_inv_mul_cond_mul)
-- [Source of `ProbabilityTheory.cond_eq_inv_mul_cond_mul` in Mathlib/Probability/ConditionalProbability.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Probability/ConditionalProbability.lean#L272)
-- [1000+ theorems list: Q182505](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L108)
+- [Source of `ProbabilityTheory.cond_eq_inv_mul_cond_mul` in Mathlib/Probability/ConditionalProbability.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Probability/ConditionalProbability.lean#L272)
+- [1000+ theorems list: Q182505](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L108)
 - [1000+ theorems project: Q182505](https://1000-plus.github.io/all.html?length=-1#Q182505)
 - [Wikipedia: Bayes' theorem](https://en.wikipedia.org/wiki/Bayes'_theorem)
 - [Wikidata: Q182505](https://www.wikidata.org/wiki/Q182505)

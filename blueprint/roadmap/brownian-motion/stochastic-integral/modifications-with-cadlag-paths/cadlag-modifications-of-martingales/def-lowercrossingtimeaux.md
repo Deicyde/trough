@@ -11,7 +11,7 @@ Let $X : T \to \Omega \to \mathbb{R}$ be a stochastic process, $t \in T$, and $a
 
 ## Depends on
 
-- [Hitting time](../../../../mathlib/overview/probability-theory/stochastic-processes/hitting-time.md)
+- [hittingBtwn](../../filtrations-processes-and-martingales/basic-definitions/part-02/def-hittingbtwn.md)
 
 ## Lean
 

@@ -30,9 +30,9 @@ The 1000+ list (Q536640) also cites `SimpleGraph.exists_isPerfectMatching_of_for
 ## Sources
 
 - [Mathlib documentation: `Finset.all_card_le_biUnion_card_iff_exists_injective`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Hall/Basic.html#Finset.all_card_le_biUnion_card_iff_exists_injective)
-- [Source of `Finset.all_card_le_biUnion_card_iff_exists_injective` in Mathlib/Combinatorics/Hall/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/Mathlib/Combinatorics/Hall/Basic.lean#L106)
-- [Mathlib overview: Combinatorics › Transversals](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/overview.yaml#L502)
-- [1000+ theorems list: Q536640](https://github.com/leanprover-community/mathlib4/blob/e5c22707fb09aec4979c1180a35373a7ad3c365a/docs/1000.yaml#L541)
+- [Source of `Finset.all_card_le_biUnion_card_iff_exists_injective` in Mathlib/Combinatorics/Hall/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/Mathlib/Combinatorics/Hall/Basic.lean#L106)
+- [Mathlib overview: Combinatorics › Transversals](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/overview.yaml#L502)
+- [1000+ theorems list: Q536640](https://github.com/leanprover-community/mathlib4/blob/475d1b919b5edd716dfb8217c4495a632616e700/docs/1000.yaml#L541)
 - [1000+ theorems project: Q536640](https://1000-plus.github.io/all.html?length=-1#Q536640)
 - [Wikipedia: Hall's marriage theorem](https://en.wikipedia.org/wiki/Hall's_marriage_theorem)
 - [Wikidata: Q536640](https://www.wikidata.org/wiki/Q536640)
