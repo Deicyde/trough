@@ -1,28 +1,40 @@
 ---
 declaration: definition
 origin: cited
-lean: ProtocolSpec.srVerifierMessageOracle, ProtocolSpec.fsVerifierMessageOracle
+lean: ProtocolSpec.fsVerifierMessageOracle, ProtocolSpec.srVerifierMessageOracle, ProtocolSpec.MessagesUpTo
 statement: formalized
 ---
 
-# Challenge Oracle Specification
+# Fiat–Shamir Oracle Specification
 
-The challenge oracle specification is
+For a protocol $\mathsf{pSpec}$ and statement type $\mathsf{StmtIn}$, define
 
 $$
-\mathsf{srVerifierMessageOracle}\ \mathsf{StmtIn}\ \mathsf{pSpec} : \mathsf{OracleSpec}\ \big((i : \mathsf{pSpec}.\mathsf{ChallengeIdx}) \times (\mathsf{StmtIn} \times \mathsf{pSpec}.\mathsf{MessagesUpTo}\ i.\mathsf{val}.\mathsf{castSucc})\big),
+Q_i:=\mathsf{StmtIn}\times\mathsf{pSpec}.\mathsf{MessagesUpTo}\;i.\mathsf{val}.\mathsf{castSucc},
+\qquad i:\mathsf{pSpec}.\mathsf{ChallengeIdx}.
 $$
 
-which answers the query $\langle i, (x, m) \rangle$ with a value of type $\mathsf{pSpec}.\mathsf{Challenge}\ i$. The index type pairs a challenge round with a query of the interface of [Challenge Oracle Interface](def-fiat-shamir-challenge-oracle-interface.md). The name $\mathsf{fsVerifierMessageOracle}$ is an alias.
+The type $\mathsf{pSpec}.\mathsf{MessagesUpTo}\;k$ contains only prover messages at protocol positions strictly before $k$. Thus $Q_i$ contains the statement and every preceding prover message, but neither verifier messages nor future prover messages. The oracle specification is
+
+$$
+\begin{aligned}
+&\mathsf{fsVerifierMessageOracle}\;\mathsf{StmtIn}\;\mathsf{pSpec}:
+\mathsf{OracleSpec}\!\left(\sum_{i:\mathsf{pSpec}.\mathsf{ChallengeIdx}}Q_i\right),\\
+&(i,q)\longmapsto\mathsf{pSpec}.\mathsf{Challenge}\;i.
+\end{aligned}
+$$
+
+The dependent index packages the verifier-message round and its query; the response has that round's verifier-message type. This specifies query and response types only. A sampled function table supplies deterministic, repeatable answers; choosing that table uniformly gives the random-oracle model. In the salted construction, oracle queries use $(\mathbb{x},\tau)$, while the original statement remains $\mathbb{x}$.
 
 ## Depends on
 
-- [Challenge Oracle Interface](def-fiat-shamir-challenge-oracle-interface.md)
+- [Protocol Specification Components](../definitions/part-01/def-protocol-spec-components.md)
+- [Protocol Transcript](../definitions/part-01/def-transcript.md)
 
 ## Lean
 
-Formalized as [`ProtocolSpec.srVerifierMessageOracle`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/ProtocolSpec.srVerifierMessageOracle), [`ProtocolSpec.fsVerifierMessageOracle`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/ProtocolSpec.fsVerifierMessageOracle).
+Formalized as [`ProtocolSpec.fsVerifierMessageOracle`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/ProtocolSpec.fsVerifierMessageOracle), [`ProtocolSpec.srVerifierMessageOracle`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/ProtocolSpec.srVerifierMessageOracle), [`ProtocolSpec.MessagesUpTo`](https://verified-zkevm.github.io/ArkLib/docs/find/#doc/ProtocolSpec.MessagesUpTo).
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/fiat_shamir.tex, line 35](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/fiat_shamir.tex#L35)
+- [ArkLib blueprint: oracle_reductions/fiat_shamir.tex, line 30](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/oracle_reductions/fiat_shamir.tex#L30)

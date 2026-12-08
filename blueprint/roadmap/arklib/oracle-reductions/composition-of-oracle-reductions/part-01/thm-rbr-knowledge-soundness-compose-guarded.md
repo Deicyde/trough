@@ -22,4 +22,4 @@ Stated as [`Verifier.seqCompose_rbrKnowledgeSoundness_of_guarded`](https://verif
 
 ## Sources
 
-- [ArkLib blueprint: oracle_reductions/composition.tex, line 243](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/oracle_reductions/composition.tex#L243)
+- [ArkLib blueprint: oracle_reductions/composition.tex, line 243](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/oracle_reductions/composition.tex#L243)

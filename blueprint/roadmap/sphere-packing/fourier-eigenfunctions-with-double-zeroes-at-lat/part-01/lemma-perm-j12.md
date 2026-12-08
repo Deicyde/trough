@@ -17,7 +17,7 @@ statement: formalized
 
 ## Proof
 
-As in Lemma [perm-I12](lemma-perm-i12.md), we exchange the Fourier integral with the contour integral (absolute convergence follows from the bounds above), apply Lemma [Gaussian-Fourier](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/fourier-analysis.tex#L15), and substitute $w = -1/z$. Here the relevant transformation law is [(26)](lemma-psi-slash-relations.md): $\psi_T(-1/w)\, w^2 = -\psi_T(w)$, so the integrand becomes $-\psi_T(w)\, e^{\pi i \|\xi\|^2 w}$, and the same contour deformation as in Lemma [perm-I12](lemma-perm-i12.md) identifies the result with $-(J_3 + J_4)$.
+As in Lemma [perm-I12](lemma-perm-i12.md), we exchange the Fourier integral with the contour integral (absolute convergence follows from the bounds above), apply Lemma [Gaussian-Fourier](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/fourier-analysis.tex#L15), and substitute $w = -1/z$. Here the relevant transformation law is [(26)](lemma-psi-slash-relations.md): $\psi_T(-1/w)\, w^2 = -\psi_T(w)$, so the integrand becomes $-\psi_T(w)\, e^{\pi i \|\xi\|^2 w}$, and the same contour deformation as in Lemma [perm-I12](lemma-perm-i12.md) identifies the result with $-(J_3 + J_4)$.
 
 ## Lean
 
@@ -25,4 +25,4 @@ Stated as [`MagicFunction.b.Fourier.perm_J₁_J₂`](https://thefundamentaltheor
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 684](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L684)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 684](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L684)

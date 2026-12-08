@@ -19,4 +19,4 @@ Formalized as [`Code.interleavedCodeSet`](https://verified-zkevm.github.io/ArkLi
 
 ## Sources
 
-- [ArkLib blueprint: coding_theory/defs.tex, line 52](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/coding_theory/defs.tex#L52)
+- [ArkLib blueprint: coding_theory/defs.tex, line 52](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/coding_theory/defs.tex#L52)

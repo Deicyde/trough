@@ -23,4 +23,4 @@ Stated as [`Refutation_854.Greedy.exists_extension`](https://teorth.github.io/eq
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/854.tex, line 231](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/blueprint/src/chapter/854.tex#L231)
+- [Equational Theories blueprint: chapter/854.tex, line 231](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/854.tex#L231)

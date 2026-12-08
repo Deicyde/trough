@@ -25,4 +25,4 @@ Formalized as [`TauMinimizes`](https://teorth.github.io/pfr/docs/find/#doc/TauMi
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy_pfr.tex, line 26](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/entropy_pfr.tex#L26)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy_pfr.tex, line 26](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/entropy_pfr.tex#L26)

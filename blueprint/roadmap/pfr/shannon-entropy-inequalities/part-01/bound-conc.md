@@ -30,4 +30,4 @@ Formalized as [`ProbabilityTheory.prob_ge_exp_neg_entropy`](https://teorth.githu
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy.tex, line 75](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/entropy.tex#L75)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy.tex, line 75](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/entropy.tex#L75)

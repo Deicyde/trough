@@ -22,4 +22,4 @@ Formalized as [`BinaryTower.BTField`](https://verified-zkevm.github.io/ArkLib/do
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/binius.tex, line 9](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/binius.tex#L9)
+- [ArkLib blueprint: proof_systems/binius.tex, line 9](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/binius.tex#L9)

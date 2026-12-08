@@ -1,9 +1,9 @@
 {
  "repo": "Verified-zkEVM/ArkLib",
- "rev": "71a6f3959b24b21f0693ed364663d3f947eb5b53",
- "date": "2026-12-01T10:26:31-07:00",
+ "rev": "30b8a9bbe53b192bede1b8e1a2940512073ffa4b",
+ "date": "2026-12-07T09:51:34-07:00",
  "entry": "blueprint/src/web.tex",
  "license": "Apache-2.0",
  "text": true,
- "nodes": 296
+ "nodes": 305
 }

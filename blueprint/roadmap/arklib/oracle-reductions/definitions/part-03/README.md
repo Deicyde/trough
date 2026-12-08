@@ -41,7 +41,7 @@ State-restoration security is developed in the interaction layer (`ArkLib/Intera
 - [State-Restoration Knowledge Soundness](thm-sr-knowledge-soundness.md)
 - [State-Restoration Knowledge Soundness with Per-Round Errors](thm-sr-knowledge-soundness-nonuniform.md)
 
-The interaction layer states state-restoration security only in this knowledge form. The bound concerns the interaction-layer verifier; its transfer to the Fiat–Shamir transform is discussed in [Security Properties](../../the-fiat-shamir-transformation/README.md). `docs/design/00-current-status.md` records the status of the interaction layer.
+The interaction layer states state-restoration security only in this knowledge form. The bound concerns the interaction-layer verifier; its transfer to the Fiat–Shamir transform is discussed in [Completeness and Security](../../the-fiat-shamir-transformation/README.md). `docs/design/00-current-status.md` records the status of the interaction layer.
 
 ### Query bounds
 

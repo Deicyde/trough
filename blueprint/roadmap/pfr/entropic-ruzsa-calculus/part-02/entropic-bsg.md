@@ -23,7 +23,7 @@ Its statement uses no other node of the blueprint.
 - [Existence of conditional independent trials](cond-indep-exist.md)
 - [Entropy of conditionally independent variables](../../shannon-entropy-inequalities/part-02/cond-trial-ent.md)
 - [Conditional entropy](../../shannon-entropy-inequalities/part-01/conditional-entropy-def.md)
-- [Submodularity](../../shannon-entropy-inequalities/part-01/submodularity.md)
+- [Alternate form of submodularity](../../shannon-entropy-inequalities/part-02/alt-submodularity.md)
 - [Copy preserves entropy](../part-01/copy-ent.md)
 - [Entropy and relabeling](../../shannon-entropy-inequalities/part-01/relabeled-entropy.md)
 - [Additivity of entropy](../../shannon-entropy-inequalities/part-02/add-entropy.md)
@@ -94,4 +94,4 @@ Formalized as [`ent_bsg`](https://teorth.github.io/pfr/docs/find/#doc/ent_bsg).
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/distance.tex, line 266](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/distance.tex#L266)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/distance.tex, line 266](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/distance.tex#L266)

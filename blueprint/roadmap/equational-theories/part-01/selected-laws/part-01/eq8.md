@@ -19,4 +19,4 @@ Formalized as [`Equation8`](https://teorth.github.io/equational_theories/docs/fi
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/equations.tex, line 50](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/blueprint/src/chapter/equations.tex#L50)
+- [Equational Theories blueprint: chapter/equations.tex, line 50](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/equations.tex#L50)

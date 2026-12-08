@@ -26,7 +26,7 @@ Each library is a row. A mapped library has one row per source it is mapped from
 | Class field theory | `DECOMPOSED` | [52 blueprint nodes in Lean](../roadmap/class-field-theory/README.md), one article per node. |
 | Lower bounds for hypothesis testing | `DECOMPOSED` | [180 blueprint nodes in Lean](../roadmap/testing-lower-bounds/README.md), one article per node. |
 | MIP* = RE | `DECOMPOSED` | [667 blueprint nodes in Lean](../roadmap/mip-re/README.md), one article per node. |
-| ArkLib | `DECOMPOSED` | [277 blueprint nodes in Lean](../roadmap/arklib/README.md), one article per node. |
+| ArkLib | `DECOMPOSED` | [282 blueprint nodes in Lean](../roadmap/arklib/README.md), one article per node. |
 | Formal Book | `DECOMPOSED` | [62 blueprint nodes in Lean](../roadmap/formal-book/README.md), one article per node. |
 | Toric varieties | `DECOMPOSED` | [66 blueprint nodes in Lean](../roadmap/toric/README.md), one article per node. |
 | Tau Ceti | `DECOMPOSED` | [4,014 articles on 5,619 declarations](../roadmap/tauceti/README.md) its roadmaps' statuses name or its docstrings name as results, the forms of one result in one article. |

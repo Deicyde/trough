@@ -17,7 +17,7 @@ For $q$ prime, $q \equiv 5 \pmod 8$, $2k \mid d$, the ring $R_q^H$ is a field.
 
 ## Proof
 
-$R_q^H \subseteq R_q^{\sigma_{-1}}$ (Lemma [$R_q^H \le R_q^{\sigma_{-1}}$](lem-fixedsubring-le-conjfixedsubring.md)), and $R_q^{\sigma_{-1}}$ is a field (Theorem [$R_q^{\sigma_{-1}}$ is a field](thm-conjfixedsubring-isfield.md)). A subring of a field is an integral domain (Lemma [Subring of a domain is a domain](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/lattices/hachi_subfield.tex#L70)); $R_q^H$ is finite (`fixedSubring.fintype`) and nontrivial, hence a field (Lemma [Finite domain is a field](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/lattices/hachi_subfield.tex#L76)).
+$R_q^H \subseteq R_q^{\sigma_{-1}}$ (Lemma [$R_q^H \le R_q^{\sigma_{-1}}$](lem-fixedsubring-le-conjfixedsubring.md)), and $R_q^{\sigma_{-1}}$ is a field (Theorem [$R_q^{\sigma_{-1}}$ is a field](thm-conjfixedsubring-isfield.md)). A subring of a field is an integral domain (Lemma [Subring of a domain is a domain](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/lattices/hachi_subfield.tex#L70)); $R_q^H$ is finite (`fixedSubring.fintype`) and nontrivial, hence a field (Lemma [Finite domain is a field](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/lattices/hachi_subfield.tex#L76)).
 
 ## Lean
 
@@ -25,4 +25,4 @@ Formalized as [`ArkLib.Lattices.CyclotomicModulus.fixedSubring_isField`](https:/
 
 ## Sources
 
-- [ArkLib blueprint: lattices/hachi_subfield.tex, line 81](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/lattices/hachi_subfield.tex#L81)
+- [ArkLib blueprint: lattices/hachi_subfield.tex, line 81](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/lattices/hachi_subfield.tex#L81)

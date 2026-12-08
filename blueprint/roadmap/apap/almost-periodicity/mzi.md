@@ -73,4 +73,4 @@ Formalized as [`Real.marcinkiewicz_zygmund'`](https://yaeldillies.github.io/apap
 
 ## Sources
 
-- [Kelley-Meka bound blueprint: chapter/ap.tex, line 5](https://github.com/YaelDillies/apap/blob/b401f6e22417e6dbe6f87d6620571ea6c513aed3/blueprint/src/chapter/ap.tex#L5)
+- [Kelley-Meka bound blueprint: chapter/ap.tex, line 5](https://github.com/YaelDillies/apap/blob/7ef26d9ffddbd9a8ee7a297e23712a7792e6ce93/blueprint/src/chapter/ap.tex#L5)

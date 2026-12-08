@@ -29,7 +29,7 @@ f|_{T} &= (-H_2 + H_3 - H_4)^{2} = f
 \end{aligned}
 $$
 
-so $f$ is actually a modular form of level $1$. By considering the limit as $z \to i\infty$, $f$ is a cusp form, so we get $f = 0$ from [Corollary dim-mf](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/modular-forms.tex#L319).
+so $f$ is actually a modular form of level $1$. By considering the limit as $z \to i\infty$, $f$ is a cusp form, so we get $f = 0$ from [Corollary dim-mf](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/modular-forms.tex#L319).
 
 ## Lean
 
@@ -37,4 +37,4 @@ Formalized as [`jacobi_identity`](https://thefundamentaltheor3m.github.io/Sphere
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 499](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/modular-forms.tex#L499)
+- [Sphere packing in dimension 8 blueprint: subsections/modular-forms.tex, line 499](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/modular-forms.tex#L499)

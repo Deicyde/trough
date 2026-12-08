@@ -30,4 +30,4 @@ Formalized as [`isUniform_sub_const_of_rdist_eq_zero`](https://teorth.github.io/
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/100_percent.tex, line 32](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/100_percent.tex#L32)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/100_percent.tex, line 32](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/100_percent.tex#L32)

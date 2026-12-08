@@ -24,4 +24,4 @@ Formalized as [`FreeMagma.elementsOfNumNodesEq_card_eq_catalan_mul_pow`](https:/
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/intro.tex, line 36](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/blueprint/src/chapter/intro.tex#L36)
+- [Equational Theories blueprint: chapter/intro.tex, line 36](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/intro.tex#L36)

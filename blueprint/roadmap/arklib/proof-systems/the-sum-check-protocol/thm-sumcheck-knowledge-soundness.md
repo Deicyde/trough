@@ -19,4 +19,4 @@ Stated as [`Sumcheck.Spec.oracleVerifier_knowledgeSoundness`](https://verified-z
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/sumcheck.tex, line 75](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/sumcheck.tex#L75)
+- [ArkLib blueprint: proof_systems/sumcheck.tex, line 75](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/sumcheck.tex#L75)

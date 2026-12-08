@@ -20,7 +20,7 @@ $a(x)$ is a Schwartz function.
 
 ## Proof
 
-By Lemma [Ij-smooth](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L280), $a_\mathrm{rad} = I_1 + \cdots + I_6$ is smooth on $(-2, \infty)$ and all its derivatives decay rapidly on $[0, \infty)$. Corollary [schwartz-of-nonneg-decay](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/fourier-analysis.tex#L187) (with $\theta = -2$) shows that $x \mapsto a_\mathrm{rad}(\|x\|^2) = a(x)$ is a Schwartz function on $\mathbb{R}^8$.
+By Lemma [Ij-smooth](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L280), $a_\mathrm{rad} = I_1 + \cdots + I_6$ is smooth on $(-2, \infty)$ and all its derivatives decay rapidly on $[0, \infty)$. Corollary [schwartz-of-nonneg-decay](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/fourier-analysis.tex#L187) (with $\theta = -2$) shows that $x \mapsto a_\mathrm{rad}(\|x\|^2) = a(x)$ is a Schwartz function on $\mathbb{R}^8$.
 
 In the formalisation, this is implemented by realising each product $\Theta_{-2} \cdot I_j$ as a term of type $\mathcal{S}(\mathbb{R}, \mathbb{C})$, transporting it to $\mathcal{S}(\mathbb{R}^8, \mathbb{C})$ via Lemma [schwartz-comp-normsq](../../facts-from-fourier-analysis/lemma-schwartz-comp-normsq.md), and summing; since $\Theta_{-2} = 1$ on $[0, \infty)$, the resulting Schwartz function is equal to the function $a$ of Definition [a-definition](def-a-definition.md).
 
@@ -30,4 +30,4 @@ Stated as [`MagicFunction.FourierEigenfunctions.a`](https://thefundamentaltheor3
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 291](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L291)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 291](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L291)

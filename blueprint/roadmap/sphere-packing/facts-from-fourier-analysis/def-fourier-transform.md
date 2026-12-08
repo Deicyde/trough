@@ -25,4 +25,4 @@ Formalized as [`FourierTransform.fourier`](https://thefundamentaltheor3m.github.
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/fourier-analysis.tex, line 3](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/fourier-analysis.tex#L3)
+- [Sphere packing in dimension 8 blueprint: subsections/fourier-analysis.tex, line 3](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/fourier-analysis.tex#L3)

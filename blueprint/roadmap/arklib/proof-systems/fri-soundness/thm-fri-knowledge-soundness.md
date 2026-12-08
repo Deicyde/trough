@@ -33,4 +33,4 @@ Formalized as [`Fri.Spec.knowledge_soundness_with`](https://verified-zkevm.githu
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/fri.tex, line 176](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/fri.tex#L176)
+- [ArkLib blueprint: proof_systems/fri.tex, line 176](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/fri.tex#L176)

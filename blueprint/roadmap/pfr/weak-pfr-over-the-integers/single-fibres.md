@@ -64,4 +64,4 @@ Formalized as [`single_fibres`](https://teorth.github.io/pfr/docs/find/#doc/sing
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/weak_pfr.tex, line 142](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/weak_pfr.tex#L142)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/weak_pfr.tex, line 142](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/weak_pfr.tex#L142)

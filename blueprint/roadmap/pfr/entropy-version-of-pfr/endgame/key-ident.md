@@ -24,4 +24,4 @@ Formalized as [`sum_uvw_eq_zero`](https://teorth.github.io/pfr/docs/find/#doc/su
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy_pfr.tex, line 314](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/entropy_pfr.tex#L314)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy_pfr.tex, line 314](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/entropy_pfr.tex#L314)

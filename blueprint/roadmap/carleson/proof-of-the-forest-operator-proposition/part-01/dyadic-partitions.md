@@ -38,4 +38,4 @@ Formalized as [`TileStructure.Forest.biUnion_𝓙`](https://fpvandoorn.github.io
 
 ## Sources
 
-- [Carleson's theorem blueprint: chapter/main.tex, line 4448](https://github.com/fpvandoorn/carleson/blob/f7487cc9da4d1e73f009dc0280cd5b958f3e2c78/blueprint/src/chapter/main.tex#L4448)
+- [Carleson's theorem blueprint: chapter/main.tex, line 4448](https://github.com/fpvandoorn/carleson/blob/cda88b755539ed32a86b5af7de69cd04f80750e0/blueprint/src/chapter/main.tex#L4448)

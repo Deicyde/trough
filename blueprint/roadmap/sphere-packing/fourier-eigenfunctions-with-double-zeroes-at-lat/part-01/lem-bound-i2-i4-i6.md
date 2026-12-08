@@ -43,7 +43,7 @@ $$
 I_6(r) = 2 i \int_1^{\infty} \phi_0(i t) e^{-\pi r t} \, \mathrm{d} t
 $$
 
-and the absolute value can be bounded as (using Corollary [phi0-bound](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L138))
+and the absolute value can be bounded as (using Corollary [phi0-bound](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L138))
 
 $$
 |I_6(r)| \leq 2 \int_1^{\infty} |\phi_0(i t)| e^{-\pi r t} \, \mathrm{d} t \leq 2C_0 \int_1^{\infty} e^{-2\pi t} e^{-\pi r t} \, \mathrm{d} t = \frac{2C_0}{\pi} \frac{e^{-\pi (r + 2)}}{r + 2}.
@@ -55,4 +55,4 @@ Stated as [`MagicFunction.a.IntegralEstimates.I₂.I₂'_bounding`](https://thef
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 217](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L217)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 217](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L217)

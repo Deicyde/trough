@@ -24,4 +24,4 @@ Formalized as [`FiniteModel.Finite.f_gff_implies_f_fgf`](https://teorth.github.i
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/infinite_models.tex, line 97](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/blueprint/src/chapter/infinite_models.tex#L97)
+- [Equational Theories blueprint: chapter/infinite_models.tex, line 97](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/infinite_models.tex#L97)

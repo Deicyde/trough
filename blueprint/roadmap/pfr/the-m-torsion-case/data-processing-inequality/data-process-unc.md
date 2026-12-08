@@ -29,4 +29,4 @@ Formalized as [`ProbabilityTheory.mutual_comp_comp_le`](https://teorth.github.io
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/torsion.tex, line 21](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/torsion.tex#L21)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/torsion.tex, line 21](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/torsion.tex#L21)

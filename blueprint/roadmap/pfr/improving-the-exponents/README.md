@@ -2,7 +2,7 @@
 
 The arguments here are due to Jyun-Jie Liao.
 
-Previously in [Definition eta-def](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/entropy_pfr.tex#L3) we had set $\eta=1/9$. …
+Previously in [Definition eta-def](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/entropy_pfr.tex#L3) we had set $\eta=1/9$. …
 
 Let $X^0_1, X^0_2$ be $G$-valued random variables, and let $X_1, X_2$ be $\tau$-minimizers as defined in [$\tau$-minimizer](../entropy-version-of-pfr/tau-min-def.md).
 

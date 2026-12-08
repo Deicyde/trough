@@ -15,7 +15,7 @@ Its statement uses no other node that has an article here.
 
 ## Proof
 
-As $r \to 0$, the factor $\sin(\pi r^2/2)^2$ vanishes to order $r^4$, while the expression in parentheses in [Proposition b-another-integral](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L785) has only a simple pole in $r^2$ (the term $\frac{144}{\pi r^2}$). Hence the product tends to $0$.
+As $r \to 0$, the factor $\sin(\pi r^2/2)^2$ vanishes to order $r^4$, while the expression in parentheses in [Proposition b-another-integral](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L785) has only a simple pole in $r^2$ (the term $\frac{144}{\pi r^2}$). Hence the product tends to $0$.
 
 ## Lean
 
@@ -23,4 +23,4 @@ Stated as [`MagicFunction.b.SpecialValues.b_zero`](https://thefundamentaltheor3m
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 810](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L810)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 810](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L810)

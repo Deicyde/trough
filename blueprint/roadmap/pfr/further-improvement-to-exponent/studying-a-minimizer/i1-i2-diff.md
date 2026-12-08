@@ -29,4 +29,4 @@ Formalized as [`rdist_add_rdist_eq`](https://teorth.github.io/pfr/docs/find/#doc
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 241](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/further_improvement.tex#L241)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/further_improvement.tex, line 241](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/further_improvement.tex#L241)

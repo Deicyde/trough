@@ -33,4 +33,4 @@ Formalized as [`ProbabilityTheory.ent_of_cond_indep`](https://teorth.github.io/p
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy.tex, line 322](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/entropy.tex#L322)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/entropy.tex, line 322](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/entropy.tex#L322)

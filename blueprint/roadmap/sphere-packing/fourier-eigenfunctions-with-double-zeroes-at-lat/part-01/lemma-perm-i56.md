@@ -17,7 +17,7 @@ statement: formalized
 
 ## Proof
 
-As in Lemma [perm-I12](lemma-perm-i12.md), exchange the integrals and apply Lemma [Gaussian-Fourier](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/fourier-analysis.tex#L15), then substitute $w = -1/z$. Here no contour deformation is needed: the substitution maps the segment from $0$ to $i$ onto the ray from $i\infty$ to $i$, reversing orientation, and
+As in Lemma [perm-I12](lemma-perm-i12.md), exchange the integrals and apply Lemma [Gaussian-Fourier](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/fourier-analysis.tex#L15), then substitute $w = -1/z$. Here no contour deformation is needed: the substitution maps the segment from $0$ to $i$ onto the ray from $i\infty$ to $i$, reversing orientation, and
 
 $$
 -2\,\phi_0\left(\frac{-1}{z}\right) z^2\, z^{-4}\, e^{\pi i \|\xi\|^2(\frac{-1}{z})}\,\mathrm{d} z \;\longmapsto\; 2\,\phi_0(w)\, e^{\pi i \|\xi\|^2 w}\,\mathrm{d} w,
@@ -31,4 +31,4 @@ Stated as [`MagicFunction.a.Fourier.perm_I₅`](https://thefundamentaltheor3m.gi
 
 ## Sources
 
-- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 325](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/456ac8dd1ae170335085cc0549ec7b79a2ac2d0c/blueprint/src/subsections/construct-a-b.tex#L325)
+- [Sphere packing in dimension 8 blueprint: subsections/construct-a-b.tex, line 325](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/7a41cfe89a71b30479e21c1a75d67027e82f18a4/blueprint/src/subsections/construct-a-b.tex#L325)

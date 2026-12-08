@@ -61,4 +61,4 @@ Formalized as [`Subgraph.Equation387_implies_Equation43`](https://teorth.github.
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/implications.tex, line 5](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/blueprint/src/chapter/implications.tex#L5)
+- [Equational Theories blueprint: chapter/implications.tex, line 5](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/implications.tex#L5)

@@ -20,4 +20,4 @@ Stated as [`Spartan.rbrKnowledgeSoundnessWith`](https://verified-zkevm.github.io
 
 ## Sources
 
-- [ArkLib blueprint: proof_systems/spartan.tex, line 102](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/proof_systems/spartan.tex#L102)
+- [ArkLib blueprint: proof_systems/spartan.tex, line 102](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/proof_systems/spartan.tex#L102)

@@ -33,4 +33,4 @@ Formalized as [`diff_ent_le_rdist'`](https://teorth.github.io/pfr/docs/find/#doc
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/distance.tex, line 143](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/distance.tex#L143)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/distance.tex, line 143](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/distance.tex#L143)

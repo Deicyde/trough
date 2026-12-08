@@ -20,4 +20,4 @@ Stated as [`KZG.evalBindingReduction`](https://verified-zkevm.github.io/ArkLib/d
 
 ## Sources
 
-- [ArkLib blueprint: commitments/kzg.tex, line 60](https://github.com/Verified-zkEVM/ArkLib/blob/71a6f3959b24b21f0693ed364663d3f947eb5b53/blueprint/src/commitments/kzg.tex#L60)
+- [ArkLib blueprint: commitments/kzg.tex, line 60](https://github.com/Verified-zkEVM/ArkLib/blob/30b8a9bbe53b192bede1b8e1a2940512073ffa4b/blueprint/src/commitments/kzg.tex#L60)

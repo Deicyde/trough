@@ -20,13 +20,13 @@ Its statement uses no other node of the blueprint.
 
 ## Proof depends on
 
-- [Submodularity](../../shannon-entropy-inequalities/part-01/submodularity.md)
+- [Alternate form of submodularity](../../shannon-entropy-inequalities/part-02/alt-submodularity.md)
 - [Additivity of entropy](../../shannon-entropy-inequalities/part-02/add-entropy.md)
 - [Entropy and relabeling](../../shannon-entropy-inequalities/part-01/relabeled-entropy.md)
 
 ## Proof
 
-From [Submodularity](../../shannon-entropy-inequalities/part-01/submodularity.md) we have
+From [Alternate form of submodularity](../../shannon-entropy-inequalities/part-02/alt-submodularity.md) we have
 
 $$
 \mathbb{H}[X, X + Y+ Z] + \mathbb{H}[Z, X + Y+ Z] \geq \mathbb{H}[X, Z, X + Y+ Z] + \mathbb{H}[X + Y+ Z].
@@ -40,4 +40,4 @@ Formalized as [`kaimanovich_vershik`](https://teorth.github.io/pfr/docs/find/#do
 
 ## Sources
 
-- [Polynomial Freiman-Ruzsa blueprint: chapter/distance.tex, line 242](https://github.com/teorth/pfr/blob/e41b48166c47ec1bbd9af95cb500a8f69b7bd7a8/blueprint/src/chapter/distance.tex#L242)
+- [Polynomial Freiman-Ruzsa blueprint: chapter/distance.tex, line 242](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/blueprint/src/chapter/distance.tex#L242)

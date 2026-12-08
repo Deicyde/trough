@@ -27,4 +27,4 @@ Stated as [`RelaxedVeryWeakCentralGroupoid.Greedy.exists_extension`](https://teo
 
 ## Sources
 
-- [Equational Theories blueprint: chapter/weak_central_groupoids.tex, line 87](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/blueprint/src/chapter/weak_central_groupoids.tex#L87)
+- [Equational Theories blueprint: chapter/weak_central_groupoids.tex, line 87](https://github.com/teorth/equational_theories/blob/1660a75d032ff763bb551e66faa5511ebef35420/blueprint/src/chapter/weak_central_groupoids.tex#L87)
