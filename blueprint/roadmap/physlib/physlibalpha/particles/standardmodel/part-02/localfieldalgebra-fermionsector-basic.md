@@ -8,7 +8,7 @@ proof: formalized
 
 # The fermion sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean): 51 declarations, 51 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean): 51 declarations, 51 with a docstring.
 
 > The ten fermion towers of the Standard Model, their laws, and the submodules they span.
 
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector
 
 ## A. The towers and actions on the covariant field algebra
 
-**`StandardModel.FermionSector.repGauge`**, an abbrev, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L76).
+**`StandardModel.FermionSector.repGauge`**, an abbrev, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L76).
 
 > The action of the global gauge group on the covariant field algebra.
 
@@ -55,7 +55,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector
 noncomputable abbrev repGauge : Representation ℂ GaugeGroupI fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.repLorentz`**, an abbrev, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L80).
+**`StandardModel.FermionSector.repLorentz`**, an abbrev, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L80).
 
 > The action of the Lorentz group on the covariant field algebra.
 
@@ -63,7 +63,7 @@ noncomputable abbrev repGauge : Representation ℂ GaugeGroupI fieldData.LocalCo
 noncomputable abbrev repLorentz : Representation ℂ SL(2,ℂ) fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.massWeightPoly`**, an abbrev, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L84).
+**`StandardModel.FermionSector.massWeightPoly`**, an abbrev, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L84).
 
 > The mass-weight polynomial of the covariant field algebra.
 
@@ -72,7 +72,7 @@ noncomputable abbrev massWeightPoly :
     fieldData.LocalCovFieldAlgebra →ₐ[ℂ] Polynomial fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.repGauge_mul`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L89).
+**`StandardModel.FermionSector.repGauge_mul`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L89).
 
 > The global gauge action on the covariant field algebra is multiplicative.
 
@@ -81,7 +81,7 @@ lemma repGauge_mul (g : GaugeGroupI) (b₁ b₂ : fieldData.LocalCovFieldAlgebra
     repGauge g (b₁ * b₂) = repGauge g b₁ * repGauge g b₂
 ```
 
-**`StandardModel.FermionSector.repLorentz_mul`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L94).
+**`StandardModel.FermionSector.repLorentz_mul`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L94).
 
 > The Lorentz action on the covariant field algebra is multiplicative.
 
@@ -90,7 +90,7 @@ lemma repLorentz_mul (Λ : SL(2,ℂ)) (b₁ b₂ : fieldData.LocalCovFieldAlgebr
     repLorentz Λ (b₁ * b₂) = repLorentz Λ b₁ * repLorentz Λ b₂
 ```
 
-**`StandardModel.FermionSector.d`**, an abbrev, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L100).
+**`StandardModel.FermionSector.d`**, an abbrev, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L100).
 
 > The tower of the species `d`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -100,7 +100,7 @@ noncomputable abbrev d : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) →
     Module.Dual ℂ DownSinglet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.bard`**, an abbrev, [line 106](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L106).
+**`StandardModel.FermionSector.bard`**, an abbrev, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L106).
 
 > The tower of the species `bard`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -110,7 +110,7 @@ noncomputable abbrev bard : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) 
     Module.Dual ℂ (ConjModule DownSinglet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.u`**, an abbrev, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L112).
+**`StandardModel.FermionSector.u`**, an abbrev, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L112).
 
 > The tower of the species `u`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -120,7 +120,7 @@ noncomputable abbrev u : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) →
     Module.Dual ℂ UpSinglet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.baru`**, an abbrev, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L118).
+**`StandardModel.FermionSector.baru`**, an abbrev, [line 118](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L118).
 
 > The tower of the species `baru`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -130,7 +130,7 @@ noncomputable abbrev baru : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) 
     Module.Dual ℂ (ConjModule UpSinglet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.Q`**, an abbrev, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L124).
+**`StandardModel.FermionSector.Q`**, an abbrev, [line 124](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L124).
 
 > The tower of the species `Q`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -140,7 +140,7 @@ noncomputable abbrev Q : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) →
     Module.Dual ℂ QuarkDoublet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.barQ`**, an abbrev, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L130).
+**`StandardModel.FermionSector.barQ`**, an abbrev, [line 130](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L130).
 
 > The tower of the species `barQ`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -150,7 +150,7 @@ noncomputable abbrev barQ : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) 
     Module.Dual ℂ (ConjModule QuarkDoublet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.L`**, an abbrev, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L136).
+**`StandardModel.FermionSector.L`**, an abbrev, [line 136](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L136).
 
 > The tower of the species `L`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -160,7 +160,7 @@ noncomputable abbrev L : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) →
     Module.Dual ℂ LeptonDoubletV →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.barL`**, an abbrev, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L142).
+**`StandardModel.FermionSector.barL`**, an abbrev, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L142).
 
 > The tower of the species `barL`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -170,7 +170,7 @@ noncomputable abbrev barL : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) 
     Module.Dual ℂ (ConjModule LeptonDoubletV) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.e`**, an abbrev, [line 148](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L148).
+**`StandardModel.FermionSector.e`**, an abbrev, [line 148](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L148).
 
 > The tower of the species `e`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -180,7 +180,7 @@ noncomputable abbrev e : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) →
     Module.Dual ℂ LeptonSinglet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.bare`**, an abbrev, [line 154](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L154).
+**`StandardModel.FermionSector.bare`**, an abbrev, [line 154](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L154).
 
 > The tower of the species `bare`, with its covariant derivatives, in the covariant field
 > algebra.
@@ -192,7 +192,7 @@ noncomputable abbrev bare : {n : ℕ} → Fin 3 → (Fin n → Fin 1 ⊕ Fin 3) 
 
 ## B. The laws of the towers
 
-**`StandardModel.FermionSector.repGauge_d`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L165).
+**`StandardModel.FermionSector.repGauge_d`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L165).
 
 > Gauge transformation of the `d` tower, through the dual of the species representation.
 
@@ -202,7 +202,7 @@ lemma repGauge_d (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (d i l φ) = d i l (DownSinglet.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repGauge_bard`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L171).
+**`StandardModel.FermionSector.repGauge_bard`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L171).
 
 > Gauge transformation of the `bard` tower, through the dual of the species representation.
 
@@ -212,7 +212,7 @@ lemma repGauge_bard (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (bard i l φ) = bard i l (DownSinglet.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repGauge_u`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L177).
+**`StandardModel.FermionSector.repGauge_u`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L177).
 
 > Gauge transformation of the `u` tower, through the dual of the species representation.
 
@@ -222,7 +222,7 @@ lemma repGauge_u (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (u i l φ) = u i l (UpSinglet.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repGauge_baru`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L183).
+**`StandardModel.FermionSector.repGauge_baru`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L183).
 
 > Gauge transformation of the `baru` tower, through the dual of the species representation.
 
@@ -232,7 +232,7 @@ lemma repGauge_baru (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (baru i l φ) = baru i l (UpSinglet.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repGauge_Q`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L189).
+**`StandardModel.FermionSector.repGauge_Q`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L189).
 
 > Gauge transformation of the `Q` tower, through the dual of the species representation.
 
@@ -242,7 +242,7 @@ lemma repGauge_Q (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (Q i l φ) = Q i l (QuarkDoublet.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repGauge_barQ`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L195).
+**`StandardModel.FermionSector.repGauge_barQ`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L195).
 
 > Gauge transformation of the `barQ` tower, through the dual of the species representation.
 
@@ -252,7 +252,7 @@ lemma repGauge_barQ (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (barQ i l φ) = barQ i l (QuarkDoublet.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repGauge_L`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L201).
+**`StandardModel.FermionSector.repGauge_L`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L201).
 
 > Gauge transformation of the `L` tower, through the dual of the species representation.
 
@@ -262,7 +262,7 @@ lemma repGauge_L (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (L i l φ) = L i l (LeptonDoubletV.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repGauge_barL`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L207).
+**`StandardModel.FermionSector.repGauge_barL`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L207).
 
 > Gauge transformation of the `barL` tower, through the dual of the species representation.
 
@@ -272,7 +272,7 @@ lemma repGauge_barL (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (barL i l φ) = barL i l (LeptonDoubletV.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repGauge_e`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L213).
+**`StandardModel.FermionSector.repGauge_e`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L213).
 
 > Gauge transformation of the `e` tower, through the dual of the species representation.
 
@@ -282,7 +282,7 @@ lemma repGauge_e (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (e i l φ) = e i l (LeptonSinglet.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repGauge_bare`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L219).
+**`StandardModel.FermionSector.repGauge_bare`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L219).
 
 > Gauge transformation of the `bare` tower, through the dual of the species representation.
 
@@ -292,7 +292,7 @@ lemma repGauge_bare (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
     repGauge g (bare i l φ) = bare i l (LeptonSinglet.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.FermionSector.repLorentz_d`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L226).
+**`StandardModel.FermionSector.repLorentz_d`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L226).
 
 > The `d` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -302,7 +302,7 @@ lemma repLorentz_d (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz DownSinglet.repLorentzGroup (d i)
 ```
 
-**`StandardModel.FermionSector.repLorentz_bard`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L232).
+**`StandardModel.FermionSector.repLorentz_bard`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L232).
 
 > The `bard` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -312,7 +312,7 @@ lemma repLorentz_bard (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz DownSinglet.repLorentzGroup.conj (bard i)
 ```
 
-**`StandardModel.FermionSector.repLorentz_u`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L238).
+**`StandardModel.FermionSector.repLorentz_u`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L238).
 
 > The `u` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -322,7 +322,7 @@ lemma repLorentz_u (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz UpSinglet.repLorentzGroup (u i)
 ```
 
-**`StandardModel.FermionSector.repLorentz_baru`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L244).
+**`StandardModel.FermionSector.repLorentz_baru`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L244).
 
 > The `baru` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -332,7 +332,7 @@ lemma repLorentz_baru (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz UpSinglet.repLorentzGroup.conj (baru i)
 ```
 
-**`StandardModel.FermionSector.repLorentz_Q`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L250).
+**`StandardModel.FermionSector.repLorentz_Q`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L250).
 
 > The `Q` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -342,7 +342,7 @@ lemma repLorentz_Q (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz QuarkDoublet.repLorentzGroup (Q i)
 ```
 
-**`StandardModel.FermionSector.repLorentz_barQ`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L256).
+**`StandardModel.FermionSector.repLorentz_barQ`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L256).
 
 > The `barQ` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -352,7 +352,7 @@ lemma repLorentz_barQ (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz QuarkDoublet.repLorentzGroup.conj (barQ i)
 ```
 
-**`StandardModel.FermionSector.repLorentz_L`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L262).
+**`StandardModel.FermionSector.repLorentz_L`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L262).
 
 > The `L` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -362,7 +362,7 @@ lemma repLorentz_L (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz LeptonDoubletV.repLorentzGroup (L i)
 ```
 
-**`StandardModel.FermionSector.repLorentz_barL`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L268).
+**`StandardModel.FermionSector.repLorentz_barL`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L268).
 
 > The `barL` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -372,7 +372,7 @@ lemma repLorentz_barL (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz LeptonDoubletV.repLorentzGroup.conj (barL i)
 ```
 
-**`StandardModel.FermionSector.repLorentz_e`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L274).
+**`StandardModel.FermionSector.repLorentz_e`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L274).
 
 > The `e` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -382,7 +382,7 @@ lemma repLorentz_e (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz LeptonSinglet.repLorentzGroup (e i)
 ```
 
-**`StandardModel.FermionSector.repLorentz_bare`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L280).
+**`StandardModel.FermionSector.repLorentz_bare`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L280).
 
 > The `bare` tower transforms under the Lorentz group as covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -392,7 +392,7 @@ lemma repLorentz_bare (i : Fin 3) :
     IsLorentzCovDerivTransforms repLorentz LeptonSinglet.repLorentzGroup.conj (bare i)
 ```
 
-**`StandardModel.FermionSector.massWeight_d`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L285).
+**`StandardModel.FermionSector.massWeight_d`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L285).
 
 > The `d` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -402,7 +402,7 @@ lemma massWeight_d (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (d i l φ) = Polynomial.monomial (3 + 2 * n) (d i l φ)
 ```
 
-**`StandardModel.FermionSector.massWeight_bard`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L291).
+**`StandardModel.FermionSector.massWeight_bard`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L291).
 
 > The `bard` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -412,7 +412,7 @@ lemma massWeight_bard (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (bard i l φ) = Polynomial.monomial (3 + 2 * n) (bard i l φ)
 ```
 
-**`StandardModel.FermionSector.massWeight_u`**, a lemma, [line 297](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L297).
+**`StandardModel.FermionSector.massWeight_u`**, a lemma, [line 297](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L297).
 
 > The `u` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -422,7 +422,7 @@ lemma massWeight_u (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (u i l φ) = Polynomial.monomial (3 + 2 * n) (u i l φ)
 ```
 
-**`StandardModel.FermionSector.massWeight_baru`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L303).
+**`StandardModel.FermionSector.massWeight_baru`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L303).
 
 > The `baru` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -432,7 +432,7 @@ lemma massWeight_baru (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (baru i l φ) = Polynomial.monomial (3 + 2 * n) (baru i l φ)
 ```
 
-**`StandardModel.FermionSector.massWeight_Q`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L309).
+**`StandardModel.FermionSector.massWeight_Q`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L309).
 
 > The `Q` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -442,7 +442,7 @@ lemma massWeight_Q (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (Q i l φ) = Polynomial.monomial (3 + 2 * n) (Q i l φ)
 ```
 
-**`StandardModel.FermionSector.massWeight_barQ`**, a lemma, [line 315](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L315).
+**`StandardModel.FermionSector.massWeight_barQ`**, a lemma, [line 315](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L315).
 
 > The `barQ` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -452,7 +452,7 @@ lemma massWeight_barQ (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (barQ i l φ) = Polynomial.monomial (3 + 2 * n) (barQ i l φ)
 ```
 
-**`StandardModel.FermionSector.massWeight_L`**, a lemma, [line 321](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L321).
+**`StandardModel.FermionSector.massWeight_L`**, a lemma, [line 321](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L321).
 
 > The `L` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -462,7 +462,7 @@ lemma massWeight_L (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (L i l φ) = Polynomial.monomial (3 + 2 * n) (L i l φ)
 ```
 
-**`StandardModel.FermionSector.massWeight_barL`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L327).
+**`StandardModel.FermionSector.massWeight_barL`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L327).
 
 > The `barL` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -472,7 +472,7 @@ lemma massWeight_barL (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (barL i l φ) = Polynomial.monomial (3 + 2 * n) (barL i l φ)
 ```
 
-**`StandardModel.FermionSector.massWeight_e`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L333).
+**`StandardModel.FermionSector.massWeight_e`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L333).
 
 > The `e` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -482,7 +482,7 @@ lemma massWeight_e (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (e i l φ) = Polynomial.monomial (3 + 2 * n) (e i l φ)
 ```
 
-**`StandardModel.FermionSector.massWeight_bare`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L339).
+**`StandardModel.FermionSector.massWeight_bare`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L339).
 
 > The `bare` tower is an eigenvector of the mass-weight polynomial of weight `3 + 2 * n`.
 
@@ -492,7 +492,7 @@ lemma massWeight_bare (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
     massWeightPoly (bare i l φ) = Polynomial.monomial (3 + 2 * n) (bare i l φ)
 ```
 
-**`StandardModel.FermionSector.fermionAlgebra`**, a def, [line 346](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L346).
+**`StandardModel.FermionSector.fermionAlgebra`**, a def, [line 346](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L346).
 
 > The algebra generated by the ten fermion families and all their covariant
 > derivatives.
@@ -503,7 +503,7 @@ noncomputable def fermionAlgebra : Subalgebra ℂ fieldData.LocalCovFieldAlgebra
 
 ## C. The fermion-derivative submodules
 
-**`StandardModel.FermionSector.derivSubmodule`**, a def, [line 365](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L365).
+**`StandardModel.FermionSector.derivSubmodule`**, a def, [line 365](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L365).
 
 > The submodule of `fieldData.LocalCovFieldAlgebra` generated by the fermion symbols carrying
 > exactly `n` covariant derivatives, the join, over the families and derivative slots, of the
@@ -513,7 +513,7 @@ noncomputable def fermionAlgebra : Subalgebra ℂ fieldData.LocalCovFieldAlgebra
 noncomputable def derivSubmodule (n : ℕ) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.derivSubmodule_eq_span`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L374).
+**`StandardModel.FermionSector.derivSubmodule_eq_span`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L374).
 
 > The derivative submodule as the span of the fermion symbol values.
 
@@ -528,7 +528,7 @@ lemma derivSubmodule_eq_span (n : ℕ) :
         Set.range (e i l) ∪ Set.range (bare i l))
 ```
 
-**`StandardModel.FermionSector.derivSubmodule_le_span_kindGenerators`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L387).
+**`StandardModel.FermionSector.derivSubmodule_le_span_kindGenerators`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L387).
 
 > Every fermion derivative submodule lies in the span of the fermionic covariant generators,
 > each of its symbols being one.
@@ -538,7 +538,7 @@ lemma derivSubmodule_le_span_kindGenerators (n : ℕ) :
     derivSubmodule n ≤ Submodule.span ℂ (fieldData.kindGenerators .fermion)
 ```
 
-**`StandardModel.FermionSector.anticomm_of_mem_derivSubmodule`**, a lemma, [line 408](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L408).
+**`StandardModel.FermionSector.anticomm_of_mem_derivSubmodule`**, a lemma, [line 408](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L408).
 
 > Any two elements of the fermion derivative submodules anticommute. They are combinations of
 > fermionic covariant generators, which anticommute by
@@ -550,7 +550,7 @@ lemma anticomm_of_mem_derivSubmodule {n m : ℕ} {x y : fieldData.LocalCovFieldA
     x * y = -(y * x)
 ```
 
-**`StandardModel.FermionSector.derivSubmodule_mul_comm`**, a lemma, [line 416](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L416).
+**`StandardModel.FermionSector.derivSubmodule_mul_comm`**, a lemma, [line 416](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean#L416).
 
 > The fermion derivative submodules commute with one another as submodules, the
 > sign from anticommutation is absorbed by the span.
@@ -567,4 +567,4 @@ lemma derivSubmodule_mul_comm (n m : ℕ) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Basic.lean)

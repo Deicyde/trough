@@ -8,7 +8,7 @@ proof: formalized
 
 # The metrics are the unique invariants
 
-The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Metrics.Pre`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean): 23 declarations, 23 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Metrics.Pre`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean): 23 declarations, 23 with a docstring.
 
 > Up to scale, the Minkowski metric is the only invariant of two complex Lorentz vector indices.
 
@@ -49,7 +49,7 @@ The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Metrics.Pre`, [Physlib
 
 ## A. The complexified Minkowski matrix
 
-**`LorentzGroup.minkowskiMatrix_map_mul_self`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L88).
+**`LorentzGroup.minkowskiMatrix_map_mul_self`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L88).
 
 > The complexified Minkowski matrix squares to the identity.
 
@@ -58,7 +58,7 @@ lemma minkowskiMatrix_map_mul_self :
     (@minkowskiMatrix d).map ofRealHom * (@minkowskiMatrix d).map ofRealHom = 1
 ```
 
-**`LorentzGroup.minkowskiMatrix_map_mul_minkowskiMatrix_map_mul`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L93).
+**`LorentzGroup.minkowskiMatrix_map_mul_minkowskiMatrix_map_mul`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L93).
 
 > Multiplying twice by the complexified Minkowski matrix is the identity.
 
@@ -68,7 +68,7 @@ lemma minkowskiMatrix_map_mul_minkowskiMatrix_map_mul
     (@minkowskiMatrix d).map ofRealHom * ((@minkowskiMatrix d).map ofRealHom * X) = X
 ```
 
-**`LorentzGroup.transpose_minkowskiMatrix_map`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L99).
+**`LorentzGroup.transpose_minkowskiMatrix_map`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L99).
 
 > The complexified Minkowski matrix is symmetric.
 
@@ -77,7 +77,7 @@ lemma transpose_minkowskiMatrix_map :
     ((@minkowskiMatrix d).map ofRealHom)ᵀ = (@minkowskiMatrix d).map ofRealHom
 ```
 
-**`LorentzGroup.inv_toComplex`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L104).
+**`LorentzGroup.inv_toComplex`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L104).
 
 > The inverse of a complexified Lorentz matrix is `η Λᵀ η`.
 
@@ -86,7 +86,7 @@ lemma inv_toComplex (Λ : LorentzGroup d) : (toComplex Λ)⁻¹ =
     minkowskiMatrix.map ofRealHom * (toComplex Λ)ᵀ * minkowskiMatrix.map ofRealHom
 ```
 
-**`LorentzGroup.minkowskiMatrix_map_mul_inv_toComplex`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L112).
+**`LorentzGroup.minkowskiMatrix_map_mul_inv_toComplex`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L112).
 
 > Moving `Λ⁻¹` across `η` turns it into `Λᵀ`.
 
@@ -96,7 +96,7 @@ lemma minkowskiMatrix_map_mul_inv_toComplex (Λ : LorentzGroup d) :
       (toComplex Λ)ᵀ * minkowskiMatrix.map ofRealHom
 ```
 
-**`LorentzGroup.inv_toComplex_transpose_mul_minkowskiMatrix_map`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L119).
+**`LorentzGroup.inv_toComplex_transpose_mul_minkowskiMatrix_map`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L119).
 
 > Moving `Λ⁻¹ᵀ` across `η` turns it into `Λ`.
 
@@ -106,7 +106,7 @@ lemma inv_toComplex_transpose_mul_minkowskiMatrix_map (Λ : LorentzGroup d) :
       minkowskiMatrix.map ofRealHom * toComplex Λ
 ```
 
-**`LorentzGroup.inv_toComplex_transpose_mul_conj_minkowskiMatrix_map`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L128).
+**`LorentzGroup.inv_toComplex_transpose_mul_conj_minkowskiMatrix_map`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L128).
 
 > Conjugating by `η` turns the action `X ↦ Λ⁻¹ᵀ X Λ⁻¹` on two covariant indices into the
 > action `Y ↦ Λ Y Λᵀ` on two contravariant indices.
@@ -126,7 +126,7 @@ lemma inv_toComplex_transpose_mul_conj_minkowskiMatrix_map (Λ : LorentzGroup d)
 
 ### B.1. The diagonal part
 
-**`Lorentz.toComplex_toLorentzGroup_halfTurn`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L165).
+**`Lorentz.toComplex_toLorentzGroup_halfTurn`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L165).
 
 > The complexified Lorentz matrix of the half turn about the axis `k` is the diagonal matrix of
 > the signs `halfTurnSign k`.
@@ -137,7 +137,7 @@ lemma toComplex_toLorentzGroup_halfTurn (k : Fin 3) :
       diagonal fun μ => (halfTurnSign k μ : ℂ)
 ```
 
-**`Lorentz.add_sum_halfTurnSign_conj`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L174).
+**`Lorentz.add_sum_halfTurnSign_conj`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L174).
 
 > Adding a matrix to its conjugates by the three half turns keeps four times its diagonal.
 
@@ -147,7 +147,7 @@ lemma add_sum_halfTurnSign_conj (Y : Matrix (Fin 1 ⊕ Fin 3) (Fin 1 ⊕ Fin 3) 
       (diagonal fun μ => (halfTurnSign k μ : ℂ))ᵀ = (4 : ℂ) • diagonal fun μ => Y μ μ
 ```
 
-**`Lorentz.map_eq_map_diagonal_of_invariant`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L184).
+**`Lorentz.map_eq_map_diagonal_of_invariant`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L184).
 
 > When `F Y` is invariant, it is the image of the diagonal of `Y`.
 
@@ -161,7 +161,7 @@ lemma map_eq_map_diagonal_of_invariant
 
 ### B.2. Boosts
 
-**`Lorentz.timeAxisProj`**, a def, [line 207](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L207).
+**`Lorentz.timeAxisProj`**, a def, [line 207](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L207).
 
 > The projection onto the plane of time and the axis `i`, the diagonal matrix with `1` in the
 > time and `i` slots and `0` in the other two.
@@ -170,7 +170,7 @@ lemma map_eq_map_diagonal_of_invariant
 def timeAxisProj (i : Fin 3) : Matrix (Fin 1 ⊕ Fin 3) (Fin 1 ⊕ Fin 3) ℂ
 ```
 
-**`Lorentz.diagonal_boost_conj_sub`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L212).
+**`Lorentz.diagonal_boost_conj_sub`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L212).
 
 > The boost along the axis `i` with parameter `2` changes the diagonal of a diagonal matrix
 > `diagonal d` only in the time and `i` slots, by `(225 / 64) (d_t + d_i)`.
@@ -183,7 +183,7 @@ lemma diagonal_boost_conj_sub (i : Fin 3) (d : Fin 1 ⊕ Fin 3 → ℂ) :
       ((225 / 64 : ℂ) * (d (Sum.inl 0) + d (Sum.inr i))) • timeAxisProj i
 ```
 
-**`Lorentz.add_smul_map_timeAxisProj_eq_zero`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L231).
+**`Lorentz.add_smul_map_timeAxisProj_eq_zero`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L231).
 
 > When `F (diagonal d)` is invariant, `d_t + d_i` kills the image of the projection onto the
 > plane of time and the axis `i`.
@@ -198,7 +198,7 @@ lemma add_smul_map_timeAxisProj_eq_zero
 
 ### B.3. Cycling the axes
 
-**`Lorentz.rotationCycle_conj_timeAxisProj`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L250).
+**`Lorentz.rotationCycle_conj_timeAxisProj`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L250).
 
 > The cyclic rotation of the axes carries the projection onto the plane of time and the axis
 > `i` to that of the axis `i + 1`.
@@ -210,7 +210,7 @@ lemma rotationCycle_conj_timeAxisProj (i : Fin 3) :
       timeAxisProj (i + 1)
 ```
 
-**`Lorentz.map_timeAxisProj_eq_zero_of_eq_zero`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L262).
+**`Lorentz.map_timeAxisProj_eq_zero_of_eq_zero`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L262).
 
 > The images of the projections onto the three planes of time and an axis vanish together.
 
@@ -223,7 +223,7 @@ lemma map_timeAxisProj_eq_zero_of_eq_zero
 
 ### B.4. Invariants are multiples of the image of the metric
 
-**`Lorentz.diagonal_eq_sum_timeAxisProj`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L280).
+**`Lorentz.diagonal_eq_sum_timeAxisProj`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L280).
 
 > A diagonal matrix in terms of the time projection and the projections onto the planes of
 > time and an axis.
@@ -234,7 +234,7 @@ lemma diagonal_eq_sum_timeAxisProj (d : Fin 1 ⊕ Fin 3 → ℂ) :
       ∑ i, d (Sum.inr i) • timeAxisProj i
 ```
 
-**`Lorentz.minkowskiMatrix_map_eq_sum_timeAxisProj`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L289).
+**`Lorentz.minkowskiMatrix_map_eq_sum_timeAxisProj`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L289).
 
 > The complexified Minkowski matrix in terms of the time projection and the projections onto
 > the planes of time and an axis.
@@ -245,7 +245,7 @@ lemma minkowskiMatrix_map_eq_sum_timeAxisProj :
       (4 : ℂ) • diagonal (Pi.single (Sum.inl 0) 1) - ∑ i, timeAxisProj i
 ```
 
-**`Lorentz.diagonal_eq_smul_minkowskiMatrix_map`**, a lemma, [line 297](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L297).
+**`Lorentz.diagonal_eq_smul_minkowskiMatrix_map`**, a lemma, [line 297](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L297).
 
 > A diagonal matrix with `d_t + d_i = 0` for each axis `i` is `d_t η`.
 
@@ -255,7 +255,7 @@ lemma diagonal_eq_smul_minkowskiMatrix_map {d : Fin 1 ⊕ Fin 3 → ℂ}
     diagonal d = d (Sum.inl 0) • minkowskiMatrix.map ofRealHom
 ```
 
-**`Lorentz.map_diagonal_eq_smul_of_invariant`**, a lemma, [line 307](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L307).
+**`Lorentz.map_diagonal_eq_smul_of_invariant`**, a lemma, [line 307](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L307).
 
 > When `F (diagonal d)` is invariant, it is a multiple of `F η`. If the images of the
 > projections onto the planes of time and an axis vanish, both are multiples of the image of the
@@ -269,7 +269,7 @@ lemma map_diagonal_eq_smul_of_invariant
     ∃ c : ℂ, F (diagonal d) = c • F (minkowskiMatrix.map ofRealHom)
 ```
 
-**`Lorentz.map_eq_smul_map_minkowskiMatrix_of_invariant`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L327).
+**`Lorentz.map_eq_smul_map_minkowskiMatrix_of_invariant`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L327).
 
 > When `F X` is invariant, it is a multiple of the image `F η` of the complexified Minkowski
 > matrix.
@@ -284,7 +284,7 @@ lemma map_eq_smul_map_minkowskiMatrix_of_invariant
 
 ## C. Tensor products with a matrix of components
 
-**`Lorentz.invariants_eq_span_map_minkowskiMatrix`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L348).
+**`Lorentz.invariants_eq_span_map_minkowskiMatrix`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L348).
 
 > Let `T` be a linear map from the matrices onto `V` which intertwines `Y ↦ Λ Y Λᵀ` with the
 > action on `V`. The invariants of `V` are the line through `T η`.
@@ -300,7 +300,7 @@ lemma invariants_eq_span_map_minkowskiMatrix {V : Type*} [AddCommGroup V]
 
 ## D. Two contravariant indices
 
-**`Lorentz.ComplexVector.invariants_tprod_eq_span_metricVal`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L366).
+**`Lorentz.ComplexVector.invariants_tprod_eq_span_metricVal`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L366).
 
 > Up to scale, the metric `ηᵃᵃ` is the unique invariant of `ComplexVector ⊗ ComplexVector`.
 
@@ -312,7 +312,7 @@ lemma ComplexVector.invariants_tprod_eq_span_metricVal :
 
 ## E. Two covariant indices
 
-**`Lorentz.ComplexCoVector.invariants_tprod_eq_span_metricVal`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L380).
+**`Lorentz.ComplexCoVector.invariants_tprod_eq_span_metricVal`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean#L380).
 
 > Up to scale, the metric `ηᵢᵢ` is the unique invariant of `ComplexCoVector ⊗ ComplexCoVector`.
 
@@ -334,4 +334,4 @@ lemma ComplexCoVector.invariants_tprod_eq_span_metricVal :
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean)
+- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean)

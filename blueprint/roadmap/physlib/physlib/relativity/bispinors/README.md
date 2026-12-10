@@ -1,10 +1,10 @@
 # Bispinors
 
-The folder [Physlib/Relativity/Bispinors/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Bispinors): 4 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Relativity/Bispinors/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Bispinors): 4 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [Physlib.Relativity.Bispinors.Basic](basic.md)
 
-Modules in [Pauli/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Bispinors/Pauli):
+Modules in [Pauli/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Bispinors/Pauli):
 
 - [Physlib.Relativity.Bispinors.Pauli.Basic](pauli-basic.md)
 - [Physlib.Relativity.Bispinors.Pauli.Relations](pauli-relations.md)

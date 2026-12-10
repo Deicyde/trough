@@ -8,7 +8,7 @@ proof: formalized
 
 # States under symmetries
 
-The module `Physlib.ProbabilisticTheory.State.Symmetry`, [Physlib/ProbabilisticTheory/State/Symmetry.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Symmetry.lean): 5 declarations, 4 with a docstring.
+The module `Physlib.ProbabilisticTheory.State.Symmetry`, [Physlib/ProbabilisticTheory/State/Symmetry.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Symmetry.lean): 5 declarations, 4 with a docstring.
 
 > Reversible changes of observables act on states by inverse pullback.
 
@@ -28,7 +28,7 @@ The module `Physlib.ProbabilisticTheory.State.Symmetry`, [Physlib/ProbabilisticT
 
 ## A. Reversible action
 
-**`ProbabilisticTheory.State.instMulActionReversible`**, an instance, [line 49](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Symmetry.lean#L49).
+**`ProbabilisticTheory.State.instMulActionReversible`**, an instance, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Symmetry.lean#L49).
 
 > The action on states induced by the inverse of a reversible transformation.
 
@@ -36,7 +36,7 @@ The module `Physlib.ProbabilisticTheory.State.Symmetry`, [Physlib/ProbabilisticT
 instance instMulActionReversible : MulAction (Reversible P P) P.State
 ```
 
-**`ProbabilisticTheory.State.reversible_smul_apply`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Symmetry.lean#L54).
+**`ProbabilisticTheory.State.reversible_smul_apply`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Symmetry.lean#L54).
 
 ```lean
 lemma reversible_smul_apply (φ : Reversible P P) (ω : P.State) (x : P.Observables) :
@@ -45,7 +45,7 @@ lemma reversible_smul_apply (φ : Reversible P P) (ω : P.State) (x : P.Observab
 
 ## B. Invariant states
 
-**`ProbabilisticTheory.State.IsInvariant`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Symmetry.lean#L60).
+**`ProbabilisticTheory.State.IsInvariant`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Symmetry.lean#L60).
 
 > A state is invariant when every transformation of the group action fixes it.
 
@@ -53,7 +53,7 @@ lemma reversible_smul_apply (φ : Reversible P P) (ω : P.State) (x : P.Observab
 def IsInvariant (ω : P.State) (ρ : G →* Reversible P P) : Prop
 ```
 
-**`ProbabilisticTheory.State.IsInvariant.comap`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Symmetry.lean#L63).
+**`ProbabilisticTheory.State.IsInvariant.comap`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Symmetry.lean#L63).
 
 > Pulling back an invariant state along an intertwining channel preserves invariance.
 
@@ -65,7 +65,7 @@ lemma IsInvariant.comap {ρ : G →* Reversible P P} {σ : G →* Reversible Q Q
 
 ## C. Pure states
 
-**`ProbabilisticTheory.State.IsPure.comap`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Symmetry.lean#L77).
+**`ProbabilisticTheory.State.IsPure.comap`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Symmetry.lean#L77).
 
 > Pullback along a reversible transformation maps pure states to pure states.
 
@@ -81,4 +81,4 @@ lemma IsPure.comap {ω : Q.State} (h : ω.IsPure) (e : Reversible P Q) :
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/State/Symmetry.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Symmetry.lean)
+- [Physlib/ProbabilisticTheory/State/Symmetry.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Symmetry.lean)

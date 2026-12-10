@@ -8,7 +8,7 @@ proof: formalized
 
 # Finite linear combinations under a linear map
 
-The module `PhyslibAlpha.Mathematics.LinearCombination`, [PhyslibAlpha/Mathematics/LinearCombination.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LinearCombination.lean): 4 declarations, 4 with a docstring.
+The module `PhyslibAlpha.Mathematics.LinearCombination`, [PhyslibAlpha/Mathematics/LinearCombination.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LinearCombination.lean): 4 declarations, 4 with a docstring.
 
 ## i. Overview
 
@@ -36,7 +36,7 @@ The module `PhyslibAlpha.Mathematics.LinearCombination`, [PhyslibAlpha/Mathemati
 
 ## A. The image of the span of a family
 
-**`Submodule.map_span_range`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LinearCombination.lean#L52).
+**`Submodule.map_span_range`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LinearCombination.lean#L52).
 
 > The image of the span of a family is the span of the images.
 
@@ -48,7 +48,7 @@ lemma Submodule.map_span_range {R B B' : Type*} [Semiring R] [AddCommMonoid B] [
 
 ## B. Spans bounded through their members
 
-**`LinearMap.range_eq_span_range_basis`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LinearCombination.lean#L64).
+**`LinearMap.range_eq_span_range_basis`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LinearCombination.lean#L64).
 
 > The range of a linear map is the span of the images of a basis.
 
@@ -58,7 +58,7 @@ lemma LinearMap.range_eq_span_range_basis {ι R M N : Type*} [Semiring R] [AddCo
     LinearMap.range f = Submodule.span R (Set.range fun i => f (b i))
 ```
 
-**`Submodule.mul_le_of_le_span_range`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LinearCombination.lean#L71).
+**`Submodule.mul_le_of_le_span_range`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LinearCombination.lean#L71).
 
 > A product of two submodules, each inside the span of a family, lies in any submodule
 > containing the products of the members of the two families.
@@ -70,7 +70,7 @@ lemma Submodule.mul_le_of_le_span_range {ι κ R A : Type*} [CommSemiring R] [Se
     (hX : ∀ i j, a i * b j ∈ X) : V * V' ≤ X
 ```
 
-**`Submodule.mul_mul_le_of_le_span_range`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LinearCombination.lean#L81).
+**`Submodule.mul_mul_le_of_le_span_range`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LinearCombination.lean#L81).
 
 > The three-factor form of `Submodule.mul_le_of_le_span_range`.
 
@@ -88,4 +88,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/LinearCombination.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LinearCombination.lean)
+- [PhyslibAlpha/Mathematics/LinearCombination.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LinearCombination.lean)

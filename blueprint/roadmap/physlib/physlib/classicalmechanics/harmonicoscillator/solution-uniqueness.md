@@ -8,7 +8,7 @@ proof: formalized
 
 # Uniqueness
 
-The module `Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Uniqueness`, [Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Uniqueness`, [Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean): 1 declaration, 1 with a docstring.
 
 ## i. Overview
 
@@ -28,7 +28,7 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Solution.Uniqueness`, 
 > We show that the trajectories are the unique solutions to the equation of motion
 > for the given initial conditions.
 
-**`ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectories_unique`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean#L56).
+**`ClassicalMechanics.HarmonicOscillator.InitialConditions.trajectories_unique`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean#L56).
 
 > The trajectories to the equation of motion for a given set of initial conditions
 > are unique.
@@ -51,4 +51,4 @@ lemma trajectories_unique (IC : InitialConditions) (x : Time → EuclideanSpace 
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean)
+- [Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Body-force predicates for Cauchy flows
 
-The module `Physlib.FluidDynamics.CauchyFlow.BodyForce`, [Physlib/FluidDynamics/CauchyFlow/BodyForce.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.FluidDynamics.CauchyFlow.BodyForce`, [Physlib/FluidDynamics/CauchyFlow/BodyForce.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean): 2 declarations, 2 with a docstring.
 
 ## i. Overview
 
@@ -27,7 +27,7 @@ The module `Physlib.FluidDynamics.CauchyFlow.BodyForce`, [Physlib/FluidDynamics/
 
 ## A. Conservative-force convention
 
-**`FluidDynamics.CauchyFlow.HasBodyForcePotential`**, a def, [line 50](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean#L50).
+**`FluidDynamics.CauchyFlow.HasBodyForcePotential`**, a def, [line 50](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean#L50).
 
 > A flow has body-force potential `Phi` when its specific body force is minus the gradient of
 > `Phi`.
@@ -36,7 +36,7 @@ The module `Physlib.FluidDynamics.CauchyFlow.BodyForce`, [Physlib/FluidDynamics/
 def HasBodyForcePotential (d : ℕ) (flow : CauchyFlow d) (potential : Space d → ℝ) : Prop
 ```
 
-**`FluidDynamics.CauchyFlow.HasConservativeBodyForce`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean#L54).
+**`FluidDynamics.CauchyFlow.HasConservativeBodyForce`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean#L54).
 
 > A flow has conservative body force when its specific body force has some potential.
 
@@ -51,4 +51,4 @@ def HasConservativeBodyForce (d : ℕ) (flow : CauchyFlow d) : Prop
 
 ## Sources
 
-- [Physlib/FluidDynamics/CauchyFlow/BodyForce.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean)
+- [Physlib/FluidDynamics/CauchyFlow/BodyForce.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean)

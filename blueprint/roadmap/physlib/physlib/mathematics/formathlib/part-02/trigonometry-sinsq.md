@@ -8,7 +8,7 @@ proof: formalized
 
 # Strict bounds on the square of the sine
 
-The module `Physlib.Mathematics.ForMathlib.Trigonometry.SinSq`, [Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.Trigonometry.SinSq`, [Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean): 2 declarations, 2 with a docstring.
 
 > …
 
@@ -38,7 +38,7 @@ The module `Physlib.Mathematics.ForMathlib.Trigonometry.SinSq`, [Physlib/Mathema
 > On `|x| < π / 2` the cosine is positive, so `1 - sin² x = cos² x` is positive; the half-angle form
 > follows by applying this at `x = θ / 2`.
 
-**`Real.sin_sq_lt_one`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean#L55).
+**`Real.sin_sq_lt_one`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean#L55).
 
 > `sin x ^ 2 < 1` for `|x| < π / 2`: the cosine is positive there, and `1 - sin² x = cos² x`.
 
@@ -46,7 +46,7 @@ The module `Physlib.Mathematics.ForMathlib.Trigonometry.SinSq`, [Physlib/Mathema
 lemma sin_sq_lt_one {x : ℝ} (h : |x| < π / 2) : sin x ^ 2 < 1
 ```
 
-**`Real.sin_half_sq_lt_one`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean#L63).
+**`Real.sin_half_sq_lt_one`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean#L63).
 
 > The half-angle form of `sin_sq_lt_one`: `sin (θ / 2) ^ 2 < 1` for `|θ| < π`. For the pendulum
 > this says that the parameter `sin² (θ₀ / 2)` of the period formula lies in the domain of
@@ -62,4 +62,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean)
+- [Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean)

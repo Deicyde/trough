@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "Physlib/Meta/AllFilePaths.lean",
@@ -408,7 +408,7 @@
    "file": "Physlib/Meta/Informal/SemiFormal.lean",
    "module": "Physlib.Meta.Informal.SemiFormal",
    "title": "Semiformal results",
-   "doc": "Semiformal results sit in between informal and formal results. There type or proposition is\ndefined, by the proof or definition is not.\n\n## Note\n\nThe code here is modified from the `Util.ProofWanted` module of the Batteries library.\nReleased under the Apache 2.0 license, copyright 2023 Lean FRO, authored by\nDavid Thrane Christiansen.",
+   "doc": "Semiformal results sit in between informal and formal results. Their type or proposition is\ndefined, by the proof or definition is not.\n\n## Note\n\nThe code here is modified from the `Util.ProofWanted` module of the Batteries library.\nReleased under the Apache 2.0 license, copyright 2023 Lean FRO, authored by\nDavid Thrane Christiansen.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [],
    "declarations": [

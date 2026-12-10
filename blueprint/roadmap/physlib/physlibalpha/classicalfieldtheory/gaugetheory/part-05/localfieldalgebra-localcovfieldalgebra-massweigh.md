@@ -8,7 +8,7 @@ proof: formalized
 
 # The mass-weight grading of the covariant field algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.MassWeight`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean): 39 declarations, 35 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.MassWeight`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean): 39 declarations, 35 with a docstring.
 
 > The grading of the covariant field algebra by mass weight, its components and its filtration.
 
@@ -61,7 +61,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Loca
 
 ## A. Mass-weight polynomials
 
-**`GaugeFieldData.LocalCovFieldAlgebra.IsMassWeightPoly`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L97).
+**`GaugeFieldData.LocalCovFieldAlgebra.IsMassWeightPoly`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L97).
 
 > An algebra map `P` from the covariant field algebra to the polynomials over it is a
 > mass-weight polynomial when every covariant generator of mass weight `w` is homogeneous of
@@ -71,7 +71,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Loca
 def IsMassWeightPoly : Prop
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.isMassWeightPoly_of`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L103).
+**`GaugeFieldData.LocalCovFieldAlgebra.isMassWeightPoly_of`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L103).
 
 > `P` is a mass-weight polynomial when the field-strength tower `∇_l F_μν` has weight
 > `4 + 2 |l|` and the towers of `n` covariant derivatives of a species of mass weight `c`, and of
@@ -103,7 +103,7 @@ lemma isMassWeightPoly_of
 
 ## B. The weight pieces
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmodule`**, a def, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L149).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmodule`**, a def, [line 149](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L149).
 
 > The weight-`n` piece of the covariant field algebra, the elements `x` with
 > `P x = x X ^ n`.
@@ -112,14 +112,14 @@ lemma isMassWeightPoly_of
 noncomputable def massWeightSubmodule (n : ℕ) : Submodule ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.mem_massWeightSubmodule_iff`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L156).
+**`GaugeFieldData.LocalCovFieldAlgebra.mem_massWeightSubmodule_iff`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L156).
 
 ```lean
 lemma mem_massWeightSubmodule_iff {n : ℕ} {x : T.LocalCovFieldAlgebra} :
     x ∈ massWeightSubmodule P n ↔ P x = Polynomial.monomial n x
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.mul_mem_massWeightSubmodule`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L162).
+**`GaugeFieldData.LocalCovFieldAlgebra.mul_mem_massWeightSubmodule`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L162).
 
 > The weight pieces are multiplicative, since weights add under multiplication.
 
@@ -129,7 +129,7 @@ lemma mul_mem_massWeightSubmodule {v w : ℕ} {x y : T.LocalCovFieldAlgebra}
     x * y ∈ massWeightSubmodule P (v + w)
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.one_mem_massWeightSubmodule_zero`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L170).
+**`GaugeFieldData.LocalCovFieldAlgebra.one_mem_massWeightSubmodule_zero`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L170).
 
 > The unit has weight zero.
 
@@ -140,7 +140,7 @@ lemma one_mem_massWeightSubmodule_zero :
 
 ### B.1. Products of generators are homogeneous
 
-**`GaugeFieldData.LocalCovFieldAlgebra.mem_massWeightSubmodule_of_mem_weightedGenerators`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L181).
+**`GaugeFieldData.LocalCovFieldAlgebra.mem_massWeightSubmodule_of_mem_weightedGenerators`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L181).
 
 > Under `IsMassWeightPoly P`, a generator of mass weight `w` lies in the weight-`w` piece.
 
@@ -150,7 +150,7 @@ lemma mem_massWeightSubmodule_of_mem_weightedGenerators (hP : IsMassWeightPoly P
     b ∈ massWeightSubmodule P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.mem_massWeightSubmodule_of_mem_weightedMonomials`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L188).
+**`GaugeFieldData.LocalCovFieldAlgebra.mem_massWeightSubmodule_of_mem_weightedMonomials`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L188).
 
 > Under `IsMassWeightPoly P`, a product of generators of total mass weight `w` lies in the
 > weight-`w` piece.
@@ -161,7 +161,7 @@ lemma mem_massWeightSubmodule_of_mem_weightedMonomials (hP : IsMassWeightPoly P)
     (hx : x ∈ T.weightedMonomials A w) : x ∈ massWeightSubmodule P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.span_weightedMonomials_le_massWeightSubmodule`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L202).
+**`GaugeFieldData.LocalCovFieldAlgebra.span_weightedMonomials_le_massWeightSubmodule`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L202).
 
 > Under `IsMassWeightPoly P`, the combinations of products of generators of weight `w` lie in
 > the weight-`w` piece.
@@ -173,7 +173,7 @@ lemma span_weightedMonomials_le_massWeightSubmodule (hP : IsMassWeightPoly P) (w
 
 ## C. The weight components
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent`**, a def, [line 216](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L216).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent`**, a def, [line 216](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L216).
 
 > The weight-`k` component of an element of the covariant field algebra, the coefficient of
 > `X ^ k` in its image under `P`.
@@ -183,14 +183,14 @@ noncomputable def massWeightComponent (k : ℕ) :
     T.LocalCovFieldAlgebra →ₗ[ℂ] T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_apply`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L231).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_apply`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L231).
 
 ```lean
 lemma massWeightComponent_apply (k : ℕ) (x : T.LocalCovFieldAlgebra) :
     massWeightComponent P k x = (P x).coeff k
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_of_mem`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L236).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_of_mem`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L236).
 
 > The weight-`k` component of an element of the weight-`w` piece is the element itself when
 > `w = k`, and zero otherwise.
@@ -201,14 +201,14 @@ lemma massWeightComponent_of_mem {w : ℕ} {x : T.LocalCovFieldAlgebra}
     massWeightComponent P k x = if w = k then x else 0
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_self`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L241).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_self`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L241).
 
 ```lean
 lemma massWeightComponent_self {w : ℕ} {x : T.LocalCovFieldAlgebra}
     (hx : x ∈ massWeightSubmodule P w) : massWeightComponent P w x = x
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_span`**, a lemma, [line 248](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L248).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_span`**, a lemma, [line 248](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L248).
 
 > Under `IsMassWeightPoly P`, the weight-`k` component of any element is a combination of
 > products of generators of weight `k`. On a product of generators the component is the product
@@ -220,7 +220,7 @@ lemma massWeightComponent_mem_span (hP : IsMassWeightPoly P) (k : ℕ)
     massWeightComponent P k x ∈ Submodule.span ℂ (⋃ A, T.weightedMonomials A k)
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_massWeightSubmodule`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L266).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_massWeightSubmodule`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L266).
 
 > Under `IsMassWeightPoly P`, the weight-`k` component lies in the weight-`k` piece.
 
@@ -229,7 +229,7 @@ lemma massWeightComponent_mem_massWeightSubmodule (hP : IsMassWeightPoly P) (k :
     (x : T.LocalCovFieldAlgebra) : massWeightComponent P k x ∈ massWeightSubmodule P k
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.eq_sum_coeff`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L273).
+**`GaugeFieldData.LocalCovFieldAlgebra.eq_sum_coeff`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L273).
 
 > Under `IsMassWeightPoly P`, every element of the covariant field algebra is the sum of its
 > weight components, the coefficients of its image under `P`. It holds on the products of
@@ -242,7 +242,7 @@ lemma eq_sum_coeff (hP : IsMassWeightPoly P) (x : T.LocalCovFieldAlgebra) :
 
 ### C.1. The weight pieces as spans of products
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmodule_eq_span`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L300).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmodule_eq_span`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L300).
 
 > Under `IsMassWeightPoly P`, the weight-`w` piece is exactly the span of the products of
 > generators of total weight `w`.
@@ -252,7 +252,7 @@ lemma massWeightSubmodule_eq_span (hP : IsMassWeightPoly P) (w : ℕ) :
     massWeightSubmodule P w = Submodule.span ℂ (⋃ A, T.weightedMonomials A w)
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.map_massWeightComponent`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L308).
+**`GaugeFieldData.LocalCovFieldAlgebra.map_massWeightComponent`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L308).
 
 > Under `IsMassWeightPoly P`, a linear map preserving every weight piece commutes with taking
 > weight components.
@@ -267,7 +267,7 @@ lemma map_massWeightComponent (hP : IsMassWeightPoly P)
 
 ## D. Stability under the gauge and Lorentz groups
 
-**`GaugeFieldData.LocalCovFieldAlgebra.map_mem_massWeightSubmodule`**, a lemma, [line 335](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L335).
+**`GaugeFieldData.LocalCovFieldAlgebra.map_mem_massWeightSubmodule`**, a lemma, [line 335](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L335).
 
 > A map preserving the span of the products of every given kinds and weight preserves every
 > weight piece.
@@ -282,7 +282,7 @@ lemma map_mem_massWeightSubmodule (hP : IsMassWeightPoly P)
     f x ∈ massWeightSubmodule P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.repJet_mem_massWeightSubmodule`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L350).
+**`GaugeFieldData.LocalCovFieldAlgebra.repJet_mem_massWeightSubmodule`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L350).
 
 > The jet gauge group preserves every weight piece.
 
@@ -292,7 +292,7 @@ lemma repJet_mem_massWeightSubmodule (hP : IsMassWeightPoly P) (U : G.gaugeJetGr
     repJet T U x ∈ massWeightSubmodule P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.repValue_mem_massWeightSubmodule`**, a lemma, [line 356](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L356).
+**`GaugeFieldData.LocalCovFieldAlgebra.repValue_mem_massWeightSubmodule`**, a lemma, [line 356](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L356).
 
 > The ordinary gauge group preserves every weight piece.
 
@@ -302,7 +302,7 @@ lemma repValue_mem_massWeightSubmodule (hP : IsMassWeightPoly P) (g : G.toSubgro
     repValue T g x ∈ massWeightSubmodule P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.repLorentzGroup_mem_massWeightSubmodule`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L362).
+**`GaugeFieldData.LocalCovFieldAlgebra.repLorentzGroup_mem_massWeightSubmodule`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L362).
 
 > The Lorentz group preserves every weight piece.
 
@@ -312,7 +312,7 @@ lemma repLorentzGroup_mem_massWeightSubmodule (hP : IsMassWeightPoly P)
     (hx : x ∈ massWeightSubmodule P w) : repLorentzGroup T hGL Λ x ∈ massWeightSubmodule P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_repValue`**, a lemma, [line 369](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L369).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_repValue`**, a lemma, [line 369](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L369).
 
 > Taking a weight component commutes with the ordinary gauge group.
 
@@ -322,7 +322,7 @@ lemma massWeightComponent_repValue (hP : IsMassWeightPoly P) (g : G.toSubgroup) 
     massWeightComponent P k (repValue T g x) = repValue T g (massWeightComponent P k x)
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_repLorentzGroup`**, a lemma, [line 375](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L375).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_repLorentzGroup`**, a lemma, [line 375](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L375).
 
 > Taking a weight component commutes with the Lorentz group.
 
@@ -335,7 +335,7 @@ lemma massWeightComponent_repLorentzGroup (hP : IsMassWeightPoly P)
 
 ### D.1. The components of invariants
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_invariants_repValue`**, a lemma, [line 389](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L389).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_invariants_repValue`**, a lemma, [line 389](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L389).
 
 > The weight components of a gauge invariant are gauge invariant.
 
@@ -345,7 +345,7 @@ lemma massWeightComponent_mem_invariants_repValue (hP : IsMassWeightPoly P) (k :
     massWeightComponent P k x ∈ Representation.invariants (repValue T)
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_invariants_repLorentzGroup`**, a lemma, [line 397](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L397).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_invariants_repLorentzGroup`**, a lemma, [line 397](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L397).
 
 > The weight components of a Lorentz invariant are Lorentz invariant.
 
@@ -358,7 +358,7 @@ lemma massWeightComponent_mem_invariants_repLorentzGroup (hP : IsMassWeightPoly 
 
 ## E. The mass-weight filtration
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmoduleLE`**, a def, [line 414](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L414).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmoduleLE`**, a def, [line 414](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L414).
 
 > The mass-weight filtration, the join of the weight pieces of weight at most `w`. A
 > Lagrangian of mass dimension at most `w / 2` lies in it.
@@ -367,7 +367,7 @@ lemma massWeightComponent_mem_invariants_repLorentzGroup (hP : IsMassWeightPoly 
 noncomputable def massWeightSubmoduleLE (w : ℕ) : Submodule ℂ T.LocalCovFieldAlgebra
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmodule_le_massWeightSubmoduleLE`**, a lemma, [line 418](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L418).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmodule_le_massWeightSubmoduleLE`**, a lemma, [line 418](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L418).
 
 > Each weight piece of weight at most `w` sits inside the filtration at `w`.
 
@@ -376,14 +376,14 @@ lemma massWeightSubmodule_le_massWeightSubmoduleLE {k w : ℕ} (hk : k ≤ w) :
     massWeightSubmodule P k ≤ massWeightSubmoduleLE P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L422).
+**`GaugeFieldData.LocalCovFieldAlgebra.mem_massWeightSubmoduleLE`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L422).
 
 ```lean
 lemma mem_massWeightSubmoduleLE {k w : ℕ} (hk : k ≤ w) {x : T.LocalCovFieldAlgebra}
     (hx : x ∈ massWeightSubmodule P k) : x ∈ massWeightSubmoduleLE P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmoduleLE_le`**, a lemma, [line 428](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L428).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmoduleLE_le`**, a lemma, [line 428](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L428).
 
 > A submodule containing every weight piece of weight at most `w` contains the filtration
 > at `w`.
@@ -393,7 +393,7 @@ lemma massWeightSubmoduleLE_le {w : ℕ} {V : Submodule ℂ T.LocalCovFieldAlgeb
     (hV : ∀ k ≤ w, massWeightSubmodule P k ≤ V) : massWeightSubmoduleLE P w ≤ V
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmoduleLE_eq_iSup`**, a lemma, [line 433](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L433).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmoduleLE_eq_iSup`**, a lemma, [line 433](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L433).
 
 > The filtration as a join over a finite index type.
 
@@ -402,7 +402,7 @@ lemma massWeightSubmoduleLE_eq_iSup (w : ℕ) :
     massWeightSubmoduleLE P w = ⨆ k : Fin (w + 1), massWeightSubmodule P (k : ℕ)
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_massWeightSubmoduleLE`**, a lemma, [line 441](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L441).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightComponent_mem_massWeightSubmoduleLE`**, a lemma, [line 441](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L441).
 
 > Under `IsMassWeightPoly P`, the weight-`k` component of any element lies in the filtration
 > at every `w ≥ k`.
@@ -413,7 +413,7 @@ lemma massWeightComponent_mem_massWeightSubmoduleLE (hP : IsMassWeightPoly P) {k
     massWeightComponent P k x ∈ massWeightSubmoduleLE P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmoduleLE_le_eqLocus`**, a lemma, [line 447](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L447).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmoduleLE_le_eqLocus`**, a lemma, [line 447](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L447).
 
 > The filtration at `w` is fixed by the sum of the weight components of weight at most `w`.
 
@@ -423,7 +423,7 @@ lemma massWeightSubmoduleLE_le_eqLocus (w : ℕ) :
       (∑ k ∈ Finset.range (w + 1), massWeightComponent P k) LinearMap.id
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.sum_massWeightComponent_of_mem_massWeightSubmoduleLE`**, a lemma, [line 457](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L457).
+**`GaugeFieldData.LocalCovFieldAlgebra.sum_massWeightComponent_of_mem_massWeightSubmoduleLE`**, a lemma, [line 457](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L457).
 
 > An element of the filtration at `w` is the sum of its weight components of weight at
 > most `w`. No hypothesis on `P` is needed, since each weight piece has a single component.
@@ -434,7 +434,7 @@ lemma sum_massWeightComponent_of_mem_massWeightSubmoduleLE {w : ℕ} {x : T.Loca
     ∑ k ∈ Finset.range (w + 1), massWeightComponent P k x = x
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.map_mem_massWeightSubmoduleLE`**, a lemma, [line 465](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L465).
+**`GaugeFieldData.LocalCovFieldAlgebra.map_mem_massWeightSubmoduleLE`**, a lemma, [line 465](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L465).
 
 > A map preserving every weight piece preserves the filtration.
 
@@ -445,7 +445,7 @@ lemma map_mem_massWeightSubmoduleLE {f : T.LocalCovFieldAlgebra →ₗ[ℂ] T.Lo
     f x ∈ massWeightSubmoduleLE P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.repValue_mem_massWeightSubmoduleLE`**, a lemma, [line 473](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L473).
+**`GaugeFieldData.LocalCovFieldAlgebra.repValue_mem_massWeightSubmoduleLE`**, a lemma, [line 473](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L473).
 
 > The ordinary gauge group preserves the filtration.
 
@@ -455,7 +455,7 @@ lemma repValue_mem_massWeightSubmoduleLE (hP : IsMassWeightPoly P) (g : G.toSubg
     repValue T g x ∈ massWeightSubmoduleLE P w
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.repLorentzGroup_mem_massWeightSubmoduleLE`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L479).
+**`GaugeFieldData.LocalCovFieldAlgebra.repLorentzGroup_mem_massWeightSubmoduleLE`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L479).
 
 > The Lorentz group preserves the filtration.
 
@@ -467,7 +467,7 @@ lemma repLorentzGroup_mem_massWeightSubmoduleLE (hP : IsMassWeightPoly P)
 
 ## F. The weight-zero piece
 
-**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmodule_zero`**, a lemma, [line 494](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L494).
+**`GaugeFieldData.LocalCovFieldAlgebra.massWeightSubmodule_zero`**, a lemma, [line 494](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L494).
 
 > When every species has positive mass weight, the weight-zero piece is the constants. The
 > only product of generators of weight zero is the empty one, whose value is the unit. This is
@@ -480,7 +480,7 @@ lemma massWeightSubmodule_zero (hP : IsMassWeightPoly P) (hpos : T.HasPositiveMa
 
 ## G. Supercommutativity of homogeneous elements
 
-**`GaugeFieldData.LocalCovFieldAlgebra.mul_eq_smul_mul_of_mem_massWeightSubmodule`**, a lemma, [line 515](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L515).
+**`GaugeFieldData.LocalCovFieldAlgebra.mul_eq_smul_mul_of_mem_massWeightSubmodule`**, a lemma, [line 515](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L515).
 
 > When the fermionic species have odd mass weight and the bosonic species even mass weight,
 > elements of weights `v` and `w` exchange up to the sign `(-1) ^ (v * w)`, since the fermion
@@ -499,4 +499,4 @@ lemma mul_eq_smul_mul_of_mem_massWeightSubmodule (hP : IsMassWeightPoly P)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean)

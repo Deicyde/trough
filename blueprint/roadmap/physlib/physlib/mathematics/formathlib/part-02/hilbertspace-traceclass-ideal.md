@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: ContinuousLinearMap.traceClassIdeal, ContinuousLinearMap.TraceClass, ContinuousLinearMap.TraceClass.toOperator, ContinuousLinearMap.TraceClass.toOperator_injective, ContinuousLinearMap.TraceClass.isTraceClass, ContinuousLinearMap.TraceClass.ofOperator, ContinuousLinearMap.TraceClass.toOperator_ofOperator
+lean: ContinuousLinearMap.traceClassIdeal, ContinuousLinearMap.TraceClass, ContinuousLinearMap.TraceClass.toOperator, ContinuousLinearMap.TraceClass.toOperator_injective, ContinuousLinearMap.TraceClass.isTraceClass, ContinuousLinearMap.TraceClass.ofOperator, ContinuousLinearMap.TraceClass.toOperator_ofOperator, ContinuousLinearMap.TraceClass.mulRight
 statement: formalized
 proof: formalized
 ---
 
 # The ideal of trace-class operators
 
-The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal`, [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean): 11 declarations (4 instances with no name), 4 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal`, [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean): 13 declarations (4 instances with no name), 5 with a docstring.
 
 > The trace-class operators are a left ideal of the bounded operators.
 
@@ -31,7 +31,7 @@ The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal`, [Phys
 
 ## A. The left ideal
 
-**`ContinuousLinearMap.traceClassIdeal`**, a def, [line 49](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L49).
+**`ContinuousLinearMap.traceClassIdeal`**, a def, [line 50](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L50).
 
 > The trace-class operators as a left ideal of the bounded operators.
 
@@ -41,7 +41,7 @@ def traceClassIdeal : Submodule (H →L[ℂ] H) (H →L[ℂ] H)
 
 ## B. The space of trace-class operators
 
-**`ContinuousLinearMap.TraceClass`**, a def, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L59).
+**`ContinuousLinearMap.TraceClass`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L60).
 
 > The space of trace-class operators. It does not carry the operator norm.
 
@@ -49,31 +49,31 @@ def traceClassIdeal : Submodule (H →L[ℂ] H) (H →L[ℂ] H)
 def TraceClass : Type _
 ```
 
-**An instance with no name**, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L63).
+**An instance with no name**, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L64).
 
 ```lean
 instance : AddCommGroup (TraceClass H)
 ```
 
-**An instance with no name**, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L65).
+**An instance with no name**, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L66).
 
 ```lean
 instance : Module (H →L[ℂ] H) (TraceClass H)
 ```
 
-**An instance with no name**, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L68).
+**An instance with no name**, [line 69](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L69).
 
 ```lean
 instance : Module ℂ (TraceClass H)
 ```
 
-**An instance with no name**, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L70).
+**An instance with no name**, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L71).
 
 ```lean
 instance : IsScalarTower ℂ (H →L[ℂ] H) (TraceClass H)
 ```
 
-**`ContinuousLinearMap.TraceClass.toOperator`**, a def, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L74).
+**`ContinuousLinearMap.TraceClass.toOperator`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L75).
 
 > The inclusion of the trace class into the bounded operators.
 
@@ -81,19 +81,19 @@ instance : IsScalarTower ℂ (H →L[ℂ] H) (TraceClass H)
 def toOperator : TraceClass H →ₗ[H →L[ℂ] H] H →L[ℂ] H
 ```
 
-**`ContinuousLinearMap.TraceClass.toOperator_injective`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L76).
+**`ContinuousLinearMap.TraceClass.toOperator_injective`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L77).
 
 ```lean
 lemma toOperator_injective : Function.Injective (toOperator (H := H))
 ```
 
-**`ContinuousLinearMap.TraceClass.isTraceClass`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L78).
+**`ContinuousLinearMap.TraceClass.isTraceClass`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L79).
 
 ```lean
 lemma isTraceClass (T : TraceClass H) : (toOperator T).IsTraceClass
 ```
 
-**`ContinuousLinearMap.TraceClass.ofOperator`**, a def, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L81).
+**`ContinuousLinearMap.TraceClass.ofOperator`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L82).
 
 > A trace-class bounded operator as an element of the trace class.
 
@@ -101,11 +101,28 @@ lemma isTraceClass (T : TraceClass H) : (toOperator T).IsTraceClass
 def ofOperator (T : H →L[ℂ] H) (hT : T.IsTraceClass) : TraceClass H
 ```
 
-**`ContinuousLinearMap.TraceClass.toOperator_ofOperator`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L84).
+**`ContinuousLinearMap.TraceClass.toOperator_ofOperator`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L85).
 
 ```lean
 lemma toOperator_ofOperator (T : H →L[ℂ] H) (hT : T.IsTraceClass) :
     toOperator (ofOperator T hT) = T
+```
+
+## C. Right multiplication
+
+**`ContinuousLinearMap.TraceClass.mulRight`**, a def, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L93).
+
+> Multiplication by a bounded operator on the right.
+
+```lean
+def mulRight (A : H →L[ℂ] H) (T : TraceClass H) : TraceClass H
+```
+
+**`ContinuousLinearMap.TraceClass.toOperator_mulRight`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean#L98).
+
+```lean
+lemma toOperator_mulRight (A : H →L[ℂ] H) (T : TraceClass H) :
+    toOperator (mulRight A T) = toOperator T * A
 ```
 
 ## Depends on
@@ -114,4 +131,4 @@ lemma toOperator_ofOperator (T : H →L[ℂ] H) (hT : T.IsTraceClass) :
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean)
+- [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean)

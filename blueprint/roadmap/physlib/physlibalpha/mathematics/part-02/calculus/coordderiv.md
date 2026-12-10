@@ -8,7 +8,7 @@ proof: formalized
 
 # Coordinate partial derivatives
 
-The module `PhyslibAlpha.Mathematics.Calculus.CoordDeriv`, [PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean): 22 declarations, 22 with a docstring.
+The module `PhyslibAlpha.Mathematics.Calculus.CoordDeriv`, [PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean): 22 declarations, 22 with a docstring.
 
 > Coordinate-axis partial derivatives `coordDeriv μ f x` on `Fin n → ℝ`, with algebraic and
 > regularity API and Schwarz mixed-derivative symmetry.
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.Mathematics.Calculus.CoordDeriv`, [PhyslibAlpha/Mathema
 > Coordinate partial derivatives along basis axes `μ : Fin n` evaluate directional derivatives
 > `∂_μ f(x)` and preserve `C³ → C²` regularity and mixed-derivative symmetry.
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L82).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L82).
 
 > The partial derivative of a scalar field along a coordinate axis: Mathlib's line derivative
 > along the coordinate direction `Pi.single μ 1`, i.e. the derivative of the single-variable slice
@@ -62,7 +62,7 @@ The module `PhyslibAlpha.Mathematics.Calculus.CoordDeriv`, [PhyslibAlpha/Mathema
 noncomputable def coordDeriv {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) : ℝ
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_eq_deriv_update`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L87).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_eq_deriv_update`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L87).
 
 > The coordinate derivative is the derivative of the single-variable slice
 > `s ↦ f (Function.update x μ s)` at `x μ`.
@@ -72,7 +72,7 @@ lemma coordDeriv_eq_deriv_update {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) →
     coordDeriv μ f x = deriv (fun s : ℝ => f (Function.update x μ s)) (x μ)
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_of_hasDerivAt`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L101).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_of_hasDerivAt`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L101).
 
 > If the coordinate slice `s ↦ f (Function.update x μ s)` has derivative `d` at `x μ`, then
 > `coordDeriv μ f x = d`.
@@ -83,7 +83,7 @@ lemma coordDeriv_of_hasDerivAt {n : ℕ} (μ : Fin n) {f : (Fin n → ℝ) → �
     coordDeriv μ f x = d
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_const_slice`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L108).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_const_slice`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L108).
 
 > If the coordinate slice `s ↦ f (Function.update x μ s)` is constant, then `coordDeriv μ f x`
 > vanishes.
@@ -94,7 +94,7 @@ lemma coordDeriv_const_slice {n : ℕ} (μ : Fin n) {f : (Fin n → ℝ) → ℝ
     coordDeriv μ f x = 0
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_const`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L115).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_const`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L115).
 
 > The coordinate partial derivative of a constant field vanishes.
 
@@ -103,7 +103,7 @@ lemma coordDeriv_const {n : ℕ} (μ : Fin n) (c : ℝ) (x : Fin n → ℝ) :
     coordDeriv μ (fun _ => c) x = 0
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_congr`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L121).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_congr`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L121).
 
 > `coordDeriv` depends only on the pointwise values of the field.
 
@@ -112,7 +112,7 @@ lemma coordDeriv_congr {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x
     (h : ∀ y, f y = g y) : coordDeriv μ f x = coordDeriv μ g x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_eq_of_slice_eq`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L128).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_eq_of_slice_eq`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L128).
 
 > `coordDeriv` along `μ` equals the ordinary derivative of the slice, once the
 > slice is rewritten to a single-variable function `g`.
@@ -123,7 +123,7 @@ lemma coordDeriv_eq_of_slice_eq {n : ℕ} {μ : Fin n} {f : (Fin n → ℝ) → 
     coordDeriv μ f x = deriv g (x μ)
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_congr_nhds`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L134).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_congr_nhds`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L134).
 
 > Agreement of partial derivatives for locally equal functions on a neighborhood of `x`.
 
@@ -132,7 +132,7 @@ lemma coordDeriv_congr_nhds {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → �
     (hfg : f =ᶠ[nhds x] g) : coordDeriv μ f x = coordDeriv μ g x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_eq_fderiv`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L140).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_eq_fderiv`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L140).
 
 > Partial derivative along axis `μ` equals directional Fréchet derivative along
 > `Pi.single μ 1`.
@@ -143,7 +143,7 @@ lemma coordDeriv_eq_fderiv {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n �
     coordDeriv μ f x = fderiv ℝ f x (Pi.single μ 1)
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_comm`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L147).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_comm`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L147).
 
 > Schwarz symmetry of mixed second coordinate partial derivatives for `ContDiffAt ℝ 2`
 > fields.
@@ -154,7 +154,7 @@ lemma coordDeriv_comm {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ
     coordDeriv μ (coordDeriv ν f) x = coordDeriv ν (coordDeriv μ f) x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_add`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L177).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_add`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L177).
 
 > Linearity of `coordDeriv` under pointwise addition of differentiable coordinate slices.
 
@@ -165,7 +165,7 @@ lemma coordDeriv_add {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x :
     coordDeriv μ (fun y => f y + g y) x = coordDeriv μ f x + coordDeriv μ g x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_sub`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L185).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_sub`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L185).
 
 > Linearity of `coordDeriv` under pointwise subtraction of differentiable coordinate slices.
 
@@ -176,7 +176,7 @@ lemma coordDeriv_sub {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x :
     coordDeriv μ (fun y => f y - g y) x = coordDeriv μ f x - coordDeriv μ g x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_const_mul`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L193).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_const_mul`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L193).
 
 > Linearity of `coordDeriv` under constant scalar multiplication.
 
@@ -185,7 +185,7 @@ lemma coordDeriv_const_mul {n : ℕ} (μ : Fin n) (c : ℝ) {f : (Fin n → ℝ)
     coordDeriv μ (fun y => c * f y) x = c * coordDeriv μ f x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_sum`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L199).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_sum`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L199).
 
 > Linearity of `coordDeriv` over finite `Fin m` sums of differentiable slices.
 
@@ -195,7 +195,7 @@ lemma coordDeriv_sum {n m : ℕ} (μ : Fin n) (F : Fin m → (Fin n → ℝ) →
     coordDeriv μ (fun y => ∑ k : Fin m, F k y) x = ∑ k : Fin m, coordDeriv μ (F k) x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.contDiffAt_coordDeriv`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L209).
+**`GeneralRelativity.CoordinateCurvature.contDiffAt_coordDeriv`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L209).
 
 > A `C³` scalar field has `C²` coordinate partial derivatives.
 
@@ -204,7 +204,7 @@ lemma contDiffAt_coordDeriv {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n �
     (hf : ContDiffAt ℝ 3 f x) : ContDiffAt ℝ 2 (coordDeriv μ f) x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_differentiableAt`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L221).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_differentiableAt`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L221).
 
 > A `C²` scalar field has differentiable coordinate partial derivatives.
 
@@ -214,7 +214,7 @@ lemma coordDeriv_differentiableAt {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : F
     DifferentiableAt ℝ (fun y => coordDeriv μ f y) x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_neg`**, a lemma, [line 233](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L233).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_neg`**, a lemma, [line 233](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L233).
 
 > The coordinate derivative of a negated field is the negation of its coordinate
 > derivative.
@@ -224,7 +224,7 @@ lemma coordDeriv_neg {n : ℕ} (μ : Fin n) (f : (Fin n → ℝ) → ℝ) (x : F
     coordDeriv μ (fun y => -f y) x = -coordDeriv μ f x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_mul`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L240).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_mul`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L240).
 
 > Leibniz rule for `coordDeriv` under pointwise multiplication of differentiable
 > slices.
@@ -237,7 +237,7 @@ lemma coordDeriv_mul {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x :
       coordDeriv μ f x * g x + f x * coordDeriv μ g x
 ```
 
-**`GeneralRelativity.CoordinateCurvature.coordDeriv_div`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L249).
+**`GeneralRelativity.CoordinateCurvature.coordDeriv_div`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L249).
 
 > Quotient rule for `coordDeriv` under pointwise division of differentiable slices.
 
@@ -249,7 +249,7 @@ lemma coordDeriv_div {n : ℕ} (μ : Fin n) {f g : (Fin n → ℝ) → ℝ} (x :
       (coordDeriv μ f x * g x - f x * coordDeriv μ g x) / g x ^ 2
 ```
 
-**`GeneralRelativity.CoordinateCurvature.hasDerivAt_update_slice`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L261).
+**`GeneralRelativity.CoordinateCurvature.hasDerivAt_update_slice`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L261).
 
 > A differentiable field on `ℝⁿ` admits `HasDerivAt` along each coordinate slice, with
 > derivative `coordDeriv`.
@@ -260,7 +260,7 @@ lemma hasDerivAt_update_slice {n : ℕ} {f : (Fin n → ℝ) → ℝ} {x : Fin n
     HasDerivAt (fun s => f (Function.update x μ s)) (coordDeriv μ f x) (x μ)
 ```
 
-**`GeneralRelativity.CoordinateCurvature.hasDerivAt_sin_sq`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L272).
+**`GeneralRelativity.CoordinateCurvature.hasDerivAt_sin_sq`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L272).
 
 > The derivative of the trigonometric slice `t ↦ sin² t`: `(sin² t)' = 2 sin t cos t`.
 > This is the identity a coordinate derivative needs when it runs along an angular
@@ -271,7 +271,7 @@ lemma hasDerivAt_sin_sq (θ : ℝ) :
     HasDerivAt (fun t : ℝ => Real.sin t ^ 2) (2 * Real.sin θ * Real.cos θ) θ
 ```
 
-**`GeneralRelativity.CoordinateCurvature.slice_differentiableAt`**, a lemma, [line 277](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L277).
+**`GeneralRelativity.CoordinateCurvature.slice_differentiableAt`**, a lemma, [line 277](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean#L277).
 
 > A differentiable field on `ℝⁿ` has differentiable coordinate slices.
 
@@ -287,4 +287,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean)
+- [PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Calculus/CoordDeriv.lean)

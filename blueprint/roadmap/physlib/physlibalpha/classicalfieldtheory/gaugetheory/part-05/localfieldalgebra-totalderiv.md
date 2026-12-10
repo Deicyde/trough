@@ -8,7 +8,7 @@ proof: formalized
 
 # The total derivative on the local field algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.TotalDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean): 23 declarations, 23 with a docstring; 32 private, not shown.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.TotalDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean): 23 declarations, 23 with a docstring; 32 private, not shown.
 
 > The formal total derivative `∂_μ` on the local field algebra of a field datum, its Leibniz
 > rule, its action on the symbols and its Lorentz covariance.
@@ -60,7 +60,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Tota
 
 ## A. The formal total derivative
 
-**`GaugeFieldData.totalDerivFermionFactor`**, an abbrev, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L101).
+**`GaugeFieldData.totalDerivFermionFactor`**, an abbrev, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L101).
 
 > The total derivative on the fermionic factor, the even derivation of the exterior
 > algebra extending the derivative shift on the fermionic generator space of the datum.
@@ -71,7 +71,7 @@ noncomputable abbrev totalDerivFermionFactor (μ : Fin 1 ⊕ Fin 3) :
       ExteriorAlgebra ℂ T.FermionGenerators
 ```
 
-**`GaugeFieldData.totalDerivBosonFactor`**, an abbrev, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L108).
+**`GaugeFieldData.totalDerivBosonFactor`**, an abbrev, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L108).
 
 > The total derivative on the bosonic factor, the derivation of the symmetric algebra
 > extending the derivative shift on the bosonic generator space of the datum.
@@ -82,7 +82,7 @@ noncomputable abbrev totalDerivBosonFactor (μ : Fin 1 ⊕ Fin 3) :
       SymmetricAlgebra ℂ T.BosonGenerators
 ```
 
-**`GaugeFieldData.totalDeriv`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L115).
+**`GaugeFieldData.totalDeriv`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L115).
 
 > The formal total derivative on the local field algebra, the sum of the total
 > derivatives of the three factors, each acting on its own factor.
@@ -98,7 +98,7 @@ noncomputable def totalDeriv (μ : Fin 1 ⊕ Fin 3) :
 > `1`, and the total derivative annihilates `1` in every factor; so only that factor's own
 > derivative survives.
 
-**`GaugeFieldData.totalDeriv_includeFermionFactor`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L240).
+**`GaugeFieldData.totalDeriv_includeFermionFactor`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L240).
 
 > The derivative acts on the fermionic factor through that factor's own derivation. The
 > factor inclusions are unfolded through the generic `GaugeFieldData` rules rather than by
@@ -112,7 +112,7 @@ lemma totalDeriv_includeFermionFactor (μ : Fin 1 ⊕ Fin 3)
       = T.includeFermion (T.totalDerivFermionFactor μ f)
 ```
 
-**`GaugeFieldData.totalDeriv_includeBosonFactor`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L250).
+**`GaugeFieldData.totalDeriv_includeBosonFactor`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L250).
 
 > The derivative acts on the bosonic factor through that factor's own derivation.
 
@@ -123,7 +123,7 @@ lemma totalDeriv_includeBosonFactor (μ : Fin 1 ⊕ Fin 3)
       = T.includeBoson (T.totalDerivBosonFactor μ h)
 ```
 
-**`GaugeFieldData.totalDeriv_includeConnection`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L261).
+**`GaugeFieldData.totalDeriv_includeConnection`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L261).
 
 > The derivative acts on the connection factor through the generic gauge-boson
 > derivative.
@@ -138,7 +138,7 @@ lemma totalDeriv_includeConnection (μ : Fin 1 ⊕ Fin 3)
 
 ## B. The Leibniz rule
 
-**`GaugeFieldData.totalDeriv_mul`**, a lemma, [line 299](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L299).
+**`GaugeFieldData.totalDeriv_mul`**, a lemma, [line 299](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L299).
 
 > The Leibniz rule for the total derivative on the local field algebra.
 
@@ -149,7 +149,7 @@ lemma totalDeriv_mul (μ : Fin 1 ⊕ Fin 3) (x y : T.LocalFieldAlgebra) :
 
 ## C. Commutativity
 
-**`GaugeFieldData.totalDerivFermionFactor_comm`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L359).
+**`GaugeFieldData.totalDerivFermionFactor_comm`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L359).
 
 > The total derivatives on the fermionic factor commute.
 
@@ -159,7 +159,7 @@ lemma totalDerivFermionFactor_comm (μ ν : Fin 1 ⊕ Fin 3) :
       = (T.totalDerivFermionFactor ν).comp (T.totalDerivFermionFactor μ)
 ```
 
-**`GaugeFieldData.totalDerivBosonFactor_comm`**, a lemma, [line 367](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L367).
+**`GaugeFieldData.totalDerivBosonFactor_comm`**, a lemma, [line 367](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L367).
 
 > The total derivatives on the bosonic factor commute.
 
@@ -169,7 +169,7 @@ lemma totalDerivBosonFactor_comm (μ ν : Fin 1 ⊕ Fin 3) :
       = (T.totalDerivBosonFactor ν).comp (T.totalDerivBosonFactor μ)
 ```
 
-**`GaugeFieldData.totalDeriv_comm`**, a lemma, [line 375](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L375).
+**`GaugeFieldData.totalDeriv_comm`**, a lemma, [line 375](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L375).
 
 > The total derivatives on the local field algebra commute.
 
@@ -184,7 +184,7 @@ lemma totalDeriv_comm (μ ν : Fin 1 ⊕ Fin 3) :
 > directions: there the iterated total derivative is the iterated derivative of the
 > complexified gauge-boson algebra.
 
-**`GaugeFieldData.iteratedD_includeConnection`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L422).
+**`GaugeFieldData.iteratedD_includeConnection`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L422).
 
 > The iterated total derivative acts on the connection factor through the gauge sector's
 > own iterated derivative. It instantiates the abstract `iteratedD_map` rather than running
@@ -207,7 +207,7 @@ lemma iteratedD_includeConnection (s : Multiset (Fin 1 ⊕ Fin 3))
 > derivation extending the derivative shift of the generator space. On a degree-one element
 > that derivation is the shift itself, which acts species by species.
 
-**`GaugeFieldData.totalDeriv_ιFermion`**, a lemma, [line 480](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L480).
+**`GaugeFieldData.totalDeriv_ιFermion`**, a lemma, [line 480](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L480).
 
 > The total derivative of a fermionic generator is the generator of the shifted
 > component.
@@ -219,7 +219,7 @@ lemma totalDeriv_ιFermion (μ : Fin 1 ⊕ Fin 3) (i : T.FermionSpecies)
       = T.ιFermion i (FieldDerivSpace.jetDeriv μ x)
 ```
 
-**`GaugeFieldData.totalDeriv_ιBoson`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L493).
+**`GaugeFieldData.totalDeriv_ιBoson`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L493).
 
 > The total derivative of a bosonic generator is the generator of the shifted
 > component.
@@ -233,7 +233,7 @@ lemma totalDeriv_ιBoson (μ : Fin 1 ⊕ Fin 3) (j : T.BosonSpecies)
 
 ## G. The total derivative of the matter symbols
 
-**`GaugeFieldData.totalDeriv_fermionSymbol`**, a lemma, [line 513](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L513).
+**`GaugeFieldData.totalDeriv_fermionSymbol`**, a lemma, [line 513](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L513).
 
 > The total derivative appends the direction `μ` to the derivative label of a fermionic
 > symbol, `∂_μ (∂_s ψ^φ) = ∂_{s + {μ}} ψ^φ`.
@@ -244,7 +244,7 @@ lemma totalDeriv_fermionSymbol (μ : Fin 1 ⊕ Fin 3) (i : T.FermionSpecies)
     T.totalDeriv μ (T.fermionSymbol i s φ) = T.fermionSymbol i (μ ::ₘ s) φ
 ```
 
-**`GaugeFieldData.totalDeriv_conjFermionSymbol`**, a lemma, [line 522](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L522).
+**`GaugeFieldData.totalDeriv_conjFermionSymbol`**, a lemma, [line 522](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L522).
 
 > The total derivative appends the direction `μ` to the derivative label of a conjugate
 > fermionic symbol.
@@ -256,7 +256,7 @@ lemma totalDeriv_conjFermionSymbol (μ : Fin 1 ⊕ Fin 3) (i : T.FermionSpecies)
       = T.conjFermionSymbol i (μ ::ₘ s) φ
 ```
 
-**`GaugeFieldData.totalDeriv_bosonSymbol`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L532).
+**`GaugeFieldData.totalDeriv_bosonSymbol`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L532).
 
 > The total derivative appends the direction `μ` to the derivative label of a bosonic
 > symbol, `∂_μ (∂_s φ) = ∂_{s + {μ}} φ`.
@@ -267,7 +267,7 @@ lemma totalDeriv_bosonSymbol (μ : Fin 1 ⊕ Fin 3) (j : T.BosonSpecies)
     T.totalDeriv μ (T.bosonSymbol j s φ) = T.bosonSymbol j (μ ::ₘ s) φ
 ```
 
-**`GaugeFieldData.totalDeriv_conjBosonSymbol`**, a lemma, [line 541](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L541).
+**`GaugeFieldData.totalDeriv_conjBosonSymbol`**, a lemma, [line 541](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L541).
 
 > The total derivative appends the direction `μ` to the derivative label of a conjugate
 > bosonic symbol.
@@ -281,7 +281,7 @@ lemma totalDeriv_conjBosonSymbol (μ : Fin 1 ⊕ Fin 3) (j : T.BosonSpecies)
 
 ## H. The iterated total derivative of the matter symbols
 
-**`GaugeFieldData.iteratedD_fermionSymbol`**, a lemma, [line 569](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L569).
+**`GaugeFieldData.iteratedD_fermionSymbol`**, a lemma, [line 569](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L569).
 
 > The iterated total derivative along `s` appends `s` to the derivative label of a
 > fermionic symbol. For `r = 0` it says that `∂_s ψ^φ` is the iterated total derivative of
@@ -294,7 +294,7 @@ lemma iteratedD_fermionSymbol (i : T.FermionSpecies) (s r : Multiset (Fin 1 ⊕ 
       = T.fermionSymbol i (s + r) φ
 ```
 
-**`GaugeFieldData.iteratedD_conjFermionSymbol`**, a lemma, [line 578](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L578).
+**`GaugeFieldData.iteratedD_conjFermionSymbol`**, a lemma, [line 578](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L578).
 
 > The iterated total derivative along `s` appends `s` to the derivative label of a
 > conjugate fermionic symbol.
@@ -306,7 +306,7 @@ lemma iteratedD_conjFermionSymbol (i : T.FermionSpecies)
       = T.conjFermionSymbol i (s + r) φ
 ```
 
-**`GaugeFieldData.iteratedD_bosonSymbol`**, a lemma, [line 587](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L587).
+**`GaugeFieldData.iteratedD_bosonSymbol`**, a lemma, [line 587](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L587).
 
 > The iterated total derivative along `s` appends `s` to the derivative label of a bosonic
 > symbol.
@@ -318,7 +318,7 @@ lemma iteratedD_bosonSymbol (j : T.BosonSpecies) (s r : Multiset (Fin 1 ⊕ Fin 
       = T.bosonSymbol j (s + r) φ
 ```
 
-**`GaugeFieldData.iteratedD_conjBosonSymbol`**, a lemma, [line 596](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L596).
+**`GaugeFieldData.iteratedD_conjBosonSymbol`**, a lemma, [line 596](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L596).
 
 > The iterated total derivative along `s` appends `s` to the derivative label of a
 > conjugate bosonic symbol.
@@ -342,7 +342,7 @@ lemma iteratedD_conjBosonSymbol (j : T.BosonSpecies) (s r : Multiset (Fin 1 ⊕ 
 
 ### I.5. Agreement with the generic action
 
-**`GaugeFieldData.repLorentzGroup_totalDeriv`**, a lemma, [line 875](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L875).
+**`GaugeFieldData.repLorentzGroup_totalDeriv`**, a lemma, [line 875](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L875).
 
 > The total derivative is a Lorentz vector. The Lorentz action intertwines the total
 > derivative through the columns of the Lorentz matrix.
@@ -355,7 +355,7 @@ lemma repLorentzGroup_totalDeriv (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ Fin 3)
         T.totalDeriv a (T.repLorentzGroup Λ x)
 ```
 
-**`GaugeFieldData.instIsLorentzDerivTotalDeriv`**, an instance, [line 885](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L885).
+**`GaugeFieldData.instIsLorentzDerivTotalDeriv`**, an instance, [line 885](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean#L885).
 
 > The total derivatives on the local field algebra form a Lorentz derivative for the
 > Lorentz action of the field datum.
@@ -376,4 +376,4 @@ instance instIsLorentzDerivTotalDeriv : Lorentz.IsLorentzDeriv T.repLorentzGroup
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/TotalDeriv.lean)

@@ -1,8 +1,8 @@
 # Weyl
 
-The folder [Physlib/Relativity/Fermions/Weyl/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Fermions/Weyl): 9 modules, an article each, in path order.
+The folder [Physlib/Relativity/Fermions/Weyl/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Fermions/Weyl): 9 modules, an article each, in path order.
 
-The repository's API map for this folder, *Weyl Fermions* ([Physlib/Relativity/Fermions/Weyl/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Fermions/Weyl/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Weyl Fermions* ([Physlib/Relativity/Fermions/Weyl/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Fermions/Weyl/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -20,7 +20,7 @@ The repository's API map for this folder, *Weyl Fermions* ([Physlib/Relativity/F
 >
 > ### Duality and matrices
 >
-> The dual of the left-handed representation is the representation on the dual left-handed spinors. [\[20\]](duals.md) … Pairwise tensor products of the Weyl types are 2 × 2 complex matrices, equivariantly for the action of SL(2, ℂ). [\[21\]](two.md) …
+> The dual of the left-handed representation is the representation on the dual left-handed spinors. [\[20\]](duals.md) The dual of the right-handed representation is the representation on the dual right-handed spinors, equivariantly for SL(2, ℂ). [\[22\]](duals.md) Pairwise tensor products of the Weyl types are 2 × 2 complex matrices, equivariantly for the action of SL(2, ℂ). [\[21\]](two.md) …
 
 Its references:
 

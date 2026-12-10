@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "Physlib/SpaceAndTime/GalileanGroup/Basic.lean",
@@ -1650,87 +1650,91 @@
    "file": "Physlib/SpaceAndTime/Space/Derivatives/Curl.lean",
    "module": "Physlib.SpaceAndTime.Space.Derivatives.Curl",
    "title": "Curl on Space",
-   "doc": "## i. Overview\n\nIn this module we define the curl of functions and distributions on 3-dimensional\nspace `Space 3`.\n\nWe also prove some basic vector-identities involving of the curl operator.\n\n## ii. Key results\n\n- `curl` : The curl operator on functions from `Space 3` to `EuclideanSpace ℝ (Fin 3)`.\n- `distCurl` : The curl operator on distributions from `Space 3` to `EuclideanSpace ℝ (Fin 3)`.\n- `div_of_curl_eq_zero` : The divergence of the curl of a function is zero.\n- `exists_curl_of_div_zero` : A divergence-free `C¹` vector field admits a differentiable\n  vector potential whose curl equals the field.\n- `exists_curl_of_div_zero_contDiff` : For finite or infinite order `n ≥ 1`, a divergence-free\n  `Cⁿ` spatial field admits a `Cⁿ` vector potential.\n- `exists_grad_of_curl_zero_contDiff` : For finite or infinite order `n ≥ 1`, a curl-free\n  `Cⁿ` spatial field admits a scalar potential of differentiability order `n + 1`.\n- `exists_curl_of_div_zero_time_dependent` : For any finite or infinite differentiability order\n  `n ≥ 1`, a jointly `Cⁿ` time-dependent vector field that is divergence-free at each time admits\n  a vector potential that is jointly `Cⁿ` in time and space.\n- `exists_grad_of_curl_zero_time_dependent` : For any finite or infinite order `n ≥ 1`, a jointly\n  `Cⁿ` field with zero spatial curl at each time admits a jointly `Cⁿ` scalar potential that\n  vanishes at the spatial origin at each time.\n- `eq_of_grad_eq_time_dependent` : Spatial gradients and values at the origin determine a\n  time-dependent scalar potential that is differentiable on each time slice.\n- `distCurl_distGrad_eq_zero` : The curl of the gradient of a distribution is zero.\n- `distDiv_distCurl_eq_zero` : The divergence of the curl of a vector-valued tempered\n  distribution is zero.\n- `curl_eq_sum_leviCivitaSymbol` : The components of the curl as a contraction with the\n  Levi-Civita symbol.\n- `div_cross` : Vector calculus identity `∇ ⬝ (f × g) = ⟪g, ∇ ⨯ f⟫ - ⟪f, ∇ ⨯ g⟫`.\n\n## iii. Table of contents\n\n- A. The curl on functions\n  - A.1. The curl on the zero function\n  - A.2. The curl on a constant function\n  - A.3. Basic operations on curl\n  - A.4. The curl of a linear map is a linear map\n  - A.5. Preliminary lemmas about second derivatives\n  - A.6. The div of a curl is zero\n  - A.7. The curl of a grad is zero\n  - A.8. The curl of a curl\n  - A.9. A divergence-free field is a curl\n  - A.10. A curl-free field is a gradient\n  - A.11. The curl in terms of the Levi-Civita symbol\n  - A.12. Divergence of a cross product\n- B. The curl on distributions\n  - B.1. The components of the curl\n  - B.2. Basic equalities\n  - B.3. The curl of a grad is zero\n  - B.4. The div of a curl is zero\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nIn this module we define the curl of functions and distributions on 3-dimensional\nspace `Space 3`.\n\nWe also prove some basic vector-identities involving of the curl operator.\n\n## ii. Key results\n\n- `curl` : The curl operator on functions from `Space 3` to `EuclideanSpace ℝ (Fin 3)`.\n- `distCurl` : The curl operator on distributions from `Space 3` to `EuclideanSpace ℝ (Fin 3)`.\n- `div_of_curl_eq_zero` : The divergence of the curl of a function is zero.\n- `exists_curl_of_div_zero` : A divergence-free `C¹` vector field admits a differentiable\n  vector potential whose curl equals the field.\n- `exists_curl_of_div_zero_contDiff` : For finite or infinite order `n ≥ 1`, a divergence-free\n  `Cⁿ` spatial field admits a `Cⁿ` vector potential.\n- `exists_grad_of_curl_zero_contDiff` : For finite or infinite order `n ≥ 1`, a curl-free\n  `Cⁿ` spatial field admits a scalar potential of differentiability order `n + 1`.\n- `exists_curl_of_div_zero_time_dependent` : For any finite or infinite differentiability order\n  `n ≥ 1`, a jointly `Cⁿ` time-dependent vector field that is divergence-free at each time admits\n  a vector potential that is jointly `Cⁿ` in time and space.\n- `exists_grad_of_curl_zero_time_dependent` : For any finite or infinite order `n ≥ 1`, a jointly\n  `Cⁿ` field with zero spatial curl at each time admits a jointly `Cⁿ` scalar potential that\n  vanishes at the spatial origin at each time.\n- `eq_of_grad_eq_time_dependent` : Spatial gradients and values at the origin determine a\n  time-dependent scalar potential that is differentiable on each time slice.\n- `distDeriv_comm_of_distCurl_zero` : The component derivatives of a curl-free tempered field\n  are symmetric.\n- `distCurl_distGrad_eq_zero` : The curl of the gradient of a distribution is zero.\n- `distDiv_distCurl_eq_zero` : The divergence of the curl of a vector-valued tempered\n  distribution is zero.\n- `curl_eq_sum_leviCivitaSymbol` : The components of the curl as a contraction with the\n  Levi-Civita symbol.\n- `div_cross` : Vector calculus identity `∇ ⬝ (f × g) = ⟪g, ∇ ⨯ f⟫ - ⟪f, ∇ ⨯ g⟫`.\n\n## iii. Table of contents\n\n- A. The curl on functions\n  - A.1. The curl on the zero function\n  - A.2. The curl on a constant function\n  - A.3. Basic operations on curl\n  - A.4. The curl of a linear map is a linear map\n  - A.5. Preliminary lemmas about second derivatives\n  - A.6. The div of a curl is zero\n  - A.7. The curl of a grad is zero\n  - A.8. The curl of a curl\n  - A.9. A divergence-free field is a curl\n  - A.10. A curl-free field is a gradient\n  - A.11. The curl in terms of the Levi-Civita symbol\n  - A.12. Divergence of a cross product\n- B. The curl on distributions\n  - B.1. The components of the curl\n  - B.2. Basic equalities\n  - B.3. The curl of a grad is zero\n  - B.4. The div of a curl is zero\n  - B.5. Symmetry of derivatives of a curl-free field\n\n## iv. References\n\n* None.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 85,
+     "line": 88,
      "text": "## A. The curl on functions"
     },
     {
-     "line": 103,
+     "line": 106,
      "text": "### A.1. The curl on the zero function"
     },
     {
-     "line": 116,
+     "line": 119,
      "text": "### A.2. The curl on a constant function"
     },
     {
-     "line": 129,
+     "line": 132,
      "text": "### A.3. Basic operations on curl"
     },
     {
-     "line": 170,
+     "line": 173,
      "text": "### A.4. The curl of a linear map is a linear map"
     },
     {
-     "line": 190,
+     "line": 193,
      "text": "### A.5. Preliminary lemmas about second derivatives"
     },
     {
-     "line": 219,
+     "line": 222,
      "text": "### A.6. The div of a curl is zero"
     },
     {
-     "line": 241,
+     "line": 244,
      "text": "### A.7. The curl of a grad is zero"
     },
     {
-     "line": 255,
+     "line": 258,
      "text": "### A.8. The curl of a curl"
     },
     {
-     "line": 278,
+     "line": 281,
      "text": "### A.9. A divergence-free field is a curl\n\nWe now prove that if the divergence of a function is zero,\nthen it is equal to the curl of some function.\n\nThis proof is involved, thus we have split it up into private definitions and lemmas.\nThe proof is by explicit construction. If `f` has divergence zero,\nthen we construct\n```\n∫ t in 0..1, (t • x) ⨯ f (t • x)\n```\nand show that the negative curl of this is equal to `f`.\n\nWe call the integrand of this function the `homotopyOperatorIntegrand`.\nWe build API around this to help in our proof.\n\nWe extend this result to time-dependent vector fields, preserving joint\ncontinuous differentiability in time and space for any finite or infinite\ndifferentiability order `n ≥ 1`."
     },
     {
-     "line": 601,
+     "line": 604,
      "text": "### A.10. A curl-free field is a gradient\n\nWe show that if the curl of a function is zero, then it is equal to the gradient of some function.\nThe key lemma here is\n`Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric`, which is\na more general version of this result in Mathlib. We turn this here into something\nmore familiar, to the physicists via `deriv_comm_of_curl_zero`.\n\nFor any finite or infinite order `n ≥ 1`, a time-dependent vector field that is jointly `Cⁿ`\nin time and space and curl-free at each time admits a jointly `Cⁿ` scalar potential.\nIntegrating from the spatial origin gives a potential with `φ t 0 = 0` at every time.\nTo see why this normalisation makes the potential unique, observe that two differentiable\npotentials with the same spatial gradient differ by a constant on each time slice. This constant\nvanishes if both potentials are zero at the origin."
     },
     {
-     "line": 773,
+     "line": 776,
      "text": "### A.11. The curl in terms of the Levi-Civita symbol"
     },
     {
-     "line": 794,
+     "line": 797,
      "text": "### A.12. Divergence of a cross product"
     },
     {
-     "line": 828,
+     "line": 831,
      "text": "## B. The curl on distributions"
     },
     {
-     "line": 865,
+     "line": 868,
      "text": "### B.1. The components of the curl"
     },
     {
-     "line": 887,
+     "line": 890,
      "text": "### B.2. Basic equalities"
     },
     {
-     "line": 900,
+     "line": 903,
      "text": "### B.3. The curl of a grad is zero"
     },
     {
-     "line": 918,
+     "line": 921,
      "text": "### B.4. The div of a curl is zero"
+    },
+    {
+     "line": 937,
+     "text": "### B.5. Symmetry of derivatives of a curl-free field"
     }
    ],
    "declarations": [
     {
      "name": "Space.curl",
      "kind": "def",
-     "line": 92,
+     "line": 95,
      "doc": "The vector calculus operator `curl`.",
      "statement": "noncomputable def curl (f : Space → EuclideanSpace ℝ (Fin 3)) :\n    Space → EuclideanSpace ℝ (Fin 3)",
      "sorry": false
@@ -1738,7 +1742,7 @@
     {
      "name": "Space.curl_zero",
      "kind": "lemma",
-     "line": 110,
+     "line": 113,
      "doc": "",
      "statement": "lemma curl_zero : ∇ ⨯ (0 : Space → EuclideanSpace ℝ (Fin 3)) = 0",
      "sorry": false
@@ -1746,7 +1750,7 @@
     {
      "name": "Space.curl_const",
      "kind": "lemma",
-     "line": 123,
+     "line": 126,
      "doc": "",
      "statement": "lemma curl_const : ∇ ⨯ (fun _ : Space => v₃) = 0",
      "sorry": false
@@ -1754,7 +1758,7 @@
     {
      "name": "Space.curl_add",
      "kind": "lemma",
-     "line": 136,
+     "line": 139,
      "doc": "",
      "statement": "lemma curl_add (f1 f2 : Space → EuclideanSpace ℝ (Fin 3))\n    (hf1 : Differentiable ℝ f1) (hf2 : Differentiable ℝ f2) :\n    ∇ ⨯ (f1 + f2) = ∇ ⨯ f1 + ∇ ⨯ f2",
      "sorry": false
@@ -1762,7 +1766,7 @@
     {
      "name": "Space.curl_smul",
      "kind": "lemma",
-     "line": 149,
+     "line": 152,
      "doc": "",
      "statement": "lemma curl_smul (f : Space → EuclideanSpace ℝ (Fin 3)) (k : ℝ)\n    (hf : Differentiable ℝ f) :\n    ∇ ⨯ (k • f) = k • ∇ ⨯ f",
      "sorry": false
@@ -1770,7 +1774,7 @@
     {
      "name": "Space.curl_neg",
      "kind": "lemma",
-     "line": 159,
+     "line": 162,
      "doc": "",
      "statement": "lemma curl_neg (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : Differentiable ℝ f) :\n    ∇ ⨯ (-f) = -∇ ⨯ f",
      "sorry": false
@@ -1778,7 +1782,7 @@
     {
      "name": "Space.curl_sub",
      "kind": "lemma",
-     "line": 164,
+     "line": 167,
      "doc": "",
      "statement": "lemma curl_sub (f1 f2 : Space → EuclideanSpace ℝ (Fin 3))\n    (hf1 : Differentiable ℝ f1) (hf2 : Differentiable ℝ f2) :\n    ∇ ⨯ (f1 - f2) = ∇ ⨯ f1 - ∇ ⨯ f2",
      "sorry": false
@@ -1786,7 +1790,7 @@
     {
      "name": "Space.curl_linear_map",
      "kind": "lemma",
-     "line": 178,
+     "line": 181,
      "doc": "",
      "statement": "lemma curl_linear_map (f : W → Space 3 → EuclideanSpace ℝ (Fin 3))\n    (hf : ∀ w, Differentiable ℝ (f w))\n    (hf' : IsLinearMap ℝ f) :\n    IsLinearMap ℝ (fun w => ∇ ⨯ (f w))",
      "sorry": false
@@ -1794,7 +1798,7 @@
     {
      "name": "Space.deriv_coord_2nd_add",
      "kind": "lemma",
-     "line": 197,
+     "line": 200,
      "doc": "Second derivatives distribute coordinate-wise over addition (all three components for div).",
      "statement": "lemma deriv_coord_2nd_add (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :\n    ∂[i] (fun x => ∂[u] (fun x => f x u) x + (∂[v] (fun x => f x v) x + ∂[w] (fun x => f x w) x)) =\n    (∂[i] (∂[u] (fun x => f x u))) + (∂[i] (∂[v] (fun x => f x v))) +\n    (∂[i] (∂[w] (fun x => f x w)))",
      "sorry": false
@@ -1802,7 +1806,7 @@
     {
      "name": "Space.deriv_coord_2nd_sub",
      "kind": "lemma",
-     "line": 209,
+     "line": 212,
      "doc": "Second derivatives distribute coordinate-wise over subtraction (two components for curl).",
      "statement": "lemma deriv_coord_2nd_sub (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :\n    ∂[u] (fun x => ∂[v] (fun x => f x w) x - ∂[w] (fun x => f x v) x) =\n    (∂[u] (∂[v] (fun x => f x w))) - (∂[u] (∂[w] (fun x => f x v)))",
      "sorry": false
@@ -1810,7 +1814,7 @@
     {
      "name": "Space.div_of_curl_eq_zero",
      "kind": "lemma",
-     "line": 225,
+     "line": 228,
      "doc": "",
      "statement": "lemma div_of_curl_eq_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :\n    ∇ ⬝ (∇ ⨯ f) = 0",
      "sorry": false
@@ -1818,7 +1822,7 @@
     {
      "name": "Space.curl_of_grad_eq_zero",
      "kind": "lemma",
-     "line": 247,
+     "line": 250,
      "doc": "",
      "statement": "lemma curl_of_grad_eq_zero (f : Space → ℝ) (hf : ContDiff ℝ 2 f) :\n    ∇ ⨯ (∇ f) = 0",
      "sorry": false
@@ -1826,7 +1830,7 @@
     {
      "name": "Space.curl_of_curl",
      "kind": "lemma",
-     "line": 261,
+     "line": 264,
      "doc": "",
      "statement": "lemma curl_of_curl (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 2 f) :\n    ∇ ⨯ (∇ ⨯ f) = ∇ (∇ ⬝ f) - Δᵥ f",
      "sorry": false
@@ -1834,7 +1838,7 @@
     {
      "name": "Space.eq_neg_curl_of_div_zero",
      "kind": "lemma",
-     "line": 508,
+     "line": 511,
      "doc": "",
      "statement": "lemma eq_neg_curl_of_div_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 1 f)\n    (hdiv : ∇ ⬝ f = 0) :\n    f = - curl (fun x => ∫ (t : ℝ) in 0..1, (t • basis.repr x) ⨯ₑ₃ f (t • x) ∂(volume))",
      "sorry": false
@@ -1842,7 +1846,7 @@
     {
      "name": "Space.exists_curl_of_div_zero_time_dependent",
      "kind": "lemma",
-     "line": 560,
+     "line": 563,
      "doc": "For any finite or infinite differentiability order `n ≥ 1`, a time-dependent\nvector field that is jointly `Cⁿ` in time and space and divergence-free at each\ntime admits a jointly `Cⁿ` vector potential whose spatial curl equals the field\nat each time.",
      "statement": "lemma exists_curl_of_div_zero_time_dependent {n : ENat} (hn : 1 ≤ n)\n    (f : Time → Space → EuclideanSpace ℝ (Fin 3))\n    (hf : ContDiff ℝ n ↿f)\n    (hdiv : ∀ t : Time, ∇ ⬝ (f t) = 0) :\n    ∃ g : Time → Space → EuclideanSpace ℝ (Fin 3),\n      (∀ t : Time, f t = curl (g t)) ∧ ContDiff ℝ n ↿g",
      "sorry": false
@@ -1850,7 +1854,7 @@
     {
      "name": "Space.exists_curl_of_div_zero_contDiff",
      "kind": "lemma",
-     "line": 588,
+     "line": 591,
      "doc": "A divergence-free spatial field of finite or infinite order `n ≥ 1` admits a\n`Cⁿ` vector potential.",
      "statement": "lemma exists_curl_of_div_zero_contDiff {n : ENat} (hn : 1 ≤ n)\n    (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ n f) (hdiv : div f = 0) :\n    ∃ A : Space → EuclideanSpace ℝ (Fin 3), f = curl A ∧ ContDiff ℝ n A",
      "sorry": false
@@ -1858,7 +1862,7 @@
     {
      "name": "Space.exists_curl_of_div_zero",
      "kind": "lemma",
-     "line": 595,
+     "line": 598,
      "doc": "",
      "statement": "lemma exists_curl_of_div_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 1 f)\n    (hdiv : ∇ ⬝ f = 0) :\n    ∃ g : Space → EuclideanSpace ℝ (Fin 3), f = curl g ∧ Differentiable ℝ g",
      "sorry": false
@@ -1866,7 +1870,7 @@
     {
      "name": "Space.deriv_comm_of_curl_zero",
      "kind": "lemma",
-     "line": 620,
+     "line": 623,
      "doc": "",
      "statement": "lemma deriv_comm_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : Differentiable ℝ f)\n    (hcurl : curl f = 0) (x : Space) (i j : Fin 3) :\n    ∂[i] f x j = ∂[j] f x i",
      "sorry": false
@@ -1874,7 +1878,7 @@
     {
      "name": "Space.exists_grad_of_curl_zero",
      "kind": "lemma",
-     "line": 649,
+     "line": 652,
      "doc": "",
      "statement": "lemma exists_grad_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : Differentiable ℝ f)\n    (hcurl : curl f = 0) : ∃ g : Space → ℝ, f = grad g ∧ Differentiable ℝ g",
      "sorry": false
@@ -1882,7 +1886,7 @@
     {
      "name": "Space.eq_grad_integral_of_curl_zero",
      "kind": "lemma",
-     "line": 703,
+     "line": 706,
      "doc": "A constructive form of the statement that if the curl of a function is zero,\nthen it is equal to the grad of another function.\n\nIn the context of e.g. electromagnetism the potential given by this lemma corresponds\nto that defined by the work done to move a unit charge from the origin to the\npoint `x` along a straight line.",
      "statement": "lemma eq_grad_integral_of_curl_zero (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ 1 f)\n    (hcurl : curl f = 0) :\n    f = grad (fun x => ∫ t in (0 : ℝ)..1, ⟪f (t • x), basis.repr x⟫_ℝ ∂(volume))",
      "sorry": false
@@ -1890,7 +1894,7 @@
     {
      "name": "Space.exists_grad_of_curl_zero_time_dependent",
      "kind": "lemma",
-     "line": 719,
+     "line": 722,
      "doc": "For any finite or infinite differentiability order `n ≥ 1`, a time-dependent vector field\nthat is jointly `Cⁿ` in time and space and curl-free at each time admits a jointly `Cⁿ` scalar\npotential whose spatial gradient equals the field and whose value at the origin is zero\nat each time.",
      "statement": "lemma exists_grad_of_curl_zero_time_dependent {n : ENat} (hn : 1 ≤ n)\n    (f : Time → Space → EuclideanSpace ℝ (Fin 3))\n    (hf : ContDiff ℝ n ↿f)\n    (hcurl : ∀ t : Time, curl (f t) = 0) :\n    ∃ φ : Time → Space → ℝ,\n      (∀ t : Time, f t = grad (φ t)) ∧ ContDiff ℝ n ↿φ ∧ ∀ t, φ t 0 = 0",
      "sorry": false
@@ -1898,7 +1902,7 @@
     {
      "name": "Space.exists_grad_of_curl_zero_contDiff",
      "kind": "lemma",
-     "line": 744,
+     "line": 747,
      "doc": "A curl-free spatial field of finite or infinite order `n ≥ 1` admits a scalar potential\nof order `n + 1` that vanishes at the origin.",
      "statement": "lemma exists_grad_of_curl_zero_contDiff {n : ENat} (hn : 1 ≤ n)\n    (f : Space → EuclideanSpace ℝ (Fin 3)) (hf : ContDiff ℝ n f) (hcurl : curl f = 0) :\n    ∃ φ : Space → ℝ, f = grad φ ∧ ContDiff ℝ (n + 1) φ ∧ φ 0 = 0",
      "sorry": false
@@ -1906,7 +1910,7 @@
     {
      "name": "Space.eq_of_grad_eq_time_dependent",
      "kind": "lemma",
-     "line": 764,
+     "line": 767,
      "doc": "Two time-dependent scalar potentials that are spatially differentiable at each time are\nequal if their spatial gradients agree and they agree at the origin at each time.",
      "statement": "lemma eq_of_grad_eq_time_dependent {d : ℕ} {φ ψ : Time → Space d → ℝ}\n    (hφ : ∀ t, Differentiable ℝ (φ t)) (hψ : ∀ t, Differentiable ℝ (ψ t))\n    (hgrad : ∀ t, grad (φ t) = grad (ψ t)) (hzero : ∀ t, φ t 0 = ψ t 0) : φ = ψ",
      "sorry": false
@@ -1914,7 +1918,7 @@
     {
      "name": "Space.curl_eq_sum_leviCivitaSymbol",
      "kind": "lemma",
-     "line": 783,
+     "line": 786,
      "doc": "The components of the curl as a contraction with the Levi-Civita symbol,\n`(∇ ⨯ f) x i = ∑ j k, ε_{ijk} ∂[j] fₖ x`.",
      "statement": "lemma curl_eq_sum_leviCivitaSymbol (f : Space → EuclideanSpace ℝ (Fin 3))\n    (x : Space) (i : Fin 3) :\n    (∇ ⨯ f) x i = ∑ j, ∑ k, (leviCivitaSymbol ![i, j, k] : ℝ) * ∂[j] (fun y => f y k) x",
      "sorry": false
@@ -1922,7 +1926,7 @@
     {
      "name": "Space.div_cross",
      "kind": "lemma",
-     "line": 801,
+     "line": 804,
      "doc": "Vector calculus identity `∇ ⬝ (f × g) = ⟪g, ∇ ⨯ f⟫ - ⟪f, ∇ ⨯ g⟫` on `Space 3`.",
      "statement": "lemma div_cross (f g : Space 3 → EuclideanSpace ℝ (Fin 3))\n    (hf : Differentiable ℝ f) (hg : Differentiable ℝ g) (x : Space 3) :\n    (∇ ⬝ (fun y => f y ⨯ₑ₃ g y)) x =\n      inner ℝ (g x) ((∇ ⨯ f) x) - inner ℝ (f x) ((∇ ⨯ g) x)",
      "sorry": false
@@ -1930,7 +1934,7 @@
     {
      "name": "Space.distCurl",
      "kind": "def",
-     "line": 838,
+     "line": 841,
      "doc": "The curl of a distribution `Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))` as a distribution\n`Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))`.",
      "statement": "noncomputable def distCurl : (Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) →ₗ[ℝ]\n    (Space) →d[ℝ] (EuclideanSpace ℝ (Fin 3))",
      "sorry": false
@@ -1938,7 +1942,7 @@
     {
      "name": "Space.distCurl_coord_apply",
      "kind": "lemma",
-     "line": 871,
+     "line": 874,
      "doc": "",
      "statement": "lemma distCurl_coord_apply {i : Fin 3}\n    (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :\n    (∇ᵈ ⨯ f) η i = - f (SchwartzMap.evalCLM ℝ Space ℝ (basis (i+2)) (fderivCLM ℝ Space ℝ η)) (i+1)\n    + f (SchwartzMap.evalCLM ℝ Space ℝ (basis (i+1)) (fderivCLM ℝ Space ℝ η)) (i+2)",
      "sorry": false
@@ -1946,7 +1950,7 @@
     {
      "name": "Space.distCurl_apply_one",
      "kind": "lemma",
-     "line": 877,
+     "line": 880,
      "doc": "",
      "statement": "lemma distCurl_apply_one (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :\n    (∇ᵈ ⨯ f) η 1 = - f (SchwartzMap.evalCLM ℝ Space ℝ (basis 0) (fderivCLM ℝ Space ℝ η)) 2\n    + f (SchwartzMap.evalCLM ℝ Space ℝ (basis 2) (fderivCLM ℝ Space ℝ η)) 0",
      "sorry": false
@@ -1954,7 +1958,7 @@
     {
      "name": "Space.distCurl_apply_two",
      "kind": "lemma",
-     "line": 882,
+     "line": 885,
      "doc": "",
      "statement": "lemma distCurl_apply_two (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :\n    (∇ᵈ ⨯ f) η 2 = - f (SchwartzMap.evalCLM ℝ Space ℝ (basis 1) (fderivCLM ℝ Space ℝ η)) 0\n    + f (SchwartzMap.evalCLM ℝ Space ℝ (basis 0) (fderivCLM ℝ Space ℝ η)) 1",
      "sorry": false
@@ -1962,7 +1966,7 @@
     {
      "name": "Space.distCurl_apply",
      "kind": "lemma",
-     "line": 893,
+     "line": 896,
      "doc": "",
      "statement": "lemma distCurl_apply (f : Space →d[ℝ] (EuclideanSpace ℝ (Fin 3))) (η : 𝓢(Space, ℝ)) :\n    (∇ᵈ ⨯ f) η = WithLp.toLp 2 fun i =>\n      - f (SchwartzMap.evalCLM ℝ Space ℝ (basis (i+2)) (fderivCLM ℝ Space ℝ η)) (i+1)\n      + f (SchwartzMap.evalCLM ℝ Space ℝ (basis (i+1)) (fderivCLM ℝ Space ℝ η)) (i+2)",
      "sorry": false
@@ -1970,7 +1974,7 @@
     {
      "name": "Space.distCurl_distGrad_eq_zero",
      "kind": "lemma",
-     "line": 908,
+     "line": 911,
      "doc": "The curl of a grad is equal to zero.",
      "statement": "lemma distCurl_distGrad_eq_zero (f : (Space) →d[ℝ] ℝ) :\n    ∇ᵈ ⨯ (∇ᵈ f) = 0",
      "sorry": false
@@ -1978,9 +1982,17 @@
     {
      "name": "Space.distDiv_distCurl_eq_zero",
      "kind": "lemma",
-     "line": 926,
+     "line": 929,
      "doc": "The distributional divergence of the curl of a vector-valued tempered distribution is zero.",
      "statement": "lemma distDiv_distCurl_eq_zero (f : Space →d[ℝ] EuclideanSpace ℝ (Fin 3)) :\n    ∇ᵈ ⬝ (∇ᵈ ⨯ f) = 0",
+     "sorry": false
+    },
+    {
+     "name": "Space.distDeriv_comm_of_distCurl_zero",
+     "kind": "lemma",
+     "line": 944,
+     "doc": "The coordinate derivatives of a curl-free tempered vector field are symmetric.",
+     "statement": "lemma distDeriv_comm_of_distCurl_zero (f : Space →d[ℝ] EuclideanSpace ℝ (Fin 3))\n    (hf : distCurl f = 0) (η : 𝓢(Space, ℝ)) (i j : Fin 3) :\n    distDeriv i f η j = distDeriv j f η i",
      "sorry": false
     }
    ],
@@ -12040,63 +12052,67 @@
    "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
    "module": "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic",
    "title": "Fourier transforms between `Space` and `WaveVectorSpace`",
-   "doc": "## i. Overview\n\nThe purpose of this module is to provide a means to work with Fourier integrals in a way\nthat is both dimensionally consistent and flexible enough to allow various conventions.\n\nThe two main definitions are `fourierIntegral a b : (Space d → E) → WaveVectorSpace d → E`\nand `fourierIntegralInv a b : (WaveVectorSpace d → E) → Space d → E` which amount to the following\nintegral transformations depending on two parameters `a : ℝ` and `b : ℝˣ`:\n\n$$\n\\tilde{f}(k) :=\n  \\left(\\frac{|b|}{(2\\pi)^{1-a}}\\right)^{d/2}\n  \\int f(x)\\,\\mathrm{e}^{\\mathrm{i}bk\\cdot x} \\,\\mathrm{d}^dx\n\\;,\\qquad\nf(x) :=\n  \\left(\\frac{|b|}{(2\\pi)^{1+a}}\\right)^{d/2}\n  \\int \\tilde{f}(k)\\,\\mathrm{e}^{-\\mathrm{i}bk\\cdot x} \\,\\mathrm{d}^dk\n\\;.\n$$\n\nThese are implemented as rescaled/dilated versions of `VectorFourier.fourierIntegral`\nand most results require that the input function be integrable.\n\nResults which hold for all `a` and `b ≠ 0` should be written in terms of `fourierIntegral a b`.\nOpening the `FourierTransform` namespace allows one to use the notation `𝓕` and `𝓕⁻`\nwith default values $(a,b) = (0,1)$; to use this notation with a different convention include\nthe line `open scoped FourierTransform[a][b]` (*e.g.* `open scoped FourierTransform1n1`\nfor $(a,b) = (1,-1)$). If a common convention is missing it can be added below in section B.\n\n## ii. Key results\n\n- `fourierIntegral a b` : the Fourier integral with real parameters `a` and `b ≠ 0`,\n  corresponding to a choice of convention, which maps a function `f : Space d → E`\n  to its Fourier transform of type `WaveVectorSpace d → E`.\n- `fourierIntegralInv a b` : the inverse Fourier integral with real parameters `a` and `b ≠ 0`,\n  corresponding to a choice of convention, which maps a function `g : WaveVectorSpace d → E`\n  to its Fourier transform of type `Space d → E`.\n- `deriv_fourierIntegral` / `deriv_fourierIntegralInv` : for a suitably nice function\n  `f : Space d → E` the derivative along the `i`ᵗʰ coordinate direction of its Fourier integral\n  is the Fourier integral of the function `x ↦ (b * I * x i) • f x`, and similarly for functions\n  `WaveVectorSpace d → E` and the inverse Fourier integral.\n- `fourierIntegral_deriv` / `fourierIntegralInv_deriv` : for a suitably nice function\n  `f : Space d → E` the Fourier integral of its `i`ᵗʰ derivative is `-b * I * k i` times its Fourier\n  integral, and similarly for functions `WaveVectorSpace d → E` and the inverse Fourier integral.\n- `fourierIntegralInv_fourierIntegral_eq` / `fourierIntegral_fourierIntegralInv_eq` :\n  for suitably nice functions `f : Space d → E` and `g : WaveVectorSpace d → E`,\n  the identities `fourierIntegralInv a b (fourierIntegral a b f) = f`\n  and `fourierIntegral a b (fourierIntegralInv a b g) = g`, respectively.\n\n## iii. Table of contents\n\n- A. Fourier integrals\n  - A.1. Two-parameter definitions\n  - A.2. Basic properties\n    - A.2.1. Linearity\n    - A.2.2. Continuity\n    - A.2.3. Integration of continuous linear maps\n  - A.3. Derivatives\n    - A.3.1. Fréchet derivatives\n    - A.3.2. Partial derivatives\n    - A.3.3. (Continuous) differentiability\n  - A.4. Inversion\n- B. Fourier instances\n  - B.1. `(a, b) = (0, 1)` (default)\n  - B.2. `(a, b) = (1, -1)`\n\n## iv. References\n\nThe parametrization in terms of `a : ℝ` and `b : ℝˣ` follows that given here:\n\n* Weisstein, Eric W. \"Fourier Transform.\" From MathWorld--A Wolfram Resource.\n  [ref: mathworld_fourier_transform]",
+   "doc": "## i. Overview\n\nThe purpose of this module is to provide a means to work with Fourier integrals in a way\nthat is both dimensionally consistent and flexible enough to allow various conventions.\n\nThe two main definitions are `fourierIntegral a b : (Space d → E) → WaveVectorSpace d → E`\nand `fourierIntegralInv a b : (WaveVectorSpace d → E) → Space d → E` which amount to the following\nintegral transformations depending on two parameters `a : ℝ` and `b : ℝˣ`:\n\n$$\n\\tilde{f}(k) :=\n  \\left(\\frac{|b|}{(2\\pi)^{1-a}}\\right)^{d/2}\n  \\int f(x)\\,\\mathrm{e}^{\\mathrm{i}bk\\cdot x} \\,\\mathrm{d}^dx\n\\;,\\qquad\nf(x) :=\n  \\left(\\frac{|b|}{(2\\pi)^{1+a}}\\right)^{d/2}\n  \\int \\tilde{f}(k)\\,\\mathrm{e}^{-\\mathrm{i}bk\\cdot x} \\,\\mathrm{d}^dk\n\\;.\n$$\n\nThese are implemented as rescaled/dilated versions of `VectorFourier.fourierIntegral`\nand most results require that the input function be integrable.\n\nResults which hold for all `a` and `b ≠ 0` should be written in terms of `fourierIntegral a b`.\nOpening the `FourierTransform` namespace allows one to use the notation `𝓕` and `𝓕⁻`\nwith default values $(a,b) = (0,1)$; to use this notation with a different convention include\nthe line `open scoped FourierTransform[a][b]` (*e.g.* `open scoped FourierTransform1n1`\nfor $(a,b) = (1,-1)$). If a common convention is missing it can be added below in section B.\n\n## ii. Key results\n\n- `fourierIntegral a b` : the Fourier integral with real parameters `a` and `b ≠ 0`,\n  corresponding to a choice of convention, which maps a function `f : Space d → E`\n  to its Fourier transform of type `WaveVectorSpace d → E`.\n- `fourierIntegralInv a b` : the inverse Fourier integral with real parameters `a` and `b ≠ 0`,\n  corresponding to a choice of convention, which maps a function `g : WaveVectorSpace d → E`\n  to its Fourier transform of type `Space d → E`.\n- `deriv_fourierIntegral` / `deriv_fourierIntegralInv` : for a suitably nice function\n  `f : Space d → E` the derivative along the `i`ᵗʰ coordinate direction of its Fourier integral\n  is the Fourier integral of the function `x ↦ (b * I * x i) • f x`, and similarly for functions\n  `WaveVectorSpace d → E` and the inverse Fourier integral.\n- `fourierIntegral_deriv` / `fourierIntegralInv_deriv` : for a suitably nice function\n  `f : Space d → E` the Fourier integral of its `i`ᵗʰ derivative is `-b * I * k i` times its Fourier\n  integral, and similarly for functions `WaveVectorSpace d → E` and the inverse Fourier integral.\n- `fourierIntegralInv_fourierIntegral_eq` / `fourierIntegral_fourierIntegralInv_eq` :\n  for suitably nice functions `f : Space d → E` and `g : WaveVectorSpace d → E`,\n  the identities `fourierIntegralInv a b (fourierIntegral a b f) = f`\n  and `fourierIntegral a b (fourierIntegralInv a b g) = g`, respectively.\n\n## iii. Table of contents\n\n- A. Fourier integrals\n  - A.1. Two-parameter definitions\n  - A.2. Basic properties\n    - A.2.1. Linearity\n    - A.2.2. Continuity\n    - A.2.3. Integration of continuous linear maps\n  - A.3. Derivatives\n    - A.3.1. Fréchet derivatives\n    - A.3.2. Partial derivatives\n    - A.3.3. (Continuous) differentiability\n  - A.4. Inversion\n  - A.5. Integration\n- B. Fourier instances\n  - B.1. `(a, b) = (0, 1)` (default)\n  - B.2. `(a, b) = (1, -1)`\n\n## iv. References\n\nThe parametrization in terms of `a : ℝ` and `b : ℝˣ` follows that given here:\n\n* Weisstein, Eric W. \"Fourier Transform.\" From MathWorld--A Wolfram Resource.\n  [ref: mathworld_fourier_transform]",
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 94,
+     "line": 95,
      "text": "## A. Fourier integrals"
     },
     {
-     "line": 105,
+     "line": 106,
      "text": "### A.1. Two-parameter definitions"
     },
     {
-     "line": 197,
+     "line": 198,
      "text": "### A.2. Basic properties"
     },
     {
-     "line": 210,
+     "line": 211,
      "text": "#### A.2.1. Linearity"
     },
     {
-     "line": 235,
+     "line": 236,
      "text": "#### A.2.2. Continuity"
     },
     {
-     "line": 249,
+     "line": 250,
      "text": "#### A.2.3. Integration of continuous linear maps"
     },
     {
-     "line": 277,
+     "line": 278,
      "text": "### A.3. Derivatives"
     },
     {
-     "line": 281,
+     "line": 282,
      "text": "#### A.3.1. Fréchet derivatives"
     },
     {
-     "line": 325,
+     "line": 326,
      "text": "#### A.3.2. Partial derivatives"
     },
     {
-     "line": 374,
+     "line": 375,
      "text": "#### A.3.3. (Continuous) differentiability"
     },
     {
-     "line": 405,
+     "line": 406,
      "text": "### A.4. Inversion"
     },
     {
-     "line": 528,
+     "line": 525,
+     "text": "### A.5. Integration"
+    },
+    {
+     "line": 637,
      "text": "## B. Fourier instances"
     },
     {
-     "line": 540,
+     "line": 649,
      "text": "### B.1. `(a, b) = (0, 1)` (default)\n\n$$\n\\tilde{f}(k) := \\frac{1}{(2\\pi)^{d/2}} \\int f(x)\\,\\mathrm{e}^{\\mathrm{i}k\\cdot x} \\,\\mathrm{d}x\n\\;,\\qquad\nf(x) := \\frac{1}{(2\\pi)^{d/2}} \\int \\tilde{f}(k)\\,\\mathrm{e}^{-\\mathrm{i}k\\cdot x} \\,\\mathrm{d}k\n$$"
     },
     {
-     "line": 559,
+     "line": 668,
      "text": "### B.2. `(a, b) = (1, -1)`\n\n$$\n\\tilde{f}(k) := \\int f(x)\\,\\mathrm{e}^{-\\mathrm{i}k\\cdot x} \\,\\mathrm{d}x\n\\;,\\qquad\nf(x) := \\frac{1}{(2\\pi)^d} \\int \\tilde{f}(k)\\,\\mathrm{e}^{\\mathrm{i}k\\cdot x} \\,\\mathrm{d}k\n$$"
     }
    ],
@@ -12104,7 +12120,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral",
      "kind": "def",
-     "line": 115,
+     "line": 116,
      "doc": "The Fourier integral over `Space`,\n\n`(|b| / (2 * π) ^ (1 - a)) ^ (d / 2 : ℝ) • ∫ x, exp (b * (k ⬝ᵥ x) * I) • f x ∂volume`,\n\nparametrized by `a : ℝ` and `b : ℝˣ`.",
      "statement": "noncomputable def fourierIntegral (f : Space d → E) (k : WaveVectorSpace d) : E",
      "sorry": false
@@ -12112,7 +12128,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_def",
      "kind": "lemma",
-     "line": 119,
+     "line": 120,
      "doc": "",
      "statement": "lemma fourierIntegral_def (f : Space d → E) :\n    fourierIntegral a b f\n      = (|b.val| / (2 * π) ^ (1 - a)) ^ (d / 2 : ℝ)\n        • VectorFourier.fourierIntegral 𝐞 volume\n          (-(b / (2 * π)) • pairingCLM.flip).toLinearMap₁₂ f",
      "sorry": false
@@ -12120,7 +12136,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_eq",
      "kind": "lemma",
-     "line": 126,
+     "line": 127,
      "doc": "",
      "statement": "lemma fourierIntegral_eq (f : Space d → E) (k : WaveVectorSpace d) :\n    fourierIntegral a b f k\n      = (|b.val| / (2 * π) ^ (1 - a)) ^ (d / 2 : ℝ)\n        • ∫ x : Space d, cexp (b * (k ⬝ᵥ x) * I) • f x",
      "sorry": false
@@ -12128,7 +12144,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_eq_smul_fourier_comp",
      "kind": "lemma",
-     "line": 137,
+     "line": 138,
      "doc": "Expresses the Fourier integral in terms of the Fourier transform on Euclidean space\n`𝓢 : (EuclideanSpace ℝ (Fin d) → E) → EuclideanSpace ℝ (Fin d) → E`\nby mapping through the standard bases of `Space d` and `WaveVectorSpace d`.",
      "statement": "lemma fourierIntegral_eq_smul_fourier_comp (f : Space d → E) :\n    fourierIntegral a b f\n      = (|b.val| / (2 * π) ^ (1 - a)) ^ (d / 2 : ℝ)\n        • 𝓕 (f ∘ Space.basis.repr.symm) ∘ (-(b / (2 * π)) • basis.repr.toLinearMap)",
      "sorry": false
@@ -12136,7 +12152,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv",
      "kind": "def",
-     "line": 159,
+     "line": 160,
      "doc": "The inverse Fourier integral over `WaveVectorSpace`,\n\n`(|b| / (2 * π) ^ (1 + a)) ^ (d / 2 : ℝ) • ∫ k, exp (-b * (k ⬝ᵥ x) * I) • g k ∂volume`,\n\nparametrized by `a : ℝ` and `b : ℝˣ`.",
      "statement": "noncomputable def fourierIntegralInv (g : WaveVectorSpace d → E) (x : Space d) : E",
      "sorry": false
@@ -12144,7 +12160,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_def",
      "kind": "lemma",
-     "line": 163,
+     "line": 164,
      "doc": "",
      "statement": "lemma fourierIntegralInv_def (g : WaveVectorSpace d → E) :\n    fourierIntegralInv a b g\n      = (|b.val| / (2 * π) ^ (1 + a)) ^ (d / 2 : ℝ)\n        • VectorFourier.fourierIntegral 𝐞 volume ((b / (2 * π)) • pairingCLM).toLinearMap₁₂ g",
      "sorry": false
@@ -12152,7 +12168,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_eq",
      "kind": "lemma",
-     "line": 169,
+     "line": 170,
      "doc": "",
      "statement": "lemma fourierIntegralInv_eq (g : WaveVectorSpace d → E) (x : Space d) :\n    fourierIntegralInv a b g x\n      = (|b.val| / (2 * π) ^ (1 + a)) ^ (d / 2 : ℝ)\n        • ∫ k : WaveVectorSpace d, cexp (-b * (k ⬝ᵥ x) * I) • g k",
      "sorry": false
@@ -12160,7 +12176,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_eq_smul_fourierInv_comp",
      "kind": "lemma",
-     "line": 180,
+     "line": 181,
      "doc": "Expresses the inverse Fourier integral in terms of the inverse Fourier transform\non Euclidean space `𝓢 : (EuclideanSpace ℝ (Fin d) → E) → EuclideanSpace ℝ (Fin d) → E`\nby mapping through the standard bases of `Space d` and `WaveVectorSpace d`.",
      "statement": "lemma fourierIntegralInv_eq_smul_fourierInv_comp (g : WaveVectorSpace d → E) :\n    fourierIntegralInv a b g\n      = (|b.val| / (2 * π) ^ (1 + a)) ^ (d / 2 : ℝ)\n        • 𝓕⁻ (g ∘ basis.repr.symm) ∘ (-(b / (2 * π)) • Space.basis.repr.toLinearMap)",
      "sorry": false
@@ -12168,7 +12184,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_congr_ae",
      "kind": "lemma",
-     "line": 201,
+     "line": 202,
      "doc": "",
      "statement": "lemma fourierIntegral_congr_ae {f₁ f₂ : Space d → E} (hf : f₁ =ᵐ[volume] f₂) :\n    fourierIntegral a b f₁ = fourierIntegral a b f₂",
      "sorry": false
@@ -12176,7 +12192,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_congr_ae",
      "kind": "lemma",
-     "line": 205,
+     "line": 206,
      "doc": "",
      "statement": "lemma fourierIntegralInv_congr_ae {g₁ g₂ : WaveVectorSpace d → E} (hg : g₁ =ᵐ[volume] g₂) :\n    fourierIntegralInv a b g₁ = fourierIntegralInv a b g₂",
      "sorry": false
@@ -12184,7 +12200,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_const_smul",
      "kind": "lemma",
-     "line": 214,
+     "line": 215,
      "doc": "",
      "statement": "lemma fourierIntegral_const_smul (f : Space d → E) (c : ℂ) :\n    fourierIntegral a b (c • f) = c • fourierIntegral a b f",
      "sorry": false
@@ -12192,7 +12208,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_const_smul",
      "kind": "lemma",
-     "line": 218,
+     "line": 219,
      "doc": "",
      "statement": "lemma fourierIntegralInv_const_smul (f : WaveVectorSpace d → E) (c : ℂ) :\n    fourierIntegralInv a b (c • f) = c • fourierIntegralInv a b f",
      "sorry": false
@@ -12200,7 +12216,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_add",
      "kind": "lemma",
-     "line": 222,
+     "line": 223,
      "doc": "",
      "statement": "lemma fourierIntegral_add {f₁ f₂ : Space d → E} (hf₁ : Integrable f₁) (hf₂ : Integrable f₂) :\n    fourierIntegral a b (f₁ + f₂) = fourierIntegral a b f₁ + fourierIntegral a b f₂",
      "sorry": false
@@ -12208,7 +12224,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_add",
      "kind": "lemma",
-     "line": 228,
+     "line": 229,
      "doc": "",
      "statement": "lemma fourierIntegralInv_add\n    {g₁ g₂ : WaveVectorSpace d → E} (hg₁ : Integrable g₁) (hg₂ : Integrable g₂) :\n    fourierIntegralInv a b (g₁ + g₂) = fourierIntegralInv a b g₁ + fourierIntegralInv a b g₂",
      "sorry": false
@@ -12216,7 +12232,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_continuous",
      "kind": "lemma",
-     "line": 239,
+     "line": 240,
      "doc": "",
      "statement": "lemma fourierIntegral_continuous {f : Space d → E} (hf : Integrable f) :\n    Continuous (fourierIntegral a b f)",
      "sorry": false
@@ -12224,7 +12240,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_continuous",
      "kind": "lemma",
-     "line": 244,
+     "line": 245,
      "doc": "",
      "statement": "lemma fourierIntegralInv_continuous {g : WaveVectorSpace d → E} (hg : Integrable g) :\n    Continuous (fourierIntegralInv a b g)",
      "sorry": false
@@ -12232,7 +12248,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_continuousLinearMap_apply",
      "kind": "lemma",
-     "line": 260,
+     "line": 261,
      "doc": "Given a CLM-valued function of space, `f : Space d → F →L[ℝ] E`,\nevaluating its Fourier integral at `v : F` is the same as taking\nthe Fourier integral of `x ↦ f x v`.",
      "statement": "lemma fourierIntegral_continuousLinearMap_apply\n    {f : Space d → F →L[ℝ] E} (hf : Integrable f) (k : WaveVectorSpace d) (v : F) :\n    fourierIntegral a b f k v = fourierIntegral a b (f · v) k",
      "sorry": false
@@ -12240,7 +12256,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_continuousLinearMap_apply",
      "kind": "lemma",
-     "line": 269,
+     "line": 270,
      "doc": "Given a CLM-valued function of wavevector, `g : WaveVectorSpace d → F →L[ℝ] E`,\nevaluating its inverse Fourier integral at `v : F` is the same as taking\nthe inverse Fourier integral of `k ↦ g k v`.",
      "statement": "lemma fourierIntegralInv_continuousLinearMap_apply\n    {g : WaveVectorSpace d → F →L[ℝ] E} (hg : Integrable g) (x : Space d) (v : F) :\n    fourierIntegralInv a b g x v = fourierIntegralInv a b (g · v) x",
      "sorry": false
@@ -12248,7 +12264,7 @@
     {
      "name": "WaveVectorSpace.fderiv_fourierIntegral",
      "kind": "lemma",
-     "line": 285,
+     "line": 286,
      "doc": "",
      "statement": "lemma fderiv_fourierIntegral\n    {f : Space d → E} (hf : Integrable f) (hf' : Integrable fun x ↦ ‖x‖ * ‖f x‖) :\n    fderiv ℝ (fourierIntegral a b f)\n      = fourierIntegral a b (fun x ↦ (b * I) • x.dual.smulRight (f x))",
      "sorry": false
@@ -12256,7 +12272,7 @@
     {
      "name": "WaveVectorSpace.fderiv_fourierIntegralInv",
      "kind": "lemma",
-     "line": 296,
+     "line": 297,
      "doc": "",
      "statement": "lemma fderiv_fourierIntegralInv\n    {g : WaveVectorSpace d → E} (hg : Integrable g) (hg' : Integrable (fun k ↦ ‖k‖ * ‖g k‖)) :\n    fderiv ℝ (fourierIntegralInv a b g)\n      = fourierIntegralInv a b (fun k ↦ -(b * I) • k.dual.smulRight (g k))",
      "sorry": false
@@ -12264,7 +12280,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_fderiv",
      "kind": "lemma",
-     "line": 308,
+     "line": 309,
      "doc": "",
      "statement": "lemma fourierIntegral_fderiv {f : Space d → E} (hf : Integrable f) (hf' : Differentiable ℝ f)\n    (hf'' : Integrable (fderiv ℝ f)) (k : WaveVectorSpace d) :\n    fourierIntegral a b (fderiv ℝ f) k = -(b * I) • k.dual.smulRight (fourierIntegral a b f k)",
      "sorry": false
@@ -12272,7 +12288,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_fderiv",
      "kind": "lemma",
-     "line": 316,
+     "line": 317,
      "doc": "",
      "statement": "lemma fourierIntegralInv_fderiv {g : WaveVectorSpace d → E}\n    (hg : Integrable g) (hg' : Differentiable ℝ g) (hg'' : Integrable (fderiv ℝ g)) (x : Space d) :\n    fourierIntegralInv a b (fderiv ℝ g) x\n      = (b * I) • x.dual.smulRight (fourierIntegralInv a b g x)",
      "sorry": false
@@ -12280,7 +12296,7 @@
     {
      "name": "WaveVectorSpace.deriv_fourierIntegral",
      "kind": "lemma",
-     "line": 331,
+     "line": 332,
      "doc": "The partial derivative of the Fourier transform of `f` along coordinate `i`\nis the Fourier transform of `x ↦ (b * I * x i) • f x`, provided both integrals exist.",
      "statement": "lemma deriv_fourierIntegral (i : Fin d)\n    {f : Space d → E} (hf : Integrable f) (hf' : Integrable fun x ↦ ‖x‖ * ‖f x‖) :\n    ∂[i] (fourierIntegral a b f) = fourierIntegral a b fun x ↦ (b * I * x i) • f x",
      "sorry": false
@@ -12288,7 +12304,7 @@
     {
      "name": "WaveVectorSpace.deriv_fourierIntegralInv",
      "kind": "lemma",
-     "line": 342,
+     "line": 343,
      "doc": "The partial derivative of the inverse Fourier transform of `g` along coordinate `i`\nis the inverse Fourier transform of `k ↦ (-b * I * k i) • g k`, provided both integrals exist.",
      "statement": "lemma deriv_fourierIntegralInv (i : Fin d)\n    {g : WaveVectorSpace d → E} (hg : Integrable g) (hg' : Integrable fun k ↦ ‖k‖ * ‖g k‖) :\n    ∂[i] (fourierIntegralInv a b g) = fourierIntegralInv a b fun k ↦ -(b * I * k i) • g k",
      "sorry": false
@@ -12296,7 +12312,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_deriv",
      "kind": "lemma",
-     "line": 355,
+     "line": 356,
      "doc": "The Fourier transform of the partial derivative of `f` along coordinate `i`\nis `-b * I * kᵢ` times the Fourier transform of `f`.\n\nThat is, the Fourier transform maps derivatives to multiplication.",
      "statement": "lemma fourierIntegral_deriv (i : Fin d) {f : Space d → E}\n    (hf : Integrable f) (hf' : Differentiable ℝ f) (hf'' : Integrable (fderiv ℝ f)) :\n    fourierIntegral a b (∂[i] f) = -(b * I) • coord i • fourierIntegral a b f",
      "sorry": false
@@ -12304,7 +12320,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_deriv",
      "kind": "lemma",
-     "line": 366,
+     "line": 367,
      "doc": "The inverse Fourier transform of the partial derivative of `g` along coordinate `i`\nis `b * I * xᵢ` times the inverse Fourier transform of `g`.\n\nThat is, the inverse Fourier transform maps derivatives to multiplication.",
      "statement": "lemma fourierIntegralInv_deriv (i : Fin d) {g : WaveVectorSpace d → E}\n    (hg : Integrable g) (hg' : Differentiable ℝ g) (hg'' : Integrable (fderiv ℝ g)) :\n    fourierIntegralInv a b (∂[i] g) = (b * I) • Space.coord i • fourierIntegralInv a b g",
      "sorry": false
@@ -12312,7 +12328,7 @@
     {
      "name": "WaveVectorSpace.differentiable_fourierIntegral",
      "kind": "lemma",
-     "line": 380,
+     "line": 381,
      "doc": "If both `f` and `‖x‖ * ‖f x‖` are integrable,\nthen the Fourier integral of `f` is differentiable.",
      "statement": "lemma differentiable_fourierIntegral\n    {f : Space d → E} (hf : Integrable f) (hf' : Integrable fun x ↦ ‖x‖ * ‖f x‖) :\n    Differentiable ℝ (fourierIntegral a b f)",
      "sorry": false
@@ -12320,7 +12336,7 @@
     {
      "name": "WaveVectorSpace.differentiable_fourierIntegralInv",
      "kind": "lemma",
-     "line": 387,
+     "line": 388,
      "doc": "If both `g` and `‖k‖ * ‖g k‖` are integrable,\nthen the inverse Fourier integral of `g` is differentiable.",
      "statement": "lemma differentiable_fourierIntegralInv\n    {g : WaveVectorSpace d → E} (hg : Integrable g) (hg' : Integrable fun k ↦ ‖k‖ * ‖g k‖) :\n    Differentiable ℝ (fourierIntegralInv a b g)",
      "sorry": false
@@ -12328,7 +12344,7 @@
     {
      "name": "WaveVectorSpace.contDiff_fourierIntegral",
      "kind": "lemma",
-     "line": 393,
+     "line": 394,
      "doc": "If `‖x‖^n * ‖f x‖` is integrable for all `n ≤ N`, then the Fourier integral of `f` is `C^N`.",
      "statement": "lemma contDiff_fourierIntegral {f : Space d → E} {N : ℕ∞}\n    (hf : ∀ (n : ℕ), n ≤ N → Integrable (fun x ↦ ‖x‖ ^ n * ‖f x‖)) :\n    ContDiff ℝ N (fourierIntegral a b f)",
      "sorry": false
@@ -12336,7 +12352,7 @@
     {
      "name": "WaveVectorSpace.contDiff_fourierIntegralInv",
      "kind": "lemma",
-     "line": 400,
+     "line": 401,
      "doc": "If `‖k‖^n * ‖g k‖` is integrable for all `n ≤ N`,\nthen the inverse Fourier integral of `g` is `C^N`.",
      "statement": "lemma contDiff_fourierIntegralInv {g : WaveVectorSpace d → E} {N : ℕ∞}\n    (hg : ∀ (n : ℕ), n ≤ N → Integrable (fun k ↦ ‖k‖ ^ n * ‖g k‖)) :\n    ContDiff ℝ N (fourierIntegralInv a b g)",
      "sorry": false
@@ -12344,7 +12360,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 413,
+     "line": 414,
      "doc": "",
      "statement": "local instance : FourierSMul ℝ (ℝᵈ → E) (ℝᵈ → E)",
      "sorry": false
@@ -12352,7 +12368,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 416,
+     "line": 417,
      "doc": "",
      "statement": "local instance : FourierInvSMul ℝ (ℝᵈ → E) (ℝᵈ → E)",
      "sorry": false
@@ -12360,7 +12376,7 @@
     {
      "name": "WaveVectorSpace.fourierIntegralInv_fourierIntegral_eq",
      "kind": "lemma",
-     "line": 437,
+     "line": 438,
      "doc": "The Fourier inversion formula:\n`𝓕⁻ (𝓕 f) = f` for a suitably nice function `f : Space d → E`.",
      "statement": "lemma fourierIntegralInv_fourierIntegral_eq [CompleteSpace E] {f : Space d → E}\n    (h : Continuous f) (hf : Integrable f) (hf' : Integrable (fourierIntegral a b f)) :\n    fourierIntegralInv a b (fourierIntegral a b f) = f",
      "sorry": false
@@ -12368,15 +12384,95 @@
     {
      "name": "WaveVectorSpace.fourierIntegral_fourierIntegralInv_eq",
      "kind": "lemma",
-     "line": 480,
+     "line": 481,
      "doc": "The Fourier inversion formula:\n`𝓕 (𝓕⁻ g) = g` for a suitably nice function `g : WaveVectorSpace d → E`.",
      "statement": "lemma fourierIntegral_fourierIntegralInv_eq [CompleteSpace E] {g : WaveVectorSpace d → E}\n    (h : Continuous g) (hg : Integrable g) (hg' : Integrable (fourierIntegralInv a b g)) :\n    fourierIntegral a b (fourierIntegralInv a b g) = g",
      "sorry": false
     },
     {
+     "name": "WaveVectorSpace.integral_sesq_fourierIntegral_left",
+     "kind": "lemma",
+     "line": 536,
+     "doc": "",
+     "statement": "lemma integral_sesq_fourierIntegral_left\n    {f : Space d → E} (hf : Integrable f) {g : WaveVectorSpace d → F} (hg : Integrable g) :\n    ∫ k, M (fourierIntegral a b f k) (g k)\n      = (2 * π) ^ (a * d) • ∫ x, M (f x) (fourierIntegralInv a b g x)",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_sesq_fourierIntegral_right",
+     "kind": "lemma",
+     "line": 552,
+     "doc": "",
+     "statement": "lemma integral_sesq_fourierIntegral_right\n    {g : WaveVectorSpace d → E} (hg : Integrable g) {f : Space d → F} (hf : Integrable f) :\n    ∫ k, M (g k) (fourierIntegral a b f k)\n      = (2 * π) ^ (a * d) • ∫ x, M (fourierIntegralInv a b g x) (f x)",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_sesq_fourierIntegralInv_right",
+     "kind": "lemma",
+     "line": 568,
+     "doc": "",
+     "statement": "lemma integral_sesq_fourierIntegralInv_right\n    {f : Space d → E} (hf : Integrable f) {g : WaveVectorSpace d → F} (hg : Integrable g) :\n    ∫ x, M (f x) (fourierIntegralInv a b g x)\n      = (2 * π) ^ (-a * d) • ∫ k, M (fourierIntegral a b f k) (g k)",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_sesq_fourierIntegralInv_left",
+     "kind": "lemma",
+     "line": 574,
+     "doc": "",
+     "statement": "lemma integral_sesq_fourierIntegralInv_left\n    {g : WaveVectorSpace d → E} (hg : Integrable g) {f : Space d → F} (hf : Integrable f) :\n    ∫ x, M (fourierIntegralInv a b g x) (f x)\n      = (2 * π) ^ (-a * d) • ∫ k, M (g k) (fourierIntegral a b f k)",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_inner_fourierIntegral_left",
+     "kind": "lemma",
+     "line": 587,
+     "doc": "",
+     "statement": "lemma integral_inner_fourierIntegral_left (hf : Integrable f) (hg : Integrable g) :\n    ∫ k, ⟪fourierIntegral a b f k, g k⟫_ℂ\n      = (2 * π) ^ (a * d) • ∫ x, ⟪f x, fourierIntegralInv a b g x⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_inner_fourierIntegral_right",
+     "kind": "lemma",
+     "line": 592,
+     "doc": "",
+     "statement": "lemma integral_inner_fourierIntegral_right (hg : Integrable g) (hf : Integrable f) :\n    ∫ k, ⟪g k, fourierIntegral a b f k⟫_ℂ\n      = (2 * π) ^ (a * d) • ∫ x, ⟪fourierIntegralInv a b g x, f x⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_inner_fourierIntegralInv_right",
+     "kind": "lemma",
+     "line": 597,
+     "doc": "",
+     "statement": "lemma integral_inner_fourierIntegralInv_right (hf : Integrable f) (hg : Integrable g) :\n    ∫ x, ⟪f x, fourierIntegralInv a b g x⟫_ℂ\n      = (2 * π) ^ (-a * d) • ∫ k, ⟪fourierIntegral a b f k, g k⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_inner_fourierIntegralInv_left",
+     "kind": "lemma",
+     "line": 602,
+     "doc": "",
+     "statement": "lemma integral_inner_fourierIntegralInv_left (hg : Integrable g) (hf : Integrable f) :\n    ∫ x, ⟪fourierIntegralInv a b g x, f x⟫_ℂ\n      = (2 * π) ^ (-a * d) • ∫ k, ⟪g k, fourierIntegral a b f k⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_norm_sq_fourierIntegral",
+     "kind": "lemma",
+     "line": 607,
+     "doc": "",
+     "statement": "lemma integral_norm_sq_fourierIntegral (h : Continuous f) (hf : Integrable f)\n    (hf' : Integrable (fun x ↦ ‖f x‖ ^ 2)) (h𝓕f : Integrable (fourierIntegral a b f))\n    (h𝓕f' : Integrable (fun k ↦ ‖fourierIntegral a b f k‖ ^ 2)) :\n    ∫ k, ‖fourierIntegral a b f k‖ ^ 2 = (2 * π) ^ (a * d) * ∫ x, ‖f x‖ ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_norm_sq_fourierIntegralInv",
+     "kind": "lemma",
+     "line": 618,
+     "doc": "",
+     "statement": "lemma integral_norm_sq_fourierIntegralInv (h : Continuous g) (hg : Integrable g)\n    (hg' : Integrable (fun k ↦ ‖g k‖ ^ 2)) (h𝓕g : Integrable (fourierIntegralInv a b g))\n    (h𝓕g' : Integrable (fun x ↦ ‖fourierIntegralInv a b g x‖ ^ 2)) :\n    ∫ x, ‖fourierIntegralInv a b g x‖ ^ 2 = (2 * π) ^ (-a * d) * ∫ k, ‖g k‖ ^ 2",
+     "sorry": false
+    },
+    {
      "name": "",
      "kind": "instance",
-     "line": 551,
+     "line": 660,
      "doc": "Notation for the Fourier transform `fourierIntegral 0 1`.",
      "statement": "scoped instance : FourierTransform (Space d → E) (WaveVectorSpace d → E)",
      "sorry": false
@@ -12384,7 +12480,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 555,
+     "line": 664,
      "doc": "Notation for the inverse Fourier transform `fourierIntegralInv 0 1`.",
      "statement": "scoped instance : FourierTransformInv (WaveVectorSpace d → E) (Space d → E)",
      "sorry": false
@@ -12392,7 +12488,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 572,
+     "line": 681,
      "doc": "Notation for the Fourier transform `fourierIntegral 1 (-1)`.",
      "statement": "scoped instance : FourierTransform (Space d → E) (WaveVectorSpace d → E)",
      "sorry": false
@@ -12400,7 +12496,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 576,
+     "line": 685,
      "doc": "Notation for the inverse Fourier transform `fourierIntegralInv 1 (-1)`.",
      "statement": "scoped instance : FourierTransformInv (WaveVectorSpace d → E) (Space d → E)",
      "sorry": false
@@ -12411,38 +12507,148 @@
    "informal": 0
   },
   {
-   "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/SchwartzMap.lean",
-   "module": "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.SchwartzMap",
-   "title": "Fourier transforms between `𝓢(Space d, E)` and `𝓢(WaveVectorSpace d, E)`",
-   "doc": "## i. Overview\n\nIn this module are defined the Fourier transforms between the Schwartz spaces `𝓢(Space d, E)`\nand `𝓢(WaveVectorSpace d, E)`. These depend on two parameters `a : ℝ` and `b : ℝˣ` so as to agree\nwith `fourierIntegral` and `fourierIntegralInv`.\n\n## ii. Key results\n\n- `fourierSchwartz` : The Fourier transform on Schwartz spaces as a continuous linear map,\n  depending on two parameters `a : ℝ` and `b : ℝˣ`.\n- `fourierSchwartzInv` : The inverse Fourier transform on Schwartz spaces as a continuous\n  linear map, depending on two parameters `a : ℝ` and `b : ℝˣ`.\n- `coe_fourierSchwartz`/`coe_fourierSchwartzInv` : The Fourier transform of a Schwartz map\n  agrees with the Fourier integral of its coercion to a function, and similarly for the inverse\n  Fourier transform. In particular, the parametrizations in terms of `a` and `b` are the same.\n- `fourierSchwartzInv_fourierSchwartz_eq`/`fourierSchwartz_fourierSchwartzInv_eq` :\n  The Fourier inversion formulae for `fourierSchwartz` and `fourierSchwartzInv`.\n- `fourierSchwartzEquiv` : The Fourier transform and its inverse between the Schwartz spaces\n  `𝓢(Space d, E)` and `𝓢(WaveVectorSpace d, E)` bundled as a continuous linear equivalence\n  when `E` is a complete space.\n\n## iii. Table of contents\n\n- A. Fourier transforms\n  - A.1. As continuous linear maps\n  - A.2. Basic properties\n  - A.3. Inversion\n  - A.4. As a continuous linear equivalence\n\n## iv. References",
+   "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean",
+   "module": "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.L2Space",
+   "title": "Fourier transforms between `L²(Space d, E)` and `L²(WaveVectorSpace d, E)`",
+   "doc": "## i. Overview\n\nIn this module are defined two versions of the Fourier transform between the $L^2$ spaces\n`Space d →₂[volume] E` and `WaveVectorSpace d →₂[volume] E`. The first is the continuous linear\nequivalence `fourierL2` (depending on two parameters `a : ℝ` and `b : ℝˣ`) obtained\nby extending the Fourier transform between the corresponding Schwartz spaces along `toLpCLM`.\nThe norm of an $L^2$ function and of its Fourier transform are related by a multiplicative\nconstant depending on `a`. For `a = 0` the constant is one and the Fourier transform is upgraded\nto the linear isometry equivalence `fourierL2ₗᵢ`, depending only on the parameter `b : ℝˣ`.\n\n## ii. Key results\n\n- `fourierL2` : The Fourier transform between $L^2$ spaces as a continuous linear equivalence,\n  depending on two parameters `a : ℝ` and `b : ℝˣ`.\n- `norm_fourierL2_map`/`norm_fourierL2_symm_map` : The norms of an $L^2$ function and its\n  (inverse) Fourier transform are equal up to a multiplicative constant depending on `a`.\n- `fourierL2ₗᵢ` : The Fourier transform between $L^2$ spaces as a linear isometry equivalence,\n  depending on the parameter `b : ℝˣ`.\n\n## iii. Table of contents\n\n- A. As a continuous linear equivalence\n  - A.1. a.e.-equality with Fourier integrals\n  - A.2. Norms\n- B. As a linear isometry equivalence\n\n## iv. References",
    "copyright": "2026 Gregory J. Loges",
    "sections": [
     {
-     "line": 52,
+     "line": 58,
+     "text": "## A. As a continuous linear equivalence"
+    },
+    {
+     "line": 82,
+     "text": "### A.1. a.e.-equality with Fourier integrals"
+    },
+    {
+     "line": 95,
+     "text": "### A.2. Norms"
+    },
+    {
+     "line": 115,
+     "text": "## B. As a linear isometry equivalence"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "WaveVectorSpace.fourierL2",
+     "kind": "def",
+     "line": 63,
+     "doc": "The Fourier transform between L2 spaces as a continuous linear equivalence.",
+     "statement": "def fourierL2 : (Space d →₂[volume] E) ≃L[ℂ] WaveVectorSpace d →₂[volume] E",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.fourierL2_toL2_eq",
+     "kind": "lemma",
+     "line": 73,
+     "doc": "",
+     "statement": "lemma fourierL2_toL2_eq (f : 𝓢(Space d, E)) :\n    fourierL2 a b (f.toLp 2) = (fourierSchwartz a b ℂ f).toLp 2",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.fourierL2_symm_toL2_eq",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "",
+     "statement": "lemma fourierL2_symm_toL2_eq (g : 𝓢(WaveVectorSpace d, E)) :\n    (fourierL2 a b).symm (g.toLp 2) = (fourierSchwartzInv a b ℂ g).toLp 2",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.norm_fourierL2_map",
+     "kind": "lemma",
+     "line": 100,
+     "doc": "",
+     "statement": "lemma norm_fourierL2_map (f : Space d →₂[volume] E) :\n    ‖fourierL2 a b f‖ = (2 * π) ^ (a * d / 2) * ‖f‖",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.norm_fourierL2_symm_map",
+     "kind": "lemma",
+     "line": 108,
+     "doc": "",
+     "statement": "lemma norm_fourierL2_symm_map (g : WaveVectorSpace d →₂[volume] E) :\n    ‖(fourierL2 a b).symm g‖ = (2 * π) ^ (-a * d / 2) * ‖g‖",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.fourierL2ₗᵢ",
+     "kind": "def",
+     "line": 120,
+     "doc": "The Fourier transform between L2 spaces as a linear isometry equivalence.",
+     "statement": "def fourierL2ₗᵢ : (Space d →₂[volume] E) ≃ₗᵢ[ℂ] WaveVectorSpace d →₂[volume] E",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.fourierL2ₗᵢ_toL2_eq",
+     "kind": "lemma",
+     "line": 128,
+     "doc": "",
+     "statement": "lemma fourierL2ₗᵢ_toL2_eq (f : 𝓢(Space d, E)) :\n    fourierL2ₗᵢ b (f.toLp 2) = (fourierSchwartzEquiv 0 b ℂ f).toLp 2",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.fourierL2ₗᵢ_symm_toL2_eq",
+     "kind": "lemma",
+     "line": 133,
+     "doc": "",
+     "statement": "lemma fourierL2ₗᵢ_symm_toL2_eq (g : 𝓢(WaveVectorSpace d, E)):\n    (fourierL2ₗᵢ b).symm (g.toLp 2) = (fourierSchwartzEquiv 0 b ℂ |>.symm g).toLp 2",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.toContinuousLinearEquiv_fourierL2ₗᵢ",
+     "kind": "lemma",
+     "line": 138,
+     "doc": "",
+     "statement": "lemma toContinuousLinearEquiv_fourierL2ₗᵢ :\n    (fourierL2ₗᵢ (d := d) b (E := E)).toContinuousLinearEquiv = fourierL2 0 b",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 2
+  },
+  {
+   "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/SchwartzMap.lean",
+   "module": "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.SchwartzMap",
+   "title": "Fourier transforms between `𝓢(Space d, E)` and `𝓢(WaveVectorSpace d, E)`",
+   "doc": "## i. Overview\n\nIn this module are defined the Fourier transforms between the Schwartz spaces `𝓢(Space d, E)`\nand `𝓢(WaveVectorSpace d, E)`. These depend on two parameters `a : ℝ` and `b : ℝˣ` so as to agree\nwith `fourierIntegral` and `fourierIntegralInv`.\n\n## ii. Key results\n\n- `fourierSchwartz` : The Fourier transform on Schwartz spaces as a continuous linear map,\n  depending on two parameters `a : ℝ` and `b : ℝˣ`.\n- `fourierSchwartzInv` : The inverse Fourier transform on Schwartz spaces as a continuous\n  linear map, depending on two parameters `a : ℝ` and `b : ℝˣ`.\n- `coe_fourierSchwartz`/`coe_fourierSchwartzInv` : The Fourier transform of a Schwartz map\n  agrees with the Fourier integral of its coercion to a function, and similarly for the inverse\n  Fourier transform. In particular, the parametrizations in terms of `a` and `b` are the same.\n- `fourierSchwartzInv_fourierSchwartz_eq`/`fourierSchwartz_fourierSchwartzInv_eq` :\n  The Fourier inversion formulae for `fourierSchwartz` and `fourierSchwartzInv`.\n- `fourierSchwartzEquiv` : The Fourier transform and its inverse between the Schwartz spaces\n  `𝓢(Space d, E)` and `𝓢(WaveVectorSpace d, E)` bundled as a continuous linear equivalence\n  when `E` is a complete space.\n- `norm_fourierSchwartz_toL2_eq`/`norm_fourierSchwartzInv_toL2_eq` : Parseval's identity\n  for `fourierSchwartz` and `fourierSchwartzInv`, expressed in terms of the L2 norm.\n\n## iii. Table of contents\n\n- A. Fourier transforms\n  - A.1. As continuous linear maps\n  - A.2. Basic properties\n  - A.3. Inversion\n  - A.4. As a continuous linear equivalence\n- B. Integration\n- C. ToL2\n\n## iv. References",
+   "copyright": "2026 Gregory J. Loges",
+   "sections": [
+    {
+     "line": 56,
      "text": "## A. Fourier transforms"
     },
     {
-     "line": 68,
+     "line": 72,
      "text": "### A.1. As continuous linear maps"
     },
     {
-     "line": 103,
+     "line": 107,
      "text": "### A.2. Basic properties\n\nBasic properties about (inverse) Fourier integrals of Schwartz maps\ncan be inferred from `coe_fourierSchwartz` and `coe_fourierTransfromInvCLM`."
     },
     {
-     "line": 157,
+     "line": 165,
      "text": "### A.3. Inversion"
     },
     {
-     "line": 177,
+     "line": 185,
      "text": "### A.4. As a continuous linear equivalence"
+    },
+    {
+     "line": 210,
+     "text": "## B. Integration"
+    },
+    {
+     "line": 230,
+     "text": "## C. ToL2"
     }
    ],
    "declarations": [
     {
      "name": "WaveVectorSpace.fourierSchwartz",
      "kind": "def",
-     "line": 73,
+     "line": 77,
      "doc": "The Fourier transform between Schwartz spaces as a continuous linear map.",
      "statement": "def fourierSchwartz : 𝓢(Space d, E) →L[𝕜] 𝓢(WaveVectorSpace d, E)",
      "sorry": false
@@ -12450,7 +12656,7 @@
     {
      "name": "WaveVectorSpace.coe_fourierSchwartz",
      "kind": "lemma",
-     "line": 80,
+     "line": 84,
      "doc": "",
      "statement": "lemma coe_fourierSchwartz : fourierSchwartz a b 𝕜 f = fourierIntegral a b f",
      "sorry": false
@@ -12458,7 +12664,7 @@
     {
      "name": "WaveVectorSpace.fourierSchwartz_apply",
      "kind": "lemma",
-     "line": 84,
+     "line": 88,
      "doc": "",
      "statement": "lemma fourierSchwartz_apply : fourierSchwartz a b 𝕜 f k = fourierIntegral a b f k",
      "sorry": false
@@ -12466,7 +12672,7 @@
     {
      "name": "WaveVectorSpace.fourierSchwartzInv",
      "kind": "def",
-     "line": 88,
+     "line": 92,
      "doc": "The inverse Fourier transform between Schwartz spaces as a continuous linear map.",
      "statement": "def fourierSchwartzInv : 𝓢(WaveVectorSpace d, E) →L[𝕜] 𝓢(Space d, E)",
      "sorry": false
@@ -12474,7 +12680,7 @@
     {
      "name": "WaveVectorSpace.coe_fourierSchwartzInv",
      "kind": "lemma",
-     "line": 96,
+     "line": 100,
      "doc": "",
      "statement": "lemma coe_fourierSchwartzInv : fourierSchwartzInv a b 𝕜 g = fourierIntegralInv a b g",
      "sorry": false
@@ -12482,7 +12688,7 @@
     {
      "name": "WaveVectorSpace.fourierSchwartzInv_apply",
      "kind": "lemma",
-     "line": 100,
+     "line": 104,
      "doc": "",
      "statement": "lemma fourierSchwartzInv_apply : fourierSchwartzInv a b 𝕜 g x = fourierIntegralInv a b g x",
      "sorry": false
@@ -12490,7 +12696,7 @@
     {
      "name": "WaveVectorSpace.continuous_fourierIntegral_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 115,
+     "line": 119,
      "doc": "",
      "statement": "lemma continuous_fourierIntegral_coe_of_schwartzMap : Continuous (fourierIntegral a b f)",
      "sorry": false
@@ -12498,7 +12704,7 @@
     {
      "name": "WaveVectorSpace.continuous_fourierIntegralInv_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 119,
+     "line": 123,
      "doc": "",
      "statement": "lemma continuous_fourierIntegralInv_coe_of_schwartzMap : Continuous (fourierIntegralInv a b g)",
      "sorry": false
@@ -12506,7 +12712,7 @@
     {
      "name": "WaveVectorSpace.differentiable_fourierIntegral_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 123,
+     "line": 127,
      "doc": "",
      "statement": "lemma differentiable_fourierIntegral_coe_of_schwartzMap :\n    Differentiable ℝ (fourierIntegral a b f)",
      "sorry": false
@@ -12514,7 +12720,7 @@
     {
      "name": "WaveVectorSpace.differentiable_fourierIntegralInv_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 128,
+     "line": 132,
      "doc": "",
      "statement": "lemma differentiable_fourierIntegralInv_coe_of_schwartzMap :\n    Differentiable ℝ (fourierIntegralInv a b g)",
      "sorry": false
@@ -12522,7 +12728,7 @@
     {
      "name": "WaveVectorSpace.smooth_fourierIntegral_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 133,
+     "line": 137,
      "doc": "",
      "statement": "lemma smooth_fourierIntegral_coe_of_schwartzMap (n : ℕ∞) : ContDiff ℝ n (fourierIntegral a b f)",
      "sorry": false
@@ -12530,7 +12736,7 @@
     {
      "name": "WaveVectorSpace.smooth_fourierIntegralInv_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 137,
+     "line": 141,
      "doc": "",
      "statement": "lemma smooth_fourierIntegralInv_coe_of_schwartzMap (n : ℕ∞) :\n    ContDiff ℝ n (fourierIntegralInv a b g)",
      "sorry": false
@@ -12538,7 +12744,7 @@
     {
      "name": "WaveVectorSpace.integrable_fourierIntegral_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 141,
+     "line": 146,
      "doc": "",
      "statement": "lemma integrable_fourierIntegral_coe_of_schwartzMap : Integrable (fourierIntegral a b f)",
      "sorry": false
@@ -12546,7 +12752,7 @@
     {
      "name": "WaveVectorSpace.integrable_fourierIntegralInv_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 144,
+     "line": 150,
      "doc": "",
      "statement": "lemma integrable_fourierIntegralInv_coe_of_schwartzMap : Integrable (fourierIntegralInv a b g)",
      "sorry": false
@@ -12554,7 +12760,7 @@
     {
      "name": "WaveVectorSpace.integrable_pow_mul_fourierIntegral_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 147,
+     "line": 154,
      "doc": "",
      "statement": "lemma integrable_pow_mul_fourierIntegral_coe_of_schwartzMap (n : ℕ) :\n    Integrable (fun k ↦ ‖k‖ ^ n * ‖fourierIntegral a b f k‖)",
      "sorry": false
@@ -12562,7 +12768,7 @@
     {
      "name": "WaveVectorSpace.integrable_pow_mul_fourierIntegralInv_coe_of_schwartzMap",
      "kind": "lemma",
-     "line": 151,
+     "line": 159,
      "doc": "",
      "statement": "lemma integrable_pow_mul_fourierIntegralInv_coe_of_schwartzMap (n : ℕ) :\n    Integrable (fun x ↦ ‖x‖ ^ n * ‖fourierIntegralInv a b g x‖)",
      "sorry": false
@@ -12570,7 +12776,7 @@
     {
      "name": "WaveVectorSpace.fourierSchwartzInv_fourierSchwartz_eq",
      "kind": "lemma",
-     "line": 163,
+     "line": 171,
      "doc": "The Fourier inversion formula: `𝓕⁻ (𝓕 f) = f` for `f : 𝓢(Space d, E)`.",
      "statement": "lemma fourierSchwartzInv_fourierSchwartz_eq [CompleteSpace E] :\n    fourierSchwartzInv a b 𝕜 (fourierSchwartz a b 𝕜 f) = f",
      "sorry": false
@@ -12578,7 +12784,7 @@
     {
      "name": "WaveVectorSpace.fourierSchwartz_fourierSchwartzInv_eq",
      "kind": "lemma",
-     "line": 171,
+     "line": 179,
      "doc": "The Fourier inversion formula: `𝓕 (𝓕⁻ g) = g` for `g : 𝓢(WaveVectorSpace d, E)`.",
      "statement": "lemma fourierSchwartz_fourierSchwartzInv_eq [CompleteSpace E] :\n    fourierSchwartz a b 𝕜 (fourierSchwartzInv a b 𝕜 g) = g",
      "sorry": false
@@ -12586,7 +12792,7 @@
     {
      "name": "WaveVectorSpace.fourierSchwartzEquiv",
      "kind": "def",
-     "line": 186,
+     "line": 194,
      "doc": "The Fourier transform between Schwartz spaces as a continuous linear equivalence.",
      "statement": "def fourierSchwartzEquiv : 𝓢(Space d, E) ≃L[𝕜] 𝓢(WaveVectorSpace d, E)",
      "sorry": false
@@ -12594,7 +12800,7 @@
     {
      "name": "WaveVectorSpace.fourierSchwartzEquiv_apply",
      "kind": "lemma",
-     "line": 189,
+     "line": 197,
      "doc": "",
      "statement": "lemma fourierSchwartzEquiv_apply : fourierSchwartzEquiv a b 𝕜 f = fourierSchwartz a b 𝕜 f",
      "sorry": false
@@ -12602,9 +12808,57 @@
     {
      "name": "WaveVectorSpace.fourierSchwartzEquiv_symm_apply",
      "kind": "lemma",
-     "line": 191,
+     "line": 199,
      "doc": "",
      "statement": "lemma fourierSchwartzEquiv_symm_apply :\n    (fourierSchwartzEquiv a b 𝕜).symm g = fourierSchwartzInv a b 𝕜 g",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_inner_fourierSchwartz_fourierSchwartz",
+     "kind": "lemma",
+     "line": 215,
+     "doc": "",
+     "statement": "lemma integral_inner_fourierSchwartz_fourierSchwartz :\n    ∫ k, ⟪fourierSchwartz a b ℂ f₁ k, fourierSchwartz a b ℂ f₂ k⟫_ℂ\n      = (2 * π) ^ (a * d) • ∫ x, ⟪f₁ x, f₂ x⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.integral_inner_fourierSchwartzInv_fourierSchwartzInv",
+     "kind": "lemma",
+     "line": 223,
+     "doc": "",
+     "statement": "lemma integral_inner_fourierSchwartzInv_fourierSchwartzInv :\n    ∫ x, ⟪fourierSchwartzInv a b ℂ g₁ x, fourierSchwartzInv a b ℂ g₂ x⟫_ℂ\n      = (2 * π) ^ (-a * d) • ∫ k, ⟪g₁ k, g₂ k⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.inner_fourierSchwartz_toL2_eq",
+     "kind": "lemma",
+     "line": 234,
+     "doc": "",
+     "statement": "lemma inner_fourierSchwartz_toL2_eq :\n    ⟪(fourierSchwartz a b ℂ f₁).toLp 2, (fourierSchwartz a b ℂ f₂).toLp 2⟫_ℂ\n      = (2 * π) ^ (a * d) • ⟪f₁.toLp 2, f₂.toLp 2⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.inner_fourierSchwartzInv_toL2_eq",
+     "kind": "lemma",
+     "line": 239,
+     "doc": "",
+     "statement": "lemma inner_fourierSchwartzInv_toL2_eq :\n    ⟪(fourierSchwartzInv a b ℂ g₁).toLp 2, (fourierSchwartzInv a b ℂ g₂).toLp 2⟫_ℂ\n      = (2 * π) ^ (-a * d) • ⟪g₁.toLp 2, g₂.toLp 2⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.norm_fourierSchwartz_toL2_eq",
+     "kind": "lemma",
+     "line": 245,
+     "doc": "",
+     "statement": "lemma norm_fourierSchwartz_toL2_eq :\n    ‖(fourierSchwartz a b ℂ f₁).toLp 2‖ = (2 * π) ^ (a * d / 2) * ‖f₁.toLp 2‖",
+     "sorry": false
+    },
+    {
+     "name": "WaveVectorSpace.norm_fourierSchwartzInv_toL2_eq",
+     "kind": "lemma",
+     "line": 252,
+     "doc": "",
+     "statement": "lemma norm_fourierSchwartzInv_toL2_eq :\n    ‖(fourierSchwartzInv a b ℂ g₁).toLp 2‖ = (2 * π) ^ (-a * d / 2) * ‖g₁.toLp 2‖",
      "sorry": false
     }
    ],

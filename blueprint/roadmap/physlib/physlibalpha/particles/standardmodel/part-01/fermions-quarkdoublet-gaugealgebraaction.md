@@ -8,7 +8,7 @@ proof: formalized
 
 # The infinitesimal gauge action on the quark doublet
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.GaugeAlgebraAction`, [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean): 11 declarations, 8 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.GaugeAlgebraAction`, [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean): 11 declarations, 8 with a docstring.
 
 > The explicit `(3, 2)_{1}` action of the gauge algebra on the quark doublet, and its agreement
 > with the matter field.
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.GaugeAlge
 
 ## A. The action of the gauge algebra
 
-**`StandardModel.QuarkDoublet.colourWeakValLinEquiv`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L66).
+**`StandardModel.QuarkDoublet.colourWeakValLinEquiv`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L66).
 
 > The complex-linear identification of the quark doublet with a left-handed Weyl spinor
 > tensored with a colour–weak vector over the combined index `Fin 3 × Fin 2`.
@@ -48,7 +48,7 @@ noncomputable def colourWeakValLinEquiv :
     QuarkDoublet ≃ₗ[ℂ] Fermion.LeftHandedWeyl ⊗[ℂ] EuclideanSpace ℂ (Fin 3 × Fin 2)
 ```
 
-**`StandardModel.QuarkDoublet.colourWeakEnd`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L75).
+**`StandardModel.QuarkDoublet.colourWeakEnd`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L75).
 
 > The endomorphism of the quark doublet defined by a complex matrix over the
 > combined colour–weak index, with the Weyl factor untouched.
@@ -58,7 +58,7 @@ noncomputable def colourWeakEnd (A : Matrix (Fin 3 × Fin 2) (Fin 3 × Fin 2) �
     QuarkDoublet →ₗ[ℂ] QuarkDoublet
 ```
 
-**`StandardModel.QuarkDoublet.colourWeakEnd_apply_mk`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L81).
+**`StandardModel.QuarkDoublet.colourWeakEnd_apply_mk`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L81).
 
 ```lean
 lemma colourWeakEnd_apply_mk (A : Matrix (Fin 3 × Fin 2) (Fin 3 × Fin 2) ℂ)
@@ -70,21 +70,21 @@ lemma colourWeakEnd_apply_mk (A : Matrix (Fin 3 × Fin 2) (Fin 3 × Fin 2) ℂ)
             (Matrix.toLpLinAlgEquiv 2 A) (colourWeakValLinEquiv v))
 ```
 
-**`StandardModel.QuarkDoublet.colourWeakEnd_add`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L89).
+**`StandardModel.QuarkDoublet.colourWeakEnd_add`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L89).
 
 ```lean
 lemma colourWeakEnd_add (A B : Matrix (Fin 3 × Fin 2) (Fin 3 × Fin 2) ℂ) :
     colourWeakEnd (A + B) = colourWeakEnd A + colourWeakEnd B
 ```
 
-**`StandardModel.QuarkDoublet.colourWeakEnd_smul`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L94).
+**`StandardModel.QuarkDoublet.colourWeakEnd_smul`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L94).
 
 ```lean
 lemma colourWeakEnd_smul (z : ℂ) (A : Matrix (Fin 3 × Fin 2) (Fin 3 × Fin 2) ℂ) :
     colourWeakEnd (z • A) = z • colourWeakEnd A
 ```
 
-**`StandardModel.QuarkDoublet.actionMatrix`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L102).
+**`StandardModel.QuarkDoublet.actionMatrix`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L102).
 
 > The matrix of the infinitesimal `(3, 2)_{1}` action of a gauge algebra element on
 > the combined colour–weak index, `i` times the Kronecker sum of the colour and weak
@@ -95,7 +95,7 @@ noncomputable def actionMatrix (c : GaugeAlgebra) :
     Matrix (Fin 3 × Fin 2) (Fin 3 × Fin 2) ℂ
 ```
 
-**`StandardModel.QuarkDoublet.gaugeAlgebraAction`**, a def, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L111).
+**`StandardModel.QuarkDoublet.gaugeAlgebraAction`**, a def, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L111).
 
 > The infinitesimal action of the gauge algebra on the quark doublet, the derivative of
 > the `(3, 2)_{1}` action of the gauge group, real-linear in the algebra slot and
@@ -108,7 +108,7 @@ noncomputable def gaugeAlgebraAction :
 
 ## B. The matter field
 
-**`StandardModel.QuarkDoublet.colourWeakEnd_eq_valEnd`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L152).
+**`StandardModel.QuarkDoublet.colourWeakEnd_eq_valEnd`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L152).
 
 > The colour–weak endomorphism of a matrix is the endomorphism of the matter field
 > of the quark doublet defined by that matrix.
@@ -118,7 +118,7 @@ lemma colourWeakEnd_eq_valEnd (A : Matrix (Fin 3 × Fin 2) (Fin 3 × Fin 2) ℂ)
     colourWeakEnd A = MatrixRep.valEnd tensorEquiv A
 ```
 
-**`StandardModel.QuarkDoublet.derivMat_gaugeRep_gaugeAlgebraEquiv`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L177).
+**`StandardModel.QuarkDoublet.derivMat_gaugeRep_gaugeAlgebraEquiv`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L177).
 
 > The matrix of the action of the gauge algebra element `gaugeAlgebraEquiv c` in the
 > gauge representation of the quark doublet is `actionMatrix c`.
@@ -128,7 +128,7 @@ lemma derivMat_gaugeRep_gaugeAlgebraEquiv (c : GaugeAlgebra) :
     derivMat gaugeRep (gaugeAlgebraEquiv c) = actionMatrix c
 ```
 
-**`StandardModel.QuarkDoublet.matterField_repAlgebra_gaugeAlgebraEquiv`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L190).
+**`StandardModel.QuarkDoublet.matterField_repAlgebra_gaugeAlgebraEquiv`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L190).
 
 > The action of the gauge algebra of the matter field of the quark doublet, on the
 > image of `gaugeAlgebraEquiv`, is `gaugeAlgebraAction`.
@@ -140,7 +140,7 @@ lemma matterField_repAlgebra_gaugeAlgebraEquiv (c : GaugeAlgebra) :
 
 ## C. The gauge action commutes with the Lorentz action
 
-**`StandardModel.QuarkDoublet.gaugeAlgebraAction_comm_repLorentzGroup`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L203).
+**`StandardModel.QuarkDoublet.gaugeAlgebraAction_comm_repLorentzGroup`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean#L203).
 
 > The infinitesimal gauge action on the quark doublet acts on the combined colour–weak
 > factor, the Lorentz action on the Weyl factor, so the two commute.
@@ -163,4 +163,4 @@ lemma gaugeAlgebraAction_comm_repLorentzGroup (c : GaugeAlgebra) (Λ : SL(2,ℂ)
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/GaugeAlgebraAction.lean)

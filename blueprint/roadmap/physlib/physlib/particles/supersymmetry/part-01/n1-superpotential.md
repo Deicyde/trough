@@ -8,7 +8,7 @@ proof: formalized
 
 # SUSY N=1 superpotential
 
-The module `Physlib.Particles.SuperSymmetry.N1.Superpotential`, [Physlib/Particles/SuperSymmetry/N1/Superpotential.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean): 4 declarations (1 instance with no name), 4 with a docstring.
+The module `Physlib.Particles.SuperSymmetry.N1.Superpotential`, [Physlib/Particles/SuperSymmetry/N1/Superpotential.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean): 4 declarations (1 instance with no name), 4 with a docstring.
 
 > The superpotential of the N=1 chiral sector, and its gradient as a chiral tensor.
 
@@ -32,7 +32,7 @@ The module `Physlib.Particles.SuperSymmetry.N1.Superpotential`, [Physlib/Particl
 
 ## A. The superpotential
 
-**`SUSY.N1.Superpotential`**, a structure, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean#L57).
+**`SUSY.N1.Superpotential`**, a structure, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean#L57).
 
 > A superpotential on the domain `D`: a function `W` of the chiral configuration, holomorphic on
 > `D`.
@@ -46,7 +46,7 @@ structure Superpotential (ι : Type) [Fintype ι] [DecidableEq ι]
   holomorphic : ∀ u ∈ D, DifferentiableAt ℂ W u
 ```
 
-**An instance with no name**, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean#L71).
+**An instance with no name**, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean#L71).
 
 > A superpotential is applied as the function `W`.
 
@@ -56,7 +56,7 @@ instance : CoeFun (Superpotential ι D) (fun _ => ChiralScalarConfiguration ι �
 
 ## B. The gradient
 
-**`SUSY.N1.Superpotential.dW`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean#L79).
+**`SUSY.N1.Superpotential.dW`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean#L79).
 
 > The gradient `∂_I W` of the superpotential, a covector of colour `chiralDown`.
 
@@ -65,7 +65,7 @@ def dW (W : Superpotential ι D) (u : ChiralScalarConfiguration ι) :
     (chiralTensor (ι := ι)).Tensor ![chiralDown]
 ```
 
-**`SUSY.N1.Superpotential.repr_dW`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean#L84).
+**`SUSY.N1.Superpotential.repr_dW`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean#L84).
 
 > The `I`-th component of the gradient is `∂_I W`.
 
@@ -82,4 +82,4 @@ lemma repr_dW (W : Superpotential ι D) (u : ChiralScalarConfiguration ι) (I : 
 
 ## Sources
 
-- [Physlib/Particles/SuperSymmetry/N1/Superpotential.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean)
+- [Physlib/Particles/SuperSymmetry/N1/Superpotential.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Particles/SuperSymmetry/N1/Superpotential.lean)

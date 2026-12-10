@@ -1,8 +1,8 @@
 # HamiltonianMechanics
 
-The folder [Physlib/ClassicalMechanics/HamiltonianMechanics/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HamiltonianMechanics): 3 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/ClassicalMechanics/HamiltonianMechanics/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HamiltonianMechanics): 3 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Hamiltonian mechanics* ([Physlib/ClassicalMechanics/HamiltonianMechanics/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HamiltonianMechanics/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Hamiltonian mechanics* ([Physlib/ClassicalMechanics/HamiltonianMechanics/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HamiltonianMechanics/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -14,7 +14,7 @@ The repository's API map for this folder, *Hamiltonian mechanics* ([Physlib/Clas
 >
 > A Hamiltonian system consists of a phase space and a smooth real-valued Hamiltonian, possibly time-dependent and defined on an open domain. [\[18\]](basic.md) … In coordinates, curves p(t) and q(t) satisfy Hamilton's equations q̇ = ∇ₚH and ṗ = −∇qH exactly when the Hamilton equation operator vanishes. \[3\] … For a smooth Hamiltonian and a smooth phase-space curve, the variational gradient of the action ∫ (⟨p, q̇⟩ − H(t, p, q)) dt is that operator. \[4\]
 >
-> Taking E = ℝ, positive mass m and spring constant k gives the harmonic-oscillator Hamiltonian H(p, q) = p²/(2m) + k q²/2, which is smooth on the whole phase space. [\[12\]](../harmonicoscillator/basic.md) Taking E = ℝ³, positive mass m and a radial potential V smooth at positive radii gives the central-force Hamiltonian H(p, q) = ‖p‖²/(2m) + V(‖q‖), smooth on the open domain U = \{(p, q) | q ≠ 0}. [\[14\]](../../../physlibalpha/classicalmechanics/centralforce/basic.md) …
+> Taking E = ℝ, positive mass m and spring constant k gives the harmonic-oscillator Hamiltonian H(p, q) = p²/(2m) + k q²/2, which is smooth on the whole phase space. [\[12\]](../harmonicoscillator/basic.md) Taking E = ℝ³, positive mass m and a radial potential V smooth at positive radii gives the central-force Hamiltonian H(p, q) = ‖p‖²/(2m) + V(‖q‖), smooth on the open domain U = \{(p, q) | q ≠ 0}. [\[14\]](../../../physlibalpha/classicalmechanics/centralforce/basic.md) Using the Euclidean inner product to identify momenta with vectors, both are Hamiltonian systems obtained by the preceding construction. [\[19\]](../../../physlibalpha/classicalmechanics/centralforce/basic.md)\[22\]
 >
 > ### Poisson brackets and observable evolution
 >

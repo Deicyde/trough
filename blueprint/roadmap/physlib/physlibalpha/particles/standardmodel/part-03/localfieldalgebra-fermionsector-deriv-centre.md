@@ -8,7 +8,7 @@ proof: formalized
 
 # The centre of `SL(2,ℂ)` on the fermion sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.Deriv.Centre`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean): 11 declarations, 11 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.Deriv.Centre`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean): 11 declarations, 11 with a docstring.
 
 > The centre of `SL(2,ℂ)` acts by `-1` on the fermion derivative submodules.
 
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector
 > of its value space. The five unbarred species are Weyl-valued and the five barred ones are
 > conjugate Weyl-valued; conjugation does not move a real sign, so all ten carry `-1`.
 
-**`StandardModel.FermionSector.range_d_le_centreEigenspace`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L70).
+**`StandardModel.FermionSector.range_d_le_centreEigenspace`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L70).
 
 > The `d` symbols carry the sign `-1`.
 
@@ -56,7 +56,7 @@ lemma range_d_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕
     LinearMap.range (d f l) ≤ centreEigenspace repLorentz (-1)
 ```
 
-**`StandardModel.FermionSector.range_bard_le_centreEigenspace`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L76).
+**`StandardModel.FermionSector.range_bard_le_centreEigenspace`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L76).
 
 > The `bard` symbols carry the sign `-1`.
 
@@ -65,7 +65,7 @@ lemma range_bard_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 
     LinearMap.range (bard f l) ≤ centreEigenspace repLorentz (-1)
 ```
 
-**`StandardModel.FermionSector.range_u_le_centreEigenspace`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L82).
+**`StandardModel.FermionSector.range_u_le_centreEigenspace`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L82).
 
 > The `u` symbols carry the sign `-1`.
 
@@ -74,7 +74,7 @@ lemma range_u_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕
     LinearMap.range (u f l) ≤ centreEigenspace repLorentz (-1)
 ```
 
-**`StandardModel.FermionSector.range_baru_le_centreEigenspace`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L88).
+**`StandardModel.FermionSector.range_baru_le_centreEigenspace`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L88).
 
 > The `baru` symbols carry the sign `-1`.
 
@@ -83,7 +83,7 @@ lemma range_baru_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 
     LinearMap.range (baru f l) ≤ centreEigenspace repLorentz (-1)
 ```
 
-**`StandardModel.FermionSector.range_Q_le_centreEigenspace`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L94).
+**`StandardModel.FermionSector.range_Q_le_centreEigenspace`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L94).
 
 > The `Q` symbols carry the sign `-1`.
 
@@ -92,7 +92,7 @@ lemma range_Q_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕
     LinearMap.range (Q f l) ≤ centreEigenspace repLorentz (-1)
 ```
 
-**`StandardModel.FermionSector.range_barQ_le_centreEigenspace`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L100).
+**`StandardModel.FermionSector.range_barQ_le_centreEigenspace`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L100).
 
 > The `barQ` symbols carry the sign `-1`.
 
@@ -101,7 +101,7 @@ lemma range_barQ_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 
     LinearMap.range (barQ f l) ≤ centreEigenspace repLorentz (-1)
 ```
 
-**`StandardModel.FermionSector.range_L_le_centreEigenspace`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L106).
+**`StandardModel.FermionSector.range_L_le_centreEigenspace`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L106).
 
 > The `L` symbols carry the sign `-1`.
 
@@ -110,7 +110,7 @@ lemma range_L_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕
     LinearMap.range (L f l) ≤ centreEigenspace repLorentz (-1)
 ```
 
-**`StandardModel.FermionSector.range_barL_le_centreEigenspace`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L112).
+**`StandardModel.FermionSector.range_barL_le_centreEigenspace`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L112).
 
 > The `barL` symbols carry the sign `-1`.
 
@@ -119,7 +119,7 @@ lemma range_barL_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 
     LinearMap.range (barL f l) ≤ centreEigenspace repLorentz (-1)
 ```
 
-**`StandardModel.FermionSector.range_e_le_centreEigenspace`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L118).
+**`StandardModel.FermionSector.range_e_le_centreEigenspace`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L118).
 
 > The `e` symbols carry the sign `-1`.
 
@@ -128,7 +128,7 @@ lemma range_e_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕
     LinearMap.range (e f l) ≤ centreEigenspace repLorentz (-1)
 ```
 
-**`StandardModel.FermionSector.range_bare_le_centreEigenspace`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L124).
+**`StandardModel.FermionSector.range_bare_le_centreEigenspace`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L124).
 
 > The `bare` symbols carry the sign `-1`.
 
@@ -142,7 +142,7 @@ lemma range_bare_le_centreEigenspace (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 
 > The derivative submodule is the join over the three families, the derivative slots and the ten
 > species of the ranges of section A, and an eigenspace is closed under joins.
 
-**`StandardModel.FermionSector.derivSubmodule_le_centreEigenspace`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L141).
+**`StandardModel.FermionSector.derivSubmodule_le_centreEigenspace`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean#L141).
 
 > The centre of `SL(2,ℂ)` acts on the fermion derivative submodules by `-1`, for any
 > number of covariant derivatives. Every fermion symbol carries one Weyl-spinor value index,
@@ -160,4 +160,4 @@ lemma derivSubmodule_le_centreEigenspace (n : ℕ) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/Centre.lean)

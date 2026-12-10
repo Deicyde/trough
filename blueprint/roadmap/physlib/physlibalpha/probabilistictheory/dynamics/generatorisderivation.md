@@ -8,7 +8,7 @@ proof: formalized
 
 # Generators of automorphism groups are derivations
 
-The module `PhyslibAlpha.ProbabilisticTheory.Dynamics.GeneratorIsDerivation`, [PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.ProbabilisticTheory.Dynamics.GeneratorIsDerivation`, [PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean): 1 declaration, 1 with a docstring.
 
 > The generator of a one-parameter family of automorphisms is a derivation.
 
@@ -30,7 +30,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.Dynamics.GeneratorIsDerivation`, [P
 
 ## A. The generator is a derivation
 
-**`PhyslibAlpha.ProbabilisticTheory.IsGenerator.isDerivation_of_isAutomorphismFamily`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean#L52).
+**`PhyslibAlpha.ProbabilisticTheory.IsGenerator.isDerivation_of_isAutomorphismFamily`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean#L52).
 
 > **The generator of a family of automorphisms is a derivation.** If `α 0 = id` and every `α t`
 > preserves a bounded bilinear multiplication, the generator of `α` is a derivation of it.
@@ -49,4 +49,4 @@ lemma IsGenerator.isDerivation_of_isAutomorphismFamily
 
 ## Sources
 
-- [PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean)
+- [PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Dynamics/GeneratorIsDerivation.lean)

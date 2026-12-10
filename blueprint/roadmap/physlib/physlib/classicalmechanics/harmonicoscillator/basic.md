@@ -8,7 +8,7 @@ proof: formalized
 
 # The Classical Harmonic Oscillator
 
-The module `Physlib.ClassicalMechanics.HarmonicOscillator.Basic`, [Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean): 51 declarations, 22 with a docstring.
+The module `Physlib.ClassicalMechanics.HarmonicOscillator.Basic`, [Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean): 55 declarations, 26 with a docstring.
 
 ## i. Overview
 
@@ -35,6 +35,8 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Basic`, [Physlib/Class
 >   - Hamilton's equations,
 >   - the variational principal for the action,
 >   - the Hamilton variation principal.
+> - `toHamiltonianSystem` is the harmonic oscillator as a `HamiltonianSystem` on the whole of its
+>   phase space.
 >
 > In the `Solution` module:
 > - `InitialConditions` is a structure for the initial conditions for the harmonic oscillator.
@@ -58,7 +60,7 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Basic`, [Physlib/Class
 > proving basic properties thereof. The input data consists of the mass `m`
 > of the particle and the spring constant `k`.
 
-**`ClassicalMechanics.HarmonicOscillator`**, a structure, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L122).
+**`ClassicalMechanics.HarmonicOscillator`**, a structure, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L126).
 
 > The classical harmonic oscillator is specified by a mass `m`, and a spring constant `k`.
 > Both the mass and the string constant are assumed to be positive.
@@ -73,13 +75,13 @@ structure HarmonicOscillator where
   k_pos : 0 < k
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.k_ne_zero`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L135).
+**`ClassicalMechanics.HarmonicOscillator.k_ne_zero`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L139).
 
 ```lean
 lemma k_ne_zero : S.k ≠ 0
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.m_ne_zero`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L138).
+**`ClassicalMechanics.HarmonicOscillator.m_ne_zero`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L142).
 
 ```lean
 lemma m_ne_zero : S.m ≠ 0
@@ -95,7 +97,7 @@ lemma m_ne_zero : S.m ≠ 0
 >
 > Here we both define and prove properties related to the angular frequency.
 
-**`ClassicalMechanics.HarmonicOscillator.ω`**, a def, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L156).
+**`ClassicalMechanics.HarmonicOscillator.ω`**, a def, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L160).
 
 > The angular frequency of the classical harmonic oscillator, `ω`, is defined
 > as `√(k/m)`.
@@ -104,7 +106,7 @@ lemma m_ne_zero : S.m ≠ 0
 noncomputable def ω : ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.ω_pos`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L160).
+**`ClassicalMechanics.HarmonicOscillator.ω_pos`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L164).
 
 > The angular frequency of the classical harmonic oscillator is positive.
 
@@ -112,7 +114,7 @@ noncomputable def ω : ℝ
 lemma ω_pos : 0 < S.ω
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.ω_sq`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L163).
+**`ClassicalMechanics.HarmonicOscillator.ω_sq`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L167).
 
 > The square of the angular frequency of the classical harmonic oscillator is equal to `k/m`.
 
@@ -120,7 +122,7 @@ lemma ω_pos : 0 < S.ω
 lemma ω_sq : S.ω^2 = S.k / S.m
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.ω_ne_zero`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L166).
+**`ClassicalMechanics.HarmonicOscillator.ω_ne_zero`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L170).
 
 > The angular frequency of the classical harmonic oscillator is not equal to zero.
 
@@ -128,7 +130,7 @@ lemma ω_sq : S.ω^2 = S.k / S.m
 lemma ω_ne_zero : S.ω ≠ 0
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.inverse_ω_sq`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L170).
+**`ClassicalMechanics.HarmonicOscillator.inverse_ω_sq`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L174).
 
 > The inverse of the square of the angular frequency of the classical harmonic oscillator
 > is `m/k`.
@@ -150,7 +152,7 @@ lemma inverse_ω_sq : (S.ω ^ 2)⁻¹ = S.m/S.k
 > We define the three energies, it is these energies which will control the dynamics
 > of the harmonic oscillator, through the lagrangian.
 
-**`ClassicalMechanics.HarmonicOscillator.kineticEnergy`**, a def, [line 196](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L196).
+**`ClassicalMechanics.HarmonicOscillator.kineticEnergy`**, a def, [line 200](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L200).
 
 > The kinetic energy of the harmonic oscillator is $\frac{1}{2} m ‖\dot x‖^2$.
 
@@ -158,7 +160,7 @@ lemma inverse_ω_sq : (S.ω ^ 2)⁻¹ = S.m/S.k
 noncomputable def kineticEnergy (xₜ : Time → EuclideanSpace ℝ (Fin 1)) : Time → ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.potentialEnergy`**, a def, [line 200](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L200).
+**`ClassicalMechanics.HarmonicOscillator.potentialEnergy`**, a def, [line 204](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L204).
 
 > The potential energy of the harmonic oscillator is `1/2 k x ^ 2`
 
@@ -166,7 +168,7 @@ noncomputable def kineticEnergy (xₜ : Time → EuclideanSpace ℝ (Fin 1)) : T
 noncomputable def potentialEnergy (x : EuclideanSpace ℝ (Fin 1)) : ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.energy`**, a def, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L204).
+**`ClassicalMechanics.HarmonicOscillator.energy`**, a def, [line 208](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L208).
 
 > The energy of the harmonic oscillator is the kinetic energy plus the potential energy.
 
@@ -176,28 +178,28 @@ noncomputable def energy (xₜ : Time → EuclideanSpace ℝ (Fin 1)) : Time →
 
 ### C.2. Simple equalities for the energies
 
-**`ClassicalMechanics.HarmonicOscillator.kineticEnergy_eq`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L213).
+**`ClassicalMechanics.HarmonicOscillator.kineticEnergy_eq`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L217).
 
 ```lean
 lemma kineticEnergy_eq (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :
     kineticEnergy S xₜ = fun t => (1 / (2 : ℝ)) * S.m * ⟪∂ₜ xₜ t, ∂ₜ xₜ t⟫_ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.potentialEnergy_eq`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L216).
+**`ClassicalMechanics.HarmonicOscillator.potentialEnergy_eq`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L220).
 
 ```lean
 lemma potentialEnergy_eq (x : EuclideanSpace ℝ (Fin 1)) :
     potentialEnergy S x = (1 / (2 : ℝ)) • S.k • ⟪x, x⟫_ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.energy_eq`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L219).
+**`ClassicalMechanics.HarmonicOscillator.energy_eq`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L223).
 
 ```lean
 lemma energy_eq (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :
     energy S xₜ = fun t => kineticEnergy S xₜ t + potentialEnergy S (xₜ t)
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.energy_eq_norm_sq`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L224).
+**`ClassicalMechanics.HarmonicOscillator.energy_eq_norm_sq`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L228).
 
 > Mechanical energy is the mass-weighted velocity square plus the spring-weighted
 > position square, divided by two.
@@ -207,7 +209,7 @@ lemma energy_eq_norm_sq (x : Time → EuclideanSpace ℝ (Fin 1)) (t : Time) :
     S.energy x t = (S.m * ‖∂ₜ x t‖ ^ 2 + S.k * ‖x t‖ ^ 2) / 2
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.energy_nonneg`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L231).
+**`ClassicalMechanics.HarmonicOscillator.energy_nonneg`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L235).
 
 > Mechanical energy is nonnegative for every trajectory.
 
@@ -216,7 +218,7 @@ lemma energy_nonneg (x : Time → EuclideanSpace ℝ (Fin 1)) (t : Time) :
     0 ≤ S.energy x t
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.position_sq_le_energy`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L238).
+**`ClassicalMechanics.HarmonicOscillator.position_sq_le_energy`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L242).
 
 > Potential energy controls the square of the displacement.
 
@@ -225,7 +227,7 @@ lemma position_sq_le_energy (x : Time → EuclideanSpace ℝ (Fin 1)) (t : Time)
     S.k * ‖x t‖ ^ 2 ≤ 2 * S.energy x t
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.velocity_sq_le_energy`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L244).
+**`ClassicalMechanics.HarmonicOscillator.velocity_sq_le_energy`**, a lemma, [line 248](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L248).
 
 > Kinetic energy controls the square of the velocity.
 
@@ -238,21 +240,21 @@ lemma velocity_sq_le_energy (x : Time → EuclideanSpace ℝ (Fin 1)) (t : Time)
 
 > On smooth trajectories the energies are differentiable.
 
-**`ClassicalMechanics.HarmonicOscillator.kineticEnergy_differentiable`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L257).
+**`ClassicalMechanics.HarmonicOscillator.kineticEnergy_differentiable`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L261).
 
 ```lean
 lemma kineticEnergy_differentiable (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :
     Differentiable ℝ (kineticEnergy S xₜ)
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.potentialEnergy_differentiable`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L263).
+**`ClassicalMechanics.HarmonicOscillator.potentialEnergy_differentiable`**, a lemma, [line 267](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L267).
 
 ```lean
 lemma potentialEnergy_differentiable (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :
     Differentiable ℝ (fun t => potentialEnergy S (xₜ t))
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.energy_differentiable`**, a lemma, [line 270](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L270).
+**`ClassicalMechanics.HarmonicOscillator.energy_differentiable`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L274).
 
 ```lean
 lemma energy_differentiable (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :
@@ -264,21 +266,21 @@ lemma energy_differentiable (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : C
 > For a general smooth trajectory (which may not satisfy the equations of motion) we can compute
 > the time derivatives of the energies.
 
-**`ClassicalMechanics.HarmonicOscillator.kineticEnergy_deriv`**, a lemma, [line 284](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L284).
+**`ClassicalMechanics.HarmonicOscillator.kineticEnergy_deriv`**, a lemma, [line 288](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L288).
 
 ```lean
 lemma kineticEnergy_deriv (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :
     ∂ₜ (kineticEnergy S xₜ) = fun t => ⟪∂ₜ xₜ t, S.m • ∂ₜ (∂ₜ xₜ) t⟫_ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.potentialEnergy_deriv`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L295).
+**`ClassicalMechanics.HarmonicOscillator.potentialEnergy_deriv`**, a lemma, [line 299](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L299).
 
 ```lean
 lemma potentialEnergy_deriv (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :
     ∂ₜ (fun t => potentialEnergy S (xₜ t)) = fun t => ⟪∂ₜ xₜ t, S.k • xₜ t⟫_ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.energy_deriv`**, a lemma, [line 305](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L305).
+**`ClassicalMechanics.HarmonicOscillator.energy_deriv`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L309).
 
 ```lean
 lemma energy_deriv (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :
@@ -298,7 +300,7 @@ lemma energy_deriv (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff �
 > In theory this definition is the kinetic energy minus the potential energy, however
 > to make the lagrangian a function on phase-space we reserve this result for a lemma.
 
-**`ClassicalMechanics.HarmonicOscillator.lagrangian`**, a def, [line 336](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L336).
+**`ClassicalMechanics.HarmonicOscillator.lagrangian`**, a def, [line 340](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L340).
 
 > The lagrangian of the harmonic oscillator is the kinetic energy minus the potential energy.
 
@@ -312,14 +314,14 @@ noncomputable def lagrangian (t : Time) (x : EuclideanSpace ℝ (Fin 1))
 > Equalities for the lagrangian. We prove some simple equalities for the lagrangian,
 > in particular that when applied to a trajectory it is the kinetic energy minus the potential energy.
 
-**`ClassicalMechanics.HarmonicOscillator.lagrangian_eq`**, a lemma, [line 351](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L351).
+**`ClassicalMechanics.HarmonicOscillator.lagrangian_eq`**, a lemma, [line 355](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L355).
 
 ```lean
 lemma lagrangian_eq : lagrangian S = fun t x v =>
     1 / (2 : ℝ) * S.m * ⟪v, v⟫_ℝ - 1 / (2 : ℝ) * S.k * ⟪x, x⟫_ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.lagrangian_eq_kineticEnergy_sub_potentialEnergy`**, a lemma, [line 356](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L356).
+**`ClassicalMechanics.HarmonicOscillator.lagrangian_eq_kineticEnergy_sub_potentialEnergy`**, a lemma, [line 360](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L360).
 
 ```lean
 lemma lagrangian_eq_kineticEnergy_sub_potentialEnergy (t : Time)
@@ -331,7 +333,7 @@ lemma lagrangian_eq_kineticEnergy_sub_potentialEnergy (t : Time)
 
 > The lagrangian is smooth in all its arguments.
 
-**`ClassicalMechanics.HarmonicOscillator.contDiff_lagrangian`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L370).
+**`ClassicalMechanics.HarmonicOscillator.contDiff_lagrangian`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L374).
 
 ```lean
 lemma contDiff_lagrangian (n : WithTop ℕ∞) : ContDiff ℝ n ↿S.lagrangian
@@ -342,7 +344,7 @@ lemma contDiff_lagrangian (n : WithTop ℕ∞) : ContDiff ℝ n ↿S.lagrangian
 > We now show results related to the gradients of the lagrangian with respect to the
 > position and velocity.
 
-**`ClassicalMechanics.HarmonicOscillator.gradient_lagrangian_position_eq`**, a lemma, [line 383](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L383).
+**`ClassicalMechanics.HarmonicOscillator.gradient_lagrangian_position_eq`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L387).
 
 ```lean
 lemma gradient_lagrangian_position_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))
@@ -350,7 +352,7 @@ lemma gradient_lagrangian_position_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1)
     gradient (fun x => lagrangian S t x v) x = - S.k • x
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.gradient_lagrangian_velocity_eq`**, a lemma, [line 392](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L392).
+**`ClassicalMechanics.HarmonicOscillator.gradient_lagrangian_velocity_eq`**, a lemma, [line 396](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L396).
 
 ```lean
 lemma gradient_lagrangian_velocity_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))
@@ -369,7 +371,7 @@ lemma gradient_lagrangian_velocity_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1)
 > Setting this equal to zero corresponds to the Euler-Lagrange equations, and thereby the
 > equation of motion.
 
-**`ClassicalMechanics.HarmonicOscillator.gradLagrangian`**, a def, [line 418](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L418).
+**`ClassicalMechanics.HarmonicOscillator.gradLagrangian`**, a def, [line 422](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L422).
 
 > The Euler-Lagrange operator for the classical harmonic oscillator.
 
@@ -382,7 +384,7 @@ noncomputable def gradLagrangian (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :
 
 > Basic equalities for the variational derivative of the action.
 
-**`ClassicalMechanics.HarmonicOscillator.gradLagrangian_eq_eulerLagrangeOp`**, a lemma, [line 430](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L430).
+**`ClassicalMechanics.HarmonicOscillator.gradLagrangian_eq_eulerLagrangeOp`**, a lemma, [line 434](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L434).
 
 ```lean
 lemma gradLagrangian_eq_eulerLagrangeOp (xₜ : Time → EuclideanSpace ℝ (Fin 1))
@@ -395,7 +397,7 @@ lemma gradLagrangian_eq_eulerLagrangeOp (xₜ : Time → EuclideanSpace ℝ (Fin
 > The equation of motion for the harmonic oscillator is given by setting the
 > variational derivative of the action equal to zero.
 
-**`ClassicalMechanics.HarmonicOscillator.EquationOfMotion`**, a def, [line 445](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L445).
+**`ClassicalMechanics.HarmonicOscillator.EquationOfMotion`**, a def, [line 449](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L449).
 
 > The equation of motion for the Harmonic oscillator.
 
@@ -407,7 +409,7 @@ def EquationOfMotion (xₜ : Time → EuclideanSpace ℝ (Fin 1)) : Prop
 
 > We write a simple iff statement for the definition of the equation of motions.
 
-**`ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_gradLagrangian_zero`**, a lemma, [line 456](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L456).
+**`ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_gradLagrangian_zero`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L460).
 
 ```lean
 lemma equationOfMotion_iff_gradLagrangian_zero (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :
@@ -424,7 +426,7 @@ lemma equationOfMotion_iff_gradLagrangian_zero (xₜ : Time → EuclideanSpace �
 > We define the force of the harmonic oscillator as the negative gradient of the potential energy,
 > and show that this is equal to `- k x`.
 
-**`ClassicalMechanics.HarmonicOscillator.force`**, a def, [line 479](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L479).
+**`ClassicalMechanics.HarmonicOscillator.force`**, a def, [line 483](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L483).
 
 > The force of the classical harmonic oscillator defined as `- dU(x)/dx` where `U(x)`
 > is the potential energy.
@@ -438,7 +440,7 @@ noncomputable def force (S : HarmonicOscillator) (x : EuclideanSpace ℝ (Fin 1)
 
 > We now show that the force is equal to `- k x`.
 
-**`ClassicalMechanics.HarmonicOscillator.force_eq_linear`**, a lemma, [line 492](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L492).
+**`ClassicalMechanics.HarmonicOscillator.force_eq_linear`**, a lemma, [line 496](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L496).
 
 > The force on the classical harmonic oscillator is `- k x`.
 
@@ -451,7 +453,7 @@ lemma force_eq_linear (x : EuclideanSpace ℝ (Fin 1)) : force S x = - S.k • x
 > We relate the variational derivative of lagrangian to the force, and show the relation
 > to Newton's second law.
 
-**`ClassicalMechanics.HarmonicOscillator.gradLagrangian_eq_force`**, a lemma, [line 511](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L511).
+**`ClassicalMechanics.HarmonicOscillator.gradLagrangian_eq_force`**, a lemma, [line 515](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L515).
 
 > The Euler lagrange operator corresponds to Newton's second law.
 
@@ -464,7 +466,7 @@ lemma gradLagrangian_eq_force (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx :
 
 > We show that the equation of motion is equivalent to Newton's second law.
 
-**`ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_newtons_2nd_law`**, a lemma, [line 526](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L526).
+**`ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_newtons_2nd_law`**, a lemma, [line 530](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L530).
 
 ```lean
 lemma equationOfMotion_iff_newtons_2nd_law (xₜ : Time → EuclideanSpace ℝ (Fin 1))
@@ -485,7 +487,7 @@ lemma equationOfMotion_iff_newtons_2nd_law (xₜ : Time → EuclideanSpace ℝ (
 > We prove that the time derivative of the energy is zero for any trajectory satisfying
 > the equation of motion.
 
-**`ClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion`**, a lemma, [line 554](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L554).
+**`ClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion`**, a lemma, [line 558](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L558).
 
 ```lean
 lemma energy_conservation_of_equationOfMotion (xₜ : Time → EuclideanSpace ℝ (Fin 1))
@@ -497,7 +499,7 @@ lemma energy_conservation_of_equationOfMotion (xₜ : Time → EuclideanSpace �
 
 > We prove that the energy is constant for any trajectory satisfying the equation of motion.
 
-**`ClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion'`**, a lemma, [line 570](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L570).
+**`ClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion'`**, a lemma, [line 574](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L574).
 
 ```lean
 lemma energy_conservation_of_equationOfMotion' (xₜ : Time → EuclideanSpace ℝ (Fin 1))
@@ -516,7 +518,7 @@ lemma energy_conservation_of_equationOfMotion' (xₜ : Time → EuclideanSpace �
 > We define the canonical momentum as the gradient of the lagrangian with respect to
 > the velocity.
 
-**`ClassicalMechanics.HarmonicOscillator.toCanonicalMomentum`**, a def, [line 600](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L600).
+**`ClassicalMechanics.HarmonicOscillator.toCanonicalMomentum`**, a def, [line 604](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L604).
 
 > The equivalence between velocity and canonical momentum.
 
@@ -529,7 +531,7 @@ noncomputable def toCanonicalMomentum (t : Time) (x : EuclideanSpace ℝ (Fin 1)
 
 > An simple equality for the canonical momentum.
 
-**`ClassicalMechanics.HarmonicOscillator.toCanonicalMomentum_eq`**, a lemma, [line 622](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L622).
+**`ClassicalMechanics.HarmonicOscillator.toCanonicalMomentum_eq`**, a lemma, [line 626](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L626).
 
 ```lean
 lemma toCanonicalMomentum_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))
@@ -545,7 +547,7 @@ lemma toCanonicalMomentum_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))
 > ```
 > where `v` is a function of `p` and `x` through the canonical momentum.
 
-**`ClassicalMechanics.HarmonicOscillator.hamiltonian`**, a def, [line 640](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L640).
+**`ClassicalMechanics.HarmonicOscillator.hamiltonian`**, a def, [line 644](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L644).
 
 > The hamiltonian as a function of time, momentum and position.
 
@@ -558,7 +560,7 @@ noncomputable def hamiltonian (t : Time) (p : EuclideanSpace ℝ (Fin 1))
 
 > We prove a simple equality for the Hamiltonian, to help in computations.
 
-**`ClassicalMechanics.HarmonicOscillator.hamiltonian_eq`**, a lemma, [line 652](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L652).
+**`ClassicalMechanics.HarmonicOscillator.hamiltonian_eq`**, a lemma, [line 656](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L656).
 
 ```lean
 lemma hamiltonian_eq :
@@ -570,7 +572,7 @@ lemma hamiltonian_eq :
 
 > We show that the Hamiltonian is smooth in all its arguments.
 
-**`ClassicalMechanics.HarmonicOscillator.hamiltonian_contDiff`**, a lemma, [line 670](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L670).
+**`ClassicalMechanics.HarmonicOscillator.hamiltonian_contDiff`**, a lemma, [line 674](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L674).
 
 ```lean
 lemma hamiltonian_contDiff (n : WithTop ℕ∞) : ContDiff ℝ n ↿S.hamiltonian
@@ -580,7 +582,7 @@ lemma hamiltonian_contDiff (n : WithTop ℕ∞) : ContDiff ℝ n ↿S.hamiltonia
 
 > We now write down the gradients of the Hamiltonian with respect to the momentum and position.
 
-**`ClassicalMechanics.HarmonicOscillator.gradient_hamiltonian_position_eq`**, a lemma, [line 682](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L682).
+**`ClassicalMechanics.HarmonicOscillator.gradient_hamiltonian_position_eq`**, a lemma, [line 686](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L686).
 
 ```lean
 lemma gradient_hamiltonian_position_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))
@@ -588,7 +590,7 @@ lemma gradient_hamiltonian_position_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1
     gradient (hamiltonian S t p) x = S.k • x
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.gradient_hamiltonian_momentum_eq`**, a lemma, [line 695](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L695).
+**`ClassicalMechanics.HarmonicOscillator.gradient_hamiltonian_momentum_eq`**, a lemma, [line 699](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L699).
 
 ```lean
 lemma gradient_hamiltonian_momentum_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1))
@@ -601,7 +603,7 @@ lemma gradient_hamiltonian_momentum_eq (t : Time) (x : EuclideanSpace ℝ (Fin 1
 > We show that the Hamiltonian, when evaluated on any trajectory, is equal to the energy.
 > This is independent of whether the trajectory satisfies the equations of motion or not.
 
-**`ClassicalMechanics.HarmonicOscillator.hamiltonian_eq_energy`**, a lemma, [line 716](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L716).
+**`ClassicalMechanics.HarmonicOscillator.hamiltonian_eq_energy`**, a lemma, [line 720](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L720).
 
 ```lean
 lemma hamiltonian_eq_energy (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :
@@ -613,7 +615,7 @@ lemma hamiltonian_eq_energy (xₜ : Time → EuclideanSpace ℝ (Fin 1)) :
 > We define the operator on momentum-position phase-space whose vanishing is equivalent
 > to Hamilton's equations.
 
-**`ClassicalMechanics.HarmonicOscillator.hamiltonEqOp`**, a def, [line 735](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L735).
+**`ClassicalMechanics.HarmonicOscillator.hamiltonEqOp`**, a def, [line 739](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L739).
 
 > The operator on the momentum-position phase-space whose vanishing is equivalent to the
 > hamilton's equations between the momentum and position.
@@ -628,12 +630,59 @@ noncomputable def hamiltonEqOp (p : Time → EuclideanSpace ℝ (Fin 1))
 > We show that the equation of motion is equivalent to Hamilton's equations, that is
 > to the vanishing of the Hamilton equation operator.
 
-**`ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_hamiltonEqOp_eq_zero`**, a lemma, [line 748](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L748).
+**`ClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_hamiltonEqOp_eq_zero`**, a lemma, [line 752](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L752).
 
 ```lean
 lemma equationOfMotion_iff_hamiltonEqOp_eq_zero (xₜ : Time → EuclideanSpace ℝ (Fin 1))
     (hx : ContDiff ℝ ∞ xₜ) : S.EquationOfMotion xₜ ↔
     hamiltonEqOp S (fun t => S.toCanonicalMomentum t (xₜ t) (∂ₜ xₜ t)) xₜ = 0
+```
+
+### G.6. The Hamiltonian system
+
+> The Hamiltonian is smooth on the whole phase space, so the harmonic oscillator is a
+> `HamiltonianSystem` with domain the whole phase space, through the momentum-vector-position
+> coordinates `HamiltonianSystem.ofInnerProductSpace`.
+
+**`ClassicalMechanics.HarmonicOscillator.hamiltonian_eq_comp_snd`**, a lemma, [line 772](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L772).
+
+> The Hamiltonian of the harmonic oscillator, as a function of time and the phase-space
+> coordinates, depends only on the momentum and the position.
+
+```lean
+lemma hamiltonian_eq_comp_snd : (fun x : Time × EuclideanSpace ℝ (Fin 1) ×
+    EuclideanSpace ℝ (Fin 1) => S.hamiltonian x.1 x.2.1 x.2.2) =
+    (fun y : EuclideanSpace ℝ (Fin 1) × EuclideanSpace ℝ (Fin 1) =>
+      (1 / (2 : ℝ)) * (1 / S.m) * ⟪y.1, y.1⟫_ℝ + (1 / (2 : ℝ)) * S.k * ⟪y.2, y.2⟫_ℝ) ∘
+      Prod.snd
+```
+
+**`ClassicalMechanics.HarmonicOscillator.toHamiltonianSystem`**, a def, [line 782](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L782).
+
+> The harmonic oscillator as a Hamiltonian system, defined on the whole phase space.
+
+```lean
+noncomputable def toHamiltonianSystem :
+    HamiltonianSystem 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) ⟨EuclideanSpace ℝ (Fin 1)⟩
+```
+
+**`ClassicalMechanics.HarmonicOscillator.mem_domain_toHamiltonianSystem`**, a lemma, [line 792](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L792).
+
+> Every coordinate state belongs to the domain of the harmonic oscillator.
+
+```lean
+lemma mem_domain_toHamiltonianSystem (p q : EuclideanSpace ℝ (Fin 1)) :
+    PhaseSpace.ofInnerProductSpace p q ∈ S.toHamiltonianSystem.domain
+```
+
+**`ClassicalMechanics.HarmonicOscillator.toHamiltonianSystem_hamiltonian`**, a lemma, [line 798](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L798).
+
+> The bundled harmonic oscillator has the harmonic-oscillator Hamiltonian in coordinates.
+
+```lean
+lemma toHamiltonianSystem_hamiltonian (t : Time) (p q : EuclideanSpace ℝ (Fin 1)) :
+    S.toHamiltonianSystem.hamiltonian (t, PhaseSpace.ofInnerProductSpace p q) =
+      S.hamiltonian t p q
 ```
 
 ## H. Equivalences between the different formulations of the equations of motion
@@ -645,7 +694,7 @@ lemma equationOfMotion_iff_hamiltonEqOp_eq_zero (xₜ : Time → EuclideanSpace 
 > - The variational principle for the action holds.
 > - The Hamilton variational principle holds.
 
-**`ClassicalMechanics.HarmonicOscillator.equationOfMotion_tfae`**, a lemma, [line 769](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L769).
+**`ClassicalMechanics.HarmonicOscillator.equationOfMotion_tfae`**, a lemma, [line 816](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean#L816).
 
 ```lean
 lemma equationOfMotion_tfae (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : ContDiff ℝ ∞ xₜ) :
@@ -660,6 +709,7 @@ lemma equationOfMotion_tfae (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : C
 ## Depends on
 
 - [A. Euler–Lagrange equations](../eulerlagrange.md)
+- [Hamiltonian systems](../hamiltonianmechanics/basic.md)
 - [Hamilton's equations](../hamiltonianmechanics/hamiltonsequations.md)
 
 ## Proof depends on
@@ -668,4 +718,4 @@ lemma equationOfMotion_tfae (xₜ : Time → EuclideanSpace ℝ (Fin 1)) (hx : C
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean)
+- [Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean)

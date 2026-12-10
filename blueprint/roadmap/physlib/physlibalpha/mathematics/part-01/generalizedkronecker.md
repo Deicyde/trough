@@ -8,7 +8,7 @@ proof: formalized
 
 # Generalized Kronecker deltas and symmetric-group coset decompositions
 
-The module `PhyslibAlpha.Mathematics.GeneralizedKronecker`, [PhyslibAlpha/Mathematics/GeneralizedKronecker.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean): 3 declarations, 3 with a docstring; 11 private, not shown.
+The module `PhyslibAlpha.Mathematics.GeneralizedKronecker`, [PhyslibAlpha/Mathematics/GeneralizedKronecker.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean): 3 declarations, 3 with a docstring; 11 private, not shown.
 
 > Pigeonhole vanishing of the generalized Kronecker delta for `n < k`, and coset decompositions of
 > the permutation groups `S_4` and `S_5`.
@@ -49,7 +49,7 @@ The module `PhyslibAlpha.Mathematics.GeneralizedKronecker`, [PhyslibAlpha/Mathem
 > The `k`-index generalized Kronecker delta antisymmetrizes `k` spacetime indices, so it vanishes
 > identically whenever the spacetime dimension `n` is smaller than `k`.
 
-**`GeneralizedKronecker.generalizedKroneckerDelta_eq_zero_of_lt`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L91).
+**`GeneralizedKronecker.generalizedKroneckerDelta_eq_zero_of_lt`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L91).
 
 > Pigeonhole vanishing of the generalized Kronecker delta: in dimension `n < k`, any `k`-index
 > generalized Kronecker delta vanishes identically.
@@ -59,7 +59,7 @@ lemma generalizedKroneckerDelta_eq_zero_of_lt {n k : ℕ} (h : n < k) (a b : Fin
     KroneckerDelta.generalizedKroneckerDelta a b = 0
 ```
 
-**`GeneralizedKronecker.generalizedKroneckerDelta_five_eq_sum_perm`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L99).
+**`GeneralizedKronecker.generalizedKroneckerDelta_five_eq_sum_perm`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L99).
 
 > Reindexing a 5-index generalized Kronecker delta `δ^{i a b c d}_{j e f g h}` by permutation
 > inversion isolates the fiber condition `p 0 ↦ j` from the four tensor contraction indices.
@@ -82,7 +82,7 @@ lemma generalizedKroneckerDelta_five_eq_sum_perm {n : ℕ} (i j a b c d e f g h 
 > `perm_fin4_split` factors each pair-antisymmetric `S_4` contraction into six signed index
 > pairings.
 
-**`GeneralizedKronecker.perm_fin5_fiber_split`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L229).
+**`GeneralizedKronecker.perm_fin5_fiber_split`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean#L229).
 
 > Coset fiber decomposition of the alternating permutation sum on `S_5` isolating index `p 0 = k`
 > into six signed curvature pairings on the remaining four coordinates.
@@ -108,4 +108,4 @@ lemma perm_fin5_fiber_split (k : Fin 5) (F : Fin 5 → Fin 5 → Fin 5 → Fin 5
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/GeneralizedKronecker.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean)
+- [PhyslibAlpha/Mathematics/GeneralizedKronecker.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/GeneralizedKronecker.lean)

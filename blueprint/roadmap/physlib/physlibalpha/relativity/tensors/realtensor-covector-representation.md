@@ -8,7 +8,7 @@ proof: formalized
 
 # The representation of `SL(2, ℂ)` on real Lorentz covectors
 
-The module `PhyslibAlpha.Relativity.Tensors.RealTensor.CoVector.Representation`, [PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.RealTensor.CoVector.Representation`, [PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean): 2 declarations, 2 with a docstring.
 
 > The covector representation pulled back along the covering map, and its dual.
 
@@ -34,7 +34,7 @@ The module `PhyslibAlpha.Relativity.Tensors.RealTensor.CoVector.Representation`,
 
 ## A. The representation of `SL(2, ℂ)`
 
-**`Lorentz.CoVector.sl2Rep`**, a def, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean#L59).
+**`Lorentz.CoVector.sl2Rep`**, a def, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean#L59).
 
 > The representation of `SL(2,ℂ)` on real Lorentz covectors, obtained from the
 > representation of the Lorentz group through the covering map
@@ -44,7 +44,7 @@ The module `PhyslibAlpha.Relativity.Tensors.RealTensor.CoVector.Representation`,
 noncomputable def sl2Rep : Representation ℝ SL(2,ℂ) Lorentz.CoVector
 ```
 
-**`Lorentz.CoVector.sl2Rep_dual_dualBasis`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean#L64).
+**`Lorentz.CoVector.sl2Rep_dual_dualBasis`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean#L64).
 
 > The dual of the covector representation on the dual basis: dual covectors
 > transform contravariantly, by the columns of the Lorentz matrix.
@@ -67,4 +67,4 @@ lemma sl2Rep_dual_dualBasis (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ Fin 3) :
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean)
+- [PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/RealTensor/CoVector/Representation.lean)

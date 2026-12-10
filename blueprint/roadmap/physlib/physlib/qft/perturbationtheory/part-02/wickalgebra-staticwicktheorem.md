@@ -8,9 +8,9 @@ proof: formalized
 
 # Static Wick's theorem
 
-The module `Physlib.QFT.PerturbationTheory.WickAlgebra.StaticWickTheorem`, [Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean): 1 declaration, 1 with a docstring, 1 listed as significant.
+The module `Physlib.QFT.PerturbationTheory.WickAlgebra.StaticWickTheorem`, [Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean): 1 declaration, 1 with a docstring, 1 listed as significant.
 
-**`FieldSpecification.WickAlgebra.static_wick_theorem`**, a theorem, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean#L57). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/scripts/lint/exemptions/Theorems.txt).
+**`FieldSpecification.WickAlgebra.static_wick_theorem`**, a theorem, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean#L57). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/scripts/lint/exemptions/Theorems.txt).
 
 > For a list `φs` of `𝓕.FieldOp`, the static version of Wick's theorem states that
 >
@@ -51,4 +51,4 @@ theorem static_wick_theorem : (φs : List 𝓕.FieldOp) →
 
 ## Sources
 
-- [Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean)
+- [Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean)

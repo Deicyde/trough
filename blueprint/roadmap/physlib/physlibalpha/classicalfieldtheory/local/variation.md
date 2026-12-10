@@ -8,7 +8,7 @@ proof: formalized
 
 # Alpha extensions for admissible local variations
 
-The module `PhyslibAlpha.ClassicalFieldTheory.Local.Variation`, [PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.Local.Variation`, [PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean): 1 declaration, 1 with a docstring.
 
 > Euclidean components of admissible variations are test functions.
 
@@ -31,7 +31,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.Local.Variation`, [PhyslibAlpha/Cl
 
 ## A. Euclidean components of admissible variations
 
-**`ClassicalFieldTheory.Local.AdmissibleVariation.coord_euclidean`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean#L56).
+**`ClassicalFieldTheory.Local.AdmissibleVariation.coord_euclidean`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean#L56).
 
 > A Euclidean component of an admissible variation is again a test function.
 
@@ -46,4 +46,4 @@ lemma coord_euclidean (η : AdmissibleVariation d (EuclideanSpace ℝ (Fin m))) 
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/Local/Variation.lean)

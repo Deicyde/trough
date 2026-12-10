@@ -8,7 +8,7 @@ proof: formalized
 
 # Matrices acting slot by slot on coefficient functions
 
-The module `PhyslibAlpha.Mathematics.RepresentationTheory.SlotAction`, [PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean): 15 declarations, 15 with a docstring.
+The module `PhyslibAlpha.Mathematics.RepresentationTheory.SlotAction`, [PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean): 15 declarations, 15 with a docstring.
 
 > A matrix acting on each index of a coefficient function, and its infinitesimal version.
 
@@ -46,7 +46,7 @@ The module `PhyslibAlpha.Mathematics.RepresentationTheory.SlotAction`, [PhyslibA
 
 ## A. The action of a matrix on every slot
 
-**`SlotAction.act`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L75).
+**`SlotAction.act`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L75).
 
 > A matrix `K` acting on every slot of a coefficient function, one factor per slot,
 > `(act K C) a = ∑_b C_b ∏_s K_{a_s b_s}`, with `a` free and `b` summed.
@@ -57,7 +57,7 @@ def act (K : κ → κ → ℂ) (C : (ι → κ) → ℂ) (a : ι → κ) : ℂ
 
 ## B. Changing every index
 
-**`SlotAction.transform`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L85).
+**`SlotAction.transform`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L85).
 
 > A matrix `T` from `κ` to `κ'` changing every index of a coefficient function,
 > `(transform T C) α = ∑_d C_d ∏_s T_{d_s α_s}`.
@@ -66,7 +66,7 @@ def act (K : κ → κ → ℂ) (C : (ι → κ) → ℂ) (a : ι → κ) : ℂ
 def transform (T : κ → κ' → ℂ) : ((ι → κ) → ℂ) →ₗ[ℂ] ((ι → κ') → ℂ)
 ```
 
-**`SlotAction.transform_apply`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L96).
+**`SlotAction.transform_apply`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L96).
 
 > The change of every index by `T`, entrywise.
 
@@ -75,7 +75,7 @@ lemma transform_apply (T : κ → κ' → ℂ) (C : (ι → κ) → ℂ) (α : �
     transform T C α = ∑ d, C d * ∏ s, T (d s) (α s)
 ```
 
-**`SlotAction.act_eq_transform`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L100).
+**`SlotAction.act_eq_transform`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L100).
 
 > The action of `K` is the change by the transposed matrix.
 
@@ -84,7 +84,7 @@ lemma act_eq_transform (K : κ → κ → ℂ) (C : (ι → κ) → ℂ) :
     act K C = transform (fun d a => K a d) C
 ```
 
-**`SlotAction.sum_transform_mul_prod`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L105).
+**`SlotAction.sum_transform_mul_prod`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L105).
 
 > Contracting a changed coefficient function against a product over the slots is a sum over
 > the old indices, slot by slot.
@@ -94,7 +94,7 @@ lemma sum_transform_mul_prod (T : κ → κ' → ℂ) (C : (ι → κ) → ℂ) 
     ∑ β, transform T C β * ∏ s, F s (β s) = ∑ d, C d * ∏ s, ∑ p, T (d s) p * F s p
 ```
 
-**`SlotAction.act_transform`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L116).
+**`SlotAction.act_transform`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L116).
 
 > A change of every index intertwines the actions of `K` and `K'` as soon as it does so on a
 > single slot.
@@ -105,7 +105,7 @@ lemma act_transform {T : κ → κ' → ℂ} {K : κ → κ → ℂ} {K' : κ' �
     act K' (transform T C) = transform T (act K C)
 ```
 
-**`SlotAction.transform_transform`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L126).
+**`SlotAction.transform_transform`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L126).
 
 > Two changes of every index compose slot by slot.
 
@@ -114,7 +114,7 @@ lemma transform_transform (T : κ → κ' → ℂ) (T' : κ' → κ'' → ℂ) (
     transform T' (transform T C) = transform (fun μ ν => ∑ p, T μ p * T' p ν) C
 ```
 
-**`SlotAction.transform_one`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L133).
+**`SlotAction.transform_one`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L133).
 
 > The identity matrix changes nothing.
 
@@ -123,7 +123,7 @@ lemma transform_one [DecidableEq κ] (C : (ι → κ) → ℂ) :
     transform (fun μ ν : κ => if μ = ν then (1 : ℂ) else 0) C = C
 ```
 
-**`SlotAction.transform_injective`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L144).
+**`SlotAction.transform_injective`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L144).
 
 > A change of every index with a left inverse on a single slot is injective.
 
@@ -135,7 +135,7 @@ lemma transform_injective [DecidableEq κ] {T : κ → κ' → ℂ} {T' : κ' �
 
 ## C. The infinitesimal action
 
-**`SlotAction.infinitesimalAct`**, a def, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L160).
+**`SlotAction.infinitesimalAct`**, a def, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L160).
 
 > The infinitesimal action of a matrix `N`, applied to one slot at a time,
 > `(infinitesimalAct N C) a = ∑_s ∑_q N_{a_s q} C_{a[s ↦ q]}`.
@@ -144,7 +144,7 @@ lemma transform_injective [DecidableEq κ] {T : κ → κ' → ℂ} {T' : κ' �
 def infinitesimalAct (N : κ → κ → ℂ) (C : (ι → κ) → ℂ) (a : ι → κ) : ℂ
 ```
 
-**`SlotAction.sum_prod_erase_ite_mul`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L165).
+**`SlotAction.sum_prod_erase_ite_mul`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L165).
 
 > Summing over the index vectors that agree with `a` off the slot `s`, for a kind of index
 > `κ s` that may depend on the slot.
@@ -156,7 +156,7 @@ lemma sum_prod_erase_ite_mul {κ : ι → Type*} [∀ s, Fintype (κ s)] [∀ s,
       = ∑ q, G (Function.update a s q)
 ```
 
-**`SlotAction.hasDerivAt_sum_mul_prod`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L185).
+**`SlotAction.hasDerivAt_sum_mul_prod`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L185).
 
 > The derivative at the identity of the action of a one-parameter family of matrices `K t s`,
 > one for each slot `s` and acting on a kind of index `κ s` that may depend on the slot, is the
@@ -172,7 +172,7 @@ lemma hasDerivAt_sum_mul_prod {κ : ι → Type*} [∀ s, Fintype (κ s)] [∀ s
       (∑ s, ∑ q, N s (a s) q * C (Function.update a s q)) 0
 ```
 
-**`SlotAction.hasDerivAt_act`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L205).
+**`SlotAction.hasDerivAt_act`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L205).
 
 > The derivative at the identity of the action of a one-parameter family `K t` is the
 > infinitesimal action of its derivative `N`.
@@ -184,7 +184,7 @@ lemma hasDerivAt_act [DecidableEq κ] {K : ℝ → κ → κ → ℂ} {N : κ �
     HasDerivAt (fun t => act (K t) C a) (infinitesimalAct N C a) 0
 ```
 
-**`SlotAction.infinitesimalAct_eq_zero_of_act_eq`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L213).
+**`SlotAction.infinitesimalAct_eq_zero_of_act_eq`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L213).
 
 > A coefficient function fixed by every member of a one-parameter family through the identity
 > is killed by the infinitesimal action of its derivative there.
@@ -200,7 +200,7 @@ lemma infinitesimalAct_eq_zero_of_act_eq [DecidableEq κ] {K : ℝ → κ → κ
 
 > With an index of `κ × κ'` in each slot, a pair of matrices acts on it one factor per kind.
 
-**`SlotAction.pairMatrix`**, a def, [line 231](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L231).
+**`SlotAction.pairMatrix`**, a def, [line 231](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L231).
 
 > The product of two matrices, acting on an index of each kind.
 
@@ -214,4 +214,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean)
+- [PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean)

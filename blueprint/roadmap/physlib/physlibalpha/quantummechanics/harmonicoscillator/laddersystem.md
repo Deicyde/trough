@@ -8,7 +8,7 @@ proof: formalized
 
 # The harmonic oscillator as a ladder system
 
-The module `PhyslibAlpha.QuantumMechanics.HarmonicOscillator.LadderSystem`, [PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean): 2 declarations, 1 with a docstring.
+The module `PhyslibAlpha.QuantumMechanics.HarmonicOscillator.LadderSystem`, [PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean): 2 declarations, 1 with a docstring.
 
 > The ladder operators of the d-dimensional harmonic oscillator form a `LadderSystem`.
 
@@ -29,7 +29,7 @@ The module `PhyslibAlpha.QuantumMechanics.HarmonicOscillator.LadderSystem`, [Phy
 
 ## A. The ladder system
 
-**`QuantumMechanics.HarmonicOscillator.toLadderSystem`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean#L54).
+**`QuantumMechanics.HarmonicOscillator.toLadderSystem`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean#L54).
 
 > The lowering and raising operators on Schwartz space, bundled as a `LadderSystem`.
 
@@ -37,7 +37,7 @@ The module `PhyslibAlpha.QuantumMechanics.HarmonicOscillator.LadderSystem`, [Phy
 def toLadderSystem (Q : HarmonicOscillator d) : LadderSystem ℂ (𝓢(Space d, ℂ)) d
 ```
 
-**`QuantumMechanics.HarmonicOscillator.toLadderSystem_N_toLinearMap`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean#L78).
+**`QuantumMechanics.HarmonicOscillator.toLadderSystem_N_toLinearMap`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean#L78).
 
 ```lean
 lemma toLadderSystem_N_toLinearMap (Q : HarmonicOscillator d) (i : Fin d) :
@@ -51,4 +51,4 @@ lemma toLadderSystem_N_toLinearMap (Q : HarmonicOscillator d) (i : Fin d) :
 
 ## Sources
 
-- [PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean)
+- [PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HarmonicOscillator/LadderSystem.lean)

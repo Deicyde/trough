@@ -8,7 +8,7 @@ proof: formalized
 
 # Frequency
 
-The module `Physlib.Optics.Frequency`, [Physlib/Optics/Frequency.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Optics/Frequency.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.Optics.Frequency`, [Physlib/Optics/Frequency.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Optics/Frequency.lean): 1 declaration, 1 with a docstring.
 
 > In this module we define the type `Frequency`, corresponding to the frequency of a wave
 > carrying the dimension of inverse time.
@@ -29,7 +29,7 @@ The module `Physlib.Optics.Frequency`, [Physlib/Optics/Frequency.lean](https://g
 
 ## A. The Frequency type
 
-**`Frequency`**, an abbrev, [line 50](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Optics/Frequency.lean#L50).
+**`Frequency`**, an abbrev, [line 50](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Optics/Frequency.lean#L50).
 
 > The type `Frequency` represents the measure of of how often sinusodial components
 > of a wave repeat per unit time, i.e. a nonnegative real number carrying the dimension
@@ -45,4 +45,4 @@ abbrev Frequency : Type
 
 ## Sources
 
-- [Physlib/Optics/Frequency.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Optics/Frequency.lean)
+- [Physlib/Optics/Frequency.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Optics/Frequency.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The phase gates
 
-The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Phase`, [Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean): 9 declarations, 2 with a docstring.
+The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Phase`, [Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean): 9 declarations, 2 with a docstring.
 
 ## i. Overview
 
@@ -29,7 +29,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Phase`, [Physlib/
 
 ## A. The phase gates
 
-**`QuantumMechanics.Qubit.phaseS`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L55).
+**`QuantumMechanics.Qubit.phaseS`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L55).
 
 > The phase gate `S`.
 
@@ -37,7 +37,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Phase`, [Physlib/
 noncomputable def phaseS : 𝓑(Qubit)
 ```
 
-**`QuantumMechanics.Qubit.phaseT`**, a def, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L58).
+**`QuantumMechanics.Qubit.phaseT`**, a def, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L58).
 
 > The phase gate `T`.
 
@@ -47,31 +47,31 @@ noncomputable def phaseT : 𝓑(Qubit)
 
 ## B. Products of phase gates
 
-**`QuantumMechanics.Qubit.phaseS_mul_self`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L66).
+**`QuantumMechanics.Qubit.phaseS_mul_self`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L66).
 
 ```lean
 lemma phaseS_mul_self : phaseS * phaseS = pauli 3
 ```
 
-**`QuantumMechanics.Qubit.phaseT_mul_self`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L70).
+**`QuantumMechanics.Qubit.phaseT_mul_self`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L70).
 
 ```lean
 lemma phaseT_mul_self : phaseT * phaseT = phaseS
 ```
 
-**`QuantumMechanics.Qubit.pauli_three_mul_phaseS`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L76).
+**`QuantumMechanics.Qubit.pauli_three_mul_phaseS`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L76).
 
 ```lean
 lemma pauli_three_mul_phaseS : pauli 3 * phaseS = phaseS * pauli 3
 ```
 
-**`QuantumMechanics.Qubit.pauli_three_mul_phaseT`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L80).
+**`QuantumMechanics.Qubit.pauli_three_mul_phaseT`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L80).
 
 ```lean
 lemma pauli_three_mul_phaseT : pauli 3 * phaseT = phaseT * pauli 3
 ```
 
-**`QuantumMechanics.Qubit.phaseS_mul_phaseT`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L84).
+**`QuantumMechanics.Qubit.phaseS_mul_phaseT`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L84).
 
 ```lean
 lemma phaseS_mul_phaseT : phaseS * phaseT = phaseT * phaseS
@@ -79,13 +79,13 @@ lemma phaseS_mul_phaseT : phaseS * phaseT = phaseT * phaseS
 
 ## C. Unitarity
 
-**`QuantumMechanics.Qubit.phaseS_mem_unitary`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L94).
+**`QuantumMechanics.Qubit.phaseS_mem_unitary`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L94).
 
 ```lean
 lemma phaseS_mem_unitary : phaseS ∈ unitary 𝓑(Qubit)
 ```
 
-**`QuantumMechanics.Qubit.phaseT_mem_unitary`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L99).
+**`QuantumMechanics.Qubit.phaseT_mem_unitary`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean#L99).
 
 ```lean
 lemma phaseT_mem_unitary : phaseT ∈ unitary 𝓑(Qubit)
@@ -97,4 +97,4 @@ lemma phaseT_mem_unitary : phaseT ∈ unitary 𝓑(Qubit)
 
 ## Sources
 
-- [Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean)
+- [Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean)

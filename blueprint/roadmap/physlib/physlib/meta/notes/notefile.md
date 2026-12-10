@@ -8,11 +8,11 @@ proof: formalized
 
 # Note file
 
-The module `Physlib.Meta.Notes.NoteFile`, [Physlib/Meta/Notes/NoteFile.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Notes/NoteFile.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.Meta.Notes.NoteFile`, [Physlib/Meta/Notes/NoteFile.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Notes/NoteFile.lean): 2 declarations, 2 with a docstring.
 
 > A note file is a structure which contains the information to go into a note.
 
-**`Physlib.NoteFile`**, a structure, [line 23](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Notes/NoteFile.lean#L23).
+**`Physlib.NoteFile`**, a structure, [line 23](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Notes/NoteFile.lean#L23).
 
 > A note consists of a title and a list of Lean files which make up the note.
 
@@ -28,7 +28,7 @@ structure NoteFile where
   files : List Name
 ```
 
-**`Physlib.NoteFile.imports`**, a def, [line 38](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Notes/NoteFile.lean#L38).
+**`Physlib.NoteFile.imports`**, a def, [line 38](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Notes/NoteFile.lean#L38).
 
 > All imports associated to a note.
 
@@ -42,4 +42,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Meta/Notes/NoteFile.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Notes/NoteFile.lean)
+- [Physlib/Meta/Notes/NoteFile.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Notes/NoteFile.lean)

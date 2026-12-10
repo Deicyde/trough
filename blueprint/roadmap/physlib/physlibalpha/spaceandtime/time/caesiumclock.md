@@ -8,7 +8,7 @@ proof: formalized
 
 # Measuring elapsed time with a caesium clock
 
-The module `PhyslibAlpha.SpaceAndTime.Time.CaesiumClock`, [PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean): 9 declarations, 9 with a docstring; 1 private, not shown.
+The module `PhyslibAlpha.SpaceAndTime.Time.CaesiumClock`, [PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean): 9 declarations, 9 with a docstring; 1 private, not shown.
 
 > An ideal clock measures a duration by the change in phase of a reference oscillation.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.SpaceAndTime.Time.CaesiumClock`, [PhyslibAlpha/SpaceAnd
 
 ## A. Phase readings and calibration
 
-**`Time.CaesiumClock.elapsedCycles`**, a def, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L58).
+**`Time.CaesiumClock.elapsedCycles`**, a def, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L58).
 
 > The signed number of cycles between two readings, from unwrapped phase readings in cycles.
 
@@ -46,7 +46,7 @@ The module `PhyslibAlpha.SpaceAndTime.Time.CaesiumClock`, [PhyslibAlpha/SpaceAnd
 def elapsedCycles {E : Type*} (phase : E → ℝ) (start stop : E) : ℝ
 ```
 
-**`Time.CaesiumClock.elapsedCycles_add`**, a lemma, [line 62](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L62).
+**`Time.CaesiumClock.elapsedCycles_add`**, a lemma, [line 62](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L62).
 
 > Cycle counts add when two measurement intervals are joined.
 
@@ -55,7 +55,7 @@ lemma elapsedCycles_add {E : Type*} (phase : E → ℝ) (a b c : E) :
     elapsedCycles phase a b + elapsedCycles phase b c = elapsedCycles phase a c
 ```
 
-**`Time.CaesiumClock.cyclesPerSecond`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L68).
+**`Time.CaesiumClock.cyclesPerSecond`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L68).
 
 > The number of periods stipulated by the SI definition of one second.
 
@@ -63,7 +63,7 @@ lemma elapsedCycles_add {E : Type*} (phase : E → ℝ) (a b c : E) :
 def cyclesPerSecond : ℕ
 ```
 
-**`Time.CaesiumClock.IsCalibrated`**, a def, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L72).
+**`Time.CaesiumClock.IsCalibrated`**, a def, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L72).
 
 > A uniform clock is calibrated in coordinate unit `u` when a single interval of one second
 > advances its phase by the defining count. The starting instant need not be specified.
@@ -72,7 +72,7 @@ def cyclesPerSecond : ℕ
 def IsCalibrated (phase : Time →ᵃ[ℝ] ℝ) (u : TimeUnit) : Prop
 ```
 
-**`Time.CaesiumClock.isCalibrated_iff_rate`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L82).
+**`Time.CaesiumClock.isCalibrated_iff_rate`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L82).
 
 > One calibration interval determines the rate in cycles per coordinate unit.
 
@@ -83,7 +83,7 @@ lemma isCalibrated_iff_rate (phase : Time →ᵃ[ℝ] ℝ) (u : TimeUnit) :
 
 ## B. Recovering the unit and measuring durations
 
-**`Time.CaesiumClock.unitOfReadings`**, a def, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L104).
+**`Time.CaesiumClock.unitOfReadings`**, a def, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L104).
 
 > The coordinate time unit inferred from two instants and the observed number of cycles
 > between them. Its size in seconds is the cycle count divided by the SI count and by the
@@ -94,7 +94,7 @@ def unitOfReadings (start stop : Time) (count : ℝ) (ht : 0 < stop -ᵥ start) 
     TimeUnit
 ```
 
-**`Time.CaesiumClock.isCalibrated_iff_eq_unitOfReadings`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L111).
+**`Time.CaesiumClock.isCalibrated_iff_eq_unitOfReadings`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L111).
 
 > For a uniform caesium clock, any two increasing phase readings in forward time determine
 > the unique calibrated unit, without a prior calibration or an independent rate measurement.
@@ -106,7 +106,7 @@ lemma isCalibrated_iff_eq_unitOfReadings (phase : Time →ᵃ[ℝ] ℝ) (u : Tim
       u = unitOfReadings start stop (elapsedCycles phase start stop) ht hc
 ```
 
-**`Time.CaesiumClock.elapsed_seconds`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L130).
+**`Time.CaesiumClock.elapsed_seconds`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L130).
 
 > Dividing the signed cycle count by the SI defining count gives the elapsed time in seconds,
 > even when the input instants use a different unit.
@@ -117,7 +117,7 @@ lemma elapsed_seconds {phase : Time →ᵃ[ℝ] ℝ} {u : TimeUnit} (h : IsCalib
     elapsedCycles phase start stop / cyclesPerSecond = (stop -ᵥ start) * (u / seconds : ℝ)
 ```
 
-**`Time.CaesiumClock.one_second_iff`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L138).
+**`Time.CaesiumClock.one_second_iff`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean#L138).
 
 > A pair of readings differs by the defining cycle count exactly when the second instant
 > is one SI second after the first, expressed in the coordinate unit.
@@ -135,4 +135,4 @@ lemma one_second_iff {phase : Time →ᵃ[ℝ] ℝ} {u : TimeUnit} (h : IsCalibr
 
 ## Sources
 
-- [PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean)
+- [PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/SpaceAndTime/Time/CaesiumClock.lean)

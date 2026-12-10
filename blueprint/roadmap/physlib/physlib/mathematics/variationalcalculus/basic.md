@@ -8,7 +8,7 @@ proof: formalized
 
 # Fundamental lemma of the calculus of variations
 
-The module `Physlib.Mathematics.VariationalCalculus.Basic`, [Physlib/Mathematics/VariationalCalculus/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/Basic.lean): 2 declarations, 1 with a docstring.
+The module `Physlib.Mathematics.VariationalCalculus.Basic`, [Physlib/Mathematics/VariationalCalculus/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/Basic.lean): 2 declarations, 1 with a docstring.
 
 > The key took in variational calculus is:
 > ```
@@ -88,7 +88,7 @@ The module `Physlib.Mathematics.VariationalCalculus.Basic`, [Physlib/Mathematics
 
 > * https://leanprover.zulipchat.com/#narrow/channel/479953-Physlib/topic/Variational.20Calculus/with/529022834.
 
-**`fundamental_theorem_of_variational_calculus'`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/Basic.lean#L97).
+**`fundamental_theorem_of_variational_calculus'`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/Basic.lean#L97).
 
 > A version of `fundamental_theorem_of_variational_calculus'` for `Continuous f`.
 > The proof uses assumption that source of `f` is finite-dimensional
@@ -110,7 +110,7 @@ lemma fundamental_theorem_of_variational_calculus' {f : Y → V}
     f = 0
 ```
 
-**`fundamental_theorem_of_variational_calculus`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/Basic.lean#L229).
+**`fundamental_theorem_of_variational_calculus`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/Basic.lean#L229).
 
 ```lean
 lemma fundamental_theorem_of_variational_calculus {f : X → V}
@@ -126,4 +126,4 @@ lemma fundamental_theorem_of_variational_calculus {f : X → V}
 
 ## Sources
 
-- [Physlib/Mathematics/VariationalCalculus/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/Basic.lean)
+- [Physlib/Mathematics/VariationalCalculus/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/Basic.lean)

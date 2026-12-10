@@ -8,7 +8,7 @@ proof: formalized
 
 # Functions and distributions on Time and Space d
 
-The module `Physlib.SpaceAndTime.TimeAndSpace.Basic`, [Physlib/SpaceAndTime/TimeAndSpace/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean): 41 declarations, 17 with a docstring.
+The module `Physlib.SpaceAndTime.TimeAndSpace.Basic`, [Physlib/SpaceAndTime/TimeAndSpace/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean): 41 declarations, 17 with a docstring.
 
 ## i. Overview
 
@@ -40,7 +40,7 @@ The module `Physlib.SpaceAndTime.TimeAndSpace.Basic`, [Physlib/SpaceAndTime/Time
 
 ### A.1. The `TimeAndSpace` coordinate product
 
-**`TimeAndSpace`**, an abbrev, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L79).
+**`TimeAndSpace`**, an abbrev, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L79).
 
 > Euclidean spacetime as the product of time and `d`-dimensional space.
 
@@ -48,7 +48,7 @@ The module `Physlib.SpaceAndTime.TimeAndSpace.Basic`, [Physlib/SpaceAndTime/Time
 abbrev TimeAndSpace (d : ℕ := 3)
 ```
 
-**`TimeAndSpace.time`**, a def, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L86).
+**`TimeAndSpace.time`**, a def, [line 86](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L86).
 
 > The time-coordinate projection from `TimeAndSpace d`.
 
@@ -56,7 +56,7 @@ abbrev TimeAndSpace (d : ℕ := 3)
 noncomputable def time {d : ℕ} : TimeAndSpace d →L[ℝ] Time
 ```
 
-**`TimeAndSpace.space`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L90).
+**`TimeAndSpace.space`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L90).
 
 > The spatial-coordinate projection from `TimeAndSpace d`.
 
@@ -64,21 +64,21 @@ noncomputable def time {d : ℕ} : TimeAndSpace d →L[ℝ] Time
 noncomputable def space {d : ℕ} : TimeAndSpace d →L[ℝ] Space d
 ```
 
-**`TimeAndSpace.time_apply`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L94).
+**`TimeAndSpace.time_apply`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L94).
 
 ```lean
 lemma time_apply (tx : TimeAndSpace d) :
     time tx = tx.1
 ```
 
-**`TimeAndSpace.space_apply`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L98).
+**`TimeAndSpace.space_apply`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L98).
 
 ```lean
 lemma space_apply (tx : TimeAndSpace d) :
     space tx = tx.2
 ```
 
-**`TimeAndSpace.dist_time_le`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L102).
+**`TimeAndSpace.dist_time_le`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L102).
 
 > The time projection is nonexpanding for the product metric.
 
@@ -87,7 +87,7 @@ lemma dist_time_le (tx ty : TimeAndSpace d) :
     dist (time tx) (time ty) ≤ dist tx ty
 ```
 
-**`TimeAndSpace.dist_space_le`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L108).
+**`TimeAndSpace.dist_space_le`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L108).
 
 > The spatial projection is nonexpanding for the product metric.
 
@@ -96,7 +96,7 @@ lemma dist_space_le (tx ty : TimeAndSpace d) :
     dist (space tx) (space ty) ≤ dist tx ty
 ```
 
-**`TimeAndSpace.euclideanCoordinates`**, a def, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L114).
+**`TimeAndSpace.euclideanCoordinates`**, a def, [line 114](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L114).
 
 > Euclidean coordinates with time first and the spatial coordinates following it.
 
@@ -104,7 +104,7 @@ lemma dist_space_le (tx ty : TimeAndSpace d) :
 noncomputable def euclideanCoordinates : TimeAndSpace d ≃L[ℝ] EuclideanSpace ℝ (Fin (d + 1))
 ```
 
-**`TimeAndSpace.euclideanCoordinates_measurePreserving`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L134).
+**`TimeAndSpace.euclideanCoordinates_measurePreserving`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L134).
 
 > The time-first Euclidean coordinates preserve spacetime volume.
 
@@ -115,7 +115,7 @@ lemma euclideanCoordinates_measurePreserving :
 
 #### A.1.1. Time reflection
 
-**`TimeAndSpace.timeReflection`**, a def, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L151).
+**`TimeAndSpace.timeReflection`**, a def, [line 151](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L151).
 
 > Time reflection about the chosen time origin, fixing all spatial coordinates.
 
@@ -123,7 +123,7 @@ lemma euclideanCoordinates_measurePreserving :
 noncomputable def timeReflection : TimeAndSpace d ≃L[ℝ] TimeAndSpace d
 ```
 
-**`TimeAndSpace.timeReflection_apply`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L156).
+**`TimeAndSpace.timeReflection_apply`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L156).
 
 > Time reflection reverses time and leaves space unchanged.
 
@@ -132,7 +132,7 @@ lemma timeReflection_apply (tx : TimeAndSpace d) :
     timeReflection tx = (-tx.1, tx.2)
 ```
 
-**`TimeAndSpace.timeReflection_involutive`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L160).
+**`TimeAndSpace.timeReflection_involutive`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L160).
 
 > Applying time reflection twice returns the original spacetime point.
 
@@ -143,7 +143,7 @@ lemma timeReflection_involutive (tx : TimeAndSpace d) :
 
 ### A.2. Space and time derivatives in terms of curried functions
 
-**`Space.fderiv_space_eq_fderiv_curry`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L174).
+**`Space.fderiv_space_eq_fderiv_curry`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L174).
 
 ```lean
 lemma fderiv_space_eq_fderiv_curry {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -152,7 +152,7 @@ lemma fderiv_space_eq_fderiv_curry {M} [NormedAddCommGroup M] [NormedSpace ℝ M
     fderiv ℝ (fun x' => f t x') x dx = fderiv ℝ ↿f (t, x) (0, dx)
 ```
 
-**`Space.fderiv_time_eq_fderiv_curry`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L185).
+**`Space.fderiv_time_eq_fderiv_curry`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L185).
 
 ```lean
 lemma fderiv_time_eq_fderiv_curry {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -163,7 +163,7 @@ lemma fderiv_time_eq_fderiv_curry {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
 
 ### A.3. Commuting time and space derivatives
 
-**`Space.fderiv_time_commute_fderiv_space`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L203).
+**`Space.fderiv_time_commute_fderiv_space`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L203).
 
 > Derivatives along space coordinates and time commute.
 
@@ -175,7 +175,7 @@ lemma fderiv_time_commute_fderiv_space {M} [NormedAddCommGroup M] [NormedSpace �
     = fderiv ℝ (fun x' => fderiv ℝ (fun t' => f t' x') t dt) x dx
 ```
 
-**`Space.time_deriv_comm_space_deriv`**, a lemma, [line 227](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L227).
+**`Space.time_deriv_comm_space_deriv`**, a lemma, [line 227](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L227).
 
 ```lean
 lemma time_deriv_comm_space_deriv {d i} {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -186,7 +186,7 @@ lemma time_deriv_comm_space_deriv {d i} {M} [NormedAddCommGroup M] [NormedSpace 
 
 ### A.4. Differentiablity conditions
 
-**`Space.space_deriv_differentiable_time`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L241).
+**`Space.space_deriv_differentiable_time`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L241).
 
 ```lean
 lemma space_deriv_differentiable_time {d i} {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -194,7 +194,7 @@ lemma space_deriv_differentiable_time {d i} {M} [NormedAddCommGroup M] [NormedSp
     Differentiable ℝ (fun t => Space.deriv i (f t) x)
 ```
 
-**`Space.time_deriv_differentiable_space`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L262).
+**`Space.time_deriv_differentiable_space`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L262).
 
 ```lean
 lemma time_deriv_differentiable_space {d } {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -202,7 +202,7 @@ lemma time_deriv_differentiable_space {d } {M} [NormedAddCommGroup M] [NormedSpa
     Differentiable ℝ (fun x => Time.deriv (f · x) t)
 ```
 
-**`Space.curl_differentiable_time`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L283).
+**`Space.curl_differentiable_time`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L283).
 
 ```lean
 lemma curl_differentiable_time
@@ -213,7 +213,7 @@ lemma curl_differentiable_time
 
 ### A.5. Time derivative commute with curl
 
-**`Space.time_deriv_curl_commute`**, a lemma, [line 299](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L299).
+**`Space.time_deriv_curl_commute`**, a lemma, [line 299](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L299).
 
 > Curl and time derivative commute.
 
@@ -225,7 +225,7 @@ lemma time_deriv_curl_commute (fₜ : Time → Space → EuclideanSpace ℝ (Fin
 
 ### A.6. Constant of time deriative and space derivatives zero
 
-**`Space.space_fun_of_time_deriv_eq_zero`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L327).
+**`Space.space_fun_of_time_deriv_eq_zero`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L327).
 
 ```lean
 lemma space_fun_of_time_deriv_eq_zero {d} {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -234,7 +234,7 @@ lemma space_fun_of_time_deriv_eq_zero {d} {M} [NormedAddCommGroup M] [NormedSpac
     ∃ (g : Space d → M), ∀ t x, f t x = g x
 ```
 
-**`Space.time_fun_of_space_deriv_eq_zero`**, a lemma, [line 345](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L345).
+**`Space.time_fun_of_space_deriv_eq_zero`**, a lemma, [line 345](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L345).
 
 ```lean
 lemma time_fun_of_space_deriv_eq_zero {d} {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -243,7 +243,7 @@ lemma time_fun_of_space_deriv_eq_zero {d} {M} [NormedAddCommGroup M] [NormedSpac
     ∃ (g : Time → M), ∀ t x, f t x = g t
 ```
 
-**`Space.const_of_time_deriv_space_deriv_eq_zero`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L361).
+**`Space.const_of_time_deriv_space_deriv_eq_zero`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L361).
 
 ```lean
 lemma const_of_time_deriv_space_deriv_eq_zero {d} {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -255,7 +255,7 @@ lemma const_of_time_deriv_space_deriv_eq_zero {d} {M} [NormedAddCommGroup M] [No
 
 ### A.7. Equal up to a constant of time and space derivatives equal
 
-**`Space.equal_up_to_const_of_deriv_eq`**, a lemma, [line 378](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L378).
+**`Space.equal_up_to_const_of_deriv_eq`**, a lemma, [line 378](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L378).
 
 ```lean
 lemma equal_up_to_const_of_deriv_eq {d} {M} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -269,7 +269,7 @@ lemma equal_up_to_const_of_deriv_eq {d} {M} [NormedAddCommGroup M] [NormedSpace 
 
 ### B.1. Time derivatives
 
-**`Space.distTimeDeriv`**, a def, [line 414](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L414).
+**`Space.distTimeDeriv`**, a def, [line 414](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L414).
 
 > The time derivative of a distribution dependent on time and space.
 
@@ -278,7 +278,7 @@ noncomputable def distTimeDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
     ((Time × Space d) →d[ℝ] M) →ₗ[ℝ] (Time × Space d) →d[ℝ] M
 ```
 
-**`Space.distTimeDeriv_apply`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L429).
+**`Space.distTimeDeriv_apply`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L429).
 
 ```lean
 lemma distTimeDeriv_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -286,7 +286,7 @@ lemma distTimeDeriv_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
     (distTimeDeriv f) ε = fderivD ℝ f ε (1, 0)
 ```
 
-**`Space.distTimeDeriv_apply'`**, a lemma, [line 434](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L434).
+**`Space.distTimeDeriv_apply'`**, a lemma, [line 434](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L434).
 
 ```lean
 lemma distTimeDeriv_apply' {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -296,7 +296,7 @@ lemma distTimeDeriv_apply' {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
     ((fderivCLM ℝ (Time × Space d) ℝ) ε))
 ```
 
-**`Space.apply_fderiv_eq_distTimeDeriv`**, a lemma, [line 441](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L441).
+**`Space.apply_fderiv_eq_distTimeDeriv`**, a lemma, [line 441](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L441).
 
 ```lean
 lemma apply_fderiv_eq_distTimeDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -307,7 +307,7 @@ lemma apply_fderiv_eq_distTimeDeriv {M d} [NormedAddCommGroup M] [NormedSpace �
 
 #### B.1.1. Composition with a CLM
 
-**`Space.distTimeDeriv_apply_CLM`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L453).
+**`Space.distTimeDeriv_apply_CLM`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L453).
 
 ```lean
 lemma distTimeDeriv_apply_CLM {M M2 d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -317,7 +317,7 @@ lemma distTimeDeriv_apply_CLM {M M2 d} [NormedAddCommGroup M] [NormedSpace ℝ M
 
 ### B.2. Space derivatives
 
-**`Space.distSpaceDeriv`**, a def, [line 466](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L466).
+**`Space.distSpaceDeriv`**, a def, [line 466](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L466).
 
 > The space derivative of a distribution dependent on time and space.
 
@@ -326,7 +326,7 @@ noncomputable def distSpaceDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M
     (i : Fin d) : ((Time × Space d) →d[ℝ] M) →ₗ[ℝ] (Time × Space d) →d[ℝ] M
 ```
 
-**`Space.distSpaceDeriv_apply`**, a lemma, [line 481](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L481).
+**`Space.distSpaceDeriv_apply`**, a lemma, [line 481](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L481).
 
 ```lean
 lemma distSpaceDeriv_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -334,7 +334,7 @@ lemma distSpaceDeriv_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
     (distSpaceDeriv i f) ε = fderivD ℝ f ε (0, basis i)
 ```
 
-**`Space.distSpaceDeriv_apply'`**, a lemma, [line 486](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L486).
+**`Space.distSpaceDeriv_apply'`**, a lemma, [line 486](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L486).
 
 ```lean
 lemma distSpaceDeriv_apply' {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -344,7 +344,7 @@ lemma distSpaceDeriv_apply' {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
     ((fderivCLM ℝ (Time × Space d) ℝ) ε))
 ```
 
-**`Space.apply_fderiv_eq_distSpaceDeriv`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L493).
+**`Space.apply_fderiv_eq_distSpaceDeriv`**, a lemma, [line 493](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L493).
 
 ```lean
 lemma apply_fderiv_eq_distSpaceDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -356,7 +356,7 @@ lemma apply_fderiv_eq_distSpaceDeriv {M d} [NormedAddCommGroup M] [NormedSpace �
 
 #### B.2.1. Space derivatives commute
 
-**`Space.distSpaceDeriv_commute`**, a lemma, [line 506](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L506).
+**`Space.distSpaceDeriv_commute`**, a lemma, [line 506](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L506).
 
 ```lean
 lemma distSpaceDeriv_commute {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -366,7 +366,7 @@ lemma distSpaceDeriv_commute {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
 
 #### B.2.2. Composition with a CLM
 
-**`Space.distSpaceDeriv_apply_CLM`**, a lemma, [line 528](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L528).
+**`Space.distSpaceDeriv_apply_CLM`**, a lemma, [line 528](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L528).
 
 ```lean
 lemma distSpaceDeriv_apply_CLM {M M2 d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -377,7 +377,7 @@ lemma distSpaceDeriv_apply_CLM {M M2 d} [NormedAddCommGroup M] [NormedSpace ℝ 
 
 ### B.3. Time and space derivatives commute
 
-**`Space.distTimeDeriv_commute_distSpaceDeriv`**, a lemma, [line 541](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L541).
+**`Space.distTimeDeriv_commute_distSpaceDeriv`**, a lemma, [line 541](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L541).
 
 ```lean
 lemma distTimeDeriv_commute_distSpaceDeriv {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -387,7 +387,7 @@ lemma distTimeDeriv_commute_distSpaceDeriv {M d} [NormedAddCommGroup M] [NormedS
 
 ### B.4. The spatial gradient
 
-**`Space.distSpaceGrad`**, a def, [line 564](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L564).
+**`Space.distSpaceGrad`**, a def, [line 564](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L564).
 
 > The spatial gradient of a distribution dependent on time and space.
 
@@ -396,7 +396,7 @@ noncomputable def distSpaceGrad {d} :
     ((Time × Space d) →d[ℝ] ℝ) →ₗ[ℝ] (Time × Space d) →d[ℝ] (EuclideanSpace ℝ (Fin d))
 ```
 
-**`Space.distSpaceGrad_apply`**, a lemma, [line 578](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L578).
+**`Space.distSpaceGrad_apply`**, a lemma, [line 578](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L578).
 
 ```lean
 lemma distSpaceGrad_apply {d} (f : (Time × Space d) →d[ℝ] ℝ) (ε : 𝓢(Time × Space d, ℝ)) :
@@ -405,7 +405,7 @@ lemma distSpaceGrad_apply {d} (f : (Time × Space d) →d[ℝ] ℝ) (ε : 𝓢(T
 
 ### B.5. The spatial divergence
 
-**`Space.distSpaceDiv`**, a def, [line 589](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L589).
+**`Space.distSpaceDiv`**, a def, [line 589](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L589).
 
 > The spatial divergence of a distribution dependent on time and space.
 
@@ -414,7 +414,7 @@ noncomputable def distSpaceDiv {d} :
     ((Time × Space d) →d[ℝ] (EuclideanSpace ℝ (Fin d))) →ₗ[ℝ] (Time × Space d) →d[ℝ] ℝ
 ```
 
-**`Space.distSpaceDiv_apply_eq_sum_distSpaceDeriv`**, a lemma, [line 603](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L603).
+**`Space.distSpaceDiv_apply_eq_sum_distSpaceDeriv`**, a lemma, [line 603](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L603).
 
 ```lean
 lemma distSpaceDiv_apply_eq_sum_distSpaceDeriv {d}
@@ -424,7 +424,7 @@ lemma distSpaceDiv_apply_eq_sum_distSpaceDeriv {d}
 
 ### B.6. The spatial curl
 
-**`Space.distSpaceCurl`**, a def, [line 614](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L614).
+**`Space.distSpaceCurl`**, a def, [line 614](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean#L614).
 
 > The curl of a distribution dependent on time and space.
 
@@ -440,4 +440,4 @@ noncomputable def distSpaceCurl : ((Time × Space 3) →d[ℝ] (EuclideanSpace �
 
 ## Sources
 
-- [Physlib/SpaceAndTime/TimeAndSpace/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean)
+- [Physlib/SpaceAndTime/TimeAndSpace/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/Basic.lean)

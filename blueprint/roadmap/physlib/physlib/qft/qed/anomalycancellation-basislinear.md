@@ -8,11 +8,11 @@ proof: formalized
 
 # Basis of `LinSols`
 
-The module `Physlib.QFT.QED.AnomalyCancellation.BasisLinear`, [Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean): 9 declarations (1 instance with no name), 6 with a docstring.
+The module `Physlib.QFT.QED.AnomalyCancellation.BasisLinear`, [Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean): 9 declarations (1 instance with no name), 6 with a docstring.
 
 > We give a basis of vector space `LinSols`, and find the rank thereof.
 
-**`PureU1.BasisLinear.asCharges`**, a def, [line 29](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L29).
+**`PureU1.BasisLinear.asCharges`**, a def, [line 29](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L29).
 
 > The basis elements as charges, defined to have a `1` in the `j`th position and a `-1` in the
 > last position.
@@ -21,21 +21,21 @@ The module `Physlib.QFT.QED.AnomalyCancellation.BasisLinear`, [Physlib/QFT/QED/A
 def asCharges (j : Fin n) : (PureU1 n.succ).Charges
 ```
 
-**`PureU1.BasisLinear.asCharges_eq_castSucc`**, a lemma, [line 37](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L37).
+**`PureU1.BasisLinear.asCharges_eq_castSucc`**, a lemma, [line 37](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L37).
 
 ```lean
 lemma asCharges_eq_castSucc (j : Fin n) :
     asCharges j (Fin.castSucc j) = 1
 ```
 
-**`PureU1.BasisLinear.asCharges_ne_castSucc`**, a lemma, [line 41](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L41).
+**`PureU1.BasisLinear.asCharges_ne_castSucc`**, a lemma, [line 41](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L41).
 
 ```lean
 lemma asCharges_ne_castSucc {k j : Fin n} (h : k ≠ j) :
     asCharges k j.castSucc = 0
 ```
 
-**`PureU1.BasisLinear.asLinSols`**, a def, [line 49](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L49).
+**`PureU1.BasisLinear.asLinSols`**, a def, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L49).
 
 > The basis elements as `LinSols`.
 
@@ -43,14 +43,14 @@ lemma asCharges_ne_castSucc {k j : Fin n} (h : k ≠ j) :
 def asLinSols (j : Fin n) : (PureU1 n.succ).LinSols
 ```
 
-**`PureU1.BasisLinear.sum_of_vectors`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L69).
+**`PureU1.BasisLinear.sum_of_vectors`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L69).
 
 ```lean
 lemma sum_of_vectors {n : ℕ} (f : Fin k → (PureU1 n).LinSols) (j : Fin n) :
     (∑ i : Fin k, (f i)).1 j = (∑ i : Fin k, (f i).1 j)
 ```
 
-**`PureU1.BasisLinear.coordinateMap`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L76).
+**`PureU1.BasisLinear.coordinateMap`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L76).
 
 > The coordinate map for the basis.
 
@@ -58,7 +58,7 @@ lemma sum_of_vectors {n : ℕ} (f : Fin k → (PureU1 n).LinSols) (j : Fin n) :
 def coordinateMap : (PureU1 n.succ).LinSols ≃ₗ[ℚ] Fin n →₀ ℚ
 ```
 
-**`PureU1.BasisLinear.asBasis`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L115).
+**`PureU1.BasisLinear.asBasis`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L115).
 
 > The basis of `LinSols`.
 
@@ -66,7 +66,7 @@ def coordinateMap : (PureU1 n.succ).LinSols ≃ₗ[ℚ] Fin n →₀ ℚ
 def asBasis : Basis (Fin n) ℚ ((PureU1 n.succ).LinSols)
 ```
 
-**An instance with no name**, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L119).
+**An instance with no name**, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L119).
 
 > The module over `ℚ` defined by linear solutions to the pure `U(1)` ACCs is finite.
 
@@ -74,7 +74,7 @@ def asBasis : Basis (Fin n) ℚ ((PureU1 n.succ).LinSols)
 instance : Module.Finite ℚ ((PureU1 n.succ).LinSols)
 ```
 
-**`PureU1.BasisLinear.finrank_AnomalyFreeLinear`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L123).
+**`PureU1.BasisLinear.finrank_AnomalyFreeLinear`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean#L123).
 
 > The module of solutions to the linear pure-U(1) acc has rank equal to `n`.
 
@@ -89,4 +89,4 @@ lemma finrank_AnomalyFreeLinear :
 
 ## Sources
 
-- [Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean)
+- [Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean)

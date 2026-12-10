@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
@@ -49,6 +49,76 @@
      "line": 91,
      "doc": "For unitary `S` stable under `†`, `g` lies in the group exactly when `g ∈ S`.",
      "statement": "lemma mem_ofSubmonoid_iff_of_star_mem {S : Submonoid (Matrix κ κ ℂ)}\n    {hS : IsClosed (S : Set (Matrix κ κ ℂ))} (hU : S ≤ unitaryGroup κ ℂ)\n    (hstar : ∀ A ∈ S, star A ∈ S) {g : GeneralLinearGroup κ ℂ} :\n    g ∈ (ofSubmonoid S hS).toSubgroup ↔ (g : Matrix κ κ ℂ) ∈ S",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean",
+   "module": "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
+   "title": "The global gauge group SU(n)",
+   "doc": "The special unitary group as a closed subgroup of `GL(n, ℂ)`.\n\n## i. Overview\n\nAs a global gauge group, `SU(n)` is the group of special unitary `n × n` matrices acting on\nthe `n` components of a field in the fundamental representation, and its elements are those\nof Mathlib's `Matrix.specialUnitaryGroup`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.SU` : the global gauge group `SU(n)`.\n- `GlobalGaugeGroup.mem_SU_iff` : an invertible matrix lies in `SU(n)` exactly when it is\n  unitary of determinant one.\n- `GlobalGaugeGroup.SU.groupEquiv` : the isomorphism with the group of special unitary\n  matrices.\n\n## iii. Table of contents\n\n- A. The group SU(n)\n- B. Elements as special unitary matrices\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Joseph Tooby-Smith",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. The group SU(n)"
+    },
+    {
+     "line": 73,
+     "text": "## B. Elements as special unitary matrices"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GlobalGaugeGroup.isClosed_specialUnitaryGroup",
+     "kind": "lemma",
+     "line": 52,
+     "doc": "A limit of special unitary matrices is special unitary.",
+     "statement": "lemma isClosed_specialUnitaryGroup (n : ℕ) :\n    IsClosed (specialUnitaryGroup (Fin n) ℂ : Set (Matrix (Fin n) (Fin n) ℂ))",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.SU",
+     "kind": "def",
+     "line": 59,
+     "doc": "The global gauge group `SU(n)`, the unitary `n × n` complex matrices of determinant\none.",
+     "statement": "def SU (n : ℕ) : GlobalGaugeGroup (Fin n)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.mem_SU_iff",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "An invertible matrix lies in `SU(n)` exactly when it is unitary of determinant one.",
+     "statement": "lemma mem_SU_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :\n    g ∈ (SU n).toSubgroup ↔ (g : Matrix (Fin n) (Fin n) ℂ) ∈ specialUnitaryGroup (Fin n) ℂ",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.SU.star_mul_self_val",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "The elements of `SU(n)` are unitary, `g† g = 1`.",
+     "statement": "lemma SU.star_mul_self_val {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ}\n    (hg : g ∈ (SU n).toSubgroup) : star (g : Matrix (Fin n) (Fin n) ℂ) * g = 1",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.SU.groupEquiv",
+     "kind": "def",
+     "line": 80,
+     "doc": "The isomorphism taking each special unitary matrix to the same matrix in `SU(n)`.",
+     "statement": "def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).toSubgroup",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.SU.groupEquiv_val",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "",
+     "statement": "lemma SU.groupEquiv_val {n : ℕ} (g : specialUnitaryGroup (Fin n) ℂ) :\n    (((SU.groupEquiv n g : (SU n).toSubgroup) : GeneralLinearGroup (Fin n) ℂ) :\n      Matrix (Fin n) (Fin n) ℂ) = g",
      "sorry": false
     }
    ],

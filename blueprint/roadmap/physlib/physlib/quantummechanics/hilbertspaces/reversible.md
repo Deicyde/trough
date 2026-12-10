@@ -8,7 +8,7 @@ proof: formalized
 
 # Reversible quantum channels
 
-The module `Physlib.QuantumMechanics.HilbertSpaces.Reversible`, [Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean): 5 declarations, 5 with a docstring.
+The module `Physlib.QuantumMechanics.HilbertSpaces.Reversible`, [Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean): 5 declarations, 5 with a docstring.
 
 > The reversible quantum channels form the projective unitary group.
 
@@ -34,7 +34,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Reversible`, [Physlib/Quantum
 
 ## A. The projective unitary group
 
-**`QuantumMechanics.ProjectiveUnitary`**, an abbrev, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L57).
+**`QuantumMechanics.ProjectiveUnitary`**, an abbrev, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L57).
 
 > The projective unitary group of `H`, unitaries up to a global phase.
 
@@ -42,7 +42,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Reversible`, [Physlib/Quantum
 abbrev ProjectiveUnitary
 ```
 
-**`QuantumMechanics.conjStarAlgAut_surjective`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L61).
+**`QuantumMechanics.conjStarAlgAut_surjective`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L61).
 
 > Every ⋆-automorphism of the bounded operators is conjugation by a unitary.
 
@@ -50,7 +50,7 @@ abbrev ProjectiveUnitary
 lemma conjStarAlgAut_surjective : Function.Surjective (Unitary.conjStarAlgAut ℂ 𝓑(H))
 ```
 
-**`QuantumMechanics.projectiveUnitaryEquiv`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L70).
+**`QuantumMechanics.projectiveUnitaryEquiv`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L70).
 
 > The projective unitaries are the ⋆-automorphisms of the bounded operators.
 
@@ -60,7 +60,7 @@ noncomputable def projectiveUnitaryEquiv : ProjectiveUnitary H ≃* (𝓑(H) ≃
 
 ## B. Reversible quantum channels
 
-**`QuantumMechanics.reversibleQuantumChannelEquiv`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L76).
+**`QuantumMechanics.reversibleQuantumChannelEquiv`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L76).
 
 > The reversible quantum channels are the projective unitaries.
 
@@ -68,7 +68,7 @@ noncomputable def projectiveUnitaryEquiv : ProjectiveUnitary H ≃* (𝓑(H) ≃
 noncomputable def reversibleQuantumChannelEquiv : (QuantumChannel H H)ˣ ≃* ProjectiveUnitary H
 ```
 
-**`QuantumMechanics.extend_reversibleQuantumChannelEquiv_symm`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L80).
+**`QuantumMechanics.extend_reversibleQuantumChannelEquiv_symm`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean#L80).
 
 > The reversible quantum channel of a unitary `U` sends `A` to `U A U⋆`.
 
@@ -85,4 +85,4 @@ lemma extend_reversibleQuantumChannelEquiv_symm (U : unitary 𝓑(H)) (A : 𝓑(
 
 ## Sources
 
-- [Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean)
+- [Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean)

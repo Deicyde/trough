@@ -6,7 +6,7 @@ navigation: transparent
 
 - [The total derivative on the local field algebra](localfieldalgebra-totalderiv.md)
 
-Modules in [LocalFieldAlgebra/LocalCovFieldAlgebra/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra):
+Modules in [LocalFieldAlgebra/LocalCovFieldAlgebra/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra):
 
 - [The covariant field algebra of a gauge theory](localfieldalgebra-localcovfieldalgebra-basic.md)
 - [The covariant generators by kind and mass weight](localfieldalgebra-localcovfieldalgebra-generator.md)
@@ -14,7 +14,7 @@ Modules in [LocalFieldAlgebra/LocalCovFieldAlgebra/](https://github.com/leanprov
 - [Realizations of the covariant field algebra](localfieldalgebra-localcovfieldalgebra-realizati.md)
 - [The sectors of a gauge field theory](localfieldalgebra-localcovfieldalgebra-sector.md)
 
-Modules in [LocalFieldAlgebra/Realization/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization):
+Modules in [LocalFieldAlgebra/Realization/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization):
 
 - [Invariants descend along realizations](localfieldalgebra-realization-basic.md)
 - [Conditions for the reduction of invariants](localfieldalgebra-realization-conditions.md)

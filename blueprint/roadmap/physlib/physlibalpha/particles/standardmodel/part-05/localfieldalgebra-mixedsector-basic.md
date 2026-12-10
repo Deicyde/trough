@@ -8,7 +8,7 @@ proof: formalized
 
 # The mixed sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.MixedSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean): 6 declarations, 6 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.MixedSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean): 6 declarations, 6 with a docstring.
 
 > The gauge-Higgs-fermion sector of the Standard Model's covariant field algebra, at low weight.
 
@@ -49,7 +49,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.MixedSector.B
 
 ## A. The mixed sector vanishes below weight nine
 
-**`StandardModel.LocalCovFieldAlgebra.minKindWeight`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L75).
+**`StandardModel.LocalCovFieldAlgebra.minKindWeight`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L75).
 
 > The minimum mass weight of a covariant generator of each kind in the Standard Model, four
 > for the field strength, two for the Higgs and three for the fermions.
@@ -58,7 +58,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.MixedSector.B
 def minKindWeight : FieldKind → ℕ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.minKindWeight_le`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L82).
+**`StandardModel.LocalCovFieldAlgebra.minKindWeight_le`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L82).
 
 > Every covariant generator of the Standard Model has at least the minimum mass weight of its
 > kind.
@@ -68,7 +68,7 @@ lemma minKindWeight_le {k : FieldKind} {v : ℕ} {b : fieldData.LocalCovFieldAlg
     (hb : b ∈ fieldData.weightedGenerators k v) : minKindWeight k ≤ v
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_mixed_eq_bot_of_lt_nine`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L97).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeight_mixed_eq_bot_of_lt_nine`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L97).
 
 > The mixed sector vanishes below weight nine, since a product of generators of all three kinds
 > carries gauge weight at least four, Higgs weight at least two and fermion weight at least
@@ -91,7 +91,7 @@ lemma sectorMassWeight_mixed_eq_bot_of_lt_nine {w : ℕ} (hw : w < 9) :
 > is the emptiness of the sector, and the invariance conjuncts ride along in the equivalences only to
 > keep the shapes matched.
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_invariant_sectorMassWeight_mixed_lt_nine_sup`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L122).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_invariant_sectorMassWeight_mixed_lt_nine_sup`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L122).
 
 > Below mass weight nine the mixed sector adds nothing to a submodule `S`. An element of
 > `fieldData.sectorMassWeight {gauge, scalar, fermion} w ⊔ S` for `w < 9` already lies in `S`. The
@@ -104,7 +104,7 @@ lemma mem_of_invariant_sectorMassWeight_mixed_lt_nine_sup (w : ℕ) (hw : w < 9)
       FieldKind.fermion} w ⊔ S) : x ∈ S
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_mixed_lt_nine_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L133).
+**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_mixed_lt_nine_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L133).
 
 > The classification below mass weight nine as an equivalence, in the shape of the
 > gauge- and Yukawa-sector statements. An element of
@@ -125,7 +125,7 @@ lemma mem_sectorMassWeight_mixed_lt_nine_sup_and_gauge_lorentz_invariant_iff (w 
           ∧ x = y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_mixed_lt_nine_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L153).
+**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_mixed_lt_nine_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean#L153).
 
 > The same classification without the existential. Below mass weight nine an element of
 > `fieldData.sectorMassWeight {gauge, scalar, fermion} w ⊔ S` fixed by both groups is an element of
@@ -150,4 +150,4 @@ lemma mem_sectorMassWeight_mixed_lt_nine_sup_and_gauge_lorentz_invariant_iff_mem
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/MixedSector/Basic.lean)

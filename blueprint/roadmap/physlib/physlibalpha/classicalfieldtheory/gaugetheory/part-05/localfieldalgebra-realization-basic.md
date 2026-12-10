@@ -8,7 +8,7 @@ proof: formalized
 
 # Invariants descend along realizations
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean): 12 declarations, 12 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean): 12 declarations, 12 with a docstring.
 
 > An invariant in the image of a realization of the covariant or the local field algebra is the
 > image of an invariant of the covariant field algebra.
@@ -76,7 +76,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Real
 
 ## A. Descent for products of groups
 
-**`Representation.IsReynolds.exists_mem_invariants_map_eq_prod`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L109).
+**`Representation.IsReynolds.exists_mem_invariants_map_eq_prod`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L109).
 
 > The descent property for a representation of `H₁ × H₂` with Reynolds elements for both
 > factors on the same subspace. If `f` intertwines each factor with a representation on `B`, the
@@ -97,7 +97,7 @@ lemma IsReynolds.exists_mem_invariants_map_eq_prod {ρ : Representation k (H₁ 
 
 ## B. Reynolds elements for the joint action
 
-**`GaugeFieldData.LocalCovFieldAlgebra.exists_isReynolds_finiteSubrep`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L138).
+**`GaugeFieldData.LocalCovFieldAlgebra.exists_isReynolds_finiteSubrep`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L138).
 
 > For a compact gauge group, the joint action of the gauge and Lorentz groups has a Reynolds
 > element on `finiteSubrep`, the product of the Reynolds elements of the two groups.
@@ -114,7 +114,7 @@ lemma exists_isReynolds_finiteSubrep [CompactSpace G.toSubgroup] (hL : T.Lorentz
 
 ## C. Invariants descend along realizations
 
-**`GaugeFieldData.LocalCovFieldAlgebra.Realization.exists_mem_invariants_map_eq`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L169).
+**`GaugeFieldData.LocalCovFieldAlgebra.Realization.exists_mem_invariants_map_eq`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L169).
 
 > Invariants descend along realizations. If the image `k a` of a covariant expression under a
 > realization is invariant under the gauge and Lorentz groups, it is the image of a covariant
@@ -132,7 +132,7 @@ lemma exists_mem_invariants_map_eq [CompactSpace G.toSubgroup] (hL : T.LorentzCo
 
 ## D. Generation by the gauge-field symbols and the covariant field algebra
 
-**`TensorProduct.apply_mem_of_basis_tmul`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L206).
+**`TensorProduct.apply_mem_of_basis_tmul`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L206).
 
 > A linear map out of a tensor product lands in a submodule as soon as it does on the pure
 > tensors of the basis vectors of the left factor.
@@ -144,7 +144,7 @@ lemma TensorProduct.apply_mem_of_basis_tmul {R M N P ι : Type*} [CommSemiring R
     (h : ∀ i n, f (b i ⊗ₜ n) ∈ p) (x : M ⊗[R] N) : f x ∈ p
 ```
 
-**`GaugeFieldData.ιConnection_mem_adjoin_symbols`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L226).
+**`GaugeFieldData.ιConnection_mem_adjoin_symbols`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L226).
 
 > A connection generator is a polynomial in the gauge-field symbols `∂_s A_μ^φ`.
 
@@ -153,7 +153,7 @@ lemma ιConnection_mem_adjoin_symbols (v : GaugeBoson.FieldDerivSpace G) :
     T.ιConnection v ∈ Algebra.adjoin ℂ (symbols T.gaugeField)
 ```
 
-**`GaugeFieldData.symbolMap_mem_of_covDerivIter_mem`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L246).
+**`GaugeFieldData.symbolMap_mem_of_covDerivIter_mem`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L246).
 
 > Let `f` be a linear map out of one half of the component space of a matter species, with
 > symbol family `∂_s ↦ f (∂_s ⊗ ·)`. If a subalgebra contains the gauge-field symbols and the
@@ -170,7 +170,7 @@ lemma symbolMap_mem_of_covDerivIter_mem {V : Type} [AddCommGroup V] [Module ℂ 
     (z : SpaceTimeDerivAlgebraℂ ⊗[ℂ] Module.Dual ℂ V) : f z ∈ P
 ```
 
-**`GaugeFieldData.ιFermion_mem_adjoin_symbols_union`**, a lemma, [line 264](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L264).
+**`GaugeFieldData.ιFermion_mem_adjoin_symbols_union`**, a lemma, [line 264](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L264).
 
 > A fermionic generator is a polynomial in the gauge-field symbols and the covariant
 > field algebra, since its symbols are polynomials in the gauge-field symbols and its covariant
@@ -183,7 +183,7 @@ lemma ιFermion_mem_adjoin_symbols_union (i : T.FermionSpecies)
       (symbols T.gaugeField ∪ (T.LocalCovFieldAlgebra : Set T.LocalFieldAlgebra))
 ```
 
-**`GaugeFieldData.ιBoson_mem_adjoin_symbols_union`**, a lemma, [line 284](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L284).
+**`GaugeFieldData.ιBoson_mem_adjoin_symbols_union`**, a lemma, [line 284](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L284).
 
 > A bosonic generator is a polynomial in the gauge-field symbols and the covariant field
 > algebra.
@@ -194,7 +194,7 @@ lemma ιBoson_mem_adjoin_symbols_union (j : T.BosonSpecies) (y : FieldDerivSpace
       (symbols T.gaugeField ∪ (T.LocalCovFieldAlgebra : Set T.LocalFieldAlgebra))
 ```
 
-**`GaugeFieldData.adjoin_symbols_union_localCovFieldAlgebra_eq_top`**, a lemma, [line 305](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L305).
+**`GaugeFieldData.adjoin_symbols_union_localCovFieldAlgebra_eq_top`**, a lemma, [line 305](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L305).
 
 > The local field algebra is generated by the gauge-field symbols `∂_s A_μ^φ` together with
 > the covariant field algebra. The matter symbols `∂_s ψ` are polynomials in the covariant
@@ -208,7 +208,7 @@ lemma adjoin_symbols_union_localCovFieldAlgebra_eq_top :
 
 ## E. Invariants of realizations of the local field algebra
 
-**`GaugeFieldData.Realization.toAlgHom_mem_adjoin_symbols_union`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L329).
+**`GaugeFieldData.Realization.toAlgHom_mem_adjoin_symbols_union`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L329).
 
 > The image of a realization is generated by the realized gauge-field symbols together with
 > the image of the covariant field algebra.
@@ -219,7 +219,7 @@ lemma toAlgHom_mem_adjoin_symbols_union (x : T.LocalFieldAlgebra) :
       k.toAlgHom '' (T.LocalCovFieldAlgebra : Set T.LocalFieldAlgebra))
 ```
 
-**`GaugeFieldData.Realization.exists_mem_localCovFieldAlgebra_map_eq`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L348).
+**`GaugeFieldData.Realization.exists_mem_localCovFieldAlgebra_map_eq`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L348).
 
 > A jet-invariant element of the image of a realization is the image of a covariant
 > expression. The gauge-field symbols are classified by
@@ -233,7 +233,7 @@ lemma exists_mem_localCovFieldAlgebra_map_eq (x : T.LocalFieldAlgebra)
     ∃ c ∈ T.LocalCovFieldAlgebra, k.toAlgHom c = k.toAlgHom x
 ```
 
-**`GaugeFieldData.Realization.mem_invariants_iff_exists_mem_invariants`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L377).
+**`GaugeFieldData.Realization.mem_invariants_iff_exists_mem_invariants`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean#L377).
 
 > The gauge and Lorentz invariants of a realization of the local field algebra. The image
 > `k x` is invariant under the jet gauge group and the Lorentz group exactly when it is the image
@@ -262,4 +262,4 @@ lemma mem_invariants_iff_exists_mem_invariants [CompactSpace G.toSubgroup]
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization/Basic.lean)

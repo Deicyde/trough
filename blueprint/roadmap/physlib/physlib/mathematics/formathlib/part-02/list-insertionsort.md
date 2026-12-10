@@ -8,9 +8,9 @@ proof: formalized
 
 # List lemmas (InsertionSort)
 
-The module `Physlib.Mathematics.ForMathlib.List.InsertionSort`, [Physlib/Mathematics/ForMathlib/List/InsertionSort.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean): 27 declarations, 1 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.List.InsertionSort`, [Physlib/Mathematics/ForMathlib/List/InsertionSort.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean): 27 declarations, 1 with a docstring.
 
-**`Physlib.List.insertionSortMin_lt_length_succ`**, a lemma, [line 22](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L22).
+**`Physlib.List.insertionSortMin_lt_length_succ`**, a lemma, [line 22](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L22).
 
 ```lean
 lemma insertionSortMin_lt_length_succ {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -18,7 +18,7 @@ lemma insertionSortMin_lt_length_succ {α : Type} (r : α → α → Prop) [Deci
     insertionSortMinPos r i l < (insertionSortDropMinPos r i l).length.succ
 ```
 
-**`Physlib.List.insertionSortMinPosFin`**, a def, [line 29](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L29).
+**`Physlib.List.insertionSortMinPosFin`**, a def, [line 29](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L29).
 
 > Given a list `i :: l` the left-most minimal position `a` of `i :: l` wrt `r`
 > as an element of `Fin (insertionSortDropMinPos r i l).length.succ`.
@@ -28,7 +28,7 @@ def insertionSortMinPosFin {α : Type} (r : α → α → Prop) [DecidableRel r]
     Fin (insertionSortDropMinPos r i l).length.succ
 ```
 
-**`Physlib.List.insertionSortMin_lt_mem_insertionSortDropMinPos`**, a lemma, [line 33](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L33).
+**`Physlib.List.insertionSortMin_lt_mem_insertionSortDropMinPos`**, a lemma, [line 33](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L33).
 
 ```lean
 lemma insertionSortMin_lt_mem_insertionSortDropMinPos {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -37,7 +37,7 @@ lemma insertionSortMin_lt_mem_insertionSortDropMinPos {α : Type} (r : α → α
     r (insertionSortMin r a l) ((insertionSortDropMinPos r a l)[i])
 ```
 
-**`Physlib.List.insertionSortMinPos_insertionSortEquiv`**, a lemma, [line 41](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L41).
+**`Physlib.List.insertionSortMinPos_insertionSortEquiv`**, a lemma, [line 41](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L41).
 
 ```lean
 lemma insertionSortMinPos_insertionSortEquiv {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -46,7 +46,7 @@ lemma insertionSortMinPos_insertionSortEquiv {α : Type} (r : α → α → Prop
     ⟨0, by simp [List.orderedInsert_length]⟩
 ```
 
-**`Physlib.List.insertionSortEquiv_gt_zero_of_ne_insertionSortMinPos`**, a lemma, [line 48](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L48).
+**`Physlib.List.insertionSortEquiv_gt_zero_of_ne_insertionSortMinPos`**, a lemma, [line 48](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L48).
 
 ```lean
 lemma insertionSortEquiv_gt_zero_of_ne_insertionSortMinPos {α : Type} (r : α → α → Prop)
@@ -55,7 +55,7 @@ lemma insertionSortEquiv_gt_zero_of_ne_insertionSortMinPos {α : Type} (r : α �
     ⟨0, by simp [List.orderedInsert_length]⟩ < insertionSortEquiv r (a :: l) k
 ```
 
-**`Physlib.List.insertionSortMin_lt_mem_insertionSortDropMinPos_of_lt`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L59).
+**`Physlib.List.insertionSortMin_lt_mem_insertionSortDropMinPos_of_lt`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L59).
 
 ```lean
 lemma insertionSortMin_lt_mem_insertionSortDropMinPos_of_lt {α : Type} (r : α → α → Prop)
@@ -65,7 +65,7 @@ lemma insertionSortMin_lt_mem_insertionSortDropMinPos_of_lt {α : Type} (r : α 
     ¬ r ((insertionSortDropMinPos r a l)[i]) (insertionSortMin r a l)
 ```
 
-**`Physlib.List.insertionSort_insertionSort`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L87).
+**`Physlib.List.insertionSort_insertionSort`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L87).
 
 ```lean
 lemma insertionSort_insertionSort {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -73,7 +73,7 @@ lemma insertionSort_insertionSort {α : Type} (r : α → α → Prop) [Decidabl
     List.insertionSort r (List.insertionSort r l1) = List.insertionSort r l1
 ```
 
-**`Physlib.List.orderedInsert_commute`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L93).
+**`Physlib.List.orderedInsert_commute`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L93).
 
 ```lean
 lemma orderedInsert_commute {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -82,7 +82,7 @@ lemma orderedInsert_commute {α : Type} (r : α → α → Prop) [DecidableRel r
       List.orderedInsert r b (List.orderedInsert r a l)
 ```
 
-**`Physlib.List.insertionSort_orderedInsert_append`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L113).
+**`Physlib.List.insertionSort_orderedInsert_append`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L113).
 
 ```lean
 lemma insertionSort_orderedInsert_append {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -90,7 +90,7 @@ lemma insertionSort_orderedInsert_append {α : Type} (r : α → α → Prop) [D
     List.insertionSort r (List.orderedInsert r a l1 ++ l2) = List.insertionSort r (a :: l1 ++ l2)
 ```
 
-**`Physlib.List.insertionSort_insertionSort_append`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L127).
+**`Physlib.List.insertionSort_insertionSort_append`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L127).
 
 ```lean
 lemma insertionSort_insertionSort_append {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -98,7 +98,7 @@ lemma insertionSort_insertionSort_append {α : Type} (r : α → α → Prop) [D
     List.insertionSort r (List.insertionSort r l1 ++ l2) = List.insertionSort r (l1 ++ l2)
 ```
 
-**`Physlib.List.insertionSort_append_insertionSort_append`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L137).
+**`Physlib.List.insertionSort_append_insertionSort_append`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L137).
 
 ```lean
 lemma insertionSort_append_insertionSort_append {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -107,14 +107,14 @@ lemma insertionSort_append_insertionSort_append {α : Type} (r : α → α → P
       List.insertionSort r (l1 ++ l2 ++ l3)
 ```
 
-**`Physlib.List.orderedInsert_length`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L148).
+**`Physlib.List.orderedInsert_length`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L148).
 
 ```lean
 lemma orderedInsert_length {α : Type} (r : α → α → Prop) [DecidableRel r] (a : α) (l : List α) :
     (List.orderedInsert r a l).length = (a :: l).length
 ```
 
-**`Physlib.List.takeWhile_orderedInsert`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L153).
+**`Physlib.List.takeWhile_orderedInsert`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L153).
 
 ```lean
 lemma takeWhile_orderedInsert {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -124,7 +124,7 @@ lemma takeWhile_orderedInsert {α : Type} (r : α → α → Prop) [DecidableRel
     (List.takeWhile (fun c => !decide (r a c)) l).length + 1
 ```
 
-**`Physlib.List.takeWhile_orderedInsert'`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L171).
+**`Physlib.List.takeWhile_orderedInsert'`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L171).
 
 ```lean
 lemma takeWhile_orderedInsert' {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -134,7 +134,7 @@ lemma takeWhile_orderedInsert' {α : Type} (r : α → α → Prop) [DecidableRe
     (List.takeWhile (fun c => !decide (r b c)) l).length
 ```
 
-**`Physlib.List.insertionSortEquiv_cons_succ`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L189).
+**`Physlib.List.insertionSortEquiv_cons_succ`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L189).
 
 ```lean
 lemma insertionSortEquiv_cons_succ {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -146,7 +146,7 @@ lemma insertionSortEquiv_cons_succ {α : Type} (r : α → α → Prop) [Decidab
         (insertionSortEquiv r l ⟨n, by simpa using hn⟩))
 ```
 
-**`Physlib.List.insertionSortEquiv_commute`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L199).
+**`Physlib.List.insertionSortEquiv_commute`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L199).
 
 ```lean
 lemma insertionSortEquiv_commute {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -156,7 +156,7 @@ lemma insertionSortEquiv_commute {α : Type} (r : α → α → Prop) [Decidable
     (insertionSortEquiv r (b :: a :: l) ⟨n + 2, hn⟩)
 ```
 
-**`Physlib.List.insertionSortEquiv_orderedInsert_append`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L258).
+**`Physlib.List.insertionSortEquiv_orderedInsert_append`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L258).
 
 ```lean
 lemma insertionSortEquiv_orderedInsert_append {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -170,7 +170,7 @@ lemma insertionSortEquiv_orderedInsert_append {α : Type} (r : α → α → Pro
       ((insertionSortEquiv r (a :: l1 ++ a2 :: l2)) ⟨l1.length + 1, by simp⟩)
 ```
 
-**`Physlib.List.insertionSortEquiv_insertionSort_append`**, a lemma, [line 307](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L307).
+**`Physlib.List.insertionSortEquiv_insertionSort_append`**, a lemma, [line 307](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L307).
 
 ```lean
 lemma insertionSortEquiv_insertionSort_append {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -181,7 +181,7 @@ lemma insertionSortEquiv_insertionSort_append {α : Type} (r : α → α → Pro
 
 ## Insertion sort with equal fields
 
-**`Physlib.List.orderedInsert_filter_of_pos`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L341).
+**`Physlib.List.orderedInsert_filter_of_pos`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L341).
 
 ```lean
 lemma orderedInsert_filter_of_pos {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -190,7 +190,7 @@ lemma orderedInsert_filter_of_pos {α : Type} (r : α → α → Prop) [Decidabl
     List.filter p (List.orderedInsert r a l) = List.orderedInsert r a (List.filter p l)
 ```
 
-**`Physlib.List.orderedInsert_filter_of_neg`**, a lemma, [line 388](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L388).
+**`Physlib.List.orderedInsert_filter_of_neg`**, a lemma, [line 388](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L388).
 
 ```lean
 lemma orderedInsert_filter_of_neg {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -198,7 +198,7 @@ lemma orderedInsert_filter_of_neg {α : Type} (r : α → α → Prop) [Decidabl
     List.filter p (List.orderedInsert r a l) = (List.filter p l)
 ```
 
-**`Physlib.List.insertionSort_filter`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L395).
+**`Physlib.List.insertionSort_filter`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L395).
 
 ```lean
 lemma insertionSort_filter {α : Type} (r : α → α → Prop) [DecidableRel r] [Std.Total r]
@@ -207,7 +207,7 @@ lemma insertionSort_filter {α : Type} (r : α → α → Prop) [DecidableRel r]
     List.filter p (List.insertionSort r l)
 ```
 
-**`Physlib.List.takeWhile_sorted_eq_filter`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L410).
+**`Physlib.List.takeWhile_sorted_eq_filter`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L410).
 
 ```lean
 lemma takeWhile_sorted_eq_filter {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -215,7 +215,7 @@ lemma takeWhile_sorted_eq_filter {α : Type} (r : α → α → Prop) [Decidable
     List.takeWhile (fun c => ¬ r a c) l = List.filter (fun c => ¬ r a c) l
 ```
 
-**`Physlib.List.dropWhile_sorted_eq_filter`**, a lemma, [line 425](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L425).
+**`Physlib.List.dropWhile_sorted_eq_filter`**, a lemma, [line 425](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L425).
 
 ```lean
 lemma dropWhile_sorted_eq_filter {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -223,7 +223,7 @@ lemma dropWhile_sorted_eq_filter {α : Type} (r : α → α → Prop) [Decidable
     List.dropWhile (fun c => ¬ r a c) l = List.filter (fun c => r a c) l
 ```
 
-**`Physlib.List.dropWhile_sorted_eq_filter_filter`**, a lemma, [line 443](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L443).
+**`Physlib.List.dropWhile_sorted_eq_filter_filter`**, a lemma, [line 443](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L443).
 
 ```lean
 lemma dropWhile_sorted_eq_filter_filter {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -232,7 +232,7 @@ lemma dropWhile_sorted_eq_filter_filter {α : Type} (r : α → α → Prop) [De
     List.filter (fun c => r a c ∧ r c a) l ++ List.filter (fun c => r a c ∧ ¬ r c a) l
 ```
 
-**`Physlib.List.filter_rel_eq_insertionSort`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L479).
+**`Physlib.List.filter_rel_eq_insertionSort`**, a lemma, [line 479](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L479).
 
 ```lean
 lemma filter_rel_eq_insertionSort {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -241,7 +241,7 @@ lemma filter_rel_eq_insertionSort {α : Type} (r : α → α → Prop) [Decidabl
     List.filter (fun c => r a c ∧ r c a) l
 ```
 
-**`Physlib.List.insertionSort_of_eq_list`**, a lemma, [line 533](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L533).
+**`Physlib.List.insertionSort_of_eq_list`**, a lemma, [line 533](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L533).
 
 ```lean
 lemma insertionSort_of_eq_list {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -255,7 +255,7 @@ lemma insertionSort_of_eq_list {α : Type} (r : α → α → Prop) [DecidableRe
     ++ (List.filter (fun c => r a c ∧ ¬ r c a) ((l1 ++ l2).insertionSort r))
 ```
 
-**`Physlib.List.insertionSort_of_takeWhile_filter`**, a lemma, [line 583](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L583).
+**`Physlib.List.insertionSort_of_takeWhile_filter`**, a lemma, [line 583](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean#L583).
 
 ```lean
 lemma insertionSort_of_takeWhile_filter {α : Type} (r : α → α → Prop) [DecidableRel r]
@@ -273,4 +273,4 @@ lemma insertionSort_of_takeWhile_filter {α : Type} (r : α → α → Prop) [De
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/List/InsertionSort.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean)
+- [Physlib/Mathematics/ForMathlib/List/InsertionSort.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/List/InsertionSort.lean)

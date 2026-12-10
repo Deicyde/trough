@@ -8,11 +8,11 @@ proof: formalized
 
 # Norm-time Ordering in the FieldOpFreeAlgebra
 
-The module `Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.NormTimeOrder`, [Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean): 2 declarations, 1 with a docstring.
+The module `Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.NormTimeOrder`, [Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean): 2 declarations, 1 with a docstring.
 
 ## Norm-time order
 
-**`FieldSpecification.FieldOpFreeAlgebra.normTimeOrder`**, a def, [line 34](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean#L34).
+**`FieldSpecification.FieldOpFreeAlgebra.normTimeOrder`**, a def, [line 34](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean#L34).
 
 > The normal-time ordering on `FieldOpFreeAlgebra`.
 
@@ -20,7 +20,7 @@ The module `Physlib.QFT.PerturbationTheory.FieldOpFreeAlgebra.NormTimeOrder`, [P
 def normTimeOrder : FieldOpFreeAlgebra 𝓕 →ₗ[ℂ] FieldOpFreeAlgebra 𝓕
 ```
 
-**`FieldSpecification.FieldOpFreeAlgebra.normTimeOrder_ofCrAnListF`**, a lemma, [line 41](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean#L41).
+**`FieldSpecification.FieldOpFreeAlgebra.normTimeOrder_ofCrAnListF`**, a lemma, [line 41](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean#L41).
 
 ```lean
 lemma normTimeOrder_ofCrAnListF (φs : List 𝓕.CrAnFieldOp) :
@@ -34,4 +34,4 @@ lemma normTimeOrder_ofCrAnListF (φs : List 𝓕.CrAnFieldOp) :
 
 ## Sources
 
-- [Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean)
+- [Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean)

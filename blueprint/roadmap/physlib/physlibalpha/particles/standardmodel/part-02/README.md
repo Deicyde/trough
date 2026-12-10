@@ -4,7 +4,7 @@ navigation: transparent
 
 # A cube root of unity and the… to The fermion sector
 
-Modules in [GaugeGroup/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup):
+Modules in [GaugeGroup/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup):
 
 - [A cube root of unity and the factors of a gauge transformation](gaugegroup-basic.md)
 - [The adjoint matrices of `SU(2)` and `SU(3)`](gaugegroup-adjointmatrix.md)
@@ -13,26 +13,26 @@ Modules in [GaugeGroup/](https://github.com/leanprover-community/physlib/tree/ac
 - [The gauge algebra as the Lie algebra of the global gauge group](gaugegroup-liealgebra.md)
 - [The antisymmetric symbol and complex conjugation in `SU(2)`](gaugegroup-su2conjugation.md)
 
-Modules in [GaugeGroup/Invariants/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants):
+Modules in [GaugeGroup/Invariants/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/Invariants):
 
 - [Families of colour and isospin components and their invariants](gaugegroup-invariants-basic.md)
 - [Families of adjoint components and their invariants](gaugegroup-invariants-adjoint.md)
 
-Modules in [HiggsBoson/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/HiggsBoson):
+Modules in [HiggsBoson/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/HiggsBoson):
 
 - [The infinitesimal gauge action on the Higgs doublet](higgsboson-gaugealgebraaction.md)
 - [The Higgs field as a matter field](higgsboson-matterfield.md)
 
-Modules in [LocalFieldAlgebra/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra):
+Modules in [LocalFieldAlgebra/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra):
 
 - [Invariant reduction for the Standard Model gauge group](localfieldalgebra-invariantreduction.md)
 - [The invariants of the Standard Model up to mass dimension four](localfieldalgebra-invariants.md)
 
-Modules in [LocalFieldAlgebra/FermionGaugeSector/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector):
+Modules in [LocalFieldAlgebra/FermionGaugeSector/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector):
 
 - [The mixed gauge-fermion sector](localfieldalgebra-fermiongaugesector-basic.md)
 - [The gauge-fermion invariants below mass weight nine](localfieldalgebra-fermiongaugesector-massweight.md)
 
-Modules in [LocalFieldAlgebra/FermionSector/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector):
+Modules in [LocalFieldAlgebra/FermionSector/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector):
 
 - [The fermion sector](localfieldalgebra-fermionsector-basic.md)

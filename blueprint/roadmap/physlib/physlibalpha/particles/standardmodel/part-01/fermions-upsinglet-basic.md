@@ -8,7 +8,7 @@ proof: formalized
 
 # Up-type singlets (PhyslibAlpha)
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.UpSinglet.Basic`, [PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean): 18 declarations (2 instances with no name), 18 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.UpSinglet.Basic`, [PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean): 18 declarations (2 instances with no name), 18 with a docstring.
 
 > The basis of the up-type singlet `(3, 1)_{4}`, its Lorentz and gauge actions on components,
 > and the gauge weights of the components.
@@ -45,7 +45,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.UpSinglet.Basic`, [Phy
 > The basis of `UpSinglet` is the tensor product of the right-handed Weyl basis and the standard
 > colour basis.
 
-**`StandardModel.UpSinglet.basis`**, a def, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L74).
+**`StandardModel.UpSinglet.basis`**, a def, [line 74](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L74).
 
 > A basis on the up singlets.
 
@@ -53,7 +53,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.UpSinglet.Basic`, [Phy
 noncomputable def basis : Module.Basis (Fin 2 × Fin 3) ℂ UpSinglet
 ```
 
-**An instance with no name**, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L79).
+**An instance with no name**, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L79).
 
 > The up-singlet space is finite-dimensional.
 
@@ -61,7 +61,7 @@ noncomputable def basis : Module.Basis (Fin 2 × Fin 3) ℂ UpSinglet
 instance : Module.Finite ℂ UpSinglet
 ```
 
-**An instance with no name**, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L82).
+**An instance with no name**, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L82).
 
 > The up-singlet space is free.
 
@@ -69,7 +69,7 @@ instance : Module.Finite ℂ UpSinglet
 instance : Module.Free ℂ UpSinglet
 ```
 
-**`StandardModel.UpSinglet.basis_eq_mk`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L85).
+**`StandardModel.UpSinglet.basis_eq_mk`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L85).
 
 > The up-singlet basis vector as an explicit spinor–colour tensor.
 
@@ -83,7 +83,7 @@ lemma basis_eq_mk (k : Fin 2) (c : Fin 3) : basis (k, c) =
 > The Lorentz group moves only the spinor index. Dualising inverts and transposes the coefficient
 > matrix, and conjugating stars it.
 
-**`StandardModel.UpSinglet.repLorentzGroup_apply_basis`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L102).
+**`StandardModel.UpSinglet.repLorentzGroup_apply_basis`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L102).
 
 > The Lorentz action on the up-singlet basis. The colour index is inert and the
 > spinor index transforms by the entrywise conjugate matrix.
@@ -93,7 +93,7 @@ lemma repLorentzGroup_apply_basis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3) :
     repLorentzGroup Λ (basis j) = ∑ β, star (Λ.1 β j.1) • basis (β, j.2)
 ```
 
-**`StandardModel.UpSinglet.repLorentzGroup_dual_dualBasis`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L116).
+**`StandardModel.UpSinglet.repLorentzGroup_dual_dualBasis`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L116).
 
 > The up-singlet coordinate functionals transform contragrediently, by the entrywise
 > conjugate of the inverse matrix.
@@ -104,7 +104,7 @@ lemma repLorentzGroup_dual_dualBasis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3) :
       ∑ β, star ((Λ⁻¹).1 j.1 β) • basis.dualBasis (β, j.2)
 ```
 
-**`StandardModel.UpSinglet.repLorentzGroup_conj_apply_basis`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L129).
+**`StandardModel.UpSinglet.repLorentzGroup_conj_apply_basis`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L129).
 
 > The Lorentz action on the conjugate up-singlet basis. The coefficients are the
 > conjugates of those of the up-singlet action, that is, the matrix itself.
@@ -115,7 +115,7 @@ lemma repLorentzGroup_conj_apply_basis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3) :
       = ∑ β, Λ.1 β j.1 • (Basis.conj basis) (β, j.2)
 ```
 
-**`StandardModel.UpSinglet.repLorentzGroup_conj_dual_dualBasis`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L138).
+**`StandardModel.UpSinglet.repLorentzGroup_conj_dual_dualBasis`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L138).
 
 > The conjugate up-singlet coordinate functionals transform by the inverse matrix.
 
@@ -125,7 +125,7 @@ lemma repLorentzGroup_conj_dual_dualBasis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3) 
       ∑ β, (Λ⁻¹).1 j.1 β • (Basis.conj basis).dualBasis (β, j.2)
 ```
 
-**`StandardModel.UpSinglet.repLorentzGroup_neg_one`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L151).
+**`StandardModel.UpSinglet.repLorentzGroup_neg_one`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L151).
 
 > The centre of `SL(2,ℂ)` acts on the up-singlet space by `-1`. The value space carries a
 > single Weyl-spinor index, and `-1` is not the identity on a half-integer spin.
@@ -134,7 +134,7 @@ lemma repLorentzGroup_conj_dual_dualBasis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3) 
 lemma repLorentzGroup_neg_one : repLorentzGroup (-1) = -LinearMap.id
 ```
 
-**`StandardModel.UpSinglet.repLorentzGroup_conj_neg_one`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L161).
+**`StandardModel.UpSinglet.repLorentzGroup_conj_neg_one`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L161).
 
 > The centre acts on the conjugate up-singlet space by `-1` as well, conjugation not
 > moving a real sign.
@@ -147,7 +147,7 @@ lemma repLorentzGroup_conj_neg_one : repLorentzGroup.conj (-1) = -LinearMap.id
 
 > The gauge group moves only the colour index, up to the hypercharge scalar.
 
-**`StandardModel.UpSinglet.repGaugeGroupI_apply_basis`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L179).
+**`StandardModel.UpSinglet.repGaugeGroupI_apply_basis`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L179).
 
 > The gauge action on the up-singlet basis. The spinor index is inert and the colour
 > index transforms by the `SU(3)` matrix, scaled by the hypercharge factor.
@@ -158,7 +158,7 @@ lemma repGaugeGroupI_apply_basis (g : GaugeGroupI) (j : Fin 2 × Fin 3) :
       ∑ c, (g.toU1.1 ^ 4 * g.toSU3.1 c j.2) • basis (j.1, c)
 ```
 
-**`StandardModel.UpSinglet.repGaugeGroupI_dual_dualBasis`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L188).
+**`StandardModel.UpSinglet.repGaugeGroupI_dual_dualBasis`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L188).
 
 > The up-singlet coordinate functionals carry the contragredient gauge action, by the
 > hypercharge and `SU(3)` factors of the inverse group element, transposed.
@@ -169,7 +169,7 @@ lemma repGaugeGroupI_dual_dualBasis (g : GaugeGroupI) (j : Fin 2 × Fin 3) :
       ∑ c, ((g⁻¹).toU1.1 ^ 4 * (g⁻¹).toSU3.1 j.2 c) • basis.dualBasis (j.1, c)
 ```
 
-**`StandardModel.UpSinglet.repGaugeGroupI_conj_apply_basis`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L202).
+**`StandardModel.UpSinglet.repGaugeGroupI_conj_apply_basis`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L202).
 
 > The gauge action on the conjugate up-singlet basis has the coefficients of the
 > up-singlet action, conjugated.
@@ -180,7 +180,7 @@ lemma repGaugeGroupI_conj_apply_basis (g : GaugeGroupI) (j : Fin 2 × Fin 3) :
       ∑ c, star (g.toU1.1 ^ 4 * g.toSU3.1 c j.2) • (Basis.conj basis) (j.1, c)
 ```
 
-**`StandardModel.UpSinglet.repGaugeGroupI_conj_dual_dualBasis`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L212).
+**`StandardModel.UpSinglet.repGaugeGroupI_conj_dual_dualBasis`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L212).
 
 > The conjugate up-singlet coordinate functionals carry the conjugate of the
 > contragredient gauge action.
@@ -198,7 +198,7 @@ lemma repGaugeGroupI_conj_dual_dualBasis (g : GaugeGroupI) (j : Fin 2 × Fin 3) 
 > `UpSinglet.valueGaugeWeight`, and pass to the dual and conjugate-dual coordinate
 > functionals with the expected signs.
 
-**`StandardModel.UpSinglet.valueGaugeWeight`**, a def, [line 237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L237).
+**`StandardModel.UpSinglet.valueGaugeWeight`**, a def, [line 237](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L237).
 
 > The gauge weight of the up-singlet basis, colour weights and hypercharge
 > `4`.
@@ -207,7 +207,7 @@ lemma repGaugeGroupI_conj_dual_dualBasis (g : GaugeGroupI) (j : Fin 2 × Fin 3) 
 def valueGaugeWeight (j : Fin 2 × Fin 3) : GaugeWeight
 ```
 
-**`StandardModel.UpSinglet.repGaugeGroupI_gaugeTorusGen_basis`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L242).
+**`StandardModel.UpSinglet.repGaugeGroupI_gaugeTorusGen_basis`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L242).
 
 > The gauge torus acts diagonally on the basis of `UpSinglet`, with the weights
 > `UpSinglet.valueGaugeWeight`.
@@ -219,7 +219,7 @@ lemma repGaugeGroupI_gaugeTorusGen_basis (i : Fin 4) (j : Fin 2 × Fin 3) :
         UpSinglet.basis j
 ```
 
-**`StandardModel.UpSinglet.repGaugeGroupI_dual_gaugeTorusGen_coord`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L257).
+**`StandardModel.UpSinglet.repGaugeGroupI_dual_gaugeTorusGen_coord`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L257).
 
 > The dual action of the gauge torus on the coordinate functionals of
 > `UpSinglet` negates the weights.
@@ -231,7 +231,7 @@ lemma repGaugeGroupI_dual_gaugeTorusGen_coord (i : Fin 4) (j : Fin 2 × Fin 3) :
         UpSinglet.basis.coord j
 ```
 
-**`StandardModel.UpSinglet.repGaugeGroupI_conj_dual_gaugeTorusGen_coord`**, a lemma, [line 267](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L267).
+**`StandardModel.UpSinglet.repGaugeGroupI_conj_dual_gaugeTorusGen_coord`**, a lemma, [line 267](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean#L267).
 
 > The dual of the conjugate action of the gauge torus on the coordinate functionals
 > of the conjugate of `UpSinglet`. The two negations cancel and the weights are those of
@@ -255,4 +255,4 @@ lemma repGaugeGroupI_conj_dual_gaugeTorusGen_coord (i : Fin 4) (j : Fin 2 × Fin
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/UpSinglet/Basic.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The Electric Field (TemperedDistributional/ElectricField)
 
-The module `Physlib.Electromagnetism.TemperedDistributional.ElectricField`, [Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean): 2 declarations, 1 with a docstring.
+The module `Physlib.Electromagnetism.TemperedDistributional.ElectricField`, [Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean): 2 declarations, 1 with a docstring.
 
 ## i. Overview
 
@@ -28,7 +28,7 @@ The module `Physlib.Electromagnetism.TemperedDistributional.ElectricField`, [Phy
 
 ## A. Electric field for distributions
 
-**`Electromagnetism.TempDistElectromagneticPotential.electricField`**, a def, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean#L58).
+**`Electromagnetism.TempDistElectromagneticPotential.electricField`**, a def, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean#L58).
 
 > The electric field of an electromagnetic potential which is a distribution.
 
@@ -38,7 +38,7 @@ noncomputable def electricField {d} (c : SpeedOfLight) :
     (Time × Space d) →d[ℝ] EuclideanSpace ℝ (Fin d)
 ```
 
-**`Electromagnetism.TempDistElectromagneticPotential.electricField_eq_fieldStrength`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean#L76).
+**`Electromagnetism.TempDistElectromagneticPotential.electricField_eq_fieldStrength`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean#L76).
 
 ```lean
 lemma electricField_eq_fieldStrength {d} {c : SpeedOfLight}
@@ -55,4 +55,4 @@ lemma electricField_eq_fieldStrength {d} {c : SpeedOfLight}
 
 ## Sources
 
-- [Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean)
+- [Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean)

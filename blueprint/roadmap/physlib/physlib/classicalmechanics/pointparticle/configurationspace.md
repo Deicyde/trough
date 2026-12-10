@@ -8,7 +8,7 @@ proof: formalized
 
 # Configuration space of a point particle
 
-The module `Physlib.ClassicalMechanics.PointParticle.ConfigurationSpace`, [Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.ClassicalMechanics.PointParticle.ConfigurationSpace`, [Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean): 1 declaration, 1 with a docstring.
 
 > The position of an unconstrained point particle in `d` dimensions is a point of `Space d`.
 
@@ -27,7 +27,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.ConfigurationSpace`, [Physl
 
 ## A. Point-particle configurations
 
-**`ClassicalMechanics.ConfigurationSpace.pointParticle`**, a def, [line 46](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean#L46).
+**`ClassicalMechanics.ConfigurationSpace.pointParticle`**, a def, [line 46](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean#L46).
 
 > The configuration space of an unconstrained point particle in
 > `d`-dimensional Euclidean space.
@@ -44,4 +44,4 @@ noncomputable def ConfigurationSpace.pointParticle (d : ℕ) :
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean)
+- [Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Exact solutions of the Friedmann equations
 
-The module `Physlib.Cosmology.FLRW.Solutions`, [Physlib/Cosmology/FLRW/Solutions.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean): 28 declarations, 26 with a docstring.
+The module `Physlib.Cosmology.FLRW.Solutions`, [Physlib/Cosmology/FLRW/Solutions.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean): 28 declarations, 26 with a docstring.
 
 ## i. Overview
 
@@ -79,7 +79,7 @@ The module `Physlib.Cosmology.FLRW.Solutions`, [Physlib/Cosmology/FLRW/Solutions
 
 ### A.1. Derivatives of the power-law scale factor
 
-**`Cosmology.FLRW.FriedmannEquation.deriv_powerLaw`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L112).
+**`Cosmology.FLRW.FriedmannEquation.deriv_powerLaw`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L112).
 
 > `∂ₜ (t / t₀) ^ n = n / t₀ (t / t₀) ^ (n - 1)` away from `t.val = 0`.
 
@@ -88,7 +88,7 @@ lemma deriv_powerLaw {t₀ : Time} (ht₀ : t₀.val ≠ 0) (n : ℝ) {t : Time}
     ∂ₜ (fun s : Time => (s.val / t₀.val) ^ n) t = n / t₀.val * (t.val / t₀.val) ^ (n - 1)
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.deriv_deriv_powerLaw`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L126).
+**`Cosmology.FLRW.FriedmannEquation.deriv_deriv_powerLaw`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L126).
 
 > `∂ₜ ∂ₜ (t / t₀) ^ n = n (n - 1) / t₀² (t / t₀) ^ (n - 2)` for `0 < t.val`. The first
 > derivative is only known away from `t.val = 0`, which is enough since `0 < t.val` is an open
@@ -103,7 +103,7 @@ lemma deriv_deriv_powerLaw {t₀ : Time} (ht₀ : t₀.val ≠ 0) (n : ℝ) {t :
 
 ### A.2. The Hubble and deceleration parameters
 
-**`Cosmology.FLRW.FriedmannEquation.hubbleConstant_powerLaw`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L150).
+**`Cosmology.FLRW.FriedmannEquation.hubbleConstant_powerLaw`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L150).
 
 > The Hubble parameter of the power-law solution is `n / t` for `0 < t.val`.
 
@@ -113,7 +113,7 @@ lemma hubbleConstant_powerLaw {t₀ : Time} (ht₀ : 0 < t₀.val) (n : ℝ) {t 
     hubbleConstant (fun s : Time => (s.val / t₀.val) ^ n) t = n / t.val
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.decelerationParameter_powerLaw`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L160).
+**`Cosmology.FLRW.FriedmannEquation.decelerationParameter_powerLaw`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L160).
 
 > The deceleration parameter of the power-law solution is `(1 - n) / n` for `0 < t.val`,
 > `n ≠ 0`.
@@ -124,7 +124,7 @@ lemma decelerationParameter_powerLaw {t₀ : Time} {n : ℝ} (ht₀ : 0 < t₀.v
     decelerationParameter (fun s : Time => (s.val / t₀.val) ^ n) t = (1 - n) / n
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.powerLaw_firstOrderFriedmann`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L172).
+**`Cosmology.FLRW.FriedmannEquation.powerLaw_firstOrderFriedmann`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L172).
 
 > The flat power-law solution solves the first-order Friedmann equation with `k = 0`,
 > `Λ = 0` and the density `ρ = 3 n² / (8 π G t²)` that it imposes, for `0 < t.val`.
@@ -136,7 +136,7 @@ lemma powerLaw_firstOrderFriedmann {t₀ : Time} {G : ℝ} {c : SpeedOfLight} (h
       (fun s => 3 * n ^ 2 / (8 * π * G * s.val ^ 2)) 0 0 G c t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.powerLaw_secondOrderFriedmann`**, a lemma, [line 186](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L186).
+**`Cosmology.FLRW.FriedmannEquation.powerLaw_secondOrderFriedmann`**, a lemma, [line 186](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L186).
 
 > The second-order Friedmann equation for the flat power-law solution with the pressure
 > `p = w ρ c²`, where `1 + 3 w = 2 (1 - n) / n`, for `0 < t.val`.
@@ -152,7 +152,7 @@ lemma powerLaw_secondOrderFriedmann {t₀ : Time} {G : ℝ} {c : SpeedOfLight} {
 
 ### A.3. The radiation-dominated solution
 
-**`Cosmology.FLRW.FriedmannEquation.radiationScaleFactor`**, a def, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L211).
+**`Cosmology.FLRW.FriedmannEquation.radiationScaleFactor`**, a def, [line 211](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L211).
 
 > The radiation-dominated scale factor `a(t) = (t / t₀) ^ (1/2)`, normalised by `a(t₀) = 1`.
 > The Big Bang is at the origin `t.val = 0` of the time chart; the values for `t.val ≤ 0` are
@@ -162,7 +162,7 @@ lemma powerLaw_secondOrderFriedmann {t₀ : Time} {G : ℝ} {c : SpeedOfLight} {
 noncomputable def radiationScaleFactor (t₀ : Time) : Time → ℝ
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.radiationScaleFactor_firstOrderFriedmann`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L216).
+**`Cosmology.FLRW.FriedmannEquation.radiationScaleFactor_firstOrderFriedmann`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L216).
 
 > The radiation-dominated solution solves the first-order Friedmann equation with `k = 0`,
 > `Λ = 0` and the density `ρ = 3 / (32 π G t²)`, for `0 < t.val`.
@@ -174,7 +174,7 @@ lemma radiationScaleFactor_firstOrderFriedmann {t₀ : Time} {G : ℝ} {c : Spee
       0 0 G c t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.radiationScaleFactor_secondOrderFriedmann`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L230).
+**`Cosmology.FLRW.FriedmannEquation.radiationScaleFactor_secondOrderFriedmann`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L230).
 
 > The radiation-dominated solution solves the second-order Friedmann equation with the
 > density `ρ = 3 / (32 π G t²)`, the pressure `p = ρ c² / 3` and `Λ = 0`, for `0 < t.val`.
@@ -186,7 +186,7 @@ lemma radiationScaleFactor_secondOrderFriedmann {t₀ : Time} {G : ℝ} {c : Spe
       (fun s => 3 / (32 * π * G * s.val ^ 2) * (c : ℝ) ^ 2 / 3) 0 G c t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.decelerationParameter_radiationScaleFactor`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L245).
+**`Cosmology.FLRW.FriedmannEquation.decelerationParameter_radiationScaleFactor`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L245).
 
 > The deceleration parameter of the radiation-dominated solution is `q = 1`.
 
@@ -196,7 +196,7 @@ lemma decelerationParameter_radiationScaleFactor {t₀ : Time} (ht₀ : 0 < t₀
     decelerationParameter (radiationScaleFactor t₀) t = 1
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.hubbleConstant_radiationScaleFactor_t₀`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L253).
+**`Cosmology.FLRW.FriedmannEquation.hubbleConstant_radiationScaleFactor_t₀`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L253).
 
 > `H(t₀) = 1 / (2 t₀)` for the radiation-dominated solution, that is `t₀ = 1 / (2 H₀)`.
 
@@ -207,7 +207,7 @@ lemma hubbleConstant_radiationScaleFactor_t₀ {t₀ : Time} (ht₀ : 0 < t₀.v
 
 ### A.4. The Einstein-de Sitter solution
 
-**`Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor`**, a def, [line 268](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L268).
+**`Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor`**, a def, [line 268](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L268).
 
 > The Einstein-de Sitter (flat, dust) scale factor `a(t) = (t / t₀) ^ (2/3)`, normalised by
 > `a(t₀) = 1`. The Big Bang is at the origin `t.val = 0` of the time chart; the values for
@@ -217,7 +217,7 @@ lemma hubbleConstant_radiationScaleFactor_t₀ {t₀ : Time} (ht₀ : 0 < t₀.v
 noncomputable def einsteinDeSitterScaleFactor (t₀ : Time) : Time → ℝ
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor_firstOrderFriedmann`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L273).
+**`Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor_firstOrderFriedmann`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L273).
 
 > The Einstein-de Sitter solution solves the first-order Friedmann equation with `k = 0`,
 > `Λ = 0` and the dust density `ρ = 1 / (6 π G t²)`, for `0 < t.val`.
@@ -229,7 +229,7 @@ lemma einsteinDeSitterScaleFactor_firstOrderFriedmann {t₀ : Time} {G : ℝ} {c
       0 0 G c t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor_secondOrderFriedmann`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L287).
+**`Cosmology.FLRW.FriedmannEquation.einsteinDeSitterScaleFactor_secondOrderFriedmann`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L287).
 
 > The Einstein-de Sitter solution solves the second-order Friedmann equation with the dust
 > density `ρ = 1 / (6 π G t²)`, `p = 0` and `Λ = 0`, for `0 < t.val`.
@@ -241,7 +241,7 @@ lemma einsteinDeSitterScaleFactor_secondOrderFriedmann {t₀ : Time} {G : ℝ} {
       (fun _ => 0) 0 G c t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.decelerationParameter_einsteinDeSitterScaleFactor`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L302).
+**`Cosmology.FLRW.FriedmannEquation.decelerationParameter_einsteinDeSitterScaleFactor`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L302).
 
 > The deceleration parameter of the Einstein-de Sitter solution is `q = 1 / 2`.
 
@@ -251,7 +251,7 @@ lemma decelerationParameter_einsteinDeSitterScaleFactor {t₀ : Time} (ht₀ : 0
     decelerationParameter (einsteinDeSitterScaleFactor t₀) t = 1 / 2
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.hubbleConstant_einsteinDeSitterScaleFactor_t₀`**, a lemma, [line 310](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L310).
+**`Cosmology.FLRW.FriedmannEquation.hubbleConstant_einsteinDeSitterScaleFactor_t₀`**, a lemma, [line 310](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L310).
 
 > `H(t₀) = 2 / (3 t₀)` for the Einstein-de Sitter solution, that is `t₀ = 2 / (3 H₀)`.
 
@@ -266,7 +266,7 @@ lemma hubbleConstant_einsteinDeSitterScaleFactor_t₀ {t₀ : Time} (ht₀ : 0 <
 > `a(t) = c t` for `t > 0`. That it is Minkowski space in expanding coordinates (vanishing
 > curvature) is not stated here: the FLRW metric is not yet an object of Physlib.
 
-**`Cosmology.FLRW.FriedmannEquation.milneScaleFactor`**, a def, [line 328](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L328).
+**`Cosmology.FLRW.FriedmannEquation.milneScaleFactor`**, a def, [line 328](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L328).
 
 > The Milne scale factor `a(t) = c t`. The Big Bang is at the origin `t.val = 0` of the time
 > chart; the values for `t.val ≤ 0` are not part of the model.
@@ -275,20 +275,20 @@ lemma hubbleConstant_einsteinDeSitterScaleFactor_t₀ {t₀ : Time} (ht₀ : 0 <
 noncomputable def milneScaleFactor (c : SpeedOfLight) : Time → ℝ
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.deriv_milneScaleFactor`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L331).
+**`Cosmology.FLRW.FriedmannEquation.deriv_milneScaleFactor`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L331).
 
 ```lean
 lemma deriv_milneScaleFactor (c : SpeedOfLight) : ∂ₜ (milneScaleFactor c) = fun _ => (c : ℝ)
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.deriv_deriv_milneScaleFactor`**, a lemma, [line 336](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L336).
+**`Cosmology.FLRW.FriedmannEquation.deriv_deriv_milneScaleFactor`**, a lemma, [line 336](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L336).
 
 ```lean
 lemma deriv_deriv_milneScaleFactor (c : SpeedOfLight) :
     ∂ₜ (∂ₜ (milneScaleFactor c)) = fun _ => 0
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.milneScaleFactor_firstOrderFriedmann`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L344).
+**`Cosmology.FLRW.FriedmannEquation.milneScaleFactor_firstOrderFriedmann`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L344).
 
 > The Milne solution solves the first-order Friedmann equation with `ρ = 0`, `k = -1` and
 > `Λ = 0`, for `t > 0`.
@@ -298,7 +298,7 @@ lemma milneScaleFactor_firstOrderFriedmann {G : ℝ} {c : SpeedOfLight} {t : Tim
     FirstOrderFriedmann (milneScaleFactor c) (fun _ => 0) (-1) 0 G c t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.milneScaleFactor_secondOrderFriedmann`**, a lemma, [line 355](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L355).
+**`Cosmology.FLRW.FriedmannEquation.milneScaleFactor_secondOrderFriedmann`**, a lemma, [line 355](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L355).
 
 > The Milne solution solves the second-order Friedmann equation with `ρ = 0`, `p = 0` and
 > `Λ = 0`.
@@ -308,7 +308,7 @@ lemma milneScaleFactor_secondOrderFriedmann {G : ℝ} {c : SpeedOfLight} (t : Ti
     SecondOrderFriedmann (milneScaleFactor c) (fun _ => 0) (fun _ => 0) 0 G c t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.decelerationParameter_milneScaleFactor`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L362).
+**`Cosmology.FLRW.FriedmannEquation.decelerationParameter_milneScaleFactor`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L362).
 
 > The deceleration parameter of the Milne solution is `q = 0`.
 
@@ -317,7 +317,7 @@ lemma decelerationParameter_milneScaleFactor (c : SpeedOfLight) (t : Time) :
     decelerationParameter (milneScaleFactor c) t = 0
 ```
 
-**`Cosmology.FLRW.milne`**, a def, [line 371](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L371).
+**`Cosmology.FLRW.milne`**, a def, [line 371](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L371).
 
 > The Milne model, defined on the interval `I = {t | 0 < t.val}` after the Big Bang at
 > `t.val = 0`: the FLRW model with the scale factor `milneScaleFactor c` and the saddle
@@ -327,7 +327,7 @@ lemma decelerationParameter_milneScaleFactor (c : SpeedOfLight) (t : Time) :
 noncomputable def _root_.Cosmology.FLRW.milne (c : SpeedOfLight) : FLRW
 ```
 
-**`Cosmology.FLRW.friedmannSolution_milne`**, a lemma, [line 388](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L388).
+**`Cosmology.FLRW.friedmannSolution_milne`**, a lemma, [line 388](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L388).
 
 > The Milne model filled with the empty cosmic fluid solves the Friedmann equations with
 > `Λ = 0` on its interval `t > 0`.
@@ -346,7 +346,7 @@ lemma _root_.Cosmology.FLRW.friedmannSolution_milne (G : ℝ) (c : SpeedOfLight)
 > parameter when `ρ > 0`. The equilibrium is unstable: with `ρ ∝ a⁻³`,
 > `∂ₜ ∂ₜ a = (Λ c² / 3) (a³ - a₀³) / a²`, so `a` accelerates away from its equilibrium value `a₀`.
 
-**`Cosmology.FLRW.FriedmannEquation.einsteinStatic_density`**, a lemma, [line 412](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L412).
+**`Cosmology.FLRW.FriedmannEquation.einsteinStatic_density`**, a lemma, [line 412](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L412).
 
 > In the Einstein static universe the dust density is `ρ = Λ c² / (4 π G)`.
 
@@ -356,7 +356,7 @@ lemma einsteinStatic_density {a ρ : Time → ℝ} {Λ G : ℝ} {c : SpeedOfLigh
     ρ t = Λ * (c : ℝ) ^ 2 / (4 * π * G)
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.einsteinStatic_curvature`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L423).
+**`Cosmology.FLRW.FriedmannEquation.einsteinStatic_curvature`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L423).
 
 > In the Einstein static universe `k c² / a² = 4 π G ρ`.
 
@@ -367,7 +367,7 @@ lemma einsteinStatic_curvature {a ρ : Time → ℝ} {k Λ G : ℝ} {c : SpeedOf
     k * (c : ℝ) ^ 2 / (a t) ^ 2 = 4 * π * G * ρ t
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.einsteinStatic_curvature_pos`**, a lemma, [line 436](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L436).
+**`Cosmology.FLRW.FriedmannEquation.einsteinStatic_curvature_pos`**, a lemma, [line 436](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L436).
 
 > In the Einstein static universe with positive density, the curvature parameter is
 > positive.
@@ -380,7 +380,7 @@ lemma einsteinStatic_curvature_pos {a ρ : Time → ℝ} {k Λ G : ℝ} {c : Spe
     0 < k
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.einsteinStatic_unstable`**, a lemma, [line 455](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean#L455).
+**`Cosmology.FLRW.FriedmannEquation.einsteinStatic_unstable`**, a lemma, [line 455](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean#L455).
 
 > The Einstein static universe is unstable: take dust, diluting as `ρ ∝ a⁻³`, with
 > `∂ₜ ∂ₜ a = 0` at `t₀`. Then at any instant `∂ₜ ∂ₜ a` has the sign of `a - a(t₀)`: a universe
@@ -404,4 +404,4 @@ lemma einsteinStatic_unstable {a ρ : Time → ℝ} {Λ G : ℝ} {c : SpeedOfLig
 
 ## Sources
 
-- [Physlib/Cosmology/FLRW/Solutions.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/Solutions.lean)
+- [Physlib/Cosmology/FLRW/Solutions.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/Solutions.lean)

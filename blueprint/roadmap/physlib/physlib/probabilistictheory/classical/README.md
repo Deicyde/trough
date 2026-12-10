@@ -1,6 +1,6 @@
 # Classical
 
-The folder [Physlib/ProbabilisticTheory/Classical/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical): 9 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/ProbabilisticTheory/Classical/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical): 10 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [Classical probabilistic theories](basic.md)
 - [Dirac states](dirac.md)
@@ -9,5 +9,6 @@ The folder [Physlib/ProbabilisticTheory/Classical/](https://github.com/leanprove
 - [The measurable classical theory](measurable.md)
 - [Normal classical channels](normalchannel.md)
 - [Normal classical states](normalstate.md)
-- [Pure classical states](purestate.md)
+- [Classical states decompose uniquely into pure states](purestate.md)
 - [Reversible classical dynamics](reversible.md)
+- [The normal states of a finite classical system form a simplex](simplex.md)

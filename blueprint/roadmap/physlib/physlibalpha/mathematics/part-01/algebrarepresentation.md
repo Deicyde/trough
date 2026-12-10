@@ -8,7 +8,7 @@ proof: formalized
 
 # Representations acting by algebra maps
 
-The module `PhyslibAlpha.Mathematics.AlgebraRepresentation`, [PhyslibAlpha/Mathematics/AlgebraRepresentation.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean): 19 declarations, 13 with a docstring.
+The module `PhyslibAlpha.Mathematics.AlgebraRepresentation`, [PhyslibAlpha/Mathematics/AlgebraRepresentation.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean): 19 declarations, 13 with a docstring.
 
 > Representations on algebras which respect the multiplication, and algebra maps between them.
 
@@ -56,7 +56,7 @@ The module `PhyslibAlpha.Mathematics.AlgebraRepresentation`, [PhyslibAlpha/Mathe
 
 ## A. Tensor products of multiplicative representations
 
-**`Representation.tprod_apply_one`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L79).
+**`Representation.tprod_apply_one`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L79).
 
 > The tensor product of two unit-preserving representations preserves the unit.
 
@@ -67,7 +67,7 @@ lemma tprod_apply_one {k G A B : Type*} [CommSemiring k] [Monoid G]
     (hρ : ρ g 1 = 1) (hσ : σ g 1 = 1) : (ρ.tprod σ) g 1 = 1
 ```
 
-**`Representation.tprod_apply_one_tmul`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L87).
+**`Representation.tprod_apply_one_tmul`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L87).
 
 > On a pure tensor whose left entry is the unit only the right factor moves.
 
@@ -79,7 +79,7 @@ lemma tprod_apply_one_tmul {k G A B : Type*} [CommSemiring k]
     (ρ.tprod σ) g ((1 : A) ⊗ₜ[k] y) = (1 : A) ⊗ₜ[k] σ g y
 ```
 
-**`Representation.tprod_apply_tmul_one`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L95).
+**`Representation.tprod_apply_tmul_one`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L95).
 
 > On a pure tensor whose right entry is the unit only the left factor moves.
 
@@ -91,7 +91,7 @@ lemma tprod_apply_tmul_one {k G A B : Type*} [CommSemiring k]
     (ρ.tprod σ) g (x ⊗ₜ[k] (1 : B)) = ρ g x ⊗ₜ[k] (1 : B)
 ```
 
-**`Representation.tprod_apply_mul`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L104).
+**`Representation.tprod_apply_mul`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L104).
 
 > The tensor product of two multiplicative representations on algebras is
 > multiplicative.
@@ -108,7 +108,7 @@ lemma tprod_apply_mul {k G A B : Type*} [CommSemiring k] [Monoid G]
 
 ## B. Restriction to an invariant subalgebra
 
-**`Representation.restrictSubalgebra`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L131).
+**`Representation.restrictSubalgebra`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L131).
 
 > The restriction of a representation to a subalgebra each group element preserves.
 
@@ -120,7 +120,7 @@ noncomputable def restrictSubalgebra {k A G : Type*} [CommSemiring k]
 
 ## C. Restriction of scalars
 
-**`Representation.restrictScalars`**, a def, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L151).
+**`Representation.restrictScalars`**, a def, [line 151](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L151).
 
 > The restriction of scalars of a representation. A representation on an `S`-module is a
 > representation on the same space as an `R`-module, for `R` acting through `S`.
@@ -131,7 +131,7 @@ def restrictScalars (R : Type*) {S G V : Type*} [CommSemiring R] [CommSemiring S
     (ρ : Representation S G V) : Representation R G V
 ```
 
-**`Representation.restrictScalars_apply`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L159).
+**`Representation.restrictScalars_apply`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L159).
 
 ```lean
 lemma restrictScalars_apply (R : Type*) {S G V : Type*} [CommSemiring R] [CommSemiring S]
@@ -141,7 +141,7 @@ lemma restrictScalars_apply (R : Type*) {S G V : Type*} [CommSemiring R] [CommSe
 
 ## D. Multiplicative representations as algebra maps
 
-**`Representation.apply_one_of_mul`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L178).
+**`Representation.apply_one_of_mul`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L178).
 
 > A representation of a group acting by multiplicative maps preserves the unit. The
 > action of `g` is surjective, its inverse being the action of `g⁻¹`, so `ρ g 1` is a left
@@ -151,7 +151,7 @@ lemma restrictScalars_apply (R : Type*) {S G V : Type*} [CommSemiring R] [CommSe
 lemma apply_one_of_mul (g : G) : ρ g 1 = 1
 ```
 
-**`Representation.toAlgHom`**, a def, [line 188](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L188).
+**`Representation.toAlgHom`**, a def, [line 188](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L188).
 
 > A representation of a group acting by multiplicative maps acts by algebra
 > endomorphisms.
@@ -160,7 +160,7 @@ lemma apply_one_of_mul (g : G) : ρ g 1 = 1
 noncomputable def toAlgHom (g : G) : A →ₐ[k] A
 ```
 
-**`Representation.toAlgHom_apply`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L198).
+**`Representation.toAlgHom_apply`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L198).
 
 ```lean
 lemma toAlgHom_apply (g : G) (x : A) : ρ.toAlgHom hρ g x = ρ g x
@@ -168,7 +168,7 @@ lemma toAlgHom_apply (g : G) (x : A) : ρ.toAlgHom hρ g x = ρ g x
 
 ## E. Equivariant algebra maps
 
-**`Representation.EquivariantAlgHom`**, a structure, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L221).
+**`Representation.EquivariantAlgHom`**, a structure, [line 221](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L221).
 
 > An algebra map `A →ₐ[k] B` intertwining two pairs of representations, `ρ₁, σ₁` of the
 > monoid `G₁` and `ρ₂, σ₂` of the monoid `G₂`, with both target representations multiplicative
@@ -193,7 +193,7 @@ structure EquivariantAlgHom (ρ₁ : Representation k G₁ A) (σ₁ : Represent
   snd_mul : ∀ (g : G₂) (b₁ b₂ : B), σ₂ g (b₁ * b₂) = σ₂ g b₁ * σ₂ g b₂
 ```
 
-**`Representation.EquivariantAlgHom.id`**, a def, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L241).
+**`Representation.EquivariantAlgHom.id`**, a def, [line 241](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L241).
 
 > The identity map of an algebra carrying two multiplicative representations.
 
@@ -203,7 +203,7 @@ def id (h₁ : ∀ (g : G₁) (x y : A), ρ₁ g (x * y) = ρ₁ g x * ρ₁ g y
     EquivariantAlgHom ρ₁ ρ₁ ρ₂ ρ₂
 ```
 
-**`Representation.EquivariantAlgHom.id_toAlgHom`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L251).
+**`Representation.EquivariantAlgHom.id_toAlgHom`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L251).
 
 ```lean
 lemma id_toAlgHom (h₁ : ∀ (g : G₁) (x y : A), ρ₁ g (x * y) = ρ₁ g x * ρ₁ g y)
@@ -211,7 +211,7 @@ lemma id_toAlgHom (h₁ : ∀ (g : G₁) (x y : A), ρ₁ g (x * y) = ρ₁ g x 
     (EquivariantAlgHom.id ρ₁ ρ₂ h₁ h₂).toAlgHom = AlgHom.id k A
 ```
 
-**`Representation.EquivariantAlgHom.comp`**, a def, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L258).
+**`Representation.EquivariantAlgHom.comp`**, a def, [line 258](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L258).
 
 > The precomposition with an algebra map into the source intertwining two representations
 > on its own source with the two source representations; the target and its two actions are
@@ -225,7 +225,7 @@ def comp {A' : Type*} [Semiring A'] [Algebra k A'] {ρ₁' : Representation k G�
     EquivariantAlgHom ρ₁' σ₁ ρ₂' σ₂
 ```
 
-**`Representation.EquivariantAlgHom.comp_toAlgHom`**, a lemma, [line 270](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L270).
+**`Representation.EquivariantAlgHom.comp_toAlgHom`**, a lemma, [line 270](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L270).
 
 ```lean
 lemma comp_toAlgHom {A' : Type*} [Semiring A'] [Algebra k A'] {ρ₁' : Representation k G₁ A'}
@@ -235,7 +235,7 @@ lemma comp_toAlgHom {A' : Type*} [Semiring A'] [Algebra k A'] {ρ₁' : Represen
     (f.comp φ hφ₁ hφ₂).toAlgHom = f.toAlgHom.comp φ
 ```
 
-**`Representation.EquivariantAlgHom.restrictSubalgebra`**, a def, [line 278](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L278).
+**`Representation.EquivariantAlgHom.restrictSubalgebra`**, a def, [line 278](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L278).
 
 > The restriction to a subalgebra of the source preserved by both source representations,
 > along its inclusion; the target and its two actions are unchanged.
@@ -247,7 +247,7 @@ noncomputable def restrictSubalgebra (f : EquivariantAlgHom ρ₁ σ₁ ρ₂ σ
     EquivariantAlgHom (ρ₁.restrictSubalgebra S hS₁) σ₁ (ρ₂.restrictSubalgebra S hS₂) σ₂
 ```
 
-**`Representation.EquivariantAlgHom.restrictSubalgebra_toAlgHom_apply`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L285).
+**`Representation.EquivariantAlgHom.restrictSubalgebra_toAlgHom_apply`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L285).
 
 ```lean
 lemma restrictSubalgebra_toAlgHom_apply (f : EquivariantAlgHom ρ₁ σ₁ ρ₂ σ₂) (S : Subalgebra k A)
@@ -256,7 +256,7 @@ lemma restrictSubalgebra_toAlgHom_apply (f : EquivariantAlgHom ρ₁ σ₁ ρ₂
     (f.restrictSubalgebra S hS₁ hS₂).toAlgHom x = f.toAlgHom x
 ```
 
-**`Representation.EquivariantAlgHom.compFst`**, a def, [line 292](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L292).
+**`Representation.EquivariantAlgHom.compFst`**, a def, [line 292](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L292).
 
 > The precomposition of the first pair of representations with a monoid map; the algebra
 > map is unchanged.
@@ -266,7 +266,7 @@ def compFst {H : Type*} [Monoid H] (f : EquivariantAlgHom ρ₁ σ₁ ρ₂ σ�
     EquivariantAlgHom (ρ₁.comp φ) (σ₁.comp φ) ρ₂ σ₂
 ```
 
-**`Representation.EquivariantAlgHom.compFst_toAlgHom`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L301).
+**`Representation.EquivariantAlgHom.compFst_toAlgHom`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean#L301).
 
 ```lean
 lemma compFst_toAlgHom {H : Type*} [Monoid H] (f : EquivariantAlgHom ρ₁ σ₁ ρ₂ σ₂) (φ : H →* G₁) :
@@ -279,4 +279,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/AlgebraRepresentation.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean)
+- [PhyslibAlpha/Mathematics/AlgebraRepresentation.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/AlgebraRepresentation.lean)

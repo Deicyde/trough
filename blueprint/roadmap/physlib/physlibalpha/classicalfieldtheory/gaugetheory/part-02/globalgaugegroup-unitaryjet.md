@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: GlobalGaugeGroup.star_eq_neg_of_mem_lieAlgebra, GlobalGaugeGroup.derivValueMatrix_star, GlobalGaugeGroup.star_eq_neg_of_mem_jetLieAlgebra, GlobalGaugeGroup.star_mul_self_gaugeJet, GlobalGaugeGroup.star_eq_inv_gaugeJet, GlobalGaugeGroup.SU.star_mul_self_val, GlobalGaugeGroup.SU.star_mul_self, GlobalGaugeGroup.SU.mul_star_self
+lean: GlobalGaugeGroup.derivValueMatrix_star, GlobalGaugeGroup.star_eq_neg_of_mem_jetLieAlgebra, GlobalGaugeGroup.star_mul_self_gaugeJet, GlobalGaugeGroup.star_eq_inv_gaugeJet, GlobalGaugeGroup.SU.star_mul_self, GlobalGaugeGroup.SU.mul_star_self, GlobalGaugeGroup.SU.star_eq_inv, GlobalGaugeGroup.U1.star_mul_self_val
 statement: formalized
 proof: formalized
 ---
 
 # The gauge jets of unitary gauge groups
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.UnitaryJet`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean): 14 declarations, 14 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.UnitaryJet`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean): 12 declarations, 12 with a docstring.
 
 > The gauge jets of `SU(n)` and `U(1)` are unitary at every order.
 
@@ -25,8 +25,6 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Unita
 
 ## ii. Key results
 
-> - `GlobalGaugeGroup.star_eq_neg_of_mem_lieAlgebra` : the generators of a unitary global gauge
->   group are anti-hermitian.
 > - `GlobalGaugeGroup.star_mul_self_gaugeJet` : a gauge jet of a unitary global gauge group is
 >   unitary.
 > - `GlobalGaugeGroup.SU.star_mul_self`, `GlobalGaugeGroup.SU.mul_star_self` : the gauge jets of
@@ -38,22 +36,9 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Unita
 
 > * None.
 
-## A. Generators of unitary groups are anti-hermitian
+## A. Lie algebra jets of unitary groups are anti-hermitian
 
-**`GlobalGaugeGroup.star_eq_neg_of_mem_lieAlgebra`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L69).
-
-> The generators of a global gauge group all of whose elements are unitary are
-> anti-hermitian. The conjugate transpose of `exp (t X)` is `exp (t X†)` and is the inverse
-> `exp (−t X)`, so the two one-parameter families have the same derivative at `t = 0`.
-
-```lean
-lemma star_eq_neg_of_mem_lieAlgebra (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)
-    {X : Matrix κ κ ℂ} (hX : X ∈ G.lieAlgebra) : star X = -X
-```
-
-## B. Lie algebra jets of unitary groups are anti-hermitian
-
-**`GlobalGaugeGroup.derivValueMatrix_star`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L97).
+**`GlobalGaugeGroup.derivValueMatrix_star`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L65).
 
 > The base-point derivatives of the conjugate transpose of a matrix of jets are the
 > conjugate transposes of its base-point derivatives.
@@ -63,7 +48,7 @@ lemma derivValueMatrix_star (s : Multiset (Fin 1 ⊕ Fin 3)) (M : Matrix κ κ S
     derivValueMatrix s (star M) = star (derivValueMatrix s M)
 ```
 
-**`GlobalGaugeGroup.star_eq_neg_of_mem_jetLieAlgebra`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L105).
+**`GlobalGaugeGroup.star_eq_neg_of_mem_jetLieAlgebra`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L73).
 
 > A Lie algebra jet of a global gauge group all of whose elements are unitary is
 > anti-hermitian as a matrix of jets.
@@ -73,9 +58,9 @@ lemma star_eq_neg_of_mem_jetLieAlgebra (hG : ∀ g ∈ G.toSubgroup, star (g : M
     {A : Matrix κ κ SpaceTimeAlgebra} (hA : A ∈ G.jetLieAlgebra) : star A = -A
 ```
 
-## C. Gauge jets of unitary groups are unitary
+## B. Gauge jets of unitary groups are unitary
 
-**`GlobalGaugeGroup.star_mul_self_gaugeJet`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L120).
+**`GlobalGaugeGroup.star_mul_self_gaugeJet`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L88).
 
 > A gauge jet of a global gauge group all of whose elements are unitary is a unitary
 > matrix of jets, `U† U = 1`. The product `U† U` has vanishing derivatives, since the
@@ -87,7 +72,7 @@ lemma star_mul_self_gaugeJet (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ �
     star (U.1 : Matrix κ κ SpaceTimeAlgebra) * (U.1 : Matrix κ κ SpaceTimeAlgebra) = 1
 ```
 
-**`GlobalGaugeGroup.star_eq_inv_gaugeJet`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L143).
+**`GlobalGaugeGroup.star_eq_inv_gaugeJet`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L111).
 
 > The inverse of a gauge jet of a global gauge group all of whose elements are unitary is
 > its conjugate transpose.
@@ -98,18 +83,9 @@ lemma star_eq_inv_gaugeJet (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ 
     star (U.1 : Matrix κ κ SpaceTimeAlgebra) = (↑U.1⁻¹ : Matrix κ κ SpaceTimeAlgebra)
 ```
 
-## D. The gauge jets of SU(n)
+## C. The gauge jets of SU(n)
 
-**`GlobalGaugeGroup.SU.star_mul_self_val`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L160).
-
-> The elements of `SU(n)` are unitary, `g† g = 1`.
-
-```lean
-lemma SU.star_mul_self_val {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ}
-    (hg : g ∈ (SU n).toSubgroup) : star (g : Matrix (Fin n) (Fin n) ℂ) * g = 1
-```
-
-**`GlobalGaugeGroup.SU.star_mul_self`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L165).
+**`GlobalGaugeGroup.SU.star_mul_self`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L128).
 
 > A gauge jet of `SU(n)` is a unitary matrix of jets, `U† U = 1`.
 
@@ -118,7 +94,7 @@ lemma SU.star_mul_self {n : ℕ} (U : (SU n).gaugeJetGroup) :
     star (U.1 : Matrix (Fin n) (Fin n) SpaceTimeAlgebra) * U.1 = 1
 ```
 
-**`GlobalGaugeGroup.SU.mul_star_self`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L170).
+**`GlobalGaugeGroup.SU.mul_star_self`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L133).
 
 > A gauge jet of `SU(n)` is a unitary matrix of jets, `U U† = 1`.
 
@@ -127,7 +103,7 @@ lemma SU.mul_star_self {n : ℕ} (U : (SU n).gaugeJetGroup) :
     (U.1 : Matrix (Fin n) (Fin n) SpaceTimeAlgebra) * star U.1 = 1
 ```
 
-**`GlobalGaugeGroup.SU.star_eq_inv`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L175).
+**`GlobalGaugeGroup.SU.star_eq_inv`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L138).
 
 > The inverse of a gauge jet of `SU(n)` is its conjugate transpose.
 
@@ -137,9 +113,9 @@ lemma SU.star_eq_inv {n : ℕ} (U : (SU n).gaugeJetGroup) :
       (↑U.1⁻¹ : Matrix (Fin n) (Fin n) SpaceTimeAlgebra)
 ```
 
-## E. The gauge jets of U(1)
+## D. The gauge jets of U(1)
 
-**`GlobalGaugeGroup.U1.star_mul_self_val`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L187).
+**`GlobalGaugeGroup.U1.star_mul_self_val`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L150).
 
 > The elements of `U(1)` are unitary, `g† g = 1`.
 
@@ -148,7 +124,7 @@ lemma U1.star_mul_self_val {g : GeneralLinearGroup (Fin 1) ℂ} (hg : g ∈ U1.t
     star (g : Matrix (Fin 1) (Fin 1) ℂ) * g = 1
 ```
 
-**`GlobalGaugeGroup.U1.star_mul_self`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L192).
+**`GlobalGaugeGroup.U1.star_mul_self`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L155).
 
 > A gauge jet of `U(1)` is a unitary matrix of jets, `U† U = 1`.
 
@@ -157,7 +133,7 @@ lemma U1.star_mul_self (U : U1.gaugeJetGroup) :
     star (U.1 : Matrix (Fin 1) (Fin 1) SpaceTimeAlgebra) * U.1 = 1
 ```
 
-**`GlobalGaugeGroup.U1.star_eq_inv`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L197).
+**`GlobalGaugeGroup.U1.star_eq_inv`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L160).
 
 > The inverse of a gauge jet of `U(1)` is its conjugate transpose.
 
@@ -167,7 +143,7 @@ lemma U1.star_eq_inv (U : U1.gaugeJetGroup) :
       (↑U.1⁻¹ : Matrix (Fin 1) (Fin 1) SpaceTimeAlgebra)
 ```
 
-**`GlobalGaugeGroup.U1.unitaryJet`**, a def, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L203).
+**`GlobalGaugeGroup.U1.unitaryJet`**, a def, [line 166](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L166).
 
 > The unitary jet of a gauge jet of `U(1)`, its only matrix entry.
 
@@ -175,7 +151,7 @@ lemma U1.star_eq_inv (U : U1.gaugeJetGroup) :
 def U1.unitaryJet (U : U1.gaugeJetGroup) : unitary SpaceTimeAlgebra
 ```
 
-**`GlobalGaugeGroup.U1.gaugeJet_eq_scalar`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L210).
+**`GlobalGaugeGroup.U1.gaugeJet_eq_scalar`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean#L173).
 
 > Every gauge jet of `U(1)` is the scalar matrix of its unitary jet.
 
@@ -187,10 +163,10 @@ lemma U1.gaugeJet_eq_scalar (U : U1.gaugeJetGroup) :
 
 ## Depends on
 
+- [The global gauge group SU(n)](../../../../physlib/classicalfieldtheory/gaugetheory/globalgaugegroup-su.md)
 - [The jet gauge group of a global gauge group](globalgaugegroup-gaugejetgroup.md)
-- [The global gauge group SU(n)](globalgaugegroup-su.md)
 - [The global gauge group U(1)](globalgaugegroup-u1.md)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean)

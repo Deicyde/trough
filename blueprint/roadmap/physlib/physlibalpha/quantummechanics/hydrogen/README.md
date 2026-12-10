@@ -1,6 +1,6 @@
 # Hydrogen
 
-The folder [PhyslibAlpha/QuantumMechanics/Hydrogen/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen): 11 modules, an article each, in path order.
+The folder [PhyslibAlpha/QuantumMechanics/Hydrogen/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen): 11 modules, an article each, in path order.
 
 - [The hydrogen bound states are eigenvectors of the adjoint Hamiltonian](boundstatesadjoint.md)
 - [The hydrogen bound states in `L²`](boundstatesl2.md)

@@ -1,6 +1,6 @@
 # Local
 
-The folder [PhyslibAlpha/ClassicalFieldTheory/Local/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/Local): 19 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/ClassicalFieldTheory/Local/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/Local): 19 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [Local action functionals](action.md)
 - [Local Euler-Lagrange operators](eulerlagrange.md)
@@ -16,7 +16,7 @@ The folder [PhyslibAlpha/ClassicalFieldTheory/Local/](https://github.com/leanpro
 - [Lagrangian equivalence up to total divergences](totaldivergenceequivalence.md)
 - [Alpha extensions for admissible local variations](variation.md)
 
-Modules in [FirstVariation/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/Local/FirstVariation):
+Modules in [FirstVariation/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/Local/FirstVariation):
 
 - [First variation core objects](firstvariation-basic.md)
 - [First variation criteria](firstvariation-criterion.md)

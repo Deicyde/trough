@@ -1,6 +1,6 @@
 # GaugeTheory
 
-The folder [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory): 81 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory): 83 modules, an article each, in path order with Basic.lean first in its folder.
 
 ## [The gauge-boson field of a… to The field data of a gauge theory](part-01/README.md)
 
@@ -20,7 +20,7 @@ The folder [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/](https://github.com/l
 - [The mass-weight polynomial on the gauge-boson jet algebra](part-01/gaugeboson-localgaugefieldalgebra-massweightpoly.md)
 - [The field data of a gauge theory](part-01/gaugefielddata-basic.md)
 
-## [The bosonic generators of a… to The adjoint action of a global…](part-02/README.md)
+## [The bosonic generators of a… to The gauge jets of unitary gauge…](part-02/README.md)
 
 - [The bosonic generators of a gauge theory](part-02/gaugefielddata-bosongenerators.md)
 - [The bosonic matter field of a gauge theory](part-02/gaugefielddata-bosonmatterfield.md)
@@ -29,22 +29,24 @@ The folder [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/](https://github.com/l
 - [The fermionic matter field of a gauge theory](part-02/gaugefielddata-fermionmatterfield.md)
 - [The fermionic module of a gauge theory](part-02/gaugefielddata-fermionmodule.md)
 - [The Taylor coefficients of the adjoint action](part-02/globalgaugegroup-adjointcoeff.md)
+- [Connections on the trivial gauge bundle](part-02/globalgaugegroup-connection.md)
 - [The jet gauge group of a global gauge group](part-02/globalgaugegroup-gaugejetgroup.md)
+- [Gauge transformations of principal bundles](part-02/globalgaugegroup-gaugetransformation.md)
 - [The jet operations of a global gauge group](part-02/globalgaugegroup-jetoperations.md)
 - [The Maurer–Cartan form on the jet gauge group](part-02/globalgaugegroup-maurercartan.md)
 - [The product of global gauge groups](part-02/globalgaugegroup-prod.md)
 - [The global gauge group SO(n)](part-02/globalgaugegroup-so.md)
 - [The global gauge group Sp(n)](part-02/globalgaugegroup-sp.md)
-- [The global gauge group SU(n)](part-02/globalgaugegroup-su.md)
+- [The Lie algebra and centre of SU(n)](part-02/globalgaugegroup-su.md)
 - [The symmetrized Maurer–Cartan form of a global gauge group](part-02/globalgaugegroup-symmetrizedmaurercartan.md)
 - [The truncation filtration of the jet gauge group](part-02/globalgaugegroup-truncation.md)
 - [The global gauge group U(1)](part-02/globalgaugegroup-u1.md)
 - [The gauge jets of unitary gauge groups](part-02/globalgaugegroup-unitaryjet.md)
-- [The Lie algebra of a global gauge group](part-02/globalgaugegroup-liealgebra-basic.md)
-- [The adjoint action of a global gauge group on its Lie algebra](part-02/globalgaugegroup-liealgebra-adjoint.md)
 
-## [The Lie algebra jets of a… to The eigenspaces of the elements…](part-03/README.md)
+## [The Lie algebra of a global… to The eigenspaces of the elements…](part-03/README.md)
 
+- [The Lie algebra of a global gauge group](part-03/globalgaugegroup-liealgebra-basic.md)
+- [The adjoint action of a global gauge group on its Lie algebra](part-03/globalgaugegroup-liealgebra-adjoint.md)
 - [The Lie algebra jets of a global gauge group](part-03/globalgaugegroup-liealgebra-jet.md)
 - [One-parameter subgroups of a global gauge group](part-03/globalgaugegroup-liealgebra-oneparameter.md)
 - [The adjoint representation of `SU(N)`](part-03/globalgaugegroup-su-adjoint.md)

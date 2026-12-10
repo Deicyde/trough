@@ -8,7 +8,7 @@ proof: formalized
 
 # Physlib.Meta.Notes.Basic
 
-The module `Physlib.Meta.Notes.Basic`, [Physlib/Meta/Notes/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Notes/Basic.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.Meta.Notes.Basic`, [Physlib/Meta/Notes/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Notes/Basic.lean): 2 declarations, 2 with a docstring.
 
 ## Underlying structure for notes
 
@@ -22,7 +22,7 @@ The module `Physlib.Meta.Notes.Basic`, [Physlib/Meta/Notes/Basic.lean](https://g
 >
 > Other results relating to notes are in other files.
 
-**`Physlib.NoteInfo`**, a structure, [line 32](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Notes/Basic.lean#L32).
+**`Physlib.NoteInfo`**, a structure, [line 32](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Notes/Basic.lean#L32).
 
 > The information from a `note ...` command. To be used in a note file
 
@@ -36,7 +36,7 @@ structure NoteInfo where
   line : Nat
 ```
 
-**`Physlib.elabNote`**, a def, [line 53](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Notes/Basic.lean#L53).
+**`Physlib.elabNote`**, a def, [line 53](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Notes/Basic.lean#L53).
 
 > Elaborator for the `note ...` command
 
@@ -52,4 +52,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Meta/Notes/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Notes/Basic.lean)
+- [Physlib/Meta/Notes/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Notes/Basic.lean)

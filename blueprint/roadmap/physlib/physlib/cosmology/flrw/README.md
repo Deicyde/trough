@@ -1,8 +1,8 @@
 # FLRW
 
-The folder [Physlib/Cosmology/FLRW/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW): 13 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Cosmology/FLRW/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW): 13 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *FLRW cosmology* ([Physlib/Cosmology/FLRW/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *FLRW cosmology* ([Physlib/Cosmology/FLRW/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -20,7 +20,7 @@ The repository's API map for this folder, *FLRW cosmology* ([Physlib/Cosmology/F
 >
 > ### Hubble and deceleration parameters
 >
-> The Hubble parameter H = ∂ₜ a / a is a function of the scale factor and cosmic time, and is nonzero wherever the scale factor and its derivative both are. [\[9\]](basic.md) The deceleration parameter is q = −(∂ₜ ∂ₜ a) a / (∂ₜ a)². The derivative ∂ₜ H obeys the quotient-rule formula, q equals −(1 + (∂ₜ H) / H²) and ∂ₜ H equals −H² (1 + q), and ∂ₜ H < 0 holds exactly when q > −1, both pointwise and in existential form. [\[10\]](basic.md)
+> The Hubble parameter H = ∂ₜ a / a is a function of the scale factor and cosmic time, and is nonzero wherever the scale factor and its derivative both are. [\[9\]](basic.md) The present time t₀ of a model is an instant in its interval, a datum of the model rather than a free instant, and the Hubble constant H₀ is the Hubble parameter at t₀, nonzero when the scale factor has nonzero derivative there. [\[9\]](basic.md) The deceleration parameter is q = −(∂ₜ ∂ₜ a) a / (∂ₜ a)². The derivative ∂ₜ H obeys the quotient-rule formula, q equals −(1 + (∂ₜ H) / H²) and ∂ₜ H equals −H² (1 + q), and ∂ₜ H < 0 holds exactly when q > −1, both pointwise and in existential form. [\[10\]](basic.md)
 >
 > ### Matter content
 >
@@ -32,7 +32,7 @@ The repository's API map for this folder, *FLRW cosmology* ([Physlib/Cosmology/F
 >
 > The critical density of an FLRW model is ρ\_cr = 3 H² / (8πG), and the density parameters are Ω = ρ / ρ\_cr for a cosmic fluid in the model, Ω\_K = −k c² / (H² a²), k being the curvature parameter of its spatial geometry, and Ω\_Λ = Λ c² / (3 H²), the density parameter of the cosmological constant as a fluid; folding the cosmological constant into the fluid adds Ω\_Λ to its density parameter. [\[14\]](densityparameters.md) For a solution of the Friedmann equations, the first-order equation is the closure relation Ω + Ω\_Λ + Ω\_K = 1 at the times of its interval at which H ≠ 0. \[6\]
 >
-> The standard cosmological model has reduced Hubble function E(x)² = Ω\_Λ + Ω\_m x⁻³ + Ω\_r x⁻⁴ + Ω\_K x⁻², with H = H₀ E(a / a₀) for a solution of the Friedmann equations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two times of its interval, and with radiation–matter and matter–Λ equality scale factors. [\[15\]](reducedhubble.md) The age of the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)). [\[16\]](age.md)
+> The standard cosmological model has reduced Hubble function E(x)² = Ω\_Λ + Ω\_m x⁻³ + Ω\_r x⁻⁴ + Ω\_K x⁻², with H = H₀ E(a / a₀) for a solution of the Friedmann equations whose cosmic fluid is made of matter and radiation obeying their scaling laws between two times of its interval, and with radiation–matter and matter–Λ equality scale factors. A further fluid, such as dark energy, whose density has diluted by a factor g between the two times adds the term Ω\_x g to E(x)². [\[15\]](reducedhubble.md) The age of the universe is t₀ = H₀⁻¹ ∫₀¹ dx / (x E(x)). [\[16\]](age.md)
 >
 > ### Energy conditions and acceleration
 >
@@ -44,7 +44,7 @@ The repository's API map for this folder, *FLRW cosmology* ([Physlib/Cosmology/F
 >
 > ### Distances, redshift and horizons
 >
-> The distances are defined for an FLRW model, at the times of its interval. The comoving distance of a source emitting at t and observed at t₀ is χ = c ∫ dτ / a from t to t₀, so that ∂ₜ χ = −c / a. The redshift is 1 + z = a(t₀) / a(t), with ∂ₜ z = −(1 + z) H, and ∂ₜ a = a H; combining the two, ∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z, the change of variables dχ = c dz / H for a(t₀) = 1. The proper distance D = a χ obeys the Hubble–Lemaître law ∂ₜ D = H D, and the recession velocity ∂ₜ D equals c exactly at the Hubble radius R\_H = c / H. [\[28\]](distances.md) The transverse comoving distance r(χ) is the profile of the spatial geometry of the model. With K its curvature parameter and curvature radius 1 / √|K|, it is (1 / √K) sin(√K χ), χ or (1 / √(−K)) sinh(√(−K) χ) for positive, zero or negative K. The particle and event horizons at t integrate c / a over the times of the interval before and after t, and the particle horizon of the Einstein–de Sitter model is 3 c t₀^(2/3) t^(1/3). [\[29\]](distances.md)
+> The distances are defined for an FLRW model, at the times of its interval. The comoving distance of a source emitting at t and observed at t₀ is χ = c ∫ dτ / a from t to t₀, so that ∂ₜ χ = −c / a. The redshift is 1 + z = a(t₀) / a(t), with ∂ₜ z = −(1 + z) H, and ∂ₜ a = a H; combining the two, ∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z, the change of variables dχ = c dz / H for a(t₀) = 1. The proper distance D = a χ obeys the Hubble–Lemaître law ∂ₜ D = H D, and the recession velocity ∂ₜ D equals c exactly at the Hubble radius R\_H = c / H, which is positive when H > 0 and satisfies H R\_H = c. [\[28\]](distances.md) The transverse comoving distance r(χ) is the profile of the spatial geometry of the model. With K its curvature parameter and curvature radius 1 / √|K|, it is (1 / √K) sin(√K χ), χ or (1 / √(−K)) sinh(√(−K) χ) for positive, zero or negative K. The particle and event horizons at t integrate c / a over the times of the interval before and after t, and the particle horizon of the Einstein–de Sitter model is 3 c t₀^(2/3) t^(1/3). [\[29\]](distances.md)
 
 Its references:
 
@@ -64,7 +64,7 @@ Its references:
 - [The reduced Hubble function of the standard cosmological model](reducedhubble.md)
 - [Exact solutions of the Friedmann equations](solutions.md)
 
-Modules in [SpecificCases/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/SpecificCases):
+Modules in [SpecificCases/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/SpecificCases):
 
 - [The Einstein-de Sitter model](specificcases-einsteindesitter.md)
 - [The flat power-law models](specificcases-powerlaw.md)

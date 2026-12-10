@@ -8,7 +8,7 @@ proof: formalized
 
 # The root decomposition of the gauge algebra
 
-The module `PhyslibAlpha.Particles.StandardModel.GaugeAlgebra.RootDecomposition`, [PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean): 41 declarations, 41 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.GaugeAlgebra.RootDecomposition`, [PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean): 41 declarations, 41 with a docstring.
 
 > The root and Cartan directions of the gauge algebra, read as a gauge weight decomposition.
 
@@ -53,7 +53,7 @@ The module `PhyslibAlpha.Particles.StandardModel.GaugeAlgebra.RootDecomposition`
 > The coordinates of an element of the gauge algebra in `stdBasis` are its Gell-Mann and Pauli
 > coefficients and the real part of its `u(1)` component.
 
-**`StandardModel.GaugeAlgebra.stdCoeff`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L79).
+**`StandardModel.GaugeAlgebra.stdCoeff`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L79).
 
 > The coordinates of an element of the gauge algebra in the standard basis `stdBasis`.
 
@@ -61,7 +61,7 @@ The module `PhyslibAlpha.Particles.StandardModel.GaugeAlgebra.RootDecomposition`
 noncomputable def stdCoeff (x : GaugeAlgebra) : Fin 8 ⊕ Fin 3 ⊕ Fin 1 → ℝ
 ```
 
-**`StandardModel.GaugeAlgebra.eq_sum_stdCoeff`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L86).
+**`StandardModel.GaugeAlgebra.eq_sum_stdCoeff`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L86).
 
 > An element of the gauge algebra is the sum of the standard basis weighted by its
 > coordinates.
@@ -70,7 +70,7 @@ noncomputable def stdCoeff (x : GaugeAlgebra) : Fin 8 ⊕ Fin 3 ⊕ Fin 1 → �
 lemma eq_sum_stdCoeff (x : GaugeAlgebra) : x = ∑ y, stdCoeff x y • stdBasis y
 ```
 
-**`StandardModel.GaugeAlgebra.stdBasis_coord_apply`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L108).
+**`StandardModel.GaugeAlgebra.stdBasis_coord_apply`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L108).
 
 > The coordinate functionals of `stdBasis` read off a gauge-algebra element's matrix
 > entries.
@@ -85,7 +85,7 @@ lemma stdBasis_coord_apply (y : GaugeAlgebra) (a : Fin 8 ⊕ Fin 3 ⊕ Fin 1) :
 > The inverses of the four torus generators have diagonal `SU(3)` and `SU(2)` factors, so their
 > adjoint action scales each matrix entry by a phase.
 
-**`StandardModel.GaugeAlgebra.torusSU3Diag`**, a def, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L127).
+**`StandardModel.GaugeAlgebra.torusSU3Diag`**, a def, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L127).
 
 > The diagonals of the `SU(3)` factors of the inverses of the four torus generators.
 
@@ -93,7 +93,7 @@ lemma stdBasis_coord_apply (y : GaugeAlgebra) (a : Fin 8 ⊕ Fin 3 ⊕ Fin 1) :
 noncomputable def torusSU3Diag : Fin 4 → Fin 3 → ℂ
 ```
 
-**`StandardModel.GaugeAlgebra.torusSU2Diag`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L131).
+**`StandardModel.GaugeAlgebra.torusSU2Diag`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L131).
 
 > The diagonals of the `SU(2)` factors of the inverses of the four torus generators.
 
@@ -101,7 +101,7 @@ noncomputable def torusSU3Diag : Fin 4 → Fin 3 → ℂ
 noncomputable def torusSU2Diag : Fin 4 → Fin 2 → ℂ
 ```
 
-**`StandardModel.GaugeAlgebra.toSU3_inv_gaugeTorusGen`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L135).
+**`StandardModel.GaugeAlgebra.toSU3_inv_gaugeTorusGen`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L135).
 
 > The `SU(3)` factor of the inverse of a torus generator is diagonal.
 
@@ -111,7 +111,7 @@ lemma toSU3_inv_gaugeTorusGen (i : Fin 4) :
       Matrix (Fin 3) (Fin 3) ℂ) = Matrix.diagonal (torusSU3Diag i)
 ```
 
-**`StandardModel.GaugeAlgebra.toSU2_inv_gaugeTorusGen`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L146).
+**`StandardModel.GaugeAlgebra.toSU2_inv_gaugeTorusGen`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L146).
 
 > The `SU(2)` factor of the inverse of a torus generator is diagonal.
 
@@ -121,7 +121,7 @@ lemma toSU2_inv_gaugeTorusGen (i : Fin 4) :
       Matrix (Fin 2) (Fin 2) ℂ) = Matrix.diagonal (torusSU2Diag i)
 ```
 
-**`StandardModel.GaugeAlgebra.adjointMap_toSU3Matrix_apply_diagonal`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L158).
+**`StandardModel.GaugeAlgebra.adjointMap_toSU3Matrix_apply_diagonal`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L158).
 
 > Conjugation by a diagonal colour factor `d` scales the entry `(j, k)` of the `su(3)`
 > component by `d j * star (d k)`.
@@ -134,7 +134,7 @@ lemma adjointMap_toSU3Matrix_apply_diagonal {g : GaugeGroupI} {d : Fin 3 → ℂ
     (adjointMap g x).toSU3Matrix j k = d j * star (d k) * x.toSU3Matrix j k
 ```
 
-**`StandardModel.GaugeAlgebra.adjointMap_toSU2Matrix_apply_diagonal`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L169).
+**`StandardModel.GaugeAlgebra.adjointMap_toSU2Matrix_apply_diagonal`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L169).
 
 > Conjugation by a diagonal isospin factor `d` scales the entry `(j, k)` of the `su(2)`
 > component by `d j * star (d k)`.
@@ -147,7 +147,7 @@ lemma adjointMap_toSU2Matrix_apply_diagonal {g : GaugeGroupI} {d : Fin 2 → ℂ
     (adjointMap g x).toSU2Matrix j k = d j * star (d k) * x.toSU2Matrix j k
 ```
 
-**`StandardModel.GaugeAlgebra.torusSU3Diag_mul_star`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L179).
+**`StandardModel.GaugeAlgebra.torusSU3Diag_mul_star`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L179).
 
 > The diagonal entries of the `SU(3)` factors of the torus generators are phases.
 
@@ -156,7 +156,7 @@ lemma torusSU3Diag_mul_star (i : Fin 4) (j : Fin 3) :
     torusSU3Diag i j * star (torusSU3Diag i j) = 1
 ```
 
-**`StandardModel.GaugeAlgebra.torusSU2Diag_mul_star`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L185).
+**`StandardModel.GaugeAlgebra.torusSU2Diag_mul_star`**, a lemma, [line 185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L185).
 
 > The diagonal entries of the `SU(2)` factors of the torus generators are phases.
 
@@ -167,7 +167,7 @@ lemma torusSU2Diag_mul_star (i : Fin 4) (j : Fin 2) :
 
 ## C. An entrywise scaling rotates the real pair of coordinate functionals
 
-**`StandardModel.GaugeAlgebra.dualMap_pair_of_entry`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L198).
+**`StandardModel.GaugeAlgebra.dualMap_pair_of_entry`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L198).
 
 > If an element scales a complex coordinate `e` by `star z`, its dual action rotates the
 > pair of real functionals `re e` and `-im e` by `z`.
@@ -193,7 +193,7 @@ lemma dualMap_pair_of_entry {g : GaugeGroupI} {e : GaugeAlgebra → ℂ}
 > with the `u(1)` generator into the four weight-zero directions of the whole algebra. The
 > factorwise names are reducible, so they behave exactly like the index literals they name.
 
-**`StandardModel.GaugeAlgebra.rootIdx`**, a def, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L226).
+**`StandardModel.GaugeAlgebra.rootIdx`**, a def, [line 226](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L226).
 
 > The four root directions of the adjoint.
 
@@ -201,7 +201,7 @@ lemma dualMap_pair_of_entry {g : GaugeGroupI} {e : GaugeAlgebra → ℂ}
 def rootIdx : Fin 4 → (Fin 8 ⊕ Fin 3 ⊕ Fin 1) × (Fin 8 ⊕ Fin 3 ⊕ Fin 1)
 ```
 
-**`StandardModel.GaugeAlgebra.rootWeight`**, a def, [line 233](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L233).
+**`StandardModel.GaugeAlgebra.rootWeight`**, a def, [line 233](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L233).
 
 > The gauge weight of each root direction.
 
@@ -209,7 +209,7 @@ def rootIdx : Fin 4 → (Fin 8 ⊕ Fin 3 ⊕ Fin 1) × (Fin 8 ⊕ Fin 3 ⊕ Fin 
 def rootWeight : Fin 4 → GaugeWeight
 ```
 
-**`StandardModel.GaugeAlgebra.rootEntry`**, a def, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L240).
+**`StandardModel.GaugeAlgebra.rootEntry`**, a def, [line 240](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L240).
 
 > The matrix entry scaled by the torus along each root direction.
 
@@ -217,7 +217,7 @@ def rootWeight : Fin 4 → GaugeWeight
 def rootEntry : Fin 4 → GaugeAlgebra → ℂ
 ```
 
-**`StandardModel.GaugeAlgebra.su3CartanId`**, an abbrev, [line 247](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L247).
+**`StandardModel.GaugeAlgebra.su3CartanId`**, an abbrev, [line 247](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L247).
 
 > The Gell-Mann indices of the two Cartan directions of `su(3)`.
 
@@ -225,7 +225,7 @@ def rootEntry : Fin 4 → GaugeAlgebra → ℂ
 abbrev su3CartanId : Fin 2 → Fin 8
 ```
 
-**`StandardModel.GaugeAlgebra.su2CartanId`**, an abbrev, [line 252](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L252).
+**`StandardModel.GaugeAlgebra.su2CartanId`**, an abbrev, [line 252](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L252).
 
 > The Pauli index of the Cartan direction of `su(2)`.
 
@@ -233,7 +233,7 @@ abbrev su3CartanId : Fin 2 → Fin 8
 abbrev su2CartanId : Fin 3
 ```
 
-**`StandardModel.GaugeAlgebra.cartanIdx`**, a def, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L256).
+**`StandardModel.GaugeAlgebra.cartanIdx`**, a def, [line 256](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L256).
 
 > The four weight-zero directions, the two `su(3)` Cartan generators, the `su(2)`
 > Cartan generator and the `u(1)` generator.
@@ -242,7 +242,7 @@ abbrev su2CartanId : Fin 3
 def cartanIdx : Fin 4 → (Fin 8 ⊕ Fin 3 ⊕ Fin 1)
 ```
 
-**`StandardModel.GaugeAlgebra.coord_rootIdx_fst`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L263).
+**`StandardModel.GaugeAlgebra.coord_rootIdx_fst`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L263).
 
 > The first coordinate of a root pair is the real part of the root entry.
 
@@ -251,7 +251,7 @@ lemma coord_rootIdx_fst (r : Fin 4) (x : GaugeAlgebra) :
     stdBasis.coord (rootIdx r).1 x = (rootEntry r x).re
 ```
 
-**`StandardModel.GaugeAlgebra.coord_rootIdx_snd`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L268).
+**`StandardModel.GaugeAlgebra.coord_rootIdx_snd`**, a lemma, [line 268](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L268).
 
 > The second coordinate of a root pair is minus the imaginary part of the root entry.
 
@@ -260,7 +260,7 @@ lemma coord_rootIdx_snd (r : Fin 4) (x : GaugeAlgebra) :
     stdBasis.coord (rootIdx r).2 x = -(rootEntry r x).im
 ```
 
-**`StandardModel.GaugeAlgebra.rootEntry_adjointMap`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L274).
+**`StandardModel.GaugeAlgebra.rootEntry_adjointMap`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L274).
 
 > The inverse of a torus generator scales the root entry by the conjugate of the character
 > of the root weight.
@@ -271,7 +271,7 @@ lemma rootEntry_adjointMap (r : Fin 4) (i : Fin 4) (x : GaugeAlgebra) :
       = star ((expI : ℂ) ^ GaugeWeight.coord (rootWeight r) i) * rootEntry r x
 ```
 
-**`StandardModel.GaugeAlgebra.dualMap_coord_cartanIdx`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L302).
+**`StandardModel.GaugeAlgebra.dualMap_coord_cartanIdx`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L302).
 
 > The torus fixes the coordinate functional of each Cartan direction.
 
@@ -303,7 +303,7 @@ lemma dualMap_coord_cartanIdx (c : Fin 4) (i : Fin 4) :
 > symbols at weight zero. The root directions are the nonzero-weight pieces and the Cartan
 > directions are the zero-weight piece.
 
-**`StandardModel.GaugeAlgebra.IsCoadjointSymbol`**, a def, [line 352](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L352).
+**`StandardModel.GaugeAlgebra.IsCoadjointSymbol`**, a def, [line 352](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L352).
 
 > A coadjoint symbol map, a real-linear map from the dual of the gauge algebra into a
 > complex algebra which intertwines the gauge action with the dual adjoint action. The
@@ -314,7 +314,7 @@ def IsCoadjointSymbol (rep : Representation ℂ GaugeGroupI B)
     (F : Module.Dual ℝ GaugeAlgebra →ₗ[ℝ] B) : Prop
 ```
 
-**`StandardModel.GaugeAlgebra.AdjIdx`**, an abbrev, [line 359](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L359).
+**`StandardModel.GaugeAlgebra.AdjIdx`**, an abbrev, [line 359](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L359).
 
 > The index type of the adjoint weight vectors, four positive roots, four negative
 > roots and four Cartan directions.
@@ -323,7 +323,7 @@ def IsCoadjointSymbol (rep : Representation ℂ GaugeGroupI B)
 abbrev AdjIdx : Type
 ```
 
-**`StandardModel.GaugeAlgebra.adjWeight`**, a def, [line 362](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L362).
+**`StandardModel.GaugeAlgebra.adjWeight`**, a def, [line 362](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L362).
 
 > The gauge weight carried by each adjoint weight vector.
 
@@ -331,7 +331,7 @@ abbrev AdjIdx : Type
 def adjWeight : AdjIdx → GaugeWeight
 ```
 
-**`StandardModel.GaugeAlgebra.adjVec`**, a def, [line 370](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L370).
+**`StandardModel.GaugeAlgebra.adjVec`**, a def, [line 370](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L370).
 
 > The weight vectors of the adjoint in the image of a coadjoint symbol map. For each root
 > they are the two combinations of its paired coordinate symbols, and for each Cartan
@@ -341,7 +341,7 @@ def adjWeight : AdjIdx → GaugeWeight
 noncomputable def adjVec (F : Module.Dual ℝ GaugeAlgebra →ₗ[ℝ] B) : AdjIdx → B
 ```
 
-**`StandardModel.GaugeAlgebra.exists_rootIdx_or_cartanIdx`**, a lemma, [line 379](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L379).
+**`StandardModel.GaugeAlgebra.exists_rootIdx_or_cartanIdx`**, a lemma, [line 379](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L379).
 
 > The root and Cartan directions exhaust the standard basis. Every standard index is
 > one of the two members of a root pair, or a Cartan index.
@@ -352,7 +352,7 @@ lemma exists_rootIdx_or_cartanIdx (a : Fin 8 ⊕ Fin 3 ⊕ Fin 1) :
       ∨ ∃ c : Fin 4, a = cartanIdx c
 ```
 
-**`StandardModel.GaugeAlgebra.rep_pair_add`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L386).
+**`StandardModel.GaugeAlgebra.rep_pair_add`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L386).
 
 > The positive combination of a rotating pair of symbols is scaled by the rotation.
 
@@ -364,7 +364,7 @@ lemma rep_pair_add (hF : IsCoadjointSymbol rep F) (g : GaugeGroupI)
     rep g (F φ₁ + Complex.I • F φ₂) = z • (F φ₁ + Complex.I • F φ₂)
 ```
 
-**`StandardModel.GaugeAlgebra.rep_pair_sub`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L400).
+**`StandardModel.GaugeAlgebra.rep_pair_sub`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L400).
 
 > The negative combination of a rotating pair of symbols is scaled by the conjugate
 > rotation.
@@ -378,7 +378,7 @@ lemma rep_pair_sub (hF : IsCoadjointSymbol rep F) (g : GaugeGroupI)
       = (starRingEnd ℂ z) • (F φ₁ - Complex.I • F φ₂)
 ```
 
-**`StandardModel.GaugeAlgebra.rep_fixed`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L415).
+**`StandardModel.GaugeAlgebra.rep_fixed`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L415).
 
 > A symbol at a fixed coordinate functional is itself fixed.
 
@@ -388,7 +388,7 @@ lemma rep_fixed (hF : IsCoadjointSymbol rep F) (g : GaugeGroupI)
     rep g (F φ) = F φ
 ```
 
-**`StandardModel.GaugeAlgebra.rep_adjVec`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L422).
+**`StandardModel.GaugeAlgebra.rep_adjVec`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L422).
 
 > Each adjoint weight vector is a simultaneous eigenvector of the four torus
 > generators, at the character of its weight.
@@ -399,7 +399,7 @@ lemma rep_adjVec (hF : IsCoadjointSymbol rep F) (k : AdjIdx) (i : Fin 4) :
       = ((expI : ℂ) ^ GaugeWeight.coord (adjWeight k) i) • adjVec F k
 ```
 
-**`StandardModel.GaugeAlgebra.symbol_rootIdx_fst`**, a lemma, [line 450](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L450).
+**`StandardModel.GaugeAlgebra.symbol_rootIdx_fst`**, a lemma, [line 450](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L450).
 
 > The first symbol of a root pair, recovered from the two weight vectors.
 
@@ -409,7 +409,7 @@ lemma symbol_rootIdx_fst (F : Module.Dual ℝ GaugeAlgebra →ₗ[ℝ] B) (r : F
       = (2 : ℂ)⁻¹ • (adjVec F (Sum.inl r) + adjVec F (Sum.inr (Sum.inl r)))
 ```
 
-**`StandardModel.GaugeAlgebra.symbol_rootIdx_snd`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L460).
+**`StandardModel.GaugeAlgebra.symbol_rootIdx_snd`**, a lemma, [line 460](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L460).
 
 > The second symbol of a root pair, recovered from the two weight vectors.
 
@@ -419,7 +419,7 @@ lemma symbol_rootIdx_snd (F : Module.Dual ℝ GaugeAlgebra →ₗ[ℝ] B) (r : F
       = (-(Complex.I / 2)) • (adjVec F (Sum.inl r) - adjVec F (Sum.inr (Sum.inl r)))
 ```
 
-**`StandardModel.GaugeAlgebra.symbol_mem_iSup`**, a lemma, [line 471](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L471).
+**`StandardModel.GaugeAlgebra.symbol_mem_iSup`**, a lemma, [line 471](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L471).
 
 > Every standard coordinate symbol lies in the join of the twelve weight lines.
 
@@ -429,7 +429,7 @@ lemma symbol_mem_iSup (F : Module.Dual ℝ GaugeAlgebra →ₗ[ℝ] B)
     F (stdBasis.coord a) ∈ ⨆ k : AdjIdx, Submodule.span ℂ {adjVec F k}
 ```
 
-**`StandardModel.GaugeAlgebra.span_range_eq_iSup`**, a lemma, [line 484](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L484).
+**`StandardModel.GaugeAlgebra.span_range_eq_iSup`**, a lemma, [line 484](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L484).
 
 > The span of the symbols is the join of the twelve weight lines.
 
@@ -438,7 +438,7 @@ lemma span_range_eq_iSup (F : Module.Dual ℝ GaugeAlgebra →ₗ[ℝ] B) :
     Submodule.span ℂ (Set.range F) = ⨆ k : AdjIdx, Submodule.span ℂ {adjVec F k}
 ```
 
-**`StandardModel.GaugeAlgebra.adjointDecomposition`**, a def, [line 504](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L504).
+**`StandardModel.GaugeAlgebra.adjointDecomposition`**, a def, [line 504](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L504).
 
 > The root decomposition read as a gauge weight decomposition. The span of the symbols
 > of a coadjoint map is joined out of the twelve root and Cartan lines.
@@ -449,7 +449,7 @@ noncomputable def adjointDecomposition (hmul : IsMulRep rep)
     GaugeWeightDecomposition rep (Submodule.span ℂ (Set.range F))
 ```
 
-**`StandardModel.GaugeAlgebra.adjointDecomposition_supp`**, a lemma, [line 516](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L516).
+**`StandardModel.GaugeAlgebra.adjointDecomposition_supp`**, a lemma, [line 516](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L516).
 
 > The gauge weights of the adjoint are the six `su(3)` roots, the two `su(2)` roots and
 > the zero weight of the Cartan and `u(1)` directions. Every one of them has vanishing
@@ -462,7 +462,7 @@ lemma adjointDecomposition_supp (hmul : IsMulRep rep) (hF : IsCoadjointSymbol re
         (-2, 1, 0, 0), (-1, -1, 0, 0), (1, -2, 0, 0), (0, 0, -2, 0), (0, 0, 0, 0)}
 ```
 
-**`StandardModel.GaugeAlgebra.adjointDecomposition_piece`**, a lemma, [line 525](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L525).
+**`StandardModel.GaugeAlgebra.adjointDecomposition_piece`**, a lemma, [line 525](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L525).
 
 > The weight-`w` piece of the decomposition is the join of the weight lines whose weight
 > is `w`.
@@ -474,7 +474,7 @@ lemma adjointDecomposition_piece (hmul : IsMulRep rep) (hF : IsCoadjointSymbol r
       = ⨆ k : AdjIdx, if w = adjWeight k then Submodule.span ℂ {adjVec F k} else ⊥
 ```
 
-**`StandardModel.GaugeAlgebra.adjointDecomposition_piece_rootWeight`**, a lemma, [line 531](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L531).
+**`StandardModel.GaugeAlgebra.adjointDecomposition_piece_rootWeight`**, a lemma, [line 531](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L531).
 
 > The piece at a root weight is the line of that root alone.
 
@@ -485,7 +485,7 @@ lemma adjointDecomposition_piece_rootWeight (hmul : IsMulRep rep)
       = Submodule.span ℂ {adjVec F (Sum.inl r)}
 ```
 
-**`StandardModel.GaugeAlgebra.adjointDecomposition_piece_neg_rootWeight`**, a lemma, [line 547](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L547).
+**`StandardModel.GaugeAlgebra.adjointDecomposition_piece_neg_rootWeight`**, a lemma, [line 547](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L547).
 
 > The piece at the opposite of a root weight is the line of the opposite root.
 
@@ -496,7 +496,7 @@ lemma adjointDecomposition_piece_neg_rootWeight (hmul : IsMulRep rep)
       = Submodule.span ℂ {adjVec F (Sum.inr (Sum.inl r))}
 ```
 
-**`StandardModel.GaugeAlgebra.adjointDecomposition_piece_zero`**, a lemma, [line 566](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L566).
+**`StandardModel.GaugeAlgebra.adjointDecomposition_piece_zero`**, a lemma, [line 566](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean#L566).
 
 > The weight-zero piece is the span of the four Cartan symbols, of the two `su(3)` Cartan
 > generators, the `su(2)` Cartan generator and the `u(1)` generator.
@@ -515,4 +515,4 @@ lemma adjointDecomposition_piece_zero (hmul : IsMulRep rep)
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean)
+- [PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeAlgebra/RootDecomposition.lean)

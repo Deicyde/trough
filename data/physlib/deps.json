@@ -1,12 +1,12 @@
 {"stats":
- {"theorems_with_proof": 48112,
-  "theorems": 48112,
-  "requested": 27474,
-  "modules": 1689,
+ {"theorems_with_proof": 49406,
+  "theorems": 49406,
+  "requested": 28224,
+  "modules": 1744,
   "missing": 23,
-  "constants": 61994},
+  "constants": 63614},
  "schema": "trough-physlib-deps/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules":
  {"QuantumInfo.States.Pure.Qubit":
   {"statement": ["QuantumInfo.ForMathlib.HermitianMat.Unitary"],
@@ -903,6 +903,15 @@
     "Physlib.SpaceAndTime.SpaceTime.Basic",
     "Physlib.SpaceAndTime.SpaceTime.Derivatives",
     "PhyslibAlpha.Mathematics.Analysis.LocalOperator"]},
+  "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives":
+  {"statement":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives"],
+   "proof":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives"]},
   "PhyslibAlpha.SpaceAndTime.Space.Surfaces.SphericalShell":
   {"statement":
    ["Physlib.Mathematics.Distribution.TemperedDistribution",
@@ -993,6 +1002,9 @@
     "Physlib.SpaceAndTime.Space.Module",
     "Physlib.SpaceAndTime.Space.Origin",
     "Physlib.SpaceAndTime.Space.Slice"]},
+  "PhyslibAlpha.Relativity.Tensors.Reindexing":
+  {"statement": ["Physlib.Relativity.Tensors.Reindexing"],
+   "proof": ["Physlib.Relativity.Tensors.Reindexing"]},
   "PhyslibAlpha.Relativity.Tensors.RealTensor.CoVector.Representation":
   {"statement":
    ["Physlib.Relativity.LorentzGroup.Basic",
@@ -1426,6 +1438,589 @@
     "PhyslibAlpha.Relativity.SL2C.Basic"]},
   "PhyslibAlpha.Relativity.General.Schwarzschild.IncompressibleSphere":
   {"statement": [], "proof": []},
+  "PhyslibAlpha.Relativity.General.Riemann.OfConnection":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "PhyslibAlpha.Relativity.Tensors.Reindexing"]},
+  "PhyslibAlpha.Relativity.General.Riemann.Kretschmann":
+  {"statement": ["PhyslibAlpha.Relativity.General.Riemann.Basic"],
+   "proof": ["PhyslibAlpha.Relativity.General.Riemann.Basic"]},
+  "PhyslibAlpha.Relativity.General.Riemann.Basic":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "PhyslibAlpha.Relativity.Tensors.Reindexing"]},
+  "PhyslibAlpha.Relativity.General.Ricci.Scalar":
+  {"statement":
+   ["PhyslibAlpha.Relativity.General.Ricci.Basic",
+    "PhyslibAlpha.Relativity.General.Ricci.OfRiemann",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic"],
+   "proof":
+   ["PhyslibAlpha.Relativity.General.Ricci.Basic",
+    "PhyslibAlpha.Relativity.General.Ricci.OfRiemann",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic"]},
+  "PhyslibAlpha.Relativity.General.Ricci.OfRiemann":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "PhyslibAlpha.Relativity.General.Ricci.Basic",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "PhyslibAlpha.Relativity.General.Ricci.Basic",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic",
+    "PhyslibAlpha.Relativity.Tensors.Reindexing"]},
+  "PhyslibAlpha.Relativity.General.Ricci.Basic":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "PhyslibAlpha.Relativity.Tensors.Reindexing"]},
+  "PhyslibAlpha.Relativity.General.Metrics.Spherical.Tables":
+  {"statement":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic"],
+   "proof":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Christoffel",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Derivatives",
+    "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives"]},
+  "PhyslibAlpha.Relativity.General.Metrics.Spherical.RiemannCurv":
+  {"statement":
+   ["Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic"],
+   "proof":
+   ["Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.ChristoffelDeriv",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Tables",
+    "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives"]},
+  "PhyslibAlpha.Relativity.General.Metrics.Spherical.Derivatives":
+  {"statement":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic"],
+   "proof":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic",
+    "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives"]},
+  "PhyslibAlpha.Relativity.General.Metrics.Spherical.ChristoffelDeriv":
+  {"statement":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic"],
+   "proof":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Christoffel",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Derivatives",
+    "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives"]},
+  "PhyslibAlpha.Relativity.General.Metrics.Spherical.Christoffel":
+  {"statement":
+   ["Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic"],
+   "proof":
+   ["Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic",
+    "PhyslibAlpha.Relativity.General.Metrics.Spherical.Derivatives"]},
+  "PhyslibAlpha.Relativity.General.Metrics.Spherical.Basic":
+  {"statement":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic"],
+   "proof":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic"]},
+  "PhyslibAlpha.Relativity.General.Metrics.Linearized.RiemannCurv":
+  {"statement":
+   ["Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.Metrics.Linearized.Basic",
+    "PhyslibAlpha.Relativity.General.Metrics.Linearized.Christoffel"],
+   "proof":
+   ["Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.Metrics.Linearized.Basic",
+    "PhyslibAlpha.Relativity.General.Metrics.Linearized.Christoffel"]},
+  "PhyslibAlpha.Relativity.General.Metrics.Linearized.Christoffel":
+  {"statement":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.Metrics.Linearized.Basic"],
+   "proof":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.Metrics.Linearized.Basic",
+    "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives"]},
+  "PhyslibAlpha.Relativity.General.Metrics.Linearized.Basic":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.SpaceAndTime.SpaceTime.Basic"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.Tensors.Reindexing"]},
+  "PhyslibAlpha.Relativity.General.Einstein.Vacuum":
+  {"statement":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Einstein",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Ricci",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar"],
+   "proof":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Einstein",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Ricci",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar",
+    "PhyslibAlpha.Relativity.General.Einstein.Trace"]},
+  "PhyslibAlpha.Relativity.General.Einstein.Trace":
+  {"statement":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Einstein",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar"],
+   "proof":
+   ["Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Einstein",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Ricci",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar"]},
+  "PhyslibAlpha.Relativity.General.Einstein.OfRiemann":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "PhyslibAlpha.Relativity.General.Einstein.Basic",
+    "PhyslibAlpha.Relativity.General.Ricci.OfRiemann",
+    "PhyslibAlpha.Relativity.General.Ricci.Scalar",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "PhyslibAlpha.Relativity.General.Einstein.Basic",
+    "PhyslibAlpha.Relativity.General.Ricci.OfRiemann",
+    "PhyslibAlpha.Relativity.General.Ricci.Scalar",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic",
+    "PhyslibAlpha.Relativity.Tensors.Reindexing"]},
+  "PhyslibAlpha.Relativity.General.Einstein.Basic":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "PhyslibAlpha.Relativity.Tensors.Reindexing"]},
+  "PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.Contraction.Basic",
+    "Physlib.Relativity.Tensors.Contraction.SuccSuccAbove",
+    "Physlib.Relativity.Tensors.Product",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "Physlib.Relativity.Tensors.UnitTensor",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.Contraction.Basic",
+    "Physlib.Relativity.Tensors.Contraction.SuccSuccAbove",
+    "Physlib.Relativity.Tensors.Product",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "Physlib.Relativity.Tensors.UnitTensor",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic"]},
+  "PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.Riemann.OfConnection"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.Riemann.OfConnection",
+    "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives"]},
+  "PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Ricci",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor",
+    "PhyslibAlpha.Relativity.General.Ricci.Basic",
+    "PhyslibAlpha.Relativity.General.Ricci.Scalar"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Ricci",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor",
+    "PhyslibAlpha.Relativity.General.Ricci.Basic",
+    "PhyslibAlpha.Relativity.General.Ricci.OfRiemann",
+    "PhyslibAlpha.Relativity.General.Ricci.Scalar"]},
+  "PhyslibAlpha.Relativity.General.CoordinateMetric.Ricci":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor",
+    "PhyslibAlpha.Relativity.General.Ricci.Basic",
+    "PhyslibAlpha.Relativity.General.Ricci.OfRiemann",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor",
+    "PhyslibAlpha.Relativity.General.Ricci.Basic",
+    "PhyslibAlpha.Relativity.General.Ricci.OfRiemann",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic"]},
+  "PhyslibAlpha.Relativity.General.CoordinateMetric.Kretschmann":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor",
+    "PhyslibAlpha.Relativity.General.Riemann.Kretschmann"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic"]},
+  "PhyslibAlpha.Relativity.General.CoordinateMetric.Einstein":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Ricci",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor",
+    "PhyslibAlpha.Relativity.General.Einstein.Basic",
+    "PhyslibAlpha.Relativity.General.Einstein.OfRiemann"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Ricci",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.RicciScalar",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.ToRiemannTensor",
+    "PhyslibAlpha.Relativity.General.Einstein.Basic",
+    "PhyslibAlpha.Relativity.General.Einstein.OfRiemann",
+    "PhyslibAlpha.Relativity.General.Ricci.OfRiemann",
+    "PhyslibAlpha.Relativity.General.Ricci.Scalar"]},
+  "PhyslibAlpha.Relativity.General.CoordinateMetric.CovariantRiemann":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.Contraction.Basic",
+    "Physlib.Relativity.Tensors.Contraction.SuccSuccAbove",
+    "Physlib.Relativity.Tensors.Product",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Contraction",
+    "Physlib.Relativity.Tensors.ComponentIdx.Product",
+    "Physlib.Relativity.Tensors.Contraction.Basic",
+    "Physlib.Relativity.Tensors.Contraction.SuccSuccAbove",
+    "Physlib.Relativity.Tensors.Product",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Riemann",
+    "PhyslibAlpha.Relativity.General.Riemann.Basic",
+    "PhyslibAlpha.Relativity.Tensors.Reindexing",
+    "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives"]},
+  "PhyslibAlpha.Relativity.General.CoordinateMetric.Christoffel":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Derivatives",
+    "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic",
+    "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives"]},
+  "PhyslibAlpha.Relativity.General.CoordinateMetric.Basic":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.Contraction.Basic",
+    "Physlib.Relativity.Tensors.Contraction.SuccSuccAbove",
+    "Physlib.Relativity.Tensors.Product",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Metrics.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "Physlib.Relativity.Tensors.UnitTensor",
+    "Physlib.SpaceAndTime.SpaceTime.Basic"],
+   "proof":
+   ["Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.MinkowskiMatrix",
+    "Physlib.Relativity.Tensors.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Basic",
+    "Physlib.Relativity.Tensors.ComponentIdx.Contraction",
+    "Physlib.Relativity.Tensors.ComponentIdx.Product",
+    "Physlib.Relativity.Tensors.Contraction.Basic",
+    "Physlib.Relativity.Tensors.Contraction.SuccSuccAbove",
+    "Physlib.Relativity.Tensors.Product",
+    "Physlib.Relativity.Tensors.RealTensor.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Metrics.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Units.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
+    "Physlib.Relativity.Tensors.Reindexing",
+    "Physlib.Relativity.Tensors.TensorSpecies.Basic",
+    "Physlib.Relativity.Tensors.UnitTensor",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.Mathematics.Calculus.MatrixDeriv",
+    "PhyslibAlpha.Relativity.Tensors.Reindexing"]},
   "PhyslibAlpha.Relativity.Fermions.Weyl.Unit":
   {"statement":
    ["Physlib.Relativity.Fermions.Weyl.DualLeftHanded",
@@ -2263,6 +2858,55 @@
     "PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.TensorDecomposition",
     "PhyslibAlpha.Mathematics.RepresentationTheory.Sl2.TensorHighestWeight",
     "PhyslibAlpha.QuantumMechanics.AngularMomentum.Basic"]},
+  "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.SpectralZeta":
+  {"statement":
+   ["Physlib.Relativity.SpeedOfLight",
+    "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.Basic"],
+   "proof":
+   ["Physlib.Relativity.SpeedOfLight",
+    "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.Basic"]},
+  "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.CasimirEnergy":
+  {"statement":
+   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.ExchangeSign",
+    "Physlib.QuantumMechanics.PlanckConstant",
+    "Physlib.Relativity.SpeedOfLight",
+    "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.Basic",
+    "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.SpectralZeta"],
+   "proof":
+   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.ExchangeSign",
+    "Physlib.QuantumMechanics.PlanckConstant",
+    "Physlib.Relativity.SpeedOfLight",
+    "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.Basic",
+    "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.SpectralZeta"]},
+  "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.Basic":
+  {"statement":
+   ["Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
+    "Physlib.QFT.PerturbationTheory.FieldStatistics.ExchangeSign",
+    "Physlib.QuantumMechanics.Operators.OneDimension.Momentum",
+    "Physlib.QuantumMechanics.PlanckConstant",
+    "Physlib.Relativity.PauliMatrices.Basic",
+    "Physlib.Relativity.SpeedOfLight",
+    "Physlib.Units.Basic",
+    "Physlib.Units.Dimension",
+    "Physlib.Units.LTMCTDimensionBase",
+    "Physlib.Units.UnitDependent",
+    "Physlib.Units.WithDim.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1"],
+   "proof":
+   ["Physlib.QFT.PerturbationTheory.FieldStatistics.ExchangeSign",
+    "Physlib.QuantumMechanics.Operators.OneDimension.Momentum",
+    "Physlib.QuantumMechanics.PlanckConstant",
+    "Physlib.Relativity.PauliMatrices.Basic",
+    "Physlib.Relativity.SpeedOfLight",
+    "Physlib.Units.Basic",
+    "Physlib.Units.Dimension",
+    "Physlib.Units.Exponent",
+    "Physlib.Units.LTMCTDimensionBase",
+    "Physlib.Units.UnitDependent",
+    "Physlib.Units.WithDim.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1"]},
   "PhyslibAlpha.ProbabilisticTheory.Weight.Extension":
   {"statement":
    ["PhyslibAlpha.ProbabilisticTheory.OrderUnit.Basic",
@@ -6763,13 +7407,13 @@
     "PhyslibAlpha.Particles.StandardModel.GaugeGroup.GlobalGaugeGroup"],
    "proof":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.JetOperations",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.UnitaryJet",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep",
     "PhyslibAlpha.Mathematics.ForMathlib.DataStructures.Matrix.Scalar",
     "PhyslibAlpha.Particles.StandardModel.GaugeAlgebra.Basic",
@@ -6829,17 +7473,17 @@
   "PhyslibAlpha.Particles.StandardModel.GaugeGroup.GlobalGaugeGroup":
   {"statement":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep"],
    "proof":
-   ["Physlib.Particles.StandardModel.GaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
+    "Physlib.Particles.StandardModel.GaugeGroup.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep",
@@ -7528,6 +8172,14 @@
   {"statement": ["Physlib.Particles.StandardModel.GaugeGroup.Basic"],
    "proof": ["Physlib.Particles.StandardModel.GaugeGroup.Basic"]},
   "PhyslibAlpha.Mathematics.TensorProductComm": {"statement": [], "proof": []},
+  "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Pullback": {"statement": [], "proof": []},
+  "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Principal.Basic":
+  {"statement":
+   ["PhyslibAlpha.Mathematics.TauCeti.Algebra.Group.Action.TotalSpace",
+    "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Pullback"],
+   "proof":
+   ["PhyslibAlpha.Mathematics.TauCeti.Algebra.Group.Action.TotalSpace",
+    "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Pullback"]},
   "PhyslibAlpha.Mathematics.TauCeti.Topology.Algebra.PontryaginDual":
   {"statement": [],
    "proof": ["PhyslibAlpha.Mathematics.TauCeti.Topology.Algebra.ContinuousMonoidHom.Polish"]},
@@ -7704,6 +8356,8 @@
     "PhyslibAlpha.Mathematics.TauCeti.Analysis.Fourier.Pontryagin.Measure",
     "PhyslibAlpha.Mathematics.TauCeti.Analysis.PositiveDefinite.AddGroup",
     "PhyslibAlpha.Mathematics.TauCeti.Analysis.PositiveDefinite.PontryaginMeasure"]},
+  "PhyslibAlpha.Mathematics.TauCeti.Algebra.Group.Action.TotalSpace":
+  {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.SymmetricAlgebra": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Sublinear": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.SubalgebraRestriction": {"statement": [], "proof": []},
@@ -8039,6 +8693,7 @@
   "PhyslibAlpha.Mathematics.Calculus.SymmetricInterval": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Calculus.SmoothDistance": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Calculus.ParametricIntegral": {"statement": [], "proof": []},
+  "PhyslibAlpha.Mathematics.Calculus.MatrixDeriv": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Calculus.IteratedFDerivBounds": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Calculus.CoordDeriv": {"statement": [], "proof": []},
   "PhyslibAlpha.Mathematics.Analysis.SecondDifference": {"statement": [], "proof": []},
@@ -8125,6 +8780,7 @@
   "PhyslibAlpha.Cosmology.FLRW.LinearGrowth":
   {"statement":
    ["Physlib.Cosmology.FLRW.Basic",
+    "Physlib.Cosmology.FLRW.DensityParameters",
     "Physlib.Cosmology.FLRW.Solutions",
     "Physlib.Relativity.SpeedOfLight",
     "Physlib.SpaceAndTime.Time.Basic",
@@ -8132,6 +8788,7 @@
     "Physlib.SpaceAndTime.Time.InnerProductSpace"],
    "proof":
    ["Physlib.Cosmology.FLRW.Basic",
+    "Physlib.Cosmology.FLRW.DensityParameters",
     "Physlib.Cosmology.FLRW.MatterContent",
     "Physlib.Cosmology.FLRW.Solutions",
     "Physlib.Relativity.SpeedOfLight",
@@ -9290,6 +9947,7 @@
   "PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.BinaryStar":
   {"statement":
    ["Physlib.ClassicalMechanics.Force",
+    "Physlib.ClassicalMechanics.OrbitalMechanics.VisViva",
     "Physlib.ClassicalMechanics.PointParticle.Basic",
     "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
     "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMass",
@@ -9297,6 +9955,7 @@
     "PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.NewtonianGravity"],
    "proof":
    ["Physlib.ClassicalMechanics.Force",
+    "Physlib.ClassicalMechanics.OrbitalMechanics.VisViva",
     "Physlib.ClassicalMechanics.PointParticle.Basic",
     "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
     "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMass",
@@ -9411,6 +10070,12 @@
     "Physlib.SpaceAndTime.Space.Module",
     "Physlib.SpaceAndTime.Space.Translations",
     "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.NewtonPotential"]},
+  "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.GaussianKernel":
+  {"statement": ["Physlib.SpaceAndTime.Space.Basic", "Physlib.SpaceAndTime.Space.Module"],
+   "proof":
+   ["Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.Space.Origin"]},
   "PhyslibAlpha.ClassicalMechanics.MomentMap.GalileanMassCocycle":
   {"statement":
    ["Physlib.SpaceAndTime.GalileanGroup.Basic",
@@ -11371,13 +12036,13 @@
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization.Conditions":
   {"statement":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.LeftHanded",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeFieldData.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SO",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Sp",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -11385,12 +12050,12 @@
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.OfMatrixRep"],
    "proof":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "Physlib.QFT.PerturbationTheory.FieldStatistics.Basic",
     "Physlib.Relativity.Fermions.Weyl.LeftHanded",
     "Physlib.Relativity.Fermions.Weyl.RightHanded",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SO",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Sp",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.Basic",
@@ -11956,24 +12621,22 @@
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.UnitaryJet":
   {"statement":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Star",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"],
    "proof":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Star",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1",
-    "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.U1.CentreEigenspace":
@@ -12127,16 +12790,16 @@
     "PhyslibAlpha.Relativity.Tensors.Equivariant"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Invariants.Basic":
   {"statement":
-   ["PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Adjoint",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Algebra",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.TensorSpecies",
     "PhyslibAlpha.Mathematics.ForMathlib.DataStructures.Matrix.PlaneMatrix",
     "PhyslibAlpha.Relativity.Tensors.Equivariant"],
    "proof":
-   ["Physlib.Relativity.Tensors.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
+    "Physlib.Relativity.Tensors.Basic",
     "Physlib.Relativity.Tensors.ComponentIdx.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Adjoint",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Algebra",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.GellMann",
@@ -12206,18 +12869,19 @@
     "PhyslibAlpha.Mathematics.RepresentationTheory.Invariants"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU":
   {"statement":
-   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic"],
    "proof":
-   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
     "Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace",
+    "Physlib.Mathematics.Groups.SpecialUnitary.Exponential",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
     "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SO":
   {"statement": ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"],
    "proof":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
-    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU"]},
+    "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Prod":
   {"statement":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
@@ -12298,6 +12962,23 @@
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Taylor"]},
+  "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeTransformation":
+  {"statement":
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
+    "PhyslibAlpha.Mathematics.TauCeti.Algebra.Group.Action.TotalSpace",
+    "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Principal.Basic"],
+   "proof":
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
+    "PhyslibAlpha.Mathematics.TauCeti.Algebra.Group.Action.TotalSpace",
+    "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Principal.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup":
   {"statement":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
@@ -12309,6 +12990,25 @@
     "Physlib.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Basic",
     "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet",
     "PhyslibAlpha.SpaceAndTime.SpaceTime.SpaceTimeAlgebra.Matrix"]},
+  "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Connection":
+  {"statement":
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeTransformation",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
+    "PhyslibAlpha.Mathematics.TauCeti.Algebra.Group.Action.TotalSpace",
+    "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Principal.Basic"],
+   "proof":
+   ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
+    "Physlib.Relativity.Tensors.RealTensor.Vector.Basic",
+    "Physlib.SpaceAndTime.SpaceTime.Basic",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeTransformation",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint",
+    "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
+    "PhyslibAlpha.Mathematics.TauCeti.Algebra.Group.Action.TotalSpace",
+    "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Principal.Basic"]},
   "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff":
   {"statement":
    ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic",
@@ -13280,6 +13980,17 @@
     "Physlib.SpaceAndTime.Space.Module",
     "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
     "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic"]},
+  "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.L2Space":
+  {"statement":
+   ["Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
+    "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.SchwartzMap"],
+   "proof":
+   ["Physlib.SpaceAndTime.Space.Basic",
+    "Physlib.SpaceAndTime.Space.Module",
+    "Physlib.SpaceAndTime.WaveVectorSpace.Basic",
+    "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.SchwartzMap"]},
   "Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic":
   {"statement":
    ["Physlib.SpaceAndTime.Space.Basic",
@@ -15328,6 +16039,15 @@
     "Physlib.Relativity.Tensors.RealTensor.Vector.Pre.Modules",
     "Physlib.Relativity.Tensors.RealTensor.Vector.Tensorial",
     "Physlib.Relativity.Tensors.Tensorial"]},
+  "Physlib.Relativity.LorentzGroup.Restricted.UnitaryRepresentation":
+  {"statement":
+   ["Physlib.Relativity.LorentzGroup.Basic", "Physlib.Relativity.LorentzGroup.Restricted.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.CompactGroupHom",
+    "Physlib.Relativity.LorentzGroup.Basic",
+    "Physlib.Relativity.LorentzGroup.Restricted.Basic",
+    "Physlib.Relativity.SL2C.Basic",
+    "Physlib.Relativity.SL2C.Cover"]},
   "Physlib.Relativity.LorentzGroup.Restricted.FromBoostRotation":
   {"statement":
    ["Physlib.Relativity.LorentzGroup.Basic",
@@ -15529,12 +16249,15 @@
   "Physlib.Relativity.Fermions.Weyl.LeftHanded": {"statement": [], "proof": []},
   "Physlib.Relativity.Fermions.Weyl.Duals":
   {"statement":
-   ["Physlib.Meta.Informal.Basic",
-    "Physlib.Relativity.Fermions.Weyl.DualLeftHanded",
-    "Physlib.Relativity.Fermions.Weyl.LeftHanded"],
+   ["Physlib.Relativity.Fermions.Weyl.DualLeftHanded",
+    "Physlib.Relativity.Fermions.Weyl.DualRightHanded",
+    "Physlib.Relativity.Fermions.Weyl.LeftHanded",
+    "Physlib.Relativity.Fermions.Weyl.RightHanded"],
    "proof":
    ["Physlib.Relativity.Fermions.Weyl.DualLeftHanded",
+    "Physlib.Relativity.Fermions.Weyl.DualRightHanded",
     "Physlib.Relativity.Fermions.Weyl.LeftHanded",
+    "Physlib.Relativity.Fermions.Weyl.RightHanded",
     "Physlib.Relativity.SL2C.Basic"]},
   "Physlib.Relativity.Fermions.Weyl.DualRightHanded": {"statement": [], "proof": []},
   "Physlib.Relativity.Fermions.Weyl.DualLeftHanded": {"statement": [], "proof": []},
@@ -16356,6 +17079,29 @@
     "Physlib.ProbabilisticTheory.Channel.Basic",
     "Physlib.QuantumMechanics.HilbertSpaces.Basic"],
    "proof": ["Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive"]},
+  "Physlib.QuantumMechanics.HilbertSpaces.Qubit.PauliChannel":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Pauli"],
+   "proof":
+   ["Physlib.Mathematics.CStarAlgebra.CompletelyPositiveMap",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Pauli"]},
   "Physlib.QuantumMechanics.HilbertSpaces.Qubit.Gates.Phase":
   {"statement":
    ["Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Basic",
@@ -16422,9 +17168,25 @@
     "Physlib.QuantumMechanics.HilbertSpaces.Basic"]},
   "Physlib.QuantumMechanics.HilbertSpaces.DensityOperator":
   {"statement":
-   ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
-    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace"],
-   "proof": []},
+   ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Functional",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.State.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.AbsoluteValue",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Functional",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.State",
+    "Physlib.ProbabilisticTheory.State.Basic",
+    "Physlib.QuantumMechanics.HilbertSpaces.Basic"]},
   "Physlib.QuantumMechanics.HilbertSpaces.Basic":
   {"statement":
    ["Physlib.ProbabilisticTheory.Basic",
@@ -18033,6 +18795,25 @@
    ["Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.OrderUnit.Basic",
     "Physlib.ProbabilisticTheory.OrderUnit.Cone"]},
+  "Physlib.ProbabilisticTheory.Classical.Simplex":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Dirac",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalState",
+    "Physlib.ProbabilisticTheory.State.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+    "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Basic",
+    "Physlib.ProbabilisticTheory.Classical.Dirac",
+    "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalState",
+    "Physlib.ProbabilisticTheory.State.Basic"]},
   "Physlib.ProbabilisticTheory.Classical.Reversible":
   {"statement":
    ["Physlib.Mathematics.ForMathlib.LpStarOrder",
@@ -18042,6 +18823,7 @@
     "Physlib.ProbabilisticTheory.Classical.Basic",
     "Physlib.ProbabilisticTheory.Classical.Koopman",
     "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalState",
     "Physlib.ProbabilisticTheory.Classical.PureState",
     "Physlib.ProbabilisticTheory.State.Basic"],
    "proof":
@@ -18054,6 +18836,7 @@
     "Physlib.ProbabilisticTheory.Classical.Effect",
     "Physlib.ProbabilisticTheory.Classical.Koopman",
     "Physlib.ProbabilisticTheory.Classical.Measurable",
+    "Physlib.ProbabilisticTheory.Classical.NormalState",
     "Physlib.ProbabilisticTheory.Classical.PureState",
     "Physlib.ProbabilisticTheory.Effect.Basic",
     "Physlib.ProbabilisticTheory.State.Basic",
@@ -18069,7 +18852,8 @@
     "Physlib.ProbabilisticTheory.Classical.NormalState",
     "Physlib.ProbabilisticTheory.State.Basic"],
    "proof":
-   ["Physlib.Mathematics.ForMathlib.LpStarOrder",
+   ["Physlib.Mathematics.ForMathlib.CountablySeparated",
+    "Physlib.Mathematics.ForMathlib.LpStarOrder",
     "Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.Channel.Basic",
     "Physlib.ProbabilisticTheory.Channel.Convex",
@@ -18109,6 +18893,8 @@
    ["Physlib.Mathematics.ForMathlib.LpStarOrder",
     "Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Convex",
+    "Physlib.ProbabilisticTheory.Channel.Effect",
     "Physlib.ProbabilisticTheory.Classical.Basic",
     "Physlib.ProbabilisticTheory.Classical.Dirac",
     "Physlib.ProbabilisticTheory.Classical.Effect",
@@ -18119,13 +18905,18 @@
    "proof":
    ["Physlib.Mathematics.ForMathlib.LpStarOrder",
     "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Effect",
     "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Convex",
+    "Physlib.ProbabilisticTheory.Channel.Effect",
     "Physlib.ProbabilisticTheory.Classical.Basic",
     "Physlib.ProbabilisticTheory.Classical.Dirac",
     "Physlib.ProbabilisticTheory.Classical.Effect",
     "Physlib.ProbabilisticTheory.Classical.Measurable",
     "Physlib.ProbabilisticTheory.Classical.NormalState",
     "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Sharp",
     "Physlib.ProbabilisticTheory.State.Basic"]},
   "Physlib.ProbabilisticTheory.Classical.Measurable":
   {"statement":
@@ -18157,13 +18948,17 @@
     "Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.Classical.Basic",
     "Physlib.ProbabilisticTheory.Classical.Measurable",
-    "Physlib.ProbabilisticTheory.Effect.Basic"],
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Sharp"],
    "proof":
    ["Physlib.Mathematics.ForMathlib.LpStarOrder",
     "Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
+    "Physlib.ProbabilisticTheory.CStarAlgebra.Effect",
     "Physlib.ProbabilisticTheory.Classical.Basic",
     "Physlib.ProbabilisticTheory.Classical.Measurable",
-    "Physlib.ProbabilisticTheory.Effect.Basic"]},
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Sharp"]},
   "Physlib.ProbabilisticTheory.Classical.Dirac":
   {"statement":
    ["Physlib.Mathematics.ForMathlib.LpStarOrder",
@@ -18206,6 +19001,19 @@
    ["Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.Channel.Basic",
     "Physlib.ProbabilisticTheory.OrderUnit.Archimedean"]},
+  "Physlib.ProbabilisticTheory.Channel.Effect":
+  {"statement":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Convex",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Sharp"],
+   "proof":
+   ["Physlib.ProbabilisticTheory.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Basic",
+    "Physlib.ProbabilisticTheory.Channel.Convex",
+    "Physlib.ProbabilisticTheory.Effect.Basic",
+    "Physlib.ProbabilisticTheory.Effect.Sharp"]},
   "Physlib.ProbabilisticTheory.Channel.Covariant":
   {"statement":
    ["Physlib.ProbabilisticTheory.Basic",
@@ -18317,12 +19125,14 @@
     "Physlib.ProbabilisticTheory.Effect.Sharp"]},
   "Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive":
   {"statement":
-   ["Physlib.ProbabilisticTheory.Basic",
+   ["Physlib.Mathematics.ForMathlib.CompletelyPositiveMap",
+    "Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
     "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
     "Physlib.ProbabilisticTheory.Channel.Basic"],
    "proof":
    ["Physlib.Mathematics.CStarAlgebra.CompletelyPositiveMap",
+    "Physlib.Mathematics.ForMathlib.CompletelyPositiveMap",
     "Physlib.ProbabilisticTheory.Basic",
     "Physlib.ProbabilisticTheory.CStarAlgebra.Basic",
     "Physlib.ProbabilisticTheory.CStarAlgebra.Channel",
@@ -19238,6 +20048,13 @@
   "Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Adjoint":
   {"statement": ["Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic"],
    "proof": ["Physlib.Mathematics.Groups.SpecialUnitary.LieAlgebra.Basic"]},
+  "Physlib.Mathematics.Groups.SpecialUnitary.ExponentialChart":
+  {"statement": ["Physlib.Mathematics.Groups.SpecialUnitary.Exponential"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace",
+    "Physlib.Mathematics.Groups.SpecialUnitary.Exponential"]},
+  "Physlib.Mathematics.Groups.SpecialUnitary.Exponential":
+  {"statement": [], "proof": ["Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace"]},
   "Physlib.Mathematics.Groups.SO3.Basic": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Trigonometry.Tanh": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Trigonometry.SinSq": {"statement": [], "proof": []},
@@ -19275,8 +20092,22 @@
   "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal":
   {"statement": ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic"],
    "proof": ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic"]},
+  "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Functional":
+  {"statement":
+   ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace"]},
   "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic":
   {"statement": [], "proof": ["Physlib.Mathematics.ForMathlib.HilbertSpace.Parseval"]},
+  "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.AbsoluteValue":
+  {"statement": ["Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic"],
+   "proof":
+   ["Physlib.Mathematics.ForMathlib.HilbertSpace.PolarDecomposition",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic",
+    "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal"]},
+  "Physlib.Mathematics.ForMathlib.HilbertSpace.PolarDecomposition": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.HilbertSpace.Parseval": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Hermitian": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.HasTemperateGrowth": {"statement": [], "proof": []},
@@ -19289,7 +20120,10 @@
   "Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace":
   {"statement": [], "proof": ["Physlib.Mathematics.ForMathlib.SchurTriangulation"]},
   "Physlib.Mathematics.ForMathlib.Cutoff": {"statement": [], "proof": []},
+  "Physlib.Mathematics.ForMathlib.CountablySeparated": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.ComplexLinear": {"statement": [], "proof": []},
+  "Physlib.Mathematics.ForMathlib.CompletelyPositiveMap": {"statement": [], "proof": []},
+  "Physlib.Mathematics.ForMathlib.CompactGroupHom": {"statement": [], "proof": []},
   "Physlib.Mathematics.ForMathlib.Analytic": {"statement": [], "proof": []},
   "Physlib.Mathematics.Distribution.TemperedDistribution": {"statement": [], "proof": []},
   "Physlib.Mathematics.Distribution.PowMul": {"statement": [], "proof": []},
@@ -21329,6 +22163,19 @@
     "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
     "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.KineticEnergy",
     "Physlib.SpaceAndTime.ReferenceFrame"]},
+  "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Power":
+  {"statement":
+   ["Physlib.ClassicalMechanics.Force",
+    "Physlib.ClassicalMechanics.PointParticle.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.KineticEnergy",
+    "Physlib.SpaceAndTime.ReferenceFrame"],
+   "proof":
+   ["Physlib.ClassicalMechanics.Force",
+    "Physlib.ClassicalMechanics.PointParticle.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Basic",
+    "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.KineticEnergy",
+    "Physlib.SpaceAndTime.ReferenceFrame"]},
   "Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.MomentOfInertia":
   {"statement":
    ["Physlib.ClassicalMechanics.PointParticle.Basic",
@@ -21798,16 +22645,22 @@
    "proof": ["Physlib.SpaceAndTime.Space.Basic"]},
   "Physlib.ClassicalMechanics.HarmonicOscillator.Basic":
   {"statement":
-   ["Physlib.ClassicalMechanics.EulerLagrange",
+   ["Physlib.ClassicalMechanics.ConfigurationSpace.Basic",
+    "Physlib.ClassicalMechanics.EulerLagrange",
+    "Physlib.ClassicalMechanics.HamiltonianMechanics.Basic",
     "Physlib.ClassicalMechanics.HamiltonianMechanics.HamiltonsEquations",
+    "Physlib.ClassicalMechanics.PhaseSpace.Basic",
     "Physlib.Mathematics.InnerProductSpace.Basic",
     "Physlib.Mathematics.VariationalCalculus.HasVarGradient",
     "Physlib.SpaceAndTime.Time.Basic",
     "Physlib.SpaceAndTime.Time.Derivatives",
     "Physlib.SpaceAndTime.Time.InnerProductSpace"],
    "proof":
-   ["Physlib.ClassicalMechanics.EulerLagrange",
+   ["Physlib.ClassicalMechanics.ConfigurationSpace.Basic",
+    "Physlib.ClassicalMechanics.EulerLagrange",
+    "Physlib.ClassicalMechanics.HamiltonianMechanics.Basic",
     "Physlib.ClassicalMechanics.HamiltonianMechanics.HamiltonsEquations",
+    "Physlib.ClassicalMechanics.PhaseSpace.Basic",
     "Physlib.Mathematics.Calculus.Gradient",
     "Physlib.Mathematics.InnerProductSpace.Basic",
     "Physlib.Mathematics.InnerProductSpace.Calculus",
@@ -21938,6 +22791,9 @@
     "Physlib.SpaceAndTime.Space.Basic",
     "Physlib.SpaceAndTime.Space.Module"]},
   "Physlib.ClassicalFieldTheory.GaugeTheory.LocalGaugeData.Basic": {"statement": [], "proof": []},
+  "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU":
+  {"statement": ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"],
+   "proof": ["Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic"]},
   "Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic":
   {"statement": [], "proof": []}},
  "missing":

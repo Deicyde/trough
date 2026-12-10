@@ -1,8 +1,8 @@
 # LorentzGroup
 
-The folder [Physlib/Relativity/LorentzGroup/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/LorentzGroup): 11 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Relativity/LorentzGroup/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup): 12 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Lorentz Group* ([Physlib/Relativity/LorentzGroup/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/LorentzGroup/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Lorentz Group* ([Physlib/Relativity/LorentzGroup/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -17,6 +17,10 @@ The repository's API map for this folder, *Lorentz Group* ([Physlib/Relativity/L
 > ### Proper, orthochronous and restricted transformations
 >
 > A Lorentz transformation is proper when its determinant is 1. [\[7\]](proper.md) It is orthochronous when it preserves the direction of time, its time-time component being non-negative. [\[8\]](orthochronous-basic.md) The restricted Lorentz group consists of the transformations that are both proper and orthochronous. [\[9\]](restricted-basic.md) …
+>
+> ### Unitary representations
+>
+> In four spacetime dimensions the restricted Lorentz group has no finite-dimensional unitary representation other than the trivial one. \[11\] More generally, every homomorphism from it to a compact Hausdorff group is trivial, whether or not it is continuous, which makes it a minimally almost periodic group in the sense of von Neumann and Wigner \{6}. \[12\] A homomorphism from the full Lorentz group to a compact Hausdorff group is trivial on the restricted Lorentz group. [\[13\]](restricted-unitaryrepresentation.md) …
 
 Its references:
 
@@ -25,24 +29,26 @@ Its references:
 > - \{3\} Weyl Fermions API map — [Physlib/Relativity/Fermions/Weyl/API-map.md](../fermions/weyl/README.md)
 > - \{4\} Dirac Fermions API map — [Physlib/Relativity/Fermions/Dirac/API-map.md](../fermions/dirac/README.md)
 > - \{5\} A. Jaffe, *Lorentz Transformations, Rotations, and Boosts*, https://cdn.ku.edu.tr/cdn/files/amostafazadeh/phys517\_518/phys517\_2016f/Handouts/A\_Jaffi\_Lorentz\_Group.pdf
+> - \{6\} J. von Neumann and E. P. Wigner, *Minimally almost periodic groups*, Annals of Mathematics 41 (1940), 746–750.
 
 - [The Lorentz Group](basic.md)
 - [The Proper Lorentz Group](proper.md)
 - [Rotations](rotations.md)
 - [Vectors from Lorentz group elements](tovector.md)
 
-Modules in [Boosts/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/LorentzGroup/Boosts):
+Modules in [Boosts/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Boosts):
 
 - [Boosts in the Lorentz group](boosts-basic.md)
 - [Physlib.Relativity.LorentzGroup.Boosts.Apply](boosts-apply.md)
 - [Coordinate-axis boosts in `SL(2,ℂ)` and the Lorentz group](boosts-axis.md)
 - [Generalized Boosts](boosts-generalized.md)
 
-Modules in [Orthochronous/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/LorentzGroup/Orthochronous):
+Modules in [Orthochronous/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Orthochronous):
 
 - [The Orthochronous Lorentz Group](orthochronous-basic.md)
 
-Modules in [Restricted/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/LorentzGroup/Restricted):
+Modules in [Restricted/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/LorentzGroup/Restricted):
 
 - [The Restricted Lorentz Group](restricted-basic.md)
 - [The construction of an element of the Lorentz group from a boost and a rotation](restricted-fromboostrotation.md)
+- [Finite-dimensional unitary representations of the restricted Lorentz group](restricted-unitaryrepresentation.md)

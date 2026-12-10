@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "PhyslibAlpha/CondensedMatter/Bloch/Algebraic.lean",
@@ -9332,19 +9332,19 @@
    "file": "PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Basic.lean",
    "module": "PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Basic",
    "title": "The velocity band of forced uncertainty",
-   "doc": "## i. Overview\n\nA unit vector has minimum uncertainty when the energy–position uncertainty relation is an\nequality, that is when the centered Gram defect of `H` and `X` vanishes. These vectors form a\ncompact set, so among them some moves fastest: the threshold `v*` is attained. Every vector\nmoving faster, with `v* < |⟨J⟩| ≤ maxCurrent`, carries a positive defect. This is the velocity\nband `(v*, maxCurrent]`. For `N = 2, 3` the maximal current state has minimum uncertainty,\nso the band is empty.\n\n## ii. Key results\n\n- `defectOf` : the centered Gram defect of `H` and `X` in a vector.\n- `minUncertainty` : the unit vectors of minimum uncertainty, a compact set.\n- `threshold` : the largest speed `|⟨J⟩|` of a vector of minimum uncertainty, attained by\n  `exists_threshold`.\n- `velocityBand` : the band `(threshold, maxCurrent]`.\n- `defectOf_pos_of_mem_velocityBand` : in the band, the defect is forced.\n- `velocityBand_eq_empty` : for `N = 2, 3` the band is empty.\n\n## iii. Table of contents\n\n- A. Uncertainty in a vector\n- B. The threshold\n- C. The band\n\n## iv. References\n\n* https://www.damtp.cam.ac.uk/user/tong/aqm/aqmtwo.pdf. [ref: tong_statistical_physics]",
+   "doc": "## i. Overview\n\nA unit vector has minimum uncertainty when the energy–position uncertainty relation is an\nequality, that is when the centered Gram defect of `H` and `X` vanishes. These vectors form a\ncompact set, so among them some moves fastest: the threshold `v*` is attained. Every vector\nmoving faster, with `v* < |⟨J⟩| ≤ maxCurrent`, carries a positive defect. This is the velocity\nband `(v*, maxCurrent]`. For `N = 2, 3` the maximal current state has minimum uncertainty,\nso the band is empty.\n\n## ii. Key results\n\n- `defectOf` : the centered Gram defect of `H` and `X` in a vector.\n- `minUncertainty` : the unit vectors of minimum uncertainty, a compact set.\n- `threshold` : the largest speed `|⟨J⟩|` of a vector of minimum uncertainty, attained by\n  `exists_threshold`.\n- `velocityBand` : the band `(threshold, maxCurrent]`.\n- `defectOf_pos_of_mem_velocityBand` : in the band, the defect is forced.\n- `velocityBand_eq_empty` : for `N = 2, 3` the band is empty.\n\n## iii. Table of contents\n\n- A. Uncertainty in a vector\n- B. The threshold\n- C. The band\n\n## iv. References\n\n* https://www.damtp.cam.ac.uk/user/tong/aqm/aqmtwo.pdf. [ref: tong_statistical_physics]\n* M. H. Al-Hashimi and U.-J. Wiese, *Minimal position-velocity uncertainty wave packets in\n  relativistic and non-relativistic quantum mechanics*, Ann. Phys. 324 (2009) 2599, Section 3.2:\n  on the infinite lattice, \"a moving wave packet on the lattice cannot have a minimal uncertainty\n  product\". https://arxiv.org/abs/0907.5178 [ref: al_hashimi_wiese_minimal_uncertainty]\n* A. Sehrawat, *Deriving quantum constraints and tight uncertainty relations*, Section II,\n  eq. (23): the expectation values form a compact set; Appendix A.2, for Schrödinger's\n  relation: \"the UR is saturated by every pure state for a qubit\", so the band is empty for\n  `N = 2`.\n  https://arxiv.org/abs/1706.09319 [ref: sehrawat_quantum_constraints]",
    "copyright": "2026 Eduardo Nava-Hernandez",
    "sections": [
     {
-     "line": 53,
+     "line": 62,
      "text": "## A. Uncertainty in a vector"
     },
     {
-     "line": 103,
+     "line": 112,
      "text": "## B. The threshold"
     },
     {
-     "line": 146,
+     "line": 155,
      "text": "## C. The band"
     }
    ],
@@ -9352,7 +9352,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.meanOf",
      "kind": "def",
-     "line": 60,
+     "line": 69,
      "doc": "The mean `re ⟨ψ|A|ψ⟩` of an operator in a vector.",
      "statement": "noncomputable def meanOf (A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace) (ψ : T.HilbertSpace) : ℝ",
      "sorry": false
@@ -9360,7 +9360,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.flucOf",
      "kind": "def",
-     "line": 64,
+     "line": 73,
      "doc": "The fluctuation `A ψ - ⟨A⟩ ψ` of an operator in a vector.",
      "statement": "noncomputable def flucOf (A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace) (ψ : T.HilbertSpace) :\n    T.HilbertSpace",
      "sorry": false
@@ -9368,7 +9368,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.defectOf",
      "kind": "def",
-     "line": 69,
+     "line": 78,
      "doc": "The centered Gram defect `‖u‖² ‖w‖² - |⟪u, w⟫|²` of `H` and `X` in a vector.",
      "statement": "noncomputable def defectOf (ψ : T.HilbertSpace) : ℝ",
      "sorry": false
@@ -9376,7 +9376,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.continuous_meanOf",
      "kind": "lemma",
-     "line": 73,
+     "line": 82,
      "doc": "",
      "statement": "lemma continuous_meanOf (A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace) : Continuous (T.meanOf A)",
      "sorry": false
@@ -9384,7 +9384,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.continuous_defectOf",
      "kind": "lemma",
-     "line": 76,
+     "line": 85,
      "doc": "",
      "statement": "lemma continuous_defectOf : Continuous T.defectOf",
      "sorry": false
@@ -9392,7 +9392,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.defectOf_nonneg",
      "kind": "lemma",
-     "line": 82,
+     "line": 91,
      "doc": "",
      "statement": "lemma defectOf_nonneg (ψ : T.HilbertSpace) : 0 ≤ T.defectOf ψ",
      "sorry": false
@@ -9400,7 +9400,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.expectation_ofVec",
      "kind": "lemma",
-     "line": 87,
+     "line": 96,
      "doc": "In a unit vector, the mean is the expectation of the vector state.",
      "statement": "lemma expectation_ofVec {ψ : T.HilbertSpace} (h : ‖ψ‖ = 1)\n    (A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace) (hA : A.IsSymmetric) :\n    (ofVec h)⟨T.toObservable A hA⟩ = T.meanOf A ψ",
      "sorry": false
@@ -9408,7 +9408,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.centeredGramDefect_ofVec_eq",
      "kind": "lemma",
-     "line": 94,
+     "line": 103,
      "doc": "In a unit vector, `defectOf` is the centered Gram defect of the vector state.",
      "statement": "lemma centeredGramDefect_ofVec_eq {ψ : T.HilbertSpace} (h : ‖ψ‖ = 1) :\n    centeredGramDefect (ofVec h) T.openHamiltonianObservable T.positionObservable =\n      T.defectOf ψ",
      "sorry": false
@@ -9416,7 +9416,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.minUncertainty",
      "kind": "def",
-     "line": 110,
+     "line": 119,
      "doc": "The unit vectors of minimum uncertainty.",
      "statement": "noncomputable def minUncertainty : Set T.HilbertSpace",
      "sorry": false
@@ -9424,7 +9424,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.isCompact_minUncertainty",
      "kind": "lemma",
-     "line": 112,
+     "line": 121,
      "doc": "",
      "statement": "lemma isCompact_minUncertainty : IsCompact T.minUncertainty",
      "sorry": false
@@ -9432,7 +9432,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.localizedState_mem_minUncertainty",
      "kind": "lemma",
-     "line": 117,
+     "line": 126,
      "doc": "A localized electron has minimum uncertainty: its position is sharp.",
      "statement": "lemma localizedState_mem_minUncertainty (n : Fin T.N) : (|n⟩ : T.HilbertSpace) ∈\n    T.minUncertainty := by\n  have hX : T.flucOf T.position |n⟩ = 0 := by\n    rw [flucOf, meanOf, position_apply_localizedState, inner_smul_right,\n      T.localizedState_orthonormal_eq_ite, ite_eq_left rfl, mul_one, Complex.ofReal_re,\n      ← Complex.coe_smul, sub_self]\n  refine ⟨by simp [(localizedState (T := T)).orthonormal.1 n], ?_⟩\n  simp [defectOf, hX]",
      "sorry": false
@@ -9440,7 +9440,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.threshold",
      "kind": "def",
-     "line": 127,
+     "line": 136,
      "doc": "The largest speed `|⟨J⟩|` of a vector of minimum uncertainty.",
      "statement": "noncomputable def threshold : ℝ",
      "sorry": false
@@ -9448,7 +9448,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.exists_threshold",
      "kind": "lemma",
-     "line": 130,
+     "line": 139,
      "doc": "The threshold is attained by a vector of minimum uncertainty.",
      "statement": "lemma exists_threshold :\n    ∃ ψ ∈ T.minUncertainty, |T.meanOf T.current ψ| = T.threshold",
      "sorry": false
@@ -9456,7 +9456,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.le_threshold",
      "kind": "lemma",
-     "line": 135,
+     "line": 144,
      "doc": "",
      "statement": "lemma le_threshold {ψ : T.HilbertSpace} (hψ : ψ ∈ T.minUncertainty) :\n    |T.meanOf T.current ψ| ≤ T.threshold",
      "sorry": false
@@ -9464,7 +9464,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.threshold_le_maxCurrent",
      "kind": "lemma",
-     "line": 140,
+     "line": 149,
      "doc": "",
      "statement": "lemma threshold_le_maxCurrent (ht : T.t ≠ 0) : T.threshold ≤ T.maxCurrent",
      "sorry": false
@@ -9472,7 +9472,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.velocityBand",
      "kind": "def",
-     "line": 153,
+     "line": 162,
      "doc": "The velocity band `(threshold, maxCurrent]` of forced uncertainty.",
      "statement": "noncomputable def velocityBand : Set ℝ",
      "sorry": false
@@ -9480,7 +9480,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.defectOf_pos_of_mem_velocityBand",
      "kind": "lemma",
-     "line": 156,
+     "line": 165,
      "doc": "In the velocity band, the uncertainty defect is forced.",
      "statement": "lemma defectOf_pos_of_mem_velocityBand {ψ : T.HilbertSpace} (hψ : ‖ψ‖ = 1)\n    (hv : |T.meanOf T.current ψ| ∈ T.velocityBand) : 0 < T.defectOf ψ",
      "sorry": false
@@ -9488,7 +9488,7 @@
     {
      "name": "CondensedMatter.TightBindingChain.velocityBand_eq_empty",
      "kind": "lemma",
-     "line": 162,
+     "line": 171,
      "doc": "For `N = 2, 3` the maximal current state has minimum uncertainty: the band is empty.",
      "statement": "lemma velocityBand_eq_empty (ht : T.t ≠ 0) (hN : T.N = 2 ∨ T.N = 3) :\n    T.velocityBand = ∅",
      "sorry": false

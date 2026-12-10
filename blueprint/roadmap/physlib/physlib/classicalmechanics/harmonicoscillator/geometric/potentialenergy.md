@@ -8,7 +8,7 @@ proof: formalized
 
 # Geometric potential energy of the harmonic oscillator
 
-The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.PotentialEnergy`, [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.PotentialEnergy`, [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean): 2 declarations, 2 with a docstring.
 
 > Spring potential energy is determined by the distance from equilibrium.
 
@@ -33,7 +33,7 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.PotentialEne
 
 ## A. Spring potential energy
 
-**`ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean#L51).
+**`ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean#L51).
 
 > The spring potential energy is half the spring constant times the squared distance
 > from the equilibrium position at the origin.
@@ -42,7 +42,7 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.PotentialEne
 noncomputable def geometricPotentialEnergy (S : HarmonicOscillator) (q : ConfigurationSpace) : ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy_eq_potentialEnergy`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean#L55).
+**`ClassicalMechanics.HarmonicOscillator.geometricPotentialEnergy_eq_potentialEnergy`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean#L55).
 
 > The physical displacement and the global coordinate give the same spring potential energy.
 
@@ -59,4 +59,4 @@ lemma geometricPotentialEnergy_eq_potentialEnergy
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean)
+- [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Compression by a projection
 
-The module `Physlib.Mathematics.Projection.Compress`, [Physlib/Mathematics/Projection/Compress.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean): 13 declarations, 8 with a docstring.
+The module `Physlib.Mathematics.Projection.Compress`, [Physlib/Mathematics/Projection/Compress.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean): 13 declarations, 8 with a docstring.
 
 ## i. Overview
 
@@ -28,7 +28,7 @@ The module `Physlib.Mathematics.Projection.Compress`, [Physlib/Mathematics/Proje
 
 ## A. Compression
 
-**`Projection.compress`**, a def, [line 47](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L47).
+**`Projection.compress`**, a def, [line 47](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L47).
 
 > The compression of `a` by an idempotent element `p`, given by `p * a * p`.
 
@@ -36,31 +36,31 @@ The module `Physlib.Mathematics.Projection.Compress`, [Physlib/Mathematics/Proje
 def compress [Mul A] (p a : A) : A
 ```
 
-**`Projection.compress_apply`**, a lemma, [line 49](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L49).
+**`Projection.compress_apply`**, a lemma, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L49).
 
 ```lean
 lemma compress_apply [Mul A] (p a : A) : compress p a = p * a * p
 ```
 
-**`Projection.compress_zero`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L51).
+**`Projection.compress_zero`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L51).
 
 ```lean
 lemma compress_zero [MulZeroClass A] (p : A) : compress p 0 = 0
 ```
 
-**`Projection.zero_compress_apply`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L54).
+**`Projection.zero_compress_apply`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L54).
 
 ```lean
 lemma zero_compress_apply [MulZeroClass A] (a : A) : compress 0 a = 0
 ```
 
-**`Projection.zero_compress`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L57).
+**`Projection.zero_compress`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L57).
 
 ```lean
 lemma zero_compress [MulZeroClass A] : compress (0 : A) = 0
 ```
 
-**`Projection.compress_add`**, a lemma, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L60).
+**`Projection.compress_add`**, a lemma, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L60).
 
 ```lean
 lemma compress_add [Distrib A] (p a b : A) :
@@ -69,7 +69,7 @@ lemma compress_add [Distrib A] (p a b : A) :
 
 ## B. Compression by an idempotent
 
-**`IsIdempotentElem.mul_compress`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L79).
+**`IsIdempotentElem.mul_compress`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L79).
 
 > Multiplying a compression by its idempotent on the left leaves it unchanged.
 
@@ -77,7 +77,7 @@ lemma compress_add [Distrib A] (p a b : A) :
 lemma mul_compress (a : A) : p * compress p a = compress p a
 ```
 
-**`IsIdempotentElem.compress_mul`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L83).
+**`IsIdempotentElem.compress_mul`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L83).
 
 > Multiplying a compression by its idempotent on the right leaves it unchanged.
 
@@ -85,7 +85,7 @@ lemma mul_compress (a : A) : p * compress p a = compress p a
 lemma compress_mul (a : A) : compress p a * p = compress p a
 ```
 
-**`IsIdempotentElem.compress_compress`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L87).
+**`IsIdempotentElem.compress_compress`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L87).
 
 > Compression by the same idempotent twice gives the original compression.
 
@@ -93,7 +93,7 @@ lemma compress_mul (a : A) : compress p a * p = compress p a
 lemma compress_compress (a : A) : compress p (compress p a) = compress p a
 ```
 
-**`IsIdempotentElem.compress_comp_compress`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L91).
+**`IsIdempotentElem.compress_comp_compress`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L91).
 
 > Compression by an idempotent is idempotent under function composition.
 
@@ -101,7 +101,7 @@ lemma compress_compress (a : A) : compress p (compress p a) = compress p a
 lemma compress_comp_compress : compress p ∘ compress p = compress p
 ```
 
-**`IsIdempotentElem.compress_mul_compress`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L95).
+**`IsIdempotentElem.compress_mul_compress`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L95).
 
 > The product of two compressions is a compression with an intermediate idempotent.
 
@@ -111,7 +111,7 @@ lemma compress_mul_compress (a b : A) : compress p a * compress p b = compress p
 
 ## C. Compression by a self-adjoint element
 
-**`IsSelfAdjoint.star_compress`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L111).
+**`IsSelfAdjoint.star_compress`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L111).
 
 > Compression by a self-adjoint element commutes with taking the star.
 
@@ -119,7 +119,7 @@ lemma compress_mul_compress (a b : A) : compress p a * compress p b = compress p
 lemma star_compress (a : A) : star (compress p a) = compress p (star a)
 ```
 
-**`IsSelfAdjoint.isSelfAdjoint_compress`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean#L115).
+**`IsSelfAdjoint.isSelfAdjoint_compress`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean#L115).
 
 > Compression by a self-adjoint element preserves self-adjointness.
 
@@ -133,4 +133,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/Projection/Compress.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Projection/Compress.lean)
+- [Physlib/Mathematics/Projection/Compress.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Projection/Compress.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Center of mass of a Newtonian system
 
-The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMass`, [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean): 6 declarations, 6 with a docstring.
+The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMass`, [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean): 6 declarations, 6 with a docstring.
 
 > Motion of the mass-weighted average of the particle positions in an inertial frame.
 
@@ -32,7 +32,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMas
 
 ## A. Motion of the center of mass
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass`**, a def, [line 53](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L53).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass`**, a def, [line 53](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L53).
 
 > The center of mass in the system's frame coordinates.
 
@@ -40,7 +40,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.CenterOfMas
 def centerOfMass (t : ℝ) : S.Vector
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_centerOfMass`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L57).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_centerOfMass`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L57).
 
 > The center-of-mass velocity is the total momentum divided by the total mass.
 
@@ -49,7 +49,7 @@ lemma hasDerivAt_centerOfMass (t : ℝ) :
     HasDerivAt S.centerOfMass (S.mass⁻¹ • S.momentum t) t
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_centerOfMass_of_netExternalForce_eq_zero`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L66).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_centerOfMass_of_netExternalForce_eq_zero`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L66).
 
 > If the net external force vanishes, the center of mass moves with constant velocity.
 
@@ -58,7 +58,7 @@ lemma hasDerivAt_centerOfMass_of_netExternalForce_eq_zero (hExt : S.netExternalF
     (t₀ t : ℝ) : HasDerivAt S.centerOfMass (S.mass⁻¹ • S.momentum t₀) t
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_centerOfMass_of_noExternalForces`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L75).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_centerOfMass_of_noExternalForces`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L75).
 
 > In the absence of external forces, the center of mass moves with a constant velocity.
 
@@ -67,7 +67,7 @@ lemma hasDerivAt_centerOfMass_of_noExternalForces (hExt : S.externalForces = 0) 
     HasDerivAt S.centerOfMass (S.mass⁻¹ • S.momentum t₀) t
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_netExternalForce_eq_zero`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L81).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_netExternalForce_eq_zero`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L81).
 
 > The center of mass follows the straight line fixed by its initial position and momentum.
 
@@ -76,7 +76,7 @@ lemma centerOfMass_eq_of_netExternalForce_eq_zero (hExt : S.netExternalForce = 0
     S.centerOfMass t = S.centerOfMass t₀ + (t - t₀) • (S.mass⁻¹ • S.momentum t₀)
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_noExternalForces`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L94).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_noExternalForces`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean#L94).
 
 > With no external forces, the center of mass follows its initial straight-line motion.
 
@@ -91,4 +91,4 @@ lemma centerOfMass_eq_of_noExternalForces (hExt : S.externalForces = 0) (t₀ t 
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean)
+- [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean)

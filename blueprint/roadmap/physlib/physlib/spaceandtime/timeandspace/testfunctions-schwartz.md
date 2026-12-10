@@ -8,7 +8,7 @@ proof: formalized
 
 # Schwartz test functions on time and space
 
-The module `Physlib.SpaceAndTime.TimeAndSpace.TestFunctions.Schwartz`, [Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean): 9 declarations, 9 with a docstring.
+The module `Physlib.SpaceAndTime.TimeAndSpace.TestFunctions.Schwartz`, [Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean): 9 declarations, 9 with a docstring.
 
 > Euclidean symmetries, positive-time support, bumps and translations of Schwartz tests.
 
@@ -39,7 +39,7 @@ The module `Physlib.SpaceAndTime.TimeAndSpace.TestFunctions.Schwartz`, [Physlib/
 
 ## A. Euclidean symmetries and positive time
 
-**`TimeAndSpace.schwartzSpacetimeEuclideanAction`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L63).
+**`TimeAndSpace.schwartzSpacetimeEuclideanAction`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L63).
 
 > Pullback by a full Euclidean transformation, including rotations mixing time and space.
 
@@ -48,7 +48,7 @@ def schwartzSpacetimeEuclideanAction (g : EuclideanGroup (d + 1)) :
     𝓢(TimeAndSpace d, ℂ) →L[ℂ] 𝓢(TimeAndSpace d, ℂ)
 ```
 
-**`TimeAndSpace.schwartzSpacetimeEuclideanAction_apply`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L81).
+**`TimeAndSpace.schwartzSpacetimeEuclideanAction_apply`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L81).
 
 > The full Euclidean pullback expressed in time-first coordinates.
 
@@ -59,7 +59,7 @@ lemma schwartzSpacetimeEuclideanAction_apply (g : EuclideanGroup (d + 1))
       (EuclideanGroup.toAffineIsometryHom g⁻¹ (TimeAndSpace.euclideanCoordinates x)))
 ```
 
-**`TimeAndSpace.reflectedConjugate`**, a def, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L94).
+**`TimeAndSpace.reflectedConjugate`**, a def, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L94).
 
 > Complex conjugation after time reflection, `f ↦ (x ↦ conj (f (Θ x)))`,
 > in any spatial dimension.
@@ -69,7 +69,7 @@ def reflectedConjugate (f : 𝓢(TimeAndSpace d, ℂ)) :
     𝓢(TimeAndSpace d, ℂ)
 ```
 
-**`TimeAndSpace.reflectedConjugate_apply`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L101).
+**`TimeAndSpace.reflectedConjugate_apply`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L101).
 
 > The reflected conjugate includes both time reflection and complex conjugation.
 
@@ -79,7 +79,7 @@ lemma reflectedConjugate_apply (f : 𝓢(TimeAndSpace d, ℂ))
     reflectedConjugate f x = starRingEnd ℂ (f (TimeAndSpace.timeReflection x))
 ```
 
-**`TimeAndSpace.reflectedConjugate_involutive`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L107).
+**`TimeAndSpace.reflectedConjugate_involutive`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L107).
 
 > Applying the reflected conjugation twice recovers the original test.
 
@@ -88,7 +88,7 @@ lemma reflectedConjugate_involutive (f : 𝓢(TimeAndSpace d, ℂ)) :
     reflectedConjugate (reflectedConjugate f) = f
 ```
 
-**`TimeAndSpace.PositiveTimeTestFunction`**, an abbrev, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L116).
+**`TimeAndSpace.PositiveTimeTestFunction`**, an abbrev, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L116).
 
 > Complex Schwartz functions whose topological support lies strictly at positive time.
 > This uses the support convention of `OSforGFF` in any spatial dimension.
@@ -99,7 +99,7 @@ abbrev PositiveTimeTestFunction (d : ℕ)
 
 ## B. Bumps and translations
 
-**`TimeAndSpace.bumpToSchwartz`**, a def, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L122).
+**`TimeAndSpace.bumpToSchwartz`**, a def, [line 122](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L122).
 
 > Convert a smooth bump centered at zero to a real Schwartz test with integral one.
 
@@ -108,7 +108,7 @@ def bumpToSchwartz (φ : ContDiffBump (0 : EuclideanSpace ℝ (Fin (d + 1)))) :
     𝓢(TimeAndSpace d, ℝ)
 ```
 
-**`TimeAndSpace.integral_bumpToSchwartz`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L129).
+**`TimeAndSpace.integral_bumpToSchwartz`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L129).
 
 > The Euclidean bump retains integral one after transport to time and space coordinates.
 
@@ -117,7 +117,7 @@ lemma integral_bumpToSchwartz (φ : ContDiffBump (0 : EuclideanSpace ℝ (Fin (d
     ∫ x, bumpToSchwartz φ x = 1
 ```
 
-**`TimeAndSpace.translateSchwartz`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L137).
+**`TimeAndSpace.translateSchwartz`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean#L137).
 
 > Translate a complex Schwartz test by `a`, with value `f (x - a)` at `x`.
 
@@ -133,4 +133,4 @@ def translateSchwartz (f : 𝓢(TimeAndSpace d, ℂ))
 
 ## Sources
 
-- [Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean)
+- [Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean)

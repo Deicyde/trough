@@ -8,7 +8,7 @@ proof: formalized
 
 # Koopman channels
 
-The module `Physlib.ProbabilisticTheory.Classical.Koopman`, [Physlib/ProbabilisticTheory/Classical/Koopman.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Koopman.lean): 3 declarations, 2 with a docstring.
+The module `Physlib.ProbabilisticTheory.Classical.Koopman`, [Physlib/ProbabilisticTheory/Classical/Koopman.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical/Koopman.lean): 3 declarations, 2 with a docstring.
 
 > A deterministic change of the configuration acts on observables by composition.
 
@@ -31,7 +31,7 @@ The module `Physlib.ProbabilisticTheory.Classical.Koopman`, [Physlib/Probabilist
 
 ## A. Koopman channels
 
-**`ProbabilisticTheory.Classical.koopman`**, a def, [line 49](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Koopman.lean#L49).
+**`ProbabilisticTheory.Classical.koopman`**, a def, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical/Koopman.lean#L49).
 
 > The Koopman channel of a measurable map `φ` of configurations turns `f` into `f ∘ φ`.
 
@@ -39,14 +39,14 @@ The module `Physlib.ProbabilisticTheory.Classical.Koopman`, [Physlib/Probabilist
 noncomputable def koopman (φ : Y → X) (hφ : Measurable φ) : Channel (measurable X) (measurable Y)
 ```
 
-**`ProbabilisticTheory.Classical.coe_koopman`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Koopman.lean#L70).
+**`ProbabilisticTheory.Classical.coe_koopman`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical/Koopman.lean#L70).
 
 ```lean
 lemma coe_koopman (φ : Y → X) (hφ : Measurable φ) (f : Observables (measurable X)) :
     ⇑(koopman φ hφ f) = f ∘ φ
 ```
 
-**`ProbabilisticTheory.Classical.ofKernel_deterministic`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Koopman.lean#L74).
+**`ProbabilisticTheory.Classical.ofKernel_deterministic`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical/Koopman.lean#L74).
 
 > The Koopman channel of `φ` is the channel of the deterministic Markov kernel of `φ`.
 
@@ -61,4 +61,4 @@ lemma ofKernel_deterministic (φ : Y → X) (hφ : Measurable φ) :
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/Classical/Koopman.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Classical/Koopman.lean)
+- [Physlib/ProbabilisticTheory/Classical/Koopman.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Classical/Koopman.lean)

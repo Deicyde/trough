@@ -8,7 +8,7 @@ proof: formalized
 
 # Momentum operators
 
-The module `Physlib.QuantumMechanics.Operators.SpaceD.Momentum`, [Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean): 15 declarations, 5 with a docstring.
+The module `Physlib.QuantumMechanics.Operators.SpaceD.Momentum`, [Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean): 15 declarations, 5 with a docstring.
 
 ## i. Overview
 
@@ -35,7 +35,7 @@ The module `Physlib.QuantumMechanics.Operators.SpaceD.Momentum`, [Physlib/Quantu
 
 ## A. Momentum vector operator
 
-**`QuantumMechanics.momentumCLM`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L70).
+**`QuantumMechanics.momentumCLM`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L70).
 
 > Component `i` of the momentum operator is the continuous linear map
 > from `𝓢(Space d, ℂ)` to itself which maps `ψ` to `-iℏ ∂ᵢψ`.
@@ -44,13 +44,13 @@ The module `Physlib.QuantumMechanics.Operators.SpaceD.Momentum`, [Physlib/Quantu
 def momentumCLM : 𝓢(Space d, ℂ) →L[ℂ] 𝓢(Space d, ℂ)
 ```
 
-**`QuantumMechanics.momentumCLM_apply_fun`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L80).
+**`QuantumMechanics.momentumCLM_apply_fun`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L80).
 
 ```lean
 lemma momentumCLM_apply_fun (ψ : 𝓢(Space d, ℂ)) : 𝐩 i ψ = (-I * ℏ) • ∂[i] ψ
 ```
 
-**`QuantumMechanics.momentumCLM_apply`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L83).
+**`QuantumMechanics.momentumCLM_apply`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L83).
 
 ```lean
 lemma momentumCLM_apply (ψ : 𝓢(Space d, ℂ)) (x : Space d) : 𝐩 i ψ x = -I * ℏ * ∂[i] ψ x
@@ -58,7 +58,7 @@ lemma momentumCLM_apply (ψ : 𝓢(Space d, ℂ)) (x : Space d) : 𝐩 i ψ x = 
 
 ## B. Unbounded momentum vector operator
 
-**`QuantumMechanics.momentumOperator`**, a def, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L98).
+**`QuantumMechanics.momentumOperator`**, a def, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L98).
 
 > The momentum operator as a LinearPMap with domain the Schwartz submodule.
 
@@ -66,39 +66,39 @@ lemma momentumCLM_apply (ψ : 𝓢(Space d, ℂ)) (x : Space d) : 𝐩 i ψ x = 
 def momentumOperator : SpaceDHilbertSpace d →ₗ.[ℂ] SpaceDHilbertSpace d
 ```
 
-**`QuantumMechanics.momentumOperator_apply`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L105).
+**`QuantumMechanics.momentumOperator_apply`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L105).
 
 ```lean
 lemma momentumOperator_apply (ψ : SchwartzSubmodule d) :
     𝓟 i ψ = schwartzEquiv volume (𝐩 i ((schwartzEquiv volume).symm ψ))
 ```
 
-**`QuantumMechanics.momentumOperator_apply_ae`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L108).
+**`QuantumMechanics.momentumOperator_apply_ae`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L108).
 
 ```lean
 lemma momentumOperator_apply_ae (ψ : SchwartzSubmodule d) :
     𝓟 i ψ =ᵐ[volume] 𝐩 i ((schwartzEquiv volume).symm ψ)
 ```
 
-**`QuantumMechanics.momentumOperator_range`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L112).
+**`QuantumMechanics.momentumOperator_range`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L112).
 
 ```lean
 lemma momentumOperator_range (ψ : SchwartzSubmodule d) : 𝓟 i ψ ∈ SchwartzSubmodule d
 ```
 
-**`QuantumMechanics.momentumOperator_hasDenseDomain`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L115).
+**`QuantumMechanics.momentumOperator_hasDenseDomain`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L115).
 
 ```lean
 lemma momentumOperator_hasDenseDomain : (𝓟 i).HasDenseDomain
 ```
 
-**`QuantumMechanics.momentumOperator_isSymmetric`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L117).
+**`QuantumMechanics.momentumOperator_isSymmetric`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L117).
 
 ```lean
 lemma momentumOperator_isSymmetric : (𝓟 i).IsSymmetric
 ```
 
-**`QuantumMechanics.momentumCLM_inner`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L148).
+**`QuantumMechanics.momentumCLM_inner`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L148).
 
 > The momentum operator is symmetric on Schwartz maps, in terms of `momentumCLM`.
 
@@ -108,13 +108,13 @@ lemma momentumCLM_inner (f g : 𝓢(Space d, ℂ)) :
       = ⟪(schwartzEquiv volume f : SpaceDHilbertSpace d), schwartzEquiv volume (𝐩 i g)⟫_ℂ
 ```
 
-**`QuantumMechanics.momentumOperator_isUnbounded`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L155).
+**`QuantumMechanics.momentumOperator_isUnbounded`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L155).
 
 ```lean
 lemma momentumOperator_isUnbounded : (𝓟 i).IsUnbounded
 ```
 
-**`QuantumMechanics.momentumSqOperator`**, a def, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L161).
+**`QuantumMechanics.momentumSqOperator`**, a def, [line 161](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L161).
 
 > The square of the momentum operator.
 
@@ -122,14 +122,14 @@ lemma momentumOperator_isUnbounded : (𝓟 i).IsUnbounded
 def momentumSqOperator : SpaceDHilbertSpace d →ₗ.[ℂ] SpaceDHilbertSpace d
 ```
 
-**`QuantumMechanics.momentumSqOperator_eq`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L164).
+**`QuantumMechanics.momentumSqOperator_eq`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L164).
 
 ```lean
 lemma momentumSqOperator_eq :
     momentumSqOperator (d := d) = sum fun i ↦ (𝓟 i).comp (𝓟 i) (momentumOperator_range i)
 ```
 
-**`QuantumMechanics.momentumSqOperator_domain_eq`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L167).
+**`QuantumMechanics.momentumSqOperator_domain_eq`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L167).
 
 ```lean
 lemma momentumSqOperator_domain_eq : momentumSqOperator.domain = SchwartzSubmodule d
@@ -137,7 +137,7 @@ lemma momentumSqOperator_domain_eq : momentumSqOperator.domain = SchwartzSubmodu
 
 ## C. Integration by parts against functions of temperate growth
 
-**`QuantumMechanics.integral_mul_momentumCLM`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L183).
+**`QuantumMechanics.integral_mul_momentumCLM`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean#L183).
 
 > For a function `g` of temperate growth and a Schwartz map `ψ`,
 > `∫ g (𝐩ᵢ ψ) = iℏ ∫ (∂ᵢ g) ψ`.
@@ -161,4 +161,4 @@ lemma integral_mul_momentumCLM {g : Space d → ℂ} (hg : g.HasTemperateGrowth)
 
 ## Sources
 
-- [Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean)
+- [Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean)

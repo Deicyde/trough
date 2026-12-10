@@ -8,7 +8,7 @@ proof: formalized
 
 # The eigenspaces of the centre of `SU(N)`
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.CentreEigenspace`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean): 14 declarations, 14 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.CentreEigenspace`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean): 14 declarations, 14 with a docstring.
 
 > The subspaces on which the central element `ω 1` of `SU(N)` acts by a scalar, and the tensors of
 > `SU(N)` with no invariants for that reason.
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Ce
 
 ## A. The eigenspaces of the centre
 
-**`suTensor.centreEigenspace`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L75).
+**`suTensor.centreEigenspace`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L75).
 
 > The subspace on which the central element `ω 1` of `SU(N)` acts by the scalar `ε`.
 
@@ -56,7 +56,7 @@ noncomputable def centreEigenspace (hN : N ≠ 0) (ρ : Representation ℂ (SU N
     Submodule ℂ V
 ```
 
-**`suTensor.mem_centreEigenspace`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L80).
+**`suTensor.mem_centreEigenspace`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L80).
 
 > Membership of `centreEigenspace` unfolded: the centre scales the vector by `ε`.
 
@@ -65,7 +65,7 @@ lemma mem_centreEigenspace {hN : N ≠ 0} {ρ : Representation ℂ (SU N) V} {ε
     x ∈ centreEigenspace hN ρ ε ↔ ρ (centreGenerator N hN) x = ε • x
 ```
 
-**`suTensor.dual_centreGenerator_eq_smul_id`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L85).
+**`suTensor.dual_centreGenerator_eq_smul_id`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L85).
 
 > Dualising a representation inverts the scalar by which the centre acts.
 
@@ -77,7 +77,7 @@ lemma dual_centreGenerator_eq_smul_id {hN : N ≠ 0} {ρ : Representation ℂ (S
 
 ## B. Scalars multiply
 
-**`suTensor.mul_le_centreEigenspace`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L111).
+**`suTensor.mul_le_centreEigenspace`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L111).
 
 > For a representation by multiplicative maps, the scalar of a product is the product of the
 > scalars.
@@ -92,7 +92,7 @@ lemma mul_le_centreEigenspace {hN : N ≠ 0} {ρ : Representation ℂ (SU N) A}
 
 ## C. The classification modulo a stable submodule
 
-**`suTensor.mem_of_invariant_of_mem_sup_centreEigenspace`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L128).
+**`suTensor.mem_of_invariant_of_mem_sup_centreEigenspace`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L128).
 
 > A subspace on which the centre acts by `ε ≠ 1` carries no invariant beyond a stable submodule
 > `S`: an invariant of the join with `S` already lies in `S`.
@@ -106,7 +106,7 @@ lemma mem_of_invariant_of_mem_sup_centreEigenspace {hN : N ≠ 0} {ρ : Represen
 
 ## D. The centre on the tensors
 
-**`suTensor.centreScalar`**, a def, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L143).
+**`suTensor.centreScalar`**, a def, [line 143](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L143).
 
 > The scalar by which the centre acts on a colour: `ω` on the fundamental colour, `ω̄` on the
 > anti-fundamental colour and `1` on the adjoint colour.
@@ -115,7 +115,7 @@ lemma mem_of_invariant_of_mem_sup_centreEigenspace {hN : N ≠ 0} {ρ : Represen
 noncomputable def centreScalar (N : ℕ) : Color → ℂ
 ```
 
-**`suTensor.rep_centreGenerator`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L149).
+**`suTensor.rep_centreGenerator`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L149).
 
 > The centre acts on the representation of each colour by its scalar.
 
@@ -124,7 +124,7 @@ lemma rep_centreGenerator (hN : N ≠ 0) (k : Color) (v : modules N k) :
     rep N k (centreGenerator N hN) v = centreScalar N k • v
 ```
 
-**`suTensor.tensorRep_centreGenerator`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L167).
+**`suTensor.tensorRep_centreGenerator`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L167).
 
 > The centre acts on the tensors with colours `c` by `ω` to the number of fundamental minus
 > anti-fundamental colours of `c`.
@@ -138,7 +138,7 @@ lemma tensorRep_centreGenerator (hN : N ≠ 0) {n : ℕ} (c : Fin n → Color) :
 
 ## E. Tensors with no invariants
 
-**`suTensor.invariants_eq_bot_of_zpow_ne_one`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L191).
+**`suTensor.invariants_eq_bot_of_zpow_ne_one`**, a lemma, [line 191](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L191).
 
 > When the centre does not act trivially on the tensors with colours `c`, there are no invariant
 > tensors but zero: an invariant tensor is fixed by the centre and scaled by a scalar `≠ 1`.
@@ -150,7 +150,7 @@ lemma invariants_eq_bot_of_zpow_ne_one (hN : N ≠ 0) {n : ℕ} {c : Fin n → C
     ((suTensor N).tensorRep c).invariants = ⊥
 ```
 
-**`suTensor.rootOfUnity_sq_ne_one`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L204).
+**`suTensor.rootOfUnity_sq_ne_one`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L204).
 
 > For `N ≥ 3`, `ω² ≠ 1`.
 
@@ -158,7 +158,7 @@ lemma invariants_eq_bot_of_zpow_ne_one (hN : N ≠ 0) {n : ℕ} {c : Fin n → C
 lemma rootOfUnity_sq_ne_one (hN : 3 ≤ N) : rootOfUnity N ^ 2 ≠ 1
 ```
 
-**`suTensor.invariants_fund_pow_two_eq_bot`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L209).
+**`suTensor.invariants_fund_pow_two_eq_bot`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L209).
 
 > For `N ≥ 3` there are no invariant tensors with two fundamental indices but zero. The centre
 > scales them by `ω² ≠ 1`.
@@ -168,7 +168,7 @@ lemma invariants_fund_pow_two_eq_bot (hN : 3 ≤ N) :
     ((suTensor N).tensorRep fun _ : Fin 2 => .fund).invariants = ⊥
 ```
 
-**`suTensor.invariants_antiFund_pow_two_eq_bot`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L216).
+**`suTensor.invariants_antiFund_pow_two_eq_bot`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L216).
 
 > For `N ≥ 3` there are no invariant tensors with two anti-fundamental indices but zero. The
 > centre scales them by `ω⁻² ≠ 1`.
@@ -178,7 +178,7 @@ lemma invariants_antiFund_pow_two_eq_bot (hN : 3 ≤ N) :
     ((suTensor N).tensorRep fun _ : Fin 2 => .antiFund).invariants = ⊥
 ```
 
-**`suTensor.reducesInvariantsTo_bot_span_fund`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L225).
+**`suTensor.reducesInvariantsTo_bot_span_fund`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L225).
 
 > For `N ≥ 3` and a family with two fundamental labels whose map is equivariant, the
 > invariants of the span reduce to `⊥`.
@@ -189,7 +189,7 @@ lemma reducesInvariantsTo_bot_span_fund (hN : 3 ≤ N) {T : (Fin 2 → Fin N) �
     ReducesInvariantsTo (fun g : SU N => ρ g) (Submodule.span ℂ (Set.range T)) ⊥
 ```
 
-**`suTensor.reducesInvariantsTo_bot_span_antiFund`**, a lemma, [line 233](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L233).
+**`suTensor.reducesInvariantsTo_bot_span_antiFund`**, a lemma, [line 233](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean#L233).
 
 > For `N ≥ 3` and a family with two anti-fundamental labels whose map is equivariant, the
 > invariants of the span reduce to `⊥`.
@@ -202,7 +202,7 @@ lemma reducesInvariantsTo_bot_span_antiFund (hN : 3 ≤ N) {T : (Fin 2 → Fin N
 
 ## Depends on
 
-- [The global gauge group SU(n)](../part-02/globalgaugegroup-su.md)
+- [The Lie algebra and centre of SU(n)](../part-02/globalgaugegroup-su.md)
 - [The complex tensor species of `SU(N)`](globalgaugegroup-su-tensorspecies.md)
 
 ## Proof depends on
@@ -211,4 +211,4 @@ lemma reducesInvariantsTo_bot_span_antiFund (hN : 3 ≤ N) {T : (Fin 2 → Fin N
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/CentreEigenspace.lean)

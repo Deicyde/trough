@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/AdjointFamily/Bracket.lean",
@@ -3979,6 +3979,208 @@
    "informal": 0
   },
   {
+   "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Connection.lean",
+   "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Connection",
+   "title": "Connections on the trivial gauge bundle",
+   "doc": "Smooth connection forms on the product bundle correspond to smooth gauge potentials on spacetime.\n\n## i. Overview\n\nAt `(x, g)` write a velocity as `(v, X)`, where its matrix velocity in the fiber is `g X`.\nA connection form returns `X` on vertical velocities and is equivariant under right translation.\nRestriction to the identity section gives the potential `A`. Equivariance and linearity then\nforce the connection at every other point: `ω (x, g) (v, X) = Ad(g⁻¹) (A x v) + X`.\nTransporting the connection by `(x, g) ↦ (x, U x * g)` and restricting it to the identity\nsection gives the potential `Ad(U) A - (dU) U⁻¹`.\n\nThe group `G` is a closed subgroup of invertible matrices, and is not given manifold charts here.\nA connection is therefore called smooth when it is smooth along every smooth family of points\nand velocities, parametrized by a normed space; this is smoothness along plots, as in\ndiffeology. The condition is neither too weak nor too strong: by\n`GlobalGaugeGroup.TrivialConnection.potentialEquiv` the smooth connections are exactly those\nwhose potential is jointly smooth in point and velocity, the usual condition in physics.\n\nFor a unitary gauge group, `A` is anti-Hermitian. The local formulation uses the Hermitian\npotential `a = −i A`. Multiplying the connection law by `−i` gives\n`a ↦ U a U⁻¹ + i (dU) U⁻¹`. Thus the additive shift is `i` times the right logarithmic\nderivative; the unscaled `(dU) U⁻¹` is the quantity modeled on jets by\n`GlobalGaugeGroup.maurerCartan`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.TrivialConnection.potentialEquiv` : restriction to the identity section is\n  an equivalence between smooth connections and smooth gauge potentials.\n- `GlobalGaugeGroup.TrivialConnection.smul_form` : the gauge action on connections is the inverse\n  pullback under the gauge transformation.\n- `GlobalGaugeGroup.TrivialConnection.potential_smul` : restriction to the identity section\n  intertwines the gauge actions on connections and potentials.\n- `GlobalGaugeGroup.GaugePotential.smul_form` : the resulting transformation law on potentials.\n- `GlobalGaugeGroup.GaugePotential.neg_I_smul_smul_form` : the same law for the physics\n  potential `a = −i A`, with shift `+i (dU) U⁻¹`.\n- `GlobalGaugeGroup.GaugePotential.isHermitian_neg_I_smul_form` : for a unitary gauge group the\n  physics potential is Hermitian.\n\n## iii. Table of contents\n\n- A. Smooth potentials and connection forms\n- B. Restriction and reconstruction\n- C. Gauge transformations\n\n## iv. References\n\n* D. Bleecker, *Gauge Theory and Variational Principles*, Addison-Wesley, 1981,\n  Chapter 2, §2.2; Chapter 3, §3.2. [ref: bleecker_1981]",
+   "copyright": "2026 Andrea Palessandro",
+   "sections": [
+    {
+     "line": 72,
+     "text": "## A. Smooth potentials and connection forms"
+    },
+    {
+     "line": 105,
+     "text": "## B. Restriction and reconstruction"
+    },
+    {
+     "line": 175,
+     "text": "## C. Gauge transformations"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GlobalGaugeGroup.GaugePotential",
+     "kind": "structure",
+     "line": 77,
+     "doc": "A Lie-algebra-valued spacetime one-form whose evaluation is smooth in point and velocity.",
+     "statement": "structure GaugePotential where\n  /-- The linear map at each spacetime point. -/\n  form : SpaceTime d → SpaceTime d →ₗ[ℝ] G.lieAlgebra\n  /-- The matrix `A x v` depends smoothly on the point `x` and the velocity `v` together. -/\n  smooth : ContDiff ℝ ∞ fun z : SpaceTime d × SpaceTime d => (form z.1 z.2 : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection",
+     "kind": "structure",
+     "line": 85,
+     "doc": "A smooth principal connection form in left-translated fiber velocity coordinates: at\n`(x, g)` a velocity is written `(v, X)`, with matrix velocity `g X` in the fiber.",
+     "statement": "structure TrivialConnection where\n  /-- The connection evaluated on spacetime and fiber velocities. -/\n  form : TotalSpace G.toSubgroup (G.TrivialBundle d) →\n    (SpaceTime d × G.lieAlgebra) →ₗ[ℝ] G.lieAlgebra\n  /-- On a vertical velocity `(0, X)` the connection returns the generator `X`. -/\n  vertical : ∀ z X, form z (0, X) = X\n  /-- Right translation by `h` acts on the values of the connection by `Ad(h⁻¹)`. -/\n  equivariant : ∀ z (h : G.toSubgroup) v X, form (z <• h) (v, G.adjoint h⁻¹ X) =\n    G.adjoint h⁻¹ (form z (v, X))\n  /-- The connection is smooth along every smooth family of points and velocities. Since `G`\n    has no manifold charts here, smoothness is tested along such families (plots). Parameter\n    spaces in `Type` are enough: those used here are spacetime and its products. -/\n  smooth : ∀ {E : Type} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    (x v : E → SpaceTime d) (g : E → G.toSubgroup) (X : E → G.lieAlgebra),\n    ContDiff ℝ ∞ x → ContDiff ℝ ∞ v → ContDiff ℝ ∞ (fun e => ((g e).1 : Matrix κ κ ℂ)) →\n    ContDiff ℝ ∞ (fun e => (X e : Matrix κ κ ℂ)) →\n    ContDiff ℝ ∞ fun e => (form ⟨x e, g e⟩ (v e, X e) : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.potential",
+     "kind": "def",
+     "line": 110,
+     "doc": "Pull a connection back along the identity section `x ↦ (x, 1)`.",
+     "statement": "noncomputable def TrivialConnection.potential (c : G.TrivialConnection d) : G.GaugePotential d",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.potential_form",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "",
+     "statement": "lemma TrivialConnection.potential_form (c : G.TrivialConnection d) (x v : SpaceTime d) :\n    c.potential.form x v = c.form ⟨x, 1⟩ (v, 0)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.form_eq",
+     "kind": "lemma",
+     "line": 120,
+     "doc": "Equivariance fixes the spacetime component; vertical reproduction fixes the rest.",
+     "statement": "lemma TrivialConnection.form_eq (c : G.TrivialConnection d) (x : SpaceTime d)\n    (g : G.toSubgroup) (v : SpaceTime d) (X : G.lieAlgebra) :\n    c.form ⟨x, g⟩ (v, X) = G.adjoint g⁻¹ (c.potential.form x v) + X",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.connection",
+     "kind": "def",
+     "line": 129,
+     "doc": "Extend a spacetime potential to the bundle by equivariance and vertical reproduction.",
+     "statement": "noncomputable def GaugePotential.connection (A : G.GaugePotential d) : G.TrivialConnection d",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.connection_form",
+     "kind": "lemma",
+     "line": 141,
+     "doc": "",
+     "statement": "lemma GaugePotential.connection_form (A : G.GaugePotential d) (x : SpaceTime d)\n    (g : G.toSubgroup) (v : SpaceTime d) (X : G.lieAlgebra) :\n    A.connection.form ⟨x, g⟩ (v, X) = G.adjoint g⁻¹ (A.form x v) + X",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.potential_connection",
+     "kind": "lemma",
+     "line": 147,
+     "doc": "Restricting the reconstructed connection to the identity section returns the potential.",
+     "statement": "lemma GaugePotential.potential_connection (A : G.GaugePotential d) :\n    A.connection.potential = A",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.connection_potential",
+     "kind": "lemma",
+     "line": 154,
+     "doc": "A connection is reconstructed from its restriction to the identity section.",
+     "statement": "lemma TrivialConnection.connection_potential (c : G.TrivialConnection d) :\n    c.potential.connection = c",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.potentialEquiv",
+     "kind": "def",
+     "line": 160,
+     "doc": "Smooth connections on the trivial bundle correspond to smooth spacetime potentials.",
+     "statement": "noncomputable def TrivialConnection.potentialEquiv :\n    G.TrivialConnection d ≃ G.GaugePotential d",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.potentialEquiv_apply",
+     "kind": "lemma",
+     "line": 168,
+     "doc": "",
+     "statement": "lemma TrivialConnection.potentialEquiv_apply (c : G.TrivialConnection d) :\n    TrivialConnection.potentialEquiv c = c.potential",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.potentialEquiv_symm_apply",
+     "kind": "lemma",
+     "line": 172,
+     "doc": "",
+     "statement": "lemma TrivialConnection.potentialEquiv_symm_apply (A : G.GaugePotential d) :\n    TrivialConnection.potentialEquiv.symm A = A.connection",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 185,
+     "doc": "Pull a connection form back by the inverse of `(x, g) ↦ (x, U x * g)`. Differentiating\n`U x * g` shows that this map sends the velocity `(v, X)` to\n`(v, X + Ad((U x * g)⁻¹) (R(U)(v)))`; at each bundle point the transformed form undoes this\nshift and evaluates the original connection at the preimage.",
+     "statement": "noncomputable instance : SMul (G.smoothLocalGaugeTransforms d) (G.TrivialConnection d)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.smul_form_apply",
+     "kind": "lemma",
+     "line": 205,
+     "doc": "",
+     "statement": "lemma TrivialConnection.smul_form_apply (U : G.smoothLocalGaugeTransforms d)\n    (c : G.TrivialConnection d) (x : SpaceTime d) (g : G.toSubgroup)\n    (v : SpaceTime d) (X : G.lieAlgebra) :\n    (U • c).form ⟨x, g⟩ (v, X) =\n      c.form ⟨x, (U.1 x)⁻¹ * g⟩ (v, X - G.adjoint g⁻¹ (R[U] x v))",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.smul_form",
+     "kind": "lemma",
+     "line": 213,
+     "doc": "Evaluating the transformed connection on the image velocity recovers the original form.\nThis characterizes inverse pullback on the whole bundle, not only on the identity section.",
+     "statement": "lemma TrivialConnection.smul_form (U : G.smoothLocalGaugeTransforms d)\n    (c : G.TrivialConnection d) (z : TotalSpace G.toSubgroup (G.TrivialBundle d))\n    (v : SpaceTime d) (X : G.lieAlgebra) :\n    (U • c).form (GaugeTransform.ofContinuousMap U.1 z)\n      (v, X + G.adjoint (U.1 z.proj * z.snd)⁻¹ (R[U] z.proj v)) = c.form z (v, X)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 221,
+     "doc": "",
+     "statement": "noncomputable instance : SMul (G.smoothLocalGaugeTransforms d) (G.GaugePotential d)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialConnection.potential_smul",
+     "kind": "lemma",
+     "line": 226,
+     "doc": "Restriction to the identity section is equivariant with respect to the gauge action.",
+     "statement": "lemma TrivialConnection.potential_smul (U : G.smoothLocalGaugeTransforms d)\n    (c : G.TrivialConnection d) :\n    (U • c).potential = U • c.potential",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.smul_form",
+     "kind": "lemma",
+     "line": 232,
+     "doc": "In the canonical section a smooth gauge transformation acts by `Ad(U) A - (dU) U⁻¹`.",
+     "statement": "lemma GaugePotential.smul_form (U : G.smoothLocalGaugeTransforms d) (A : G.GaugePotential d)\n    (x v : SpaceTime d) :\n    (U • A).form x v = G.adjoint (U.1 x) (A.form x v) - R[U] x v",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.neg_I_smul_smul_form",
+     "kind": "lemma",
+     "line": 243,
+     "doc": "In the physics convention `a = −i A`, the additive shift is `+i (dU) U⁻¹`. The identity\nholds in the ambient matrices; `a` is Hermitian when the gauge group is unitary\n(`GaugePotential.isHermitian_neg_I_smul_form`).",
+     "statement": "lemma GaugePotential.neg_I_smul_smul_form (U : G.smoothLocalGaugeTransforms d)\n    (A : G.GaugePotential d) (x v : SpaceTime d) :\n    (-Complex.I) • ((U • A).form x v : Matrix κ κ ℂ) =\n      ((U.1 x).1 : Matrix κ κ ℂ) * ((-Complex.I) • (A.form x v : Matrix κ κ ℂ)) *\n        (↑(U.1 x).1⁻¹ : Matrix κ κ ℂ) + Complex.I • (R[U] x v : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugePotential.isHermitian_neg_I_smul_form",
+     "kind": "lemma",
+     "line": 253,
+     "doc": "For a unitary gauge group the physics potential `a = −i A` is Hermitian, since `A` takes\nvalues in the anti-Hermitian generators.",
+     "statement": "lemma GaugePotential.isHermitian_neg_I_smul_form\n    (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1) (A : G.GaugePotential d)\n    (x v : SpaceTime d) : ((-Complex.I) • (A.form x v : Matrix κ κ ℂ)).IsHermitian",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 260,
+     "doc": "",
+     "statement": "noncomputable instance : MulAction (G.smoothLocalGaugeTransforms d) (G.GaugePotential d)",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 270,
+     "doc": "",
+     "statement": "noncomputable instance : MulAction (G.smoothLocalGaugeTransforms d) (G.TrivialConnection d)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeJetGroup.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeJetGroup",
    "title": "The jet gauge group of a global gauge group",
@@ -4077,6 +4279,348 @@
      "line": 144,
      "doc": "The group structure of the gauge jets, recorded directly so that instance search does not\npass through the units of the matrices of jets.",
      "statement": "noncomputable instance : Group G.gaugeJetGroup",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/GaugeTransformation.lean",
+   "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.GaugeTransformation",
+   "title": "Gauge transformations of principal bundles",
+   "doc": "Gauge transformations of an arbitrary principal `G`-bundle for a global gauge group `G`, their\nidentification with adjoint-equivariant maps to `G`, and specialization to the trivial bundle over\nMinkowski spacetime.\n\n## i. Overview\n\nGeometrically, a gauge theory with global gauge group `G` over a base space `B` is described by a\nprincipal `G`-bundle `P → B`, formalized here using `TauCeti.PrincipalBundle G.toSubgroup P`.\nA *gauge transformation* of `P` is a continuous, fiber-preserving map of the total space that\ncommutes with the right action of `G` (`GlobalGaugeGroup.GaugeTransform`).\n\nBecause each fiber of a principal bundle is a `G`-torsor, any gauge transformation `f` is uniquely\ndetermined by the continuous map `f.toEquivariantMap : TotalSpace G.toSubgroup P → G.toSubgroup`\ndefined via `TauCeti.PrincipalBundle.division`, sending `z` to the unique group element carrying\n`z` to `f z`. This map is adjoint-equivariant, `φ (z <• g) = g⁻¹ * φ z * g`, and conversely every\ncontinuous adjoint-equivariant map defines a gauge transformation. From this correspondence, every\ngauge transformation automatically has a continuous inverse, so `G.GaugeTransform P` forms a group\nacting by homeomorphisms on the total space.\n\nMinkowski spacetime `SpaceTime d` is contractible, so every principal `G`-bundle over it is\nisomorphic to the canonical trivial bundle `G.TrivialBundle d := Bundle.Trivial (SpaceTime d)\nG.toSubgroup` (which is principal by `TauCeti.PrincipalBundle.trivial`). On `G.TrivialBundle d`,\n`GlobalGaugeGroup.GaugeTransform.trivialEquiv` identifies gauge transformations with continuous\nmaps `U : C(SpaceTime d, G.toSubgroup)` under pointwise multiplication. Those\ndifferentiable as maps into matrices form a subgroup,\n`GlobalGaugeGroup.differentiableLocalGaugeTransforms`. For these, the right logarithmic\nderivative `(∂_v U) U⁻¹`, the term by which `U` shifts a gauge field, takes values in the Lie\nalgebra (`GlobalGaugeGroup.rightLogDeriv`) and obeys the cocycle law\n`∂(U V) (U V)⁻¹ = (∂U) U⁻¹ + U ((∂V) V⁻¹) U⁻¹`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.GaugeTransform` : continuous, fiber-preserving, `G`-equivariant maps of a\n  principal `G`-bundle.\n- `GlobalGaugeGroup.GaugeTransform.toEquivariantMap` : the continuous adjoint-equivariant map\n  `TotalSpace G.toSubgroup P → G.toSubgroup` associated to a gauge transformation via\n  `TauCeti.PrincipalBundle.division`.\n- `GlobalGaugeGroup.GaugeTransform.ofEquivariantMap` : the gauge transformation determined by a\n  continuous adjoint-equivariant map.\n- `GlobalGaugeGroup.GaugeTransform.instGroup` : the group structure on gauge transformations.\n- `GlobalGaugeGroup.TrivialBundle` : the canonical trivial principal `G`-bundle over spacetime.\n- `GlobalGaugeGroup.GaugeTransform.trivialEquiv` : the group isomorphism between gauge\n  transformations of `G.TrivialBundle d` and continuous local gauge transformations\n  `C(SpaceTime d, G.toSubgroup)`.\n- `GlobalGaugeGroup.differentiableLocalGaugeTransforms` : the subgroup of local gauge\n  transformations that are differentiable as maps into matrices.\n- `GlobalGaugeGroup.rightLogDeriv` : the right logarithmic derivative `(∂_v U) U⁻¹`, valued in\n  the Lie algebra.\n- `GlobalGaugeGroup.rightLogDeriv_mul` : its cocycle law.\n- `GlobalGaugeGroup.smoothLocalGaugeTransforms` : the subgroup of local gauge transformations\n  that are smooth as maps into matrices.\n- `GlobalGaugeGroup.contDiff_rightLogDeriv` : for a smooth gauge transformation, the right\n  logarithmic derivative is smooth in the spacetime point and direction.\n\n## iii. Table of contents\n\n- A. Gauge transformations of a principal bundle\n- B. Correspondence with adjoint-equivariant maps\n- C. The gauge group structure\n- D. The trivial principal bundle over spacetime\n- E. Differentiable local gauge transformations\n- F. Smooth local gauge transformations\n\n## iv. References\n\n* D. Bleecker, *Gauge Theory and Variational Principles*, Addison-Wesley, 1981,\n  Chapter 3, §3.2. [ref: bleecker_1981]",
+   "copyright": "2026 Andrea Palessandro",
+   "sections": [
+    {
+     "line": 95,
+     "text": "## A. Gauge transformations of a principal bundle"
+    },
+    {
+     "line": 154,
+     "text": "## B. Correspondence with adjoint-equivariant maps"
+    },
+    {
+     "line": 238,
+     "text": "## C. The gauge group structure"
+    },
+    {
+     "line": 312,
+     "text": "## D. The trivial principal bundle over spacetime"
+    },
+    {
+     "line": 391,
+     "text": "## E. Differentiable local gauge transformations"
+    },
+    {
+     "line": 468,
+     "text": "## F. Smooth local gauge transformations"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform",
+     "kind": "structure",
+     "line": 103,
+     "doc": "A gauge transformation of a principal `G`-bundle `P → B`: a continuous, fiber-preserving map\nof the total space that commutes with the right action of `G`.",
+     "statement": "structure GaugeTransform (G : GlobalGaugeGroup κ) {B : Type*} [TopologicalSpace B]\n    (P : B → Type*) [TopologicalSpace (TotalSpace G.toSubgroup P)]\n    [∀ b, TopologicalSpace (P b)] [FiberBundle G.toSubgroup P]\n    [∀ b, MulAction G.toSubgroupᵐᵒᵖ (P b)] [PrincipalBundle G.toSubgroup P] where\n  /-- The underlying map on the total space. -/\n  toFun : TotalSpace G.toSubgroup P → TotalSpace G.toSubgroup P\n  /-- The map is continuous. -/\n  continuous_toFun : Continuous toFun\n  /-- The map preserves fibers. -/\n  proj_toFun : ∀ z, (toFun z).proj = z.proj\n  /-- The map commutes with the right action of `G`. -/\n  map_op_smul' : ∀ z (g : G.toSubgroup), toFun (z <• g) = toFun z <• g",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.instFunLike",
+     "kind": "instance",
+     "line": 123,
+     "doc": "",
+     "statement": "instance instFunLike :\n    FunLike (G.GaugeTransform P) (TotalSpace G.toSubgroup P) (TotalSpace G.toSubgroup P)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.ext",
+     "kind": "lemma",
+     "line": 129,
+     "doc": "",
+     "statement": "lemma ext {f₁ f₂ : G.GaugeTransform P} (h : ∀ z, f₁ z = f₂ z) : f₁ = f₂",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.continuous",
+     "kind": "lemma",
+     "line": 133,
+     "doc": "A gauge transformation is continuous.",
+     "statement": "lemma continuous (f : G.GaugeTransform P) : Continuous f",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.proj_apply",
+     "kind": "lemma",
+     "line": 137,
+     "doc": "",
+     "statement": "lemma proj_apply (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) :\n    (f z).proj = z.proj",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.map_op_smul",
+     "kind": "lemma",
+     "line": 142,
+     "doc": "",
+     "statement": "lemma map_op_smul (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) (g : G.toSubgroup) :\n    f (z <• g) = f z <• g",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.fiberMap",
+     "kind": "def",
+     "line": 147,
+     "doc": "The fiberwise action of a gauge transformation `f` on the fiber `P b`.",
+     "statement": "def fiberMap (f : G.GaugeTransform P) (b : B) (p : P b) : P b",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.mk_fiberMap",
+     "kind": "lemma",
+     "line": 150,
+     "doc": "",
+     "statement": "lemma mk_fiberMap (f : G.GaugeTransform P) (b : B) (p : P b) :\n    (⟨b, f.fiberMap b p⟩ : TotalSpace G.toSubgroup P) = f ⟨b, p⟩",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.toEquivariantMap",
+     "kind": "def",
+     "line": 162,
+     "doc": "The map `TotalSpace G.toSubgroup P → G.toSubgroup` associated to a gauge transformation `f`,\nsending `z` to the unique element of `G` carrying `z` to `f z`.",
+     "statement": "noncomputable def toEquivariantMap (f : G.GaugeTransform P)\n    (z : TotalSpace G.toSubgroup P) : G.toSubgroup",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.op_smul_toEquivariantMap",
+     "kind": "lemma",
+     "line": 168,
+     "doc": "Acting on `z` on the right by `f.toEquivariantMap z` recovers `f z`.",
+     "statement": "lemma op_smul_toEquivariantMap (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) :\n    z <• f.toEquivariantMap z = f z",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.toEquivariantMap_eq_iff",
+     "kind": "lemma",
+     "line": 175,
+     "doc": "Characterization of `f.toEquivariantMap z`: it is the unique `g` with `z <• g = f z`.",
+     "statement": "lemma toEquivariantMap_eq_iff (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P)\n    (g : G.toSubgroup) :\n    f.toEquivariantMap z = g ↔ z <• g = f z",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.toEquivariantMap_op_smul",
+     "kind": "lemma",
+     "line": 184,
+     "doc": "The map `f.toEquivariantMap` is adjoint-equivariant: `φ (z <• g) = g⁻¹ * φ z * g`.",
+     "statement": "lemma toEquivariantMap_op_smul (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P)\n    (g : G.toSubgroup) :\n    f.toEquivariantMap (z <• g) = g⁻¹ * f.toEquivariantMap z * g",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.continuous_toEquivariantMap",
+     "kind": "lemma",
+     "line": 197,
+     "doc": "The adjoint-equivariant map associated to a gauge transformation is continuous.",
+     "statement": "lemma continuous_toEquivariantMap (f : G.GaugeTransform P) :\n    Continuous f.toEquivariantMap",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.ofEquivariantMap",
+     "kind": "def",
+     "line": 210,
+     "doc": "A continuous adjoint-equivariant map `φ : TotalSpace G.toSubgroup P → G.toSubgroup` defines a\ngauge transformation `z ↦ z <• φ z`.",
+     "statement": "def ofEquivariantMap (φ : TotalSpace G.toSubgroup P → G.toSubgroup) (hφ_cont : Continuous φ)\n    (hφ_conj : ∀ z (g : G.toSubgroup), φ (z <• g) = g⁻¹ * φ z * g) : G.GaugeTransform P",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.ofEquivariantMap_apply",
+     "kind": "lemma",
+     "line": 220,
+     "doc": "",
+     "statement": "lemma ofEquivariantMap_apply (φ : TotalSpace G.toSubgroup P → G.toSubgroup)\n    (hφ_cont : Continuous φ) (hφ_conj : ∀ z (g : G.toSubgroup), φ (z <• g) = g⁻¹ * φ z * g)\n    (z : TotalSpace G.toSubgroup P) :\n    ofEquivariantMap φ hφ_cont hφ_conj z = z <• φ z",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.ofEquivariantMap_toEquivariantMap",
+     "kind": "lemma",
+     "line": 226,
+     "doc": "",
+     "statement": "lemma ofEquivariantMap_toEquivariantMap (f : G.GaugeTransform P) :\n    ofEquivariantMap f.toEquivariantMap f.continuous_toEquivariantMap f.toEquivariantMap_op_smul =\n      f",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.toEquivariantMap_ofEquivariantMap",
+     "kind": "lemma",
+     "line": 232,
+     "doc": "",
+     "statement": "lemma toEquivariantMap_ofEquivariantMap (φ : TotalSpace G.toSubgroup P → G.toSubgroup)\n    (hφ_cont : Continuous φ) (hφ_conj : ∀ z (g : G.toSubgroup), φ (z <• g) = g⁻¹ * φ z * g) :\n    (ofEquivariantMap φ hφ_cont hφ_conj).toEquivariantMap = φ",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.instGroup",
+     "kind": "instance",
+     "line": 246,
+     "doc": "Gauge transformations of a principal `G`-bundle form a group under composition, with inverses\nconstructed via the adjoint-equivariant map.",
+     "statement": "noncomputable instance instGroup : Group (G.GaugeTransform P)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.one_apply",
+     "kind": "lemma",
+     "line": 274,
+     "doc": "",
+     "statement": "lemma one_apply (z : TotalSpace G.toSubgroup P) :\n    (1 : G.GaugeTransform P) z = z",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.mul_apply",
+     "kind": "lemma",
+     "line": 278,
+     "doc": "",
+     "statement": "lemma mul_apply (f₁ f₂ : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) :\n    (f₁ * f₂) z = f₁ (f₂ z)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.inv_apply",
+     "kind": "lemma",
+     "line": 282,
+     "doc": "",
+     "statement": "lemma inv_apply (f : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) :\n    f⁻¹ z = z <• (f.toEquivariantMap z)⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.toEquivariantMap_mul",
+     "kind": "lemma",
+     "line": 286,
+     "doc": "The equivariant map of a composition of gauge transformations is the pointwise product.",
+     "statement": "lemma toEquivariantMap_mul (f₁ f₂ : G.GaugeTransform P) (z : TotalSpace G.toSubgroup P) :\n    (f₁ * f₂).toEquivariantMap z = f₁.toEquivariantMap z * f₂.toEquivariantMap z",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.toHomeomorph",
+     "kind": "def",
+     "line": 297,
+     "doc": "Every gauge transformation is a homeomorphism of the total space.",
+     "statement": "noncomputable def toHomeomorph (f : G.GaugeTransform P) :\n    TotalSpace G.toSubgroup P ≃ₜ TotalSpace G.toSubgroup P",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.TrivialBundle",
+     "kind": "abbrev",
+     "line": 320,
+     "doc": "The trivial principal `G`-bundle `SpaceTime d × G` over spacetime, whose fiber over each\npoint is a copy of the global gauge group `G`.",
+     "statement": "abbrev TrivialBundle (G : GlobalGaugeGroup κ) (d : ℕ) : SpaceTime d → Type",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.ofContinuousMap",
+     "kind": "def",
+     "line": 330,
+     "doc": "The gauge transformation of the trivial principal bundle determined by a continuous local\ngauge transformation `U : C(SpaceTime d, G.toSubgroup)`, acting by left multiplication\n`(x, p) ↦ (x, U x * p)` in each fiber.",
+     "statement": "def ofContinuousMap (U : C(SpaceTime d, G.toSubgroup)) :\n    G.GaugeTransform (G.TrivialBundle d)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.ofContinuousMap_apply",
+     "kind": "lemma",
+     "line": 347,
+     "doc": "",
+     "statement": "lemma ofContinuousMap_apply (U : C(SpaceTime d, G.toSubgroup)) (x : SpaceTime d)\n    (p : G.toSubgroup) :\n    ofContinuousMap U ⟨x, p⟩ = ⟨x, U x * p⟩",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.trivialEquiv",
+     "kind": "def",
+     "line": 353,
+     "doc": "The group isomorphism between gauge transformations of the trivial principal bundle over\nspacetime and continuous local gauge transformations `C(SpaceTime d, G.toSubgroup)`.",
+     "statement": "noncomputable def trivialEquiv :\n    G.GaugeTransform (G.TrivialBundle d) ≃* C(SpaceTime d, G.toSubgroup)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.trivialEquiv_apply",
+     "kind": "lemma",
+     "line": 382,
+     "doc": "",
+     "statement": "lemma trivialEquiv_apply (f : G.GaugeTransform (G.TrivialBundle d)) (x : SpaceTime d) :\n    trivialEquiv f x = (f ⟨x, 1⟩).snd",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.GaugeTransform.trivialEquiv_symm_apply",
+     "kind": "lemma",
+     "line": 386,
+     "doc": "",
+     "statement": "lemma trivialEquiv_symm_apply (U : C(SpaceTime d, G.toSubgroup)) :\n    trivialEquiv.symm U = ofContinuousMap U",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.differentiableLocalGaugeTransforms",
+     "kind": "def",
+     "line": 406,
+     "doc": "The differentiable local gauge transformations: the continuous local gauge transformations\n`U : C(SpaceTime d, G.toSubgroup)` which are differentiable as maps into matrices. They form a\nsubgroup, since products and inverses of differentiable maps into invertible matrices are\ndifferentiable.",
+     "statement": "def differentiableLocalGaugeTransforms : Subgroup C(SpaceTime d, G.toSubgroup)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.rightLogDeriv",
+     "kind": "def",
+     "line": 426,
+     "doc": "The right logarithmic derivative `v ↦ (∂_v U)(x) U(x)⁻¹` of a differentiable local gauge\ntransformation `U` at `x`, a linear map from spacetime directions into the Lie algebra. It is\nthe term by which `U` shifts a gauge field.",
+     "statement": "noncomputable def rightLogDeriv (U : G.differentiableLocalGaugeTransforms d) (x : SpaceTime d) :\n    SpaceTime d →ₗ[ℝ] G.lieAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.rightLogDeriv_val",
+     "kind": "lemma",
+     "line": 434,
+     "doc": "",
+     "statement": "lemma rightLogDeriv_val (U : G.differentiableLocalGaugeTransforms d) (x v : SpaceTime d) :\n    (rightLogDeriv U x v : Matrix κ κ ℂ) =\n      fderiv ℝ (fun y => ((U.1 y).1 : Matrix κ κ ℂ)) x v * (↑(U.1 x).1⁻¹ : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.rightLogDeriv_one",
+     "kind": "lemma",
+     "line": 441,
+     "doc": "The constant gauge transformation `1` has vanishing right logarithmic derivative.",
+     "statement": "lemma rightLogDeriv_one (x : SpaceTime d) :\n    rightLogDeriv (1 : G.differentiableLocalGaugeTransforms d) x = 0",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.rightLogDeriv_mul",
+     "kind": "lemma",
+     "line": 450,
+     "doc": "The cocycle law of the right logarithmic derivative,\n`∂(U V) (U V)⁻¹ = (∂U) U⁻¹ + U ((∂V) V⁻¹) U⁻¹`. It makes the shift of a gauge field by a\ngauge transformation compatible with composing gauge transformations.",
+     "statement": "lemma rightLogDeriv_mul (U V : G.differentiableLocalGaugeTransforms d) (x v : SpaceTime d) :\n    rightLogDeriv (U * V) x v = rightLogDeriv U x v + G.adjoint (U.1 x) (rightLogDeriv V x v)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.contDiff_val_inv",
+     "kind": "lemma",
+     "line": 479,
+     "doc": "Pointwise inversion of a smooth family of group elements is smooth as a matrix-valued map.",
+     "statement": "lemma contDiff_val_inv {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {g : E → G.toSubgroup} (hg : ContDiff ℝ ∞ fun e => ((g e).1 : Matrix κ κ ℂ)) :\n    ContDiff ℝ ∞ fun e => (↑(g e).1⁻¹ : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.smoothLocalGaugeTransforms",
+     "kind": "def",
+     "line": 489,
+     "doc": "Local gauge transformations that are smooth as matrix-valued functions on spacetime.",
+     "statement": "def smoothLocalGaugeTransforms : Subgroup C(SpaceTime d, G.toSubgroup)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.toDifferentiableLocalGaugeTransform",
+     "kind": "def",
+     "line": 501,
+     "doc": "The inclusion of smooth local gauge transformations into the differentiable subgroup.",
+     "statement": "noncomputable def toDifferentiableLocalGaugeTransform :\n    G.smoothLocalGaugeTransforms d →* G.differentiableLocalGaugeTransforms d",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.contDiff_rightLogDeriv",
+     "kind": "lemma",
+     "line": 506,
+     "doc": "For smooth `U`, the matrix `(∂_v U)(x) U(x)⁻¹` depends smoothly on `(x, v)`.",
+     "statement": "lemma contDiff_rightLogDeriv (U : G.smoothLocalGaugeTransforms d) :\n    ContDiff ℝ ∞ fun p : SpaceTime d × SpaceTime d =>\n      (rightLogDeriv (G.toDifferentiableLocalGaugeTransform d U) p.1 p.2 : Matrix κ κ ℂ)",
      "sorry": false
     }
    ],
@@ -4474,15 +5018,15 @@
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Adjoint.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint",
    "title": "The adjoint action of a global gauge group on its Lie algebra",
-   "doc": "The action `X ↦ g X g⁻¹` of a global gauge group on its Lie algebra.\n\n## i. Overview\n\nA global gauge group `G` acts on its Lie algebra `𝔤` by conjugation, `X ↦ g X g⁻¹`. This is\nthe adjoint action, the way an infinitesimal gauge transformation changes under a global\none, and it is how the gauge fields transform under `G`. It maps the one-parameter subgroup\nof `X` to the conjugate by `g` of that subgroup, since `exp (t g X g⁻¹) = g exp (t X) g⁻¹`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.adjoint` : the adjoint action of the group on its Lie algebra.\n- `GlobalGaugeGroup.oneParameterSubgroup_adjoint` : the one-parameter subgroup of `g X g⁻¹`\n  is the conjugate of that of `X`.\n\n## iii. Table of contents\n\n- A. The adjoint action\n- B. The adjoint action on one-parameter subgroups\n\n## iv. References\n\n* B. C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., Springer (2015).",
+   "doc": "The action `X ↦ g X g⁻¹` of a global gauge group on its Lie algebra.\n\n## i. Overview\n\nA global gauge group `G` acts on its Lie algebra `𝔤` by conjugation, `X ↦ g X g⁻¹`. This is\nthe adjoint action, the way an infinitesimal gauge transformation changes under a global\none, and it is how the gauge fields transform under `G`. It maps the one-parameter subgroup\nof `X` to the conjugate by `g` of that subgroup, since `exp (t g X g⁻¹) = g exp (t X) g⁻¹`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.adjoint` : the adjoint action of the group on its Lie algebra.\n- `GlobalGaugeGroup.adjointLinear` : the adjoint action as a real linear map.\n- `GlobalGaugeGroup.oneParameterSubgroup_adjoint` : the one-parameter subgroup of `g X g⁻¹`\n  is the conjugate of that of `X`.\n\n## iii. Table of contents\n\n- A. The adjoint action\n- B. The adjoint action on one-parameter subgroups\n\n## iv. References\n\n* B. C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., Springer (2015).",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 46,
+     "line": 47,
      "text": "## A. The adjoint action"
     },
     {
-     "line": 63,
+     "line": 100,
      "text": "## B. The adjoint action on one-parameter subgroups"
     }
    ],
@@ -4490,7 +5034,7 @@
     {
      "name": "GlobalGaugeGroup.adjoint",
      "kind": "def",
-     "line": 53,
+     "line": 54,
      "doc": "The adjoint action `X ↦ g X g⁻¹` of an element `g` of the group on its Lie algebra.",
      "statement": "def adjoint (g : G.toSubgroup) (X : G.lieAlgebra) : G.lieAlgebra",
      "sorry": false
@@ -4498,15 +5042,71 @@
     {
      "name": "GlobalGaugeGroup.adjoint_val",
      "kind": "lemma",
-     "line": 60,
+     "line": 61,
      "doc": "",
      "statement": "lemma adjoint_val (g : G.toSubgroup) (X : G.lieAlgebra) :\n    (G.adjoint g X : Matrix κ κ ℂ) = (g.1 : Matrix κ κ ℂ) * X * (↑g.1⁻¹ : Matrix κ κ ℂ)",
      "sorry": false
     },
     {
-     "name": "GlobalGaugeGroup.oneParameterSubgroup_adjoint",
+     "name": "GlobalGaugeGroup.adjoint_one",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "",
+     "statement": "lemma adjoint_one (X : G.lieAlgebra) : G.adjoint 1 X = X",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.adjoint_mul",
      "kind": "lemma",
      "line": 70,
+     "doc": "",
+     "statement": "lemma adjoint_mul (g h : G.toSubgroup) (X : G.lieAlgebra) :\n    G.adjoint (g * h) X = G.adjoint g (G.adjoint h X)",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.adjointLinear",
+     "kind": "def",
+     "line": 77,
+     "doc": "Conjugation by `g`, as a real linear map on the gauge Lie algebra.",
+     "statement": "def adjointLinear (g : G.toSubgroup) : G.lieAlgebra →ₗ[ℝ] G.lieAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.adjointLinear_apply",
+     "kind": "lemma",
+     "line": 83,
+     "doc": "",
+     "statement": "lemma adjointLinear_apply (g : G.toSubgroup) (X : G.lieAlgebra) :\n    G.adjointLinear g X = G.adjoint g X",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.adjoint_zero",
+     "kind": "lemma",
+     "line": 87,
+     "doc": "",
+     "statement": "lemma adjoint_zero (g : G.toSubgroup) : G.adjoint g 0 = 0",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.adjoint_add",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "",
+     "statement": "lemma adjoint_add (g : G.toSubgroup) (X Y : G.lieAlgebra) :\n    G.adjoint g (X + Y) = G.adjoint g X + G.adjoint g Y",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.adjoint_neg",
+     "kind": "lemma",
+     "line": 96,
+     "doc": "",
+     "statement": "lemma adjoint_neg (g : G.toSubgroup) (X : G.lieAlgebra) :\n    G.adjoint g (-X) = -G.adjoint g X",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.oneParameterSubgroup_adjoint",
+     "kind": "lemma",
+     "line": 107,
      "doc": "The one-parameter subgroup of `g X g⁻¹` is the conjugate by `g` of that of `X`.",
      "statement": "lemma oneParameterSubgroup_adjoint (g : G.toSubgroup) (X : G.lieAlgebra) (t : ℝ) :\n    G.oneParameterSubgroup (G.adjoint g X) t = g * G.oneParameterSubgroup X t * g⁻¹",
      "sorry": false
@@ -4520,23 +5120,31 @@
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Basic.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Basic",
    "title": "The Lie algebra of a global gauge group",
-   "doc": "The generators of the one-parameter subgroups of a global gauge group.\n\n## i. Overview\n\nThe Lie algebra `𝔤` of a global gauge group `G ⊆ GL(κ, ℂ)` is determined by the group. It\nis the real subspace of matrices `X` whose one-parameter subgroup `t ↦ exp (t X)` lies in\n`G`, `Matrix.lieAlgebraOfIsClosed`. That this is a subspace closed under the commutator, and\ninvariant under conjugation by `G`, is proved there. A finite group has zero Lie algebra. For\na compact group inside the unitary group the generators `X` are anti-hermitian, and the\nhermitian generators of physics are `−i X`.\n\nThe one-parameter subgroups of the generators are in\n`PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.OneParameter`,\nand the adjoint action of `G` on `𝔤` is in\n`PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.lieAlgebra` : the Lie algebra of a global gauge group.\n- `GlobalGaugeGroup.lieSubalgebra` : the Lie algebra as a Lie subalgebra of matrices.\n\n## iii. Table of contents\n\n- A. The Lie algebra\n- B. The Lie algebra as a Lie subalgebra\n\n## iv. References\n\n* B. C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., Springer (2015).",
+   "doc": "The generators of the one-parameter subgroups of a global gauge group.\n\n## i. Overview\n\nThe Lie algebra `𝔤` of a global gauge group `G ⊆ GL(κ, ℂ)` is determined by the group. It\nis the real subspace of matrices `X` whose one-parameter subgroup `t ↦ exp (t X)` lies in\n`G`, `Matrix.lieAlgebraOfIsClosed`. That this is a subspace closed under the commutator, and\ninvariant under conjugation by `G`, is proved there. A finite group has zero Lie algebra. For\na compact group inside the unitary group the generators `X` are anti-hermitian, and the\nhermitian generators of physics are `−i X`. For a map `U` into `G`, differentiable as a map into\nmatrices, the right logarithmic derivative `(∂_v U) U⁻¹` lies in `𝔤`, since it is the velocity of\na curve through the identity in `G`.\n\nThe one-parameter subgroups of the generators are in\n`PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.OneParameter`,\nand the adjoint action of `G` on `𝔤` is in\n`PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Adjoint`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.lieAlgebra` : the Lie algebra of a global gauge group.\n- `GlobalGaugeGroup.lieSubalgebra` : the Lie algebra as a Lie subalgebra of matrices.\n- `GlobalGaugeGroup.fderiv_mul_inv_mem_lieAlgebra` : the right logarithmic derivative of a map\n  into the group lies in the Lie algebra.\n- `GlobalGaugeGroup.star_eq_neg_of_mem_lieAlgebra` : the generators of a unitary global gauge\n  group are anti-hermitian.\n\n## iii. Table of contents\n\n- A. The Lie algebra\n- B. The Lie algebra as a Lie subalgebra\n- C. Derivatives of maps into the group\n- D. Generators of unitary groups\n\n## iv. References\n\n* B. C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., Springer (2015).",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 57,
+     "line": 65,
      "text": "## A. The Lie algebra"
     },
     {
-     "line": 71,
+     "line": 79,
      "text": "## B. The Lie algebra as a Lie subalgebra"
+    },
+    {
+     "line": 106,
+     "text": "## C. Derivatives of maps into the group"
+    },
+    {
+     "line": 134,
+     "text": "## D. Generators of unitary groups"
     }
    ],
    "declarations": [
     {
      "name": "GlobalGaugeGroup.lieAlgebra",
      "kind": "def",
-     "line": 65,
+     "line": 73,
      "doc": "The Lie algebra of a global gauge group, the generators of its one-parameter\nsubgroups.",
      "statement": "def lieAlgebra : Submodule ℝ (Matrix κ κ ℂ)",
      "sorry": false
@@ -4544,7 +5152,7 @@
     {
      "name": "GlobalGaugeGroup.mem_lieAlgebra_iff",
      "kind": "lemma",
-     "line": 68,
+     "line": 76,
      "doc": "",
      "statement": "lemma mem_lieAlgebra_iff (X : Matrix κ κ ℂ) : X ∈ G.lieAlgebra ↔\n    ∀ t : ℝ, exp (t • X) ∈ Set.range fun g : G.toSubgroup => (g.1 : Matrix κ κ ℂ)",
      "sorry": false
@@ -4552,7 +5160,7 @@
     {
      "name": "GlobalGaugeGroup.lieSubalgebra",
      "kind": "def",
-     "line": 78,
+     "line": 86,
      "doc": "The Lie algebra, as a Lie subalgebra of matrices under the commutator.",
      "statement": "def lieSubalgebra : LieSubalgebra ℝ (Matrix κ κ ℂ)",
      "sorry": false
@@ -4560,7 +5168,7 @@
     {
      "name": "GlobalGaugeGroup.mem_lieSubalgebra",
      "kind": "lemma",
-     "line": 85,
+     "line": 93,
      "doc": "",
      "statement": "lemma mem_lieSubalgebra {X : Matrix κ κ ℂ} : X ∈ G.lieSubalgebra ↔ X ∈ G.lieAlgebra",
      "sorry": false
@@ -4568,7 +5176,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 87,
+     "line": 95,
      "doc": "",
      "statement": "noncomputable instance : AddCommGroup G.lieSubalgebra",
      "sorry": false
@@ -4576,7 +5184,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 89,
+     "line": 97,
      "doc": "",
      "statement": "noncomputable instance : Module ℝ G.lieSubalgebra",
      "sorry": false
@@ -4584,7 +5192,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 91,
+     "line": 99,
      "doc": "",
      "statement": "noncomputable instance : LieRing G.lieSubalgebra",
      "sorry": false
@@ -4592,7 +5200,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 93,
+     "line": 101,
      "doc": "",
      "statement": "noncomputable instance : LieAlgebra ℝ G.lieSubalgebra",
      "sorry": false
@@ -4600,9 +5208,25 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 96,
+     "line": 104,
      "doc": "The Lie algebra is finite-dimensional, as a subspace of the matrices.",
      "statement": "instance : Module.Finite ℝ G.lieSubalgebra",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.fderiv_mul_inv_mem_lieAlgebra",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "For a map `U` from a real normed space into a global gauge group, differentiable at `x` as a\nmap into matrices, the right logarithmic derivative `(∂_v U)(x) U(x)⁻¹` lies in the Lie\nalgebra. It is the velocity at `s = 0` of the curve `s ↦ U(x + s v) U(x)⁻¹` in `G` through\nthe identity.",
+     "statement": "lemma fderiv_mul_inv_mem_lieAlgebra {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {U : E → G.toSubgroup} {x : E}\n    (hU : DifferentiableAt ℝ (fun y => ((U y).1 : Matrix κ κ ℂ)) x) (v : E) :\n    fderiv ℝ (fun y => ((U y).1 : Matrix κ κ ℂ)) x v * (↑(U x).1⁻¹ : Matrix κ κ ℂ) ∈\n      G.lieAlgebra",
+     "sorry": false
+    },
+    {
+     "name": "GlobalGaugeGroup.star_eq_neg_of_mem_lieAlgebra",
+     "kind": "lemma",
+     "line": 143,
+     "doc": "The generators of a global gauge group all of whose elements are unitary are\nanti-hermitian. The conjugate transpose of `exp (t X)` is `exp (t X†)` and is the inverse\n`exp (−t X)`, so the two one-parameter families have the same derivative at `t = 0`.",
+     "statement": "lemma star_eq_neg_of_mem_lieAlgebra (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    {X : Matrix κ κ ℂ} (hX : X ∈ G.lieAlgebra) : star X = -X",
      "sorry": false
     }
    ],
@@ -5317,68 +5941,24 @@
   {
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU",
-   "title": "The global gauge group SU(n)",
-   "doc": "The special unitary group, as a global gauge group.\n\n## i. Overview\n\nThe gauge groups of the strong and weak interactions are `SU(3)` and `SU(2)`, and `SU(n)`\nis the gauge group of Yang–Mills theory with `n` colours. It is the group of unitary\n`n × n` complex matrices of determinant one. Both conditions are closed, so `SU(n)` is a\nclosed submonoid of matrices. It is closed under the conjugate transpose, which is the\ninverse of a unitary matrix, so an invertible matrix lies in the global gauge group `SU(n)`\nexactly when it is special unitary.\n\nEvery traceless anti-hermitian matrix `X` is a generator of `SU(n)`. The exponential\n`exp (t X)` is unitary, its conjugate transpose being `exp (−t X)`, and has determinant\n`exp (t tr X) = 1`. The hermitian generators of physics, such as the Gell-Mann matrices for\n`SU(3)`, are `−i X`.\n\nThe scalar matrices in `SU(n)` are the multiples of the identity by an `n`-th root of unity.\nThey form the centre `ℤ_n` of `SU(n)`, generated by the multiple of the identity by the primitive\nroot of unity `exp (2 π i / n)`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.SU` : the global gauge group `SU(n)`.\n- `GlobalGaugeGroup.mem_SU_iff` : an invertible matrix lies in `SU(n)` exactly when it is\n  unitary of determinant one.\n- `GlobalGaugeGroup.mem_lieAlgebra_SU` : traceless anti-hermitian matrices are generators of\n  `SU(n)`.\n- `GlobalGaugeGroup.trace_eq_zero_of_mem_lieAlgebra_SU` : generators of `SU(n)` are traceless.\n- `GlobalGaugeGroup.SU.centreGenerator` : the generator of the centre `ℤ_n` of `SU(n)`.\n\n## iii. Table of contents\n\n- A. The group SU(n)\n- B. The Lie algebra of SU(n)\n- C. The centre of SU(n)\n\n## iv. References\n\n* None.",
+   "title": "The Lie algebra and centre of SU(n)",
+   "doc": "The traceless anti-hermitian generators of the global gauge group `SU(n)` and its centre `ℤ_n`.\n\n## i. Overview\n\nA generator of a global gauge group is a matrix `X` whose exponentials `exp (t X)` lie in the\ngroup for every real `t`, so the generators of `SU(n)` are anti-hermitian where those of\nphysics are hermitian. The two are related by `H = −i X`, with `exp (t X) = exp (i t H)`,\nwhich is the convention of `SULieAlgebra`. A traceless anti-hermitian `X` is a generator,\nsince then `exp (t X)` is unitary and `det exp (t X) = exp (t tr X) = 1`. The same formula\nfor the determinant makes every generator traceless, as `exp (t tr X) = 1` for all `t` forces\n`tr X = 0`.\n\nFor `n ≥ 1` the scalar matrices `ω 1` in `SU(n)` are those with `ωⁿ = 1`, and they form its\ncentre `ℤ_n`, generated by the one with `ω = exp (2 π i / n)`. That central element multiplies\na tensor by `ω^k`, with `k` the number of its fundamental minus anti-fundamental indices, and\n`k` must be a multiple of `n` for a nonzero invariant tensor, the selection rule proved in\n`PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.CentreEigenspace`.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.mem_lieAlgebra_SU` : traceless anti-hermitian matrices are generators of\n  `SU(n)`.\n- `GlobalGaugeGroup.trace_eq_zero_of_mem_lieAlgebra_SU` : generators of `SU(n)` are traceless.\n- `GlobalGaugeGroup.SU.centreGenerator` : the generator of the centre `ℤ_n` of `SU(n)`.\n\n## iii. Table of contents\n\n- A. The Lie algebra of SU(n)\n- B. The centre of SU(n)\n\n## iv. References\n\n* None.",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 62,
-     "text": "## A. The group SU(n)"
+     "line": 57,
+     "text": "## A. The Lie algebra of SU(n)"
     },
     {
-     "line": 100,
-     "text": "## B. The Lie algebra of SU(n)"
-    },
-    {
-     "line": 137,
-     "text": "## C. The centre of SU(n)"
+     "line": 90,
+     "text": "## B. The centre of SU(n)"
     }
    ],
    "declarations": [
     {
-     "name": "GlobalGaugeGroup.isClosed_specialUnitaryGroup",
-     "kind": "lemma",
-     "line": 70,
-     "doc": "The special unitary matrices form a closed set, as unitarity and the determinant are\nclosed conditions.",
-     "statement": "lemma isClosed_specialUnitaryGroup (n : ℕ) :\n    IsClosed (specialUnitaryGroup (Fin n) ℂ : Set (Matrix (Fin n) (Fin n) ℂ))",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.SU",
-     "kind": "def",
-     "line": 77,
-     "doc": "The global gauge group `SU(n)`, the unitary `n × n` complex matrices of determinant\none.",
-     "statement": "def SU (n : ℕ) : GlobalGaugeGroup (Fin n)",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.mem_SU_iff",
-     "kind": "lemma",
-     "line": 81,
-     "doc": "An invertible matrix lies in `SU(n)` exactly when it is unitary of determinant one.",
-     "statement": "lemma mem_SU_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :\n    g ∈ (SU n).toSubgroup ↔ (g : Matrix (Fin n) (Fin n) ℂ) ∈ specialUnitaryGroup (Fin n) ℂ",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.SU.groupEquiv",
-     "kind": "def",
-     "line": 87,
-     "doc": "The special unitary matrices are the elements of the global gauge group `SU(n)`.",
-     "statement": "noncomputable def SU.groupEquiv (n : ℕ) : specialUnitaryGroup (Fin n) ℂ ≃* (SU n).toSubgroup",
-     "sorry": false
-    },
-    {
-     "name": "GlobalGaugeGroup.SU.groupEquiv_val",
-     "kind": "lemma",
-     "line": 96,
-     "doc": "",
-     "statement": "lemma SU.groupEquiv_val {n : ℕ} (g : specialUnitaryGroup (Fin n) ℂ) :\n    (((SU.groupEquiv n g : (SU n).toSubgroup) : GeneralLinearGroup (Fin n) ℂ) :\n      Matrix (Fin n) (Fin n) ℂ) = g",
-     "sorry": false
-    },
-    {
      "name": "GlobalGaugeGroup.mem_lieAlgebra_SU",
      "kind": "lemma",
-     "line": 108,
+     "line": 65,
      "doc": "A traceless anti-hermitian matrix is a generator of `SU(n)`. Its exponential is unitary,\nwith conjugate transpose the exponential of `−X`, and has determinant `exp (tr X) = 1`.",
      "statement": "lemma mem_lieAlgebra_SU {n : ℕ} {X : Matrix (Fin n) (Fin n) ℂ} (hX : star X = -X)\n    (htr : X.trace = 0) : X ∈ (SU n).lieAlgebra",
      "sorry": false
@@ -5386,7 +5966,7 @@
     {
      "name": "GlobalGaugeGroup.trace_eq_zero_of_mem_lieAlgebra_SU",
      "kind": "lemma",
-     "line": 123,
+     "line": 76,
      "doc": "A generator of `SU(n)` is traceless. The determinant of `exp (t X)` is `exp (t tr X)`, and\nit is one for all real `t`, so the derivative `tr X` of this function at `t = 0` vanishes.",
      "statement": "lemma trace_eq_zero_of_mem_lieAlgebra_SU {n : ℕ} {X : Matrix (Fin n) (Fin n) ℂ}\n    (hX : X ∈ (SU n).lieAlgebra) : X.trace = 0",
      "sorry": false
@@ -5394,7 +5974,7 @@
     {
      "name": "GlobalGaugeGroup.rootOfUnity",
      "kind": "def",
-     "line": 144,
+     "line": 97,
      "doc": "The primitive `N`-th root of unity `exp (2 π i / N)`.",
      "statement": "noncomputable def rootOfUnity (N : ℕ) : ℂ",
      "sorry": false
@@ -5402,7 +5982,7 @@
     {
      "name": "GlobalGaugeGroup.rootOfUnity_isPrimitiveRoot",
      "kind": "lemma",
-     "line": 147,
+     "line": 100,
      "doc": "For `N ≠ 0`, `exp (2 π i / N)` is a primitive `N`-th root of unity.",
      "statement": "lemma rootOfUnity_isPrimitiveRoot {N : ℕ} (hN : N ≠ 0) :\n    IsPrimitiveRoot (rootOfUnity N) N",
      "sorry": false
@@ -5410,7 +5990,7 @@
     {
      "name": "GlobalGaugeGroup.rootOfUnity_mul_star",
      "kind": "lemma",
-     "line": 153,
+     "line": 106,
      "doc": "The root of unity `exp (2 π i / N)` has modulus one, so it times its complex conjugate is\none.",
      "statement": "lemma rootOfUnity_mul_star {N : ℕ} : rootOfUnity N * star (rootOfUnity N) = 1",
      "sorry": false
@@ -5418,7 +5998,7 @@
     {
      "name": "GlobalGaugeGroup.SU.centreGenerator",
      "kind": "def",
-     "line": 161,
+     "line": 114,
      "doc": "The generator `ω 1` of the centre `ℤ_N` of `SU(N)`, for `ω = exp (2 π i / N)` the primitive\n`N`-th root of unity. The scalar matrix `ω 1` is unitary and has determinant `ω ^ N = 1`.",
      "statement": "noncomputable def SU.centreGenerator (N : ℕ) (hN : N ≠ 0) : specialUnitaryGroup (Fin N) ℂ",
      "sorry": false
@@ -8650,43 +9230,31 @@
    "file": "PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/UnitaryJet.lean",
    "module": "PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.UnitaryJet",
    "title": "The gauge jets of unitary gauge groups",
-   "doc": "The gauge jets of `SU(n)` and `U(1)` are unitary at every order.\n\n## i. Overview\n\nWhen every element of a global gauge group is unitary, its generators are anti-hermitian, the\nderivative at `t = 0` of `exp (t X)† exp (t X) = 1`. The Maurer–Cartan form `ω_μ = (∂_μ U) U⁻¹`\nof a gauge jet is a Lie algebra jet, so each of its base-point derivatives is anti-hermitian,\nand so `ω_μ† = −ω_μ` as a matrix of jets. Then `U† U` has vanishing derivatives,\n`∂_μ (U† U) = (ω_μ U)† U + U† ω_μ U = 0`, so it is the constant `1` of its value. Thus\nevery gauge jet of `SU(n)` or `U(1)` is a unitary matrix of jets, with `U⁻¹ = U†`.\n\nFor `U(1)` this makes every gauge jet the scalar matrix of a unitary jet.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.star_eq_neg_of_mem_lieAlgebra` : the generators of a unitary global gauge\n  group are anti-hermitian.\n- `GlobalGaugeGroup.star_mul_self_gaugeJet` : a gauge jet of a unitary global gauge group is\n  unitary.\n- `GlobalGaugeGroup.SU.star_mul_self`, `GlobalGaugeGroup.SU.mul_star_self` : the gauge jets of\n  `SU(n)` are unitary matrices of jets.\n- `GlobalGaugeGroup.U1.unitaryJet` : the unitary jet of a gauge jet of `U(1)`.\n- `GlobalGaugeGroup.U1.gaugeJet_eq_scalar` : every gauge jet of `U(1)` is a scalar matrix.\n\n## iii. Table of contents\n\n- A. Generators of unitary groups are anti-hermitian\n- B. Lie algebra jets of unitary groups are anti-hermitian\n- C. Gauge jets of unitary groups are unitary\n- D. The gauge jets of SU(n)\n- E. The gauge jets of U(1)\n\n## iv. References\n\n* None.",
+   "doc": "The gauge jets of `SU(n)` and `U(1)` are unitary at every order.\n\n## i. Overview\n\nWhen every element of a global gauge group is unitary, its generators are anti-hermitian, the\nderivative at `t = 0` of `exp (t X)† exp (t X) = 1`. The Maurer–Cartan form `ω_μ = (∂_μ U) U⁻¹`\nof a gauge jet is a Lie algebra jet, so each of its base-point derivatives is anti-hermitian,\nand so `ω_μ† = −ω_μ` as a matrix of jets. Then `U† U` has vanishing derivatives,\n`∂_μ (U† U) = (ω_μ U)† U + U† ω_μ U = 0`, so it is the constant `1` of its value. Thus\nevery gauge jet of `SU(n)` or `U(1)` is a unitary matrix of jets, with `U⁻¹ = U†`.\n\nFor `U(1)` this makes every gauge jet the scalar matrix of a unitary jet.\n\n## ii. Key results\n\n- `GlobalGaugeGroup.star_mul_self_gaugeJet` : a gauge jet of a unitary global gauge group is\n  unitary.\n- `GlobalGaugeGroup.SU.star_mul_self`, `GlobalGaugeGroup.SU.mul_star_self` : the gauge jets of\n  `SU(n)` are unitary matrices of jets.\n- `GlobalGaugeGroup.U1.unitaryJet` : the unitary jet of a gauge jet of `U(1)`.\n- `GlobalGaugeGroup.U1.gaugeJet_eq_scalar` : every gauge jet of `U(1)` is a scalar matrix.\n\n## iii. Table of contents\n\n- A. Lie algebra jets of unitary groups are anti-hermitian\n- B. Gauge jets of unitary groups are unitary\n- C. The gauge jets of SU(n)\n- D. The gauge jets of U(1)\n\n## iv. References\n\n* None.",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 60,
-     "text": "## A. Generators of unitary groups are anti-hermitian"
+     "line": 57,
+     "text": "## A. Lie algebra jets of unitary groups are anti-hermitian"
     },
     {
-     "line": 89,
-     "text": "## B. Lie algebra jets of unitary groups are anti-hermitian"
+     "line": 79,
+     "text": "## B. Gauge jets of unitary groups are unitary"
     },
     {
-     "line": 111,
-     "text": "## C. Gauge jets of unitary groups are unitary"
+     "line": 121,
+     "text": "## C. The gauge jets of SU(n)"
     },
     {
-     "line": 153,
-     "text": "## D. The gauge jets of SU(n)"
-    },
-    {
-     "line": 180,
-     "text": "## E. The gauge jets of U(1)"
+     "line": 143,
+     "text": "## D. The gauge jets of U(1)"
     }
    ],
    "declarations": [
     {
-     "name": "GlobalGaugeGroup.star_eq_neg_of_mem_lieAlgebra",
-     "kind": "lemma",
-     "line": 69,
-     "doc": "The generators of a global gauge group all of whose elements are unitary are\nanti-hermitian. The conjugate transpose of `exp (t X)` is `exp (t X†)` and is the inverse\n`exp (−t X)`, so the two one-parameter families have the same derivative at `t = 0`.",
-     "statement": "lemma star_eq_neg_of_mem_lieAlgebra (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    {X : Matrix κ κ ℂ} (hX : X ∈ G.lieAlgebra) : star X = -X",
-     "sorry": false
-    },
-    {
      "name": "GlobalGaugeGroup.derivValueMatrix_star",
      "kind": "lemma",
-     "line": 97,
+     "line": 65,
      "doc": "The base-point derivatives of the conjugate transpose of a matrix of jets are the\nconjugate transposes of its base-point derivatives.",
      "statement": "lemma derivValueMatrix_star (s : Multiset (Fin 1 ⊕ Fin 3)) (M : Matrix κ κ SpaceTimeAlgebra) :\n    derivValueMatrix s (star M) = star (derivValueMatrix s M)",
      "sorry": false
@@ -8694,7 +9262,7 @@
     {
      "name": "GlobalGaugeGroup.star_eq_neg_of_mem_jetLieAlgebra",
      "kind": "lemma",
-     "line": 105,
+     "line": 73,
      "doc": "A Lie algebra jet of a global gauge group all of whose elements are unitary is\nanti-hermitian as a matrix of jets.",
      "statement": "lemma star_eq_neg_of_mem_jetLieAlgebra (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    {A : Matrix κ κ SpaceTimeAlgebra} (hA : A ∈ G.jetLieAlgebra) : star A = -A",
      "sorry": false
@@ -8702,7 +9270,7 @@
     {
      "name": "GlobalGaugeGroup.star_mul_self_gaugeJet",
      "kind": "lemma",
-     "line": 120,
+     "line": 88,
      "doc": "A gauge jet of a global gauge group all of whose elements are unitary is a unitary\nmatrix of jets, `U† U = 1`. The product `U† U` has vanishing derivatives, since the\nMaurer–Cartan form is anti-hermitian, so it is the constant of its value.",
      "statement": "lemma star_mul_self_gaugeJet (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    (U : G.gaugeJetGroup) :\n    star (U.1 : Matrix κ κ SpaceTimeAlgebra) * (U.1 : Matrix κ κ SpaceTimeAlgebra) = 1",
      "sorry": false
@@ -8710,23 +9278,15 @@
     {
      "name": "GlobalGaugeGroup.star_eq_inv_gaugeJet",
      "kind": "lemma",
-     "line": 143,
+     "line": 111,
      "doc": "The inverse of a gauge jet of a global gauge group all of whose elements are unitary is\nits conjugate transpose.",
      "statement": "lemma star_eq_inv_gaugeJet (hG : ∀ g ∈ G.toSubgroup, star (g : Matrix κ κ ℂ) * g = 1)\n    (U : G.gaugeJetGroup) :\n    star (U.1 : Matrix κ κ SpaceTimeAlgebra) = (↑U.1⁻¹ : Matrix κ κ SpaceTimeAlgebra)",
      "sorry": false
     },
     {
-     "name": "GlobalGaugeGroup.SU.star_mul_self_val",
-     "kind": "lemma",
-     "line": 160,
-     "doc": "The elements of `SU(n)` are unitary, `g† g = 1`.",
-     "statement": "lemma SU.star_mul_self_val {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ}\n    (hg : g ∈ (SU n).toSubgroup) : star (g : Matrix (Fin n) (Fin n) ℂ) * g = 1",
-     "sorry": false
-    },
-    {
      "name": "GlobalGaugeGroup.SU.star_mul_self",
      "kind": "lemma",
-     "line": 165,
+     "line": 128,
      "doc": "A gauge jet of `SU(n)` is a unitary matrix of jets, `U† U = 1`.",
      "statement": "lemma SU.star_mul_self {n : ℕ} (U : (SU n).gaugeJetGroup) :\n    star (U.1 : Matrix (Fin n) (Fin n) SpaceTimeAlgebra) * U.1 = 1",
      "sorry": false
@@ -8734,7 +9294,7 @@
     {
      "name": "GlobalGaugeGroup.SU.mul_star_self",
      "kind": "lemma",
-     "line": 170,
+     "line": 133,
      "doc": "A gauge jet of `SU(n)` is a unitary matrix of jets, `U U† = 1`.",
      "statement": "lemma SU.mul_star_self {n : ℕ} (U : (SU n).gaugeJetGroup) :\n    (U.1 : Matrix (Fin n) (Fin n) SpaceTimeAlgebra) * star U.1 = 1",
      "sorry": false
@@ -8742,7 +9302,7 @@
     {
      "name": "GlobalGaugeGroup.SU.star_eq_inv",
      "kind": "lemma",
-     "line": 175,
+     "line": 138,
      "doc": "The inverse of a gauge jet of `SU(n)` is its conjugate transpose.",
      "statement": "lemma SU.star_eq_inv {n : ℕ} (U : (SU n).gaugeJetGroup) :\n    star (U.1 : Matrix (Fin n) (Fin n) SpaceTimeAlgebra) =\n      (↑U.1⁻¹ : Matrix (Fin n) (Fin n) SpaceTimeAlgebra)",
      "sorry": false
@@ -8750,7 +9310,7 @@
     {
      "name": "GlobalGaugeGroup.U1.star_mul_self_val",
      "kind": "lemma",
-     "line": 187,
+     "line": 150,
      "doc": "The elements of `U(1)` are unitary, `g† g = 1`.",
      "statement": "lemma U1.star_mul_self_val {g : GeneralLinearGroup (Fin 1) ℂ} (hg : g ∈ U1.toSubgroup) :\n    star (g : Matrix (Fin 1) (Fin 1) ℂ) * g = 1",
      "sorry": false
@@ -8758,7 +9318,7 @@
     {
      "name": "GlobalGaugeGroup.U1.star_mul_self",
      "kind": "lemma",
-     "line": 192,
+     "line": 155,
      "doc": "A gauge jet of `U(1)` is a unitary matrix of jets, `U† U = 1`.",
      "statement": "lemma U1.star_mul_self (U : U1.gaugeJetGroup) :\n    star (U.1 : Matrix (Fin 1) (Fin 1) SpaceTimeAlgebra) * U.1 = 1",
      "sorry": false
@@ -8766,7 +9326,7 @@
     {
      "name": "GlobalGaugeGroup.U1.star_eq_inv",
      "kind": "lemma",
-     "line": 197,
+     "line": 160,
      "doc": "The inverse of a gauge jet of `U(1)` is its conjugate transpose.",
      "statement": "lemma U1.star_eq_inv (U : U1.gaugeJetGroup) :\n    star (U.1 : Matrix (Fin 1) (Fin 1) SpaceTimeAlgebra) =\n      (↑U.1⁻¹ : Matrix (Fin 1) (Fin 1) SpaceTimeAlgebra)",
      "sorry": false
@@ -8774,7 +9334,7 @@
     {
      "name": "GlobalGaugeGroup.U1.unitaryJet",
      "kind": "def",
-     "line": 203,
+     "line": 166,
      "doc": "The unitary jet of a gauge jet of `U(1)`, its only matrix entry.",
      "statement": "def U1.unitaryJet (U : U1.gaugeJetGroup) : unitary SpaceTimeAlgebra",
      "sorry": false
@@ -8782,7 +9342,7 @@
     {
      "name": "GlobalGaugeGroup.U1.gaugeJet_eq_scalar",
      "kind": "lemma",
-     "line": 210,
+     "line": 173,
      "doc": "Every gauge jet of `U(1)` is the scalar matrix of its unitary jet.",
      "statement": "lemma U1.gaugeJet_eq_scalar (U : U1.gaugeJetGroup) :\n    (U.1 : Matrix (Fin 1) (Fin 1) SpaceTimeAlgebra) =\n      Matrix.scalar (Fin 1) (U1.unitaryJet U : SpaceTimeAlgebra)",
      "sorry": false

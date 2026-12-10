@@ -8,7 +8,7 @@ proof: formalized
 
 # Sliding Pendulum
 
-The module `Physlib.ClassicalMechanics.Pendulum.SlidingPendulum`, [Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.ClassicalMechanics.Pendulum.SlidingPendulum`, [Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean): 1 declaration, 1 with a docstring.
 
 ### Tag: LnL\_1.5.2
 
@@ -69,7 +69,7 @@ The module `Physlib.ClassicalMechanics.Pendulum.SlidingPendulum`, [Physlib/Class
 
 ## A. Configuration space
 
-**`ClassicalMechanics.SlidingPendulum.ConfigurationSpace`**, a structure, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean#L76).
+**`ClassicalMechanics.SlidingPendulum.ConfigurationSpace`**, a structure, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean#L76).
 
 > The configuration space of the sliding pendulum system.
 >
@@ -90,4 +90,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean)
+- [Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean)

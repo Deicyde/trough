@@ -8,7 +8,7 @@ proof: formalized
 
 # Descent from `d + k` to `d` space dimensions
 
-The module `PhyslibAlpha.ClassicalFieldTheory.KleinGordon.DimensionRaising.Descent`, [PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.KleinGordon.DimensionRaising.Descent`, [PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean): 1 declaration, 1 with a docstring.
 
 > Integrating the sine evolution in `d + k` space dimensions over the extra variables gives the sine
 > evolution in `d` space dimensions of the integrated data.
@@ -32,7 +32,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.KleinGordon.DimensionRaising.Desce
 
 > - `integral_sineEvolution_marginal` : descent for the sine evolution, for every mass.
 
-**`KleinGordon.integral_sineEvolution_marginal`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean#L57).
+**`KleinGordon.integral_sineEvolution_marginal`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean#L57).
 
 > **Descent.** Integrating the sine evolution in `E × F` over `F` gives the sine evolution in
 > `E` of the integrated data.
@@ -56,4 +56,4 @@ lemma integral_sineEvolution_marginal {μ : ℝ} (hμ : 0 ≤ μ) (r : ℝ)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising/Descent.lean)

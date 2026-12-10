@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "Physlib/QFT/AnomalyCancellation/Basic.lean",
@@ -5489,7 +5489,7 @@
     },
     {
      "line": 180,
-     "text": "## Defining normal order for `FiedOpAlgebra`."
+     "text": "## Defining normal order for `FieldOpFreeAlgebra`."
     }
    ],
    "declarations": [
@@ -6069,7 +6069,7 @@
    "sections": [
     {
      "line": 35,
-     "text": "## Defining normal order for `FiedOpAlgebra`."
+     "text": "## Defining super commute for `FieldOpFreeAlgebra`."
     },
     {
      "line": 124,

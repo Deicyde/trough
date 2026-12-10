@@ -8,7 +8,7 @@ proof: formalized
 
 # The velocity band is open from four sites on
 
-The module `PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Width`, [PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean): 12 declarations, 8 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Width`, [PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean): 12 declarations, 8 with a docstring; 2 private, not shown.
 
 ## i. Overview
 
@@ -33,7 +33,7 @@ The module `PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Width`, 
 
 ## A. Time reversal and the uncertainty defect
 
-**`CondensedMatter.TightBindingChain.meanOf_timeReversal`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L57).
+**`CondensedMatter.TightBindingChain.meanOf_timeReversal`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L57).
 
 ```lean
 lemma meanOf_timeReversal {A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace}
@@ -41,14 +41,14 @@ lemma meanOf_timeReversal {A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace}
     T.meanOf A (T.timeReversal ψ) = T.meanOf A ψ
 ```
 
-**`CondensedMatter.TightBindingChain.meanOf_current_timeReversal`**, a lemma, [line 62](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L62).
+**`CondensedMatter.TightBindingChain.meanOf_current_timeReversal`**, a lemma, [line 62](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L62).
 
 ```lean
 lemma meanOf_current_timeReversal (ψ : T.HilbertSpace) :
     T.meanOf T.current (T.timeReversal ψ) = -T.meanOf T.current ψ
 ```
 
-**`CondensedMatter.TightBindingChain.flucOf_timeReversal`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L67).
+**`CondensedMatter.TightBindingChain.flucOf_timeReversal`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L67).
 
 ```lean
 lemma flucOf_timeReversal {A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace}
@@ -56,7 +56,7 @@ lemma flucOf_timeReversal {A : T.HilbertSpace →ₗ[ℂ] T.HilbertSpace}
     T.flucOf A (T.timeReversal ψ) = T.timeReversal (T.flucOf A ψ)
 ```
 
-**`CondensedMatter.TightBindingChain.defectOf_timeReversal`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L73).
+**`CondensedMatter.TightBindingChain.defectOf_timeReversal`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L73).
 
 > Time reversal keeps the uncertainty defect.
 
@@ -65,7 +65,7 @@ lemma defectOf_timeReversal (ψ : T.HilbertSpace) :
     T.defectOf (T.timeReversal ψ) = T.defectOf ψ
 ```
 
-**`CondensedMatter.TightBindingChain.defectOf_smul`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L80).
+**`CondensedMatter.TightBindingChain.defectOf_smul`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L80).
 
 > A global phase keeps the uncertainty defect.
 
@@ -76,7 +76,7 @@ lemma defectOf_smul {c : ℂ} (hc : ‖c‖ = 1) (ψ : T.HilbertSpace) :
 
 ## B. The speed limit is reached only by extreme eigenstates
 
-**`CondensedMatter.TightBindingChain.timeReversal_currentEigenstate_one`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L99).
+**`CondensedMatter.TightBindingChain.timeReversal_currentEigenstate_one`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L99).
 
 > The time reverse of the longest standing wave is the shortest one.
 
@@ -85,7 +85,7 @@ lemma timeReversal_currentEigenstate_one :
     T.timeReversal (T.currentEigenstate 1) = T.currentEigenstate T.N
 ```
 
-**`CondensedMatter.TightBindingChain.currentBasis_zero`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L113).
+**`CondensedMatter.TightBindingChain.currentBasis_zero`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L113).
 
 > The maximal current state and its time reverse are the extreme current eigenstates.
 
@@ -94,7 +94,7 @@ lemma currentBasis_zero (ht : T.t ≠ 0) :
     T.currentBasis ht ⟨0, Nat.pos_of_neZero _⟩ = T.maxCurrentState
 ```
 
-**`CondensedMatter.TightBindingChain.currentBasis_last`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L117).
+**`CondensedMatter.TightBindingChain.currentBasis_last`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L117).
 
 ```lean
 lemma currentBasis_last (ht : T.t ≠ 0) :
@@ -102,7 +102,7 @@ lemma currentBasis_last (ht : T.t ≠ 0) :
       T.timeReversal T.maxCurrentState
 ```
 
-**`CondensedMatter.TightBindingChain.defectOf_eq_of_meanOf_current_eq`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L125).
+**`CondensedMatter.TightBindingChain.defectOf_eq_of_meanOf_current_eq`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L125).
 
 > A unit vector moving at the speed limit has the defect of the maximal current state.
 
@@ -114,7 +114,7 @@ lemma defectOf_eq_of_meanOf_current_eq (ht : T.t ≠ 0) {ψ : T.HilbertSpace} (h
 
 ## C. The band is not empty
 
-**`CondensedMatter.TightBindingChain.threshold_lt_maxCurrent`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L189).
+**`CondensedMatter.TightBindingChain.threshold_lt_maxCurrent`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L189).
 
 > From four sites on, the threshold lies strictly below the speed limit.
 
@@ -122,7 +122,7 @@ lemma defectOf_eq_of_meanOf_current_eq (ht : T.t ≠ 0) {ψ : T.HilbertSpace} (h
 lemma threshold_lt_maxCurrent (ht : T.t ≠ 0) (hN : 4 ≤ T.N) : T.threshold < T.maxCurrent
 ```
 
-**`CondensedMatter.TightBindingChain.maxCurrent_mem_velocityBand`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L205).
+**`CondensedMatter.TightBindingChain.maxCurrent_mem_velocityBand`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L205).
 
 > From four sites on, the velocity band is not empty: it contains the speed limit.
 
@@ -133,7 +133,7 @@ lemma maxCurrent_mem_velocityBand (ht : T.t ≠ 0) (hN : 4 ≤ T.N) :
 
 ## D. A vector of minimum uncertainty on four sites
 
-**`CondensedMatter.TightBindingChain.three_div_two_mul_abs_le_threshold`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L232).
+**`CondensedMatter.TightBindingChain.three_div_two_mul_abs_le_threshold`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean#L232).
 
 > On four sites the threshold is at least `3/2 |a t|`: the unit vector
 > `√2/8 (2i, -(3 + i√3), √3 - 3i, 2)` has zero defect and current `3 a t / 2`.
@@ -150,4 +150,4 @@ lemma three_div_two_mul_abs_le_threshold (hN : T.N = 4) :
 
 ## Sources
 
-- [PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean)
+- [PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/CondensedMatter/TightBindingChain/VelocityBand/Width.lean)

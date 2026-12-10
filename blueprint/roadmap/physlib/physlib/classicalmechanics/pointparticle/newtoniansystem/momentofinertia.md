@@ -8,7 +8,7 @@ proof: formalized
 
 # Moment of inertia about the origin
 
-The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.MomentOfInertia`, [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean): 6 declarations, 6 with a docstring.
+The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.MomentOfInertia`, [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean): 6 declarations, 6 with a docstring.
 
 > The mass-weighted squared radius of a Newtonian particle system.
 
@@ -30,7 +30,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.MomentOfIne
 
 ## A. Particle moment of inertia
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.Particle.momentOfInertia`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L54).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.Particle.momentOfInertia`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L54).
 
 > The mass-weighted squared distance of a particle from its frame's origin.
 
@@ -38,7 +38,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.MomentOfIne
 def Particle.momentOfInertia {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_momentOfInertia`**, a lemma, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L58).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_momentOfInertia`**, a lemma, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L58).
 
 > The mass-weighted squared distance changes at twice the scalar virial.
 
@@ -49,7 +49,7 @@ lemma Particle.hasDerivAt_momentOfInertia {S : NewtonianSystem d} (p : S.Particl
 
 ## B. System moment of inertia
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.momentOfInertia`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L75).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.momentOfInertia`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L75).
 
 > The total mass-weighted squared distance to the inertial frame's origin.
 
@@ -57,7 +57,7 @@ lemma Particle.hasDerivAt_momentOfInertia {S : NewtonianSystem d} (p : S.Particl
 def momentOfInertia (t : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_momentOfInertia`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L79).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_momentOfInertia`**, a lemma, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L79).
 
 > The total mass-weighted squared radius changes at twice the scalar virial.
 
@@ -66,7 +66,7 @@ lemma hasDerivAt_momentOfInertia (t : ℝ) :
     HasDerivAt S.momentOfInertia (2 * S.virial t) t
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_deriv_momentOfInertia`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L86).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_deriv_momentOfInertia`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L86).
 
 > The derivative of the mass-weighted squared radius has derivative `4 T + 2 W`.
 
@@ -76,7 +76,7 @@ lemma hasDerivAt_deriv_momentOfInertia (t : ℝ) :
       (4 * S.kineticEnergy t + 2 * S.forceVirial t) t
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.deriv_deriv_momentOfInertia`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L96).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.deriv_deriv_momentOfInertia`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean#L96).
 
 > The Lagrange-Jacobi identity for a finite Newtonian particle system.
 
@@ -91,4 +91,4 @@ lemma deriv_deriv_momentOfInertia (t : ℝ) :
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean)
+- [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean)

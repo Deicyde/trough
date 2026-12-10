@@ -8,7 +8,7 @@ proof: formalized
 
 # Rank-one operators in the trace pairing
 
-The module `PhyslibAlpha.ProbabilisticTheory.WStarAlgebra.RankOnePairing`, [PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean): 2 declarations, none with a docstring.
+The module `PhyslibAlpha.ProbabilisticTheory.WStarAlgebra.RankOnePairing`, [PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean): 2 declarations, none with a docstring.
 
 > The trace pairing of a rank-one operator `|x⟩⟨y|` with a trace-class `T` is `⟪y, T x⟫`.
 
@@ -28,7 +28,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.WStarAlgebra.RankOnePairing`, [Phys
 
 ## A. The trace of a rank-one operator
 
-**`PhyslibAlpha.ProbabilisticTheory.TraceClass.trace_rankOne_formula`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean#L55).
+**`PhyslibAlpha.ProbabilisticTheory.TraceClass.trace_rankOne_formula`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean#L55).
 
 ```lean
 lemma trace_rankOne_formula (x y : H) :
@@ -38,7 +38,7 @@ lemma trace_rankOne_formula (x y : H) :
 
 ## B. The trace pairing with a rank-one operator
 
-**`PhyslibAlpha.ProbabilisticTheory.TraceClass.tracePairing_rankOne_left`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean#L75).
+**`PhyslibAlpha.ProbabilisticTheory.TraceClass.tracePairing_rankOne_left`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean#L75).
 
 ```lean
 lemma tracePairing_rankOne_left (T : TraceClass H) (x y : H) :
@@ -52,4 +52,4 @@ lemma tracePairing_rankOne_left (T : TraceClass H) (x y : H) :
 
 ## Sources
 
-- [PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean)
+- [PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/RankOnePairing.lean)

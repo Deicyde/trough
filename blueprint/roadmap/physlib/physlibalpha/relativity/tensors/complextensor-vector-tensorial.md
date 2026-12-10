@@ -8,7 +8,7 @@ proof: formalized
 
 # Complex four-vectors as tensors
 
-The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.Tensorial`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean): 4 declarations, 3 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.Tensorial`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean): 4 declarations, 3 with a docstring.
 
 > Complex four-vectors are the complex Lorentz tensors with one contravariant index.
 
@@ -35,7 +35,7 @@ The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.Tensorial`, [Ph
 
 ## A. The tensorial instance
 
-**`Lorentz.ComplexVector.tensorial`**, an instance, [line 56](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean#L56).
+**`Lorentz.ComplexVector.tensorial`**, an instance, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean#L56).
 
 > Complex four-vectors are the complex Lorentz tensors with one index `.up`, through
 > `fromSingleT`.
@@ -44,14 +44,14 @@ The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.Tensorial`, [Ph
 noncomputable instance tensorial : Tensorial complexLorentzTensor ![.up] ComplexVector
 ```
 
-**`Lorentz.ComplexVector.toTensor_eq_fromSingleT`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean#L59).
+**`Lorentz.ComplexVector.toTensor_eq_fromSingleT`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean#L59).
 
 ```lean
 lemma toTensor_eq_fromSingleT (v : ComplexVector) :
     toTensor v = fromSingleT (S := complexLorentzTensor) (c := .up) v
 ```
 
-**`Lorentz.ComplexVector.toTensor_SL2CRep`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean#L64).
+**`Lorentz.ComplexVector.toTensor_SL2CRep`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean#L64).
 
 > The equivalence with the one-index tensors carries the action of `SL(2, ℂ)` on four-vectors to
 > the action on tensors.
@@ -61,7 +61,7 @@ lemma toTensor_SL2CRep (g : SL(2,ℂ)) (v : ComplexVector) :
     toTensor (SL2CRep g v) = g • toTensor v
 ```
 
-**`Lorentz.ComplexVector.toTensor_basis`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean#L69).
+**`Lorentz.ComplexVector.toTensor_basis`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean#L69).
 
 > The basis vector `e_μ` is the basis tensor with the single component `μ`.
 
@@ -77,4 +77,4 @@ lemma toTensor_basis (μ : Fin 1 ⊕ Fin 3) :
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean)
+- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Tensorial.lean)

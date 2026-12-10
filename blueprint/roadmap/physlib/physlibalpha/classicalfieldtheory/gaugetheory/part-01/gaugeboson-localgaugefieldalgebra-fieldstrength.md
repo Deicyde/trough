@@ -8,7 +8,7 @@ proof: formalized
 
 # The field strength in the local gauge field algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.FieldStrength`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean): 24 declarations, 22 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.FieldStrength`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean): 24 declarations, 22 with a docstring.
 
 > The field strength `F_μν` of the gauge bosons and its covariant derivatives, with their gauge
 > and Lorentz laws.
@@ -48,7 +48,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeF
 
 ## A. The derivative symbols of the real algebra
 
-**`LocalGaugeFieldAlgebra.derivA`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L82).
+**`LocalGaugeFieldAlgebra.derivA`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L82).
 
 > The derivative symbols `∂_s A_μ^φ` of the local gauge field algebra, as a family over
 > the derivative multiset `s` and the spacetime index `μ`, the iterated total derivative of
@@ -60,20 +60,20 @@ noncomputable def derivA (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 3)
     Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] LocalGaugeFieldAlgebra G
 ```
 
-**`LocalGaugeFieldAlgebra.derivA_apply`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L86).
+**`LocalGaugeFieldAlgebra.derivA_apply`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L86).
 
 ```lean
 lemma derivA_apply (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 3)
     (φ : Module.Dual ℝ G.lieSubalgebra) : derivA G s μ φ = iteratedJetDeriv G s (ofA G μ φ)
 ```
 
-**`LocalGaugeFieldAlgebra.derivA_zero`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L90).
+**`LocalGaugeFieldAlgebra.derivA_zero`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L90).
 
 ```lean
 lemma derivA_zero (μ : Fin 1 ⊕ Fin 3) : derivA G 0 μ = ofA G μ
 ```
 
-**`LocalGaugeFieldAlgebra.gaugeField_eq_one_tmul_derivA`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L93).
+**`LocalGaugeFieldAlgebra.gaugeField_eq_one_tmul_derivA`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L93).
 
 > The complexified symbols `gaugeField` are the images of the real symbols.
 
@@ -82,7 +82,7 @@ lemma gaugeField_eq_one_tmul_derivA (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1
     (φ : Module.Dual ℝ G.lieSubalgebra) : gaugeField G s μ φ = (1 : ℂ) ⊗ₜ[ℝ] derivA G s μ φ
 ```
 
-**`LocalGaugeFieldAlgebra.algHom_ext`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L100).
+**`LocalGaugeFieldAlgebra.algHom_ext`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L100).
 
 > Two algebra maps out of the local gauge field algebra agreeing on the derivative
 > symbols `∂_s A_μ^φ` are equal.
@@ -95,7 +95,7 @@ lemma algHom_ext {B : Type} [Semiring B] [Algebra ℝ B] {f g : LocalGaugeFieldA
 
 ## B. The field strength and its covariant derivatives
 
-**`LocalGaugeFieldAlgebra.fieldStrength`**, a def, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L118).
+**`LocalGaugeFieldAlgebra.fieldStrength`**, a def, [line 118](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L118).
 
 > The field strength `F_μν = ∂_μ A_ν − ∂_ν A_μ + ⁅A_μ, A_ν⁆` of the local gauge field
 > algebra, the underived field strength of the family of derivative symbols, in the
@@ -107,7 +107,7 @@ noncomputable def fieldStrength (μ ν : Fin 1 ⊕ Fin 3) :
     Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] LocalGaugeFieldAlgebra G
 ```
 
-**`LocalGaugeFieldAlgebra.fieldStrength_apply`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L123).
+**`LocalGaugeFieldAlgebra.fieldStrength_apply`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L123).
 
 > The field strength written in the generators of the algebra.
 
@@ -117,7 +117,7 @@ lemma fieldStrength_apply (μ ν : Fin 1 ⊕ Fin 3) (φ : Module.Dual ℝ G.lieS
       + bracketFam (ofA G μ) (ofA G ν) φ
 ```
 
-**`LocalGaugeFieldAlgebra.fieldStrength_swap`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L132).
+**`LocalGaugeFieldAlgebra.fieldStrength_swap`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L132).
 
 > The field strength is antisymmetric in its two covector indices.
 
@@ -126,7 +126,7 @@ lemma fieldStrength_swap (μ ν : Fin 1 ⊕ Fin 3) :
     fieldStrength G ν μ = - fieldStrength G μ ν
 ```
 
-**`LocalGaugeFieldAlgebra.covDerivFieldStrength`**, a def, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L141).
+**`LocalGaugeFieldAlgebra.covDerivFieldStrength`**, a def, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L141).
 
 > The iterated covariant derivative `∇_{l₁} ⋯ ∇_{lₙ} F_μν` of the field strength along an
 > ordered list of directions, with `∇_ρ F = ∂_ρ F + ⁅A_ρ, F⁆` the covariant derivative in
@@ -138,7 +138,7 @@ noncomputable def covDerivFieldStrength (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fi
     Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] LocalGaugeFieldAlgebra G
 ```
 
-**`LocalGaugeFieldAlgebra.covDerivFieldStrength_nil`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L147).
+**`LocalGaugeFieldAlgebra.covDerivFieldStrength_nil`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L147).
 
 > With zero covariant derivatives this is the field strength itself.
 
@@ -154,7 +154,7 @@ lemma covDerivFieldStrength_nil (μ ν : Fin 1 ⊕ Fin 3) :
 > really are the Leibniz rule of the total derivative, so those symbols are the iterated
 > total derivatives `∂_s` of the value at `0`.
 
-**`LocalGaugeFieldAlgebra.iteratedJetDeriv_bracketFam`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L163).
+**`LocalGaugeFieldAlgebra.iteratedJetDeriv_bracketFam`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L163).
 
 > The Leibniz rule of the iterated total derivative on a bracket of families, as the
 > antidiagonal convolution of the iterated derivatives of the two factors.
@@ -167,7 +167,7 @@ lemma iteratedJetDeriv_bracketFam (s : Multiset (Fin 1 ⊕ Fin 3))
       bracketFam (iteratedJetDeriv G p.1 ∘ₗ f) (iteratedJetDeriv G p.2 ∘ₗ g) φ).sum
 ```
 
-**`LocalGaugeFieldAlgebra.bracketFamConv_derivA`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L194).
+**`LocalGaugeFieldAlgebra.bracketFamConv_derivA`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L194).
 
 > If a family consists of the iterated derivatives of its base value, so does its derived
 > bracket against the gauge field. The Leibniz convolution is the iterated derivative of the
@@ -183,7 +183,7 @@ lemma bracketFamConv_derivA (F : Multiset (Fin 1 ⊕ Fin 3) → Module.Dual ℝ 
       = iteratedJetDeriv G s (bracketFam (ofA G ρ) (F 0) φ)
 ```
 
-**`LocalGaugeFieldAlgebra.covDerivAdjoint_derivA`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L210).
+**`LocalGaugeFieldAlgebra.covDerivAdjoint_derivA`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L210).
 
 > The covariant derivative of a family of iterated derivatives is again a family of
 > iterated derivatives.
@@ -198,7 +198,7 @@ lemma covDerivAdjoint_derivA (F : Multiset (Fin 1 ⊕ Fin 3) → Module.Dual ℝ
       = iteratedJetDeriv G s (covDerivAdjoint (derivA G) F ρ 0 φ)
 ```
 
-**`LocalGaugeFieldAlgebra.fieldStrength_derivA`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L226).
+**`LocalGaugeFieldAlgebra.fieldStrength_derivA`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L226).
 
 > The derivative symbols of the field strength are the iterated derivatives of the field
 > strength.
@@ -210,7 +210,7 @@ lemma fieldStrength_derivA (μ ν : Fin 1 ⊕ Fin 3) (s : Multiset (Fin 1 ⊕ Fi
       = iteratedJetDeriv G s (fieldStrength G μ ν φ)
 ```
 
-**`LocalGaugeFieldAlgebra.iteratedCovDerivAdjoint_fieldStrength_derivA`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L244).
+**`LocalGaugeFieldAlgebra.iteratedCovDerivAdjoint_fieldStrength_derivA`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L244).
 
 > The derivative symbols of the covariant derivatives of the field strength are the
 > iterated derivatives of their base values.
@@ -223,7 +223,7 @@ lemma iteratedCovDerivAdjoint_fieldStrength_derivA (l : List (Fin 1 ⊕ Fin 3))
       = iteratedJetDeriv G s (covDerivFieldStrength G l μ ν φ)
 ```
 
-**`LocalGaugeFieldAlgebra.covDerivFieldStrength_cons`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L255).
+**`LocalGaugeFieldAlgebra.covDerivFieldStrength_cons`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L255).
 
 > The covariant derivative `∇_ρ F = ∂_ρ F + ⁅A_ρ, F⁆` peeled off the front of the list,
 > giving the recursion on elements of the algebra.
@@ -244,7 +244,7 @@ lemma covDerivFieldStrength_cons (ρ : Fin 1 ⊕ Fin 3) (l : List (Fin 1 ⊕ Fin
 > complexification (`transformsAsGaugeField_gaugeField`). Injectivity of `x ↦ 1 ⊗ₜ x` reads the
 > real law off the complex one, and no reality argument beyond that is involved.
 
-**`LocalGaugeFieldAlgebra.one_tmul_iteratedCovDerivAdjoint_fieldStrength`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L282).
+**`LocalGaugeFieldAlgebra.one_tmul_iteratedCovDerivAdjoint_fieldStrength`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L282).
 
 > The complexified covariant tower is the image of the real
 > one.
@@ -258,7 +258,7 @@ lemma one_tmul_iteratedCovDerivAdjoint_fieldStrength (l : List (Fin 1 ⊕ Fin 3)
         (GaugeBoson.fieldStrength (gaugeField G) μ ν) s φ
 ```
 
-**`LocalGaugeFieldAlgebra.repJet_iteratedCovDerivAdjoint_fieldStrength`**, a lemma, [line 307](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L307).
+**`LocalGaugeFieldAlgebra.repJet_iteratedCovDerivAdjoint_fieldStrength`**, a lemma, [line 307](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L307).
 
 > The gauge law of the covariant derivatives of the field strength at every derivative
 > order. A jet acts by the Leibniz convolution of the dual adjoint Taylor coefficients of
@@ -274,7 +274,7 @@ lemma repJet_iteratedCovDerivAdjoint_fieldStrength (U : G.gaugeJetGroup) (l : Li
           (G.adjointDualCoeff U⁻¹ p.1 φ)).sum
 ```
 
-**`LocalGaugeFieldAlgebra.repJet_covDerivFieldStrength`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L327).
+**`LocalGaugeFieldAlgebra.repJet_covDerivFieldStrength`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L327).
 
 > The gauge law of the covariant derivatives of the field strength. A jet acts through
 > the zeroth dual adjoint Taylor coefficient of `U⁻¹` on the adjoint index alone.
@@ -286,7 +286,7 @@ lemma repJet_covDerivFieldStrength (U : G.gaugeJetGroup) (l : List (Fin 1 ⊕ Fi
       = covDerivFieldStrength G l μ ν (G.adjointDualCoeff U⁻¹ 0 φ)
 ```
 
-**`LocalGaugeFieldAlgebra.repJet_covDerivFieldStrength_eval`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L339).
+**`LocalGaugeFieldAlgebra.repJet_covDerivFieldStrength_eval`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L339).
 
 > On the covariant derivatives of the field strength the local gauge action factors
 > through evaluation. A jet `U` acts through the dual base-point adjoint action of the
@@ -303,7 +303,7 @@ lemma repJet_covDerivFieldStrength_eval (U : G.gaugeJetGroup) (l : List (Fin 1 �
 
 ## E. The Lorentz law
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_comp_ofA`**, a lemma, [line 357](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L357).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_comp_ofA`**, a lemma, [line 357](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L357).
 
 > The Lorentz action on the gauge-field generator, as a linear map.
 
@@ -312,7 +312,7 @@ lemma repLorentzGroup_comp_ofA (Λ : SL(2,ℂ)) (μ : Fin 1 ⊕ Fin 3) :
     (repLorentzGroup G Λ) ∘ₗ ofA G μ = ∑ a, L[Λ] a μ • ofA G a
 ```
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_bracketFam_ofA`**, a lemma, [line 365](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L365).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_bracketFam_ofA`**, a lemma, [line 365](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L365).
 
 > The Lorentz action passes through the bracket of a gauge-field generator against a
 > family, mixing the covector index of the generator.
@@ -325,7 +325,7 @@ lemma repLorentzGroup_bracketFam_ofA (Λ : SL(2,ℂ)) (ρ : Fin 1 ⊕ Fin 3)
       = ∑ a, L[Λ] a ρ • bracketFam (ofA G a) ((repLorentzGroup G Λ) ∘ₗ F) φ
 ```
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_fieldStrength`**, a lemma, [line 379](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L379).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_fieldStrength`**, a lemma, [line 379](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L379).
 
 > The Lorentz law of the field strength. Both covector indices mix by the columns of the
 > Lorentz matrix, and the adjoint index is untouched.
@@ -337,7 +337,7 @@ lemma repLorentzGroup_fieldStrength (Λ : SL(2,ℂ)) (μ ν : Fin 1 ⊕ Fin 3)
       = ∑ a, L[Λ] a μ • ∑ b, L[Λ] b ν • fieldStrength G a b φ
 ```
 
-**`LocalGaugeFieldAlgebra.repLorentzGroup_covDerivFieldStrength`**, a lemma, [line 409](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L409).
+**`LocalGaugeFieldAlgebra.repLorentzGroup_covDerivFieldStrength`**, a lemma, [line 409](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean#L409).
 
 > The Lorentz law of the covariant derivatives of the field strength. Every covariant
 > slot and both covector indices of the field strength mix by the columns of the Lorentz
@@ -357,4 +357,4 @@ lemma repLorentzGroup_covDerivFieldStrength (Λ : SL(2,ℂ)) {n : ℕ}
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/FieldStrength.lean)

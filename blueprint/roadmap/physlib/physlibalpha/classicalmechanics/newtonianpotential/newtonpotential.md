@@ -8,7 +8,7 @@ proof: formalized
 
 # The Newtonian potential of a Schwartz mass density
 
-The module `PhyslibAlpha.ClassicalMechanics.NewtonianPotential.NewtonPotential`, [PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean): 12 declarations, 12 with a docstring.
+The module `PhyslibAlpha.ClassicalMechanics.NewtonianPotential.NewtonPotential`, [PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean): 12 declarations, 12 with a docstring.
 
 ## i. Overview
 
@@ -37,7 +37,7 @@ The module `PhyslibAlpha.ClassicalMechanics.NewtonianPotential.NewtonPotential`,
 
 ## A. A uniform bound for the potential integral
 
-**`PhyslibAlpha.NewtonianPotential.abs_mul_inv_norm_sub_le`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L63).
+**`PhyslibAlpha.NewtonianPotential.abs_mul_inv_norm_sub_le`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L63).
 
 > For `|f| ≤ S`, near `x` the function `|f(y)| / ‖x - y‖` is at most `S / ‖x - y‖`, away from
 > `x` it is at most `|f(y)|`.
@@ -47,7 +47,7 @@ lemma abs_mul_inv_norm_sub_le {f : Space 3 → ℝ} {S : ℝ} (hS : ∀ y, |f y|
     |f y| * ‖x - y‖⁻¹ ≤ S * 8 * (‖y - x‖⁻¹ * ((1 + ‖y - x‖) ^ 3)⁻¹) + |f y|
 ```
 
-**`PhyslibAlpha.NewtonianPotential.integrable_abs_mul_inv_norm_sub`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L85).
+**`PhyslibAlpha.NewtonianPotential.integrable_abs_mul_inv_norm_sub`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L85).
 
 > For a bounded integrable `f` on `Space 3`, the integrand `|f(y)| / ‖x - y‖` is integrable.
 
@@ -57,7 +57,7 @@ lemma integrable_abs_mul_inv_norm_sub {f : Space 3 → ℝ} (hf : Integrable f) 
     Integrable (fun y => |f y| * ‖x - y‖⁻¹)
 ```
 
-**`PhyslibAlpha.NewtonianPotential.exists_integral_abs_mul_inv_norm_sub_le`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L98).
+**`PhyslibAlpha.NewtonianPotential.exists_integral_abs_mul_inv_norm_sub_le`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L98).
 
 > For a Schwartz map `ρ` on `Space 3`, the integral `∫ |ρ(y)| / ‖x - y‖ dy` is bounded
 > uniformly in `x`.
@@ -69,7 +69,7 @@ lemma exists_integral_abs_mul_inv_norm_sub_le (ρ : 𝓢(Space 3, ℝ)) :
 
 ## B. The Newtonian potential
 
-**`PhyslibAlpha.NewtonianPotential.integrable_mul_inv_norm_sub`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L126).
+**`PhyslibAlpha.NewtonianPotential.integrable_mul_inv_norm_sub`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L126).
 
 > The integrand of the Newtonian potential is integrable for every `x`.
 
@@ -78,7 +78,7 @@ lemma integrable_mul_inv_norm_sub (ρ : 𝓢(Space 3, ℝ)) (x : Space 3) :
     Integrable (fun y : Space 3 => ρ y * ‖x - y‖⁻¹)
 ```
 
-**`PhyslibAlpha.NewtonianPotential.newtonPotential`**, a def, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L132).
+**`PhyslibAlpha.NewtonianPotential.newtonPotential`**, a def, [line 132](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L132).
 
 > The Newtonian gravitational potential `Φ(x) = -G ∫ ρ(y) / ‖x - y‖ dy` of a mass density
 > `ρ` on `Space 3`, with `G` the gravitational constant. It is linear in the density.
@@ -87,7 +87,7 @@ lemma integrable_mul_inv_norm_sub (ρ : 𝓢(Space 3, ℝ)) (x : Space 3) :
 def newtonPotential (G : ℝ) : 𝓢(Space 3, ℝ) →ₗ[ℝ] Space 3 → ℝ
 ```
 
-**`PhyslibAlpha.NewtonianPotential.newtonPotential_apply`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L141).
+**`PhyslibAlpha.NewtonianPotential.newtonPotential_apply`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L141).
 
 > The Newtonian potential evaluated at a point.
 
@@ -96,7 +96,7 @@ lemma newtonPotential_apply (G : ℝ) (ρ : 𝓢(Space 3, ℝ)) (x : Space 3) :
     newtonPotential G ρ x = -G * ∫ y, ρ y * ‖x - y‖⁻¹
 ```
 
-**`PhyslibAlpha.NewtonianPotential.measurable_mul_inv_norm_sub`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L146).
+**`PhyslibAlpha.NewtonianPotential.measurable_mul_inv_norm_sub`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L146).
 
 > The kernel `(x, y) ↦ ρ(y) / ‖x - y‖` is jointly measurable.
 
@@ -105,7 +105,7 @@ lemma measurable_mul_inv_norm_sub (ρ : 𝓢(Space 3, ℝ)) :
     Measurable (fun p : Space 3 × Space 3 => ρ p.2 * ‖p.1 - p.2‖⁻¹)
 ```
 
-**`PhyslibAlpha.NewtonianPotential.integrable_prod_mul_mul_inv_norm_sub`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L152).
+**`PhyslibAlpha.NewtonianPotential.integrable_prod_mul_mul_inv_norm_sub`**, a lemma, [line 152](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L152).
 
 > The product kernel `(x, y) ↦ ψ(x) ρ(y) / ‖x - y‖` is integrable for Schwartz maps `ψ` and
 > `ρ`. This is what allows the two integrals to be exchanged.
@@ -116,7 +116,7 @@ lemma integrable_prod_mul_mul_inv_norm_sub (ψ ρ : 𝓢(Space 3, ℝ)) :
       (volume.prod volume)
 ```
 
-**`PhyslibAlpha.NewtonianPotential.newtonPotential_translateSchwartz`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L171).
+**`PhyslibAlpha.NewtonianPotential.newtonPotential_translateSchwartz`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L171).
 
 > The Newtonian potential of a translated density is the translated potential.
 
@@ -127,7 +127,7 @@ lemma newtonPotential_translateSchwartz (G : ℝ) (ρ : 𝓢(Space 3, ℝ))
       newtonPotential G ρ (x - basis.repr.symm a)
 ```
 
-**`PhyslibAlpha.NewtonianPotential.exists_abs_newtonPotential_le`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L184).
+**`PhyslibAlpha.NewtonianPotential.exists_abs_newtonPotential_le`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L184).
 
 > The Newtonian potential of a Schwartz density is bounded.
 
@@ -136,7 +136,7 @@ lemma exists_abs_newtonPotential_le (G : ℝ) (ρ : 𝓢(Space 3, ℝ)) :
     ∃ B : ℝ, 0 ≤ B ∧ ∀ x : Space 3, |newtonPotential G ρ x| ≤ B
 ```
 
-**`PhyslibAlpha.NewtonianPotential.isDistBounded_newtonPotential`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L195).
+**`PhyslibAlpha.NewtonianPotential.isDistBounded_newtonPotential`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L195).
 
 > The Newtonian potential of a Schwartz density is bounded, hence defines a distribution.
 
@@ -147,7 +147,7 @@ lemma isDistBounded_newtonPotential (G : ℝ) (ρ : 𝓢(Space 3, ℝ)) :
 
 ## C. Poisson's equation
 
-**`PhyslibAlpha.NewtonianPotential.distLaplacian_newtonPotential_apply`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L212).
+**`PhyslibAlpha.NewtonianPotential.distLaplacian_newtonPotential_apply`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean#L212).
 
 > **Poisson's equation** for the Newtonian potential, in weak form: for a Schwartz mass
 > density `ρ` and every Schwartz test function `η`, `(Δᵈ Φ) η = 4πG ∫ η ρ`, i.e. `ΔΦ = 4πGρ`.
@@ -170,4 +170,4 @@ lemma distLaplacian_newtonPotential_apply (G : ℝ) (ρ η : 𝓢(Space 3, ℝ))
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean)
+- [PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/NewtonPotential.lean)

@@ -7,20 +7,20 @@ navigation: transparent
 - [The kinetic terms at mass weight eight](localfieldalgebra-fermionsector-massweight-massd.md)
 - [The invariants below mass weight eight (FermionSector/MassWeight/MassDimLTEight)](localfieldalgebra-fermionsector-massweight-massd-2.md)
 
-Modules in [LocalFieldAlgebra/GaugeHiggsSector/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector):
+Modules in [LocalFieldAlgebra/GaugeHiggsSector/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector):
 
 - [The mixed gauge-Higgs sector](localfieldalgebra-gaugehiggssector-basic.md)
 - [The gauge-Higgs invariants below mass weight nine](localfieldalgebra-gaugehiggssector-massweight.md)
 
-Modules in [LocalFieldAlgebra/GaugeSector/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector):
+Modules in [LocalFieldAlgebra/GaugeSector/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector):
 
 - [The gauge sector](localfieldalgebra-gaugesector-basic.md)
 
-Modules in [LocalFieldAlgebra/GaugeSector/Deriv/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv):
+Modules in [LocalFieldAlgebra/GaugeSector/Deriv/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Deriv):
 
 - [The centre of `SL(2,ℂ)` on the gauge sector](localfieldalgebra-gaugesector-deriv-centre.md)
 
-Modules in [LocalFieldAlgebra/GaugeSector/MassWeight/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight):
+Modules in [LocalFieldAlgebra/GaugeSector/MassWeight/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight):
 
 - [The mass-weight grading of the gauge sector](localfieldalgebra-gaugesector-massweight-basic.md)
 - [Products of two field strengths as bi-adjoint gauge tensors](localfieldalgebra-gaugesector-massweight-massdim.md)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The lepton doublet as a matter field
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.MatterField`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean): 15 declarations, 15 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.MatterField`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean): 15 declarations, 15 with a docstring.
 
 > The lepton doublet `(1, 2)_{-3}` as a matter field of the Standard Model global gauge
 > group.
@@ -43,7 +43,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.MatterFi
 
 > The target space is normed by the largest modulus of its coordinates in its basis.
 
-**`StandardModel.LeptonDoubletV.instNormedAddCommGroup`**, a def, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L67).
+**`StandardModel.LeptonDoubletV.instNormedAddCommGroup`**, a def, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L67).
 
 > The norm on the lepton doublets, the largest modulus of the coordinates in its basis.
 
@@ -51,7 +51,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonDoublet.MatterFi
 noncomputable def instNormedAddCommGroup : NormedAddCommGroup LeptonDoubletV
 ```
 
-**`StandardModel.LeptonDoubletV.instNormedSpace`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L75).
+**`StandardModel.LeptonDoubletV.instNormedSpace`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L75).
 
 > The lepton doublets as a normed space over `ℂ`.
 
@@ -61,7 +61,7 @@ noncomputable def instNormedSpace : NormedSpace ℂ LeptonDoubletV
 
 ## B. The gauge representation
 
-**`StandardModel.LeptonDoubletV.tensorEquiv`**, a def, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L87).
+**`StandardModel.LeptonDoubletV.tensorEquiv`**, a def, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L87).
 
 > The lepton doublets as a left-handed Weyl spinor tensored with the weak coordinates.
 
@@ -69,7 +69,7 @@ noncomputable def instNormedSpace : NormedSpace ℂ LeptonDoubletV
 noncomputable def tensorEquiv : LeptonDoubletV ≃ₗ[ℂ] Fermion.LeftHandedWeyl ⊗[ℂ] (Fin 2 → ℂ)
 ```
 
-**`StandardModel.LeptonDoubletV.gaugeRep`**, a def, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L92).
+**`StandardModel.LeptonDoubletV.gaugeRep`**, a def, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L92).
 
 > The representation of the global gauge group on the weak index of the lepton doublet,
 > the fundamental representation of `SU(2)` twisted by the power `-3` of the hypercharge.
@@ -80,7 +80,7 @@ noncomputable def gaugeRep : globalGaugeGroup.toSubgroup →ₜ* (Matrix (Fin 2)
 
 ## C. The matter field
 
-**`StandardModel.LeptonDoubletV.matterField`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L103).
+**`StandardModel.LeptonDoubletV.matterField`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L103).
 
 > The lepton doublet `(1, 2)_{-3}` as a matter field of the Standard Model global
 > gauge group, with its left-handed Lorentz action.
@@ -89,7 +89,7 @@ noncomputable def gaugeRep : globalGaugeGroup.toSubgroup →ₜ* (Matrix (Fin 2)
 noncomputable def matterField : globalGaugeGroup.MatterField
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_V`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L109).
+**`StandardModel.LeptonDoubletV.matterField_V`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L109).
 
 > The target space of the matter field is the lepton doublets.
 
@@ -97,7 +97,7 @@ noncomputable def matterField : globalGaugeGroup.MatterField
 lemma matterField_V : matterField.V = LeptonDoubletV
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_repAlgebra`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L113).
+**`StandardModel.LeptonDoubletV.matterField_repAlgebra`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L113).
 
 > The action of the gauge algebra of the matter field is the action matrix of its matrix
 > representation.
@@ -107,7 +107,7 @@ lemma matterField_repAlgebra (c : globalGaugeGroup.lieSubalgebra) :
     matterField.repAlgebra c = MatrixRep.valEnd tensorEquiv (derivMat gaugeRep c)
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_repLorentz`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L119).
+**`StandardModel.LeptonDoubletV.matterField_repLorentz`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L119).
 
 > The Lorentz action of the matter field is that of the left-handed Weyl spinor.
 
@@ -116,7 +116,7 @@ lemma matterField_repLorentz :
     matterField.repLorentz = MatrixRep.repLorentz tensorEquiv Fermion.LeftHandedWeyl.rep
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_massWeight`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L124).
+**`StandardModel.LeptonDoubletV.matterField_massWeight`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L124).
 
 > The mass weight of the lepton doublet.
 
@@ -124,7 +124,7 @@ lemma matterField_repLorentz :
 lemma matterField_massWeight : matterField.massWeight = 3
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_statistic`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L128).
+**`StandardModel.LeptonDoubletV.matterField_statistic`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L128).
 
 > The lepton doublet is fermionic.
 
@@ -132,7 +132,7 @@ lemma matterField_massWeight : matterField.massWeight = 3
 lemma matterField_statistic : matterField.statistic = .fermionic
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_lorentzContinuous`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L131).
+**`StandardModel.LeptonDoubletV.matterField_lorentzContinuous`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L131).
 
 > The Lorentz action of the matter field of the lepton doublet is continuous.
 
@@ -140,7 +140,7 @@ lemma matterField_statistic : matterField.statistic = .fermionic
 lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_gaugeLorentzCommute`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L135).
+**`StandardModel.LeptonDoubletV.matterField_gaugeLorentzCommute`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L135).
 
 > The gauge and Lorentz representations of the matter field of the lepton doublet commute.
 
@@ -148,7 +148,7 @@ lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 lemma matterField_gaugeLorentzCommute : matterField.GaugeLorentzCommute
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_repLorentz_eq`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L139).
+**`StandardModel.LeptonDoubletV.matterField_repLorentz_eq`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L139).
 
 > The Lorentz action of the matter field is the left-handed Lorentz action.
 
@@ -158,7 +158,7 @@ lemma matterField_repLorentz_eq (Λ : SL(2,ℂ)) :
       repLorentzGroup Λ
 ```
 
-**`StandardModel.LeptonDoubletV.valEnd_eq_map`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L155).
+**`StandardModel.LeptonDoubletV.valEnd_eq_map`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L155).
 
 > A matrix acts on the lepton doublet, through the identification `tensorEquiv`, on the weak
 > index alone.
@@ -168,7 +168,7 @@ lemma valEnd_eq_map (B : Matrix (Fin 2) (Fin 2) ℂ) :
     MatrixRep.valEnd tensorEquiv B = TensorProduct.map LinearMap.id (Matrix.toLin' B)
 ```
 
-**`StandardModel.LeptonDoubletV.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L161).
+**`StandardModel.LeptonDoubletV.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean#L161).
 
 > The action of the gauge group on the matter field of the lepton doublet, through
 > `gaugeGroupEquiv`, is the action `repGaugeGroupI`.
@@ -189,4 +189,4 @@ lemma matterField_rep_gaugeGroupEquiv (g : GaugeGroupI) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonDoublet/MatterField.lean)

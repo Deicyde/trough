@@ -1,11 +1,11 @@
 # HarmonicOscillator
 
-The folder [Physlib/ClassicalMechanics/HarmonicOscillator/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator): 10 modules, an article each, in path order with Basic.lean first in its folder; then 1 folder below it, a page each, 15 modules in all.
+The folder [Physlib/ClassicalMechanics/HarmonicOscillator/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator): 10 modules, an article each, in path order with Basic.lean first in its folder; then 1 folder below it, a page each, 15 modules in all.
 
 - [The Classical Harmonic Oscillator](basic.md)
 - [A. A harmonic oscillator with dimension-tagged parameters](withdim.md)
 
-Modules in [Solution/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Solution):
+Modules in [Solution/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Solution):
 
 - [Basic properties of trajectories](solution-basic.md)
 - [Amplitude–phase parametrization](solution-amplitudephase.md)

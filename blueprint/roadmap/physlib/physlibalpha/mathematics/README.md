@@ -1,6 +1,6 @@
 # Mathematics
 
-The folder [PhyslibAlpha/Mathematics/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics): 19 modules, an article each, in path order; then 16 folders below it, a page each, 160 modules in all.
+The folder [PhyslibAlpha/Mathematics/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics): 19 modules, an article each, in path order; then 16 folders below it, a page each, 164 modules in all.
 
 ## [Relations checked on generators to Analysis](part-01/README.md)
 

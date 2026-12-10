@@ -8,7 +8,7 @@ proof: formalized
 
 # The Hilbert space of a quantum system
 
-The module `Physlib.QuantumMechanics.HilbertSpaces.Basic`, [Physlib/QuantumMechanics/HilbertSpaces/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean): 4 declarations (1 instance with no name), 4 with a docstring.
+The module `Physlib.QuantumMechanics.HilbertSpaces.Basic`, [Physlib/QuantumMechanics/HilbertSpaces/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean): 4 declarations (1 instance with no name), 4 with a docstring.
 
 ## i. Overview
 
@@ -48,7 +48,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Basic`, [Physlib/QuantumMecha
 
 ## A. The variable alias `QuantumHilbertSpace`
 
-**`QuantumMechanics.QuantumHilbertSpace`**, a structure, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L74).
+**`QuantumMechanics.QuantumHilbertSpace`**, a structure, [line 74](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L74).
 
 > The Hilbert space of a quantum system: the instances making `HS` a complex Hilbert space.
 > This is a `variable_alias`, to be used with `variable?`.
@@ -60,7 +60,7 @@ structure QuantumHilbertSpace (HS : Type*) [NormedAddCommGroup HS] [InnerProduct
 
 ## B. The quantum theory of bounded observables
 
-**`ProbabilisticTheory.quantum`**, an abbrev, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L98).
+**`ProbabilisticTheory.quantum`**, an abbrev, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L98).
 
 > The quantum theory whose observables are the self-adjoint bounded operators on the Hilbert
 > space `H`.
@@ -69,7 +69,7 @@ structure QuantumHilbertSpace (HS : Type*) [NormedAddCommGroup HS] [InnerProduct
 noncomputable abbrev _root_.ProbabilisticTheory.quantum : ProbabilisticTheory
 ```
 
-**`QuantumMechanics.QuantumChannel`**, an abbrev, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L102).
+**`QuantumMechanics.QuantumChannel`**, an abbrev, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L102).
 
 > A quantum channel is a completely positive channel from `quantum H` to `quantum K`.
 
@@ -77,7 +77,7 @@ noncomputable abbrev _root_.ProbabilisticTheory.quantum : ProbabilisticTheory
 abbrev QuantumChannel
 ```
 
-**An instance with no name**, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L105).
+**An instance with no name**, [line 105](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean#L105).
 
 > The quantum channels of a system form a monoid under composition.
 
@@ -91,4 +91,4 @@ noncomputable instance : Monoid (QuantumChannel H H)
 
 ## Sources
 
-- [Physlib/QuantumMechanics/HilbertSpaces/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean)
+- [Physlib/QuantumMechanics/HilbertSpaces/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Basic.lean)

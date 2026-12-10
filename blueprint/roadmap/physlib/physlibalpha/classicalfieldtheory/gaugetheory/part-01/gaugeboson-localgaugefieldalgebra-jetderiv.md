@@ -8,7 +8,7 @@ proof: formalized
 
 # The formal total derivative on the gauge-boson jet algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean): 25 declarations (1 instance with no name), 15 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.JetDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean): 25 declarations (1 instance with no name), 15 with a docstring.
 
 > The total spacetime derivative `∂_ν` as a derivation of the gauge-boson jet algebra.
 
@@ -41,7 +41,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeF
 
 ## A. The derivative on the field-derivative space
 
-**`GaugeBoson.FieldDerivSpace.jetDeriv`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L73).
+**`GaugeBoson.FieldDerivSpace.jetDeriv`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L73).
 
 > The derivative of components in the field-derivative space, in the direction `ν`, the
 > shift `∂_s A_μ^φ ↦ ∂_{s + {ν}} A_μ^φ` of the derivative label, i.e. right multiplication
@@ -52,7 +52,7 @@ noncomputable def FieldDerivSpace.jetDeriv (ν : Fin 1 ⊕ Fin 3) :
     (FieldDerivSpace G) →ₗ[ℝ] (FieldDerivSpace G)
 ```
 
-**`GaugeBoson.FieldDerivSpace.jetDeriv_tmul`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L81).
+**`GaugeBoson.FieldDerivSpace.jetDeriv_tmul`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L81).
 
 ```lean
 lemma FieldDerivSpace.jetDeriv_tmul (ν : Fin 1 ⊕ Fin 3) (a : SpaceTimeDerivAlgebraℝ)
@@ -62,7 +62,7 @@ lemma FieldDerivSpace.jetDeriv_tmul (ν : Fin 1 ⊕ Fin 3) (a : SpaceTimeDerivAl
           ({ν} : Multiset (Fin 1 ⊕ Fin 3))) ⊗ₜ[ℝ] φ
 ```
 
-**`GaugeBoson.FieldDerivSpace.jetDeriv_comm`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L89).
+**`GaugeBoson.FieldDerivSpace.jetDeriv_comm`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L89).
 
 > Total derivatives commute on the component space. The derivative labels live in a
 > symmetric algebra.
@@ -75,7 +75,7 @@ lemma FieldDerivSpace.jetDeriv_comm (μ ν : Fin 1 ⊕ Fin 3) :
 
 ## B. The total derivative on the jet algebra
 
-**`LocalGaugeFieldAlgebra.jetDeriv`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L115).
+**`LocalGaugeFieldAlgebra.jetDeriv`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L115).
 
 > The formal total spacetime derivative on the gauge-boson jet algebra in the direction
 > `ν`, the derivation extending the shift `∂_s A_μ^φ ↦ ∂_{s + {ν}} A_μ^φ` of the component
@@ -86,7 +86,7 @@ noncomputable def jetDeriv (ν : Fin 1 ⊕ Fin 3) :
     (LocalGaugeFieldAlgebra G) →ₗ[ℝ] (LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.jetDeriv_ι`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L120).
+**`LocalGaugeFieldAlgebra.jetDeriv_ι`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L120).
 
 ```lean
 lemma jetDeriv_ι (ν : Fin 1 ⊕ Fin 3) (x : (GaugeBoson.FieldDerivSpace G)) :
@@ -94,20 +94,20 @@ lemma jetDeriv_ι (ν : Fin 1 ⊕ Fin 3) (x : (GaugeBoson.FieldDerivSpace G)) :
       = SymmetricAlgebra.ι ℝ _ ((GaugeBoson.FieldDerivSpace.jetDeriv G) ν x)
 ```
 
-**`LocalGaugeFieldAlgebra.jetDeriv_one`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L126).
+**`LocalGaugeFieldAlgebra.jetDeriv_one`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L126).
 
 ```lean
 lemma jetDeriv_one (ν : Fin 1 ⊕ Fin 3) : (jetDeriv G) ν (1 : (LocalGaugeFieldAlgebra G)) = 0
 ```
 
-**`LocalGaugeFieldAlgebra.jetDeriv_algebraMap`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L130).
+**`LocalGaugeFieldAlgebra.jetDeriv_algebraMap`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L130).
 
 ```lean
 lemma jetDeriv_algebraMap (ν : Fin 1 ⊕ Fin 3) (r : ℝ) :
     (jetDeriv G) ν (algebraMap ℝ (LocalGaugeFieldAlgebra G) r) = 0
 ```
 
-**`LocalGaugeFieldAlgebra.jetDeriv_mul`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L135).
+**`LocalGaugeFieldAlgebra.jetDeriv_mul`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L135).
 
 > The Leibniz rule, as the total derivative is a derivation.
 
@@ -116,7 +116,7 @@ lemma jetDeriv_mul (ν : Fin 1 ⊕ Fin 3) (x y : (LocalGaugeFieldAlgebra G)) :
     (jetDeriv G) ν (x * y) = (jetDeriv G) ν x * y + x * (jetDeriv G) ν y
 ```
 
-**`LocalGaugeFieldAlgebra.jetDeriv_comm_apply`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L140).
+**`LocalGaugeFieldAlgebra.jetDeriv_comm_apply`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L140).
 
 > Mixed partials agree on the jet algebra.
 
@@ -125,7 +125,7 @@ lemma jetDeriv_comm_apply (μ ν : Fin 1 ⊕ Fin 3) (x : (LocalGaugeFieldAlgebra
     (jetDeriv G) μ ((jetDeriv G) ν x) = (jetDeriv G) ν ((jetDeriv G) μ x)
 ```
 
-**`LocalGaugeFieldAlgebra.jetDeriv_comm`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L145).
+**`LocalGaugeFieldAlgebra.jetDeriv_comm`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L145).
 
 ```lean
 lemma jetDeriv_comm (μ ν : Fin 1 ⊕ Fin 3) :
@@ -134,7 +134,7 @@ lemma jetDeriv_comm (μ ν : Fin 1 ⊕ Fin 3) :
 
 ## C. The iterated total derivative
 
-**An instance with no name**, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L155).
+**An instance with no name**, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L155).
 
 ```lean
 instance : RightCommutative
@@ -142,7 +142,7 @@ instance : RightCommutative
       D.comp ((jetDeriv G) μ))
 ```
 
-**`LocalGaugeFieldAlgebra.iteratedJetDeriv`**, a def, [line 166](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L166).
+**`LocalGaugeFieldAlgebra.iteratedJetDeriv`**, a def, [line 166](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L166).
 
 > The iterated total derivative `∂_s` along a multiset `s` of directions, well defined
 > because the directional derivatives commute.
@@ -152,14 +152,14 @@ noncomputable def iteratedJetDeriv (s : Multiset (Fin 1 ⊕ Fin 3)) :
     (LocalGaugeFieldAlgebra G) →ₗ[ℝ] (LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.iteratedJetDeriv_zero`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L171).
+**`LocalGaugeFieldAlgebra.iteratedJetDeriv_zero`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L171).
 
 ```lean
 lemma iteratedJetDeriv_zero :
     (iteratedJetDeriv G) (0 : Multiset (Fin 1 ⊕ Fin 3)) = LinearMap.id
 ```
 
-**`LocalGaugeFieldAlgebra.foldl_comp_eq`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L175).
+**`LocalGaugeFieldAlgebra.foldl_comp_eq`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L175).
 
 > Any initial map factors out of the fold defining the iterated derivative.
 
@@ -169,21 +169,21 @@ lemma foldl_comp_eq (s : Multiset (Fin 1 ⊕ Fin 3)) :
       s.foldl (fun D μ => D.comp ((jetDeriv G) μ)) D = D ∘ₗ (iteratedJetDeriv G) s
 ```
 
-**`LocalGaugeFieldAlgebra.iteratedJetDeriv_cons`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L188).
+**`LocalGaugeFieldAlgebra.iteratedJetDeriv_cons`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L188).
 
 ```lean
 lemma iteratedJetDeriv_cons (μ : Fin 1 ⊕ Fin 3) (s : Multiset (Fin 1 ⊕ Fin 3)) :
     (iteratedJetDeriv G) (μ ::ₘ s) = (jetDeriv G) μ ∘ₗ (iteratedJetDeriv G) s
 ```
 
-**`LocalGaugeFieldAlgebra.iteratedJetDeriv_singleton`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L193).
+**`LocalGaugeFieldAlgebra.iteratedJetDeriv_singleton`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L193).
 
 ```lean
 lemma iteratedJetDeriv_singleton (μ : Fin 1 ⊕ Fin 3) :
     (iteratedJetDeriv G) ({μ} : Multiset (Fin 1 ⊕ Fin 3)) = (jetDeriv G) μ
 ```
 
-**`LocalGaugeFieldAlgebra.iteratedJetDeriv_add`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L199).
+**`LocalGaugeFieldAlgebra.iteratedJetDeriv_add`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L199).
 
 > Differentiating along `s + t` is differentiating along `t` and then along `s`.
 
@@ -192,7 +192,7 @@ lemma iteratedJetDeriv_add (s t : Multiset (Fin 1 ⊕ Fin 3)) :
     (iteratedJetDeriv G) (s + t) = (iteratedJetDeriv G) t ∘ₗ (iteratedJetDeriv G) s
 ```
 
-**`LocalGaugeFieldAlgebra.iteratedJetDeriv_cons'`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L211).
+**`LocalGaugeFieldAlgebra.iteratedJetDeriv_cons'`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L211).
 
 > The companion of `iteratedJetDeriv_cons`, peeling the new derivative on the inside.
 > The derivatives commute, so the extra direction may equally be applied first.
@@ -202,7 +202,7 @@ lemma iteratedJetDeriv_cons' (μ : Fin 1 ⊕ Fin 3) (s : Multiset (Fin 1 ⊕ Fin
     (iteratedJetDeriv G) (μ ::ₘ s) = (iteratedJetDeriv G) s ∘ₗ (jetDeriv G) μ
 ```
 
-**`LocalGaugeFieldAlgebra.iteratedJetDeriv_ι`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L217).
+**`LocalGaugeFieldAlgebra.iteratedJetDeriv_ι`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L217).
 
 > On a component function the iterated derivative writes the derivative symbol `∂_s`
 > into the derivative label.
@@ -215,7 +215,7 @@ lemma iteratedJetDeriv_ι (s : Multiset (Fin 1 ⊕ Fin 3)) (a : SpaceTimeDerivAl
           ((a * SpaceTimeDerivAlgebraℝ.basisMultiset s) ⊗ₜ[ℝ] φ)
 ```
 
-**`LocalGaugeFieldAlgebra.iteratedJetDeriv_ofA`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L235).
+**`LocalGaugeFieldAlgebra.iteratedJetDeriv_ofA`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L235).
 
 > The derivative generator `∂_s A_μ^φ` is the iterated derivative of the gauge-field
 > component function.
@@ -231,7 +231,7 @@ lemma iteratedJetDeriv_ofA (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 
 
 ## D. Generation by the gauge fields and their derivatives
 
-**`LocalGaugeFieldAlgebra.adjoin_iteratedJetDeriv_eq_top`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L252).
+**`LocalGaugeFieldAlgebra.adjoin_iteratedJetDeriv_eq_top`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L252).
 
 > The jet algebra is generated by the gauge fields and their derivatives. Every
 > element is a polynomial in the derivative generators `∂_s A_μ^φ` — nothing else is
@@ -247,7 +247,7 @@ lemma adjoin_iteratedJetDeriv_eq_top :
 
 ## E. The derivative on the complexification
 
-**`LocalGaugeFieldAlgebra.complexJetDeriv`**, a def, [line 312](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L312).
+**`LocalGaugeFieldAlgebra.complexJetDeriv`**, a def, [line 312](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L312).
 
 > The formal total derivative on the complexified gauge-boson jet algebra, by base
 > change. This is the derivative the ambient Lagrangian theory uses.
@@ -257,14 +257,14 @@ noncomputable def complexJetDeriv (ν : Fin 1 ⊕ Fin 3) :
     ℂ ⊗[ℝ] (LocalGaugeFieldAlgebra G) →ₗ[ℂ] ℂ ⊗[ℝ] (LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.complexJetDeriv_tmul`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L317).
+**`LocalGaugeFieldAlgebra.complexJetDeriv_tmul`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L317).
 
 ```lean
 lemma complexJetDeriv_tmul (ν : Fin 1 ⊕ Fin 3) (z : ℂ) (x : (LocalGaugeFieldAlgebra G)) :
     (complexJetDeriv G) ν (z ⊗ₜ[ℝ] x) = z ⊗ₜ[ℝ] (jetDeriv G) ν x
 ```
 
-**`LocalGaugeFieldAlgebra.complexJetDeriv_mul`**, a lemma, [line 321](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L321).
+**`LocalGaugeFieldAlgebra.complexJetDeriv_mul`**, a lemma, [line 321](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L321).
 
 > The Leibniz rule on the complexification.
 
@@ -274,7 +274,7 @@ lemma complexJetDeriv_mul (ν : Fin 1 ⊕ Fin 3) (x y : ℂ ⊗[ℝ] (LocalGauge
       = (complexJetDeriv G) ν x * y + x * (complexJetDeriv G) ν y
 ```
 
-**`LocalGaugeFieldAlgebra.complexJetDeriv_comm`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L339).
+**`LocalGaugeFieldAlgebra.complexJetDeriv_comm`**, a lemma, [line 339](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean#L339).
 
 > The complexified total derivatives commute.
 
@@ -290,4 +290,4 @@ lemma complexJetDeriv_comm (μ ν : Fin 1 ⊕ Fin 3) :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/JetDeriv.lean)

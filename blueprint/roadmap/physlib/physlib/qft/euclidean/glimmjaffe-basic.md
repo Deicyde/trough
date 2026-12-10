@@ -8,7 +8,7 @@ proof: formalized
 
 # Glimm–Jaffe Euclidean fields
 
-The module `Physlib.QFT.Euclidean.GlimmJaffe.Basic`, [Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean): 5 declarations, 5 with a docstring.
+The module `Physlib.QFT.Euclidean.GlimmJaffe.Basic`, [Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean): 5 declarations, 5 with a docstring.
 
 > Generating functionals and Schwinger functions for a real scalar field.
 
@@ -40,7 +40,7 @@ The module `Physlib.QFT.Euclidean.GlimmJaffe.Basic`, [Physlib/QFT/Euclidean/Glim
 
 > * Glimm and Jaffe, *Quantum Physics*. [ref: glimm1987quantum]
 
-**`GlimmJaffe.FieldMeasure`**, an abbrev, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L64).
+**`GlimmJaffe.FieldMeasure`**, an abbrev, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L64).
 
 > A probability measure on field configurations.
 > The Euclidean functional-integral measure `μ`, the rigorous counterpart of `𝒟φ e^{-S}/Z`.
@@ -51,7 +51,7 @@ abbrev FieldMeasure (d : ℕ) : Type
 
 ## A. Generating functionals
 
-**`GlimmJaffe.FieldMeasure.generatingFunctional`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L73).
+**`GlimmJaffe.FieldMeasure.generatingFunctional`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L73).
 
 > The characteristic functional `Z[f] = ∫ exp(i ⟨ω, f⟩) dμ` on complex tests.
 
@@ -62,7 +62,7 @@ def generatingFunctional (μ : FieldMeasure d)
 
 ## B. Schwinger functions
 
-**`GlimmJaffe.FieldMeasure.schwingerFunction`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L80).
+**`GlimmJaffe.FieldMeasure.schwingerFunction`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L80).
 
 > The real `n`-point Schwinger function, the expectation of the product of field evaluations.
 
@@ -70,7 +70,7 @@ def generatingFunctional (μ : FieldMeasure d)
 def schwingerFunction (μ : FieldMeasure d) (n : ℕ) (f : Fin n → 𝓢(TimeAndSpace d, ℝ)) : ℝ
 ```
 
-**`GlimmJaffe.FieldMeasure.schwingerFunction₂`**, a def, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L84).
+**`GlimmJaffe.FieldMeasure.schwingerFunction₂`**, a def, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L84).
 
 > The real two-point Schwinger function evaluated on two Schwartz tests.
 
@@ -78,7 +78,7 @@ def schwingerFunction (μ : FieldMeasure d) (n : ℕ) (f : Fin n → 𝓢(TimeAn
 def schwingerFunction₂ (μ : FieldMeasure d) (f g : 𝓢(TimeAndSpace d, ℝ)) : ℝ
 ```
 
-**`GlimmJaffe.FieldMeasure.smearedTwoPointFunction`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L90).
+**`GlimmJaffe.FieldMeasure.smearedTwoPointFunction`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean#L90).
 
 > The two-point Schwinger function smeared at `x` and zero with an arbitrary normalized bump.
 > This follows `SmearedTwoPointFunction` in `OSforGFF`, with the bump supplied independently
@@ -96,4 +96,4 @@ def smearedTwoPointFunction (μ : FieldMeasure d)
 
 ## Sources
 
-- [Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean)
+- [Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean)

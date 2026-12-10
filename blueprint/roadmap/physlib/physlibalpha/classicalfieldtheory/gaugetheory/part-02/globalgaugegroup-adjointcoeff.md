@@ -8,7 +8,7 @@ proof: formalized
 
 # The Taylor coefficients of the adjoint action
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean): 19 declarations, 17 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.AdjointCoeff`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean): 19 declarations, 17 with a docstring.
 
 > The base-point derivatives of the adjoint action of a gauge jet on the Lie algebra.
 
@@ -50,7 +50,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Adjoi
 
 ## A. The adjoint Taylor coefficients
 
-**`GlobalGaugeGroup.adjointCoeff`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L76).
+**`GlobalGaugeGroup.adjointCoeff`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L76).
 
 > The physicists' `∂_x (Ad_U)^a_b|₀`. Include a constant gauge algebra element into
 > jets, act by the adjoint of `U`, differentiate `x` times, and evaluate at the base
@@ -62,7 +62,7 @@ noncomputable def adjointCoeff (U : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fi
     G.lieSubalgebra →ₗ[ℝ] G.lieSubalgebra
 ```
 
-**`GlobalGaugeGroup.adjointCoeff_eq_evalLie`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L81).
+**`GlobalGaugeGroup.adjointCoeff_eq_evalLie`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L81).
 
 ```lean
 lemma adjointCoeff_eq_evalLie (U : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fin 3))
@@ -72,7 +72,7 @@ lemma adjointCoeff_eq_evalLie (U : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fin
         (G.adjointJ U (G.ofConstantLie a)))
 ```
 
-**`GlobalGaugeGroup.adjointCoeff_zero`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L89).
+**`GlobalGaugeGroup.adjointCoeff_zero`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L89).
 
 > The zeroth coefficient is the adjoint action of the value of the jet.
 
@@ -81,7 +81,7 @@ lemma adjointCoeff_zero (U : G.gaugeJetGroup) : G.adjointCoeff U 0 = G.adjointRe
     (G.evalGaugeJet U)
 ```
 
-**`GlobalGaugeGroup.adjointCoeff_zero_of_eval_eq_one`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L96).
+**`GlobalGaugeGroup.adjointCoeff_zero_of_eval_eq_one`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L96).
 
 > A jet with trivial value has trivial zeroth coefficient.
 
@@ -90,7 +90,7 @@ lemma adjointCoeff_zero_of_eval_eq_one {U : G.gaugeJetGroup} (hU : G.evalGaugeJe
     G.adjointCoeff U 0 = LinearMap.id
 ```
 
-**`GlobalGaugeGroup.adjointCoeff_one`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L101).
+**`GlobalGaugeGroup.adjointCoeff_one`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L101).
 
 > The coefficients of the identity jet, of which only the base point survives.
 
@@ -99,7 +99,7 @@ lemma adjointCoeff_one (p : Multiset (Fin 1 ⊕ Fin 3)) :
     G.adjointCoeff (1 : G.gaugeJetGroup) p = if p = 0 then LinearMap.id else 0
 ```
 
-**`GlobalGaugeGroup.adjointCoeff_lie`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L113).
+**`GlobalGaugeGroup.adjointCoeff_lie`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L113).
 
 > The coefficients are derivations of the bracket up to convolution, by the iterated
 > Leibniz rule for the jet bracket.
@@ -113,7 +113,7 @@ lemma adjointCoeff_lie (U : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fin 3))
 
 ## B. The recursion through the Maurer–Cartan form
 
-**`GlobalGaugeGroup.adjointCoeff_cons`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L133).
+**`GlobalGaugeGroup.adjointCoeff_cons`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L133).
 
 > One more derivative of a coefficient. Differentiating the adjoint once produces minus
 > `ad` of the Maurer–Cartan form, and the remaining derivatives distribute over the bracket
@@ -130,7 +130,7 @@ lemma adjointCoeff_cons (U : G.gaugeJetGroup) (μ : Fin 1 ⊕ Fin 3) (x : Multis
 
 ## C. The Taylor–Leibniz theorem
 
-**`GlobalGaugeGroup.sum_antidiagonal_cons_adjointCoeff`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L158).
+**`GlobalGaugeGroup.sum_antidiagonal_cons_adjointCoeff`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L158).
 
 > The convolution of the adjoint coefficients with one more derivative. Splitting the
 > antidiagonal of `μ ::ₘ s` by where `μ` goes, the terms with `μ` on the right are the
@@ -147,7 +147,7 @@ lemma sum_antidiagonal_cons_adjointCoeff (U : G.gaugeJetGroup) (μ : Fin 1 ⊕ F
             G.adjointCoeff U q.2 (y p.2)⁆).sum).sum
 ```
 
-**`GlobalGaugeGroup.evalLie_iteratedDerivJ_adjoint_cons`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L180).
+**`GlobalGaugeGroup.evalLie_iteratedDerivJ_adjoint_cons`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L180).
 
 > The inductive step of the Taylor–Leibniz theorem. The rule for `μ ::ₘ s` derivatives
 > follows from the rule for every sub-multiset of `s`. Peeling off `∂_μ` by the Leibniz
@@ -171,7 +171,7 @@ lemma evalLie_iteratedDerivJ_adjoint_cons (U : G.gaugeJetGroup) (μ : Fin 1 ⊕ 
           (G.iteratedDerivJ p.2 Y))).sum
 ```
 
-**`GlobalGaugeGroup.evalLie_iteratedDerivJ_adjointJ`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L230).
+**`GlobalGaugeGroup.evalLie_iteratedDerivJ_adjointJ`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L230).
 
 > The Taylor–Leibniz theorem for the adjoint action. The base-point Taylor coefficients
 > of `Ad_U Y` are the antidiagonal convolution of the coefficients `adjointCoeff U` of
@@ -188,7 +188,7 @@ lemma evalLie_iteratedDerivJ_adjointJ (U : G.gaugeJetGroup)
           (G.iteratedDerivJ p.2 Y))).sum
 ```
 
-**`GlobalGaugeGroup.evalLie_iteratedDerivJ_adjoint_eq_zero`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L258).
+**`GlobalGaugeGroup.evalLie_iteratedDerivJ_adjoint_eq_zero`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L258).
 
 > The base-point Taylor data of `Ad_U Y` vanish up to a given order whenever those of
 > `Y` do.
@@ -201,7 +201,7 @@ lemma evalLie_iteratedDerivJ_adjoint_eq_zero (U : G.gaugeJetGroup)
       = 0
 ```
 
-**`GlobalGaugeGroup.adjointCoeff_mul`**, a lemma, [line 270](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L270).
+**`GlobalGaugeGroup.adjointCoeff_mul`**, a lemma, [line 270](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L270).
 
 > The coefficients are multiplicative up to convolution. The coefficient of a product of
 > jets is the antidiagonal convolution of the coefficients of the factors.
@@ -214,7 +214,7 @@ lemma adjointCoeff_mul (U V : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fin 3)) 
 
 ## D. The dual coefficients
 
-**`GlobalGaugeGroup.adjointDualCoeff`**, a def, [line 288](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L288).
+**`GlobalGaugeGroup.adjointDualCoeff`**, a def, [line 288](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L288).
 
 > The physicists' `∂_x (Ad_U)^a_b|₀` acting on the dual adjoint index of a gauge-field
 > symbol, the transpose of `adjointCoeff U x`.
@@ -224,7 +224,7 @@ noncomputable def adjointDualCoeff (U : G.gaugeJetGroup) (x : Multiset (Fin 1 �
     Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] Module.Dual ℝ G.lieSubalgebra
 ```
 
-**`GlobalGaugeGroup.adjointDualCoeff_apply`**, a lemma, [line 292](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L292).
+**`GlobalGaugeGroup.adjointDualCoeff_apply`**, a lemma, [line 292](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L292).
 
 ```lean
 lemma adjointDualCoeff_apply (U : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fin 3))
@@ -232,7 +232,7 @@ lemma adjointDualCoeff_apply (U : G.gaugeJetGroup) (x : Multiset (Fin 1 ⊕ Fin 
     (a : G.lieSubalgebra) : G.adjointDualCoeff U x φ a = φ (G.adjointCoeff U x a)
 ```
 
-**`GlobalGaugeGroup.adjointDualCoeff_zero_evalGaugeJet`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L298).
+**`GlobalGaugeGroup.adjointDualCoeff_zero_evalGaugeJet`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L298).
 
 > The zeroth dual coefficient is the dual of the adjoint action of the value of the
 > jet.
@@ -242,7 +242,7 @@ lemma adjointDualCoeff_zero_evalGaugeJet (U : G.gaugeJetGroup) :
     G.adjointDualCoeff U 0 = (G.adjointRep (G.evalGaugeJet U)).dualMap
 ```
 
-**`GlobalGaugeGroup.adjointDualCoeff_zero_of_evalGaugeJet_eq_one`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L303).
+**`GlobalGaugeGroup.adjointDualCoeff_zero_of_evalGaugeJet_eq_one`**, a lemma, [line 303](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L303).
 
 > A jet with trivial value has trivial zeroth dual coefficient.
 
@@ -252,7 +252,7 @@ lemma adjointDualCoeff_zero_of_evalGaugeJet_eq_one {U : G.gaugeJetGroup}
     G.adjointDualCoeff U 0 = LinearMap.id
 ```
 
-**`GlobalGaugeGroup.adjointDualCoeff_cons`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L311).
+**`GlobalGaugeGroup.adjointDualCoeff_cons`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L311).
 
 > The dual form of `adjointCoeff_cons`. One more derivative of a dual coefficient is
 > minus the antidiagonal convolution of lower dual coefficients against `ad` of the derived
@@ -268,7 +268,7 @@ lemma adjointDualCoeff_cons (U : G.gaugeJetGroup) (μ : Fin 1 ⊕ Fin 3) (x : Mu
             (-G.maurerCartan U μ))))).sum)
 ```
 
-**`GlobalGaugeGroup.adjointDualCoeff_singleton`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L329).
+**`GlobalGaugeGroup.adjointDualCoeff_singleton`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L329).
 
 > The dual coefficient at a single derivative is minus the underived coefficient
 > precomposed with `ad` of the base-point Maurer–Cartan form. This is what cancels the
@@ -283,7 +283,7 @@ lemma adjointDualCoeff_singleton (U : G.gaugeJetGroup) (μ : Fin 1 ⊕ Fin 3)
         (G.evalLie (-G.maurerCartan U μ)))
 ```
 
-**`GlobalGaugeGroup.adjointDualCoeff_pair`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L340).
+**`GlobalGaugeGroup.adjointDualCoeff_pair`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean#L340).
 
 > The dual coefficient at two derivatives, the underived coefficient against `ad` of the
 > derived Maurer–Cartan form, and the once-derived coefficient against `ad` of the
@@ -305,4 +305,4 @@ lemma adjointDualCoeff_pair (U : G.gaugeJetGroup) (ρ μ : Fin 1 ⊕ Fin 3)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/AdjointCoeff.lean)

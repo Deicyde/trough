@@ -8,7 +8,7 @@ proof: formalized
 
 # The units are the unique invariants (Unit)
 
-The module `PhyslibAlpha.Relativity.Fermions.Weyl.Unit`, [PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean): 6 declarations, 6 with a docstring.
+The module `PhyslibAlpha.Relativity.Fermions.Weyl.Unit`, [PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean): 6 declarations, 6 with a docstring.
 
 > Up to scale, the unit `δ` is the only invariant of a Weyl representation tensored with its dual.
 
@@ -35,7 +35,7 @@ The module `PhyslibAlpha.Relativity.Fermions.Weyl.Unit`, [PhyslibAlpha/Relativit
 
 ## A. Matrices
 
-**`Fermion.map_eq_smul_map_one_of_conj`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L64).
+**`Fermion.map_eq_smul_map_one_of_conj`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L64).
 
 > A linear map on matrices which is unchanged by the boosts `X ↦ D X D⁻¹`, on every matrix
 > with the same image as `X`, and by `X ↦ ε X ε⁻¹` at `X`, sends `X` to a multiple of the image
@@ -52,7 +52,7 @@ lemma map_eq_smul_map_one_of_conj (F : Matrix (Fin 2) (Fin 2) ℂ →ₗ[ℂ] B)
 
 ## B. Tensor products
 
-**`Fermion.exists_eq_smul_one_of_conj`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L102).
+**`Fermion.exists_eq_smul_one_of_conj`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L102).
 
 > When three elements of `SL(2,ℂ)` act on the components of `V ⊗ W` as two boosts and `ε`,
 > every invariant of `V ⊗ W` is a multiple of the element with the identity as components.
@@ -76,7 +76,7 @@ lemma exists_eq_smul_one_of_conj {V W : Type*} [AddCommGroup V] [Module ℂ V]
 > For each pair `V ⊗ V*` the statement is in the namespace that holds its unit, as in
 > `DualLeftHandedWeyl.unitVal : LeftHandedWeyl ⊗ DualLeftHandedWeyl`.
 
-**`Fermion.DualLeftHandedWeyl.invariants_tprod_eq_span_unitVal`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L145).
+**`Fermion.DualLeftHandedWeyl.invariants_tprod_eq_span_unitVal`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L145).
 
 > The `SL(2,ℂ)`-invariants of `LeftHandedWeyl ⊗ DualLeftHandedWeyl` are the line through the unit
 > `δᵃₐ`.
@@ -86,7 +86,7 @@ lemma DualLeftHandedWeyl.invariants_tprod_eq_span_unitVal :
     (LeftHandedWeyl.rep.tprod DualLeftHandedWeyl.rep).invariants = ℂ ∙ unitVal
 ```
 
-**`Fermion.LeftHandedWeyl.invariants_tprod_eq_span_unitVal`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L155).
+**`Fermion.LeftHandedWeyl.invariants_tprod_eq_span_unitVal`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L155).
 
 > The `SL(2,ℂ)`-invariants of `DualLeftHandedWeyl ⊗ LeftHandedWeyl` are the line through the unit
 > `δₐᵃ`.
@@ -96,7 +96,7 @@ lemma LeftHandedWeyl.invariants_tprod_eq_span_unitVal :
     (DualLeftHandedWeyl.rep.tprod LeftHandedWeyl.rep).invariants = ℂ ∙ unitVal
 ```
 
-**`Fermion.DualRightHandedWeyl.invariants_tprod_eq_span_unitVal`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L165).
+**`Fermion.DualRightHandedWeyl.invariants_tprod_eq_span_unitVal`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L165).
 
 > The `SL(2,ℂ)`-invariants of `RightHandedWeyl ⊗ DualRightHandedWeyl` are the line through the
 > unit `δ^{ȧ}_{ȧ}`.
@@ -106,7 +106,7 @@ lemma DualRightHandedWeyl.invariants_tprod_eq_span_unitVal :
     (RightHandedWeyl.rep.tprod DualRightHandedWeyl.rep).invariants = ℂ ∙ unitVal
 ```
 
-**`Fermion.RightHandedWeyl.invariants_tprod_eq_span_unitVal`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L175).
+**`Fermion.RightHandedWeyl.invariants_tprod_eq_span_unitVal`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean#L175).
 
 > The `SL(2,ℂ)`-invariants of `DualRightHandedWeyl ⊗ RightHandedWeyl` are the line through the
 > unit `δ_{ȧ}^{ȧ}`.
@@ -122,4 +122,4 @@ lemma RightHandedWeyl.invariants_tprod_eq_span_unitVal :
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean)
+- [PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Fermions/Weyl/Unit.lean)

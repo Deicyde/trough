@@ -8,7 +8,7 @@ proof: formalized
 
 # The invariants below mass weight eight (GaugeSector/MassWeight/MassDimLTEight)
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.MassWeight.MassDimLTEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean): 14 declarations, 14 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.MassWeight.MassDimLTEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean): 14 declarations, 14 with a docstring.
 
 > The gauge sector carries no gauge and Lorentz invariant between mass weight zero and mass
 > weight eight.
@@ -61,7 +61,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.M
 > symbol evaluated on an arbitrary covector is therefore a combination of the twelve
 > symbols evaluated on those coordinates.
 
-**`StandardModel.GaugeSector.F_mem_iSup_span_coord`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L94).
+**`StandardModel.GaugeSector.F_mem_iSup_span_coord`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L94).
 
 > A field-strength symbol lies in the span of the twelve symbols evaluated on the
 > coordinates of the standard basis of the gauge algebra.
@@ -80,7 +80,7 @@ lemma F_mem_iSup_span_coord {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : F
 > those indices they are a bi-Lorentz and a triple Lorentz tensor, the transformation law
 > `repLorentz_F` moving every index by the Lorentz matrix of the `SL(2,ℂ)` element.
 
-**`StandardModel.GaugeSector.isEquivariant_up_F_underived`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L122).
+**`StandardModel.GaugeSector.isEquivariant_up_F_underived`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L122).
 
 > An underived field-strength symbol, viewed as a family indexed by its two covector
 > indices, is a bi-Lorentz tensor.
@@ -91,7 +91,7 @@ lemma isEquivariant_up_F_underived (φ : Module.Dual ℝ GaugeAlgebra) :
       (liftComponents fun d : Fin 2 → Fin 1 ⊕ Fin 3 => gaugeFieldStrength ![] (d 0) (d 1) φ)
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_up_F_deriv_one`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L139).
+**`StandardModel.GaugeSector.isEquivariant_up_F_deriv_one`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L139).
 
 > A once-derived field-strength symbol, viewed as a family indexed by its derivative
 > slot and its two covector indices, is a triple Lorentz tensor.
@@ -110,7 +110,7 @@ lemma isEquivariant_up_F_deriv_one (φ : Module.Dual ℝ GaugeAlgebra) :
 > antisymmetric in its two indices has every diagonal component equal to its own negative,
 > hence zero, and the trace vanishes with them.
 
-**`StandardModel.GaugeSector.liftComponents_metric_eq_zero_of_antisymm`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L167).
+**`StandardModel.GaugeSector.liftComponents_metric_eq_zero_of_antisymm`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L167).
 
 > The metric trace of a bi-Lorentz family antisymmetric in its two indices vanishes, since the
 > metric is diagonal, and the diagonal components of such a family are zero.
@@ -131,7 +131,7 @@ lemma liftComponents_metric_eq_zero_of_antisymm
 > Lorentz stable, so `ReducesInvariantsTo.biSup` combines these reductions over a finite
 > join of them.
 
-**`StandardModel.GaugeSector.mem_of_lorentz_invariant_biSup_rankTwo_span`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L204).
+**`StandardModel.GaugeSector.mem_of_lorentz_invariant_biSup_rankTwo_span`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L204).
 
 > A finite join of the spans of bi-Lorentz families with vanishing metric traces carries
 > no Lorentz invariant modulo a Lorentz-stable submodule. A Lorentz invariant of the join
@@ -151,7 +151,7 @@ lemma mem_of_lorentz_invariant_biSup_rankTwo_span {ι : Type} [DecidableEq ι]
     (hinv : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.GaugeSector.mem_of_lorentz_invariant_biSup_rankThree_span`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L224).
+**`StandardModel.GaugeSector.mem_of_lorentz_invariant_biSup_rankThree_span`**, a lemma, [line 224](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L224).
 
 > A finite join of the spans of triple Lorentz families carries no Lorentz invariant
 > modulo a Lorentz-stable submodule, since three covector indices carry no invariant contraction
@@ -178,7 +178,7 @@ lemma mem_of_lorentz_invariant_biSup_rankThree_span {ι : Type} [DecidableEq ι]
 > the twelve spans off and leaves nothing behind. No gauge hypothesis enters: the vanishing
 > holds at the colour and isospin directions just as at the hypercharge one.
 
-**`StandardModel.GaugeSector.liftComponents_F_underived_metric_eq_zero`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L252).
+**`StandardModel.GaugeSector.liftComponents_F_underived_metric_eq_zero`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L252).
 
 > The metric trace of the underived field-strength symbols at a fixed direction of the
 > gauge algebra vanishes, the symbol being antisymmetric in its two covector indices.
@@ -189,7 +189,7 @@ lemma liftComponents_F_underived_metric_eq_zero (φ : Module.Dual ℝ GaugeAlgeb
       RankTwo.metric = 0
 ```
 
-**`StandardModel.GaugeSector.derivSubmodule_zero_le_iSup_span`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L262).
+**`StandardModel.GaugeSector.derivSubmodule_zero_le_iSup_span`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L262).
 
 > The underived field strengths lie in the join, over the twelve directions of the
 > standard basis of the gauge algebra, of the spans of the bi-Lorentz families they
@@ -202,7 +202,7 @@ lemma derivSubmodule_zero_le_iSup_span :
         gaugeFieldStrength ![] (d 0) (d 1) (GaugeAlgebra.stdBasis.coord c))
 ```
 
-**`StandardModel.GaugeSector.mem_of_lorentz_invariant_massWeightSubmodule_four_sup`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L283).
+**`StandardModel.GaugeSector.mem_of_lorentz_invariant_massWeightSubmodule_four_sup`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L283).
 
 > Mass weight four carries no Lorentz invariant modulo a Lorentz-stable submodule. A
 > Lorentz invariant of `massWeightSubmodule 4 ⊔ S` lies in `S`.
@@ -222,7 +222,7 @@ lemma mem_of_lorentz_invariant_massWeightSubmodule_four_sup
 > all, so the rank-three classification needs no antisymmetry and no gauge input either. The
 > twelve spans peel off and the invariant is left in `S`.
 
-**`StandardModel.GaugeSector.derivSubmodule_one_le_iSup_span`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L309).
+**`StandardModel.GaugeSector.derivSubmodule_one_le_iSup_span`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L309).
 
 > The once-derived field strengths lie in the join, over the twelve directions of the
 > standard basis of the gauge algebra, of the spans of the triple Lorentz families they
@@ -235,7 +235,7 @@ lemma derivSubmodule_one_le_iSup_span :
         gaugeFieldStrength ![d 0] (d 1) (d 2) (GaugeAlgebra.stdBasis.coord c))
 ```
 
-**`StandardModel.GaugeSector.mem_of_lorentz_invariant_massWeightSubmodule_six_sup`**, a lemma, [line 332](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L332).
+**`StandardModel.GaugeSector.mem_of_lorentz_invariant_massWeightSubmodule_six_sup`**, a lemma, [line 332](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L332).
 
 > Mass weight six carries no Lorentz invariant modulo a Lorentz-stable submodule. A
 > Lorentz invariant of `massWeightSubmodule 6 ⊔ S` lies in `S`.
@@ -259,7 +259,7 @@ lemma mem_of_lorentz_invariant_massWeightSubmodule_six_sup
 > `one_le_massWeightSubmodule_zero`, and `1` is fixed by both groups, the two
 > representations being multiplicative, without lying in any given `S`.
 
-**`StandardModel.GaugeSector.mem_of_lorentz_invariant_massWeightSubmodule_lt_eight_sup`**, a lemma, [line 363](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L363).
+**`StandardModel.GaugeSector.mem_of_lorentz_invariant_massWeightSubmodule_lt_eight_sup`**, a lemma, [line 363](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L363).
 
 > Between mass weight zero and mass weight eight there is no Lorentz invariant. A
 > Lorentz invariant of `massWeightSubmodule w ⊔ S` for `0 < w < 8` lies in `S`. The five
@@ -274,7 +274,7 @@ lemma mem_of_lorentz_invariant_massWeightSubmodule_lt_eight_sup (w : ℕ) (hw0 :
     (hinv : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.GaugeSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L386).
+**`StandardModel.GaugeSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L386).
 
 > The classification below mass weight eight as an equivalence, in the shape of
 > `mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff`. An element of
@@ -297,7 +297,7 @@ lemma mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff (w : 
           ∧ x = y
 ```
 
-**`StandardModel.GaugeSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 404](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L404).
+**`StandardModel.GaugeSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 404](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean#L404).
 
 > The same classification without the existential. Below mass weight eight an element
 > of `massWeightSubmodule w ⊔ S` fixed by both groups is an element of `S` fixed by both
@@ -324,4 +324,4 @@ lemma mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem (
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimLTEight.lean)

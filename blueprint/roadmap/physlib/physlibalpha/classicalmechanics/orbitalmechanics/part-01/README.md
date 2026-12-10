@@ -8,7 +8,7 @@ navigation: transparent
 - [Lagrange's circular equilateral solution](lagrangeequilateral.md)
 - [Pairwise Newtonian gravitation](newtoniangravity.md)
 
-Modules in [Hohmann/Dynamics/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics):
+Modules in [Hohmann/Dynamics/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Dynamics):
 
 - [Circular orbits for the Hohmann transfer](hohmann-dynamics-circular.md)
 - [Time derivatives of the Hohmann ellipse](hohmann-dynamics-differentiation.md)
@@ -24,7 +24,7 @@ Modules in [Hohmann/Dynamics/](https://github.com/leanprover-community/physlib/t
 - [Existence of an outward Hohmann transfer](hohmann-dynamics-publicstatement.md)
 - [Joining the Hohmann coast to circular orbits](hohmann-dynamics-transfer.md)
 
-Modules in [Hohmann/Optimality/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality):
+Modules in [Hohmann/Optimality/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/Hohmann/Optimality):
 
 - [The cost of a finite bielliptic transfer](hohmann-optimality-bielliptic.md)
 - [A physical bielliptic counterexample](hohmann-optimality-biellipticwitness.md)

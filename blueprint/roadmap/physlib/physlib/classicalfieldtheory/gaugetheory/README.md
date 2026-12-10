@@ -1,11 +1,17 @@
 # GaugeTheory
 
-The folder [Physlib/ClassicalFieldTheory/GaugeTheory/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory): 2 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/ClassicalFieldTheory/GaugeTheory/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory): 3 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Gauge theory* ([Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Gauge theory* ([Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
+> ### Geometric formulation
+>
+> Geometrically, a gauge theory is described in terms of a principal bundle with the gauge group G as its fiber, whose gauge transformations are the continuous, fiber-preserving maps of the bundle that commute with the right action of G. [\[19\]](../../../physlibalpha/classicalfieldtheory/gaugetheory/part-02/globalgaugegroup-gaugetransformation.md) Gauge transformations form a group. [\[20\]](../../../physlibalpha/classicalfieldtheory/gaugetheory/part-02/globalgaugegroup-gaugetransformation.md) …
+>
+> Over spacetime we work with the trivial bundle, the product of spacetime with the gauge group. [\[21\]](../../../physlibalpha/classicalfieldtheory/gaugetheory/part-02/globalgaugegroup-gaugetransformation.md) On the trivial bundle a connection is determined by its restriction to the identity section, the gauge potential A, a one-form on spacetime with values in the Lie algebra of the gauge group. [\[22\]](../../../physlibalpha/classicalfieldtheory/gaugetheory/part-02/globalgaugegroup-connection.md) The gauge transformations of the trivial bundle are exactly the continuous maps from spacetime to the gauge group. [\[23\]](../../../physlibalpha/classicalfieldtheory/gaugetheory/part-02/globalgaugegroup-gaugetransformation.md) Transporting the connection by a smooth gauge transformation U and restricting it again gives the transformation law A ↦ Ad\_U A − (∂U) U⁻¹, an action of the smooth gauge transformations on potentials. [\[24\]](../../../physlibalpha/classicalfieldtheory/gaugetheory/part-02/globalgaugegroup-connection.md) For a unitary gauge group A is anti-Hermitian, so a = −i A is Hermitian. [\[25\]](../../../physlibalpha/classicalfieldtheory/gaugetheory/part-02/globalgaugegroup-connection.md) In terms of a the law reads a ↦ U a U⁻¹ + i (∂U) U⁻¹, the convention of the local formulation below. [\[26\]](../../../physlibalpha/classicalfieldtheory/gaugetheory/part-02/globalgaugegroup-connection.md)
+>
 > ### Local formulation
 >
 > Despite the geometric formulation being global, in practice gauge theories are often described locally. This local formulation is what is commonly used in physics, particularly in the context of electromagnetism and the Standard Model. Here one is much less reliant on certain choices one has to make regarding for example the regularity of the fields associated with the principal bundle.
@@ -30,7 +36,7 @@ The repository's API map for this folder, *Gauge theory* ([Physlib/ClassicalFiel
 >
 > #### Global gauge groups
 >
-> We define a global gauge group of a gauge theory as a closed group of invertible complex matrices, a matrix Lie group, whose elements are the global gauge transformations. [\[16\]](globalgaugegroup-basic.md) A group cut out of the matrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed submonoid those conditions define. For unitary conditions an invertible matrix lies in the group exactly when it satisfies them. [\[17\]](globalgaugegroup-basic.md)
+> We define a global gauge group of a gauge theory as a closed group of invertible complex matrices, a matrix Lie group, whose elements are the global gauge transformations. [\[16\]](globalgaugegroup-basic.md) A group cut out of the matrices by closed conditions, such as unitarity or a fixed determinant, is built from the closed submonoid those conditions define. For unitary conditions an invertible matrix lies in the group exactly when it satisfies them. [\[17\]](globalgaugegroup-basic.md) SU(n) is such a group, the special unitary n × n matrices acting on the n components of a field in the fundamental representation. [\[18\]](globalgaugegroup-su.md)
 >
 > #### The Standard Model gauge group
 >
@@ -48,10 +54,11 @@ Its references:
 > - \{4\} Wikipedia, Gauge theory, https://en.wikipedia.org/wiki/Gauge\_theory
 > - \{5\} Physlib GitHub issue #859, https://github.com/leanprover-community/physlib/issues/859
 
-Modules in [GlobalGaugeGroup/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup):
+Modules in [GlobalGaugeGroup/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup):
 
 - [Global gauge groups](globalgaugegroup-basic.md)
+- [The global gauge group SU(n)](globalgaugegroup-su.md)
 
-Modules in [LocalGaugeData/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData):
+Modules in [LocalGaugeData/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/LocalGaugeData):
 
 - [Local gauge data](localgaugedata-basic.md)

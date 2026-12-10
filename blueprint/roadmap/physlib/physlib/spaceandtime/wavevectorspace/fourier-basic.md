@@ -8,7 +8,7 @@ proof: formalized
 
 # Fourier transforms between `Space` and `WaveVectorSpace`
 
-The module `Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic`, [Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean): 38 declarations (6 instances with no name), 20 with a docstring; 2 private, not shown.
+The module `Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic`, [Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean): 48 declarations (6 instances with no name), 20 with a docstring; 2 private, not shown.
 
 ## i. Overview
 
@@ -70,7 +70,7 @@ The module `Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic`, [Physlib/SpaceA
 
 ### A.1. Two-parameter definitions
 
-**`WaveVectorSpace.fourierIntegral`**, a def, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L115).
+**`WaveVectorSpace.fourierIntegral`**, a def, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L116).
 
 > The Fourier integral over `Space`,
 >
@@ -82,7 +82,7 @@ The module `Physlib.SpaceAndTime.WaveVectorSpace.Fourier.Basic`, [Physlib/SpaceA
 noncomputable def fourierIntegral (f : Space d → E) (k : WaveVectorSpace d) : E
 ```
 
-**`WaveVectorSpace.fourierIntegral_def`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L119).
+**`WaveVectorSpace.fourierIntegral_def`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L120).
 
 ```lean
 lemma fourierIntegral_def (f : Space d → E) :
@@ -92,7 +92,7 @@ lemma fourierIntegral_def (f : Space d → E) :
           (-(b / (2 * π)) • pairingCLM.flip).toLinearMap₁₂ f
 ```
 
-**`WaveVectorSpace.fourierIntegral_eq`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L126).
+**`WaveVectorSpace.fourierIntegral_eq`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L127).
 
 ```lean
 lemma fourierIntegral_eq (f : Space d → E) (k : WaveVectorSpace d) :
@@ -101,7 +101,7 @@ lemma fourierIntegral_eq (f : Space d → E) (k : WaveVectorSpace d) :
         • ∫ x : Space d, cexp (b * (k ⬝ᵥ x) * I) • f x
 ```
 
-**`WaveVectorSpace.fourierIntegral_eq_smul_fourier_comp`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L137).
+**`WaveVectorSpace.fourierIntegral_eq_smul_fourier_comp`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L138).
 
 > Expresses the Fourier integral in terms of the Fourier transform on Euclidean space
 > `𝓢 : (EuclideanSpace ℝ (Fin d) → E) → EuclideanSpace ℝ (Fin d) → E`
@@ -114,7 +114,7 @@ lemma fourierIntegral_eq_smul_fourier_comp (f : Space d → E) :
         • 𝓕 (f ∘ Space.basis.repr.symm) ∘ (-(b / (2 * π)) • basis.repr.toLinearMap)
 ```
 
-**`WaveVectorSpace.fourierIntegralInv`**, a def, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L159).
+**`WaveVectorSpace.fourierIntegralInv`**, a def, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L160).
 
 > The inverse Fourier integral over `WaveVectorSpace`,
 >
@@ -126,7 +126,7 @@ lemma fourierIntegral_eq_smul_fourier_comp (f : Space d → E) :
 noncomputable def fourierIntegralInv (g : WaveVectorSpace d → E) (x : Space d) : E
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_def`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L163).
+**`WaveVectorSpace.fourierIntegralInv_def`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L164).
 
 ```lean
 lemma fourierIntegralInv_def (g : WaveVectorSpace d → E) :
@@ -135,7 +135,7 @@ lemma fourierIntegralInv_def (g : WaveVectorSpace d → E) :
         • VectorFourier.fourierIntegral 𝐞 volume ((b / (2 * π)) • pairingCLM).toLinearMap₁₂ g
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_eq`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L169).
+**`WaveVectorSpace.fourierIntegralInv_eq`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L170).
 
 ```lean
 lemma fourierIntegralInv_eq (g : WaveVectorSpace d → E) (x : Space d) :
@@ -144,7 +144,7 @@ lemma fourierIntegralInv_eq (g : WaveVectorSpace d → E) (x : Space d) :
         • ∫ k : WaveVectorSpace d, cexp (-b * (k ⬝ᵥ x) * I) • g k
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_eq_smul_fourierInv_comp`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L180).
+**`WaveVectorSpace.fourierIntegralInv_eq_smul_fourierInv_comp`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L181).
 
 > Expresses the inverse Fourier integral in terms of the inverse Fourier transform
 > on Euclidean space `𝓢 : (EuclideanSpace ℝ (Fin d) → E) → EuclideanSpace ℝ (Fin d) → E`
@@ -159,14 +159,14 @@ lemma fourierIntegralInv_eq_smul_fourierInv_comp (g : WaveVectorSpace d → E) :
 
 ### A.2. Basic properties
 
-**`WaveVectorSpace.fourierIntegral_congr_ae`**, a lemma, [line 201](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L201).
+**`WaveVectorSpace.fourierIntegral_congr_ae`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L202).
 
 ```lean
 lemma fourierIntegral_congr_ae {f₁ f₂ : Space d → E} (hf : f₁ =ᵐ[volume] f₂) :
     fourierIntegral a b f₁ = fourierIntegral a b f₂
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_congr_ae`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L205).
+**`WaveVectorSpace.fourierIntegralInv_congr_ae`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L206).
 
 ```lean
 lemma fourierIntegralInv_congr_ae {g₁ g₂ : WaveVectorSpace d → E} (hg : g₁ =ᵐ[volume] g₂) :
@@ -175,28 +175,28 @@ lemma fourierIntegralInv_congr_ae {g₁ g₂ : WaveVectorSpace d → E} (hg : g�
 
 #### A.2.1. Linearity
 
-**`WaveVectorSpace.fourierIntegral_const_smul`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L214).
+**`WaveVectorSpace.fourierIntegral_const_smul`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L215).
 
 ```lean
 lemma fourierIntegral_const_smul (f : Space d → E) (c : ℂ) :
     fourierIntegral a b (c • f) = c • fourierIntegral a b f
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_const_smul`**, a lemma, [line 218](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L218).
+**`WaveVectorSpace.fourierIntegralInv_const_smul`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L219).
 
 ```lean
 lemma fourierIntegralInv_const_smul (f : WaveVectorSpace d → E) (c : ℂ) :
     fourierIntegralInv a b (c • f) = c • fourierIntegralInv a b f
 ```
 
-**`WaveVectorSpace.fourierIntegral_add`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L222).
+**`WaveVectorSpace.fourierIntegral_add`**, a lemma, [line 223](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L223).
 
 ```lean
 lemma fourierIntegral_add {f₁ f₂ : Space d → E} (hf₁ : Integrable f₁) (hf₂ : Integrable f₂) :
     fourierIntegral a b (f₁ + f₂) = fourierIntegral a b f₁ + fourierIntegral a b f₂
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_add`**, a lemma, [line 228](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L228).
+**`WaveVectorSpace.fourierIntegralInv_add`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L229).
 
 ```lean
 lemma fourierIntegralInv_add
@@ -206,14 +206,14 @@ lemma fourierIntegralInv_add
 
 #### A.2.2. Continuity
 
-**`WaveVectorSpace.fourierIntegral_continuous`**, a lemma, [line 239](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L239).
+**`WaveVectorSpace.fourierIntegral_continuous`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L240).
 
 ```lean
 lemma fourierIntegral_continuous {f : Space d → E} (hf : Integrable f) :
     Continuous (fourierIntegral a b f)
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_continuous`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L244).
+**`WaveVectorSpace.fourierIntegralInv_continuous`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L245).
 
 ```lean
 lemma fourierIntegralInv_continuous {g : WaveVectorSpace d → E} (hg : Integrable g) :
@@ -222,7 +222,7 @@ lemma fourierIntegralInv_continuous {g : WaveVectorSpace d → E} (hg : Integrab
 
 #### A.2.3. Integration of continuous linear maps
 
-**`WaveVectorSpace.fourierIntegral_continuousLinearMap_apply`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L260).
+**`WaveVectorSpace.fourierIntegral_continuousLinearMap_apply`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L261).
 
 > Given a CLM-valued function of space, `f : Space d → F →L[ℝ] E`,
 > evaluating its Fourier integral at `v : F` is the same as taking
@@ -234,7 +234,7 @@ lemma fourierIntegral_continuousLinearMap_apply
     fourierIntegral a b f k v = fourierIntegral a b (f · v) k
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_continuousLinearMap_apply`**, a lemma, [line 269](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L269).
+**`WaveVectorSpace.fourierIntegralInv_continuousLinearMap_apply`**, a lemma, [line 270](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L270).
 
 > Given a CLM-valued function of wavevector, `g : WaveVectorSpace d → F →L[ℝ] E`,
 > evaluating its inverse Fourier integral at `v : F` is the same as taking
@@ -250,7 +250,7 @@ lemma fourierIntegralInv_continuousLinearMap_apply
 
 #### A.3.1. Fréchet derivatives
 
-**`WaveVectorSpace.fderiv_fourierIntegral`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L285).
+**`WaveVectorSpace.fderiv_fourierIntegral`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L286).
 
 ```lean
 lemma fderiv_fourierIntegral
@@ -259,7 +259,7 @@ lemma fderiv_fourierIntegral
       = fourierIntegral a b (fun x ↦ (b * I) • x.dual.smulRight (f x))
 ```
 
-**`WaveVectorSpace.fderiv_fourierIntegralInv`**, a lemma, [line 296](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L296).
+**`WaveVectorSpace.fderiv_fourierIntegralInv`**, a lemma, [line 297](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L297).
 
 ```lean
 lemma fderiv_fourierIntegralInv
@@ -268,7 +268,7 @@ lemma fderiv_fourierIntegralInv
       = fourierIntegralInv a b (fun k ↦ -(b * I) • k.dual.smulRight (g k))
 ```
 
-**`WaveVectorSpace.fourierIntegral_fderiv`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L308).
+**`WaveVectorSpace.fourierIntegral_fderiv`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L309).
 
 ```lean
 lemma fourierIntegral_fderiv {f : Space d → E} (hf : Integrable f) (hf' : Differentiable ℝ f)
@@ -276,7 +276,7 @@ lemma fourierIntegral_fderiv {f : Space d → E} (hf : Integrable f) (hf' : Diff
     fourierIntegral a b (fderiv ℝ f) k = -(b * I) • k.dual.smulRight (fourierIntegral a b f k)
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_fderiv`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L316).
+**`WaveVectorSpace.fourierIntegralInv_fderiv`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L317).
 
 ```lean
 lemma fourierIntegralInv_fderiv {g : WaveVectorSpace d → E}
@@ -287,7 +287,7 @@ lemma fourierIntegralInv_fderiv {g : WaveVectorSpace d → E}
 
 #### A.3.2. Partial derivatives
 
-**`WaveVectorSpace.deriv_fourierIntegral`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L331).
+**`WaveVectorSpace.deriv_fourierIntegral`**, a lemma, [line 332](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L332).
 
 > The partial derivative of the Fourier transform of `f` along coordinate `i`
 > is the Fourier transform of `x ↦ (b * I * x i) • f x`, provided both integrals exist.
@@ -298,7 +298,7 @@ lemma deriv_fourierIntegral (i : Fin d)
     ∂[i] (fourierIntegral a b f) = fourierIntegral a b fun x ↦ (b * I * x i) • f x
 ```
 
-**`WaveVectorSpace.deriv_fourierIntegralInv`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L342).
+**`WaveVectorSpace.deriv_fourierIntegralInv`**, a lemma, [line 343](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L343).
 
 > The partial derivative of the inverse Fourier transform of `g` along coordinate `i`
 > is the inverse Fourier transform of `k ↦ (-b * I * k i) • g k`, provided both integrals exist.
@@ -309,7 +309,7 @@ lemma deriv_fourierIntegralInv (i : Fin d)
     ∂[i] (fourierIntegralInv a b g) = fourierIntegralInv a b fun k ↦ -(b * I * k i) • g k
 ```
 
-**`WaveVectorSpace.fourierIntegral_deriv`**, a lemma, [line 355](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L355).
+**`WaveVectorSpace.fourierIntegral_deriv`**, a lemma, [line 356](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L356).
 
 > The Fourier transform of the partial derivative of `f` along coordinate `i`
 > is `-b * I * kᵢ` times the Fourier transform of `f`.
@@ -322,7 +322,7 @@ lemma fourierIntegral_deriv (i : Fin d) {f : Space d → E}
     fourierIntegral a b (∂[i] f) = -(b * I) • coord i • fourierIntegral a b f
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_deriv`**, a lemma, [line 366](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L366).
+**`WaveVectorSpace.fourierIntegralInv_deriv`**, a lemma, [line 367](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L367).
 
 > The inverse Fourier transform of the partial derivative of `g` along coordinate `i`
 > is `b * I * xᵢ` times the inverse Fourier transform of `g`.
@@ -337,7 +337,7 @@ lemma fourierIntegralInv_deriv (i : Fin d) {g : WaveVectorSpace d → E}
 
 #### A.3.3. (Continuous) differentiability
 
-**`WaveVectorSpace.differentiable_fourierIntegral`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L380).
+**`WaveVectorSpace.differentiable_fourierIntegral`**, a lemma, [line 381](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L381).
 
 > If both `f` and `‖x‖ * ‖f x‖` are integrable,
 > then the Fourier integral of `f` is differentiable.
@@ -348,7 +348,7 @@ lemma differentiable_fourierIntegral
     Differentiable ℝ (fourierIntegral a b f)
 ```
 
-**`WaveVectorSpace.differentiable_fourierIntegralInv`**, a lemma, [line 387](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L387).
+**`WaveVectorSpace.differentiable_fourierIntegralInv`**, a lemma, [line 388](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L388).
 
 > If both `g` and `‖k‖ * ‖g k‖` are integrable,
 > then the inverse Fourier integral of `g` is differentiable.
@@ -359,7 +359,7 @@ lemma differentiable_fourierIntegralInv
     Differentiable ℝ (fourierIntegralInv a b g)
 ```
 
-**`WaveVectorSpace.contDiff_fourierIntegral`**, a lemma, [line 393](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L393).
+**`WaveVectorSpace.contDiff_fourierIntegral`**, a lemma, [line 394](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L394).
 
 > If `‖x‖^n * ‖f x‖` is integrable for all `n ≤ N`, then the Fourier integral of `f` is `C^N`.
 
@@ -369,7 +369,7 @@ lemma contDiff_fourierIntegral {f : Space d → E} {N : ℕ∞}
     ContDiff ℝ N (fourierIntegral a b f)
 ```
 
-**`WaveVectorSpace.contDiff_fourierIntegralInv`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L400).
+**`WaveVectorSpace.contDiff_fourierIntegralInv`**, a lemma, [line 401](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L401).
 
 > If `‖k‖^n * ‖g k‖` is integrable for all `n ≤ N`,
 > then the inverse Fourier integral of `g` is `C^N`.
@@ -382,19 +382,19 @@ lemma contDiff_fourierIntegralInv {g : WaveVectorSpace d → E} {N : ℕ∞}
 
 ### A.4. Inversion
 
-**An instance with no name**, [line 413](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L413).
+**An instance with no name**, [line 414](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L414).
 
 ```lean
 local instance : FourierSMul ℝ (ℝᵈ → E) (ℝᵈ → E)
 ```
 
-**An instance with no name**, [line 416](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L416).
+**An instance with no name**, [line 417](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L417).
 
 ```lean
 local instance : FourierInvSMul ℝ (ℝᵈ → E) (ℝᵈ → E)
 ```
 
-**`WaveVectorSpace.fourierIntegralInv_fourierIntegral_eq`**, a lemma, [line 437](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L437).
+**`WaveVectorSpace.fourierIntegralInv_fourierIntegral_eq`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L438).
 
 > The Fourier inversion formula:
 > `𝓕⁻ (𝓕 f) = f` for a suitably nice function `f : Space d → E`.
@@ -405,7 +405,7 @@ lemma fourierIntegralInv_fourierIntegral_eq [CompleteSpace E] {f : Space d → E
     fourierIntegralInv a b (fourierIntegral a b f) = f
 ```
 
-**`WaveVectorSpace.fourierIntegral_fourierIntegralInv_eq`**, a lemma, [line 480](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L480).
+**`WaveVectorSpace.fourierIntegral_fourierIntegralInv_eq`**, a lemma, [line 481](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L481).
 
 > The Fourier inversion formula:
 > `𝓕 (𝓕⁻ g) = g` for a suitably nice function `g : WaveVectorSpace d → E`.
@@ -414,6 +414,94 @@ lemma fourierIntegralInv_fourierIntegral_eq [CompleteSpace E] {f : Space d → E
 lemma fourierIntegral_fourierIntegralInv_eq [CompleteSpace E] {g : WaveVectorSpace d → E}
     (h : Continuous g) (hg : Integrable g) (hg' : Integrable (fourierIntegralInv a b g)) :
     fourierIntegral a b (fourierIntegralInv a b g) = g
+```
+
+### A.5. Integration
+
+**`WaveVectorSpace.integral_sesq_fourierIntegral_left`**, a lemma, [line 536](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L536).
+
+```lean
+lemma integral_sesq_fourierIntegral_left
+    {f : Space d → E} (hf : Integrable f) {g : WaveVectorSpace d → F} (hg : Integrable g) :
+    ∫ k, M (fourierIntegral a b f k) (g k)
+      = (2 * π) ^ (a * d) • ∫ x, M (f x) (fourierIntegralInv a b g x)
+```
+
+**`WaveVectorSpace.integral_sesq_fourierIntegral_right`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L552).
+
+```lean
+lemma integral_sesq_fourierIntegral_right
+    {g : WaveVectorSpace d → E} (hg : Integrable g) {f : Space d → F} (hf : Integrable f) :
+    ∫ k, M (g k) (fourierIntegral a b f k)
+      = (2 * π) ^ (a * d) • ∫ x, M (fourierIntegralInv a b g x) (f x)
+```
+
+**`WaveVectorSpace.integral_sesq_fourierIntegralInv_right`**, a lemma, [line 568](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L568).
+
+```lean
+lemma integral_sesq_fourierIntegralInv_right
+    {f : Space d → E} (hf : Integrable f) {g : WaveVectorSpace d → F} (hg : Integrable g) :
+    ∫ x, M (f x) (fourierIntegralInv a b g x)
+      = (2 * π) ^ (-a * d) • ∫ k, M (fourierIntegral a b f k) (g k)
+```
+
+**`WaveVectorSpace.integral_sesq_fourierIntegralInv_left`**, a lemma, [line 574](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L574).
+
+```lean
+lemma integral_sesq_fourierIntegralInv_left
+    {g : WaveVectorSpace d → E} (hg : Integrable g) {f : Space d → F} (hf : Integrable f) :
+    ∫ x, M (fourierIntegralInv a b g x) (f x)
+      = (2 * π) ^ (-a * d) • ∫ k, M (g k) (fourierIntegral a b f k)
+```
+
+**`WaveVectorSpace.integral_inner_fourierIntegral_left`**, a lemma, [line 587](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L587).
+
+```lean
+lemma integral_inner_fourierIntegral_left (hf : Integrable f) (hg : Integrable g) :
+    ∫ k, ⟪fourierIntegral a b f k, g k⟫_ℂ
+      = (2 * π) ^ (a * d) • ∫ x, ⟪f x, fourierIntegralInv a b g x⟫_ℂ
+```
+
+**`WaveVectorSpace.integral_inner_fourierIntegral_right`**, a lemma, [line 592](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L592).
+
+```lean
+lemma integral_inner_fourierIntegral_right (hg : Integrable g) (hf : Integrable f) :
+    ∫ k, ⟪g k, fourierIntegral a b f k⟫_ℂ
+      = (2 * π) ^ (a * d) • ∫ x, ⟪fourierIntegralInv a b g x, f x⟫_ℂ
+```
+
+**`WaveVectorSpace.integral_inner_fourierIntegralInv_right`**, a lemma, [line 597](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L597).
+
+```lean
+lemma integral_inner_fourierIntegralInv_right (hf : Integrable f) (hg : Integrable g) :
+    ∫ x, ⟪f x, fourierIntegralInv a b g x⟫_ℂ
+      = (2 * π) ^ (-a * d) • ∫ k, ⟪fourierIntegral a b f k, g k⟫_ℂ
+```
+
+**`WaveVectorSpace.integral_inner_fourierIntegralInv_left`**, a lemma, [line 602](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L602).
+
+```lean
+lemma integral_inner_fourierIntegralInv_left (hg : Integrable g) (hf : Integrable f) :
+    ∫ x, ⟪fourierIntegralInv a b g x, f x⟫_ℂ
+      = (2 * π) ^ (-a * d) • ∫ k, ⟪g k, fourierIntegral a b f k⟫_ℂ
+```
+
+**`WaveVectorSpace.integral_norm_sq_fourierIntegral`**, a lemma, [line 607](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L607).
+
+```lean
+lemma integral_norm_sq_fourierIntegral (h : Continuous f) (hf : Integrable f)
+    (hf' : Integrable (fun x ↦ ‖f x‖ ^ 2)) (h𝓕f : Integrable (fourierIntegral a b f))
+    (h𝓕f' : Integrable (fun k ↦ ‖fourierIntegral a b f k‖ ^ 2)) :
+    ∫ k, ‖fourierIntegral a b f k‖ ^ 2 = (2 * π) ^ (a * d) * ∫ x, ‖f x‖ ^ 2
+```
+
+**`WaveVectorSpace.integral_norm_sq_fourierIntegralInv`**, a lemma, [line 618](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L618).
+
+```lean
+lemma integral_norm_sq_fourierIntegralInv (h : Continuous g) (hg : Integrable g)
+    (hg' : Integrable (fun k ↦ ‖g k‖ ^ 2)) (h𝓕g : Integrable (fourierIntegralInv a b g))
+    (h𝓕g' : Integrable (fun x ↦ ‖fourierIntegralInv a b g x‖ ^ 2)) :
+    ∫ x, ‖fourierIntegralInv a b g x‖ ^ 2 = (2 * π) ^ (-a * d) * ∫ k, ‖g k‖ ^ 2
 ```
 
 ## B. Fourier instances
@@ -426,7 +514,7 @@ lemma fourierIntegral_fourierIntegralInv_eq [CompleteSpace E] {g : WaveVectorSpa
 > f(x) := \frac{1}{(2\pi)^{d/2}} \int \tilde{f}(k)\,\mathrm{e}^{-\mathrm{i}k\cdot x} \,\mathrm{d}k
 > $$
 
-**An instance with no name**, [line 551](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L551).
+**An instance with no name**, [line 660](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L660).
 
 > Notation for the Fourier transform `fourierIntegral 0 1`.
 
@@ -434,7 +522,7 @@ lemma fourierIntegral_fourierIntegralInv_eq [CompleteSpace E] {g : WaveVectorSpa
 scoped instance : FourierTransform (Space d → E) (WaveVectorSpace d → E)
 ```
 
-**An instance with no name**, [line 555](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L555).
+**An instance with no name**, [line 664](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L664).
 
 > Notation for the inverse Fourier transform `fourierIntegralInv 0 1`.
 
@@ -450,7 +538,7 @@ scoped instance : FourierTransformInv (WaveVectorSpace d → E) (Space d → E)
 > f(x) := \frac{1}{(2\pi)^d} \int \tilde{f}(k)\,\mathrm{e}^{\mathrm{i}k\cdot x} \,\mathrm{d}k
 > $$
 
-**An instance with no name**, [line 572](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L572).
+**An instance with no name**, [line 681](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L681).
 
 > Notation for the Fourier transform `fourierIntegral 1 (-1)`.
 
@@ -458,7 +546,7 @@ scoped instance : FourierTransformInv (WaveVectorSpace d → E) (Space d → E)
 scoped instance : FourierTransform (Space d → E) (WaveVectorSpace d → E)
 ```
 
-**An instance with no name**, [line 576](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L576).
+**An instance with no name**, [line 685](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean#L685).
 
 > Notation for the inverse Fourier transform `fourierIntegralInv 1 (-1)`.
 
@@ -472,4 +560,4 @@ scoped instance : FourierTransformInv (WaveVectorSpace d → E) (Space d → E)
 
 ## Sources
 
-- [Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean)
+- [Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean)

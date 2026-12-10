@@ -8,7 +8,7 @@ proof: formalized
 
 # Physlib.Meta.Informal.Basic
 
-The module `Physlib.Meta.Informal.Basic`, [Physlib/Meta/Informal/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Informal/Basic.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.Meta.Informal.Basic`, [Physlib/Meta/Informal/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Informal/Basic.lean): 2 declarations, 2 with a docstring.
 
 ## Informal definitions and lemmas
 
@@ -17,7 +17,7 @@ The module `Physlib.Meta.Informal.Basic`, [Physlib/Meta/Informal/Basic.lean](htt
 >
 > Everything else about informal definitions and lemmas are in the `Informal.Post` module.
 
-**`InformalDefinition`**, a structure, [line 23](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Informal/Basic.lean#L23).
+**`InformalDefinition`**, a structure, [line 23](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Informal/Basic.lean#L23).
 
 > The structure representing an informal definition.
 
@@ -30,7 +30,7 @@ structure InformalDefinition where
   tag : String
 ```
 
-**`InformalLemma`**, a structure, [line 31](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Informal/Basic.lean#L31).
+**`InformalLemma`**, a structure, [line 31](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Informal/Basic.lean#L31).
 
 > The structure representing an informal lemma.
 
@@ -56,4 +56,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Meta/Informal/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Meta/Informal/Basic.lean)
+- [Physlib/Meta/Informal/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Meta/Informal/Basic.lean)

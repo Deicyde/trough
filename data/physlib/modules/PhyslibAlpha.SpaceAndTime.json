@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "PhyslibAlpha/SpaceAndTime/Space/Surfaces/HalfPlane.lean",
@@ -985,6 +985,104 @@
      "line": 112,
      "doc": "",
      "statement": "lemma sphericalShellDist_apply_eq_integral_sphere_volume (d : ℕ) (f : 𝓢(Space d, ℝ)) :\n    sphericalShellDist d f =\n    ∫ x, f (sphericalShell d x) ∂(MeasureTheory.Measure.toSphere volume)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/SpaceAndTime/SpaceTime/Derivatives.lean",
+   "module": "PhyslibAlpha.SpaceAndTime.SpaceTime.Derivatives",
+   "title": "Local spacetime partial derivatives",
+   "doc": "Pointwise and neighborhood calculus rules for `SpaceTime.deriv` (`∂_ μ`) on `SpaceTime d`,\nincluding local Schwarz symmetry of mixed second partial derivatives for `C²` scalar fields.\n\n## i. Overview\n\nOn curved spacetime charts, metric fields are often regular only on an open coordinate domain\nrather than globally across all of `SpaceTime d`. This module supplies pointwise and neighborhood\nrules for `SpaceTime.deriv` (`∂_ μ`): local congruence on a neighborhood, vanishing on constants,\nlinearity over addition and finite sums, the product rule, differentiability of first partial\nderivatives of `C²` fields, and local Schwarz symmetry `∂_ μ (∂_ ν f) = ∂_ ν (∂_ μ f)`.\n\n## ii. Key results\n\n- `SpaceTime.deriv_congr_nhds` : agreement of partial derivatives for locally equal scalar fields.\n- `SpaceTime.deriv_const_at` : vanishing partial derivative of a constant scalar field.\n- `SpaceTime.deriv_add_at`, `SpaceTime.deriv_mul_at`, `SpaceTime.deriv_neg_at`,\n  `SpaceTime.deriv_sum_at` : pointwise sum, product, negation and finite-sum rules for\n  `SpaceTime.deriv`.\n- `SpaceTime.deriv_comp_coord`, `SpaceTime.deriv_apply_self` : the chain rule along a single\n  coordinate, and the Kronecker delta of a coordinate function.\n- `SpaceTime.deriv_differentiableAt` : differentiability of `∂_ μ f` for a locally `C²` field.\n- `SpaceTime.deriv_comm_at` : local Schwarz symmetry of mixed second partial derivatives.\n\n## iii. Table of contents\n\n- A. Pointwise and neighborhood rules for spacetime derivatives\n\n## iv. References\n\n* R. M. Wald, *General Relativity* (1984), Ch. 2, Sec. 2.2. [ref: wald_1984_general_relativity]\n* S. M. Carroll, *Lecture Notes on General Relativity* (1997), Ch. 2, Manifolds\n  (https://arxiv.org/pdf/gr-qc/9712019#page=30). [ref: Carroll1997]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 54,
+     "text": "## A. Pointwise and neighborhood rules for spacetime derivatives\n\nLocal algebraic, regularity, and symmetry properties of `SpaceTime.deriv` (`∂_ μ`) at a spacetime\npoint."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "SpaceTime.deriv_congr_nhds",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "Two scalar fields that agree in a neighborhood of a spacetime point have equal partial\nderivatives there.",
+     "statement": "lemma deriv_congr_nhds {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hfg : f =ᶠ[nhds x] g) :\n    ∂_ μ f x = ∂_ μ g x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_const_at",
+     "kind": "lemma",
+     "line": 71,
+     "doc": "The spacetime partial derivative of a constant scalar field vanishes at every point.",
+     "statement": "lemma deriv_const_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) (c : ℝ) (x : SpaceTime d) :\n    ∂_ μ (fun _ : SpaceTime d => c) x = 0",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_add_at",
+     "kind": "lemma",
+     "line": 76,
+     "doc": "Pointwise additivity of `SpaceTime.deriv` for differentiable scalar fields.",
+     "statement": "lemma deriv_add_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y + g y) x = ∂_ μ f x + ∂_ μ g x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_mul_at",
+     "kind": "lemma",
+     "line": 82,
+     "doc": "Pointwise Leibniz product rule for `SpaceTime.deriv` on differentiable scalar fields.",
+     "statement": "lemma deriv_mul_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f g : SpaceTime d → ℝ} {x : SpaceTime d}\n    (hf : DifferentiableAt ℝ f x) (hg : DifferentiableAt ℝ g x) :\n    ∂_ μ (fun y => f y * g y) x = ∂_ μ f x * g x + f x * ∂_ μ g x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_neg_at",
+     "kind": "lemma",
+     "line": 89,
+     "doc": "Pointwise negation rule for `SpaceTime.deriv` on scalar fields.",
+     "statement": "lemma deriv_neg_at {d : ℕ} (μ : Fin 1 ⊕ Fin d) (f : SpaceTime d → ℝ) (x : SpaceTime d) :\n    ∂_ μ (fun y => -f y) x = -∂_ μ f x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_sum_at",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "Pointwise linearity of `SpaceTime.deriv` over finite sums of differentiable scalar fields.",
+     "statement": "lemma deriv_sum_at {d : ℕ} {ι : Type*} [Fintype ι] (μ : Fin 1 ⊕ Fin d)\n    (F : ι → SpaceTime d → ℝ) {x : SpaceTime d}\n    (hF : ∀ i, DifferentiableAt ℝ (F i) x) :\n    ∂_ μ (fun y => ∑ i, F i y) x = ∑ i, ∂_ μ (F i) x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_comp_coord",
+     "kind": "lemma",
+     "line": 105,
+     "doc": "Chain rule along a single coordinate: if `φ` has derivative `φ'` at `x ν`, then\n`∂_μ (φ ∘ x_ν)` is `φ'` for `μ = ν` and vanishes otherwise.",
+     "statement": "lemma deriv_comp_coord {d : ℕ} (φ : ℝ → ℝ) (φ' : ℝ) (ν : Fin 1 ⊕ Fin d) (x : SpaceTime d)\n    (hφ : HasDerivAt φ φ' (x ν)) (μ : Fin 1 ⊕ Fin d) :\n    ∂_ μ (fun y : SpaceTime d => φ (y ν)) x = φ' * (if μ = ν then 1 else 0)",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_apply_self",
+     "kind": "lemma",
+     "line": 121,
+     "doc": "A coordinate function differentiates to the Kronecker delta in its own slot.",
+     "statement": "lemma deriv_apply_self {d : ℕ} (ν μ : Fin 1 ⊕ Fin d) (x : SpaceTime d) :\n    ∂_ μ (fun y : SpaceTime d => y ν) x = if μ = ν then 1 else 0",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_differentiableAt",
+     "kind": "lemma",
+     "line": 128,
+     "doc": "A scalar field that is `C²` at a spacetime point has differentiable first partial derivatives\nthere.",
+     "statement": "lemma deriv_differentiableAt {d : ℕ} (μ : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    DifferentiableAt ℝ (∂_ μ f) x",
+     "sorry": false
+    },
+    {
+     "name": "SpaceTime.deriv_comm_at",
+     "kind": "lemma",
+     "line": 136,
+     "doc": "Local Schwarz symmetry of mixed second spacetime partial derivatives for a locally `C²` scalar\nfield: `∂_μ ∂_ν f = ∂_ν ∂_μ f`.",
+     "statement": "lemma deriv_comm_at {d : ℕ} (μ ν : Fin 1 ⊕ Fin d) {f : SpaceTime d → ℝ}\n    {x : SpaceTime d} (hf : ContDiffAt ℝ 2 f x) :\n    ∂_ μ (∂_ ν f) x = ∂_ ν (∂_ μ f) x",
      "sorry": false
     }
    ],

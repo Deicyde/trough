@@ -8,7 +8,7 @@ proof: formalized
 
 # The generator tensor of `SU(N)`
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Invariants.Generator`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean): 24 declarations, 21 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Invariants.Generator`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean): 24 declarations, 21 with a docstring.
 
 > Up to scale, the generators `(Tᵃ)_i^j = (λ_a)_{ij} / 2` form the only invariant tensor with an
 > adjoint, a fundamental and an anti-fundamental index.
@@ -57,7 +57,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.In
 
 ## A. A fundamental and an anti-fundamental index as a matrix
 
-**`suTensor.pairMatrix`**, a def, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L84).
+**`suTensor.pairMatrix`**, a def, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L84).
 
 > The components of an element of `ℂᴺ ⊗ ℂᴺ` as a matrix, `v ⊗ w ↦ v wᵀ`.
 
@@ -65,13 +65,13 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.In
 noncomputable def pairMatrix : (Fin N → ℂ) ⊗[ℂ] (Fin N → ℂ) ≃ₗ[ℂ] Matrix (Fin N) (Fin N) ℂ
 ```
 
-**`suTensor.pairMatrix_tmul`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L90).
+**`suTensor.pairMatrix_tmul`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L90).
 
 ```lean
 lemma pairMatrix_tmul (v w : Fin N → ℂ) : pairMatrix N (v ⊗ₜ w) = vecMulVec v w
 ```
 
-**`suTensor.pairMatrix_map`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L98).
+**`suTensor.pairMatrix_map`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L98).
 
 > The fundamental and the anti-fundamental representation move the matrix of components by
 > conjugation.
@@ -82,7 +82,7 @@ lemma pairMatrix_map (g : SU N) (x : (Fin N → ℂ) ⊗[ℂ] (Fin N → ℂ)) :
       = g.1 * pairMatrix N x * (g⁻¹).1
 ```
 
-**`suTensor.adjToPair`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L110).
+**`suTensor.adjToPair`**, a def, [line 110](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L110).
 
 > The matrix of an element of the complexified Lie algebra, as an element of `ℂᴺ ⊗ ℂᴺ`.
 
@@ -90,14 +90,14 @@ lemma pairMatrix_map (g : SU N) (x : (Fin N → ℂ) ⊗[ℂ] (Fin N → ℂ)) :
 noncomputable def adjToPair : SUAlgebraComplexified N →ₗ[ℂ] (Fin N → ℂ) ⊗[ℂ] (Fin N → ℂ)
 ```
 
-**`suTensor.pairMatrix_adjToPair`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L114).
+**`suTensor.pairMatrix_adjToPair`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L114).
 
 ```lean
 lemma pairMatrix_adjToPair (A : SUAlgebraComplexified N) :
     pairMatrix N (adjToPair N A) = adjMat N A
 ```
 
-**`suTensor.adjToPair_adjRep`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L120).
+**`suTensor.adjToPair_adjRep`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L120).
 
 > Writing the matrix of an element of the complexified Lie algebra in `ℂᴺ ⊗ ℂᴺ` is
 > equivariant.
@@ -110,7 +110,7 @@ lemma adjToPair_adjRep (g : SU N) (A : SUAlgebraComplexified N) :
 
 ## B. Contracting an adjoint index
 
-**`suTensor.adjContract`**, a def, [line 139](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L139).
+**`suTensor.adjContract`**, a def, [line 139](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L139).
 
 > An element of `adj ⊗ U` as the linear map `adj → U` contracting its first index against the
 > argument with the trace form, `A₀ ⊗ u ↦ (A ↦ tr (A₀ A) u)`.
@@ -120,14 +120,14 @@ noncomputable def adjContract :
     SUAlgebraComplexified N ⊗[ℂ] U ≃ₗ[ℂ] (SUAlgebraComplexified N →ₗ[ℂ] U)
 ```
 
-**`suTensor.adjContract_tmul`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L145).
+**`suTensor.adjContract_tmul`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L145).
 
 ```lean
 lemma adjContract_tmul (A₀ : SUAlgebraComplexified N) (u : U) (A : SUAlgebraComplexified N) :
     adjContract N U (A₀ ⊗ₜ u) A = traceForm N A₀ A • u
 ```
 
-**`suTensor.traceForm_adjRep`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L150).
+**`suTensor.traceForm_adjRep`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L150).
 
 > The trace form is invariant under the adjoint action.
 
@@ -136,7 +136,7 @@ lemma traceForm_adjRep (g : SU N) (A B : SUAlgebraComplexified N) :
     traceForm N (adjRep N g A) (adjRep N g B) = traceForm N A B
 ```
 
-**`suTensor.adjContract_map`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L155).
+**`suTensor.adjContract_map`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L155).
 
 > Transforming both factors of `x` conjugates the map `adjContract x`.
 
@@ -147,7 +147,7 @@ lemma adjContract_map (σ : Representation ℂ (SU N) U) (g : SU N)
       = σ g (adjContract N U x A)
 ```
 
-**`suTensor.adjContract_lTensor`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L165).
+**`suTensor.adjContract_lTensor`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L165).
 
 > Applying a linear map to the second factor of `x` composes `adjContract x` with it.
 
@@ -157,7 +157,7 @@ lemma adjContract_lTensor {U' : Type*} [AddCommGroup U'] [Module ℂ U'] (ι : U
     adjContract N U' (TensorProduct.map LinearMap.id ι x) A = ι (adjContract N U x A)
 ```
 
-**`suTensor.adjContract_adjUnitVal`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L173).
+**`suTensor.adjContract_adjUnitVal`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L173).
 
 > The unit of the adjoint color, as a linear map, is the identity.
 
@@ -168,7 +168,7 @@ lemma adjContract_adjUnitVal (A : SUAlgebraComplexified N) :
 
 ## C. Equivariant maps from the adjoint representation to the matrices
 
-**`suTensor.eq_zero_of_adjRep_invariant`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L194).
+**`suTensor.eq_zero_of_adjRep_invariant`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L194).
 
 > An invariant linear form on the complexified Lie algebra vanishes. By the trace form it is
 > the pairing with an invariant element, which is zero.
@@ -178,7 +178,7 @@ lemma eq_zero_of_adjRep_invariant {ℓ : Module.Dual ℂ (SUAlgebraComplexified 
     (hℓ : ∀ (g : SU N) (A : SUAlgebraComplexified N), ℓ (adjRep N g A) = ℓ A) : ℓ = 0
 ```
 
-**`suTensor.exists_eq_smul_adjMat_of_equivariant`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L206).
+**`suTensor.exists_eq_smul_adjMat_of_equivariant`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L206).
 
 > An equivariant linear map from the complexified Lie algebra to the matrices, moved by
 > conjugation, is a multiple of the matrix of the argument.
@@ -192,7 +192,7 @@ lemma exists_eq_smul_adjMat_of_equivariant
 
 ## D. The generator tensor
 
-**`suTensor.generatorVal`**, a def, [line 239](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L239).
+**`suTensor.generatorVal`**, a def, [line 239](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L239).
 
 > The generator tensor, the unit `∑ b_a ⊗ bᵃ` of the adjoint color with its second factor
 > written as a matrix, in `adj ⊗ (ℂᴺ ⊗ ℂᴺ)`. Its components are the entries of `λ_a / 2`.
@@ -202,7 +202,7 @@ noncomputable def generatorVal :
     SUAlgebraComplexified N ⊗[ℂ] ((Fin N → ℂ) ⊗[ℂ] (Fin N → ℂ))
 ```
 
-**`suTensor.adjContract_generatorVal`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L245).
+**`suTensor.adjContract_generatorVal`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L245).
 
 > As a linear map from the complexified Lie algebra, the generator tensor writes the matrix of
 > the argument in `ℂᴺ ⊗ ℂᴺ`.
@@ -212,7 +212,7 @@ lemma adjContract_generatorVal (A : SUAlgebraComplexified N) :
     adjContract N _ (generatorVal N) A = adjToPair N A
 ```
 
-**`suTensor.generatorVal_mem_invariants`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L250).
+**`suTensor.generatorVal_mem_invariants`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L250).
 
 > The generator tensor is invariant.
 
@@ -223,7 +223,7 @@ lemma generatorVal_mem_invariants :
 
 ## E. The generator tensor is the unique invariant
 
-**`suTensor.invariants_tprod_eq_span_generatorVal`**, a lemma, [line 276](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L276).
+**`suTensor.invariants_tprod_eq_span_generatorVal`**, a lemma, [line 276](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L276).
 
 > The invariants of `adj ⊗ (ℂᴺ ⊗ ℂᴺ)`, with the adjoint, the fundamental and the
 > anti-fundamental representation, are the line through the generator tensor.
@@ -235,7 +235,7 @@ lemma invariants_tprod_eq_span_generatorVal :
 
 ## F. The generator tensor with three indices
 
-**`suTensor.generator`**, a def, [line 302](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L302).
+**`suTensor.generator`**, a def, [line 302](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L302).
 
 > The generator tensor `(Tᵃ)_i^j` with an adjoint, a fundamental and an anti-fundamental
 > index.
@@ -244,7 +244,7 @@ lemma invariants_tprod_eq_span_generatorVal :
 noncomputable def generator : SuT[N, .adj, .fund, .antiFund]
 ```
 
-**`suTensor.generator_invariant`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L306).
+**`suTensor.generator_invariant`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L306).
 
 > The generator tensor is invariant.
 
@@ -252,7 +252,7 @@ noncomputable def generator : SuT[N, .adj, .fund, .antiFund]
 lemma generator_invariant (g : SU N) : g • generator N = generator N
 ```
 
-**`suTensor.invariants_adj_fund_antiFund_eq_span_generator`**, a lemma, [line 312](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L312).
+**`suTensor.invariants_adj_fund_antiFund_eq_span_generator`**, a lemma, [line 312](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L312).
 
 > The invariant tensors with an adjoint, a fundamental and an anti-fundamental index are the
 > line through the generator tensor.
@@ -262,7 +262,7 @@ lemma invariants_adj_fund_antiFund_eq_span_generator :
     ((suTensor N).tensorRep ![.adj, .fund, .antiFund]).invariants = ℂ ∙ generator N
 ```
 
-**`suTensor.dualBasis_adjBasis`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L317).
+**`suTensor.dualBasis_adjBasis`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L317).
 
 > The dual basis of the Gell-Mann basis under the trace form is half of it.
 
@@ -272,7 +272,7 @@ lemma dualBasis_adjBasis (a : GellMann.Index N) :
       = (1 / 2 : ℂ) • adjBasis N a
 ```
 
-**`suTensor.generatorVal_eq_sum`**, a lemma, [line 332](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L332).
+**`suTensor.generatorVal_eq_sum`**, a lemma, [line 332](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L332).
 
 > The generator tensor as a sum over the Gell-Mann basis, with the matrices `λ_a / 2` in its
 > second factor.
@@ -282,7 +282,7 @@ lemma generatorVal_eq_sum : generatorVal N
     = ∑ a, adjBasis N a ⊗ₜ adjToPair N ((1 / 2 : ℂ) • adjBasis N a)
 ```
 
-**`suTensor.basis_repr_generator`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L338).
+**`suTensor.basis_repr_generator`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean#L338).
 
 > The components of the generator tensor are the entries of the generators `λ_a / 2`.
 
@@ -302,4 +302,4 @@ lemma basis_repr_generator (a : GellMann.Index N) (i j : Fin N) :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Generator.lean)

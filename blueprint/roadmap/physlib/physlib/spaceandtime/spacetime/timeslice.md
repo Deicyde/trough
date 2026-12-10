@@ -8,7 +8,7 @@ proof: formalized
 
 # Time slice
 
-The module `Physlib.SpaceAndTime.SpaceTime.TimeSlice`, [Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean): 17 declarations, 4 with a docstring.
+The module `Physlib.SpaceAndTime.SpaceTime.TimeSlice`, [Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean): 17 declarations, 4 with a docstring.
 
 > Time slicing functions on spacetime, turning them into a function
 > `Time → Space d → M`.
@@ -16,7 +16,7 @@ The module `Physlib.SpaceAndTime.SpaceTime.TimeSlice`, [Physlib/SpaceAndTime/Spa
 > This is useful when going from relativistic physics (defined using `SpaceTime`)
 > to non-relativistic physics (defined using `Space` and `Time`).
 
-**`SpaceTime.timeSlice`**, a def, [line 36](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L36).
+**`SpaceTime.timeSlice`**, a def, [line 36](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L36).
 
 > The timeslice of a function `SpaceTime d → M` forming a function
 > `Time → Space d → M`.
@@ -26,7 +26,7 @@ def timeSlice {d : ℕ} {M : Type} (c : SpeedOfLight := 1) :
     (SpaceTime d → M) ≃ (Time → Space d → M)
 ```
 
-**`SpaceTime.timeSlice_contDiff`**, a lemma, [line 48](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L48).
+**`SpaceTime.timeSlice_contDiff`**, a lemma, [line 48](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L48).
 
 ```lean
 lemma timeSlice_contDiff {d : ℕ} {M : Type} [NormedAddCommGroup M]
@@ -35,7 +35,7 @@ lemma timeSlice_contDiff {d : ℕ} {M : Type} [NormedAddCommGroup M]
     ContDiff ℝ n ↿(timeSlice c f)
 ```
 
-**`SpaceTime.timeSlice_differentiable`**, a lemma, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L58).
+**`SpaceTime.timeSlice_differentiable`**, a lemma, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L58).
 
 ```lean
 lemma timeSlice_differentiable {d : ℕ} {M : Type} [NormedAddCommGroup M]
@@ -44,7 +44,7 @@ lemma timeSlice_differentiable {d : ℕ} {M : Type} [NormedAddCommGroup M]
     Differentiable ℝ ↿(timeSlice c f)
 ```
 
-**`SpaceTime.timeSlice_symm_contDiff`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L68).
+**`SpaceTime.timeSlice_symm_contDiff`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L68).
 
 ```lean
 lemma timeSlice_symm_contDiff {d : ℕ} {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -52,7 +52,7 @@ lemma timeSlice_symm_contDiff {d : ℕ} {M : Type} [NormedAddCommGroup M] [Norme
     ContDiff ℝ n ((timeSlice c).symm f)
 ```
 
-**`SpaceTime.timeSlice_symm_differentiable`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L77).
+**`SpaceTime.timeSlice_symm_differentiable`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L77).
 
 ```lean
 lemma timeSlice_symm_differentiable {d : ℕ} {M : Type} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -61,7 +61,7 @@ lemma timeSlice_symm_differentiable {d : ℕ} {M : Type} [NormedAddCommGroup M] 
     Differentiable ℝ ↿((timeSlice c).symm f)
 ```
 
-**`SpaceTime.timeSliceLinearEquiv`**, a def, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L88).
+**`SpaceTime.timeSliceLinearEquiv`**, a def, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L88).
 
 > The timeslice of a function `SpaceTime d → M` forming a function
 > `Time → Space d → M`, as a linear equivalence.
@@ -72,14 +72,14 @@ def timeSliceLinearEquiv {d : ℕ} {M : Type} [AddCommGroup M] [Module ℝ M]
     (SpaceTime d → M) ≃ₗ[ℝ] (Time → Space d → M)
 ```
 
-**`SpaceTime.timeSliceLinearEquiv_apply`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L103).
+**`SpaceTime.timeSliceLinearEquiv_apply`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L103).
 
 ```lean
 lemma timeSliceLinearEquiv_apply {d : ℕ} {M : Type} [AddCommGroup M] [Module ℝ M]
     (c : SpeedOfLight) (f : SpaceTime d → M) : timeSliceLinearEquiv c f = timeSlice c f
 ```
 
-**`SpaceTime.timeSliceLinearEquiv_symm_apply`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L107).
+**`SpaceTime.timeSliceLinearEquiv_symm_apply`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L107).
 
 ```lean
 lemma timeSliceLinearEquiv_symm_apply {d : ℕ} {M : Type} [AddCommGroup M] [Module ℝ M]
@@ -89,7 +89,7 @@ lemma timeSliceLinearEquiv_symm_apply {d : ℕ} {M : Type} [AddCommGroup M] [Mod
 
 ## B. Time slices of distributions
 
-**`SpaceTime.timeSliceOfDist`**, a def, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L122).
+**`SpaceTime.timeSliceOfDist`**, a def, [line 122](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L122).
 
 > The time slice of a distribution on `SpaceTime d` to form a distribution
 > on `Time × Space d`.
@@ -101,7 +101,7 @@ noncomputable def timeSliceOfDist {F} [NormedAddCommGroup F] [NormedSpace ℝ F]
     Distribution (⟨Set.univ (α := Time × Space d), isOpen_univ⟩) F ⊤
 ```
 
-**`SpaceTime.timeSliceOfTempDist`**, a def, [line 146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L146).
+**`SpaceTime.timeSliceOfTempDist`**, a def, [line 146](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L146).
 
 > The time slice of a tempered distribution on `SpaceTime d` to form a distribution
 > on `Time × Space d`.
@@ -112,7 +112,7 @@ noncomputable def timeSliceOfTempDist {M d} [NormedAddCommGroup M] [NormedSpace 
     ((SpaceTime d) →d[ℝ] M) ≃L[ℝ] ((Time × Space d) →d[ℝ] M)
 ```
 
-**`SpaceTime.timeSliceOfTempDist_apply`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L172).
+**`SpaceTime.timeSliceOfTempDist_apply`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L172).
 
 ```lean
 lemma timeSliceOfTempDist_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -121,7 +121,7 @@ lemma timeSliceOfTempDist_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
     f (compCLMOfContinuousLinearEquiv ℝ (toTimeAndSpace c) κ)
 ```
 
-**`SpaceTime.timeSliceOfTempDist_symm_apply`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L177).
+**`SpaceTime.timeSliceOfTempDist_symm_apply`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L177).
 
 ```lean
 lemma timeSliceOfTempDist_symm_apply {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -132,7 +132,7 @@ lemma timeSliceOfTempDist_symm_apply {M d} [NormedAddCommGroup M] [NormedSpace �
 
 ### B.1. Time slices and derivatives
 
-**`SpaceTime.timeSliceOfTempDist_derivOfTempDist_inl`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L188).
+**`SpaceTime.timeSliceOfTempDist_derivOfTempDist_inl`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L188).
 
 ```lean
 lemma timeSliceOfTempDist_derivOfTempDist_inl {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -142,7 +142,7 @@ lemma timeSliceOfTempDist_derivOfTempDist_inl {M d} [NormedAddCommGroup M] [Norm
     (1/c.val) • Space.distTimeDeriv (timeSliceOfTempDist c f)
 ```
 
-**`SpaceTime.derivOfTempDist_inl_timeSliceOfTempDist_symm`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L213).
+**`SpaceTime.derivOfTempDist_inl_timeSliceOfTempDist_symm`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L213).
 
 ```lean
 lemma derivOfTempDist_inl_timeSliceOfTempDist_symm {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -152,7 +152,7 @@ lemma derivOfTempDist_inl_timeSliceOfTempDist_symm {M d} [NormedAddCommGroup M] 
     (1/c.val) • (timeSliceOfTempDist c).symm (Space.distTimeDeriv f)
 ```
 
-**`SpaceTime.timeSliceOfTempDist_symm_timeDerivOfTempDist_eq`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L225).
+**`SpaceTime.timeSliceOfTempDist_symm_timeDerivOfTempDist_eq`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L225).
 
 ```lean
 lemma timeSliceOfTempDist_symm_timeDerivOfTempDist_eq {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -162,7 +162,7 @@ lemma timeSliceOfTempDist_symm_timeDerivOfTempDist_eq {M d} [NormedAddCommGroup 
     c.val • derivOfTempDist (Sum.inl 0) ((timeSliceOfTempDist c).symm f)
 ```
 
-**`SpaceTime.timeSliceOfTempDist_derivOfTempDist_inr`**, a lemma, [line 233](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L233).
+**`SpaceTime.timeSliceOfTempDist_derivOfTempDist_inr`**, a lemma, [line 233](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L233).
 
 ```lean
 lemma timeSliceOfTempDist_derivOfTempDist_inr {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -172,7 +172,7 @@ lemma timeSliceOfTempDist_derivOfTempDist_inr {M d} [NormedAddCommGroup M] [Norm
     Space.distSpaceDeriv i (timeSliceOfTempDist c f)
 ```
 
-**`SpaceTime.derivOfTempDist_inr_timeSliceOfTempDist_symm`**, a lemma, [line 254](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L254).
+**`SpaceTime.derivOfTempDist_inr_timeSliceOfTempDist_symm`**, a lemma, [line 254](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean#L254).
 
 ```lean
 lemma derivOfTempDist_inr_timeSliceOfTempDist_symm {M d} [NormedAddCommGroup M] [NormedSpace ℝ M]
@@ -190,4 +190,4 @@ lemma derivOfTempDist_inr_timeSliceOfTempDist_symm {M d} [NormedAddCommGroup M] 
 
 ## Sources
 
-- [Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean)
+- [Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Divergence on Space
 
-The module `Physlib.SpaceAndTime.Space.Derivatives.Div`, [Physlib/SpaceAndTime/Space/Derivatives/Div.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean): 12 declarations, 4 with a docstring.
+The module `Physlib.SpaceAndTime.Space.Derivatives.Div`, [Physlib/SpaceAndTime/Space/Derivatives/Div.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean): 12 declarations, 4 with a docstring.
 
 ## i. Overview
 
@@ -29,7 +29,7 @@ The module `Physlib.SpaceAndTime.Space.Derivatives.Div`, [Physlib/SpaceAndTime/S
 
 ## A. The divergence on functions
 
-**`Space.div`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L60).
+**`Space.div`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L60).
 
 > The vector calculus operator `div`.
 
@@ -38,7 +38,7 @@ noncomputable def div {d} (f : Space d → EuclideanSpace ℝ (Fin d)) :
     Space d → ℝ
 ```
 
-**`Space.div_eq_sum_fderiv`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L70).
+**`Space.div_eq_sum_fderiv`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L70).
 
 ```lean
 lemma div_eq_sum_fderiv {d} (f : Space d → EuclideanSpace ℝ (Fin d))
@@ -48,7 +48,7 @@ lemma div_eq_sum_fderiv {d} (f : Space d → EuclideanSpace ℝ (Fin d))
 
 ### A.1. The divergence on the zero function
 
-**`Space.div_zero`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L88).
+**`Space.div_zero`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L88).
 
 ```lean
 lemma div_zero : ∇ ⬝ (0 : Space d → EuclideanSpace ℝ (Fin d)) = 0
@@ -56,7 +56,7 @@ lemma div_zero : ∇ ⬝ (0 : Space d → EuclideanSpace ℝ (Fin d)) = 0
 
 ### A.2. The divergence on a constant function
 
-**`Space.div_const`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L101).
+**`Space.div_const`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L101).
 
 ```lean
 lemma div_const : ∇ ⬝ (fun _ : Space d => v) = 0
@@ -64,7 +64,7 @@ lemma div_const : ∇ ⬝ (fun _ : Space d => v) = 0
 
 ### A.3. The divergence distributes over addition
 
-**`Space.div_add`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L113).
+**`Space.div_add`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L113).
 
 ```lean
 lemma div_add (f1 f2 : Space d → EuclideanSpace ℝ (Fin d))
@@ -74,7 +74,7 @@ lemma div_add (f1 f2 : Space d → EuclideanSpace ℝ (Fin d))
 
 ### A.4. The divergence distributes over scalar multiplication
 
-**`Space.div_smul`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L135).
+**`Space.div_smul`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L135).
 
 ```lean
 lemma div_smul (f : Space d → EuclideanSpace ℝ (Fin d)) (k : ℝ)
@@ -84,7 +84,7 @@ lemma div_smul (f : Space d → EuclideanSpace ℝ (Fin d)) (k : ℝ)
 
 ### A.5. The divergence of a linear map is a linear map
 
-**`Space.div_linear_map`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L156).
+**`Space.div_linear_map`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L156).
 
 ```lean
 lemma div_linear_map (f : W → Space 3 → EuclideanSpace ℝ (Fin 3))
@@ -95,7 +95,7 @@ lemma div_linear_map (f : W → Space 3 → EuclideanSpace ℝ (Fin 3))
 
 ### A.6. Product rule for divergence of a scalar-multiplied vector field
 
-**`Space.div_fun_smul`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L177).
+**`Space.div_fun_smul`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L177).
 
 > Product rule for divergence: `∇ ⬝ (φ • f) = ⟪∇ φ, f⟫ + φ (∇ ⬝ f)` on `Space d`.
 
@@ -107,7 +107,7 @@ lemma div_fun_smul {d : ℕ} (φ : Space d → ℝ) (f : Space d → EuclideanSp
 
 ## B. Divergence of distributions
 
-**`Space.distDiv`**, a def, [line 209](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L209).
+**`Space.distDiv`**, a def, [line 209](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L209).
 
 > The divergence of a distribution `(Space d) →d[ℝ] (EuclideanSpace ℝ (Fin d))` as a distribution
 > `(Space d) →d[ℝ] ℝ`.
@@ -119,7 +119,7 @@ noncomputable def distDiv {d} :
 
 ### B.1. Basic equalities
 
-**`Space.distDiv_apply_eq_sum_fderivD`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L240).
+**`Space.distDiv_apply_eq_sum_fderivD`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L240).
 
 ```lean
 lemma distDiv_apply_eq_sum_fderivD {d}
@@ -127,7 +127,7 @@ lemma distDiv_apply_eq_sum_fderivD {d}
     (∇ᵈ ⬝ f) η = ∑ i, fderivD ℝ f η (basis i) i
 ```
 
-**`Space.distDiv_apply_eq_sum_distDeriv`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L245).
+**`Space.distDiv_apply_eq_sum_distDeriv`**, a lemma, [line 245](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L245).
 
 ```lean
 lemma distDiv_apply_eq_sum_distDeriv {d}
@@ -137,7 +137,7 @@ lemma distDiv_apply_eq_sum_distDeriv {d}
 
 ### B.2. Divergence on distributions from bounded functions
 
-**`Space.distDiv_ofFunction`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L258).
+**`Space.distDiv_ofFunction`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean#L258).
 
 > The divergence of a distribution from a bounded function.
 
@@ -155,4 +155,4 @@ lemma distDiv_ofFunction {d : ℕ} {f : Space d → EuclideanSpace ℝ (Fin d)}
 
 ## Sources
 
-- [Physlib/SpaceAndTime/Space/Derivatives/Div.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Div.lean)
+- [Physlib/SpaceAndTime/Space/Derivatives/Div.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Div.lean)

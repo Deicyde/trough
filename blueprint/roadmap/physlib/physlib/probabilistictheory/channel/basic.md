@@ -8,7 +8,7 @@ proof: formalized
 
 # Channels between observable spaces
 
-The module `Physlib.ProbabilisticTheory.Channel.Basic`, [Physlib/ProbabilisticTheory/Channel/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean): 22 declarations (7 instances with no name), 10 with a docstring.
+The module `Physlib.ProbabilisticTheory.Channel.Basic`, [Physlib/ProbabilisticTheory/Channel/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean): 22 declarations (7 instances with no name), 10 with a docstring.
 
 > Channels preserve positivity and the certain outcome between observable spaces.
 
@@ -35,7 +35,7 @@ The module `Physlib.ProbabilisticTheory.Channel.Basic`, [Physlib/ProbabilisticTh
 
 ## A. Channels between observable spaces
 
-**`Channel`**, a structure, [line 49](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L49).
+**`Channel`**, a structure, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L49).
 
 > A channel preserves positivity and the certain outcome between observable spaces.
 
@@ -45,56 +45,56 @@ structure Channel (P Q : ProbabilisticTheory) extends P.Observables →ₚ[ℝ] 
   map_one' : toFun 1 = 1
 ```
 
-**An instance with no name**, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L57).
+**An instance with no name**, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L57).
 
 ```lean
 instance : FunLike (Channel P Q) P.Observables Q.Observables
 ```
 
-**`Channel.ext`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L66).
+**`Channel.ext`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L66).
 
 ```lean
 lemma ext {f g : Channel P Q} (h : ∀ x, f x = g x) : f = g
 ```
 
-**An instance with no name**, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L68).
+**An instance with no name**, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L68).
 
 ```lean
 instance : AddMonoidHomClass (Channel P Q) P.Observables Q.Observables
 ```
 
-**An instance with no name**, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L72).
+**An instance with no name**, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L72).
 
 ```lean
 instance : LinearMapClass (Channel P Q) ℝ P.Observables Q.Observables
 ```
 
-**An instance with no name**, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L76).
+**An instance with no name**, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L76).
 
 ```lean
 instance : OrderHomClass (Channel P Q) P.Observables Q.Observables
 ```
 
-**An instance with no name**, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L79).
+**An instance with no name**, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L79).
 
 ```lean
 instance : OneHomClass (Channel P Q) P.Observables Q.Observables
 ```
 
-**An instance with no name**, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L82).
+**An instance with no name**, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L82).
 
 ```lean
 instance : Coe (Channel P Q) (P.Observables →ₚ[ℝ] Q.Observables)
 ```
 
-**`Channel.toPositiveLinearMap_apply`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L85).
+**`Channel.toPositiveLinearMap_apply`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L85).
 
 ```lean
 lemma toPositiveLinearMap_apply (f : Channel P Q) (x : P.Observables) :
     f.toPositiveLinearMap x = f x
 ```
 
-**`Channel.toPositiveLinearMap_injective`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L89).
+**`Channel.toPositiveLinearMap_injective`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L89).
 
 > Channels are determined by their underlying positive linear map.
 
@@ -103,7 +103,7 @@ lemma toPositiveLinearMap_injective :
     Function.Injective (toPositiveLinearMap (P := P) (Q := Q))
 ```
 
-**`Channel.toLinearMap_injective`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L94).
+**`Channel.toLinearMap_injective`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L94).
 
 > Channels are determined by their underlying linear map.
 
@@ -111,7 +111,7 @@ lemma toPositiveLinearMap_injective :
 lemma toLinearMap_injective : Function.Injective (fun f : Channel P Q => f.toLinearMap)
 ```
 
-**`Channel.id`**, a def, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L98).
+**`Channel.id`**, a def, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L98).
 
 > The identity as a channel.
 
@@ -119,7 +119,7 @@ lemma toLinearMap_injective : Function.Injective (fun f : Channel P Q => f.toLin
 def id (P : ProbabilisticTheory) : Channel P P
 ```
 
-**`Channel.comp`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L103).
+**`Channel.comp`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L103).
 
 > The composition of channels.
 
@@ -127,32 +127,32 @@ def id (P : ProbabilisticTheory) : Channel P P
 def comp (g : Channel Q R) (f : Channel P Q) : Channel P R
 ```
 
-**`Channel.id_apply`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L107).
+**`Channel.id_apply`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L107).
 
 ```lean
 lemma id_apply (x : P.Observables) : Channel.id P x = x
 ```
 
-**`Channel.comp_apply`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L109).
+**`Channel.comp_apply`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L109).
 
 ```lean
 lemma comp_apply (g : Channel Q R) (f : Channel P Q) (x : P.Observables) :
     g.comp f x = g (f x)
 ```
 
-**`Channel.comp_id`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L112).
+**`Channel.comp_id`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L112).
 
 ```lean
 lemma comp_id (f : Channel P Q) : f.comp (.id P) = f
 ```
 
-**`Channel.id_comp`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L114).
+**`Channel.id_comp`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L114).
 
 ```lean
 lemma id_comp (f : Channel P Q) : (Channel.id Q).comp f = f
 ```
 
-**An instance with no name**, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L117).
+**An instance with no name**, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L117).
 
 > Channels on an observable space form a monoid under composition.
 
@@ -160,7 +160,7 @@ lemma id_comp (f : Channel P Q) : (Channel.id Q).comp f = f
 instance : Monoid (Channel P P)
 ```
 
-**`Channel.ofLinearMap`**, a def, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L125).
+**`Channel.ofLinearMap`**, a def, [line 125](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L125).
 
 > Bundle a linear map after proving only positivity and preservation of `1`.
 
@@ -169,7 +169,7 @@ def ofLinearMap (f : P.Observables →ₗ[ℝ] Q.Observables) (hpos : ∀ x, 0 �
     (hone : f 1 = 1) : Channel P Q
 ```
 
-**`Channel.ofPositiveLinearMap`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L131).
+**`Channel.ofPositiveLinearMap`**, a def, [line 131](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L131).
 
 > Bundle a positive linear map after proving only that it preserves `1`.
 
@@ -179,7 +179,7 @@ def ofPositiveLinearMap (f : P.Observables →ₚ[ℝ] Q.Observables) (hone : f 
 
 ## B. Normal channels
 
-**`Channel.IsNormal`**, a def, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L138).
+**`Channel.IsNormal`**, a def, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L138).
 
 > A channel is normal when it preserves suprema of increasing sequences.
 
@@ -187,7 +187,7 @@ def ofPositiveLinearMap (f : P.Observables →ₚ[ℝ] Q.Observables) (hone : f 
 def IsNormal (φ : Channel P Q) : Prop
 ```
 
-**`Channel.IsNormal.comp`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean#L143).
+**`Channel.IsNormal.comp`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean#L143).
 
 > The composition of normal channels is normal.
 
@@ -202,4 +202,4 @@ lemma IsNormal.comp {φ : Channel P Q} {ψ : Channel Q R} (hφ : φ.IsNormal)
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/Channel/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Channel/Basic.lean)
+- [Physlib/ProbabilisticTheory/Channel/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Channel/Basic.lean)

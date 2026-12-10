@@ -4,7 +4,7 @@ navigation: transparent
 
 # The Wick Algebra to Inserting an element into a…
 
-Modules in [WickAlgebra/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra):
+Modules in [WickAlgebra/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra):
 
 - [The Wick Algebra](wickalgebra-basic.md)
 - [Grading on the field operation algebra](wickalgebra-grading.md)
@@ -18,13 +18,13 @@ Modules in [WickAlgebra/](https://github.com/leanprover-community/physlib/tree/a
 - [Wick's theorem for normal ordered lists](wickalgebra-wickstheoremnormal.md)
 - [Wick term](wickalgebra-wickterm.md)
 
-Modules in [WickAlgebra/NormalOrder/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder):
+Modules in [WickAlgebra/NormalOrder/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder):
 
 - [Normal Ordering on Field operator algebra](wickalgebra-normalorder-basic.md)
 - [Basic properties of normal ordering](wickalgebra-normalorder-lemmas.md)
 - [Normal ordering with relation to Wick contractions](wickalgebra-normalorder-wickcontractions.md)
 
-Modules in [WickContraction/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickContraction):
+Modules in [WickContraction/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickContraction):
 
 - [Wick contractions](wickcontraction-basic.md)
 - [Cardinality of Wick contractions](wickcontraction-card.md)

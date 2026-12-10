@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: Channel.IsCompletelyPositive, Channel.IsCompletelyPositive.toCompletelyPositiveMap, Channel.completelyPositiveEquiv, Channel.ofStarAlgHom, Channel.coe_ofStarAlgHom_apply, Channel.extend_ofStarAlgHom_apply, Channel.isCompletelyPositive_ofStarAlgHom, Channel.isCompletelyPositive_id
+lean: Channel.IsCompletelyPositive, Channel.isCompletelyPositive_ofComplex, Channel.completelyPositiveEquiv, Channel.ofStarAlgHom, Channel.coe_ofStarAlgHom_apply, Channel.extend_ofStarAlgHom_apply, Channel.isCompletelyPositive_ofStarAlgHom, Channel.isCompletelyPositive_id
 statement: formalized
 proof: formalized
 ---
 
 # Completely positive channels
 
-The module `Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive`, [Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean): 11 declarations, 10 with a docstring.
+The module `Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive`, [Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean): 11 declarations, 10 with a docstring.
 
 > A channel between C⋆-algebras is completely positive when it stays positive on matrices of
 > operators.
@@ -35,26 +35,24 @@ The module `Physlib.ProbabilisticTheory.CStarAlgebra.CompletelyPositive`, [Physl
 
 ## A. Completely positive channels
 
-**`Channel.IsCompletelyPositive`**, a def, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L61).
+**`Channel.IsCompletelyPositive`**, an abbrev, [line 61](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L61).
 
-> A channel is completely positive when its extension to all operators keeps positive `k × k`
-> matrices of operators positive for every `k`.
-
-```lean
-def IsCompletelyPositive (Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)) : Prop
-```
-
-**`Channel.IsCompletelyPositive.toCompletelyPositiveMap`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L65).
-
-> The completely positive map of all operators of a completely positive channel.
+> Complete positivity of the complex extension of a channel.
 
 ```lean
-noncomputable def IsCompletelyPositive.toCompletelyPositiveMap
-    {Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)} (h : Φ.IsCompletelyPositive) :
-    𝒜 →CP ℬ
+abbrev IsCompletelyPositive (Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)) : Prop
 ```
 
-**`Channel.completelyPositiveEquiv`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L73).
+**`Channel.isCompletelyPositive_ofComplex`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L65).
+
+> The restriction of a unital completely positive map to observables is completely positive.
+
+```lean
+lemma isCompletelyPositive_ofComplex (f : 𝒜 →ₚ[ℂ] ℬ) (h : f 1 = 1)
+    (hf : f.toLinearMap.IsCompletelyPositive) : (ofComplex f h).IsCompletelyPositive
+```
+
+**`Channel.completelyPositiveEquiv`**, a def, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L71).
 
 > Completely positive channels are the same as unital completely positive maps of all
 > operators.
@@ -67,7 +65,7 @@ noncomputable def completelyPositiveEquiv :
 
 ## B. Star homomorphisms
 
-**`Channel.ofStarAlgHom`**, a def, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L89).
+**`Channel.ofStarAlgHom`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L85).
 
 > The channel of a unital star homomorphism `π` applies `π` to every observable.
 
@@ -75,14 +73,14 @@ noncomputable def completelyPositiveEquiv :
 noncomputable def ofStarAlgHom (π : 𝒜 →⋆ₐ[ℂ] ℬ) : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)
 ```
 
-**`Channel.coe_ofStarAlgHom_apply`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L93).
+**`Channel.coe_ofStarAlgHom_apply`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L89).
 
 ```lean
 lemma coe_ofStarAlgHom_apply (π : 𝒜 →⋆ₐ[ℂ] ℬ) (A : selfAdjoint 𝒜) :
     (ofStarAlgHom π A : ℬ) = π A
 ```
 
-**`Channel.extend_ofStarAlgHom_apply`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L98).
+**`Channel.extend_ofStarAlgHom_apply`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L94).
 
 > The channel of a star homomorphism extends back to the star homomorphism.
 
@@ -90,7 +88,7 @@ lemma coe_ofStarAlgHom_apply (π : 𝒜 →⋆ₐ[ℂ] ℬ) (A : selfAdjoint �
 lemma extend_ofStarAlgHom_apply (π : 𝒜 →⋆ₐ[ℂ] ℬ) (a : 𝒜) : (ofStarAlgHom π).extend a = π a
 ```
 
-**`Channel.isCompletelyPositive_ofStarAlgHom`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L102).
+**`Channel.isCompletelyPositive_ofStarAlgHom`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L98).
 
 > The channel of a unital star homomorphism is completely positive.
 
@@ -101,7 +99,7 @@ lemma isCompletelyPositive_ofStarAlgHom (π : 𝒜 →⋆ₐ[ℂ] ℬ) :
 
 ## C. Composition
 
-**`Channel.isCompletelyPositive_id`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L111).
+**`Channel.isCompletelyPositive_id`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L106).
 
 > The identity channel is completely positive.
 
@@ -109,7 +107,7 @@ lemma isCompletelyPositive_ofStarAlgHom (π : 𝒜 →⋆ₐ[ℂ] ℬ) :
 lemma isCompletelyPositive_id : (Channel.id (ofCStarAlgebra 𝒜)).IsCompletelyPositive
 ```
 
-**`Channel.IsCompletelyPositive.comp`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L115).
+**`Channel.IsCompletelyPositive.comp`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L110).
 
 > The composite of two completely positive channels is completely positive.
 
@@ -119,7 +117,7 @@ lemma IsCompletelyPositive.comp {Ψ : Channel (ofCStarAlgebra ℬ) (ofCStarAlgeb
     (hΦ : Φ.IsCompletelyPositive) : (Ψ.comp Φ).IsCompletelyPositive
 ```
 
-**`Channel.completelyPositive`**, a def, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L123).
+**`Channel.completelyPositive`**, a def, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L117).
 
 > The completely positive channels of a C⋆-algebra form a monoid under composition.
 
@@ -129,7 +127,7 @@ def completelyPositive : Submonoid (Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebr
 
 ## D. The Kadison–Schwarz inequality
 
-**`Channel.IsCompletelyPositive.kadison_schwarz`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L131).
+**`Channel.IsCompletelyPositive.kadison_schwarz`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean#L125).
 
 > A completely positive channel satisfies the Kadison–Schwarz inequality on all operators.
 
@@ -141,6 +139,7 @@ lemma IsCompletelyPositive.kadison_schwarz {Φ : Channel (ofCStarAlgebra 𝒜) (
 
 ## Depends on
 
+- [Complete positivity of linear maps](../../mathematics/formathlib/part-01/completelypositivemap.md)
 - [Channels of C⋆-algebras](channel.md)
 
 ## Proof depends on
@@ -149,4 +148,4 @@ lemma IsCompletelyPositive.kadison_schwarz {Φ : Channel (ofCStarAlgebra 𝒜) (
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean)
+- [Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean)

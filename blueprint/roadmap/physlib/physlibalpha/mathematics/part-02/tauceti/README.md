@@ -1,11 +1,12 @@
 # TauCeti
 
-The folder [PhyslibAlpha/Mathematics/TauCeti/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti): 40 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/Mathematics/TauCeti/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti): 43 modules, an article each, in path order with Basic.lean first in its folder.
 
-The headers of 37 of its 40 files read “Copyright (c) 2026 The Tau Ceti contributors”: the folder holds code of [Tau Ceti](../../../../../tauceti/README.md), which has a chapter of its own here.
+The headers of 40 of its 43 files read “Copyright (c) 2026 The Tau Ceti contributors”: the folder holds code of [Tau Ceti](../../../../../tauceti/README.md), which has a chapter of its own here.
 
-## [Bochner's theorem on discrete… to Normalizing positive-definite…](part-01/README.md)
+## [Fibrewise actions on total… to Limits of positive-definite…](part-01/README.md)
 
+- [Fibrewise actions on total spaces](part-01/algebra-group-action-totalspace.md)
 - [Bochner's theorem on discrete abelian groups](part-01/analysis-bochner-discretegroup.md)
 - [Bochner's theorem on locally compact abelian groups](part-01/analysis-bochner-locallycompactgroup.md)
 - [Positive functionals on commutative C⋆-algebras are measures on the character space](part-01/analysis-cstaralgebra-characterspacemeasure.md)
@@ -25,10 +26,10 @@ The headers of 37 of its 40 files read “Copyright (c) 2026 The Tau Ceti contri
 - [Pontryagin characters are positive-definite atoms](part-01/analysis-positivedefinite-additivecharacter.md)
 - [Continuity of positive-definite functions](part-01/analysis-positivedefinite-continuity.md)
 - [Limits of positive-definite functions](part-01/analysis-positivedefinite-limits.md)
-- [Normalizing positive-definite functions](part-01/analysis-positivedefinite-normalize.md)
 
-## [Positive-definite transforms of… to Polish spaces of continuous…](part-02/README.md)
+## [Normalizing positive-definite… to Topology of Pontryagin duals](part-02/README.md)
 
+- [Normalizing positive-definite functions](part-02/analysis-positivedefinite-normalize.md)
 - [Positive-definite transforms of measures on a Pontryagin dual](part-02/analysis-positivedefinite-pontryaginmeasure.md)
 - [Weighted closure for positive-definite functions](part-02/analysis-positivedefinite-function-closure.md)
 - [The GNS translation representation of a positive-definite function](part-02/analysis-positivedefinite-function-gns.md)
@@ -48,4 +49,9 @@ The headers of 37 of its 40 files read “Copyright (c) 2026 The Tau Ceti contri
 - [Continuity of the integrated-character parameter](part-02/representationtheory-continuous-pontryagin-conti.md)
 - [Unitary continuous representations](part-02/representationtheory-continuous-unitary-basic.md)
 - [Topology of Pontryagin duals](part-02/topology-algebra-pontryagindual.md)
-- [Polish spaces of continuous homomorphisms](part-02/topology-algebra-continuousmonoidhom-polish.md)
+
+## [Polish spaces of continuous… to Principal bundles](part-03/README.md)
+
+- [Polish spaces of continuous homomorphisms](part-03/topology-algebra-continuousmonoidhom-polish.md)
+- [Pullbacks of fibre bundles](part-03/topology-fiberbundle-pullback.md)
+- [Principal bundles](part-03/topology-fiberbundle-principal-basic.md)

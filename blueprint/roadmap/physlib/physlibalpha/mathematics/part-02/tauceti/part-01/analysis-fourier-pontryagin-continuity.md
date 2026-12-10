@@ -8,7 +8,7 @@ proof: formalized
 
 # Continuity of the Fourier–Stieltjes transform on a Pontryagin dual
 
-The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.Fourier.Pontryagin.Continuity`, [PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.Fourier.Pontryagin.Continuity`, [PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean): 1 declaration, 1 with a docstring.
 
 > The Fourier–Stieltjes transform of a tight finite positive measure on the Pontryagin dual is
 > continuous on the original locally compact group.
@@ -35,7 +35,7 @@ The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.Fourier.Pontryagin.Continu
 
 ## A. Development
 
-**`MeasureTheory.FiniteMeasure.continuous_pontryaginMeasureTransform`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean#L57).
+**`MeasureTheory.FiniteMeasure.continuous_pontryaginMeasureTransform`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean#L57).
 
 > The transform of a tight finite measure on the Pontryagin dual is continuous. Tightness is
 > automatic for finite Radon measures and is the regularity needed when the dual is not metrizable.
@@ -53,4 +53,4 @@ lemma _root_.MeasureTheory.FiniteMeasure.continuous_pontryaginMeasureTransform
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean)
+- [PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/Fourier/Pontryagin/Continuity.lean)

@@ -1,8 +1,8 @@
 # SimplePendulum
 
-The folder [Physlib/ClassicalMechanics/Pendulum/SimplePendulum/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum): 11 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/ClassicalMechanics/Pendulum/SimplePendulum/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/Pendulum/SimplePendulum): 11 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Simple pendulum* ([Physlib/ClassicalMechanics/Pendulum/SimplePendulum/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Simple pendulum* ([Physlib/ClassicalMechanics/Pendulum/SimplePendulum/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -42,7 +42,7 @@ Its references:
 - [Small-angle motion of the simple gravity pendulum](smallangle.md)
 - [Existence and uniqueness of the solutions of the simple pendulum](solution.md)
 
-Modules in [Geometric/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric):
+Modules in [Geometric/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric):
 
 - [Configuration space of the simple pendulum](geometric-basic.md)
 - [The simple pendulum in physical space](geometric-physicalspace.md)

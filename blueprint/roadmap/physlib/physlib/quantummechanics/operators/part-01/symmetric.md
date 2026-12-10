@@ -8,7 +8,7 @@ proof: formalized
 
 # Symmetric operators
 
-The module `Physlib.QuantumMechanics.Operators.Symmetric`, [Physlib/QuantumMechanics/Operators/Symmetric.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean): 21 declarations, 11 with a docstring.
+The module `Physlib.QuantumMechanics.Operators.Symmetric`, [Physlib/QuantumMechanics/Operators/Symmetric.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean): 21 declarations, 11 with a docstring.
 
 ## i. Overview
 
@@ -33,7 +33,7 @@ The module `Physlib.QuantumMechanics.Operators.Symmetric`, [Physlib/QuantumMecha
 
 ## A. Definition of symmetric operator
 
-**`LinearPMap.IsSymmetric`**, a def, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L57).
+**`LinearPMap.IsSymmetric`**, a def, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L57).
 
 > An operator `T` is symmetric if `⟪T x, y⟫_ℂ = ⟪x, T y⟫_ℂ` for all `x y : T.domain`.
 
@@ -41,7 +41,7 @@ The module `Physlib.QuantumMechanics.Operators.Symmetric`, [Physlib/QuantumMecha
 def IsSymmetric (T : H →ₗ.[ℂ] H) : Prop
 ```
 
-**`LinearPMap.isSymmetric_def`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L59).
+**`LinearPMap.isSymmetric_def`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L59).
 
 ```lean
 lemma isSymmetric_def : T.IsSymmetric ↔ T.IsFormalAdjoint T
@@ -49,14 +49,14 @@ lemma isSymmetric_def : T.IsSymmetric ↔ T.IsFormalAdjoint T
 
 ## B. Criteria for symmetric operators
 
-**`LinearPMap.isSymmetric_iff_inner_map_self_real`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L66).
+**`LinearPMap.isSymmetric_iff_inner_map_self_real`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L66).
 
 ```lean
 lemma isSymmetric_iff_inner_map_self_real :
     T.IsSymmetric ↔ ∀ x : T.domain, conj ⟪T x, x⟫_ℂ = ⟪T x, x⟫_ℂ
 ```
 
-**`LinearPMap.isSymmetric_iff_le_adjoint`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L76).
+**`LinearPMap.isSymmetric_iff_le_adjoint`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L76).
 
 > A densely-defined operator on a Hilbert space is symmetric *if and only if*
 > it has its adjoint as an extension.
@@ -66,7 +66,7 @@ lemma isSymmetric_iff_le_adjoint [CompleteSpace H] (h : T.HasDenseDomain) :
     T.IsSymmetric ↔ T ≤ T†
 ```
 
-**`LinearPMap.add_adjoint_isSymmetric`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L83).
+**`LinearPMap.add_adjoint_isSymmetric`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L83).
 
 > For a densely-defined operator `T` on a Hilbert space, `T + T†` is symmetric.
 
@@ -76,7 +76,7 @@ lemma add_adjoint_isSymmetric [CompleteSpace H] (h : T.HasDenseDomain) : (T + T�
 
 ## C. Properties
 
-**`LinearPMap.IsSymmetric.isClosable`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L102).
+**`LinearPMap.IsSymmetric.isClosable`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L102).
 
 > A densely-defined symmetric operator on a Hilbert space is closable.
 
@@ -84,7 +84,7 @@ lemma add_adjoint_isSymmetric [CompleteSpace H] (h : T.HasDenseDomain) : (T + T�
 lemma isClosable [CompleteSpace H] (h' : T.HasDenseDomain) : T.IsClosable
 ```
 
-**`LinearPMap.IsSymmetric.closure_isClosed`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L106).
+**`LinearPMap.IsSymmetric.closure_isClosed`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L106).
 
 > The closure of a densely-defined symmetric operator is closed.
 
@@ -92,7 +92,7 @@ lemma isClosable [CompleteSpace H] (h' : T.HasDenseDomain) : T.IsClosable
 lemma closure_isClosed [CompleteSpace H] (h' : T.HasDenseDomain) : T.closure.IsClosed
 ```
 
-**`LinearPMap.IsSymmetric.im_inner_map_self_eq_zero`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L111).
+**`LinearPMap.IsSymmetric.im_inner_map_self_eq_zero`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L111).
 
 > The inner product `⟪T x, x⟫` of a symmetric operator is real.
 
@@ -100,7 +100,7 @@ lemma closure_isClosed [CompleteSpace H] (h' : T.HasDenseDomain) : T.closure.IsC
 lemma im_inner_map_self_eq_zero (x : T.domain) : (⟪T x, x⟫_ℂ).im = 0
 ```
 
-**`LinearPMap.IsSymmetric.isUnbounded_iff_hasDenseDomain`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L116).
+**`LinearPMap.IsSymmetric.isUnbounded_iff_hasDenseDomain`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L116).
 
 > A symmetric operator on a Hilbert space is unbounded (densely defined and closed)
 > *if and only if* it is densely defined.
@@ -109,7 +109,7 @@ lemma im_inner_map_self_eq_zero (x : T.domain) : (⟪T x, x⟫_ℂ).im = 0
 lemma isUnbounded_iff_hasDenseDomain [CompleteSpace H] : T.IsUnbounded ↔ T.HasDenseDomain
 ```
 
-**`LinearPMap.IsSymmetric.closure_le_adjoint`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L120).
+**`LinearPMap.IsSymmetric.closure_le_adjoint`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L120).
 
 > The adjoint of a densely-defined symmetric operator is an extension of its closure.
 
@@ -117,56 +117,56 @@ lemma isUnbounded_iff_hasDenseDomain [CompleteSpace H] : T.IsUnbounded ↔ T.Has
 lemma closure_le_adjoint [CompleteSpace H] (h' : T.HasDenseDomain) : T.closure ≤ T†
 ```
 
-**`LinearPMap.IsSymmetric.pow`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L125).
+**`LinearPMap.IsSymmetric.pow`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L125).
 
 ```lean
 protected lemma pow (n : ℕ) : (T ^ n).IsSymmetric
 ```
 
-**`LinearPMap.IsSymmetric.neg`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L141).
+**`LinearPMap.IsSymmetric.neg`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L141).
 
 ```lean
 protected lemma neg : (-T).IsSymmetric
 ```
 
-**`LinearPMap.IsSymmetric.add`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L144).
+**`LinearPMap.IsSymmetric.add`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L144).
 
 ```lean
 protected lemma add (h₂ : T₂.IsSymmetric) : (T + T₂).IsSymmetric
 ```
 
-**`LinearPMap.IsSymmetric.sub`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L150).
+**`LinearPMap.IsSymmetric.sub`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L150).
 
 ```lean
 protected lemma sub (h₂ : T₂.IsSymmetric) : (T - T₂).IsSymmetric
 ```
 
-**`LinearPMap.IsSymmetric.smul`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L154).
+**`LinearPMap.IsSymmetric.smul`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L154).
 
 ```lean
 protected lemma smul {c : ℂ} (hc : conj c = c) : (c • T).IsSymmetric
 ```
 
-**`LinearPMap.IsSymmetric.real_smul`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L158).
+**`LinearPMap.IsSymmetric.real_smul`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L158).
 
 ```lean
 protected lemma real_smul (r : ℝ) : (r • T).IsSymmetric
 ```
 
-**`LinearPMap.IsSymmetric.sum`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L162).
+**`LinearPMap.IsSymmetric.sum`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L162).
 
 ```lean
 protected lemma sum {α : Type*} [Fintype α] {S : α → H →ₗ.[ℂ] H} (h : ∀ a, (S a).IsSymmetric) :
     (sum S).IsSymmetric
 ```
 
-**`LinearPMap.IsSymmetric.of_le`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L167).
+**`LinearPMap.IsSymmetric.of_le`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L167).
 
 ```lean
 protected lemma of_le (h_le : T₂ ≤ T) : T₂.IsSymmetric
 ```
 
-**`LinearPMap.IsSymmetric.closure`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L175).
+**`LinearPMap.IsSymmetric.closure`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L175).
 
 > The closure of a symmetric densely-defined operator is symmetric: `T††` is a symmetric
 > closed extension of `T`, so it extends `T.closure`, whose symmetry then descends.
@@ -177,7 +177,7 @@ lemma closure [CompleteSpace H] (h' : T.HasDenseDomain) : T.closure.IsSymmetric
 
 ## D. Unbounded operator from symmetric endomorphism
 
-**`LinearPMap.isUnbounded_of_dense_of_isSymmetric`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L193).
+**`LinearPMap.isUnbounded_of_dense_of_isSymmetric`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L193).
 
 > A LinearPMap constructed from a symmetric LinearMap with dense domain
 > is an unbounded operator.
@@ -188,7 +188,7 @@ lemma isUnbounded_of_dense_of_isSymmetric [CompleteSpace H] {E : Submodule ℂ H
     (mk E f).IsUnbounded
 ```
 
-**`LinearPMap.isUnbounded_of_dense_of_isSymmetric'`**, a lemma, [line 200](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean#L200).
+**`LinearPMap.isUnbounded_of_dense_of_isSymmetric'`**, a lemma, [line 200](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean#L200).
 
 > Variant of `isUnbounded_of_dense_of_isSymmetric` for an endomorphism
 > satisfying `LinearMap.IsSymmetric`.
@@ -205,4 +205,4 @@ lemma isUnbounded_of_dense_of_isSymmetric' [CompleteSpace H]
 
 ## Sources
 
-- [Physlib/QuantumMechanics/Operators/Symmetric.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Symmetric.lean)
+- [Physlib/QuantumMechanics/Operators/Symmetric.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Symmetric.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Barycenters of random states
 
-The module `PhyslibAlpha.ProbabilisticTheory.State.Barycenter`, [PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean): 3 declarations, 2 with a docstring.
+The module `PhyslibAlpha.ProbabilisticTheory.State.Barycenter`, [PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean): 3 declarations, 2 with a docstring.
 
 > The barycenter of a probability measure on states: the state a random preparation produces.
 
@@ -28,7 +28,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.State.Barycenter`, [PhyslibAlpha/Pr
 
 ## A. Integrability of expectation values
 
-**`PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.integrable_apply`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean#L56).
+**`PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.integrable_apply`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean#L56).
 
 > An expectation value is integrable against every probability measure on states.
 
@@ -39,7 +39,7 @@ lemma integrable_apply (μ : ProbabilityMeasure (stateSpace E)) (A : E) :
 
 ## B. Barycenters
 
-**`PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.barycenter`**, a def, [line 69](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean#L69).
+**`PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.barycenter`**, a def, [line 69](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean#L69).
 
 > The barycenter of `μ`: the state predicting, for every observable, the `μ`-average of the
 > predictions.
@@ -48,7 +48,7 @@ lemma integrable_apply (μ : ProbabilityMeasure (stateSpace E)) (A : E) :
 noncomputable def barycenter (μ : ProbabilityMeasure (stateSpace E)) : 𝓢[ℝ, E]
 ```
 
-**`PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.barycenter_apply`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean#L82).
+**`PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.barycenter_apply`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean#L82).
 
 ```lean
 lemma barycenter_apply (μ : ProbabilityMeasure (stateSpace E)) (A : E) :
@@ -61,4 +61,4 @@ lemma barycenter_apply (μ : ProbabilityMeasure (stateSpace E)) (A : E) :
 
 ## Sources
 
-- [PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean)
+- [PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/State/Barycenter.lean)

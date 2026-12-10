@@ -8,7 +8,7 @@ proof: formalized
 
 # Boosts on the electric and magnetic fields
 
-The module `Physlib.Electromagnetism.Kinematics.Boosts`, [Physlib/Electromagnetism/Kinematics/Boosts.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/Kinematics/Boosts.lean): 6 declarations, 2 with a docstring.
+The module `Physlib.Electromagnetism.Kinematics.Boosts`, [Physlib/Electromagnetism/Kinematics/Boosts.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/Kinematics/Boosts.lean): 6 declarations, 2 with a docstring.
 
 ## i. Overview
 
@@ -39,7 +39,7 @@ The module `Physlib.Electromagnetism.Kinematics.Boosts`, [Physlib/Electromagneti
 
 ### A.1. Boost of the x-component of the electric field
 
-**`Electromagnetism.ElectromagneticPotential.electricField_apply_x_boost_zero`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/Kinematics/Boosts.lean#L71).
+**`Electromagnetism.ElectromagneticPotential.electricField_apply_x_boost_zero`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/Kinematics/Boosts.lean#L71).
 
 ```lean
 lemma electricField_apply_x_boost_zero {d : ℕ} {c : SpeedOfLight} (β : ℝ) (hβ : |β| < 1)
@@ -55,7 +55,7 @@ lemma electricField_apply_x_boost_zero {d : ℕ} {c : SpeedOfLight} (β : ℝ) (
 
 ### A.2. Boost of other components of the electric field
 
-**`Electromagnetism.ElectromagneticPotential.electricField_apply_x_boost_succ`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/Kinematics/Boosts.lean#L106).
+**`Electromagnetism.ElectromagneticPotential.electricField_apply_x_boost_succ`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/Kinematics/Boosts.lean#L106).
 
 ```lean
 lemma electricField_apply_x_boost_succ {d : ℕ} {c : SpeedOfLight} (β : ℝ) (hβ : |β| < 1)
@@ -74,7 +74,7 @@ lemma electricField_apply_x_boost_succ {d : ℕ} {c : SpeedOfLight} (β : ℝ) (
 
 ### B.1. Boost of the 'x-components' of the magnetic field matrix
 
-**`Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_apply_x_boost_zero_succ`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/Kinematics/Boosts.lean#L142).
+**`Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_apply_x_boost_zero_succ`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/Kinematics/Boosts.lean#L142).
 
 ```lean
 lemma magneticFieldMatrix_apply_x_boost_zero_succ {d : ℕ} {c : SpeedOfLight} (β : ℝ) (hβ : |β| < 1)
@@ -91,7 +91,7 @@ lemma magneticFieldMatrix_apply_x_boost_zero_succ {d : ℕ} {c : SpeedOfLight} (
 
 ### B.2. Boost of the other components of the magnetic field matrix
 
-**`Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_apply_x_boost_succ_succ`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/Kinematics/Boosts.lean#L170).
+**`Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_apply_x_boost_succ_succ`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/Kinematics/Boosts.lean#L170).
 
 ```lean
 lemma magneticFieldMatrix_apply_x_boost_succ_succ {d : ℕ} {c : SpeedOfLight} (β : ℝ) (hβ : |β| < 1)
@@ -120,7 +120,7 @@ lemma magneticFieldMatrix_apply_x_boost_succ_succ {d : ℕ} {c : SpeedOfLight} (
 > exact invariance of the transverse quadratic combination `E_{i+1}² - c² B_{0, i+1}²` under
 > an `x`-boost.
 
-**`Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_x_boost_of_rest_zero`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/Kinematics/Boosts.lean#L208).
+**`Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_x_boost_of_rest_zero`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/Kinematics/Boosts.lean#L208).
 
 > When the rest-frame transverse magnetic component `B'_{0, i+1}` vanishes at `(t', x')` (for
 > instance in a purely electric rest frame where the magnetic field of `A` is identically zero), an
@@ -142,7 +142,7 @@ lemma magneticFieldMatrix_x_boost_of_rest_zero {d : ℕ} {c : SpeedOfLight} (β 
       (β / c) * electricField c (Λ • A) t x i.succ
 ```
 
-**`Electromagnetism.ElectromagneticPotential.electricField_sq_sub_magneticFieldMatrix_sq_x_boost`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/Kinematics/Boosts.lean#L229).
+**`Electromagnetism.ElectromagneticPotential.electricField_sq_sub_magneticFieldMatrix_sq_x_boost`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/Kinematics/Boosts.lean#L229).
 
 > Exact Lorentz invariance of the transverse quadratic combination `E_{i+1}² - c² B_{0, i+1}²`
 > under an `x`-boost in arbitrary spatial dimension `d + 1`.
@@ -174,4 +174,4 @@ lemma electricField_sq_sub_magneticFieldMatrix_sq_x_boost {d : ℕ} {c : SpeedOf
 
 ## Sources
 
-- [Physlib/Electromagnetism/Kinematics/Boosts.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/Kinematics/Boosts.lean)
+- [Physlib/Electromagnetism/Kinematics/Boosts.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/Kinematics/Boosts.lean)

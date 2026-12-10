@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge weight decomposition of the scalar sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.ScalarSector.DerivSubmodule.GaugeWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.ScalarSector.DerivSubmodule.GaugeWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean): 2 declarations, 2 with a docstring.
 
 > The gauge weight decomposition of the Higgs derivative submodules and the weights that occur.
 
@@ -33,7 +33,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.ScalarSector.
 
 ## A. The gauge weight decomposition
 
-**`StandardModel.ScalarSector.derivSubmoduleGaugeWeight`**, an instance, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean#L58).
+**`StandardModel.ScalarSector.derivSubmoduleGaugeWeight`**, an instance, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean#L58).
 
 > The gauge weight decomposition of the Higgs derivative submodules, the join of
 > the decompositions of the Higgs and conjugate-Higgs submodules, whose weights are
@@ -44,7 +44,7 @@ noncomputable instance derivSubmoduleGaugeWeight (n : ℕ) :
     GaugeWeightDecomposition repGaugeGroupI (derivSubmodule n)
 ```
 
-**`StandardModel.ScalarSector.derivSubmoduleGaugeWeight_supp`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean#L67).
+**`StandardModel.ScalarSector.derivSubmoduleGaugeWeight_supp`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean#L67).
 
 > The gauge weights occurring in the Higgs derivative submodules are the two Higgs
 > weights `(0, 0, ∓1, -3)` and the two conjugate-Higgs weights `(0, 0, ±1, 3)`.
@@ -61,4 +61,4 @@ lemma derivSubmoduleGaugeWeight_supp (n : ℕ) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/DerivSubmodule/GaugeWeight.lean)

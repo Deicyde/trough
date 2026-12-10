@@ -8,7 +8,7 @@ proof: formalized
 
 # The divergence of a link field on a finite graph
 
-The module `PhyslibAlpha.Mathematics.GraphDivergence`, [PhyslibAlpha/Mathematics/GraphDivergence.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/GraphDivergence.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.Mathematics.GraphDivergence`, [PhyslibAlpha/Mathematics/GraphDivergence.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/GraphDivergence.lean): 2 declarations, 2 with a docstring.
 
 > The discrete divergence of a field on the links of a finite graph, and the summation by parts
 > formula that pairs it with a site field.
@@ -37,7 +37,7 @@ The module `PhyslibAlpha.Mathematics.GraphDivergence`, [PhyslibAlpha/Mathematics
 
 ## A. The divergence and summation by parts
 
-**`GraphDivergence.discreteDivergence`**, a def, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/GraphDivergence.lean#L58).
+**`GraphDivergence.discreteDivergence`**, a def, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/GraphDivergence.lean#L58).
 
 > The divergence of a link field: the sum of the incoming links minus the sum of
 > the outgoing links at a site.
@@ -46,7 +46,7 @@ The module `PhyslibAlpha.Mathematics.GraphDivergence`, [PhyslibAlpha/Mathematics
 noncomputable def discreteDivergence (a b : E → V) (d : E → ℝ) (x : V) : ℝ
 ```
 
-**`GraphDivergence.sum_link_mul_difference`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/GraphDivergence.lean#L63).
+**`GraphDivergence.sum_link_mul_difference`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/GraphDivergence.lean#L63).
 
 > Summation by parts on a finite graph: the link pairing of a difference with
 > a link field equals the site pairing of the field with the divergence.
@@ -63,4 +63,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/GraphDivergence.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/GraphDivergence.lean)
+- [PhyslibAlpha/Mathematics/GraphDivergence.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/GraphDivergence.lean)

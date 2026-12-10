@@ -8,7 +8,7 @@ proof: formalized
 
 # The symbols of the Yukawa blocks
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.Families.Symbols`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean): 37 declarations, 37 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.Families.Symbols`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean): 37 declarations, 37 with a docstring.
 
 > The symbols of the Yukawa blocks of the Standard Model's covariant field algebra.
 
@@ -55,7 +55,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.
 > three lemmas here do the algebra once for each position the inert factor can occupy, and
 > reduce a transformation law for a block to the laws of its factors.
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_mul_fixed_left`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L84).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_mul_fixed_left`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L84).
 
 > A triple product whose first factor is fixed and whose second and third move by given
 > coefficients moves by the product of those coefficients.
@@ -72,7 +72,7 @@ lemma repGauge_mul_fixed_left (g : GaugeGroupI) {ι κ : Type} [Fintype ι] [Fin
       (A * (X x * Y y))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_mul_fixed_mid`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L100).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_mul_fixed_mid`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L100).
 
 > A triple product whose second factor is fixed.
 
@@ -88,7 +88,7 @@ lemma repGauge_mul_fixed_mid (g : GaugeGroupI) {ι κ : Type} [Fintype ι] [Fint
       (A a * (X * Y y))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_mul_fixed_right`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L116).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_mul_fixed_right`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L116).
 
 > A triple product whose third factor is fixed.
 
@@ -104,7 +104,7 @@ lemma repGauge_mul_fixed_right (g : GaugeGroupI) {ι κ : Type} [Fintype ι] [Fi
       (A a * (X x * Y))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_mul_fixed_left`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L132).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_mul_fixed_left`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L132).
 
 > The Lorentz analogue of `repGauge_mul_fixed_left`, the Higgs factor being inert.
 
@@ -128,7 +128,7 @@ lemma repLorentz_mul_fixed_left (Λ : SL(2,ℂ)) {ι κ : Type} [Fintype ι] [Fi
 > the ten fermion species are `FermionSector.repGauge_su3_d` and its companions, next to the
 > components in `FermionSector/Components.lean`.
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_higgs`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L160).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_higgs`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L160).
 
 > A colour transformation fixes a Higgs symbol.
 
@@ -139,7 +139,7 @@ lemma repGauge_su3_higgs (U : specialUnitaryGroup (Fin 3) ℂ) {n : ℕ}
       = ScalarSector.higgs l i
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_higgs`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L169).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_higgs`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L169).
 
 > An isospin transformation moves the isospin index of a Higgs symbol by the conjugate
 > matrix, the index being anti-fundamental.
@@ -151,7 +151,7 @@ lemma repGauge_su2_higgs (V : specialUnitaryGroup (Fin 2) ℂ) {n : ℕ}
       = ∑ a, conj (V.1 a i) • ScalarSector.higgs l a
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_higgs`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L180).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_higgs`**, a lemma, [line 180](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L180).
 
 > A hypercharge transformation scales a Higgs symbol by the cube of the conjugate
 > scalar, the Higgs carrying `6Y = -3`.
@@ -162,7 +162,7 @@ lemma repGauge_u1_higgs (t : unitary ℂ) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin
       = (star (t : ℂ)) ^ 3 • ScalarSector.higgs l i
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_barHiggs`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L187).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_barHiggs`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L187).
 
 > A colour transformation fixes a conjugate Higgs symbol.
 
@@ -173,7 +173,7 @@ lemma repGauge_su3_barHiggs (U : specialUnitaryGroup (Fin 3) ℂ) {n : ℕ}
       = ScalarSector.barHiggs l i
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_barHiggs`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L196).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_barHiggs`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L196).
 
 > An isospin transformation moves the isospin index of a conjugate Higgs symbol by the
 > matrix itself, the index being fundamental.
@@ -185,7 +185,7 @@ lemma repGauge_su2_barHiggs (V : specialUnitaryGroup (Fin 2) ℂ) {n : ℕ}
       = ∑ a, V.1 a i • ScalarSector.barHiggs l a
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_barHiggs`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L207).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_barHiggs`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L207).
 
 > A hypercharge transformation scales a conjugate Higgs symbol by the cube of the
 > scalar, the conjugate Higgs carrying `6Y = 3`.
@@ -196,7 +196,7 @@ lemma repGauge_u1_barHiggs (t : unitary ℂ) {n : ℕ} (l : Fin n → Fin 1 ⊕ 
       = (t : ℂ) ^ 3 • ScalarSector.barHiggs l i
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_higgs_zero`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L214).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_higgs_zero`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L214).
 
 > A Higgs symbol carrying no derivatives is Lorentz invariant.
 
@@ -205,7 +205,7 @@ lemma repLorentz_higgs_zero (Λ : SL(2,ℂ)) (l : Fin 0 → Fin 1 ⊕ Fin 3) (i 
     repLorentzGroup Λ (ScalarSector.higgs l i) = ScalarSector.higgs l i
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_barHiggs_zero`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L221).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_barHiggs_zero`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L221).
 
 > A conjugate Higgs symbol carrying no derivatives is Lorentz invariant.
 
@@ -223,7 +223,7 @@ lemma repLorentz_barHiggs_zero (Λ : SL(2,ℂ)) (l : Fin 0 → Fin 1 ⊕ Fin 3) 
 > submodule.  The ten ranges are recorded as inclusions rather than as memberships, since
 > section F needs the inclusion and the membership of a component follows from it.
 
-**`StandardModel.LocalCovFieldAlgebra.higgs_mem_derivSubmodule`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L241).
+**`StandardModel.LocalCovFieldAlgebra.higgs_mem_derivSubmodule`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L241).
 
 > A Higgs symbol lies in the Higgs derivative submodule.
 
@@ -232,7 +232,7 @@ lemma higgs_mem_derivSubmodule {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (i : Fi
     ScalarSector.higgs l i ∈ ScalarSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barHiggs_mem_derivSubmodule`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L246).
+**`StandardModel.LocalCovFieldAlgebra.barHiggs_mem_derivSubmodule`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L246).
 
 > A conjugate Higgs symbol lies in the Higgs derivative submodule.
 
@@ -241,7 +241,7 @@ lemma barHiggs_mem_derivSubmodule {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (i :
     ScalarSector.barHiggs l i ∈ ScalarSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_d_le_derivSubmodule`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L251).
+**`StandardModel.LocalCovFieldAlgebra.range_d_le_derivSubmodule`**, a lemma, [line 251](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L251).
 
 > The range of a down-singlet symbol map lies in the fermion derivative submodule.
 
@@ -250,7 +250,7 @@ lemma range_d_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
     LinearMap.range (downSingletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_bard_le_derivSubmodule`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L258).
+**`StandardModel.LocalCovFieldAlgebra.range_bard_le_derivSubmodule`**, a lemma, [line 258](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L258).
 
 > The range of a conjugate down-singlet symbol map lies in the fermion derivative submodule.
 
@@ -259,7 +259,7 @@ lemma range_bard_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     LinearMap.range (conjDownSingletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_u_le_derivSubmodule`**, a lemma, [line 265](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L265).
+**`StandardModel.LocalCovFieldAlgebra.range_u_le_derivSubmodule`**, a lemma, [line 265](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L265).
 
 > The range of an up-singlet symbol map lies in the fermion derivative submodule.
 
@@ -268,7 +268,7 @@ lemma range_u_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
     LinearMap.range (upSingletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_baru_le_derivSubmodule`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L272).
+**`StandardModel.LocalCovFieldAlgebra.range_baru_le_derivSubmodule`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L272).
 
 > The range of a conjugate up-singlet symbol map lies in the fermion derivative submodule.
 
@@ -277,7 +277,7 @@ lemma range_baru_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     LinearMap.range (conjUpSingletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_Q_le_derivSubmodule`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L278).
+**`StandardModel.LocalCovFieldAlgebra.range_Q_le_derivSubmodule`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L278).
 
 > The range of a quark-doublet symbol map lies in the fermion derivative submodule.
 
@@ -286,7 +286,7 @@ lemma range_Q_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
     LinearMap.range (quarkDoubletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_barQ_le_derivSubmodule`**, a lemma, [line 284](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L284).
+**`StandardModel.LocalCovFieldAlgebra.range_barQ_le_derivSubmodule`**, a lemma, [line 284](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L284).
 
 > The range of a conjugate quark-doublet symbol map lies in the fermion derivative submodule.
 
@@ -295,7 +295,7 @@ lemma range_barQ_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     LinearMap.range (conjQuarkDoubletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_L_le_derivSubmodule`**, a lemma, [line 290](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L290).
+**`StandardModel.LocalCovFieldAlgebra.range_L_le_derivSubmodule`**, a lemma, [line 290](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L290).
 
 > The range of a lepton-doublet symbol map lies in the fermion derivative submodule.
 
@@ -304,7 +304,7 @@ lemma range_L_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
     LinearMap.range (leptonDoubletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_barL_le_derivSubmodule`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L295).
+**`StandardModel.LocalCovFieldAlgebra.range_barL_le_derivSubmodule`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L295).
 
 > The range of a conjugate lepton-doublet symbol map lies in the fermion derivative submodule.
 
@@ -313,7 +313,7 @@ lemma range_barL_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     LinearMap.range (conjLeptonDoubletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_e_le_derivSubmodule`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L300).
+**`StandardModel.LocalCovFieldAlgebra.range_e_le_derivSubmodule`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L300).
 
 > The range of a lepton-singlet symbol map lies in the fermion derivative submodule.
 
@@ -322,7 +322,7 @@ lemma range_e_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
     LinearMap.range (leptonSingletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_bare_le_derivSubmodule`**, a lemma, [line 305](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L305).
+**`StandardModel.LocalCovFieldAlgebra.range_bare_le_derivSubmodule`**, a lemma, [line 305](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L305).
 
 > The range of a conjugate lepton-singlet symbol map lies in the fermion derivative submodule.
 
@@ -331,7 +331,7 @@ lemma range_bare_le_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     LinearMap.range (conjLeptonSingletField f l) ≤ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.dComponent_mem_derivSubmodule`**, a lemma, [line 310](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L310).
+**`StandardModel.LocalCovFieldAlgebra.dComponent_mem_derivSubmodule`**, a lemma, [line 310](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L310).
 
 > A `d` component lies in the fermion derivative submodule.
 
@@ -341,7 +341,7 @@ lemma dComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     FermionSector.dComponent f l j ∈ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.bardComponent_mem_derivSubmodule`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L316).
+**`StandardModel.LocalCovFieldAlgebra.bardComponent_mem_derivSubmodule`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L316).
 
 > A `bard` component lies in the fermion derivative submodule.
 
@@ -351,7 +351,7 @@ lemma bardComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 
     FermionSector.bardComponent f l j ∈ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.uComponent_mem_derivSubmodule`**, a lemma, [line 322](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L322).
+**`StandardModel.LocalCovFieldAlgebra.uComponent_mem_derivSubmodule`**, a lemma, [line 322](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L322).
 
 > A `u` component lies in the fermion derivative submodule.
 
@@ -361,7 +361,7 @@ lemma uComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     FermionSector.uComponent f l j ∈ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.baruComponent_mem_derivSubmodule`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L328).
+**`StandardModel.LocalCovFieldAlgebra.baruComponent_mem_derivSubmodule`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L328).
 
 > A `baru` component lies in the fermion derivative submodule.
 
@@ -371,7 +371,7 @@ lemma baruComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 
     FermionSector.baruComponent f l j ∈ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.QComponent_mem_derivSubmodule`**, a lemma, [line 334](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L334).
+**`StandardModel.LocalCovFieldAlgebra.QComponent_mem_derivSubmodule`**, a lemma, [line 334](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L334).
 
 > A `Q` component lies in the fermion derivative submodule.
 
@@ -381,7 +381,7 @@ lemma QComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     FermionSector.QComponent f l j ∈ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barQComponent_mem_derivSubmodule`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L340).
+**`StandardModel.LocalCovFieldAlgebra.barQComponent_mem_derivSubmodule`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L340).
 
 > A `barQ` component lies in the fermion derivative submodule.
 
@@ -391,7 +391,7 @@ lemma barQComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 
     FermionSector.barQComponent f l j ∈ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.LComponent_mem_derivSubmodule`**, a lemma, [line 346](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L346).
+**`StandardModel.LocalCovFieldAlgebra.LComponent_mem_derivSubmodule`**, a lemma, [line 346](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L346).
 
 > A `L` component lies in the fermion derivative submodule.
 
@@ -401,7 +401,7 @@ lemma LComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     FermionSector.LComponent f l j ∈ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barLComponent_mem_derivSubmodule`**, a lemma, [line 352](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L352).
+**`StandardModel.LocalCovFieldAlgebra.barLComponent_mem_derivSubmodule`**, a lemma, [line 352](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L352).
 
 > A `barL` component lies in the fermion derivative submodule.
 
@@ -411,7 +411,7 @@ lemma barLComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 
     FermionSector.barLComponent f l j ∈ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.eComponent_mem_derivSubmodule`**, a lemma, [line 358](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L358).
+**`StandardModel.LocalCovFieldAlgebra.eComponent_mem_derivSubmodule`**, a lemma, [line 358](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L358).
 
 > A `e` component lies in the fermion derivative submodule.
 
@@ -421,7 +421,7 @@ lemma eComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 �
     FermionSector.eComponent f l j ∈ FermionSector.derivSubmodule n
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.bareComponent_mem_derivSubmodule`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L364).
+**`StandardModel.LocalCovFieldAlgebra.bareComponent_mem_derivSubmodule`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L364).
 
 > A `bare` component lies in the fermion derivative submodule.
 
@@ -440,7 +440,7 @@ lemma bareComponent_mem_derivSubmodule (f : Fin 3) {n : ℕ} (l : Fin n → Fin 
 > one ordering is a classification of the other, and the six transposed blocks need no
 > argument of their own.
 
-**`StandardModel.LocalCovFieldAlgebra.mul_comm_of_le_derivSubmodule`**, a lemma, [line 384](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L384).
+**`StandardModel.LocalCovFieldAlgebra.mul_comm_of_le_derivSubmodule`**, a lemma, [line 384](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L384).
 
 > Two submodules of fermion derivative submodules commute, the fermion symbols
 > anticommuting and a submodule being closed under negation.
@@ -451,7 +451,7 @@ lemma mul_comm_of_le_derivSubmodule {n m : ℕ} {V W : Submodule ℂ fieldData.L
     (hW : W ≤ FermionSector.derivSubmodule m) : V * W = W * V
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mul_mul_piece_swap`**, a lemma, [line 397](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L397).
+**`StandardModel.LocalCovFieldAlgebra.mul_mul_piece_swap`**, a lemma, [line 397](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L397).
 
 > Swapping the two fermion factors of a block leaves every weight piece unchanged. The
 > two fermion factors commute as submodules, so the two orderings of the block are the same
@@ -471,7 +471,7 @@ lemma mul_mul_piece_swap {VH VX VY : Submodule ℂ fieldData.LocalCovFieldAlgebr
         (d' := GaugeWeightDecomposition.mul (d := dY) (d' := dX))).piece w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mul_mul_swap_eq_neg`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L415).
+**`StandardModel.LocalCovFieldAlgebra.mul_mul_swap_eq_neg`**, a lemma, [line 415](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean#L415).
 
 > Swapping the two fermion factors of a block negates it.
 
@@ -490,4 +490,4 @@ lemma mul_mul_swap_eq_neg {n m : ℕ} (a : fieldData.LocalCovFieldAlgebra)
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Symbols.lean)

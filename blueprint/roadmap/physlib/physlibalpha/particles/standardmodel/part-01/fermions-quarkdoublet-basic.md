@@ -8,7 +8,7 @@ proof: formalized
 
 # Quark doublets
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.Basic`, [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean): 20 declarations (2 instances with no name), 20 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.Basic`, [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean): 20 declarations (2 instances with no name), 20 with a docstring.
 
 > The basis of the quark doublet `(3, 2)_{1}`, its Lorentz and gauge actions on components, and
 > the gauge weights of the components.
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.QuarkDoublet.Basic`, [
 > the `SU(3)` and `SU(2)` matrices of a gauge transformation act together through their
 > Kronecker product, scaled by the hypercharge phase.
 
-**`StandardModel.QuarkDoublet.colourWeakEquiv`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L83).
+**`StandardModel.QuarkDoublet.colourWeakEquiv`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L83).
 
 > The colour and weak factors of the quark doublet combined into a single Euclidean
 > factor over `Fin 3 × Fin 2`.
@@ -62,7 +62,7 @@ noncomputable def colourWeakEquiv :
     EuclideanSpace ℂ (Fin 3) ⊗[ℂ] EuclideanSpace ℂ (Fin 2) ≃ₗ[ℂ] (Fin 3 × Fin 2 → ℂ)
 ```
 
-**`StandardModel.QuarkDoublet.colourWeakEquiv_tmul`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L93).
+**`StandardModel.QuarkDoublet.colourWeakEquiv_tmul`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L93).
 
 > The combined index of a pure colour–weak tensor is the product of its components.
 
@@ -77,7 +77,7 @@ lemma colourWeakEquiv_tmul (c : EuclideanSpace ℂ (Fin 3)) (w : EuclideanSpace 
 > The basis of `QuarkDoublet` is the tensor product of the left-handed Weyl basis and the
 > standard colour and weak bases.
 
-**`StandardModel.QuarkDoublet.basis`**, a def, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L108).
+**`StandardModel.QuarkDoublet.basis`**, a def, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L108).
 
 > A basis on the quark doublets.
 
@@ -85,7 +85,7 @@ lemma colourWeakEquiv_tmul (c : EuclideanSpace ℂ (Fin 3)) (w : EuclideanSpace 
 noncomputable def basis : Module.Basis (Fin 2 × Fin 3 × Fin 2) ℂ QuarkDoublet
 ```
 
-**An instance with no name**, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L115).
+**An instance with no name**, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L115).
 
 > The quark-doublet space is finite-dimensional.
 
@@ -93,7 +93,7 @@ noncomputable def basis : Module.Basis (Fin 2 × Fin 3 × Fin 2) ℂ QuarkDouble
 instance : Module.Finite ℂ QuarkDoublet
 ```
 
-**An instance with no name**, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L118).
+**An instance with no name**, [line 118](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L118).
 
 > The quark-doublet space is free.
 
@@ -101,7 +101,7 @@ instance : Module.Finite ℂ QuarkDoublet
 instance : Module.Free ℂ QuarkDoublet
 ```
 
-**`StandardModel.QuarkDoublet.basis_eq_mk`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L121).
+**`StandardModel.QuarkDoublet.basis_eq_mk`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L121).
 
 > The quark-doublet basis vector as an explicit spinor–colour–weak tensor.
 
@@ -116,7 +116,7 @@ lemma basis_eq_mk (k : Fin 2) (c : Fin 3) (w : Fin 2) : basis (k, c, w) =
 > The Lorentz group moves only the spinor index. Dualising inverts and transposes the coefficient
 > matrix, and conjugating stars it.
 
-**`StandardModel.QuarkDoublet.repLorentzGroup_apply_basis`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L140).
+**`StandardModel.QuarkDoublet.repLorentzGroup_apply_basis`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L140).
 
 > The Lorentz action on the quark-doublet basis. The colour and weak indices are inert
 > and the spinor index transforms by the matrix itself.
@@ -126,7 +126,7 @@ lemma repLorentzGroup_apply_basis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3 × Fin 2)
     repLorentzGroup Λ (basis j) = ∑ β, Λ.1 β j.1 • basis (β, j.2.1, j.2.2)
 ```
 
-**`StandardModel.QuarkDoublet.repLorentzGroup_dual_dualBasis`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L153).
+**`StandardModel.QuarkDoublet.repLorentzGroup_dual_dualBasis`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L153).
 
 > The quark-doublet coordinate functionals transform contragrediently, by the inverse
 > matrix.
@@ -137,7 +137,7 @@ lemma repLorentzGroup_dual_dualBasis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3 × Fin
       ∑ β, (Λ⁻¹).1 j.1 β • basis.dualBasis (β, j.2.1, j.2.2)
 ```
 
-**`StandardModel.QuarkDoublet.repLorentzGroup_conj_apply_basis`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L166).
+**`StandardModel.QuarkDoublet.repLorentzGroup_conj_apply_basis`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L166).
 
 > The Lorentz action on the conjugate quark-doublet basis. The coefficients are the
 > conjugates of those of the quark-doublet action.
@@ -148,7 +148,7 @@ lemma repLorentzGroup_conj_apply_basis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3 × F
       ∑ β, star (Λ.1 β j.1) • (Basis.conj basis) (β, j.2.1, j.2.2)
 ```
 
-**`StandardModel.QuarkDoublet.repLorentzGroup_conj_dual_dualBasis`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L176).
+**`StandardModel.QuarkDoublet.repLorentzGroup_conj_dual_dualBasis`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L176).
 
 > The conjugate quark-doublet coordinate functionals transform by the entrywise
 > conjugate of the inverse matrix.
@@ -159,7 +159,7 @@ lemma repLorentzGroup_conj_dual_dualBasis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3 �
       ∑ β, star ((Λ⁻¹).1 j.1 β) • (Basis.conj basis).dualBasis (β, j.2.1, j.2.2)
 ```
 
-**`StandardModel.QuarkDoublet.repLorentzGroup_neg_one`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L189).
+**`StandardModel.QuarkDoublet.repLorentzGroup_neg_one`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L189).
 
 > The centre of `SL(2,ℂ)` acts on the quark-doublet space by `-1`. The value space carries a
 > single Weyl-spinor index, and `-1` is not the identity on a half-integer spin.
@@ -168,7 +168,7 @@ lemma repLorentzGroup_conj_dual_dualBasis (Λ : SL(2,ℂ)) (j : Fin 2 × Fin 3 �
 lemma repLorentzGroup_neg_one : repLorentzGroup (-1) = -LinearMap.id
 ```
 
-**`StandardModel.QuarkDoublet.repLorentzGroup_conj_neg_one`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L199).
+**`StandardModel.QuarkDoublet.repLorentzGroup_conj_neg_one`**, a lemma, [line 199](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L199).
 
 > The centre acts on the conjugate quark-doublet space by `-1` as well, conjugation not
 > moving a real sign.
@@ -181,7 +181,7 @@ lemma repLorentzGroup_conj_neg_one : repLorentzGroup.conj (-1) = -LinearMap.id
 
 > The gauge group moves only the colour and weak indices, up to the hypercharge scalar.
 
-**`StandardModel.QuarkDoublet.repGaugeGroupI_apply_basis`**, a lemma, [line 218](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L218).
+**`StandardModel.QuarkDoublet.repGaugeGroupI_apply_basis`**, a lemma, [line 218](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L218).
 
 > The gauge action on the quark-doublet basis. The spinor index is inert, the colour
 > index transforms by the `SU(3)` matrix and the weak index by the `SU(2)` matrix, scaled
@@ -193,7 +193,7 @@ lemma repGaugeGroupI_apply_basis (g : GaugeGroupI) (j : Fin 2 × Fin 3 × Fin 2)
       ∑ c, ∑ w, (g.toU1.1 * g.toSU3.1 c j.2.1 * g.toSU2.1 w j.2.2) • basis (j.1, c, w)
 ```
 
-**`StandardModel.QuarkDoublet.repGaugeGroupI_dual_dualBasis`**, a lemma, [line 227](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L227).
+**`StandardModel.QuarkDoublet.repGaugeGroupI_dual_dualBasis`**, a lemma, [line 227](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L227).
 
 > The quark-doublet coordinate functionals carry the contragredient gauge action, by the
 > hypercharge, `SU(3)` and `SU(2)` factors of the inverse group element, transposed.
@@ -205,7 +205,7 @@ lemma repGaugeGroupI_dual_dualBasis (g : GaugeGroupI) (j : Fin 2 × Fin 3 × Fin
         basis.dualBasis (j.1, c, w)
 ```
 
-**`StandardModel.QuarkDoublet.repGaugeGroupI_conj_apply_basis`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L242).
+**`StandardModel.QuarkDoublet.repGaugeGroupI_conj_apply_basis`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L242).
 
 > The gauge action on the conjugate quark-doublet basis has the coefficients of the
 > quark-doublet action, conjugated.
@@ -217,7 +217,7 @@ lemma repGaugeGroupI_conj_apply_basis (g : GaugeGroupI) (j : Fin 2 × Fin 3 × F
         (Basis.conj basis) (j.1, c, w)
 ```
 
-**`StandardModel.QuarkDoublet.repGaugeGroupI_conj_dual_dualBasis`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L255).
+**`StandardModel.QuarkDoublet.repGaugeGroupI_conj_dual_dualBasis`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L255).
 
 > The conjugate quark-doublet coordinate functionals carry the conjugate of the
 > contragredient gauge action.
@@ -235,7 +235,7 @@ lemma repGaugeGroupI_conj_dual_dualBasis (g : GaugeGroupI) (j : Fin 2 × Fin 3 �
 > `QuarkDoublet.valueGaugeWeight`, and pass to the dual and conjugate-dual coordinate
 > functionals with the expected signs.
 
-**`StandardModel.QuarkDoublet.valueGaugeWeight`**, a def, [line 280](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L280).
+**`StandardModel.QuarkDoublet.valueGaugeWeight`**, a def, [line 280](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L280).
 
 > The gauge weight of the quark-doublet basis, colour and isospin weights and
 > hypercharge `1`.
@@ -244,7 +244,7 @@ lemma repGaugeGroupI_conj_dual_dualBasis (g : GaugeGroupI) (j : Fin 2 × Fin 3 �
 def valueGaugeWeight (j : Fin 2 × Fin 3 × Fin 2) : GaugeWeight
 ```
 
-**`StandardModel.QuarkDoublet.repGaugeGroupI_gaugeTorusGen_basis`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L285).
+**`StandardModel.QuarkDoublet.repGaugeGroupI_gaugeTorusGen_basis`**, a lemma, [line 285](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L285).
 
 > The gauge torus acts diagonally on the basis of `QuarkDoublet`, with the weights
 > `QuarkDoublet.valueGaugeWeight`.
@@ -256,7 +256,7 @@ lemma repGaugeGroupI_gaugeTorusGen_basis (i : Fin 4) (j : Fin 2 × Fin 3 × Fin 
         QuarkDoublet.basis j
 ```
 
-**`StandardModel.QuarkDoublet.repGaugeGroupI_dual_gaugeTorusGen_coord`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L300).
+**`StandardModel.QuarkDoublet.repGaugeGroupI_dual_gaugeTorusGen_coord`**, a lemma, [line 300](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L300).
 
 > The dual action of the gauge torus on the coordinate functionals of
 > `QuarkDoublet` negates the weights.
@@ -269,7 +269,7 @@ lemma repGaugeGroupI_dual_gaugeTorusGen_coord (i : Fin 4)
         QuarkDoublet.basis.coord j
 ```
 
-**`StandardModel.QuarkDoublet.repGaugeGroupI_conj_dual_gaugeTorusGen_coord`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L311).
+**`StandardModel.QuarkDoublet.repGaugeGroupI_conj_dual_gaugeTorusGen_coord`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean#L311).
 
 > The dual of the conjugate action of the gauge torus on the coordinate functionals
 > of the conjugate of `QuarkDoublet`. The two negations cancel and the weights are those of
@@ -295,4 +295,4 @@ lemma repGaugeGroupI_conj_dual_gaugeTorusGen_coord (i : Fin 4)
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/QuarkDoublet/Basic.lean)

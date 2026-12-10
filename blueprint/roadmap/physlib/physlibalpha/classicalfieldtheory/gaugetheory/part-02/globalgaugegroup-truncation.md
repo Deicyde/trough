@@ -8,7 +8,7 @@ proof: formalized
 
 # The truncation filtration of the jet gauge group
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Truncation`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean): 28 declarations, 26 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Truncation`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean): 28 declarations, 26 with a docstring.
 
 > The normal subgroups of gauge jets that are trivial up to a given order.
 
@@ -64,7 +64,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Trunc
 
 ## A. The truncation filtration
 
-**`GlobalGaugeGroup.truncationKer`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L95).
+**`GlobalGaugeGroup.truncationKer`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L95).
 
 > The jets trivial to order `n`, with value the identity and with the base-point Taylor
 > coefficients of the Maurer–Cartan form vanishing below order `n`. Closure under products and
@@ -74,7 +74,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Trunc
 noncomputable def truncationKer (n : ℕ) : Subgroup G.gaugeJetGroup
 ```
 
-**`GlobalGaugeGroup.mem_truncationKer_zero_iff_evalGaugeJet`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L114).
+**`GlobalGaugeGroup.mem_truncationKer_zero_iff_evalGaugeJet`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L114).
 
 > The zeroth truncation kernel is the group of pure jets, those with identity value.
 
@@ -85,7 +85,7 @@ lemma mem_truncationKer_zero_iff_evalGaugeJet {U : G.gaugeJetGroup} : U ∈ G.tr
 
 ## B. The adjoint coefficients of a deep jet
 
-**`GlobalGaugeGroup.adjointCoeff_eq_zero_of_mem_truncationKer`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L127).
+**`GlobalGaugeGroup.adjointCoeff_eq_zero_of_mem_truncationKer`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L127).
 
 > Deep jets kill the positive adjoint coefficients. For a jet trivial to order `n`, the
 > adjoint coefficients of order between `1` and `n` vanish. One derivative of the adjoint
@@ -98,7 +98,7 @@ lemma adjointCoeff_eq_zero_of_mem_truncationKer {n : ℕ} {U : G.gaugeJetGroup}
     G.adjointCoeff U x = 0
 ```
 
-**`GlobalGaugeGroup.adjointDualCoeff_eq_zero_of_mem_truncationKer`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L140).
+**`GlobalGaugeGroup.adjointDualCoeff_eq_zero_of_mem_truncationKer`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L140).
 
 > The dual form of `adjointCoeff_eq_zero_of_mem_truncationKer`.
 
@@ -108,7 +108,7 @@ lemma adjointDualCoeff_eq_zero_of_mem_truncationKer {n : ℕ} {U : G.gaugeJetGro
     (hxn : x.card ≤ n) : G.adjointDualCoeff U x = 0
 ```
 
-**`GlobalGaugeGroup.adjointCoeff_mul_of_mem_truncationKer_right`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L147).
+**`GlobalGaugeGroup.adjointCoeff_mul_of_mem_truncationKer_right`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L147).
 
 > Up to order `n`, a jet trivial to order `n` is invisible on the right of a product.
 
@@ -119,7 +119,7 @@ lemma adjointCoeff_mul_of_mem_truncationKer_right (g : G.gaugeJetGroup) {n : ℕ
     G.adjointCoeff (g * U) x = G.adjointCoeff g x
 ```
 
-**`GlobalGaugeGroup.adjointCoeff_conj_of_mem_truncationKer`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L159).
+**`GlobalGaugeGroup.adjointCoeff_conj_of_mem_truncationKer`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L159).
 
 > Up to order `n`, a conjugate of a jet trivial to order `n` has the adjoint
 > coefficients of the identity.
@@ -130,7 +130,7 @@ lemma adjointCoeff_conj_of_mem_truncationKer (g : G.gaugeJetGroup) {n : ℕ} {U 
     G.adjointCoeff (g * U * g⁻¹) x = G.adjointCoeff 1 x
 ```
 
-**`GlobalGaugeGroup.evalLie_iteratedDerivJ_adjoint_conj_of_mem_truncationKer`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L169).
+**`GlobalGaugeGroup.evalLie_iteratedDerivJ_adjoint_conj_of_mem_truncationKer`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L169).
 
 > Up to order `n`, a conjugate of a jet trivial to order `n` acts trivially on the
 > base-point Taylor data of the jet Lie algebra.
@@ -146,7 +146,7 @@ lemma evalLie_iteratedDerivJ_adjoint_conj_of_mem_truncationKer (g : G.gaugeJetGr
 
 ## C. Normality
 
-**`GlobalGaugeGroup.truncationKer_normal`**, an instance, [line 191](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L191).
+**`GlobalGaugeGroup.truncationKer_normal`**, an instance, [line 191](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L191).
 
 > The truncation kernels are normal subgroups, since conjugating a jet trivial to order `n`
 > gives a jet trivial to order `n`.
@@ -157,7 +157,7 @@ instance truncationKer_normal (n : ℕ) : (G.truncationKer n).Normal
 
 ## D. The projection onto the pure jets
 
-**`GlobalGaugeGroup.truncationProjZero`**, a def, [line 209](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L209).
+**`GlobalGaugeGroup.truncationProjZero`**, a def, [line 209](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L209).
 
 > The projection `U ↦ U · (U₀)⁻¹` of a jet onto the pure jets, stripping its value.
 > This is not a group homomorphism. It is the cocycle of the splitting of `G.gaugeJetGroup` by
@@ -167,7 +167,7 @@ instance truncationKer_normal (n : ℕ) : (G.truncationKer n).Normal
 noncomputable def truncationProjZero (U : G.gaugeJetGroup) : G.truncationKer 0
 ```
 
-**`GlobalGaugeGroup.coe_truncationProjZero`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L214).
+**`GlobalGaugeGroup.coe_truncationProjZero`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L214).
 
 ```lean
 lemma coe_truncationProjZero (U : G.gaugeJetGroup) :
@@ -175,7 +175,7 @@ lemma coe_truncationProjZero (U : G.gaugeJetGroup) :
       (G.gaugeJetOfConstant (G.evalGaugeJet U))⁻¹
 ```
 
-**`GlobalGaugeGroup.eq_truncationProjZero_mul_ofConstant`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L219).
+**`GlobalGaugeGroup.eq_truncationProjZero_mul_ofConstant`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L219).
 
 > Every jet is its pure part times the constant jet of its value.
 
@@ -186,7 +186,7 @@ lemma eq_truncationProjZero_mul_ofConstant (U : G.gaugeJetGroup) :
 
 ## E. Pure jets and their Maurer–Cartan data
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff`**, a def, [line 232](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L232).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff`**, a def, [line 232](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L232).
 
 > The symmetrized Maurer–Cartan data of a pure jet, the base-point values of its
 > symmetrized Maurer–Cartan forms, indexed by nonempty multisets of directions. Total
@@ -197,7 +197,7 @@ noncomputable def symmetrizedMaurerCartanCoeff (U : G.truncationKer 0)
     (r : {r : Multiset (Fin 1 ⊕ Fin 3) // r ≠ 0}) : G.lieSubalgebra
 ```
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_apply`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L236).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_apply`**, a lemma, [line 236](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L236).
 
 ```lean
 lemma symmetrizedMaurerCartanCoeff_apply (U : G.truncationKer 0)
@@ -206,7 +206,7 @@ lemma symmetrizedMaurerCartanCoeff_apply (U : G.truncationKer 0)
       G.evalLie (G.symmetrizedMaurerCartanForm U.1 r.1)
 ```
 
-**`GlobalGaugeGroup.mem_truncationKer_of_symmetrizedMaurerCartanCoeff_eq_zero`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L244).
+**`GlobalGaugeGroup.mem_truncationKer_of_symmetrizedMaurerCartanCoeff_eq_zero`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L244).
 
 > Maurer–Cartan triangularity. A pure jet whose symmetrized Maurer–Cartan data vanish
 > up to order `n` is trivial to order `n`. The symmetrized data control the Taylor data of
@@ -219,7 +219,7 @@ lemma mem_truncationKer_of_symmetrizedMaurerCartanCoeff_eq_zero (U : G.truncatio
     U.1 ∈ G.truncationKer n
 ```
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_eq_zero_of_mem_truncationKer`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L256).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_eq_zero_of_mem_truncationKer`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L256).
 
 > Conversely, the symmetrized Maurer–Cartan data of a jet trivial to order `n` vanish
 > up to order `n`, since each term of the symmetrized form carries fewer than `n`
@@ -231,7 +231,7 @@ lemma symmetrizedMaurerCartanCoeff_eq_zero_of_mem_truncationKer {U : G.truncatio
     (hrn : r.card ≤ n) : G.symmetrizedMaurerCartanCoeff U ⟨r, hr⟩ = 0
 ```
 
-**`GlobalGaugeGroup.mem_truncationKer_iff_symmetrizedMaurerCartanCoeff_eq_zero`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L272).
+**`GlobalGaugeGroup.mem_truncationKer_iff_symmetrizedMaurerCartanCoeff_eq_zero`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L272).
 
 > The truncation filtration through the symmetrized Maurer–Cartan data. A pure jet is
 > trivial to order `n` exactly when its symmetrized data vanish up to order `n`.
@@ -243,7 +243,7 @@ lemma mem_truncationKer_iff_symmetrizedMaurerCartanCoeff_eq_zero (U : G.truncati
         G.symmetrizedMaurerCartanCoeff U ⟨r, hr⟩ = 0
 ```
 
-**`GlobalGaugeGroup.maurerCartan_injOn_truncationKer_zero`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L282).
+**`GlobalGaugeGroup.maurerCartan_injOn_truncationKer_zero`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L282).
 
 > A pure jet is determined by its Maurer–Cartan form. By the
 > cocycle and inverse laws `ω(V⁻¹ U) = Ad_{V⁻¹}(ω(U) − ω(V)) = 0`, so `V⁻¹ U` is the
@@ -255,7 +255,7 @@ lemma maurerCartan_injOn_truncationKer_zero {U V : G.gaugeJetGroup} (hU : U ∈ 
     U = V
 ```
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_injective`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L298).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_injective`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L298).
 
 > A pure jet is determined by its symmetrized Maurer–Cartan data. The symmetrized data determine
 > all base-point Taylor data of the Maurer–Cartan form
@@ -274,7 +274,7 @@ lemma symmetrizedMaurerCartanCoeff_injective :
 > component `ρ(U) = −∑_μ x_μ ω_μ(U)` of the Maurer–Cartan form. This is the Euler identity applied
 > to each summand.
 
-**`GlobalGaugeGroup.radial`**, a def, [line 328](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L328).
+**`GlobalGaugeGroup.radial`**, a def, [line 328](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L328).
 
 > The radial component `−∑_μ x_μ ω_μ(U)` of the Maurer–Cartan form of a jet. It collects the
 > Maurer–Cartan forms in all directions into a single Lie algebra jet, whose base-point Taylor
@@ -286,7 +286,7 @@ lemma symmetrizedMaurerCartanCoeff_injective :
 noncomputable def radial (U : G.gaugeJetGroup) : G.jetLieSubalgebra
 ```
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_eq_evalLie_iteratedDeriv_radial`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L333).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_eq_evalLie_iteratedDeriv_radial`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L333).
 
 > The symmetrized Maurer–Cartan data are the Taylor data of the radial component,
 > `sym(ω(U))_r|₀ = (1/|r|) (∂_r ρ(U))|₀`.
@@ -307,7 +307,7 @@ lemma symmetrizedMaurerCartanCoeff_eq_evalLie_iteratedDeriv_radial (U : G.trunca
 > `GlobalGaugeGroup.exists_evalLie_iteratedDerivJ_eq`, this makes the symmetrized Maurer–Cartan
 > data free coordinates on the pure jets.
 
-**`GlobalGaugeGroup.radial_val`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L362).
+**`GlobalGaugeGroup.radial_val`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L362).
 
 > The radial component `−∑_μ x_μ ω_μ` of the Maurer–Cartan form of a gauge jet, as a matrix,
 > `−∑_μ x_μ (∂_μ U) U⁻¹`.
@@ -319,7 +319,7 @@ lemma radial_val (U : G.gaugeJetGroup) :
         (U.1⁻¹).1)
 ```
 
-**`GlobalGaugeGroup.exists_radial_eq`**, a lemma, [line 371](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L371).
+**`GlobalGaugeGroup.exists_radial_eq`**, a lemma, [line 371](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L371).
 
 > Every Lie algebra jet vanishing at the base point is the radial component of the
 > Maurer–Cartan form of a pure jet.
@@ -329,7 +329,7 @@ lemma exists_radial_eq {A : G.jetLieSubalgebra} (hA : G.evalLie A = 0) :
     ∃ U : G.truncationKer 0, G.radial U.1 = A
 ```
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_surjective`**, a lemma, [line 385](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L385).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_surjective`**, a lemma, [line 385](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L385).
 
 > Every family of symmetrized Maurer–Cartan data is realized by a pure jet. Realize the
 > data, rescaled by the order, as the Taylor data of an element `ρ` vanishing at the base
@@ -340,7 +340,7 @@ lemma symmetrizedMaurerCartanCoeff_surjective :
     Function.Surjective G.symmetrizedMaurerCartanCoeff
 ```
 
-**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_bijective`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L399).
+**`GlobalGaugeGroup.symmetrizedMaurerCartanCoeff_bijective`**, a lemma, [line 399](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L399).
 
 > The symmetrized Maurer–Cartan data are free coordinates on the pure jets.
 
@@ -358,7 +358,7 @@ lemma symmetrizedMaurerCartanCoeff_bijective :
 > truncates to the identity, by the Euler vanishing principle applied to
 > `∂_ρ U = ω_ρ(U) U`.
 
-**`GlobalGaugeGroup.truncation`**, a def, [line 418](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L418).
+**`GlobalGaugeGroup.truncation`**, a def, [line 418](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L418).
 
 > The `n`-th truncation of a gauge jet, entrywise, all Taylor coefficients of total degree
 > greater than `n` are set to zero.
@@ -367,7 +367,7 @@ lemma symmetrizedMaurerCartanCoeff_bijective :
 noncomputable def truncation (n : ℕ) (U : G.gaugeJetGroup) : Matrix κ κ SpaceTimeAlgebra
 ```
 
-**`GlobalGaugeGroup.truncation_one`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L423).
+**`GlobalGaugeGroup.truncation_one`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L423).
 
 > Truncation of the identity jet is the identity matrix.
 
@@ -375,7 +375,7 @@ noncomputable def truncation (n : ℕ) (U : G.gaugeJetGroup) : Matrix κ κ Spac
 lemma truncation_one (n : ℕ) : G.truncation n 1 = 1
 ```
 
-**`GlobalGaugeGroup.coeff_maurerCartan_eq_zero_of_mem_truncationKer`**, a lemma, [line 428](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L428).
+**`GlobalGaugeGroup.coeff_maurerCartan_eq_zero_of_mem_truncationKer`**, a lemma, [line 428](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L428).
 
 > The base-point Taylor coefficients of the Maurer–Cartan form of a jet trivial to order
 > `n` vanish below degree `n`.
@@ -387,7 +387,7 @@ lemma coeff_maurerCartan_eq_zero_of_mem_truncationKer {n : ℕ} {U : G.gaugeJetG
     coeff m ((G.maurerCartan U ρ : Matrix κ κ SpaceTimeAlgebra) i j) = 0
 ```
 
-**`GlobalGaugeGroup.truncation_eq_one_of_mem_truncationKer`**, a lemma, [line 446](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L446).
+**`GlobalGaugeGroup.truncation_eq_one_of_mem_truncationKer`**, a lemma, [line 446](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean#L446).
 
 > A jet trivial to order `n` in the sense of the truncation filtration truncates to the
 > identity at order `n`. The radial relation `∂_ρ U = ω_ρ(U) U` and the Euler vanishing
@@ -406,4 +406,4 @@ lemma truncation_eq_one_of_mem_truncationKer {n : ℕ} {U : G.gaugeJetGroup}
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Truncation.lean)

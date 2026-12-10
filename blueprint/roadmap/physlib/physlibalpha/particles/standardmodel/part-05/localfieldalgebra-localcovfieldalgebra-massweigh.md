@@ -8,7 +8,7 @@ proof: formalized
 
 # The mass-weight grading of the covariant field algebra of the Standard Model
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.MassWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean): 12 declarations, 12 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.MassWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean): 12 declarations, 12 with a docstring.
 
 > The generic mass-weight grading of a covariant field algebra, at the mass-weight polynomial of
 > the Standard Model.
@@ -42,7 +42,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovField
 
 ## A. The mass-weight polynomial of the Standard Model
 
-**`StandardModel.LocalCovFieldAlgebra.isMassWeightPoly`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L68).
+**`StandardModel.LocalCovFieldAlgebra.isMassWeightPoly`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L68).
 
 > The mass-weight polynomial of the Standard Model gives every covariant generator its mass
 > weight, `4 + 2 |l|` for the field-strength tower, `2 + 2 n` for the Higgs towers and
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovField
 lemma isMassWeightPoly : GaugeFieldData.LocalCovFieldAlgebra.IsMassWeightPoly massWeightPoly
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.hasPositiveMassWeights`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L99).
+**`StandardModel.LocalCovFieldAlgebra.hasPositiveMassWeights`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L99).
 
 > Every species of the Standard Model has positive mass weight.
 
@@ -60,7 +60,7 @@ lemma isMassWeightPoly : GaugeFieldData.LocalCovFieldAlgebra.IsMassWeightPoly ma
 lemma hasPositiveMassWeights : fieldData.HasPositiveMassWeights
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.hasMassWeightParity`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L104).
+**`StandardModel.LocalCovFieldAlgebra.hasMassWeightParity`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L104).
 
 > The fermions of the Standard Model have odd mass weight and the Higgs even mass weight.
 
@@ -70,7 +70,7 @@ lemma hasMassWeightParity : fieldData.HasMassWeightParity
 
 ## B. The weight pieces and the filtration
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightSubmodule`**, an abbrev, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L116).
+**`StandardModel.LocalCovFieldAlgebra.massWeightSubmodule`**, an abbrev, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L116).
 
 > The elements of the covariant field algebra of the Standard Model of mass weight exactly
 > `n`.
@@ -79,7 +79,7 @@ lemma hasMassWeightParity : fieldData.HasMassWeightParity
 noncomputable abbrev massWeightSubmodule (n : ℕ) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightSubmoduleLE`**, an abbrev, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L121).
+**`StandardModel.LocalCovFieldAlgebra.massWeightSubmoduleLE`**, an abbrev, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L121).
 
 > The elements of the covariant field algebra of the Standard Model of mass weight at most
 > `w`. A Lagrangian of mass dimension at most `w / 2` lies here.
@@ -88,7 +88,7 @@ noncomputable abbrev massWeightSubmodule (n : ℕ) : Submodule ℂ fieldData.Loc
 noncomputable abbrev massWeightSubmoduleLE (w : ℕ) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightSubmodule_zero`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L126).
+**`StandardModel.LocalCovFieldAlgebra.massWeightSubmodule_zero`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L126).
 
 > The weight-zero part of the covariant field algebra is the scalars, the constant term of mass
 > dimension zero.
@@ -97,7 +97,7 @@ noncomputable abbrev massWeightSubmoduleLE (w : ℕ) : Submodule ℂ fieldData.L
 lemma massWeightSubmodule_zero : massWeightSubmodule 0 = 1
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightSubmoduleLE_eq_iSup`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L131).
+**`StandardModel.LocalCovFieldAlgebra.massWeightSubmoduleLE_eq_iSup`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L131).
 
 > The filtration as a join over a finite index type.
 
@@ -106,7 +106,7 @@ lemma massWeightSubmoduleLE_eq_iSup (w : ℕ) :
     massWeightSubmoduleLE w = ⨆ k : Fin (w + 1), massWeightSubmodule (k : ℕ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightSubmodule_eq_iSup_sectorMassWeight`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L136).
+**`StandardModel.LocalCovFieldAlgebra.massWeightSubmodule_eq_iSup_sectorMassWeight`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L136).
 
 > The weight-`w` piece is the join of the weight-`w` pieces of the sectors.
 
@@ -117,7 +117,7 @@ lemma massWeightSubmodule_eq_iSup_sectorMassWeight (w : ℕ) :
 
 ## C. Stability under the gauge and Lorentz groups
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_mem_massWeightSubmodule`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L147).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_mem_massWeightSubmodule`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L147).
 
 > The global gauge group preserves the weight pieces.
 
@@ -127,7 +127,7 @@ lemma repGauge_mem_massWeightSubmodule {w : ℕ} {x : fieldData.LocalCovFieldAlg
     (hx : x ∈ massWeightSubmodule w) : repGaugeGroupI g x ∈ massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_mem_massWeightSubmodule`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L154).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_mem_massWeightSubmodule`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L154).
 
 > The Lorentz group preserves the weight pieces.
 
@@ -136,7 +136,7 @@ lemma repLorentz_mem_massWeightSubmodule {w : ℕ} {x : fieldData.LocalCovFieldA
     (hx : x ∈ massWeightSubmodule w) : repLorentzGroup Λ x ∈ massWeightSubmodule w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_mem_sectorMassWeight`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L160).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_mem_sectorMassWeight`**, a lemma, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L160).
 
 > The global gauge group preserves the weight pieces of every sector.
 
@@ -147,7 +147,7 @@ lemma repGauge_mem_sectorMassWeight {A : Finset GaugeFieldData.FieldKind} {w : �
     repGaugeGroupI g x ∈ fieldData.sectorMassWeight A w
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_mem_sectorMassWeight`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L167).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_mem_sectorMassWeight`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean#L167).
 
 > The Lorentz group preserves the weight pieces of every sector.
 
@@ -164,4 +164,4 @@ lemma repLorentz_mem_sectorMassWeight {A : Finset GaugeFieldData.FieldKind} {w :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/MassWeight.lean)

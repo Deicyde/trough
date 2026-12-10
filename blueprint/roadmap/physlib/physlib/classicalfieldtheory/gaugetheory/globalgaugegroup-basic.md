@@ -8,7 +8,7 @@ proof: formalized
 
 # Global gauge groups
 
-The module `Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic`, [Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean): 4 declarations, 3 with a docstring.
+The module `Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic`, [Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean): 4 declarations, 3 with a docstring.
 
 > A global gauge group as a closed group of invertible matrices.
 
@@ -38,7 +38,7 @@ The module `Physlib.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Basic`, [P
 
 ## A. Global gauge groups
 
-**`GlobalGaugeGroup`**, an abbrev, [line 62](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean#L62).
+**`GlobalGaugeGroup`**, an abbrev, [line 62](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean#L62).
 
 > A global gauge group, a closed subgroup of the general linear group `GL(κ, ℂ)`.
 
@@ -51,7 +51,7 @@ abbrev GlobalGaugeGroup (κ : Type) [Fintype κ] [DecidableEq κ] : Type
 > Groups such as `SU(2)` are specified by matrix equations. When their solutions form a closed
 > submonoid, its units form a global gauge group.
 
-**`GlobalGaugeGroup.ofSubmonoid`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean#L80).
+**`GlobalGaugeGroup.ofSubmonoid`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean#L80).
 
 > The global gauge group of invertible matrices `g` with `g` and `g⁻¹` in a closed
 > submonoid `S`.
@@ -61,7 +61,7 @@ def ofSubmonoid (S : Submonoid (Matrix κ κ ℂ)) (hS : IsClosed (S : Set (Matr
     GlobalGaugeGroup κ
 ```
 
-**`GlobalGaugeGroup.mem_ofSubmonoid_iff`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean#L85).
+**`GlobalGaugeGroup.mem_ofSubmonoid_iff`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean#L85).
 
 ```lean
 lemma mem_ofSubmonoid_iff {S : Submonoid (Matrix κ κ ℂ)} {hS : IsClosed (S : Set (Matrix κ κ ℂ))}
@@ -69,7 +69,7 @@ lemma mem_ofSubmonoid_iff {S : Submonoid (Matrix κ κ ℂ)} {hS : IsClosed (S :
     g ∈ (ofSubmonoid S hS).toSubgroup ↔ (g : Matrix κ κ ℂ) ∈ S ∧ (↑g⁻¹ : Matrix κ κ ℂ) ∈ S
 ```
 
-**`GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean#L91).
+**`GlobalGaugeGroup.mem_ofSubmonoid_iff_of_star_mem`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean#L91).
 
 > For unitary `S` stable under `†`, `g` lies in the group exactly when `g ∈ S`.
 
@@ -86,4 +86,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean)
+- [Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean)

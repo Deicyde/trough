@@ -8,7 +8,7 @@ proof: formalized
 
 # The generalized Gell-Mann matrices (PhyslibAlpha)
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.GellMann`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean): 33 declarations, 29 with a docstring; 6 private, not shown.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.GellMann`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean): 33 declarations, 29 with a docstring; 6 private, not shown.
 
 > A basis of the traceless complex matrices generalizing the Pauli and the Gell-Mann matrices.
 
@@ -43,7 +43,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Ge
 
 ## A. The matrices
 
-**`GellMann.Index`**, an abbrev, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L68).
+**`GellMann.Index`**, an abbrev, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L68).
 
 > The labels of the generalized Gell-Mann matrices, a pair `j < k` for each symmetric and each
 > antisymmetric matrix, and `l : Fin (N - 1)` for the diagonal matrix of size `n = l + 1`.
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Ge
 abbrev Index (N : ℕ) : Type
 ```
 
-**`GellMann.diagProfile`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L75).
+**`GellMann.diagProfile`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L75).
 
 > The diagonal profile of size `n = l + 1`, `1` on the first `n` entries, `-n` on the next, and
 > `0` beyond.
@@ -61,7 +61,7 @@ abbrev Index (N : ℕ) : Type
 def diagProfile (l : Fin (N - 1)) (m : Fin N) : ℂ
 ```
 
-**`GellMann.diagNorm`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L79).
+**`GellMann.diagNorm`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L79).
 
 > The normalization `√(2 / (n (n + 1)))` of the diagonal matrix of size `n = l + 1`.
 
@@ -69,7 +69,7 @@ def diagProfile (l : Fin (N - 1)) (m : Fin N) : ℂ
 noncomputable def diagNorm (l : Fin (N - 1)) : ℂ
 ```
 
-**`GellMann.matrix`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L83).
+**`GellMann.matrix`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L83).
 
 > The generalized Gell-Mann matrices.
 
@@ -79,13 +79,13 @@ noncomputable def matrix : Index N → Matrix (Fin N) (Fin N) ℂ
 
 ## B. The diagonal profiles
 
-**`GellMann.sum_diagProfile`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L109).
+**`GellMann.sum_diagProfile`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L109).
 
 ```lean
 lemma sum_diagProfile (l : Fin (N - 1)) : ∑ m, diagProfile l m = 0
 ```
 
-**`GellMann.sum_diagProfile_mul`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L146).
+**`GellMann.sum_diagProfile_mul`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L146).
 
 > The diagonal profiles are orthogonal, with `∑ d_l (m)² = n (n + 1)` for `n = l + 1`.
 
@@ -95,7 +95,7 @@ lemma sum_diagProfile_mul (l l' : Fin (N - 1)) :
       = if l = l' then ((l.val + 1 : ℕ) : ℂ) * ((l.val + 2 : ℕ) : ℂ) else 0
 ```
 
-**`GellMann.diagNorm_mul_self`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L173).
+**`GellMann.diagNorm_mul_self`**, a lemma, [line 173](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L173).
 
 > The square of the normalization of the diagonal matrix of size `n = l + 1` is
 > `2 / (n (n + 1))`.
@@ -107,7 +107,7 @@ lemma diagNorm_mul_self (l : Fin (N - 1)) :
 
 ## C. Orthogonality
 
-**`GellMann.trace_matrix_inl_mul`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L189).
+**`GellMann.trace_matrix_inl_mul`**, a lemma, [line 189](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L189).
 
 > The trace of the product of a symmetric Gell-Mann matrix with any complex matrix is the sum
 > of the two entries of that matrix at the positions of the Gell-Mann matrix's units.
@@ -117,7 +117,7 @@ lemma trace_matrix_inl_mul (p : {p : Fin N × Fin N // p.1 < p.2}) (X : Matrix (
     (matrix (.inl p) * X).trace = X p.1.2 p.1.1 + X p.1.1 p.1.2
 ```
 
-**`GellMann.trace_matrix_inr_inl_mul`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L196).
+**`GellMann.trace_matrix_inr_inl_mul`**, a lemma, [line 196](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L196).
 
 > The trace of the product of an antisymmetric Gell-Mann matrix with any complex matrix is the
 > difference of the two entries of that matrix at the positions of the Gell-Mann matrix's
@@ -130,7 +130,7 @@ lemma trace_matrix_inr_inl_mul (p : {p : Fin N × Fin N // p.1 < p.2})
       = -Complex.I * X p.1.2 p.1.1 + Complex.I * X p.1.1 p.1.2
 ```
 
-**`GellMann.trace_matrix_inr_inr_mul`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L205).
+**`GellMann.trace_matrix_inr_inr_mul`**, a lemma, [line 205](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L205).
 
 > The trace of the product of a diagonal Gell-Mann matrix with any complex matrix is its
 > normalization times the sum of the diagonal entries of that matrix weighted by the diagonal
@@ -141,7 +141,7 @@ lemma trace_matrix_inr_inr_mul (l : Fin (N - 1)) (X : Matrix (Fin N) (Fin N) ℂ
     (matrix (.inr (.inr l)) * X).trace = diagNorm l * ∑ m, diagProfile l m * X m m
 ```
 
-**`GellMann.matrix_inl_apply`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L210).
+**`GellMann.matrix_inl_apply`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L210).
 
 > The entries of a symmetric Gell-Mann matrix.
 
@@ -151,7 +151,7 @@ lemma matrix_inl_apply (p : {p : Fin N × Fin N // p.1 < p.2}) (m n : Fin N) :
       = (if p.1.1 = m ∧ p.1.2 = n then 1 else 0) + (if p.1.2 = m ∧ p.1.1 = n then 1 else 0)
 ```
 
-**`GellMann.matrix_inr_inl_apply`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L216).
+**`GellMann.matrix_inr_inl_apply`**, a lemma, [line 216](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L216).
 
 > The entries of an antisymmetric Gell-Mann matrix.
 
@@ -161,7 +161,7 @@ lemma matrix_inr_inl_apply (p : {p : Fin N × Fin N // p.1 < p.2}) (m n : Fin N)
       + (if p.1.2 = m ∧ p.1.1 = n then Complex.I else 0)
 ```
 
-**`GellMann.matrix_inr_inr_apply`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L222).
+**`GellMann.matrix_inr_inr_apply`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L222).
 
 > The entries of a diagonal Gell-Mann matrix.
 
@@ -170,7 +170,7 @@ lemma matrix_inr_inr_apply (l : Fin (N - 1)) (m n : Fin N) :
     matrix (.inr (.inr l)) m n = if m = n then diagNorm l * diagProfile l m else 0
 ```
 
-**`GellMann.trace_matrix_inl_mul_matrix`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L232).
+**`GellMann.trace_matrix_inl_mul_matrix`**, a lemma, [line 232](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L232).
 
 > The symmetric Gell-Mann matrices are orthogonal to all others and have norm `2`.
 
@@ -179,7 +179,7 @@ lemma trace_matrix_inl_mul_matrix (p : {p : Fin N × Fin N // p.1 < p.2}) (b : I
     (matrix (.inl p) * matrix b).trace = if .inl p = b then 2 else 0
 ```
 
-**`GellMann.trace_matrix_inr_inl_mul_matrix`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L262).
+**`GellMann.trace_matrix_inr_inl_mul_matrix`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L262).
 
 > The antisymmetric Gell-Mann matrices are orthogonal to all others and have norm `2`.
 
@@ -188,7 +188,7 @@ lemma trace_matrix_inr_inl_mul_matrix (p : {p : Fin N × Fin N // p.1 < p.2}) (b
     (matrix (.inr (.inl p)) * matrix b).trace = if .inr (.inl p) = b then 2 else 0
 ```
 
-**`GellMann.trace_matrix_inr_inr_mul_matrix`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L293).
+**`GellMann.trace_matrix_inr_inr_mul_matrix`**, a lemma, [line 293](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L293).
 
 > The diagonal Gell-Mann matrices are orthogonal to all others and have norm `2`.
 
@@ -197,7 +197,7 @@ lemma trace_matrix_inr_inr_mul_matrix (l : Fin (N - 1)) (b : Index N) :
     (matrix (.inr (.inr l)) * matrix b).trace = if .inr (.inr l) = b then 2 else 0
 ```
 
-**`GellMann.trace_matrix_mul_matrix`**, a lemma, [line 324](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L324).
+**`GellMann.trace_matrix_mul_matrix`**, a lemma, [line 324](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L324).
 
 > The generalized Gell-Mann matrices are orthogonal under the trace form,
 > `tr (λ_a λ_b) = 2 δ_ab`.
@@ -209,7 +209,7 @@ lemma trace_matrix_mul_matrix (a b : Index N) :
 
 ## D. The basis
 
-**`GellMann.trace_matrix`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L338).
+**`GellMann.trace_matrix`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L338).
 
 > The generalized Gell-Mann matrices are traceless.
 
@@ -217,7 +217,7 @@ lemma trace_matrix_mul_matrix (a b : Index N) :
 lemma trace_matrix (a : Index N) : (matrix a).trace = 0
 ```
 
-**`GellMann.conjTranspose_matrix`**, a lemma, [line 349](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L349).
+**`GellMann.conjTranspose_matrix`**, a lemma, [line 349](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L349).
 
 > The generalized Gell-Mann matrices are hermitian.
 
@@ -225,7 +225,7 @@ lemma trace_matrix (a : Index N) : (matrix a).trace = 0
 lemma conjTranspose_matrix (a : Index N) : (matrix a)ᴴ = matrix a
 ```
 
-**`GellMann.traceless`**, a def, [line 362](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L362).
+**`GellMann.traceless`**, a def, [line 362](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L362).
 
 > The generalized Gell-Mann matrices as traceless matrices.
 
@@ -234,7 +234,7 @@ noncomputable def traceless (a : Index N) :
     ↥(LinearMap.ker (Matrix.traceLinearMap (Fin N) ℂ ℂ))
 ```
 
-**`GellMann.linearIndependent_traceless`**, a lemma, [line 367](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L367).
+**`GellMann.linearIndependent_traceless`**, a lemma, [line 367](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L367).
 
 > The generalized Gell-Mann matrices are linearly independent, by orthogonality.
 
@@ -242,7 +242,7 @@ noncomputable def traceless (a : Index N) :
 lemma linearIndependent_traceless : LinearIndependent ℂ (traceless (N := N))
 ```
 
-**`GellMann.two_mul_card_lt_add`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L380).
+**`GellMann.two_mul_card_lt_add`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L380).
 
 > There are `N² - 1` ordered pairs with `j < k`, counted twice, and `N - 1` diagonal labels,
 > `2 #{j < k} + N = N²`.
@@ -252,7 +252,7 @@ lemma two_mul_card_lt_add :
     2 * Fintype.card {p : Fin N × Fin N // p.1 < p.2} + N = N * N
 ```
 
-**`GellMann.finrank_traceless`**, a lemma, [line 403](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L403).
+**`GellMann.finrank_traceless`**, a lemma, [line 403](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L403).
 
 > The traceless `N × N` matrices have dimension `N² - 1`.
 
@@ -261,14 +261,14 @@ lemma finrank_traceless :
     finrank ℂ ↥(LinearMap.ker (Matrix.traceLinearMap (Fin N) ℂ ℂ)) = N * N - 1
 ```
 
-**`GellMann.card_index`**, a lemma, [line 414](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L414).
+**`GellMann.card_index`**, a lemma, [line 414](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L414).
 
 ```lean
 lemma card_index : Fintype.card (Index N)
     = finrank ℂ ↥(LinearMap.ker (Matrix.traceLinearMap (Fin N) ℂ ℂ))
 ```
 
-**`GellMann.basis`**, a def, [line 423](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L423).
+**`GellMann.basis`**, a def, [line 423](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L423).
 
 > The generalized Gell-Mann basis of the traceless complex `N × N` matrices.
 
@@ -276,13 +276,13 @@ lemma card_index : Fintype.card (Index N)
 noncomputable def basis : Basis (Index N) ℂ ↥(LinearMap.ker (Matrix.traceLinearMap (Fin N) ℂ ℂ))
 ```
 
-**`GellMann.basis_apply_val`**, a lemma, [line 427](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L427).
+**`GellMann.basis_apply_val`**, a lemma, [line 427](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L427).
 
 ```lean
 lemma basis_apply_val (a : Index N) : (basis a).1 = matrix a
 ```
 
-**`GellMann.basis_repr_apply`**, a lemma, [line 432](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L432).
+**`GellMann.basis_repr_apply`**, a lemma, [line 432](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L432).
 
 > The coordinates of a traceless matrix in the Gell-Mann basis are read off by the trace form,
 > `x = ∑ (tr (λ_a x) / 2) λ_a`.
@@ -294,7 +294,7 @@ lemma basis_repr_apply (x : ↥(LinearMap.ker (Matrix.traceLinearMap (Fin N) ℂ
 
 ## E. The real basis of `su(N)`
 
-**`GellMann.hermitian`**, a def, [line 447](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L447).
+**`GellMann.hermitian`**, a def, [line 447](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L447).
 
 > The generalized Gell-Mann matrices as elements of the real Lie algebra `su(N)`.
 
@@ -302,7 +302,7 @@ lemma basis_repr_apply (x : ↥(LinearMap.ker (Matrix.traceLinearMap (Fin N) ℂ
 noncomputable def hermitian (a : Index N) : SUAlgebraOver ℂ N
 ```
 
-**`GellMann.linearIndependent_hermitian`**, a lemma, [line 451](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L451).
+**`GellMann.linearIndependent_hermitian`**, a lemma, [line 451](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L451).
 
 > The generalized Gell-Mann matrices are linearly independent over the reals.
 
@@ -310,7 +310,7 @@ noncomputable def hermitian (a : Index N) : SUAlgebraOver ℂ N
 lemma linearIndependent_hermitian : LinearIndependent ℝ (hermitian (N := N))
 ```
 
-**`GellMann.trace_mul_ofReal_re`**, a lemma, [line 462](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L462).
+**`GellMann.trace_mul_ofReal_re`**, a lemma, [line 462](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L462).
 
 > The trace pairing of two hermitian matrices is real.
 
@@ -319,7 +319,7 @@ lemma trace_mul_ofReal_re {A H : Matrix (Fin N) (Fin N) ℂ} (hA : Aᴴ = A) (hH
     (((A * H).trace.re : ℝ) : ℂ) = (A * H).trace
 ```
 
-**`GellMann.eq_sum_re_trace_smul_hermitian`**, a lemma, [line 470](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L470).
+**`GellMann.eq_sum_re_trace_smul_hermitian`**, a lemma, [line 470](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L470).
 
 > A traceless hermitian matrix is the real combination `∑ (tr (λ_a H) / 2) λ_a` of the
 > generalized Gell-Mann matrices.
@@ -329,7 +329,7 @@ lemma eq_sum_re_trace_smul_hermitian (H : SUAlgebraOver ℂ N) :
     ∑ a, ((matrix a * H.1).trace.re / 2) • hermitian a = H
 ```
 
-**`GellMann.realBasis`**, a def, [line 484](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L484).
+**`GellMann.realBasis`**, a def, [line 484](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L484).
 
 > The generalized Gell-Mann basis of the real Lie algebra `su(N)`.
 
@@ -337,7 +337,7 @@ lemma eq_sum_re_trace_smul_hermitian (H : SUAlgebraOver ℂ N) :
 noncomputable def realBasis : Basis (Index N) ℝ (SUAlgebraOver ℂ N)
 ```
 
-**`GellMann.realBasis_apply_val`**, a lemma, [line 489](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L489).
+**`GellMann.realBasis_apply_val`**, a lemma, [line 489](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean#L489).
 
 ```lean
 lemma realBasis_apply_val (a : Index N) : (realBasis a).1 = matrix a
@@ -349,4 +349,4 @@ lemma realBasis_apply_val (a : Index N) : (realBasis a).1 = matrix a
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/GellMann.lean)

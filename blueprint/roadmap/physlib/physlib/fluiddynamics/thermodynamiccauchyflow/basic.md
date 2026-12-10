@@ -8,7 +8,7 @@ proof: formalized
 
 # Basic predicates for thermodynamic Cauchy flows
 
-The module `Physlib.FluidDynamics.ThermodynamicCauchyFlow.Basic`, [Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.FluidDynamics.ThermodynamicCauchyFlow.Basic`, [Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean): 1 declaration, 1 with a docstring.
 
 ## i. Overview
 
@@ -31,7 +31,7 @@ The module `Physlib.FluidDynamics.ThermodynamicCauchyFlow.Basic`, [Physlib/Fluid
 
 ## A. Thermodynamic Cauchy-flow structure
 
-**`FluidDynamics.ThermodynamicCauchyFlow`**, a structure, [line 52](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean#L52).
+**`FluidDynamics.ThermodynamicCauchyFlow`**, a structure, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean#L52).
 
 > A Cauchy flow equipped with thermodynamic entropy and enthalpy fields.
 >
@@ -53,4 +53,4 @@ structure ThermodynamicCauchyFlow (d : ℕ) extends CauchyFlow d where
 
 ## Sources
 
-- [Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean)
+- [Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean)

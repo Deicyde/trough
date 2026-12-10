@@ -8,7 +8,7 @@ proof: formalized
 
 # Components of real Lorentz cross contractions
 
-The module `Physlib.Relativity.Tensors.RealTensor.Contraction.CrossToEnd`, [Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.Relativity.Tensors.RealTensor.Contraction.CrossToEnd`, [Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean): 1 declaration, 1 with a docstring.
 
 ## i. Overview
 
@@ -27,7 +27,7 @@ The module `Physlib.Relativity.Tensors.RealTensor.Contraction.CrossToEnd`, [Phys
 
 ## A. Basis components
 
-**`realLorentzTensor.crossToEnd_basis_repr_apply_eq_fin`**, a lemma, [line 49](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean#L49).
+**`realLorentzTensor.crossToEnd_basis_repr_apply_eq_fin`**, a lemma, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean#L49).
 
 > For real Lorentz tensors, the component formula for `crossToEnd` collapses to one sum because
 > the standard contravariant and covariant bases are dual under contraction.
@@ -50,4 +50,4 @@ lemma crossToEnd_basis_repr_apply_eq_fin {d nA nB : ℕ} {cA : Fin (nA + 1) → 
 
 ## Sources
 
-- [Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean)
+- [Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean)

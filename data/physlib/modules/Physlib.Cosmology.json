@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "Physlib/Cosmology/Basic.lean",
@@ -52,11 +52,11 @@
    "file": "Physlib/Cosmology/FLRW/Basic.lean",
    "module": "Physlib.Cosmology.FLRW.Basic",
    "title": "The Friedmann-Lemaître-Robertson-Walker metric",
-   "doc": "The spatial geometry of an FLRW model and its curvature parameter, the structures `FLRW` and\n`CosmicFluid`, the density and pressure of the cosmological constant as a fluid and the cosmic\nfluid with the cosmological constant folded in, the tangent-line bound for an FLRW model whose\nscale factor decelerates and the resulting lower bound on its interval of time, the first- and\nsecond-order Friedmann equations, the proposition `FLRW.FriedmannSolution` that a model and a\nfluid solve them, and the Hubble and deceleration parameters.",
+   "doc": "The spatial geometry of an FLRW model and its curvature parameter, the structures `FLRW` and\n`CosmicFluid`, the density and pressure of the cosmological constant as a fluid and the cosmic\nfluid with the cosmological constant folded in, the tangent-line bound for an FLRW model whose\nscale factor decelerates and the resulting lower bound on its interval of time, the first- and\nsecond-order Friedmann equations, the proposition `FLRW.FriedmannSolution` that a model and a\nfluid solve them, the Hubble and deceleration parameters, the present time `PresentTime` of a\nmodel and the Hubble constant `H₀` at it.",
    "copyright": "2025 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 193,
+     "line": 206,
      "text": "## The interval and the tangent-line bound for a decelerating model\n\nThese statements hold for any FLRW model; they do not use the Friedmann equations."
     }
    ],
@@ -64,7 +64,7 @@
     {
      "name": "Cosmology.SpatialGeometry",
      "kind": "inductive",
-     "line": 37,
+     "line": 38,
      "doc": "The inductive type with three constructors:\n- `Spherical (k : ℝ)`\n- `Flat`\n- `Saddle (k : ℝ)`",
      "statement": "inductive SpatialGeometry : Type where\n  | Spherical (k : ℝ) (h : k < 0)\n  | Flat\n  | Saddle (k : ℝ) (h : k > 0)",
      "sorry": false
@@ -72,7 +72,7 @@
     {
      "name": "Cosmology.SpatialGeometry.S",
      "kind": "def",
-     "line": 49,
+     "line": 50,
      "doc": "For `s` corresponding to\n- `Spherical k`, `S s r = k * sin (r / k)`\n- `Flat`, `S s r = r`,\n- `Saddle k`, `S s r = k * sinh (r / k)`.",
      "statement": "noncomputable def S (s : SpatialGeometry) : ℝ → ℝ",
      "sorry": false
@@ -80,7 +80,7 @@
     {
      "name": "Cosmology.SpatialGeometry.mul_sinh_as_div",
      "kind": "lemma",
-     "line": 58,
+     "line": 59,
      "doc": "The limit of `S (Saddle k) r` as `k → ∞` is equal to `S (Flat) r`.\nFirst show that `k * sinh(r / k) = sinh(r / k) / (1 / k)` pointwise.",
      "statement": "lemma mul_sinh_as_div (r k : ℝ) :\n    k * Real.sinh (r / k) = Real.sinh (r / k) / (1 / k)",
      "sorry": false
@@ -88,7 +88,7 @@
     {
      "name": "Cosmology.SpatialGeometry.tendsto_sinh_rx_over_x",
      "kind": "lemma",
-     "line": 63,
+     "line": 64,
      "doc": "First, show that limit of `sinh(r * x) / x` is r at the limit x goes to zero.\nThen the next theorem will address the rewrite using Filter.Tendsto.comp",
      "statement": "lemma tendsto_sinh_rx_over_x (r : ℝ) :\n    Tendsto (fun x : ℝ => Real.sinh (r * x) / x) (𝓝[≠] 0) (𝓝 r)",
      "sorry": false
@@ -96,7 +96,7 @@
     {
      "name": "Cosmology.SpatialGeometry.limit_S_saddle",
      "kind": "lemma",
-     "line": 68,
+     "line": 69,
      "doc": "",
      "statement": "lemma limit_S_saddle (r : ℝ) :\n    Tendsto (fun k : ℝ => k * Real.sinh (r / k)) atTop (𝓝 r)",
      "sorry": false
@@ -104,7 +104,7 @@
     {
      "name": "Cosmology.SpatialGeometry.mul_sin_as_div",
      "kind": "lemma",
-     "line": 77,
+     "line": 78,
      "doc": "The limit of `S (Sphere k) r` as `k → ∞` is equal to `S (Flat) r`.\nFirst show that `k * sinh(r / k) = sin(r / k) / (1 / k)` pointwise.",
      "statement": "lemma mul_sin_as_div (r k : ℝ) :\n    k * Real.sin (r / k) = Real.sin (r / k) / (1 / k)",
      "sorry": false
@@ -112,7 +112,7 @@
     {
      "name": "Cosmology.SpatialGeometry.tendsto_sin_rx_over_x",
      "kind": "lemma",
-     "line": 82,
+     "line": 83,
      "doc": "First, show that limit of `sin(r * x) / x` is r at the limit x goes to zero.\nThen the next theorem will address the rewrite using Filter.Tendsto.comp",
      "statement": "lemma tendsto_sin_rx_over_x (r : ℝ) :\n    Tendsto (fun x : ℝ => Real.sin (r * x) / x) (𝓝[≠] 0) (𝓝 r)",
      "sorry": false
@@ -120,7 +120,7 @@
     {
      "name": "Cosmology.SpatialGeometry.limit_S_sphere",
      "kind": "lemma",
-     "line": 87,
+     "line": 88,
      "doc": "",
      "statement": "lemma limit_S_sphere(r : ℝ) :\n    Tendsto (fun k : ℝ => k * Real.sin (r / k)) atTop (𝓝 r)",
      "sorry": false
@@ -128,7 +128,7 @@
     {
      "name": "Cosmology.SpatialGeometry.curvature",
      "kind": "def",
-     "line": 101,
+     "line": 102,
      "doc": "The curvature parameter of the spatial geometry, the constant `k` of the first-order\n  Friedmann equation `FLRW.FriedmannEquation.FirstOrderFriedmann`:\n- `1 / k ^ 2` for `Spherical k`, whose profile `S` is that of a sphere of radius `|k|`,\n- `0` for `Flat`,\n- `-1 / k ^ 2` for `Saddle k`, whose profile `S` is that of a hyperbolic space of curvature\n  radius `|k|`.",
      "statement": "noncomputable def curvature : SpatialGeometry → ℝ",
      "sorry": false
@@ -136,7 +136,7 @@
     {
      "name": "Cosmology.SpatialGeometry.curvature_flat",
      "kind": "lemma",
-     "line": 107,
+     "line": 108,
      "doc": "",
      "statement": "lemma curvature_flat : Flat.curvature = 0",
      "sorry": false
@@ -144,7 +144,7 @@
     {
      "name": "Cosmology.SpatialGeometry.curvature_spherical_pos",
      "kind": "lemma",
-     "line": 110,
+     "line": 111,
      "doc": "The spherical geometry has a positive curvature parameter.",
      "statement": "lemma curvature_spherical_pos (k : ℝ) (h : k < 0) : 0 < (Spherical k h).curvature",
      "sorry": false
@@ -152,7 +152,7 @@
     {
      "name": "Cosmology.SpatialGeometry.curvature_saddle_neg",
      "kind": "lemma",
-     "line": 116,
+     "line": 117,
      "doc": "The saddle geometry has a negative curvature parameter.",
      "statement": "lemma curvature_saddle_neg (k : ℝ) (h : k > 0) : (Saddle k h).curvature < 0",
      "sorry": false
@@ -160,15 +160,31 @@
     {
      "name": "Cosmology.FLRW",
      "kind": "structure",
-     "line": 128,
+     "line": 129,
      "doc": "An FLRW model: the scale factor `a` of the Friedmann-Lemaître-Robertson-Walker metric on an\nopen interval `I` of cosmic time, positive and twice differentiable on `I`, together with the\ngeometry of the spatial slices. The values of `a` outside `I` carry no meaning. The interval\nlets a model begin at a Big Bang, as the Milne model `FLRW.milne` does on\n`I = {t | 0 < t.val}`.",
      "statement": "structure FLRW where\n  /-- The interval of cosmic time on which the model is defined. -/\n  I : Set Time\n  /-- The interval `I` is open. -/\n  isOpen_I : IsOpen I\n  /-- The set `I` is an interval. -/\n  ordConnected_I : I.OrdConnected\n  /-- The scale factor as a function of cosmic time. -/\n  a : Time → ℝ\n  /-- The scale factor is positive on `I`. -/\n  a_pos : ∀ t ∈ I, 0 < a t\n  /-- The scale factor is differentiable on `I`. -/\n  differentiableOn_a : DifferentiableOn ℝ a I\n  /-- The time derivative of the scale factor is differentiable on `I`. -/\n  differentiableOn_deriv_a : DifferentiableOn ℝ (∂ₜ a) I\n  /-- The geometry of the spatial slices. -/\n  geometry : SpatialGeometry",
      "sorry": false
     },
     {
+     "name": "Cosmology.PresentTime",
+     "kind": "structure",
+     "line": 151,
+     "doc": "The present time `t₀` of an FLRW model `U`: an instant in the interval `U.I` of the model at\nwhich present-day values such as the Hubble constant `H₀` are taken. Cosmic time has no\ndistinguished instant, so the present is a datum of the model, and it depends on the model:\nat the same `H₀` the age of the universe differs between models.",
+     "statement": "structure PresentTime (U : FLRW) where\n  /-- The instant of the present. -/\n  toTime : Time\n  /-- The present lies in the interval of the model. -/\n  mem : toTime ∈ U.I",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 157,
+     "doc": "",
+     "statement": "instance (U : FLRW) : CoeOut (PresentTime U) Time",
+     "sorry": false
+    },
+    {
      "name": "Cosmology.CosmicFluid",
      "kind": "structure",
-     "line": 150,
+     "line": 163,
      "doc": "The cosmic fluid filling an FLRW model, described by its total energy density `ρ` and its\npressure `p`, both functions of cosmic time, as in the first- and second-order Friedmann\nequations `FLRW.FriedmannEquation.FirstOrderFriedmann` and\n`FLRW.FriedmannEquation.SecondOrderFriedmann`.",
      "statement": "structure CosmicFluid where\n  /-- The total energy density as a function of cosmic time. -/\n  ρ : Time → ℝ\n  /-- The pressure as a function of cosmic time. -/\n  p : Time → ℝ",
      "sorry": false
@@ -176,7 +192,7 @@
     {
      "name": "Cosmology.CosmicFluid.empty",
      "kind": "def",
-     "line": 157,
+     "line": 170,
      "doc": "The empty cosmic fluid, with zero energy density and zero pressure at all times.",
      "statement": "def CosmicFluid.empty : CosmicFluid",
      "sorry": false
@@ -184,7 +200,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.cosmologicalConstantDensity",
      "kind": "def",
-     "line": 160,
+     "line": 173,
      "doc": "The density `ρ_Λ = Λ c² / (8 π G)` associated with the cosmological constant.",
      "statement": "noncomputable def FLRW.FriedmannEquation.cosmologicalConstantDensity (Λ G : ℝ)\n    (c : SpeedOfLight) : ℝ",
      "sorry": false
@@ -192,7 +208,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.cosmologicalConstantPressure",
      "kind": "def",
-     "line": 165,
+     "line": 178,
      "doc": "The pressure `p_Λ = - ρ_Λ c²` associated with the cosmological constant.",
      "statement": "noncomputable def FLRW.FriedmannEquation.cosmologicalConstantPressure (Λ G : ℝ)\n    (c : SpeedOfLight) : ℝ",
      "sorry": false
@@ -200,7 +216,7 @@
     {
      "name": "Cosmology.CosmicFluid.addCosmologicalConstant",
      "kind": "def",
-     "line": 170,
+     "line": 183,
      "doc": "The cosmic fluid `F` with the cosmological constant folded in as a fluid.",
      "statement": "noncomputable def CosmicFluid.addCosmologicalConstant (F : CosmicFluid) (Λ G : ℝ)\n    (c : SpeedOfLight) : CosmicFluid",
      "sorry": false
@@ -208,7 +224,7 @@
     {
      "name": "Cosmology.FLRW.a_ne_zero",
      "kind": "lemma",
-     "line": 183,
+     "line": 196,
      "doc": "",
      "statement": "lemma a_ne_zero {t : Time} (ht : t ∈ U.I) : U.a t ≠ 0",
      "sorry": false
@@ -216,7 +232,7 @@
     {
      "name": "Cosmology.FLRW.differentiableAt_a",
      "kind": "lemma",
-     "line": 185,
+     "line": 198,
      "doc": "",
      "statement": "lemma differentiableAt_a {t : Time} (ht : t ∈ U.I) : DifferentiableAt ℝ U.a t",
      "sorry": false
@@ -224,7 +240,7 @@
     {
      "name": "Cosmology.FLRW.differentiableAt_deriv_a",
      "kind": "lemma",
-     "line": 188,
+     "line": 201,
      "doc": "",
      "statement": "lemma differentiableAt_deriv_a {t : Time} (ht : t ∈ U.I) : DifferentiableAt ℝ (∂ₜ U.a) t",
      "sorry": false
@@ -232,7 +248,7 @@
     {
      "name": "Cosmology.FLRW.mk_mem_I_of_mem_Icc",
      "kind": "lemma",
-     "line": 206,
+     "line": 219,
      "doc": "The times between two times of the interval `U.I` of an FLRW model are in `U.I`.",
      "statement": "lemma mk_mem_I_of_mem_Icc (U : FLRW) {σ τ x : ℝ} (hσ : (⟨σ⟩ : Time) ∈ U.I)\n    (hτ : (⟨τ⟩ : Time) ∈ U.I) (hx : x ∈ Set.Icc σ τ) : (⟨x⟩ : Time) ∈ U.I",
      "sorry": false
@@ -240,7 +256,7 @@
     {
      "name": "Cosmology.FLRW.continuousOn_deriv_scaleFactor_mk",
      "kind": "lemma",
-     "line": 212,
+     "line": 225,
      "doc": "Along the time coordinate, the derivative of the scale factor is continuous on any segment\nof the interval `U.I`.",
      "statement": "lemma continuousOn_deriv_scaleFactor_mk (U : FLRW) {σ τ : ℝ} (hσ : (⟨σ⟩ : Time) ∈ U.I)\n    (hτ : (⟨τ⟩ : Time) ∈ U.I) : ContinuousOn (fun x : ℝ => ∂ₜ U.a ⟨x⟩) (Set.Icc σ τ)",
      "sorry": false
@@ -248,7 +264,7 @@
     {
      "name": "Cosmology.FLRW.scaleFactor_le_tangent",
      "kind": "lemma",
-     "line": 221,
+     "line": 234,
      "doc": "If the scale factor decelerates on the interval (`∂ₜ ∂ₜ a ≤ 0` on `U.I`), it lies below its\ntangent line at any time `t₀` of `U.I`: `a t ≤ a t₀ + ∂ₜ a t₀ (t - t₀)` for `t ∈ U.I`. The\nderivative is antitone on the segment between `t` and `t₀`, which lies in `U.I`, and the mean\nvalue inequality concludes.",
      "statement": "lemma scaleFactor_le_tangent (U : FLRW) (hdec : ∀ s ∈ U.I, ∂ₜ (∂ₜ U.a) s ≤ 0) {t₀ t : Time}\n    (ht₀ : t₀ ∈ U.I) (ht : t ∈ U.I) : U.a t ≤ U.a t₀ + ∂ₜ U.a t₀ * (t.val - t₀.val)",
      "sorry": false
@@ -256,7 +272,7 @@
     {
      "name": "Cosmology.FLRW.lt_of_mem_I_of_decelerating",
      "kind": "lemma",
-     "line": 268,
+     "line": 281,
      "doc": "The Big-Bang bound for an FLRW model: if the scale factor decelerates on `U.I` and the model\nexpands at `t₀ ∈ U.I`, every time of `U.I` is later than `t₀ - a t₀ / ∂ₜ a t₀`. Earlier, the\ntangent line, and hence the scale factor, would be non-positive.",
      "statement": "lemma lt_of_mem_I_of_decelerating (U : FLRW) (hdec : ∀ s ∈ U.I, ∂ₜ (∂ₜ U.a) s ≤ 0)\n    {t₀ : Time} (ht₀ : t₀ ∈ U.I) (h0 : 0 < ∂ₜ U.a t₀) {t : Time} (ht : t ∈ U.I) :\n    t₀.val - U.a t₀ / ∂ₜ U.a t₀ < t.val",
      "sorry": false
@@ -264,7 +280,7 @@
     {
      "name": "Cosmology.FLRW.bddBelow_I_of_decelerating",
      "kind": "lemma",
-     "line": 283,
+     "line": 296,
      "doc": "Hence the interval of an FLRW model that decelerates on `U.I` and expands at one of its\ntimes is bounded below.",
      "statement": "lemma bddBelow_I_of_decelerating (U : FLRW) (hdec : ∀ s ∈ U.I, ∂ₜ (∂ₜ U.a) s ≤ 0) {t₀ : Time}\n    (ht₀ : t₀ ∈ U.I) (h0 : 0 < ∂ₜ U.a t₀) : BddBelow U.I",
      "sorry": false
@@ -272,7 +288,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.FirstOrderFriedmann",
      "kind": "def",
-     "line": 310,
+     "line": 323,
      "doc": "The first-order Friedmann equation.\n\n- `a : Time → ℝ` is the FLRW scale factor as a function of cosmic time `t`.\n- `ρ : Time → ℝ` is the total energy density as a function of cosmic time `t`.\n- `k : ℝ` is the spatial curvature parameter.\n- `Λ : ℝ` is the cosmological constant.\n- `G : ℝ` is Newton's constant.\n- `c : SpeedOfLight` is the speed of light; take `c = 1` for units in which it is one.\n\nNote: We will leave `c` explicit for generality and accounting purposes.\n\nAt time `t` the equation reads:\n`(a'(t) / a(t))^2 = (8πG/3) ρ(t) − k c^2 / a(t)^2 + Λ c^2 / 3`.",
      "statement": "def FirstOrderFriedmann (a ρ : Time → ℝ) (k Λ G : ℝ) (c : SpeedOfLight) (t : Time) : Prop",
      "sorry": false
@@ -280,7 +296,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.SecondOrderFriedmann",
      "kind": "def",
-     "line": 333,
+     "line": 346,
      "doc": "The second-order Friedmann equation.\nNote: Other sources may call this the Raychaudhuri equation.\nWe choose not to use that terminology to avoid the Raychaudhuri equation\nrelated to describing congruences of geodesics in general relativity.\n- `a : Time → ℝ` is the FLRW scale factor as a function of cosmic time `t`.\n- `ρ : Time → ℝ` is the total energy density as a function of cosmic time `t`.\n- `p : Time → ℝ` is the pressure. It is related to `ρ` via `p = w * ρ `\n- `w` is the equation of state. We will introduce this later.\n- `Λ : ℝ` is the cosmological constant.\n- `G : ℝ` is Newton's constant.\n- `c : SpeedOfLight` is the speed of light; take `c = 1` for units in which it is one.\n\nNote: We will leave `c` explicit for generality and accounting purposes.\n\nAt time `t` the equation reads:\n`(a''(t) / a (t)) = - (4πG/3) * (ρ(t) + 3 * p(t) / c^2) + Λ * c^2 / 3`.",
      "statement": "def SecondOrderFriedmann (a ρ p : Time → ℝ) (Λ G : ℝ) (c : SpeedOfLight) (t : Time) : Prop",
      "sorry": false
@@ -288,7 +304,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant",
      "kind": "def",
-     "line": 344,
+     "line": 357,
      "doc": "The hubble constant defined in terms of the scale factor\nas `(dₜ a) / a`.\n\nThe notation `H` is used for the `hubbleConstant`.\n\nSemiformal implementation note: Implement also scoped notation.",
      "statement": "noncomputable def hubbleConstant (a : Time → ℝ) (t : Time) : ℝ",
      "sorry": false
@@ -296,15 +312,31 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.hubbleConstant_ne_zero",
      "kind": "lemma",
-     "line": 348,
+     "line": 361,
      "doc": "The Hubble constant is nonzero whenever `∂ₜ a t` and `a t` are both nonzero.",
      "statement": "lemma hubbleConstant_ne_zero {a : Time → ℝ} {t : Time}\n    (hd_az : ∂ₜ a t ≠ 0) (haz : a t ≠ 0) :\n    hubbleConstant a t ≠ 0",
      "sorry": false
     },
     {
+     "name": "Cosmology.FLRW.FriedmannEquation.presentHubbleParameter",
+     "kind": "def",
+     "line": 369,
+     "doc": "The Hubble constant `H₀ = H(t₀)`: the Hubble parameter of the model `U` at its present time\n`t₀`. The function `hubbleConstant` is the time-dependent Hubble parameter `H(t)`;\n`presentHubbleParameter U t₀` is the number `H₀`.",
+     "statement": "noncomputable def presentHubbleParameter (U : FLRW) (t₀ : PresentTime U) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.FriedmannEquation.presentHubbleParameter_ne_zero",
+     "kind": "lemma",
+     "line": 374,
+     "doc": "The Hubble constant `H₀` is nonzero when the scale factor has nonzero derivative at the\npresent time.",
+     "statement": "lemma presentHubbleParameter_ne_zero (U : FLRW) (t₀ : PresentTime U) (hd : ∂ₜ U.a t₀ ≠ 0) :\n    presentHubbleParameter U t₀ ≠ 0",
+     "sorry": false
+    },
+    {
      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter",
      "kind": "def",
-     "line": 368,
+     "line": 391,
      "doc": "The deceleration parameter defined in terms of the scale factor\nas `- (dₜdₜ a) a / (dₜ a)^2`.\n\nThe notation `q` is used for the `decelerationParameter`.\n\nSemiformal implementation note: Implement also scoped notation.",
      "statement": "noncomputable def decelerationParameter (a : Time → ℝ) (t : Time) : ℝ",
      "sorry": false
@@ -312,7 +344,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.deriv_hubbleConstant",
      "kind": "lemma",
-     "line": 373,
+     "line": 396,
      "doc": "Quotient-rule expression for the time derivative of the Hubble constant:\n`dₜ H = (a'' a - (a')^2) / a^2`.",
      "statement": "lemma deriv_hubbleConstant {a : Time → ℝ} {t : Time}\n    (ha : DifferentiableAt ℝ a t) (hd_a : DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : a t ≠ 0) :\n    ∂ₜ (hubbleConstant a) t =\n      (∂ₜ (∂ₜ a) t * a t - (∂ₜ a t) ^ 2) / (a t) ^ 2",
      "sorry": false
@@ -320,7 +352,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.decelerationParameter_eq_one_plus_hubbleConstant",
      "kind": "lemma",
-     "line": 383,
+     "line": 406,
      "doc": "The deceleration parameter is equal to `- (1 + (dₜ H)/H^2)`.",
      "statement": "lemma decelerationParameter_eq_one_plus_hubbleConstant\n    {a : Time → ℝ} {t : Time}\n    (ha : DifferentiableAt ℝ a t) (hd_a : DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : a t ≠ 0) (hd_az : ∂ₜ a t ≠ 0) :\n    decelerationParameter a t =\n      -(1 + ∂ₜ (hubbleConstant a) t / (hubbleConstant a t) ^ 2)",
      "sorry": false
@@ -328,7 +360,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.deriv_hubbleConstant_eq_neg_sq_mul",
      "kind": "lemma",
-     "line": 394,
+     "line": 417,
      "doc": "The time derivative of the Hubble constant equals `-H² (1 + q)`.",
      "statement": "lemma deriv_hubbleConstant_eq_neg_sq_mul\n    {a : Time → ℝ} {t : Time}\n    (ha : DifferentiableAt ℝ a t) (hd_a : DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : a t ≠ 0) (hd_az : ∂ₜ a t ≠ 0) :\n    ∂ₜ (hubbleConstant a) t =\n      -(hubbleConstant a t) ^ 2 * (1 + decelerationParameter a t)",
      "sorry": false
@@ -336,7 +368,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.deriv_hubbleConstant_neg_iff",
      "kind": "lemma",
-     "line": 406,
+     "line": 429,
      "doc": "Pointwise: `∂ₜ H t < 0` iff `-1 < q t` (assuming `a` is twice differentiable at `t`\nand both `a t` and `∂ₜ a t` are nonzero).",
      "statement": "lemma deriv_hubbleConstant_neg_iff\n    {a : Time → ℝ} {t : Time}\n    (ha : DifferentiableAt ℝ a t) (hd_a : DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : a t ≠ 0) (hd_az : ∂ₜ a t ≠ 0) :\n    ∂ₜ (hubbleConstant a) t < 0 ↔ -1 < decelerationParameter a t",
      "sorry": false
@@ -344,7 +376,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.exists_deriv_hubbleConstant_neg_iff",
      "kind": "lemma",
-     "line": 419,
+     "line": 442,
      "doc": "There exists a time at which `∂ₜ H < 0` iff there exists a time with `q > -1`.\n\n(The corresponding informal statement was written with `q < -1`. Since\n`dₜ H = -H² (1 + q)` and `H ≠ 0`, one has `dₜ H < 0 ↔ q > -1`, so the formal\nstatement uses the corrected inequality `-1 < q`.)",
      "statement": "lemma exists_deriv_hubbleConstant_neg_iff\n    {a : Time → ℝ}\n    (ha : ∀ t, DifferentiableAt ℝ a t) (hd_a : ∀ t, DifferentiableAt ℝ (∂ₜ a) t)\n    (haz : ∀ t, a t ≠ 0) (hd_az : ∀ t, ∂ₜ a t ≠ 0) :\n    (∃ t, ∂ₜ (hubbleConstant a) t < 0) ↔ (∃ t, -1 < decelerationParameter a t)",
      "sorry": false
@@ -352,7 +384,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannSolution",
      "kind": "structure",
-     "line": 438,
+     "line": 461,
      "doc": "The proposition that the FLRW model `U` filled with the cosmic fluid `F` solves the\nFriedmann equations: the first- and second-order Friedmann equations, with cosmological\nconstant `Λ`, Newton's constant `G` and speed of light `c`, hold at every time of the interval\n`U.I`, the curvature parameter being the one of the spatial geometry. The continuity equation\nof the fluid is not part of it: it follows from the two Friedmann equations\n(`FLRW.FriedmannSolution.continuityEquation` in `Physlib.Cosmology.FLRW.MatterContent`).",
      "statement": "structure FriedmannSolution (U : FLRW) (F : CosmicFluid) (Λ G : ℝ) (c : SpeedOfLight) : Prop where\n  /-- The first-order Friedmann equation holds on `U.I`. -/\n  firstOrder : ∀ t ∈ U.I, FirstOrderFriedmann U.a F.ρ U.geometry.curvature Λ G c t\n  /-- The second-order Friedmann equation holds on `U.I`. -/\n  secondOrder : ∀ t ∈ U.I, SecondOrderFriedmann U.a F.ρ F.p Λ G c t",
      "sorry": false
@@ -586,27 +618,27 @@
    "file": "Physlib/Cosmology/FLRW/Distances.lean",
    "module": "Physlib.Cosmology.FLRW.Distances",
    "title": "Distances and redshift in FLRW cosmology",
-   "doc": "## i. Overview\n\nThe distances of this file are defined for an FLRW model. They have their meaning at the times\nof the interval of the model.\n\nThe comoving distance of a source emitting at the time `t` and observed at `t₀` is\n`χ = c ∫_t^{t₀} dτ / a(τ)`, so that `∂ₜ χ = - c / a`. The redshift is `1 + z = a(t₀) / a(t)`,\nwith `∂ₜ z = -(1 + z) H`. Combining the two gives `∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z`. For\n`a(t₀) = 1`, this is the change of variables `dχ = c dz / H` behind the distance integrals in the\nredshift.\n\nThe proper distance `D = a χ` obeys the Hubble-Lemaître law `∂ₜ D = H D`. The recession velocity\nequals `c` exactly at the Hubble radius `R_H = c / H`.\n\nThe transverse comoving distance `r(χ)` is the function `S` of the spatial geometry of the model.\nIts closed forms are written in the curvature parameter `K` of that geometry, with curvature\nradius `1 / √|K|`.\n\nThe particle and event horizons at `t` integrate `c / a` over the times of the interval of the\nmodel before and after `t`. The particle horizon of the Einstein-de Sitter model\n`FLRW.einsteinDeSitter` is computed.\n\n## ii. Key results\n\n- `FLRW.comovingDistance`, `FLRW.deriv_comovingDistance`: `∂ₜ χ = - c / a`.\n- `FLRW.redshift`, `FLRW.deriv_redshift`: `∂ₜ z = -(1 + z) H`.\n- `FLRW.deriv_comovingDistance_eq_mul_deriv_redshift`: `∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z`.\n- `FLRW.properDistance`, `FLRW.deriv_properDistance`: the Hubble-Lemaître law.\n- `FLRW.hubbleRadius`, `FLRW.deriv_properDistance_eq_iff`: the recession velocity at the Hubble\n  radius.\n- `FLRW.transverseComovingDistance` and its three closed forms.\n- `FLRW.particleHorizon`, `FLRW.eventHorizon`, `FLRW.particleHorizon_einsteinDeSitter`.\n\n## iii. Table of contents\n\n- A. The comoving distance\n- B. The redshift and the change of variables\n- C. The proper distance and the Hubble radius\n- D. The transverse comoving distance\n- E. The horizons",
+   "doc": "## i. Overview\n\nThe distances of this file are defined for an FLRW model. They have their meaning at the times\nof the interval of the model.\n\nThe comoving distance of a source emitting at the time `t` and observed at `t₀` is\n`χ = c ∫_t^{t₀} dτ / a(τ)`, so that `∂ₜ χ = - c / a`. The redshift is `1 + z = a(t₀) / a(t)`,\nwith `∂ₜ z = -(1 + z) H`. Combining the two gives `∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z`. For\n`a(t₀) = 1`, this is the change of variables `dχ = c dz / H` behind the distance integrals in the\nredshift.\n\nThe proper distance `D = a χ` obeys the Hubble-Lemaître law `∂ₜ D = H D`. The recession velocity\nequals `c` exactly at the Hubble radius `R_H = c / H`.\n\nThe transverse comoving distance `r(χ)` is the function `S` of the spatial geometry of the model.\nIts closed forms are written in the curvature parameter `K` of that geometry, with curvature\nradius `1 / √|K|`.\n\nThe particle and event horizons at `t` integrate `c / a` over the times of the interval of the\nmodel before and after `t`. The particle horizon of the Einstein-de Sitter model\n`FLRW.einsteinDeSitter` is computed.\n\n## ii. Key results\n\n- `FLRW.comovingDistance`, `FLRW.deriv_comovingDistance`: `∂ₜ χ = - c / a`.\n- `FLRW.redshift`, `FLRW.deriv_redshift`: `∂ₜ z = -(1 + z) H`.\n- `FLRW.deriv_comovingDistance_eq_mul_deriv_redshift`: `∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z`.\n- `FLRW.properDistance`, `FLRW.deriv_properDistance`: the Hubble-Lemaître law.\n- `FLRW.hubbleRadius`, `FLRW.hubbleRadius_pos`, `FLRW.hubbleConstant_mul_hubbleRadius`,\n  `FLRW.deriv_properDistance_eq_iff`: the recession velocity at the Hubble\n  radius.\n- `FLRW.transverseComovingDistance` and its three closed forms.\n- `FLRW.particleHorizon`, `FLRW.eventHorizon`, `FLRW.particleHorizon_einsteinDeSitter`.\n\n## iii. Table of contents\n\n- A. The comoving distance\n- B. The redshift and the change of variables\n- C. The proper distance and the Hubble radius\n- D. The transverse comoving distance\n- E. The horizons",
    "copyright": "2026 Jinzheng Li",
    "sections": [
     {
-     "line": 65,
+     "line": 66,
      "text": "## A. The comoving distance"
     },
     {
-     "line": 93,
+     "line": 94,
      "text": "## B. The redshift and the change of variables"
     },
     {
-     "line": 138,
+     "line": 139,
      "text": "## C. The proper distance and the Hubble radius"
     },
     {
-     "line": 169,
+     "line": 183,
      "text": "## D. The transverse comoving distance"
     },
     {
-     "line": 225,
+     "line": 239,
      "text": "## E. The horizons"
     }
    ],
@@ -614,7 +646,7 @@
     {
      "name": "Cosmology.FLRW.comovingDistance",
      "kind": "def",
-     "line": 73,
+     "line": 74,
      "doc": "The line-of-sight comoving distance `χ = c ∫_t^{t₀} dτ / a(τ)` of a source emitting at `t`\nand observed at `t₀`.",
      "statement": "noncomputable def comovingDistance (c : SpeedOfLight) (t t₀ : Time) : ℝ",
      "sorry": false
@@ -622,7 +654,7 @@
     {
      "name": "Cosmology.FLRW.deriv_comovingDistance",
      "kind": "lemma",
-     "line": 77,
+     "line": 78,
      "doc": "For `t` and `t₀` in the interval of the model, `∂ₜ χ = - c / a`.",
      "statement": "lemma deriv_comovingDistance {c : SpeedOfLight} {t₀ t : Time} (ht₀ : t₀ ∈ U.I) (ht : t ∈ U.I) :\n    ∂ₜ (fun s => U.comovingDistance c s t₀) t = -(c : ℝ) / U.a t",
      "sorry": false
@@ -630,7 +662,7 @@
     {
      "name": "Cosmology.FLRW.redshift",
      "kind": "def",
-     "line": 101,
+     "line": 102,
      "doc": "The redshift `z` of a source emitting at `t` and observed at `t₀`, with\n`1 + z = a(t₀) / a(t)`.",
      "statement": "noncomputable def redshift (t₀ t : Time) : ℝ",
      "sorry": false
@@ -638,7 +670,7 @@
     {
      "name": "Cosmology.FLRW.one_add_redshift",
      "kind": "lemma",
-     "line": 103,
+     "line": 104,
      "doc": "",
      "statement": "lemma one_add_redshift (t₀ t : Time) : 1 + U.redshift t₀ t = U.a t₀ / U.a t",
      "sorry": false
@@ -646,7 +678,7 @@
     {
      "name": "Cosmology.FLRW.deriv_redshift",
      "kind": "lemma",
-     "line": 108,
+     "line": 109,
      "doc": "For `t` in the interval of the model, `∂ₜ z = -(1 + z) H`.",
      "statement": "lemma deriv_redshift {t₀ t : Time} (ht : t ∈ U.I) :\n    ∂ₜ (U.redshift t₀) t = -(1 + U.redshift t₀ t) * hubbleConstant U.a t",
      "sorry": false
@@ -654,7 +686,7 @@
     {
      "name": "Cosmology.FLRW.deriv_scaleFactor_eq_mul_hubbleConstant",
      "kind": "lemma",
-     "line": 120,
+     "line": 121,
      "doc": "For `t` in the interval of the model, `∂ₜ a = a H`.",
      "statement": "lemma deriv_scaleFactor_eq_mul_hubbleConstant {t : Time} (ht : t ∈ U.I) :\n    ∂ₜ U.a t = U.a t * hubbleConstant U.a t",
      "sorry": false
@@ -662,7 +694,7 @@
     {
      "name": "Cosmology.FLRW.deriv_comovingDistance_eq_mul_deriv_redshift",
      "kind": "lemma",
-     "line": 129,
+     "line": 130,
      "doc": "For `t` and `t₀` in the interval of the model with `H(t) ≠ 0`,\n`∂ₜ χ = (c / (a(t₀) H)) ∂ₜ z`. For `a(t₀) = 1`, this is the change of variables\n`dχ = c dz / H`.",
      "statement": "lemma deriv_comovingDistance_eq_mul_deriv_redshift {c : SpeedOfLight} {t₀ t : Time}\n    (ht₀ : t₀ ∈ U.I) (ht : t ∈ U.I) (hH : hubbleConstant U.a t ≠ 0) :\n    ∂ₜ (fun s => U.comovingDistance c s t₀) t\n      = (c : ℝ) / (U.a t₀ * hubbleConstant U.a t) * ∂ₜ (U.redshift t₀) t",
      "sorry": false
@@ -670,7 +702,7 @@
     {
      "name": "Cosmology.FLRW.properDistance",
      "kind": "def",
-     "line": 145,
+     "line": 146,
      "doc": "The proper distance `D = a χ` at fixed comoving distance `χ`.",
      "statement": "noncomputable def properDistance (χ : ℝ) (t : Time) : ℝ",
      "sorry": false
@@ -678,7 +710,7 @@
     {
      "name": "Cosmology.FLRW.deriv_properDistance",
      "kind": "lemma",
-     "line": 148,
+     "line": 149,
      "doc": "The Hubble-Lemaître law `∂ₜ D = H D`, for `t` in the interval of the model.",
      "statement": "lemma deriv_properDistance {χ : ℝ} {t : Time} (ht : t ∈ U.I) :\n    ∂ₜ (U.properDistance χ) t = hubbleConstant U.a t * U.properDistance χ t",
      "sorry": false
@@ -686,15 +718,31 @@
     {
      "name": "Cosmology.FLRW.hubbleRadius",
      "kind": "def",
-     "line": 158,
+     "line": 159,
      "doc": "The Hubble radius `R_H = c / H`.",
      "statement": "noncomputable def hubbleRadius (c : SpeedOfLight) (t : Time) : ℝ",
      "sorry": false
     },
     {
-     "name": "Cosmology.FLRW.deriv_properDistance_eq_iff",
+     "name": "Cosmology.FLRW.hubbleRadius_pos",
      "kind": "lemma",
      "line": 163,
+     "doc": "The Hubble radius is positive where the universe is expanding, `0 < H(t)`.",
+     "statement": "lemma hubbleRadius_pos (c : SpeedOfLight) {t : Time} (hH : 0 < hubbleConstant U.a t) :\n    0 < U.hubbleRadius c t",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.hubbleConstant_mul_hubbleRadius",
+     "kind": "lemma",
+     "line": 169,
+     "doc": "The Hubble parameter times the Hubble radius is the speed of light, `H R_H = c`, wherever\n`H(t) ≠ 0`.",
+     "statement": "lemma hubbleConstant_mul_hubbleRadius (c : SpeedOfLight) {t : Time}\n    (hH : hubbleConstant U.a t ≠ 0) :\n    hubbleConstant U.a t * U.hubbleRadius c t = (c : ℝ)",
+     "sorry": false
+    },
+    {
+     "name": "Cosmology.FLRW.deriv_properDistance_eq_iff",
+     "kind": "lemma",
+     "line": 177,
      "doc": "For `t` in the interval of the model with `H(t) ≠ 0`, the recession velocity `∂ₜ D` equals\n`c` exactly at the Hubble radius.",
      "statement": "lemma deriv_properDistance_eq_iff {χ : ℝ} {c : SpeedOfLight} {t : Time} (ht : t ∈ U.I)\n    (hH : hubbleConstant U.a t ≠ 0) :\n    ∂ₜ (U.properDistance χ) t = (c : ℝ) ↔ U.properDistance χ t = U.hubbleRadius c t",
      "sorry": false
@@ -702,7 +750,7 @@
     {
      "name": "Cosmology.FLRW.transverseComovingDistance",
      "kind": "def",
-     "line": 176,
+     "line": 190,
      "doc": "The transverse comoving distance `r(χ) = S(χ)` for the spatial geometry of an FLRW model.",
      "statement": "noncomputable def transverseComovingDistance (χ : ℝ) : ℝ",
      "sorry": false
@@ -710,7 +758,7 @@
     {
      "name": "Cosmology.FLRW.transverseComovingDistance_of_curvature_pos",
      "kind": "lemma",
-     "line": 179,
+     "line": 193,
      "doc": "For a positive curvature parameter `K`, `r(χ) = (1 / √K) sin (√K χ)`.",
      "statement": "lemma transverseComovingDistance_of_curvature_pos (hK : 0 < U.geometry.curvature) (χ : ℝ) :\n    U.transverseComovingDistance χ\n      = 1 / √U.geometry.curvature * Real.sin (√U.geometry.curvature * χ)",
      "sorry": false
@@ -718,7 +766,7 @@
     {
      "name": "Cosmology.FLRW.transverseComovingDistance_of_curvature_eq_zero",
      "kind": "lemma",
-     "line": 198,
+     "line": 212,
      "doc": "For a zero curvature parameter, `r(χ) = χ`.",
      "statement": "lemma transverseComovingDistance_of_curvature_eq_zero (hK : U.geometry.curvature = 0) (χ : ℝ) :\n    U.transverseComovingDistance χ = χ",
      "sorry": false
@@ -726,7 +774,7 @@
     {
      "name": "Cosmology.FLRW.transverseComovingDistance_of_curvature_neg",
      "kind": "lemma",
-     "line": 208,
+     "line": 222,
      "doc": "For a negative curvature parameter `K`, `r(χ) = (1 / √(-K)) sinh (√(-K) χ)`.",
      "statement": "lemma transverseComovingDistance_of_curvature_neg (hK : U.geometry.curvature < 0) (χ : ℝ) :\n    U.transverseComovingDistance χ\n      = 1 / √(-U.geometry.curvature) * Real.sinh (√(-U.geometry.curvature) * χ)",
      "sorry": false
@@ -734,7 +782,7 @@
     {
      "name": "Cosmology.FLRW.particleHorizon",
      "kind": "def",
-     "line": 234,
+     "line": 248,
      "doc": "The particle horizon at `t`, the integral of `c / a` over the times of the interval of the\nmodel before `t`. It is a Lebesgue integral, equal to `0` when the integrand is not\nintegrable.",
      "statement": "noncomputable def particleHorizon (c : SpeedOfLight) (t : Time) : ℝ",
      "sorry": false
@@ -742,7 +790,7 @@
     {
      "name": "Cosmology.FLRW.eventHorizon",
      "kind": "def",
-     "line": 240,
+     "line": 254,
      "doc": "The event horizon at `t`, the integral of `c / a` over the times of the interval of the\nmodel after `t`. It is a Lebesgue integral, equal to `0` when the integrand is not\nintegrable.",
      "statement": "noncomputable def eventHorizon (c : SpeedOfLight) (t : Time) : ℝ",
      "sorry": false
@@ -750,7 +798,7 @@
     {
      "name": "Cosmology.FLRW.particleHorizon_einsteinDeSitter",
      "kind": "lemma",
-     "line": 244,
+     "line": 258,
      "doc": "The particle horizon of the Einstein-de Sitter model at `t > 0` is `3 c t₀^(2/3) t^(1/3)`.",
      "statement": "lemma particleHorizon_einsteinDeSitter {t₀ : Time} {c : SpeedOfLight} (ht₀ : 0 < t₀.val)\n    {t : Time} (ht : 0 < t.val) :\n    (einsteinDeSitter t₀ ht₀).particleHorizon c t\n      = 3 * (c : ℝ) * t₀.val ^ (2 / 3 : ℝ) * t.val ^ (1 / 3 : ℝ)",
      "sorry": false
@@ -1146,19 +1194,19 @@
    "file": "Physlib/Cosmology/FLRW/ReducedHubble.lean",
    "module": "Physlib.Cosmology.FLRW.ReducedHubble",
    "title": "The reduced Hubble function of the standard cosmological model",
-   "doc": "## i. Overview\n\nThe reduced Hubble function of the standard cosmological model is\n`E(x) = √(Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)`, with the density parameters of\n`Physlib.Cosmology.FLRW.DensityParameters` taken at a reference time `t₀`. For an FLRW model\nfilled with matter (`ρ ∝ a⁻³`) and radiation (`ρ ∝ a⁻⁴`) that solves the Friedmann equations, the\nHubble parameter is `H = H₀ E(a / a₀)` with `H₀ = H(t₀) > 0` and `H ≥ 0`. The scaling laws of the\ndensities between `t₀` and `t` are hypotheses, not derived here.\n\nThe equality scale factors are the values of `x = a / a₀` at which two terms of `E²` are equal:\nradiation and matter at `a_eq = Ω_r / Ω_m`, matter and cosmological constant at\n`a_Λ = (Ω_m / Ω_Λ)^(1/3)`.\n\n## ii. Key results\n\n- `reducedHubble`: the reduced Hubble function of the standard model.\n- `FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters`: the normalised Friedmann\n  equation `H² = H₀² (Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` with `x = a / a₀`.\n- `FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble`,\n  `FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble`: `H² = H₀² E(a / a₀)²` and\n  `H = H₀ E(a / a₀)`.\n- `equalityScaleFactorRadiationMatter`, `equalityScaleFactorMatterLambda` and the equalities\n  they realise.\n\n## iii. Table of contents\n\n- A. The reduced Hubble function\n- B. The equality scale factors\n- C. The Hubble parameter of a solution of the Friedmann equations\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nThe reduced Hubble function of the standard cosmological model is\n`E(x) = √(Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)`, with the density parameters of\n`Physlib.Cosmology.FLRW.DensityParameters` taken at a reference time `t₀`. For an FLRW model\nfilled with matter (`ρ ∝ a⁻³`) and radiation (`ρ ∝ a⁻⁴`) that solves the Friedmann equations, the\nHubble parameter is `H = H₀ E(a / a₀)` with `H₀ = H(t₀) > 0` and `H ≥ 0`. The scaling laws of the\ndensities between `t₀` and `t` are hypotheses, not derived here.\n\nThe equality scale factors are the values of `x = a / a₀` at which two terms of `E²` are equal:\nradiation and matter at `a_eq = Ω_r / Ω_m`, matter and cosmological constant at\n`a_Λ = (Ω_m / Ω_Λ)^(1/3)`.\n\n## ii. Key results\n\n- `reducedHubble`: the reduced Hubble function of the standard model.\n- `FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters`: the normalised Friedmann\n  equation `H² = H₀² (Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` with `x = a / a₀`.\n- `FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add`: the same with a further\n  fluid, such as dark energy, whose density has diluted by a factor `g`, adding the term `Ω_x g`.\n- `FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble`,\n  `FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble`: `H² = H₀² E(a / a₀)²` and\n  `H = H₀ E(a / a₀)`.\n- `equalityScaleFactorRadiationMatter`, `equalityScaleFactorMatterLambda` and the equalities\n  they realise.\n\n## iii. Table of contents\n\n- A. The reduced Hubble function\n- B. The equality scale factors\n- C. The Hubble parameter of a solution of the Friedmann equations\n\n## iv. References\n\n* None.",
    "copyright": "2026 Jinzheng Li",
    "sections": [
     {
-     "line": 55,
+     "line": 57,
      "text": "## A. The reduced Hubble function"
     },
     {
-     "line": 69,
+     "line": 71,
      "text": "## B. The equality scale factors"
     },
     {
-     "line": 106,
+     "line": 108,
      "text": "## C. The Hubble parameter of a solution of the Friedmann equations"
     }
    ],
@@ -1166,7 +1214,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.reducedHubble",
      "kind": "def",
-     "line": 66,
+     "line": 68,
      "doc": "The reduced Hubble function `E(x) = √(Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` of the standard\ncosmological model: the Hubble parameter in units of its value `H₀` at the reference time,\nas a function of the scale factor `x = a / a₀` in units of its reference value. The four\nterms are the shares of the cosmological constant, matter, radiation and curvature at the\nreference time, each diluted by its own power of `x`.",
      "statement": "noncomputable def reducedHubble (ΩΛ Ωm Ωr ΩK x : ℝ) : ℝ",
      "sorry": false
@@ -1174,7 +1222,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter",
      "kind": "def",
-     "line": 77,
+     "line": 79,
      "doc": "The radiation-matter equality scale factor `a_eq = Ω_r / Ω_m`: the value of `x = a / a₀`\nat which the matter and radiation terms of `E²` are equal; radiation dominates before it.",
      "statement": "noncomputable def equalityScaleFactorRadiationMatter (Ωr Ωm : ℝ) : ℝ",
      "sorry": false
@@ -1182,7 +1230,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda",
      "kind": "def",
-     "line": 82,
+     "line": 84,
      "doc": "The matter-Λ equality scale factor `a_Λ = (Ω_m / Ω_Λ)^(1/3)`: the value of `x = a / a₀`\nat which the matter term of `E²` equals `Ω_Λ`; the cosmological constant dominates after\nit.",
      "statement": "noncomputable def equalityScaleFactorMatterLambda (Ωm ΩΛ : ℝ) : ℝ",
      "sorry": false
@@ -1190,7 +1238,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter_spec",
      "kind": "lemma",
-     "line": 85,
+     "line": 87,
      "doc": "At `a_eq`, the matter and radiation terms of `E²` are equal.",
      "statement": "lemma equalityScaleFactorRadiationMatter_spec {Ωr Ωm : ℝ} (hr : 0 < Ωr) (hm : 0 < Ωm) :\n    Ωm * equalityScaleFactorRadiationMatter Ωr Ωm ^ (-3 : ℝ)\n      = Ωr * equalityScaleFactorRadiationMatter Ωr Ωm ^ (-4 : ℝ)",
      "sorry": false
@@ -1198,15 +1246,23 @@
     {
      "name": "Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda_spec",
      "kind": "lemma",
-     "line": 97,
+     "line": 99,
      "doc": "At `a_Λ`, the matter term of `E²` equals `Ω_Λ`.",
      "statement": "lemma equalityScaleFactorMatterLambda_spec {Ωm ΩΛ : ℝ} (hm : 0 < Ωm) (hL : 0 < ΩΛ) :\n    Ωm * equalityScaleFactorMatterLambda Ωm ΩΛ ^ (-3 : ℝ) = ΩΛ",
      "sorry": false
     },
     {
+     "name": "Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add",
+     "kind": "lemma",
+     "line": 127,
+     "doc": "For a solution of the Friedmann equations whose density is that of matter, radiation and one\nfurther fluid `F_x`, take two times `t` and `t₀` of the interval of the model with `H(t₀) ≠ 0`\nat which `ρ_m(t) = ρ_m(t₀) (a(t₀) / a(t))³`, `ρ_r(t) = ρ_r(t₀) (a(t₀) / a(t))⁴` and\n`ρ_x(t) = ρ_x(t₀) g`, where `g` is the factor by which the further fluid has diluted (for\nexample `g = x^(-3(1 + w))` for a constant equation of state `w`). Then\n`H² = H₀² (Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻² + Ω_x g)` with `x = a(t) / a(t₀)` and the density\nparameters taken at `t₀`.",
+     "statement": "lemma sq_hubbleConstant_eq_mul_densityParameters_add {Fx : CosmicFluid} {g : ℝ}\n    (h : U.FriedmannSolution F Λ G c) (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s + Fx.ρ s)\n    {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I) (hH₀ : hubbleConstant U.a t₀ ≠ 0)\n    (hm : Fm.ρ t = Fm.ρ t₀ * (U.a t₀ / U.a t) ^ 3) (hr : Fr.ρ t = Fr.ρ t₀ * (U.a t₀ / U.a t) ^ 4)\n    (hx : Fx.ρ t = Fx.ρ t₀ * g) :\n    hubbleConstant U.a t ^ 2 = hubbleConstant U.a t₀ ^ 2\n      * (U.lambdaDensityParameter Λ c t₀ + U.densityParameter Fm G t₀ * (U.a t / U.a t₀) ^ (-3 : ℝ)\n        + U.densityParameter Fr G t₀ * (U.a t / U.a t₀) ^ (-4 : ℝ)\n        + U.curvatureDensityParameter c t₀ * (U.a t / U.a t₀) ^ (-2 : ℝ)\n        + U.densityParameter Fx G t₀ * g)",
+     "sorry": false
+    },
+    {
      "name": "Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters",
      "kind": "lemma",
-     "line": 123,
+     "line": 161,
      "doc": "For a solution of the Friedmann equations whose density is that of matter plus that of\nradiation, take two times `t` and `t₀` of the interval of the model with `H(t₀) ≠ 0` at which\n`ρ_m(t) = ρ_m(t₀) (a(t₀) / a(t))³` and `ρ_r(t) = ρ_r(t₀) (a(t₀) / a(t))⁴`. Then\n`H² = H₀² (Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` with `x = a(t) / a(t₀)` and the density\nparameters taken at `t₀`.",
      "statement": "lemma sq_hubbleConstant_eq_mul_densityParameters (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I)\n    (hH₀ : hubbleConstant U.a t₀ ≠ 0)\n    (hm : Fm.ρ t = Fm.ρ t₀ * (U.a t₀ / U.a t) ^ 3) (hr : Fr.ρ t = Fr.ρ t₀ * (U.a t₀ / U.a t) ^ 4) :\n    hubbleConstant U.a t ^ 2 = hubbleConstant U.a t₀ ^ 2\n      * (U.lambdaDensityParameter Λ c t₀ + U.densityParameter Fm G t₀ * (U.a t / U.a t₀) ^ (-3 : ℝ)\n        + U.densityParameter Fr G t₀ * (U.a t / U.a t₀) ^ (-4 : ℝ)\n        + U.curvatureDensityParameter c t₀ * (U.a t / U.a t₀) ^ (-2 : ℝ))",
      "sorry": false
@@ -1214,7 +1270,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble",
      "kind": "lemma",
-     "line": 153,
+     "line": 175,
      "doc": "`H² = H₀² E(a / a₀)²`, under the hypotheses of\n`sq_hubbleConstant_eq_mul_densityParameters`.",
      "statement": "lemma sq_hubbleConstant_eq_reducedHubble (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I)\n    (hH₀ : hubbleConstant U.a t₀ ≠ 0)\n    (hm : Fm.ρ t = Fm.ρ t₀ * (U.a t₀ / U.a t) ^ 3) (hr : Fr.ρ t = Fr.ρ t₀ * (U.a t₀ / U.a t) ^ 4) :\n    hubbleConstant U.a t ^ 2 = hubbleConstant U.a t₀ ^ 2\n      * reducedHubble (U.lambdaDensityParameter Λ c t₀) (U.densityParameter Fm G t₀)\n        (U.densityParameter Fr G t₀) (U.curvatureDensityParameter c t₀) (U.a t / U.a t₀) ^ 2",
      "sorry": false
@@ -1222,7 +1278,7 @@
     {
      "name": "Cosmology.FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble",
      "kind": "lemma",
-     "line": 175,
+     "line": 197,
      "doc": "`H = H₀ E(a / a₀)` for `0 < H₀` and `0 ≤ H`, under the hypotheses of\n`sq_hubbleConstant_eq_reducedHubble`.",
      "statement": "lemma hubbleConstant_eq_reducedHubble (h : U.FriedmannSolution F Λ G c)\n    (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s) {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I)\n    (hH₀ : 0 < hubbleConstant U.a t₀) (hH : 0 ≤ hubbleConstant U.a t)\n    (hm : Fm.ρ t = Fm.ρ t₀ * (U.a t₀ / U.a t) ^ 3) (hr : Fr.ρ t = Fr.ρ t₀ * (U.a t₀ / U.a t) ^ 4) :\n    hubbleConstant U.a t = hubbleConstant U.a t₀\n      * reducedHubble (U.lambdaDensityParameter Λ c t₀) (U.densityParameter Fm G t₀)\n        (U.densityParameter Fr G t₀) (U.curvatureDensityParameter c t₀) (U.a t / U.a t₀)",
      "sorry": false

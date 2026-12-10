@@ -8,7 +8,7 @@ proof: formalized
 
 # Products of two field strengths as bi-adjoint gauge tensors
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.MassWeight.MassDimEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean): 109 declarations, 109 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.MassWeight.MassDimEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean): 109 declarations, 109 with a docstring.
 
 > The gauge and Lorentz invariants of the gauge sector at mass weight eight, the kinetic and theta
 > terms of the three gauge groups.
@@ -80,7 +80,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.M
 > each adjoint family's span to `⊥`; `ReducesInvariantsTo.iSup` joins the families of one
 > kind, and `ReducesInvariantsTo.sup` joins the kinds.
 
-**`StandardModel.GaugeSector.iSup_span_singleton_le`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L117).
+**`StandardModel.GaugeSector.iSup_span_singleton_le`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L117).
 
 > A span lies in a submodule as soon as its generators do.
 
@@ -90,7 +90,7 @@ lemma iSup_span_singleton_le {ι : Sort*} (T : ι → fieldData.LocalCovFieldAlg
     (hV : ∀ i, T i ∈ V) : (⨆ i, ℂ ∙ T i) ≤ V
 ```
 
-**`StandardModel.GaugeSector.mem_iSup_span₃`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L123).
+**`StandardModel.GaugeSector.mem_iSup_span₃`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L123).
 
 > A generator of a family with three indices lies in its span.
 
@@ -100,7 +100,7 @@ lemma mem_iSup_span₃ {α β γ : Sort*} (T : α → β → γ → fieldData.Lo
     T a b c ∈ ⨆ (a) (b) (c), ℂ ∙ T a b c
 ```
 
-**`StandardModel.GaugeSector.span_stable_of_map_eq_sum`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L131).
+**`StandardModel.GaugeSector.span_stable_of_map_eq_sum`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L131).
 
 > A linear map moving each generator to a combination of the generators carries the span
 > into itself; the transformation laws of this file all have this shape.
@@ -112,7 +112,7 @@ lemma span_stable_of_map_eq_sum {ι : Type} [Fintype ι] (T : ι → fieldData.L
     ∀ y ∈ Submodule.span ℂ (Set.range T), f y ∈ Submodule.span ℂ (Set.range T)
 ```
 
-**`StandardModel.GaugeSector.map_eq_self_of_mem_iSup_span`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L138).
+**`StandardModel.GaugeSector.map_eq_self_of_mem_iSup_span`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L138).
 
 > A linear map fixing each generator fixes the span pointwise.
 
@@ -122,7 +122,7 @@ lemma map_eq_self_of_mem_iSup_span {ι : Sort*} (T : ι → fieldData.LocalCovFi
     (hf : ∀ i, f (T i) = T i) : ∀ y ∈ ⨆ i, ℂ ∙ T i, f y = y
 ```
 
-**`StandardModel.GaugeSector.span_singleton_mul_span_singleton_le`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L146).
+**`StandardModel.GaugeSector.span_singleton_mul_span_singleton_le`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L146).
 
 > The product of two lines lies in a submodule as soon as the product of the two
 > generators does.
@@ -134,7 +134,7 @@ lemma span_singleton_mul_span_singleton_le {a b : fieldData.LocalCovFieldAlgebra
     (ℂ ∙ a) * (ℂ ∙ b) ≤ V
 ```
 
-**`StandardModel.GaugeSector.iSup_span_mul_iSup_span_le`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L155).
+**`StandardModel.GaugeSector.iSup_span_mul_iSup_span_le`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L155).
 
 > The product of two spans lies in a submodule as soon as the products of their
 > generators do.
@@ -148,7 +148,7 @@ lemma iSup_span_mul_iSup_span_le {α β γ α' β' γ' : Sort*}
     (⨆ (a) (b) (c), ℂ ∙ T a b c) * (⨆ (a) (b) (c), ℂ ∙ T' a b c) ≤ V
 ```
 
-**`StandardModel.GaugeSector.sum_mul_sum_eq_sum_pi_two`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L167).
+**`StandardModel.GaugeSector.sum_mul_sum_eq_sum_pi_two`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L167).
 
 > A product of two combinations is a combination indexed by pairs.
 
@@ -159,7 +159,7 @@ lemma sum_mul_sum_eq_sum_pi_two {k : ℕ} (c₀ c₁ : Fin k → ℂ)
       = ∑ d : Fin 2 → Fin k, (c₀ (d 0) * c₁ (d 1)) • (X (d 0) * Y (d 1))
 ```
 
-**`StandardModel.GaugeSector.map_mul_fixed_eq_sum`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L178).
+**`StandardModel.GaugeSector.map_mul_fixed_eq_sum`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L178).
 
 > A multiplicative map moving a family by a matrix and fixing a vector moves the
 > products of the family with that vector by the same matrix.
@@ -173,7 +173,7 @@ lemma map_mul_fixed_eq_sum {k : ℕ}
     (hv : f v = v) (l : Fin k) : f (T l * v) = ∑ a, c a l • (T a * v)
 ```
 
-**`StandardModel.GaugeSector.map_fixed_mul_eq_sum`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L188).
+**`StandardModel.GaugeSector.map_fixed_mul_eq_sum`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L188).
 
 > The mirror of `map_mul_fixed_eq_sum` with the fixed vector on the left.
 
@@ -195,7 +195,7 @@ lemma map_fixed_mul_eq_sum {k : ℕ}
 > strengths by the `su(2)` adjoint matrix of the isospin factor, and the hypercharge field
 > strength is fixed. The colour factor alone fixes the `W`-boson field strengths as well.
 
-**`StandardModel.GaugeSector.repGauge_F_coord`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L212).
+**`StandardModel.GaugeSector.repGauge_F_coord`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L212).
 
 > The field-strength symbol evaluated on a standard-basis coordinate transforms under
 > the gauge group through the column of `adjointMatrix` indexed by that coordinate.
@@ -208,7 +208,7 @@ lemma repGauge_F_coord (g : GaugeGroupI) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
           gaugeFieldStrength l μ ν (GaugeAlgebra.stdBasis.coord b)
 ```
 
-**`StandardModel.GaugeSector.repGauge_gluonField`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L226).
+**`StandardModel.GaugeSector.repGauge_gluonField`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L226).
 
 > The gluon field strength transforms in the adjoint representation of the `su(3)`
 > factor of the gauge group.
@@ -221,7 +221,7 @@ lemma repGauge_gluonField (g : GaugeGroupI) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
           gluonField l μ ν a
 ```
 
-**`StandardModel.GaugeSector.repGauge_wField`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L237).
+**`StandardModel.GaugeSector.repGauge_wField`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L237).
 
 > The `W`-boson field strength transforms in the adjoint representation of the `su(2)`
 > factor of the gauge group.
@@ -234,7 +234,7 @@ lemma repGauge_wField (g : GaugeGroupI) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3
           wField l μ ν i
 ```
 
-**`StandardModel.GaugeSector.repGauge_hyperchargeField`**, a lemma, [line 248](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L248).
+**`StandardModel.GaugeSector.repGauge_hyperchargeField`**, a lemma, [line 248](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L248).
 
 > The hypercharge field strength is gauge invariant, the adjoint action of the gauge
 > group on the `u(1)` factor of the gauge algebra is trivial.
@@ -245,7 +245,7 @@ lemma repGauge_hyperchargeField (g : GaugeGroupI) {n : ℕ} (l : Fin n → Fin 1
     repGaugeGroupI g (hyperchargeField l μ ν) = hyperchargeField l μ ν
 ```
 
-**`StandardModel.GaugeSector.repGauge_su3_wField`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L257).
+**`StandardModel.GaugeSector.repGauge_su3_wField`**, a lemma, [line 257](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L257).
 
 > The `W`-boson field strengths are fixed by the colour factor of the gauge group, since the
 > `su(2)` block of the adjoint matrix reads the isospin factor alone.
@@ -256,7 +256,7 @@ lemma repGauge_su3_wField (U : specialUnitaryGroup (Fin 3) ℂ) {n : ℕ}
     repGaugeGroupI (U, 1, 1) (wField l μ ν i) = wField l μ ν i
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_colourAdj_gluonField`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L273).
+**`StandardModel.GaugeSector.isEquivariant_colourAdj_gluonField`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L273).
 
 > The gluon field strengths at fixed derivative slots and covector indices form a family
 > of one `su(3)` adjoint index.
@@ -267,7 +267,7 @@ lemma isEquivariant_colourAdj_gluonField {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
       (liftComponents ((gluonField l μ ν) ∘ relabelAdjIdx su3Label))
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_isospinAdj_wField`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L280).
+**`StandardModel.GaugeSector.isEquivariant_isospinAdj_wField`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L280).
 
 > The `W`-boson field strengths at fixed derivative slots and covector indices form a
 > family of one `su(2)` adjoint index.
@@ -290,7 +290,7 @@ lemma isEquivariant_isospinAdj_wField {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) 
 > gauge group and has mass weight eight, the sum of the mass weights of its two factors; so
 > is the twice-derived hypercharge field strength, the other shape of mass weight eight.
 
-**`StandardModel.GaugeSector.EightIdx`**, an abbrev, [line 304](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L304).
+**`StandardModel.GaugeSector.EightIdx`**, an abbrev, [line 304](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L304).
 
 > The index of a product of two underived field strengths, the two covector indices of
 > the first factor followed by the two of the second, read as one family of four
@@ -300,7 +300,7 @@ lemma isEquivariant_isospinAdj_wField {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) 
 abbrev EightIdx : Type
 ```
 
-**`StandardModel.GaugeSector.gluonPair`**, a def, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L308).
+**`StandardModel.GaugeSector.gluonPair`**, a def, [line 308](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L308).
 
 > The product of two underived gluon field strengths at the covector indices `p`, indexed
 > by the two `su(3)` adjoint indices it carries.
@@ -309,7 +309,7 @@ abbrev EightIdx : Type
 noncomputable def gluonPair (p : EightIdx) (a : Fin 2 → Fin 8) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.wPair`**, a def, [line 313](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L313).
+**`StandardModel.GaugeSector.wPair`**, a def, [line 313](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L313).
 
 > The product of two underived `W`-boson field strengths at the covector indices `p`,
 > indexed by the two `su(2)` adjoint indices it carries.
@@ -318,7 +318,7 @@ noncomputable def gluonPair (p : EightIdx) (a : Fin 2 → Fin 8) : fieldData.Loc
 noncomputable def wPair (p : EightIdx) (a : Fin 2 → Fin 3) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.hyperchargePair`**, a def, [line 318](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L318).
+**`StandardModel.GaugeSector.hyperchargePair`**, a def, [line 318](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L318).
 
 > The product of two underived hypercharge field strengths at the covector indices `p`,
 > indexed by the two `u(1)` adjoint indices it carries.
@@ -328,7 +328,7 @@ noncomputable def hyperchargePair (p : EightIdx)
     (_ : Fin 2 → Fin 1) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.hyperchargeDeriv`**, a def, [line 324](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L324).
+**`StandardModel.GaugeSector.hyperchargeDeriv`**, a def, [line 324](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L324).
 
 > The twice-derived hypercharge field strength at the derivative slots `d 0`, `d 1` and
 > the covector indices `d 2`, `d 3`.
@@ -337,7 +337,7 @@ noncomputable def hyperchargePair (p : EightIdx)
 noncomputable def hyperchargeDeriv (d : EightIdx) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.repGaugeGroupI_gluonPair_eq_sum`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L329).
+**`StandardModel.GaugeSector.repGaugeGroupI_gluonPair_eq_sum`**, a lemma, [line 329](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L329).
 
 > A gauge transformation moves a gluon pair as the `SU(3)` factor of that gauge group
 > element moves a tensor with two `su(3)` adjoint indices.
@@ -349,7 +349,7 @@ lemma repGaugeGroupI_gluonPair_eq_sum (p : EightIdx) (g : GaugeGroupI) (l : Fin 
         gluonPair p a
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_colourAdjAdj_gluonPair`**, a lemma, [line 337](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L337).
+**`StandardModel.GaugeSector.isEquivariant_colourAdjAdj_gluonPair`**, a lemma, [line 337](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L337).
 
 > A gluon pair is a bi-adjoint `su(3)` tensor.
 
@@ -359,7 +359,7 @@ lemma isEquivariant_colourAdjAdj_gluonPair (p : EightIdx) :
       (liftComponents ((gluonPair p) ∘ relabelAdjPairIdx su3Label))
 ```
 
-**`StandardModel.GaugeSector.repGaugeGroupI_wPair_eq_sum`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L344).
+**`StandardModel.GaugeSector.repGaugeGroupI_wPair_eq_sum`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L344).
 
 > A gauge transformation moves a `W`-boson pair as the `SU(2)` factor of that gauge group
 > element moves a tensor with two `su(2)` adjoint indices.
@@ -371,7 +371,7 @@ lemma repGaugeGroupI_wPair_eq_sum (p : EightIdx) (g : GaugeGroupI) (l : Fin 2 �
         wPair p a
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_isospinAdjAdj_wPair`**, a lemma, [line 352](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L352).
+**`StandardModel.GaugeSector.isEquivariant_isospinAdjAdj_wPair`**, a lemma, [line 352](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L352).
 
 > A `W`-boson pair is a bi-adjoint `su(2)` tensor.
 
@@ -381,7 +381,7 @@ lemma isEquivariant_isospinAdjAdj_wPair (p : EightIdx) :
       (liftComponents ((wPair p) ∘ relabelAdjPairIdx su2Label))
 ```
 
-**`StandardModel.GaugeSector.repGaugeGroupI_hyperchargePair`**, a lemma, [line 358](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L358).
+**`StandardModel.GaugeSector.repGaugeGroupI_hyperchargePair`**, a lemma, [line 358](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L358).
 
 > A gauge transformation fixes a hypercharge pair, which is the `u(1)` bi-adjoint law.
 
@@ -390,7 +390,7 @@ lemma repGaugeGroupI_hyperchargePair (p : EightIdx) (g : GaugeGroupI) (l : Fin 2
     repGaugeGroupI g (hyperchargePair p l) = hyperchargePair p l
 ```
 
-**`StandardModel.GaugeSector.gluonTrace`**, a def, [line 364](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L364).
+**`StandardModel.GaugeSector.gluonTrace`**, a def, [line 364](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L364).
 
 > The gluon trace contraction at the covector indices `p`, the Kronecker contraction of
 > the two colour indices of the gluon pair.
@@ -399,7 +399,7 @@ lemma repGaugeGroupI_hyperchargePair (p : EightIdx) (g : GaugeGroupI) (l : Fin 2
 noncomputable def gluonTrace (p : EightIdx) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.wTrace`**, a def, [line 368](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L368).
+**`StandardModel.GaugeSector.wTrace`**, a def, [line 368](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L368).
 
 > The `W`-boson trace contraction at the covector indices `p`.
 
@@ -407,7 +407,7 @@ noncomputable def gluonTrace (p : EightIdx) : fieldData.LocalCovFieldAlgebra
 noncomputable def wTrace (p : EightIdx) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.hyperchargeTrace`**, a def, [line 372](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L372).
+**`StandardModel.GaugeSector.hyperchargeTrace`**, a def, [line 372](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L372).
 
 > The hypercharge trace contraction at the covector indices `p`.
 
@@ -415,7 +415,7 @@ noncomputable def wTrace (p : EightIdx) : fieldData.LocalCovFieldAlgebra
 noncomputable def hyperchargeTrace (p : EightIdx) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.gluonTrace_eq`**, a lemma, [line 376](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L376).
+**`StandardModel.GaugeSector.gluonTrace_eq`**, a lemma, [line 376](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L376).
 
 > The gluon trace contraction is the kinetic pairing of two gluon field strengths.
 
@@ -425,7 +425,7 @@ lemma gluonTrace_eq (p : EightIdx) :
       = ∑ a : Fin 8, gluonField ![] (p 0) (p 1) a * gluonField ![] (p 2) (p 3) a
 ```
 
-**`StandardModel.GaugeSector.wTrace_eq`**, a lemma, [line 383](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L383).
+**`StandardModel.GaugeSector.wTrace_eq`**, a lemma, [line 383](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L383).
 
 > The `W`-boson trace contraction is the kinetic pairing of two `W`-boson field
 > strengths.
@@ -435,7 +435,7 @@ lemma wTrace_eq (p : EightIdx) :
     wTrace p = ∑ i : Fin 3, wField ![] (p 0) (p 1) i * wField ![] (p 2) (p 3) i
 ```
 
-**`StandardModel.GaugeSector.hyperchargeTrace_eq`**, a lemma, [line 389](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L389).
+**`StandardModel.GaugeSector.hyperchargeTrace_eq`**, a lemma, [line 389](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L389).
 
 > The hypercharge trace contraction is the product of the two hypercharge field
 > strengths, the `u(1)` factor being one dimensional.
@@ -446,7 +446,7 @@ lemma hyperchargeTrace_eq (p : EightIdx) :
       = hyperchargeField ![] (p 0) (p 1) * hyperchargeField ![] (p 2) (p 3)
 ```
 
-**`StandardModel.GaugeSector.repGauge_gluonTrace`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L395).
+**`StandardModel.GaugeSector.repGauge_gluonTrace`**, a lemma, [line 395](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L395).
 
 > The gluon trace contraction is fixed by the whole gauge group.
 
@@ -455,7 +455,7 @@ lemma repGauge_gluonTrace (g : GaugeGroupI) (p : EightIdx) :
     repGaugeGroupI g (gluonTrace p) = gluonTrace p
 ```
 
-**`StandardModel.GaugeSector.repGauge_wTrace`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L400).
+**`StandardModel.GaugeSector.repGauge_wTrace`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L400).
 
 > The `W`-boson trace contraction is fixed by the whole gauge group.
 
@@ -464,7 +464,7 @@ lemma repGauge_wTrace (g : GaugeGroupI) (p : EightIdx) :
     repGaugeGroupI g (wTrace p) = wTrace p
 ```
 
-**`StandardModel.GaugeSector.repGauge_hyperchargeTrace`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L405).
+**`StandardModel.GaugeSector.repGauge_hyperchargeTrace`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L405).
 
 > The hypercharge trace contraction is fixed by the whole gauge group.
 
@@ -473,7 +473,7 @@ lemma repGauge_hyperchargeTrace (g : GaugeGroupI) (p : EightIdx) :
     repGaugeGroupI g (hyperchargeTrace p) = hyperchargeTrace p
 ```
 
-**`StandardModel.GaugeSector.repGauge_hyperchargeDeriv`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L410).
+**`StandardModel.GaugeSector.repGauge_hyperchargeDeriv`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L410).
 
 > The twice-derived hypercharge field strength is fixed by the whole gauge group.
 
@@ -482,7 +482,7 @@ lemma repGauge_hyperchargeDeriv (g : GaugeGroupI) (d : EightIdx) :
     repGaugeGroupI g (hyperchargeDeriv d) = hyperchargeDeriv d
 ```
 
-**`StandardModel.GaugeSector.F_mem_derivSubmodule`**, a lemma, [line 416](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L416).
+**`StandardModel.GaugeSector.F_mem_derivSubmodule`**, a lemma, [line 416](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L416).
 
 > Every field-strength symbol lies in the derivative submodule of its own number of
 > covariant derivatives.
@@ -492,7 +492,7 @@ lemma F_mem_derivSubmodule {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fi
     (φ : Module.Dual ℝ GaugeAlgebra) : gaugeFieldStrength l μ ν φ ∈ derivSubmodule n
 ```
 
-**`StandardModel.GaugeSector.F_mem_massWeightSubmodule`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L423).
+**`StandardModel.GaugeSector.F_mem_massWeightSubmodule`**, a lemma, [line 423](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L423).
 
 > A field-strength symbol with `n` covariant derivatives has mass weight `2 * (2 + n)`.
 
@@ -502,7 +502,7 @@ lemma F_mem_massWeightSubmodule {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν
       n))
 ```
 
-**`StandardModel.GaugeSector.F_mul_F_mem_massWeightSubmodule_eight`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L429).
+**`StandardModel.GaugeSector.F_mul_F_mem_massWeightSubmodule_eight`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L429).
 
 > A product of two underived field-strength symbols has mass weight eight.
 
@@ -512,7 +512,7 @@ lemma F_mul_F_mem_massWeightSubmodule_eight (μ ν μ' ν' : Fin 1 ⊕ Fin 3)
     gaugeFieldStrength ![] μ ν φ * gaugeFieldStrength ![] μ' ν' φ' ∈ massWeightSubmodule 8
 ```
 
-**`StandardModel.GaugeSector.gluonTrace_mem_massWeightSubmodule`**, a lemma, [line 436](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L436).
+**`StandardModel.GaugeSector.gluonTrace_mem_massWeightSubmodule`**, a lemma, [line 436](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L436).
 
 > The gluon trace contraction has mass weight eight.
 
@@ -521,7 +521,7 @@ lemma gluonTrace_mem_massWeightSubmodule (p : EightIdx) :
     gluonTrace p ∈ massWeightSubmodule 8
 ```
 
-**`StandardModel.GaugeSector.wTrace_mem_massWeightSubmodule`**, a lemma, [line 442](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L442).
+**`StandardModel.GaugeSector.wTrace_mem_massWeightSubmodule`**, a lemma, [line 442](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L442).
 
 > The `W`-boson trace contraction has mass weight eight.
 
@@ -529,7 +529,7 @@ lemma gluonTrace_mem_massWeightSubmodule (p : EightIdx) :
 lemma wTrace_mem_massWeightSubmodule (p : EightIdx) : wTrace p ∈ massWeightSubmodule 8
 ```
 
-**`StandardModel.GaugeSector.hyperchargeTrace_mem_massWeightSubmodule`**, a lemma, [line 447](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L447).
+**`StandardModel.GaugeSector.hyperchargeTrace_mem_massWeightSubmodule`**, a lemma, [line 447](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L447).
 
 > The hypercharge trace contraction has mass weight eight.
 
@@ -538,7 +538,7 @@ lemma hyperchargeTrace_mem_massWeightSubmodule (p : EightIdx) :
     hyperchargeTrace p ∈ massWeightSubmodule 8
 ```
 
-**`StandardModel.GaugeSector.hyperchargeDeriv_mem_massWeightSubmodule`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L453).
+**`StandardModel.GaugeSector.hyperchargeDeriv_mem_massWeightSubmodule`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L453).
 
 > The twice-derived hypercharge field strength has mass weight `2 * (2 + 2)`, eight.
 
@@ -566,7 +566,7 @@ lemma hyperchargeDeriv_mem_massWeightSubmodule (d : EightIdx) :
 > - A `W`-boson symbol, alone or against a hypercharge symbol, carries an unpaired `su(2)`
 >   adjoint index. These are the isospin families, with maps out of `SuT[2, .adj]`.
 
-**`StandardModel.GaugeSector.gluonPairSpan`**, a def, [line 482](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L482).
+**`StandardModel.GaugeSector.gluonPairSpan`**, a def, [line 482](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L482).
 
 > The join, over all covector indices, of the spans of the gluon pair families.
 
@@ -574,7 +574,7 @@ lemma hyperchargeDeriv_mem_massWeightSubmodule (d : EightIdx) :
 noncomputable def gluonPairSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.wPairSpan`**, a def, [line 486](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L486).
+**`StandardModel.GaugeSector.wPairSpan`**, a def, [line 486](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L486).
 
 > The join, over all covector indices, of the spans of the `W`-boson pair families.
 
@@ -582,7 +582,7 @@ noncomputable def gluonPairSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 noncomputable def wPairSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.hyperchargeTraceSpan`**, a def, [line 490](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L490).
+**`StandardModel.GaugeSector.hyperchargeTraceSpan`**, a def, [line 490](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L490).
 
 > The span of the hypercharge trace contractions.
 
@@ -590,7 +590,7 @@ noncomputable def wPairSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 noncomputable def hyperchargeTraceSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.hyperchargeDerivSpan`**, a def, [line 494](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L494).
+**`StandardModel.GaugeSector.hyperchargeDerivSpan`**, a def, [line 494](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L494).
 
 > The span of the twice-derived hypercharge field strengths.
 
@@ -598,7 +598,7 @@ noncomputable def hyperchargeTraceSpan : Submodule ℂ fieldData.LocalCovFieldAl
 noncomputable def hyperchargeDerivSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.neutralVec`**, a def, [line 499](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L499).
+**`StandardModel.GaugeSector.neutralVec`**, a def, [line 499](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L499).
 
 > The underived symbols of the factors other than colour, on the `W`-boson and hypercharge
 > coordinates of the standard basis.
@@ -608,7 +608,7 @@ noncomputable def neutralVec (μ ν : Fin 1 ⊕ Fin 3) (j : Fin 3 ⊕ Fin 1) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.repGauge_su3_neutralVec`**, a lemma, [line 505](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L505).
+**`StandardModel.GaugeSector.repGauge_su3_neutralVec`**, a lemma, [line 505](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L505).
 
 > The symbols of the factors other than colour are fixed by the colour factor of the gauge
 > group.
@@ -618,7 +618,7 @@ lemma repGauge_su3_neutralVec (U : specialUnitaryGroup (Fin 3) ℂ) (μ ν : Fin
     ∀ j, repGaugeGroupI (U, 1, 1) (neutralVec μ ν j) = neutralVec μ ν j
 ```
 
-**`StandardModel.GaugeSector.DerivIdx`**, an abbrev, [line 514](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L514).
+**`StandardModel.GaugeSector.DerivIdx`**, an abbrev, [line 514](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L514).
 
 > The index of a twice-derived symbol, the two derivative slots and the two covector
 > indices.
@@ -627,7 +627,7 @@ lemma repGauge_su3_neutralVec (U : specialUnitaryGroup (Fin 3) ℂ) (μ ν : Fin
 abbrev DerivIdx : Type
 ```
 
-**`StandardModel.GaugeSector.MixIdx`**, an abbrev, [line 519](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L519).
+**`StandardModel.GaugeSector.MixIdx`**, an abbrev, [line 519](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L519).
 
 > The index of a mixed product with a gluon symbol, the two covector indices of the gluon
 > factor, the two of the other factor, and the coordinate of the other factor.
@@ -636,7 +636,7 @@ abbrev DerivIdx : Type
 abbrev MixIdx : Type
 ```
 
-**`StandardModel.GaugeSector.ColourIdx`**, an abbrev, [line 525](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L525).
+**`StandardModel.GaugeSector.ColourIdx`**, an abbrev, [line 525](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L525).
 
 > The index of a family carrying one unpaired `su(3)` adjoint index at mass weight
 > eight, a twice-derived gluon tower, or an underived gluon field strength against an
@@ -646,7 +646,7 @@ abbrev MixIdx : Type
 abbrev ColourIdx : Type
 ```
 
-**`StandardModel.GaugeSector.colourFamily`**, a def, [line 528](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L528).
+**`StandardModel.GaugeSector.colourFamily`**, a def, [line 528](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L528).
 
 > The families carrying one unpaired `su(3)` adjoint index.
 
@@ -654,7 +654,7 @@ abbrev ColourIdx : Type
 noncomputable def colourFamily : ColourIdx → Fin 8 → fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_colourAdj_colourFamily`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L537).
+**`StandardModel.GaugeSector.isEquivariant_colourAdj_colourFamily`**, a lemma, [line 537](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L537).
 
 > Each colour family is an `su(3)` adjoint family, the colour factor moves the gluon
 > index and fixes the other factor.
@@ -665,7 +665,7 @@ lemma isEquivariant_colourAdj_colourFamily :
       (liftComponents ((colourFamily i) ∘ relabelAdjIdx su3Label))
 ```
 
-**`StandardModel.GaugeSector.IsospinIdx`**, an abbrev, [line 549](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L549).
+**`StandardModel.GaugeSector.IsospinIdx`**, an abbrev, [line 549](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L549).
 
 > The index of a family carrying one unpaired `su(2)` adjoint index at mass weight
 > eight, a twice-derived `W`-boson tower, or an underived `W`-boson field strength against
@@ -675,7 +675,7 @@ lemma isEquivariant_colourAdj_colourFamily :
 abbrev IsospinIdx : Type
 ```
 
-**`StandardModel.GaugeSector.isospinFamily`**, a def, [line 552](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L552).
+**`StandardModel.GaugeSector.isospinFamily`**, a def, [line 552](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L552).
 
 > The families carrying one unpaired `su(2)` adjoint index.
 
@@ -683,7 +683,7 @@ abbrev IsospinIdx : Type
 noncomputable def isospinFamily : IsospinIdx → Fin 3 → fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_isospinAdj_isospinFamily`**, a lemma, [line 559](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L559).
+**`StandardModel.GaugeSector.isEquivariant_isospinAdj_isospinFamily`**, a lemma, [line 559](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L559).
 
 > Each isospin family is an `su(2)` adjoint family, the isospin factor moves the
 > `W`-boson index and fixes hypercharge.
@@ -694,7 +694,7 @@ lemma isEquivariant_isospinAdj_isospinFamily :
       (liftComponents ((isospinFamily i) ∘ relabelAdjIdx su2Label))
 ```
 
-**`StandardModel.GaugeSector.repGauge_su3_isospinFamily`**, a lemma, [line 570](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L570).
+**`StandardModel.GaugeSector.repGauge_su3_isospinFamily`**, a lemma, [line 570](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L570).
 
 > The isospin families are fixed by the colour factor, every one of their factors
 > being.
@@ -705,7 +705,7 @@ lemma repGauge_su3_isospinFamily (U : specialUnitaryGroup (Fin 3) ℂ) :
       repGaugeGroupI (U, 1, 1) (isospinFamily i a) = isospinFamily i a
 ```
 
-**`StandardModel.GaugeSector.unpairedColourSpan`**, a def, [line 580](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L580).
+**`StandardModel.GaugeSector.unpairedColourSpan`**, a def, [line 580](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L580).
 
 > The join of the spans of the colour families.
 
@@ -713,7 +713,7 @@ lemma repGauge_su3_isospinFamily (U : specialUnitaryGroup (Fin 3) ℂ) :
 noncomputable def unpairedColourSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.unpairedIsospinSpan`**, a def, [line 584](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L584).
+**`StandardModel.GaugeSector.unpairedIsospinSpan`**, a def, [line 584](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L584).
 
 > The join of the spans of the isospin families.
 
@@ -721,7 +721,7 @@ noncomputable def unpairedColourSpan : Submodule ℂ fieldData.LocalCovFieldAlge
 noncomputable def unpairedIsospinSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.colourFamily_mem`**, a lemma, [line 588](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L588).
+**`StandardModel.GaugeSector.colourFamily_mem`**, a lemma, [line 588](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L588).
 
 > A component of a colour family lies in the join of the colour spans.
 
@@ -729,7 +729,7 @@ noncomputable def unpairedIsospinSpan : Submodule ℂ fieldData.LocalCovFieldAlg
 lemma colourFamily_mem (i : ColourIdx) (a : Fin 8) : colourFamily i a ∈ unpairedColourSpan
 ```
 
-**`StandardModel.GaugeSector.isospinFamily_mem`**, a lemma, [line 592](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L592).
+**`StandardModel.GaugeSector.isospinFamily_mem`**, a lemma, [line 592](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L592).
 
 > A component of an isospin family lies in the join of the isospin spans.
 
@@ -738,7 +738,7 @@ lemma isospinFamily_mem (i : IsospinIdx) (a : Fin 3) :
     isospinFamily i a ∈ unpairedIsospinSpan
 ```
 
-**`StandardModel.GaugeSector.repGauge_su3_of_mem_unpairedIsospinSpan`**, a lemma, [line 597](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L597).
+**`StandardModel.GaugeSector.repGauge_su3_of_mem_unpairedIsospinSpan`**, a lemma, [line 597](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L597).
 
 > The join of the isospin families is fixed pointwise by the colour factor.
 
@@ -755,7 +755,7 @@ lemma repGauge_su3_of_mem_unpairedIsospinSpan (U : specialUnitaryGroup (Fin 3) �
 > the joins of the unpaired families together with the pair spans, the hypercharge trace
 > contractions and the twice-derived hypercharge field strengths.
 
-**`StandardModel.GaugeSector.derivSubmodule_le_of_coord_mem`**, a lemma, [line 616](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L616).
+**`StandardModel.GaugeSector.derivSubmodule_le_of_coord_mem`**, a lemma, [line 616](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L616).
 
 > A derivative submodule lies in a submodule as soon as the symbols on the standard
 > coordinates do.
@@ -767,7 +767,7 @@ lemma derivSubmodule_le_of_coord_mem {n : ℕ} {V : Submodule ℂ fieldData.Loca
     derivSubmodule n ≤ V
 ```
 
-**`StandardModel.GaugeSector.derivSubmodule_two_le`**, a lemma, [line 626](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L626).
+**`StandardModel.GaugeSector.derivSubmodule_two_le`**, a lemma, [line 626](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L626).
 
 > The twice-derived symbols. A gluon or `W`-boson symbol is a component of an unpaired
 > family, and the hypercharge symbol is a twice-derived hypercharge field strength.
@@ -777,7 +777,7 @@ lemma derivSubmodule_two_le :
     derivSubmodule 2 ≤ (unpairedColourSpan ⊔ unpairedIsospinSpan) ⊔ hyperchargeDerivSpan
 ```
 
-**`StandardModel.GaugeSector.derivSubmodule_zero_le`**, a lemma, [line 640](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L640).
+**`StandardModel.GaugeSector.derivSubmodule_zero_le`**, a lemma, [line 640](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L640).
 
 > The underived symbols lie in the join of the lines through their values on the
 > standard coordinates.
@@ -788,7 +788,7 @@ lemma derivSubmodule_zero_le :
       ℂ ∙ gaugeFieldStrength ![] μ ν (GaugeAlgebra.stdBasis.coord c)
 ```
 
-**`StandardModel.GaugeSector.F_coord_mul_F_coord_mem`**, a lemma, [line 652](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L652).
+**`StandardModel.GaugeSector.F_coord_mul_F_coord_mem`**, a lemma, [line 652](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L652).
 
 > A product of two underived symbols on standard coordinates. Two symbols of one
 > non-abelian factor form a component of a pair family, two hypercharge symbols a
@@ -804,7 +804,7 @@ lemma F_coord_mul_F_coord_mem (μ ν : Fin 1 ⊕ Fin 3) (c : Fin 8 ⊕ Fin 3 ⊕
         ⊔ (gluonPairSpan ⊔ (wPairSpan ⊔ hyperchargeTraceSpan))
 ```
 
-**`StandardModel.GaugeSector.massWeightSubmodule_eight_le`**, a lemma, [line 682](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L682).
+**`StandardModel.GaugeSector.massWeightSubmodule_eight_le`**, a lemma, [line 682](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L682).
 
 > Mass weight eight is bounded by the joins of the unpaired families together with the
 > pair spans, the hypercharge trace contractions and the twice-derived hypercharge field
@@ -827,7 +827,7 @@ lemma massWeightSubmodule_eight_le :
 > in the target, since the colour factor fixes every isospin family; the isospin families
 > are reduced after that.
 
-**`StandardModel.GaugeSector.reducesInvariantsTo_unpaired`**, a lemma, [line 712](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L712).
+**`StandardModel.GaugeSector.reducesInvariantsTo_unpaired`**, a lemma, [line 712](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L712).
 
 > The joins of the unpaired families reduce to `⊥` for the gauge group, the colour
 > families for the colour factor, with the colour-fixed isospin join kept in the target, and
@@ -852,7 +852,7 @@ lemma reducesInvariantsTo_unpaired :
 > The section closes with the converse, that the gauge span is made of gauge invariants of mass
 > weight eight already.
 
-**`StandardModel.GaugeSector.gluonTraceSpan`**, a def, [line 753](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L753).
+**`StandardModel.GaugeSector.gluonTraceSpan`**, a def, [line 753](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L753).
 
 > The span of the gluon trace contractions.
 
@@ -860,7 +860,7 @@ lemma reducesInvariantsTo_unpaired :
 noncomputable def gluonTraceSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.wTraceSpan`**, a def, [line 757](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L757).
+**`StandardModel.GaugeSector.wTraceSpan`**, a def, [line 757](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L757).
 
 > The span of the `W`-boson trace contractions.
 
@@ -868,7 +868,7 @@ noncomputable def gluonTraceSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 noncomputable def wTraceSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.traceContractionEightSpan`**, a def, [line 761](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L761).
+**`StandardModel.GaugeSector.traceContractionEightSpan`**, a def, [line 761](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L761).
 
 > The span of the three underived trace contractions, over all covector indices, the
 > gauge invariants of mass weight eight that the bi-adjoint classification produces.
@@ -877,7 +877,7 @@ noncomputable def wTraceSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 noncomputable def traceContractionEightSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.isStableUnder_gluonPairSpan`**, a lemma, [line 765](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L765).
+**`StandardModel.GaugeSector.isStableUnder_gluonPairSpan`**, a lemma, [line 765](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L765).
 
 > The gluon pair spans are stable under the gauge group.
 
@@ -886,7 +886,7 @@ lemma isStableUnder_gluonPairSpan :
     IsStableUnder (fun g : GaugeGroupI => repGaugeGroupI g) gluonPairSpan
 ```
 
-**`StandardModel.GaugeSector.isStableUnder_wPairSpan`**, a lemma, [line 771](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L771).
+**`StandardModel.GaugeSector.isStableUnder_wPairSpan`**, a lemma, [line 771](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L771).
 
 > The `W`-boson pair spans are stable under the gauge group.
 
@@ -895,7 +895,7 @@ lemma isStableUnder_wPairSpan :
     IsStableUnder (fun g : GaugeGroupI => repGaugeGroupI g) wPairSpan
 ```
 
-**`StandardModel.GaugeSector.repGauge_of_mem_hyperchargeTraceSpan`**, a lemma, [line 777](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L777).
+**`StandardModel.GaugeSector.repGauge_of_mem_hyperchargeTraceSpan`**, a lemma, [line 777](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L777).
 
 > The hypercharge trace contractions are fixed pointwise by the gauge group.
 
@@ -904,7 +904,7 @@ lemma repGauge_of_mem_hyperchargeTraceSpan (g : GaugeGroupI) :
     ∀ y ∈ hyperchargeTraceSpan, repGaugeGroupI g y = y
 ```
 
-**`StandardModel.GaugeSector.repGauge_of_mem_hyperchargeDerivSpan`**, a lemma, [line 783](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L783).
+**`StandardModel.GaugeSector.repGauge_of_mem_hyperchargeDerivSpan`**, a lemma, [line 783](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L783).
 
 > The twice-derived hypercharge field strengths are fixed pointwise by the gauge
 > group.
@@ -914,7 +914,7 @@ lemma repGauge_of_mem_hyperchargeDerivSpan (g : GaugeGroupI) :
     ∀ y ∈ hyperchargeDerivSpan, repGaugeGroupI g y = y
 ```
 
-**`StandardModel.GaugeSector.traceContractionEightSpan_sup_hyperchargeDerivSpan_le`**, a lemma, [line 790](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L790).
+**`StandardModel.GaugeSector.traceContractionEightSpan_sup_hyperchargeDerivSpan_le`**, a lemma, [line 790](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L790).
 
 > The gauge span is a space of gauge invariants of mass weight eight. Each generator is
 > fixed by the gauge group and has mass weight eight by section C. This is the converse of
@@ -926,7 +926,7 @@ lemma traceContractionEightSpan_sup_hyperchargeDerivSpan_le :
       ≤ massWeightSubmodule 8 ⊓ repGaugeGroupI.invariants
 ```
 
-**`StandardModel.GaugeSector.isFixedBy_traceContractionEightSpan_sup`**, a lemma, [line 807](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L807).
+**`StandardModel.GaugeSector.isFixedBy_traceContractionEightSpan_sup`**, a lemma, [line 807](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L807).
 
 > The gauge span is fixed pointwise by the gauge group.
 
@@ -936,7 +936,7 @@ lemma isFixedBy_traceContractionEightSpan_sup :
       (traceContractionEightSpan ⊔ hyperchargeDerivSpan)
 ```
 
-**`StandardModel.GaugeSector.reducesInvariantsTo_gluonPairSpan`**, a lemma, [line 815](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L815).
+**`StandardModel.GaugeSector.reducesInvariantsTo_gluonPairSpan`**, a lemma, [line 815](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L815).
 
 > The gluon pair spans reduce, for the gauge group, to the gluon trace contractions, since each
 > gluon pair family is bi-adjoint for the colour factor.
@@ -946,7 +946,7 @@ lemma reducesInvariantsTo_gluonPairSpan :
     ReducesInvariantsTo (fun g : GaugeGroupI => repGaugeGroupI g) gluonPairSpan gluonTraceSpan
 ```
 
-**`StandardModel.GaugeSector.reducesInvariantsTo_wPairSpan`**, a lemma, [line 827](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L827).
+**`StandardModel.GaugeSector.reducesInvariantsTo_wPairSpan`**, a lemma, [line 827](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L827).
 
 > The `W`-boson pair spans reduce, for the gauge group, to the `W`-boson trace contractions, since
 > each `W`-boson pair family is bi-adjoint for the isospin factor.
@@ -956,7 +956,7 @@ lemma reducesInvariantsTo_wPairSpan :
     ReducesInvariantsTo (fun g : GaugeGroupI => repGaugeGroupI g) wPairSpan wTraceSpan
 ```
 
-**`StandardModel.GaugeSector.reducesInvariantsTo_traceContractionEightSpan_sup`**, a lemma, [line 841](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L841).
+**`StandardModel.GaugeSector.reducesInvariantsTo_traceContractionEightSpan_sup`**, a lemma, [line 841](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L841).
 
 > Mass weight eight reduces, for the gauge group, to the three underived trace
 > contractions and the twice-derived hypercharge field strengths. Of the parts bounding it,
@@ -1017,7 +1017,7 @@ lemma reducesInvariantsTo_traceContractionEightSpan_sup :
 > form a spanning family, not a basis. None is shown to be nonzero, and no independence among them
 > is claimed.
 
-**`StandardModel.GaugeSector.repLorentz_F_underived`**, a lemma, [line 915](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L915).
+**`StandardModel.GaugeSector.repLorentz_F_underived`**, a lemma, [line 915](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L915).
 
 > The Lorentz transformation of an underived field-strength symbol. It is the general law
 > `repLorentz_F` at no covariant derivatives, where the sum over the derivative slots is
@@ -1032,7 +1032,7 @@ lemma repLorentz_F_underived (Λ : SL(2,ℂ)) (μ ν : Fin 1 ⊕ Fin 3)
           (((SL2C.toLorentzGroup Λ).1 b ν : ℝ) : ℂ)) • gaugeFieldStrength ![] a b φ
 ```
 
-**`StandardModel.GaugeSector.sum_mul_sum_eq_sum_pi_four`**, a lemma, [line 930](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L930).
+**`StandardModel.GaugeSector.sum_mul_sum_eq_sum_pi_four`**, a lemma, [line 930](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L930).
 
 > A product of two double combinations is a combination indexed by quadruples.
 
@@ -1044,7 +1044,7 @@ lemma sum_mul_sum_eq_sum_pi_four (c c' : (Fin 1 ⊕ Fin 3) → (Fin 1 ⊕ Fin 3)
         (c (d 0) (d 1) * c' (d 2) (d 3)) • (X (d 0) (d 1) * Y (d 2) (d 3))
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_up_F_mul`**, a lemma, [line 943](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L943).
+**`StandardModel.GaugeSector.isEquivariant_up_F_mul`**, a lemma, [line 943](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L943).
 
 > A product of two underived field-strength symbols, viewed as a family indexed by the
 > four covector indices it carries, is a quadruple Lorentz tensor.
@@ -1057,7 +1057,7 @@ lemma isEquivariant_up_F_mul (φ ψ : Module.Dual ℝ GaugeAlgebra) :
         (d 2) (d 3) ψ)
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_up_sum`**, a lemma, [line 956](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L956).
+**`StandardModel.GaugeSector.isEquivariant_up_sum`**, a lemma, [line 956](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L956).
 
 > A finite sum of quadruple Lorentz tensors is a quadruple Lorentz tensor, the
 > transformation law is linear in the family.
@@ -1071,7 +1071,7 @@ lemma isEquivariant_up_sum {ι : Type} [Fintype ι] {T : ι → (Fin 4 → Fin 1
       (liftComponents fun d => ∑ i, T i d)
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_up_of_eq_sum`**, a lemma, [line 967](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L967).
+**`StandardModel.GaugeSector.isEquivariant_up_of_eq_sum`**, a lemma, [line 967](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L967).
 
 > A family of four four-vector indices whose members are sums of products of two
 > underived field-strength symbols is a quadruple Lorentz tensor.
@@ -1086,7 +1086,7 @@ lemma isEquivariant_up_of_eq_sum {ι : Type} [Fintype ι]
       (liftComponents T)
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_up_gluonTrace`**, a lemma, [line 981](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L981).
+**`StandardModel.GaugeSector.isEquivariant_up_gluonTrace`**, a lemma, [line 981](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L981).
 
 > The gluon trace contractions, read as a family of four four-vector indices, form a quadruple
 > Lorentz tensor, being a sum over the colour index of products of two underived field-strength
@@ -1098,7 +1098,7 @@ lemma isEquivariant_up_gluonTrace :
       (liftComponents gluonTrace)
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_up_wTrace`**, a lemma, [line 988](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L988).
+**`StandardModel.GaugeSector.isEquivariant_up_wTrace`**, a lemma, [line 988](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L988).
 
 > The `W`-boson trace contractions form a quadruple Lorentz tensor.
 
@@ -1108,7 +1108,7 @@ lemma isEquivariant_up_wTrace :
       (liftComponents wTrace)
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_up_hyperchargeTrace`**, a lemma, [line 995](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L995).
+**`StandardModel.GaugeSector.isEquivariant_up_hyperchargeTrace`**, a lemma, [line 995](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L995).
 
 > The hypercharge trace contractions form a quadruple Lorentz tensor.
 
@@ -1118,7 +1118,7 @@ lemma isEquivariant_up_hyperchargeTrace :
       (liftComponents hyperchargeTrace)
 ```
 
-**`StandardModel.GaugeSector.isEquivariant_up_hyperchargeDeriv`**, a lemma, [line 1008](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1008).
+**`StandardModel.GaugeSector.isEquivariant_up_hyperchargeDeriv`**, a lemma, [line 1008](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1008).
 
 > The twice-derived hypercharge field strengths, read as a family of four four-vector
 > indices, form a quadruple Lorentz tensor, since the two derivative slots and the two covector
@@ -1130,7 +1130,7 @@ lemma isEquivariant_up_hyperchargeDeriv :
       (liftComponents hyperchargeDeriv)
 ```
 
-**`StandardModel.GaugeSector.gluonTrace_comp_swap_two_three`**, a lemma, [line 1020](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1020).
+**`StandardModel.GaugeSector.gluonTrace_comp_swap_two_three`**, a lemma, [line 1020](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1020).
 
 > The gluon trace contractions are antisymmetric in the last two covector indices, by
 > `F_antisymm` in the second factor.
@@ -1140,7 +1140,7 @@ lemma gluonTrace_comp_swap_two_three (d : EightIdx) :
     gluonTrace (d ∘ Equiv.swap 2 3) = -gluonTrace d
 ```
 
-**`StandardModel.GaugeSector.wTrace_comp_swap_two_three`**, a lemma, [line 1025](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1025).
+**`StandardModel.GaugeSector.wTrace_comp_swap_two_three`**, a lemma, [line 1025](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1025).
 
 > The `W`-boson trace contractions are antisymmetric in the last two covector indices.
 
@@ -1149,7 +1149,7 @@ lemma wTrace_comp_swap_two_three (d : EightIdx) :
     wTrace (d ∘ Equiv.swap 2 3) = -wTrace d
 ```
 
-**`StandardModel.GaugeSector.hyperchargeTrace_comp_swap_two_three`**, a lemma, [line 1030](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1030).
+**`StandardModel.GaugeSector.hyperchargeTrace_comp_swap_two_three`**, a lemma, [line 1030](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1030).
 
 > The hypercharge trace contractions are antisymmetric in the last two covector indices.
 
@@ -1158,7 +1158,7 @@ lemma hyperchargeTrace_comp_swap_two_three (d : EightIdx) :
     hyperchargeTrace (d ∘ Equiv.swap 2 3) = -hyperchargeTrace d
 ```
 
-**`StandardModel.GaugeSector.hyperchargeDeriv_comp_swap_two_three`**, a lemma, [line 1038](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1038).
+**`StandardModel.GaugeSector.hyperchargeDeriv_comp_swap_two_three`**, a lemma, [line 1038](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1038).
 
 > The twice-derived hypercharge field strengths are antisymmetric in their two covector
 > indices, the last two slots, by `F_antisymm` at two covariant derivatives. Nothing is
@@ -1169,7 +1169,7 @@ lemma hyperchargeDeriv_comp_swap_two_three (d : EightIdx) :
     hyperchargeDeriv (d ∘ Equiv.swap 2 3) = -hyperchargeDeriv d
 ```
 
-**`StandardModel.GaugeSector.quadContractionSpan`**, a def, [line 1045](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1045).
+**`StandardModel.GaugeSector.quadContractionSpan`**, a def, [line 1045](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1045).
 
 > The span of the four Lorentz contractions of a quadruple Lorentz tensor, the images of
 > the three metric pairings and of the Levi-Civita symbol.
@@ -1180,7 +1180,7 @@ noncomputable def quadContractionSpan
     Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.quadContractionSpan_le_span`**, a lemma, [line 1053](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1053).
+**`StandardModel.GaugeSector.quadContractionSpan_le_span`**, a lemma, [line 1053](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1053).
 
 > The span of the four Lorentz contractions of a quadruple Lorentz family lies in the
 > span of its components, since each contraction is a combination of components with constant
@@ -1191,7 +1191,7 @@ lemma quadContractionSpan_le_span {T : (Fin 4 → Fin 1 ⊕ Fin 3) → fieldData
     quadContractionSpan T ≤ Submodule.span ℂ (Set.range T)
 ```
 
-**`StandardModel.GaugeSector.quadContractionSpan_le_lorentzInvariants`**, a lemma, [line 1062](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1062).
+**`StandardModel.GaugeSector.quadContractionSpan_le_lorentzInvariants`**, a lemma, [line 1062](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1062).
 
 > The span of the four Lorentz contractions of a quadruple Lorentz family is a space of
 > Lorentz invariants, the four contractions being invariant by `RankFour`.
@@ -1204,7 +1204,7 @@ lemma quadContractionSpan_le_lorentzInvariants
     quadContractionSpan T ≤ repLorentzGroup.invariants
 ```
 
-**`StandardModel.GaugeSector.quadContractionSpan_eq_of_antisymm`**, a lemma, [line 1075](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1075).
+**`StandardModel.GaugeSector.quadContractionSpan_eq_of_antisymm`**, a lemma, [line 1075](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1075).
 
 > For a quadruple family antisymmetric in its last two slots the four Lorentz contractions
 > reduce to two, the `(0,2)(1,3)` metric contraction and the Levi-Civita one. The
@@ -1219,7 +1219,7 @@ lemma quadContractionSpan_eq_of_antisymm
       liftComponents T (RankFour.contractionTensor 3)}
 ```
 
-**`StandardModel.GaugeSector.lorentzContractionEightSpan`**, a def, [line 1085](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1085).
+**`StandardModel.GaugeSector.lorentzContractionEightSpan`**, a def, [line 1085](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1085).
 
 > The span of the four Lorentz contractions of each of the three underived
 > trace-contraction families and of the twice-derived hypercharge family, the gauge and
@@ -1229,7 +1229,7 @@ lemma quadContractionSpan_eq_of_antisymm
 noncomputable def lorentzContractionEightSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.lorentzContractionEightSpan_le_traceContractionEightSpan_sup`**, a lemma, [line 1093](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1093).
+**`StandardModel.GaugeSector.lorentzContractionEightSpan_le_traceContractionEightSpan_sup`**, a lemma, [line 1093](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1093).
 
 > The Lorentz contraction span sits inside the gauge span. Each of its four blocks is
 > spanned by the four contractions of a quadruple Lorentz family whose components generate
@@ -1240,7 +1240,7 @@ lemma lorentzContractionEightSpan_le_traceContractionEightSpan_sup :
     lorentzContractionEightSpan ≤ traceContractionEightSpan ⊔ hyperchargeDerivSpan
 ```
 
-**`StandardModel.GaugeSector.lorentzContractionEightSpan_le_invariants`**, a lemma, [line 1108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1108).
+**`StandardModel.GaugeSector.lorentzContractionEightSpan_le_invariants`**, a lemma, [line 1108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1108).
 
 > The Lorentz contraction span is a space of gauge invariants, since it lies in the gauge
 > span, whose generators the gauge group fixes.
@@ -1250,7 +1250,7 @@ lemma lorentzContractionEightSpan_le_invariants :
     lorentzContractionEightSpan ≤ repGaugeGroupI.invariants
 ```
 
-**`StandardModel.GaugeSector.lorentzContractionEightSpan_eq`**, a lemma, [line 1118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1118).
+**`StandardModel.GaugeSector.lorentzContractionEightSpan_eq`**, a lemma, [line 1118](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1118).
 
 > The Lorentz contraction span is spanned by eight of its sixteen generators, for each
 > family the `(0,2)(1,3)` metric contraction and the Levi-Civita contraction. All four families
@@ -1277,7 +1277,7 @@ lemma lorentzContractionEightSpan_eq :
 > to it from the gauge span, which contains it; Lorentz invariance comes from `RankFour`
 > directly, each block being spanned by the four contractions of a quadruple Lorentz family.
 
-**`StandardModel.GaugeSector.lorentzContractionEightSpan_le_massWeightSubmodule`**, a lemma, [line 1146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1146).
+**`StandardModel.GaugeSector.lorentzContractionEightSpan_le_massWeightSubmodule`**, a lemma, [line 1146](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1146).
 
 > The Lorentz contraction span lies in the mass-weight eight submodule.
 
@@ -1286,7 +1286,7 @@ lemma lorentzContractionEightSpan_le_massWeightSubmodule :
     lorentzContractionEightSpan ≤ massWeightSubmodule 8
 ```
 
-**`StandardModel.GaugeSector.lorentzContractionEightSpan_le_lorentzInvariants`**, a lemma, [line 1152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1152).
+**`StandardModel.GaugeSector.lorentzContractionEightSpan_le_lorentzInvariants`**, a lemma, [line 1152](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1152).
 
 > The Lorentz contraction span is a space of Lorentz invariants.
 
@@ -1295,7 +1295,7 @@ lemma lorentzContractionEightSpan_le_lorentzInvariants :
     lorentzContractionEightSpan ≤ repLorentzGroup.invariants
 ```
 
-**`StandardModel.GaugeSector.isFixedBy_lorentzContractionEightSpan`**, a lemma, [line 1160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1160).
+**`StandardModel.GaugeSector.isFixedBy_lorentzContractionEightSpan`**, a lemma, [line 1160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1160).
 
 > The Lorentz contraction span is fixed pointwise by both groups.
 
@@ -1311,7 +1311,7 @@ lemma isFixedBy_lorentzContractionEightSpan :
 > converse, sections G and I, turns each reduction into an equivalence through
 > `ReducesInvariantsTo.mem_sup_and_forall_eq_self_iff`.
 
-**`StandardModel.GaugeSector.reducesInvariantsTo_lorentzContractionEightSpan`**, a lemma, [line 1185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1185).
+**`StandardModel.GaugeSector.reducesInvariantsTo_lorentzContractionEightSpan`**, a lemma, [line 1185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1185).
 
 > The gauge sector at mass weight eight reduces, for the gauge and Lorentz groups
 > together, to the four Lorentz contractions of each of the four families. The gauge group
@@ -1326,7 +1326,7 @@ lemma reducesInvariantsTo_lorentzContractionEightSpan :
       lorentzContractionEightSpan
 ```
 
-**`StandardModel.GaugeSector.mem_massWeightSubmodule_eight_sup_and_invariant_iff`**, a lemma, [line 1237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1237).
+**`StandardModel.GaugeSector.mem_massWeightSubmodule_eight_sup_and_invariant_iff`**, a lemma, [line 1237](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1237).
 
 > The gauge classification of mass weight eight as an equivalence. An element of
 > `massWeightSubmodule 8 ⊔ S` is gauge invariant exactly when it is a combination of the
@@ -1342,7 +1342,7 @@ lemma mem_massWeightSubmodule_eight_sup_and_invariant_iff
           ∧ x - y ∈ traceContractionEightSpan ⊔ hyperchargeDerivSpan
 ```
 
-**`StandardModel.GaugeSector.mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 1252](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1252).
+**`StandardModel.GaugeSector.mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 1252](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1252).
 
 > The gauge and Lorentz classification of mass weight eight as an equivalence. An
 > element of `massWeightSubmodule 8 ⊔ S` is fixed by both groups exactly when it is a
@@ -1362,7 +1362,7 @@ lemma mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff
           ∧ x - y ∈ lorentzContractionEightSpan
 ```
 
-**`StandardModel.GaugeSector.mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff_reduced`**, a lemma, [line 1273](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1273).
+**`StandardModel.GaugeSector.mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff_reduced`**, a lemma, [line 1273](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean#L1273).
 
 > The same equivalence with the eight generators of `lorentzContractionEightSpan_eq`, for
 > each of the three underived trace families its `(0,2)(1,3)` metric contraction, of the shape
@@ -1402,4 +1402,4 @@ lemma mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff_reduced
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/MassWeight/MassDimEight.lean)

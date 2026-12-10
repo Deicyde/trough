@@ -8,7 +8,7 @@ proof: formalized
 
 # Group characters detected by integrated operators
 
-The module `PhyslibAlpha.Mathematics.TauCeti.RepresentationTheory.Continuous.Pontryagin.Basic`, [PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.Mathematics.TauCeti.RepresentationTheory.Continuous.Pontryagin.Basic`, [PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean): 1 declaration, 1 with a docstring.
 
 > Let `π` be a strongly continuous unitary representation of an abelian group and let `A` be a
 > complete star subalgebra containing its integrated operators.
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.Mathematics.TauCeti.RepresentationTheory.Continuous.Pon
 
 ## A. Development
 
-**`ContRepresentation.existsUnique_pontryaginDual_of_integratedOperatorL1`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean#L63).
+**`ContRepresentation.existsUnique_pontryaginDual_of_integratedOperatorL1`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean#L63).
 
 > A nonvanishing character of an algebra containing the integrated form of a strongly
 > continuous unitary representation detects a unique continuous group character. Its value is
@@ -71,4 +71,4 @@ lemma _root_.ContRepresentation.existsUnique_pontryaginDual_of_integratedOperato
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean)
+- [PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/RepresentationTheory/Continuous/Pontryagin/Basic.lean)

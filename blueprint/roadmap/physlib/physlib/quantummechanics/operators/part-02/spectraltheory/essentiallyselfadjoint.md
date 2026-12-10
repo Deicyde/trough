@@ -8,7 +8,7 @@ proof: formalized
 
 # Spectral theory for essentially self-adjoint operators
 
-The module `Physlib.QuantumMechanics.Operators.SpectralTheory.EssentiallySelfAdjoint`, [Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean): 3 declarations, 3 with a docstring.
+The module `Physlib.QuantumMechanics.Operators.SpectralTheory.EssentiallySelfAdjoint`, [Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean): 3 declarations, 3 with a docstring.
 
 ## i. Overview
 
@@ -35,7 +35,7 @@ The module `Physlib.QuantumMechanics.Operators.SpectralTheory.EssentiallySelfAdj
 
 ## A. Defect numbers and dense ranges
 
-**`LinearPMap.IsEssentiallySelfAdjoint.mem_regularityDomain_of_im_ne_zero`**, a lemma, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean#L60).
+**`LinearPMap.IsEssentiallySelfAdjoint.mem_regularityDomain_of_im_ne_zero`**, a lemma, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean#L60).
 
 > Every non-real `z` lies in the regularity domain of an essentially self-adjoint operator.
 
@@ -43,7 +43,7 @@ The module `Physlib.QuantumMechanics.Operators.SpectralTheory.EssentiallySelfAdj
 lemma mem_regularityDomain_of_im_ne_zero {z : ℂ} (hz : z.im ≠ 0) : z ∈ T.regularityDomain
 ```
 
-**`LinearPMap.IsEssentiallySelfAdjoint.defectNumber_eq_zero`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean#L65).
+**`LinearPMap.IsEssentiallySelfAdjoint.defectNumber_eq_zero`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean#L65).
 
 > The defect numbers of an essentially self-adjoint operator vanish at every non-real `z`:
 > `T.closure - z • 1` is surjective, and `T` has the same defect number as its closure.
@@ -52,7 +52,7 @@ lemma mem_regularityDomain_of_im_ne_zero {z : ℂ} (hz : z.im ≠ 0) : z ∈ T.r
 lemma defectNumber_eq_zero {z : ℂ} (hz : z.im ≠ 0) : T.defectNumber z = 0
 ```
 
-**`LinearPMap.IsEssentiallySelfAdjoint.dense_range_sub_smul`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean#L73).
+**`LinearPMap.IsEssentiallySelfAdjoint.dense_range_sub_smul`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean#L73).
 
 > For an essentially self-adjoint operator the range of `T - z • 1` is dense for every
 > non-real `z`.
@@ -73,4 +73,4 @@ lemma dense_range_sub_smul {z : ℂ} (hz : z.im ≠ 0) :
 
 ## Sources
 
-- [Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean)
+- [Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean)

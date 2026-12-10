@@ -1,8 +1,8 @@
 # NewtonianSystem
 
-The folder [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem): 5 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem): 6 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Newtonian systems of point particles* ([Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Newtonian systems of point particles* ([Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -28,6 +28,10 @@ The repository's API map for this folder, *Newtonian systems of point particles*
 >
 > The mass-weighted squared radius I(t) is the sum of mᵢ ‖rᵢ(t)‖². It satisfies I′ = 2 G and the Lagrange-Jacobi identity I″ = 4 T + 2 W in arbitrary spatial dimension. \[12\]
 >
+> ### Work and kinetic energy
+>
+> The rate of change of total kinetic energy is the sum over particles of their net force dotted with their velocity. The work done on the system is the integral of this total power over an oriented time interval. When the total power is interval integrable, the work equals the change in total kinetic energy \{1}. \[13\]\[14\]
+>
 > ### An isolated binary star
 >
 > Consider two stars of masses m₀ and m₁ at positions x₀(t) and x₁(t), interacting only through gravity. The gravitational forces on the two stars are equal and opposite. \[8\] Their center of mass R(t) = (m₀ x₀(t) + m₁ x₁(t)) / M, where M = m₀ + m₁, moves at constant velocity because there are no external forces. \[7\]\[9\] Let G be the gravitational constant and r(t) = x₁(t) − x₀(t) the relative displacement. Whenever r(t) ≠ 0, the relative motion satisfies the inverse-square equation r″(t) = −G M r(t) / ‖r(t)‖³ \{1}. \[10\]
@@ -40,4 +44,5 @@ Its references:
 - [Center of mass of a Newtonian system](centerofmass.md)
 - [Kinetic energy of a Newtonian system](kineticenergy.md)
 - [Moment of inertia about the origin](momentofinertia.md)
+- [Power in a Newtonian system](power.md)
 - [The instantaneous virial identity](virial.md)

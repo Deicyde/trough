@@ -8,7 +8,7 @@ proof: formalized
 
 # The field data of the Standard Model
 
-The module `PhyslibAlpha.Particles.StandardModel.FieldData`, [PhyslibAlpha/Particles/StandardModel/FieldData.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean): 30 declarations, 25 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.FieldData`, [PhyslibAlpha/Particles/StandardModel/FieldData.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean): 30 declarations, 25 with a docstring.
 
 > The fifteen fermion species and the Higgs as the field data over the Standard Model global
 > gauge group, with their conditions and mass weights.
@@ -62,7 +62,7 @@ The module `PhyslibAlpha.Particles.StandardModel.FieldData`, [PhyslibAlpha/Parti
 
 ## A. The fermion species
 
-**`StandardModel.FermionType`**, an inductive, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L95).
+**`StandardModel.FermionType`**, an inductive, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L95).
 
 > The fifteen fermion species of the Standard Model, each of the five fermion types in
 > each of the three generations, the generation `i : Fin 3` carried by the constructor.
@@ -84,7 +84,7 @@ inductive FermionType where
 deriving DecidableEq, Fintype
 ```
 
-**`StandardModel.FermionType.matterField`**, a def, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L113).
+**`StandardModel.FermionType.matterField`**, a def, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L113).
 
 > The matter field of a fermion species, that of its type. It is the same in every
 > generation.
@@ -93,42 +93,42 @@ deriving DecidableEq, Fintype
 noncomputable def matterField : FermionType → globalGaugeGroup.MatterField
 ```
 
-**`StandardModel.FermionType.matterField_leptonDoublet`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L121).
+**`StandardModel.FermionType.matterField_leptonDoublet`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L121).
 
 ```lean
 lemma matterField_leptonDoublet (i : Fin 3) :
     matterField (.leptonDoublet i) = LeptonDoubletV.matterField
 ```
 
-**`StandardModel.FermionType.matterField_leptonSinglet`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L125).
+**`StandardModel.FermionType.matterField_leptonSinglet`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L125).
 
 ```lean
 lemma matterField_leptonSinglet (i : Fin 3) :
     matterField (.leptonSinglet i) = LeptonSinglet.matterField
 ```
 
-**`StandardModel.FermionType.matterField_quarkDoublet`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L129).
+**`StandardModel.FermionType.matterField_quarkDoublet`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L129).
 
 ```lean
 lemma matterField_quarkDoublet (i : Fin 3) :
     matterField (.quarkDoublet i) = QuarkDoublet.matterField
 ```
 
-**`StandardModel.FermionType.matterField_upSinglet`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L133).
+**`StandardModel.FermionType.matterField_upSinglet`**, a lemma, [line 133](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L133).
 
 ```lean
 lemma matterField_upSinglet (i : Fin 3) :
     matterField (.upSinglet i) = UpSinglet.matterField
 ```
 
-**`StandardModel.FermionType.matterField_downSinglet`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L137).
+**`StandardModel.FermionType.matterField_downSinglet`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L137).
 
 ```lean
 lemma matterField_downSinglet (i : Fin 3) :
     matterField (.downSinglet i) = DownSinglet.matterField
 ```
 
-**`StandardModel.FermionType.matterField_massWeight`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L142).
+**`StandardModel.FermionType.matterField_massWeight`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L142).
 
 > Every Standard Model fermion carries mass weight three, in every generation.
 
@@ -136,7 +136,7 @@ lemma matterField_downSinglet (i : Fin 3) :
 lemma matterField_massWeight (t : FermionType) : (matterField t).massWeight = 3
 ```
 
-**`StandardModel.FermionType.matterField_statistic`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L147).
+**`StandardModel.FermionType.matterField_statistic`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L147).
 
 > Every Standard Model fermion is declared fermionic, in every generation.
 
@@ -146,7 +146,7 @@ lemma matterField_statistic (t : FermionType) : (matterField t).statistic = .fer
 
 ## B. The field datum
 
-**`StandardModel.fieldData`**, a def, [line 160](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L160).
+**`StandardModel.fieldData`**, a def, [line 160](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L160).
 
 > The field data of the Standard Model, three generations of each of the five fermion
 > types and one Higgs multiplet, over the global gauge group `StandardModel.globalGaugeGroup`.
@@ -155,7 +155,7 @@ lemma matterField_statistic (t : FermionType) : (matterField t).statistic = .fer
 noncomputable def fieldData : GaugeFieldData globalGaugeGroup
 ```
 
-**`StandardModel.fieldData_fermionSpecies`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L170).
+**`StandardModel.fieldData_fermionSpecies`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L170).
 
 > The fermionic species are the fifteen fermion types.
 
@@ -163,7 +163,7 @@ noncomputable def fieldData : GaugeFieldData globalGaugeGroup
 lemma fieldData_fermionSpecies : fieldData.FermionSpecies = FermionType
 ```
 
-**`StandardModel.fieldData_fermion`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L174).
+**`StandardModel.fieldData_fermion`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L174).
 
 > A fermionic species is the multiplet of its type, whichever generation it is in.
 
@@ -171,7 +171,7 @@ lemma fieldData_fermionSpecies : fieldData.FermionSpecies = FermionType
 lemma fieldData_fermion (t : FermionType) : fieldData.fermion t = t.matterField
 ```
 
-**`StandardModel.fieldData_bosonSpecies`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L178).
+**`StandardModel.fieldData_bosonSpecies`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L178).
 
 > There is one bosonic species.
 
@@ -179,7 +179,7 @@ lemma fieldData_fermion (t : FermionType) : fieldData.fermion t = t.matterField
 lemma fieldData_bosonSpecies : fieldData.BosonSpecies = Unit
 ```
 
-**`StandardModel.fieldData_boson`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L182).
+**`StandardModel.fieldData_boson`**, a lemma, [line 182](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L182).
 
 > The one bosonic species is the Higgs multiplet.
 
@@ -188,7 +188,7 @@ lemma fieldData_boson (j : fieldData.BosonSpecies) :
     fieldData.boson j = HiggsVec.matterField
 ```
 
-**`StandardModel.card_fieldData_fermionSpecies`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L187).
+**`StandardModel.card_fieldData_fermionSpecies`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L187).
 
 > There are fifteen fermionic multiplets, each of the five types in each of the three
 > generations, exactly once.
@@ -197,7 +197,7 @@ lemma fieldData_boson (j : fieldData.BosonSpecies) :
 lemma card_fieldData_fermionSpecies : Nat.card fieldData.FermionSpecies = 15
 ```
 
-**`StandardModel.card_fieldData_bosonSpecies`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L193).
+**`StandardModel.card_fieldData_bosonSpecies`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L193).
 
 > Exactly one bosonic multiplet, the Higgs.
 
@@ -213,7 +213,7 @@ lemma card_fieldData_bosonSpecies : Nat.card fieldData.BosonSpecies = 1
 > the covariant field algebra. The commutation implies its infinitesimal form
 > `GaugeFieldData.GaugeLorentzCompatible`, the condition of the covariant derivative theory.
 
-**`StandardModel.fieldData_fermion_lorentzContinuous`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L210).
+**`StandardModel.fieldData_fermion_lorentzContinuous`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L210).
 
 > The Lorentz action on every fermionic species of the Standard Model is continuous.
 
@@ -222,7 +222,7 @@ lemma fieldData_fermion_lorentzContinuous (t : FermionType) :
     (fieldData.fermion t).LorentzContinuous
 ```
 
-**`StandardModel.fieldData_lorentzContinuous`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L220).
+**`StandardModel.fieldData_lorentzContinuous`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L220).
 
 > The Lorentz action on every species of the Standard Model is continuous.
 
@@ -230,7 +230,7 @@ lemma fieldData_fermion_lorentzContinuous (t : FermionType) :
 lemma fieldData_lorentzContinuous : fieldData.LorentzContinuous
 ```
 
-**`StandardModel.fieldData_fermion_gaugeLorentzCommute`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L225).
+**`StandardModel.fieldData_fermion_gaugeLorentzCommute`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L225).
 
 > The gauge and Lorentz representations of every fermionic species of the Standard Model
 > commute.
@@ -240,7 +240,7 @@ lemma fieldData_fermion_gaugeLorentzCommute (t : FermionType) :
     (fieldData.fermion t).GaugeLorentzCommute
 ```
 
-**`StandardModel.fieldData_gaugeLorentzCommute`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L235).
+**`StandardModel.fieldData_gaugeLorentzCommute`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L235).
 
 > The gauge and Lorentz representations of every species of the Standard Model commute.
 
@@ -248,7 +248,7 @@ lemma fieldData_fermion_gaugeLorentzCommute (t : FermionType) :
 lemma fieldData_gaugeLorentzCommute : fieldData.GaugeLorentzCommute
 ```
 
-**`StandardModel.fieldData_gaugeLorentzCompatible`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L240).
+**`StandardModel.fieldData_gaugeLorentzCompatible`**, a lemma, [line 240](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L240).
 
 > The infinitesimal gauge action commutes with the Lorentz action on every species of the
 > Standard Model.
@@ -257,7 +257,7 @@ lemma fieldData_gaugeLorentzCommute : fieldData.GaugeLorentzCommute
 lemma fieldData_gaugeLorentzCompatible : fieldData.GaugeLorentzCompatible
 ```
 
-**`StandardModel.fieldData_mem_invariants_iff_exists_mem_invariants`**, a lemma, [line 247](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L247).
+**`StandardModel.fieldData_mem_invariants_iff_exists_mem_invariants`**, a lemma, [line 247](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L247).
 
 > The invariants of a realization of the local field algebra of the Standard Model are the
 > images of the invariants of its covariant field algebra. An element `k x` is invariant under
@@ -284,7 +284,7 @@ lemma fieldData_mem_invariants_iff_exists_mem_invariants {B : Type} [Ring B] [Al
 > in which a derivative has weight two. The first two are read off the matter fields, the
 > third is already built into the generator spaces.
 
-**`StandardModel.fieldData_fermion_massWeight`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L273).
+**`StandardModel.fieldData_fermion_massWeight`**, a lemma, [line 273](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L273).
 
 > Every fermionic species of the datum carries mass weight three.
 
@@ -293,7 +293,7 @@ lemma fieldData_fermion_massWeight (j : fieldData.FermionSpecies) :
     (fieldData.fermion j).massWeight = 3
 ```
 
-**`StandardModel.fieldData_boson_massWeight`**, a lemma, [line 279](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L279).
+**`StandardModel.fieldData_boson_massWeight`**, a lemma, [line 279](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L279).
 
 > The Higgs multiplet carries mass weight two.
 
@@ -302,7 +302,7 @@ lemma fieldData_boson_massWeight (j : fieldData.BosonSpecies) :
     (fieldData.boson j).massWeight = 2
 ```
 
-**`StandardModel.fieldData_massWeightScaleFermion_inclFermion_basis_tmul`**, a lemma, [line 284](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L284).
+**`StandardModel.fieldData_massWeightScaleFermion_inclFermion_basis_tmul`**, a lemma, [line 284](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L284).
 
 > A fermionic component function `∂_s ψ_α` scales by `c ^ (3 + 2 |s|)`, whichever
 > species it belongs to.
@@ -319,7 +319,7 @@ lemma fieldData_massWeightScaleFermion_inclFermion_basis_tmul (c : ℂ)
             FieldDerivSpace (fieldData.fermion j))
 ```
 
-**`StandardModel.fieldData_massWeightScaleBoson_inclBoson_basis_tmul`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L298).
+**`StandardModel.fieldData_massWeightScaleBoson_inclBoson_basis_tmul`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L298).
 
 > A Higgs component function `∂_s H_α` scales by `c ^ (2 + 2 |s|)`.
 
@@ -335,7 +335,7 @@ lemma fieldData_massWeightScaleBoson_inclBoson_basis_tmul (c : ℂ)
             FieldDerivSpace (fieldData.boson j))
 ```
 
-**`StandardModel.massWeightPoly_fieldData_fermionSymbol`**, a lemma, [line 313](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L313).
+**`StandardModel.massWeightPoly_fieldData_fermionSymbol`**, a lemma, [line 313](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L313).
 
 > The symbols of every fermionic species of the field datum have mass weight
 > `3 + 2 |s|`, every fermion having mass dimension `3/2`.
@@ -347,7 +347,7 @@ lemma massWeightPoly_fieldData_fermionSymbol (t : FermionType) (s : Multiset (Fi
       = Polynomial.monomial (3 + 2 * Multiset.card s) (fieldData.fermionSymbol t s φ)
 ```
 
-**`StandardModel.massWeightPoly_fieldData_conjFermionSymbol`**, a lemma, [line 323](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L323).
+**`StandardModel.massWeightPoly_fieldData_conjFermionSymbol`**, a lemma, [line 323](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L323).
 
 > The conjugate symbols of every fermionic species of the field datum have mass weight
 > `3 + 2 |s|`.
@@ -359,7 +359,7 @@ lemma massWeightPoly_fieldData_conjFermionSymbol (t : FermionType)
       = Polynomial.monomial (3 + 2 * Multiset.card s) (fieldData.conjFermionSymbol t s φ)
 ```
 
-**`StandardModel.massWeightPoly_fieldData_bosonSymbol`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L333).
+**`StandardModel.massWeightPoly_fieldData_bosonSymbol`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L333).
 
 > The symbols of the Higgs, the one bosonic species of the field datum, have mass weight
 > `2 + 2 |s|`, the Higgs field having mass dimension one.
@@ -371,7 +371,7 @@ lemma massWeightPoly_fieldData_bosonSymbol (j : fieldData.BosonSpecies)
       = Polynomial.monomial (2 + 2 * Multiset.card s) (fieldData.bosonSymbol j s φ)
 ```
 
-**`StandardModel.massWeightPoly_fieldData_conjBosonSymbol`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L342).
+**`StandardModel.massWeightPoly_fieldData_conjBosonSymbol`**, a lemma, [line 342](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean#L342).
 
 > The conjugate symbols of the Higgs have mass weight `2 + 2 |s|`.
 
@@ -400,4 +400,4 @@ lemma massWeightPoly_fieldData_conjBosonSymbol (j : fieldData.BosonSpecies)
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/FieldData.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/FieldData.lean)
+- [PhyslibAlpha/Particles/StandardModel/FieldData.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/FieldData.lean)

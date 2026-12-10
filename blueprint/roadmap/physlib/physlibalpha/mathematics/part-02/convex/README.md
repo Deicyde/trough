@@ -1,11 +1,11 @@
 # Convex
 
-The folder [PhyslibAlpha/Mathematics/Convex/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Convex): 6 modules, an article each, in path order.
+The folder [PhyslibAlpha/Mathematics/Convex/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Convex): 6 modules, an article each, in path order.
 
 - [Separation from dominated cones](dominatedcone.md)
 - [Extreme points of `ℓq` balls](lpball.md)
 
-Modules in [Choquet/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Convex/Choquet):
+Modules in [Choquet/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Convex/Choquet):
 
 - [Representations by measures on a boundary](choquet-boundaryrepresentation.md)
 - [Every point is a mixture of extreme points](choquet-extremepointdecomposition.md)

@@ -1,6 +1,6 @@
 # QED
 
-The folder [PhyslibAlpha/Particles/QED/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/QED): 12 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/Particles/QED/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/QED): 12 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [The jet algebras of quantum electrodynamics](basic.md)
 - [The current coupling of quantum electrodynamics](currentcoupling.md)

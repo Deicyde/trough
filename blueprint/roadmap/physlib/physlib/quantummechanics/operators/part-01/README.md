@@ -14,7 +14,7 @@ navigation: transparent
 - [Uncertainty bounds for partial linear maps](uncertainty.md)
 - [Unitary conjugation](unitaryconj.md)
 
-Modules in [OneDimension/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/OneDimension):
+Modules in [OneDimension/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/OneDimension):
 
 - [Commutation relations (OneDimension/Commutation)](onedimension-commutation.md)
 - [Momentum operator](onedimension-momentum.md)
@@ -22,17 +22,17 @@ Modules in [OneDimension/](https://github.com/leanprover-community/physlib/tree/
 - [Position operator](onedimension-position.md)
 - [Unbounded operators (OneDimension/Unbounded)](onedimension-unbounded.md)
 
-Modules in [SpaceD/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD):
+Modules in [SpaceD/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD):
 
 - [Angular momentum operator](spaced-angularmomentum.md)
 - [Momentum operators](spaced-momentum.md)
 - [Multiplication operators on `SpaceDHilbertSpace`](spaced-multiplication.md)
 - [Position operators](spaced-position.md)
 
-Modules in [SpaceD/AngularMomentum/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum):
+Modules in [SpaceD/AngularMomentum/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum):
 
 - [Three-dimensional angular momentum](spaced-angularmomentum-dimthree.md)
 
-Modules in [StateObservables/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/StateObservables):
+Modules in [StateObservables/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/StateObservables):
 
 - [Expectation values and centered vectors](stateobservables-expectedvalue.md)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The hydrogen bound states are eigenvectors of the adjoint Hamiltonian
 
-The module `PhyslibAlpha.QuantumMechanics.Hydrogen.BoundStatesAdjoint`, [PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean): 33 declarations, 30 with a docstring.
+The module `PhyslibAlpha.QuantumMechanics.Hydrogen.BoundStatesAdjoint`, [PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean): 33 declarations, 30 with a docstring.
 
 > The weak eigenvalue equation of the hydrogen bound states and their eigenvalues for the adjoint
 > Hamiltonian `H†`.
@@ -43,7 +43,7 @@ The module `PhyslibAlpha.QuantumMechanics.Hydrogen.BoundStatesAdjoint`, [Physlib
 
 ## A. Regularised bound states
 
-**`PhyslibAlpha.Hydrogen.laplacian_regBoundState`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L72).
+**`PhyslibAlpha.Hydrogen.laplacian_regBoundState`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L72).
 
 > Away from the origin, `Δψ_ε = ((4l + 2d) G_ε' + 4‖y‖² G_ε'') P` for a homogeneous harmonic `P`
 > of degree `l` (also for `ε = 0`, where `ψ_0` is the bound state).
@@ -58,7 +58,7 @@ lemma laplacian_regBoundState {d : ℕ} (κ : ℝ) (N α : ℕ) {l : ℕ}
           toFun P y
 ```
 
-**`PhyslibAlpha.Hydrogen.boundState_eq_regG`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L94).
+**`PhyslibAlpha.Hydrogen.boundState_eq_regG`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L94).
 
 > The bound state is the regularised bound state at `ε = 0`.
 
@@ -70,7 +70,7 @@ lemma boundState_eq_regG (H : QuantumMechanics.HydrogenAtom d) (N l : ℕ)
         toFun P y
 ```
 
-**`PhyslibAlpha.Hydrogen.contDiff_regBoundState`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L104).
+**`PhyslibAlpha.Hydrogen.contDiff_regBoundState`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L104).
 
 > The regularised bound state `ψ_ε(y) = R(√(‖y‖² + ε²)) P(y)` is twice continuously
 > differentiable for `ε ≠ 0`.
@@ -81,7 +81,7 @@ lemma contDiff_regBoundState {d : ℕ} (κ : ℝ) (N α : ℕ) (P : MvPolynomial
     ContDiff ℝ 2 (fun y : Space d => regG (radialFactor κ N α) ε (‖y‖ ^ 2) * toFun P y)
 ```
 
-**`PhyslibAlpha.Hydrogen.integral_regBoundState_mul_sum_deriv_deriv`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L119).
+**`PhyslibAlpha.Hydrogen.integral_regBoundState_mul_sum_deriv_deriv`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L119).
 
 > **Green's identity for the regularised bound state** `ψ_ε(y) = R(√(‖y‖² + ε²)) P(y)`,
 > `R = radialFactor κ N α` with `κ ≥ 0`.
@@ -97,7 +97,7 @@ lemma integral_regBoundState_mul_sum_deriv_deriv {d : ℕ} {κ : ℝ} (hκ : 0 �
 
 ## B. The weak eigenvalue equation
 
-**`PhyslibAlpha.Hydrogen.momentumOperator_apply_schwartzEquiv`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L178).
+**`PhyslibAlpha.Hydrogen.momentumOperator_apply_schwartzEquiv`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L178).
 
 > On (the class of) a Schwartz map `g`, the momentum operator acts as `𝐩ᵢ g`.
 
@@ -106,7 +106,7 @@ lemma momentumOperator_apply_schwartzEquiv {d : ℕ} (i : Fin d) (g : 𝓢(Space
     𝓟 i (schwartzEquiv volume g) = schwartzEquiv volume (𝐩 i g)
 ```
 
-**`PhyslibAlpha.Hydrogen.momentumSqOperator_apply_schwartzEquiv`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L183).
+**`PhyslibAlpha.Hydrogen.momentumSqOperator_apply_schwartzEquiv`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L183).
 
 > On (the class of) a Schwartz map `f`, the momentum squared acts as `Σᵢ 𝐩ᵢ 𝐩ᵢ f`.
 
@@ -118,7 +118,7 @@ lemma momentumSqOperator_apply_schwartzEquiv {d : ℕ} (f : 𝓢(Space d, ℂ))
       ((schwartzEquiv volume (∑ i, 𝐩 i (𝐩 i f)) : SchwartzSubmodule d) : SpaceDHilbertSpace d)
 ```
 
-**`PhyslibAlpha.Hydrogen.momentumCLM_momentumCLM_apply`**, a lemma, [line 200](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L200).
+**`PhyslibAlpha.Hydrogen.momentumCLM_momentumCLM_apply`**, a lemma, [line 200](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L200).
 
 > Applying the momentum operator twice in the direction `i` to a Schwartz map gives
 > `-ℏ² ∂ᵢ∂ᵢ f`.
@@ -128,7 +128,7 @@ lemma momentumCLM_momentumCLM_apply {d : ℕ} (i : Fin d) (f : 𝓢(Space d, ℂ
     (𝐩 i (𝐩 i f)) y = -((Constants.ℏ : ℝ) : ℂ) ^ 2 * ∂[i] (∂[i] ⇑f) y
 ```
 
-**`PhyslibAlpha.Hydrogen.kineticOperator_apply_of_eq_schwartzEquiv`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L213).
+**`PhyslibAlpha.Hydrogen.kineticOperator_apply_of_eq_schwartzEquiv`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L213).
 
 > On (the class of) a Schwartz map `f`, the kinetic operator acts as `(2m)⁻¹ Σᵢ 𝐩ᵢ 𝐩ᵢ f`.
 
@@ -141,7 +141,7 @@ lemma kineticOperator_apply_of_eq_schwartzEquiv (H : HydrogenAtom d)
         SpaceDHilbertSpace d)
 ```
 
-**`PhyslibAlpha.Hydrogen.potentialOperator_apply_ae`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L237).
+**`PhyslibAlpha.Hydrogen.potentialOperator_apply_ae`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L237).
 
 > The potential operator of the hydrogen atom acts by multiplication with `V`, almost
 > everywhere.
@@ -152,7 +152,7 @@ lemma potentialOperator_apply_ae (H : HydrogenAtom d) (x : H.potentialOperator.d
       fun y => (H.potential y : ℂ) * (x : SpaceDHilbertSpace d) y
 ```
 
-**`PhyslibAlpha.Hydrogen.hamiltonianOperator_apply_ae`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L252).
+**`PhyslibAlpha.Hydrogen.hamiltonianOperator_apply_ae`**, a lemma, [line 252](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L252).
 
 > A vector `φ` in the domain of the Hamiltonian is (the class of) a Schwartz map `f`, and
 > `H φ = -ℏ²/(2m) Σᵢ ∂ᵢ∂ᵢ f + V f` almost everywhere.
@@ -165,7 +165,7 @@ lemma hamiltonianOperator_apply_ae (H : HydrogenAtom d) (φ : H.hamiltonianOpera
           (H.potential y : ℂ) * f y
 ```
 
-**`PhyslibAlpha.Hydrogen.abs_radialLaplacianCoeff_le`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L289).
+**`PhyslibAlpha.Hydrogen.abs_radialLaplacianCoeff_le`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L289).
 
 > An elementary bound for the coefficient of the radial Laplacian: for `0 < r ≤ ρ` and `c ≥ 0`,
 > `|c a₁/(2ρ) + 4r² (a₂ - a₁/ρ)/(4ρ²)| ≤ (c + 1) B₁/r + B₂` whenever `|a₁| ≤ B₁` and `|a₂| ≤ B₂`.
@@ -177,7 +177,7 @@ lemma abs_radialLaplacianCoeff_le {r ρ c a₁ a₂ B₁ B₂ : ℝ} (hr : 0 < r
       (c + 1) * B₁ * r⁻¹ + B₂
 ```
 
-**`PhyslibAlpha.Hydrogen.exists_abs_laplacian_regBoundState_le`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L318).
+**`PhyslibAlpha.Hydrogen.exists_abs_laplacian_regBoundState_le`**, a lemma, [line 318](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L318).
 
 > A bound `|Δψ_ε(y)| ≤ (A (1 + ‖y‖)^k₁ ‖y‖⁻¹ + C (1 + ‖y‖)^k₂) |P(y)|` away from the origin,
 > uniform in `|ε| ≤ 1` (including the bound state itself at `ε = 0`).
@@ -190,7 +190,7 @@ lemma exists_abs_laplacian_regBoundState_le {d : ℕ} {κ : ℝ} (hκ : 0 ≤ κ
         (A * (1 + ‖y‖) ^ k₁ * ‖y‖⁻¹ + C * (1 + ‖y‖) ^ k₂) * |toFun P y|
 ```
 
-**`PhyslibAlpha.Hydrogen.ae_ne_zero_of_two_le`**, a lemma, [line 351](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L351).
+**`PhyslibAlpha.Hydrogen.ae_ne_zero_of_two_le`**, a lemma, [line 351](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L351).
 
 > For `d ≥ 2`, almost every point of `Space d` is nonzero.
 
@@ -198,7 +198,7 @@ lemma exists_abs_laplacian_regBoundState_le {d : ℕ} {κ : ℝ} (hκ : 0 ≤ κ
 lemma ae_ne_zero_of_two_le {d : ℕ} (hd : 2 ≤ d) : ∀ᵐ y ∂(volume : Measure (Space d)), y ≠ 0
 ```
 
-**`PhyslibAlpha.Hydrogen.integrable_laplacianBound_mul`**, a lemma, [line 358](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L358).
+**`PhyslibAlpha.Hydrogen.integrable_laplacianBound_mul`**, a lemma, [line 358](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L358).
 
 > The dominating function `‖y‖⁻¹ |A (1 + ‖y‖)^k₁ P(y)| ‖f(y)‖ + |C (1 + ‖y‖)^k₂ P(y)| ‖f(y)‖` of
 > the Laplacians of the regularised bound states is integrable for `d ≥ 2`.
@@ -210,7 +210,7 @@ lemma integrable_laplacianBound_mul {d : ℕ} (hd : 2 ≤ d) (P : MvPolynomial (
       |C * (1 + ‖y‖) ^ k₂ * toFun P y| * ‖f y‖)
 ```
 
-**`PhyslibAlpha.Hydrogen.norm_mul_le_laplacianBound`**, a lemma, [line 379](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L379).
+**`PhyslibAlpha.Hydrogen.norm_mul_le_laplacianBound`**, a lemma, [line 379](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L379).
 
 > A pointwise bound `|g(y)| ≤ (A (1 + ‖y‖)^k₁ ‖y‖⁻¹ + C (1 + ‖y‖)^k₂) |P(y)|` gives the bound of
 > `g f` by the dominating function of `integrable_laplacianBound_mul`.
@@ -223,7 +223,7 @@ lemma norm_mul_le_laplacianBound {d : ℕ} {g : Space d → ℝ} {A C : ℝ} {k�
       |C * (1 + ‖y‖) ^ k₂ * toFun P y| * ‖f y‖
 ```
 
-**`PhyslibAlpha.Hydrogen.tendsto_integral_regBoundState_mul_sum_deriv_deriv`**, a lemma, [line 394](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L394).
+**`PhyslibAlpha.Hydrogen.tendsto_integral_regBoundState_mul_sum_deriv_deriv`**, a lemma, [line 394](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L394).
 
 > Along a sequence `εₙ → 0` with `|εₙ| ≤ 1`,
 > `∫ ψ_{εₙ} Σᵢ ∂ᵢ∂ᵢ f → ∫ ψ_0 Σᵢ ∂ᵢ∂ᵢ f`, by dominated convergence.
@@ -238,7 +238,7 @@ lemma tendsto_integral_regBoundState_mul_sum_deriv_deriv {d : ℕ} {κ : ℝ} (h
         ∑ i, ∂[i] (∂[i] ⇑f) y))
 ```
 
-**`PhyslibAlpha.Hydrogen.tendsto_laplacian_regBoundState`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L438).
+**`PhyslibAlpha.Hydrogen.tendsto_laplacian_regBoundState`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L438).
 
 > Away from the origin, `Δψ_{εₙ}(y) → Δψ_0(y)` along a sequence `εₙ → 0`.
 
@@ -251,7 +251,7 @@ lemma tendsto_laplacian_regBoundState {d : ℕ} (κ : ℝ) (N α : ℕ) {l : ℕ
       Filter.atTop (nhds (Δ (fun y => regG (radialFactor κ N α) 0 (‖y‖ ^ 2) * toFun P y) y))
 ```
 
-**`PhyslibAlpha.Hydrogen.tendsto_integral_laplacian_regBoundState_mul`**, a lemma, [line 464](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L464).
+**`PhyslibAlpha.Hydrogen.tendsto_integral_laplacian_regBoundState_mul`**, a lemma, [line 464](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L464).
 
 > Along a sequence `εₙ → 0` with `|εₙ| ≤ 1`, `∫ (Δψ_{εₙ}) f → ∫ (Δψ_0) f`, by dominated
 > convergence with the bound `exists_abs_laplacian_regBoundState_le`.
@@ -267,7 +267,7 @@ lemma tendsto_integral_laplacian_regBoundState_mul {d : ℕ} (hd : 2 ≤ d) {κ 
         ℂ) * f y))
 ```
 
-**`PhyslibAlpha.Hydrogen.integral_boundState_mul_sum_deriv_deriv`**, a lemma, [line 491](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L491).
+**`PhyslibAlpha.Hydrogen.integral_boundState_mul_sum_deriv_deriv`**, a lemma, [line 491](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L491).
 
 > **Green's identity for the kinetic term**: `∫ ψ Σᵢ ∂ᵢ∂ᵢ f = ∫ (Δψ) f` for a bound state `ψ`,
 > the limit `ε → 0` of `integral_regBoundState_mul_sum_deriv_deriv`.
@@ -280,7 +280,7 @@ lemma integral_boundState_mul_sum_deriv_deriv (H : HydrogenAtom d) (hd : 2 ≤ d
       ∫ y, ((Δ (boundState H N l (toFun P)) y : ℝ) : ℂ) * f y
 ```
 
-**`PhyslibAlpha.Hydrogen.isPolyBounded_boundState`**, a lemma, [line 518](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L518).
+**`PhyslibAlpha.Hydrogen.isPolyBounded_boundState`**, a lemma, [line 518](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L518).
 
 > A hydrogen bound state is polynomially bounded.
 
@@ -289,7 +289,7 @@ lemma isPolyBounded_boundState (H : HydrogenAtom d) (hd : 2 ≤ d) (hk : 0 < H.k
     (P : MvPolynomial (Fin d) ℝ) : IsPolyBounded (boundState H N l (toFun P))
 ```
 
-**`PhyslibAlpha.Hydrogen.integrable_boundState_mul_potential_mul`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L532).
+**`PhyslibAlpha.Hydrogen.integrable_boundState_mul_potential_mul`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L532).
 
 > The Coulomb term `ψ V f` of a bound state `ψ` and a Schwartz map `f` is integrable.
 
@@ -299,7 +299,7 @@ lemma integrable_boundState_mul_potential_mul (H : HydrogenAtom d) (hd : 2 ≤ d
     Integrable fun y => (boundState H N l (toFun P) y : ℂ) * ((H.potential y : ℂ) * f y)
 ```
 
-**`PhyslibAlpha.Hydrogen.integrable_laplacian_boundState_mul`**, a lemma, [line 554](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L554).
+**`PhyslibAlpha.Hydrogen.integrable_laplacian_boundState_mul`**, a lemma, [line 554](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L554).
 
 > The kinetic term `(Δψ) f` of a bound state `ψ` and a Schwartz map `f` is integrable.
 
@@ -310,7 +310,7 @@ lemma integrable_laplacian_boundState_mul (H : HydrogenAtom d) (hd : 2 ≤ d) (h
     Integrable fun y => ((Δ (boundState H N l (toFun P)) y : ℝ) : ℂ) * f y
 ```
 
-**`PhyslibAlpha.Hydrogen.integral_boundState_mul_hamiltonian`**, a lemma, [line 575](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L575).
+**`PhyslibAlpha.Hydrogen.integral_boundState_mul_hamiltonian`**, a lemma, [line 575](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L575).
 
 > **Green's identity for a bound state.** Moving the Hamiltonian from a Schwartz map `f` onto
 > the bound state `ψ`, which is smooth away from the nucleus:
@@ -327,7 +327,7 @@ lemma integral_boundState_mul_hamiltonian (H : HydrogenAtom d) (hd : 2 ≤ d) (h
           H.potential y * boundState H N l (toFun P) y : ℝ) : ℂ) * f y
 ```
 
-**`PhyslibAlpha.Hydrogen.inner_boundStateHS_hamiltonianOperator`**, a lemma, [line 625](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L625).
+**`PhyslibAlpha.Hydrogen.inner_boundStateHS_hamiltonianOperator`**, a lemma, [line 625](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L625).
 
 > The weak eigenvalue equation `⟪E ψ, φ⟫ = ⟪ψ, H φ⟫` of a bound state `ψ` of the level `N + l`,
 > for every `φ` in the domain of the Hamiltonian.
@@ -342,7 +342,7 @@ lemma inner_boundStateHS_hamiltonianOperator (H : HydrogenAtom d) (hd : 2 ≤ d)
 
 ## C. Eigenvectors of the adjoint Hamiltonian
 
-**`PhyslibAlpha.Hydrogen.boundStateHS_mem_adjoint_domain`**, a lemma, [line 663](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L663).
+**`PhyslibAlpha.Hydrogen.boundStateHS_mem_adjoint_domain`**, a lemma, [line 663](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L663).
 
 ```lean
 lemma boundStateHS_mem_adjoint_domain (H : HydrogenAtom d) (hd : 2 ≤ d) (hk : 0 < H.k)
@@ -350,7 +350,7 @@ lemma boundStateHS_mem_adjoint_domain (H : HydrogenAtom d) (hd : 2 ≤ d) (hk : 
     boundStateHS H hd hk N l P ∈ H.hamiltonianOperator†.domain
 ```
 
-**`PhyslibAlpha.Hydrogen.adjoint_boundStateHS`**, a lemma, [line 671](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L671).
+**`PhyslibAlpha.Hydrogen.adjoint_boundStateHS`**, a lemma, [line 671](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L671).
 
 > The bound state of the level `N + l` is an eigenvector of the adjoint Hamiltonian with
 > eigenvalue the Bohr energy `E_{N+l}`.
@@ -364,7 +364,7 @@ lemma adjoint_boundStateHS (H : HydrogenAtom d) (hd : 2 ≤ d) (hk : 0 < H.k)
 
 ## D. The whole level
 
-**`PhyslibAlpha.Hydrogen.boundStateMap_single`**, a lemma, [line 684](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L684).
+**`PhyslibAlpha.Hydrogen.boundStateMap_single`**, a lemma, [line 684](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L684).
 
 ```lean
 lemma boundStateMap_single (H : HydrogenAtom d) (n : ℕ) (l : Fin (n + 1))
@@ -373,7 +373,7 @@ lemma boundStateMap_single (H : HydrogenAtom d) (n : ℕ) (l : Fin (n + 1))
       boundState H (n - l) l (toFun (P : MvPolynomial (Fin d) ℝ))
 ```
 
-**`PhyslibAlpha.Hydrogen.boundStateMapHS_single`**, a lemma, [line 696](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L696).
+**`PhyslibAlpha.Hydrogen.boundStateMapHS_single`**, a lemma, [line 696](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L696).
 
 ```lean
 lemma boundStateMapHS_single (H : HydrogenAtom d) (hd : 2 ≤ d) (hk : 0 < H.k) (n : ℕ)
@@ -382,7 +382,7 @@ lemma boundStateMapHS_single (H : HydrogenAtom d) (hd : 2 ≤ d) (hk : 0 < H.k) 
       boundStateHS H hd hk (n - l) l (P : MvPolynomial (Fin d) ℝ)
 ```
 
-**`PhyslibAlpha.Hydrogen.inner_boundStateMapHS_hamiltonianOperator`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L713).
+**`PhyslibAlpha.Hydrogen.inner_boundStateMapHS_hamiltonianOperator`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L713).
 
 > The weak eigenvalue equation `⟪E_n ψ, φ⟫ = ⟪ψ, H φ⟫` for every sum `ψ` of bound states of
 > the level `n` and every `φ` in the domain of the Hamiltonian.
@@ -395,7 +395,7 @@ lemma inner_boundStateMapHS_hamiltonianOperator (H : HydrogenAtom d) (hd : 2 ≤
       ⟪boundStateMapHS H hd hk n Ps, H.hamiltonianOperator φ⟫_ℂ
 ```
 
-**`PhyslibAlpha.Hydrogen.boundStateMapHS_mem_adjoint_domain`**, a lemma, [line 725](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L725).
+**`PhyslibAlpha.Hydrogen.boundStateMapHS_mem_adjoint_domain`**, a lemma, [line 725](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L725).
 
 > The sums of bound states of one level lie in the domain of the adjoint Hamiltonian.
 
@@ -405,7 +405,7 @@ lemma boundStateMapHS_mem_adjoint_domain (H : HydrogenAtom d) (hd : 2 ≤ d) (hk
     boundStateMapHS H hd hk n Ps ∈ H.hamiltonianOperator†.domain
 ```
 
-**`PhyslibAlpha.Hydrogen.adjoint_boundStateMapHS`**, a lemma, [line 733](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L733).
+**`PhyslibAlpha.Hydrogen.adjoint_boundStateMapHS`**, a lemma, [line 733](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L733).
 
 > Every sum of bound states of the level `n` is an eigenvector of the adjoint Hamiltonian with
 > eigenvalue `E_n`.
@@ -417,7 +417,7 @@ lemma adjoint_boundStateMapHS (H : HydrogenAtom d) (hd : 2 ≤ d) (hk : 0 < H.k)
       (H.energyLevel n : ℂ) • boundStateMapHS H hd hk n Ps
 ```
 
-**`PhyslibAlpha.Hydrogen.exists_finrank_eigenvectors_adjoint_three`**, a lemma, [line 742](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L742).
+**`PhyslibAlpha.Hydrogen.exists_finrank_eigenvectors_adjoint_three`**, a lemma, [line 742](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L742).
 
 > In three dimensions the Bohr energy `E_n` is an eigenvalue of the adjoint Hamiltonian whose
 > eigenvectors contain a real subspace of dimension `(n + 1)²`.
@@ -430,7 +430,7 @@ lemma exists_finrank_eigenvectors_adjoint_three (H : HydrogenAtom 3)
         H.hamiltonianOperator† ⟨v, hv⟩ = (H.energyLevel n : ℂ) • v
 ```
 
-**`PhyslibAlpha.Hydrogen.exists_finrank_eigenvectors_adjoint_three_complex`**, a lemma, [line 754](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L754).
+**`PhyslibAlpha.Hydrogen.exists_finrank_eigenvectors_adjoint_three_complex`**, a lemma, [line 754](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean#L754).
 
 > In three dimensions the Bohr energy `E_n` is an eigenvalue of the adjoint Hamiltonian of
 > (complex) multiplicity at least `(n + 1)²`.
@@ -450,4 +450,4 @@ lemma exists_finrank_eigenvectors_adjoint_three_complex (H : HydrogenAtom 3)
 
 ## Sources
 
-- [PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean)
+- [PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/Hydrogen/BoundStatesAdjoint.lean)

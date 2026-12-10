@@ -8,7 +8,7 @@ proof: formalized
 
 # The Kronecker delta of `SU(N)`
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Invariants.Delta`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean): 12 declarations, 12 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.Invariants.Delta`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean): 12 declarations, 12 with a docstring.
 
 > Up to scale, the Kronecker delta is the only invariant tensor with a fundamental and an
 > anti-fundamental index.
@@ -45,7 +45,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.In
 
 ## A. The Kronecker delta
 
-**`suTensor.fundAntiFundIdx`**, a def, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L72).
+**`suTensor.fundAntiFundIdx`**, a def, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L72).
 
 > The component indices of a tensor with a fundamental and an anti-fundamental index, as the
 > pair of their labels.
@@ -54,7 +54,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SU.In
 def fundAntiFundIdx : ComponentIdx (S := suTensor N) ![.fund, .antiFund] ≃ (Fin 2 → Fin N)
 ```
 
-**`suTensor.delta`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L85).
+**`suTensor.delta`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L85).
 
 > The Kronecker delta `δᵃ_b`, the unit tensor of the anti-fundamental color, with a
 > fundamental and an anti-fundamental index.
@@ -63,7 +63,7 @@ def fundAntiFundIdx : ComponentIdx (S := suTensor N) ![.fund, .antiFund] ≃ (Fi
 noncomputable def delta : SuT[N, .fund, .antiFund]
 ```
 
-**`suTensor.delta_invariant`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L88).
+**`suTensor.delta_invariant`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L88).
 
 > The Kronecker delta is invariant.
 
@@ -71,7 +71,7 @@ noncomputable def delta : SuT[N, .fund, .antiFund]
 lemma delta_invariant (g : SU N) : g • delta N = delta N
 ```
 
-**`suTensor.basis_repr_delta`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L92).
+**`suTensor.basis_repr_delta`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L92).
 
 > The components of the Kronecker delta.
 
@@ -82,7 +82,7 @@ lemma basis_repr_delta (n : Fin 2 → Fin N) :
 
 ## B. The invariant tensors
 
-**`suTensor.basis_repr_smul_fundAntiFund`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L109).
+**`suTensor.basis_repr_smul_fundAntiFund`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L109).
 
 > The components of `g • t` for a tensor with a fundamental and an anti-fundamental index.
 > The matrix of components `C` is moved to `g C g⁻¹`.
@@ -95,7 +95,7 @@ lemma basis_repr_smul_fundAntiFund (g : SU N) (t : SuT[N, .fund, .antiFund])
         * (Tensor.basis _).repr t (fundAntiFundIdx.symm ![x, y])
 ```
 
-**`suTensor.invariants_fund_antiFund_eq_span_delta`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L127).
+**`suTensor.invariants_fund_antiFund_eq_span_delta`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L127).
 
 > The invariant tensors with a fundamental and an anti-fundamental index are the line through
 > the Kronecker delta. The matrix of components of an invariant tensor commutes with every element
@@ -108,7 +108,7 @@ lemma invariants_fund_antiFund_eq_span_delta :
 
 ## C. Maps from components
 
-**`suTensor.liftComponents_delta`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L162).
+**`suTensor.liftComponents_delta`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L162).
 
 > The map of a family relabelled by `fundAntiFundIdx` sends the Kronecker delta to the
 > contraction `∑ a, T ![a, a]`.
@@ -118,7 +118,7 @@ lemma liftComponents_delta (T : (Fin 2 → Fin N) → B) :
     liftComponents (T ∘ fundAntiFundIdx) (delta N) = ∑ a, T ![a, a]
 ```
 
-**`suTensor.liftComponents_fundAntiFund_smul_of_law`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L178).
+**`suTensor.liftComponents_fundAntiFund_smul_of_law`**, a lemma, [line 178](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L178).
 
 > A linear map moving a family as a group element moves the components of a tensor with a
 > fundamental and an anti-fundamental index intertwines the map of the family with the action of
@@ -133,7 +133,7 @@ lemma liftComponents_fundAntiFund_smul_of_law (T : (Fin 2 → Fin N) → B) {σ 
     σ (liftComponents (T ∘ fundAntiFundIdx) t) = liftComponents (T ∘ fundAntiFundIdx) (g • t)
 ```
 
-**`suTensor.isEquivariant_liftComponents_fundAntiFund`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L194).
+**`suTensor.isEquivariant_liftComponents_fundAntiFund`**, a lemma, [line 194](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L194).
 
 > The map of a family is equivariant when the family moves as the components of a tensor
 > with a fundamental and an anti-fundamental index.
@@ -145,7 +145,7 @@ lemma isEquivariant_liftComponents_fundAntiFund (T : (Fin 2 → Fin N) → B)
     (suTensor N).IsEquivariant ![.fund, .antiFund] ρ (liftComponents (T ∘ fundAntiFundIdx))
 ```
 
-**`suTensor.invariantReductionToDelta`**, a def, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L202).
+**`suTensor.invariantReductionToDelta`**, a def, [line 202](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L202).
 
 > For a family whose map is equivariant, the invariants of the span of the family reduce to
 > the span of the delta contraction `∑ a, T ![a, a]`.
@@ -158,7 +158,7 @@ noncomputable def invariantReductionToDelta {T : (Fin 2 → Fin N) → B}
 
 ## D. The invariants of the tensor product
 
-**`suTensor.delta_eq_fromPairT`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L215).
+**`suTensor.delta_eq_fromPairT`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L215).
 
 > The Kronecker delta is the tensor of `∑ eᵢ ⊗ eᵢ`.
 
@@ -167,7 +167,7 @@ lemma delta_eq_fromPairT :
     delta N = fromPairT (S := suTensor N) (c1 := .fund) (c2 := .antiFund) (pairUnitVal N)
 ```
 
-**`suTensor.invariants_tprod_eq_span_pairUnitVal`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L222).
+**`suTensor.invariants_tprod_eq_span_pairUnitVal`**, a lemma, [line 222](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean#L222).
 
 > The invariants of `ℂᴺ ⊗ ℂᴺ` under the fundamental and the anti-fundamental representation are
 > the line through `∑ eᵢ ⊗ eᵢ`.
@@ -187,4 +187,4 @@ lemma invariants_tprod_eq_span_pairUnitVal :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU/Invariants/Delta.lean)

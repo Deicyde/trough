@@ -8,7 +8,7 @@ proof: formalized
 
 # Realizations of the covariant field algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Realization`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean): 7 declarations, 6 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.LocalCovFieldAlgebra.Realization`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean): 7 declarations, 6 with a docstring.
 
 > Equivariant algebra maps out of the covariant field algebra of a gauge theory.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Loca
 
 ## A. Realizations
 
-**`GaugeFieldData.LocalCovFieldAlgebra.Realization`**, an abbrev, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L71).
+**`GaugeFieldData.LocalCovFieldAlgebra.Realization`**, an abbrev, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L71).
 
 > A complex algebra `B` carrying the covariant expressions of the datum `T`, through a complex
 > algebra map out of the covariant field algebra, equivariant for the ordinary gauge group
@@ -54,7 +54,7 @@ abbrev Realization (T : GaugeFieldData G) (hGL : T.GaugeLorentzCompatible) (B : 
     (repLorentz : Representation ℂ SL(2,ℂ) B)
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.Realization.map_repValue`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L84).
+**`GaugeFieldData.LocalCovFieldAlgebra.Realization.map_repValue`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L84).
 
 > The map is equivariant for the ordinary gauge group.
 
@@ -63,7 +63,7 @@ lemma map_repValue (g : G.toSubgroup) (x : ↥T.LocalCovFieldAlgebra) :
     k.toAlgHom (repValue T g x) = repGauge g (k.toAlgHom x)
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.Realization.map_repLorentz`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L89).
+**`GaugeFieldData.LocalCovFieldAlgebra.Realization.map_repLorentz`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L89).
 
 > The map is equivariant for the Lorentz group.
 
@@ -72,7 +72,7 @@ lemma map_repLorentz (Λ : SL(2,ℂ)) (x : ↥T.LocalCovFieldAlgebra) :
     k.toAlgHom (repLorentzGroup T hGL Λ x) = repLorentz Λ (k.toAlgHom x)
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.Realization.repGauge_mul`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L95).
+**`GaugeFieldData.LocalCovFieldAlgebra.Realization.repGauge_mul`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L95).
 
 > The ordinary gauge group acts on the whole of `B` by algebra endomorphisms.
 
@@ -81,7 +81,7 @@ lemma repGauge_mul (g : G.toSubgroup) (b₁ b₂ : B) :
     repGauge g (b₁ * b₂) = repGauge g b₁ * repGauge g b₂
 ```
 
-**`GaugeFieldData.LocalCovFieldAlgebra.Realization.repLorentz_mul`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L101).
+**`GaugeFieldData.LocalCovFieldAlgebra.Realization.repLorentz_mul`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L101).
 
 > The Lorentz group acts on the whole of `B` by algebra endomorphisms.
 
@@ -92,7 +92,7 @@ lemma repLorentz_mul (Λ : SL(2,ℂ)) (b₁ b₂ : B) :
 
 ## B. Restriction from the local field algebra
 
-**`GaugeFieldData.Realization.restrict`**, a def, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L124).
+**`GaugeFieldData.Realization.restrict`**, a def, [line 124](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L124).
 
 > The restriction of a realization of the local field algebra to the covariant field
 > algebra, along the inclusion; the ordinary gauge group acts on the target through the
@@ -103,7 +103,7 @@ noncomputable def restrict :
     LocalCovFieldAlgebra.Realization T hGL B (repJet.comp G.gaugeJetOfConstant) repLorentz
 ```
 
-**`GaugeFieldData.Realization.restrict_toAlgHom_apply`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L132).
+**`GaugeFieldData.Realization.restrict_toAlgHom_apply`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean#L132).
 
 ```lean
 lemma restrict_toAlgHom_apply (x : ↥T.LocalCovFieldAlgebra) :
@@ -117,4 +117,4 @@ lemma restrict_toAlgHom_apply (x : ↥T.LocalCovFieldAlgebra) :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/LocalCovFieldAlgebra/Realization.lean)

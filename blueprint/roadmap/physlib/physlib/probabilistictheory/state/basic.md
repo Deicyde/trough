@@ -8,7 +8,7 @@ proof: formalized
 
 # States
 
-The module `Physlib.ProbabilisticTheory.State.Basic`, [Physlib/ProbabilisticTheory/State/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean): 8 declarations (1 instance with no name), 5 with a docstring.
+The module `Physlib.ProbabilisticTheory.State.Basic`, [Physlib/ProbabilisticTheory/State/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean): 8 declarations (1 instance with no name), 5 with a docstring.
 
 ## i. Overview
 
@@ -29,7 +29,7 @@ The module `Physlib.ProbabilisticTheory.State.Basic`, [Physlib/ProbabilisticTheo
 
 ## A. States
 
-**`ProbabilisticTheory.State`**, an abbrev, [line 47](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean#L47).
+**`ProbabilisticTheory.State`**, an abbrev, [line 47](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean#L47).
 
 > States assign normalized real expectation values to observables.
 
@@ -37,13 +37,13 @@ The module `Physlib.ProbabilisticTheory.State.Basic`, [Physlib/ProbabilisticTheo
 abbrev ProbabilisticTheory.State (P : ProbabilisticTheory)
 ```
 
-**An instance with no name**, [line 53](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean#L53).
+**An instance with no name**, [line 53](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean#L53).
 
 ```lean
 instance : FunLike P.State P.Observables ℝ
 ```
 
-**`ProbabilisticTheory.State.toPositiveLinearMap`**, an abbrev, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean#L57).
+**`ProbabilisticTheory.State.toPositiveLinearMap`**, an abbrev, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean#L57).
 
 > The real positive functional underlying a state.
 
@@ -51,7 +51,7 @@ instance : FunLike P.State P.Observables ℝ
 abbrev toPositiveLinearMap (ω : P.State) : P.Observables →ₚ[ℝ] ℝ
 ```
 
-**`ProbabilisticTheory.State.toLinearMap`**, an abbrev, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean#L61).
+**`ProbabilisticTheory.State.toLinearMap`**, an abbrev, [line 61](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean#L61).
 
 > The real linear functional underlying a state.
 
@@ -59,7 +59,7 @@ abbrev toPositiveLinearMap (ω : P.State) : P.Observables →ₚ[ℝ] ℝ
 abbrev toLinearMap (ω : P.State) : P.Observables →ₗ[ℝ] ℝ
 ```
 
-**`ProbabilisticTheory.State.toPositiveLinearMap_apply`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean#L65).
+**`ProbabilisticTheory.State.toPositiveLinearMap_apply`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean#L65).
 
 ```lean
 lemma toPositiveLinearMap_apply (ω : P.State) (A : P.Observables) :
@@ -68,7 +68,7 @@ lemma toPositiveLinearMap_apply (ω : P.State) (A : P.Observables) :
 
 ## B. Transporting states along channels
 
-**`ProbabilisticTheory.State.comap`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean#L75).
+**`ProbabilisticTheory.State.comap`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean#L75).
 
 > Pull back a state by applying the channel before evaluating each observable.
 
@@ -76,7 +76,7 @@ lemma toPositiveLinearMap_apply (ω : P.State) (A : P.Observables) :
 def comap (ω : Q.State) (f : Channel P Q) : P.State
 ```
 
-**`ProbabilisticTheory.State.comap_apply`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean#L78).
+**`ProbabilisticTheory.State.comap_apply`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean#L78).
 
 ```lean
 lemma comap_apply (ω : Q.State) (f : Channel P Q) (x : P.Observables) :
@@ -85,7 +85,7 @@ lemma comap_apply (ω : Q.State) (f : Channel P Q) (x : P.Observables) :
 
 ## C. Pure states
 
-**`ProbabilisticTheory.State.IsPure`**, an abbrev, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean#L88).
+**`ProbabilisticTheory.State.IsPure`**, an abbrev, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean#L88).
 
 > A state is pure when it is no genuine mixture of two other states.
 
@@ -99,4 +99,4 @@ abbrev IsPure (ω : P.State) : Prop
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/State/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/State/Basic.lean)
+- [Physlib/ProbabilisticTheory/State/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/State/Basic.lean)

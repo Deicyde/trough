@@ -8,7 +8,7 @@ proof: formalized
 
 # The qubit
 
-The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic`, [Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean): 4 declarations, 3 with a docstring.
+The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic`, [Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean): 4 declarations, 3 with a docstring.
 
 ## i. Overview
 
@@ -29,7 +29,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic`, [Physlib/Quantu
 
 ## A. The qubit and its basis
 
-**`QuantumMechanics.Qubit`**, an abbrev, [line 48](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean#L48).
+**`QuantumMechanics.Qubit`**, an abbrev, [line 48](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean#L48).
 
 > The Hilbert space of a qubit, the quantum system with two basis states: `𝓗[Fin 2]`.
 
@@ -37,7 +37,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.Qubit.Basic`, [Physlib/Quantu
 abbrev Qubit : Type
 ```
 
-**`QuantumMechanics.Qubit.basis`**, an abbrev, [line 53](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean#L53).
+**`QuantumMechanics.Qubit.basis`**, an abbrev, [line 53](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean#L53).
 
 > The standard orthonormal basis of the qubit, indexed by `Fin 2`.
 
@@ -45,13 +45,13 @@ abbrev Qubit : Type
 noncomputable abbrev basis : OrthonormalBasis (Fin 2) ℂ Qubit
 ```
 
-**`QuantumMechanics.Qubit.basis_apply`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean#L56).
+**`QuantumMechanics.Qubit.basis_apply`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean#L56).
 
 ```lean
 lemma basis_apply (i : Fin 2) : basis i = ⟨EuclideanSpace.single i 1⟩
 ```
 
-**`QuantumMechanics.Qubit.finrank_eq_two`**, a lemma, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean#L60).
+**`QuantumMechanics.Qubit.finrank_eq_two`**, a lemma, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean#L60).
 
 > The Hilbert space of the qubit is two-dimensional.
 
@@ -65,4 +65,4 @@ lemma finrank_eq_two : Module.finrank ℂ Qubit = 2
 
 ## Sources
 
-- [Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean)
+- [Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean)

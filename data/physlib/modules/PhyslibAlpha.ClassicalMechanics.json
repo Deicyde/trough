@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "PhyslibAlpha/ClassicalMechanics/CentralForce/AngularMomentum.lean",
@@ -2143,6 +2143,52 @@
    "informal": 0
   },
   {
+   "file": "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/GaussianKernel.lean",
+   "module": "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.GaussianKernel",
+   "title": "The Gaussian kernel on `Space d` is positive semi-definite",
+   "doc": "## i. Overview\n\nFor an integrable `ρ` on `Space d` and `s > 0` the quadratic form of the Gaussian kernel is\nnonnegative: `0 ≤ ∫∫ ρ(x) ρ(y) exp (-s ‖x - y‖²) dx dy`. The proof writes the Gaussian kernel\nas a convolution square, which turns the quadratic form into the integral of a square.\n\n## ii. Key results\n\n- `integral_gaussian_mul_gaussian_eq` : the convolution of two Gaussians is a Gaussian.\n- `integral_mul_mul_exp_nonneg` : the Gaussian kernel is positive semi-definite.\n\n## iii. Table of contents\n\n- A. The convolution of two Gaussians\n- B. Positivity of the Gaussian quadratic form\n\n## iv. References\n\n- None.",
+   "copyright": "2026 Daniel Leonforte",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. The convolution of two Gaussians"
+    },
+    {
+     "line": 84,
+     "text": "## B. Positivity of the Gaussian quadratic form"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.integral_gaussian_mul_gaussian_eq",
+     "kind": "lemma",
+     "line": 54,
+     "doc": "The convolution of two Gaussians is a Gaussian:\n`∫ exp (-α ‖x - w‖²) exp (-β ‖w - y‖²) dw = (π / (α + β))^(d/2) exp (-αβ/(α + β) ‖x - y‖²)`\nin `Space d`.",
+     "statement": "lemma integral_gaussian_mul_gaussian_eq {α β : ℝ} (hα : 0 < α) (hβ : 0 < β)\n    (x y : Space d) :\n    ∫ w : Space d, Real.exp (-(α * ‖x - w‖ ^ 2)) * Real.exp (-(β * ‖w - y‖ ^ 2)) =\n      (Real.pi / (α + β)) ^ (d / 2 : ℝ) * Real.exp (-(α * β / (α + β) * ‖x - y‖ ^ 2))",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.integrable_exp_neg_mul_norm_sq",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "A Gaussian is integrable on `Space d`.",
+     "statement": "lemma integrable_exp_neg_mul_norm_sq {b : ℝ} (hb : 0 < b) :\n    Integrable (fun w : Space d => Real.exp (-b * ‖w‖ ^ 2))",
+     "sorry": false
+    },
+    {
+     "name": "PhyslibAlpha.NewtonianPotential.integral_mul_mul_exp_nonneg",
+     "kind": "lemma",
+     "line": 100,
+     "doc": "The Gaussian kernel is positive semi-definite on integrable functions:\n`0 ≤ ∫∫ ρ(x) ρ(y) exp (-s ‖x - y‖²) dx dy` for `s > 0`.",
+     "statement": "lemma integral_mul_mul_exp_nonneg {ρ : Space d → ℝ} (hρ : Integrable ρ) {s : ℝ} (hs : 0 < s) :\n    0 ≤ ∫ p : Space d × Space d, ρ p.1 * ρ p.2 * Real.exp (-(s * ‖p.1 - p.2‖ ^ 2))",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean",
    "module": "PhyslibAlpha.ClassicalMechanics.NewtonianPotential.InteractionEnergy",
    "title": "The gravitational interaction energy of two mass densities",
@@ -3986,27 +4032,31 @@
    "file": "PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/BinaryStar.lean",
    "module": "PhyslibAlpha.ClassicalMechanics.OrbitalMechanics.BinaryStar",
    "title": "The Newtonian two-body reduction",
-   "doc": "The center of mass and relative displacement of two stars in an inertial frame.\n\n## i. Overview\n\nAn equivalence with `Fin 2` labels the two particle occurrences. Their center of mass moves\nuniformly in the absence of external forces. Together with the relative displacement, the center\nof mass determines both positions. If their internal forces are the pairwise Newtonian\nforces, the relative displacement from star zero to star one satisfies the Kepler equation at\neach time of positive separation. The gravitational parameter is `G` times the sum of the masses.\nFor positive `G` the relative acceleration points towards zero displacement.\nIn two dimensions the signed specific angular momentum remains constant on collision-free\nintervals. The relative position then sweeps out equal signed areas in equal times.\n\n## ii. Key results\n\n- `centerOfMass_eq_of_two_particles` gives the mass-weighted position of the binary.\n- `positions_eq_centerOfMass_relativePosition` recovers both positions from the center of mass\n  and the displacement from the first particle to the second.\n- `hasDerivAt_deriv_relativePosition_of_gravity` gives the relative acceleration.\n- `binarySignedSweptArea_eq_of_eq_duration` gives Kepler's second law for a planar binary.\n\n## iii. Table of contents\n\n- A. The center of mass of a binary\n- B. Relative motion under gravity\n- C. Kepler's second law\n\n## iv. References\n\n* [ref: goldstein_classicalmechanics], Chapter 3.",
+   "doc": "The center of mass, relative displacement and reflex motion of two stars in an inertial frame.\n\n## i. Overview\n\nAn equivalence with `Fin 2` labels the two particle occurrences. Their center of mass moves\nuniformly in the absence of external forces. Together with the relative displacement, the center\nof mass determines both positions. If their internal forces are the pairwise Newtonian\nforces, the relative displacement from star zero to star one satisfies the Kepler equation at\neach time of positive separation. The gravitational parameter is `G` times the sum of the masses.\nFor positive `G` the relative acceleration points towards zero displacement.\nIn two dimensions the signed specific angular momentum remains constant on collision-free\nintervals. The relative position then sweeps out equal signed areas in equal times.\nTake the first particle to be a star and the second a companion, such as a planet. The star then\nmoves about the center of mass on a reflex orbit, a copy of the relative orbit reversed and scaled\nby the companion's share of the total mass. Divided by the distance from the observer to the\ncenter of mass, the size of this displacement is, for small angles, the angle it subtends. For a\ncircular orbit it equals the astrometric signature that astrometric planet searches look for.\n\n## ii. Key results\n\n- `centerOfMass_eq_of_two_particles` gives the mass-weighted position of the binary.\n- `positions_eq_centerOfMass_relativePosition` recovers both positions from the center of mass\n  and the displacement from the first particle to the second.\n- `hasDerivAt_deriv_relativePosition_of_gravity` gives the relative acceleration.\n- `binarySignedSweptArea_eq_of_eq_duration` gives Kepler's second law for a planar binary.\n- `reflexPosition_eq_neg_smul_relativePosition` gives the star's reflex displacement from the\n  relative displacement.\n- `norm_reflexPosition` gives the size of the reflex displacement.\n- `norm_reflexPosition_eq_reflexRadius` derives the reflex radius of `VisViva` from the center of\n  mass.\n- `angularReflexDisplacement_eq` gives the angle of the reflex displacement in terms of the masses,\n  the separation and the distance.\n\n## iii. Table of contents\n\n- A. The center of mass of a binary\n- B. Relative motion under gravity\n- C. Kepler's second law\n- D. Astrometric reflex motion\n\n## iv. References\n\n* [ref: goldstein_classicalmechanics], Chapter 3.\n* Perryman, The Exoplanet Handbook, 2nd ed., chapter 3 (Astrometry).\n  [ref: perryman_exoplanet_handbook]\n* Perryman, Hartman, Bakos & Lindegren, Astrometric exoplanet detection with Gaia, ApJ 797, 14\n  (2014), section 2.2, equations 5 and 6 (https://arxiv.org/pdf/1411.1173#page=4), and section 2.3,\n  footnote 2 (https://arxiv.org/pdf/1411.1173#page=5). [ref: perryman2014_astrometric_gaia]",
    "copyright": "2026 Qianli Ma",
    "sections": [
     {
-     "line": 60,
+     "line": 79,
      "text": "## A. The center of mass of a binary"
     },
     {
-     "line": 84,
+     "line": 103,
      "text": "## B. Relative motion under gravity"
     },
     {
-     "line": 140,
+     "line": 159,
      "text": "## C. Kepler's second law"
+    },
+    {
+     "line": 251,
+     "text": "## D. Astrometric reflex motion\n\nThe first particle is the star and the second its companion. The results hold at each instant\nand use the full displacement. Projection onto the plane of the sky and the orbital elements are\nnot modelled here."
     }
    ],
    "declarations": [
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.centerOfMass_eq_of_two_particles",
      "kind": "lemma",
-     "line": 65,
+     "line": 84,
      "doc": "The center of mass of two labelled particles, in the system's frame coordinates.",
      "statement": "lemma centerOfMass_eq_of_two_particles (t : ℝ) :\n    system.centerOfMass t = ((e 0).mass.val + (e 1).mass.val)⁻¹ •\n      ((e 0).mass.val • (e 0).pos t + (e 1).mass.val • (e 1).pos t)",
      "sorry": false
@@ -4014,7 +4064,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.positions_eq_centerOfMass_relativePosition",
      "kind": "lemma",
-     "line": 74,
+     "line": 93,
      "doc": "The two positions are recovered from their center of mass and relative displacement.\nEach offset from the center of mass is weighted by the other particle's mass.",
      "statement": "lemma positions_eq_centerOfMass_relativePosition (t : ℝ) :\n    let r := (e 1).pos t - (e 0).pos t\n    let M := (e 0).mass.val + (e 1).mass.val\n    (e 0).pos t = system.centerOfMass t - ((e 1).mass.val / M) • r ∧\n      (e 1).pos t = system.centerOfMass t + ((e 0).mass.val / M) • r",
      "sorry": false
@@ -4022,7 +4072,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_deriv_relativePosition_of_gravity",
      "kind": "lemma",
-     "line": 110,
+     "line": 129,
      "doc": "At a collision-free time the relative displacement of two mutually gravitating particles\nsatisfies the Kepler equation with gravitational parameter `G` times their total mass.",
      "statement": "lemma hasDerivAt_deriv_relativePosition_of_gravity\n    (hi : system.internalForces = gravityForces G system.particles)\n    (he : system.externalForces = 0) {t : ℝ} (hne : (e 1).pos t ≠ (e 0).pos t) :\n    let r := fun s => (e 1).pos s - (e 0).pos s\n    HasDerivAt (deriv r)\n      (-(G * ((e 0).mass.val + (e 1).mass.val) / ‖r t‖ ^ 3) • r t) t",
      "sorry": false
@@ -4030,7 +4080,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.binarySpecificAngularMomentum",
      "kind": "def",
-     "line": 151,
+     "line": 170,
      "doc": "The signed angular momentum per unit reduced mass of the relative motion.",
      "statement": "def binarySpecificAngularMomentum (t : ℝ) : ℝ",
      "sorry": false
@@ -4038,7 +4088,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea",
      "kind": "def",
-     "line": 159,
+     "line": 178,
      "doc": "The signed area swept by the relative displacement over the oriented time interval.",
      "statement": "def binarySignedSweptArea (u v : ℝ) : ℝ",
      "sorry": false
@@ -4046,7 +4096,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.binarySpecificAngularMomentum_eq_of_gravity",
      "kind": "lemma",
-     "line": 194,
+     "line": 213,
      "doc": "The signed specific angular momentum is constant on a collision-free interval.",
      "statement": "lemma binarySpecificAngularMomentum_eq_of_gravity {a b t : ℝ}\n    (hsep : ∀ s ∈ Icc a b, (e 1).pos s ≠ (e 0).pos s) (ht : t ∈ Icc a b) :\n    system.binarySpecificAngularMomentum e t = system.binarySpecificAngularMomentum e a",
      "sorry": false
@@ -4054,7 +4104,7 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea_eq_of_gravity",
      "kind": "lemma",
-     "line": 206,
+     "line": 225,
      "doc": "On a collision-free interval, the area swept per unit time is half the signed specific\nangular momentum.",
      "statement": "lemma binarySignedSweptArea_eq_of_gravity {a b u v : ℝ}\n    (hsep : ∀ t ∈ Icc a b, (e 1).pos t ≠ (e 0).pos t) (hu : u ∈ Icc a b) (hv : v ∈ Icc a b) :\n    system.binarySignedSweptArea e u v =\n      (v - u) * (system.binarySpecificAngularMomentum e a / 2)",
      "sorry": false
@@ -4062,9 +4112,57 @@
     {
      "name": "ClassicalMechanics.PointParticle.NewtonianSystem.binarySignedSweptArea_eq_of_eq_duration",
      "kind": "lemma",
-     "line": 222,
+     "line": 241,
      "doc": "Kepler's second law for a binary. Equal time intervals of the same collision-free motion\nsweep out equal signed areas.",
      "statement": "lemma binarySignedSweptArea_eq_of_eq_duration {a b u v u' v' : ℝ}\n    (hsep : ∀ t ∈ Icc a b, (e 1).pos t ≠ (e 0).pos t)\n    (hu : u ∈ Icc a b) (hv : v ∈ Icc a b) (hu' : u' ∈ Icc a b) (hv' : v' ∈ Icc a b)\n    (hduration : v - u = v' - u') :\n    system.binarySignedSweptArea e u v = system.binarySignedSweptArea e u' v'",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.reflexPosition",
+     "kind": "def",
+     "line": 265,
+     "doc": "The reflex displacement of the first particle, the star, from the center of mass of the\nbinary. Astrometry measures the projection of this displacement on the plane of the sky.",
+     "statement": "def reflexPosition (t : ℝ) : system.Vector",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.reflexPosition_eq_neg_smul_relativePosition",
+     "kind": "lemma",
+     "line": 269,
+     "doc": "The star's reflex displacement points opposite to the relative displacement, scaled by the\ncompanion's share of the total mass.",
+     "statement": "lemma reflexPosition_eq_neg_smul_relativePosition (t : ℝ) :\n    system.reflexPosition e t = -(((e 1).mass.val / ((e 0).mass.val + (e 1).mass.val)) •\n      ((e 1).pos t - (e 0).pos t))",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.norm_reflexPosition",
+     "kind": "lemma",
+     "line": 281,
+     "doc": "The size of the star's reflex displacement is the separation times the companion's share of\nthe total mass, `‖x⋆‖ = m₁ r / (m₀ + m₁)`, with `r` the star-companion separation at that instant.\nPerryman et al. (2014, equation 5 and footnote 2) give the same proportion for the semi-major axes,\n`a⋆ : aₚ : a_rel = m₁ : m₀ : (m₀ + m₁)`.",
+     "statement": "lemma norm_reflexPosition (t : ℝ) :\n    ‖system.reflexPosition e t‖ =\n      (e 1).mass.val / ((e 0).mass.val + (e 1).mass.val) * ‖(e 1).pos t - (e 0).pos t‖",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.norm_reflexPosition_eq_reflexRadius",
+     "kind": "lemma",
+     "line": 289,
+     "doc": "The reflex radius that `VisViva` takes as a definition follows from the two-body center of\nmass, when its central and orbiting masses are the star and its companion.",
+     "statement": "lemma norm_reflexPosition_eq_reflexRadius (sys : VisViva) (hM : sys.M = (e 0).mass.val)\n    (hm : sys.m = (e 1).mass.val) (t : ℝ) :\n    ‖system.reflexPosition e t‖ = sys.reflexRadius { r := ‖(e 1).pos t - (e 0).pos t‖ }",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.angularReflexDisplacement",
+     "kind": "def",
+     "line": 301,
+     "doc": "The angle of the star's reflex displacement seen from a distance `distance` to the center of\nmass, assumed positive, the size of the displacement divided by the distance. It is the angle in\nradians in the small-angle approximation `tan θ ≈ θ`, when the displacement is perpendicular to the\nline of sight. Displacement and distance are in the same unit. It changes along the orbit. For a\ncircular orbit it is constant and equals the astrometric signature `α` of Perryman et al. (2014,\nequation 6).",
+     "statement": "def angularReflexDisplacement (distance t : ℝ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ClassicalMechanics.PointParticle.NewtonianSystem.angularReflexDisplacement_eq",
+     "kind": "lemma",
+     "line": 307,
+     "doc": "The angle of the reflex displacement is `θ = m₁ r / ((m₀ + m₁) distance)`. At a fixed\npositive separation and a positive distance it grows with the companion's mass and falls with the\nstar's mass and the distance. Perryman et al. (2014, equation 6) write the astrometric signature in\narcseconds with lengths in au and distances in pc, since 1 au at 1 pc subtends 1 arcsec.",
+     "statement": "lemma angularReflexDisplacement_eq (distance t : ℝ) :\n    system.angularReflexDisplacement e distance t =\n      (e 1).mass.val * ‖(e 1).pos t - (e 0).pos t‖ /\n        (((e 0).mass.val + (e 1).mass.val) * distance)",
      "sorry": false
     }
    ],

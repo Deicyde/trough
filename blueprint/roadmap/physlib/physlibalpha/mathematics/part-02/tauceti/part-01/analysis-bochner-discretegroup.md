@@ -8,7 +8,7 @@ proof: formalized
 
 # Bochner's theorem on discrete abelian groups
 
-The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.Bochner.DiscreteGroup`, [PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.Bochner.DiscreteGroup`, [PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean): 1 declaration, 1 with a docstring.
 
 > A function `φ` on a discrete abelian group `G` is positive definite, `∑ᵢ ∑ⱼ cᵢ conj(cⱼ) φ(gᵢ - gⱼ) ≥
 > 0` for every finite family, if and only if it is the Fourier–Stieltjes transform `φ(g) = ∫ χ(g)
@@ -42,7 +42,7 @@ The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.Bochner.DiscreteGroup`, [P
 
 ## A. Development
 
-**`TauCeti.isPositiveDefiniteSub_iff_exists_pontryaginMeasureTransform_eq`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean#L64).
+**`TauCeti.isPositiveDefiniteSub_iff_exists_pontryaginMeasureTransform_eq`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean#L64).
 
 > **Bochner's theorem on a discrete abelian group.** A function on a discrete abelian group is
 > positive definite if and only if it is the Fourier–Stieltjes transform of a finite inner regular
@@ -66,4 +66,4 @@ lemma isPositiveDefiniteSub_iff_exists_pontryaginMeasureTransform_eq (φ : G →
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean)
+- [PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean)

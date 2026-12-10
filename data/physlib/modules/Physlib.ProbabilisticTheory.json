@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "Physlib/ProbabilisticTheory/Basic.lean",
@@ -242,19 +242,19 @@
    "file": "Physlib/ProbabilisticTheory/Channel/Convex.lean",
    "module": "Physlib.ProbabilisticTheory.Channel.Convex",
    "title": "Convex spaces of channels",
-   "doc": "Random choice between channels and convexity of the resulting space of linear maps.\n\n## i. Overview\n\nA random choice between two channels is again a channel: their convex combination preserves\npositivity and the certain outcome. Channels therefore form a convex set inside the real\nlinear maps between their observable spaces. States inherit this construction as channels\ninto ℝ.\n\nA channel is extreme when it is no genuine mixture of two other channels. It cannot be built by\ntossing a coin between two different devices, so it adds no randomness of its own.\n\n## ii. Key results\n\n- `Channel.mix` : choose between two channels with a specified probability.\n- `Channel.channelSpace_convex` : channels form a convex set of linear maps.\n- `Channel.mem_openSegment_iff_exists_mix` : genuine mixtures describe open segments.\n- `Channel.IsExtreme` : extreme channels are extreme points of the channel space.\n- `Channel.isExtreme_iff_forall_mix_eq` : a channel is extreme exactly when every genuine\n  mixture giving it is trivial.\n\n## iii. Table of contents\n\n- A. Mixing channels\n- B. The convex channel space\n- C. Extreme channels\n\n## iv. References\n\n* None.",
+   "doc": "Random choice between channels and convexity of the resulting space of linear maps.\n\n## i. Overview\n\nA random choice between two channels is again a channel: their convex combination preserves\npositivity and the certain outcome. Channels therefore form a convex set inside the real\nlinear maps between their observable spaces. States inherit this construction as channels\ninto ℝ.\n\nA channel is extreme when it is no genuine mixture of two other channels. It cannot be built by\ntossing a coin between two different devices, so it adds no randomness of its own.\n\n## ii. Key results\n\n- `Channel.mix` : choose between two channels with a specified probability.\n- `Channel.channelSpace_convex` : channels form a convex set of linear maps.\n- `Channel.mem_openSegment_iff_exists_mix` : genuine mixtures describe open segments.\n- `Channel.IsExtreme` : extreme channels are extreme points of the channel space.\n- `Channel.isExtreme_iff_forall_mix_eq` : a channel is extreme exactly when every genuine\n  mixture giving it is trivial.\n\n- `Channel.perturbation_eq_zero_of_isExtreme` : an extreme channel admits only a zero two-sided\n  perturbation.\n\n## iii. Table of contents\n\n- A. Mixing channels\n- B. The convex channel space\n- C. Extreme channels\n\n## iv. References\n\n* None.",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 56,
+     "line": 60,
      "text": "## A. Mixing channels"
     },
     {
-     "line": 78,
+     "line": 96,
      "text": "## B. The convex channel space"
     },
     {
-     "line": 101,
+     "line": 119,
      "text": "## C. Extreme channels"
     }
    ],
@@ -262,7 +262,7 @@
     {
      "name": "Channel.mix",
      "kind": "def",
-     "line": 59,
+     "line": 63,
      "doc": "Choose the first channel with probability `t` and the second with probability `1 - t`.",
      "statement": "def mix (Φ Ψ : Channel P Q) (t : unitInterval) : Channel P Q",
      "sorry": false
@@ -270,7 +270,7 @@
     {
      "name": "Channel.mix_apply",
      "kind": "lemma",
-     "line": 66,
+     "line": 70,
      "doc": "A channel mixture acts by the corresponding convex combination of outputs.",
      "statement": "lemma mix_apply (Φ Ψ : Channel P Q) (t : unitInterval) (A : P.Observables) :\n    mix Φ Ψ t A = (t : ℝ) • Φ A + (1 - (t : ℝ)) • Ψ A",
      "sorry": false
@@ -278,7 +278,7 @@
     {
      "name": "Channel.toLinearMap_mix",
      "kind": "lemma",
-     "line": 70,
+     "line": 74,
      "doc": "The linear map of a channel mixture is the same convex combination of linear maps.",
      "statement": "lemma toLinearMap_mix (Φ Ψ : Channel P Q) (t : unitInterval) :\n    (mix Φ Ψ t).toLinearMap = (t : ℝ) • Φ.toLinearMap + (1 - (t : ℝ)) • Ψ.toLinearMap",
      "sorry": false
@@ -286,15 +286,23 @@
     {
      "name": "Channel.mix_symm",
      "kind": "lemma",
-     "line": 74,
+     "line": 78,
      "doc": "Swapping the channels swaps their probabilities.",
      "statement": "lemma mix_symm (Φ Ψ : Channel P Q) (t : unitInterval) : mix Φ Ψ t = mix Ψ Φ (σ t)",
      "sorry": false
     },
     {
+     "name": "Channel.isNormal_of_mix",
+     "kind": "lemma",
+     "line": 83,
+     "doc": "The first component of a genuine mixture giving a normal channel is normal.",
+     "statement": "lemma isNormal_of_mix {Φ Ψ : Channel P Q} {t : unitInterval} (ht : 0 < t)\n    (h : IsNormal (mix Φ Ψ t)) : IsNormal Φ",
+     "sorry": false
+    },
+    {
      "name": "Channel.channelSpace",
      "kind": "def",
-     "line": 81,
+     "line": 99,
      "doc": "Channels viewed as a subset of the real linear maps between observable spaces.",
      "statement": "def channelSpace : Set (P.Observables →ₗ[ℝ] Q.Observables)",
      "sorry": false
@@ -302,7 +310,7 @@
     {
      "name": "Channel.channelSpace_convex",
      "kind": "lemma",
-     "line": 85,
+     "line": 103,
      "doc": "Channels form a convex set in the space of real linear maps.",
      "statement": "lemma channelSpace_convex : Convex ℝ (channelSpace (P := P) (Q := Q))",
      "sorry": false
@@ -310,7 +318,7 @@
     {
      "name": "Channel.mem_openSegment_iff_exists_mix",
      "kind": "lemma",
-     "line": 93,
+     "line": 111,
      "doc": "Open segments between channels consist exactly of their genuine mixtures.",
      "statement": "lemma mem_openSegment_iff_exists_mix (Φ Ψ Χ : Channel P Q) :\n    Φ.toLinearMap ∈ openSegment ℝ Ψ.toLinearMap Χ.toLinearMap ↔\n      ∃ t : unitInterval, 0 < t ∧ t < 1 ∧ mix Ψ Χ t = Φ",
      "sorry": false
@@ -318,7 +326,7 @@
     {
      "name": "Channel.IsExtreme",
      "kind": "def",
-     "line": 104,
+     "line": 122,
      "doc": "A channel is extreme when it is an extreme point of the channel space.",
      "statement": "def IsExtreme (Φ : Channel P Q) : Prop",
      "sorry": false
@@ -326,9 +334,17 @@
     {
      "name": "Channel.isExtreme_iff_forall_mix_eq",
      "kind": "lemma",
-     "line": 108,
+     "line": 126,
      "doc": "A channel `Φ` is extreme exactly when every genuine mixture of `Ψ` and `Χ` giving `Φ` has\n`Ψ = Φ`.",
      "statement": "lemma isExtreme_iff_forall_mix_eq {Φ : Channel P Q} :\n    Φ.IsExtreme ↔ ∀ Ψ Χ t, 0 < t → t < 1 → mix Ψ Χ t = Φ → Ψ = Φ",
+     "sorry": false
+    },
+    {
+     "name": "Channel.perturbation_eq_zero_of_isExtreme",
+     "kind": "lemma",
+     "line": 135,
+     "doc": "If adding and subtracting a unit-annihilating perturbation both give positive maps\nthen the perturbation of an extreme channel is zero.",
+     "statement": "lemma perturbation_eq_zero_of_isExtreme {Φ : Channel P Q} (h : IsExtreme Φ)\n    (D : P.Observables →ₗ[ℝ] Q.Observables) (hD : D 1 = 0)\n    (hplus : ∀ a, 0 ≤ a → 0 ≤ Φ a + D a)\n    (hminus : ∀ a, 0 ≤ a → 0 ≤ Φ a - D a) : D = 0",
      "sorry": false
     }
    ],
@@ -395,6 +411,56 @@
      "line": 81,
      "doc": "A reversible transformation intertwines two actions exactly when the target action\nis the transport of the source action.",
      "statement": "lemma isIntertwining_iff_eq_transport (ρ : G →* Reversible P P)\n    (σ : G →* Reversible Q Q) (e : Reversible P Q) :\n    e.toChannel.IsIntertwining ρ σ ↔ σ = e.transport ρ",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/Channel/Effect.lean",
+   "module": "Physlib.ProbabilisticTheory.Channel.Effect",
+   "title": "Effects under channels",
+   "doc": "A channel sends effects to effects and may preserve sharp effects.\n\n## i. Overview\n\nA channel sends effects to effects. A sharp effect can become unsharp.\n\nA sharp effect is no genuine mixture of other effects. So if a genuine mixture of two channels\nsends `e` to a sharp effect then both channels send `e` to that same effect.\n\n## ii. Key results\n\n- `Channel.mapEffect` : the effect a channel assigns to an effect.\n- `Channel.PreservesSharp` : a channel preserving sharp effects.\n- `Channel.apply_eq_of_mix` : the components of a genuine mixture agree with it where it gives a\n  sharp effect.\n\n## iii. Table of contents\n\n- A. Effects under channels\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 48,
+     "text": "## A. Effects under channels"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Channel.mapEffect",
+     "kind": "def",
+     "line": 51,
+     "doc": "The effect `Φ e` of a channel `Φ` and an effect `e`.",
+     "statement": "def mapEffect (Φ : Channel P Q) (e : P.Effect) : Q.Effect",
+     "sorry": false
+    },
+    {
+     "name": "Channel.coe_mapEffect",
+     "kind": "lemma",
+     "line": 55,
+     "doc": "",
+     "statement": "lemma coe_mapEffect (Φ : Channel P Q) (e : P.Effect) : (Φ.mapEffect e : Q.Observables) = Φ e",
+     "sorry": false
+    },
+    {
+     "name": "Channel.PreservesSharp",
+     "kind": "def",
+     "line": 59,
+     "doc": "A channel preserves sharp effects when it sends every sharp effect to a sharp effect.",
+     "statement": "def PreservesSharp (Φ : Channel P Q) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "Channel.apply_eq_of_mix",
+     "kind": "lemma",
+     "line": 64,
+     "doc": "If a genuine mixture of two channels sends `e` to a sharp effect then its first component\nsends `e` to the same effect.",
+     "statement": "lemma apply_eq_of_mix {Ψ Χ : Channel P Q} {t : unitInterval} (ht0 : 0 < t) (ht1 : t < 1)\n    {e : P.Effect} (he : IsSharp ((mix Ψ Χ t).mapEffect e)) :\n    Ψ (e : P.Observables) = mix Ψ Χ t e",
      "sorry": false
     }
    ],
@@ -812,21 +878,53 @@
      "kind": "instance",
      "line": 112,
      "doc": "",
+     "statement": "instance : IsScalarTower ℝ (Observables (classical S)) (Observables (classical S))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 115,
+     "doc": "",
+     "statement": "instance : SMulCommClass ℝ (Observables (classical S)) (Observables (classical S))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 118,
+     "doc": "",
      "statement": "instance : IsPowApply ℕ (Observables (classical S))",
      "sorry": false
     },
     {
      "name": "ProbabilisticTheory.Classical.le_def",
      "kind": "lemma",
-     "line": 116,
+     "line": 122,
      "doc": "Observables are ordered by their values.",
      "statement": "lemma le_def {f g : Observables (classical S)} : f ≤ g ↔ ∀ x, f x ≤ g x",
      "sorry": false
     },
     {
+     "name": "",
+     "kind": "instance",
+     "line": 125,
+     "doc": "",
+     "statement": "instance : ZeroLEOneClass (Observables (classical S))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 132,
+     "doc": "The product of positive observables is positive.",
+     "statement": "instance : IsOrderedRing (Observables (classical S))",
+     "sorry": false
+    },
+    {
      "name": "ProbabilisticTheory.Classical.mem_effect_iff",
      "kind": "lemma",
-     "line": 120,
+     "line": 140,
      "doc": "The effects of a classical theory are the observables with values between `0` and `1`.",
      "statement": "lemma mem_effect_iff {f : Observables (classical S)} :\n    f ∈ Effect (classical S) ↔ ∀ x, f x ∈ Icc 0 1",
      "sorry": false
@@ -834,7 +932,7 @@
     {
      "name": "ProbabilisticTheory.Classical.sq_nonneg'",
      "kind": "lemma",
-     "line": 125,
+     "line": 145,
      "doc": "The square of an observable is positive.",
      "statement": "lemma sq_nonneg' (f : Observables (classical S)) : 0 ≤ f ^ 2",
      "sorry": false
@@ -842,7 +940,7 @@
     {
      "name": "ProbabilisticTheory.Classical.isLUB_range_of_apply",
      "kind": "lemma",
-     "line": 129,
+     "line": 149,
      "doc": "The pointwise supremum of a family of observables is their least upper bound.",
      "statement": "lemma isLUB_range_of_apply {ι : Type*} {f : ι → Observables (classical S)}\n    {g : Observables (classical S)}\n    (h : ∀ x, IsLUB (range (f · x)) (g x)) : IsLUB (range f) g",
      "sorry": false
@@ -950,11 +1048,11 @@
    "file": "Physlib/ProbabilisticTheory/Classical/Effect.lean",
    "module": "Physlib.ProbabilisticTheory.Classical.Effect",
    "title": "Effects of classical theories",
-   "doc": "The indicator of an event is the effect with value `1` on the event and `0` outside.\n\n## i. Overview\n\nThe effects of a classical theory are the observables with values between `0` and `1`. Each event\ngives such an effect, its indicator. For a sequence of disjoint events the partial sums of the\nindicators increase to the indicator of the union.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.indicator` : the indicator effect of an event.\n- `ProbabilisticTheory.Classical.isLUB_sum_indicator` : the partial sums of the indicators of\n  disjoint events increase to the indicator of their union.\n\n## iii. Table of contents\n\n- A. Indicators of events\n\n## iv. References",
+   "doc": "The indicator of an event is the effect with value `1` on the event and `0` outside.\n\n## i. Overview\n\nThe effects of a classical theory are the observables with values between `0` and `1`. Each event\ngives such an effect, its indicator. For a sequence of disjoint events the partial sums of the\nindicators increase to the indicator of the union. Every indicator is a sharp effect.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.indicator` : the indicator effect of an event.\n- `ProbabilisticTheory.Classical.isLUB_sum_indicator` : the partial sums of the indicators of\n  disjoint events increase to the indicator of their union.\n- `ProbabilisticTheory.Classical.isSharp_indicator` : the indicator of an event is sharp.\n\n## iii. Table of contents\n\n- A. Indicators of events\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 44,
+     "line": 46,
      "text": "## A. Indicators of events"
     }
    ],
@@ -962,7 +1060,7 @@
     {
      "name": "ProbabilisticTheory.Classical.indicator",
      "kind": "def",
-     "line": 47,
+     "line": 49,
      "doc": "The indicator effect of an event `s`, with value `1` in `s` and `0` outside.",
      "statement": "noncomputable def indicator (s : Event X) : Effect (measurable X)",
      "sorry": false
@@ -970,7 +1068,7 @@
     {
      "name": "ProbabilisticTheory.Classical.coe_indicator",
      "kind": "lemma",
-     "line": 53,
+     "line": 55,
      "doc": "",
      "statement": "lemma coe_indicator (s : Event X) :\n    ⇑(indicator s : Observables (measurable X)) = (s : Set X).indicator 1",
      "sorry": false
@@ -978,7 +1076,7 @@
     {
      "name": "ProbabilisticTheory.Classical.indicator_empty",
      "kind": "lemma",
-     "line": 57,
+     "line": 59,
      "doc": "The impossible event has the impossible effect.",
      "statement": "lemma indicator_empty : indicator (∅ : Event X) = 0",
      "sorry": false
@@ -986,7 +1084,7 @@
     {
      "name": "ProbabilisticTheory.Classical.indicator_top",
      "kind": "lemma",
-     "line": 61,
+     "line": 63,
      "doc": "The certain event has the certain effect.",
      "statement": "lemma indicator_top : indicator (⊤ : Event X) = 1",
      "sorry": false
@@ -994,7 +1092,7 @@
     {
      "name": "ProbabilisticTheory.Classical.hasSum_indicator",
      "kind": "lemma",
-     "line": 66,
+     "line": 68,
      "doc": "In each configuration the indicators of countably many disjoint events sum to the indicator\nof their union.",
      "statement": "lemma hasSum_indicator {ι : Type*} [Countable ι] {s : ι → Event X}\n    (hd : Pairwise (Disjoint on fun i ↦ (s i : Set X))) (x : X) :\n    HasSum (fun i ↦ (indicator (s i) : Observables (measurable X)) x)\n      ((indicator (Event.iUnion s) : Observables (measurable X)) x)",
      "sorry": false
@@ -1002,9 +1100,17 @@
     {
      "name": "ProbabilisticTheory.Classical.isLUB_sum_indicator",
      "kind": "lemma",
-     "line": 76,
+     "line": 78,
      "doc": "The partial sums of the indicators of disjoint events increase to the indicator of their\nunion.",
      "statement": "lemma isLUB_sum_indicator {s : ℕ → Event X} (hd : Pairwise (Disjoint on fun n ↦ (s n : Set X))) :\n    IsLUB (range fun N ↦ ∑ n ∈ Finset.range N, (indicator (s n) : Observables (measurable X)))\n      (indicator (Event.iUnion s) : Observables (measurable X))",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isSharp_indicator",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "The indicator of an event is sharp.",
+     "statement": "lemma isSharp_indicator (s : Event X) : IsSharp (indicator s)",
      "sorry": false
     }
    ],
@@ -1160,27 +1266,31 @@
    "file": "Physlib/ProbabilisticTheory/Classical/NormalChannel.lean",
    "module": "Physlib.ProbabilisticTheory.Classical.NormalChannel",
    "title": "Normal classical channels",
-   "doc": "The normal channels between classical systems are the Markov kernels between their\nconfiguration spaces.\n\n## i. Overview\n\nA Markov kernel `κ` describes a random change of the configuration. For a system that starts at\n`x` it gives the probability distribution `κ x` of the new configuration. This distribution\ndepends measurably on `x`.\n\nA Markov kernel gives the normal channel that turns an observable `f` into its expected value\n`x ↦ ∫ f d(κ x)` after the change. Every normal channel arises this way from a unique Markov\nkernel.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.ofKernel` : the channel of a Markov kernel.\n- `ProbabilisticTheory.Classical.toKernel` : the Markov kernel of a normal channel.\n- `ProbabilisticTheory.Classical.kernelEquiv` : normal channels are Markov kernels.\n\n## iii. Table of contents\n\n- A. Channels of Markov kernels\n- B. Markov kernels of normal channels\n- C. Normal channels are Markov kernels\n\n## iv. References\n\n* None.",
+   "doc": "The normal channels between classical systems are the Markov kernels between their\nconfiguration spaces.\n\n## i. Overview\n\nA Markov kernel `κ` describes a random change of the configuration. For a system that starts at\n`x` it gives the probability distribution `κ x` of the new configuration. This distribution\ndepends measurably on `x`.\n\nA Markov kernel gives the normal channel that turns an observable `f` into its expected value\n`x ↦ ∫ f d(κ x)` after the change. Every normal channel arises this way from a unique Markov\nkernel.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.ofKernel` : the channel of a Markov kernel.\n- `ProbabilisticTheory.Classical.toKernel` : the Markov kernel of a normal channel.\n- `ProbabilisticTheory.Classical.kernelEquiv` : normal channels are Markov kernels.\n\n- `ProbabilisticTheory.Classical.isExtreme_iff_preservesSharp` : a normal classical channel is\n  extreme exactly when it preserves sharp effects.\n\n## iii. Table of contents\n\n- A. Channels of Markov kernels\n- B. Markov kernels of normal channels\n- C. Normal channels are Markov kernels\n- D. Extreme channels preserve sharp effects\n\n## iv. References\n\n* None.",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 54,
+     "line": 59,
      "text": "## A. Channels of Markov kernels"
     },
     {
-     "line": 100,
+     "line": 105,
      "text": "## B. Markov kernels of normal channels"
     },
     {
-     "line": 127,
+     "line": 132,
      "text": "## C. Normal channels are Markov kernels"
+    },
+    {
+     "line": 157,
+     "text": "## D. Extreme channels preserve sharp effects\n\nA normal classical channel is extreme exactly when it preserves sharp effects.\nA sharp classical effect is the indicator of an event."
     }
    ],
    "declarations": [
     {
      "name": "ProbabilisticTheory.Classical.average",
      "kind": "def",
-     "line": 57,
+     "line": 62,
      "doc": "The average `x ↦ ∫ f d(κ x)` of an observable against a Markov kernel.",
      "statement": "noncomputable def average (f : Observables (measurable X)) : Observables (measurable Y)",
      "sorry": false
@@ -1188,7 +1298,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofKernel",
      "kind": "def",
-     "line": 67,
+     "line": 72,
      "doc": "The channel of a Markov kernel `κ` turns each observable into its average against `κ`.",
      "statement": "noncomputable def ofKernel : Channel (measurable X) (measurable Y)",
      "sorry": false
@@ -1196,7 +1306,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofKernel_apply",
      "kind": "lemma",
-     "line": 90,
+     "line": 95,
      "doc": "",
      "statement": "lemma ofKernel_apply (f : Observables (measurable X)) (x : Y) :\n    ofKernel κ f x = ∫ y, f y ∂(κ x)",
      "sorry": false
@@ -1204,23 +1314,23 @@
     {
      "name": "ProbabilisticTheory.Classical.isNormal_ofKernel",
      "kind": "lemma",
-     "line": 94,
+     "line": 99,
      "doc": "The channel of a Markov kernel is normal.",
-     "statement": "lemma isNormal_ofKernel : (ofKernel κ).IsNormal",
+     "statement": "lemma isNormal_ofKernel : IsNormal (ofKernel κ)",
      "sorry": false
     },
     {
      "name": "ProbabilisticTheory.Classical.isNormal_dirac_comap",
      "kind": "lemma",
-     "line": 106,
+     "line": 111,
      "doc": "A normal channel turns each Dirac state into a normal state.",
-     "statement": "lemma isNormal_dirac_comap (x : Y) : ((dirac _ x).comap K).IsNormal",
+     "statement": "lemma isNormal_dirac_comap (x : Y) : IsNormal ((dirac _ x).comap K)",
      "sorry": false
     },
     {
      "name": "ProbabilisticTheory.Classical.toKernel",
      "kind": "def",
-     "line": 111,
+     "line": 116,
      "doc": "The Markov kernel of a normal channel `K` gives at `x` the probability distribution of the\nstate `f ↦ K f x`.",
      "statement": "noncomputable def toKernel : Kernel Y X",
      "sorry": false
@@ -1228,7 +1338,7 @@
     {
      "name": "ProbabilisticTheory.Classical.toKernel_apply",
      "kind": "lemma",
-     "line": 119,
+     "line": 124,
      "doc": "",
      "statement": "lemma toKernel_apply (s : Event X) (x : Y) :\n    toKernel K hK x s = ENNReal.ofReal (K (indicator s) x)",
      "sorry": false
@@ -1236,7 +1346,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 123,
+     "line": 128,
      "doc": "",
      "statement": "instance : IsMarkovKernel (toKernel K hK)",
      "sorry": false
@@ -1244,7 +1354,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofKernel_toKernel",
      "kind": "lemma",
-     "line": 130,
+     "line": 135,
      "doc": "A normal channel is the channel of its Markov kernel.",
      "statement": "lemma ofKernel_toKernel : ofKernel (toKernel K hK) = K",
      "sorry": false
@@ -1252,7 +1362,7 @@
     {
      "name": "ProbabilisticTheory.Classical.toKernel_ofKernel",
      "kind": "lemma",
-     "line": 137,
+     "line": 142,
      "doc": "A Markov kernel is the kernel of its channel.",
      "statement": "lemma toKernel_ofKernel :\n    toKernel (ofKernel κ) (isNormal_ofKernel κ) = κ",
      "sorry": false
@@ -1260,9 +1370,33 @@
     {
      "name": "ProbabilisticTheory.Classical.kernelEquiv",
      "kind": "def",
-     "line": 145,
+     "line": 150,
      "doc": "The normal channels between two classical systems are the Markov kernels between their\nconfiguration spaces.",
-     "statement": "noncomputable def kernelEquiv : {K : Channel (measurable X) (measurable Y) // K.IsNormal} ≃\n    {κ : Kernel Y X // IsMarkovKernel κ}",
+     "statement": "noncomputable def kernelEquiv : {K : Channel (measurable X) (measurable Y) // IsNormal K} ≃\n    {κ : Kernel Y X // IsMarkovKernel κ}",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.map_effect_mul_of_isExtreme",
+     "kind": "lemma",
+     "line": 165,
+     "doc": "An extreme classical channel is multiplicative when one factor is an effect.",
+     "statement": "lemma map_effect_mul_of_isExtreme {Φ : Channel (measurable X) (measurable Y)} (h : IsExtreme Φ)\n    (e : Effect (measurable X)) (f : Observables (measurable X)) :\n    Φ (e * f) = Φ e * Φ f",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.preservesSharp_of_isExtreme",
+     "kind": "lemma",
+     "line": 184,
+     "doc": "An extreme classical channel preserves sharp effects.",
+     "statement": "lemma preservesSharp_of_isExtreme {Φ : Channel (measurable X) (measurable Y)} (h : IsExtreme Φ) :\n    PreservesSharp Φ",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.isExtreme_iff_preservesSharp",
+     "kind": "lemma",
+     "line": 194,
+     "doc": "A normal classical channel is extreme exactly when it preserves sharp effects.",
+     "statement": "lemma isExtreme_iff_preservesSharp {Φ : Channel (measurable X) (measurable Y)} (hΦ : IsNormal Φ) :\n    IsExtreme Φ ↔ PreservesSharp Φ",
      "sorry": false
     }
    ],
@@ -1274,31 +1408,51 @@
    "file": "Physlib/ProbabilisticTheory/Classical/NormalState.lean",
    "module": "Physlib.ProbabilisticTheory.Classical.NormalState",
    "title": "Normal classical states",
-   "doc": "The normal states of a classical system are the probability distributions of its configuration.\n\n## i. Overview\n\nA probability distribution `μ` on the configuration space gives the normal state\n`f ↦ ∫ f dμ`. Every normal state arises this way from a unique distribution.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.ofDistribution` : the state of a probability distribution.\n- `ProbabilisticTheory.Classical.ext_of_isNormal` : normal states are determined by the\n  probabilities of events.\n- `ProbabilisticTheory.Classical.distribution` : the probability distribution of a normal\n  state.\n- `ProbabilisticTheory.Classical.distributionEquiv` : normal states are probability\n  distributions.\n\n## iii. Table of contents\n\n- A. States of probability distributions\n- B. Normal states are determined by events\n- C. Probability distributions of normal states\n- D. Normal states are probability distributions\n\n## iv. References",
+   "doc": "The normal states of a classical system are the probability distributions of its configuration.\n\n## i. Overview\n\nA probability distribution `μ` on the configuration space gives the normal state\n`f ↦ ∫ f dμ`. Every normal state arises this way from a unique distribution.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.measurable_state_iff` : states carry the measurable structure in\n  which every expectation value depends measurably on the state.\n- `ProbabilisticTheory.Classical.ofDistribution` : the state of a probability distribution.\n- `ProbabilisticTheory.Classical.ext_of_isNormal` : normal states are determined by the\n  probabilities of events.\n- `ProbabilisticTheory.Classical.distribution` : the probability distribution of a normal\n  state.\n- `ProbabilisticTheory.Classical.distributionEquiv` : normal states are probability\n  distributions.\n\n## iii. Table of contents\n\n- A. States form a measurable space\n- B. States of probability distributions\n- C. Normal states are determined by events\n- D. Probability distributions of normal states\n- E. Normal states are probability distributions\n\n## iv. References\n\n* None.",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 51,
-     "text": "## A. States of probability distributions"
+     "line": 56,
+     "text": "## A. States form a measurable space"
     },
     {
-     "line": 98,
-     "text": "## B. Normal states are determined by events"
+     "line": 69,
+     "text": "## B. States of probability distributions"
     },
     {
-     "line": 145,
-     "text": "## C. Probability distributions of normal states"
+     "line": 116,
+     "text": "## C. Normal states are determined by events"
     },
     {
-     "line": 186,
-     "text": "## D. Normal states are probability distributions"
+     "line": 163,
+     "text": "## D. Probability distributions of normal states"
+    },
+    {
+     "line": 204,
+     "text": "## E. Normal states are probability distributions"
     }
    ],
    "declarations": [
     {
+     "name": "",
+     "kind": "instance",
+     "line": 60,
+     "doc": "The measurable structure on states in which every expectation value depends measurably on the\nstate.",
+     "statement": "noncomputable instance : MeasurableSpace (State (measurable X))",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.measurable_state_iff",
+     "kind": "lemma",
+     "line": 65,
+     "doc": "A family of states is measurable exactly when every expectation value depends measurably on\nthe parameter.",
+     "statement": "lemma measurable_state_iff {g : Y → State (measurable X)} :\n    Measurable g ↔ ∀ f : Observables (measurable X), Measurable fun y ↦ g y f",
+     "sorry": false
+    },
+    {
      "name": "ProbabilisticTheory.Classical.integrable",
      "kind": "lemma",
-     "line": 54,
+     "line": 72,
      "doc": "Every observable is integrable for a finite measure on configurations.",
      "statement": "lemma integrable (f : Observables (measurable X)) (μ : Measure X) [IsFiniteMeasure μ] :\n    Integrable f μ",
      "sorry": false
@@ -1306,7 +1460,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofDistribution",
      "kind": "def",
-     "line": 60,
+     "line": 78,
      "doc": "The state of a probability distribution `μ` assigns each observable its average.",
      "statement": "noncomputable def ofDistribution (μ : Measure X) [IsProbabilityMeasure μ] :\n    State (measurable X)",
      "sorry": false
@@ -1314,7 +1468,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofDistribution_apply",
      "kind": "lemma",
-     "line": 72,
+     "line": 90,
      "doc": "",
      "statement": "lemma ofDistribution_apply (f : Observables (measurable X)) :\n    ofDistribution μ f = ∫ x, f x ∂μ",
      "sorry": false
@@ -1322,7 +1476,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofDistribution_indicator",
      "kind": "lemma",
-     "line": 76,
+     "line": 94,
      "doc": "The average of the indicator of an event is the probability of the event.",
      "statement": "lemma ofDistribution_indicator (s : Event X) :\n    ofDistribution μ (indicator s) = μ.real s",
      "sorry": false
@@ -1330,7 +1484,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofDistribution_dirac",
      "kind": "lemma",
-     "line": 81,
+     "line": 99,
      "doc": "A distribution concentrated at one configuration gives the Dirac state there.",
      "statement": "lemma ofDistribution_dirac (x : X) :\n    ofDistribution (Measure.dirac x) = dirac _ x",
      "sorry": false
@@ -1338,7 +1492,7 @@
     {
      "name": "ProbabilisticTheory.Classical.isNormal_ofDistribution",
      "kind": "lemma",
-     "line": 87,
+     "line": 105,
      "doc": "The state of a probability distribution is normal by monotone convergence.",
      "statement": "lemma isNormal_ofDistribution : (ofDistribution μ).IsNormal",
      "sorry": false
@@ -1346,7 +1500,7 @@
     {
      "name": "ProbabilisticTheory.Classical.approx",
      "kind": "def",
-     "line": 101,
+     "line": 119,
      "doc": "The increasing approximation of an observable by observables with finitely many values.",
      "statement": "noncomputable def approx (f : Observables (measurable X)) (n : ℕ) : Observables (measurable X)",
      "sorry": false
@@ -1354,7 +1508,7 @@
     {
      "name": "ProbabilisticTheory.Classical.monotone_approx",
      "kind": "lemma",
-     "line": 105,
+     "line": 123,
      "doc": "",
      "statement": "lemma monotone_approx (f : Observables (measurable X)) : Monotone (approx f)",
      "sorry": false
@@ -1362,7 +1516,7 @@
     {
      "name": "ProbabilisticTheory.Classical.isLUB_approx",
      "kind": "lemma",
-     "line": 110,
+     "line": 128,
      "doc": "A positive observable is the supremum of its increasing approximations.",
      "statement": "lemma isLUB_approx {f : Observables (measurable X)} (hf : 0 ≤ f) :\n    IsLUB (Set.range (approx f)) f",
      "sorry": false
@@ -1370,7 +1524,7 @@
     {
      "name": "ProbabilisticTheory.Classical.apply_approx_eq",
      "kind": "lemma",
-     "line": 121,
+     "line": 139,
      "doc": "States with the same probabilities of events agree on the approximations of an observable,\nwhich are finite combinations of indicators.",
      "statement": "lemma apply_approx_eq {φ ψ : State (measurable X)}\n    (h : ∀ s : Event X, φ (indicator s) = ψ (indicator s))\n    (f : Observables (measurable X)) (n : ℕ) :\n    φ (approx f n) = ψ (approx f n)",
      "sorry": false
@@ -1378,7 +1532,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ext_of_isNormal",
      "kind": "lemma",
-     "line": 135,
+     "line": 153,
      "doc": "Normal states that assign the same probabilities to all events are equal.",
      "statement": "lemma ext_of_isNormal {φ ψ : State (measurable X)} (hφ : φ.IsNormal) (hψ : ψ.IsNormal)\n    (h : ∀ s : Event X, φ (indicator s) = ψ (indicator s)) : φ = ψ",
      "sorry": false
@@ -1386,7 +1540,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofReal_apply_indicator_iUnion",
      "kind": "lemma",
-     "line": 151,
+     "line": 169,
      "doc": "A normal state assigns countably additive probabilities to disjoint events.",
      "statement": "lemma ofReal_apply_indicator_iUnion {s : ℕ → Event X}\n    (hd : Pairwise (Function.onFun Disjoint (Subtype.val ∘ s))) :\n    ENNReal.ofReal (ω (indicator (Event.iUnion s))) =\n      ∑' n, ENNReal.ofReal (ω (indicator (s n)))",
      "sorry": false
@@ -1394,7 +1548,7 @@
     {
      "name": "ProbabilisticTheory.Classical.distribution",
      "kind": "def",
-     "line": 165,
+     "line": 183,
      "doc": "The probability distribution of a normal state gives each event its probability in the\nstate.",
      "statement": "noncomputable def distribution : Measure X",
      "sorry": false
@@ -1402,7 +1556,7 @@
     {
      "name": "ProbabilisticTheory.Classical.distribution_apply",
      "kind": "lemma",
-     "line": 172,
+     "line": 190,
      "doc": "",
      "statement": "lemma distribution_apply (s : Event X) :\n    distribution ω hω s = ENNReal.ofReal (ω (indicator s))",
      "sorry": false
@@ -1410,7 +1564,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 176,
+     "line": 194,
      "doc": "",
      "statement": "instance : IsProbabilityMeasure (distribution ω hω)",
      "sorry": false
@@ -1418,7 +1572,7 @@
     {
      "name": "ProbabilisticTheory.Classical.measureReal_distribution",
      "kind": "lemma",
-     "line": 181,
+     "line": 199,
      "doc": "The probability of an event in the distribution of a normal state is its probability in the\nstate.",
      "statement": "lemma measureReal_distribution (s : Event X) :\n    (distribution ω hω).real s = ω (indicator s)",
      "sorry": false
@@ -1426,7 +1580,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofDistribution_distribution",
      "kind": "lemma",
-     "line": 189,
+     "line": 207,
      "doc": "A normal state is the average over its distribution.",
      "statement": "lemma ofDistribution_distribution : ofDistribution (distribution ω hω) = ω",
      "sorry": false
@@ -1434,7 +1588,7 @@
     {
      "name": "ProbabilisticTheory.Classical.distribution_ofDistribution",
      "kind": "lemma",
-     "line": 195,
+     "line": 213,
      "doc": "The distribution of the state of a probability distribution is the distribution itself.",
      "statement": "lemma distribution_ofDistribution :\n    distribution (ofDistribution μ) (isNormal_ofDistribution μ) = μ",
      "sorry": false
@@ -1442,7 +1596,7 @@
     {
      "name": "ProbabilisticTheory.Classical.distributionEquiv",
      "kind": "def",
-     "line": 203,
+     "line": 221,
      "doc": "The normal states of a classical system are the probability distributions of its\nconfiguration. Every normal state is the mixture `f ↦ ∫ f(x) dμ(x)` of Dirac states with\nexactly one probability distribution `μ`.",
      "statement": "noncomputable def distributionEquiv :\n    {ω : State (measurable X) // ω.IsNormal} ≃ ProbabilityMeasure X",
      "sorry": false
@@ -1450,7 +1604,7 @@
     {
      "name": "ProbabilisticTheory.Classical.ofDistribution_injective",
      "kind": "lemma",
-     "line": 211,
+     "line": 229,
      "doc": "Different probability distributions give different states.",
      "statement": "lemma ofDistribution_injective {ν : Measure X} [IsProbabilityMeasure ν]\n    (h : ofDistribution μ = ofDistribution ν) : μ = ν",
      "sorry": false
@@ -1463,50 +1617,78 @@
   {
    "file": "Physlib/ProbabilisticTheory/Classical/PureState.lean",
    "module": "Physlib.ProbabilisticTheory.Classical.PureState",
-   "title": "Pure classical states",
-   "doc": "The probability distributions of pure classical states.\n\n## i. Overview\n\nPure classical states are the Dirac states, the distributions whose probability mass is\nconcentrated at a single point.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.isZeroOneMeasure_of_isPure` : the distribution of a pure normal\n  state only takes the values `0` and `1`.\n- `ProbabilisticTheory.Classical.configurationEquiv` : on a standard Borel space the configurations\n  are the pure normal states.\n\n## iii. Table of contents\n\n- A. Conditioning\n- B. Configurations are the pure normal states\n\n## iv. References",
+   "title": "Classical states decompose uniquely into pure states",
+   "doc": "Every normal classical state is a mixture of pure states in exactly one way.\n\n## i. Overview\n\nPure classical states are the Dirac states, the distributions whose probability mass is\nconcentrated at a single point\n\nA normal state is a probability distribution over configurations. When countably many events tell\nconfigurations apart the configurations are exactly the pure normal states. So a normal state is a\nprobability distribution over pure states. Its\nexpectation value of an observable is the average of the expectation values in these pure states.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.mixtureEquiv` : every normal state is the mixture of exactly one\n  probability distribution on the pure normal states.\n- `ProbabilisticTheory.Classical.mixtureEquiv_apply` : the mixture of `ν` assigns each observable\n  the average `∫ ω(f) dν(ω)` of its expectation values.\n- `ProbabilisticTheory.Classical.configurationEquiv` : when countably many events tell the\n  configurations apart the pure normal states are the configurations, as measurable spaces.\n- `ProbabilisticTheory.Classical.isZeroOneMeasure_of_isPure` : the distribution of a pure normal\n  state only takes the values `0` and `1`.\n\n## iii. Table of contents\n\n- A. Conditioning cannot split a pure state\n- B. The pure normal states are the configurations\n- C. Every normal state is the mixture of exactly one distribution of pure states\n\n## iv. References\n\n* None.",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 44,
-     "text": "## A. Conditioning"
+     "line": 57,
+     "text": "## A. Conditioning cannot split a pure state"
     },
     {
-     "line": 74,
-     "text": "## B. Configurations are the pure normal states"
+     "line": 88,
+     "text": "## B. The pure normal states are the configurations"
+    },
+    {
+     "line": 130,
+     "text": "## C. Every normal state is the mixture of exactly one distribution of pure states"
     }
    ],
    "declarations": [
     {
      "name": "ProbabilisticTheory.Classical.cond_eq_of_isPure",
      "kind": "lemma",
-     "line": 47,
-     "doc": "The conditioned distribution of a pure state equals the original distribution.",
+     "line": 61,
+     "doc": "Conditioning the distribution of a pure state on an event of probability strictly between `0`\nand `1` does not change it.",
      "statement": "lemma cond_eq_of_isPure (h : (ofDistribution μ).IsPure) {s : Set X} (hs : MeasurableSet s)\n    (h0 : μ s ≠ 0) (h1 : μ sᶜ ≠ 0) : μ[|s] = μ",
      "sorry": false
     },
     {
      "name": "ProbabilisticTheory.Classical.isZeroOneMeasure_of_isPure",
      "kind": "lemma",
-     "line": 65,
+     "line": 79,
      "doc": "The distribution of a pure state only takes the values `0` and `1`.",
      "statement": "lemma isZeroOneMeasure_of_isPure (h : (ofDistribution μ).IsPure) : IsZeroOneMeasure μ",
      "sorry": false
     },
     {
-     "name": "ProbabilisticTheory.Classical.exists_dirac_eq_of_isPure",
+     "name": "ProbabilisticTheory.Classical.exists_eq_dirac_of_isPure",
      "kind": "lemma",
-     "line": 79,
-     "doc": "On a standard Borel space every pure normal state is a Dirac state.",
-     "statement": "lemma exists_dirac_eq_of_isPure {ω : State (measurable X)}\n    (hω : ω.IsNormal) (h : ω.IsPure) : ∃ x, dirac _ x = ω",
+     "line": 94,
+     "doc": "When countably many events tell the configurations apart every pure normal state is a Dirac\nstate.",
+     "statement": "lemma exists_eq_dirac_of_isPure {ω : State (measurable X)} (hn : ω.IsNormal) (hp : ω.IsPure) :\n    ∃ x, ω = dirac _ x",
      "sorry": false
     },
     {
      "name": "ProbabilisticTheory.Classical.configurationEquiv",
      "kind": "def",
-     "line": 91,
-     "doc": "On a standard Borel configuration space the configurations of a classical system are its\npure normal states.",
-     "statement": "noncomputable def configurationEquiv :\n    X ≃ {ω : State (measurable X) // ω.IsNormal ∧ ω.IsPure}",
+     "line": 105,
+     "doc": "When countably many events tell the configurations apart the configurations of a classical\nsystem are its pure normal states, as measurable spaces.",
+     "statement": "noncomputable def configurationEquiv :\n    X ≃ᵐ {ω : State (measurable X) // ω.IsNormal ∧ ω.IsPure}",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.apply_configurationEquiv_symm",
+     "kind": "lemma",
+     "line": 125,
+     "doc": "In the configuration of a pure normal state every observable takes its expectation value.",
+     "statement": "lemma apply_configurationEquiv_symm (ω : {ω : State (measurable X) // ω.IsNormal ∧ ω.IsPure})\n    (f : Observables (measurable X)) :\n    f (configurationEquiv.symm ω) = ω.1 f",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.mixtureEquiv",
+     "kind": "def",
+     "line": 134,
+     "doc": "Every normal state decomposes uniquely into pure normal states. It is the mixture of exactly\none probability distribution on the pure normal states.",
+     "statement": "noncomputable def mixtureEquiv :\n    ProbabilityMeasure {ω : State (measurable X) // ω.IsNormal ∧ ω.IsPure} ≃\n      {ω : State (measurable X) // ω.IsNormal}",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.mixtureEquiv_apply",
+     "kind": "lemma",
+     "line": 149,
+     "doc": "The mixture of `ν` assigns each observable the average of its expectation values in the pure\nnormal states.",
+     "statement": "lemma mixtureEquiv_apply\n    (ν : ProbabilityMeasure {ω : State (measurable X) // ω.IsNormal ∧ ω.IsPure})\n    (f : Observables (measurable X)) :\n    (mixtureEquiv ν).1 f = ∫ ω : {ω : State (measurable X) // ω.IsNormal ∧ ω.IsPure}, ω.1 f ∂ν",
      "sorry": false
     }
    ],
@@ -1605,6 +1787,40 @@
      "line": 126,
      "doc": "On standard Borel spaces the reversible transformations are the measurable bijections.",
      "statement": "noncomputable def reversibleEquiv : Reversible (measurable X) (measurable Y) ≃ (Y ≃ᵐ X)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/ProbabilisticTheory/Classical/Simplex.lean",
+   "module": "Physlib.ProbabilisticTheory.Classical.Simplex",
+   "title": "The normal states of a finite classical system form a simplex",
+   "doc": "Every normal state of a finite classical system is a convex sum of Dirac states in exactly one way.\n\n## i. Overview\n\nA probability vector `t` assigns each configuration `x` a weight `tₓ ≥ 0` with `∑ₓ tₓ = 1`. On a\nfinite configuration space it gives the normal state `∑ₓ tₓ δₓ`. Every normal state arises from\nexactly one probability vector. The normal states thus form a simplex whose vertices are the Dirac\nstates.\n\n## ii. Key results\n\n- `ProbabilisticTheory.Classical.simplexEquiv` : every normal state is the convex sum `∑ₓ tₓ δₓ`\n  of Dirac states for exactly one probability vector `t`.\n\n## iii. Table of contents\n\n- A. The normal states form a simplex\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 45,
+     "text": "## A. The normal states form a simplex"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ProbabilisticTheory.Classical.simplexEquiv",
+     "kind": "def",
+     "line": 50,
+     "doc": "Every normal state is the convex sum `∑ₓ tₓ δₓ` of Dirac states for exactly one family of\nweights `tₓ ≥ 0` with `∑ₓ tₓ = 1`. The normal states form a simplex whose vertices are the Dirac\nstates.",
+     "statement": "noncomputable def simplexEquiv :\n    Convexity.StdSimplex ℝ X ≃ {ω : State (measurable X) // ω.IsNormal}",
+     "sorry": false
+    },
+    {
+     "name": "ProbabilisticTheory.Classical.simplexEquiv_apply",
+     "kind": "lemma",
+     "line": 75,
+     "doc": "The normal state of a probability vector `t` is the convex sum `∑ₓ tₓ δₓ` of Dirac states.",
+     "statement": "lemma simplexEquiv_apply (t : Convexity.StdSimplex ℝ X) (f : Observables (measurable X)) :\n    (simplexEquiv t).1 f = ∑ x, t.weights x * dirac _ x f",
      "sorry": false
     }
    ],
@@ -1948,43 +2164,43 @@
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 57,
+     "line": 58,
      "text": "## A. Completely positive channels"
     },
     {
-     "line": 86,
+     "line": 82,
      "text": "## B. Star homomorphisms"
     },
     {
-     "line": 108,
+     "line": 103,
      "text": "## C. Composition"
     },
     {
-     "line": 128,
+     "line": 122,
      "text": "## D. The Kadison–Schwarz inequality"
     }
    ],
    "declarations": [
     {
      "name": "Channel.IsCompletelyPositive",
-     "kind": "def",
+     "kind": "abbrev",
      "line": 61,
-     "doc": "A channel is completely positive when its extension to all operators keeps positive `k × k`\nmatrices of operators positive for every `k`.",
-     "statement": "def IsCompletelyPositive (Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)) : Prop",
+     "doc": "Complete positivity of the complex extension of a channel.",
+     "statement": "abbrev IsCompletelyPositive (Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)) : Prop",
      "sorry": false
     },
     {
-     "name": "Channel.IsCompletelyPositive.toCompletelyPositiveMap",
-     "kind": "def",
+     "name": "Channel.isCompletelyPositive_ofComplex",
+     "kind": "lemma",
      "line": 65,
-     "doc": "The completely positive map of all operators of a completely positive channel.",
-     "statement": "noncomputable def IsCompletelyPositive.toCompletelyPositiveMap\n    {Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)} (h : Φ.IsCompletelyPositive) :\n    𝒜 →CP ℬ",
+     "doc": "The restriction of a unital completely positive map to observables is completely positive.",
+     "statement": "lemma isCompletelyPositive_ofComplex (f : 𝒜 →ₚ[ℂ] ℬ) (h : f 1 = 1)\n    (hf : f.toLinearMap.IsCompletelyPositive) : (ofComplex f h).IsCompletelyPositive",
      "sorry": false
     },
     {
      "name": "Channel.completelyPositiveEquiv",
      "kind": "def",
-     "line": 73,
+     "line": 71,
      "doc": "Completely positive channels are the same as unital completely positive maps of all\noperators.",
      "statement": "noncomputable def completelyPositiveEquiv :\n    {Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ) // Φ.IsCompletelyPositive} ≃\n      {f : 𝒜 →CP ℬ // f 1 = 1}",
      "sorry": false
@@ -1992,7 +2208,7 @@
     {
      "name": "Channel.ofStarAlgHom",
      "kind": "def",
-     "line": 89,
+     "line": 85,
      "doc": "The channel of a unital star homomorphism `π` applies `π` to every observable.",
      "statement": "noncomputable def ofStarAlgHom (π : 𝒜 →⋆ₐ[ℂ] ℬ) : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)",
      "sorry": false
@@ -2000,7 +2216,7 @@
     {
      "name": "Channel.coe_ofStarAlgHom_apply",
      "kind": "lemma",
-     "line": 93,
+     "line": 89,
      "doc": "",
      "statement": "lemma coe_ofStarAlgHom_apply (π : 𝒜 →⋆ₐ[ℂ] ℬ) (A : selfAdjoint 𝒜) :\n    (ofStarAlgHom π A : ℬ) = π A",
      "sorry": false
@@ -2008,7 +2224,7 @@
     {
      "name": "Channel.extend_ofStarAlgHom_apply",
      "kind": "lemma",
-     "line": 98,
+     "line": 94,
      "doc": "The channel of a star homomorphism extends back to the star homomorphism.",
      "statement": "lemma extend_ofStarAlgHom_apply (π : 𝒜 →⋆ₐ[ℂ] ℬ) (a : 𝒜) : (ofStarAlgHom π).extend a = π a",
      "sorry": false
@@ -2016,7 +2232,7 @@
     {
      "name": "Channel.isCompletelyPositive_ofStarAlgHom",
      "kind": "lemma",
-     "line": 102,
+     "line": 98,
      "doc": "The channel of a unital star homomorphism is completely positive.",
      "statement": "lemma isCompletelyPositive_ofStarAlgHom (π : 𝒜 →⋆ₐ[ℂ] ℬ) :\n    (ofStarAlgHom π).IsCompletelyPositive",
      "sorry": false
@@ -2024,7 +2240,7 @@
     {
      "name": "Channel.isCompletelyPositive_id",
      "kind": "lemma",
-     "line": 111,
+     "line": 106,
      "doc": "The identity channel is completely positive.",
      "statement": "lemma isCompletelyPositive_id : (Channel.id (ofCStarAlgebra 𝒜)).IsCompletelyPositive",
      "sorry": false
@@ -2032,7 +2248,7 @@
     {
      "name": "Channel.IsCompletelyPositive.comp",
      "kind": "lemma",
-     "line": 115,
+     "line": 110,
      "doc": "The composite of two completely positive channels is completely positive.",
      "statement": "lemma IsCompletelyPositive.comp {Ψ : Channel (ofCStarAlgebra ℬ) (ofCStarAlgebra 𝒞)}\n    {Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)} (hΨ : Ψ.IsCompletelyPositive)\n    (hΦ : Φ.IsCompletelyPositive) : (Ψ.comp Φ).IsCompletelyPositive",
      "sorry": false
@@ -2040,7 +2256,7 @@
     {
      "name": "Channel.completelyPositive",
      "kind": "def",
-     "line": 123,
+     "line": 117,
      "doc": "The completely positive channels of a C⋆-algebra form a monoid under composition.",
      "statement": "def completelyPositive : Submonoid (Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra 𝒜))",
      "sorry": false
@@ -2048,7 +2264,7 @@
     {
      "name": "Channel.IsCompletelyPositive.kadison_schwarz",
      "kind": "lemma",
-     "line": 131,
+     "line": 125,
      "doc": "A completely positive channel satisfies the Kadison–Schwarz inequality on all operators.",
      "statement": "lemma IsCompletelyPositive.kadison_schwarz {Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ)}\n    (hΦ : Φ.IsCompletelyPositive) (a : 𝒜) :\n    star (Φ.extend a) * Φ.extend a ≤ Φ.extend (star a * a)",
      "sorry": false

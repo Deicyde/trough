@@ -8,7 +8,7 @@ proof: formalized
 
 # Parseval's identity
 
-The module `Physlib.Mathematics.ForMathlib.HilbertSpace.Parseval`, [Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.HilbertSpace.Parseval`, [Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean): 2 declarations, 2 with a docstring.
 
 > For a Hilbert basis `bᵢ` every vector `v` satisfies `∑ |⟪bᵢ, v⟫|² = ‖v‖²`.
 
@@ -28,7 +28,7 @@ The module `Physlib.Mathematics.ForMathlib.HilbertSpace.Parseval`, [Physlib/Math
 
 ## A. Parseval's identity
 
-**`HilbertBasis.hasSum_norm_sq_inner`**, a lemma, [line 46](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean#L46).
+**`HilbertBasis.hasSum_norm_sq_inner`**, a lemma, [line 46](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean#L46).
 
 > Parseval's identity `∑ |⟪bᵢ, v⟫|² = ‖v‖²`.
 
@@ -37,7 +37,7 @@ lemma hasSum_norm_sq_inner (b : HilbertBasis ι 𝕜 H) (v : H) :
     HasSum (fun i ↦ ‖⟪b i, v⟫_𝕜‖ ^ 2) (‖v‖ ^ 2)
 ```
 
-**`HilbertBasis.summable_norm_sq_inner`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean#L52).
+**`HilbertBasis.summable_norm_sq_inner`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean#L52).
 
 > If `∑ ‖xₙ‖²` is finite, then so is the double sum `∑ |⟪bᵢ, xₙ⟫|²`.
 
@@ -52,4 +52,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean)
+- [Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean)

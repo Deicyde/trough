@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "Physlib/Mathematics/Calculus/AdjFDeriv.lean",
@@ -1999,6 +1999,158 @@
    "informal": 0
   },
   {
+   "file": "Physlib/Mathematics/ForMathlib/CompactGroupHom.lean",
+   "module": "Physlib.Mathematics.ForMathlib.CompactGroupHom",
+   "title": "Homomorphisms into compact groups",
+   "doc": "A group homomorphism into a compact Hausdorff group sends every element conjugate to its own\npowers to `1`, which makes every such homomorphism out of `SL(2, ℝ)` or `SL(2, ℂ)` trivial.\n\n## i. Overview\n\nIn a compact group the powers `x ^ n` of an element return arbitrarily close to `1`, and in a\ncompact Hausdorff group the conjugacy class of `x` is closed. So if `x` is conjugate to `x ^ n`\nfor all large `n`, then `x` is conjugate to `1`, that is `x = 1` (A). A group homomorphism\npreserves conjugacy, so it sends an element conjugate to its large powers to `1`, whether or not\nit is continuous.\n\nIn `SL(ι, F)` the transvection `1 + b • E i j` has `n`-th power `1 + (n * b) • E i j`, and the\ndiagonal matrix with entries `a` and `a⁻¹` in positions `i` and `j` conjugates it to\n`1 + (a * a * b) • E i j`. A transvection is therefore conjugate to its `n`-th power whenever `n`\nis a non-zero square in `F` (B).\n\nWhen `F` has characteristic zero and every natural number is a square in `F`, as for `ℝ` and `ℂ`,\na homomorphism from `SL(ι, F)` to a compact Hausdorff group sends every transvection to `1`. The\ntransvections generate `SL(2, F)`, so every such homomorphism out of `SL(2, F)` is trivial (C).\n\nThe unitary group `U(n)` is a compact Hausdorff group (D), so `SL(2, ℝ)` and `SL(2, ℂ)` have no\nnon-trivial homomorphism to `U(n)`: they have no non-trivial finite-dimensional unitary\nrepresentation, continuous or not. Groups with no non-trivial continuous homomorphism to a\ncompact group were named *minimally almost periodic* by von Neumann.\n\n## ii. Key results\n\n- `eq_one_of_eventually_isConj_pow` : in a compact Hausdorff group, an element conjugate to all\n  its large powers is `1`.\n- `MonoidHom.map_eq_one_of_eventually_isConj_pow` : a homomorphism to a compact Hausdorff group\n  sends an element conjugate to all its large powers to `1`.\n- `Matrix.SpecialLinearGroup.isConj_transvection_pow` : a transvection is conjugate to its `n`-th\n  power when `n` is a non-zero square.\n- `Matrix.SL2.monoidHom_eq_one` : every homomorphism from `SL(2, F)` to a compact Hausdorff group\n  is trivial.\n- `Matrix.isCompact_unitaryGroup` : the unitary group is compact.\n\n## iii. Table of contents\n\n- A. Elements conjugate to their powers\n- B. Transvections are conjugate to their powers\n- C. Homomorphisms from the special linear group\n- D. The unitary group is compact\n\n## iv. References\n\n* J. von Neumann and E. P. Wigner, *Minimally almost periodic groups*, Annals of Mathematics 41\n  (1940), 746–750. [ref: von_neumann_wigner_1940]",
+   "copyright": "2026 Jinzheng Li",
+   "sections": [
+    {
+     "line": 70,
+     "text": "## A. Elements conjugate to their powers"
+    },
+    {
+     "line": 107,
+     "text": "## B. Transvections are conjugate to their powers"
+    },
+    {
+     "line": 151,
+     "text": "## C. Homomorphisms from the special linear group"
+    },
+    {
+     "line": 182,
+     "text": "## D. The unitary group is compact"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "isClosed_conjugatesOf",
+     "kind": "lemma",
+     "line": 82,
+     "doc": "A conjugacy class of a compact Hausdorff group is closed.",
+     "statement": "lemma isClosed_conjugatesOf (x : K) : IsClosed (conjugatesOf x)",
+     "sorry": false
+    },
+    {
+     "name": "eq_one_of_eventually_isConj_pow",
+     "kind": "lemma",
+     "line": 92,
+     "doc": "In a compact Hausdorff group, an element which is conjugate to all its large powers is `1`.\nThe powers of the element accumulate at `1` and its conjugacy class is closed, so `1` is one of\nits conjugates.",
+     "statement": "lemma eq_one_of_eventually_isConj_pow {x : K} (h : ∀ᶠ n : ℕ in atTop, IsConj x (x ^ n)) :\n    x = 1",
+     "sorry": false
+    },
+    {
+     "name": "MonoidHom.map_eq_one_of_eventually_isConj_pow",
+     "kind": "lemma",
+     "line": 99,
+     "doc": "A group homomorphism to a compact Hausdorff group sends an element which is conjugate to all\nits large powers to `1`. The homomorphism need not be continuous.",
+     "statement": "lemma MonoidHom.map_eq_one_of_eventually_isConj_pow (φ : G →* K) {g : G}\n    (h : ∀ᶠ n : ℕ in atTop, IsConj g (g ^ n)) : φ g = 1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.SpecialLinearGroup.transvection_pow",
+     "kind": "lemma",
+     "line": 119,
+     "doc": "The `n`-th power of the transvection `1 + b • E i j` is the transvection\n`1 + (n * b) • E i j`.",
+     "statement": "lemma transvection_pow {i j : ι} (hij : i ≠ j) (b : F) (n : ℕ) :\n    transvection hij b ^ n = transvection hij (n * b)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.SpecialLinearGroup.diag2n_mul_transvection_mul_inv",
+     "kind": "lemma",
+     "line": 127,
+     "doc": "Conjugating the transvection `1 + b • E i j` by the diagonal matrix with entries `a` and\n`a⁻¹` in positions `i` and `j` gives the transvection `1 + (a * a * b) • E i j`.",
+     "statement": "lemma diag2n_mul_transvection_mul_inv {i j : ι} (hij : i ≠ j) (a : F) (ha : a ≠ 0) (b : F) :\n    diag2n hij a ha * transvection hij b * (diag2n hij a ha)⁻¹ =\n      transvection hij (a * a * b)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.SpecialLinearGroup.isConj_transvection_pow",
+     "kind": "lemma",
+     "line": 142,
+     "doc": "A transvection is conjugate to its `n`-th power when `n` is a non-zero square of the\nfield.",
+     "statement": "lemma isConj_transvection_pow {i j : ι} (hij : i ≠ j) (b : F) {n : ℕ} (hn : (n : F) ≠ 0)\n    (h : IsSquare (n : F)) : IsConj (transvection hij b) (transvection hij b ^ n)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.SpecialLinearGroup.map_transvection_eq_one",
+     "kind": "lemma",
+     "line": 163,
+     "doc": "Over a field of characteristic zero in which every natural number is a square, such as `ℝ`\nor `ℂ`, a group homomorphism from the special linear group to a compact Hausdorff group sends\nevery transvection to `1`.",
+     "statement": "lemma map_transvection_eq_one (hF : ∀ n : ℕ, IsSquare (n : F)) (φ : SpecialLinearGroup ι F →* K)\n    {i j : ι} (hij : i ≠ j) (b : F) : φ (transvection hij b) = 1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.SL2.monoidHom_eq_one",
+     "kind": "lemma",
+     "line": 174,
+     "doc": "Over a field `F` of characteristic zero in which every natural number is a square, such as\n`ℝ` or `ℂ`, every group homomorphism from `SL(2, F)` to a compact Hausdorff group is trivial.\nThe homomorphism need not be continuous.",
+     "statement": "lemma SL2.monoidHom_eq_one {F K : Type*} [Field F] [CharZero F] [Group K] [TopologicalSpace K]\n    [IsTopologicalGroup K] [CompactSpace K] [T2Space K] (hF : ∀ n : ℕ, IsSquare (n : F))\n    (φ : SL(2, F) →* K) : φ = 1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.isCompact_unitaryGroup",
+     "kind": "lemma",
+     "line": 191,
+     "doc": "The unitary matrices form a compact set, being closed with entries of modulus at most one.",
+     "statement": "lemma isCompact_unitaryGroup : IsCompact (unitaryGroup n 𝕜 : Set (Matrix n n 𝕜))",
+     "sorry": false
+    },
+    {
+     "name": "",
+     "kind": "instance",
+     "line": 198,
+     "doc": "",
+     "statement": "instance : CompactSpace (unitaryGroup n 𝕜)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean",
+   "module": "Physlib.Mathematics.ForMathlib.CompletelyPositiveMap",
+   "title": "Complete positivity of linear maps",
+   "doc": "The complete positivity test for a linear map between C⋆-algebras.\n\n## i. Overview\n\nA completely positive linear map preserves positive matrices when applied entrywise.\nA proof of complete positivity bundles the linear map as a Mathlib `A →CP B`.\n\n## ii. Key results\n\n- `LinearMap.IsCompletelyPositive` : complete positivity of a linear map.\n- `LinearMap.IsCompletelyPositive.toCompletelyPositiveMap` : bundle a completely positive map.\n- `LinearMap.IsCompletelyPositive.comp` : complete positivity is preserved by composition.\n\n## iii. Table of contents\n\n- A. Complete positivity\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 42,
+     "text": "## A. Complete positivity"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "LinearMap.IsCompletelyPositive",
+     "kind": "def",
+     "line": 45,
+     "doc": "A linear map is completely positive if its entrywise action preserves positive matrices.",
+     "statement": "def LinearMap.IsCompletelyPositive (f : A →ₗ[ℂ] B) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "LinearMap.IsCompletelyPositive.toCompletelyPositiveMap",
+     "kind": "def",
+     "line": 49,
+     "doc": "Bundle a completely positive linear map as a Mathlib completely positive map.",
+     "statement": "def LinearMap.IsCompletelyPositive.toCompletelyPositiveMap {f : A →ₗ[ℂ] B}\n    (hf : f.IsCompletelyPositive) : A →CP B",
+     "sorry": false
+    },
+    {
+     "name": "LinearMap.IsCompletelyPositive.comp",
+     "kind": "lemma",
+     "line": 54,
+     "doc": "The composite of two completely positive maps is completely positive.",
+     "statement": "lemma LinearMap.IsCompletelyPositive.comp {g : B →ₗ[ℂ] C} {f : A →ₗ[ℂ] B}\n    (hg : g.IsCompletelyPositive) (hf : f.IsCompletelyPositive) : (g.comp f).IsCompletelyPositive",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/Mathematics/ForMathlib/ComplexLinear.lean",
    "module": "Physlib.Mathematics.ForMathlib.ComplexLinear",
    "title": "Upgrading a real-linear map to a complex-linear one",
@@ -2057,6 +2209,44 @@
    "informal": 0
   },
   {
+   "file": "Physlib/Mathematics/ForMathlib/CountablySeparated.lean",
+   "module": "Physlib.Mathematics.ForMathlib.CountablySeparated",
+   "title": "Countably separated measurable spaces",
+   "doc": "In a countably separated space countably many measurable sets tell all points apart.\n\n## i. Overview\n\nPoints of a countably separated space are measurable. A nonzero measure that only takes the values\n`0` and `1` is then a Dirac measure. Mathlib proves the second statement only for standard Borel\nspaces. Every standard Borel space is countably separated, so the statement here is more general.\n\n## ii. Key results\n\n- `MeasurableSpace.instMeasurableSingletonClassOfCountablySeparated` : points of a countably\n  separated space are measurable.\n- `MeasureTheory.IsZeroOneMeasure.exists_eq_dirac_of_countablySeparated` : on a countably separated\n  space a nonzero zero-one measure is a Dirac measure.\n\n## iii. Table of contents\n\n- A. Measurable points\n- B. Zero-one measures are Dirac measures\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 46,
+     "text": "## A. Measurable points"
+    },
+    {
+     "line": 54,
+     "text": "## B. Zero-one measures are Dirac measures"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "MeasurableSpace.instMeasurableSingletonClassOfCountablySeparated",
+     "kind": "instance",
+     "line": 50,
+     "doc": "Points of a countably separated space are measurable.",
+     "statement": "instance (priority := 50) MeasurableSpace.instMeasurableSingletonClassOfCountablySeparated :\n    MeasurableSingletonClass α",
+     "sorry": false
+    },
+    {
+     "name": "MeasureTheory.IsZeroOneMeasure.exists_eq_dirac_of_countablySeparated",
+     "kind": "lemma",
+     "line": 61,
+     "doc": "On a countably separated space a nonzero zero-one measure is a Dirac measure.",
+     "statement": "lemma exists_eq_dirac_of_countablySeparated : ∃ x, μ = Measure.dirac x",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/Mathematics/ForMathlib/Cutoff.lean",
    "module": "Physlib.Mathematics.ForMathlib.Cutoff",
    "title": "Cutoff functions",
@@ -2094,19 +2284,31 @@
    "file": "Physlib/Mathematics/ForMathlib/DataStructures/Matrix/LieTrace.lean",
    "module": "Physlib.Mathematics.ForMathlib.DataStructures.Matrix.LieTrace",
    "title": "Lie's Trace Formula",
-   "doc": "This file proves the formula `det (exp A) = exp (tr A)` for matrices, also known as Lie's trace\nformula.\n\nThe proof proceeds by first showing the formula for upper-triangular matrices and then\nleveraging Schur triangulation to generalize to any matrix. An upper-triangular matrix `A`\nis defined in `mathlib` as `Matrix.BlockTriangular A id`.\n\n## Main results\n\n- `Matrix.det_exp`: The determinant of the exponential of a matrix is the exponential of its trace.",
+   "doc": "The determinant of a matrix exponential is the exponential of its trace.\n\n## i. Overview\n\nLie's trace formula relates the matrix exponential to the determinant, including for complex\nand real matrices. The complex proof first treats upper-triangular matrices and then uses\nSchur triangularization. The finite-index version requires no chosen order on the indices,\nso it applies directly to matrix groups.\n\n## ii. Key results\n\n- `Matrix.det_exp`: Lie's trace formula over an algebraically closed scalar field.\n- `Matrix.det_exp_of_fintype`: the formula for a finite index type without a chosen order.\n- `Matrix.det_exp_real`: Lie's trace formula for real matrices.\n\n## iii. Table of contents\n\n- A. Matrix series\n- B. The determinant of the matrix exponential\n- C. Matrix maps and complexification\n- D. Real matrices\n\n## iv. References\n\n* None.",
    "copyright": "2025 Matteo Cipollina",
    "sections": [
     {
-     "line": 46,
-     "text": "### The determinant of the matrix exponential"
+     "line": 52,
+     "text": "## A. Matrix series"
+    },
+    {
+     "line": 65,
+     "text": "## B. The determinant of the matrix exponential"
+    },
+    {
+     "line": 252,
+     "text": "## C. Matrix maps and complexification"
+    },
+    {
+     "line": 296,
+     "text": "## D. Real matrices"
     }
    ],
    "declarations": [
     {
      "name": "",
      "kind": "instance",
-     "line": 37,
+     "line": 56,
      "doc": "",
      "statement": "instance [UniformSpace 𝕂] : UniformSpace (Matrix m n 𝕂)",
      "sorry": false
@@ -2114,7 +2316,7 @@
     {
      "name": "Matrix.tsum_eq_zero",
      "kind": "lemma",
-     "line": 40,
+     "line": 59,
      "doc": "If every term of a series is zero, then its sum is zero.",
      "statement": "lemma tsum_eq_zero\n    {β : Type*} [TopologicalSpace β] [AddCommMonoid β]\n    {f : ℕ → β} (h : ∀ n, f n = 0) :\n    (∑' n, f n) = 0",
      "sorry": false
@@ -2122,7 +2324,7 @@
     {
      "name": "Matrix.matrix_tsum_apply",
      "kind": "lemma",
-     "line": 58,
+     "line": 77,
      "doc": "Apply a matrix `tsum` to a given entry.",
      "statement": "lemma matrix_tsum_apply\n    {f : ℕ → Matrix m m 𝕂} (hf : Summable f) (i j : m) :\n    (∑' n, f n) i j = ∑' n, (f n) i j",
      "sorry": false
@@ -2130,7 +2332,7 @@
     {
      "name": "Matrix.diag_mul_of_blockTriangular_id",
      "kind": "lemma",
-     "line": 74,
+     "line": 93,
      "doc": "For upper-triangular matrices, the diagonal of a product is the product of the diagonals.\nThis is a specific case of a more general property for block-triangular matrices.",
      "statement": "lemma diag_mul_of_blockTriangular_id {A B : Matrix m m 𝕂}\n    (hA : BlockTriangular A id) (hB : BlockTriangular B id) : (A * B).diag = A.diag * B.diag",
      "sorry": false
@@ -2138,7 +2340,7 @@
     {
      "name": "Matrix.blockTriangular.pow",
      "kind": "lemma",
-     "line": 86,
+     "line": 105,
      "doc": "Powers of block triangular matrices are block triangular.",
      "statement": "lemma blockTriangular.pow {A : Matrix m m 𝕂} (hA : BlockTriangular A id) (k : ℕ) :\n    BlockTriangular (A ^ k) id",
      "sorry": false
@@ -2146,7 +2348,7 @@
     {
      "name": "Matrix.diag_pow_of_blockTriangular_id",
      "kind": "lemma",
-     "line": 93,
+     "line": 112,
      "doc": "For an upper-triangular matrix, the diagonal of a power is the power of the diagonal.",
      "statement": "lemma diag_pow_of_blockTriangular_id {A : Matrix m m 𝕂}\n    (hA : BlockTriangular A id) (k : ℕ) : (A ^ k).diag = A.diag ^ k",
      "sorry": false
@@ -2154,7 +2356,7 @@
     {
      "name": "Matrix.blockTriangular_exp_of_blockTriangular_id",
      "kind": "lemma",
-     "line": 102,
+     "line": 121,
      "doc": "The exponential of an upper-triangular matrix is upper-triangular.",
      "statement": "lemma blockTriangular_exp_of_blockTriangular_id\n    {A : Matrix m m 𝕂} (hA : BlockTriangular A id) :\n    (NormedSpace.exp A).BlockTriangular id",
      "sorry": false
@@ -2162,7 +2364,7 @@
     {
      "name": "Matrix.diag_pow_entry_eq_pow_diag_entry",
      "kind": "lemma",
-     "line": 123,
+     "line": 142,
      "doc": "For an upper–triangular matrix `A`, the `(i,i)` entry of the power `A ^ n`\nis simply the `n`-th power of the original diagonal entry.",
      "statement": "lemma diag_pow_entry_eq_pow_diag_entry {A : Matrix m m 𝕂}\n    (hA : BlockTriangular A id) (n : ℕ) (i : m) :\n    (A ^ n) i i = (A i i) ^ n",
      "sorry": false
@@ -2170,7 +2372,7 @@
     {
      "name": "Matrix.exp_series_diag_term_eq",
      "kind": "lemma",
-     "line": 131,
+     "line": 150,
      "doc": "Each term in the matrix exponential series equals the corresponding scalar term on the\ndiagonal",
      "statement": "lemma exp_series_diag_term_eq {A : Matrix m m 𝕂} (hA : BlockTriangular A id)\n    (n : ℕ) (i : m) :\n    ((n.factorial : 𝕂)⁻¹ • (A ^ n)) i i = (n.factorial : 𝕂)⁻¹ • (A i i) ^ n",
      "sorry": false
@@ -2178,7 +2380,7 @@
     {
      "name": "Matrix.matrix_exp_series_diag_eq_scalar_series",
      "kind": "lemma",
-     "line": 137,
+     "line": 156,
      "doc": "The diagonal of the matrix exponential series equals the scalar exponential series",
      "statement": "lemma matrix_exp_series_diag_eq_scalar_series {A : Matrix m m 𝕂} (hA : BlockTriangular A id)\n    (i : m) :\n    (∑' n, ((n.factorial : 𝕂)⁻¹ • (A ^ n)) i i) = ∑' n, (n.factorial : 𝕂)⁻¹ • (A i i) ^ n",
      "sorry": false
@@ -2186,7 +2388,7 @@
     {
      "name": "Matrix.diag_exp_of_blockTriangular_id",
      "kind": "theorem",
-     "line": 144,
+     "line": 163,
      "doc": "The diagonal of the exponential of an upper-triangular matrix `A` consists of the\nexponentials of the diagonal entries of `A`.",
      "statement": "theorem diag_exp_of_blockTriangular_id\n    {A : Matrix m m 𝕂} (hA : BlockTriangular A id) :\n    (NormedSpace.exp A).diag = fun i => NormedSpace.exp (A i i)",
      "sorry": false
@@ -2194,7 +2396,7 @@
     {
      "name": "Matrix.det_exp_of_blockTriangular_id",
      "kind": "lemma",
-     "line": 154,
+     "line": 173,
      "doc": "Lie's trace formula for upper triangular matrices.",
      "statement": "lemma det_exp_of_blockTriangular_id {A : Matrix m m 𝕂} (hA : BlockTriangular A id) :\n    (NormedSpace.exp A).det = NormedSpace.exp A.trace",
      "sorry": false
@@ -2202,7 +2404,7 @@
     {
      "name": "Matrix.trace_unitary_conj",
      "kind": "lemma",
-     "line": 167,
+     "line": 186,
      "doc": "The trace is invariant under unitary conjugation.",
      "statement": "lemma trace_unitary_conj (A : Matrix m m 𝕂) (U : unitaryGroup m 𝕂) :\n    trace ((U : Matrix m m 𝕂) * A * star (U : Matrix m m 𝕂)) = trace A",
      "sorry": false
@@ -2210,7 +2412,7 @@
     {
      "name": "Matrix.det_unitary_conj",
      "kind": "lemma",
-     "line": 175,
+     "line": 194,
      "doc": "The determinant is invariant under unitary conjugation.",
      "statement": "lemma det_unitary_conj (A : Matrix m m 𝕂) (U : unitaryGroup m 𝕂) :\n    det ((U : Matrix m m 𝕂) * A * star (U : Matrix m m 𝕂)) = det A",
      "sorry": false
@@ -2218,7 +2420,7 @@
     {
      "name": "Matrix.exp_unitary_conj",
      "kind": "lemma",
-     "line": 181,
+     "line": 200,
      "doc": "The exponential of a matrix commutes with unitary conjugation.",
      "statement": "lemma exp_unitary_conj (A : Matrix m m 𝕂) (U : unitaryGroup m 𝕂) :\n    NormedSpace.exp ((U : Matrix m m 𝕂) * A * star (U : Matrix m m 𝕂)) =\n      (U : Matrix m m 𝕂) * NormedSpace.exp A * star (U : Matrix m m 𝕂)",
      "sorry": false
@@ -2226,7 +2428,7 @@
     {
      "name": "Matrix.det_exp_unitary_conj",
      "kind": "lemma",
-     "line": 192,
+     "line": 211,
      "doc": "",
      "statement": "lemma det_exp_unitary_conj (A : Matrix m m 𝕂) (U : unitaryGroup m 𝕂) :\n    (NormedSpace.exp ((U : Matrix m m 𝕂) * A * star (U : Matrix m m 𝕂))).det =\n    (NormedSpace.exp A).det",
      "sorry": false
@@ -2234,15 +2436,23 @@
     {
      "name": "Matrix.det_exp",
      "kind": "theorem",
-     "line": 199,
+     "line": 218,
      "doc": "The determinant of the exponential of a matrix is the exponential of its trace.\nThis is also known as **Lie's trace formula**.",
      "statement": "theorem det_exp {𝕂 m : Type*} [RCLike 𝕂] [IsAlgClosed 𝕂] [Fintype m] [LinearOrder m]\n    (A : Matrix m m 𝕂) :\n    (NormedSpace.exp A).det = NormedSpace.exp A.trace",
      "sorry": false
     },
     {
+     "name": "Matrix.det_exp_of_fintype",
+     "kind": "lemma",
+     "line": 234,
+     "doc": "Lie's trace formula for a finite index type, without a chosen order on its indices.",
+     "statement": "lemma det_exp_of_fintype {𝕂 ι : Type*} [RCLike 𝕂] [IsAlgClosed 𝕂]\n    [Fintype ι] [DecidableEq ι] (A : Matrix ι ι 𝕂) :\n    (NormedSpace.exp A).det = NormedSpace.exp A.trace",
+     "sorry": false
+    },
+    {
      "name": "Matrix.map_tsum",
      "kind": "lemma",
-     "line": 217,
+     "line": 257,
      "doc": "",
      "statement": "lemma map_tsum {α β m n : Type*}\n    [AddCommMonoid α] [AddCommMonoid β] [TopologicalSpace α] [TopologicalSpace β]\n    [T2Space β]\n    (f : α →+ β) (hf : Continuous f) {s : ℕ → Matrix m n α} (hs : Summable s) :\n    (∑' k, s k).map f = ∑' k, (s k).map f",
      "sorry": false
@@ -2250,7 +2460,7 @@
     {
      "name": "NormedSpace.exp_map_algebraMap",
      "kind": "lemma",
-     "line": 234,
+     "line": 274,
      "doc": "",
      "statement": "lemma exp_map_algebraMap {n : Type*} [Fintype n] [DecidableEq n]\n    (A : Matrix n n ℝ) :\n    (exp A).map (algebraMap ℝ ℂ) = exp (A.map (algebraMap ℝ ℂ))",
      "sorry": false
@@ -2258,7 +2468,7 @@
     {
      "name": "Matrix.det_exp_real",
      "kind": "theorem",
-     "line": 262,
+     "line": 306,
      "doc": "Lie's trace formula over ℝ: det(exp(A)) = exp(tr(A)) for any real matrix A.\nThis is proved by transferring the result from ℂ using the naturality of polynomial identities.",
      "statement": "theorem det_exp_real {n : Type*} [Fintype n] [LinearOrder n]\n    (A : Matrix n n ℝ) : (NormedSpace.exp A).det = Real.exp A.trace",
      "sorry": false
@@ -3162,6 +3372,122 @@
    "informal": 0
   },
   {
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.PolarDecomposition",
+   "title": "Polar decomposition",
+   "doc": "Every bounded operator on a Hilbert space is the product of a contraction and its absolute value.\n\n## i. Overview\n\nOperators with the same norm on each vector are related by a contraction. Applying this\nto `T` and `|T|` gives the polar factor `V` with `V |T| = T` and `V⋆ T = |T|`.\n\n## ii. Key results\n\n- `ContinuousLinearMap.exists_contraction_of_norm_eq` : operators with the same norm on every\n  vector are related by a contraction.\n- `ContinuousLinearMap.polarFactor` : the polar factor of a bounded operator.\n- `ContinuousLinearMap.polarFactor_mul_abs` : the polar decomposition `V |T| = T`.\n- `ContinuousLinearMap.star_polarFactor_mul_self` : the absolute value is `V⋆ T = |T|`.\n\n## iii. Table of contents\n\n- A. Operators with the same norm on every vector\n- B. The polar factor\n\n## iv. References",
+   "copyright": "2026 The Tau Ceti contributors",
+   "sections": [
+    {
+     "line": 51,
+     "text": "## A. Operators with the same norm on every vector"
+    },
+    {
+     "line": 75,
+     "text": "## B. The polar factor"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ContinuousLinearMap.exists_contraction_of_norm_eq",
+     "kind": "lemma",
+     "line": 55,
+     "doc": "If `‖T x‖ = ‖A x‖` for every `x`, then a contraction `V` maps `A x` to `T x` and its adjoint\nmaps `T x` back to `A x`.",
+     "statement": "lemma exists_contraction_of_norm_eq {T : E →L[𝕜] F} {A : E →L[𝕜] G} (h : ∀ x, ‖T x‖ = ‖A x‖) :\n    ∃ V : G →L[𝕜] F, ‖V‖ ≤ 1 ∧ V ∘L A = T ∧ V.adjoint ∘L T = A",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.norm_apply_eq_norm_abs_apply",
+     "kind": "lemma",
+     "line": 78,
+     "doc": "A bounded operator and its absolute value have the same norm on every vector.",
+     "statement": "lemma norm_apply_eq_norm_abs_apply (T : H →L[ℂ] H) (x : H) : ‖T x‖ = ‖CFC.abs T x‖",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.polarFactor",
+     "kind": "def",
+     "line": 85,
+     "doc": "The polar factor of `T` is a contraction that maps `|T| x` to `T x`.",
+     "statement": "noncomputable def polarFactor (T : H →L[ℂ] H) : H →L[ℂ] H",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.norm_polarFactor_le",
+     "kind": "lemma",
+     "line": 89,
+     "doc": "The polar factor is a contraction.",
+     "statement": "lemma norm_polarFactor_le (T : H →L[ℂ] H) : ‖polarFactor T‖ ≤ 1",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.polarFactor_mul_abs",
+     "kind": "lemma",
+     "line": 93,
+     "doc": "The polar decomposition of a bounded operator.",
+     "statement": "lemma polarFactor_mul_abs (T : H →L[ℂ] H) : polarFactor T * CFC.abs T = T",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.star_polarFactor_mul_self",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "The adjoint of the polar factor maps `T x` back to `|T| x`.",
+     "statement": "lemma star_polarFactor_mul_self (T : H →L[ℂ] H) : star (polarFactor T) * T = CFC.abs T",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.AbsoluteValue",
+   "title": "The absolute value of a trace-class operator",
+   "doc": "An operator `T` is trace class exactly when the diagonal sum of `|T|` is finite.\n\n## i. Overview\n\nA positive operator is trace class exactly when the sum of its diagonal entries in a Hilbert basis\nis finite. The polar decomposition gives `T = V |T|` and `|T| = V⋆ T`, so `T` is trace class\nexactly when the positive operator `|T|` is trace class.\n\n## ii. Key results\n\n- `ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg` : positive trace-class operators.\n- `ContinuousLinearMap.IsTraceClass.abs_iff` : `|T|` is trace class exactly when `T` is.\n- `ContinuousLinearMap.IsTraceClass.iff_summable_abs` : trace-class operators by the diagonal sum\n  of their absolute value.\n\n## iii. Table of contents\n\n- A. Positive operators\n- B. The absolute value\n\n## iv. References",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 47,
+     "text": "## A. Positive operators"
+    },
+    {
+     "line": 64,
+     "text": "## B. The absolute value"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ContinuousLinearMap.IsTraceClass.iff_summable_of_nonneg",
+     "kind": "lemma",
+     "line": 50,
+     "doc": "A positive operator is trace class exactly when its diagonal sum is finite.",
+     "statement": "lemma iff_summable_of_nonneg (hT : 0 ≤ T) (b : HilbertBasis ι ℂ H) :\n    T.IsTraceClass ↔ Summable fun i ↦ ⟪b i, T (b i)⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.IsTraceClass.abs_iff",
+     "kind": "lemma",
+     "line": 67,
+     "doc": "The absolute value of an operator is trace class exactly when the operator is.",
+     "statement": "lemma abs_iff : (CFC.abs T).IsTraceClass ↔ T.IsTraceClass",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.IsTraceClass.iff_summable_abs",
+     "kind": "lemma",
+     "line": 75,
+     "doc": "An operator is trace class exactly when the diagonal sum of its absolute value is finite.",
+     "statement": "lemma iff_summable_abs (b : HilbertBasis ι ℂ H) :\n    T.IsTraceClass ↔ Summable fun i ↦ ⟪b i, CFC.abs T (b i)⟫_ℂ",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean",
    "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic",
    "title": "Trace-class operators",
@@ -3284,26 +3610,76 @@
    "informal": 0
   },
   {
-   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
-   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
-   "title": "The ideal of trace-class operators",
-   "doc": "The trace-class operators are a left ideal of the bounded operators.\n\n## i. Overview\n\nSums of trace-class operators and their products with bounded operators are trace class. The\ntrace-class operators are therefore a left ideal and a bounded operator `A` acts on a trace-class\noperator `T` by `A • T`. They have their own type, since their natural norm is not the operator\nnorm.\n\n## ii. Key results\n\n- `ContinuousLinearMap.traceClassIdeal` : the left ideal of trace-class operators.\n- `ContinuousLinearMap.TraceClass` : the space of trace-class operators.\n- `ContinuousLinearMap.TraceClass.toOperator` : the inclusion into the bounded operators.\n\n## iii. Table of contents\n\n- A. The left ideal\n- B. The space of trace-class operators\n\n## iv. References\n\n* None.",
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Functional",
+   "title": "The functional of a trace-class operator",
+   "doc": "A trace-class operator `T` assigns the value `tr (A T)` to every bounded operator `A`.\n\n## i. Overview\n\nKnowing a trace-class operator `T` is equivalent to knowing its functional `A ↦ tr (A T)`.\n\n## ii. Key results\n\n- `ContinuousLinearMap.TraceClass.traceFunctional` : the functional `A ↦ tr (A T)`.\n- `ContinuousLinearMap.TraceClass.traceFunctional_injective` : the functional determines `T`.\n\n## iii. Table of contents\n\n- A. The functional of a trace-class operator\n- B. The functional determines the operator\n\n## iv. References",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 45,
+     "line": 41,
+     "text": "## A. The functional of a trace-class operator"
+    },
+    {
+     "line": 50,
+     "text": "## B. The functional determines the operator"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ContinuousLinearMap.TraceClass.traceFunctional",
+     "kind": "def",
+     "line": 44,
+     "doc": "The linear functional `A ↦ tr (A T)` on the bounded operators.",
+     "statement": "noncomputable def traceFunctional (T : TraceClass H) : (H →L[ℂ] H) →ₗ[ℂ] ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.traceFunctional_apply",
+     "kind": "lemma",
+     "line": 47,
+     "doc": "",
+     "statement": "lemma traceFunctional_apply (T : TraceClass H) (A : H →L[ℂ] H) :\n    traceFunctional T A = trace (A • T)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.traceFunctional_injective",
+     "kind": "lemma",
+     "line": 53,
+     "doc": "A trace-class operator is determined by its functional.",
+     "statement": "lemma traceFunctional_injective : Function.Injective (traceFunctional (H := H))",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
+   "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Ideal",
+   "title": "The ideal of trace-class operators",
+   "doc": "The trace-class operators are a left ideal of the bounded operators.\n\n## i. Overview\n\nSums of trace-class operators and their products with bounded operators are trace class. The\ntrace-class operators are therefore a left ideal and a bounded operator `A` acts on a trace-class\noperator `T` by `A • T`. They have their own type, since their natural norm is not the operator\nnorm.\n\n## ii. Key results\n\n- `ContinuousLinearMap.traceClassIdeal` : the left ideal of trace-class operators.\n- `ContinuousLinearMap.TraceClass` : the space of trace-class operators.\n- `ContinuousLinearMap.TraceClass.toOperator` : the inclusion into the bounded operators.\n\n## iii. Table of contents\n\n- A. The left ideal\n- B. The space of trace-class operators\n- C. Right multiplication\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Tom Ole Diem",
+   "sections": [
+    {
+     "line": 46,
      "text": "## A. The left ideal"
     },
     {
-     "line": 55,
+     "line": 56,
      "text": "## B. The space of trace-class operators"
+    },
+    {
+     "line": 88,
+     "text": "## C. Right multiplication"
     }
    ],
    "declarations": [
     {
      "name": "ContinuousLinearMap.traceClassIdeal",
      "kind": "def",
-     "line": 49,
+     "line": 50,
      "doc": "The trace-class operators as a left ideal of the bounded operators.",
      "statement": "def traceClassIdeal : Submodule (H →L[ℂ] H) (H →L[ℂ] H)",
      "sorry": false
@@ -3311,7 +3687,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass",
      "kind": "def",
-     "line": 59,
+     "line": 60,
      "doc": "The space of trace-class operators. It does not carry the operator norm.",
      "statement": "def TraceClass : Type _",
      "sorry": false
@@ -3319,7 +3695,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 63,
+     "line": 64,
      "doc": "",
      "statement": "instance : AddCommGroup (TraceClass H)",
      "sorry": false
@@ -3327,7 +3703,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 65,
+     "line": 66,
      "doc": "",
      "statement": "instance : Module (H →L[ℂ] H) (TraceClass H)",
      "sorry": false
@@ -3335,7 +3711,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 68,
+     "line": 69,
      "doc": "",
      "statement": "instance : Module ℂ (TraceClass H)",
      "sorry": false
@@ -3343,7 +3719,7 @@
     {
      "name": "",
      "kind": "instance",
-     "line": 70,
+     "line": 71,
      "doc": "",
      "statement": "instance : IsScalarTower ℂ (H →L[ℂ] H) (TraceClass H)",
      "sorry": false
@@ -3351,7 +3727,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.toOperator",
      "kind": "def",
-     "line": 74,
+     "line": 75,
      "doc": "The inclusion of the trace class into the bounded operators.",
      "statement": "def toOperator : TraceClass H →ₗ[H →L[ℂ] H] H →L[ℂ] H",
      "sorry": false
@@ -3359,7 +3735,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.toOperator_injective",
      "kind": "lemma",
-     "line": 76,
+     "line": 77,
      "doc": "",
      "statement": "lemma toOperator_injective : Function.Injective (toOperator (H := H))",
      "sorry": false
@@ -3367,7 +3743,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.isTraceClass",
      "kind": "lemma",
-     "line": 78,
+     "line": 79,
      "doc": "",
      "statement": "lemma isTraceClass (T : TraceClass H) : (toOperator T).IsTraceClass",
      "sorry": false
@@ -3375,7 +3751,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.ofOperator",
      "kind": "def",
-     "line": 81,
+     "line": 82,
      "doc": "A trace-class bounded operator as an element of the trace class.",
      "statement": "def ofOperator (T : H →L[ℂ] H) (hT : T.IsTraceClass) : TraceClass H",
      "sorry": false
@@ -3383,9 +3759,25 @@
     {
      "name": "ContinuousLinearMap.TraceClass.toOperator_ofOperator",
      "kind": "lemma",
-     "line": 84,
+     "line": 85,
      "doc": "",
      "statement": "lemma toOperator_ofOperator (T : H →L[ℂ] H) (hT : T.IsTraceClass) :\n    toOperator (ofOperator T hT) = T",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.mulRight",
+     "kind": "def",
+     "line": 93,
+     "doc": "Multiplication by a bounded operator on the right.",
+     "statement": "def mulRight (A : H →L[ℂ] H) (T : TraceClass H) : TraceClass H",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.toOperator_mulRight",
+     "kind": "lemma",
+     "line": 98,
+     "doc": "",
+     "statement": "lemma toOperator_mulRight (A : H →L[ℂ] H) (T : TraceClass H) :\n    toOperator (mulRight A T) = toOperator T * A",
      "sorry": false
     }
    ],
@@ -3397,19 +3789,23 @@
    "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Trace.lean",
    "module": "Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Trace",
    "title": "The trace of a trace-class operator",
-   "doc": "The trace is the sum of the diagonal entries in any Hilbert basis.\n\n## i. Overview\n\nA trace-class operator is a sum of rank-one operators `T = ∑ |xₙ⟩⟨yₙ|`. Its diagonal entries sum to\n`∑ ⟪yₙ, xₙ⟫` in every Hilbert basis, so the trace does not depend on the basis. In finite\ndimensions it is the usual trace.\n\n## ii. Key results\n\n- `ContinuousLinearMap.TraceClass.trace` : the trace as a linear map.\n- `ContinuousLinearMap.TraceClass.hasSum_trace` : the trace in any Hilbert basis.\n- `ContinuousLinearMap.TraceClass.trace_eq_linearMap_trace` : the trace in finite dimensions.\n\n## iii. Table of contents\n\n- A. The trace\n\n## iv. References\n\n* None.",
+   "doc": "The trace is the sum of the diagonal entries in any Hilbert basis.\n\n## i. Overview\n\nA trace-class operator is a sum of rank-one operators `T = ∑ |xₙ⟩⟨yₙ|`. Its diagonal entries sum to\n`∑ ⟪yₙ, xₙ⟫` in every Hilbert basis, so the trace does not depend on the basis. In finite\ndimensions it is the usual trace.\n\n## ii. Key results\n\n- `ContinuousLinearMap.TraceClass.trace` : the trace as a linear map.\n- `ContinuousLinearMap.TraceClass.hasSum_trace` : the trace in any Hilbert basis.\n- `ContinuousLinearMap.TraceClass.trace_eq_linearMap_trace` : the trace in finite dimensions.\n- `ContinuousLinearMap.TraceClass.trace_rankOne_smul` : the trace against a rank-one operator.\n- `ContinuousLinearMap.TraceClass.trace_mulRight` : cyclicity of the trace.\n- `ContinuousLinearMap.TraceClass.trace_smul_nonneg` : positivity of the trace pairing.\n\n## iii. Table of contents\n\n- A. The trace\n- B. Traces of products\n\n## iv. References\n\n* None.",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 48,
+     "line": 54,
      "text": "## A. The trace"
+    },
+    {
+     "line": 85,
+     "text": "## B. Traces of products"
     }
    ],
    "declarations": [
     {
      "name": "ContinuousLinearMap.TraceClass.trace",
      "kind": "def",
-     "line": 51,
+     "line": 57,
      "doc": "The trace of a trace-class operator.",
      "statement": "noncomputable def trace : TraceClass H →ₗ[ℂ] ℂ",
      "sorry": false
@@ -3417,7 +3813,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.trace_eq_tsum",
      "kind": "lemma",
-     "line": 61,
+     "line": 67,
      "doc": "The trace of a sum of rank-one operators `|xₙ⟩⟨yₙ|` is the sum of `⟪yₙ, xₙ⟫`.",
      "statement": "lemma trace_eq_tsum {x y : ℕ → H} {T : TraceClass H} (h : HasRankOneSum x y (toOperator T)) :\n    trace T = ∑' n, ⟪y n, x n⟫_ℂ",
      "sorry": false
@@ -3425,7 +3821,7 @@
     {
      "name": "ContinuousLinearMap.TraceClass.hasSum_trace",
      "kind": "lemma",
-     "line": 66,
+     "line": 72,
      "doc": "The trace is the sum of the diagonal entries in any Hilbert basis.",
      "statement": "lemma hasSum_trace (T : TraceClass H) (b : HilbertBasis ι ℂ H) :\n    HasSum (fun i ↦ ⟪b i, toOperator T (b i)⟫_ℂ) (trace T)",
      "sorry": false
@@ -3433,9 +3829,49 @@
     {
      "name": "ContinuousLinearMap.TraceClass.trace_eq_linearMap_trace",
      "kind": "lemma",
-     "line": 73,
+     "line": 79,
      "doc": "In finite dimensions the trace is the usual trace.",
      "statement": "lemma trace_eq_linearMap_trace [FiniteDimensional ℂ H] (T : TraceClass H) :\n    trace T = LinearMap.trace ℂ H (toOperator T).toLinearMap",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.trace_rankOne_smul",
+     "kind": "lemma",
+     "line": 88,
+     "doc": "The trace of `|x⟩⟨y| T` is the matrix element `⟪y, T x⟫`.",
+     "statement": "lemma trace_rankOne_smul (T : TraceClass H) (x y : H) :\n    trace (rankOne ℂ x y • T) = ⟪y, toOperator T x⟫_ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.trace_mulRight",
+     "kind": "lemma",
+     "line": 96,
+     "doc": "The trace is cyclic.",
+     "statement": "lemma trace_mulRight (A : H →L[ℂ] H) (T : TraceClass H) :\n    trace (mulRight A T) = trace (A • T)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.trace_nonneg",
+     "kind": "lemma",
+     "line": 103,
+     "doc": "The trace of a positive operator is nonnegative.",
+     "statement": "lemma trace_nonneg {T : TraceClass H} (hT : 0 ≤ toOperator T) : 0 ≤ trace T",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.trace_smul_eq_sqrt",
+     "kind": "lemma",
+     "line": 108,
+     "doc": "The trace of `A T` is the trace of `√A T √A` for a positive operator `A`.",
+     "statement": "lemma trace_smul_eq_sqrt {A : H →L[ℂ] H} (hA : 0 ≤ A) (T : TraceClass H) :\n    trace (A • T) = trace (mulRight (CFC.sqrt A) (CFC.sqrt A • T))",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousLinearMap.TraceClass.trace_smul_nonneg",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "The trace of a product of two positive operators is nonnegative.",
+     "statement": "lemma trace_smul_nonneg {A : H →L[ℂ] H} (hA : 0 ≤ A) {T : TraceClass H}\n    (hT : 0 ≤ toOperator T) : 0 ≤ trace (A • T)",
      "sorry": false
     }
    ],
@@ -6342,6 +6778,186 @@
     }
    ],
    "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/Groups/SpecialUnitary/Exponential.lean",
+   "module": "Physlib.Mathematics.Groups.SpecialUnitary.Exponential",
+   "title": "Special unitary generators and matrix exponentiation",
+   "doc": "The real model space and global matrix exponential of the special unitary group.\n\n## i. Overview\n\nTraceless skew-Hermitian matrices describe infinitesimal special unitary transformations.\nMatrix exponentiation sends them into the group: skew-Hermitian matrices exponentiate to\nunitary matrices, and zero trace forces the determinant to one by Lie's trace formula.\nThe construction works for every finite matrix index type.\nThe exponential is continuous in the usual matrix topology.\n\n## ii. Key results\n\n* `Matrix.specialUnitaryGroup.modelSubmodule`: the traceless skew-Hermitian model space.\n* `Matrix.specialUnitaryGroup.exp`: the global matrix exponential into the group.\n* `Matrix.specialUnitaryGroup.coe_exp`: its underlying matrix formula.\n* `Matrix.specialUnitaryGroup.exp_zero`: zero exponentiates to the identity.\n* `Matrix.specialUnitaryGroup.continuous_exp`: continuity of the exponential into the group.\n\n## iii. Table of contents\n\n- A. The model space\n- B. The matrix exponential\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Nikolai Kashcheev",
+   "sections": [
+    {
+     "line": 52,
+     "text": "## A. The model space"
+    },
+    {
+     "line": 68,
+     "text": "## B. The matrix exponential"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Matrix.specialUnitaryGroup.modelSubmodule",
+     "kind": "def",
+     "line": 57,
+     "doc": "The real model subspace of the special unitary group: trace-zero skew-Hermitian matrices.",
+     "statement": "def modelSubmodule (ι : Type*) [Fintype ι] : Submodule ℝ (Mat[ι])",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.mem_modelSubmodule_iff",
+     "kind": "lemma",
+     "line": 61,
+     "doc": "A matrix is a model coordinate exactly when it is skew-Hermitian and traceless.",
+     "statement": "lemma mem_modelSubmodule_iff {ι : Type*} [Fintype ι] {A : Mat[ι]} :\n    A ∈ modelSubmodule ι ↔ Aᴴ = -A ∧ A.trace = 0",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.exp_mem",
+     "kind": "lemma",
+     "line": 75,
+     "doc": "The exponential of a trace-zero skew-Hermitian matrix belongs to the special unitary group.",
+     "statement": "lemma exp_mem {A : Mat[ι]} (hA : A ∈ modelSubmodule ι) :\n    NormedSpace.exp A ∈ Matrix.specialUnitaryGroup ι ℂ",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.exp",
+     "kind": "def",
+     "line": 82,
+     "doc": "Matrix exponentiation of traceless skew-Hermitian matrices into the special unitary group.",
+     "statement": "def exp (A : modelSubmodule ι) : SU[ι]",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.coe_exp",
+     "kind": "lemma",
+     "line": 85,
+     "doc": "The underlying matrix of the special unitary exponential is the matrix exponential.",
+     "statement": "lemma coe_exp (A : modelSubmodule ι) : (exp A).val = NormedSpace.exp A.val",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.exp_zero",
+     "kind": "lemma",
+     "line": 90,
+     "doc": "The special unitary exponential sends zero to the identity.",
+     "statement": "lemma exp_zero (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    exp (0 : modelSubmodule ι) = 1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.continuous_exp",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "The special unitary exponential is continuous in the usual matrix topology.",
+     "statement": "lemma continuous_exp : Continuous (exp : modelSubmodule ι → SU[ι])",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean",
+   "module": "Physlib.Mathematics.Groups.SpecialUnitary.ExponentialChart",
+   "title": "Local exponential coordinates of the special unitary group",
+   "doc": "An exponential chart near the identity with real analytic inverse coordinates.\n\n## i. Overview\n\nExponential coordinates describe gauge transformations close to the identity by parameters in a\nlinear space of generators. Varying the parameters keeps the transformation special unitary, so\nvariations and spacetime derivatives can be studied without separately imposing the group\nconstraints. The SU(3) and SU(2) transformations of the Standard Model can be treated this way.\n\n## ii. Key results\n\n* `Matrix.specialUnitaryGroup.expOpenPartialHomeomorph`: the local exponential chart.\n* `Matrix.specialUnitaryGroup.zero_mem_expOpenPartialHomeomorph_source`: its domain\n  contains zero.\n* `Matrix.specialUnitaryGroup.one_mem_expOpenPartialHomeomorph_target`: its target\n  contains the identity.\n* `Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_symm_apply`: the formula for the inverse\n  chart using `matrixLogCoordinates`.\n* `Matrix.specialUnitaryGroup.matrixLogCoordinates`: extended inverse coordinates, real analytic\n  at matrices in the chart target.\n\n## iii. Table of contents\n\n- A. The exponential chart\n- B. Inverse coordinates and basic properties\n\n## iv. References\n\n* None.",
+   "copyright": "2026 Nikolai Kashcheev",
+   "sections": [
+    {
+     "line": 61,
+     "text": "## A. The exponential chart\n\nFor a spacetime-dependent `g(x)` in the chart target near the identity, `g(x) = exp X(x)`\ndetermines the unique traceless skew-Hermitian generator `X(x)` in the chart source near zero.\nIn the Hermitian convention, `X(x) = i H(x)` with `H(x)` traceless and Hermitian."
+    },
+    {
+     "line": 263,
+     "text": "## B. Inverse coordinates and basic properties\n\nIndependent variations of matrix entries can leave SU, so we extend inverse coordinates to complex\nmatrices near the identity for differentiation. Their real analytic local logarithm need not be\ntraceless and skew-Hermitian, so we project it onto that space. On the chart target the logarithm is\nalready a generator, so projection leaves it unchanged. Outside that target, different projections\nmay give different values, which need not exponentiate back to the input matrix."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Matrix.specialUnitaryGroup.expOpenPartialHomeomorph",
+     "kind": "def",
+     "line": 102,
+     "doc": "The exponential chart from traceless skew-Hermitian generators near zero to special unitary\nmatrices near the identity.",
+     "statement": "def expOpenPartialHomeomorph (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    OpenPartialHomeomorph (modelSubmodule ι) (SU[ι])",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.matrixLogCoordinates",
+     "kind": "def",
+     "line": 274,
+     "doc": "An extension of the local inverse coordinates to complex matrices near the identity.",
+     "statement": "def matrixLogCoordinates (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    Mat[ι] → modelSubmodule ι",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.zero_mem_expOpenPartialHomeomorph_source",
+     "kind": "lemma",
+     "line": 279,
+     "doc": "Zero belongs to the domain of the exponential chart.",
+     "statement": "lemma zero_mem_expOpenPartialHomeomorph_source (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    (0 : modelSubmodule ι) ∈ (expOpenPartialHomeomorph ι).source",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.one_mem_expOpenPartialHomeomorph_target",
+     "kind": "lemma",
+     "line": 284,
+     "doc": "The identity belongs to the target of the exponential chart, the domain of its inverse.",
+     "statement": "lemma one_mem_expOpenPartialHomeomorph_target (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    (1 : SU[ι]) ∈ (expOpenPartialHomeomorph ι).target",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_apply",
+     "kind": "lemma",
+     "line": 291,
+     "doc": "The forward map of the local exponential chart is the global matrix exponential.",
+     "statement": "lemma expOpenPartialHomeomorph_apply (A : modelSubmodule ι) :\n    expOpenPartialHomeomorph ι A = exp A",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.coe_expOpenPartialHomeomorph_apply",
+     "kind": "lemma",
+     "line": 297,
+     "doc": "In the exponential chart, the underlying matrix is the matrix exponential.",
+     "statement": "lemma coe_expOpenPartialHomeomorph_apply (A : modelSubmodule ι) :\n    (expOpenPartialHomeomorph ι A).val = NormedSpace.exp A.val",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_zero",
+     "kind": "lemma",
+     "line": 302,
+     "doc": "The exponential chart sends zero to the identity.",
+     "statement": "lemma expOpenPartialHomeomorph_zero (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    expOpenPartialHomeomorph ι 0 = 1",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_symm_one",
+     "kind": "lemma",
+     "line": 307,
+     "doc": "The local logarithm sends the identity to zero.",
+     "statement": "lemma expOpenPartialHomeomorph_symm_one (ι : Type*) [Fintype ι] [DecidableEq ι] :\n    (expOpenPartialHomeomorph ι).symm 1 = 0",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.expOpenPartialHomeomorph_symm_apply",
+     "kind": "lemma",
+     "line": 314,
+     "doc": "The inverse chart applies `matrixLogCoordinates` to the special unitary matrix.",
+     "statement": "lemma expOpenPartialHomeomorph_symm_apply (U : SU[ι]) :\n    (expOpenPartialHomeomorph ι).symm U = matrixLogCoordinates ι U.val",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.specialUnitaryGroup.contDiffAt_matrixLogCoordinates_of_mem_expOpenPartialHomeomorph_target",
+     "kind": "lemma",
+     "line": 320,
+     "doc": "The extended inverse coordinates are real analytic at each matrix in the chart target.",
+     "statement": "lemma contDiffAt_matrixLogCoordinates_of_mem_expOpenPartialHomeomorph_target {U : SU[ι]}\n    (hU : U ∈ (expOpenPartialHomeomorph ι).target) :\n    ContDiffAt ℝ ω (matrixLogCoordinates ι) U.val",
+     "sorry": false
+    }
+   ],
+   "private": 5,
    "aliases": 0,
    "informal": 0
   },

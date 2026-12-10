@@ -8,7 +8,7 @@ proof: formalized
 
 # Effects of a C⋆-algebra
 
-The module `Physlib.ProbabilisticTheory.CStarAlgebra.Effect`, [Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean): 7 declarations, 6 with a docstring.
+The module `Physlib.ProbabilisticTheory.CStarAlgebra.Effect`, [Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean): 7 declarations, 6 with a docstring.
 
 > The sharp effects of a C⋆-algebra are exactly its projections.
 
@@ -33,7 +33,7 @@ The module `Physlib.ProbabilisticTheory.CStarAlgebra.Effect`, [Physlib/Probabili
 
 ## A. Projections as effects
 
-**`ProbabilisticTheory.Effect.ofProjection`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L54).
+**`ProbabilisticTheory.Effect.ofProjection`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L54).
 
 > A projection `P` as an effect.
 
@@ -41,7 +41,7 @@ The module `Physlib.ProbabilisticTheory.CStarAlgebra.Effect`, [Physlib/Probabili
 def ofProjection {P : 𝒜} (hP : IsStarProjection P) : Effect (ofCStarAlgebra 𝒜)
 ```
 
-**`ProbabilisticTheory.Effect.coe_ofProjection`**, a lemma, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L58).
+**`ProbabilisticTheory.Effect.coe_ofProjection`**, a lemma, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L58).
 
 ```lean
 lemma coe_ofProjection {P : 𝒜} (hP : IsStarProjection P) :
@@ -50,7 +50,7 @@ lemma coe_ofProjection {P : 𝒜} (hP : IsStarProjection P) :
 
 ## B. Sharp effects are projections
 
-**`ProbabilisticTheory.Effect.mem_nonneg_inter_closedBall_iff`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L64).
+**`ProbabilisticTheory.Effect.mem_nonneg_inter_closedBall_iff`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L64).
 
 > An element lies in the positive part of the unit ball exactly when it is an effect.
 
@@ -59,7 +59,7 @@ lemma mem_nonneg_inter_closedBall_iff (x : selfAdjoint 𝒜) :
     (x : 𝒜) ∈ {a : 𝒜 | 0 ≤ a} ∩ closedBall 0 1 ↔ x ∈ Effect (ofCStarAlgebra 𝒜)
 ```
 
-**`ProbabilisticTheory.Effect.image_coe_eq_nonneg_inter_closedBall`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L72).
+**`ProbabilisticTheory.Effect.image_coe_eq_nonneg_inter_closedBall`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L72).
 
 > The effects are the positive part of the unit ball.
 
@@ -69,7 +69,7 @@ lemma image_coe_eq_nonneg_inter_closedBall :
       {a : 𝒜 | 0 ≤ a} ∩ closedBall 0 1
 ```
 
-**`ProbabilisticTheory.Effect.isSharp_iff_isStarProjection`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L83).
+**`ProbabilisticTheory.Effect.isSharp_iff_isStarProjection`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L83).
 
 > An effect of a C⋆-algebra is sharp exactly when it is a projection.
 
@@ -78,7 +78,7 @@ lemma isSharp_iff_isStarProjection (e : Effect (ofCStarAlgebra 𝒜)) :
     IsSharp e ↔ IsStarProjection (e : 𝒜)
 ```
 
-**`ProbabilisticTheory.Effect.isSharp_ofProjection`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L95).
+**`ProbabilisticTheory.Effect.isSharp_ofProjection`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L95).
 
 > The effect of a projection is sharp.
 
@@ -86,7 +86,7 @@ lemma isSharp_iff_isStarProjection (e : Effect (ofCStarAlgebra 𝒜)) :
 lemma isSharp_ofProjection {P : 𝒜} (hP : IsStarProjection P) : IsSharp (ofProjection hP)
 ```
 
-**`ProbabilisticTheory.Effect.projectionOrderIso`**, a def, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L99).
+**`ProbabilisticTheory.Effect.projectionOrderIso`**, a def, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean#L99).
 
 > The sharp effects of a C⋆-algebra are exactly its projections.
 
@@ -102,4 +102,4 @@ def projectionOrderIso :
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean)
+- [Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean)

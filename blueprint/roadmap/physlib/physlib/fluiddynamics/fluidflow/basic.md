@@ -8,7 +8,7 @@ proof: formalized
 
 # Basic API for fluid flows
 
-The module `Physlib.FluidDynamics.FluidFlow.Basic`, [Physlib/FluidDynamics/FluidFlow/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/FluidFlow/Basic.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.FluidDynamics.FluidFlow.Basic`, [Physlib/FluidDynamics/FluidFlow/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/FluidFlow/Basic.lean): 1 declaration, 1 with a docstring.
 
 ## i. Overview
 
@@ -33,7 +33,7 @@ The module `Physlib.FluidDynamics.FluidFlow.Basic`, [Physlib/FluidDynamics/Fluid
 
 ## A. Fluid-flow structure
 
-**`FluidDynamics.FluidFlow`**, a structure, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/FluidFlow/Basic.lean#L54).
+**`FluidDynamics.FluidFlow`**, a structure, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/FluidFlow/Basic.lean#L54).
 
 > The density and velocity fields of a fluid on `d`-dimensional space.
 >
@@ -55,4 +55,4 @@ structure FluidFlow (d : ℕ) where
 
 ## Sources
 
-- [Physlib/FluidDynamics/FluidFlow/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/FluidFlow/Basic.lean)
+- [Physlib/FluidDynamics/FluidFlow/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/FluidFlow/Basic.lean)

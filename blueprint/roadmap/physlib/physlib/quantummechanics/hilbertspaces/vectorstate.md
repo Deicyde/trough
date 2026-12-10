@@ -8,7 +8,7 @@ proof: formalized
 
 # Vector states (Physlib)
 
-The module `Physlib.QuantumMechanics.HilbertSpaces.VectorState`, [Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean): 5 declarations, 5 with a docstring.
+The module `Physlib.QuantumMechanics.HilbertSpaces.VectorState`, [Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean): 5 declarations, 5 with a docstring.
 
 > The vector state of a ray of a Hilbert space.
 
@@ -32,7 +32,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.VectorState`, [Physlib/Quantu
 
 ## A. Vector states
 
-**`QuantumMechanics.vectorFunctional`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L55).
+**`QuantumMechanics.vectorFunctional`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L55).
 
 > The vector functional `A ↦ ⟪v, A v⟫` of a vector `v`.
 
@@ -40,7 +40,7 @@ The module `Physlib.QuantumMechanics.HilbertSpaces.VectorState`, [Physlib/Quantu
 noncomputable def vectorFunctional (v : H) : 𝓑(H) →ₚ[ℂ] ℂ
 ```
 
-**`QuantumMechanics.vectorState`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L60).
+**`QuantumMechanics.vectorState`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L60).
 
 > The vector state of a ray `p`, the vector functional of a unit vector on `p`.
 
@@ -48,7 +48,7 @@ noncomputable def vectorFunctional (v : H) : 𝓑(H) →ₚ[ℂ] ℂ
 noncomputable def vectorState (p : ℙ ℂ H) : (quantum H).State
 ```
 
-**`QuantumMechanics.extend_vectorState_mk`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L69).
+**`QuantumMechanics.extend_vectorState_mk`**, a lemma, [line 69](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L69).
 
 > The vector state of the ray through `v` sends `A` to `⟪v, A v⟫ / ‖v‖²`.
 
@@ -59,7 +59,7 @@ lemma extend_vectorState_mk (v : H) (hv : v ≠ 0) (A : 𝓑(H)) :
 
 ## B. Projections onto subspaces
 
-**`QuantumMechanics.extend_vectorState_starProjection_eq_one_iff`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L88).
+**`QuantumMechanics.extend_vectorState_starProjection_eq_one_iff`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L88).
 
 > A vector state has value one on the projection onto a closed subspace `K` exactly when its
 > ray lies in `K`.
@@ -70,7 +70,7 @@ lemma extend_vectorState_starProjection_eq_one_iff (p : ℙ ℂ H) (K : Submodul
     (vectorState p).extend K.starProjection = 1 ↔ p.submodule ≤ K
 ```
 
-**`QuantumMechanics.vectorState_inj`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L104).
+**`QuantumMechanics.vectorState_inj`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean#L104).
 
 > Different rays give different vector states.
 
@@ -85,4 +85,4 @@ lemma vectorState_inj {p q : ℙ ℂ H} : vectorState p = vectorState q ↔ p = 
 
 ## Sources
 
-- [Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean)
+- [Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean)

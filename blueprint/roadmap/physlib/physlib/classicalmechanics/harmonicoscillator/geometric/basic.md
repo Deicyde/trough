@@ -8,7 +8,7 @@ proof: formalized
 
 # Configuration space of the harmonic oscillator
 
-The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic`, [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean): 19 declarations (6 instances with no name), 19 with a docstring.
+The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic`, [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean): 19 declarations (6 instances with no name), 19 with a docstring.
 
 ## i. Overview
 
@@ -57,7 +57,7 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Basic`, [Phy
 > `EuclideanSpace ℝ (Fin 1)`. We record extensionality in this coordinate together with a
 > function-like coordinate access mirroring that of `EuclideanSpace ℝ (Fin 1)`.
 
-**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace`**, a structure, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L90).
+**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace`**, a structure, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L90).
 
 > The one-dimensional configuration space `Q` of the harmonic oscillator: the space of
 > possible positions of the oscillator, equipped with a single chosen global coordinate
@@ -70,7 +70,7 @@ structure ConfigurationSpace where
   val : EuclideanSpace ℝ (Fin 1)
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.ext`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L99).
+**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.ext`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L99).
 
 > Two configurations are equal when their chosen global coordinates are equal.
 
@@ -78,7 +78,7 @@ structure ConfigurationSpace where
 lemma ext {x y : ConfigurationSpace} (h : x.val = y.val) : x = y
 ```
 
-**An instance with no name**, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L107).
+**An instance with no name**, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L107).
 
 > A configuration may be applied like a function `Fin 1 → ℝ`, evaluating its
 > underlying coordinate. This mirrors the function-like use of `EuclideanSpace ℝ (Fin 1)`.
@@ -87,7 +87,7 @@ lemma ext {x y : ConfigurationSpace} (h : x.val = y.val) : x = y
 instance : CoeFun ConfigurationSpace (fun _ => Fin 1 → ℝ)
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.coe_apply`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L112).
+**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.coe_apply`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L112).
 
 > Applying a configuration as a function reads the corresponding component of its global
 > coordinate.
@@ -106,7 +106,7 @@ lemma coe_apply (x : ConfigurationSpace) (i : Fin 1) : x i = x.val i
 > and second countability across it from the model space, so `Q` is a well-behaved topological
 > manifold.
 
-**An instance with no name**, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L128).
+**An instance with no name**, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L128).
 
 > The topology on configuration space, induced by the chosen coordinate
 > `ConfigurationSpace.val` into `EuclideanSpace ℝ (Fin 1)`.
@@ -115,7 +115,7 @@ lemma coe_apply (x : ConfigurationSpace) (i : Fin 1) : x i = x.val i
 instance : TopologicalSpace ConfigurationSpace
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valEquiv`**, a def, [line 133](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L133).
+**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valEquiv`**, a def, [line 133](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L133).
 
 > The coordinate equivalence between configuration space and its `EuclideanSpace ℝ (Fin 1)`
 > model, given by `ConfigurationSpace.val` with its wrapper inverse.
@@ -124,7 +124,7 @@ instance : TopologicalSpace ConfigurationSpace
 def valEquiv : ConfigurationSpace ≃ EuclideanSpace ℝ (Fin 1)
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valHomeomorphism`**, a def, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L143).
+**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valHomeomorphism`**, a def, [line 143](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L143).
 
 > The global coordinate homeomorphism between configuration space and its
 > `EuclideanSpace ℝ (Fin 1)` model. Continuity in both directions is exactly the universal
@@ -135,7 +135,7 @@ def valEquiv : ConfigurationSpace ≃ EuclideanSpace ℝ (Fin 1)
 def valHomeomorphism : ConfigurationSpace ≃ₜ EuclideanSpace ℝ (Fin 1)
 ```
 
-**An instance with no name**, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L152).
+**An instance with no name**, [line 152](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L152).
 
 > Configuration space is Hausdorff, transported from `EuclideanSpace ℝ (Fin 1)` across the
 > coordinate homeomorphism.
@@ -144,7 +144,7 @@ def valHomeomorphism : ConfigurationSpace ≃ₜ EuclideanSpace ℝ (Fin 1)
 instance : T2Space ConfigurationSpace
 ```
 
-**An instance with no name**, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L156).
+**An instance with no name**, [line 156](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L156).
 
 > Configuration space is second countable, transported from `EuclideanSpace ℝ (Fin 1)`
 > across the coordinate homeomorphism.
@@ -159,7 +159,7 @@ instance : SecondCountableTopology ConfigurationSpace
 > single global chart `valHomeomorphism`. With one chart the only coordinate change is the
 > chart's self-transition, which is analytic, so chart compatibility is immediate.
 
-**An instance with no name**, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L169).
+**An instance with no name**, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L169).
 
 > The structure of a charted space on `ConfigurationSpace`, modeled on its
 > `EuclideanSpace ℝ (Fin 1)` coordinate via the single global chart `valHomeomorphism`.
@@ -168,7 +168,7 @@ instance : SecondCountableTopology ConfigurationSpace
 instance : ChartedSpace (EuclideanSpace ℝ (Fin 1)) ConfigurationSpace
 ```
 
-**An instance with no name**, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L183).
+**An instance with no name**, [line 183](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L183).
 
 > The structure of a smooth (indeed analytic) manifold on `ConfigurationSpace`. With a
 > single global chart, the only coordinate change is the chart's self-transition, which is
@@ -186,7 +186,7 @@ instance : IsManifold 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) ω ConfigurationSpac
 > manifold structure. This smooth identification is what lets smoothness of maps to or from `Q`
 > be tested in the chosen global coordinate, the device used for trajectories and their velocities.
 
-**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valDiffeomorph`**, a def, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L202).
+**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.valDiffeomorph`**, a def, [line 202](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L202).
 
 > The global coordinate chart as an analytic diffeomorphism between `ConfigurationSpace` and
 > its `EuclideanSpace ℝ (Fin 1)` model, upgrading `valHomeomorphism` to a smooth identification.
@@ -203,7 +203,7 @@ def valDiffeomorph :
 > vectors. The tangent spaces inherit their normed real vector-space structure from the Euclidean
 > coordinate model, and `tangentCoord q` records the resulting continuous linear equivalence.
 
-**`ClassicalMechanics.HarmonicOscillator.instNormedAddCommGroupTangent`**, an instance, [line 235](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L235).
+**`ClassicalMechanics.HarmonicOscillator.instNormedAddCommGroupTangent`**, an instance, [line 235](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L235).
 
 > The model-space normed additive group structure on tangent spaces.
 
@@ -212,7 +212,7 @@ instance instNormedAddCommGroupTangent (q : ConfigurationSpace) :
     NormedAddCommGroup (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.instNormedSpaceTangent`**, an instance, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L240).
+**`ClassicalMechanics.HarmonicOscillator.instNormedSpaceTangent`**, an instance, [line 240](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L240).
 
 > The model-space real normed vector space structure on tangent spaces.
 
@@ -221,7 +221,7 @@ instance instNormedSpaceTangent (q : ConfigurationSpace) :
     NormedSpace ℝ (TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q)
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.tangentCoord`**, a def, [line 246](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L246).
+**`ClassicalMechanics.HarmonicOscillator.tangentCoord`**, a def, [line 246](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L246).
 
 > The chart-induced continuous linear equivalence from the tangent space at `q` to the
 > Euclidean coordinate model `EuclideanSpace ℝ (Fin 1)`.
@@ -231,7 +231,7 @@ def tangentCoord (q : ConfigurationSpace) :
     TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q ≃L[ℝ] EuclideanSpace ℝ (Fin 1)
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.contMDiff_tangentCoord`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L255).
+**`ClassicalMechanics.HarmonicOscillator.contMDiff_tangentCoord`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L255).
 
 > The global position and velocity coordinates are jointly smooth on the tangent bundle.
 
@@ -242,7 +242,7 @@ lemma contMDiff_tangentCoord :
         (p.proj.val, tangentCoord p.proj p.snd))
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.instFiniteDimensionalTangent`**, an instance, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L274).
+**`ClassicalMechanics.HarmonicOscillator.instFiniteDimensionalTangent`**, an instance, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L274).
 
 > Each tangent space is finite-dimensional because it is linearly equivalent to
 > `EuclideanSpace ℝ (Fin 1)` through `tangentCoord`.
@@ -258,7 +258,7 @@ instance instFiniteDimensionalTangent (q : ConfigurationSpace) :
 > reading off the underlying coordinate. This links the abstract configuration manifold to the
 > concrete coordinate model.
 
-**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.toSpace`**, a def, [line 291](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L291).
+**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.toSpace`**, a def, [line 291](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L291).
 
 > The position in one-dimensional space associated to the configuration.
 
@@ -266,7 +266,7 @@ instance instFiniteDimensionalTangent (q : ConfigurationSpace) :
 def toSpace (q : ConfigurationSpace) : Space 1
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.toSpace_apply`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L295).
+**`ClassicalMechanics.HarmonicOscillator.ConfigurationSpace.toSpace_apply`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean#L295).
 
 > The physical-space coordinate associated to a configuration is its chosen global
 > coordinate.
@@ -281,4 +281,4 @@ lemma toSpace_apply (q : ConfigurationSpace) (i : Fin 1) : q.toSpace i = q.val i
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean)
+- [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean)

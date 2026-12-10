@@ -8,11 +8,11 @@ proof: formalized
 
 # Normal ordering with relation to Wick contractions
 
-The module `Physlib.QFT.PerturbationTheory.WickAlgebra.NormalOrder.WickContractions`, [Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.QFT.PerturbationTheory.WickAlgebra.NormalOrder.WickContractions`, [Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean): 2 declarations, 2 with a docstring.
 
 ## Normal order of uncontracted terms within proto-algebra.
 
-**`FieldSpecification.WickAlgebra.normalOrder_uncontracted_none`**, a lemma, [line 42](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean#L42).
+**`FieldSpecification.WickAlgebra.normalOrder_uncontracted_none`**, a lemma, [line 42](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean#L42).
 
 > For a list `φs = φ₀…φₙ` of `𝓕.FieldOp`, a Wick contraction `φsΛ` of `φs`, an element `φ` of
 > `𝓕.FieldOp`, and a `i ≤ φs.length`, then the following relation holds:
@@ -31,7 +31,7 @@ lemma normalOrder_uncontracted_none (φ : 𝓕.FieldOp) (φs : List 𝓕.FieldOp
     𝓝(ofFieldOpList (φ :: [φsΛ]ᵘᶜ))
 ```
 
-**`FieldSpecification.WickAlgebra.normalOrder_uncontracted_some`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean#L89).
+**`FieldSpecification.WickAlgebra.normalOrder_uncontracted_some`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean#L89).
 
 > For a list `φs = φ₀…φₙ` of `𝓕.FieldOp`, a Wick contraction `φsΛ` of `φs`, an element `φ` of
 > `𝓕.FieldOp`, a `i ≤ φs.length` and a `k` in `φsΛ.uncontracted`, then
@@ -58,4 +58,4 @@ lemma normalOrder_uncontracted_some (φ : 𝓕.FieldOp) (φs : List 𝓕.FieldOp
 
 ## Sources
 
-- [Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean)
+- [Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean)

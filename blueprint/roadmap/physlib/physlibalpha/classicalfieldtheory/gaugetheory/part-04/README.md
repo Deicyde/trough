@@ -4,7 +4,7 @@ navigation: transparent
 
 # The local field algebra of a… to The field symbols of the local…
 
-Modules in [LocalFieldAlgebra/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra):
+Modules in [LocalFieldAlgebra/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra):
 
 - [The local field algebra of a gauge theory and its universal property](localfieldalgebra-basic.md)
 - [The covariant derivatives in the local field algebra](localfieldalgebra-covariantderiv.md)

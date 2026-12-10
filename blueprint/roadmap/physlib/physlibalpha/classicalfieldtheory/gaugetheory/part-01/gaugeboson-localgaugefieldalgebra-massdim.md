@@ -8,7 +8,7 @@ proof: formalized
 
 # Mass dimension on the gauge-boson jet algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.MassDim`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean): 8 declarations, 6 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.MassDim`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean): 8 declarations, 6 with a docstring.
 
 > The scaling of the gauge-boson jet algebra by mass weight.
 
@@ -36,7 +36,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeF
 
 ## A. The mass-weight scaling on the component space
 
-**`GaugeBoson.FieldDerivSpace.massWeightScale`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L66).
+**`GaugeBoson.FieldDerivSpace.massWeightScale`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L66).
 
 > The mass-weight scaling on the field-derivative space of the gauge bosons. The generator
 > `∂_s A_μ^φ` is scaled by `c ^ (2 + 2 |s|)`, through the derivative-degree scaling
@@ -47,7 +47,7 @@ noncomputable def FieldDerivSpace.massWeightScale (c : ℝ) :
     (FieldDerivSpace G) →ₗ[ℝ] (FieldDerivSpace G)
 ```
 
-**`GaugeBoson.FieldDerivSpace.massWeightScale_tmul`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L70).
+**`GaugeBoson.FieldDerivSpace.massWeightScale_tmul`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L70).
 
 ```lean
 lemma FieldDerivSpace.massWeightScale_tmul (c : ℝ) (a : SpaceTimeDerivAlgebraℝ)
@@ -56,7 +56,7 @@ lemma FieldDerivSpace.massWeightScale_tmul (c : ℝ) (a : SpaceTimeDerivAlgebra�
       = c ^ 2 • (SpaceTimeDerivAlgebraℝ.gradeScale (c ^ 2) a ⊗ₜ[ℝ] φ)
 ```
 
-**`GaugeBoson.FieldDerivSpace.massWeightScale_jetDeriv`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L76).
+**`GaugeBoson.FieldDerivSpace.massWeightScale_jetDeriv`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L76).
 
 > The derivative shift carries mass weight two on the component space.
 
@@ -69,7 +69,7 @@ lemma FieldDerivSpace.massWeightScale_jetDeriv (c : ℝ) (μ : Fin 1 ⊕ Fin 3)
 
 ## B. The mass-weight scaling on the jet algebra
 
-**`LocalGaugeFieldAlgebra.massWeightScale`**, a def, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L104).
+**`LocalGaugeFieldAlgebra.massWeightScale`**, a def, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L104).
 
 > The mass-weight scaling on the gauge-boson jet algebra, the algebra endomorphism
 > scaling the generator `∂_s A_μ^φ` by `c ^ (2 + 2 |s|)`, the functorial lift of the
@@ -80,7 +80,7 @@ noncomputable def massWeightScale (c : ℝ) :
     (LocalGaugeFieldAlgebra G) →ₐ[ℝ] (LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.massWeightScale_ι`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L109).
+**`LocalGaugeFieldAlgebra.massWeightScale_ι`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L109).
 
 ```lean
 lemma massWeightScale_ι (c : ℝ) (x : (GaugeBoson.FieldDerivSpace G)) :
@@ -90,7 +90,7 @@ lemma massWeightScale_ι (c : ℝ) (x : (GaugeBoson.FieldDerivSpace G)) :
 
 ## C. The mass weight of the gauge field and its derivatives
 
-**`LocalGaugeFieldAlgebra.massWeightScale_ofA`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L122).
+**`LocalGaugeFieldAlgebra.massWeightScale_ofA`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L122).
 
 > The gauge field carries mass weight two — mass dimension one.
 
@@ -99,7 +99,7 @@ lemma massWeightScale_ofA (c : ℝ) (μ : Fin 1 ⊕ Fin 3) (φ : Module.Dual ℝ
     (massWeightScale G) c ((ofA G) μ φ) = c ^ 2 • (ofA G) μ φ
 ```
 
-**`LocalGaugeFieldAlgebra.massWeightScale_jetDeriv`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L128).
+**`LocalGaugeFieldAlgebra.massWeightScale_jetDeriv`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L128).
 
 > A total derivative adds mass weight two.
 
@@ -109,7 +109,7 @@ lemma massWeightScale_jetDeriv (c : ℝ) (μ : Fin 1 ⊕ Fin 3) (x : (LocalGauge
       ((massWeightScale G) c x)
 ```
 
-**`LocalGaugeFieldAlgebra.massWeightScale_iteratedJetDeriv`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L144).
+**`LocalGaugeFieldAlgebra.massWeightScale_iteratedJetDeriv`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean#L144).
 
 > The iterated derivative `∂_s` adds mass weight `2 |s|`.
 
@@ -126,4 +126,4 @@ lemma massWeightScale_iteratedJetDeriv (c : ℝ) (s : Multiset (Fin 1 ⊕ Fin 3)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/MassDim.lean)

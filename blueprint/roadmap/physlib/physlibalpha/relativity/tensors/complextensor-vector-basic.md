@@ -8,7 +8,7 @@ proof: formalized
 
 # The dual of the complex covector representation
 
-The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.Basic`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.Basic`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean): 1 declaration, 1 with a docstring.
 
 > How dual complex covectors transform, on the dual basis.
 
@@ -35,7 +35,7 @@ The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Vector.Basic`, [Physli
 
 ## A. The dual representation on the dual basis
 
-**`Lorentz.ComplexCoVector.SL2CRep_dual_dualBasis`**, a lemma, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean#L60).
+**`Lorentz.ComplexCoVector.SL2CRep_dual_dualBasis`**, a lemma, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean#L60).
 
 > The dual of the complex covector representation on the dual basis: dual covectors
 > transform contravariantly, by the columns of the (complexified) Lorentz matrix. The
@@ -59,4 +59,4 @@ lemma ComplexCoVector.SL2CRep_dual_dualBasis (Λ : SL(2,ℂ))
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean)
+- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Vector/Basic.lean)

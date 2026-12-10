@@ -8,7 +8,7 @@ proof: formalized
 
 # Moments of observables
 
-The module `Physlib.ProbabilisticTheory.CStarAlgebra.Moment`, [Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean): 7 declarations, 7 with a docstring.
+The module `Physlib.ProbabilisticTheory.CStarAlgebra.Moment`, [Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean): 7 declarations, 7 with a docstring.
 
 > The moments of an observable in a state, and the characteristic function they come from.
 
@@ -35,7 +35,7 @@ The module `Physlib.ProbabilisticTheory.CStarAlgebra.Moment`, [Physlib/Probabili
 
 ## A. Moments
 
-**`ProbabilisticTheory.State.moment`**, a def, [line 56](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L56).
+**`ProbabilisticTheory.State.moment`**, a def, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L56).
 
 > The `n`-th moment of an observable, the value of `ω` on its `n`-th power.
 
@@ -43,7 +43,7 @@ The module `Physlib.ProbabilisticTheory.CStarAlgebra.Moment`, [Physlib/Probabili
 noncomputable def moment (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) (n : ℕ) : ℝ
 ```
 
-**`ProbabilisticTheory.State.centralMoment`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L60).
+**`ProbabilisticTheory.State.centralMoment`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L60).
 
 > The `n`-th central moment of an observable, the moment of its centered observable.
 
@@ -52,7 +52,7 @@ noncomputable def centralMoment (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjo
     ℝ
 ```
 
-**`ProbabilisticTheory.State.coe_moment`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L65).
+**`ProbabilisticTheory.State.coe_moment`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L65).
 
 > The moments are the values of `ω` on the powers of the observable.
 
@@ -61,7 +61,7 @@ lemma coe_moment (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) (n : 
     (ω.moment a n : ℂ) = ω.extend ((a : 𝒜) ^ n)
 ```
 
-**`ProbabilisticTheory.State.moment_one`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L71).
+**`ProbabilisticTheory.State.moment_one`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L71).
 
 > The first moment is the mean.
 
@@ -69,7 +69,7 @@ lemma coe_moment (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) (n : 
 lemma moment_one (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) : ω.moment a 1 = ω a
 ```
 
-**`ProbabilisticTheory.State.centralMoment_one`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L76).
+**`ProbabilisticTheory.State.centralMoment_one`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L76).
 
 > The first central moment vanishes.
 
@@ -80,7 +80,7 @@ lemma centralMoment_one (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜
 
 ## B. The characteristic function
 
-**`ProbabilisticTheory.State.charFun`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L83).
+**`ProbabilisticTheory.State.charFun`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L83).
 
 > The characteristic function `t ↦ ω (exp (i t a))` of an observable `a` in the state `ω`.
 
@@ -88,7 +88,7 @@ lemma centralMoment_one (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜
 noncomputable def charFun (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdjoint 𝒜) (t : ℝ) : ℂ
 ```
 
-**`ProbabilisticTheory.State.iteratedDeriv_charFun_zero`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L88).
+**`ProbabilisticTheory.State.iteratedDeriv_charFun_zero`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean#L88).
 
 > The `n`-th derivative of the characteristic function at `0` is `iⁿ` times the `n`-th
 > moment.
@@ -109,4 +109,4 @@ lemma iteratedDeriv_charFun_zero (ω : (ofCStarAlgebra 𝒜).State) (a : selfAdj
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean)
+- [Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean)

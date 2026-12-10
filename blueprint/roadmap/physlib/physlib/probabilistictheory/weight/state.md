@@ -8,7 +8,7 @@ proof: formalized
 
 # States from normalized weights
 
-The module `Physlib.ProbabilisticTheory.Weight.State`, [Physlib/ProbabilisticTheory/Weight/State.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Weight/State.lean): 3 declarations, 3 with a docstring.
+The module `Physlib.ProbabilisticTheory.Weight.State`, [Physlib/ProbabilisticTheory/Weight/State.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Weight/State.lean): 3 declarations, 3 with a docstring.
 
 > Finite normalized weights correspond exactly to states.
 
@@ -26,7 +26,7 @@ The module `Physlib.ProbabilisticTheory.Weight.State`, [Physlib/ProbabilisticThe
 
 ## A. From a normalized weight to a state
 
-**`Weight.IsState.toState`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Weight/State.lean#L51).
+**`Weight.IsState.toState`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Weight/State.lean#L51).
 
 > A finite normalized weight extends to a state.
 
@@ -34,7 +34,7 @@ The module `Physlib.ProbabilisticTheory.Weight.State`, [Physlib/ProbabilisticThe
 noncomputable def IsState.toState (hw : w.IsState) : P.State
 ```
 
-**`Weight.IsState.toState_apply`**, a lemma, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Weight/State.lean#L58).
+**`Weight.IsState.toState_apply`**, a lemma, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Weight/State.lean#L58).
 
 > The extended state agrees with the weight on positive observables.
 
@@ -44,7 +44,7 @@ lemma IsState.toState_apply (hw : w.IsState) (A : PosCone P) : hw.toState A = (w
 
 ## B. The equivalence
 
-**`Weight.stateEquiv`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Weight/State.lean#L68).
+**`Weight.stateEquiv`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Weight/State.lean#L68).
 
 > Finite normalized weights correspond exactly to states.
 
@@ -59,4 +59,4 @@ noncomputable def stateEquiv : {w : Weight P // w.IsState} ≃ P.State
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/Weight/State.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Weight/State.lean)
+- [Physlib/ProbabilisticTheory/Weight/State.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Weight/State.lean)

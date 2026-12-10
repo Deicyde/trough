@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "PhyslibAlpha/Particles/BeyondTheStandardModel/GeorgiGlashow/StandardModelHom.lean",
@@ -9650,11 +9650,11 @@
      "text": "## C. The equivalence"
     },
     {
-     "line": 189,
+     "line": 188,
      "text": "## D. The fundamental representations and the hypercharge\n\nOn the image of a gauge algebra element `c`, the derivatives of the fundamental representations\nare `i c₃` and `i c₂`, and that of the hypercharge is `i c₁`. The matter fields of the Standard\nModel read their infinitesimal actions off these."
     },
     {
-     "line": 224,
+     "line": 223,
      "text": "## E. The adjoint action\n\nThe adjoint action of the global gauge group is blockwise conjugation on the gauge algebra, and\nfunctionals on the gauge algebra are transported to the Lie algebra with their dual action."
     }
    ],
@@ -9702,7 +9702,7 @@
     {
      "name": "StandardModel.gaugeAlgebraEquiv",
      "kind": "def",
-     "line": 177,
+     "line": 176,
      "doc": "The Lie algebra isomorphism from the gauge algebra of the Standard Model to the Lie algebra\nof its global gauge group, sending `c` to `diag(i c₃, i c₂, i c₁)`.",
      "statement": "noncomputable def gaugeAlgebraEquiv : GaugeAlgebra ≃ₗ⁅ℝ⁆ globalGaugeGroup.lieSubalgebra",
      "sorry": false
@@ -9710,7 +9710,7 @@
     {
      "name": "StandardModel.gaugeAlgebraEquiv_coe",
      "kind": "lemma",
-     "line": 183,
+     "line": 182,
      "doc": "The underlying matrix of the image of `c` under `gaugeAlgebraEquiv` is\n`diag(i c₃, i c₂, i c₁)`.",
      "statement": "lemma gaugeAlgebraEquiv_coe (c : GaugeAlgebra) :\n    ((gaugeAlgebraEquiv c : globalGaugeGroup.lieSubalgebra) : 𝕄) =\n      fromBlocks (Complex.I • c.toSU3Matrix) 0 0\n        (fromBlocks (Complex.I • c.toSU2Matrix) 0 0\n          (Complex.I • scalar (Fin 1) c.toU1Value))",
      "sorry": false
@@ -9718,7 +9718,7 @@
     {
      "name": "StandardModel.derivMat_su3Fund_gaugeAlgebraEquiv",
      "kind": "lemma",
-     "line": 201,
+     "line": 200,
      "doc": "The Lie algebra element `gaugeAlgebraEquiv c` acts on the fundamental representation of the\n`SU(3)` factor by `i c₃`.",
      "statement": "lemma derivMat_su3Fund_gaugeAlgebraEquiv (c : GaugeAlgebra) :\n    derivMat su3Fund (gaugeAlgebraEquiv c) = Complex.I • c.toSU3Matrix",
      "sorry": false
@@ -9726,7 +9726,7 @@
     {
      "name": "StandardModel.derivMat_su2Fund_gaugeAlgebraEquiv",
      "kind": "lemma",
-     "line": 207,
+     "line": 206,
      "doc": "The Lie algebra element `gaugeAlgebraEquiv c` acts on the fundamental representation of the\n`SU(2)` factor by `i c₂`.",
      "statement": "lemma derivMat_su2Fund_gaugeAlgebraEquiv (c : GaugeAlgebra) :\n    derivMat su2Fund (gaugeAlgebraEquiv c) = Complex.I • c.toSU2Matrix",
      "sorry": false
@@ -9734,7 +9734,7 @@
     {
      "name": "StandardModel.hypercharge_exp_gaugeAlgebraEquiv",
      "kind": "lemma",
-     "line": 213,
+     "line": 212,
      "doc": "The hypercharge of the exponential of `t` times the image of `c` is `exp (t i c₁)`, so the\nderivative of the hypercharge at `gaugeAlgebraEquiv c` is `i c₁`.",
      "statement": "lemma hypercharge_exp_gaugeAlgebraEquiv (c : GaugeAlgebra) (t : ℝ)\n    (g : globalGaugeGroup.toSubgroup)\n    (hg : ((g : GL (Fin 3 ⊕ (Fin 2 ⊕ Fin 1)) ℂ) : 𝕄) =\n      NormedSpace.exp (t • ((gaugeAlgebraEquiv c : globalGaugeGroup.lieSubalgebra) : 𝕄))) :\n    ((hypercharge g : ℂˣ) : ℂ) = Complex.exp (t * (Complex.I * c.toU1Value))",
      "sorry": false
@@ -9742,7 +9742,7 @@
     {
      "name": "StandardModel.adjointRep_gaugeAlgebraEquiv",
      "kind": "lemma",
-     "line": 236,
+     "line": 235,
      "doc": "The adjoint action of the global gauge group on its Lie algebra, transported along\n`gaugeGroupEquiv` and `gaugeAlgebraEquiv`, is the blockwise conjugation\n`GaugeAlgebra.adjointMap`.",
      "statement": "lemma adjointRep_gaugeAlgebraEquiv (g : GaugeGroupI) (a : GaugeAlgebra) :\n    globalGaugeGroup.adjointRep (gaugeGroupEquiv g) (gaugeAlgebraEquiv a) =\n      gaugeAlgebraEquiv (GaugeAlgebra.adjointMap g a)",
      "sorry": false
@@ -9750,7 +9750,7 @@
     {
      "name": "StandardModel.dualMap_adjointRep_comp_symm",
      "kind": "lemma",
-     "line": 267,
+     "line": 266,
      "doc": "The dual of the adjoint action of the global gauge group on a functional of the form\n`φ ∘ gaugeAlgebraEquiv⁻¹` is the transport of the dual of `GaugeAlgebra.adjointMap`.",
      "statement": "lemma dualMap_adjointRep_comp_symm (g : GaugeGroupI)\n    (φ : Module.Dual ℝ GaugeAlgebra) :\n    (globalGaugeGroup.adjointRep (gaugeGroupEquiv g)).dualMap\n        (φ ∘ₗ (gaugeAlgebraEquiv.symm : globalGaugeGroup.lieSubalgebra →ₗ[ℝ] GaugeAlgebra)) =\n      ((GaugeAlgebra.adjointMap g).dualMap φ) ∘ₗ\n        (gaugeAlgebraEquiv.symm : globalGaugeGroup.lieSubalgebra →ₗ[ℝ] GaugeAlgebra)",
      "sorry": false
@@ -9758,7 +9758,7 @@
     {
      "name": "StandardModel.gaugeDualToLie",
      "kind": "abbrev",
-     "line": 279,
+     "line": 278,
      "doc": "A functional on the gauge algebra `GaugeAlgebra`, transported along `gaugeAlgebraEquiv` to\none on the Lie algebra of the global gauge group.",
      "statement": "noncomputable abbrev gaugeDualToLie (φ : Module.Dual ℝ GaugeAlgebra) :\n    Module.Dual ℝ globalGaugeGroup.lieSubalgebra",
      "sorry": false

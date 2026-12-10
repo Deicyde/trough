@@ -1,8 +1,8 @@
 # Pendulum
 
-The folder [Physlib/ClassicalMechanics/Pendulum/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum): 1 module, with an article; then 1 folder below it, a page each, 12 modules in all.
+The folder [Physlib/ClassicalMechanics/Pendulum/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/Pendulum): 1 module, with an article; then 1 folder below it, a page each, 12 modules in all.
 
-The repository's API map for this folder, *Configuration space for pendulum* ([Physlib/ClassicalMechanics/Pendulum/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/Pendulum/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Configuration space for pendulum* ([Physlib/ClassicalMechanics/Pendulum/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/Pendulum/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 

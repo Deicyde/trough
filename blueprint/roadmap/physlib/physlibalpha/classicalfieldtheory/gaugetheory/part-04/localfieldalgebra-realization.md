@@ -8,7 +8,7 @@ proof: formalized
 
 # Realizations of the local field algebra
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean): 8 declarations, 8 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Realization`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean): 8 declarations, 8 with a docstring.
 
 > Equivariant algebra maps out of the local field algebra of a gauge theory.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.LocalFieldAlgebra.Real
 
 ## A. Realizations
 
-**`GaugeFieldData.Realization`**, an abbrev, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L71).
+**`GaugeFieldData.Realization`**, an abbrev, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L71).
 
 > A complex algebra `B` carrying the fields of the datum `T`, through a complex algebra map out
 > of the local field algebra, equivariant for the jet gauge group and the Lorentz group,
@@ -53,7 +53,7 @@ abbrev Realization (T : GaugeFieldData G) (B : Type) [Ring B] [Algebra ℂ B]
     (repJet : Representation ℂ G.gaugeJetGroup B) (repLorentz : Representation ℂ SL(2,ℂ) B)
 ```
 
-**`GaugeFieldData.Realization.id`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L83).
+**`GaugeFieldData.Realization.id`**, a def, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L83).
 
 > The local field algebra realized in itself, by the identity.
 
@@ -61,7 +61,7 @@ abbrev Realization (T : GaugeFieldData G) (B : Type) [Ring B] [Algebra ℂ B]
 noncomputable def id : Realization T T.LocalFieldAlgebra T.repJet T.repLorentzGroup
 ```
 
-**`GaugeFieldData.Realization.map_repJet`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L90).
+**`GaugeFieldData.Realization.map_repJet`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L90).
 
 > The map is equivariant for the jet gauge group.
 
@@ -70,7 +70,7 @@ lemma map_repJet (U : G.gaugeJetGroup) (x : T.LocalFieldAlgebra) :
     h.toAlgHom (T.repJet U x) = repJet U (h.toAlgHom x)
 ```
 
-**`GaugeFieldData.Realization.map_repLorentz`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L95).
+**`GaugeFieldData.Realization.map_repLorentz`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L95).
 
 > The map is equivariant for the Lorentz group.
 
@@ -79,7 +79,7 @@ lemma map_repLorentz (Λ : SL(2,ℂ)) (x : T.LocalFieldAlgebra) :
     h.toAlgHom (T.repLorentzGroup Λ x) = repLorentz Λ (h.toAlgHom x)
 ```
 
-**`GaugeFieldData.Realization.repJet_mul`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L101).
+**`GaugeFieldData.Realization.repJet_mul`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L101).
 
 > The jet gauge group acts on the whole of `B` by algebra endomorphisms.
 
@@ -88,7 +88,7 @@ lemma repJet_mul (U : G.gaugeJetGroup) (b₁ b₂ : B) :
     repJet U (b₁ * b₂) = repJet U b₁ * repJet U b₂
 ```
 
-**`GaugeFieldData.Realization.repLorentz_mul`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L107).
+**`GaugeFieldData.Realization.repLorentz_mul`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L107).
 
 > The Lorentz group acts on the whole of `B` by algebra endomorphisms.
 
@@ -99,7 +99,7 @@ lemma repLorentz_mul (Λ : SL(2,ℂ)) (b₁ b₂ : B) :
 
 ## B. The gauge bosons of a realization
 
-**`GaugeFieldData.Realization.transformsAsGaugeField_mapGaugeField`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L119).
+**`GaugeFieldData.Realization.transformsAsGaugeField_mapGaugeField`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L119).
 
 > The gauge-field symbols of a realization, those of `J(T)` carried along the map, transform
 > as a gauge field.
@@ -110,7 +110,7 @@ lemma transformsAsGaugeField_mapGaugeField :
       (mapGaugeField (h.toAlgHom.comp T.includeConnection))
 ```
 
-**`GaugeFieldData.Realization.toAlgHom_covDerivFieldStrength`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L127).
+**`GaugeFieldData.Realization.toAlgHom_covDerivFieldStrength`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean#L127).
 
 > The map of a realization carries the included field-strength tower to the covariant
 > tower of the realized gauge-field symbols.
@@ -130,4 +130,4 @@ lemma toAlgHom_covDerivFieldStrength (l : List (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/LocalFieldAlgebra/Realization.lean)

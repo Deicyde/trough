@@ -8,7 +8,7 @@ proof: formalized
 
 # Essentially self-adjoint operators
 
-The module `Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint`, [Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean): 12 declarations, 8 with a docstring.
+The module `Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint`, [Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean): 12 declarations, 8 with a docstring.
 
 ## i. Overview
 
@@ -29,7 +29,7 @@ The module `Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint`, [Physlib
 
 ## A. Definition of ESA
 
-**`LinearPMap.IsEssentiallySelfAdjoint`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L51).
+**`LinearPMap.IsEssentiallySelfAdjoint`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L51).
 
 > An operator is essentially self-adjoint if its closure is self-adjoint.
 
@@ -37,7 +37,7 @@ The module `Physlib.QuantumMechanics.Operators.EssentiallySelfAdjoint`, [Physlib
 def IsEssentiallySelfAdjoint (T : H →ₗ.[ℂ] H) : Prop
 ```
 
-**`LinearPMap.isEssentiallySelfAdjoint_def`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L55).
+**`LinearPMap.isEssentiallySelfAdjoint_def`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L55).
 
 ```lean
 lemma isEssentiallySelfAdjoint_def :
@@ -46,7 +46,7 @@ lemma isEssentiallySelfAdjoint_def :
 
 ## B. ESA from symmetric or self-adjoint
 
-**`LinearPMap.IsSymmetric.isEssentiallySelfAdjoint_iff`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L64).
+**`LinearPMap.IsSymmetric.isEssentiallySelfAdjoint_iff`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L64).
 
 > A densely-defined symmetric operator is essentially self-adjoint *if and only if*
 > its adjoint and closure have the same domain.
@@ -56,7 +56,7 @@ lemma IsSymmetric.isEssentiallySelfAdjoint_iff (h : T.IsSymmetric) (h' : T.HasDe
     T.IsEssentiallySelfAdjoint ↔ T†.domain = T.closure.domain
 ```
 
-**`LinearPMap.IsSelfAdjoint.isEssentiallySelfAdjoint`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L73).
+**`LinearPMap.IsSelfAdjoint.isEssentiallySelfAdjoint`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L73).
 
 > A self-adjoint operators is essentially self-adjoint.
 
@@ -66,7 +66,7 @@ lemma IsSelfAdjoint.isEssentiallySelfAdjoint (h : IsSelfAdjoint T) : T.IsEssenti
 
 ## C. Properties
 
-**`LinearPMap.IsEssentiallySelfAdjoint.hasDenseDomain`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L87).
+**`LinearPMap.IsEssentiallySelfAdjoint.hasDenseDomain`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L87).
 
 > An essentially self-adjoint operator is densely defined.
 
@@ -74,7 +74,7 @@ lemma IsSelfAdjoint.isEssentiallySelfAdjoint (h : IsSelfAdjoint T) : T.IsEssenti
 lemma hasDenseDomain : T.HasDenseDomain
 ```
 
-**`LinearPMap.IsEssentiallySelfAdjoint.isSymmetric`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L91).
+**`LinearPMap.IsEssentiallySelfAdjoint.isSymmetric`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L91).
 
 > An essentially self-adjoint operator is symmetric.
 
@@ -82,7 +82,7 @@ lemma hasDenseDomain : T.HasDenseDomain
 lemma isSymmetric : T.IsSymmetric
 ```
 
-**`LinearPMap.IsEssentiallySelfAdjoint.isClosable`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L94).
+**`LinearPMap.IsEssentiallySelfAdjoint.isClosable`**, a lemma, [line 94](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L94).
 
 > An essentially self-adjoint operator is closable.
 
@@ -90,7 +90,7 @@ lemma isSymmetric : T.IsSymmetric
 lemma isClosable : T.IsClosable
 ```
 
-**`LinearPMap.IsEssentiallySelfAdjoint.isUnbounded`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L97).
+**`LinearPMap.IsEssentiallySelfAdjoint.isUnbounded`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L97).
 
 > An essentially self-adjoint operator is unbounded (densely defined and closable).
 
@@ -100,20 +100,20 @@ lemma isUnbounded : T.IsUnbounded
 
 ### C.1. Algebraic
 
-**`LinearPMap.IsEssentiallySelfAdjoint.smul`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L106).
+**`LinearPMap.IsEssentiallySelfAdjoint.smul`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L106).
 
 ```lean
 protected lemma smul {c : ℂ} (hc : c ≠ 0) (hc' : conj c = c) :
     (c • T).IsEssentiallySelfAdjoint
 ```
 
-**`LinearPMap.IsEssentiallySelfAdjoint.real_smul`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L111).
+**`LinearPMap.IsEssentiallySelfAdjoint.real_smul`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L111).
 
 ```lean
 protected lemma real_smul {r : ℝ} (hr : r ≠ 0) : (r • T).IsEssentiallySelfAdjoint
 ```
 
-**`LinearPMap.IsEssentiallySelfAdjoint.neg`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L115).
+**`LinearPMap.IsEssentiallySelfAdjoint.neg`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L115).
 
 ```lean
 protected lemma neg : (-T).IsEssentiallySelfAdjoint
@@ -121,7 +121,7 @@ protected lemma neg : (-T).IsEssentiallySelfAdjoint
 
 ### C.2. Uniqueness of self-adjoint extension
 
-**`LinearPMap.IsEssentiallySelfAdjoint.unique_self_adjoint_extension`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L123).
+**`LinearPMap.IsEssentiallySelfAdjoint.unique_self_adjoint_extension`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean#L123).
 
 > The closure is the unique self-adjoint extension of an essentially self-adjoint operator.
 
@@ -140,4 +140,4 @@ lemma unique_self_adjoint_extension {T₂ : H →ₗ.[ℂ] H} (h_le : T ≤ T₂
 
 ## Sources
 
-- [Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean)
+- [Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean)

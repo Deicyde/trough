@@ -8,7 +8,7 @@ proof: formalized
 
 # The Lie algebra jets of a global gauge group
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean): 21 declarations (4 instances with no name), 14 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAlgebra.Jet`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean): 21 declarations (4 instances with no name), 14 with a docstring.
 
 > The Taylor series at a point of the infinitesimal gauge transformations.
 
@@ -62,7 +62,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAl
 
 ## A. The Lie algebra jets
 
-**`GlobalGaugeGroup.jetLieAlgebra`**, a def, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L91).
+**`GlobalGaugeGroup.jetLieAlgebra`**, a def, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L91).
 
 > The real subspace of matrices of jets all of whose base-point derivatives lie in the
 > Lie algebra.
@@ -71,14 +71,14 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.LieAl
 def jetLieAlgebra : Submodule ℝ (Matrix κ κ SpaceTimeAlgebra)
 ```
 
-**`GlobalGaugeGroup.mem_jetLieAlgebra`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L103).
+**`GlobalGaugeGroup.mem_jetLieAlgebra`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L103).
 
 ```lean
 lemma mem_jetLieAlgebra {A : Matrix κ κ SpaceTimeAlgebra} :
     A ∈ G.jetLieAlgebra ↔ ∀ s, derivValueMatrix s A ∈ G.lieAlgebra
 ```
 
-**`GlobalGaugeGroup.mem_jetLieAlgebra_iff`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L108).
+**`GlobalGaugeGroup.mem_jetLieAlgebra_iff`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L108).
 
 > A matrix of jets is a Lie algebra jet exactly when its value lies in the Lie algebra and
 > its derivatives are Lie algebra jets.
@@ -90,7 +90,7 @@ lemma mem_jetLieAlgebra_iff {A : Matrix κ κ SpaceTimeAlgebra} :
         ∀ μ, A.map (pderiv μ) ∈ G.jetLieAlgebra
 ```
 
-**`GlobalGaugeGroup.mem_jetLieAlgebra_of`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L121).
+**`GlobalGaugeGroup.mem_jetLieAlgebra_of`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L121).
 
 > An induction principle for Lie algebra jets. A property of matrices of jets that is
 > preserved by every derivative, and that forces the value into the Lie algebra, forces
@@ -105,14 +105,14 @@ lemma mem_jetLieAlgebra_of {P : Matrix κ κ SpaceTimeAlgebra → Prop}
 
 ## B. Closure properties
 
-**`GlobalGaugeGroup.map_pderiv_mem_jetLieAlgebra`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L136).
+**`GlobalGaugeGroup.map_pderiv_mem_jetLieAlgebra`**, a lemma, [line 136](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L136).
 
 ```lean
 lemma map_pderiv_mem_jetLieAlgebra {A : Matrix κ κ SpaceTimeAlgebra}
     (hA : A ∈ G.jetLieAlgebra) (μ : Fin 1 ⊕ Fin 3) : A.map (pderiv μ) ∈ G.jetLieAlgebra
 ```
 
-**`GlobalGaugeGroup.commutator_mem_jetLieAlgebra`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L142).
+**`GlobalGaugeGroup.commutator_mem_jetLieAlgebra`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L142).
 
 > The Lie algebra jets are closed under the commutator. By the Leibniz rule each
 > base-point derivative of a commutator is a sum of commutators of base-point derivatives.
@@ -122,7 +122,7 @@ lemma commutator_mem_jetLieAlgebra {A B : Matrix κ κ SpaceTimeAlgebra}
     (hA : A ∈ G.jetLieAlgebra) (hB : B ∈ G.jetLieAlgebra) : A * B - B * A ∈ G.jetLieAlgebra
 ```
 
-**`GlobalGaugeGroup.jetLieSubalgebra`**, a def, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L155).
+**`GlobalGaugeGroup.jetLieSubalgebra`**, a def, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L155).
 
 > The Lie algebra jets, as a Lie subalgebra of matrices of jets under the commutator.
 
@@ -130,38 +130,38 @@ lemma commutator_mem_jetLieAlgebra {A B : Matrix κ κ SpaceTimeAlgebra}
 def jetLieSubalgebra : LieSubalgebra ℝ (Matrix κ κ SpaceTimeAlgebra)
 ```
 
-**`GlobalGaugeGroup.mem_jetLieSubalgebra`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L162).
+**`GlobalGaugeGroup.mem_jetLieSubalgebra`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L162).
 
 ```lean
 lemma mem_jetLieSubalgebra {A : Matrix κ κ SpaceTimeAlgebra} :
     A ∈ G.jetLieSubalgebra ↔ A ∈ G.jetLieAlgebra
 ```
 
-**An instance with no name**, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L165).
+**An instance with no name**, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L165).
 
 ```lean
 noncomputable instance : AddCommGroup G.jetLieSubalgebra
 ```
 
-**An instance with no name**, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L167).
+**An instance with no name**, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L167).
 
 ```lean
 noncomputable instance : Module ℝ G.jetLieSubalgebra
 ```
 
-**An instance with no name**, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L169).
+**An instance with no name**, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L169).
 
 ```lean
 noncomputable instance : LieRing G.jetLieSubalgebra
 ```
 
-**An instance with no name**, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L171).
+**An instance with no name**, [line 171](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L171).
 
 ```lean
 noncomputable instance : LieAlgebra ℝ G.jetLieSubalgebra
 ```
 
-**`GlobalGaugeGroup.mapMatrix_C_mem_jetLieAlgebra`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L174).
+**`GlobalGaugeGroup.mapMatrix_C_mem_jetLieAlgebra`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L174).
 
 > A constant matrix in the Lie algebra is a Lie algebra jet.
 
@@ -170,7 +170,7 @@ lemma mapMatrix_C_mem_jetLieAlgebra {a : Matrix κ κ ℂ} (ha : a ∈ G.lieAlge
     (C : ℂ →+* SpaceTimeAlgebra).mapMatrix a ∈ G.jetLieAlgebra
 ```
 
-**`GlobalGaugeGroup.X_smul_mem_jetLieAlgebra`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L184).
+**`GlobalGaugeGroup.X_smul_mem_jetLieAlgebra`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L184).
 
 > The Lie algebra jets are closed under multiplication by a coordinate.
 
@@ -181,7 +181,7 @@ lemma X_smul_mem_jetLieAlgebra (μ : Fin 1 ⊕ Fin 3) {A : Matrix κ κ SpaceTim
 
 ## C. Conjugation by invertible matrices of jets
 
-**`GlobalGaugeGroup.inv_mul_mul_mem_jetLieAlgebra`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L217).
+**`GlobalGaugeGroup.inv_mul_mul_mem_jetLieAlgebra`**, a lemma, [line 217](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L217).
 
 > Conjugation `A ↦ U⁻¹ A U` preserves the Lie algebra jets, when the value of `U` lies in
 > the group and `(∂_μ U) U⁻¹` is a Lie algebra jet. At the base point it is the adjoint
@@ -197,7 +197,7 @@ lemma inv_mul_mul_mem_jetLieAlgebra {U : GeneralLinearGroup κ SpaceTimeAlgebra}
     (↑U⁻¹ : Matrix κ κ SpaceTimeAlgebra) * A * U ∈ G.jetLieAlgebra
 ```
 
-**`GlobalGaugeGroup.map_pderiv_inv_mul_mem_jetLieAlgebra`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L241).
+**`GlobalGaugeGroup.map_pderiv_inv_mul_mem_jetLieAlgebra`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L241).
 
 > The derivative of an inverse is a Lie algebra jet when the derivative of the matrix is. For
 > an invertible matrix of jets `U` with value in the group and `(∂_μ U) U⁻¹` a Lie algebra jet,
@@ -212,7 +212,7 @@ lemma map_pderiv_inv_mul_mem_jetLieAlgebra {U : GeneralLinearGroup κ SpaceTimeA
       ∈ G.jetLieAlgebra
 ```
 
-**`GlobalGaugeGroup.mul_mul_inv_mem_jetLieAlgebra`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L253).
+**`GlobalGaugeGroup.mul_mul_inv_mem_jetLieAlgebra`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L253).
 
 > Conjugation `A ↦ U A U⁻¹` preserves the Lie algebra jets, when the value of `U` lies in
 > the group and `(∂_μ U) U⁻¹` is a Lie algebra jet.
@@ -229,7 +229,7 @@ lemma mul_mul_inv_mem_jetLieAlgebra {U : GeneralLinearGroup κ SpaceTimeAlgebra}
 
 ## D. Taylor coefficients and the radial system
 
-**`GlobalGaugeGroup.mem_jetLieAlgebra_iff_coeff`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L272).
+**`GlobalGaugeGroup.mem_jetLieAlgebra_iff_coeff`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L272).
 
 > A matrix of jets is a Lie algebra jet exactly when each of its matrices of Taylor
 > coefficients lies in the Lie algebra.
@@ -239,7 +239,7 @@ lemma mem_jetLieAlgebra_iff_coeff {A : Matrix κ κ SpaceTimeAlgebra} :
     A ∈ G.jetLieAlgebra ↔ ∀ p, A.map (coeff p) ∈ G.lieAlgebra
 ```
 
-**`GlobalGaugeGroup.taylorMatrix_mem_jetLieAlgebra`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L287).
+**`GlobalGaugeGroup.taylorMatrix_mem_jetLieAlgebra`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L287).
 
 > The matrix of jets with base-point Taylor data in the Lie algebra is a Lie algebra jet.
 
@@ -248,7 +248,7 @@ lemma taylorMatrix_mem_jetLieAlgebra {c : Multiset (Fin 1 ⊕ Fin 3) → Matrix 
     (hc : ∀ s, c s ∈ G.lieAlgebra) : taylorMatrix c ∈ G.jetLieAlgebra
 ```
 
-**`GlobalGaugeGroup.map_coeff_commutator_mem_lieAlgebra`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L295).
+**`GlobalGaugeGroup.map_coeff_commutator_mem_lieAlgebra`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L295).
 
 > The Taylor coefficient of `x^p` of the commutator `R W − W R` lies in the Lie algebra when
 > `R` is a Lie algebra jet vanishing at the base point and the coefficients of `W` of degree
@@ -262,7 +262,7 @@ lemma map_coeff_commutator_mem_lieAlgebra {R W : Matrix κ κ SpaceTimeAlgebra}
     (R * W - W * R).map (coeff p) ∈ G.lieAlgebra
 ```
 
-**`GlobalGaugeGroup.mem_jetLieAlgebra_of_euler`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L326).
+**`GlobalGaugeGroup.mem_jetLieAlgebra_of_euler`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean#L326).
 
 > A solution of a linear radial system built from Lie algebra jets is a Lie algebra jet. The
 > system is `E W + W = B + R W − W R` for a matrix of jets `W`, where `B` and `R` are Lie
@@ -281,10 +281,10 @@ lemma mem_jetLieAlgebra_of_euler {W B R : Matrix κ κ SpaceTimeAlgebra}
 
 ## Depends on
 
-- [The Lie algebra of a global gauge group](../part-02/globalgaugegroup-liealgebra-basic.md)
+- [The Lie algebra of a global gauge group](globalgaugegroup-liealgebra-basic.md)
 - [Matrices over the jet ring](../../../spaceandtime/spacetime/spacetimealgebra-matrix.md)
 - [Taylor data of matrices of jets](../../../spaceandtime/spacetime/spacetimealgebra-taylor.md)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/LieAlgebra/Jet.lean)

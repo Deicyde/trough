@@ -1,6 +1,6 @@
 # HilbertSpace
 
-The folder [PhyslibAlpha/ProbabilisticTheory/HilbertSpace/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/HilbertSpace): 67 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/ProbabilisticTheory/HilbertSpace/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/HilbertSpace): 67 modules, an article each, in path order with Basic.lean first in its folder.
 
 ## [Measurements in an orthonormal… to Weak-operator spectral measures](part-01/README.md)
 

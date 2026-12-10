@@ -8,7 +8,7 @@ proof: formalized
 
 # The charged-lepton singlet as a matter field
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonSinglet.MatterField`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean): 15 declarations, 15 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonSinglet.MatterField`, [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean): 15 declarations, 15 with a docstring.
 
 > The charged-lepton singlet `(1, 1)_{-6}` as a matter field of the Standard Model global gauge
 > group.
@@ -41,7 +41,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonSinglet.MatterFi
 
 > The target space is normed by the largest modulus of its coordinates in its basis.
 
-**`StandardModel.LeptonSinglet.instNormedAddCommGroup`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L66).
+**`StandardModel.LeptonSinglet.instNormedAddCommGroup`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L66).
 
 > The norm on the charged-lepton singlets, the largest modulus of the coordinates in its
 > basis.
@@ -50,7 +50,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.LeptonSinglet.MatterFi
 noncomputable def instNormedAddCommGroup : NormedAddCommGroup LeptonSinglet
 ```
 
-**`StandardModel.LeptonSinglet.instNormedSpace`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L73).
+**`StandardModel.LeptonSinglet.instNormedSpace`**, a def, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L73).
 
 > The charged-lepton singlets as a normed space over `ℂ`.
 
@@ -63,7 +63,7 @@ noncomputable def instNormedSpace : NormedSpace ℂ LeptonSinglet
 > The field is a right-handed Weyl spinor with a trivial internal index, and its gauge group
 > acts through the hypercharge only.
 
-**`StandardModel.LeptonSinglet.tensorEquiv`**, a def, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L89).
+**`StandardModel.LeptonSinglet.tensorEquiv`**, a def, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L89).
 
 > The identification of the charged-lepton singlets with a right-handed Weyl spinor tensored
 > with a trivial internal index.
@@ -73,7 +73,7 @@ noncomputable def tensorEquiv :
     LeptonSinglet ≃ₗ[ℂ] Fermion.RightHandedWeyl ⊗[ℂ] (Fin 1 → ℂ)
 ```
 
-**`StandardModel.LeptonSinglet.tensorEquiv_symm_tmul`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L95).
+**`StandardModel.LeptonSinglet.tensorEquiv_symm_tmul`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L95).
 
 > The identification `tensorEquiv` on a pure tensor.
 
@@ -82,7 +82,7 @@ lemma tensorEquiv_symm_tmul (s : Fermion.RightHandedWeyl) (w : Fin 1 → ℂ) :
     tensorEquiv.symm (s ⊗ₜ[ℂ] w) = ⟨w 0 • s⟩
 ```
 
-**`StandardModel.LeptonSinglet.gaugeRep`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L102).
+**`StandardModel.LeptonSinglet.gaugeRep`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L102).
 
 > The representation of the global gauge group on the internal index of the charged-lepton
 > singlet, the trivial representation twisted by the power `-6` of the hypercharge.
@@ -91,7 +91,7 @@ lemma tensorEquiv_symm_tmul (s : Fermion.RightHandedWeyl) (w : Fin 1 → ℂ) :
 noncomputable def gaugeRep : globalGaugeGroup.toSubgroup →ₜ* (Matrix (Fin 1) (Fin 1) ℂ)ˣ
 ```
 
-**`StandardModel.LeptonSinglet.matterField`**, a def, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L107).
+**`StandardModel.LeptonSinglet.matterField`**, a def, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L107).
 
 > The charged-lepton singlet `(1, 1)_{-6}` as a matter field of the Standard Model global
 > gauge group, with its right-handed Lorentz action.
@@ -100,7 +100,7 @@ noncomputable def gaugeRep : globalGaugeGroup.toSubgroup →ₜ* (Matrix (Fin 1)
 noncomputable def matterField : globalGaugeGroup.MatterField
 ```
 
-**`StandardModel.LeptonSinglet.matterField_V`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L113).
+**`StandardModel.LeptonSinglet.matterField_V`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L113).
 
 > The target space of the matter field is the charged-lepton singlets.
 
@@ -108,7 +108,7 @@ noncomputable def matterField : globalGaugeGroup.MatterField
 lemma matterField_V : matterField.V = LeptonSinglet
 ```
 
-**`StandardModel.LeptonSinglet.matterField_repLorentz`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L117).
+**`StandardModel.LeptonSinglet.matterField_repLorentz`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L117).
 
 > The Lorentz action of the matter field is that of the right-handed Weyl spinor.
 
@@ -117,7 +117,7 @@ lemma matterField_repLorentz :
     matterField.repLorentz = MatrixRep.repLorentz tensorEquiv Fermion.RightHandedWeyl.rep
 ```
 
-**`StandardModel.LeptonSinglet.matterField_massWeight`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L122).
+**`StandardModel.LeptonSinglet.matterField_massWeight`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L122).
 
 > The mass weight of the charged-lepton singlet.
 
@@ -125,7 +125,7 @@ lemma matterField_repLorentz :
 lemma matterField_massWeight : matterField.massWeight = 3
 ```
 
-**`StandardModel.LeptonSinglet.matterField_statistic`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L126).
+**`StandardModel.LeptonSinglet.matterField_statistic`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L126).
 
 > The charged-lepton singlet is fermionic.
 
@@ -133,7 +133,7 @@ lemma matterField_massWeight : matterField.massWeight = 3
 lemma matterField_statistic : matterField.statistic = .fermionic
 ```
 
-**`StandardModel.LeptonSinglet.matterField_repAlgebra`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L130).
+**`StandardModel.LeptonSinglet.matterField_repAlgebra`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L130).
 
 > The action of the gauge algebra of the matter field of the charged-lepton singlet is the
 > action matrix of its matrix representation.
@@ -145,7 +145,7 @@ lemma matterField_repAlgebra (c : globalGaugeGroup.lieSubalgebra) :
 
 ## C. Its actions
 
-**`StandardModel.LeptonSinglet.matterField_repLorentz_eq`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L141).
+**`StandardModel.LeptonSinglet.matterField_repLorentz_eq`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L141).
 
 > The Lorentz action of the matter field is the right-handed Lorentz action.
 
@@ -155,7 +155,7 @@ lemma matterField_repLorentz_eq (Λ : SL(2,ℂ)) :
       repLorentzGroup Λ
 ```
 
-**`StandardModel.LeptonSinglet.matterField_lorentzContinuous`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L159).
+**`StandardModel.LeptonSinglet.matterField_lorentzContinuous`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L159).
 
 > The Lorentz action of the matter field of the charged-lepton singlet is continuous.
 
@@ -163,7 +163,7 @@ lemma matterField_repLorentz_eq (Λ : SL(2,ℂ)) :
 lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 ```
 
-**`StandardModel.LeptonSinglet.matterField_gaugeLorentzCommute`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L164).
+**`StandardModel.LeptonSinglet.matterField_gaugeLorentzCommute`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L164).
 
 > The gauge and Lorentz representations of the matter field of the charged-lepton singlet
 > commute.
@@ -172,7 +172,7 @@ lemma matterField_lorentzContinuous : matterField.LorentzContinuous
 lemma matterField_gaugeLorentzCommute : matterField.GaugeLorentzCommute
 ```
 
-**`StandardModel.LeptonSinglet.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L169).
+**`StandardModel.LeptonSinglet.matterField_rep_gaugeGroupEquiv`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean#L169).
 
 > The action of the gauge group on the matter field of the charged-lepton singlet,
 > through `gaugeGroupEquiv`, is the action `repGaugeGroupI`.
@@ -192,4 +192,4 @@ lemma matterField_rep_gaugeGroupEquiv (g : GaugeGroupI) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/LeptonSinglet/MatterField.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The Yukawa terms built on the Higgs symbol
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.Families.Higgs`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean): 68 declarations, 68 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.Families.Higgs`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean): 68 declarations, 68 with a docstring.
 
 > The Higgs-type Yukawa terms of the Standard Model's covariant field algebra.
 
@@ -60,7 +60,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.
 > anti-fundamental isospin one.  Both fermions are right-handed.  The three contractions are
 > then formed in turn, each one a spectator of the next.
 
-**`StandardModel.LocalCovFieldAlgebra.downBlock`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L95).
+**`StandardModel.LocalCovFieldAlgebra.downBlock`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L95).
 
 > The components of the down-type Yukawa block `H d barQ`, a Higgs symbol, a
 > down-singlet symbol and a conjugate quark-doublet symbol, none carrying derivatives,
@@ -72,7 +72,7 @@ noncomputable def downBlock (f f' : Fin 3) (i sd : Fin 2) (cd : Fin 3) (sq : Fin
     (cq : Fin 3) (wq : Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_colourFundAntiFund_downBlock`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L103).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_colourFundAntiFund_downBlock`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L103).
 
 > The two colour indices of the down-type block carry one fundamental and one
 > anti-fundamental `su(3)` index. The conjugate quark doublet supplies the fundamental
@@ -85,7 +85,7 @@ lemma isEquivariant_colourFundAntiFund_downBlock (f f' : Fin 3) (i sd sq wq : Fi
           (l 0) wq) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinFundAntiFund_downBlock`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L123).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinFundAntiFund_downBlock`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L123).
 
 > The two isospin indices of the down-type block carry one fundamental and one
 > anti-fundamental `su(2)` index. The conjugate quark doublet supplies the fundamental
@@ -100,7 +100,7 @@ lemma isEquivariant_isospinFundAntiFund_downBlock (f f' : Fin 3) (sd : Fin 2) (c
         LocalCovFieldAlgebra.downBlock f f' (l 1) sd cd sq cq (l 0)) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downRDownR_downBlock`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L143).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downRDownR_downBlock`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L143).
 
 > The two spinor indices of the down-type block are both dual right-handed. The down
 > singlet and the conjugate quark doublet are both right-handed, and the Higgs symbol
@@ -113,7 +113,7 @@ lemma isEquivariant_downRDownR_downBlock (f f' : Fin 3) (i : Fin 2) (cd cq : Fin
           pairIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_downBlock`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L162).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_downBlock`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L162).
 
 > A hypercharge transformation fixes every component of the down-type block, the three
 > hypercharges `-3`, `2` and `1` cancelling.
@@ -126,7 +126,7 @@ lemma repGauge_u1_downBlock (t : unitary ℂ) (f f' : Fin 3) (i sd : Fin 2) (cd 
       = LocalCovFieldAlgebra.downBlock f f' i sd cd sq cq wq
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downBlockColour`**, a def, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L179).
+**`StandardModel.LocalCovFieldAlgebra.downBlockColour`**, a def, [line 179](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L179).
 
 > The colour contraction of the down-type block, the Kronecker delta joining the
 > fundamental colour index of the conjugate quark doublet to the anti-fundamental one of
@@ -137,7 +137,7 @@ noncomputable def downBlockColour (f f' : Fin 3)
     (i sd sq wq : Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downBlockColour_eq`**, a lemma, [line 186](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L186).
+**`StandardModel.LocalCovFieldAlgebra.downBlockColour_eq`**, a lemma, [line 186](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L186).
 
 > The colour contraction written out, the sum of the three components with equal colour
 > indices.
@@ -148,7 +148,7 @@ lemma downBlockColour_eq (f f' : Fin 3) (i sd sq wq : Fin 2) :
       = ∑ a : Fin 3, LocalCovFieldAlgebra.downBlock f f' i sd a sq a wq
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinFundAntiFund_downBlockColour`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L193).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinFundAntiFund_downBlockColour`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L193).
 
 > The colour contraction of the down-type block still carries one fundamental and one
 > anti-fundamental isospin index, the colour sum being an isospin spectator.
@@ -160,7 +160,7 @@ lemma isEquivariant_isospinFundAntiFund_downBlockColour (f f' : Fin 3) (sd sq : 
         LocalCovFieldAlgebra.downBlockColour f f' (l 1) sd sq (l 0)) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downBlockIsospin`**, a def, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L204).
+**`StandardModel.LocalCovFieldAlgebra.downBlockIsospin`**, a def, [line 204](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L204).
 
 > The isospin contraction of the colour-contracted down-type block, the Kronecker delta
 > joining the fundamental isospin index of the conjugate quark doublet to the
@@ -171,7 +171,7 @@ noncomputable def downBlockIsospin (f f' : Fin 3)
     (sd sq : Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downBlockIsospin_eq`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L211).
+**`StandardModel.LocalCovFieldAlgebra.downBlockIsospin_eq`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L211).
 
 > The doubly contracted block written out as a single sum over the isospin and colour
 > indices it identifies.
@@ -182,7 +182,7 @@ lemma downBlockIsospin_eq (f f' : Fin 3) (sd sq : Fin 2) :
       = ∑ p : Fin 2 × Fin 3, LocalCovFieldAlgebra.downBlock f f' p.1 sd p.2 sq p.2 p.1
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downRDownR_downBlockIsospin`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L221).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downRDownR_downBlockIsospin`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L221).
 
 > The doubly contracted block carries two dual right-handed Weyl indices, the colour and
 > isospin sums being Lorentz spectators.
@@ -194,7 +194,7 @@ lemma isEquivariant_downRDownR_downBlockIsospin (f f' : Fin 3) :
         pairIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downYukawa`**, a def, [line 234](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L234).
+**`StandardModel.LocalCovFieldAlgebra.downYukawa`**, a def, [line 234](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L234).
 
 > The down-type Yukawa term of the family pair `(f, f')`, the down-singlet symbol of family `f`
 > against the conjugate quark doublet of family `f'` and a Higgs symbol, with the colour indices
@@ -213,7 +213,7 @@ noncomputable def downYukawa (f f' : Fin 3) : fieldData.LocalCovFieldAlgebra
 > already invariant component by component, the three charges `-3`, `2` and `1` summing to
 > zero.
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_downBlockColour`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L250).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_downBlockColour`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L250).
 
 > The colour contraction of the down-type block is fixed by the colour factor.
 
@@ -225,7 +225,7 @@ lemma repGauge_su3_downBlockColour (U : specialUnitaryGroup (Fin 3) ℂ) (f f' :
       = LocalCovFieldAlgebra.downBlockColour f f' i sd sq wq
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_downBlockIsospin`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L259).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_downBlockIsospin`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L259).
 
 > The doubly contracted down-type block is fixed by the colour factor.
 
@@ -237,7 +237,7 @@ lemma repGauge_su3_downBlockIsospin (U : specialUnitaryGroup (Fin 3) ℂ) (f f' 
       = LocalCovFieldAlgebra.downBlockIsospin f f' sd sq
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_downBlockIsospin`**, a lemma, [line 269](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L269).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_downBlockIsospin`**, a lemma, [line 269](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L269).
 
 > The doubly contracted down-type block is fixed by the isospin factor.
 
@@ -249,7 +249,7 @@ lemma repGauge_su2_downBlockIsospin (V : specialUnitaryGroup (Fin 2) ℂ) (f f' 
       = LocalCovFieldAlgebra.downBlockIsospin f f' sd sq
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_downBlockIsospin`**, a lemma, [line 279](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L279).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_downBlockIsospin`**, a lemma, [line 279](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L279).
 
 > The doubly contracted down-type block is fixed by the hypercharge factor, already
 > component by component.
@@ -261,7 +261,7 @@ lemma repGauge_u1_downBlockIsospin (t : unitary ℂ) (f f' : Fin 3) (sd sq : Fin
       = LocalCovFieldAlgebra.downBlockIsospin f f' sd sq
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_downYukawa`**, a lemma, [line 290](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L290).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_downYukawa`**, a lemma, [line 290](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L290).
 
 > The down-type Yukawa term is gauge invariant. The colour indices are joined by the
 > Kronecker delta, the isospin indices by the Kronecker delta, and the three hypercharges
@@ -273,7 +273,7 @@ lemma repGauge_downYukawa (f f' : Fin 3) (g : GaugeGroupI) :
       LocalCovFieldAlgebra.downYukawa f f'
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_downYukawa`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L301).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_downYukawa`**, a lemma, [line 301](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L301).
 
 > The down-type Yukawa term is Lorentz invariant, the two right-handed spinor indices
 > being joined by the antisymmetric symbol.
@@ -284,7 +284,7 @@ lemma repLorentz_downYukawa (f f' : Fin 3) (Λ : SL(2,ℂ)) :
       LocalCovFieldAlgebra.downYukawa f f'
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downBlock_mem_sectorMassWeight`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L309).
+**`StandardModel.LocalCovFieldAlgebra.downBlock_mem_sectorMassWeight`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L309).
 
 > Every component of the down-type block sits at mass weight eight in the Yukawa
 > sector.
@@ -296,7 +296,7 @@ lemma downBlock_mem_sectorMassWeight (f f' : Fin 3) (i sd : Fin 2) (cd : Fin 3)
       ∈ fieldData.sectorMassWeight {FieldKind.scalar, FieldKind.fermion} 8
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downYukawa_mem_sectorMassWeight`**, a lemma, [line 319](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L319).
+**`StandardModel.LocalCovFieldAlgebra.downYukawa_mem_sectorMassWeight`**, a lemma, [line 319](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L319).
 
 > The down-type Yukawa term sits at mass weight eight in the Yukawa sector.
 
@@ -313,7 +313,7 @@ lemma downYukawa_mem_sectorMassWeight (f f' : Fin 3) :
 > carry the anti-fundamental, whose only invariant is the antisymmetric symbol.  Both
 > fermions are left-handed.
 
-**`StandardModel.LocalCovFieldAlgebra.upBlock`**, a def, [line 340](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L340).
+**`StandardModel.LocalCovFieldAlgebra.upBlock`**, a def, [line 340](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L340).
 
 > The components of the up-type Yukawa block `H baru Q`, a Higgs symbol, a conjugate
 > up-singlet symbol and a quark-doublet symbol, none carrying derivatives.
@@ -323,7 +323,7 @@ noncomputable def upBlock (f f' : Fin 3) (i su : Fin 2) (cu : Fin 3) (sQ : Fin 2
     (cQ : Fin 3) (wQ : Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_colourFundAntiFund_upBlock`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L348).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_colourFundAntiFund_upBlock`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L348).
 
 > The two colour indices of the up-type block carry one fundamental and one
 > anti-fundamental `su(3)` index, the conjugate up singlet supplying the fundamental
@@ -336,7 +336,7 @@ lemma isEquivariant_colourFundAntiFund_upBlock (f f' : Fin 3) (i su sQ wQ : Fin 
         LocalCovFieldAlgebra.upBlock f f' i su (l 0) sQ (l 1) wQ) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinAntiFundAntiFund_upBlock`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L364).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinAntiFundAntiFund_upBlock`**, a lemma, [line 364](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L364).
 
 > The two isospin indices of the up-type block are both anti-fundamental. The Higgs
 > symbol and the quark doublet both carry the anti-fundamental of `su(2)`.
@@ -350,7 +350,7 @@ lemma isEquivariant_isospinAntiFundAntiFund_upBlock (f f' : Fin 3) (su : Fin 2) 
           (l 1)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downLDownL_upBlock`**, a lemma, [line 381](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L381).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downLDownL_upBlock`**, a lemma, [line 381](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L381).
 
 > The two spinor indices of the up-type block are both dual left-handed.
 
@@ -361,7 +361,7 @@ lemma isEquivariant_downLDownL_upBlock (f f' : Fin 3) (i : Fin 2) (cu cQ : Fin 3
         pairIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_upBlock`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L400).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_upBlock`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L400).
 
 > A hypercharge transformation fixes every component of the up-type block, the three
 > hypercharges `-3`, `4` and `-1` cancelling.
@@ -374,7 +374,7 @@ lemma repGauge_u1_upBlock (t : unitary ℂ) (f f' : Fin 3) (i su : Fin 2) (cu : 
       = LocalCovFieldAlgebra.upBlock f f' i su cu sQ cQ wQ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upBlockColour`**, a def, [line 416](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L416).
+**`StandardModel.LocalCovFieldAlgebra.upBlockColour`**, a def, [line 416](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L416).
 
 > The colour contraction of the up-type block.
 
@@ -383,7 +383,7 @@ noncomputable def upBlockColour (f f' : Fin 3)
     (i su sQ wQ : Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upBlockColour_eq`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L422).
+**`StandardModel.LocalCovFieldAlgebra.upBlockColour_eq`**, a lemma, [line 422](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L422).
 
 > The colour contraction of the up-type block written out.
 
@@ -393,7 +393,7 @@ lemma upBlockColour_eq (f f' : Fin 3) (i su sQ wQ : Fin 2) :
       f' i su a sQ a wQ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinAntiFundAntiFund_upBlockColour`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L429).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinAntiFundAntiFund_upBlockColour`**, a lemma, [line 429](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L429).
 
 > The colour contraction of the up-type block still carries two anti-fundamental isospin
 > indices.
@@ -405,7 +405,7 @@ lemma isEquivariant_isospinAntiFundAntiFund_upBlockColour (f f' : Fin 3) (su sQ 
           (l 1)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upBlockIsospin`**, a def, [line 440](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L440).
+**`StandardModel.LocalCovFieldAlgebra.upBlockIsospin`**, a def, [line 440](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L440).
 
 > The isospin contraction of the colour-contracted up-type block, by the antisymmetric
 > symbol. Two anti-fundamental isospin indices admit no trace.
@@ -414,7 +414,7 @@ lemma isEquivariant_isospinAntiFundAntiFund_upBlockColour (f f' : Fin 3) (su sQ 
 noncomputable def upBlockIsospin (f f' : Fin 3) (su sQ : Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upBlockIsospin_eq`**, a lemma, [line 445](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L445).
+**`StandardModel.LocalCovFieldAlgebra.upBlockIsospin_eq`**, a lemma, [line 445](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L445).
 
 > The doubly contracted up-type block written out.
 
@@ -425,7 +425,7 @@ lemma upBlockIsospin_eq (f f' : Fin 3) (su sQ : Fin 2) :
       - ∑ a : Fin 3, LocalCovFieldAlgebra.upBlock f f' 1 su a sQ a 0
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downLDownL_upBlockIsospin`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L453).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downLDownL_upBlockIsospin`**, a lemma, [line 453](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L453).
 
 > The doubly contracted up-type block carries two dual left-handed Weyl indices.
 
@@ -435,7 +435,7 @@ lemma isEquivariant_downLDownL_upBlockIsospin (f f' : Fin 3) :
       (liftComponents ((fun p => LocalCovFieldAlgebra.upBlockIsospin f f' p.1 p.2) ∘ pairIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upYukawa`**, a def, [line 469](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L469).
+**`StandardModel.LocalCovFieldAlgebra.upYukawa`**, a def, [line 469](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L469).
 
 > The up-type Yukawa term of the family pair `(f, f')`. The colour indices are joined by the
 > Kronecker delta, the isospin indices by the antisymmetric symbol, and the two left-handed spinor
@@ -448,7 +448,7 @@ noncomputable def upYukawa (f f' : Fin 3) : fieldData.LocalCovFieldAlgebra
 
 ## D. The invariance of the up-type Yukawa term, and its mass weight
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_upBlockColour`**, a lemma, [line 480](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L480).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_upBlockColour`**, a lemma, [line 480](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L480).
 
 > The colour contraction of the up-type block is fixed by the colour factor.
 
@@ -460,7 +460,7 @@ lemma repGauge_su3_upBlockColour (U : specialUnitaryGroup (Fin 3) ℂ) (f f' : F
       = LocalCovFieldAlgebra.upBlockColour f f' i su sQ wQ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_upBlockIsospin`**, a lemma, [line 489](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L489).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_upBlockIsospin`**, a lemma, [line 489](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L489).
 
 > The doubly contracted up-type block is fixed by the colour factor.
 
@@ -472,7 +472,7 @@ lemma repGauge_su3_upBlockIsospin (U : specialUnitaryGroup (Fin 3) ℂ) (f f' : 
       = LocalCovFieldAlgebra.upBlockIsospin f f' su sQ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_upBlockIsospin`**, a lemma, [line 499](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L499).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_upBlockIsospin`**, a lemma, [line 499](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L499).
 
 > The doubly contracted up-type block is fixed by the isospin factor.
 
@@ -484,7 +484,7 @@ lemma repGauge_su2_upBlockIsospin (V : specialUnitaryGroup (Fin 2) ℂ) (f f' : 
       = LocalCovFieldAlgebra.upBlockIsospin f f' su sQ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_upBlockIsospin`**, a lemma, [line 508](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L508).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_upBlockIsospin`**, a lemma, [line 508](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L508).
 
 > The doubly contracted up-type block is fixed by the hypercharge factor.
 
@@ -495,7 +495,7 @@ lemma repGauge_u1_upBlockIsospin (t : unitary ℂ) (f f' : Fin 3) (su sQ : Fin 2
       = LocalCovFieldAlgebra.upBlockIsospin f f' su sQ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_upYukawa`**, a lemma, [line 518](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L518).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_upYukawa`**, a lemma, [line 518](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L518).
 
 > The up-type Yukawa term is gauge invariant.
 
@@ -505,7 +505,7 @@ lemma repGauge_upYukawa (f f' : Fin 3) (g : GaugeGroupI) :
       LocalCovFieldAlgebra.upYukawa f f'
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_upYukawa`**, a lemma, [line 528](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L528).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_upYukawa`**, a lemma, [line 528](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L528).
 
 > The up-type Yukawa term is Lorentz invariant.
 
@@ -515,7 +515,7 @@ lemma repLorentz_upYukawa (f f' : Fin 3) (Λ : SL(2,ℂ)) :
       LocalCovFieldAlgebra.upYukawa f f'
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upBlock_mem_sectorMassWeight`**, a lemma, [line 535](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L535).
+**`StandardModel.LocalCovFieldAlgebra.upBlock_mem_sectorMassWeight`**, a lemma, [line 535](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L535).
 
 > Every component of the up-type block sits at mass weight eight in the Yukawa sector.
 
@@ -526,7 +526,7 @@ lemma upBlock_mem_sectorMassWeight (f f' : Fin 3) (i su : Fin 2) (cu : Fin 3)
       ∈ fieldData.sectorMassWeight {FieldKind.scalar, FieldKind.fermion} 8
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upYukawa_mem_sectorMassWeight`**, a lemma, [line 545](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L545).
+**`StandardModel.LocalCovFieldAlgebra.upYukawa_mem_sectorMassWeight`**, a lemma, [line 545](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L545).
 
 > The up-type Yukawa term sits at mass weight eight in the Yukawa sector.
 
@@ -543,7 +543,7 @@ lemma upYukawa_mem_sectorMassWeight (f f' : Fin 3) :
 > which is `repGauge_su3_leptonBlock`.  The isospin and Lorentz steps are the same two steps
 > as for the quark blocks, and the contraction is the composite of those two alone.
 
-**`StandardModel.LocalCovFieldAlgebra.leptonBlock`**, a def, [line 572](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L572).
+**`StandardModel.LocalCovFieldAlgebra.leptonBlock`**, a def, [line 572](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L572).
 
 > The components of the charged-lepton Yukawa block `H barL e`, a Higgs symbol, a
 > conjugate lepton-doublet symbol and a lepton-singlet symbol, none carrying
@@ -554,7 +554,7 @@ noncomputable def leptonBlock (f f' : Fin 3)
     (i sL wL se : Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_leptonBlock`**, a lemma, [line 580](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L580).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_leptonBlock`**, a lemma, [line 580](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L580).
 
 > The lepton block is colour invariant outright. None of its three symbols carries a
 > colour index. This is what stands in for the colour classification of the quark
@@ -568,7 +568,7 @@ lemma repGauge_su3_leptonBlock (U : specialUnitaryGroup (Fin 3) ℂ) (f f' : Fin
       = LocalCovFieldAlgebra.leptonBlock f f' i sL wL se
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinFundAntiFund_leptonBlock`**, a lemma, [line 592](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L592).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_isospinFundAntiFund_leptonBlock`**, a lemma, [line 592](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L592).
 
 > The two isospin indices of the lepton block carry one fundamental and one
 > anti-fundamental `su(2)` index, the conjugate lepton doublet supplying the fundamental
@@ -581,7 +581,7 @@ lemma isEquivariant_isospinFundAntiFund_leptonBlock (f f' : Fin 3) (sL se : Fin 
         LocalCovFieldAlgebra.leptonBlock f f' (l 1) sL (l 0) se) ∘ fundAntiFundIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downRDownR_leptonBlock`**, a lemma, [line 609](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L609).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downRDownR_leptonBlock`**, a lemma, [line 609](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L609).
 
 > The two spinor indices of the lepton block are both dual right-handed.
 
@@ -591,7 +591,7 @@ lemma isEquivariant_downRDownR_leptonBlock (f f' : Fin 3) (i wL : Fin 2) :
       (liftComponents ((fun p => LocalCovFieldAlgebra.leptonBlock f f' i p.1 wL p.2) ∘ pairIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_leptonBlock`**, a lemma, [line 627](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L627).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_leptonBlock`**, a lemma, [line 627](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L627).
 
 > A hypercharge transformation fixes every component of the lepton block, the three
 > hypercharges `-3`, `-3` and `6` cancelling.
@@ -603,7 +603,7 @@ lemma repGauge_u1_leptonBlock (t : unitary ℂ) (f f' : Fin 3) (i sL wL se : Fin
       = LocalCovFieldAlgebra.leptonBlock f f' i sL wL se
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonBlockIsospin`**, a def, [line 642](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L642).
+**`StandardModel.LocalCovFieldAlgebra.leptonBlockIsospin`**, a def, [line 642](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L642).
 
 > The isospin contraction of the lepton block.
 
@@ -612,7 +612,7 @@ noncomputable def leptonBlockIsospin (f f' : Fin 3)
     (sL se : Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonBlockIsospin_eq`**, a lemma, [line 648](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L648).
+**`StandardModel.LocalCovFieldAlgebra.leptonBlockIsospin_eq`**, a lemma, [line 648](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L648).
 
 > The isospin contraction of the lepton block written out.
 
@@ -622,7 +622,7 @@ lemma leptonBlockIsospin_eq (f f' : Fin 3) (sL se : Fin 2) :
       LocalCovFieldAlgebra.leptonBlock f f' w sL w se
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downRDownR_leptonBlockIsospin`**, a lemma, [line 655](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L655).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_downRDownR_leptonBlockIsospin`**, a lemma, [line 655](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L655).
 
 > The contracted lepton block carries two dual right-handed Weyl indices.
 
@@ -633,7 +633,7 @@ lemma isEquivariant_downRDownR_leptonBlockIsospin (f f' : Fin 3) :
           pairIdx))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonYukawa`**, a def, [line 667](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L667).
+**`StandardModel.LocalCovFieldAlgebra.leptonYukawa`**, a def, [line 667](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L667).
 
 > The charged-lepton Yukawa term of the family pair `(f, f')`. The isospin indices are joined by
 > the Kronecker delta and the two right-handed spinor indices by the antisymmetric symbol, colour
@@ -646,7 +646,7 @@ noncomputable def leptonYukawa (f f' : Fin 3) : fieldData.LocalCovFieldAlgebra
 
 ## F. The invariance of the charged-lepton Yukawa term, and its mass weight
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_leptonBlockIsospin`**, a lemma, [line 678](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L678).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su3_leptonBlockIsospin`**, a lemma, [line 678](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L678).
 
 > The contracted lepton block is fixed by the colour factor.
 
@@ -658,7 +658,7 @@ lemma repGauge_su3_leptonBlockIsospin (U : specialUnitaryGroup (Fin 3) ℂ) (f f
       = LocalCovFieldAlgebra.leptonBlockIsospin f f' sL se
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_leptonBlockIsospin`**, a lemma, [line 688](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L688).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_su2_leptonBlockIsospin`**, a lemma, [line 688](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L688).
 
 > The contracted lepton block is fixed by the isospin factor.
 
@@ -670,7 +670,7 @@ lemma repGauge_su2_leptonBlockIsospin (V : specialUnitaryGroup (Fin 2) ℂ) (f f
       = LocalCovFieldAlgebra.leptonBlockIsospin f f' sL se
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_leptonBlockIsospin`**, a lemma, [line 697](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L697).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_u1_leptonBlockIsospin`**, a lemma, [line 697](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L697).
 
 > The contracted lepton block is fixed by the hypercharge factor.
 
@@ -681,7 +681,7 @@ lemma repGauge_u1_leptonBlockIsospin (t : unitary ℂ) (f f' : Fin 3) (sL se : F
       = LocalCovFieldAlgebra.leptonBlockIsospin f f' sL se
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGauge_leptonYukawa`**, a lemma, [line 706](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L706).
+**`StandardModel.LocalCovFieldAlgebra.repGauge_leptonYukawa`**, a lemma, [line 706](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L706).
 
 > The charged-lepton Yukawa term is gauge invariant.
 
@@ -691,7 +691,7 @@ lemma repGauge_leptonYukawa (f f' : Fin 3) (g : GaugeGroupI) :
       LocalCovFieldAlgebra.leptonYukawa f f'
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_leptonYukawa`**, a lemma, [line 716](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L716).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_leptonYukawa`**, a lemma, [line 716](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L716).
 
 > The charged-lepton Yukawa term is Lorentz invariant.
 
@@ -701,7 +701,7 @@ lemma repLorentz_leptonYukawa (f f' : Fin 3) (Λ : SL(2,ℂ)) :
       LocalCovFieldAlgebra.leptonYukawa f f'
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonBlock_mem_sectorMassWeight`**, a lemma, [line 723](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L723).
+**`StandardModel.LocalCovFieldAlgebra.leptonBlock_mem_sectorMassWeight`**, a lemma, [line 723](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L723).
 
 > Every component of the lepton block sits at mass weight eight in the Yukawa sector.
 
@@ -711,7 +711,7 @@ lemma leptonBlock_mem_sectorMassWeight (f f' : Fin 3) (i sL wL se : Fin 2) :
       ∈ fieldData.sectorMassWeight {FieldKind.scalar, FieldKind.fermion} 8
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonYukawa_mem_sectorMassWeight`**, a lemma, [line 732](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L732).
+**`StandardModel.LocalCovFieldAlgebra.leptonYukawa_mem_sectorMassWeight`**, a lemma, [line 732](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L732).
 
 > The charged-lepton Yukawa term sits at mass weight eight in the Yukawa sector.
 
@@ -730,7 +730,7 @@ lemma leptonYukawa_mem_sectorMassWeight (f f' : Fin 3) :
 > which is the direction that will make the eventual classification an equivalence rather
 > than a one-way inclusion.
 
-**`StandardModel.LocalCovFieldAlgebra.downYukawaSpan`**, a def, [line 755](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L755).
+**`StandardModel.LocalCovFieldAlgebra.downYukawaSpan`**, a def, [line 755](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L755).
 
 > The span of the down-type Yukawa terms over the nine family pairs, the down-type
 > Yukawa coupling with an arbitrary `3 × 3` matrix.
@@ -739,7 +739,7 @@ lemma leptonYukawa_mem_sectorMassWeight (f f' : Fin 3) :
 noncomputable def downYukawaSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upYukawaSpan`**, a def, [line 759](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L759).
+**`StandardModel.LocalCovFieldAlgebra.upYukawaSpan`**, a def, [line 759](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L759).
 
 > The span of the up-type Yukawa terms over the nine family pairs.
 
@@ -747,7 +747,7 @@ noncomputable def downYukawaSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 noncomputable def upYukawaSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonYukawaSpan`**, a def, [line 763](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L763).
+**`StandardModel.LocalCovFieldAlgebra.leptonYukawaSpan`**, a def, [line 763](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L763).
 
 > The span of the charged-lepton Yukawa terms over the nine family pairs.
 
@@ -755,7 +755,7 @@ noncomputable def upYukawaSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 noncomputable def leptonYukawaSpan : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downYukawaSpan_le_sectorMassWeight`**, a lemma, [line 767](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L767).
+**`StandardModel.LocalCovFieldAlgebra.downYukawaSpan_le_sectorMassWeight`**, a lemma, [line 767](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L767).
 
 > The down-type Yukawa span sits at mass weight eight in the Yukawa sector.
 
@@ -765,7 +765,7 @@ lemma downYukawaSpan_le_sectorMassWeight :
       {FieldKind.scalar, FieldKind.fermion} 8
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downYukawaSpan_le_invariants`**, a lemma, [line 774](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L774).
+**`StandardModel.LocalCovFieldAlgebra.downYukawaSpan_le_invariants`**, a lemma, [line 774](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L774).
 
 > The down-type Yukawa span is a space of gauge invariants.
 
@@ -774,7 +774,7 @@ lemma downYukawaSpan_le_invariants : LocalCovFieldAlgebra.downYukawaSpan ≤
     repGaugeGroupI.invariants
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downYukawaSpan_le_lorentzInvariants`**, a lemma, [line 780](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L780).
+**`StandardModel.LocalCovFieldAlgebra.downYukawaSpan_le_lorentzInvariants`**, a lemma, [line 780](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L780).
 
 > The down-type Yukawa span is a space of Lorentz invariants.
 
@@ -783,7 +783,7 @@ lemma downYukawaSpan_le_lorentzInvariants : LocalCovFieldAlgebra.downYukawaSpan 
     repLorentzGroup.invariants
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upYukawaSpan_le_sectorMassWeight`**, a lemma, [line 786](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L786).
+**`StandardModel.LocalCovFieldAlgebra.upYukawaSpan_le_sectorMassWeight`**, a lemma, [line 786](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L786).
 
 > The up-type Yukawa span sits at mass weight eight in the Yukawa sector.
 
@@ -793,7 +793,7 @@ lemma upYukawaSpan_le_sectorMassWeight :
       {FieldKind.scalar, FieldKind.fermion} 8
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upYukawaSpan_le_invariants`**, a lemma, [line 793](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L793).
+**`StandardModel.LocalCovFieldAlgebra.upYukawaSpan_le_invariants`**, a lemma, [line 793](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L793).
 
 > The up-type Yukawa span is a space of gauge invariants.
 
@@ -802,7 +802,7 @@ lemma upYukawaSpan_le_invariants : LocalCovFieldAlgebra.upYukawaSpan ≤
     repGaugeGroupI.invariants
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upYukawaSpan_le_lorentzInvariants`**, a lemma, [line 799](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L799).
+**`StandardModel.LocalCovFieldAlgebra.upYukawaSpan_le_lorentzInvariants`**, a lemma, [line 799](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L799).
 
 > The up-type Yukawa span is a space of Lorentz invariants.
 
@@ -811,7 +811,7 @@ lemma upYukawaSpan_le_lorentzInvariants : LocalCovFieldAlgebra.upYukawaSpan ≤
     repLorentzGroup.invariants
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonYukawaSpan_le_sectorMassWeight`**, a lemma, [line 805](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L805).
+**`StandardModel.LocalCovFieldAlgebra.leptonYukawaSpan_le_sectorMassWeight`**, a lemma, [line 805](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L805).
 
 > The charged-lepton Yukawa span sits at mass weight eight in the Yukawa sector.
 
@@ -821,7 +821,7 @@ lemma leptonYukawaSpan_le_sectorMassWeight :
       {FieldKind.scalar, FieldKind.fermion} 8
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonYukawaSpan_le_invariants`**, a lemma, [line 812](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L812).
+**`StandardModel.LocalCovFieldAlgebra.leptonYukawaSpan_le_invariants`**, a lemma, [line 812](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L812).
 
 > The charged-lepton Yukawa span is a space of gauge invariants.
 
@@ -830,7 +830,7 @@ lemma leptonYukawaSpan_le_invariants : LocalCovFieldAlgebra.leptonYukawaSpan ≤
     repGaugeGroupI.invariants
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonYukawaSpan_le_lorentzInvariants`**, a lemma, [line 818](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L818).
+**`StandardModel.LocalCovFieldAlgebra.leptonYukawaSpan_le_lorentzInvariants`**, a lemma, [line 818](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean#L818).
 
 > The charged-lepton Yukawa span is a space of Lorentz invariants.
 
@@ -855,4 +855,4 @@ lemma leptonYukawaSpan_le_lorentzInvariants : LocalCovFieldAlgebra.leptonYukawaS
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/Families/Higgs.lean)

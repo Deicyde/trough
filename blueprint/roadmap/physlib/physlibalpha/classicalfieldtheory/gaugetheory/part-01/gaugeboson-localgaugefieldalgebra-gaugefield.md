@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge-field symbols of the jet algebra and their laws
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.GaugeField`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean): 10 declarations, 8 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeFieldAlgebra.GaugeField`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean): 10 declarations, 8 with a docstring.
 
 > The derivative symbols `∂_s A_μ^φ` of the complexified gauge-boson jet algebra, with their
 > Lorentz and gauge laws.
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.LocalGaugeF
 
 ## A. The gauge-field symbols and their laws
 
-**`LocalGaugeFieldAlgebra.gaugeField`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L76).
+**`LocalGaugeFieldAlgebra.gaugeField`**, a def, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L76).
 
 > The gauge-field derivative symbols of the complexified gauge-boson jet algebra, as a
 > family over the derivative multiset, the spacetime index and the dual of the gauge
@@ -58,7 +58,7 @@ noncomputable def gaugeField (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fi
     Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] ℂ ⊗[ℝ] (LocalGaugeFieldAlgebra G)
 ```
 
-**`LocalGaugeFieldAlgebra.gaugeField_apply`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L82).
+**`LocalGaugeFieldAlgebra.gaugeField_apply`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L82).
 
 ```lean
 lemma gaugeField_apply (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 3)
@@ -67,7 +67,7 @@ lemma gaugeField_apply (s : Multiset (Fin 1 ⊕ Fin 3)) (μ : Fin 1 ⊕ Fin 3)
       ((1 : ℂ) ⊗ₜ[ℝ] (ofA G) μ φ)
 ```
 
-**`LocalGaugeFieldAlgebra.repLorentz_gaugeField`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L89).
+**`LocalGaugeFieldAlgebra.repLorentz_gaugeField`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L89).
 
 > The Lorentz law of the jet algebra. The symbol `∂_s A_μ^φ` carries one covector index,
 > and each derivative slot transforms as a covector, by `IsLorentzDeriv`.
@@ -82,7 +82,7 @@ lemma repLorentz_gaugeField (Λ : SL(2,ℂ)) {n : ℕ} (l : Fin n → (Fin 1 ⊕
         gaugeField G (List.ofFn p) a φ
 ```
 
-**`LocalGaugeFieldAlgebra.repJet_gaugeField`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L114).
+**`LocalGaugeFieldAlgebra.repJet_gaugeField`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L114).
 
 > The gauge law of the jet algebra. A jet `U` acts on `∂_s A_μ^φ` by the Leibniz
 > convolution of the dual adjoint Taylor coefficients of `U⁻¹` against lower symbols, plus
@@ -98,7 +98,7 @@ lemma repJet_gaugeField (U : G.gaugeJetGroup) (s : Multiset (Fin 1 ⊕ Fin 3)) (
             (-G.maurerCartan U⁻¹ μ))))
 ```
 
-**`LocalGaugeFieldAlgebra.transformsAsGaugeField_gaugeField`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L125).
+**`LocalGaugeFieldAlgebra.transformsAsGaugeField_gaugeField`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L125).
 
 > The symbols of the jet algebra transform as a gauge field.
 
@@ -109,7 +109,7 @@ lemma transformsAsGaugeField_gaugeField :
 
 ## B. The gauge-field symbols along an algebra map
 
-**`LocalGaugeFieldAlgebra.mapGaugeField`**, a def, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L141).
+**`LocalGaugeFieldAlgebra.mapGaugeField`**, a def, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L141).
 
 > The gauge-field symbols `∂_s A_μ^φ` carried into a complex algebra `B` by an algebra map
 > out of the complexified gauge-boson jet algebra.
@@ -120,7 +120,7 @@ noncomputable def mapGaugeField (f : ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G →�
     Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] B
 ```
 
-**`LocalGaugeFieldAlgebra.mapGaugeField_apply`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L147).
+**`LocalGaugeFieldAlgebra.mapGaugeField_apply`**, a lemma, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L147).
 
 ```lean
 lemma mapGaugeField_apply (f : ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G →ₐ[ℂ] B)
@@ -128,7 +128,7 @@ lemma mapGaugeField_apply (f : ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G →ₐ[ℂ]
     mapGaugeField f s μ φ = f (gaugeField G s μ φ)
 ```
 
-**`LocalGaugeFieldAlgebra.commute_mapGaugeField`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L153).
+**`LocalGaugeFieldAlgebra.commute_mapGaugeField`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L153).
 
 > The carried gauge-field symbols commute with each other, being images of a commutative
 > algebra.
@@ -140,7 +140,7 @@ lemma commute_mapGaugeField (f : ℂ ⊗[ℝ] LocalGaugeFieldAlgebra G →ₐ[�
     Commute (mapGaugeField f p μ φ) (mapGaugeField f q ν ψ)
 ```
 
-**`LocalGaugeFieldAlgebra.transformsAsGaugeField_mapGaugeField`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L167).
+**`LocalGaugeFieldAlgebra.transformsAsGaugeField_mapGaugeField`**, a lemma, [line 167](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L167).
 
 > The gauge law along an algebra map intertwining the gauge actions. A jet `U` acts on the
 > carried symbol `∂_s A_μ^φ` by the Leibniz convolution of the dual adjoint Taylor coefficients
@@ -154,7 +154,7 @@ lemma transformsAsGaugeField_mapGaugeField (f : ℂ ⊗[ℝ] LocalGaugeFieldAlge
     GaugeBoson.TransformsAsGaugeField G repGauge (mapGaugeField f)
 ```
 
-**`LocalGaugeFieldAlgebra.lorentzTransformsAsGaugeField_mapGaugeField`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L181).
+**`LocalGaugeFieldAlgebra.lorentzTransformsAsGaugeField_mapGaugeField`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean#L181).
 
 > The Lorentz law along an algebra map intertwining the Lorentz actions. The carried symbol
 > carries one covector index, and each derivative slot transforms as a covector.
@@ -174,4 +174,4 @@ lemma lorentzTransformsAsGaugeField_mapGaugeField (f : ℂ ⊗[ℝ] LocalGaugeFi
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/LocalGaugeFieldAlgebra/GaugeField.lean)

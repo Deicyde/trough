@@ -8,7 +8,7 @@ proof: formalized
 
 # The covariant field algebra of the Standard Model
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean): 85 declarations, 70 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovFieldAlgebra.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean): 85 declarations, 70 with a docstring.
 
 > The covariant field algebra of the Standard Model, its gauge and Lorentz actions, its thirteen
 > covariant towers and their mass weights.
@@ -57,7 +57,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovField
 > gauge group `GaugeGroupI` acts through `gaugeGroupEquiv`. The Lorentz action is the generic
 > restricted one, under the compatibility of the Standard Model species.
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI`**, an abbrev, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L85).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI`**, an abbrev, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L85).
 
 > The action of the global gauge group on the covariant field algebra of the Standard Model.
 > It is the action of the ordinary gauge group of the datum read through `gaugeGroupEquiv`.
@@ -66,7 +66,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.LocalCovField
 noncomputable abbrev repGaugeGroupI : Representation ℂ GaugeGroupI fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentzGroup`**, an abbrev, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L89).
+**`StandardModel.LocalCovFieldAlgebra.repLorentzGroup`**, an abbrev, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L89).
 
 > The action of the Lorentz group on the covariant field algebra of the Standard Model.
 
@@ -74,7 +74,7 @@ noncomputable abbrev repGaugeGroupI : Representation ℂ GaugeGroupI fieldData.L
 noncomputable abbrev repLorentzGroup : Representation ℂ SL(2,ℂ) fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_apply`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L92).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_apply`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L92).
 
 ```lean
 lemma repGaugeGroupI_apply (g : GaugeGroupI) (x : fieldData.LocalCovFieldAlgebra) :
@@ -82,7 +82,7 @@ lemma repGaugeGroupI_apply (g : GaugeGroupI) (x : fieldData.LocalCovFieldAlgebra
       (gaugeGroupEquiv g) x
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_mul`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L98).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_mul`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L98).
 
 > The global gauge action on the covariant field algebra of the Standard Model is
 > multiplicative.
@@ -92,7 +92,7 @@ lemma repGaugeGroupI_mul (g : GaugeGroupI) (x y : fieldData.LocalCovFieldAlgebra
     repGaugeGroupI g (x * y) = repGaugeGroupI g x * repGaugeGroupI g y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentzGroup_mul`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L103).
+**`StandardModel.LocalCovFieldAlgebra.repLorentzGroup_mul`**, a lemma, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L103).
 
 > The Lorentz action on the covariant field algebra of the Standard Model is multiplicative.
 
@@ -101,7 +101,7 @@ lemma repLorentzGroup_mul (Λ : SL(2,ℂ)) (x y : fieldData.LocalCovFieldAlgebra
     repLorentzGroup Λ (x * y) = repLorentzGroup Λ x * repLorentzGroup Λ y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_one`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L108).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_one`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L108).
 
 > The global gauge action fixes the unit.
 
@@ -110,7 +110,7 @@ lemma repGaugeGroupI_one (g : GaugeGroupI) :
     repGaugeGroupI g (1 : fieldData.LocalCovFieldAlgebra) = 1
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentzGroup_one`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L113).
+**`StandardModel.LocalCovFieldAlgebra.repLorentzGroup_one`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L113).
 
 > The Lorentz action fixes the unit.
 
@@ -119,7 +119,7 @@ lemma repLorentzGroup_one (Λ : SL(2,ℂ)) :
     repLorentzGroup Λ (1 : fieldData.LocalCovFieldAlgebra) = 1
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.forall_repGaugeGroupI_eq_iff_mem_invariants`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L119).
+**`StandardModel.LocalCovFieldAlgebra.forall_repGaugeGroupI_eq_iff_mem_invariants`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L119).
 
 > Invariance under the global gauge group `GaugeGroupI` is invariance under the ordinary
 > gauge group of the datum, `gaugeGroupEquiv` being a bijection.
@@ -130,7 +130,7 @@ lemma forall_repGaugeGroupI_eq_iff_mem_invariants (x : fieldData.LocalCovFieldAl
       x ∈ (GaugeFieldData.LocalCovFieldAlgebra.repValue fieldData).invariants
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.forall_repLorentzGroup_eq_iff_mem_invariants`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L128).
+**`StandardModel.LocalCovFieldAlgebra.forall_repLorentzGroup_eq_iff_mem_invariants`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L128).
 
 > Lorentz invariance as membership of the invariants.
 
@@ -141,7 +141,7 @@ lemma forall_repLorentzGroup_eq_iff_mem_invariants (x : fieldData.LocalCovFieldA
 
 ## B. The covariant towers
 
-**`StandardModel.LocalCovFieldAlgebra.fieldStrength`**, a def, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L142).
+**`StandardModel.LocalCovFieldAlgebra.fieldStrength`**, a def, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L142).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives
 > of the field strength, along an ordered tuple of directions. It is the generic tower
@@ -153,7 +153,7 @@ noncomputable def fieldStrength {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (μ 
     Module.Dual ℝ globalGaugeGroup.lieSubalgebra →ₗ[ℝ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.fieldStrength_apply`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L150).
+**`StandardModel.LocalCovFieldAlgebra.fieldStrength_apply`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L150).
 
 ```lean
 lemma fieldStrength_apply {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3)
@@ -162,7 +162,7 @@ lemma fieldStrength_apply {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (μ ν : F
       = GaugeFieldData.LocalCovFieldAlgebra.covFieldStrength fieldData (List.ofFn l) μ ν φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_fieldStrength`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L157).
+**`StandardModel.LocalCovFieldAlgebra.coe_fieldStrength`**, a lemma, [line 157](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L157).
 
 ```lean
 lemma coe_fieldStrength {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (μ ν : Fin 1 ⊕ Fin 3)
@@ -171,7 +171,7 @@ lemma coe_fieldStrength {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (μ ν : Fin
       = fieldData.covDerivFieldStrength (List.ofFn l) μ ν φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.higgsField`**, a def, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L164).
+**`StandardModel.LocalCovFieldAlgebra.higgsField`**, a def, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L164).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > Higgs field.
@@ -181,14 +181,14 @@ noncomputable def higgsField {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) :
     Module.Dual ℂ HiggsVec →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_higgsField`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L169).
+**`StandardModel.LocalCovFieldAlgebra.coe_higgsField`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L169).
 
 ```lean
 lemma coe_higgsField {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (φ : Module.Dual ℂ HiggsVec) :
     (higgsField l φ : fieldData.LocalFieldAlgebra) = fieldData.covDerivBoson () l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.conjHiggsField`**, a def, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L174).
+**`StandardModel.LocalCovFieldAlgebra.conjHiggsField`**, a def, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L174).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > conjugate Higgs field.
@@ -198,7 +198,7 @@ noncomputable def conjHiggsField {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) :
     Module.Dual ℂ (ConjModule HiggsVec) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_conjHiggsField`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L179).
+**`StandardModel.LocalCovFieldAlgebra.coe_conjHiggsField`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L179).
 
 ```lean
 lemma coe_conjHiggsField {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -206,7 +206,7 @@ lemma coe_conjHiggsField {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
     (conjHiggsField l φ : fieldData.LocalFieldAlgebra) = fieldData.covDerivConjBoson () l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.downSingletField`**, a def, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L185).
+**`StandardModel.LocalCovFieldAlgebra.downSingletField`**, a def, [line 185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L185).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > down-type quark singlet of the `i`-th generation.
@@ -216,7 +216,7 @@ noncomputable def downSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 �
     Module.Dual ℂ DownSinglet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_downSingletField`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L190).
+**`StandardModel.LocalCovFieldAlgebra.coe_downSingletField`**, a lemma, [line 190](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L190).
 
 ```lean
 lemma coe_downSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -225,7 +225,7 @@ lemma coe_downSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3
       = fieldData.covDerivFermion (.downSinglet i) l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.conjDownSingletField`**, a def, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L197).
+**`StandardModel.LocalCovFieldAlgebra.conjDownSingletField`**, a def, [line 197](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L197).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > conjugate down-type quark singlet of the `i`-th generation.
@@ -235,7 +235,7 @@ noncomputable def conjDownSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin
     Module.Dual ℂ (ConjModule DownSinglet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_conjDownSingletField`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L202).
+**`StandardModel.LocalCovFieldAlgebra.coe_conjDownSingletField`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L202).
 
 ```lean
 lemma coe_conjDownSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -244,7 +244,7 @@ lemma coe_conjDownSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ F
       = fieldData.covDerivConjFermion (.downSinglet i) l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upSingletField`**, a def, [line 209](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L209).
+**`StandardModel.LocalCovFieldAlgebra.upSingletField`**, a def, [line 209](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L209).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > up-type quark singlet of the `i`-th generation.
@@ -254,7 +254,7 @@ noncomputable def upSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕
     Module.Dual ℂ UpSinglet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_upSingletField`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L214).
+**`StandardModel.LocalCovFieldAlgebra.coe_upSingletField`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L214).
 
 ```lean
 lemma coe_upSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -263,7 +263,7 @@ lemma coe_upSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
       = fieldData.covDerivFermion (.upSinglet i) l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.conjUpSingletField`**, a def, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L221).
+**`StandardModel.LocalCovFieldAlgebra.conjUpSingletField`**, a def, [line 221](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L221).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > conjugate up-type quark singlet of the `i`-th generation.
@@ -273,7 +273,7 @@ noncomputable def conjUpSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1
     Module.Dual ℂ (ConjModule UpSinglet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_conjUpSingletField`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L226).
+**`StandardModel.LocalCovFieldAlgebra.coe_conjUpSingletField`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L226).
 
 ```lean
 lemma coe_conjUpSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -282,7 +282,7 @@ lemma coe_conjUpSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin
       = fieldData.covDerivConjFermion (.upSinglet i) l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.quarkDoubletField`**, a def, [line 233](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L233).
+**`StandardModel.LocalCovFieldAlgebra.quarkDoubletField`**, a def, [line 233](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L233).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > quark doublet of the `i`-th generation.
@@ -292,7 +292,7 @@ noncomputable def quarkDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 
     Module.Dual ℂ QuarkDoublet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_quarkDoubletField`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L238).
+**`StandardModel.LocalCovFieldAlgebra.coe_quarkDoubletField`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L238).
 
 ```lean
 lemma coe_quarkDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -301,7 +301,7 @@ lemma coe_quarkDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 
       = fieldData.covDerivFermion (.quarkDoublet i) l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.conjQuarkDoubletField`**, a def, [line 245](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L245).
+**`StandardModel.LocalCovFieldAlgebra.conjQuarkDoubletField`**, a def, [line 245](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L245).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > conjugate quark doublet of the `i`-th generation.
@@ -311,7 +311,7 @@ noncomputable def conjQuarkDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fi
     Module.Dual ℂ (ConjModule QuarkDoublet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_conjQuarkDoubletField`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L250).
+**`StandardModel.LocalCovFieldAlgebra.coe_conjQuarkDoubletField`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L250).
 
 ```lean
 lemma coe_conjQuarkDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -320,7 +320,7 @@ lemma coe_conjQuarkDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ 
       = fieldData.covDerivConjFermion (.quarkDoublet i) l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonDoubletField`**, a def, [line 257](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L257).
+**`StandardModel.LocalCovFieldAlgebra.leptonDoubletField`**, a def, [line 257](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L257).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > lepton doublet of the `i`-th generation.
@@ -330,7 +330,7 @@ noncomputable def leptonDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1
     Module.Dual ℂ LeptonDoubletV →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_leptonDoubletField`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L262).
+**`StandardModel.LocalCovFieldAlgebra.coe_leptonDoubletField`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L262).
 
 ```lean
 lemma coe_leptonDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -339,7 +339,7 @@ lemma coe_leptonDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin
       = fieldData.covDerivFermion (.leptonDoublet i) l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.conjLeptonDoubletField`**, a def, [line 269](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L269).
+**`StandardModel.LocalCovFieldAlgebra.conjLeptonDoubletField`**, a def, [line 269](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L269).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > conjugate lepton doublet of the `i`-th generation.
@@ -349,7 +349,7 @@ noncomputable def conjLeptonDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (F
     Module.Dual ℂ (ConjModule LeptonDoubletV) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_conjLeptonDoubletField`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L274).
+**`StandardModel.LocalCovFieldAlgebra.coe_conjLeptonDoubletField`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L274).
 
 ```lean
 lemma coe_conjLeptonDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -358,7 +358,7 @@ lemma coe_conjLeptonDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕
       = fieldData.covDerivConjFermion (.leptonDoublet i) l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonSingletField`**, a def, [line 281](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L281).
+**`StandardModel.LocalCovFieldAlgebra.leptonSingletField`**, a def, [line 281](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L281).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > charged-lepton singlet of the `i`-th generation.
@@ -368,7 +368,7 @@ noncomputable def leptonSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1
     Module.Dual ℂ LeptonSinglet →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_leptonSingletField`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L286).
+**`StandardModel.LocalCovFieldAlgebra.coe_leptonSingletField`**, a lemma, [line 286](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L286).
 
 ```lean
 lemma coe_leptonSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -377,7 +377,7 @@ lemma coe_leptonSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin
       = fieldData.covDerivFermion (.leptonSinglet i) l φ
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.conjLeptonSingletField`**, a def, [line 293](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L293).
+**`StandardModel.LocalCovFieldAlgebra.conjLeptonSingletField`**, a def, [line 293](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L293).
 
 > In the covariant field algebra of the Standard Model, the tower of covariant derivatives of the
 > conjugate charged-lepton singlet of the `i`-th generation.
@@ -387,7 +387,7 @@ noncomputable def conjLeptonSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (F
     Module.Dual ℂ (ConjModule LeptonSinglet) →ₗ[ℂ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.coe_conjLeptonSingletField`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L298).
+**`StandardModel.LocalCovFieldAlgebra.coe_conjLeptonSingletField`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L298).
 
 ```lean
 lemma coe_conjLeptonSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
@@ -404,7 +404,7 @@ lemma coe_conjLeptonSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 ⊕
 > `GaugeFieldData.LocalCovFieldAlgebra.repValue_covFermion_eq_dual`, with the species representations
 > read through `gaugeGroupEquiv`.
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_fieldStrength`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L317).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_fieldStrength`**, a lemma, [line 317](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L317).
 
 > The field-strength tower is equivariant for the global gauge group, in the
 > contragredient adjoint representation.
@@ -416,7 +416,7 @@ lemma repGaugeGroupI_fieldStrength (g : GaugeGroupI) {n : ℕ} (l : Fin n → (F
       = fieldStrength l μ ν ((globalGaugeGroup.adjointRep (gaugeGroupEquiv g⁻¹)).dualMap φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_higgsField`**, a lemma, [line 330](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L330).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_higgsField`**, a lemma, [line 330](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L330).
 
 > The Higgs tower is equivariant for the global gauge group.
 
@@ -427,7 +427,7 @@ lemma repGaugeGroupI_higgsField (g : GaugeGroupI) {n : ℕ}
       = higgsField l (HiggsVec.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjHiggsField`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L340).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjHiggsField`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L340).
 
 > The conjugate Higgs tower is equivariant for the global gauge group.
 
@@ -438,7 +438,7 @@ lemma repGaugeGroupI_conjHiggsField (g : GaugeGroupI) {n : ℕ}
       = conjHiggsField l (HiggsVec.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_downSingletField`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L350).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_downSingletField`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L350).
 
 > The down-type quark singlet tower is equivariant for the global gauge group.
 
@@ -449,7 +449,7 @@ lemma repGaugeGroupI_downSingletField (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       = downSingletField i l (DownSinglet.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjDownSingletField`**, a lemma, [line 360](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L360).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjDownSingletField`**, a lemma, [line 360](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L360).
 
 > The conjugate down-type quark singlet tower is equivariant for the global gauge group.
 
@@ -460,7 +460,7 @@ lemma repGaugeGroupI_conjDownSingletField (g : GaugeGroupI) (i : Fin 3) {n : ℕ
       = conjDownSingletField i l (DownSinglet.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_upSingletField`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L370).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_upSingletField`**, a lemma, [line 370](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L370).
 
 > The up-type quark singlet tower is equivariant for the global gauge group.
 
@@ -471,7 +471,7 @@ lemma repGaugeGroupI_upSingletField (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       = upSingletField i l (UpSinglet.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjUpSingletField`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L380).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjUpSingletField`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L380).
 
 > The conjugate up-type quark singlet tower is equivariant for the global gauge group.
 
@@ -482,7 +482,7 @@ lemma repGaugeGroupI_conjUpSingletField (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       = conjUpSingletField i l (UpSinglet.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_quarkDoubletField`**, a lemma, [line 390](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L390).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_quarkDoubletField`**, a lemma, [line 390](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L390).
 
 > The quark doublet tower is equivariant for the global gauge group.
 
@@ -493,7 +493,7 @@ lemma repGaugeGroupI_quarkDoubletField (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       = quarkDoubletField i l (QuarkDoublet.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjQuarkDoubletField`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L400).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjQuarkDoubletField`**, a lemma, [line 400](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L400).
 
 > The conjugate quark doublet tower is equivariant for the global gauge group.
 
@@ -504,7 +504,7 @@ lemma repGaugeGroupI_conjQuarkDoubletField (g : GaugeGroupI) (i : Fin 3) {n : �
       = conjQuarkDoubletField i l (QuarkDoublet.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_leptonDoubletField`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L410).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_leptonDoubletField`**, a lemma, [line 410](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L410).
 
 > The lepton doublet tower is equivariant for the global gauge group.
 
@@ -515,7 +515,7 @@ lemma repGaugeGroupI_leptonDoubletField (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       = leptonDoubletField i l (LeptonDoubletV.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjLeptonDoubletField`**, a lemma, [line 420](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L420).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjLeptonDoubletField`**, a lemma, [line 420](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L420).
 
 > The conjugate lepton doublet tower is equivariant for the global gauge group.
 
@@ -526,7 +526,7 @@ lemma repGaugeGroupI_conjLeptonDoubletField (g : GaugeGroupI) (i : Fin 3) {n : �
       = conjLeptonDoubletField i l (LeptonDoubletV.repGaugeGroupI.conj.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_leptonSingletField`**, a lemma, [line 430](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L430).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_leptonSingletField`**, a lemma, [line 430](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L430).
 
 > The charged-lepton singlet tower is equivariant for the global gauge group.
 
@@ -537,7 +537,7 @@ lemma repGaugeGroupI_leptonSingletField (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       = leptonSingletField i l (LeptonSinglet.repGaugeGroupI.dual g φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjLeptonSingletField`**, a lemma, [line 440](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L440).
+**`StandardModel.LocalCovFieldAlgebra.repGaugeGroupI_conjLeptonSingletField`**, a lemma, [line 440](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L440).
 
 > The conjugate charged-lepton singlet tower is equivariant for the global gauge group.
 
@@ -550,7 +550,7 @@ lemma repGaugeGroupI_conjLeptonSingletField (g : GaugeGroupI) (i : Fin 3) {n : �
 
 ## D. The Lorentz laws of the towers
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_higgsField`**, a lemma, [line 456](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L456).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_higgsField`**, a lemma, [line 456](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L456).
 
 > The Higgs tower transforms as the covariant derivatives of a Lorentz scalar.
 
@@ -560,7 +560,7 @@ lemma isLorentzCovDerivTransforms_higgsField :
       (Representation.trivial ℂ SL(2,ℂ) HiggsVec) (fun {_n} l => higgsField l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjHiggsField`**, a lemma, [line 464](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L464).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjHiggsField`**, a lemma, [line 464](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L464).
 
 > The conjugate Higgs tower transforms as the covariant derivatives of a Lorentz scalar.
 
@@ -570,7 +570,7 @@ lemma isLorentzCovDerivTransforms_conjHiggsField :
       (Representation.trivial ℂ SL(2,ℂ) HiggsVec).conj (fun {_n} l => conjHiggsField l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_downSingletField`**, a lemma, [line 473](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L473).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_downSingletField`**, a lemma, [line 473](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L473).
 
 > The down-type quark singlet tower transforms as the covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -581,7 +581,7 @@ lemma isLorentzCovDerivTransforms_downSingletField (i : Fin 3) :
       (fun {_n} l => downSingletField i l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjDownSingletField`**, a lemma, [line 481](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L481).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjDownSingletField`**, a lemma, [line 481](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L481).
 
 > The conjugate down-type quark singlet tower transforms in the conjugate representation.
 
@@ -591,7 +591,7 @@ lemma isLorentzCovDerivTransforms_conjDownSingletField (i : Fin 3) :
       (fun {_n} l => conjDownSingletField i l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_upSingletField`**, a lemma, [line 490](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L490).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_upSingletField`**, a lemma, [line 490](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L490).
 
 > The up-type quark singlet tower transforms as the covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -602,7 +602,7 @@ lemma isLorentzCovDerivTransforms_upSingletField (i : Fin 3) :
       (fun {_n} l => upSingletField i l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjUpSingletField`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L498).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjUpSingletField`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L498).
 
 > The conjugate up-type quark singlet tower transforms in the conjugate representation.
 
@@ -612,7 +612,7 @@ lemma isLorentzCovDerivTransforms_conjUpSingletField (i : Fin 3) :
       (fun {_n} l => conjUpSingletField i l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_quarkDoubletField`**, a lemma, [line 507](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L507).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_quarkDoubletField`**, a lemma, [line 507](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L507).
 
 > The quark doublet tower transforms as the covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -623,7 +623,7 @@ lemma isLorentzCovDerivTransforms_quarkDoubletField (i : Fin 3) :
       (fun {_n} l => quarkDoubletField i l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjQuarkDoubletField`**, a lemma, [line 515](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L515).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjQuarkDoubletField`**, a lemma, [line 515](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L515).
 
 > The conjugate quark doublet tower transforms in the conjugate representation.
 
@@ -633,7 +633,7 @@ lemma isLorentzCovDerivTransforms_conjQuarkDoubletField (i : Fin 3) :
       (fun {_n} l => conjQuarkDoubletField i l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_leptonDoubletField`**, a lemma, [line 524](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L524).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_leptonDoubletField`**, a lemma, [line 524](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L524).
 
 > The lepton doublet tower transforms as the covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -644,7 +644,7 @@ lemma isLorentzCovDerivTransforms_leptonDoubletField (i : Fin 3) :
       (fun {_n} l => leptonDoubletField i l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjLeptonDoubletField`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L532).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjLeptonDoubletField`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L532).
 
 > The conjugate lepton doublet tower transforms in the conjugate representation.
 
@@ -654,7 +654,7 @@ lemma isLorentzCovDerivTransforms_conjLeptonDoubletField (i : Fin 3) :
       (fun {_n} l => conjLeptonDoubletField i l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_leptonSingletField`**, a lemma, [line 541](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L541).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_leptonSingletField`**, a lemma, [line 541](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L541).
 
 > The charged-lepton singlet tower transforms as the covariant derivatives of a field in
 > the Lorentz representation of the species.
@@ -665,7 +665,7 @@ lemma isLorentzCovDerivTransforms_leptonSingletField (i : Fin 3) :
       (fun {_n} l => leptonSingletField i l)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjLeptonSingletField`**, a lemma, [line 549](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L549).
+**`StandardModel.LocalCovFieldAlgebra.isLorentzCovDerivTransforms_conjLeptonSingletField`**, a lemma, [line 549](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L549).
 
 > The conjugate charged-lepton singlet tower transforms in the conjugate representation.
 
@@ -681,7 +681,7 @@ lemma isLorentzCovDerivTransforms_conjLeptonSingletField (i : Fin 3) :
 > anticommute, by `GaugeFieldData.LocalCovFieldAlgebra.covFermion_anticomm_covFermion` and its
 > companions.
 
-**`StandardModel.LocalCovFieldAlgebra.fieldStrength_commute`**, a lemma, [line 567](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L567).
+**`StandardModel.LocalCovFieldAlgebra.fieldStrength_commute`**, a lemma, [line 567](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L567).
 
 > The field-strength tower is central in the covariant field algebra of the Standard Model.
 
@@ -691,7 +691,7 @@ lemma fieldStrength_commute {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (μ ν :
     Commute (fieldStrength l μ ν ψ) x
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.higgsField_commute`**, a lemma, [line 573](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L573).
+**`StandardModel.LocalCovFieldAlgebra.higgsField_commute`**, a lemma, [line 573](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L573).
 
 > The Higgs tower is central in the covariant field algebra of the Standard Model.
 
@@ -700,7 +700,7 @@ lemma higgsField_commute {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (φ : Modul
     (x : fieldData.LocalCovFieldAlgebra) : Commute (higgsField l φ) x
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.conjHiggsField_commute`**, a lemma, [line 581](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L581).
+**`StandardModel.LocalCovFieldAlgebra.conjHiggsField_commute`**, a lemma, [line 581](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L581).
 
 > The conjugate Higgs tower is central in the covariant field algebra of the Standard Model.
 
@@ -718,7 +718,7 @@ lemma conjHiggsField_commute {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
 > `GaugeFieldData.massWeight_covDerivFermion` and their companions give the weights of the
 > towers. It therefore restricts to the covariant field algebra of the Standard Model.
 
-**`StandardModel.LocalCovFieldAlgebra.exists_massWeightPoly_eq_monomial_of_mem_covGenerators`**, a lemma, [line 600](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L600).
+**`StandardModel.LocalCovFieldAlgebra.exists_massWeightPoly_eq_monomial_of_mem_covGenerators`**, a lemma, [line 600](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L600).
 
 > Every covariant generator is a mass-weight eigenvector.
 
@@ -728,7 +728,7 @@ lemma exists_massWeightPoly_eq_monomial_of_mem_covGenerators {b : fieldData.Loca
     ∃ w : ℕ, fieldData.massWeightPoly b = Polynomial.monomial w b
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.jetMassWeightPoly_mem_polyRange`**, a lemma, [line 627](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L627).
+**`StandardModel.LocalCovFieldAlgebra.jetMassWeightPoly_mem_polyRange`**, a lemma, [line 627](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L627).
 
 > The mass-weight polynomial of the jet algebra carries the covariant field algebra of the
 > Standard Model into the polynomials with coefficients in it.
@@ -740,7 +740,7 @@ lemma jetMassWeightPoly_mem_polyRange (x : fieldData.LocalCovFieldAlgebra) :
         fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly`**, an abbrev, [line 638](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L638).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly`**, an abbrev, [line 638](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L638).
 
 > The mass-weight polynomial of the covariant field algebra of the Standard Model, that of
 > the jet algebra restricted.
@@ -750,7 +750,7 @@ noncomputable abbrev massWeightPoly :
     fieldData.LocalCovFieldAlgebra →ₐ[ℂ] Polynomial fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mapAlgHom_massWeightPoly`**, a lemma, [line 646](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L646).
+**`StandardModel.LocalCovFieldAlgebra.mapAlgHom_massWeightPoly`**, a lemma, [line 646](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L646).
 
 > The mass-weight polynomial of the covariant field algebra of the Standard Model, pushed
 > back into the jet algebra, is that of the jet algebra.
@@ -761,7 +761,7 @@ lemma mapAlgHom_massWeightPoly (x : fieldData.LocalCovFieldAlgebra) :
       = fieldData.massWeightPoly (x : fieldData.LocalFieldAlgebra)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_eq_monomial_iff`**, a lemma, [line 653](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L653).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_eq_monomial_iff`**, a lemma, [line 653](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L653).
 
 > A mass-weight eigenvalue equation in the covariant field algebra of the Standard Model is the
 > one in the jet algebra.
@@ -773,7 +773,7 @@ lemma massWeightPoly_eq_monomial_iff {n : ℕ} (x : fieldData.LocalCovFieldAlgeb
         = Polynomial.monomial n (x : fieldData.LocalFieldAlgebra)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_eq_monomial`**, a lemma, [line 661](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L661).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_eq_monomial`**, a lemma, [line 661](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L661).
 
 > A mass-weight eigenvalue equation of the jet algebra, for an element of the covariant field
 > algebra of the Standard Model, is a mass-weight eigenvalue equation there.
@@ -787,7 +787,7 @@ lemma massWeightPoly_eq_monomial {n : ℕ} {x : fieldData.LocalCovFieldAlgebra}
 
 ### F.1. The mass weights of the towers
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_fieldStrength`**, a lemma, [line 675](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L675).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_fieldStrength`**, a lemma, [line 675](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L675).
 
 > The mass weight of the field-strength tower is `2 * (2 + n)`, that is mass dimension
 > `2 + n`.
@@ -799,7 +799,7 @@ lemma massWeightPoly_fieldStrength {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3)) (
       = Polynomial.monomial (2 * (2 + n)) (fieldStrength l μ ν φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_higgsField`**, a lemma, [line 686](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L686).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_higgsField`**, a lemma, [line 686](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L686).
 
 > The mass weight of the Higgs tower is `2 * (1 + n)`.
 
@@ -809,7 +809,7 @@ lemma massWeightPoly_higgsField {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
     massWeightPoly (higgsField l φ) = Polynomial.monomial (2 * (1 + n)) (higgsField l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjHiggsField`**, a lemma, [line 697](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L697).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjHiggsField`**, a lemma, [line 697](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L697).
 
 > The mass weight of the conjugate Higgs tower is `2 * (1 + n)`.
 
@@ -820,7 +820,7 @@ lemma massWeightPoly_conjHiggsField {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
       = Polynomial.monomial (2 * (1 + n)) (conjHiggsField l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_covFermion`**, a lemma, [line 709](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L709).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_covFermion`**, a lemma, [line 709](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L709).
 
 > The mass weight of the tower of every fermion species is `3 + 2 * n`.
 
@@ -832,7 +832,7 @@ lemma massWeightPoly_covFermion (t : FermionType) {n : ℕ} (l : Fin n → (Fin 
           (GaugeFieldData.LocalCovFieldAlgebra.covFermion fieldData t l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_covConjFermion`**, a lemma, [line 720](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L720).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_covConjFermion`**, a lemma, [line 720](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L720).
 
 > The mass weight of the conjugate tower of every fermion species is `3 + 2 * n`.
 
@@ -844,7 +844,7 @@ lemma massWeightPoly_covConjFermion (t : FermionType) {n : ℕ} (l : Fin n → (
           (GaugeFieldData.LocalCovFieldAlgebra.covConjFermion fieldData t l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_downSingletField`**, a lemma, [line 731](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L731).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_downSingletField`**, a lemma, [line 731](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L731).
 
 > The mass weight of the down-type quark singlet tower is `3 + 2 * n`.
 
@@ -855,7 +855,7 @@ lemma massWeightPoly_downSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 
       = Polynomial.monomial (3 + 2 * n) (downSingletField i l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjDownSingletField`**, a lemma, [line 738](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L738).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjDownSingletField`**, a lemma, [line 738](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L738).
 
 > The mass weight of the conjugate down-type quark singlet tower is `3 + 2 * n`.
 
@@ -866,7 +866,7 @@ lemma massWeightPoly_conjDownSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (
       = Polynomial.monomial (3 + 2 * n) (conjDownSingletField i l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_upSingletField`**, a lemma, [line 745](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L745).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_upSingletField`**, a lemma, [line 745](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L745).
 
 > The mass weight of the up-type quark singlet tower is `3 + 2 * n`.
 
@@ -877,7 +877,7 @@ lemma massWeightPoly_upSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin 1 
       = Polynomial.monomial (3 + 2 * n) (upSingletField i l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjUpSingletField`**, a lemma, [line 752](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L752).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjUpSingletField`**, a lemma, [line 752](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L752).
 
 > The mass weight of the conjugate up-type quark singlet tower is `3 + 2 * n`.
 
@@ -888,7 +888,7 @@ lemma massWeightPoly_conjUpSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fi
       = Polynomial.monomial (3 + 2 * n) (conjUpSingletField i l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_quarkDoubletField`**, a lemma, [line 759](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L759).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_quarkDoubletField`**, a lemma, [line 759](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L759).
 
 > The mass weight of the quark doublet tower is `3 + 2 * n`.
 
@@ -899,7 +899,7 @@ lemma massWeightPoly_quarkDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fin
       = Polynomial.monomial (3 + 2 * n) (quarkDoubletField i l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjQuarkDoubletField`**, a lemma, [line 766](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L766).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjQuarkDoubletField`**, a lemma, [line 766](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L766).
 
 > The mass weight of the conjugate quark doublet tower is `3 + 2 * n`.
 
@@ -910,7 +910,7 @@ lemma massWeightPoly_conjQuarkDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → 
       = Polynomial.monomial (3 + 2 * n) (conjQuarkDoubletField i l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_leptonDoubletField`**, a lemma, [line 773](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L773).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_leptonDoubletField`**, a lemma, [line 773](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L773).
 
 > The mass weight of the lepton doublet tower is `3 + 2 * n`.
 
@@ -921,7 +921,7 @@ lemma massWeightPoly_leptonDoubletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fi
       = Polynomial.monomial (3 + 2 * n) (leptonDoubletField i l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjLeptonDoubletField`**, a lemma, [line 780](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L780).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjLeptonDoubletField`**, a lemma, [line 780](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L780).
 
 > The mass weight of the conjugate lepton doublet tower is `3 + 2 * n`.
 
@@ -932,7 +932,7 @@ lemma massWeightPoly_conjLeptonDoubletField (i : Fin 3) {n : ℕ} (l : Fin n →
       = Polynomial.monomial (3 + 2 * n) (conjLeptonDoubletField i l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_leptonSingletField`**, a lemma, [line 787](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L787).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_leptonSingletField`**, a lemma, [line 787](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L787).
 
 > The mass weight of the charged-lepton singlet tower is `3 + 2 * n`.
 
@@ -943,7 +943,7 @@ lemma massWeightPoly_leptonSingletField (i : Fin 3) {n : ℕ} (l : Fin n → (Fi
       = Polynomial.monomial (3 + 2 * n) (leptonSingletField i l φ)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjLeptonSingletField`**, a lemma, [line 794](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L794).
+**`StandardModel.LocalCovFieldAlgebra.massWeightPoly_conjLeptonSingletField`**, a lemma, [line 794](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean#L794).
 
 > The mass weight of the conjugate charged-lepton singlet tower is `3 + 2 * n`.
 
@@ -960,4 +960,4 @@ lemma massWeightPoly_conjLeptonSingletField (i : Fin 3) {n : ℕ} (l : Fin n →
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/LocalCovFieldAlgebra/Basic.lean)

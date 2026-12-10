@@ -8,7 +8,7 @@ proof: formalized
 
 # The action of `SL(2, ℂ)` on bispinor indices
 
-The module `PhyslibAlpha.Relativity.Bispinors.BispinorMatrix`, [PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean): 6 declarations, 6 with a docstring.
+The module `PhyslibAlpha.Relativity.Bispinors.BispinorMatrix`, [PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean): 6 declarations, 6 with a docstring.
 
 > A bispinor index is a left-handed and a right-handed Weyl index side by side, and the Pauli
 > matrices carry four-vector indices to bispinor indices.
@@ -36,7 +36,7 @@ The module `PhyslibAlpha.Relativity.Bispinors.BispinorMatrix`, [PhyslibAlpha/Rel
 
 > * None.
 
-**`Lorentz.bispinorMatrix`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L54).
+**`Lorentz.bispinorMatrix`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L54).
 
 > The matrix by which `M ∈ SL(2, ℂ)` acts on one bispinor index `(α, α̇)`, a left-handed and a
 > right-handed Weyl index, `M_{αβ} conj(M_{α̇β̇})`.
@@ -47,7 +47,7 @@ def bispinorMatrix (M : SL(2,ℂ)) : Fin 2 × Fin 2 → Fin 2 × Fin 2 → ℂ
 
 ## A. From four-vector indices to bispinor indices
 
-**`Lorentz.pauliTransform`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L65).
+**`Lorentz.pauliTransform`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L65).
 
 > The change from a four-vector index to a bispinor index by the covariant Pauli matrices,
 > `μ ↦ (σ_μ)_{αα̇}`, on every index of a coefficient tensor.
@@ -57,7 +57,7 @@ def pauliTransform {ι : Type*} [Fintype ι] [DecidableEq ι] :
     ((ι → Fin 1 ⊕ Fin 3) → ℂ) →ₗ[ℂ] ((ι → Fin 2 × Fin 2) → ℂ)
 ```
 
-**`Lorentz.sum_pauliLower_mul_bispinorMatrix`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L71).
+**`Lorentz.sum_pauliLower_mul_bispinorMatrix`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L71).
 
 > The covariant Pauli matrices move as a covector, `M σ_μ Mᴴ = Σ_ν Λ_{νμ} σ_ν`, written
 > entrywise against the action on a bispinor index.
@@ -68,7 +68,7 @@ lemma sum_pauliLower_mul_bispinorMatrix (M : SL(2,ℂ)) (μ : Fin 1 ⊕ Fin 3) (
       = ∑ ν, (((SL2C.toLorentzGroup M).1 ν μ : ℝ) : ℂ) * PauliMatrix.pauliLower ν q.1 q.2
 ```
 
-**`Lorentz.act_bispinorMatrix_pauliTransform`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L85).
+**`Lorentz.act_bispinorMatrix_pauliTransform`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L85).
 
 > The Pauli change of indices carries the action of the Lorentz matrix of `M` on four-vector
 > indices to the action of `M` on bispinor indices.
@@ -80,7 +80,7 @@ lemma act_bispinorMatrix_pauliTransform {ι : Type*} [Fintype ι] [DecidableEq �
       = pauliTransform (act (fun a b => (((SL2C.toLorentzGroup M).1 a b : ℝ) : ℂ)) c)
 ```
 
-**`Lorentz.sum_pauliLower_mul_pauliLower_swap`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L92).
+**`Lorentz.sum_pauliLower_mul_pauliLower_swap`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L92).
 
 > The trace orthogonality of the covariant Pauli matrices, `tr (σ_μ σ_ν) = 2 δ_{μν}`.
 
@@ -90,7 +90,7 @@ lemma sum_pauliLower_mul_pauliLower_swap (μ ν : Fin 1 ⊕ Fin 3) :
       = 2 * if μ = ν then 1 else 0
 ```
 
-**`Lorentz.pauliTransform_injective`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L100).
+**`Lorentz.pauliTransform_injective`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean#L100).
 
 > The Pauli change of indices is injective. Half the transposed Pauli matrices undo it.
 
@@ -107,4 +107,4 @@ lemma pauliTransform_injective {ι : Type*} [Fintype ι] [DecidableEq ι] :
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean)
+- [PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/BispinorMatrix.lean)

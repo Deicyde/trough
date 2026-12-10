@@ -8,7 +8,7 @@ proof: formalized
 
 # Pairings with dual bases
 
-The module `Physlib.Mathematics.ForMathlib.PerfectPairing`, [Physlib/Mathematics/ForMathlib/PerfectPairing.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PerfectPairing.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.PerfectPairing`, [Physlib/Mathematics/ForMathlib/PerfectPairing.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PerfectPairing.lean): 2 declarations, 2 with a docstring.
 
 > A pairing for which two bases are dual identifies one basis with Mathlib's dual basis of the
 > other, and is perfect.
@@ -42,7 +42,7 @@ The module `Physlib.Mathematics.ForMathlib.PerfectPairing`, [Physlib/Mathematics
 
 ## A. Pairings with dual bases
 
-**`LinearMap.flip_apply_eq_dualBasis`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PerfectPairing.lean#L65).
+**`LinearMap.flip_apply_eq_dualBasis`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PerfectPairing.lean#L65).
 
 > For bases `b` and `b'` dual under `p`, `p (b μ) (b' ν) = δ_μν`, the linear form `p.flip (b' ν)`
 > is Mathlib's dual basis `b.dualBasis ν`.
@@ -53,7 +53,7 @@ lemma flip_apply_eq_dualBasis (p : M →ₗ[R] N →ₗ[R] R) (b : Module.Basis 
     p.flip (b' ν) = b.dualBasis ν
 ```
 
-**`LinearMap.IsPerfPair.of_basis`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PerfectPairing.lean#L71).
+**`LinearMap.IsPerfPair.of_basis`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PerfectPairing.lean#L71).
 
 > A pairing `p` for which bases `b` and `b'` are dual, `p (b μ) (b' ν) = δ_μν`, is perfect.
 
@@ -69,4 +69,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/PerfectPairing.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PerfectPairing.lean)
+- [Physlib/Mathematics/ForMathlib/PerfectPairing.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PerfectPairing.lean)

@@ -8,14 +8,14 @@ proof: formalized
 
 # Orthogonal matrices and the dot product
 
-The module `Physlib.Mathematics.ForMathlib.OrthogonalMatrix`, [Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.OrthogonalMatrix`, [Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean): 1 declaration, 1 with a docstring.
 
 > An orthogonal matrix — a square matrix `A` with `Aᵀ A = 1` — preserves the dot product of vectors,
 > and in particular their squared lengths. This is the algebraic content behind the
 > frame-independence of the *rotational* kinetic energy in rigid-body dynamics: rotating a velocity
 > does not change its speed.
 
-**`Matrix.dotProduct_mulVec_orthogonal`**, a lemma, [line 26](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean#L26).
+**`Matrix.dotProduct_mulVec_orthogonal`**, a lemma, [line 26](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean#L26).
 
 > An orthogonal matrix preserves the dot product: if `Aᵀ A = 1` then `(A v) ⬝ᵥ (A w) = v ⬝ᵥ w`.
 > Taking `w = v` shows orthogonal matrices preserve squared lengths, `(A v) ⬝ᵥ (A v) = v ⬝ᵥ v`.
@@ -32,4 +32,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean)
+- [Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean)

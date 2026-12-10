@@ -8,7 +8,7 @@ proof: formalized
 
 # Geometric Lagrangian of the harmonic oscillator
 
-The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Lagrangian`, [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean): 3 declarations, 3 with a docstring.
+The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Lagrangian`, [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean): 3 declarations, 3 with a docstring.
 
 > The oscillator Lagrangian is its kinetic energy minus its spring potential energy.
 
@@ -29,7 +29,7 @@ The module `Physlib.ClassicalMechanics.HarmonicOscillator.Geometric.Lagrangian`,
 
 ## A. Geometric Lagrangian
 
-**`ClassicalMechanics.HarmonicOscillator.geometricLagrangian`**, a def, [line 47](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean#L47).
+**`ClassicalMechanics.HarmonicOscillator.geometricLagrangian`**, a def, [line 47](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean#L47).
 
 > The kinetic energy of the tangent velocity `v` minus the spring potential energy at `q`.
 
@@ -39,7 +39,7 @@ noncomputable def geometricLagrangian
     (v : TangentSpace 𝓘(ℝ, EuclideanSpace ℝ (Fin 1)) q) : ℝ
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.geometricLagrangian_eq_lagrangian`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean#L54).
+**`ClassicalMechanics.HarmonicOscillator.geometricLagrangian_eq_lagrangian`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean#L54).
 
 > In global position and velocity coordinates, the geometric Lagrangian agrees with the
 > oscillator's coordinate Lagrangian at every time `t`.
@@ -52,7 +52,7 @@ lemma geometricLagrangian_eq_lagrangian
     S.geometricLagrangian q v = S.lagrangian t q.val (tangentCoord q v)
 ```
 
-**`ClassicalMechanics.HarmonicOscillator.contMDiff_geometricLagrangian`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean#L63).
+**`ClassicalMechanics.HarmonicOscillator.contMDiff_geometricLagrangian`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean#L63).
 
 > The geometric Lagrangian is smooth on the tangent bundle of the configuration space.
 
@@ -71,4 +71,4 @@ lemma contMDiff_geometricLagrangian
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean)
+- [Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean)

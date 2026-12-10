@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge-fermion invariants below mass weight nine
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionGaugeSector.MassWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean): 4 declarations, 4 with a docstring; 1 private, not shown.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionGaugeSector.MassWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean): 4 declarations, 4 with a docstring; 1 private, not shown.
 
 > The gauge-fermion sector of the Standard Model's covariant field algebra carries no invariant.
 
@@ -68,7 +68,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionGaugeS
 > underived fermion towers. It has exactly one fermion factor, so section A gives it the sign
 > `-1`, and a subspace of sign `-1` carries no invariant modulo a Lorentz-stable submodule.
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_gauge_fermion_seven_sup`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean#L111).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_gauge_fermion_seven_sup`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean#L111).
 
 > Mass weight seven carries no Lorentz invariant modulo a Lorentz-stable submodule. A
 > Lorentz invariant of `fieldData.sectorMassWeight {gauge, fermion} 7 ⊔ S` lies in `S`. The
@@ -97,7 +97,7 @@ lemma mem_of_lorentz_invariant_sectorMassWeight_gauge_fermion_seven_sup
 > sector is already trivial at weight zero. The scalars, which force `0 < w` in the
 > gauge-sector statement, never appear.
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_invariant_sectorMassWeight_gauge_fermion_lt_nine_sup`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean#L142).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_invariant_sectorMassWeight_gauge_fermion_lt_nine_sup`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean#L142).
 
 > Below mass weight nine the gauge-fermion sector carries no Lorentz invariant. A
 > Lorentz invariant of `fieldData.sectorMassWeight {gauge, fermion} w ⊔ S` for `w < 9` lies in `S`.
@@ -114,7 +114,7 @@ lemma mem_of_invariant_sectorMassWeight_gauge_fermion_lt_nine_sup (w : ℕ) (hw 
     (hL : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_gauge_fermion_lt_nine_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean#L163).
+**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_gauge_fermion_lt_nine_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean#L163).
 
 > The classification below mass weight nine as an equivalence, in the shape of the gauge-
 > and Yukawa-sector statements. An element of
@@ -135,7 +135,7 @@ lemma mem_sectorMassWeight_gauge_fermion_lt_nine_sup_and_gauge_lorentz_invariant
           ∧ x = y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_gauge_fermion_lt_nine_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean#L183).
+**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_gauge_fermion_lt_nine_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean#L183).
 
 > The same classification without the existential. Below mass weight nine an element of
 > `fieldData.sectorMassWeight {gauge, fermion} w ⊔ S` fixed by both groups is an element of
@@ -165,4 +165,4 @@ lemma mem_sectorMassWeight_gauge_fermion_lt_nine_sup_and_gauge_lorentz_invariant
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionGaugeSector/MassWeight.lean)

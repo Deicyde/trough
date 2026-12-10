@@ -8,7 +8,7 @@ proof: formalized
 
 # The pointwise star order on bounded functions
 
-The module `Physlib.Mathematics.ForMathlib.LpStarOrder`, [Physlib/Mathematics/ForMathlib/LpStarOrder.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean): 9 declarations (1 instance with no name), 9 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.LpStarOrder`, [Physlib/Mathematics/ForMathlib/LpStarOrder.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean): 9 declarations (1 instance with no name), 9 with a docstring.
 
 > Bounded complex functions are ordered pointwise, and this order is their star order.
 
@@ -30,7 +30,7 @@ The module `Physlib.Mathematics.ForMathlib.LpStarOrder`, [Physlib/Mathematics/Fo
 
 ## A. The pointwise order
 
-**`lp.instPartialOrder`**, an instance, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L55).
+**`lp.instPartialOrder`**, an instance, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L55).
 
 > Bounded functions are ordered pointwise.
 
@@ -38,7 +38,7 @@ The module `Physlib.Mathematics.ForMathlib.LpStarOrder`, [Physlib/Mathematics/Fo
 noncomputable instance instPartialOrder : PartialOrder (lp (fun _ : X ↦ ℂ) ∞)
 ```
 
-**An instance with no name**, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L59).
+**An instance with no name**, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L59).
 
 > Adding a bounded function preserves the pointwise order.
 
@@ -46,7 +46,7 @@ noncomputable instance instPartialOrder : PartialOrder (lp (fun _ : X ↦ ℂ) �
 instance : IsOrderedAddMonoid (lp (fun _ : X ↦ ℂ) ∞)
 ```
 
-**`lp.sqrtRe`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L63).
+**`lp.sqrtRe`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L63).
 
 > The pointwise square root of the real part of a bounded function.
 
@@ -54,7 +54,7 @@ instance : IsOrderedAddMonoid (lp (fun _ : X ↦ ℂ) ∞)
 noncomputable def sqrtRe (f : lp (fun _ : X ↦ ℂ) ∞) : lp (fun _ : X ↦ ℂ) ∞
 ```
 
-**`lp.star_sqrtRe_mul_self`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L70).
+**`lp.star_sqrtRe_mul_self`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L70).
 
 > A positive bounded function is the square of its square root.
 
@@ -63,7 +63,7 @@ lemma star_sqrtRe_mul_self {f : lp (fun _ : X ↦ ℂ) ∞} (hf : 0 ≤ f) :
     star (sqrtRe f) * sqrtRe f = f
 ```
 
-**`lp.instStarOrderedRing`**, an instance, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L80).
+**`lp.instStarOrderedRing`**, an instance, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L80).
 
 > The pointwise order is the star order: positive bounded functions are squares.
 
@@ -73,7 +73,7 @@ noncomputable instance instStarOrderedRing : StarOrderedRing (lp (fun _ : X ↦ 
 
 ## B. Closed subalgebras
 
-**`lp.instCommCStarSubalgebra`**, an instance, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L88).
+**`lp.instCommCStarSubalgebra`**, an instance, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L88).
 
 > A closed algebra of bounded functions is a commutative C⋆-algebra.
 
@@ -81,7 +81,7 @@ noncomputable instance instStarOrderedRing : StarOrderedRing (lp (fun _ : X ↦ 
 noncomputable instance instCommCStarSubalgebra : CommCStarAlgebra S
 ```
 
-**`lp.instStarOrderedSubalgebra`**, an instance, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L92).
+**`lp.instStarOrderedSubalgebra`**, an instance, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L92).
 
 > A closed algebra of bounded functions carries the pointwise star order.
 
@@ -91,7 +91,7 @@ noncomputable instance instStarOrderedSubalgebra : StarOrderedRing S
 
 ## C. Bounded measurable functions
 
-**`lp.measurableSubalgebra`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L103).
+**`lp.measurableSubalgebra`**, a def, [line 103](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L103).
 
 > The bounded measurable complex functions on `X`.
 
@@ -99,7 +99,7 @@ noncomputable instance instStarOrderedSubalgebra : StarOrderedRing S
 noncomputable def measurableSubalgebra : StarSubalgebra ℂ (lp (fun _ : X ↦ ℂ) ∞)
 ```
 
-**`lp.isClosed_measurableSubalgebra`**, an instance, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L113).
+**`lp.isClosed_measurableSubalgebra`**, an instance, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean#L113).
 
 > A uniform limit of bounded measurable functions is measurable.
 
@@ -114,4 +114,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/LpStarOrder.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/LpStarOrder.lean)
+- [Physlib/Mathematics/ForMathlib/LpStarOrder.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/LpStarOrder.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The unit of an order-unit space as an order unit
 
-The module `PhyslibAlpha.ProbabilisticTheory.OrderUnit.PositiveDual`, [PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean): 3 declarations (1 instance with no name), 3 with a docstring.
+The module `PhyslibAlpha.ProbabilisticTheory.OrderUnit.PositiveDual`, [PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean): 3 declarations (1 instance with no name), 3 with a docstring.
 
 > The unit of an order-unit space is an order unit, so weight-zero positive functionals vanish.
 
@@ -30,7 +30,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.OrderUnit.PositiveDual`, [PhyslibAl
 
 ## A. The unit as an order unit
 
-**`PhyslibAlpha.ProbabilisticTheory.OrderUnitSpace.isOrderUnit_one`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean#L51).
+**`PhyslibAlpha.ProbabilisticTheory.OrderUnitSpace.isOrderUnit_one`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean#L51).
 
 > The unit is an order unit: nonnegative, and every observable lies below a multiple of it.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.OrderUnit.PositiveDual`, [PhyslibAl
 lemma isOrderUnit_one : IsOrderUnit (1 : E)
 ```
 
-**An instance with no name**, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean#L54).
+**An instance with no name**, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean#L54).
 
 > Any two observables lie below a common one.
 
@@ -48,7 +48,7 @@ instance : IsDirectedOrder E
 
 ## B. Positive functionals
 
-**`PositiveLinearMap.eq_zero_of_map_one_eq_zero`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean#L61).
+**`PositiveLinearMap.eq_zero_of_map_one_eq_zero`**, a lemma, [line 61](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean#L61).
 
 > A positive functional with total weight zero vanishes.
 
@@ -68,4 +68,4 @@ lemma _root_.PositiveLinearMap.eq_zero_of_map_one_eq_zero {E : Type*} [OrderUnit
 
 ## Sources
 
-- [PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean)
+- [PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/OrderUnit/PositiveDual.lean)

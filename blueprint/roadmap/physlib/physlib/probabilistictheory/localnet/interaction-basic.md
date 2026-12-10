@@ -8,7 +8,7 @@ proof: formalized
 
 # Interactions on a local net
 
-The module `Physlib.ProbabilisticTheory.LocalNet.Interaction.Basic`, [Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean): 6 declarations, 6 with a docstring.
+The module `Physlib.ProbabilisticTheory.LocalNet.Interaction.Basic`, [Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean): 6 declarations, 6 with a docstring.
 
 > An interaction is a family of local observables, each associated with a region of the net.
 
@@ -31,7 +31,7 @@ The module `Physlib.ProbabilisticTheory.LocalNet.Interaction.Basic`, [Physlib/Pr
 
 ## A. Interactions
 
-**`ProbabilisticTheory.Interaction`**, a structure, [line 46](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L46).
+**`ProbabilisticTheory.Interaction`**, a structure, [line 46](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L46).
 
 > A family of local observables on `N`, indexed by `ι`, with specified supports.
 
@@ -46,7 +46,7 @@ structure ProbabilisticTheory.Interaction {R : Type*} [Preorder R]
 
 ## B. Interaction terms in a region
 
-**`ProbabilisticTheory.Interaction.labelsIn`**, a def, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L61).
+**`ProbabilisticTheory.Interaction.labelsIn`**, a def, [line 61](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L61).
 
 > The labels of terms supported in `Λ`.
 
@@ -54,7 +54,7 @@ structure ProbabilisticTheory.Interaction {R : Type*} [Preorder R]
 def labelsIn (Λ : R) : Set ι
 ```
 
-**`ProbabilisticTheory.Interaction.termIn`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L65).
+**`ProbabilisticTheory.Interaction.termIn`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L65).
 
 > The term `i` expressed in `Λ`, or zero if its support is not contained in `Λ`.
 
@@ -62,7 +62,7 @@ def labelsIn (Λ : R) : Set ι
 noncomputable def termIn (Λ : R) (i : ι) : (A Λ).Observables
 ```
 
-**`ProbabilisticTheory.Interaction.incl_termIn`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L70).
+**`ProbabilisticTheory.Interaction.incl_termIn`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L70).
 
 > Including a term from `Λ` into `Λ'` agrees with evaluating it in `Λ'` whenever
 > its support is contained in `Λ`, and gives zero otherwise.
@@ -72,7 +72,7 @@ lemma incl_termIn {Λ Λ' : R} (h : Λ ≤ Λ') (i : ι) :
     N.incl h (Φ.termIn Λ i) = (Φ.labelsIn Λ).indicator (Φ.termIn Λ') i
 ```
 
-**`ProbabilisticTheory.Interaction.termIn_add`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L77).
+**`ProbabilisticTheory.Interaction.termIn_add`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L77).
 
 > Evaluating interaction terms in a region preserves addition.
 
@@ -83,7 +83,7 @@ lemma termIn_add (s : ι → R) (t t' : ∀ i, (A (s i)).Observables) (Λ : R) (
         (⟨s, t'⟩ : Interaction N ι).termIn Λ i
 ```
 
-**`ProbabilisticTheory.Interaction.termIn_smul`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L84).
+**`ProbabilisticTheory.Interaction.termIn_smul`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean#L84).
 
 > Evaluating interaction terms in a region preserves scalar multiplication.
 
@@ -99,4 +99,4 @@ lemma termIn_smul (s : ι → R) (c : ℝ) (t : ∀ i, (A (s i)).Observables) (�
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean)
+- [Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean)

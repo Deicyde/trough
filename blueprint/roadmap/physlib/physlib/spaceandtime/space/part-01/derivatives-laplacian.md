@@ -8,7 +8,7 @@ proof: formalized
 
 # The Laplacian operator on `Space d`
 
-The module `Physlib.SpaceAndTime.Space.Derivatives.Laplacian`, [Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean): 8 declarations, 6 with a docstring.
+The module `Physlib.SpaceAndTime.Space.Derivatives.Laplacian`, [Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean): 8 declarations, 6 with a docstring.
 
 ## i. Overview
 
@@ -33,7 +33,7 @@ The module `Physlib.SpaceAndTime.Space.Derivatives.Laplacian`, [Physlib/SpaceAnd
 
 ## A. Laplacian on functions to ℝ
 
-**`Space.laplacian`**, a def, [line 56](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L56).
+**`Space.laplacian`**, a def, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L56).
 
 > The scalar `laplacian` operator.
 
@@ -43,7 +43,7 @@ noncomputable def laplacian {d} (f : Space d → ℝ) : Space d → ℝ
 
 ### A.1. Relation between laplacian and divergence of gradient
 
-**`Space.laplacian_eq_sum_snd_deriv`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L68).
+**`Space.laplacian_eq_sum_snd_deriv`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L68).
 
 ```lean
 lemma laplacian_eq_sum_snd_deriv {d} (f : Space d → ℝ) :
@@ -52,7 +52,7 @@ lemma laplacian_eq_sum_snd_deriv {d} (f : Space d → ℝ) :
 
 ## B. Laplacian on vector valued functions
 
-**`Space.laplacianVec`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L80).
+**`Space.laplacianVec`**, a def, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L80).
 
 > The vector `laplacianVec` operator.
 
@@ -63,7 +63,7 @@ noncomputable def laplacianVec {d} (f : Space d → EuclideanSpace ℝ (Fin d)) 
 
 ## C. Laplacian of distributions
 
-**`Space.distLaplacian`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L97).
+**`Space.distLaplacian`**, a def, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L97).
 
 > The distributional `distLaplacian` operator.
 
@@ -74,7 +74,7 @@ noncomputable def distLaplacian {d} :
 
 ### C.1. Laplacian of constant distributions
 
-**`Space.distLaplacian_const`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L111).
+**`Space.distLaplacian_const`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L111).
 
 ```lean
 lemma distLaplacian_const {d : ℕ} (c : ℝ) :
@@ -83,7 +83,7 @@ lemma distLaplacian_const {d : ℕ} (c : ℝ) :
 
 ### C.2. The Laplacian of a distribution on a test function
 
-**`Space.distLaplacian_apply`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L124).
+**`Space.distLaplacian_apply`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L124).
 
 > The distributional Laplacian acts on a test function through the Laplacian of the test
 > function: `(Δᵈ T) η = T (Δ η)`.
@@ -95,7 +95,7 @@ lemma distLaplacian_apply {d : ℕ} (T : (Space d) →d[ℝ] ℝ) (η : 𝓢(Spa
 
 ## D. Composition with a linear isometry
 
-**`Space.laplacian_comp_linearIsometryEquiv`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L141).
+**`Space.laplacian_comp_linearIsometryEquiv`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L141).
 
 > The Laplacian of `f ∘ R` at `x` is the Laplacian of `f` at `R x`, for a linear isometry `R`
 > of space.
@@ -106,7 +106,7 @@ lemma laplacian_comp_linearIsometryEquiv {d : ℕ} (f : Space d → ℝ) (R : Sp
     Δ (fun y => f (R y)) x = Δ f (R x)
 ```
 
-**`Space.laplacianVec_comp_linearIsometryEquiv`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L179).
+**`Space.laplacianVec_comp_linearIsometryEquiv`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean#L179).
 
 > The vector Laplacian of `f ∘ R` at `x` is the vector Laplacian of `f` at `R x`, for a linear
 > isometry `R` of space.
@@ -124,4 +124,4 @@ lemma laplacianVec_comp_linearIsometryEquiv {d : ℕ} (f : Space d → Euclidean
 
 ## Sources
 
-- [Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean)
+- [Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean)

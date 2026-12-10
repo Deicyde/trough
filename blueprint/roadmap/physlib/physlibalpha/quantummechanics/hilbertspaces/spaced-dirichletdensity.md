@@ -8,7 +8,7 @@ proof: formalized
 
 # Density of the Dirichlet submodule
 
-The module `PhyslibAlpha.QuantumMechanics.HilbertSpaces.SpaceD.DirichletDensity`, [PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean): 5 declarations, 5 with a docstring.
+The module `PhyslibAlpha.QuantumMechanics.HilbertSpaces.SpaceD.DirichletDensity`, [PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean): 5 declarations, 5 with a docstring.
 
 ## i. Overview
 
@@ -41,7 +41,7 @@ The module `PhyslibAlpha.QuantumMechanics.HilbertSpaces.SpaceD.DirichletDensity`
 
 ## A. Classes of Schwartz maps
 
-**`QuantumMechanics.SpaceDHilbertSpaceOn.subspaceProjection_schwartzIncl_coe_ae`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L66).
+**`QuantumMechanics.SpaceDHilbertSpaceOn.subspaceProjection_schwartzIncl_coe_ae`**, a lemma, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L66).
 
 > The class in `SpaceDHilbertSpaceOn Ω μ` of a Schwartz map `f`, obtained by including `f` in
 > `SpaceDHilbertSpace d μ` and projecting onto `Ω`, agrees with `f` `μ.restrict Ω`-almost
@@ -54,7 +54,7 @@ lemma subspaceProjection_schwartzIncl_coe_ae (f : 𝓢(Space d, ℂ)) :
 
 ## B. Density when the frontier is null
 
-**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.dense`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L86).
+**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.dense`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L86).
 
 > For a measure `μ` finite on compact sets, the Dirichlet submodule is dense in
 > `SpaceDHilbertSpaceOn Ω μ` when the frontier of `Ω` is null for `μ.restrict Ω`, that is when
@@ -72,7 +72,7 @@ lemma dense [IsFiniteMeasureOnCompacts μ] (h : μ.restrict Ω (frontier Ω) = 0
     Dense (DirichletSubmoduleOn Ω μ : Set (SpaceDHilbertSpaceOn Ω μ))
 ```
 
-**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.dense_of_isOpen`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L123).
+**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.dense_of_isOpen`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L123).
 
 > For an open set `Ω` and a measure `μ` finite on compact sets, the Dirichlet submodule is
 > dense in `SpaceDHilbertSpaceOn Ω μ`, whatever the measure does on the frontier, since an
@@ -85,7 +85,7 @@ lemma dense_of_isOpen [IsFiniteMeasureOnCompacts μ] (hΩ : IsOpen Ω) :
 
 ## C. Necessity of a null frontier
 
-**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.indicatorConstLp_mem_orthogonal`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L138).
+**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.indicatorConstLp_mem_orthogonal`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L138).
 
 > The indicator function of a measurable subset `S` of `frontier Ω`, of finite measure for
 > `μ.restrict Ω`, is orthogonal to the Dirichlet submodule, since Dirichlet Schwartz maps vanish
@@ -99,7 +99,7 @@ lemma indicatorConstLp_mem_orthogonal {S : Set (Space d)} (hS : MeasurableSet S)
     indicatorConstLp 2 hS hSfin c ∈ (DirichletSubmoduleOn Ω μ)ᗮ
 ```
 
-**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.dense_iff`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L162).
+**`QuantumMechanics.SpaceDHilbertSpaceOn.DirichletSubmoduleOn.dense_iff`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean#L162).
 
 > For a measure `μ` finite on compact sets, the Dirichlet submodule is dense in
 > `SpaceDHilbertSpaceOn Ω μ` if and only if the frontier of `Ω` is null for `μ.restrict Ω`.
@@ -121,4 +121,4 @@ lemma dense_iff [IsFiniteMeasureOnCompacts μ] :
 
 ## Sources
 
-- [PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean)
+- [PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/HilbertSpaces/SpaceD/DirichletDensity.lean)

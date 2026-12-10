@@ -8,7 +8,7 @@ proof: formalized
 
 # Positive-definite transforms of measures on a Pontryagin dual
 
-The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.PositiveDefinite.PontryaginMeasure`, [PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.PositiveDefinite.PontryaginMeasure`, [PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean): 2 declarations, 2 with a docstring.
 
 > Integration of characters against a finite positive measure gives a positive-definite function on an
 > additive topological group.
@@ -29,7 +29,7 @@ The module `PhyslibAlpha.Mathematics.TauCeti.Analysis.PositiveDefinite.Pontryagi
 
 ## A. Development
 
-**`MeasureTheory.FiniteMeasure.isPositiveDefiniteSub_pontryaginMeasureTransform`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean#L51).
+**`MeasureTheory.FiniteMeasure.isPositiveDefiniteSub_pontryaginMeasureTransform`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean#L51).
 
 > The transform of a finite positive measure on the dual is positive definite.
 
@@ -39,7 +39,7 @@ lemma _root_.MeasureTheory.FiniteMeasure.isPositiveDefiniteSub_pontryaginMeasure
     IsPositiveDefiniteSub μ.pontryaginMeasureTransform
 ```
 
-**`MeasureTheory.FiniteMeasure.norm_pontryaginMeasureTransform_le`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean#L80).
+**`MeasureTheory.FiniteMeasure.norm_pontryaginMeasureTransform_le`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean#L80).
 
 > The absolute value of a measure transform is bounded by the measure's total mass.
 
@@ -60,4 +60,4 @@ lemma _root_.MeasureTheory.FiniteMeasure.norm_pontryaginMeasureTransform_le
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean)
+- [PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/TauCeti/Analysis/PositiveDefinite/PontryaginMeasure.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # Point particles
 
-The module `Physlib.ClassicalMechanics.PointParticle.Basic`, [Physlib/ClassicalMechanics/PointParticle/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/Basic.lean): 4 declarations, 4 with a docstring.
+The module `Physlib.ClassicalMechanics.PointParticle.Basic`, [Physlib/ClassicalMechanics/PointParticle/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/Basic.lean): 4 declarations, 4 with a docstring.
 
 > This module defines point particles together with their motion relative to a
 > reference frame. A `Particle` has a constant positive mass and a position over
@@ -27,7 +27,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.Basic`, [Physlib/ClassicalM
 > laws are imposed when particles and forces are assembled in
 > `ClassicalMechanics.PointParticle.NewtonianSystem`.
 
-**`ClassicalMechanics.ReferenceFrame.Particle`**, a structure, [line 43](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/Basic.lean#L43).
+**`ClassicalMechanics.ReferenceFrame.Particle`**, a structure, [line 43](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/Basic.lean#L43).
 
 > A point particle in `frame`.
 
@@ -40,7 +40,7 @@ structure Particle (frame : ReferenceFrame d) where
   pos_twice_differentiable : Differentiable ℝ pos ∧ Differentiable ℝ (deriv pos)
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Particle.velocity`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/Basic.lean#L55).
+**`ClassicalMechanics.ReferenceFrame.Particle.velocity`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/Basic.lean#L55).
 
 > The particle's velocity.
 
@@ -48,7 +48,7 @@ structure Particle (frame : ReferenceFrame d) where
 def velocity : ℝ → frame.Vector
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Particle.acceleration`**, a def, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/Basic.lean#L59).
+**`ClassicalMechanics.ReferenceFrame.Particle.acceleration`**, a def, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/Basic.lean#L59).
 
 > The particle's acceleration.
 
@@ -56,7 +56,7 @@ def velocity : ℝ → frame.Vector
 def acceleration  : ℝ → frame.Vector
 ```
 
-**`ClassicalMechanics.ReferenceFrame.Particle.pointInSpace`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/Basic.lean#L63).
+**`ClassicalMechanics.ReferenceFrame.Particle.pointInSpace`**, a def, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/Basic.lean#L63).
 
 > The particle's position in affine space at frame time coordinate `t`.
 
@@ -70,4 +70,4 @@ def pointInSpace (t : ℝ) : Space d
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/PointParticle/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/Basic.lean)
+- [Physlib/ClassicalMechanics/PointParticle/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/Basic.lean)

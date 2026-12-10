@@ -1,11 +1,14 @@
 # ForMathlib
 
-The folder [Physlib/Mathematics/ForMathlib/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib): 35 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/Mathematics/ForMathlib/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib): 41 modules, an article each, in path order with Basic.lean first in its folder.
 
-## [Analyticity and dense… to Positive-definite sesquilinear…](part-01/README.md)
+## [Analyticity and dense… to A determinant bound for…](part-01/README.md)
 
 - [Analyticity and dense non-vanishing sets](part-01/analytic.md)
+- [Homomorphisms into compact groups](part-01/compactgrouphom.md)
+- [Complete positivity of linear maps](part-01/completelypositivemap.md)
 - [Upgrading a real-linear map to a complex-linear one](part-01/complexlinear.md)
+- [Countably separated measurable spaces](part-01/countablyseparated.md)
 - [Cutoff functions](part-01/cutoff.md)
 - [Distribution](part-01/distribution.md)
 - [Derivatives of the exponential in a Banach algebra](part-01/exponential.md)
@@ -21,18 +24,21 @@ The folder [Physlib/Mathematics/ForMathlib/](https://github.com/leanprover-commu
 - [Orthogonal matrices and the dot product](part-01/orthogonalmatrix.md)
 - [Pairings with dual bases](part-01/perfectpairing.md)
 - [A determinant bound for positive semidefinite matrices](part-01/possemidef.md)
-- [Constructions on representations](part-01/representation.md)
-- [Schur triangulation](part-01/schurtriangulation.md)
-- [Positive-definite sesquilinear forms](part-01/sesquilinearform.md)
 
-## [Real simple approximations to Properties of Tanh](part-02/README.md)
+## [Constructions on representations to Strict bounds on the square of…](part-02/README.md)
 
+- [Constructions on representations](part-02/representation.md)
+- [Schur triangulation](part-02/schurtriangulation.md)
+- [Positive-definite sesquilinear forms](part-02/sesquilinearform.md)
 - [Real simple approximations](part-02/simplefunc.md)
 - [TestFunction](part-02/testfunction.md)
 - [Lie's Trace Formula](part-02/datastructures-matrix-lietrace.md)
 - [Fin involutions](part-02/fin-involutions.md)
 - [Parseval's identity](part-02/hilbertspace-parseval.md)
+- [Polar decomposition](part-02/hilbertspace-polardecomposition.md)
 - [Trace-class operators (Physlib)](part-02/hilbertspace-traceclass-basic.md)
+- [The absolute value of a trace-class operator](part-02/hilbertspace-traceclass-absolutevalue.md)
+- [The functional of a trace-class operator](part-02/hilbertspace-traceclass-functional.md)
 - [The ideal of trace-class operators](part-02/hilbertspace-traceclass-ideal.md)
 - [The trace of a trace-class operator](part-02/hilbertspace-traceclass-trace.md)
 - [Basic integration results](part-02/integration-basic.md)
@@ -41,4 +47,7 @@ The folder [Physlib/Mathematics/ForMathlib/](https://github.com/leanprover-commu
 - [One-parameter subgroups of real Banach algebras](part-02/oneparametersubgroups-basic.md)
 - [Unitary one-parameter groups](part-02/oneparametersubgroups-unitary.md)
 - [Strict bounds on the square of the sine](part-02/trigonometry-sinsq.md)
-- [Properties of Tanh](part-02/trigonometry-tanh.md)
+
+## [Properties of Tanh](part-03/README.md)
+
+- [Properties of Tanh](part-03/trigonometry-tanh.md)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The symmetric second difference
 
-The module `PhyslibAlpha.Mathematics.Analysis.SecondDifference`, [PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean): 3 declarations, 3 with a docstring; 2 private, not shown.
+The module `PhyslibAlpha.Mathematics.Analysis.SecondDifference`, [PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean): 3 declarations, 3 with a docstring; 2 private, not shown.
 
 > The symmetric second difference of a real profile, and its Taylor limits: at a fixed centre for
 > `C^2` profiles, and along refinements whose sampled sites move.
@@ -41,7 +41,7 @@ The module `PhyslibAlpha.Mathematics.Analysis.SecondDifference`, [PhyslibAlpha/M
 
 ## A. The symmetric second difference
 
-**`GeneralRelativity.secondDifference`**, a def, [line 62](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean#L62).
+**`GeneralRelativity.secondDifference`**, a def, [line 62](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean#L62).
 
 > The symmetric second difference of a profile.
 
@@ -51,7 +51,7 @@ noncomputable def secondDifference (φ : ℝ → ℝ) (x h : ℝ) : ℝ
 
 ## B. The Taylor limits
 
-**`GeneralRelativity.secondDifference_tendsto_of_tendsto_site`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean#L116).
+**`GeneralRelativity.secondDifference_tendsto_of_tendsto_site`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean#L116).
 
 > The symmetric second difference of a `C^2` profile tends to the second derivative at the
 > centre, along any family of centres `xk` tending to `x` and any steps `h` tending to zero. The
@@ -66,7 +66,7 @@ lemma secondDifference_tendsto_of_tendsto_site (φ : ℝ → ℝ) (hφ : ContDif
     Filter.Tendsto (fun k => secondDifference φ (xk k) (h k)) l (nhds (deriv (deriv φ) x))
 ```
 
-**`GeneralRelativity.secondDifference_tendsto`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean#L184).
+**`GeneralRelativity.secondDifference_tendsto`**, a lemma, [line 184](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean#L184).
 
 > The symmetric second difference of a `C^2` profile tends to the second
 > derivative at the centre.  This is Taylor's theorem at order two.
@@ -83,4 +83,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean)
+- [PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/Analysis/SecondDifference.lean)

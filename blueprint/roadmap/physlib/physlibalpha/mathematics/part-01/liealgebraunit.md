@@ -8,7 +8,7 @@ proof: formalized
 
 # The zero Lie algebra on `Unit`
 
-The module `PhyslibAlpha.Mathematics.LieAlgebraUnit`, [PhyslibAlpha/Mathematics/LieAlgebraUnit.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean): 3 declarations (1 instance with no name), none with a docstring.
+The module `PhyslibAlpha.Mathematics.LieAlgebraUnit`, [PhyslibAlpha/Mathematics/LieAlgebraUnit.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean): 3 declarations (1 instance with no name), none with a docstring.
 
 ## i. Overview
 
@@ -26,19 +26,19 @@ The module `PhyslibAlpha.Mathematics.LieAlgebraUnit`, [PhyslibAlpha/Mathematics/
 
 ## A. The zero Lie algebra
 
-**An instance with no name**, [line 40](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean#L40).
+**An instance with no name**, [line 40](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean#L40).
 
 ```lean
 instance : Bracket Unit Unit
 ```
 
-**`instLieRingUnit`**, an instance, [line 42](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean#L42).
+**`instLieRingUnit`**, an instance, [line 42](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean#L42).
 
 ```lean
 instance instLieRingUnit : LieRing Unit
 ```
 
-**`instLieAlgebraUnit`**, an instance, [line 48](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean#L48).
+**`instLieAlgebraUnit`**, an instance, [line 48](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean#L48).
 
 ```lean
 instance instLieAlgebraUnit {R : Type*} [CommRing R] : LieAlgebra R Unit
@@ -50,4 +50,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/LieAlgebraUnit.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean)
+- [PhyslibAlpha/Mathematics/LieAlgebraUnit.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/LieAlgebraUnit.lean)

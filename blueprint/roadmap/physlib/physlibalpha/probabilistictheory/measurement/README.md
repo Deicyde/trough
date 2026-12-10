@@ -1,6 +1,6 @@
 # Measurement
 
-The folder [PhyslibAlpha/ProbabilisticTheory/Measurement/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Measurement): 12 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/ProbabilisticTheory/Measurement/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Measurement): 12 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [Measurements](basic.md)
 - [Binary measurements](binary.md)

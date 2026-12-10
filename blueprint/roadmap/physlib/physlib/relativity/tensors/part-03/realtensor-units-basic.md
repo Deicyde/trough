@@ -8,7 +8,7 @@ proof: formalized
 
 # Unit tensors for real Lorentz tensors
 
-The module `Physlib.Relativity.Tensors.RealTensor.Units.Basic`, [Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.Relativity.Tensors.RealTensor.Units.Basic`, [Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean): 1 declaration, 1 with a docstring.
 
 ## i. Overview
 
@@ -26,7 +26,7 @@ The module `Physlib.Relativity.Tensors.RealTensor.Units.Basic`, [Physlib/Relativ
 
 ## A. Basis components
 
-**`realLorentzTensor.unitTensor_repr_apply`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean#L51).
+**`realLorentzTensor.unitTensor_repr_apply`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean#L51).
 
 > In the standard contravariant and covariant bases, either real Lorentz unit tensor has
 > Kronecker-delta components.
@@ -45,4 +45,4 @@ lemma unitTensor_repr_apply {d : ℕ} (c : Color)
 
 ## Sources
 
-- [Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean)
+- [Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean)

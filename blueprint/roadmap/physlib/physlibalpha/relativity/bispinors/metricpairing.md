@@ -8,7 +8,7 @@ proof: formalized
 
 # The metric pairings of bispinor indices
 
-The module `PhyslibAlpha.Relativity.Bispinors.MetricPairing`, [PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean): 6 declarations, 6 with a docstring.
+The module `PhyslibAlpha.Relativity.Bispinors.MetricPairing`, [PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean): 6 declarations, 6 with a docstring.
 
 > The invariant tensors with left-handed Weyl indices followed by as many right-handed ones are the
 > products of Weyl metric pairings of each chirality.
@@ -42,7 +42,7 @@ The module `PhyslibAlpha.Relativity.Bispinors.MetricPairing`, [PhyslibAlpha/Rela
 
 ## A. Two left- and two right-handed Weyl indices
 
-**`complexLorentzTensor.bispinorMetricTensor`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L65).
+**`complexLorentzTensor.bispinorMetricTensor`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L65).
 
 > The tensor `ε ⊗ ε̄` with two left-handed and then two right-handed Weyl indices, the product of
 > the metrics of the two chiralities.
@@ -51,7 +51,7 @@ The module `PhyslibAlpha.Relativity.Bispinors.MetricPairing`, [PhyslibAlpha/Rela
 noncomputable def bispinorMetricTensor : ℂT(Fin.append ![Color.upL, .upL] ![Color.upR, .upR])
 ```
 
-**`complexLorentzTensor.invariants_upL_upL_upR_upR_eq_span_bispinorMetric`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L70).
+**`complexLorentzTensor.invariants_upL_upL_upR_upR_eq_span_bispinorMetric`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L70).
 
 > The invariant tensors with two left-handed and then two right-handed Weyl indices are the line
 > through `ε ⊗ ε̄`.
@@ -64,7 +64,7 @@ lemma invariants_upL_upL_upR_upR_eq_span_bispinorMetric :
 
 ## B. Four left- and four right-handed Weyl indices
 
-**`complexLorentzTensor.bispinorPairingTensor`**, a def, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L86).
+**`complexLorentzTensor.bispinorPairingTensor`**, a def, [line 86](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L86).
 
 > The four products `ε ε ⊗ ε̄ ε̄` of a pairing of four left-handed Weyl indices and one of four
 > right-handed ones, as tensors with the left-handed indices first.
@@ -74,7 +74,7 @@ noncomputable def bispinorPairingTensor (ij : Fin 2 × Fin 2) :
     ℂT(Fin.append (fun _ : Fin 4 => Color.upL) (fun _ : Fin 4 => Color.upR))
 ```
 
-**`complexLorentzTensor.invariants_upL_pow_four_upR_pow_four_eq_span_range_bispinorPairing`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L92).
+**`complexLorentzTensor.invariants_upL_pow_four_upR_pow_four_eq_span_range_bispinorPairing`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L92).
 
 > The invariant tensors with four left-handed and then four right-handed Weyl indices are the
 > span of the four products of pairings `ε ε ⊗ ε̄ ε̄`.
@@ -88,7 +88,7 @@ lemma invariants_upL_pow_four_upR_pow_four_eq_span_range_bispinorPairing :
 
 ## C. The Fierz identity
 
-**`Lorentz.bispinorMetric`**, a def, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L116).
+**`Lorentz.bispinorMetric`**, a def, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L116).
 
 > The product `ε_{α₀α₁} ε_{α̇₀α̇₁}` of the Weyl metrics of the two chiralities on two bispinor
 > indices.
@@ -97,7 +97,7 @@ lemma invariants_upL_pow_four_upR_pow_four_eq_span_range_bispinorPairing :
 def bispinorMetric (α : Fin 2 → Fin 2 × Fin 2) : ℂ
 ```
 
-**`Lorentz.pauliTransform_minkowskiMatrix`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L121).
+**`Lorentz.pauliTransform_minkowskiMatrix`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean#L121).
 
 > Through the Pauli matrices the Minkowski metric is twice `ε ⊗ ε̄`, the Fierz identity
 > `η^{μν} (σ_μ)_{αα̇} (σ_ν)_{ββ̇} = 2 ε_{αβ} ε_{α̇β̇}`.
@@ -121,4 +121,4 @@ lemma pauliTransform_minkowskiMatrix :
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean)
+- [PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Bispinors/MetricPairing.lean)

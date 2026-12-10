@@ -8,7 +8,7 @@ proof: formalized
 
 # The Wigner–Eckart theorem for irreducible angular momentum representations
 
-The module `PhyslibAlpha.QuantumMechanics.AngularMomentum.WignerEckartIrreducible`, [PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean): 17 declarations, 8 with a docstring.
+The module `PhyslibAlpha.QuantumMechanics.AngularMomentum.WignerEckartIrreducible`, [PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean): 17 declarations, 8 with a docstring.
 
 > Tensor operators between arbitrary finite-dimensional irreducible angular momentum
 > representations.
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.QuantumMechanics.AngularMomentum.WignerEckartIrreducibl
 
 ## A. Comparison with the standard modules
 
-**`PhyslibAlpha.Sl2.standard_bracket_eSub`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L76).
+**`PhyslibAlpha.Sl2.standard_bracket_eSub`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L76).
 
 ```lean
 lemma standard_bracket_eSub (t : IsSl2Triple h e f) (w : StandardSl2Module K n) :
@@ -55,7 +55,7 @@ lemma standard_bracket_eSub (t : IsSl2Triple h e f) (w : StandardSl2Module K n) 
     ⁅eSub (K := K) t, w⁆ = ρE w
 ```
 
-**`PhyslibAlpha.Sl2.standard_bracket_fSub`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L83).
+**`PhyslibAlpha.Sl2.standard_bracket_fSub`**, a lemma, [line 83](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L83).
 
 ```lean
 lemma standard_bracket_fSub (t : IsSl2Triple h e f) (w : StandardSl2Module K n) :
@@ -63,7 +63,7 @@ lemma standard_bracket_fSub (t : IsSl2Triple h e f) (w : StandardSl2Module K n) 
     ⁅fSub (K := K) t, w⁆ = ρF w
 ```
 
-**`PhyslibAlpha.Sl2.standard_bracket_hSub`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L90).
+**`PhyslibAlpha.Sl2.standard_bracket_hSub`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L90).
 
 ```lean
 lemma standard_bracket_hSub (t : IsSl2Triple h e f) (w : StandardSl2Module K n) :
@@ -71,7 +71,7 @@ lemma standard_bracket_hSub (t : IsSl2Triple h e f) (w : StandardSl2Module K n) 
     ⁅hSub (K := K) t, w⁆ = ρH w
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv`**, a structure, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L104).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv`**, a structure, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L104).
 
 > A linear equivalence `V ≃ V(n)` carrying `J₊`, `J₋` and `2Jz` to `e`, `f` and `h`.
 
@@ -83,7 +83,7 @@ structure IsStandardEquiv (ρ : AngularMomentumRepresentation V) {n : ℕ}
   map_Jz : ∀ v, ψ (((2 : ℂ) • ρ.Jz) v) = ρH (ψ v)
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.exists_isStandardEquiv`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L112).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.exists_isStandardEquiv`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L112).
 
 > A finite-dimensional irreducible representation with `Jz ≠ 0` is isomorphic to a standard
 > module by a standard equivalence.
@@ -94,7 +94,7 @@ lemma exists_isStandardEquiv [FiniteDimensional ℂ V] (ρ : AngularMomentumRepr
     ∃ (n : ℕ) (ψ : V ≃ₗ[ℂ] StandardSl2Module ℂ n), ρ.IsStandardEquiv ψ
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv.pos`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L142).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv.pos`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L142).
 
 > A standard equivalence for a representation with `Jz ≠ 0` lands in some `V(n)` with
 > `n > 0`.
@@ -104,7 +104,7 @@ lemma IsStandardEquiv.pos {ρ : AngularMomentumRepresentation V} {n : ℕ}
     {ψ : V ≃ₗ[ℂ] StandardSl2Module ℂ n} (hψ : ρ.IsStandardEquiv ψ) (hz : ρ.Jz ≠ 0) : 0 < n
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv.symm_ρE`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L159).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv.symm_ρE`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L159).
 
 ```lean
 lemma IsStandardEquiv.symm_ρE {ρ : AngularMomentumRepresentation V} {n : ℕ}
@@ -112,7 +112,7 @@ lemma IsStandardEquiv.symm_ρE {ρ : AngularMomentumRepresentation V} {n : ℕ}
     ψ.symm (ρE y) = ρ.Jp (ψ.symm y)
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv.symm_ρF`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L164).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv.symm_ρF`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L164).
 
 ```lean
 lemma IsStandardEquiv.symm_ρF {ρ : AngularMomentumRepresentation V} {n : ℕ}
@@ -120,7 +120,7 @@ lemma IsStandardEquiv.symm_ρF {ρ : AngularMomentumRepresentation V} {n : ℕ}
     ψ.symm (ρF y) = ρ.Jm (ψ.symm y)
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv.symm_ρH`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L169).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsStandardEquiv.symm_ρH`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L169).
 
 ```lean
 lemma IsStandardEquiv.symm_ρH {ρ : AngularMomentumRepresentation V} {n : ℕ}
@@ -130,7 +130,7 @@ lemma IsStandardEquiv.symm_ρH {ρ : AngularMomentumRepresentation V} {n : ℕ}
 
 ## B. Tensor operators between representations
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf`**, a structure, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L185).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf`**, a structure, [line 185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L185).
 
 > A tensor operator of rank `k` from `ρ₁` on `V` to `ρ₂` on `W`: a linear map
 > `T : V(k) → Hom(V, W)` with `[J₊, T x] = T (e x)`, `[J₋, T x] = T (f x)` and
@@ -145,7 +145,7 @@ structure IsTensorOperatorOf (ρ₁ : AngularMomentumRepresentation V)
   comm_z : ∀ x, ((2 : ℂ) • ρ₂.Jz) ∘ₗ T x - T x ∘ₗ ((2 : ℂ) • ρ₁.Jz) = T (ρH x)
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.conjStd`**, a def, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L193).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.conjStd`**, a def, [line 193](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L193).
 
 > Conjugation of an operator-valued map by linear equivalences `V ≃ V(n₁)` and `W ≃ V(n₂)`.
 
@@ -155,7 +155,7 @@ def conjStd {n₁ n₂ : ℕ} (ψ₁ : V ≃ₗ[ℂ] StandardSl2Module ℂ n₁)
     StandardSl2Module ℂ k →ₗ[ℂ] StandardSl2Module ℂ n₁ →ₗ[ℂ] StandardSl2Module ℂ n₂
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.conjStd_apply`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L198).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.conjStd_apply`**, a lemma, [line 198](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L198).
 
 ```lean
 lemma conjStd_apply {n₁ n₂ : ℕ} (ψ₁ : V ≃ₗ[ℂ] StandardSl2Module ℂ n₁)
@@ -164,7 +164,7 @@ lemma conjStd_apply {n₁ n₂ : ℕ} (ψ₁ : V ≃ₗ[ℂ] StandardSl2Module �
     conjStd ψ₁ ψ₂ T x y = ψ₂ (T x (ψ₁.symm y))
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.conjStd_injective`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L203).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.conjStd_injective`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L203).
 
 ```lean
 lemma conjStd_injective {n₁ n₂ : ℕ} (ψ₁ : V ≃ₗ[ℂ] StandardSl2Module ℂ n₁)
@@ -172,7 +172,7 @@ lemma conjStd_injective {n₁ n₂ : ℕ} (ψ₁ : V ≃ₗ[ℂ] StandardSl2Modu
     (h : conjStd ψ₁ ψ₂ T = conjStd ψ₁ ψ₂ S) : T = S
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf.isTensorOperator_conjStd`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L213).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf.isTensorOperator_conjStd`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L213).
 
 > Conjugation by standard equivalences turns a tensor operator between representations into a
 > tensor operator between standard modules.
@@ -187,7 +187,7 @@ lemma IsTensorOperatorOf.isTensorOperator_conjStd {ρ₁ : AngularMomentumRepres
 
 ## C. The Wigner–Eckart theorem
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf.conjStd_zero`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L241).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf.conjStd_zero`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L241).
 
 ```lean
 lemma conjStd_zero {n₁ n₂ : ℕ} (ψ₁ : V ≃ₗ[ℂ] StandardSl2Module ℂ n₁)
@@ -195,7 +195,7 @@ lemma conjStd_zero {n₁ n₂ : ℕ} (ψ₁ : V ≃ₗ[ℂ] StandardSl2Module �
     conjStd ψ₁ ψ₂ (0 : StandardSl2Module ℂ k →ₗ[ℂ] V →ₗ[ℂ] W) = 0
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf.triangleRule`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L249).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf.triangleRule`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L249).
 
 > **Triangle rule** for irreducible representations: a nonzero tensor operator of rank `k`
 > from `ρ₁ ≅ V(n₁)` to `ρ₂ ≅ V(n₂)` satisfies `TriangleRule k n₁ n₂`, i.e. `|j₁ - j₂| ≤ κ ≤ j₁ + j₂`
@@ -208,7 +208,7 @@ lemma triangleRule (h₁z : ρ₁.Jz ≠ 0) {T : StandardSl2Module ℂ k →ₗ[
     (hψ₁ : ρ₁.IsStandardEquiv ψ₁) (hψ₂ : ρ₂.IsStandardEquiv ψ₂) : TriangleRule k n₁ n₂
 ```
 
-**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf.exists_eq_smul_of_ne_zero`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L263).
+**`PhyslibAlpha.Sl2.AngularMomentumRepresentation.IsTensorOperatorOf.exists_eq_smul_of_ne_zero`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean#L263).
 
 > **Wigner–Eckart theorem** for irreducible representations: two tensor operators of the same
 > rank between the same irreducible representations are proportional, provided the second is
@@ -232,4 +232,4 @@ lemma exists_eq_smul_of_ne_zero (h₁z : ρ₁.Jz ≠ 0) (h₁ : ρ₁.IsIrreduc
 
 ## Sources
 
-- [PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean)
+- [PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/QuantumMechanics/AngularMomentum/WignerEckartIrreducible.lean)

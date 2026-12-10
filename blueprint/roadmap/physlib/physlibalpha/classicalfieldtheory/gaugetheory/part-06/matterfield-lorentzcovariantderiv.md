@@ -8,7 +8,7 @@ proof: formalized
 
 # The Lorentz law of the covariant derivatives of a matter family
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.LorentzCovariantDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean): 16 declarations, 16 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.LorentzCovariantDeriv`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean): 16 declarations, 16 with a docstring.
 
 > How the iterated covariant derivatives of a matter family transform under the Lorentz group.
 
@@ -39,7 +39,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.LorentzCov
 
 ## A. Families in the multiset form of the Lorentz law
 
-**`GlobalGaugeGroup.sum_derivConv_sum_fam`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L75).
+**`GlobalGaugeGroup.sum_derivConv_sum_fam`**, a lemma, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L75).
 
 > A scalar combination of convolutions against the gauge field is linear in the
 > right-hand families.
@@ -52,7 +52,7 @@ lemma sum_derivConv_sum_fam {ι κ ι' : Type} [Fintype ι] [Fintype κ] [Fintyp
       ∑ i, c i • ∑ j, ∑ k, coef j k • derivConv (f j) (g i k) s
 ```
 
-**`GlobalGaugeGroup.repLorentz_eq_lorentzMix`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L85).
+**`GlobalGaugeGroup.repLorentz_eq_lorentzMix`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L85).
 
 > A Lorentz law in the tuple form, read on the underlying multisets. The transformed
 > family mixes by `lorentzMix`.
@@ -64,7 +64,7 @@ lemma repLorentz_eq_lorentzMix (Λ : SL(2,ℂ)) (f g : Multiset (Fin 1 ⊕ Fin 3
     (x : Multiset (Fin 1 ⊕ Fin 3)) : repLorentz Λ (f x) = lorentzMix Λ g x 0
 ```
 
-**`GlobalGaugeGroup.repLorentz_apply_mix`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L96).
+**`GlobalGaugeGroup.repLorentz_apply_mix`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L96).
 
 > The Lorentz law of the gauge-field symbols, in the multiset form.
 
@@ -74,7 +74,7 @@ lemma repLorentz_apply_mix (Λ : SL(2,ℂ))
     repLorentz Λ (A x μ χ) = lorentzMix Λ (fun t => ∑ a, L[Λ] a μ • A t a χ) x 0
 ```
 
-**`GlobalGaugeGroup.isLorentzDerivTransforms_mix`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L104).
+**`GlobalGaugeGroup.isLorentzDerivTransforms_mix`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L104).
 
 > The Lorentz law of a family of derivative symbols, in the multiset form.
 
@@ -86,7 +86,7 @@ lemma isLorentzDerivTransforms_mix {rep : Representation ℂ SL(2,ℂ) V}
     repLorentz Λ (F x χ) = lorentzMix Λ (fun t => F t (rep.dual Λ χ)) x 0
 ```
 
-**`GlobalGaugeGroup.repLorentz_sum_derivConv`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L116).
+**`GlobalGaugeGroup.repLorentz_sum_derivConv`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L116).
 
 > The Lorentz law of a scalar combination of convolutions against the gauge field. The
 > direction of the gauge field mixes by its own column, the derivative slots by
@@ -106,7 +106,7 @@ lemma repLorentz_sum_derivConv (Λ : SL(2,ℂ)) (ρ : Fin 1 ⊕ Fin 3)
 
 ## B. The derived action family in bases
 
-**`GlobalGaugeGroup.actionFam_apply_eq_sum`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L144).
+**`GlobalGaugeGroup.actionFam_apply_eq_sum`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L144).
 
 > The action of families expanded in bases of the gauge algebra and the value space.
 
@@ -119,7 +119,7 @@ lemma actionFam_apply_eq_sum {ι κ : Type} [Fintype ι] [Fintype κ]
       ∑ j, ∑ k, φ (act (bg j) (bv k)) • (f (bg.coord j) * g (bv.coord k))
 ```
 
-**`GlobalGaugeGroup.actionFamConv_eq_sum`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L155).
+**`GlobalGaugeGroup.actionFamConv_eq_sum`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L155).
 
 > The derived action family expanded in bases.
 
@@ -132,7 +132,7 @@ lemma actionFamConv_eq_sum {ι κ : Type} [Fintype ι] [Fintype κ]
       derivConv (fun x => A x ρ (bg.coord j)) (fun y => Fm y (bv.coord k)) s
 ```
 
-**`GlobalGaugeGroup.actionFamConv_sum_fam`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L165).
+**`GlobalGaugeGroup.actionFamConv_sum_fam`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L165).
 
 > The derived action family is linear in the matter family.
 
@@ -144,7 +144,7 @@ lemma actionFamConv_sum_fam {ι : Type} [Fintype ι] (ρ : Fin 1 ⊕ Fin 3) (c :
       ∑ i, c i • actionFamConv A act ρ (H i) s φ
 ```
 
-**`GlobalGaugeGroup.repLorentz_actionFamConv`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L179).
+**`GlobalGaugeGroup.repLorentz_actionFamConv`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L179).
 
 > The Lorentz law of the derived action family. The derivative slots mix, the direction
 > of the gauge field mixes by its own column, and the value index is carried by the
@@ -159,7 +159,7 @@ lemma repLorentz_actionFamConv (Λ : SL(2,ℂ)) (ρ : Fin 1 ⊕ Fin 3)
       ∑ a, L[Λ] a ρ • lorentzMix Λ (fun t => actionFamConv A act a Fm' t φ) s 0
 ```
 
-**`GlobalGaugeGroup.dual_twist`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L195).
+**`GlobalGaugeGroup.dual_twist`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L195).
 
 > The twist of the value index past the gauge action. An endomorphism commuting with
 > the gauge action may be moved from the dual basis onto the dual vector.
@@ -172,7 +172,7 @@ lemma dual_twist {κ : Type} [Fintype κ] (bv : Module.Basis κ ℂ V) (T : V �
       ∑ k, (T.dualMap φ) (act c (bv k)) • ψ (bv.coord k)
 ```
 
-**`GlobalGaugeGroup.actionFam_comp_dual`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L209).
+**`GlobalGaugeGroup.actionFam_comp_dual`**, a lemma, [line 209](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L209).
 
 > The contragredient action may be pulled out of an action of families, provided the
 > gauge action commutes with it on the value space.
@@ -185,7 +185,7 @@ lemma actionFam_comp_dual (T : V →ₗ[ℂ] V)
     actionFam act f (g ∘ₗ T.dualMap) φ = actionFam act f g (T.dualMap φ)
 ```
 
-**`GlobalGaugeGroup.actionFamConv_comp_dual`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L219).
+**`GlobalGaugeGroup.actionFamConv_comp_dual`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L219).
 
 > The contragredient action may be pulled out of a derived action family.
 
@@ -200,7 +200,7 @@ lemma actionFamConv_comp_dual (T : V →ₗ[ℂ] V)
 
 ## C. The Lorentz law of the covariant tower
 
-**`GlobalGaugeGroup.repLorentz_covDerivIter`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L238).
+**`GlobalGaugeGroup.repLorentz_covDerivIter`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L238).
 
 > The Lorentz law of the iterated covariant derivative of a matter family. The ordered
 > covariant slots mix by their own columns and the multiset of plain derivative slots
@@ -218,7 +218,7 @@ lemma repLorentz_covDerivIter {rep : Representation ℂ SL(2,ℂ) V}
         lorentzMix Λ (fun t => covDerivIter A act F n p t (rep.dual Λ φ)) s 0
 ```
 
-**`GlobalGaugeGroup.isLorentzCovDerivTransforms_covDerivIter`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L260).
+**`GlobalGaugeGroup.isLorentzCovDerivTransforms_covDerivIter`**, a lemma, [line 260](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L260).
 
 > The iterated covariant derivative of a matter family transforms as the covariant
 > derivatives of a Lorentz-covariant field, given the Lorentz law of the bare symbols,
@@ -233,7 +233,7 @@ lemma isLorentzCovDerivTransforms_covDerivIter {rep : Representation ℂ SL(2,�
     IsLorentzCovDerivTransforms repLorentz rep (fun {n} l => covDerivIter A act F n l 0)
 ```
 
-**`GlobalGaugeGroup.actionConj_comm_repConj`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L272).
+**`GlobalGaugeGroup.actionConj_comm_repConj`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L272).
 
 > Conjugation preserves the commutation of the gauge action with the Lorentz action,
 > since both are read on the conjugate module through the same underlying maps.
@@ -246,7 +246,7 @@ lemma actionConj_comm_repConj (rep : Representation ℂ SL(2,ℂ) V)
       rep.conj Λ (actionConj act c v)
 ```
 
-**`GlobalGaugeGroup.isLorentzCovDerivTransforms_covDerivIter_conj`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L282).
+**`GlobalGaugeGroup.isLorentzCovDerivTransforms_covDerivIter_conj`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean#L282).
 
 > The Lorentz law of the covariant tower of a conjugate family, from the commutation of
 > the gauge action with the Lorentz action of the unconjugated species.
@@ -268,4 +268,4 @@ lemma isLorentzCovDerivTransforms_covDerivIter_conj {rep : Representation ℂ SL
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/LorentzCovariantDeriv.lean)

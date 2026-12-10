@@ -8,7 +8,7 @@ proof: formalized
 
 # The global gauge group Sp(n)
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Sp`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean): 5 declarations, 5 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Sp`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean): 5 declarations, 5 with a docstring.
 
 > The compact symplectic group, as a global gauge group.
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Sp`, 
 
 ## A. The group Sp(n)
 
-**`GlobalGaugeGroup.compactSymplecticGroup`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L60).
+**`GlobalGaugeGroup.compactSymplecticGroup`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L60).
 
 > The unitary `2n × 2n` complex matrices `A` preserving the symplectic form,
 > `A J Aᵀ = J`.
@@ -47,7 +47,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.Sp`, 
 def compactSymplecticGroup (n : ℕ) : Submonoid (Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℂ)
 ```
 
-**`GlobalGaugeGroup.Sp`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L65).
+**`GlobalGaugeGroup.Sp`**, a def, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L65).
 
 > The global gauge group `Sp(n)`, the unitary `2n × 2n` complex matrices preserving the
 > symplectic form. Unitarity and the symplectic condition are both closed conditions.
@@ -58,7 +58,7 @@ def Sp (n : ℕ) : GlobalGaugeGroup (Fin n ⊕ Fin n)
 
 ## B. Membership
 
-**`GlobalGaugeGroup.mem_compactSymplecticGroup_iff`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L80).
+**`GlobalGaugeGroup.mem_compactSymplecticGroup_iff`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L80).
 
 > A matrix lies in the unitary symplectic matrices exactly when it is unitary and
 > symplectic.
@@ -69,7 +69,7 @@ lemma mem_compactSymplecticGroup_iff {n : ℕ} {A : Matrix (Fin n ⊕ Fin n) (Fi
       A ∈ unitaryGroup (Fin n ⊕ Fin n) ℂ ∧ A ∈ symplecticGroup (Fin n) ℂ
 ```
 
-**`GlobalGaugeGroup.star_mem_compactSymplecticGroup`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L87).
+**`GlobalGaugeGroup.star_mem_compactSymplecticGroup`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L87).
 
 > The conjugate transpose of a unitary symplectic matrix is unitary symplectic, being its
 > inverse.
@@ -79,7 +79,7 @@ lemma star_mem_compactSymplecticGroup {n : ℕ} {A : Matrix (Fin n ⊕ Fin n) (F
     (hA : A ∈ compactSymplecticGroup n) : star A ∈ compactSymplecticGroup n
 ```
 
-**`GlobalGaugeGroup.mem_Sp_iff`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L95).
+**`GlobalGaugeGroup.mem_Sp_iff`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean#L95).
 
 > An invertible matrix lies in `Sp(n)` exactly when it is unitary and symplectic.
 
@@ -95,4 +95,4 @@ lemma mem_Sp_iff {n : ℕ} {g : GeneralLinearGroup (Fin n ⊕ Fin n) ℂ} :
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Sp.lean)

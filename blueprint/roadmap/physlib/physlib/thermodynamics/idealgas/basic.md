@@ -8,7 +8,7 @@ proof: formalized
 
 # Ideal gas: basic entropy and adiabatic relations
 
-The module `Physlib.Thermodynamics.IdealGas.Basic`, [Physlib/Thermodynamics/IdealGas/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Thermodynamics/IdealGas/Basic.lean): 4 declarations, 4 with a docstring, 2 listed as significant.
+The module `Physlib.Thermodynamics.IdealGas.Basic`, [Physlib/Thermodynamics/IdealGas/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Thermodynamics/IdealGas/Basic.lean): 4 declarations, 4 with a docstring, 2 listed as significant.
 
 > In this module we formalize a simple thermodynamic model of a monophase
 > ideal gas. We:
@@ -22,7 +22,7 @@ The module `Physlib.Thermodynamics.IdealGas.Basic`, [Physlib/Thermodynamics/Idea
 >   2. (U\_a/U\_b)^c (V\_a/V\_b) = 1,
 >   3. U\_a^c V\_a = U\_b^c V\_b (the latter follows from (2)).
 
-**`entropy`**, a def, [line 34](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Thermodynamics/IdealGas/Basic.lean#L34).
+**`entropy`**, a def, [line 34](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Thermodynamics/IdealGas/Basic.lean#L34).
 
 > Entropy of a monophase ideal gas:
 > S(U,V,N) = N s0 + N R (c log(U/U0) + log(V/V0) - (c+1) log(N/N0)).
@@ -32,7 +32,7 @@ def entropy
     (c R s0 U0 V0 N0 : ℝ) (U V N : ℝ) : ℝ
 ```
 
-**`adiabatic_relation_log`**, a theorem, [line 46](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Thermodynamics/IdealGas/Basic.lean#L46). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/scripts/lint/exemptions/Theorems.txt).
+**`adiabatic_relation_log`**, a theorem, [line 46](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Thermodynamics/IdealGas/Basic.lean#L46). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/scripts/lint/exemptions/Theorems.txt).
 
 > Adiabatic relation in logarithmic form:
 > If S(Ua,Va,N) = S(Ub,Vb,N) with N fixed,
@@ -53,7 +53,7 @@ theorem adiabatic_relation_log
     c * log (Ua / Ub) + log (Va / Vb) = 0
 ```
 
-**`adiabatic_relation_UaUbVaVb`**, a theorem, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Thermodynamics/IdealGas/Basic.lean#L75). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/scripts/lint/exemptions/Theorems.txt).
+**`adiabatic_relation_UaUbVaVb`**, a theorem, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Thermodynamics/IdealGas/Basic.lean#L75). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/scripts/lint/exemptions/Theorems.txt).
 
 > Adiabatic relation in product form:
 > If S(Ua,Va,N) = S(Ub,Vb,N) with N fixed,
@@ -74,7 +74,7 @@ theorem adiabatic_relation_UaUbVaVb
     (Real.rpow (Ua / Ub) c) * (Va / Vb) = 1
 ```
 
-**`adiabatic_relation_Ua_mul_Va_eq_Ub_mul_Vb`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Thermodynamics/IdealGas/Basic.lean#L97).
+**`adiabatic_relation_Ua_mul_Va_eq_Ub_mul_Vb`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Thermodynamics/IdealGas/Basic.lean#L97).
 
 > Adiabatic relation in conserved form:
 > If S(Ua,Va,N) = S(Ub,Vb,N) with N fixed,
@@ -101,4 +101,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Thermodynamics/IdealGas/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Thermodynamics/IdealGas/Basic.lean)
+- [Physlib/Thermodynamics/IdealGas/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Thermodynamics/IdealGas/Basic.lean)

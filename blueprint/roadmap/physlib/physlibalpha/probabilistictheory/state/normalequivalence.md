@@ -8,7 +8,7 @@ proof: formalized
 
 # Normal states give normal weights
 
-The module `PhyslibAlpha.ProbabilisticTheory.State.NormalEquivalence`, [PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.ProbabilisticTheory.State.NormalEquivalence`, [PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean): 1 declaration, 1 with a docstring.
 
 > The weight of a normal state is a normal weight.
 
@@ -27,7 +27,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.State.NormalEquivalence`, [PhyslibA
 
 ## A. Normal weights from normal states
 
-**`PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.IsNormal.toWeight_isNormal`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean#L51).
+**`PhyslibAlpha.ProbabilisticTheory.UnitalPositiveLinearMap.IsNormal.toWeight_isNormal`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean#L51).
 
 > A normal state induces a normal weight.  No new normality predicate is introduced: the proof
 > transports a nonempty directed positive set to `E`, applies the canonical state predicate, and
@@ -44,4 +44,4 @@ lemma IsNormal.toWeight_isNormal {s : 𝓢[ℝ, E]} (hs : s.IsNormal) : s.toWeig
 
 ## Sources
 
-- [PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean)
+- [PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/State/NormalEquivalence.lean)

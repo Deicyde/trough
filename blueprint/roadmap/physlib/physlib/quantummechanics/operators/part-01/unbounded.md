@@ -8,7 +8,7 @@ proof: formalized
 
 # Unbounded operators (Operators/Unbounded)
 
-The module `Physlib.QuantumMechanics.Operators.Unbounded`, [Physlib/QuantumMechanics/Operators/Unbounded.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean): 17 declarations, 12 with a docstring.
+The module `Physlib.QuantumMechanics.Operators.Unbounded`, [Physlib/QuantumMechanics/Operators/Unbounded.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean): 17 declarations, 12 with a docstring.
 
 ## i. Overview
 
@@ -27,7 +27,7 @@ The module `Physlib.QuantumMechanics.Operators.Unbounded`, [Physlib/QuantumMecha
 
 ## A. Definition of unbounded operator
 
-**`LinearPMap.IsUnbounded`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L54).
+**`LinearPMap.IsUnbounded`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L54).
 
 > A `LinearPMap` is an unbounded operator if it has dense domain and is closable.
 
@@ -35,7 +35,7 @@ The module `Physlib.QuantumMechanics.Operators.Unbounded`, [Physlib/QuantumMecha
 def IsUnbounded (U : H →ₗ.[ℂ] H') : Prop
 ```
 
-**`LinearPMap.isUnbounded_def`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L56).
+**`LinearPMap.isUnbounded_def`**, a lemma, [line 56](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L56).
 
 ```lean
 lemma isUnbounded_def : U.IsUnbounded ↔ U.HasDenseDomain ∧ U.IsClosable
@@ -43,7 +43,7 @@ lemma isUnbounded_def : U.IsUnbounded ↔ U.HasDenseDomain ∧ U.IsClosable
 
 ## B. Unbounded from dense domain and closable
 
-**`LinearPMap.HasDenseDomain.isUnbounded_iff_isClosable`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L63).
+**`LinearPMap.HasDenseDomain.isUnbounded_iff_isClosable`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L63).
 
 > A densely defined operators is unbounded *if and only if* it is closable.
 
@@ -52,7 +52,7 @@ lemma HasDenseDomain.isUnbounded_iff_isClosable (h : U.HasDenseDomain) :
     U.IsUnbounded ↔ U.IsClosable
 ```
 
-**`LinearPMap.IsClosable.isUnbounded_iff_hasDenseDomain`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L68).
+**`LinearPMap.IsClosable.isUnbounded_iff_hasDenseDomain`**, a lemma, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L68).
 
 > A closable operator is unbounded *if and only if* it is densely defined.
 
@@ -61,7 +61,7 @@ lemma IsClosable.isUnbounded_iff_hasDenseDomain (h : U.IsClosable) :
     U.IsUnbounded ↔ U.HasDenseDomain
 ```
 
-**`LinearPMap.IsClosed.isUnbounded_iff_hasDenseDomain`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L73).
+**`LinearPMap.IsClosed.isUnbounded_iff_hasDenseDomain`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L73).
 
 > A closed operator is unbounded *if and only if* it is densely defined.
 
@@ -71,7 +71,7 @@ lemma IsClosed.isUnbounded_iff_hasDenseDomain (h : U.IsClosed) : U.IsUnbounded �
 
 ## C. Properties of unbounded operators
 
-**`LinearPMap.IsUnbounded.hasDenseDomain`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L87).
+**`LinearPMap.IsUnbounded.hasDenseDomain`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L87).
 
 > An unbounded operator is densely defined.
 
@@ -79,7 +79,7 @@ lemma IsClosed.isUnbounded_iff_hasDenseDomain (h : U.IsClosed) : U.IsUnbounded �
 lemma hasDenseDomain : U.HasDenseDomain
 ```
 
-**`LinearPMap.IsUnbounded.isClosable`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L90).
+**`LinearPMap.IsUnbounded.isClosable`**, a lemma, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L90).
 
 > An unbounded operator is closable.
 
@@ -89,13 +89,13 @@ lemma isClosable : U.IsClosable
 
 ### C.1. Algebraic
 
-**`LinearPMap.IsUnbounded.smul`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L97).
+**`LinearPMap.IsUnbounded.smul`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L97).
 
 ```lean
 protected lemma smul (c : ℂ) : (c • U).IsUnbounded
 ```
 
-**`LinearPMap.IsUnbounded.neg`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L100).
+**`LinearPMap.IsUnbounded.neg`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L100).
 
 ```lean
 protected lemma neg : (-U).IsUnbounded
@@ -103,7 +103,7 @@ protected lemma neg : (-U).IsUnbounded
 
 ### C.2. Adjoints and closures
 
-**`LinearPMap.IsUnbounded.adjoint`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L107).
+**`LinearPMap.IsUnbounded.adjoint`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L107).
 
 > The adjoint of an unbounded operator is unbounded.
 
@@ -111,7 +111,7 @@ protected lemma neg : (-U).IsUnbounded
 lemma adjoint [CompleteSpace H] [CompleteSpace H'] : U†.IsUnbounded
 ```
 
-**`LinearPMap.IsUnbounded.closure`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L126).
+**`LinearPMap.IsUnbounded.closure`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L126).
 
 > The closure of an unbounded operator is unbounded.
 
@@ -119,7 +119,7 @@ lemma adjoint [CompleteSpace H] [CompleteSpace H'] : U†.IsUnbounded
 lemma closure : U.closure.IsUnbounded
 ```
 
-**`LinearPMap.IsUnbounded.adjoint_closure_eq_adjoint`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L130).
+**`LinearPMap.IsUnbounded.adjoint_closure_eq_adjoint`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L130).
 
 > An unbounded operator has the same adjoint as its closure.
 
@@ -127,7 +127,7 @@ lemma closure : U.closure.IsUnbounded
 lemma adjoint_closure_eq_adjoint [CompleteSpace H] : U.closure† = U†
 ```
 
-**`LinearPMap.IsUnbounded.adjoint_adjoint_eq_closure`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L140).
+**`LinearPMap.IsUnbounded.adjoint_adjoint_eq_closure`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L140).
 
 > The double adjoint of an unbounded operator is its closure.
 
@@ -135,13 +135,13 @@ lemma adjoint_closure_eq_adjoint [CompleteSpace H] : U.closure† = U†
 lemma adjoint_adjoint_eq_closure [CompleteSpace H] [CompleteSpace H'] : U†† = U.closure
 ```
 
-**`LinearPMap.IsUnbounded.le_adjoint_adjoint`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L148).
+**`LinearPMap.IsUnbounded.le_adjoint_adjoint`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L148).
 
 ```lean
 lemma le_adjoint_adjoint [CompleteSpace H] [CompleteSpace H'] : U ≤ U††
 ```
 
-**`LinearPMap.IsUnbounded.isClosed_iff`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L151).
+**`LinearPMap.IsUnbounded.isClosed_iff`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L151).
 
 ```lean
 lemma isClosed_iff [CompleteSpace H] [CompleteSpace H'] : U.IsClosed ↔ U†† = U
@@ -149,7 +149,7 @@ lemma isClosed_iff [CompleteSpace H] [CompleteSpace H'] : U.IsClosed ↔ U††
 
 ### C.3. Range, kernel and orthogonal subspaces
 
-**`LinearPMap.IsUnbounded.orthogonal_adjoint_range`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L159).
+**`LinearPMap.IsUnbounded.orthogonal_adjoint_range`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L159).
 
 > `U†.rangeᗮ = U.closure.ker`
 
@@ -158,7 +158,7 @@ lemma orthogonal_adjoint_range [CompleteSpace H] [CompleteSpace H'] :
     U†.toFun.rangeᗮ = U.closure.toFun.ker.map U.closure.domain.subtype
 ```
 
-**`LinearPMap.IsUnbounded.orthogonal_closure_ker`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean#L164).
+**`LinearPMap.IsUnbounded.orthogonal_closure_ker`**, a lemma, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean#L164).
 
 > `U.closure.kerᗮ = U†.range`
 
@@ -173,4 +173,4 @@ lemma orthogonal_closure_ker [CompleteSpace H] [CompleteSpace H'] :
 
 ## Sources
 
-- [Physlib/QuantumMechanics/Operators/Unbounded.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/Unbounded.lean)
+- [Physlib/QuantumMechanics/Operators/Unbounded.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/Unbounded.lean)

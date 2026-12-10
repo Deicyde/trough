@@ -8,7 +8,7 @@ proof: formalized
 
 # The vector Potential (TemperedDistributional/VectorPotential)
 
-The module `Physlib.Electromagnetism.TemperedDistributional.VectorPotential`, [Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.Electromagnetism.TemperedDistributional.VectorPotential`, [Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean): 1 declaration, 1 with a docstring.
 
 ## i. Overview
 
@@ -32,7 +32,7 @@ The module `Physlib.Electromagnetism.TemperedDistributional.VectorPotential`, [P
 
 ## A. Vector potential for distributions
 
-**`Electromagnetism.TempDistElectromagneticPotential.vectorPotential`**, a def, [line 62](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean#L62).
+**`Electromagnetism.TempDistElectromagneticPotential.vectorPotential`**, a def, [line 62](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean#L62).
 
 > The vector potential of an electromagnetic potential which is a distribution.
 
@@ -48,4 +48,4 @@ noncomputable def vectorPotential {d} (c : SpeedOfLight) :
 
 ## Sources
 
-- [Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean)
+- [Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean)

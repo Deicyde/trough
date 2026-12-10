@@ -2,10 +2,13 @@
 navigation: transparent
 ---
 
-# Analyticity and dense… to Positive-definite sesquilinear…
+# Analyticity and dense… to A determinant bound for…
 
 - [Analyticity and dense non-vanishing sets](analytic.md)
+- [Homomorphisms into compact groups](compactgrouphom.md)
+- [Complete positivity of linear maps](completelypositivemap.md)
 - [Upgrading a real-linear map to a complex-linear one](complexlinear.md)
+- [Countably separated measurable spaces](countablyseparated.md)
 - [Cutoff functions](cutoff.md)
 - [Distribution](distribution.md)
 - [Derivatives of the exponential in a Banach algebra](exponential.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Orthogonal matrices and the dot product](orthogonalmatrix.md)
 - [Pairings with dual bases](perfectpairing.md)
 - [A determinant bound for positive semidefinite matrices](possemidef.md)
-- [Constructions on representations](representation.md)
-- [Schur triangulation](schurtriangulation.md)
-- [Positive-definite sesquilinear forms](sesquilinearform.md)

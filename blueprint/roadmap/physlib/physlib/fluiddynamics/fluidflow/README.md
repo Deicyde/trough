@@ -1,6 +1,6 @@
 # FluidFlow
 
-The folder [Physlib/FluidDynamics/FluidFlow/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/FluidFlow): 6 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/FluidDynamics/FluidFlow/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/FluidFlow): 6 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [Basic API for fluid flows](basic.md)
 - [Continuity equation for fluid flows](continuity.md)

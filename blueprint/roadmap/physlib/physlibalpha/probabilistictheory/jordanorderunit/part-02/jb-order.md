@@ -8,7 +8,7 @@ proof: formalized
 
 # The positive cone of a JB-algebra
 
-The module `PhyslibAlpha.ProbabilisticTheory.JordanOrderUnit.JB.Order`, [PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.ProbabilisticTheory.JordanOrderUnit.JB.Order`, [PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean): 1 declaration, 1 with a docstring.
 
 > In an ordered JB-algebra the nonnegative observables are exactly the squares.
 
@@ -27,7 +27,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.JordanOrderUnit.JB.Order`, [Physlib
 
 ## A. Nonnegative observables are squares
 
-**`PhyslibAlpha.ProbabilisticTheory.JBAlgebra.nonneg_iff_exists_mul_self`**, a lemma, [line 46](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean#L46).
+**`PhyslibAlpha.ProbabilisticTheory.JBAlgebra.nonneg_iff_exists_mul_self`**, a lemma, [line 46](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean#L46).
 
 > **The nonnegative observables of an ordered JB-algebra are the squares.**
 
@@ -46,4 +46,4 @@ lemma nonneg_iff_exists_mul_self (a : E) :
 
 ## Sources
 
-- [PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean)
+- [PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB/Order.lean)

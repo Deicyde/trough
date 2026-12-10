@@ -8,11 +8,11 @@ proof: formalized
 
 # The Pure U(1) case with 1 fermion
 
-The module `Physlib.QFT.QED.AnomalyCancellation.LowDim.One`, [Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean): 1 declaration, none with a docstring.
+The module `Physlib.QFT.QED.AnomalyCancellation.LowDim.One`, [Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean): 1 declaration, none with a docstring.
 
 > We show that in this case the charge must be zero.
 
-**`PureU1.One.solEqZero`**, a lemma, [line 26](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean#L26).
+**`PureU1.One.solEqZero`**, a lemma, [line 26](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean#L26).
 
 ```lean
 lemma solEqZero (S : (PureU1 1).LinSols) : S = 0
@@ -24,4 +24,4 @@ lemma solEqZero (S : (PureU1 1).LinSols) : S = 0
 
 ## Sources
 
-- [Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean)
+- [Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean)

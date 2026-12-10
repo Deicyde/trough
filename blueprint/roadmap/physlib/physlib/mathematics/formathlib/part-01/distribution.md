@@ -8,7 +8,7 @@ proof: formalized
 
 # Distribution
 
-The module `Physlib.Mathematics.ForMathlib.Distribution`, [Physlib/Mathematics/ForMathlib/Distribution.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Distribution.lean): 2 declarations, 1 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.Distribution`, [Physlib/Mathematics/ForMathlib/Distribution.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Distribution.lean): 2 declarations, 1 with a docstring.
 
 ## i. Overview
 
@@ -26,7 +26,7 @@ The module `Physlib.Mathematics.ForMathlib.Distribution`, [Physlib/Mathematics/F
 
 ## A. Continuous linear maps
 
-**`Distribution.compContinuousLinearEquiv`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Distribution.lean#L45).
+**`Distribution.compContinuousLinearEquiv`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Distribution.lean#L45).
 
 > Having defined a CLM between test functions, we now define a continuous linear map between spaces
 > of distributions `𝓓'(Ω, F)` and `𝓓'(Ω', F)`.
@@ -40,7 +40,7 @@ noncomputable def compContinuousLinearEquiv {E E'} [NormedAddCommGroup E]
     Distribution Ω F ⊤ →L[ℝ] Distribution Ω' F ⊤
 ```
 
-**`Distribution.compContinuousLinearEquiv_apply_apply`**, a lemma, [line 53](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Distribution.lean#L53).
+**`Distribution.compContinuousLinearEquiv_apply_apply`**, a lemma, [line 53](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Distribution.lean#L53).
 
 ```lean
 lemma compContinuousLinearEquiv_apply_apply {E E'} [NormedAddCommGroup E]
@@ -59,4 +59,4 @@ lemma compContinuousLinearEquiv_apply_apply {E E'} [NormedAddCommGroup E]
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/Distribution.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Distribution.lean)
+- [Physlib/Mathematics/ForMathlib/Distribution.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Distribution.lean)

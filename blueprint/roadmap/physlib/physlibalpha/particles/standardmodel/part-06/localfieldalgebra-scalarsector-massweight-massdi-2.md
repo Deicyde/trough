@@ -8,7 +8,7 @@ proof: formalized
 
 # The Higgs invariants below mass weight eight
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.ScalarSector.MassWeight.MassDimLTEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean): 18 declarations, 18 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.ScalarSector.MassWeight.MassDimLTEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean): 18 declarations, 18 with a docstring.
 
 > The gauge and Lorentz invariants of the scalar sector below mass weight eight, the Higgs mass
 > term alone.
@@ -62,7 +62,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.ScalarSector.
 > (`ComplexVector.reducesInvariantsTo_bot_of_odd`); the spans are themselves stable, so
 > `ReducesInvariantsTo.sup` joins the two.
 
-**`StandardModel.ScalarSector.isEquivariant_up_rankOne_dotGaugeHiggs_left`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L92).
+**`StandardModel.ScalarSector.isEquivariant_up_rankOne_dotGaugeHiggs_left`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L92).
 
 > The isospin contraction of a once-derived Higgs tower against an underived conjugate
 > tower, read as a family indexed by its derivative slot, is a Lorentz vector.
@@ -73,7 +73,7 @@ lemma isEquivariant_up_rankOne_dotGaugeHiggs_left :
       (liftComponents fun d : Fin 1 → Fin 1 ⊕ Fin 3 => dotGaugeHiggs d ![])
 ```
 
-**`StandardModel.ScalarSector.isEquivariant_up_rankOne_dotGaugeHiggs_right`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L102).
+**`StandardModel.ScalarSector.isEquivariant_up_rankOne_dotGaugeHiggs_right`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L102).
 
 > The isospin contraction of an underived Higgs tower against a once-derived conjugate
 > tower is a Lorentz vector in the same way.
@@ -84,7 +84,7 @@ lemma isEquivariant_up_rankOne_dotGaugeHiggs_right :
       (liftComponents fun d : Fin 1 → Fin 1 ⊕ Fin 3 => dotGaugeHiggs ![] d)
 ```
 
-**`StandardModel.ScalarSector.dotSpan_one_zero_eq`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L112).
+**`StandardModel.ScalarSector.dotSpan_one_zero_eq`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L112).
 
 > The span of the isospin contractions with one derivative on the Higgs tower is the
 > span of the components of the corresponding Lorentz vector.
@@ -95,7 +95,7 @@ lemma dotSpan_one_zero_eq :
       = Submodule.span ℂ (Set.range fun d : Fin 1 → Fin 1 ⊕ Fin 3 => dotGaugeHiggs d ![])
 ```
 
-**`StandardModel.ScalarSector.dotSpan_zero_one_eq`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L121).
+**`StandardModel.ScalarSector.dotSpan_zero_one_eq`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L121).
 
 > The span of the isospin contractions with one derivative on the conjugate tower is the
 > span of the components of the corresponding Lorentz vector.
@@ -113,7 +113,7 @@ lemma dotSpan_zero_one_eq :
 > of Lorentz matrix entries, that is not at all, and the contraction and the whole line
 > through it are fixed.  Nothing peels off here; the line is the answer.
 
-**`StandardModel.ScalarSector.repLorentz_dotGaugeHiggs_zero`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L141).
+**`StandardModel.ScalarSector.repLorentz_dotGaugeHiggs_zero`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L141).
 
 > The underived isospin contraction is a Lorentz scalar.
 
@@ -123,7 +123,7 @@ lemma repLorentz_dotGaugeHiggs_zero (g : SL(2,ℂ)) :
       = dotGaugeHiggs ![] ![]
 ```
 
-**`StandardModel.ScalarSector.dotSpan_zero_zero_eq`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L148).
+**`StandardModel.ScalarSector.dotSpan_zero_zero_eq`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L148).
 
 > The span of the underived isospin contractions is the line through the mass term.
 
@@ -132,7 +132,7 @@ lemma dotSpan_zero_zero_eq :
     dotSpan 0 0 = ℂ ∙ dotGaugeHiggs (![] : Fin 0 → Fin 1 ⊕ Fin 3) ![]
 ```
 
-**`StandardModel.ScalarSector.repLorentz_of_mem_dotSpan_zero_zero`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L158).
+**`StandardModel.ScalarSector.repLorentz_of_mem_dotSpan_zero_zero`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L158).
 
 > Every element of the line through the underived isospin contraction is a Lorentz
 > invariant.
@@ -143,7 +143,7 @@ lemma repLorentz_of_mem_dotSpan_zero_zero (g : SL(2,ℂ)) {y : fieldData.LocalCo
     repLorentzGroup g y = y
 ```
 
-**`StandardModel.ScalarSector.rep_of_mem_dotSpan`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L166).
+**`StandardModel.ScalarSector.rep_of_mem_dotSpan`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L166).
 
 > Every element of a span of isospin contractions is a gauge invariant.
 
@@ -153,7 +153,7 @@ lemma rep_of_mem_dotSpan {n m : ℕ} (g : GaugeGroupI) {y : fieldData.LocalCovFi
     repGaugeGroupI g y = y
 ```
 
-**`StandardModel.ScalarSector.dotSpan_zero_zero_le_massWeightSubmodule`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L172).
+**`StandardModel.ScalarSector.dotSpan_zero_zero_le_massWeightSubmodule`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L172).
 
 > The line through the underived isospin contraction lies in mass weight four.
 
@@ -169,7 +169,7 @@ lemma dotSpan_zero_zero_le_massWeightSubmodule :
 > for the Lorentz group, since a single covector index carries no invariant contraction, and
 > `ReducesInvariantsTo.sup` joins them: nothing is left behind.
 
-**`StandardModel.ScalarSector.reducesInvariantsTo_dotSpan_one_zero_sup_zero_one`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L192).
+**`StandardModel.ScalarSector.reducesInvariantsTo_dotSpan_one_zero_sup_zero_one`**, a lemma, [line 192](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L192).
 
 > The once-derived isospin contractions reduce to `⊥` for the Lorentz group. Each span is
 > spanned by a Lorentz vector, and a single covector index carries no invariant.
@@ -189,7 +189,7 @@ lemma reducesInvariantsTo_dotSpan_one_zero_sup_zero_one :
 > statement has the shape of the weight-eight one and of the other sectors' below-eight ones,
 > whose spans happen to be trivial.
 
-**`StandardModel.ScalarSector.lorentzContractionLTEightSpan`**, a def, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L220).
+**`StandardModel.ScalarSector.lorentzContractionLTEightSpan`**, a def, [line 220](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L220).
 
 > The gauge and Lorentz invariants of the scalar sector at mass weight `w` for
 > `0 < w < 8`, the line through the Higgs mass term at weight four, and nothing at any
@@ -200,7 +200,7 @@ noncomputable def lorentzContractionLTEightSpan
     (w : ℕ) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.ScalarSector.lorentzContractionLTEightSpan_le_massWeightSubmodule`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L225).
+**`StandardModel.ScalarSector.lorentzContractionLTEightSpan_le_massWeightSubmodule`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L225).
 
 > The surviving span at weight `w` lies in the mass-weight submodule of weight `w`.
 
@@ -209,7 +209,7 @@ lemma lorentzContractionLTEightSpan_le_massWeightSubmodule (w : ℕ) :
     lorentzContractionLTEightSpan w ≤ massWeightSubmodule w
 ```
 
-**`StandardModel.ScalarSector.rep_of_mem_lorentzContractionLTEightSpan`**, a lemma, [line 234](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L234).
+**`StandardModel.ScalarSector.rep_of_mem_lorentzContractionLTEightSpan`**, a lemma, [line 234](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L234).
 
 > Every element of the surviving span is a gauge invariant.
 
@@ -219,7 +219,7 @@ lemma rep_of_mem_lorentzContractionLTEightSpan (w : ℕ) (g : GaugeGroupI)
     (hy : y ∈ lorentzContractionLTEightSpan w) : repGaugeGroupI g y = y
 ```
 
-**`StandardModel.ScalarSector.repLorentz_of_mem_lorentzContractionLTEightSpan`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L244).
+**`StandardModel.ScalarSector.repLorentz_of_mem_lorentzContractionLTEightSpan`**, a lemma, [line 244](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L244).
 
 > Every element of the surviving span is a Lorentz invariant.
 
@@ -229,7 +229,7 @@ lemma repLorentz_of_mem_lorentzContractionLTEightSpan (w : ℕ) (g : SL(2,ℂ))
     (hy : y ∈ lorentzContractionLTEightSpan w) : repLorentzGroup g y = y
 ```
 
-**`StandardModel.ScalarSector.isFixedBy_lorentzContractionLTEightSpan`**, a lemma, [line 254](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L254).
+**`StandardModel.ScalarSector.isFixedBy_lorentzContractionLTEightSpan`**, a lemma, [line 254](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L254).
 
 > The surviving span below weight eight is fixed pointwise by both groups.
 
@@ -238,7 +238,7 @@ lemma isFixedBy_lorentzContractionLTEightSpan (w : ℕ) :
     IsFixedBy (gaugeLorentzMaps repGaugeGroupI repLorentzGroup) (lorentzContractionLTEightSpan w)
 ```
 
-**`StandardModel.ScalarSector.reducesInvariantsTo_lorentzContractionLTEightSpan`**, a lemma, [line 265](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L265).
+**`StandardModel.ScalarSector.reducesInvariantsTo_lorentzContractionLTEightSpan`**, a lemma, [line 265](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L265).
 
 > Below mass weight eight the scalar sector reduces, for the gauge and Lorentz groups
 > together, to the surviving span. The four odd weights are trivial submodules, weight two
@@ -252,7 +252,7 @@ lemma reducesInvariantsTo_lorentzContractionLTEightSpan {w : ℕ} (hw0 : 0 < w) 
       (lorentzContractionLTEightSpan w)
 ```
 
-**`StandardModel.ScalarSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L291).
+**`StandardModel.ScalarSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 291](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L291).
 
 > The classification below mass weight eight as an equivalence, in the shape of
 > `mem_massWeightSubmodule_eight_sup_and_gauge_lorentz_invariant_iff`. An element of
@@ -273,7 +273,7 @@ lemma mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff (w : 
           ∧ x - y ∈ lorentzContractionLTEightSpan w
 ```
 
-**`StandardModel.ScalarSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L308).
+**`StandardModel.ScalarSector.mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 308](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean#L308).
 
 > The same classification without the existential. Below mass weight eight an element of
 > `massWeightSubmodule w ⊔ S` fixed by both groups is an element of the surviving span
@@ -301,4 +301,4 @@ lemma mem_massWeightSubmodule_lt_eight_sup_and_gauge_lorentz_invariant_iff_mem (
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/ScalarSector/MassWeight/MassDimLTEight.lean)

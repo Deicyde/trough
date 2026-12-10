@@ -1,8 +1,8 @@
 # WaveVectorSpace
 
-The folder [Physlib/SpaceAndTime/WaveVectorSpace/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace): 5 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/SpaceAndTime/WaveVectorSpace/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace): 6 modules, an article each, in path order with Basic.lean first in its folder.
 
-The repository's API map for this folder, *Wavevector space* ([Physlib/SpaceAndTime/WaveVectorSpace/API-map.md](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
+The repository's API map for this folder, *Wavevector space* ([Physlib/SpaceAndTime/WaveVectorSpace/API-map.md](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/API-map.md)): its Content section, with the sentences it marks as not yet formalized left out (…). A citation \[n\] links the module its n-th Lean reference names.
 
 *Content (Alpha)*
 
@@ -29,11 +29,12 @@ Its references:
 - [Wave Vector Space](basic.md)
 - [Duality of `Space` and `WaveVectorSpace`](dualpairing.md)
 
-Modules in [Derivatives/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Derivatives):
+Modules in [Derivatives/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Derivatives):
 
 - [Derivatives on `WaveVectorSpace`](derivatives-basic.md)
 
-Modules in [Fourier/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/WaveVectorSpace/Fourier):
+Modules in [Fourier/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/WaveVectorSpace/Fourier):
 
 - [Fourier transforms between `Space` and `WaveVectorSpace`](fourier-basic.md)
+- [Fourier transforms between `L²(Space d, E)` and `L²(WaveVectorSpace d, E)`](fourier-l2space.md)
 - [Fourier transforms between `𝓢(Space d, E)` and `𝓢(WaveVectorSpace d, E)`](fourier-schwartzmap.md)

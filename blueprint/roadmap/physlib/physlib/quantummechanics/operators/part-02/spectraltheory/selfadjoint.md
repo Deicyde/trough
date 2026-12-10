@@ -8,7 +8,7 @@ proof: formalized
 
 # Spectral theory for self-adjoint operators
 
-The module `Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint`, [Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean): 7 declarations, 6 with a docstring.
+The module `Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint`, [Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean): 7 declarations, 6 with a docstring.
 
 ## i. Overview
 
@@ -31,13 +31,13 @@ The module `Physlib.QuantumMechanics.Operators.SpectralTheory.SelfAdjoint`, [Phy
 
 ## A. Resolvent set
 
-**`LinearPMap.IsSelfAdjoint.resolventSet_eq_regularityDomain`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L57).
+**`LinearPMap.IsSelfAdjoint.resolventSet_eq_regularityDomain`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L57).
 
 ```lean
 lemma resolventSet_eq_regularityDomain : ρ T = T.regularityDomain
 ```
 
-**`LinearPMap.IsSelfAdjoint.mem_resolventSet_of_im_ne_zero`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L71).
+**`LinearPMap.IsSelfAdjoint.mem_resolventSet_of_im_ne_zero`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L71).
 
 > Every non-real `z` lies in the resolvent set of a self-adjoint operator.
 
@@ -45,7 +45,7 @@ lemma resolventSet_eq_regularityDomain : ρ T = T.regularityDomain
 lemma mem_resolventSet_of_im_ne_zero {z : ℂ} (hz : z.im ≠ 0) : z ∈ ρ T
 ```
 
-**`LinearPMap.IsSelfAdjoint.sub_smul_surjective`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L77).
+**`LinearPMap.IsSelfAdjoint.sub_smul_surjective`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L77).
 
 > A self-adjoint operator has `T - z • 1` surjective for every non-real `z`: off the real
 > axis a self-adjoint operator has `z` in its resolvent set, so `T - z • 1` has full range.
@@ -54,7 +54,7 @@ lemma mem_resolventSet_of_im_ne_zero {z : ℂ} (hz : z.im ≠ 0) : z ∈ ρ T
 lemma sub_smul_surjective {z : ℂ} (hz : z.im ≠ 0) : Function.Surjective (T - z • 1).toFun
 ```
 
-**`LinearPMap.IsSelfAdjoint.mem_resolventSet_of_range_eq_top`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L82).
+**`LinearPMap.IsSelfAdjoint.mem_resolventSet_of_range_eq_top`**, a lemma, [line 82](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L82).
 
 > `(T - z • 1).range = ⊤` is a sufficient condition for `z ∈ ρ T`
 > (and it is a necessary condition by definition of `ρ`).
@@ -65,7 +65,7 @@ lemma mem_resolventSet_of_range_eq_top {z : ℂ} (h : (T - z • 1).toFun.range 
 
 ## B. Spectrum
 
-**`LinearPMap.IsSelfAdjoint.spectrum_real`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L97).
+**`LinearPMap.IsSelfAdjoint.spectrum_real`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L97).
 
 > The spectrum of a self-adjoint operator is real.
 
@@ -73,7 +73,7 @@ lemma mem_resolventSet_of_range_eq_top {z : ℂ} (h : (T - z • 1).toFun.range 
 lemma spectrum_real : σ T ⊆ range ofReal
 ```
 
-**`LinearPMap.IsSelfAdjoint.residualSpectrum_eq_empty`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L102).
+**`LinearPMap.IsSelfAdjoint.residualSpectrum_eq_empty`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L102).
 
 > The residual spectrum of a self-adjoint operator is empty.
 
@@ -83,7 +83,7 @@ lemma residualSpectrum_eq_empty : σʳ T = ∅
 
 ## C. Unitary conjugation
 
-**`LinearPMap.unitaryConj_isSelfAdjoint`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L121).
+**`LinearPMap.unitaryConj_isSelfAdjoint`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean#L121).
 
 > Unitary conjugation preserves self-adjointness: if `A` is a self-adjoint operator on `H` and
 > `u : H ≃ₗᵢ[ℂ] H'` is unitary, then `u A u⁻¹` is self-adjoint on `H'`. Symmetry, dense domain, and
@@ -105,4 +105,4 @@ lemma unitaryConj_isSelfAdjoint {A : H →ₗ.[ℂ] H} (hA : IsSelfAdjoint A) (u
 
 ## Sources
 
-- [Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean)
+- [Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean)

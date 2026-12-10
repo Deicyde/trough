@@ -8,7 +8,7 @@ proof: formalized
 
 # Uncertainty relations (Physlib)
 
-The module `Physlib.ProbabilisticTheory.CStarAlgebra.Uncertainty`, [Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean): 5 declarations, 5 with a docstring, 3 listed as significant.
+The module `Physlib.ProbabilisticTheory.CStarAlgebra.Uncertainty`, [Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean): 5 declarations, 5 with a docstring, 3 listed as significant.
 
 > Noncommuting observables cannot have arbitrarily small fluctuations in the same state.
 
@@ -42,7 +42,7 @@ The module `Physlib.ProbabilisticTheory.CStarAlgebra.Uncertainty`, [Physlib/Prob
 
 ## A. An uncertainty relation for a family of observables
 
-**`ProbabilisticTheory.State.covarianceMatrix_add_commutatorMatrix`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L67).
+**`ProbabilisticTheory.State.covarianceMatrix_add_commutatorMatrix`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L67).
 
 > `Σ + i Ω` is the matrix of values of `ω` on products of centered observables.
 
@@ -54,7 +54,7 @@ lemma covarianceMatrix_add_commutatorMatrix (ω : (ofCStarAlgebra 𝒜).State) {
       Matrix.of fun i j ↦ ω.extend ((ω.centered (a i) : 𝒜) * ω.centered (a j))
 ```
 
-**`ProbabilisticTheory.State.posSemidef_covarianceMatrix_add_commutatorMatrix`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L77).
+**`ProbabilisticTheory.State.posSemidef_covarianceMatrix_add_commutatorMatrix`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L77).
 
 > The uncertainty relation for a family of observables: `Σ + i Ω` is positive semidefinite.
 
@@ -65,7 +65,7 @@ lemma posSemidef_covarianceMatrix_add_commutatorMatrix (ω : (ofCStarAlgebra �
       Complex.I • (ω.commutatorMatrix a).map Complex.ofReal).PosSemidef
 ```
 
-**`ProbabilisticTheory.State.robertson_det`**, a theorem, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L85). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/scripts/lint/exemptions/Theorems.txt).
+**`ProbabilisticTheory.State.robertson_det`**, a theorem, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L85). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/scripts/lint/exemptions/Theorems.txt).
 
 > The Robertson relation for several observables `|det Ω| ≤ det Σ`.
 
@@ -76,7 +76,7 @@ theorem robertson_det (ω : (ofCStarAlgebra 𝒜).State) {ι : Type*} [Fintype �
 
 ## B. Two observables
 
-**`ProbabilisticTheory.State.robertson_schrodinger`**, a theorem, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L92). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/scripts/lint/exemptions/Theorems.txt).
+**`ProbabilisticTheory.State.robertson_schrodinger`**, a theorem, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L92). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/scripts/lint/exemptions/Theorems.txt).
 
 > The Robertson–Schrödinger relation `Cov(a, b)² + |ω ⁅a, b⁆|² / 4 ≤ Var a · Var b`.
 
@@ -86,7 +86,7 @@ theorem robertson_schrodinger (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjo
       ω.variance a * ω.variance b
 ```
 
-**`ProbabilisticTheory.State.robertson`**, a theorem, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L104). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/scripts/lint/exemptions/Theorems.txt).
+**`ProbabilisticTheory.State.robertson`**, a theorem, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean#L104). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/scripts/lint/exemptions/Theorems.txt).
 
 > The Robertson relation `|ω ⁅a, b⁆|² / 4 ≤ Var a · Var b`.
 
@@ -106,4 +106,4 @@ theorem robertson (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjoint 𝒜) :
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean)
+- [Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean)

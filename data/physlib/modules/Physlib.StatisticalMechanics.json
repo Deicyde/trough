@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "Physlib/StatisticalMechanics/BoltzmannConstant.lean",
@@ -1651,9 +1651,17 @@
      "sorry": false
     },
     {
-     "name": "CanonicalEnsemble.twoState_entropy_eq",
+     "name": "CanonicalEnsemble.twoState_energyVariance_eq",
      "kind": "lemma",
      "line": 106,
+     "doc": "The energy variance of the two-state canonical ensemble in closed form.\n\nSince `β kB 0 = 0`, at `T = 0` the right-hand side is `(E₁ - E₀) ^ 2 / 4`,\nthe same value as in the infinite-temperature limit.",
+     "statement": "lemma twoState_energyVariance_eq (E₀ E₁ : ℝ) (T : Temperature) :\n    (twoState E₀ E₁).energyVariance kB T =\n    (E₁ - E₀) ^ 2 / (4 * Real.cosh (β kB T * (E₁ - E₀) / 2) ^ 2)",
+     "sorry": false
+    },
+    {
+     "name": "CanonicalEnsemble.twoState_entropy_eq",
+     "kind": "lemma",
+     "line": 130,
      "doc": "A simplification of the `entropy` of the two-state canonical ensemble.\n\nSince `β kB 0 = 0`, at `T = 0` the right-hand side evaluates to `kB * Real.log 2`.\nSee `twoState_entropy_eq_T_neq_zero` for the same statement carrying `T ≠ 0`.",
      "statement": "lemma twoState_entropy_eq (E₀ E₁ : ℝ) (T : Temperature) :\n    (twoState E₀ E₁).thermodynamicEntropy kB T =\n      (kB : ℝ) * (Real.log (2 * Real.cosh (β kB T * (E₁ - E₀) / 2))\n        - β kB T * (E₁ - E₀) / 2 * Real.tanh (β kB T * (E₁ - E₀) / 2))",
      "sorry": false
@@ -1661,7 +1669,7 @@
     {
      "name": "CanonicalEnsemble.twoState_entropy_eq_T_neq_zero",
      "kind": "lemma",
-     "line": 128,
+     "line": 152,
      "doc": "An instance of `twoState_entropy_eq` assuming T ≠ 0",
      "statement": "lemma twoState_entropy_eq_T_neq_zero (E₀ E₁ : ℝ) (T : Temperature) (_ : T ≠ 0) :\n    (twoState E₀ E₁).thermodynamicEntropy kB T =\n      (kB : ℝ) * (Real.log (2 * Real.cosh (β kB T * (E₁ - E₀) / 2))\n        - β kB T * (E₁ - E₀) / 2 * Real.tanh (β kB T * (E₁ - E₀) / 2))",
      "sorry": false
@@ -1669,7 +1677,7 @@
     {
      "name": "CanonicalEnsemble.twoState_helmholtzFreeEnergy_eq",
      "kind": "lemma",
-     "line": 135,
+     "line": 159,
      "doc": "A simplification of the `helmholtzFreeEnergy` of the two-state canonical ensemble.",
      "statement": "lemma twoState_helmholtzFreeEnergy_eq (E₀ E₁ : ℝ) (T : Temperature) :\n    (twoState E₀ E₁).helmholtzFreeEnergy kB T =\n      (β kB T  * (E₀ + E₁) / 2 - Real.log\n          (2 * Real.cosh (β kB T * (E₁ - E₀) / 2))) / β kB T",
      "sorry": false
@@ -1677,7 +1685,7 @@
     {
      "name": "CanonicalEnsemble.twoState_helmholtzFreeEnergy_eq_T_neq_zero",
      "kind": "lemma",
-     "line": 160,
+     "line": 184,
      "doc": "An instance of `twoState_helmholtzFreeEnergy_eq` assuming T ≠ 0",
      "statement": "lemma twoState_helmholtzFreeEnergy_eq_T_neq_zero (E₀ E₁ : ℝ) (T : Temperature) (Th : T ≠ 0) :\n    (twoState E₀ E₁).helmholtzFreeEnergy kB T =\n      (E₀ + E₁) / 2 - Real.log (2 * Real.cosh (β kB T * (E₁ - E₀) / 2)) / β kB T",
      "sorry": false

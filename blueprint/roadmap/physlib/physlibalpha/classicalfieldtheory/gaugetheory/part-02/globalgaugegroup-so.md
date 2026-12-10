@@ -8,7 +8,7 @@ proof: formalized
 
 # The global gauge group SO(n)
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SO`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean): 9 declarations, 9 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SO`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean): 9 declarations, 9 with a docstring.
 
 > The special orthogonal group, as a global gauge group.
 
@@ -41,7 +41,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GlobalGaugeGroup.SO`, 
 
 ## A. The real special orthogonal matrices
 
-**`GlobalGaugeGroup.realSpecialOrthogonalGroup`**, a def, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L64).
+**`GlobalGaugeGroup.realSpecialOrthogonalGroup`**, a def, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L64).
 
 > The real orthogonal `n × n` matrices of determinant one, as complex matrices, the real
 > matrices in `SU(n)`.
@@ -52,7 +52,7 @@ def realSpecialOrthogonalGroup (n : ℕ) : Submonoid (Matrix (Fin n) (Fin n) ℂ
 
 ## B. Real matrices
 
-**`GlobalGaugeGroup.isClosedEmbedding_ofReal_mapMatrix`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L76).
+**`GlobalGaugeGroup.isClosedEmbedding_ofReal_mapMatrix`**, a lemma, [line 76](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L76).
 
 > The entrywise embedding of real matrices into complex matrices is a closed embedding.
 > The entrywise real part is a continuous left inverse.
@@ -62,7 +62,7 @@ lemma isClosedEmbedding_ofReal_mapMatrix (n : ℕ) :
     IsClosedEmbedding (Complex.ofRealHom.mapMatrix : Matrix (Fin n) (Fin n) ℝ →+* _)
 ```
 
-**`GlobalGaugeGroup.star_ofReal_mapMatrix`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L84).
+**`GlobalGaugeGroup.star_ofReal_mapMatrix`**, a lemma, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L84).
 
 > The conjugate transpose of a real matrix is its transpose.
 
@@ -73,7 +73,7 @@ lemma star_ofReal_mapMatrix {n : ℕ} (B : Matrix (Fin n) (Fin n) ℝ) :
 
 ## C. Membership in the real special orthogonal matrices
 
-**`GlobalGaugeGroup.mem_realSpecialOrthogonalGroup_iff`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L97).
+**`GlobalGaugeGroup.mem_realSpecialOrthogonalGroup_iff`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L97).
 
 > A complex matrix is a real special orthogonal matrix exactly when it is special unitary and
 > the entrywise embedding of a real matrix.
@@ -85,7 +85,7 @@ lemma mem_realSpecialOrthogonalGroup_iff {n : ℕ} {A : Matrix (Fin n) (Fin n) �
         Complex.ofRealHom.mapMatrix B = A
 ```
 
-**`GlobalGaugeGroup.ofReal_mem_realSpecialOrthogonalGroup_iff`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L105).
+**`GlobalGaugeGroup.ofReal_mem_realSpecialOrthogonalGroup_iff`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L105).
 
 > A real matrix lies in the real special orthogonal matrices exactly when it is
 > orthogonal, `Bᵀ B = 1`, of determinant one.
@@ -96,7 +96,7 @@ lemma ofReal_mem_realSpecialOrthogonalGroup_iff {n : ℕ} (B : Matrix (Fin n) (F
       Bᵀ * B = 1 ∧ B.det = 1
 ```
 
-**`GlobalGaugeGroup.isClosed_realSpecialOrthogonalGroup`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L116).
+**`GlobalGaugeGroup.isClosed_realSpecialOrthogonalGroup`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L116).
 
 > The real special orthogonal matrices form a closed set.
 
@@ -105,7 +105,7 @@ lemma isClosed_realSpecialOrthogonalGroup (n : ℕ) :
     IsClosed (realSpecialOrthogonalGroup n : Set (Matrix (Fin n) (Fin n) ℂ))
 ```
 
-**`GlobalGaugeGroup.star_mem_realSpecialOrthogonalGroup`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L124).
+**`GlobalGaugeGroup.star_mem_realSpecialOrthogonalGroup`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L124).
 
 > The conjugate transpose of a real special orthogonal matrix is real special
 > orthogonal.
@@ -117,7 +117,7 @@ lemma star_mem_realSpecialOrthogonalGroup {n : ℕ} {A : Matrix (Fin n) (Fin n) 
 
 ## D. The group SO(n)
 
-**`GlobalGaugeGroup.SO`**, a def, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L138).
+**`GlobalGaugeGroup.SO`**, a def, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L138).
 
 > The global gauge group `SO(n)`, the real orthogonal `n × n` matrices of determinant one,
 > as complex matrices.
@@ -126,7 +126,7 @@ lemma star_mem_realSpecialOrthogonalGroup {n : ℕ} {A : Matrix (Fin n) (Fin n) 
 def SO (n : ℕ) : GlobalGaugeGroup (Fin n)
 ```
 
-**`GlobalGaugeGroup.mem_SO_iff`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L143).
+**`GlobalGaugeGroup.mem_SO_iff`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean#L143).
 
 > An invertible matrix lies in `SO(n)` exactly when it is a real orthogonal matrix of
 > determinant one.
@@ -143,8 +143,8 @@ lemma mem_SO_iff {n : ℕ} {g : GeneralLinearGroup (Fin n) ℂ} :
 
 ## Proof depends on
 
-- [The global gauge group SU(n)](globalgaugegroup-su.md)
+- [The global gauge group SU(n)](../../../../physlib/classicalfieldtheory/gaugetheory/globalgaugegroup-su.md)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SO.lean)

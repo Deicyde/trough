@@ -8,7 +8,7 @@ proof: formalized
 
 # Reducing invariants modulo a stable submodule
 
-The module `PhyslibAlpha.Mathematics.InvariantReduction`, [PhyslibAlpha/Mathematics/InvariantReduction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean): 43 declarations, 43 with a docstring.
+The module `PhyslibAlpha.Mathematics.InvariantReduction`, [PhyslibAlpha/Mathematics/InvariantReduction.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean): 43 declarations, 43 with a docstring.
 
 > Classifying the invariants of a family of linear maps one stable submodule at a time.
 
@@ -67,7 +67,7 @@ The module `PhyslibAlpha.Mathematics.InvariantReduction`, [PhyslibAlpha/Mathemat
 
 ## A. Stable and fixed submodules
 
-**`IsStableUnder`**, a def, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L92).
+**`IsStableUnder`**, a def, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L92).
 
 > A submodule carried into itself by every map of the family `σ`.
 
@@ -75,7 +75,7 @@ The module `PhyslibAlpha.Mathematics.InvariantReduction`, [PhyslibAlpha/Mathemat
 def IsStableUnder (σ : G → B →ₗ[R] B) (V : Submodule R B) : Prop
 ```
 
-**`IsFixedBy`**, a def, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L96).
+**`IsFixedBy`**, a def, [line 96](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L96).
 
 > A submodule fixed pointwise by every map of the family `σ`.
 
@@ -83,7 +83,7 @@ def IsStableUnder (σ : G → B →ₗ[R] B) (V : Submodule R B) : Prop
 def IsFixedBy (σ : G → B →ₗ[R] B) (V : Submodule R B) : Prop
 ```
 
-**`isStableUnder_iff_map`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L102).
+**`isStableUnder_iff_map`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L102).
 
 > Stability as an inclusion of images.
 
@@ -92,7 +92,7 @@ lemma isStableUnder_iff_map {V : Submodule R B} :
     IsStableUnder σ V ↔ ∀ g, Submodule.map (σ g) V ≤ V
 ```
 
-**`IsFixedBy.isStableUnder`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L110).
+**`IsFixedBy.isStableUnder`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L110).
 
 > A pointwise-fixed submodule is stable.
 
@@ -100,7 +100,7 @@ lemma isStableUnder_iff_map {V : Submodule R B} :
 lemma IsFixedBy.isStableUnder {V : Submodule R B} (hV : IsFixedBy σ V) : IsStableUnder σ V
 ```
 
-**`IsFixedBy.sup`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L114).
+**`IsFixedBy.sup`**, a lemma, [line 114](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L114).
 
 > A join of two pointwise-fixed submodules is pointwise fixed.
 
@@ -109,7 +109,7 @@ lemma IsFixedBy.sup {V V' : Submodule R B} (hV : IsFixedBy σ V) (hV' : IsFixedB
     IsFixedBy σ (V ⊔ V')
 ```
 
-**`isStableUnder_bot`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L121).
+**`isStableUnder_bot`**, a lemma, [line 121](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L121).
 
 > The zero submodule is stable.
 
@@ -117,7 +117,7 @@ lemma IsFixedBy.sup {V V' : Submodule R B} (hV : IsFixedBy σ V) (hV' : IsFixedB
 lemma isStableUnder_bot : IsStableUnder σ (⊥ : Submodule R B)
 ```
 
-**`IsStableUnder.sup`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L127).
+**`IsStableUnder.sup`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L127).
 
 > A join of two stable submodules is stable.
 
@@ -126,7 +126,7 @@ lemma IsStableUnder.sup {V V' : Submodule R B} (hV : IsStableUnder σ V)
     (hV' : IsStableUnder σ V') : IsStableUnder σ (V ⊔ V')
 ```
 
-**`isStableUnder_iSup`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L135).
+**`isStableUnder_iSup`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L135).
 
 > An indexed join of stable submodules is stable. The index is a `Sort`, so this covers
 > the bounded join `⨆ i ∈ s, V i`.
@@ -136,7 +136,7 @@ lemma isStableUnder_iSup {ι : Sort*} {V : ι → Submodule R B}
     (hV : ∀ i, IsStableUnder σ (V i)) : IsStableUnder σ (⨆ i, V i)
 ```
 
-**`isFixedBy_span_singleton`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L142).
+**`isFixedBy_span_singleton`**, a lemma, [line 142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L142).
 
 > The span of a fixed vector is pointwise fixed.
 
@@ -144,7 +144,7 @@ lemma isStableUnder_iSup {ι : Sort*} {V : ι → Submodule R B}
 lemma isFixedBy_span_singleton {b : B} (hb : ∀ g, σ g b = b) : IsFixedBy σ (R ∙ b)
 ```
 
-**`isFixedBy_iSup`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L148).
+**`isFixedBy_iSup`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L148).
 
 > An indexed join of pointwise-fixed submodules is pointwise fixed.
 
@@ -153,7 +153,7 @@ lemma isFixedBy_iSup {ι : Sort*} {V : ι → Submodule R B} (hV : ∀ i, IsFixe
     IsFixedBy σ (⨆ i, V i)
 ```
 
-**`isFixedBy_span_range`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L155).
+**`isFixedBy_span_range`**, a lemma, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L155).
 
 > The span of a family of fixed vectors is pointwise fixed.
 
@@ -162,7 +162,7 @@ lemma isFixedBy_span_range {ι : Sort*} {T : ι → B} (hT : ∀ i g, σ g (T i)
     IsFixedBy σ (Submodule.span R (Set.range T))
 ```
 
-**`isStableUnder_span_range`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L161).
+**`isStableUnder_span_range`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L161).
 
 > The span of a family is stable when each map sends each member into the span.
 
@@ -172,7 +172,7 @@ lemma isStableUnder_span_range {ι : Sort*} {T : ι → B}
     IsStableUnder σ (Submodule.span R (Set.range T))
 ```
 
-**`isStableUnder_span_range_of_sum`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L170).
+**`isStableUnder_span_range_of_sum`**, a lemma, [line 170](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L170).
 
 > The span of a finite family is stable when each map sends each member to a combination
 > of the family.
@@ -183,7 +183,7 @@ lemma isStableUnder_span_range_of_sum {ι : Type*} [Fintype ι] {T : ι → B}
     IsStableUnder σ (Submodule.span R (Set.range T))
 ```
 
-**`IsStableUnder.mul`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L179).
+**`IsStableUnder.mul`**, a lemma, [line 179](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L179).
 
 > A product of two stable submodules of an algebra is stable under maps respecting
 > multiplication.
@@ -200,7 +200,7 @@ lemma IsStableUnder.mul {R A : Type*} [CommSemiring R] [Semiring A] [Algebra R A
 > To reduce `V₁ ⊔ V₂` to `W`, the summand `V₂` is first moved into the remainder, which needs `V₂`
 > stable; the result lies in `W ⊔ (V₂ ⊔ S)`, and reducing `V₂` from there needs `W` stable.
 
-**`ReducesInvariantsTo`**, a def, [line 206](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L206).
+**`ReducesInvariantsTo`**, a def, [line 206](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L206).
 
 > Every invariant of `V ⊔ S`, for `S` a `σ`-stable submodule, lies in `W ⊔ S`.
 
@@ -208,7 +208,7 @@ lemma IsStableUnder.mul {R A : Type*} [CommSemiring R] [Semiring A] [Algebra R A
 def ReducesInvariantsTo (σ : G → B →ₗ[R] B) (V W : Submodule R B) : Prop
 ```
 
-**`reducesInvariantsTo_of_le`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L210).
+**`reducesInvariantsTo_of_le`**, a lemma, [line 210](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L210).
 
 > A submodule reduces to any submodule containing it.
 
@@ -217,7 +217,7 @@ lemma reducesInvariantsTo_of_le {V W : Submodule R B} (hVW : V ≤ W) :
     ReducesInvariantsTo σ V W
 ```
 
-**`ReducesInvariantsTo.mono_left`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L215).
+**`ReducesInvariantsTo.mono_left`**, a lemma, [line 215](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L215).
 
 > A reduction restricts to a smaller source.
 
@@ -226,7 +226,7 @@ lemma ReducesInvariantsTo.mono_left {V V' W : Submodule R B} (hP : ReducesInvari
     (hV : V ≤ V') : ReducesInvariantsTo σ V W
 ```
 
-**`ReducesInvariantsTo.mono_right`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L220).
+**`ReducesInvariantsTo.mono_right`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L220).
 
 > A reduction extends to a larger target.
 
@@ -235,7 +235,7 @@ lemma ReducesInvariantsTo.mono_right {V W W' : Submodule R B}
     (hP : ReducesInvariantsTo σ V W') (hW : W' ≤ W) : ReducesInvariantsTo σ V W
 ```
 
-**`ReducesInvariantsTo.trans`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L225).
+**`ReducesInvariantsTo.trans`**, a lemma, [line 225](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L225).
 
 > Successive reductions compose.
 
@@ -244,7 +244,7 @@ lemma ReducesInvariantsTo.trans {V W W' : Submodule R B} (hP : ReducesInvariants
     (hQ : ReducesInvariantsTo σ W W') : ReducesInvariantsTo σ V W'
 ```
 
-**`ReducesInvariantsTo.sup`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L231).
+**`ReducesInvariantsTo.sup`**, a lemma, [line 231](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L231).
 
 > Reductions of `V` and of a stable `V'` to a common stable target combine to a reduction of
 > `V ⊔ V'`.
@@ -255,7 +255,7 @@ lemma ReducesInvariantsTo.sup {V V' W : Submodule R B} (hP : ReducesInvariantsTo
     ReducesInvariantsTo σ (V ⊔ V') W
 ```
 
-**`ReducesInvariantsTo.biSup`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L241).
+**`ReducesInvariantsTo.biSup`**, a lemma, [line 241](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L241).
 
 > Reductions of stable submodules to a common stable target combine over a finite set.
 
@@ -266,7 +266,7 @@ lemma ReducesInvariantsTo.biSup {ι : Type*} [DecidableEq ι] {V : ι → Submod
     ReducesInvariantsTo σ (⨆ i ∈ s, V i) W
 ```
 
-**`ReducesInvariantsTo.iSup_of_biSup`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L255).
+**`ReducesInvariantsTo.iSup_of_biSup`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L255).
 
 > A reduction of every join over a finite set of indices is a reduction of the join over the
 > whole index type, which may be infinite. An element of the join lies in the join over finitely
@@ -279,7 +279,7 @@ lemma ReducesInvariantsTo.iSup_of_biSup {ι : Type*} {V : ι → Submodule R B} 
     ReducesInvariantsTo σ (⨆ i, V i) W
 ```
 
-**`ReducesInvariantsTo.iSup`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L266).
+**`ReducesInvariantsTo.iSup`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L266).
 
 > Reductions of stable submodules to a common stable target combine over any index type,
 > finite or not. `biSup` combines them over every finite set of indices, and
@@ -291,7 +291,7 @@ lemma ReducesInvariantsTo.iSup {ι : Type*} {V : ι → Submodule R B} {W : Subm
     (hW : IsStableUnder σ W) : ReducesInvariantsTo σ (⨆ i, V i) W
 ```
 
-**`ReducesInvariantsTo.comp`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L274).
+**`ReducesInvariantsTo.comp`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L274).
 
 > A reduction for the subfamily `σ ∘ ι` is a reduction for `σ`. An invariant of `σ` is an
 > invariant of the subfamily, and a `σ`-stable submodule is stable under the subfamily.
@@ -301,7 +301,7 @@ lemma ReducesInvariantsTo.comp {G' : Type*} (ι : G' → G) {V W : Submodule R B
     (hP : ReducesInvariantsTo (fun g' => σ (ι g')) V W) : ReducesInvariantsTo σ V W
 ```
 
-**`reducesInvariantsTo_bot_of_apply_eq_smul`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L287).
+**`reducesInvariantsTo_bot_of_apply_eq_smul`**, a lemma, [line 287](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L287).
 
 > A submodule on which one map of the family acts by a scalar `μ ≠ 1` reduces to `⊥`. An
 > invariant `v + s` of `V ⊔ S` has `(μ - 1) • v = s - σ g s`, which lies in `S`, and so does
@@ -318,7 +318,7 @@ lemma reducesInvariantsTo_bot_of_apply_eq_smul (g : G) {μ : K} (hμ : μ ≠ 1)
 > invariants of that action on the image of the source, which is where a classification valid in
 > every module is applied.
 
-**`IsStableUnder.mem_sup_of_quotient`**, a lemma, [line 319](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L319).
+**`IsStableUnder.mem_sup_of_quotient`**, a lemma, [line 319](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L319).
 
 > An invariant of `V ⊔ S` lies in `W ⊔ S` when every invariant of the image of `V` in
 > `B ⧸ S` lies in the image of `W`.
@@ -329,7 +329,7 @@ lemma IsStableUnder.mem_sup_of_quotient (hS : IsStableUnder σ S)
     {x : B} (hx : x ∈ V ⊔ S) (hinv : ∀ g, σ g x = x) : x ∈ W ⊔ S
 ```
 
-**`reducesInvariantsTo_of_quotient`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L327).
+**`reducesInvariantsTo_of_quotient`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L327).
 
 > `V` reduces to `W` when, for every stable `S`, every invariant of the image of `V` in
 > `B ⧸ S` lies in the image of `W`.
@@ -341,7 +341,7 @@ lemma reducesInvariantsTo_of_quotient
     ReducesInvariantsTo σ V W
 ```
 
-**`IsFixedBy.exists_add_of_mem_sup`**, a lemma, [line 335](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L335).
+**`IsFixedBy.exists_add_of_mem_sup`**, a lemma, [line 335](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L335).
 
 > An invariant of `W ⊔ S`, for `W` pointwise fixed, is an element of `W` plus an invariant
 > element of `S`.
@@ -351,7 +351,7 @@ lemma IsFixedBy.exists_add_of_mem_sup (hW : IsFixedBy σ W) {x : B} (hx : x ∈ 
     (hinv : ∀ g, σ g x = x) : ∃ w ∈ W, ∃ y ∈ S, x = w + y ∧ ∀ g, σ g y = y
 ```
 
-**`ReducesInvariantsTo.mem_sup_and_forall_eq_self_iff`**, a lemma, [line 345](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L345).
+**`ReducesInvariantsTo.mem_sup_and_forall_eq_self_iff`**, a lemma, [line 345](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L345).
 
 > A reduction of `V` to a pointwise-fixed `W ≤ V` describes the invariants of `V ⊔ S`, for
 > `S` stable, exactly. They are the elements of `W` plus an invariant element of `S`. This is
@@ -363,7 +363,7 @@ lemma ReducesInvariantsTo.mem_sup_and_forall_eq_self_iff (hP : ReducesInvariants
     (x ∈ V ⊔ S ∧ ∀ g, σ g x = x) ↔ ∃ y ∈ S, (∀ g, σ g y = y) ∧ x - y ∈ W
 ```
 
-**`IsStableUnder.exists_add_of_quotient`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L359).
+**`IsStableUnder.exists_add_of_quotient`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L359).
 
 > Quotient to remainder. When every invariant of the image of `V` in `B ⧸ S` lies in the
 > image of a pointwise-fixed `W`, an invariant of `V ⊔ S` is an element of `W` plus an
@@ -378,7 +378,7 @@ lemma IsStableUnder.exists_add_of_quotient (hS : IsStableUnder σ S) (hW : IsFix
 
 ## D. Reduction to the span of one vector
 
-**`InvariantReductionToSpan`**, a structure, [line 380](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L380).
+**`InvariantReductionToSpan`**, a structure, [line 380](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L380).
 
 > A stable submodule `V` together with a fixed vector such that, for every stable `S`, every
 > invariant of `V ⊔ S` is a multiple of that vector plus an element of `S`. The vector need not
@@ -398,7 +398,7 @@ structure InvariantReductionToSpan (σ : G → B →ₗ[R] B) (V : Submodule R B
     ∃ c : R, ∃ y ∈ S, x = c • spanningVector + y
 ```
 
-**`InvariantReductionToSpan.reducesInvariantsTo`**, a lemma, [line 397](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L397).
+**`InvariantReductionToSpan.reducesInvariantsTo`**, a lemma, [line 397](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L397).
 
 > The submodule reduces to the span of the spanning vector.
 
@@ -407,7 +407,7 @@ lemma reducesInvariantsTo (r : InvariantReductionToSpan σ V) :
     ReducesInvariantsTo σ V (R ∙ r.spanningVector)
 ```
 
-**`InvariantReductionToSpan.reducesInvariantsTo_iSup`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L405).
+**`InvariantReductionToSpan.reducesInvariantsTo_iSup`**, a lemma, [line 405](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L405).
 
 > A family of reductions to spans, over any index type, reduces the join of the submodules to
 > the span of the spanning vectors.
@@ -419,7 +419,7 @@ lemma reducesInvariantsTo_iSup {κ : Type*} {V : κ → Submodule R B}
       (Submodule.span R (Set.range fun k => (r k).spanningVector))
 ```
 
-**`InvariantReductionToSpan.ofFixed`**, a def, [line 416](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L416).
+**`InvariantReductionToSpan.ofFixed`**, a def, [line 416](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L416).
 
 > The span of a fixed vector reduces to itself.
 
@@ -428,7 +428,7 @@ def ofFixed (b : B) (hb : ∀ g, σ g b = b) :
     InvariantReductionToSpan σ (R ∙ b)
 ```
 
-**`InvariantReductionToSpan.ofFixedFamily`**, a def, [line 428](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L428).
+**`InvariantReductionToSpan.ofFixedFamily`**, a def, [line 428](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L428).
 
 > The span of a nonempty family whose members all equal one fixed vector reduces to the
 > span of that vector.
@@ -447,7 +447,7 @@ def ofFixedFamily {ι : Type*} [Nonempty ι] {T : ι → B} (b : B)
 > are those stable under both. A reduction for `H` or for the Lorentz group alone is a reduction
 > for the family by `ReducesInvariantsTo.comp`.
 
-**`gaugeLorentzMaps`**, a def, [line 463](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L463).
+**`gaugeLorentzMaps`**, a def, [line 463](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L463).
 
 > A representation of `H` and one of `SL(2,ℂ)` on the same module, read as a single family of
 > linear maps indexed by the disjoint union of the two groups.
@@ -456,7 +456,7 @@ def ofFixedFamily {ι : Type*} [Nonempty ι] {T : ι → B} (b : B)
 def gaugeLorentzMaps : H ⊕ SL(2,ℂ) → B →ₗ[ℂ] B
 ```
 
-**`isStableUnder_gaugeLorentzMaps_iff`**, a lemma, [line 470](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L470).
+**`isStableUnder_gaugeLorentzMaps_iff`**, a lemma, [line 470](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L470).
 
 > A submodule stable under both groups is stable under the combined family, and
 > conversely.
@@ -467,7 +467,7 @@ lemma isStableUnder_gaugeLorentzMaps_iff {V : Submodule ℂ B} :
       ↔ (∀ g : H, ∀ y ∈ V, repGauge g y ∈ V) ∧ ∀ Λ : SL(2,ℂ), ∀ y ∈ V, repLorentz Λ y ∈ V
 ```
 
-**`forall_gaugeLorentzMaps_eq_self_iff`**, a lemma, [line 480](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L480).
+**`forall_gaugeLorentzMaps_eq_self_iff`**, a lemma, [line 480](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L480).
 
 > An element fixed by both groups is fixed by the combined family, and conversely.
 
@@ -477,7 +477,7 @@ lemma forall_gaugeLorentzMaps_eq_self_iff {x : B} :
       ↔ (∀ g : H, repGauge g x = x) ∧ ∀ Λ : SL(2,ℂ), repLorentz Λ x = x
 ```
 
-**`isFixedBy_gaugeLorentzMaps_iff`**, a lemma, [line 491](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L491).
+**`isFixedBy_gaugeLorentzMaps_iff`**, a lemma, [line 491](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L491).
 
 > A submodule fixed pointwise by both groups is fixed pointwise by the combined family, and
 > conversely.
@@ -488,7 +488,7 @@ lemma isFixedBy_gaugeLorentzMaps_iff {V : Submodule ℂ B} :
       ↔ (∀ g : H, ∀ y ∈ V, repGauge g y = y) ∧ ∀ Λ : SL(2,ℂ), ∀ y ∈ V, repLorentz Λ y = y
 ```
 
-**`ReducesInvariantsTo.mem_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 502](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L502).
+**`ReducesInvariantsTo.mem_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 502](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L502).
 
 > The endpoint `ReducesInvariantsTo.mem_sup_and_forall_eq_self_iff` for the two groups
 > together, with the two invariances and the two stabilities stated separately.
@@ -504,7 +504,7 @@ lemma ReducesInvariantsTo.mem_sup_and_gauge_lorentz_invariant_iff {V W S : Submo
           ∧ (∀ Λ : SL(2,ℂ), repLorentz Λ y = y) ∧ x - y ∈ W
 ```
 
-**`ReducesInvariantsTo.ofGauge`**, a lemma, [line 514](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L514).
+**`ReducesInvariantsTo.ofGauge`**, a lemma, [line 514](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L514).
 
 > A reduction for `H` is a reduction for the two groups together.
 
@@ -514,7 +514,7 @@ lemma ReducesInvariantsTo.ofGauge {V W : Submodule ℂ B}
     ReducesInvariantsTo (gaugeLorentzMaps repGauge repLorentz) V W
 ```
 
-**`ReducesInvariantsTo.ofLorentz`**, a lemma, [line 520](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L520).
+**`ReducesInvariantsTo.ofLorentz`**, a lemma, [line 520](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L520).
 
 > A Lorentz reduction is a reduction for the two groups together.
 
@@ -524,7 +524,7 @@ lemma ReducesInvariantsTo.ofLorentz {V W : Submodule ℂ B}
     ReducesInvariantsTo (gaugeLorentzMaps repGauge repLorentz) V W
 ```
 
-**`gaugeLorentzMaps_mul`**, a lemma, [line 536](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean#L536).
+**`gaugeLorentzMaps_mul`**, a lemma, [line 536](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean#L536).
 
 > The two groups read as one family of maps respect multiplication, each of the two
 > representations doing so.
@@ -545,4 +545,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/InvariantReduction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/InvariantReduction.lean)
+- [PhyslibAlpha/Mathematics/InvariantReduction.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/InvariantReduction.lean)

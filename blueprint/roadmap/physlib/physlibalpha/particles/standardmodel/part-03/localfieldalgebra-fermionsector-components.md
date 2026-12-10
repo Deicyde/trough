@@ -8,7 +8,7 @@ proof: formalized
 
 # The components of the fermion symbols
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.Components`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean): 71 declarations, 71 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.Components`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean): 71 declarations, 71 with a docstring.
 
 > The components of the ten fermion symbols on a basis of their value spaces, and their gauge and
 > Lorentz transformation laws.
@@ -52,7 +52,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector
 > the derivative slots ride along untouched; the new index is the basis index of the value
 > space, which for the barred species is that of the conjugate basis.
 
-**`StandardModel.FermionSector.dComponent`**, a def, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L88).
+**`StandardModel.FermionSector.dComponent`**, a def, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L88).
 
 > The component `∇_l d_i` of the down-singlet symbol against the basis vector `j` of
 > `DownSinglet`.
@@ -63,7 +63,7 @@ noncomputable def dComponent
     (j : Fin 2 × Fin 3) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.bardComponent`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L95).
+**`StandardModel.FermionSector.bardComponent`**, a def, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L95).
 
 > The component `∇_l bard_i` of the conjugate down-singlet symbol against the basis
 > vector `j` of `ConjModule DownSinglet`.
@@ -74,7 +74,7 @@ noncomputable def bardComponent
     (j : Fin 2 × Fin 3) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.uComponent`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L102).
+**`StandardModel.FermionSector.uComponent`**, a def, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L102).
 
 > The component `∇_l u_i` of the up-singlet symbol against the basis vector `j` of
 > `UpSinglet`.
@@ -85,7 +85,7 @@ noncomputable def uComponent
     (j : Fin 2 × Fin 3) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.baruComponent`**, a def, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L109).
+**`StandardModel.FermionSector.baruComponent`**, a def, [line 109](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L109).
 
 > The component `∇_l baru_i` of the conjugate up-singlet symbol against the basis vector
 > `j` of `ConjModule UpSinglet`.
@@ -96,7 +96,7 @@ noncomputable def baruComponent
     (j : Fin 2 × Fin 3) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.QComponent`**, a def, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L116).
+**`StandardModel.FermionSector.QComponent`**, a def, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L116).
 
 > The component `∇_l Q_i` of the quark-doublet symbol against the basis vector `j` of
 > `QuarkDoublet`.
@@ -107,7 +107,7 @@ noncomputable def QComponent
     (j : Fin 2 × Fin 3 × Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.barQComponent`**, a def, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L123).
+**`StandardModel.FermionSector.barQComponent`**, a def, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L123).
 
 > The component `∇_l barQ_i` of the conjugate quark-doublet symbol against the basis
 > vector `j` of `ConjModule QuarkDoublet`.
@@ -118,7 +118,7 @@ noncomputable def barQComponent
     (j : Fin 2 × Fin 3 × Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.LComponent`**, a def, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L130).
+**`StandardModel.FermionSector.LComponent`**, a def, [line 130](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L130).
 
 > The component `∇_l L_i` of the lepton-doublet symbol against the basis vector `j` of
 > `LeptonDoubletV`.
@@ -129,7 +129,7 @@ noncomputable def LComponent
     (j : Fin 2 × Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.barLComponent`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L137).
+**`StandardModel.FermionSector.barLComponent`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L137).
 
 > The component `∇_l barL_i` of the conjugate lepton-doublet symbol against the basis
 > vector `j` of `ConjModule LeptonDoubletV`.
@@ -140,7 +140,7 @@ noncomputable def barLComponent
     (j : Fin 2 × Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.eComponent`**, a def, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L144).
+**`StandardModel.FermionSector.eComponent`**, a def, [line 144](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L144).
 
 > The component `∇_l e_i` of the lepton-singlet symbol against the basis vector `j` of
 > `LeptonSinglet`.
@@ -150,7 +150,7 @@ noncomputable def eComponent
     (i : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (j : Fin 2) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.bareComponent`**, a def, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L150).
+**`StandardModel.FermionSector.bareComponent`**, a def, [line 150](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L150).
 
 > The component `∇_l bare_i` of the conjugate lepton-singlet symbol against the basis
 > vector `j` of `ConjModule LeptonSinglet`.
@@ -168,7 +168,7 @@ noncomputable def bareComponent
 > conjugate on top of that, which stars every coefficient. Colour mixes only the colour
 > index, weak isospin only the isospin index, and hypercharge is an overall scalar.
 
-**`StandardModel.FermionSector.rep_dComponent`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L168).
+**`StandardModel.FermionSector.rep_dComponent`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L168).
 
 > The gauge transformation of a down-singlet component. The colour index mixes by the
 > transposed `SU(3)` matrix of `g⁻¹`, scaled by the conjugate hypercharge factor.
@@ -180,7 +180,7 @@ lemma rep_dComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       ∑ c, (star (g⁻¹).toU1.1 ^ 2 * (g⁻¹).toSU3.1 j.2 c) • dComponent i l (j.1, c)
 ```
 
-**`StandardModel.FermionSector.rep_bardComponent`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L177).
+**`StandardModel.FermionSector.rep_bardComponent`**, a lemma, [line 177](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L177).
 
 > The gauge transformation of a conjugate down-singlet component has the coefficients of
 > the down-singlet law, conjugated.
@@ -193,7 +193,7 @@ lemma rep_bardComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
         bardComponent i l (j.1, c)
 ```
 
-**`StandardModel.FermionSector.rep_uComponent`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L188).
+**`StandardModel.FermionSector.rep_uComponent`**, a lemma, [line 188](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L188).
 
 > The gauge transformation of an up-singlet component. The colour index mixes by the
 > transposed `SU(3)` matrix of `g⁻¹`, scaled by the hypercharge factor.
@@ -205,7 +205,7 @@ lemma rep_uComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       ∑ c, ((g⁻¹).toU1.1 ^ 4 * (g⁻¹).toSU3.1 j.2 c) • uComponent i l (j.1, c)
 ```
 
-**`StandardModel.FermionSector.rep_baruComponent`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L197).
+**`StandardModel.FermionSector.rep_baruComponent`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L197).
 
 > The gauge transformation of a conjugate up-singlet component has the coefficients of the
 > up-singlet law, conjugated.
@@ -218,7 +218,7 @@ lemma rep_baruComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
         baruComponent i l (j.1, c)
 ```
 
-**`StandardModel.FermionSector.rep_QComponent`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L208).
+**`StandardModel.FermionSector.rep_QComponent`**, a lemma, [line 208](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L208).
 
 > The gauge transformation of a quark-doublet component. The colour index mixes by the
 > transposed `SU(3)` matrix of `g⁻¹` and the isospin index by the transposed `SU(2)`
@@ -232,7 +232,7 @@ lemma rep_QComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
         QComponent i l (j.1, c, w)
 ```
 
-**`StandardModel.FermionSector.rep_barQComponent`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L220).
+**`StandardModel.FermionSector.rep_barQComponent`**, a lemma, [line 220](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L220).
 
 > The gauge transformation of a conjugate quark-doublet component has the coefficients of
 > the quark-doublet law, conjugated.
@@ -245,7 +245,7 @@ lemma rep_barQComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
         barQComponent i l (j.1, c, w)
 ```
 
-**`StandardModel.FermionSector.rep_LComponent`**, a lemma, [line 233](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L233).
+**`StandardModel.FermionSector.rep_LComponent`**, a lemma, [line 233](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L233).
 
 > The gauge transformation of a lepton-doublet component. The isospin index mixes by the
 > transposed `SU(2)` matrix of `g⁻¹`, scaled by the conjugate hypercharge factor.
@@ -257,7 +257,7 @@ lemma rep_LComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       ∑ w, (star (g⁻¹).toU1.1 ^ 3 * (g⁻¹).toSU2.1 j.2 w) • LComponent i l (j.1, w)
 ```
 
-**`StandardModel.FermionSector.rep_barLComponent`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L242).
+**`StandardModel.FermionSector.rep_barLComponent`**, a lemma, [line 242](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L242).
 
 > The gauge transformation of a conjugate lepton-doublet component has the coefficients of
 > the lepton-doublet law, conjugated.
@@ -270,7 +270,7 @@ lemma rep_barLComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
         barLComponent i l (j.1, w)
 ```
 
-**`StandardModel.FermionSector.rep_eComponent`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L253).
+**`StandardModel.FermionSector.rep_eComponent`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L253).
 
 > The gauge transformation of a lepton-singlet component. Colour and isospin act
 > trivially, so the sum over components collapses to the conjugate hypercharge scalar.
@@ -282,7 +282,7 @@ lemma rep_eComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
       (star (g⁻¹).toU1.1 ^ 6 : ℂ) • eComponent i l j
 ```
 
-**`StandardModel.FermionSector.rep_bareComponent`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L261).
+**`StandardModel.FermionSector.rep_bareComponent`**, a lemma, [line 261](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L261).
 
 > The gauge transformation of a conjugate lepton-singlet component has the scalar of the
 > lepton-singlet law, conjugated.
@@ -303,7 +303,7 @@ lemma rep_bareComponent (g : GaugeGroupI) (i : Fin 3) {n : ℕ}
 > entrywise conjugate of the inverse matrix and a left-handed one the inverse matrix itself,
 > with the conjugate species swapping the two.
 
-**`StandardModel.FermionSector.univ_derivIndex_zero`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L283).
+**`StandardModel.FermionSector.univ_derivIndex_zero`**, a lemma, [line 283](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L283).
 
 > At zero covariant derivatives the assignments of derivative directions form a
 > one-element type, so the Lorentz law of a tower has a single term.
@@ -313,7 +313,7 @@ lemma univ_derivIndex_zero (l : Fin 0 → Fin 1 ⊕ Fin 3) :
     (Finset.univ : Finset (Fin 0 → Fin 1 ⊕ Fin 3)) = {l}
 ```
 
-**`StandardModel.FermionSector.repLorentz_dComponent`**, a lemma, [line 290](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L290).
+**`StandardModel.FermionSector.repLorentz_dComponent`**, a lemma, [line 290](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L290).
 
 > The Lorentz transformation of a down-singlet component carrying no derivatives. The
 > right-handed spinor index transforms by the entrywise conjugate of the inverse matrix.
@@ -325,7 +325,7 @@ lemma repLorentz_dComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1 �
       ∑ β, star ((Λ⁻¹).1 j.1 β) • dComponent i l (β, j.2)
 ```
 
-**`StandardModel.FermionSector.repLorentz_bardComponent`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L302).
+**`StandardModel.FermionSector.repLorentz_bardComponent`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L302).
 
 > The Lorentz transformation of a conjugate down-singlet component carrying no
 > derivatives has the coefficients of the down-singlet law, conjugated.
@@ -337,7 +337,7 @@ lemma repLorentz_bardComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1
       ∑ β, (Λ⁻¹).1 j.1 β • bardComponent i l (β, j.2)
 ```
 
-**`StandardModel.FermionSector.repLorentz_uComponent`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L314).
+**`StandardModel.FermionSector.repLorentz_uComponent`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L314).
 
 > The Lorentz transformation of an up-singlet component carrying no derivatives. The
 > right-handed spinor index transforms by the entrywise conjugate of the inverse matrix.
@@ -349,7 +349,7 @@ lemma repLorentz_uComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1 �
       ∑ β, star ((Λ⁻¹).1 j.1 β) • uComponent i l (β, j.2)
 ```
 
-**`StandardModel.FermionSector.repLorentz_baruComponent`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L326).
+**`StandardModel.FermionSector.repLorentz_baruComponent`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L326).
 
 > The Lorentz transformation of a conjugate up-singlet component carrying no
 > derivatives has the coefficients of the up-singlet law, conjugated.
@@ -361,7 +361,7 @@ lemma repLorentz_baruComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1
       ∑ β, (Λ⁻¹).1 j.1 β • baruComponent i l (β, j.2)
 ```
 
-**`StandardModel.FermionSector.repLorentz_QComponent`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L338).
+**`StandardModel.FermionSector.repLorentz_QComponent`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L338).
 
 > The Lorentz transformation of a quark-doublet component carrying no derivatives. The
 > left-handed spinor index transforms by the inverse matrix.
@@ -373,7 +373,7 @@ lemma repLorentz_QComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1 �
       ∑ β, (Λ⁻¹).1 j.1 β • QComponent i l (β, j.2.1, j.2.2)
 ```
 
-**`StandardModel.FermionSector.repLorentz_barQComponent`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L350).
+**`StandardModel.FermionSector.repLorentz_barQComponent`**, a lemma, [line 350](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L350).
 
 > The Lorentz transformation of a conjugate quark-doublet component carrying no
 > derivatives has the coefficients of the quark-doublet law, conjugated.
@@ -385,7 +385,7 @@ lemma repLorentz_barQComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1
       ∑ β, star ((Λ⁻¹).1 j.1 β) • barQComponent i l (β, j.2.1, j.2.2)
 ```
 
-**`StandardModel.FermionSector.repLorentz_LComponent`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L362).
+**`StandardModel.FermionSector.repLorentz_LComponent`**, a lemma, [line 362](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L362).
 
 > The Lorentz transformation of a lepton-doublet component carrying no derivatives. The
 > left-handed spinor index transforms by the inverse matrix.
@@ -397,7 +397,7 @@ lemma repLorentz_LComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1 �
       ∑ β, (Λ⁻¹).1 j.1 β • LComponent i l (β, j.2)
 ```
 
-**`StandardModel.FermionSector.repLorentz_barLComponent`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L374).
+**`StandardModel.FermionSector.repLorentz_barLComponent`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L374).
 
 > The Lorentz transformation of a conjugate lepton-doublet component carrying no
 > derivatives has the coefficients of the lepton-doublet law, conjugated.
@@ -409,7 +409,7 @@ lemma repLorentz_barLComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1
       ∑ β, star ((Λ⁻¹).1 j.1 β) • barLComponent i l (β, j.2)
 ```
 
-**`StandardModel.FermionSector.repLorentz_eComponent`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L386).
+**`StandardModel.FermionSector.repLorentz_eComponent`**, a lemma, [line 386](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L386).
 
 > The Lorentz transformation of a lepton-singlet component carrying no derivatives. The
 > right-handed spinor index transforms by the entrywise conjugate of the inverse matrix.
@@ -421,7 +421,7 @@ lemma repLorentz_eComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1 �
       ∑ β, star ((Λ⁻¹).1 j β) • eComponent i l β
 ```
 
-**`StandardModel.FermionSector.repLorentz_bareComponent`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L398).
+**`StandardModel.FermionSector.repLorentz_bareComponent`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L398).
 
 > The Lorentz transformation of a conjugate lepton-singlet component carrying no
 > derivatives has the coefficients of the lepton-singlet law, conjugated.
@@ -441,7 +441,7 @@ lemma repLorentz_bareComponent (Λ : SL(2,ℂ)) (i : Fin 3) (l : Fin 0 → Fin 1
 > The lemmas below derive exactly those weights from the full-group laws, so the variance of
 > section B and the weight bookkeeping of the derivative submodules agree.
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_dComponent`**, a lemma, [line 421](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L421).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_dComponent`**, a lemma, [line 421](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L421).
 
 > The `d` components carry the negative of the down-singlet weight.
 
@@ -453,7 +453,7 @@ lemma repGauge_gaugeTorusGen_dComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
         dComponent i l j
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_bardComponent`**, a lemma, [line 435](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L435).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_bardComponent`**, a lemma, [line 435](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L435).
 
 > The `bard` components carry the down-singlet weight itself.
 
@@ -465,7 +465,7 @@ lemma repGauge_gaugeTorusGen_bardComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
         bardComponent i l j
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_uComponent`**, a lemma, [line 449](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L449).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_uComponent`**, a lemma, [line 449](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L449).
 
 > The `u` components carry the negative of the up-singlet weight.
 
@@ -477,7 +477,7 @@ lemma repGauge_gaugeTorusGen_uComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
         uComponent i l j
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_baruComponent`**, a lemma, [line 463](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L463).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_baruComponent`**, a lemma, [line 463](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L463).
 
 > The `baru` components carry the up-singlet weight itself.
 
@@ -489,7 +489,7 @@ lemma repGauge_gaugeTorusGen_baruComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
         baruComponent i l j
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_QComponent`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L477).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_QComponent`**, a lemma, [line 477](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L477).
 
 > The `Q` components carry the negative of the quark-doublet weight.
 
@@ -501,7 +501,7 @@ lemma repGauge_gaugeTorusGen_QComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
         QComponent i l j
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_barQComponent`**, a lemma, [line 491](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L491).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_barQComponent`**, a lemma, [line 491](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L491).
 
 > The `barQ` components carry the quark-doublet weight itself.
 
@@ -513,7 +513,7 @@ lemma repGauge_gaugeTorusGen_barQComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
         barQComponent i l j
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_LComponent`**, a lemma, [line 505](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L505).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_LComponent`**, a lemma, [line 505](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L505).
 
 > The `L` components carry the negative of the lepton-doublet weight.
 
@@ -525,7 +525,7 @@ lemma repGauge_gaugeTorusGen_LComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
         LComponent i l j
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_barLComponent`**, a lemma, [line 518](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L518).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_barLComponent`**, a lemma, [line 518](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L518).
 
 > The `barL` components carry the lepton-doublet weight itself.
 
@@ -537,7 +537,7 @@ lemma repGauge_gaugeTorusGen_barLComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
         barLComponent i l j
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_eComponent`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L532).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_eComponent`**, a lemma, [line 532](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L532).
 
 > The `e` components carry the negative of the lepton-singlet weight.
 
@@ -549,7 +549,7 @@ lemma repGauge_gaugeTorusGen_eComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
         eComponent i l j
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_bareComponent`**, a lemma, [line 543](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L543).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_bareComponent`**, a lemma, [line 543](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L543).
 
 > The `bare` components carry the lepton-singlet weight itself.
 
@@ -573,7 +573,7 @@ lemma repGauge_gaugeTorusGen_bareComponent (t : Fin 4) (i : Fin 3) {n : ℕ}
 
 ### E.1. The down singlet
 
-**`StandardModel.FermionSector.repGauge_su3_d`**, a lemma, [line 577](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L577).
+**`StandardModel.FermionSector.repGauge_su3_d`**, a lemma, [line 577](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L577).
 
 > A colour transformation moves the colour index of a down-singlet symbol by the
 > conjugate matrix, the index being anti-fundamental.
@@ -585,7 +585,7 @@ lemma repGauge_su3_d (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : ℕ}
       = ∑ a, conj (U.1 a c) • dComponent f l (s, a)
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_d`**, a lemma, [line 587](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L587).
+**`StandardModel.FermionSector.repGauge_su2_d`**, a lemma, [line 587](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L587).
 
 > An isospin transformation fixes a down-singlet symbol, which carries no isospin.
 
@@ -596,7 +596,7 @@ lemma repGauge_su2_d (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : ℕ}
       = dComponent f l j
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_d`**, a lemma, [line 596](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L596).
+**`StandardModel.FermionSector.repGauge_u1_d`**, a lemma, [line 596](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L596).
 
 > A hypercharge transformation scales a down-singlet symbol by the square of the scalar,
 > the down singlet carrying `6Y = 2`.
@@ -610,7 +610,7 @@ lemma repGauge_u1_d (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1
 
 ### E.2. The conjugate down singlet
 
-**`StandardModel.FermionSector.repGauge_su3_bard`**, a lemma, [line 611](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L611).
+**`StandardModel.FermionSector.repGauge_su3_bard`**, a lemma, [line 611](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L611).
 
 > A colour transformation moves the colour index of a conjugate down-singlet symbol by
 > the matrix itself, the index being fundamental.
@@ -622,7 +622,7 @@ lemma repGauge_su3_bard (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : �
       = ∑ a, U.1 a c • bardComponent f l (s, a)
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_bard`**, a lemma, [line 621](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L621).
+**`StandardModel.FermionSector.repGauge_su2_bard`**, a lemma, [line 621](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L621).
 
 > An isospin transformation fixes a conjugate down-singlet symbol.
 
@@ -633,7 +633,7 @@ lemma repGauge_su2_bard (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : �
       = bardComponent f l j
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_bard`**, a lemma, [line 630](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L630).
+**`StandardModel.FermionSector.repGauge_u1_bard`**, a lemma, [line 630](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L630).
 
 > A hypercharge transformation scales a conjugate down-singlet symbol by the square of
 > the conjugate scalar, the conjugate down singlet carrying `6Y = -2`.
@@ -647,7 +647,7 @@ lemma repGauge_u1_bard (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fi
 
 ### E.3. The up singlet
 
-**`StandardModel.FermionSector.repGauge_su3_u`**, a lemma, [line 645](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L645).
+**`StandardModel.FermionSector.repGauge_su3_u`**, a lemma, [line 645](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L645).
 
 > A colour transformation moves the colour index of an up-singlet symbol by the
 > conjugate matrix, the index being anti-fundamental.
@@ -659,7 +659,7 @@ lemma repGauge_su3_u (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : ℕ}
       = ∑ a, conj (U.1 a c) • uComponent f l (s, a)
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_u`**, a lemma, [line 655](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L655).
+**`StandardModel.FermionSector.repGauge_su2_u`**, a lemma, [line 655](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L655).
 
 > An isospin transformation fixes an up-singlet symbol.
 
@@ -670,7 +670,7 @@ lemma repGauge_su2_u (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : ℕ}
       = uComponent f l j
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_u`**, a lemma, [line 664](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L664).
+**`StandardModel.FermionSector.repGauge_u1_u`**, a lemma, [line 664](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L664).
 
 > A hypercharge transformation scales an up-singlet symbol by the fourth power of the
 > conjugate scalar, the up singlet carrying `6Y = -4`.
@@ -684,7 +684,7 @@ lemma repGauge_u1_u (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1
 
 ### E.4. The conjugate up singlet
 
-**`StandardModel.FermionSector.repGauge_su3_baru`**, a lemma, [line 679](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L679).
+**`StandardModel.FermionSector.repGauge_su3_baru`**, a lemma, [line 679](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L679).
 
 > A colour transformation moves the colour index of a conjugate up-singlet symbol by the
 > matrix itself, the index being fundamental.
@@ -696,7 +696,7 @@ lemma repGauge_su3_baru (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : �
       = ∑ a, U.1 a c • baruComponent f l (s, a)
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_baru`**, a lemma, [line 689](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L689).
+**`StandardModel.FermionSector.repGauge_su2_baru`**, a lemma, [line 689](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L689).
 
 > An isospin transformation fixes a conjugate up-singlet symbol.
 
@@ -707,7 +707,7 @@ lemma repGauge_su2_baru (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : �
       = baruComponent f l j
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_baru`**, a lemma, [line 698](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L698).
+**`StandardModel.FermionSector.repGauge_u1_baru`**, a lemma, [line 698](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L698).
 
 > A hypercharge transformation scales a conjugate up-singlet symbol by the fourth power
 > of the scalar, the conjugate up singlet carrying `6Y = 4`.
@@ -721,7 +721,7 @@ lemma repGauge_u1_baru (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fi
 
 ### E.5. The quark doublet
 
-**`StandardModel.FermionSector.repGauge_su3_Q`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L713).
+**`StandardModel.FermionSector.repGauge_su3_Q`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L713).
 
 > A colour transformation moves the colour index of a quark-doublet symbol by the
 > conjugate matrix, the index being anti-fundamental.
@@ -733,7 +733,7 @@ lemma repGauge_su3_Q (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : ℕ}
       = ∑ a, conj (U.1 a c) • QComponent f l (s, a, w)
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_Q`**, a lemma, [line 724](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L724).
+**`StandardModel.FermionSector.repGauge_su2_Q`**, a lemma, [line 724](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L724).
 
 > An isospin transformation moves the isospin index of a quark-doublet symbol by the
 > conjugate matrix, the index being anti-fundamental.
@@ -745,7 +745,7 @@ lemma repGauge_su2_Q (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : ℕ}
       = ∑ a, conj (V.1 a w) • QComponent f l (s, c, a)
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_Q`**, a lemma, [line 735](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L735).
+**`StandardModel.FermionSector.repGauge_u1_Q`**, a lemma, [line 735](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L735).
 
 > A hypercharge transformation scales a quark-doublet symbol by the conjugate scalar,
 > the quark doublet carrying `6Y = -1`.
@@ -759,7 +759,7 @@ lemma repGauge_u1_Q (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1
 
 ### E.6. The conjugate quark doublet
 
-**`StandardModel.FermionSector.repGauge_su3_barQ`**, a lemma, [line 750](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L750).
+**`StandardModel.FermionSector.repGauge_su3_barQ`**, a lemma, [line 750](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L750).
 
 > A colour transformation moves the colour index of a conjugate quark-doublet symbol by
 > the matrix itself, the index being fundamental.
@@ -771,7 +771,7 @@ lemma repGauge_su3_barQ (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : �
       = ∑ a, U.1 a c • barQComponent f l (s, a, w)
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_barQ`**, a lemma, [line 762](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L762).
+**`StandardModel.FermionSector.repGauge_su2_barQ`**, a lemma, [line 762](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L762).
 
 > An isospin transformation moves the isospin index of a conjugate quark-doublet symbol
 > by the matrix itself, the index being fundamental.
@@ -783,7 +783,7 @@ lemma repGauge_su2_barQ (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : �
       = ∑ a, V.1 a w • barQComponent f l (s, c, a)
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_barQ`**, a lemma, [line 773](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L773).
+**`StandardModel.FermionSector.repGauge_u1_barQ`**, a lemma, [line 773](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L773).
 
 > A hypercharge transformation scales a conjugate quark-doublet symbol by the scalar,
 > the conjugate quark doublet carrying `6Y = 1`.
@@ -797,7 +797,7 @@ lemma repGauge_u1_barQ (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fi
 
 ### E.7. The lepton doublet
 
-**`StandardModel.FermionSector.repGauge_su3_L`**, a lemma, [line 788](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L788).
+**`StandardModel.FermionSector.repGauge_su3_L`**, a lemma, [line 788](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L788).
 
 > A colour transformation fixes a lepton-doublet symbol, which carries no colour.
 
@@ -808,7 +808,7 @@ lemma repGauge_su3_L (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : ℕ}
       = LComponent f l j
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_L`**, a lemma, [line 797](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L797).
+**`StandardModel.FermionSector.repGauge_su2_L`**, a lemma, [line 797](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L797).
 
 > An isospin transformation moves the isospin index of a lepton-doublet symbol by the
 > conjugate matrix, the index being anti-fundamental.
@@ -820,7 +820,7 @@ lemma repGauge_su2_L (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : ℕ}
       = ∑ a, conj (V.1 a w) • LComponent f l (s, a)
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_L`**, a lemma, [line 808](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L808).
+**`StandardModel.FermionSector.repGauge_u1_L`**, a lemma, [line 808](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L808).
 
 > A hypercharge transformation scales a lepton-doublet symbol by the cube of the scalar,
 > the lepton doublet carrying `6Y = 3`.
@@ -834,7 +834,7 @@ lemma repGauge_u1_L (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1
 
 ### E.8. The conjugate lepton doublet
 
-**`StandardModel.FermionSector.repGauge_su3_barL`**, a lemma, [line 823](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L823).
+**`StandardModel.FermionSector.repGauge_su3_barL`**, a lemma, [line 823](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L823).
 
 > A colour transformation fixes a conjugate lepton-doublet symbol, which carries no
 > colour.
@@ -846,7 +846,7 @@ lemma repGauge_su3_barL (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : �
       = barLComponent f l j
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_barL`**, a lemma, [line 832](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L832).
+**`StandardModel.FermionSector.repGauge_su2_barL`**, a lemma, [line 832](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L832).
 
 > An isospin transformation moves the isospin index of a conjugate lepton-doublet symbol
 > by the matrix itself, the index being fundamental.
@@ -858,7 +858,7 @@ lemma repGauge_su2_barL (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : �
       = ∑ a, V.1 a w • barLComponent f l (s, a)
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_barL`**, a lemma, [line 843](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L843).
+**`StandardModel.FermionSector.repGauge_u1_barL`**, a lemma, [line 843](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L843).
 
 > A hypercharge transformation scales a conjugate lepton-doublet symbol by the cube of
 > the conjugate scalar, the conjugate lepton doublet carrying `6Y = -3`.
@@ -872,7 +872,7 @@ lemma repGauge_u1_barL (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fi
 
 ### E.9. The lepton singlet
 
-**`StandardModel.FermionSector.repGauge_su3_e`**, a lemma, [line 858](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L858).
+**`StandardModel.FermionSector.repGauge_su3_e`**, a lemma, [line 858](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L858).
 
 > A colour transformation fixes a lepton-singlet symbol.
 
@@ -883,7 +883,7 @@ lemma repGauge_su3_e (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : ℕ}
       = eComponent f l s
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_e`**, a lemma, [line 866](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L866).
+**`StandardModel.FermionSector.repGauge_su2_e`**, a lemma, [line 866](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L866).
 
 > An isospin transformation fixes a lepton-singlet symbol.
 
@@ -894,7 +894,7 @@ lemma repGauge_su2_e (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : ℕ}
       = eComponent f l s
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_e`**, a lemma, [line 875](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L875).
+**`StandardModel.FermionSector.repGauge_u1_e`**, a lemma, [line 875](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L875).
 
 > A hypercharge transformation scales a lepton-singlet symbol by the sixth power of the
 > scalar, the lepton singlet carrying `6Y = 6`.
@@ -908,7 +908,7 @@ lemma repGauge_u1_e (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1
 
 ### E.10. The conjugate lepton singlet
 
-**`StandardModel.FermionSector.repGauge_su3_bare`**, a lemma, [line 889](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L889).
+**`StandardModel.FermionSector.repGauge_su3_bare`**, a lemma, [line 889](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L889).
 
 > A colour transformation fixes a conjugate lepton-singlet symbol.
 
@@ -919,7 +919,7 @@ lemma repGauge_su3_bare (U : specialUnitaryGroup (Fin 3) ℂ) (f : Fin 3) {n : �
       = bareComponent f l s
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_bare`**, a lemma, [line 897](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L897).
+**`StandardModel.FermionSector.repGauge_su2_bare`**, a lemma, [line 897](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L897).
 
 > An isospin transformation fixes a conjugate lepton-singlet symbol.
 
@@ -930,7 +930,7 @@ lemma repGauge_su2_bare (V : specialUnitaryGroup (Fin 2) ℂ) (f : Fin 3) {n : �
       = bareComponent f l s
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_bare`**, a lemma, [line 906](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L906).
+**`StandardModel.FermionSector.repGauge_u1_bare`**, a lemma, [line 906](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean#L906).
 
 > A hypercharge transformation scales a conjugate lepton-singlet symbol by the sixth
 > power of the conjugate scalar, the conjugate lepton singlet carrying `6Y = -6`.
@@ -952,4 +952,4 @@ lemma repGauge_u1_bare (t : unitary ℂ) (f : Fin 3) {n : ℕ} (l : Fin n → Fi
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Components.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The infinitesimal gauge action on the down-type singlet
 
-The module `PhyslibAlpha.Particles.StandardModel.Fermions.DownSinglet.GaugeAlgebraAction`, [PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean): 10 declarations, 7 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.Fermions.DownSinglet.GaugeAlgebraAction`, [PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean): 10 declarations, 7 with a docstring.
 
 > The explicit `(3, 1)_{-2}` action of the gauge algebra on the down-type singlet, and its agreement
 > with the matter field.
@@ -42,7 +42,7 @@ The module `PhyslibAlpha.Particles.StandardModel.Fermions.DownSinglet.GaugeAlgeb
 > part scales, both through the physicists' factor of `i`, matching the group action
 > `(star u) ^ 2 • U₃` infinitesimally.
 
-**`StandardModel.DownSinglet.colourEnd`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L68).
+**`StandardModel.DownSinglet.colourEnd`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L68).
 
 > The endomorphism of the down singlet defined by a `3 × 3` complex matrix acting on
 > the colour index, with the Weyl factor untouched.
@@ -52,7 +52,7 @@ noncomputable def colourEnd (A : Matrix (Fin 3) (Fin 3) ℂ) :
     DownSinglet →ₗ[ℂ] DownSinglet
 ```
 
-**`StandardModel.DownSinglet.colourEnd_apply_mk`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L74).
+**`StandardModel.DownSinglet.colourEnd_apply_mk`**, a lemma, [line 74](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L74).
 
 ```lean
 lemma colourEnd_apply_mk (A : Matrix (Fin 3) (Fin 3) ℂ) (v : DownSinglet) :
@@ -62,21 +62,21 @@ lemma colourEnd_apply_mk (A : Matrix (Fin 3) (Fin 3) ℂ) (v : DownSinglet) :
             (Matrix.toLpLinAlgEquiv 2 A) (valLinEquiv v))
 ```
 
-**`StandardModel.DownSinglet.colourEnd_add`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L80).
+**`StandardModel.DownSinglet.colourEnd_add`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L80).
 
 ```lean
 lemma colourEnd_add (A B : Matrix (Fin 3) (Fin 3) ℂ) :
     colourEnd (A + B) = colourEnd A + colourEnd B
 ```
 
-**`StandardModel.DownSinglet.colourEnd_smul`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L85).
+**`StandardModel.DownSinglet.colourEnd_smul`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L85).
 
 ```lean
 lemma colourEnd_smul (z : ℂ) (A : Matrix (Fin 3) (Fin 3) ℂ) :
     colourEnd (z • A) = z • colourEnd A
 ```
 
-**`StandardModel.DownSinglet.actionMatrix`**, a def, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L93).
+**`StandardModel.DownSinglet.actionMatrix`**, a def, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L93).
 
 > The matrix of the infinitesimal `(3, 1)_{-2}` action of a gauge algebra element on
 > the colour index, `i` times the colour part shifted by `i` times `-2` the
@@ -86,7 +86,7 @@ lemma colourEnd_smul (z : ℂ) (A : Matrix (Fin 3) (Fin 3) ℂ) :
 noncomputable def actionMatrix (c : GaugeAlgebra) : Matrix (Fin 3) (Fin 3) ℂ
 ```
 
-**`StandardModel.DownSinglet.gaugeAlgebraAction`**, a def, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L99).
+**`StandardModel.DownSinglet.gaugeAlgebraAction`**, a def, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L99).
 
 > The infinitesimal action of the gauge algebra on the down-type singlet, the
 > derivative of the `(3, 1)_{-2}` action of the gauge group, real-linear in the
@@ -99,7 +99,7 @@ noncomputable def gaugeAlgebraAction :
 
 ## B. The gauge action commutes with the Lorentz action
 
-**`StandardModel.DownSinglet.gaugeAlgebraAction_comm_repLorentzGroup`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L132).
+**`StandardModel.DownSinglet.gaugeAlgebraAction_comm_repLorentzGroup`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L132).
 
 > The infinitesimal gauge action on the down-type singlet acts on the colour factor, the
 > Lorentz action on the Weyl factor, so the two commute.
@@ -113,7 +113,7 @@ lemma gaugeAlgebraAction_comm_repLorentzGroup (c : GaugeAlgebra) (Λ : SL(2,ℂ)
 
 ## C. The matter field
 
-**`StandardModel.DownSinglet.colourEnd_eq_valEnd`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L146).
+**`StandardModel.DownSinglet.colourEnd_eq_valEnd`**, a lemma, [line 146](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L146).
 
 > The colour endomorphism of a matrix is the endomorphism of the matrix representation.
 
@@ -122,7 +122,7 @@ lemma colourEnd_eq_valEnd (A : Matrix (Fin 3) (Fin 3) ℂ) :
     colourEnd A = MatrixRep.valEnd tensorEquiv A
 ```
 
-**`StandardModel.DownSinglet.derivMat_gaugeRep_gaugeAlgebraEquiv`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L159).
+**`StandardModel.DownSinglet.derivMat_gaugeRep_gaugeAlgebraEquiv`**, a lemma, [line 159](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L159).
 
 > The action matrix of the matrix representation on `gaugeAlgebraEquiv c` is `actionMatrix c`.
 
@@ -131,7 +131,7 @@ lemma derivMat_gaugeRep_gaugeAlgebraEquiv (c : GaugeAlgebra) :
     derivMat gaugeRep (gaugeAlgebraEquiv c) = actionMatrix c
 ```
 
-**`StandardModel.DownSinglet.matterField_repAlgebra_gaugeAlgebraEquiv`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L169).
+**`StandardModel.DownSinglet.matterField_repAlgebra_gaugeAlgebraEquiv`**, a lemma, [line 169](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean#L169).
 
 > The action of the gauge algebra of the matter field of the down-type singlet, on the
 > image of `gaugeAlgebraEquiv`, is `gaugeAlgebraAction`.
@@ -152,4 +152,4 @@ lemma matterField_repAlgebra_gaugeAlgebraEquiv (c : GaugeAlgebra) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean)
+- [PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/Fermions/DownSinglet/GaugeAlgebraAction.lean)

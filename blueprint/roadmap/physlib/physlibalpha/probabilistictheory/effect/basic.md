@@ -8,7 +8,7 @@ proof: formalized
 
 # Orthogonal effects
 
-The module `PhyslibAlpha.ProbabilisticTheory.Effect.Basic`, [PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean): 3 declarations, 3 with a docstring.
+The module `PhyslibAlpha.ProbabilisticTheory.Effect.Basic`, [PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean): 3 declarations, 3 with a docstring.
 
 > Effects: the order interval `[0, 1]` of an ordered space, modelling yes/no measurement outcomes.
 
@@ -29,7 +29,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.Effect.Basic`, [PhyslibAlpha/Probab
 
 ## A. Orthogonal effects
 
-**`PhyslibAlpha.ProbabilisticTheory.Effect.Orthogonal`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean#L51).
+**`PhyslibAlpha.ProbabilisticTheory.Effect.Orthogonal`**, a def, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean#L51).
 
 > Two effects are orthogonal when their sum is still bounded by the order unit.
 
@@ -37,7 +37,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.Effect.Basic`, [PhyslibAlpha/Probab
 def Orthogonal (e f : Effect E) : Prop
 ```
 
-**`PhyslibAlpha.ProbabilisticTheory.Effect.addOfOrthogonal`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean#L54).
+**`PhyslibAlpha.ProbabilisticTheory.Effect.addOfOrthogonal`**, a def, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean#L54).
 
 > The partial sum of two orthogonal effects.
 
@@ -45,7 +45,7 @@ def Orthogonal (e f : Effect E) : Prop
 def addOfOrthogonal (e f : Effect E) (h : Orthogonal e f) : Effect E
 ```
 
-**`PhyslibAlpha.ProbabilisticTheory.Effect.coe_addOfOrthogonal`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean#L59).
+**`PhyslibAlpha.ProbabilisticTheory.Effect.coe_addOfOrthogonal`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean#L59).
 
 > The underlying observable of an orthogonal effect sum is the ordinary sum.
 
@@ -60,4 +60,4 @@ lemma coe_addOfOrthogonal (e f : Effect E) (h : Orthogonal e f) :
 
 ## Sources
 
-- [PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean)
+- [PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Effect/Basic.lean)

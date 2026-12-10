@@ -1,8 +1,8 @@
 # QED
 
-The folder [Physlib/QFT/QED/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED): 16 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [Physlib/QFT/QED/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED): 16 modules, an article each, in path order with Basic.lean first in its folder.
 
-Modules in [AnomalyCancellation/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation):
+Modules in [AnomalyCancellation/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation):
 
 - [Anomaly cancellation of a theory with a pure U(1)-gauge group](anomalycancellation-basic.md)
 - [Basis of `LinSols`](anomalycancellation-basislinear.md)
@@ -12,19 +12,19 @@ Modules in [AnomalyCancellation/](https://github.com/leanprover-community/physli
 - [Sort for Pure U(1) charges](anomalycancellation-sorts.md)
 - [Vector like charges](anomalycancellation-vectorlike.md)
 
-Modules in [AnomalyCancellation/Even/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/Even):
+Modules in [AnomalyCancellation/Even/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/Even):
 
 - [Splitting the linear solutions in the even case into two ACC-satisfying planes](anomalycancellation-even-basislinear.md)
 - [Line In Cubic Even case](anomalycancellation-even-lineincubic.md)
 - [Parameterization in even case](anomalycancellation-even-parameterization.md)
 
-Modules in [AnomalyCancellation/LowDim/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/LowDim):
+Modules in [AnomalyCancellation/LowDim/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/LowDim):
 
 - [The Pure U(1) case with 1 fermion](anomalycancellation-lowdim-one.md)
 - [The Pure U(1) case with 3 fermion](anomalycancellation-lowdim-three.md)
 - [The Pure U(1) case with 2 fermions](anomalycancellation-lowdim-two.md)
 
-Modules in [AnomalyCancellation/Odd/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/QED/AnomalyCancellation/Odd):
+Modules in [AnomalyCancellation/Odd/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/QED/AnomalyCancellation/Odd):
 
 - [Splitting the linear solutions in the odd case into two ACC-satisfying planes](anomalycancellation-odd-basislinear.md)
 - [Line In Cubic Odd case](anomalycancellation-odd-lineincubic.md)

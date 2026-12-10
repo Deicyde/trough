@@ -8,7 +8,7 @@ proof: formalized
 
 # The gravitational interaction energy of two mass densities
 
-The module `PhyslibAlpha.ClassicalMechanics.NewtonianPotential.InteractionEnergy`, [PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean): 9 declarations, 9 with a docstring.
+The module `PhyslibAlpha.ClassicalMechanics.NewtonianPotential.InteractionEnergy`, [PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean): 9 declarations, 9 with a docstring.
 
 ## i. Overview
 
@@ -38,7 +38,7 @@ The module `PhyslibAlpha.ClassicalMechanics.NewtonianPotential.InteractionEnergy
 
 ## A. The interaction energy
 
-**`PhyslibAlpha.NewtonianPotential.integrable_mul_newtonPotential`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L63).
+**`PhyslibAlpha.NewtonianPotential.integrable_mul_newtonPotential`**, a lemma, [line 63](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L63).
 
 > A Schwartz density times a Newtonian potential is integrable.
 
@@ -47,7 +47,7 @@ lemma integrable_mul_newtonPotential (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)
     Integrable (fun x : Space 3 => ρ₁ x * newtonPotential G ρ₂ x)
 ```
 
-**`PhyslibAlpha.NewtonianPotential.interactionEnergy`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L70).
+**`PhyslibAlpha.NewtonianPotential.interactionEnergy`**, a def, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L70).
 
 > The Newtonian gravitational interaction energy `W(ρ₁, ρ₂) = ∫ ρ₁(x) Φ₂(x) dx` of two mass
 > densities on `Space 3`, where `Φ₂` is the Newtonian potential of `ρ₂` and `G` is the
@@ -57,7 +57,7 @@ lemma integrable_mul_newtonPotential (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)
 def interactionEnergy (G : ℝ) : LinearMap.BilinForm ℝ 𝓢(Space 3, ℝ)
 ```
 
-**`PhyslibAlpha.NewtonianPotential.interactionEnergy_apply`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L88).
+**`PhyslibAlpha.NewtonianPotential.interactionEnergy_apply`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L88).
 
 > The interaction energy as an integral of a density against the potential of the other.
 
@@ -66,7 +66,7 @@ lemma interactionEnergy_apply (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)) :
     interactionEnergy G ρ₁ ρ₂ = ∫ x, ρ₁ x * newtonPotential G ρ₂ x
 ```
 
-**`PhyslibAlpha.NewtonianPotential.interactionEnergy_eq_integral_integral`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L92).
+**`PhyslibAlpha.NewtonianPotential.interactionEnergy_eq_integral_integral`**, a lemma, [line 92](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L92).
 
 > The interaction energy as a double integral over the kernel `1 / ‖x - y‖`.
 
@@ -75,7 +75,7 @@ lemma interactionEnergy_eq_integral_integral (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space
     interactionEnergy G ρ₁ ρ₂ = -G * ∫ x, ∫ y, ρ₁ x * (ρ₂ y * ‖x - y‖⁻¹)
 ```
 
-**`PhyslibAlpha.NewtonianPotential.interactionEnergy_eq_integral_prod`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L102).
+**`PhyslibAlpha.NewtonianPotential.interactionEnergy_eq_integral_prod`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L102).
 
 > The interaction energy as an integral over `Space 3 × Space 3` of the kernel
 > `1 / ‖x - y‖`.
@@ -88,7 +88,7 @@ lemma interactionEnergy_eq_integral_prod (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, 
 
 ## B. Symmetry
 
-**`PhyslibAlpha.NewtonianPotential.interactionEnergy_comm`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L118).
+**`PhyslibAlpha.NewtonianPotential.interactionEnergy_comm`**, a lemma, [line 118](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L118).
 
 > The gravitational interaction energy is symmetric in the two densities.
 
@@ -97,7 +97,7 @@ lemma interactionEnergy_comm (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)) :
     interactionEnergy G ρ₁ ρ₂ = interactionEnergy G ρ₂ ρ₁
 ```
 
-**`PhyslibAlpha.NewtonianPotential.isSymm_interactionEnergy`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L129).
+**`PhyslibAlpha.NewtonianPotential.isSymm_interactionEnergy`**, a lemma, [line 129](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L129).
 
 > The gravitational interaction energy is a symmetric bilinear form.
 
@@ -107,7 +107,7 @@ lemma isSymm_interactionEnergy (G : ℝ) : (interactionEnergy G).IsSymm
 
 ## C. The interaction energy of a difference
 
-**`PhyslibAlpha.NewtonianPotential.interactionEnergy_sub_sub`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L140).
+**`PhyslibAlpha.NewtonianPotential.interactionEnergy_sub_sub`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L140).
 
 > The interaction energy of the difference of two densities with itself:
 > `W(ρ₁ - ρ₂, ρ₁ - ρ₂) = W(ρ₁, ρ₁) + W(ρ₂, ρ₂) - 2 W(ρ₁, ρ₂)`.
@@ -120,7 +120,7 @@ lemma interactionEnergy_sub_sub (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3, ℝ)) :
 
 ## D. Translation invariance
 
-**`PhyslibAlpha.NewtonianPotential.interactionEnergy_translateSchwartz`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L153).
+**`PhyslibAlpha.NewtonianPotential.interactionEnergy_translateSchwartz`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean#L153).
 
 > The interaction energy is invariant under a common translation of both densities.
 
@@ -137,4 +137,4 @@ lemma interactionEnergy_translateSchwartz (G : ℝ) (ρ₁ ρ₂ : 𝓢(Space 3,
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean)
+- [PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/NewtonianPotential/InteractionEnergy.lean)

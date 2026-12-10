@@ -8,7 +8,7 @@ proof: formalized
 
 # Angular momentum of a rigid body
 
-The module `Physlib.ClassicalMechanics.RigidBody.AngularMomentum`, [Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean): 2 declarations, 2 with a docstring, 1 listed as significant.
+The module `Physlib.ClassicalMechanics.RigidBody.AngularMomentum`, [Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean): 2 declarations, 2 with a docstring, 1 listed as significant.
 
 > For a rigid body rotating with angular velocity `ω` about its reference point, each body point at
 > position `r` moves with velocity `ω × r`, so the body's angular momentum about that point is
@@ -20,7 +20,7 @@ The module `Physlib.ClassicalMechanics.RigidBody.AngularMomentum`, [Physlib/Clas
 
 > * Landau and Lifshitz, Mechanics, Section 32. [ref: landau\_mechanics]
 
-**`RigidBody.angularMomentum`**, a def, [line 34](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean#L34).
+**`RigidBody.angularMomentum`**, a def, [line 34](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean#L34).
 
 > The angular momentum `L = ∫ r × (ω × r) dm` of a rigid body rotating with angular velocity `ω`
 > about its reference point (each body point at `r` moving with velocity `ω × r`). Its `i`-th
@@ -30,7 +30,7 @@ The module `Physlib.ClassicalMechanics.RigidBody.AngularMomentum`, [Physlib/Clas
 noncomputable def angularMomentum (R : RigidBody 3) (ω : Fin 3 → ℝ) : Fin 3 → ℝ
 ```
 
-**`RigidBody.angularMomentum_eq_inertiaTensor_mulVec`**, a theorem, [line 44](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean#L44). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/scripts/lint/exemptions/Theorems.txt).
+**`RigidBody.angularMomentum_eq_inertiaTensor_mulVec`**, a theorem, [line 44](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean#L44). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/scripts/lint/exemptions/Theorems.txt).
 
 > The angular momentum of a rigid body equals its inertia tensor applied to the angular velocity:
 > `L = I ω`.
@@ -50,4 +50,4 @@ theorem angularMomentum_eq_inertiaTensor_mulVec (R : RigidBody 3) (ω : Fin 3 �
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean)
+- [Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean)

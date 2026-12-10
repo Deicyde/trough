@@ -8,11 +8,11 @@ proof: formalized
 
 # Dimensional invariance of the integral
 
-The module `Physlib.Units.Integral`, [Physlib/Units/Integral.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Units/Integral.lean): 3 declarations (1 instance with no name), 1 with a docstring.
+The module `Physlib.Units.Integral`, [Physlib/Units/Integral.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Units/Integral.lean): 3 declarations (1 instance with no name), 1 with a docstring.
 
 > In this module we prove that the dimensional properties of the integral.
 
-**An instance with no name**, [line 26](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Units/Integral.lean#L26).
+**An instance with no name**, [line 26](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Units/Integral.lean#L26).
 
 ```lean
 noncomputable instance (M : Type)
@@ -21,14 +21,14 @@ noncomputable instance (M : Type)
       MulUnitDependent (MeasureTheory.Measure M)
 ```
 
-**`scaleUnit_measure`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Units/Integral.lean#L57).
+**`scaleUnit_measure`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Units/Integral.lean#L57).
 
 ```lean
 lemma scaleUnit_measure (u1 u2 : LTMCTUnitChoices) (μ : MeasureTheory.Measure M) :
     scaleUnit u1 u2 μ = μ.map (fun m => scaleUnit u1 u2 m)
 ```
 
-**`integral_isDimensionallyCorrect`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Units/Integral.lean#L72).
+**`integral_isDimensionallyCorrect`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Units/Integral.lean#L72).
 
 > The statement that for a measure `μ` of dimension `d`, and a function
 >   `f : M → G` of dimension `(CarriesDimension.d G * d⁻¹)` (where `CarriesDimension.d G`
@@ -55,4 +55,4 @@ lemma integral_isDimensionallyCorrect (d : Dimension LTMCTDimensionBase) :
 
 ## Sources
 
-- [Physlib/Units/Integral.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Units/Integral.lean)
+- [Physlib/Units/Integral.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Units/Integral.lean)

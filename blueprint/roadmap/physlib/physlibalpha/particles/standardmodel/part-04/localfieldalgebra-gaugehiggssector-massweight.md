@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge-Higgs invariants below mass weight nine
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeHiggsSector.MassWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean): 19 declarations, 19 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeHiggsSector.MassWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean): 19 declarations, 19 with a docstring.
 
 > The gauge-Higgs sector of the Standard Model's covariant field algebra carries no invariant.
 
@@ -73,7 +73,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeHiggsSec
 > way of `ReducesInvariantsTo.iSup_of_biSup`. The rest of the section collects the
 > stability and the inertness of products and joins that section D consumes.
 
-**`StandardModel.mem_of_lorentz_invariant_iSup_rankTwo_span`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L108).
+**`StandardModel.mem_of_lorentz_invariant_iSup_rankTwo_span`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L108).
 
 > A Lorentz invariant of a join, over an arbitrary index type, of the spans of
 > bi-Lorentz families with vanishing metric traces lies in the stable submodule it is taken
@@ -91,7 +91,7 @@ lemma mem_of_lorentz_invariant_iSup_rankTwo_span {ι : Type}
     (hinv : ∀ g : SL(2,ℂ), repLorentz g x = x) : x ∈ S
 ```
 
-**`StandardModel.mem_of_lorentz_invariant_iSup_rankThree_span`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L126).
+**`StandardModel.mem_of_lorentz_invariant_iSup_rankThree_span`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L126).
 
 > A Lorentz invariant of a join, over an arbitrary index type, of the spans of triple Lorentz
 > families lies in the stable submodule it is taken modulo, since three covector indices admit no
@@ -108,7 +108,7 @@ lemma mem_of_lorentz_invariant_iSup_rankThree_span {ι : Type}
     (hinv : ∀ g : SL(2,ℂ), repLorentz g x = x) : x ∈ S
 ```
 
-**`StandardModel.repLorentz_eq_self_of_mem_mul`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L139).
+**`StandardModel.repLorentz_eq_self_of_mem_mul`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L139).
 
 > A product of two pointwise Lorentz-inert submodules is pointwise Lorentz inert.
 
@@ -120,7 +120,7 @@ lemma repLorentz_eq_self_of_mem_mul
     ∀ y ∈ V * W, repLorentz g y = y
 ```
 
-**`StandardModel.repLorentz_mem_mul_of_stable`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L150).
+**`StandardModel.repLorentz_mem_mul_of_stable`**, a lemma, [line 150](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L150).
 
 > A product of two Lorentz-stable submodules is Lorentz stable.
 
@@ -132,7 +132,7 @@ lemma repLorentz_mem_mul_of_stable
     ∀ y ∈ V * W, repLorentz g y ∈ V * W
 ```
 
-**`StandardModel.repLorentz_mem_of_fixed`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L163).
+**`StandardModel.repLorentz_mem_of_fixed`**, a lemma, [line 163](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L163).
 
 > A pointwise Lorentz-inert submodule is Lorentz stable.
 
@@ -142,7 +142,7 @@ lemma repLorentz_mem_of_fixed {V : Submodule ℂ B}
     ∀ y ∈ V, repLorentz g y ∈ V
 ```
 
-**`StandardModel.repLorentz_mem_sup_of_stable`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L168).
+**`StandardModel.repLorentz_mem_sup_of_stable`**, a lemma, [line 168](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L168).
 
 > A join of two Lorentz-stable submodules is Lorentz stable.
 
@@ -159,7 +159,7 @@ lemma repLorentz_mem_sup_of_stable {V W : Submodule ℂ B}
 > Lorentz matrix to act on, so it is fixed outright — and with it every element of the
 > submodule the underived symbols span.
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentz_eq_self_of_mem_higgs_derivSubmodule_zero`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L195).
+**`StandardModel.LocalCovFieldAlgebra.repLorentz_eq_self_of_mem_higgs_derivSubmodule_zero`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L195).
 
 > The underived Higgs and conjugate-Higgs symbols are Lorentz scalars with no derivative
 > slot to rotate, so every element of the weight-two Higgs submodule is fixed by the whole
@@ -179,7 +179,7 @@ lemma repLorentz_eq_self_of_mem_higgs_derivSubmodule_zero (g : SL(2,ℂ))
 > against a once-derived Higgs is a triple Lorentz family as well, the Higgs supplying the
 > third index. The last is the only one in which a Higgs index moves at all.
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_derivSubmodule_zero_mul_fixed_sup`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L237).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_derivSubmodule_zero_mul_fixed_sup`**, a lemma, [line 237](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L237).
 
 > An underived field strength against Lorentz-inert material carries no Lorentz
 > invariant modulo a Lorentz-stable submodule.
@@ -194,7 +194,7 @@ lemma mem_of_lorentz_invariant_derivSubmodule_zero_mul_fixed_sup
     (hinv : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_derivSubmodule_one_mul_fixed_sup`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L274).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_derivSubmodule_one_mul_fixed_sup`**, a lemma, [line 274](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L274).
 
 > A once-derived field strength against Lorentz-inert material carries no Lorentz
 > invariant modulo a Lorentz-stable submodule.
@@ -209,7 +209,7 @@ lemma mem_of_lorentz_invariant_derivSubmodule_one_mul_fixed_sup
     (hinv : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.repLorentzGroup_higgsOrConj_deriv_one`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L306).
+**`StandardModel.LocalCovFieldAlgebra.repLorentzGroup_higgsOrConj_deriv_one`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L306).
 
 > The once-derived Higgs and conjugate-Higgs symbols, read as one family indexed by the
 > derivative direction, transform as a Lorentz vector.
@@ -225,7 +225,7 @@ lemma repLorentzGroup_higgsOrConj_deriv_one
             (fun ψ => conjHiggsField ![ν] ψ) j
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.fieldStrengthHiggsDerivFamily`**, a def, [line 327](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L327).
+**`StandardModel.LocalCovFieldAlgebra.fieldStrengthHiggsDerivFamily`**, a def, [line 327](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L327).
 
 > The underived field strength against a once-derived Higgs or conjugate-Higgs symbol, as a
 > family of three covector indices, the two of the field strength and the derivative direction
@@ -238,7 +238,7 @@ noncomputable def fieldStrengthHiggsDerivFamily
     (l : Fin 3 → Fin 1 ⊕ Fin 3) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isEquivariant_up_fieldStrengthHiggsDerivFamily`**, a lemma, [line 335](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L335).
+**`StandardModel.LocalCovFieldAlgebra.isEquivariant_up_fieldStrengthHiggsDerivFamily`**, a lemma, [line 335](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L335).
 
 > The underived field strength against a once-derived Higgs is a triple Lorentz tensor.
 
@@ -250,7 +250,7 @@ lemma isEquivariant_up_fieldStrengthHiggsDerivFamily
       (liftComponents (fieldStrengthHiggsDerivFamily i))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mul_derivSubmodule_one_le_iSup_span`**, a lemma, [line 347](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L347).
+**`StandardModel.LocalCovFieldAlgebra.mul_derivSubmodule_one_le_iSup_span`**, a lemma, [line 347](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L347).
 
 > An underived field-strength symbol times the once-derived Higgs submodule lies in the join
 > of the spans of the families `fieldStrengthHiggsDerivFamily`.
@@ -263,7 +263,7 @@ lemma mul_derivSubmodule_one_le_iSup_span (μ ν : Fin 1 ⊕ Fin 3)
         (⨆ i, Submodule.span ℂ (Set.range (fieldStrengthHiggsDerivFamily i)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_derivSubmodule_zero_mul_higgs_one_sup`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L377).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_derivSubmodule_zero_mul_higgs_one_sup`**, a lemma, [line 377](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L377).
 
 > An underived field strength against a once-derived Higgs carries no Lorentz invariant
 > modulo a Lorentz-stable submodule, since three covector indices admit no contraction.
@@ -283,7 +283,7 @@ lemma mem_of_lorentz_invariant_derivSubmodule_zero_mul_higgs_one_sup
 > which asks that they be Lorentz stable. The gauge and Higgs derivative submodules are, and
 > so are their products and joins.
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_gauge_higgs_six_sup`**, a lemma, [line 412](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L412).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_gauge_higgs_six_sup`**, a lemma, [line 412](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L412).
 
 > Mass weight six carries no Lorentz invariant modulo a Lorentz-stable submodule. A
 > Lorentz invariant of `fieldData.sectorMassWeight {gauge, scalar} 6 ⊔ S` lies in `S`. The weight is
@@ -299,7 +299,7 @@ lemma mem_of_lorentz_invariant_sectorMassWeight_gauge_higgs_six_sup
     (hinv : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_gauge_higgs_eight_sup`**, a lemma, [line 428](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L428).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_lorentz_invariant_sectorMassWeight_gauge_higgs_eight_sup`**, a lemma, [line 428](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L428).
 
 > Mass weight eight carries no Lorentz invariant modulo a Lorentz-stable submodule. A
 > Lorentz invariant of `fieldData.sectorMassWeight {gauge, scalar} 8 ⊔ S` lies in `S`. The three
@@ -323,7 +323,7 @@ lemma mem_of_lorentz_invariant_sectorMassWeight_gauge_higgs_eight_sup
 > sector supplies no invariant beyond what `S` already carries, and the equivalences record it
 > in the shape the other sectors carry, so that all of them can be combined.
 
-**`StandardModel.LocalCovFieldAlgebra.mem_of_invariant_sectorMassWeight_gauge_higgs_lt_nine_sup`**, a lemma, [line 471](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L471).
+**`StandardModel.LocalCovFieldAlgebra.mem_of_invariant_sectorMassWeight_gauge_higgs_lt_nine_sup`**, a lemma, [line 471](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L471).
 
 > Below mass weight nine the gauge-Higgs sector carries no Lorentz invariant. A Lorentz
 > invariant of `fieldData.sectorMassWeight {gauge, scalar} w ⊔ S` for `w < 9` lies in `S`. Weights
@@ -340,7 +340,7 @@ lemma mem_of_invariant_sectorMassWeight_gauge_higgs_lt_nine_sup (w : ℕ) (hw : 
     (hL : ∀ g : SL(2,ℂ), repLorentzGroup g x = x) : x ∈ S
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_gauge_higgs_lt_nine_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 492](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L492).
+**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_gauge_higgs_lt_nine_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 492](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L492).
 
 > The classification below mass weight nine as an equivalence, in the shape of the gauge-
 > and Yukawa-sector statements. An element of `fieldData.sectorMassWeight {gauge, scalar} w ⊔ S` for
@@ -360,7 +360,7 @@ lemma mem_sectorMassWeight_gauge_higgs_lt_nine_sup_and_gauge_lorentz_invariant_i
           ∧ x = y
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_gauge_higgs_lt_nine_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 512](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L512).
+**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_gauge_higgs_lt_nine_sup_and_gauge_lorentz_invariant_iff_mem`**, a lemma, [line 512](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean#L512).
 
 > The same classification without the existential. Below mass weight nine an element of
 > `fieldData.sectorMassWeight {gauge, scalar} w ⊔ S` fixed by both groups is an element of `S`
@@ -391,4 +391,4 @@ lemma mem_sectorMassWeight_gauge_higgs_lt_nine_sup_and_gauge_lorentz_invariant_i
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeHiggsSector/MassWeight.lean)

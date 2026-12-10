@@ -8,7 +8,7 @@ proof: formalized
 
 # Reynolds elements
 
-The module `PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.Basic`, [PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean): 25 declarations, 21 with a docstring.
+The module `PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.Basic`, [PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean): 25 declarations, 21 with a docstring.
 
 > Elements of the monoid algebra that project a stable subspace onto its invariants.
 
@@ -53,7 +53,7 @@ The module `PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.Basic`, [Phys
 
 ## A. The augmentation
 
-**`Representation.augmentation`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L90).
+**`Representation.augmentation`**, a def, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L90).
 
 > The augmentation of the monoid algebra `k[H]`, sending a formal linear combination of
 > elements of `H` to the sum of its coefficients.
@@ -62,14 +62,14 @@ The module `PhyslibAlpha.Mathematics.RepresentationTheory.Reynolds.Basic`, [Phys
 noncomputable def augmentation : k[H] →ₐ[k] k
 ```
 
-**`Representation.augmentation_single`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L95).
+**`Representation.augmentation_single`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L95).
 
 ```lean
 lemma augmentation_single (h : H) (c : k) :
     augmentation k H (MonoidAlgebra.single h c) = c
 ```
 
-**`Representation.augmentation_mapDomainAlgHom`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L100).
+**`Representation.augmentation_mapDomainAlgHom`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L100).
 
 > The augmentation is unchanged by pushing an element along a monoid map.
 
@@ -80,7 +80,7 @@ lemma augmentation_mapDomainAlgHom {H' : Type*} [Monoid H'] (f : H →* H') (r :
 
 ## B. The monoid algebra acting on invariants and through intertwiners
 
-**`Representation.asAlgebraHom_apply_of_mem_invariants`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L119).
+**`Representation.asAlgebraHom_apply_of_mem_invariants`**, a lemma, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L119).
 
 > An element of the monoid algebra acts on an invariant vector by its augmentation.
 
@@ -89,7 +89,7 @@ lemma asAlgebraHom_apply_of_mem_invariants (ρ : Representation k H V) (r : k[H]
     (hv : v ∈ ρ.invariants) : ρ.asAlgebraHom r v = augmentation k H r • v
 ```
 
-**`Representation.map_asAlgebraHom_apply`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L128).
+**`Representation.map_asAlgebraHom_apply`**, a lemma, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L128).
 
 > A linear map intertwining two representations also intertwines the actions of the monoid
 > algebra.
@@ -100,7 +100,7 @@ lemma map_asAlgebraHom_apply (ρ : Representation k H V) (σ : Representation k 
     f (ρ.asAlgebraHom r v) = σ.asAlgebraHom r (f v)
 ```
 
-**`Representation.asAlgebraHom_comp`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L138).
+**`Representation.asAlgebraHom_comp`**, a lemma, [line 138](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L138).
 
 > Restricting a representation along a monoid homomorphism corresponds to pushing elements of
 > the monoid algebra forward along it.
@@ -115,7 +115,7 @@ lemma asAlgebraHom_comp {H' : Type*} [Group H'] (ρ : Representation k H' V) (f 
 
 ### C.1. The definition
 
-**`Representation.IsReynolds`**, a structure, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L158).
+**`Representation.IsReynolds`**, a structure, [line 158](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L158).
 
 > An element `r` of the monoid algebra is a Reynolds element for the representation on the
 > subspace `W` if its coefficients sum to one and it maps every vector of `W` to an invariant
@@ -132,7 +132,7 @@ structure IsReynolds (ρ : Representation k H V) (W : Submodule k V) (r : k[H]) 
   apply_mem_invariants : ∀ w ∈ W, ρ.asAlgebraHom r w ∈ ρ.invariants
 ```
 
-**`Representation.IsReynolds.apply_of_mem_invariants`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L171).
+**`Representation.IsReynolds.apply_of_mem_invariants`**, a lemma, [line 171](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L171).
 
 > A Reynolds element fixes every invariant vector, inside or outside the subspace.
 
@@ -141,7 +141,7 @@ lemma apply_of_mem_invariants (hr : ρ.IsReynolds W r) {v : V} (hv : v ∈ ρ.in
     ρ.asAlgebraHom r v = v
 ```
 
-**`Representation.IsReynolds.apply_mem_inf`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L176).
+**`Representation.IsReynolds.apply_mem_inf`**, a lemma, [line 176](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L176).
 
 > A Reynolds element maps the subspace onto its invariant vectors.
 
@@ -150,7 +150,7 @@ lemma apply_mem_inf (hr : ρ.IsReynolds W r) {w : V} (hw : w ∈ W) :
     ρ.asAlgebraHom r w ∈ W ⊓ ρ.invariants
 ```
 
-**`Representation.IsReynolds.mono`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L181).
+**`Representation.IsReynolds.mono`**, a lemma, [line 181](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L181).
 
 > A Reynolds element for a subspace is one for every smaller subspace stable under it.
 
@@ -159,7 +159,7 @@ lemma mono {W' : Submodule k V} (hr : ρ.IsReynolds W r) (hW : W' ≤ W)
     (hW' : ∀ w ∈ W', ρ.asAlgebraHom r w ∈ W') : ρ.IsReynolds W' r
 ```
 
-**`Representation.IsReynolds.of_comp`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L187).
+**`Representation.IsReynolds.of_comp`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L187).
 
 > A Reynolds element for a representation restricted along a surjective homomorphism `f` pushes
 > forward along `f` to a Reynolds element for the representation.
@@ -171,7 +171,7 @@ lemma of_comp {H' : Type*} [Group H'] {f : H' →* H} (hf : Function.Surjective 
 
 ### C.2. Descent along intertwining maps
 
-**`Representation.IsReynolds.exists_mem_invariants_map_eq`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L207).
+**`Representation.IsReynolds.exists_mem_invariants_map_eq`**, a lemma, [line 207](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L207).
 
 > The descent property of Reynolds elements. If `f` intertwines `ρ` with `σ`, the vector `a`
 > lies in a subspace with a Reynolds element, and `f a` is `σ`-invariant, then `f a` is the image of
@@ -187,7 +187,7 @@ lemma exists_mem_invariants_map_eq (hr : ρ.IsReynolds W r) {σ : Representation
 
 ### D.1. Operators in one plus the span of the group image
 
-**`Representation.exists_asAlgebraHom_eq_of_sub_one_mem_span`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L226).
+**`Representation.exists_asAlgebraHom_eq_of_sub_one_mem_span`**, a lemma, [line 226](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L226).
 
 > An operator in `1 + span {σ h - 1}` is the action of an element of the monoid algebra whose
 > coefficients sum to one.
@@ -200,7 +200,7 @@ lemma exists_asAlgebraHom_eq_of_sub_one_mem_span (σ : Representation k H V)
 
 ### D.2. Subrepresentations
 
-**`Representation.coe_asAlgebraHom_toRepresentation_apply`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L253).
+**`Representation.coe_asAlgebraHom_toRepresentation_apply`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L253).
 
 > The monoid algebra acts on a subrepresentation by the restriction of its action on the
 > ambient space.
@@ -210,7 +210,7 @@ lemma coe_asAlgebraHom_toRepresentation_apply (W : Subrepresentation ρ) (r : k[
     (w : W.toSubmodule) : (W.toRepresentation.asAlgebraHom r w : V) = ρ.asAlgebraHom r w
 ```
 
-**`Representation.mem_invariants_toRepresentation_iff`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L259).
+**`Representation.mem_invariants_toRepresentation_iff`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L259).
 
 > A vector of a subrepresentation is invariant there exactly when it is invariant in the
 > ambient space.
@@ -220,7 +220,7 @@ lemma mem_invariants_toRepresentation_iff (W : Subrepresentation ρ) (w : W.toSu
     w ∈ W.toRepresentation.invariants ↔ (w : V) ∈ ρ.invariants
 ```
 
-**`Representation.isReynolds_of_toRepresentation`**, a lemma, [line 265](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L265).
+**`Representation.isReynolds_of_toRepresentation`**, a lemma, [line 265](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L265).
 
 > An element of the monoid algebra whose coefficients sum to one, and which maps a
 > subrepresentation into its invariants, is a Reynolds element on it.
@@ -232,7 +232,7 @@ lemma isReynolds_of_toRepresentation (W : Subrepresentation ρ) {r : k[H]}
     ρ.IsReynolds W.toSubmodule r
 ```
 
-**`Representation.exists_isReynolds_of_sub_one_mem_span`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L282).
+**`Representation.exists_isReynolds_of_sub_one_mem_span`**, a lemma, [line 282](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L282).
 
 > An operator on a subrepresentation which lies in `1 + span {ρ h - 1}` and maps into the
 > invariants comes from a Reynolds element. This is the form in which Reynolds elements are
@@ -252,7 +252,7 @@ lemma exists_isReynolds_of_sub_one_mem_span (W : Subrepresentation ρ)
 
 ### E.1. Commuting representations
 
-**`Representation.prodOfCommute`**, a def, [line 304](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L304).
+**`Representation.prodOfCommute`**, a def, [line 304](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L304).
 
 > The representation of `H₁ × H₂` built from two representations on the same space whose
 > actions commute.
@@ -262,7 +262,7 @@ noncomputable def prodOfCommute (ρ₁ : Representation k H₁ V) (ρ₂ : Repre
     (h : ∀ a b, Commute (ρ₁ a) (ρ₂ b)) : Representation k (H₁ × H₂) V
 ```
 
-**`Representation.prodOfCommute_apply`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L309).
+**`Representation.prodOfCommute_apply`**, a lemma, [line 309](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L309).
 
 ```lean
 lemma prodOfCommute_apply (ρ₁ : Representation k H₁ V) (ρ₂ : Representation k H₂ V)
@@ -270,7 +270,7 @@ lemma prodOfCommute_apply (ρ₁ : Representation k H₁ V) (ρ₂ : Representat
     prodOfCommute ρ₁ ρ₂ h x = ρ₁ x.1 * ρ₂ x.2
 ```
 
-**`Representation.prodOfCommute_comp_inl`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L314).
+**`Representation.prodOfCommute_comp_inl`**, a lemma, [line 314](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L314).
 
 ```lean
 lemma prodOfCommute_comp_inl (ρ₁ : Representation k H₁ V) (ρ₂ : Representation k H₂ V)
@@ -278,7 +278,7 @@ lemma prodOfCommute_comp_inl (ρ₁ : Representation k H₁ V) (ρ₂ : Represen
     (prodOfCommute ρ₁ ρ₂ h).comp (MonoidHom.inl H₁ H₂) = ρ₁
 ```
 
-**`Representation.prodOfCommute_comp_inr`**, a lemma, [line 320](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L320).
+**`Representation.prodOfCommute_comp_inr`**, a lemma, [line 320](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L320).
 
 ```lean
 lemma prodOfCommute_comp_inr (ρ₁ : Representation k H₁ V) (ρ₂ : Representation k H₂ V)
@@ -286,7 +286,7 @@ lemma prodOfCommute_comp_inr (ρ₁ : Representation k H₁ V) (ρ₂ : Represen
     (prodOfCommute ρ₁ ρ₂ h).comp (MonoidHom.inr H₁ H₂) = ρ₂
 ```
 
-**`Representation.mem_invariants_iff_comp_inl_inr`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L327).
+**`Representation.mem_invariants_iff_comp_inl_inr`**, a lemma, [line 327](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L327).
 
 > A vector is invariant under a representation of `H₁ × H₂` exactly when it is invariant under
 > both factors.
@@ -297,7 +297,7 @@ lemma mem_invariants_iff_comp_inl_inr (ρ : Representation k (H₁ × H₂) V) (
       v ∈ invariants (ρ.comp (MonoidHom.inr H₁ H₂))
 ```
 
-**`Representation.mem_invariants_prodOfCommute_iff`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L338).
+**`Representation.mem_invariants_prodOfCommute_iff`**, a lemma, [line 338](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L338).
 
 > A vector is invariant under the representation built from two commuting representations
 > exactly when it is invariant under both.
@@ -310,7 +310,7 @@ lemma mem_invariants_prodOfCommute_iff (ρ₁ : Representation k H₁ V)
 
 ### E.2. The product of Reynolds elements
 
-**`Representation.comp_inr_apply_asAlgebraHom_comp_inl`**, a lemma, [line 351](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L351).
+**`Representation.comp_inr_apply_asAlgebraHom_comp_inl`**, a lemma, [line 351](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L351).
 
 > The action of the second factor commutes with the action of the monoid algebra of the first
 > factor.
@@ -322,7 +322,7 @@ lemma comp_inr_apply_asAlgebraHom_comp_inl (ρ : Representation k (H₁ × H₂)
       asAlgebraHom (ρ.comp (MonoidHom.inl H₁ H₂)) r (ρ (1, b) v)
 ```
 
-**`Representation.IsReynolds.mul_mapDomain`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L361).
+**`Representation.IsReynolds.mul_mapDomain`**, a lemma, [line 361](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean#L361).
 
 > Reynolds elements for the two factors of a representation of `H₁ × H₂` on the same subspace
 > multiply to a Reynolds element for the representation of the product.
@@ -341,4 +341,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean)
+- [PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds/Basic.lean)

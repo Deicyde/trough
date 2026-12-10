@@ -8,7 +8,7 @@ proof: formalized
 
 # Boosts of space time
 
-The module `Physlib.SpaceAndTime.SpaceTime.Boosts`, [Physlib/SpaceAndTime/SpaceTime/Boosts.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/Boosts.lean): 2 declarations, none with a docstring.
+The module `Physlib.SpaceAndTime.SpaceTime.Boosts`, [Physlib/SpaceAndTime/SpaceTime/Boosts.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/Boosts.lean): 2 declarations, none with a docstring.
 
 ## i. Overview
 
@@ -30,7 +30,7 @@ The module `Physlib.SpaceAndTime.SpaceTime.Boosts`, [Physlib/SpaceAndTime/SpaceT
 > We show that boosting in the `x`-direction takes `(t, x, y, z)` to
 > `(γ (t - β x), γ (x - β t), y, z)`.
 
-**`SpaceTime.boost_x_smul`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/Boosts.lean#L52).
+**`SpaceTime.boost_x_smul`**, a lemma, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/Boosts.lean#L52).
 
 ```lean
 lemma boost_x_smul (β : ℝ) (hβ : |β| < 1) (x : SpaceTime) :
@@ -42,7 +42,7 @@ lemma boost_x_smul (β : ℝ) (hβ : |β| < 1) (x : SpaceTime) :
         | Sum.inr 2 => x (Sum.inr 2)⟩
 ```
 
-**`SpaceTime.boost_zero_apply_time_space`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/Boosts.lean#L65).
+**`SpaceTime.boost_zero_apply_time_space`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/Boosts.lean#L65).
 
 ```lean
 lemma boost_zero_apply_time_space {d : ℕ} {β : ℝ} (hβ : |β| < 1) (c : SpeedOfLight)
@@ -62,4 +62,4 @@ lemma boost_zero_apply_time_space {d : ℕ} {β : ℝ} (hβ : |β| < 1) (c : Spe
 
 ## Sources
 
-- [Physlib/SpaceAndTime/SpaceTime/Boosts.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/SpaceTime/Boosts.lean)
+- [Physlib/SpaceAndTime/SpaceTime/Boosts.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/SpaceTime/Boosts.lean)

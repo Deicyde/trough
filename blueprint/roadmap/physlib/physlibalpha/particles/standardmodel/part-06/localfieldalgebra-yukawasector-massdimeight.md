@@ -8,7 +8,7 @@ proof: formalized
 
 # The Yukawa sector at mass weight eight
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.MassDimEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean): 55 declarations, 55 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.MassDimEight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean): 55 declarations, 55 with a docstring.
 
 > The gauge- and Lorentz-invariant Yukawa terms of the Standard Model's covariant field algebra.
 
@@ -58,7 +58,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.YukawaSector.
 
 ## A. The symbol ranges as spans of components
 
-**`StandardModel.LocalCovFieldAlgebra.higgsSubmodule_zero_le`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L89).
+**`StandardModel.LocalCovFieldAlgebra.higgsSubmodule_zero_le`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L89).
 
 > The Higgs submodule without derivatives lies in the span of the Higgs components.
 
@@ -68,7 +68,7 @@ lemma higgsSubmodule_zero_le :
       ≤ Submodule.span ℂ (Set.range (ScalarSector.higgs ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barHiggsSubmodule_zero_le`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L100).
+**`StandardModel.LocalCovFieldAlgebra.barHiggsSubmodule_zero_le`**, a lemma, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L100).
 
 > The conjugate Higgs submodule without derivatives lies in the span of the conjugate
 > Higgs components.
@@ -79,7 +79,7 @@ lemma barHiggsSubmodule_zero_le :
       ≤ Submodule.span ℂ (Set.range (ScalarSector.barHiggs ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_d_eq`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L110).
+**`StandardModel.LocalCovFieldAlgebra.range_d_eq`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L110).
 
 > The range of the down-singlet symbol map is the span of its components.
 
@@ -89,7 +89,7 @@ lemma range_d_eq (f : Fin 3) :
       = Submodule.span ℂ (Set.range (FermionSector.dComponent f ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_bard_eq`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L117).
+**`StandardModel.LocalCovFieldAlgebra.range_bard_eq`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L117).
 
 > The range of the conjugate down-singlet symbol map is the span of its components.
 
@@ -99,7 +99,7 @@ lemma range_bard_eq (f : Fin 3) :
       = Submodule.span ℂ (Set.range (FermionSector.bardComponent f ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_u_eq`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L124).
+**`StandardModel.LocalCovFieldAlgebra.range_u_eq`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L124).
 
 > The range of the up-singlet symbol map is the span of its components.
 
@@ -109,7 +109,7 @@ lemma range_u_eq (f : Fin 3) :
       = Submodule.span ℂ (Set.range (FermionSector.uComponent f ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_baru_eq`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L130).
+**`StandardModel.LocalCovFieldAlgebra.range_baru_eq`**, a lemma, [line 130](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L130).
 
 > The range of the conjugate up-singlet symbol map is the span of its components.
 
@@ -119,7 +119,7 @@ lemma range_baru_eq (f : Fin 3) :
       = Submodule.span ℂ (Set.range (FermionSector.baruComponent f ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_Q_eq`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L137).
+**`StandardModel.LocalCovFieldAlgebra.range_Q_eq`**, a lemma, [line 137](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L137).
 
 > The range of the quark-doublet symbol map is the span of its components.
 
@@ -129,7 +129,7 @@ lemma range_Q_eq (f : Fin 3) :
       = Submodule.span ℂ (Set.range (FermionSector.QComponent f ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_barQ_eq`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L144).
+**`StandardModel.LocalCovFieldAlgebra.range_barQ_eq`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L144).
 
 > The range of the conjugate quark-doublet symbol map is the span of its components.
 
@@ -139,7 +139,7 @@ lemma range_barQ_eq (f : Fin 3) :
       = Submodule.span ℂ (Set.range (FermionSector.barQComponent f ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_L_eq`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L151).
+**`StandardModel.LocalCovFieldAlgebra.range_L_eq`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L151).
 
 > The range of the lepton-doublet symbol map is the span of its components.
 
@@ -149,7 +149,7 @@ lemma range_L_eq (f : Fin 3) :
       = Submodule.span ℂ (Set.range (FermionSector.LComponent f ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_barL_eq`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L158).
+**`StandardModel.LocalCovFieldAlgebra.range_barL_eq`**, a lemma, [line 158](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L158).
 
 > The range of the conjugate lepton-doublet symbol map is the span of its components.
 
@@ -159,7 +159,7 @@ lemma range_barL_eq (f : Fin 3) :
       = Submodule.span ℂ (Set.range (FermionSector.barLComponent f ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_e_eq`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L165).
+**`StandardModel.LocalCovFieldAlgebra.range_e_eq`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L165).
 
 > The range of the lepton-singlet symbol map is the span of its components.
 
@@ -169,7 +169,7 @@ lemma range_e_eq (f : Fin 3) :
       = Submodule.span ℂ (Set.range (FermionSector.eComponent f ![]))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.range_bare_eq`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L172).
+**`StandardModel.LocalCovFieldAlgebra.range_bare_eq`**, a lemma, [line 172](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L172).
 
 > The range of the conjugate lepton-singlet symbol map is the span of its components.
 
@@ -189,7 +189,7 @@ lemma range_bare_eq (f : Fin 3) :
 > once the family pairs are counted — be reduced one at a time, each in turn joining the
 > error term of the others.
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_higgsSubmodule_zero`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L193).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_higgsSubmodule_zero`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L193).
 
 > The Higgs submodule without derivatives is carried into itself by both groups.
 
@@ -199,7 +199,7 @@ lemma isStableUnder_higgsSubmodule_zero :
       (ScalarSector.higgsSubmodule 0)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_barHiggsSubmodule_zero`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L203).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_barHiggsSubmodule_zero`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L203).
 
 > The conjugate Higgs submodule without derivatives is carried into itself by both
 > groups.
@@ -210,7 +210,7 @@ lemma isStableUnder_barHiggsSubmodule_zero :
       (ScalarSector.barHiggsSubmodule 0)
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_d`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L212).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_d`**, a lemma, [line 212](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L212).
 
 > The range of the down-singlet symbol map is carried into itself by both groups.
 
@@ -220,7 +220,7 @@ lemma isStableUnder_range_d (f : Fin 3) :
       (LinearMap.range (downSingletField f (![] : Fin 0 → Fin 1 ⊕ Fin 3)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_bard`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L221).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_bard`**, a lemma, [line 221](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L221).
 
 > The range of the conjugate down-singlet symbol map is carried into itself by both
 > groups.
@@ -231,7 +231,7 @@ lemma isStableUnder_range_bard (f : Fin 3) :
       (LinearMap.range (conjDownSingletField f (![] : Fin 0 → Fin 1 ⊕ Fin 3)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_u`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L229).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_u`**, a lemma, [line 229](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L229).
 
 > The range of the up-singlet symbol map is carried into itself by both groups.
 
@@ -241,7 +241,7 @@ lemma isStableUnder_range_u (f : Fin 3) :
       (LinearMap.range (upSingletField f (![] : Fin 0 → Fin 1 ⊕ Fin 3)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_baru`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L238).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_baru`**, a lemma, [line 238](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L238).
 
 > The range of the conjugate up-singlet symbol map is carried into itself by both
 > groups.
@@ -252,7 +252,7 @@ lemma isStableUnder_range_baru (f : Fin 3) :
       (LinearMap.range (conjUpSingletField f (![] : Fin 0 → Fin 1 ⊕ Fin 3)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_Q`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L246).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_Q`**, a lemma, [line 246](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L246).
 
 > The range of the quark-doublet symbol map is carried into itself by both groups.
 
@@ -262,7 +262,7 @@ lemma isStableUnder_range_Q (f : Fin 3) :
       (LinearMap.range (quarkDoubletField f (![] : Fin 0 → Fin 1 ⊕ Fin 3)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_barQ`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L255).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_barQ`**, a lemma, [line 255](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L255).
 
 > The range of the conjugate quark-doublet symbol map is carried into itself by both
 > groups.
@@ -273,7 +273,7 @@ lemma isStableUnder_range_barQ (f : Fin 3) :
       (LinearMap.range (conjQuarkDoubletField f (![] : Fin 0 → Fin 1 ⊕ Fin 3)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_L`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L263).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_L`**, a lemma, [line 263](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L263).
 
 > The range of the lepton-doublet symbol map is carried into itself by both groups.
 
@@ -283,7 +283,7 @@ lemma isStableUnder_range_L (f : Fin 3) :
       (LinearMap.range (leptonDoubletField f (![] : Fin 0 → Fin 1 ⊕ Fin 3)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_barL`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L272).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_barL`**, a lemma, [line 272](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L272).
 
 > The range of the conjugate lepton-doublet symbol map is carried into itself by both
 > groups.
@@ -294,7 +294,7 @@ lemma isStableUnder_range_barL (f : Fin 3) :
       (LinearMap.range (conjLeptonDoubletField f (![] : Fin 0 → Fin 1 ⊕ Fin 3)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_e`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L280).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_e`**, a lemma, [line 280](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L280).
 
 > The range of the lepton-singlet symbol map is carried into itself by both groups.
 
@@ -304,7 +304,7 @@ lemma isStableUnder_range_e (f : Fin 3) :
       (LinearMap.range (leptonSingletField f (![] : Fin 0 → Fin 1 ⊕ Fin 3)))
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_bare`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L289).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_range_bare`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L289).
 
 > The range of the conjugate lepton-singlet symbol map is carried into itself by both
 > groups.
@@ -323,7 +323,7 @@ lemma isStableUnder_range_bare (f : Fin 3) :
 > of `(f, f')` is the untransposed block of `(f', f)`, and the weight-zero piece of the sector
 > lands inside the join of the six.
 
-**`StandardModel.LocalCovFieldAlgebra.downBlockSubmodule`**, a def, [line 309](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L309).
+**`StandardModel.LocalCovFieldAlgebra.downBlockSubmodule`**, a def, [line 309](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L309).
 
 > The submodule of the down-type block `H d barQ` of a family pair.
 
@@ -331,7 +331,7 @@ lemma isStableUnder_range_bare (f : Fin 3) :
 noncomputable def downBlockSubmodule (f f' : Fin 3) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.upBlockSubmodule`**, a def, [line 315](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L315).
+**`StandardModel.LocalCovFieldAlgebra.upBlockSubmodule`**, a def, [line 315](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L315).
 
 > The submodule of the up-type block `H baru Q` of a family pair.
 
@@ -339,7 +339,7 @@ noncomputable def downBlockSubmodule (f f' : Fin 3) : Submodule ℂ fieldData.Lo
 noncomputable def upBlockSubmodule (f f' : Fin 3) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.leptonBlockSubmodule`**, a def, [line 321](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L321).
+**`StandardModel.LocalCovFieldAlgebra.leptonBlockSubmodule`**, a def, [line 321](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L321).
 
 > The submodule of the charged-lepton block `H barL e` of a family pair.
 
@@ -348,7 +348,7 @@ noncomputable def leptonBlockSubmodule (f f' : Fin 3) : Submodule ℂ
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barDownBlockSubmodule`**, a def, [line 328](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L328).
+**`StandardModel.LocalCovFieldAlgebra.barDownBlockSubmodule`**, a def, [line 328](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L328).
 
 > The submodule of the conjugate down-type block `barH bard Q` of a family pair.
 
@@ -357,7 +357,7 @@ noncomputable def barDownBlockSubmodule (f f' : Fin 3) : Submodule ℂ
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barUpBlockSubmodule`**, a def, [line 335](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L335).
+**`StandardModel.LocalCovFieldAlgebra.barUpBlockSubmodule`**, a def, [line 335](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L335).
 
 > The submodule of the conjugate up-type block `barH u barQ` of a family pair.
 
@@ -365,7 +365,7 @@ noncomputable def barDownBlockSubmodule (f f' : Fin 3) : Submodule ℂ
 noncomputable def barUpBlockSubmodule (f f' : Fin 3) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.barLeptonBlockSubmodule`**, a def, [line 341](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L341).
+**`StandardModel.LocalCovFieldAlgebra.barLeptonBlockSubmodule`**, a def, [line 341](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L341).
 
 > The submodule of the conjugate charged-lepton block `barH L bare` of a family pair.
 
@@ -374,7 +374,7 @@ noncomputable def barLeptonBlockSubmodule
     (f f' : Fin 3) : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_downBlockSubmodule`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L348).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_downBlockSubmodule`**, a lemma, [line 348](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L348).
 
 > The down-type block submodule is carried into itself by both groups.
 
@@ -384,7 +384,7 @@ lemma isStableUnder_downBlockSubmodule (f f' : Fin 3) :
       (LocalCovFieldAlgebra.downBlockSubmodule f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_upBlockSubmodule`**, a lemma, [line 360](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L360).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_upBlockSubmodule`**, a lemma, [line 360](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L360).
 
 > The up-type block submodule is carried into itself by both groups.
 
@@ -394,7 +394,7 @@ lemma isStableUnder_upBlockSubmodule (f f' : Fin 3) :
       (LocalCovFieldAlgebra.upBlockSubmodule f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_leptonBlockSubmodule`**, a lemma, [line 372](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L372).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_leptonBlockSubmodule`**, a lemma, [line 372](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L372).
 
 > The charged-lepton block submodule is carried into itself by both groups.
 
@@ -404,7 +404,7 @@ lemma isStableUnder_leptonBlockSubmodule (f f' : Fin 3) :
       (LocalCovFieldAlgebra.leptonBlockSubmodule f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_barDownBlockSubmodule`**, a lemma, [line 384](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L384).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_barDownBlockSubmodule`**, a lemma, [line 384](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L384).
 
 > The conjugate down-type block submodule is carried into itself by both groups.
 
@@ -414,7 +414,7 @@ lemma isStableUnder_barDownBlockSubmodule (f f' : Fin 3) :
       (LocalCovFieldAlgebra.barDownBlockSubmodule f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_barUpBlockSubmodule`**, a lemma, [line 396](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L396).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_barUpBlockSubmodule`**, a lemma, [line 396](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L396).
 
 > The conjugate up-type block submodule is carried into itself by both groups.
 
@@ -424,7 +424,7 @@ lemma isStableUnder_barUpBlockSubmodule (f f' : Fin 3) :
       (LocalCovFieldAlgebra.barUpBlockSubmodule f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.isStableUnder_barLeptonBlockSubmodule`**, a lemma, [line 408](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L408).
+**`StandardModel.LocalCovFieldAlgebra.isStableUnder_barLeptonBlockSubmodule`**, a lemma, [line 408](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L408).
 
 > The conjugate charged-lepton block submodule is carried into itself by both groups.
 
@@ -434,7 +434,7 @@ lemma isStableUnder_barLeptonBlockSubmodule (f f' : Fin 3) :
       (LocalCovFieldAlgebra.barLeptonBlockSubmodule f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.blockSubmodule`**, a def, [line 421](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L421).
+**`StandardModel.LocalCovFieldAlgebra.blockSubmodule`**, a def, [line 421](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L421).
 
 > The join of the six block submodules over the nine family pairs, the submodule the weight-zero
 > piece of the Yukawa sector at mass weight eight is contained in.
@@ -443,7 +443,7 @@ lemma isStableUnder_barLeptonBlockSubmodule (f f' : Fin 3) :
 noncomputable def blockSubmodule : Submodule ℂ fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mul_mul_le_of_swap`**, a lemma, [line 431](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L431).
+**`StandardModel.LocalCovFieldAlgebra.mul_mul_le_of_swap`**, a lemma, [line 431](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L431).
 
 > A Yukawa product with its two fermion factors in the transposed order lies in any
 > submodule containing the product in the original order, the two fermion ranges commuting.
@@ -454,7 +454,7 @@ lemma mul_mul_le_of_swap {H A B W : Submodule ℂ fieldData.LocalCovFieldAlgebra
     (h : H * (B * A) ≤ W) : H * (A * B) ≤ W
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.sectorMassWeightEightGaugeWeight_piece_zero_le`**, a lemma, [line 442](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L442).
+**`StandardModel.LocalCovFieldAlgebra.sectorMassWeightEightGaugeWeight_piece_zero_le`**, a lemma, [line 442](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L442).
 
 > The weight-zero piece of the Yukawa sector at mass weight eight lies in the join of the
 > six block submodules over the nine family pairs. The twelve blocks of
@@ -482,7 +482,7 @@ lemma sectorMassWeightEightGaugeWeight_piece_zero_le :
 > colour factor and the stage reduces it to itself. That keeps them in the same three-stage shape as
 > the four quark blocks.
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_downYukawa`**, a lemma, [line 504](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L504).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_downYukawa`**, a lemma, [line 504](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L504).
 
 > The down-type block reduces to the down-type Yukawa term.
 
@@ -493,7 +493,7 @@ lemma reducesInvariantsTo_downYukawa (f f' : Fin 3) :
       (ℂ ∙ LocalCovFieldAlgebra.downYukawa f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_upYukawa`**, a lemma, [line 558](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L558).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_upYukawa`**, a lemma, [line 558](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L558).
 
 > The up-type block reduces to the up-type Yukawa term. Isospin is contracted by the
 > antisymmetric symbol here, the Higgs symbol and the quark doublet both carrying the
@@ -506,7 +506,7 @@ lemma reducesInvariantsTo_upYukawa (f f' : Fin 3) :
       (ℂ ∙ LocalCovFieldAlgebra.upYukawa f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_leptonYukawa`**, a lemma, [line 611](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L611).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_leptonYukawa`**, a lemma, [line 611](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L611).
 
 > The charged-lepton block reduces to the charged-lepton Yukawa term. Its colour stage is
 > the trivial one. The three symbols carry no colour index between them, so the block is
@@ -519,7 +519,7 @@ lemma reducesInvariantsTo_leptonYukawa (f f' : Fin 3) :
       (ℂ ∙ LocalCovFieldAlgebra.leptonYukawa f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_barDownYukawa`**, a lemma, [line 662](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L662).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_barDownYukawa`**, a lemma, [line 662](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L662).
 
 > The conjugate down-type block reduces to the conjugate down-type Yukawa term.
 
@@ -530,7 +530,7 @@ lemma reducesInvariantsTo_barDownYukawa (f f' : Fin 3) :
       (ℂ ∙ LocalCovFieldAlgebra.barDownYukawa f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_barUpYukawa`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L713).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_barUpYukawa`**, a lemma, [line 713](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L713).
 
 > The conjugate up-type block reduces to the conjugate up-type Yukawa term.
 
@@ -541,7 +541,7 @@ lemma reducesInvariantsTo_barUpYukawa (f f' : Fin 3) :
       (ℂ ∙ LocalCovFieldAlgebra.barUpYukawa f f')
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_barLeptonYukawa`**, a lemma, [line 766](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L766).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_barLeptonYukawa`**, a lemma, [line 766](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L766).
 
 > The conjugate charged-lepton block reduces to the conjugate charged-lepton Yukawa term,
 > again with the trivial colour stage.
@@ -561,7 +561,7 @@ lemma reducesInvariantsTo_barLeptonYukawa (f f' : Fin 3) :
 > weight to begin with, which turns the reduction into an equivalence rather than a one-way
 > inclusion.
 
-**`StandardModel.LocalCovFieldAlgebra.isFixedBy_yukawaSpan`**, a lemma, [line 830](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L830).
+**`StandardModel.LocalCovFieldAlgebra.isFixedBy_yukawaSpan`**, a lemma, [line 830](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L830).
 
 > The Yukawa span is fixed pointwise by both groups, `yukawaSpan_le_inf` placing it inside
 > both spaces of invariants.
@@ -571,7 +571,7 @@ lemma isFixedBy_yukawaSpan : IsFixedBy (gaugeLorentzMaps repGaugeGroupI
     repLorentzGroup) LocalCovFieldAlgebra.yukawaSpan
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.span_downYukawa_le_yukawaSpan`**, a lemma, [line 840](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L840).
+**`StandardModel.LocalCovFieldAlgebra.span_downYukawa_le_yukawaSpan`**, a lemma, [line 840](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L840).
 
 > The line through a down-type Yukawa term lies in the Yukawa span.
 
@@ -580,7 +580,7 @@ lemma span_downYukawa_le_yukawaSpan (f f' : Fin 3) :
     ℂ ∙ LocalCovFieldAlgebra.downYukawa f f' ≤ LocalCovFieldAlgebra.yukawaSpan
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.span_upYukawa_le_yukawaSpan`**, a lemma, [line 848](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L848).
+**`StandardModel.LocalCovFieldAlgebra.span_upYukawa_le_yukawaSpan`**, a lemma, [line 848](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L848).
 
 > The line through an up-type Yukawa term lies in the Yukawa span.
 
@@ -589,7 +589,7 @@ lemma span_upYukawa_le_yukawaSpan (f f' : Fin 3) :
     ℂ ∙ LocalCovFieldAlgebra.upYukawa f f' ≤ LocalCovFieldAlgebra.yukawaSpan
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.span_leptonYukawa_le_yukawaSpan`**, a lemma, [line 856](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L856).
+**`StandardModel.LocalCovFieldAlgebra.span_leptonYukawa_le_yukawaSpan`**, a lemma, [line 856](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L856).
 
 > The line through a charged-lepton Yukawa term lies in the Yukawa span.
 
@@ -598,7 +598,7 @@ lemma span_leptonYukawa_le_yukawaSpan (f f' : Fin 3) :
     ℂ ∙ LocalCovFieldAlgebra.leptonYukawa f f' ≤ LocalCovFieldAlgebra.yukawaSpan
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.span_barDownYukawa_le_yukawaSpan`**, a lemma, [line 864](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L864).
+**`StandardModel.LocalCovFieldAlgebra.span_barDownYukawa_le_yukawaSpan`**, a lemma, [line 864](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L864).
 
 > The line through a conjugate down-type Yukawa term lies in the Yukawa span.
 
@@ -607,7 +607,7 @@ lemma span_barDownYukawa_le_yukawaSpan (f f' : Fin 3) :
     ℂ ∙ LocalCovFieldAlgebra.barDownYukawa f f' ≤ LocalCovFieldAlgebra.yukawaSpan
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.span_barUpYukawa_le_yukawaSpan`**, a lemma, [line 871](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L871).
+**`StandardModel.LocalCovFieldAlgebra.span_barUpYukawa_le_yukawaSpan`**, a lemma, [line 871](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L871).
 
 > The line through a conjugate up-type Yukawa term lies in the Yukawa span.
 
@@ -616,7 +616,7 @@ lemma span_barUpYukawa_le_yukawaSpan (f f' : Fin 3) :
     ℂ ∙ LocalCovFieldAlgebra.barUpYukawa f f' ≤ LocalCovFieldAlgebra.yukawaSpan
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.span_barLeptonYukawa_le_yukawaSpan`**, a lemma, [line 878](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L878).
+**`StandardModel.LocalCovFieldAlgebra.span_barLeptonYukawa_le_yukawaSpan`**, a lemma, [line 878](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L878).
 
 > The line through a conjugate charged-lepton Yukawa term lies in the Yukawa span.
 
@@ -625,7 +625,7 @@ lemma span_barLeptonYukawa_le_yukawaSpan (f f' : Fin 3) :
     ℂ ∙ LocalCovFieldAlgebra.barLeptonYukawa f f' ≤ LocalCovFieldAlgebra.yukawaSpan
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_yukawaSpan`**, a lemma, [line 887](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L887).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_yukawaSpan`**, a lemma, [line 887](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L887).
 
 > The join of the six block submodules over the nine family pairs reduces to the Yukawa
 > span. The fifty-four blocks are taken one at a time, each in turn joining the error term
@@ -638,7 +638,7 @@ lemma reducesInvariantsTo_yukawaSpan :
       LocalCovFieldAlgebra.yukawaSpan
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_higgs_fermion_eight`**, a lemma, [line 942](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L942).
+**`StandardModel.LocalCovFieldAlgebra.reducesInvariantsTo_sectorMassWeight_higgs_fermion_eight`**, a lemma, [line 942](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L942).
 
 > The Yukawa sector at mass weight eight reduces, for the gauge and Lorentz groups
 > together, to the Yukawa span. Hypercharge puts an invariant in the weight-zero piece, the
@@ -653,7 +653,7 @@ lemma reducesInvariantsTo_sectorMassWeight_higgs_fermion_eight :
         LocalCovFieldAlgebra.yukawaSpan
 ```
 
-**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_higgs_fermion_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 958](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L958).
+**`StandardModel.LocalCovFieldAlgebra.mem_sectorMassWeight_higgs_fermion_eight_sup_and_gauge_lorentz_invariant_iff`**, a lemma, [line 958](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean#L958).
 
 > The classification of the Yukawa sector at mass weight eight as an equivalence. An
 > element of the sector joined with a submodule `S` stable under both groups is fixed by
@@ -687,4 +687,4 @@ lemma mem_sectorMassWeight_higgs_fermion_eight_sup_and_gauge_lorentz_invariant_i
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/YukawaSector/MassDimEight.lean)

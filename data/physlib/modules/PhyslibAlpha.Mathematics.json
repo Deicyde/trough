@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "PhyslibAlpha/Mathematics/AlgebraGeneration.lean",
@@ -985,6 +985,48 @@
      "line": 69,
      "doc": "**The Leibniz bound.** If the derivatives of order up to `k` of `b` and `v` are bounded by `B`\nand `S` at `x` then the `k`th derivative of `b * v` is bounded by `2 ^ k * B * S`.",
      "statement": "lemma norm_iteratedFDeriv_mul_le_two_pow (b v : E → ℝ) (hb : ContDiff ℝ ∞ b)\n    (hv : ContDiff ℝ ∞ v) (x : E) (k : ℕ) {B S : ℝ}\n    (hB : ∀ i ≤ k, ‖iteratedFDeriv ℝ i b x‖ ≤ B) (hS : ∀ j ≤ k, ‖iteratedFDeriv ℝ j v x‖ ≤ S) :\n    ‖iteratedFDeriv ℝ k (fun y => b y * v y) x‖ ≤ 2 ^ k * B * S",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/Mathematics/Calculus/MatrixDeriv.lean",
+   "module": "PhyslibAlpha.Mathematics.Calculus.MatrixDeriv",
+   "title": "Differentiability of matrix determinants, adjugates, and inverses",
+   "doc": "Entrywise differentiability criteria for the determinant, adjugate, and inverse of a matrix-valued\nfunction of real coordinates.\n\n## i. Overview\n\nBecause the determinant and adjugate of a finite real matrix are multilinear polynomials in its\nentries, entrywise differentiability of a matrix-valued map passes to its determinant, to each\nadjugate entry, and—where the determinant is nonzero—to each entry of the matrix inverse\n`M⁻¹ = det(M)⁻¹ • adjugate M`.\n\n## ii. Key results\n\n- `DifferentiableAt.matrix_det` : differentiability of `fun y => (M y).det`.\n- `DifferentiableAt.matrix_adjugate` : differentiability of `fun y => (M y).adjugate a b`.\n- `DifferentiableAt.matrix_inv` : differentiability of `fun y => (M y)⁻¹ a b` at nonsingular\n  points.\n\n## iii. Table of contents\n\n- A. Matrix determinant, adjugate, and inverse differentiability\n\n## iv. References\n\n* J. R. Magnus and H. Neudecker, *Matrix Differential Calculus with Applications in Statistics\n  and Econometrics* (3rd ed., 2019), Ch. 8, Sec. 8.3–8.4. [ref: magnus_neudecker_2019]\n* K. B. Petersen and M. S. Pedersen, *The Matrix Cookbook* (2012), Sec. 2.1–2.2, Derivatives of\n  Determinants and Inverses (https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf#page=8).\n  [ref: petersen_pedersen_2012]",
+   "copyright": "2026 Alex Vergara Gil",
+   "sections": [
+    {
+     "line": 52,
+     "text": "## A. Matrix determinant, adjugate, and inverse differentiability\n\nExpansion of determinants in terms of permutations yields differentiability of determinants,\ncofactor adjugates, and nonsingular inverses from entrywise differentiability."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "DifferentiableAt.matrix_det",
+     "kind": "lemma",
+     "line": 63,
+     "doc": "If every entry of a matrix-valued map is differentiable at a point, then its determinant is\ndifferentiable at that point.",
+     "statement": "lemma matrix_det {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {M : E → Matrix ι ι ℝ} {x : E}\n    (hM : ∀ a b, DifferentiableAt ℝ (fun y => M y a b) x) :\n    DifferentiableAt ℝ (fun y => (M y).det) x",
+     "sorry": false
+    },
+    {
+     "name": "DifferentiableAt.matrix_adjugate",
+     "kind": "lemma",
+     "line": 75,
+     "doc": "If every entry of a matrix-valued map is differentiable at a point, then every entry of its\nadjugate is differentiable at that point.",
+     "statement": "lemma matrix_adjugate {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {M : E → Matrix ι ι ℝ} {x : E}\n    (hM : ∀ a b, DifferentiableAt ℝ (fun y => M y a b) x) (a b : ι) :\n    DifferentiableAt ℝ (fun y => (M y).adjugate a b) x",
+     "sorry": false
+    },
+    {
+     "name": "DifferentiableAt.matrix_inv",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "If every entry of a matrix-valued map is differentiable at a nonsingular point, then every\nentry of its matrix inverse is differentiable at that point.",
+     "statement": "lemma matrix_inv {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n    {ι : Type*} [Fintype ι] [DecidableEq ι]\n    {M : E → Matrix ι ι ℝ} {x : E}\n    (hM : ∀ a b, DifferentiableAt ℝ (fun y => M y a b) x)\n    (hdet_ne : (M x).det ≠ 0) (a b : ι) :\n    DifferentiableAt ℝ (fun y => (M y)⁻¹ a b) x",
      "sorry": false
     }
    ],
@@ -3706,23 +3748,31 @@
    "file": "PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/LieProductFormula.lean",
    "module": "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.LieProductFormula",
    "title": "The Lie product formula",
-   "doc": "The exponential of a sum as a limit of products of exponentials.\n\n## i. Overview\n\nIn a complete normed algebra over `ℝ` with `‖1‖ = 1`,\n`(exp (X / n) exp (Y / n)) ^ n → exp (X + Y)` as `n → ∞`. This is the Lie product formula,\nknown in physics as the Trotter product formula. It is what makes the generators of the\none-parameter subgroups of a closed group of matrices closed under addition.\n\nThe proof compares `a = exp (X / n) exp (Y / n)` with `b = exp ((X + Y) / n)`, whose `n`-th\npower is `exp (X + Y)`. Both have norm at most `M = exp ((‖X‖ + ‖Y‖) / n)`, so telescoping\ngives `‖a ^ n − b ^ n‖ ≤ n M ^ n ‖a − b‖`, with `M ^ n = exp (‖X‖ + ‖Y‖)`. The two curves\n`t ↦ exp (t X) exp (t Y)` and `t ↦ exp (t (X + Y))` agree at `t = 0` together with their\nderivatives, so `‖a − b‖` is small compared with `1 / n`, and `n ‖a − b‖ → 0`.\n\n## ii. Key results\n\n- `NormedSpace.norm_exp_le_exp_norm` : `‖exp x‖ ≤ exp ‖x‖`.\n- `NormedSpace.norm_pow_sub_pow_le` : `‖a ^ n − b ^ n‖ ≤ n M ^ n ‖a − b‖` when `‖a‖, ‖b‖ ≤ M`\n  and `1 ≤ M`.\n- `NormedSpace.tendsto_exp_mul_exp_pow` : the Lie product formula.\n\n## iii. Table of contents\n\n- A. Norm bounds\n- B. The Lie product formula\n\n## iv. References\n\n* B. C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., Springer (2015).",
+   "doc": "The exponential of a sum as a limit of products of exponentials.\n\n## i. Overview\n\nIn a complete normed algebra over `ℝ` with `‖1‖ = 1`,\n`(exp (X / n) exp (Y / n)) ^ n → exp (X + Y)` as `n → ∞`. This is the Lie product formula,\nknown in physics as the Trotter product formula. It is what makes the generators of the\none-parameter subgroups of a closed group of matrices closed under addition. Likewise, for a\ncurve `γ` with `γ 0 = 1` and derivative `X` at `0`, `γ (t / n) ^ n → exp (t X)`, which places\nthe derivative of a curve in a closed group of matrices in its Lie algebra.\n\nBoth proofs compare a sequence `a` with `b = exp (Z / n)`, whose `n`-th power is `exp Z`. For\nlarge `n` both have norm at most `M = exp ((‖Z‖ + 1) / n)`, so telescoping gives\n`‖a ^ n − b ^ n‖ ≤ n M ^ n ‖a − b‖`, with `M ^ n = exp (‖Z‖ + 1)`. For\n`a = exp (X / n) exp (Y / n)` and `Z = X + Y`, the two curves `t ↦ exp (t X) exp (t Y)` and\n`t ↦ exp (t (X + Y))` agree at `t = 0` together with their derivatives, so `‖a − b‖` is small\ncompared with `1 / n`, and `n ‖a − b‖ → 0`. The same holds for `a = γ (t / n)` and `Z = t X`.\n\n## ii. Key results\n\n- `NormedSpace.norm_exp_le_exp_norm` : `‖exp x‖ ≤ exp ‖x‖`.\n- `NormedSpace.norm_pow_sub_pow_le` : `‖a ^ n − b ^ n‖ ≤ n M ^ n ‖a − b‖` when `‖a‖, ‖b‖ ≤ M`\n  and `1 ≤ M`.\n- `NormedSpace.tendsto_pow_of_tendsto_nat_smul_sub_exp` : `a n ^ n → exp Z` when\n  `n (a n − exp (Z / n)) → 0`.\n- `NormedSpace.tendsto_exp_mul_exp_pow` : the Lie product formula.\n- `NormedSpace.tendsto_pow_of_hasDerivAt` : `γ (t / n) ^ n → exp (t X)` for a curve `γ` through\n  `1` with derivative `X`.\n\n## iii. Table of contents\n\n- A. Norm bounds\n- B. Powers approximating the exponential\n- C. The Lie product formula\n- D. Powers along a curve\n\n## iv. References\n\n* B. C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., Springer (2015).",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 56,
+     "line": 66,
      "text": "## A. Norm bounds"
     },
     {
-     "line": 94,
-     "text": "## B. The Lie product formula"
+     "line": 104,
+     "text": "## B. Powers approximating the exponential"
+    },
+    {
+     "line": 164,
+     "text": "## C. The Lie product formula"
+    },
+    {
+     "line": 195,
+     "text": "## D. Powers along a curve"
     }
    ],
    "declarations": [
     {
      "name": "NormedSpace.norm_exp_le_exp_norm",
      "kind": "lemma",
-     "line": 64,
+     "line": 74,
      "doc": "The exponential is bounded by the real exponential of the norm, term by term in the\nexponential series.",
      "statement": "lemma norm_exp_le_exp_norm (x : 𝔸) : ‖exp x‖ ≤ Real.exp ‖x‖",
      "sorry": false
@@ -3730,15 +3780,23 @@
     {
      "name": "NormedSpace.norm_pow_sub_pow_le",
      "kind": "lemma",
-     "line": 75,
+     "line": 85,
      "doc": "The difference of two `n`-th powers, by telescoping:\n`‖a ^ n − b ^ n‖ ≤ n M ^ n ‖a − b‖` when `‖a‖, ‖b‖ ≤ M` and `1 ≤ M`.",
      "statement": "lemma norm_pow_sub_pow_le {a b : 𝔸} {M : ℝ} (hM : 1 ≤ M) (ha : ‖a‖ ≤ M) (hb : ‖b‖ ≤ M)\n    (n : ℕ) : ‖a ^ n - b ^ n‖ ≤ n * M ^ n * ‖a - b‖",
      "sorry": false
     },
     {
+     "name": "NormedSpace.tendsto_pow_of_tendsto_nat_smul_sub_exp",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "If `a n` agrees with `exp (Z / n)` up to an error small compared with `1 / n`, then\n`a n ^ n → exp Z`. The powers are compared by telescoping, `norm_pow_sub_pow_le`, with both\n`a n` and `exp (Z / n)` bounded by `exp ((‖Z‖ + 1) / n)` for large `n`.",
+     "statement": "lemma tendsto_pow_of_tendsto_nat_smul_sub_exp {a : ℕ → 𝔸} {Z : 𝔸}\n    (h : Tendsto (fun n : ℕ => (n : ℝ) • (a n - exp ((n : ℝ)⁻¹ • Z))) atTop (𝓝 0)) :\n    Tendsto (fun n : ℕ => a n ^ n) atTop (𝓝 (exp Z))",
+     "sorry": false
+    },
+    {
      "name": "NormedSpace.tendsto_nat_smul_exp_mul_exp_sub_exp",
      "kind": "lemma",
-     "line": 103,
+     "line": 173,
      "doc": "The curves `t ↦ exp (t X) exp (t Y)` and `t ↦ exp (t (X + Y))` agree to first order at\n`t = 0`: `n (exp (X / n) exp (Y / n) − exp ((X + Y) / n)) → 0`.",
      "statement": "lemma tendsto_nat_smul_exp_mul_exp_sub_exp (X Y : 𝔸) :\n    Tendsto (fun n : ℕ => (n : ℝ) • (exp ((n : ℝ)⁻¹ • X) * exp ((n : ℝ)⁻¹ • Y) -\n      exp ((n : ℝ)⁻¹ • (X + Y)))) atTop (𝓝 0)",
      "sorry": false
@@ -3746,9 +3804,17 @@
     {
      "name": "NormedSpace.tendsto_exp_mul_exp_pow",
      "kind": "lemma",
-     "line": 120,
+     "line": 190,
      "doc": "**The Lie product formula**: `(exp (X / n) exp (Y / n)) ^ n → exp (X + Y)`.",
      "statement": "lemma tendsto_exp_mul_exp_pow (X Y : 𝔸) :\n    Tendsto (fun n : ℕ => (exp ((n : ℝ)⁻¹ • X) * exp ((n : ℝ)⁻¹ • Y)) ^ n) atTop\n      (𝓝 (exp (X + Y)))",
+     "sorry": false
+    },
+    {
+     "name": "NormedSpace.tendsto_pow_of_hasDerivAt",
+     "kind": "lemma",
+     "line": 203,
+     "doc": "For a curve `γ` with `γ 0 = 1` and derivative `X` at `0`, `γ (t / n) ^ n → exp (t X)`.\nThe curves `s ↦ γ (s t)` and `s ↦ exp (s t X)` agree to first order at `s = 0`.",
+     "statement": "lemma tendsto_pow_of_hasDerivAt {γ : ℝ → 𝔸} {X : 𝔸} (h1 : γ 0 = 1) (hγ : HasDerivAt γ X 0)\n    (t : ℝ) : Tendsto (fun n : ℕ => γ ((n : ℝ)⁻¹ * t) ^ n) atTop (𝓝 (exp (t • X)))",
      "sorry": false
     }
    ],
@@ -3818,27 +3884,31 @@
    "file": "PhyslibAlpha/Mathematics/ForMathlib/Analysis/Normed/Algebra/MatrixLieAlgebra.lean",
    "module": "PhyslibAlpha.Mathematics.ForMathlib.Analysis.Normed.Algebra.MatrixLieAlgebra",
    "title": "The Lie algebra of a closed group of matrices",
-   "doc": "The generators of the one-parameter subgroups of a closed subgroup of `GL(κ, ℂ)`.\n\n## i. Overview\n\nFor a subgroup `H` of `GL(κ, ℂ)`, the generators of its one-parameter subgroups are the\nmatrices `X` with `exp (t X) ∈ H` for every real `t`. When `H` is closed they form a real\nsubspace `lieAlgebraOfIsClosed H hH`, its Lie algebra:\n\n* closure under real multiples is immediate;\n* closure under addition is the Lie product formula: `exp (t (X + Y))` is the limit of\n  `(exp (t X / n) exp (t Y / n)) ^ n`, a sequence in `H` whose inverses also converge, so the\n  limit lies in `H` because `H` is closed.\n\nThe Lie algebra is invariant under conjugation by `H`, and it is closed under the\ncommutator: it is a closed subspace containing the conjugates `exp (t X) Y exp (−t X)`, and\nso their derivative `X Y − Y X` at `t = 0`.\n\n## ii. Key results\n\n- `Matrix.exp_add_mem_of_isClosed` : the one-parameter subgroups of a closed group of\n  matrices are closed under adding generators.\n- `Matrix.lieAlgebraOfIsClosed` : the Lie algebra of a closed group of matrices.\n- `Matrix.conj_mem_lieAlgebraOfIsClosed` : it is invariant under conjugation by the group.\n- `Matrix.commutator_mem_lieAlgebraOfIsClosed` : it is closed under the commutator.\n\n## iii. Table of contents\n\n- A. Closure under addition\n- B. The Lie algebra\n- C. Conjugation and the commutator\n\n## iv. References\n\n* B. C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., Springer (2015).",
+   "doc": "The generators of the one-parameter subgroups of a closed subgroup of `GL(κ, ℂ)`.\n\n## i. Overview\n\nFor a subgroup `H` of `GL(κ, ℂ)`, the generators of its one-parameter subgroups are the\nmatrices `X` with `exp (t X) ∈ H` for every real `t`. When `H` is closed they form a real\nsubspace `lieAlgebraOfIsClosed H hH`, its Lie algebra:\n\n* closure under real multiples is immediate;\n* closure under addition is the Lie product formula: `exp (t (X + Y))` is the limit of\n  `(exp (t X / n) exp (t Y / n)) ^ n`, a sequence in `H` whose inverses also converge, so the\n  limit lies in `H` because `H` is closed.\n\nThe Lie algebra is invariant under conjugation by `H`, and it is closed under the\ncommutator: it is a closed subspace containing the conjugates `exp (t X) Y exp (−t X)`, and\nso their derivative `X Y − Y X` at `t = 0`. It also contains the derivative `X` at `0` of every\ncurve `γ` in `H` with `γ 0 = 1`: the powers `γ (t / n) ^ n` lie in `H` and converge to\n`exp (t X)`, which lies in `H` because `H` is closed.\n\n## ii. Key results\n\n- `Matrix.exp_add_mem_of_isClosed` : the one-parameter subgroups of a closed group of\n  matrices are closed under adding generators.\n- `Matrix.lieAlgebraOfIsClosed` : the Lie algebra of a closed group of matrices.\n- `Matrix.conj_mem_lieAlgebraOfIsClosed` : it is invariant under conjugation by the group.\n- `Matrix.commutator_mem_lieAlgebraOfIsClosed` : it is closed under the commutator.\n- `Matrix.mem_lieAlgebraOfIsClosed_of_hasDerivAt` : the derivative of a curve through the\n  identity in the group lies in its Lie algebra.\n\n## iii. Table of contents\n\n- A. Closure under addition\n- B. The Lie algebra\n- C. Conjugation and the commutator\n- D. Derivatives of curves in the group\n\n## iv. References\n\n* B. C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., Springer (2015).",
    "copyright": "2026 Joseph Tooby-Smith",
    "sections": [
     {
-     "line": 61,
+     "line": 66,
      "text": "## A. Closure under addition"
     },
     {
-     "line": 109,
+     "line": 114,
      "text": "## B. The Lie algebra"
     },
     {
-     "line": 137,
+     "line": 142,
      "text": "## C. Conjugation and the commutator"
+    },
+    {
+     "line": 190,
+     "text": "## D. Derivatives of curves in the group"
     }
    ],
    "declarations": [
     {
      "name": "Matrix.exp_add_mem_of_isClosed",
      "kind": "lemma",
-     "line": 70,
+     "line": 75,
      "doc": "In a closed group of matrices, if the one-parameter subgroups of `X` and of `Y` lie in\nthe group, then so does `exp (X + Y)`: it is the limit of the products\n`(exp (X / n) exp (Y / n)) ^ n` of group elements, by the Lie product formula.",
      "statement": "lemma exp_add_mem_of_isClosed {H : Subgroup (GeneralLinearGroup κ ℂ)}\n    (hH : IsClosed (H : Set (GeneralLinearGroup κ ℂ))) {X Y : Matrix κ κ ℂ}\n    (hX : ∀ t : ℝ, exp (t • X) ∈ Set.range fun g : H => (g.1 : Matrix κ κ ℂ))\n    (hY : ∀ t : ℝ, exp (t • Y) ∈ Set.range fun g : H => (g.1 : Matrix κ κ ℂ)) :\n    exp (X + Y) ∈ Set.range fun g : H => (g.1 : Matrix κ κ ℂ)",
      "sorry": false
@@ -3846,7 +3916,7 @@
     {
      "name": "Matrix.lieAlgebraOfIsClosed",
      "kind": "def",
-     "line": 117,
+     "line": 122,
      "doc": "The Lie algebra of a closed subgroup of `GL(κ, ℂ)`: the real subspace of matrices whose\none-parameter subgroups lie in the group.",
      "statement": "def lieAlgebraOfIsClosed (H : Subgroup (GeneralLinearGroup κ ℂ))\n    (hH : IsClosed (H : Set (GeneralLinearGroup κ ℂ))) : Submodule ℝ (Matrix κ κ ℂ)",
      "sorry": false
@@ -3854,7 +3924,7 @@
     {
      "name": "Matrix.mem_lieAlgebraOfIsClosed_iff",
      "kind": "lemma",
-     "line": 132,
+     "line": 137,
      "doc": "",
      "statement": "lemma mem_lieAlgebraOfIsClosed_iff {H : Subgroup (GeneralLinearGroup κ ℂ)}\n    {hH : IsClosed (H : Set (GeneralLinearGroup κ ℂ))} {X : Matrix κ κ ℂ} :\n    X ∈ lieAlgebraOfIsClosed H hH ↔\n      ∀ t : ℝ, exp (t • X) ∈ Set.range fun g : H => (g.1 : Matrix κ κ ℂ)",
      "sorry": false
@@ -3862,7 +3932,7 @@
     {
      "name": "Matrix.conj_mem_lieAlgebraOfIsClosed",
      "kind": "lemma",
-     "line": 148,
+     "line": 153,
      "doc": "The Lie algebra is invariant under conjugation by the group: the one-parameter subgroup\nof the conjugate of a generator by a group element is the conjugate of the one-parameter\nsubgroup of the generator.",
      "statement": "lemma conj_mem_lieAlgebraOfIsClosed (g : H) {X : Matrix κ κ ℂ}\n    (hX : X ∈ lieAlgebraOfIsClosed H hH) :\n    (g.1 : Matrix κ κ ℂ) * X * (↑g.1⁻¹ : Matrix κ κ ℂ) ∈ lieAlgebraOfIsClosed H hH",
      "sorry": false
@@ -3870,9 +3940,25 @@
     {
      "name": "Matrix.commutator_mem_lieAlgebraOfIsClosed",
      "kind": "lemma",
-     "line": 163,
+     "line": 168,
      "doc": "The Lie algebra is closed under the commutator. The conjugates\n`exp (t X) Y exp (−t X)` lie in the Lie algebra, a closed subspace, and so does their\nderivative `X Y − Y X` at `t = 0`.",
      "statement": "lemma commutator_mem_lieAlgebraOfIsClosed {X Y : Matrix κ κ ℂ}\n    (hX : X ∈ lieAlgebraOfIsClosed H hH) (hY : Y ∈ lieAlgebraOfIsClosed H hH) :\n    X * Y - Y * X ∈ lieAlgebraOfIsClosed H hH",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.mem_range_of_tendsto_of_isUnit",
+     "kind": "lemma",
+     "line": 199,
+     "doc": "An invertible matrix which is the limit of a sequence of matrices eventually in a closed\ngroup of matrices lies in the group. Convergence of the matrices gives convergence in\n`GL(κ, ℂ)`, since inversion is continuous at an invertible matrix.",
+     "statement": "lemma mem_range_of_tendsto_of_isUnit (hH : IsClosed (H : Set (GeneralLinearGroup κ ℂ)))\n    {a : ℕ → Matrix κ κ ℂ} {A : Matrix κ κ ℂ} (hA : IsUnit A)\n    (ha : ∀ᶠ n in atTop, a n ∈ Set.range fun g : H => (g.1 : Matrix κ κ ℂ))\n    (hlim : Tendsto a atTop (𝓝 A)) :\n    A ∈ Set.range fun g : H => (g.1 : Matrix κ κ ℂ)",
+     "sorry": false
+    },
+    {
+     "name": "Matrix.mem_lieAlgebraOfIsClosed_of_hasDerivAt",
+     "kind": "lemma",
+     "line": 225,
+     "doc": "The derivative at `0` of a curve of matrices through the identity at `0`, which lies in a\nclosed group of matrices near `0`, lies in the Lie algebra of the group. The powers\n`γ (t / n) ^ n` lie in the group and converge to `exp (t X)`.",
+     "statement": "lemma mem_lieAlgebraOfIsClosed_of_hasDerivAt {γ : ℝ → Matrix κ κ ℂ} {X : Matrix κ κ ℂ}\n    (hγH : ∀ᶠ s in 𝓝 0, γ s ∈ Set.range fun g : H => (g.1 : Matrix κ κ ℂ))\n    (h1 : γ 0 = 1) (hγ : HasDerivAt γ X 0) : X ∈ lieAlgebraOfIsClosed H hH",
      "sorry": false
     }
    ],
@@ -16026,6 +16112,64 @@
    "informal": 0
   },
   {
+   "file": "PhyslibAlpha/Mathematics/TauCeti/Algebra/Group/Action/TotalSpace.lean",
+   "module": "PhyslibAlpha.Mathematics.TauCeti.Algebra.Group.Action.TotalSpace",
+   "title": "Fibrewise actions on total spaces",
+   "doc": "An action on each fibre acts on the total space without changing the base point.\n\n## i. Overview\n\nAn action on each fibre acts on the total space without changing the base point. This lets\nfibrewise bundle actions use the usual group-action interfaces on their total spaces.\n\n## ii. Key results\n\n- `Bundle.TotalSpace.instSMul` : the fibrewise scalar action on the total space.\n- `Bundle.TotalSpace.instMulAction` : the fibrewise monoid action on the total space.\n\n## iii. Table of contents\n\n- A. Fibrewise actions\n\n## iv. References\n\n* Vendored from Tau Ceti, release `v4.36.0`, file\n  `TauCeti/Algebra/Group/Action/TotalSpace.lean`, https://github.com/TauCetiProject/TauCeti.",
+   "copyright": "2026 The Tau Ceti contributors",
+   "sections": [
+    {
+     "line": 39,
+     "text": "## A. Fibrewise actions"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Bundle.TotalSpace.instSMul",
+     "kind": "instance",
+     "line": 46,
+     "doc": "The fibrewise scalar action on the total space, which fixes the base point.",
+     "statement": "instance instSMul [∀ b, SMul G (E b)] : SMul G (TotalSpace F E)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.TotalSpace.smul_mk",
+     "kind": "lemma",
+     "line": 50,
+     "doc": "",
+     "statement": "lemma smul_mk [∀ b, SMul G (E b)] (g : G) (b : B) (v : E b) :\n    g • (⟨b, v⟩ : TotalSpace F E) = ⟨b, g • v⟩",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.TotalSpace.proj_smul",
+     "kind": "lemma",
+     "line": 54,
+     "doc": "",
+     "statement": "lemma proj_smul [∀ b, SMul G (E b)] (g : G) (p : TotalSpace F E) :\n    (g • p).proj = p.proj",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.TotalSpace.snd_smul",
+     "kind": "lemma",
+     "line": 58,
+     "doc": "",
+     "statement": "lemma snd_smul [∀ b, SMul G (E b)] (g : G) (p : TotalSpace F E) :\n    (g • p).snd = g • p.snd",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.TotalSpace.instMulAction",
+     "kind": "instance",
+     "line": 62,
+     "doc": "The fibrewise monoid action on the total space.",
+     "statement": "instance instMulAction [Monoid G] [∀ b, MulAction G (E b)] : MulAction G (TotalSpace F E)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
    "file": "PhyslibAlpha/Mathematics/TauCeti/Analysis/Bochner/DiscreteGroup.lean",
    "module": "PhyslibAlpha.Mathematics.TauCeti.Analysis.Bochner.DiscreteGroup",
    "title": "Bochner's theorem on discrete abelian groups",
@@ -19422,6 +19566,514 @@
      "line": 77,
      "doc": "The point of the circle attached to a character of `ℤ` is its value at `1`.",
      "statement": "lemma circleEquivPontryaginDualInt_symm_apply (χ : PontryaginDual (Multiplicative ℤ)) :\n    circleEquivPontryaginDualInt.symm χ = χ (Multiplicative.ofAdd 1)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/Mathematics/TauCeti/Topology/FiberBundle/Principal/Basic.lean",
+   "module": "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Principal.Basic",
+   "title": "Principal bundles",
+   "doc": "Fibre bundles with model fibre a group `G`, whose fibres carry a right `G`-action respected by the\ntrivializations of the atlas.\n\n## i. Overview\n\nA principal `G`-bundle is a fibre bundle `P` with model fibre a group `G` with a topology, whose\nfibres carry right actions of `G`, such that every trivialization of its atlas intertwines the\naction on the fibres with right multiplication on `G`: over a point `b` of its base set,\n\n`e (p • g) = (b, (e p).2 * g)`.\n\nRight actions are encoded, as in Mathlib, by actions `MulAction Gᵐᵒᵖ (P b)` of the opposite group,\nwith `p • g` written `MulOpposite.op g • p`. Principal structure is a mixin on Mathlib's\nfibre-bundle data, in the way `VectorBundle` is: the predicate\n`Bundle.Trivialization.IsEquivariant` is the analogue of `Bundle.Trivialization.IsLinear`, and the\nclass `TauCeti.PrincipalBundle` asks for it on every trivialization of the atlas, not only on the\npreferred trivialization at each point. No second topology is put on the total space.\n\nFrom equivariance alone each fibre is a `G`-torsor: the action is free\n(`TauCeti.PrincipalBundle.smul_eq_smul_iff`) and transitive\n(`TauCeti.PrincipalBundle.isPretransitive`). The *division map*\n`TauCeti.PrincipalBundle.division G p q` is the unique `g` with `p • g = q`; in any equivariant\ntrivialization whose base set contains the base point it reads `(e p).2⁻¹ * (e q).2`. Coordinate\nchanges between equivariant trivializations are left multiplications,\n`e.coordChange e' b g = e.coordChange e' b 1 * g` (`Bundle.Trivialization.coordChange_eq_mul`), so\nthe transition functions of a principal bundle are the `G`-valued functions\n`b ↦ e.coordChange e' b 1`. Continuity of the group operations is\nnot part of the structure: assuming `ContinuousMul G`, the right action is jointly continuous on\nthe total space (`Continuous.totalSpaceMk_smul`), and assuming `IsTopologicalGroup G`, the division\nmap is continuous on pairs of points in a common fibre (`Continuous.division`); both are stated\nfor continuous families over a varying base point, so that no cast between fibres is needed.\nConversely to the local sections `b ↦ e⁻¹ (b, 1)` of an equivariant trivialization `e`, a section\n`σ` continuous on an open set `U` determines the equivariant trivialization\n`p ↦ (p.proj, division G (σ p.proj) p)` over `U`\n(`TauCeti.PrincipalBundle.trivializationOfSection`). The trivial bundle `Bundle.Trivial B G`\nwith `G` acting by right multiplication is principal, with division map `(p, q) ↦ p⁻¹ * q`, and\nthe pullback `f *ᵖ P` along a continuous map `f` is principal for the same right action on its\nfibres, with the same division map (`TauCeti.PrincipalBundle.pullback`).\n\nThe fibres are not given Mathlib's multiplicative `Torsor` structure: its acting group is an\n`outParam`, and a group `G` is already a torsor for its own left action (`Group.instTorsor`), so\nthe fibre `G` of the trivial bundle cannot also be a torsor for the right action of `Gᵐᵒᵖ`.\n\n## ii. Key results\n\n- `Bundle.Trivialization.IsEquivariant` : a trivialization intertwining the right action on the\n  fibres with right multiplication on `G`.\n- `TauCeti.PrincipalBundle` : every trivialization of the atlas is equivariant.\n- `TauCeti.PrincipalBundle.division` : the division map of a principal bundle, with\n  `TauCeti.PrincipalBundle.smul_division` and `TauCeti.PrincipalBundle.division_eq_iff`.\n- `Bundle.Trivialization.coordChange_eq_mul` : transition maps are left multiplications.\n- `Bundle.Trivialization.coordChange_one_mul_coordChange_one` : the transition functions form a\n  cocycle.\n- `Continuous.totalSpaceMk_smul` and `Continuous.division` : continuity of the action and of the\n  division map.\n- `TauCeti.PrincipalBundle.trivializationOfSection` : the equivariant trivialization determined by\n  a continuous local section.\n- `TauCeti.PrincipalBundle.pullback` : the pullback of a principal bundle is a principal bundle.\n\n## iii. Table of contents\n\n- A. Equivariant trivializations\n- B. Principal bundles\n  - B.1. The fibres are torsors\n  - B.2. The trivial principal bundle\n- C. Continuity of the action and of the division map\n- D. Trivializations from local sections\n- E. Pullbacks\n\n## iv. References\n\n* Vendored from Tau Ceti, release `v4.36.0`, file\n  `TauCeti/Topology/FiberBundle/Principal/Basic.lean`, https://github.com/TauCetiProject/TauCeti.\n* D. Husemoller, *Fibre Bundles*, 3rd ed., Graduate Texts in Mathematics 20, Springer, 1994,\n  Chapter 4, §2–§3 (principal bundles and their translation function).\n* I. Kolář, P. W. Michor, J. Slovák, *Natural Operations in Differential Geometry*, Springer, 1993,\n  §10.1–§10.2 (principal fibre bundles and their transition functions).\n* S. Kobayashi, K. Nomizu, *Foundations of Differential Geometry I*, Interscience, 1963,\n  Chapter I, §5.",
+   "copyright": "2026 The Tau Ceti contributors",
+   "sections": [
+    {
+     "line": 104,
+     "text": "## A. Equivariant trivializations"
+    },
+    {
+     "line": 189,
+     "text": "## B. Principal bundles"
+    },
+    {
+     "line": 215,
+     "text": "### B.1. The fibres are torsors"
+    },
+    {
+     "line": 284,
+     "text": "### B.2. The trivial principal bundle"
+    },
+    {
+     "line": 303,
+     "text": "## C. Continuity of the action and of the division map"
+    },
+    {
+     "line": 409,
+     "text": "## D. Trivializations from local sections"
+    },
+    {
+     "line": 464,
+     "text": "## E. Pullbacks"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Bundle.Trivialization.IsEquivariant",
+     "kind": "class",
+     "line": 114,
+     "doc": "A trivialization `e` of a bundle with model fibre a group `G`, whose fibres carry right actions\nof `G`, is *equivariant* if over every point `b` of its base set it intertwines the right action on\nthe fibre with right multiplication on `G`: `e (p • g) = (b, (e p).2 * g)`.",
+     "statement": "protected class IsEquivariant (e : Trivialization G (π G P)) : Prop where\n  snd_apply_smul : ∀ b ∈ e.baseSet, ∀ (p : P b) (g : G), (e ⟨b, op g • p⟩).2 = (e ⟨b, p⟩).2 * g",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Trivialization.snd_apply_smul",
+     "kind": "lemma",
+     "line": 121,
+     "doc": "An equivariant trivialization turns the right action on a fibre over its base set into right\nmultiplication on the fibre coordinate.",
+     "statement": "lemma snd_apply_smul (hb : b ∈ e.baseSet) (p : P b) (g : G) :\n    (e ⟨b, op g • p⟩).2 = (e ⟨b, p⟩).2 * g",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Trivialization.apply_smul",
+     "kind": "lemma",
+     "line": 127,
+     "doc": "An equivariant trivialization sends `p • g` over a point `b` of its base set to\n`(b, (e p).2 * g)`.",
+     "statement": "lemma apply_smul (hb : b ∈ e.baseSet) (p : P b) (g : G) :\n    e ⟨b, op g • p⟩ = (b, (e ⟨b, p⟩).2 * g)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Trivialization.symm_apply_mul",
+     "kind": "lemma",
+     "line": 133,
+     "doc": "The fibrewise inverse of an equivariant trivialization turns right multiplication on the fibre\ncoordinate into the right action on a fibre over its base set.",
+     "statement": "lemma symm_apply_mul [∀ x, Nonempty (P x)] (hb : b ∈ e.baseSet) (v g : G) :\n    e.symm b (v * g) = op g • e.symm b v",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Trivialization.symm_apply_eq_smul",
+     "kind": "lemma",
+     "line": 139,
+     "doc": "The inverse of an equivariant trivialization sends `(b, g)` to `s • g`, where `s` is the point\nover `b` with fibre coordinate `1`.",
+     "statement": "lemma symm_apply_eq_smul (hb : b ∈ e.baseSet) (g : G) :\n    e.toOpenPartialHomeomorph.symm (b, g) =\n      ⟨(e.toOpenPartialHomeomorph.symm (b, 1)).proj,\n        op g • (e.toOpenPartialHomeomorph.symm (b, 1)).2⟩",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Trivialization.coordChange_eq_mul",
+     "kind": "lemma",
+     "line": 164,
+     "doc": "**Transition maps of equivariant trivializations are left multiplications.** Over a point of\nboth base sets, the coordinate change between two equivariant trivializations is left\nmultiplication by its value at `1`.",
+     "statement": "lemma coordChange_eq_mul (e' : Trivialization G (π G P)) [e'.IsEquivariant]\n    (h : b ∈ e.baseSet) (h' : b ∈ e'.baseSet) (g : G) :\n    e.coordChange e' b g = e.coordChange e' b 1 * g",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Trivialization.coordChange_one_mul_coordChange_one",
+     "kind": "lemma",
+     "line": 174,
+     "doc": "**Transition functions of equivariant trivializations form a cocycle.** Over a point of the\nthree base sets, the transition functions `b ↦ e.coordChange e' b 1` satisfy\n`c₂₃ * c₁₂ = c₁₃`.",
+     "statement": "lemma coordChange_one_mul_coordChange_one (e₁ e₂ e₃ : Trivialization G (π G P))\n    [e₂.IsEquivariant] [e₃.IsEquivariant] (h₁ : b ∈ e₁.baseSet) (h₂ : b ∈ e₂.baseSet)\n    (h₃ : b ∈ e₃.baseSet) :\n    e₂.coordChange e₃ b 1 * e₁.coordChange e₂ b 1 = e₁.coordChange e₃ b 1",
+     "sorry": false
+    },
+    {
+     "name": "Equiv.symm_op_smul_of_equivariant",
+     "kind": "lemma",
+     "line": 184,
+     "doc": "The inverse of an equivalence from `G` that intertwines right multiplication with a right\naction of `G` intertwines them too.",
+     "statement": "lemma Equiv.symm_op_smul_of_equivariant {G X : Type*} [Group G] [MulAction Gᵐᵒᵖ X]\n    (e : G ≃ X) (he : ∀ v g : G, e (v * g) = op g • e v) (g : G) (x : X) :\n    e.symm (op g • x) = e.symm x * g",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle",
+     "kind": "class",
+     "line": 202,
+     "doc": "A *principal `G`-bundle* is a fibre bundle with model fibre a group `G` with a topology, whose\nfibres carry right actions of `G` (actions of `Gᵐᵒᵖ`), such that every trivialization of its\natlas is equivariant: it turns the action on the fibres into right multiplication on `G`.\nContinuity of the group operations is not assumed; continuity results take `ContinuousMul G` or\n`IsTopologicalGroup G` as extra hypotheses.",
+     "statement": "class PrincipalBundle : Prop where\n  isEquivariant_trivialization' :\n    ∀ (e : Trivialization G (π G P)) [MemTrivializationAtlas e], e.IsEquivariant",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.isEquivariant_trivialization",
+     "kind": "instance",
+     "line": 209,
+     "doc": "Every trivialization of the atlas of a principal bundle is equivariant.",
+     "statement": "instance (priority := 100) isEquivariant_trivialization [PrincipalBundle G P]\n    (e : Trivialization G (π G P)) [MemTrivializationAtlas e] : e.IsEquivariant",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.smul_eq_smul_iff",
+     "kind": "lemma",
+     "line": 219,
+     "doc": "**The action on a fibre is free.**",
+     "statement": "lemma smul_eq_smul_iff {p : P b} {g h : G} : op g • p = op h • p ↔ g = h",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.smul_eq_self_iff",
+     "kind": "lemma",
+     "line": 227,
+     "doc": "An element of `G` fixes a point of a fibre only if it is `1`.",
+     "statement": "lemma smul_eq_self_iff {p : P b} {g : G} : op g • p = p ↔ g = 1",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.division",
+     "kind": "def",
+     "line": 237,
+     "doc": "The division map of a principal bundle: for points `p` and `q` of the fibre over `b`, the unique\n`g : G` with `p • g = q` (`TauCeti.PrincipalBundle.smul_division`,\n`TauCeti.PrincipalBundle.division_eq_iff`). In any equivariant trivialization whose base set\ncontains `b` it reads `(e p).2⁻¹ * (e q).2`\n(`TauCeti.PrincipalBundle.division_eq_of_mem_baseSet`). The group `G` is explicit, since the fibres\nalone do not determine it.",
+     "statement": "noncomputable def division (p q : P b) : G",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.smul_division",
+     "kind": "lemma",
+     "line": 242,
+     "doc": "The division map of `p` and `q` carries `p` to `q`.",
+     "statement": "lemma smul_division (p q : P b) : op (division G p q) • p = q",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.division_eq_iff",
+     "kind": "lemma",
+     "line": 246,
+     "doc": "The division map of `p` and `q` is the unique `g` with `p • g = q`.",
+     "statement": "lemma division_eq_iff {p q : P b} {g : G} : division G p q = g ↔ op g • p = q",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.isPretransitive",
+     "kind": "instance",
+     "line": 251,
+     "doc": "**The action on a fibre is transitive.**",
+     "statement": "instance isPretransitive (b : B) : MulAction.IsPretransitive Gᵐᵒᵖ (P b)",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.division_eq_of_mem_baseSet",
+     "kind": "lemma",
+     "line": 255,
+     "doc": "The division map read in an equivariant trivialization `e` whose base set contains `b`.",
+     "statement": "lemma division_eq_of_mem_baseSet {e : Trivialization G (π G P)} [e.IsEquivariant]\n    (hb : b ∈ e.baseSet) (p q : P b) : division G p q = (e ⟨b, p⟩).2⁻¹ * (e ⟨b, q⟩).2",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.division_self",
+     "kind": "lemma",
+     "line": 261,
+     "doc": "",
+     "statement": "lemma division_self (p : P b) : division G p p = 1",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.division_smul_right",
+     "kind": "lemma",
+     "line": 265,
+     "doc": "",
+     "statement": "lemma division_smul_right (p q : P b) (g : G) : division G p (op g • q) = division G p q * g",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.division_smul_left",
+     "kind": "lemma",
+     "line": 269,
+     "doc": "",
+     "statement": "lemma division_smul_left (p q : P b) (g : G) : division G (op g • p) q = g⁻¹ * division G p q",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.division_mul_division",
+     "kind": "lemma",
+     "line": 274,
+     "doc": "",
+     "statement": "lemma division_mul_division (p q r : P b) : division G p q * division G q r = division G p r",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.inv_division",
+     "kind": "lemma",
+     "line": 279,
+     "doc": "",
+     "statement": "lemma inv_division (p q : P b) : (division G p q)⁻¹ = division G q p",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.trivial",
+     "kind": "instance",
+     "line": 288,
+     "doc": "The trivial bundle `B × G`, with `G` acting on the fibres by right multiplication, is a\nprincipal `G`-bundle.",
+     "statement": "instance PrincipalBundle.trivial (B G : Type*) [TopologicalSpace B] [Group G] [TopologicalSpace G] :\n    PrincipalBundle G (Bundle.Trivial B G)",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.division_trivial",
+     "kind": "lemma",
+     "line": 296,
+     "doc": "On the trivial principal bundle the division map is `(p, q) ↦ p⁻¹ * q`.",
+     "statement": "lemma PrincipalBundle.division_trivial {B G : Type*} [TopologicalSpace B] [Group G]\n    [TopologicalSpace G] {b : B} (p q : Bundle.Trivial B G b) :\n    PrincipalBundle.division G p q = p⁻¹ * q",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousWithinAt.totalSpaceMk_smul",
+     "kind": "lemma",
+     "line": 316,
+     "doc": "**The right action of a principal bundle is continuous**, for a continuous family of points\n`p x` of the total space over a varying base point and a continuous family `g x` of group\nelements.",
+     "statement": "lemma ContinuousWithinAt.totalSpaceMk_smul [ContinuousMul G]\n    (hp : ContinuousWithinAt (fun x ↦ TotalSpace.mk' G (f x) (p x)) s x₀)\n    (hg : ContinuousWithinAt g s x₀) :\n    ContinuousWithinAt (fun x ↦ TotalSpace.mk' G (f x) (op (g x) • p x)) s x₀",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousAt.totalSpaceMk_smul",
+     "kind": "lemma",
+     "line": 338,
+     "doc": "The right action of a principal bundle is continuous at a point: `x ↦ ⟨f x, p x • g x⟩` is\ncontinuous at `x₀` when `x ↦ ⟨f x, p x⟩` and `g` are.",
+     "statement": "lemma ContinuousAt.totalSpaceMk_smul [ContinuousMul G]\n    (hp : ContinuousAt (fun x ↦ TotalSpace.mk' G (f x) (p x)) x₀) (hg : ContinuousAt g x₀) :\n    ContinuousAt (fun x ↦ TotalSpace.mk' G (f x) (op (g x) • p x)) x₀",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousOn.totalSpaceMk_smul",
+     "kind": "lemma",
+     "line": 346,
+     "doc": "The right action of a principal bundle is continuous on a set: `x ↦ ⟨f x, p x • g x⟩` is\ncontinuous on `s` when `x ↦ ⟨f x, p x⟩` and `g` are.",
+     "statement": "lemma ContinuousOn.totalSpaceMk_smul [ContinuousMul G]\n    (hp : ContinuousOn (fun x ↦ TotalSpace.mk' G (f x) (p x)) s) (hg : ContinuousOn g s) :\n    ContinuousOn (fun x ↦ TotalSpace.mk' G (f x) (op (g x) • p x)) s",
+     "sorry": false
+    },
+    {
+     "name": "Continuous.totalSpaceMk_smul",
+     "kind": "lemma",
+     "line": 353,
+     "doc": "The right action of a principal bundle is continuous: `x ↦ ⟨f x, p x • g x⟩` is continuous\nwhen `x ↦ ⟨f x, p x⟩` and `g` are.",
+     "statement": "lemma Continuous.totalSpaceMk_smul [ContinuousMul G]\n    (hp : Continuous fun x ↦ TotalSpace.mk' G (f x) (p x)) (hg : Continuous g) :\n    Continuous fun x ↦ TotalSpace.mk' G (f x) (op (g x) • p x)",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.continuousSMul_totalSpace",
+     "kind": "instance",
+     "line": 359,
+     "doc": "The fibrewise right action is continuous on the total space.",
+     "statement": "instance TauCeti.PrincipalBundle.continuousSMul_totalSpace [ContinuousMul G] :\n    ContinuousSMul Gᵐᵒᵖ (TotalSpace G P)",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousWithinAt.division",
+     "kind": "lemma",
+     "line": 368,
+     "doc": "**The division map of a principal bundle is continuous**, for two continuous families of points\n`p x` and `q x` of the total space lying over a common varying base point `f x`.",
+     "statement": "lemma ContinuousWithinAt.division [IsTopologicalGroup G]\n    (hp : ContinuousWithinAt (fun x ↦ TotalSpace.mk' G (f x) (p x)) s x₀)\n    (hq : ContinuousWithinAt (fun x ↦ TotalSpace.mk' G (f x) (q x)) s x₀) :\n    ContinuousWithinAt (fun x ↦ division G (p x) (q x)) s x₀",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousAt.division",
+     "kind": "lemma",
+     "line": 386,
+     "doc": "The division map of a principal bundle is continuous at a point: `x ↦ division G (p x) (q x)`\nis continuous at `x₀` when `x ↦ ⟨f x, p x⟩` and `x ↦ ⟨f x, q x⟩` are.",
+     "statement": "lemma ContinuousAt.division [IsTopologicalGroup G]\n    (hp : ContinuousAt (fun x ↦ TotalSpace.mk' G (f x) (p x)) x₀)\n    (hq : ContinuousAt (fun x ↦ TotalSpace.mk' G (f x) (q x)) x₀) :\n    ContinuousAt (fun x ↦ division G (p x) (q x)) x₀",
+     "sorry": false
+    },
+    {
+     "name": "ContinuousOn.division",
+     "kind": "lemma",
+     "line": 395,
+     "doc": "The division map of a principal bundle is continuous on a set: `x ↦ division G (p x) (q x)`\nis continuous on `s` when `x ↦ ⟨f x, p x⟩` and `x ↦ ⟨f x, q x⟩` are.",
+     "statement": "lemma ContinuousOn.division [IsTopologicalGroup G]\n    (hp : ContinuousOn (fun x ↦ TotalSpace.mk' G (f x) (p x)) s)\n    (hq : ContinuousOn (fun x ↦ TotalSpace.mk' G (f x) (q x)) s) :\n    ContinuousOn (fun x ↦ division G (p x) (q x)) s",
+     "sorry": false
+    },
+    {
+     "name": "Continuous.division",
+     "kind": "lemma",
+     "line": 403,
+     "doc": "The division map of a principal bundle is continuous: `x ↦ division G (p x) (q x)` is\ncontinuous when `x ↦ ⟨f x, p x⟩` and `x ↦ ⟨f x, q x⟩` are.",
+     "statement": "lemma Continuous.division [IsTopologicalGroup G]\n    (hp : Continuous fun x ↦ TotalSpace.mk' G (f x) (p x))\n    (hq : Continuous fun x ↦ TotalSpace.mk' G (f x) (q x)) :\n    Continuous fun x ↦ division G (p x) (q x)",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.trivializationOfSection",
+     "kind": "def",
+     "line": 420,
+     "doc": "The trivialization of a principal bundle determined by a section `σ` continuous on an open set\n`U`: it sends `p` over `b ∈ U` to `(b, g)`, where `g` is the division map of `σ b` and `p`, and its\ninverse sends `(b, g)` to `σ b • g`. It is equivariant\n(`TauCeti.PrincipalBundle.isEquivariant_trivializationOfSection`).",
+     "statement": "noncomputable def trivializationOfSection : Trivialization G (π G P)",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.trivializationOfSection_apply",
+     "kind": "lemma",
+     "line": 444,
+     "doc": "",
+     "statement": "lemma trivializationOfSection_apply (p : TotalSpace G P) :\n    trivializationOfSection σ hU hσ p = (p.proj, division G (σ p.proj) p.2)",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.trivializationOfSection_symm_apply",
+     "kind": "lemma",
+     "line": 449,
+     "doc": "",
+     "statement": "lemma trivializationOfSection_symm_apply (x : B × G) :\n    (trivializationOfSection σ hU hσ).toOpenPartialHomeomorph.symm x = ⟨x.1, op x.2 • σ x.1⟩",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.baseSet_trivializationOfSection",
+     "kind": "lemma",
+     "line": 454,
+     "doc": "",
+     "statement": "lemma baseSet_trivializationOfSection : (trivializationOfSection σ hU hσ).baseSet = U",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.isEquivariant_trivializationOfSection",
+     "kind": "instance",
+     "line": 458,
+     "doc": "The trivialization determined by a local section is equivariant.",
+     "statement": "instance isEquivariant_trivializationOfSection :\n    (trivializationOfSection σ hU hσ).IsEquivariant",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Trivialization.isEquivariant_pullback",
+     "kind": "instance",
+     "line": 472,
+     "doc": "The pullback of an equivariant trivialization is equivariant.",
+     "statement": "instance Bundle.Trivialization.isEquivariant_pullback (e : Trivialization G (π G P))\n    [e.IsEquivariant] (f : K) : (e.pullback f).IsEquivariant",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.pullback",
+     "kind": "instance",
+     "line": 480,
+     "doc": "**The pullback of a principal bundle is a principal bundle.** For a continuous map\n`f : B' → B`, the pullback `f *ᵖ P` of a principal `G`-bundle `P` is a principal `G`-bundle: its\nfibre over `x` is the fibre of `P` over `f x` with the same right action, and every trivialization\nof its atlas is the pullback of an equivariant trivialization of `P`.",
+     "statement": "instance TauCeti.PrincipalBundle.pullback (f : K) : PrincipalBundle G ((f : B' → B) *ᵖ P)",
+     "sorry": false
+    },
+    {
+     "name": "TauCeti.PrincipalBundle.division_pullback",
+     "kind": "lemma",
+     "line": 489,
+     "doc": "The division map of the pullback of a principal bundle is the division map of the bundle:\nboth are characterized by the same equation `p • g = q` in the fibre of `P` over `f x`.",
+     "statement": "lemma TauCeti.PrincipalBundle.division_pullback (f : K) {x : B'} (p q : ((f : B' → B) *ᵖ P) x) :\n    division G p q = division G (P := P) (b := f x) p q",
+     "sorry": false
+    }
+   ],
+   "private": 1,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/Mathematics/TauCeti/Topology/FiberBundle/Pullback.lean",
+   "module": "PhyslibAlpha.Mathematics.TauCeti.Topology.FiberBundle.Pullback",
+   "title": "Pullbacks of fibre bundles",
+   "doc": "Actions on the fibres, the canonical lift and the coordinate changes of a pullback bundle.\n\n## i. Overview\n\nFour facts about Mathlib's pullback bundle `f *ᵖ E`, whose fibre over `x` is the fibre of `E` over\n`f x`, needed to pull back bundles with extra structure on their fibres or on their atlas.\n\n* The fibres of `f *ᵖ E` carry the scalar operations and monoid actions on the fibres of `E`\n  (`Bundle.Pullback.instSMul`, `Bundle.Pullback.instMulAction`), as Mathlib already does for\n  module structures. This is what makes the pullback of a principal bundle again carry a right\n  action on its fibres.\n* The coordinate change between the pullbacks `e.pullback f` and `e'.pullback f` of two\n  trivializations, over a point `x` with `f x` in the base set of `e`, is the coordinate change\n  between `e` and `e'` over `f x` (`Bundle.Trivialization.coordChange_pullback`). This transfers\n  regularity of the coordinate changes of `E` to those of `f *ᵖ E`.\n* The canonical lift `Bundle.Pullback.lift f : TotalSpace F (f *ᵖ E) → TotalSpace F E` has range\n  `(π F E) ⁻¹' Set.range f` and inherits injectivity, inducingness, and topological (or open /\n  closed) embedding properties from `f` (`Bundle.Pullback.isEmbedding_lift`). A point of the\n  total space of `f *ᵖ E` is determined by its projection and its lift\n  (`Bundle.Pullback.totalSpace_ext`).\n* A map into the total space of `f *ᵖ E` is continuous exactly when its projection and its lift to\n  the total space of `E` are (`Bundle.Pullback.continuous_iff`).\n\n## ii. Key results\n\n- `Bundle.Pullback.instMulAction` : the fibres of a pullback carry the actions on the fibres of\n  the original bundle.\n- `Bundle.Pullback.isEmbedding_lift` : along an embedding, the canonical lift is an embedding.\n- `Bundle.Pullback.continuous_iff` : continuity of maps into the total space of a pullback.\n- `Bundle.Trivialization.coordChange_pullback` : coordinate changes of pulled back\n  trivializations.\n\n## iii. Table of contents\n\n- A. Actions on the fibres of a pullback\n- B. The canonical lift\n- C. Trivializations of a pullback\n\n## iv. References\n\n* Vendored from Tau Ceti, release `v4.36.0`, file `TauCeti/Topology/FiberBundle/Pullback.lean`,\n  https://github.com/TauCetiProject/TauCeti.",
+   "copyright": "2026 The Tau Ceti contributors",
+   "sections": [
+    {
+     "line": 65,
+     "text": "## A. Actions on the fibres of a pullback"
+    },
+    {
+     "line": 85,
+     "text": "## B. The canonical lift"
+    },
+    {
+     "line": 171,
+     "text": "## C. Trivializations of a pullback"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "Bundle.Pullback.instSMul",
+     "kind": "instance",
+     "line": 68,
+     "doc": "The fibres of a pullback bundle inherit scalar multiplication from the original fibres.",
+     "statement": "instance Bundle.Pullback.instSMul {M : Type*} {E : B → Type*}\n    [i : ∀ b, SMul M (E b)] (f : B' → B) (x : B') : SMul M ((f *ᵖ E) x)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.instMulAction",
+     "kind": "instance",
+     "line": 74,
+     "doc": "The fibres of a pullback bundle `f *ᵖ E` carry the actions on the fibres of `E`: the fibre over\n`x` is the fibre of `E` over `f x`.",
+     "statement": "instance Bundle.Pullback.instMulAction {M : Type*} [Monoid M] {E : B → Type*}\n    [i : ∀ b, MulAction M (E b)] (f : B' → B) (x : B') : MulAction M ((f *ᵖ E) x)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.smul_eq",
+     "kind": "lemma",
+     "line": 80,
+     "doc": "Scalar multiplication on a fibre of a pullback bundle `f *ᵖ E` agrees with the scalar\nmultiplication on the corresponding fibre of `E`.",
+     "statement": "lemma Bundle.Pullback.smul_eq {M : Type*} {E : B → Type*} [∀ b, SMul M (E b)] (f : B' → B)\n    (x : B') (m : M) (v : (f *ᵖ E) x) :\n    m • v = @HSMul.hSMul M (E (f x)) (E (f x)) _ m v",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.range_lift",
+     "kind": "lemma",
+     "line": 94,
+     "doc": "The canonical lift from the pullback total space `f *ᵖ E` to `E` has image equal to the\npart of `E` lying over the range of `f`.",
+     "statement": "lemma Bundle.Pullback.range_lift (f : B' → B) :\n    range (Pullback.lift (F := F) (E := E) f) = π F E ⁻¹' range f",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.lift_injective",
+     "kind": "lemma",
+     "line": 106,
+     "doc": "If `f` is injective, the canonical lift `Pullback.lift f` on total spaces is injective.",
+     "statement": "lemma Bundle.Pullback.lift_injective {f : B' → B} (hf : Function.Injective f) :\n    Function.Injective (Pullback.lift (F := F) (E := E) f)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.totalSpace_ext",
+     "kind": "lemma",
+     "line": 114,
+     "doc": "Two points of the total space of a pullback bundle are equal when they have the same base\npoint and the same lift to the original total space.",
+     "statement": "lemma Bundle.Pullback.totalSpace_ext {f : B' → B} {z z' : TotalSpace F (f *ᵖ E)}\n    (h : z.proj = z'.proj) (h' : Pullback.lift f z = Pullback.lift f z') : z = z'",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.continuous_iff",
+     "kind": "lemma",
+     "line": 126,
+     "doc": "A map into the total space of a pullback bundle `f *ᵖ E` is continuous exactly when its\nprojection to the new base and its lift to the total space of `E` are continuous.",
+     "statement": "lemma Bundle.Pullback.continuous_iff {Z : Type*} [TopologicalSpace Z] {f : B' → B}\n    {g : Z → TotalSpace F (f *ᵖ E)} :\n    Continuous g ↔ Continuous (fun z ↦ (g z).proj) ∧ Continuous (fun z ↦ Pullback.lift f (g z))",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.isInducing_lift_of_continuous_proj",
+     "kind": "lemma",
+     "line": 133,
+     "doc": "If `f` is a topological inducing map and the projection `π F E` is continuous, then\n`Pullback.lift f` is a topological inducing map.",
+     "statement": "lemma Bundle.Pullback.isInducing_lift_of_continuous_proj {f : B' → B} (hf : IsInducing f)\n    (hπ : Continuous (π F E)) :\n    IsInducing (Pullback.lift (F := F) (E := E) f)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.isInducing_lift",
+     "kind": "lemma",
+     "line": 143,
+     "doc": "Along a topological inducing map `f`, the canonical lift `Pullback.lift f` of a fibre bundle\nis a topological inducing map.",
+     "statement": "lemma Bundle.Pullback.isInducing_lift {f : B' → B} (hf : IsInducing f) :\n    IsInducing (Pullback.lift (F := F) (E := E) f)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.isEmbedding_lift",
+     "kind": "lemma",
+     "line": 149,
+     "doc": "Along a topological embedding `f`, the canonical lift `Pullback.lift f` of a fibre bundle is a\ntopological embedding.",
+     "statement": "lemma Bundle.Pullback.isEmbedding_lift {f : B' → B} (hf : IsEmbedding f) :\n    IsEmbedding (Pullback.lift (F := F) (E := E) f)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.isClosedEmbedding_lift",
+     "kind": "lemma",
+     "line": 155,
+     "doc": "Along a closed embedding `f`, the canonical lift `Pullback.lift f` of a fibre bundle is a\nclosed embedding.",
+     "statement": "lemma Bundle.Pullback.isClosedEmbedding_lift {f : B' → B} (hf : IsClosedEmbedding f) :\n    IsClosedEmbedding (Pullback.lift (F := F) (E := E) f)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.isOpenEmbedding_lift",
+     "kind": "lemma",
+     "line": 163,
+     "doc": "Along an open embedding `f`, the canonical lift `Pullback.lift f` of a fibre bundle is an open\nembedding.",
+     "statement": "lemma Bundle.Pullback.isOpenEmbedding_lift {f : B' → B} (hf : IsOpenEmbedding f) :\n    IsOpenEmbedding (Pullback.lift (F := F) (E := E) f)",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Pullback.trivializationAt_snd",
+     "kind": "lemma",
+     "line": 179,
+     "doc": "The fibre coordinate in a pullback chart is the original chart's fibre coordinate at the\ncanonical lift.",
+     "statement": "lemma Bundle.Pullback.trivializationAt_snd [∀ b, TopologicalSpace (E b)] [FiberBundle F E]\n    (f : K) (x₀ : B') (z : TotalSpace F ((f : B' → B) *ᵖ E)) :\n    (trivializationAt F ((f : B' → B) *ᵖ E) x₀ z).2 =\n      (trivializationAt F E (f x₀) (Pullback.lift f z)).2",
+     "sorry": false
+    },
+    {
+     "name": "Bundle.Trivialization.coordChange_pullback",
+     "kind": "lemma",
+     "line": 189,
+     "doc": "The coordinate change between the pullbacks of two trivializations, over a point `x` whose\nimage `f x` lies in the base set of the first, is the coordinate change between the\ntrivializations over `f x`.",
+     "statement": "lemma Bundle.Trivialization.coordChange_pullback (e e' : Trivialization F (π F E)) (f : K)\n    {x : B'} (hx : f x ∈ e.baseSet) (v : F) :\n    (e.pullback f).coordChange (e'.pullback f) x v = e.coordChange e' (f x) v",
      "sorry": false
     }
    ],

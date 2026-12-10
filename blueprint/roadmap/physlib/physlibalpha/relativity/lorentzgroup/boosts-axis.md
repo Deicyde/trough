@@ -8,7 +8,7 @@ proof: formalized
 
 # Entries of an axis boost
 
-The module `PhyslibAlpha.Relativity.LorentzGroup.Boosts.Axis`, [PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean): 1 declaration, 1 with a docstring.
+The module `PhyslibAlpha.Relativity.LorentzGroup.Boosts.Axis`, [PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean): 1 declaration, 1 with a docstring.
 
 > The Hermiticity of a coordinate-axis boost in `SL(2, ℂ)`, read on its entries.
 
@@ -30,7 +30,7 @@ The module `PhyslibAlpha.Relativity.LorentzGroup.Boosts.Axis`, [PhyslibAlpha/Rel
 
 ## A. Hermiticity on the entries
 
-**`Lorentz.SL2C.star_boostAxis_apply`**, a lemma, [line 49](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean#L49).
+**`Lorentz.SL2C.star_boostAxis_apply`**, a lemma, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean#L49).
 
 > Hermiticity read on the entries: conjugating an entry of an axis boost transposes it.
 
@@ -45,4 +45,4 @@ lemma star_boostAxis_apply (i : Fin 3) (t : ℝ) (ht : t ≠ 0) (β α : Fin 2) 
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean)
+- [PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/LorentzGroup/Boosts/Axis.lean)

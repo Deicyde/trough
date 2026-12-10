@@ -8,7 +8,7 @@ proof: formalized
 
 # Basic integration results
 
-The module `Physlib.Mathematics.ForMathlib.Integration.Basic`, [Physlib/Mathematics/ForMathlib/Integration/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Integration/Basic.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.Integration.Basic`, [Physlib/Mathematics/ForMathlib/Integration/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Integration/Basic.lean): 1 declaration, 1 with a docstring.
 
 > Basic results related to integration not in Mathlib.
 
@@ -29,7 +29,7 @@ The module `Physlib.Mathematics.ForMathlib.Integration.Basic`, [Physlib/Mathemat
 
 ## A. Integrals against a real-valued density
 
-**`Integration.integral_withDensity_ofReal_eq_integral_smul`**, a lemma, [line 47](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Integration/Basic.lean#L47).
+**`Integration.integral_withDensity_ofReal_eq_integral_smul`**, a lemma, [line 47](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Integration/Basic.lean#L47).
 
 > Integrating `g` against the measure with real-valued density `f` (taken through
 > `ENNReal.ofReal`) is integrating `f x • g x` against the original measure, for measurable
@@ -49,4 +49,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/Integration/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/Integration/Basic.lean)
+- [Physlib/Mathematics/ForMathlib/Integration/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/Integration/Basic.lean)

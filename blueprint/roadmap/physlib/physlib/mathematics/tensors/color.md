@@ -8,7 +8,7 @@ proof: formalized
 
 # Colors of tensor indices
 
-The module `Physlib.Mathematics.Tensors.Color`, [Physlib/Mathematics/Tensors/Color.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean): 13 declarations, 13 with a docstring.
+The module `Physlib.Mathematics.Tensors.Color`, [Physlib/Mathematics/Tensors/Color.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean): 13 declarations, 13 with a docstring.
 
 > A color gives the kind of an index of a tensor and whether the index is up or down.
 
@@ -53,7 +53,7 @@ The module `Physlib.Mathematics.Tensors.Color`, [Physlib/Mathematics/Tensors/Col
 > a variable color `c`, and the vector spaces `V c.dual.dual` and `V c` of a species are the same
 > type.
 
-**`Tensor.Variance`**, a structure, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L72).
+**`Tensor.Variance`**, a structure, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L72).
 
 > The variance of an index, up (contravariant, `v^μ`) or down (covariant, `w_μ`).
 
@@ -68,7 +68,7 @@ structure Variance where
 deriving DecidableEq
 ```
 
-**`Tensor.Variance.up`**, an abbrev, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L85).
+**`Tensor.Variance.up`**, an abbrev, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L85).
 
 > An upper index, as in `v^μ`.
 
@@ -76,7 +76,7 @@ deriving DecidableEq
 abbrev up : Variance
 ```
 
-**`Tensor.Variance.down`**, an abbrev, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L89).
+**`Tensor.Variance.down`**, an abbrev, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L89).
 
 > A lower index, as in `w_μ`.
 
@@ -84,7 +84,7 @@ abbrev up : Variance
 abbrev down : Variance
 ```
 
-**`Tensor.Variance.dual`**, an abbrev, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L93).
+**`Tensor.Variance.dual`**, an abbrev, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L93).
 
 > The dual variance, exchanging up and down. It is reducible, as is `Color.dual`, so that instance
 > search and unification see `⟨κ, up⟩.dual` as `⟨κ, down⟩` and `c.dual.dual` as `c`.
@@ -93,7 +93,7 @@ abbrev down : Variance
 abbrev dual (v : Variance) : Variance
 ```
 
-**`Tensor.Variance.recUpDown`**, a def, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L98).
+**`Tensor.Variance.recUpDown`**, a def, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L98).
 
 > Case analysis on a variance, `up` or `down`. It is the eliminator of `cases v` and
 > `induction v`, so a lemma over a variable variance is proved from its two cases.
@@ -103,7 +103,7 @@ def recUpDown {motive : Variance → Sort*} (up : motive Variance.up)
     (down : motive Variance.down) : (v : Variance) → motive v
 ```
 
-**`Tensor.Variance.dual_up`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L107).
+**`Tensor.Variance.dual_up`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L107).
 
 > The dual of an upper index is a lower index.
 
@@ -111,7 +111,7 @@ def recUpDown {motive : Variance → Sort*} (up : motive Variance.up)
 lemma dual_up : up.dual = down
 ```
 
-**`Tensor.Variance.dual_down`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L111).
+**`Tensor.Variance.dual_down`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L111).
 
 > The dual of a lower index is an upper index.
 
@@ -121,7 +121,7 @@ lemma dual_down : down.dual = up
 
 ## B. Colors
 
-**`Tensor.Color`**, a structure, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L123).
+**`Tensor.Color`**, a structure, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L123).
 
 > A color `⟨κ, v⟩`, made of a kind of index `κ : K` and its variance `v`.
 
@@ -134,7 +134,7 @@ structure Color (K : Type) where
 deriving DecidableEq
 ```
 
-**`Tensor.Color.dual`**, an abbrev, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L132).
+**`Tensor.Color.dual`**, an abbrev, [line 132](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L132).
 
 > The dual color, with the same kind and the other variance. It is reducible, as is
 > `Variance.dual`, so that instance search and unification see `⟨κ, up⟩.dual` as `⟨κ, down⟩`.
@@ -143,7 +143,7 @@ deriving DecidableEq
 abbrev Color.dual {K : Type} (c : Color K) : Color K
 ```
 
-**`Tensor.Color.dual_dual`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L135).
+**`Tensor.Color.dual_dual`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L135).
 
 > Taking the dual twice gives back the color.
 
@@ -151,7 +151,7 @@ abbrev Color.dual {K : Type} (c : Color K) : Color K
 lemma Color.dual_dual {K : Type} (c : Color K) : c.dual.dual = c
 ```
 
-**`Tensor.Color.dual_mk`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L140).
+**`Tensor.Color.dual_mk`**, a lemma, [line 140](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L140).
 
 > The dual of `⟨κ, v⟩` is `⟨κ, v.dual⟩`. With `Variance.dual_up` and `Variance.dual_down`,
 > `simp` computes the dual of a written-out color, `⟨κ, up⟩.dual = ⟨κ, down⟩`.
@@ -161,7 +161,7 @@ lemma Color.dual_mk {K : Type} (κ : K) (v : Variance) :
     (⟨κ, v⟩ : Color K).dual = ⟨κ, v.dual⟩
 ```
 
-**`Tensor.Color.up`**, an abbrev, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L155).
+**`Tensor.Color.up`**, an abbrev, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L155).
 
 > The upper color of a species with one kind, `⟨(), up⟩`, written `.up` where a `Color Unit` is
 > expected.
@@ -170,7 +170,7 @@ lemma Color.dual_mk {K : Type} (κ : K) (v : Variance) :
 abbrev Color.up : Color Unit
 ```
 
-**`Tensor.Color.down`**, an abbrev, [line 159](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean#L159).
+**`Tensor.Color.down`**, an abbrev, [line 159](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean#L159).
 
 > The lower color of a species with one kind, `⟨(), down⟩`, written `.down` where a `Color Unit`
 > is expected.
@@ -185,4 +185,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/Tensors/Color.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors/Color.lean)
+- [Physlib/Mathematics/Tensors/Color.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors/Color.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The ten kinetic blocks
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.MassWeight.KineticTerms`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean): 94 declarations, 94 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.MassWeight.KineticTerms`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean): 94 declarations, 94 with a docstring.
 
 > The ten kinetic blocks of the fermion sector, each a conjugate pair with one covariant
 > derivative, as instances of `KineticBlock`.
@@ -53,7 +53,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector
 > The down and up singlets carry colour and hypercharge and nothing else, so their four
 > pairings run a genuine colour stage and a trivial isospin one.
 
-**`StandardModel.FermionSector.dbardBlk`**, a def, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L81).
+**`StandardModel.FermionSector.dbardBlk`**, a def, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L81).
 
 > The components of the block `d ∂ bard`, an underived down-singlet symbol against a
 > once-derived conjugate down-singlet symbol.
@@ -64,7 +64,7 @@ noncomputable def dbardBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_dbardBlk`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L88).
+**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_dbardBlk`**, a lemma, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L88).
 
 > The two colour indices of the `d ∂ bard` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -77,7 +77,7 @@ lemma isEquivariant_colourFundAntiFund_dbardBlk (f f' : Fin 3) (q : Fin 1 ⊕ Fi
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_dbardBlk`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L99).
+**`StandardModel.FermionSector.repGauge_su2_dbardBlk`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L99).
 
 > An isospin transformation fixes the `d ∂ bard` block, neither symbol carrying
 > isospin.
@@ -89,7 +89,7 @@ lemma repGauge_su2_dbardBlk (V : specialUnitaryGroup (Fin 2) ℂ) (f f' : Fin 3)
       = dbardBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_dbardBlk`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L108).
+**`StandardModel.FermionSector.repGauge_u1_dbardBlk`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L108).
 
 > A hypercharge transformation fixes the `d ∂ bard` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -101,7 +101,7 @@ lemma repGauge_u1_dbardBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = dbardBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.dbardColourStep`**, a def, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L117).
+**`StandardModel.FermionSector.dbardColourStep`**, a def, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L117).
 
 > The colour stage of the `d ∂ bard` block.
 
@@ -114,7 +114,7 @@ noncomputable def dbardColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => dbardBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.dbardIsospinStep`**, a def, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L127).
+**`StandardModel.FermionSector.dbardIsospinStep`**, a def, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L127).
 
 > The isospin stage of the `d ∂ bard` block.
 
@@ -127,7 +127,7 @@ noncomputable def dbardIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (dbardColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_dbard`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L141).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_dbard`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L141).
 
 > The doubly contracted `d ∂ bard` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -139,7 +139,7 @@ lemma isEquivariant_upDownRDownL_dbard (f f' : Fin 3) :
         (dbardIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.dbardLorentzStep`**, a def, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L156).
+**`StandardModel.FermionSector.dbardLorentzStep`**, a def, [line 156](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L156).
 
 > The Lorentz stage of the `d ∂ bard` block.
 
@@ -150,7 +150,7 @@ noncomputable def dbardLorentzStep (f f' : Fin 3) :
         (dbardIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.dbardKineticBlock`**, a def, [line 164](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L164).
+**`StandardModel.FermionSector.dbardKineticBlock`**, a def, [line 164](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L164).
 
 > The `d ∂ bard` block as a kinetic block.
 
@@ -158,7 +158,7 @@ noncomputable def dbardLorentzStep (f f' : Fin 3) :
 noncomputable def dbardKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLorentz
 ```
 
-**`StandardModel.FermionSector.barddBlk`**, a def, [line 176](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L176).
+**`StandardModel.FermionSector.barddBlk`**, a def, [line 176](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L176).
 
 > The components of the block `bard ∂ d`, an underived conjugate down-singlet symbol against a
 > once-derived down-singlet symbol.
@@ -169,7 +169,7 @@ noncomputable def barddBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_barddBlk`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L183).
+**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_barddBlk`**, a lemma, [line 183](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L183).
 
 > The two colour indices of the `bard ∂ d` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -182,7 +182,7 @@ lemma isEquivariant_colourFundAntiFund_barddBlk (f f' : Fin 3) (q : Fin 1 ⊕ Fi
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_barddBlk`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L193).
+**`StandardModel.FermionSector.repGauge_su2_barddBlk`**, a lemma, [line 193](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L193).
 
 > An isospin transformation fixes the `bard ∂ d` block, neither symbol carrying
 > isospin.
@@ -194,7 +194,7 @@ lemma repGauge_su2_barddBlk (V : specialUnitaryGroup (Fin 2) ℂ) (f f' : Fin 3)
       = barddBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_barddBlk`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L202).
+**`StandardModel.FermionSector.repGauge_u1_barddBlk`**, a lemma, [line 202](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L202).
 
 > A hypercharge transformation fixes the `bard ∂ d` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -206,7 +206,7 @@ lemma repGauge_u1_barddBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = barddBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.barddColourStep`**, a def, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L211).
+**`StandardModel.FermionSector.barddColourStep`**, a def, [line 211](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L211).
 
 > The colour stage of the `bard ∂ d` block.
 
@@ -219,7 +219,7 @@ noncomputable def barddColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => barddBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.barddIsospinStep`**, a def, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L221).
+**`StandardModel.FermionSector.barddIsospinStep`**, a def, [line 221](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L221).
 
 > The isospin stage of the `bard ∂ d` block.
 
@@ -232,7 +232,7 @@ noncomputable def barddIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (barddColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_bardd`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L235).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_bardd`**, a lemma, [line 235](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L235).
 
 > The doubly contracted `bard ∂ d` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -244,7 +244,7 @@ lemma isEquivariant_upDownRDownL_bardd (f f' : Fin 3) :
         (barddIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.barddLorentzStep`**, a def, [line 251](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L251).
+**`StandardModel.FermionSector.barddLorentzStep`**, a def, [line 251](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L251).
 
 > The Lorentz stage of the `bard ∂ d` block.
 
@@ -255,7 +255,7 @@ noncomputable def barddLorentzStep (f f' : Fin 3) :
         (barddIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.barddKineticBlock`**, a def, [line 259](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L259).
+**`StandardModel.FermionSector.barddKineticBlock`**, a def, [line 259](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L259).
 
 > The `bard ∂ d` block as a kinetic block.
 
@@ -263,7 +263,7 @@ noncomputable def barddLorentzStep (f f' : Fin 3) :
 noncomputable def barddKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLorentz
 ```
 
-**`StandardModel.FermionSector.ubaruBlk`**, a def, [line 271](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L271).
+**`StandardModel.FermionSector.ubaruBlk`**, a def, [line 271](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L271).
 
 > The components of the block `u ∂ baru`, an underived up-singlet symbol against a
 > once-derived conjugate up-singlet symbol.
@@ -274,7 +274,7 @@ noncomputable def ubaruBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_ubaruBlk`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L278).
+**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_ubaruBlk`**, a lemma, [line 278](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L278).
 
 > The two colour indices of the `u ∂ baru` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -287,7 +287,7 @@ lemma isEquivariant_colourFundAntiFund_ubaruBlk (f f' : Fin 3) (q : Fin 1 ⊕ Fi
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_ubaruBlk`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L289).
+**`StandardModel.FermionSector.repGauge_su2_ubaruBlk`**, a lemma, [line 289](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L289).
 
 > An isospin transformation fixes the `u ∂ baru` block, neither symbol carrying
 > isospin.
@@ -299,7 +299,7 @@ lemma repGauge_su2_ubaruBlk (V : specialUnitaryGroup (Fin 2) ℂ) (f f' : Fin 3)
       = ubaruBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_ubaruBlk`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L298).
+**`StandardModel.FermionSector.repGauge_u1_ubaruBlk`**, a lemma, [line 298](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L298).
 
 > A hypercharge transformation fixes the `u ∂ baru` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -311,7 +311,7 @@ lemma repGauge_u1_ubaruBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = ubaruBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.ubaruColourStep`**, a def, [line 307](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L307).
+**`StandardModel.FermionSector.ubaruColourStep`**, a def, [line 307](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L307).
 
 > The colour stage of the `u ∂ baru` block.
 
@@ -324,7 +324,7 @@ noncomputable def ubaruColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => ubaruBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.ubaruIsospinStep`**, a def, [line 317](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L317).
+**`StandardModel.FermionSector.ubaruIsospinStep`**, a def, [line 317](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L317).
 
 > The isospin stage of the `u ∂ baru` block.
 
@@ -337,7 +337,7 @@ noncomputable def ubaruIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (ubaruColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_ubaru`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L331).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_ubaru`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L331).
 
 > The doubly contracted `u ∂ baru` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -349,7 +349,7 @@ lemma isEquivariant_upDownRDownL_ubaru (f f' : Fin 3) :
         (ubaruIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.ubaruLorentzStep`**, a def, [line 347](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L347).
+**`StandardModel.FermionSector.ubaruLorentzStep`**, a def, [line 347](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L347).
 
 > The Lorentz stage of the `u ∂ baru` block.
 
@@ -360,7 +360,7 @@ noncomputable def ubaruLorentzStep (f f' : Fin 3) :
         (ubaruIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.ubaruKineticBlock`**, a def, [line 355](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L355).
+**`StandardModel.FermionSector.ubaruKineticBlock`**, a def, [line 355](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L355).
 
 > The `u ∂ baru` block as a kinetic block.
 
@@ -368,7 +368,7 @@ noncomputable def ubaruLorentzStep (f f' : Fin 3) :
 noncomputable def ubaruKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLorentz
 ```
 
-**`StandardModel.FermionSector.baruuBlk`**, a def, [line 367](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L367).
+**`StandardModel.FermionSector.baruuBlk`**, a def, [line 367](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L367).
 
 > The components of the block `baru ∂ u`, an underived conjugate up-singlet symbol against a
 > once-derived up-singlet symbol.
@@ -379,7 +379,7 @@ noncomputable def baruuBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_baruuBlk`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L374).
+**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_baruuBlk`**, a lemma, [line 374](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L374).
 
 > The two colour indices of the `baru ∂ u` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -392,7 +392,7 @@ lemma isEquivariant_colourFundAntiFund_baruuBlk (f f' : Fin 3) (q : Fin 1 ⊕ Fi
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_baruuBlk`**, a lemma, [line 384](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L384).
+**`StandardModel.FermionSector.repGauge_su2_baruuBlk`**, a lemma, [line 384](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L384).
 
 > An isospin transformation fixes the `baru ∂ u` block, neither symbol carrying
 > isospin.
@@ -404,7 +404,7 @@ lemma repGauge_su2_baruuBlk (V : specialUnitaryGroup (Fin 2) ℂ) (f f' : Fin 3)
       = baruuBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_baruuBlk`**, a lemma, [line 393](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L393).
+**`StandardModel.FermionSector.repGauge_u1_baruuBlk`**, a lemma, [line 393](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L393).
 
 > A hypercharge transformation fixes the `baru ∂ u` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -416,7 +416,7 @@ lemma repGauge_u1_baruuBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = baruuBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.baruuColourStep`**, a def, [line 402](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L402).
+**`StandardModel.FermionSector.baruuColourStep`**, a def, [line 402](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L402).
 
 > The colour stage of the `baru ∂ u` block.
 
@@ -429,7 +429,7 @@ noncomputable def baruuColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => baruuBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.baruuIsospinStep`**, a def, [line 412](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L412).
+**`StandardModel.FermionSector.baruuIsospinStep`**, a def, [line 412](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L412).
 
 > The isospin stage of the `baru ∂ u` block.
 
@@ -442,7 +442,7 @@ noncomputable def baruuIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (baruuColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_baruu`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L426).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_baruu`**, a lemma, [line 426](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L426).
 
 > The doubly contracted `baru ∂ u` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -454,7 +454,7 @@ lemma isEquivariant_upDownRDownL_baruu (f f' : Fin 3) :
         (baruuIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.baruuLorentzStep`**, a def, [line 442](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L442).
+**`StandardModel.FermionSector.baruuLorentzStep`**, a def, [line 442](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L442).
 
 > The Lorentz stage of the `baru ∂ u` block.
 
@@ -465,7 +465,7 @@ noncomputable def baruuLorentzStep (f f' : Fin 3) :
         (baruuIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.baruuKineticBlock`**, a def, [line 450](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L450).
+**`StandardModel.FermionSector.baruuKineticBlock`**, a def, [line 450](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L450).
 
 > The `baru ∂ u` block as a kinetic block.
 
@@ -478,7 +478,7 @@ noncomputable def baruuKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLo
 > The quark doublet carries colour, isospin and hypercharge, so its two pairings are the only
 > blocks that run both a colour and an isospin stage.
 
-**`StandardModel.FermionSector.QbarQBlk`**, a def, [line 471](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L471).
+**`StandardModel.FermionSector.QbarQBlk`**, a def, [line 471](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L471).
 
 > The components of the block `Q ∂ barQ`, an underived quark-doublet symbol against a
 > once-derived conjugate quark-doublet symbol.
@@ -489,7 +489,7 @@ noncomputable def QbarQBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_QbarQBlk`**, a lemma, [line 478](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L478).
+**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_QbarQBlk`**, a lemma, [line 478](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L478).
 
 > The two colour indices of the `Q ∂ barQ` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -502,7 +502,7 @@ lemma isEquivariant_colourFundAntiFund_QbarQBlk (f f' : Fin 3) (q : Fin 1 ⊕ Fi
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_QbarQBlk`**, a lemma, [line 489](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L489).
+**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_QbarQBlk`**, a lemma, [line 489](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L489).
 
 > The two isospin indices of the `Q ∂ barQ` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -515,7 +515,7 @@ lemma isEquivariant_isospinFundAntiFund_QbarQBlk (f f' : Fin 3) (q : Fin 1 ⊕ F
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_QbarQBlk`**, a lemma, [line 500](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L500).
+**`StandardModel.FermionSector.repGauge_u1_QbarQBlk`**, a lemma, [line 500](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L500).
 
 > A hypercharge transformation fixes the `Q ∂ barQ` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -527,7 +527,7 @@ lemma repGauge_u1_QbarQBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = QbarQBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.QbarQColourStep`**, a def, [line 509](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L509).
+**`StandardModel.FermionSector.QbarQColourStep`**, a def, [line 509](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L509).
 
 > The colour stage of the `Q ∂ barQ` block.
 
@@ -540,7 +540,7 @@ noncomputable def QbarQColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => QbarQBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.QbarQColourStep_contraction`**, a lemma, [line 519](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L519).
+**`StandardModel.FermionSector.QbarQColourStep_contraction`**, a lemma, [line 519](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L519).
 
 > The colour contraction of the `Q ∂ barQ` block, written out.
 
@@ -551,7 +551,7 @@ lemma QbarQColourStep_contraction (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
       = ∑ a : Fin 3, QbarQBlk f f' q l a a w w'
 ```
 
-**`StandardModel.FermionSector.QbarQIsospinStep`**, a def, [line 525](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L525).
+**`StandardModel.FermionSector.QbarQIsospinStep`**, a def, [line 525](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L525).
 
 > The isospin stage of the `Q ∂ barQ` block.
 
@@ -564,7 +564,7 @@ noncomputable def QbarQIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (QbarQColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_QbarQ`**, a lemma, [line 538](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L538).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_QbarQ`**, a lemma, [line 538](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L538).
 
 > The doubly contracted `Q ∂ barQ` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -576,7 +576,7 @@ lemma isEquivariant_upDownRDownL_QbarQ (f f' : Fin 3) :
         (QbarQIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.QbarQLorentzStep`**, a def, [line 558](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L558).
+**`StandardModel.FermionSector.QbarQLorentzStep`**, a def, [line 558](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L558).
 
 > The Lorentz stage of the `Q ∂ barQ` block.
 
@@ -587,7 +587,7 @@ noncomputable def QbarQLorentzStep (f f' : Fin 3) :
         (QbarQIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.QbarQKineticBlock`**, a def, [line 566](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L566).
+**`StandardModel.FermionSector.QbarQKineticBlock`**, a def, [line 566](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L566).
 
 > The `Q ∂ barQ` block as a kinetic block.
 
@@ -595,7 +595,7 @@ noncomputable def QbarQLorentzStep (f f' : Fin 3) :
 noncomputable def QbarQKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLorentz
 ```
 
-**`StandardModel.FermionSector.barQQBlk`**, a def, [line 578](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L578).
+**`StandardModel.FermionSector.barQQBlk`**, a def, [line 578](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L578).
 
 > The components of the block `barQ ∂ Q`, an underived conjugate quark-doublet symbol against a
 > once-derived quark-doublet symbol.
@@ -606,7 +606,7 @@ noncomputable def barQQBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_barQQBlk`**, a lemma, [line 585](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L585).
+**`StandardModel.FermionSector.isEquivariant_colourFundAntiFund_barQQBlk`**, a lemma, [line 585](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L585).
 
 > The two colour indices of the `barQ ∂ Q` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -619,7 +619,7 @@ lemma isEquivariant_colourFundAntiFund_barQQBlk (f f' : Fin 3) (q : Fin 1 ⊕ Fi
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_barQQBlk`**, a lemma, [line 596](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L596).
+**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_barQQBlk`**, a lemma, [line 596](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L596).
 
 > The two isospin indices of the `barQ ∂ Q` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -632,7 +632,7 @@ lemma isEquivariant_isospinFundAntiFund_barQQBlk (f f' : Fin 3) (q : Fin 1 ⊕ F
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_barQQBlk`**, a lemma, [line 607](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L607).
+**`StandardModel.FermionSector.repGauge_u1_barQQBlk`**, a lemma, [line 607](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L607).
 
 > A hypercharge transformation fixes the `barQ ∂ Q` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -644,7 +644,7 @@ lemma repGauge_u1_barQQBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = barQQBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.barQQColourStep`**, a def, [line 616](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L616).
+**`StandardModel.FermionSector.barQQColourStep`**, a def, [line 616](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L616).
 
 > The colour stage of the `barQ ∂ Q` block.
 
@@ -657,7 +657,7 @@ noncomputable def barQQColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => barQQBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.barQQColourStep_contraction`**, a lemma, [line 626](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L626).
+**`StandardModel.FermionSector.barQQColourStep_contraction`**, a lemma, [line 626](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L626).
 
 > The colour contraction of the `barQ ∂ Q` block, written out.
 
@@ -668,7 +668,7 @@ lemma barQQColourStep_contraction (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
       = ∑ a : Fin 3, barQQBlk f f' q l a a w w'
 ```
 
-**`StandardModel.FermionSector.barQQIsospinStep`**, a def, [line 632](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L632).
+**`StandardModel.FermionSector.barQQIsospinStep`**, a def, [line 632](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L632).
 
 > The isospin stage of the `barQ ∂ Q` block.
 
@@ -681,7 +681,7 @@ noncomputable def barQQIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (barQQColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_barQQ`**, a lemma, [line 645](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L645).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_barQQ`**, a lemma, [line 645](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L645).
 
 > The doubly contracted `barQ ∂ Q` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -693,7 +693,7 @@ lemma isEquivariant_upDownRDownL_barQQ (f f' : Fin 3) :
         (barQQIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.barQQLorentzStep`**, a def, [line 665](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L665).
+**`StandardModel.FermionSector.barQQLorentzStep`**, a def, [line 665](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L665).
 
 > The Lorentz stage of the `barQ ∂ Q` block.
 
@@ -704,7 +704,7 @@ noncomputable def barQQLorentzStep (f f' : Fin 3) :
         (barQQIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.barQQKineticBlock`**, a def, [line 673](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L673).
+**`StandardModel.FermionSector.barQQKineticBlock`**, a def, [line 673](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L673).
 
 > The `barQ ∂ Q` block as a kinetic block.
 
@@ -717,7 +717,7 @@ noncomputable def barQQKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLo
 > The lepton doublet carries isospin and hypercharge but no colour, so its colour stage is
 > the trivial one.
 
-**`StandardModel.FermionSector.LbarLBlk`**, a def, [line 694](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L694).
+**`StandardModel.FermionSector.LbarLBlk`**, a def, [line 694](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L694).
 
 > The components of the block `L ∂ barL`, an underived lepton-doublet symbol against a
 > once-derived conjugate lepton-doublet symbol.
@@ -728,7 +728,7 @@ noncomputable def LbarLBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.repGauge_su3_LbarLBlk`**, a lemma, [line 701](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L701).
+**`StandardModel.FermionSector.repGauge_su3_LbarLBlk`**, a lemma, [line 701](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L701).
 
 > A colour transformation fixes the `L ∂ barL` block, neither symbol carrying
 > colour.
@@ -740,7 +740,7 @@ lemma repGauge_su3_LbarLBlk (U : specialUnitaryGroup (Fin 3) ℂ) (f f' : Fin 3)
       = LbarLBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_LbarLBlk`**, a lemma, [line 710](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L710).
+**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_LbarLBlk`**, a lemma, [line 710](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L710).
 
 > The two isospin indices of the `L ∂ barL` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -753,7 +753,7 @@ lemma isEquivariant_isospinFundAntiFund_LbarLBlk (f f' : Fin 3) (q : Fin 1 ⊕ F
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_LbarLBlk`**, a lemma, [line 721](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L721).
+**`StandardModel.FermionSector.repGauge_u1_LbarLBlk`**, a lemma, [line 721](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L721).
 
 > A hypercharge transformation fixes the `L ∂ barL` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -765,7 +765,7 @@ lemma repGauge_u1_LbarLBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = LbarLBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.LbarLColourStep`**, a def, [line 730](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L730).
+**`StandardModel.FermionSector.LbarLColourStep`**, a def, [line 730](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L730).
 
 > The colour stage of the `L ∂ barL` block.
 
@@ -778,7 +778,7 @@ noncomputable def LbarLColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => LbarLBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.LbarLColourStep_contraction`**, a lemma, [line 740](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L740).
+**`StandardModel.FermionSector.LbarLColourStep_contraction`**, a lemma, [line 740](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L740).
 
 > The colour contraction of the `L ∂ barL` block, written out.
 
@@ -789,7 +789,7 @@ lemma LbarLColourStep_contraction (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
       = LbarLBlk f f' q l 0 0 w w'
 ```
 
-**`StandardModel.FermionSector.LbarLIsospinStep`**, a def, [line 746](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L746).
+**`StandardModel.FermionSector.LbarLIsospinStep`**, a def, [line 746](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L746).
 
 > The isospin stage of the `L ∂ barL` block.
 
@@ -802,7 +802,7 @@ noncomputable def LbarLIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (LbarLColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_LbarL`**, a lemma, [line 758](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L758).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_LbarL`**, a lemma, [line 758](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L758).
 
 > The doubly contracted `L ∂ barL` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -814,7 +814,7 @@ lemma isEquivariant_upDownRDownL_LbarL (f f' : Fin 3) :
         (LbarLIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.LbarLLorentzStep`**, a def, [line 777](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L777).
+**`StandardModel.FermionSector.LbarLLorentzStep`**, a def, [line 777](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L777).
 
 > The Lorentz stage of the `L ∂ barL` block.
 
@@ -825,7 +825,7 @@ noncomputable def LbarLLorentzStep (f f' : Fin 3) :
         (LbarLIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.LbarLKineticBlock`**, a def, [line 785](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L785).
+**`StandardModel.FermionSector.LbarLKineticBlock`**, a def, [line 785](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L785).
 
 > The `L ∂ barL` block as a kinetic block.
 
@@ -833,7 +833,7 @@ noncomputable def LbarLLorentzStep (f f' : Fin 3) :
 noncomputable def LbarLKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLorentz
 ```
 
-**`StandardModel.FermionSector.barLLBlk`**, a def, [line 797](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L797).
+**`StandardModel.FermionSector.barLLBlk`**, a def, [line 797](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L797).
 
 > The components of the block `barL ∂ L`, an underived conjugate lepton-doublet symbol against a
 > once-derived lepton-doublet symbol.
@@ -844,7 +844,7 @@ noncomputable def barLLBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.repGauge_su3_barLLBlk`**, a lemma, [line 804](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L804).
+**`StandardModel.FermionSector.repGauge_su3_barLLBlk`**, a lemma, [line 804](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L804).
 
 > A colour transformation fixes the `barL ∂ L` block, neither symbol carrying
 > colour.
@@ -856,7 +856,7 @@ lemma repGauge_su3_barLLBlk (U : specialUnitaryGroup (Fin 3) ℂ) (f f' : Fin 3)
       = barLLBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_barLLBlk`**, a lemma, [line 813](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L813).
+**`StandardModel.FermionSector.isEquivariant_isospinFundAntiFund_barLLBlk`**, a lemma, [line 813](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L813).
 
 > The two isospin indices of the `barL ∂ L` block are one fundamental and one
 > anti-fundamental, the barred symbol supplying the fundamental one.
@@ -869,7 +869,7 @@ lemma isEquivariant_isospinFundAntiFund_barLLBlk (f f' : Fin 3) (q : Fin 1 ⊕ F
           fundAntiFundIdx))
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_barLLBlk`**, a lemma, [line 823](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L823).
+**`StandardModel.FermionSector.repGauge_u1_barLLBlk`**, a lemma, [line 823](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L823).
 
 > A hypercharge transformation fixes the `barL ∂ L` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -881,7 +881,7 @@ lemma repGauge_u1_barLLBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = barLLBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.barLLColourStep`**, a def, [line 832](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L832).
+**`StandardModel.FermionSector.barLLColourStep`**, a def, [line 832](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L832).
 
 > The colour stage of the `barL ∂ L` block.
 
@@ -894,7 +894,7 @@ noncomputable def barLLColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => barLLBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.barLLColourStep_contraction`**, a lemma, [line 842](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L842).
+**`StandardModel.FermionSector.barLLColourStep_contraction`**, a lemma, [line 842](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L842).
 
 > The colour contraction of the `barL ∂ L` block, written out.
 
@@ -905,7 +905,7 @@ lemma barLLColourStep_contraction (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
       = barLLBlk f f' q l 0 0 w w'
 ```
 
-**`StandardModel.FermionSector.barLLIsospinStep`**, a def, [line 848](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L848).
+**`StandardModel.FermionSector.barLLIsospinStep`**, a def, [line 848](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L848).
 
 > The isospin stage of the `barL ∂ L` block.
 
@@ -918,7 +918,7 @@ noncomputable def barLLIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (barLLColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_barLL`**, a lemma, [line 860](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L860).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_barLL`**, a lemma, [line 860](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L860).
 
 > The doubly contracted `barL ∂ L` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -930,7 +930,7 @@ lemma isEquivariant_upDownRDownL_barLL (f f' : Fin 3) :
         (barLLIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.barLLLorentzStep`**, a def, [line 879](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L879).
+**`StandardModel.FermionSector.barLLLorentzStep`**, a def, [line 879](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L879).
 
 > The Lorentz stage of the `barL ∂ L` block.
 
@@ -941,7 +941,7 @@ noncomputable def barLLLorentzStep (f f' : Fin 3) :
         (barLLIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.barLLKineticBlock`**, a def, [line 887](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L887).
+**`StandardModel.FermionSector.barLLKineticBlock`**, a def, [line 887](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L887).
 
 > The `barL ∂ L` block as a kinetic block.
 
@@ -954,7 +954,7 @@ noncomputable def barLLKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLo
 > The lepton singlet carries only hypercharge and a spinor index, so both gauge stages are
 > trivial and the whole classification is the Lorentz one.
 
-**`StandardModel.FermionSector.ebareBlk`**, a def, [line 908](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L908).
+**`StandardModel.FermionSector.ebareBlk`**, a def, [line 908](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L908).
 
 > The components of the block `e ∂ bare`, an underived lepton-singlet symbol against a
 > once-derived conjugate lepton-singlet symbol.
@@ -965,7 +965,7 @@ noncomputable def ebareBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.repGauge_su3_ebareBlk`**, a lemma, [line 915](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L915).
+**`StandardModel.FermionSector.repGauge_su3_ebareBlk`**, a lemma, [line 915](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L915).
 
 > A colour transformation fixes the `e ∂ bare` block, neither symbol carrying
 > colour.
@@ -977,7 +977,7 @@ lemma repGauge_su3_ebareBlk (U : specialUnitaryGroup (Fin 3) ℂ) (f f' : Fin 3)
       = ebareBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_ebareBlk`**, a lemma, [line 924](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L924).
+**`StandardModel.FermionSector.repGauge_su2_ebareBlk`**, a lemma, [line 924](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L924).
 
 > An isospin transformation fixes the `e ∂ bare` block, neither symbol carrying
 > isospin.
@@ -989,7 +989,7 @@ lemma repGauge_su2_ebareBlk (V : specialUnitaryGroup (Fin 2) ℂ) (f f' : Fin 3)
       = ebareBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_ebareBlk`**, a lemma, [line 933](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L933).
+**`StandardModel.FermionSector.repGauge_u1_ebareBlk`**, a lemma, [line 933](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L933).
 
 > A hypercharge transformation fixes the `e ∂ bare` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -1001,7 +1001,7 @@ lemma repGauge_u1_ebareBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = ebareBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.ebareColourStep`**, a def, [line 942](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L942).
+**`StandardModel.FermionSector.ebareColourStep`**, a def, [line 942](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L942).
 
 > The colour stage of the `e ∂ bare` block.
 
@@ -1014,7 +1014,7 @@ noncomputable def ebareColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => ebareBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.ebareIsospinStep`**, a def, [line 952](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L952).
+**`StandardModel.FermionSector.ebareIsospinStep`**, a def, [line 952](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L952).
 
 > The isospin stage of the `e ∂ bare` block.
 
@@ -1027,7 +1027,7 @@ noncomputable def ebareIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (ebareColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_ebare`**, a lemma, [line 966](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L966).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_ebare`**, a lemma, [line 966](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L966).
 
 > The doubly contracted `e ∂ bare` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -1039,7 +1039,7 @@ lemma isEquivariant_upDownRDownL_ebare (f f' : Fin 3) :
         (ebareIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.ebareLorentzStep`**, a def, [line 981](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L981).
+**`StandardModel.FermionSector.ebareLorentzStep`**, a def, [line 981](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L981).
 
 > The Lorentz stage of the `e ∂ bare` block.
 
@@ -1050,7 +1050,7 @@ noncomputable def ebareLorentzStep (f f' : Fin 3) :
         (ebareIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.ebareKineticBlock`**, a def, [line 989](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L989).
+**`StandardModel.FermionSector.ebareKineticBlock`**, a def, [line 989](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L989).
 
 > The `e ∂ bare` block as a kinetic block.
 
@@ -1058,7 +1058,7 @@ noncomputable def ebareLorentzStep (f f' : Fin 3) :
 noncomputable def ebareKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLorentz
 ```
 
-**`StandardModel.FermionSector.bareeBlk`**, a def, [line 1001](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1001).
+**`StandardModel.FermionSector.bareeBlk`**, a def, [line 1001](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1001).
 
 > The components of the block `bare ∂ e`, an underived conjugate lepton-singlet symbol against a
 > once-derived lepton-singlet symbol.
@@ -1069,7 +1069,7 @@ noncomputable def bareeBlk (f f' : Fin 3) :
     fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.FermionSector.repGauge_su3_bareeBlk`**, a lemma, [line 1008](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1008).
+**`StandardModel.FermionSector.repGauge_su3_bareeBlk`**, a lemma, [line 1008](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1008).
 
 > A colour transformation fixes the `bare ∂ e` block, neither symbol carrying
 > colour.
@@ -1081,7 +1081,7 @@ lemma repGauge_su3_bareeBlk (U : specialUnitaryGroup (Fin 3) ℂ) (f f' : Fin 3)
       = bareeBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.repGauge_su2_bareeBlk`**, a lemma, [line 1017](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1017).
+**`StandardModel.FermionSector.repGauge_su2_bareeBlk`**, a lemma, [line 1017](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1017).
 
 > An isospin transformation fixes the `bare ∂ e` block, neither symbol carrying
 > isospin.
@@ -1093,7 +1093,7 @@ lemma repGauge_su2_bareeBlk (V : specialUnitaryGroup (Fin 2) ℂ) (f f' : Fin 3)
       = bareeBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.repGauge_u1_bareeBlk`**, a lemma, [line 1026](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1026).
+**`StandardModel.FermionSector.repGauge_u1_bareeBlk`**, a lemma, [line 1026](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1026).
 
 > A hypercharge transformation fixes the `bare ∂ e` block, the hypercharges of a
 > species and its conjugate cancelling.
@@ -1105,7 +1105,7 @@ lemma repGauge_u1_bareeBlk (t : unitary ℂ) (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3
       = bareeBlk f f' q l c c' w w'
 ```
 
-**`StandardModel.FermionSector.bareeColourStep`**, a def, [line 1035](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1035).
+**`StandardModel.FermionSector.bareeColourStep`**, a def, [line 1035](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1035).
 
 > The colour stage of the `bare ∂ e` block.
 
@@ -1118,7 +1118,7 @@ noncomputable def bareeColourStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3) (l : Fin 
         (Set.range fun n : Fin 2 → Fin 3 => bareeBlk f f' q l (n 0) (n 1) w w'))
 ```
 
-**`StandardModel.FermionSector.bareeIsospinStep`**, a def, [line 1045](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1045).
+**`StandardModel.FermionSector.bareeIsospinStep`**, a def, [line 1045](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1045).
 
 > The isospin stage of the `bare ∂ e` block.
 
@@ -1131,7 +1131,7 @@ noncomputable def bareeIsospinStep (f f' : Fin 3) (q : Fin 1 ⊕ Fin 3)
         (bareeColourStep f f' q l (n 0) (n 1)).spanningVector))
 ```
 
-**`StandardModel.FermionSector.isEquivariant_upDownRDownL_baree`**, a lemma, [line 1059](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1059).
+**`StandardModel.FermionSector.isEquivariant_upDownRDownL_baree`**, a lemma, [line 1059](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1059).
 
 > The doubly contracted `bare ∂ e` block carries one four-vector index and a pair of
 > dual opposite-chirality Weyl indices.
@@ -1143,7 +1143,7 @@ lemma isEquivariant_upDownRDownL_baree (f f' : Fin 3) :
         (bareeIsospinStep f f' p.1 p.2).spanningVector) ∘ dualIndexEquiv))
 ```
 
-**`StandardModel.FermionSector.bareeLorentzStep`**, a def, [line 1074](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1074).
+**`StandardModel.FermionSector.bareeLorentzStep`**, a def, [line 1074](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1074).
 
 > The Lorentz stage of the `bare ∂ e` block.
 
@@ -1154,7 +1154,7 @@ noncomputable def bareeLorentzStep (f f' : Fin 3) :
         (bareeIsospinStep f f' p.1 p.2).spanningVector))
 ```
 
-**`StandardModel.FermionSector.bareeKineticBlock`**, a def, [line 1082](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1082).
+**`StandardModel.FermionSector.bareeKineticBlock`**, a def, [line 1082](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean#L1082).
 
 > The `bare ∂ e` block as a kinetic block.
 
@@ -1168,4 +1168,4 @@ noncomputable def bareeKineticBlock (f f' : Fin 3) : KineticBlock repGauge repLo
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/KineticTerms.lean)

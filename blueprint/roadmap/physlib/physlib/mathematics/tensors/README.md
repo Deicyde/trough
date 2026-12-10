@@ -1,6 +1,6 @@
 # Tensors
 
-The folder [Physlib/Mathematics/Tensors/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/Tensors): 3 modules, an article each, in path order.
+The folder [Physlib/Mathematics/Tensors/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/Tensors): 3 modules, an article each, in path order.
 
 - [Colors of tensor indices](color.md)
 - [Tensor species (Species)](species.md)

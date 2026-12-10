@@ -8,7 +8,7 @@ proof: formalized
 
 # Generators of one-parameter groups
 
-The module `PhyslibAlpha.ProbabilisticTheory.Dynamics.Generator`, [PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean): 2 declarations, 2 with a docstring.
+The module `PhyslibAlpha.ProbabilisticTheory.Dynamics.Generator`, [PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean): 2 declarations, 2 with a docstring.
 
 > The generator of a one-parameter family on a normed space, and its uniqueness.
 
@@ -29,7 +29,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.Dynamics.Generator`, [PhyslibAlpha/
 
 ## A. The generator
 
-**`PhyslibAlpha.ProbabilisticTheory.IsGenerator`**, a def, [line 49](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean#L49).
+**`PhyslibAlpha.ProbabilisticTheory.IsGenerator`**, a def, [line 49](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean#L49).
 
 > `D` is the infinitesimal generator, at `t = 0`, of the one-parameter family `α`: for every `a`,
 > `t ↦ α t a` is differentiable at `0` with derivative `D a`. No algebraic structure on `E` (product,
@@ -39,7 +39,7 @@ The module `PhyslibAlpha.ProbabilisticTheory.Dynamics.Generator`, [PhyslibAlpha/
 def IsGenerator (α : ℝ → E → E) (D : E → E) : Prop
 ```
 
-**`PhyslibAlpha.ProbabilisticTheory.IsGenerator.unique`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean#L54).
+**`PhyslibAlpha.ProbabilisticTheory.IsGenerator.unique`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean#L54).
 
 > The generator of a one-parameter family, if it exists, is unique — immediate from uniqueness of
 > derivatives (`HasDerivAt.unique`).
@@ -55,4 +55,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean)
+- [PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/Dynamics/Generator.lean)

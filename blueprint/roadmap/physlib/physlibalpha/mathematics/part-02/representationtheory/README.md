@@ -1,17 +1,17 @@
 # RepresentationTheory
 
-The folder [PhyslibAlpha/Mathematics/RepresentationTheory/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory): 20 modules, an article each, in path order with Basic.lean first in its folder.
+The folder [PhyslibAlpha/Mathematics/RepresentationTheory/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory): 20 modules, an article each, in path order with Basic.lean first in its folder.
 
 - [Invariants and intertwining maps out of the trivial representation](invariants.md)
 - [Matrices acting slot by slot on coefficient functions](slotaction.md)
 
-Modules in [Reynolds/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds):
+Modules in [Reynolds/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Reynolds):
 
 - [Reynolds elements](reynolds-basic.md)
 - [Reynolds elements for compact groups](reynolds-compact.md)
 - [Continuous families of a representation](reynolds-continuousfamily.md)
 
-Modules in [Sl2/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2):
+Modules in [Sl2/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/RepresentationTheory/Sl2):
 
 - [The standard sl₂ Lie module](sl2-basic.md)
 - [A basis for two commuting sl₂ actions](sl2-bivariatebasis.md)

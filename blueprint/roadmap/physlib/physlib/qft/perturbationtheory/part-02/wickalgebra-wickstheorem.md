@@ -8,7 +8,7 @@ proof: formalized
 
 # Wick's theorem
 
-The module `Physlib.QFT.PerturbationTheory.WickAlgebra.WicksTheorem`, [Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean): 2 declarations, 1 with a docstring, 1 listed as significant.
+The module `Physlib.QFT.PerturbationTheory.WickAlgebra.WicksTheorem`, [Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean): 2 declarations, 1 with a docstring, 1 listed as significant.
 
 > This file constrains the time-dependent version of Wick's theorem
 > for lists of fields containing both fermions and bosons.
@@ -19,7 +19,7 @@ The module `Physlib.QFT.PerturbationTheory.WickAlgebra.WicksTheorem`, [Physlib/Q
 
 ## Wick's theorem
 
-**`FieldSpecification.wicks_theorem_congr`**, a lemma, [line 42](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean#L42).
+**`FieldSpecification.wicks_theorem_congr`**, a lemma, [line 42](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean#L42).
 
 ```lean
 lemma wicks_theorem_congr {φs φs' : List 𝓕.FieldOp} (h : φs = φs') :
@@ -27,7 +27,7 @@ lemma wicks_theorem_congr {φs φs' : List 𝓕.FieldOp} (h : φs = φs') :
     = ∑ (φs'Λ : WickContraction φs'.length), φs'Λ.wickTerm
 ```
 
-**`FieldSpecification.wicks_theorem`**, a theorem, [line 79](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean#L79). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/scripts/lint/exemptions/Theorems.txt).
+**`FieldSpecification.wicks_theorem`**, a theorem, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean#L79). Listed as a significant result in [Theorems.txt](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/scripts/lint/exemptions/Theorems.txt).
 
 > For a list `φs` of `𝓕.FieldOp`, Wick's theorem states that
 >
@@ -72,4 +72,4 @@ theorem wicks_theorem : (φs : List 𝓕.FieldOp) → 𝓣(ofFieldOpList φs) =
 
 ## Sources
 
-- [Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean)
+- [Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean)

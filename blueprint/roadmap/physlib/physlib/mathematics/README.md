@@ -1,6 +1,6 @@
 # Mathematics
 
-The folder [Physlib/Mathematics/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics): 13 folders below it, a page each, 78 modules in all.
+The folder [Physlib/Mathematics/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics): 13 folders below it, a page each, 86 modules in all.
 
 - [Calculus](calculus/README.md)
 - [CStarAlgebra](cstaralgebra/README.md)

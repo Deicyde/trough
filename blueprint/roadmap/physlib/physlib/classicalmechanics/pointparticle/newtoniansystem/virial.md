@@ -8,7 +8,7 @@ proof: formalized
 
 # The instantaneous virial identity
 
-The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Virial`, [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean): 5 declarations, 5 with a docstring.
+The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Virial`, [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean): 5 declarations, 5 with a docstring.
 
 > The time derivative of the scalar virial of a Newtonian system.
 
@@ -31,7 +31,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Virial`, [P
 
 ## A. Single-particle virial identities
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.Particle.virial`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L55).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.Particle.virial`**, a def, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L55).
 
 > The scalar virial of a particle about its frame's origin.
 
@@ -39,7 +39,7 @@ The module `Physlib.ClassicalMechanics.PointParticle.NewtonianSystem.Virial`, [P
 def Particle.virial {S : NewtonianSystem d} (p : S.Particle) (t : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_virial`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L59).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.Particle.hasDerivAt_virial`**, a lemma, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L59).
 
 > The scalar virial changes at twice the kinetic energy plus position paired with net force.
 
@@ -51,7 +51,7 @@ lemma Particle.hasDerivAt_virial {S : NewtonianSystem d} (p : S.Particle) (t : �
 
 ## B. Total virial
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.virial`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L85).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.virial`**, a def, [line 85](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L85).
 
 > The sum of the scalar virials of the particles.
 
@@ -59,7 +59,7 @@ lemma Particle.hasDerivAt_virial {S : NewtonianSystem d} (p : S.Particle) (t : �
 def virial (t : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.forceVirial`**, a def, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L89).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.forceVirial`**, a def, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L89).
 
 > The sum of particle positions paired with the net forces acting on them.
 
@@ -67,7 +67,7 @@ def virial (t : ℝ) : ℝ
 def forceVirial (t : ℝ) : ℝ
 ```
 
-**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_virial`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L93).
+**`ClassicalMechanics.PointParticle.NewtonianSystem.hasDerivAt_virial`**, a lemma, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean#L93).
 
 > The total scalar virial changes at twice the kinetic energy plus the force virial.
 
@@ -82,4 +82,4 @@ lemma hasDerivAt_virial (t : ℝ) :
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean)
+- [Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean)

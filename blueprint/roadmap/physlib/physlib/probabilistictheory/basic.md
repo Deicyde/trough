@@ -8,7 +8,7 @@ proof: formalized
 
 # Probabilistic theories
 
-The module `Physlib.ProbabilisticTheory.Basic`, [Physlib/ProbabilisticTheory/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Basic.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.ProbabilisticTheory.Basic`, [Physlib/ProbabilisticTheory/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Basic.lean): 2 declarations, 2 with a docstring.
 
 > A probabilistic theory is described by its ordered real observables and a certain outcome.
 
@@ -29,7 +29,7 @@ The module `Physlib.ProbabilisticTheory.Basic`, [Physlib/ProbabilisticTheory/Bas
 
 ## A. Observable space and certain outcome
 
-**`ProbabilisticTheory`**, a structure, [line 43](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Basic.lean#L43).
+**`ProbabilisticTheory`**, a structure, [line 43](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Basic.lean#L43).
 
 > An ordered real observable space with a certain outcome and no infinitesimal observables.
 
@@ -60,7 +60,7 @@ structure ProbabilisticTheory where
 
 ## B. The real numbers
 
-**`ProbabilisticTheory.real`**, an abbrev, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Basic.lean#L73).
+**`ProbabilisticTheory.real`**, an abbrev, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Basic.lean#L73).
 
 > The real numbers with their usual order and unit 1.
 
@@ -74,4 +74,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/Basic.lean)
+- [Physlib/ProbabilisticTheory/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/Basic.lean)

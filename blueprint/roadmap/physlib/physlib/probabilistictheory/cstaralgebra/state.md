@@ -8,7 +8,7 @@ proof: formalized
 
 # States of a C⋆-algebra
 
-The module `Physlib.ProbabilisticTheory.CStarAlgebra.State`, [Physlib/ProbabilisticTheory/CStarAlgebra/State.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean): 13 declarations, 13 with a docstring.
+The module `Physlib.ProbabilisticTheory.CStarAlgebra.State`, [Physlib/ProbabilisticTheory/CStarAlgebra/State.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean): 13 declarations, 13 with a docstring.
 
 > States inherit complex extension from channels and can be characterized by traciality.
 
@@ -43,7 +43,7 @@ The module `Physlib.ProbabilisticTheory.CStarAlgebra.State`, [Physlib/Probabilis
 
 ## A. States on all operators
 
-**`ProbabilisticTheory.State.extend`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L66).
+**`ProbabilisticTheory.State.extend`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L66).
 
 > Extend the expectation values of observables to all operators.
 
@@ -51,7 +51,7 @@ The module `Physlib.ProbabilisticTheory.CStarAlgebra.State`, [Physlib/Probabilis
 noncomputable def extend (ω : (ofCStarAlgebra 𝒜).State) : 𝒜 →ₚ[ℂ] ℂ
 ```
 
-**`ProbabilisticTheory.State.extend_apply`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L71).
+**`ProbabilisticTheory.State.extend_apply`**, a lemma, [line 71](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L71).
 
 > Extension preserves the expectation value of every observable.
 
@@ -60,7 +60,7 @@ lemma extend_apply (ω : (ofCStarAlgebra 𝒜).State) (A : selfAdjoint 𝒜) :
     ω.extend (A : 𝒜) = (ω A : ℂ)
 ```
 
-**`ProbabilisticTheory.State.extend_one`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L77).
+**`ProbabilisticTheory.State.extend_one`**, a lemma, [line 77](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L77).
 
 > The extended state is normalized.
 
@@ -68,7 +68,7 @@ lemma extend_apply (ω : (ofCStarAlgebra 𝒜).State) (A : selfAdjoint 𝒜) :
 lemma extend_one (ω : (ofCStarAlgebra 𝒜).State) : ω.extend 1 = 1
 ```
 
-**`ProbabilisticTheory.State.extend_comap`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L81).
+**`ProbabilisticTheory.State.extend_comap`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L81).
 
 > Extending a pulled-back state agrees with composing the extensions.
 
@@ -77,7 +77,7 @@ lemma extend_comap (Φ : Channel (ofCStarAlgebra 𝒜) (ofCStarAlgebra ℬ))
     (ω : (ofCStarAlgebra ℬ).State) : (ω.comap Φ).extend = ω.extend.comp Φ.extend
 ```
 
-**`ProbabilisticTheory.State.complexEquiv`**, a def, [line 87](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L87).
+**`ProbabilisticTheory.State.complexEquiv`**, a def, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L87).
 
 > States of a quantum system are the same as normalized positive functionals on all its
 > operators.
@@ -89,7 +89,7 @@ noncomputable def complexEquiv (𝒜 : Type*) [CStarAlgebra 𝒜] [PartialOrder 
 
 ## B. Products of observables
 
-**`ProbabilisticTheory.State.extend_mul_swap`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L99).
+**`ProbabilisticTheory.State.extend_mul_swap`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L99).
 
 > Swapping two observables conjugates the value of `ω` on their product.
 
@@ -98,7 +98,7 @@ lemma extend_mul_swap (ω : (ofCStarAlgebra 𝒜).State) (a b : selfAdjoint 𝒜
     ω.extend ((b : 𝒜) * a) = star (ω.extend ((a : 𝒜) * b))
 ```
 
-**`ProbabilisticTheory.State.posSemidef_extend_mul`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L105).
+**`ProbabilisticTheory.State.posSemidef_extend_mul`**, a lemma, [line 105](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L105).
 
 > The values `ω (aᵢ aⱼ)` of a state on products of observables form a positive semidefinite
 > matrix.
@@ -110,7 +110,7 @@ lemma posSemidef_extend_mul (ω : (ofCStarAlgebra 𝒜).State) {ι : Type*} (a :
 
 ## C. Tracial states
 
-**`ProbabilisticTheory.State.IsTracial`**, a def, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L120).
+**`ProbabilisticTheory.State.IsTracial`**, a def, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L120).
 
 > A state is tracial when `a⋆a` and `aa⋆` have the same expectation for every operator `a`.
 
@@ -118,7 +118,7 @@ lemma posSemidef_extend_mul (ω : (ofCStarAlgebra 𝒜).State) {ι : Type*} (a :
 def IsTracial (ω : (ofCStarAlgebra 𝒜).State) : Prop
 ```
 
-**`ProbabilisticTheory.State.isTracial_iff_extend_map_mul_comm`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L124).
+**`ProbabilisticTheory.State.isTracial_iff_extend_map_mul_comm`**, a lemma, [line 124](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L124).
 
 > A state is tracial exactly when its complex extension is cyclic on products.
 
@@ -127,7 +127,7 @@ lemma isTracial_iff_extend_map_mul_comm (ω : (ofCStarAlgebra 𝒜).State) :
     ω.IsTracial ↔ ∀ a b : 𝒜, ω.extend (a * b) = ω.extend (b * a)
 ```
 
-**`ProbabilisticTheory.State.IsTracial.map_mul_comm`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L134).
+**`ProbabilisticTheory.State.IsTracial.map_mul_comm`**, a lemma, [line 134](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L134).
 
 > A tracial state does not see the order of a product.
 
@@ -136,7 +136,7 @@ lemma IsTracial.map_mul_comm {ω : (ofCStarAlgebra 𝒜).State} (h : ω.IsTracia
     ω.extend (a * b) = ω.extend (b * a)
 ```
 
-**`ProbabilisticTheory.State.IsTracial.map_commutator`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L139).
+**`ProbabilisticTheory.State.IsTracial.map_commutator`**, a lemma, [line 139](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L139).
 
 > A tracial state vanishes on commutators.
 
@@ -145,7 +145,7 @@ lemma IsTracial.map_commutator {ω : (ofCStarAlgebra 𝒜).State} (h : ω.IsTrac
     ω.extend (a * b - b * a) = 0
 ```
 
-**`ProbabilisticTheory.State.IsTracial.map_conj`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L144).
+**`ProbabilisticTheory.State.IsTracial.map_conj`**, a lemma, [line 144](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L144).
 
 > A tracial state is invariant under the change of frame `x ↦ u * x * u⋆` by a unitary.
 
@@ -154,7 +154,7 @@ lemma IsTracial.map_conj {ω : (ofCStarAlgebra 𝒜).State} (h : ω.IsTracial) (
     (x : 𝒜) : ω.extend (u * x * star (u : 𝒜)) = ω.extend x
 ```
 
-**`ProbabilisticTheory.State.isTracial_iff_star_mul_self_eq_mul_star_self`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L149).
+**`ProbabilisticTheory.State.isTracial_iff_star_mul_self_eq_mul_star_self`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean#L149).
 
 > A state is tracial if and only if `ω (a⋆ * a) = ω (a * a⋆)` for all `a`.
 
@@ -174,4 +174,4 @@ lemma isTracial_iff_star_mul_self_eq_mul_star_self (ω : (ofCStarAlgebra 𝒜).S
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/CStarAlgebra/State.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean)
+- [Physlib/ProbabilisticTheory/CStarAlgebra/State.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/State.lean)

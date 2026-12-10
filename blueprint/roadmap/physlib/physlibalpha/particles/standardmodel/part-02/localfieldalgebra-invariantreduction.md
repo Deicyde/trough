@@ -8,7 +8,7 @@ proof: formalized
 
 # Invariant reduction for the Standard Model gauge group
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.InvariantReduction`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean): 4 declarations, 4 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.InvariantReduction`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean): 4 declarations, 4 with a docstring.
 
 > The colour and isospin reductions, and stable symbol ranges.
 
@@ -42,7 +42,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.InvariantRedu
 > reduction for the colour factor, through `(U, 1, 1)`, or the isospin factor, through
 > `(1, V, 1)`, is transported to it by `ReducesInvariantsTo.comp`.
 
-**`StandardModel.ReducesInvariantsTo.ofSU3`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean#L70).
+**`StandardModel.ReducesInvariantsTo.ofSU3`**, a lemma, [line 70](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean#L70).
 
 > A reduction for the colour factor is a reduction for the gauge and Lorentz groups
 > together.
@@ -53,7 +53,7 @@ lemma ReducesInvariantsTo.ofSU3 {V W : Submodule ℂ B}
     ReducesInvariantsTo (gaugeLorentzMaps repGauge repLorentz) V W
 ```
 
-**`StandardModel.ReducesInvariantsTo.ofSU2`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean#L78).
+**`StandardModel.ReducesInvariantsTo.ofSU2`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean#L78).
 
 > A reduction for the isospin factor is a reduction for the gauge and Lorentz groups
 > together.
@@ -69,7 +69,7 @@ lemma ReducesInvariantsTo.ofSU2 {V W : Submodule ℂ B}
 > The range of a symbol map is carried into itself by the gauge group, and, with no
 > derivative slots, by the Lorentz group.
 
-**`StandardModel.isStableUnder_range_repGauge`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean#L101).
+**`StandardModel.isStableUnder_range_repGauge`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean#L101).
 
 > The range of a symbol map is carried into itself by the gauge group. The symbol is
 > equivariant, so a gauge transformation only moves the dual vector it is evaluated at.
@@ -81,7 +81,7 @@ lemma isStableUnder_range_repGauge {M : Type} [AddCommGroup M] [Module ℂ M]
     ∀ g : GaugeGroupI, ∀ y ∈ LinearMap.range F, repGauge g y ∈ LinearMap.range F
 ```
 
-**`StandardModel.isStableUnder_range_repLorentz`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean#L110).
+**`StandardModel.isStableUnder_range_repLorentz`**, a lemma, [line 110](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean#L110).
 
 > The range of an underived symbol map is carried into itself by the Lorentz group. With
 > no derivative slots to mix, the transformation law moves the dual vector alone.
@@ -103,4 +103,4 @@ lemma isStableUnder_range_repLorentz {M : Type} [AddCommGroup M] [Module ℂ M]
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/InvariantReduction.lean)

@@ -8,7 +8,7 @@ proof: formalized
 
 # The units are the unique invariants (Pre)
 
-The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Units.Pre`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean): 4 declarations, 4 with a docstring.
+The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Units.Pre`, [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean): 4 declarations, 4 with a docstring.
 
 > Up to scale, the unit `δ` is the only invariant of a complex Lorentz vector index and a covector
 > index.
@@ -39,7 +39,7 @@ The module `PhyslibAlpha.Relativity.Tensors.ComplexTensor.Units.Pre`, [PhyslibAl
 
 ## A. Reparametrising the mixed actions by the Minkowski matrix
 
-**`LorentzGroup.toComplex_mul_mul_minkowskiMatrix_map_mul_inv`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean#L65).
+**`LorentzGroup.toComplex_mul_mul_minkowskiMatrix_map_mul_inv`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean#L65).
 
 > Multiplying on the right by `η` turns the action `X ↦ Λ X Λ⁻¹` on a contravariant and a
 > covariant index into the action `Y ↦ Λ Y Λᵀ` on two contravariant indices.
@@ -51,7 +51,7 @@ lemma toComplex_mul_mul_minkowskiMatrix_map_mul_inv (Λ : LorentzGroup d)
       toComplex Λ * Y * (toComplex Λ)ᵀ * minkowskiMatrix.map ofRealHom
 ```
 
-**`LorentzGroup.inv_toComplex_transpose_mul_minkowskiMatrix_map_mul_mul`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean#L73).
+**`LorentzGroup.inv_toComplex_transpose_mul_minkowskiMatrix_map_mul_mul`**, a lemma, [line 73](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean#L73).
 
 > Multiplying on the left by `η` turns the action `X ↦ Λ⁻¹ᵀ X Λᵀ` on a covariant and a
 > contravariant index into the action `Y ↦ Λ Y Λᵀ` on two contravariant indices.
@@ -65,7 +65,7 @@ lemma inv_toComplex_transpose_mul_minkowskiMatrix_map_mul_mul (Λ : LorentzGroup
 
 ## B. A contravariant then a covariant index
 
-**`Lorentz.ComplexCoVector.invariants_tprod_eq_span_unitVal`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean#L91).
+**`Lorentz.ComplexCoVector.invariants_tprod_eq_span_unitVal`**, a lemma, [line 91](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean#L91).
 
 > Up to scale, the unit `δⁱᵢ` is the unique invariant of `ComplexVector ⊗ ComplexCoVector`.
 
@@ -77,7 +77,7 @@ lemma ComplexCoVector.invariants_tprod_eq_span_unitVal :
 
 ## C. A covariant then a contravariant index
 
-**`Lorentz.ComplexVector.invariants_tprod_eq_span_unitVal`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean#L112).
+**`Lorentz.ComplexVector.invariants_tprod_eq_span_unitVal`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean#L112).
 
 > Up to scale, the unit `δᵢⁱ` is the unique invariant of `ComplexCoVector ⊗ ComplexVector`.
 
@@ -97,4 +97,4 @@ lemma ComplexVector.invariants_tprod_eq_span_unitVal :
 
 ## Sources
 
-- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean)
+- [PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Relativity/Tensors/ComplexTensor/Units/Pre.lean)

@@ -8,13 +8,13 @@ proof: formalized
 
 # Commutation relations (OneDimension/Commutation)
 
-The module `Physlib.QuantumMechanics.Operators.OneDimension.Commutation`, [Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean): 3 declarations, none with a docstring.
+The module `Physlib.QuantumMechanics.Operators.OneDimension.Commutation`, [Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean): 3 declarations, none with a docstring.
 
 > The commutation relations between different operators.
 
 ## Commutation relation between position and momentum operators
 
-**`QuantumMechanics.OneDimension.positionOperatorSchwartz_commutation_momentumOperatorSchwartz`**, a lemma, [line 34](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean#L34).
+**`QuantumMechanics.OneDimension.positionOperatorSchwartz_commutation_momentumOperatorSchwartz`**, a lemma, [line 34](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean#L34).
 
 ```lean
 lemma positionOperatorSchwartz_commutation_momentumOperatorSchwartz
@@ -23,7 +23,7 @@ lemma positionOperatorSchwartz_commutation_momentumOperatorSchwartz
     = (Complex.I * ℏ) • ψ
 ```
 
-**`QuantumMechanics.OneDimension.positionOperatorSchwartz_momentumOperatorSchwartz_eq`**, a lemma, [line 47](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean#L47).
+**`QuantumMechanics.OneDimension.positionOperatorSchwartz_momentumOperatorSchwartz_eq`**, a lemma, [line 47](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean#L47).
 
 ```lean
 lemma positionOperatorSchwartz_momentumOperatorSchwartz_eq (ψ : 𝓢(ℝ, ℂ)) :
@@ -32,7 +32,7 @@ lemma positionOperatorSchwartz_momentumOperatorSchwartz_eq (ψ : 𝓢(ℝ, ℂ))
     + (Complex.I * ℏ) • ψ
 ```
 
-**`QuantumMechanics.OneDimension.momentumOperatorSchwartz_positionOperatorSchwartz_eq`**, a lemma, [line 53](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean#L53).
+**`QuantumMechanics.OneDimension.momentumOperatorSchwartz_positionOperatorSchwartz_eq`**, a lemma, [line 53](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean#L53).
 
 ```lean
 lemma momentumOperatorSchwartz_positionOperatorSchwartz_eq (ψ : 𝓢(ℝ, ℂ)) :
@@ -48,4 +48,4 @@ lemma momentumOperatorSchwartz_positionOperatorSchwartz_eq (ψ : 𝓢(ℝ, ℂ))
 
 ## Sources
 
-- [Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean)
+- [Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean)

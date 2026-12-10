@@ -8,7 +8,7 @@ proof: formalized
 
 # Basic field types for fluid dynamics
 
-The module `Physlib.FluidDynamics.Basic`, [Physlib/FluidDynamics/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/Basic.lean): 6 declarations, 6 with a docstring.
+The module `Physlib.FluidDynamics.Basic`, [Physlib/FluidDynamics/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/Basic.lean): 6 declarations, 6 with a docstring.
 
 ## i. Overview
 
@@ -31,7 +31,7 @@ The module `Physlib.FluidDynamics.Basic`, [Physlib/FluidDynamics/Basic.lean](htt
 
 ## A. Field types
 
-**`FluidDynamics.ScalarField`**, an abbrev, [line 52](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/Basic.lean#L52).
+**`FluidDynamics.ScalarField`**, an abbrev, [line 52](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/Basic.lean#L52).
 
 > A scalar field on `d`-dimensional space, depending on time.
 
@@ -39,7 +39,7 @@ The module `Physlib.FluidDynamics.Basic`, [Physlib/FluidDynamics/Basic.lean](htt
 abbrev ScalarField (d : ℕ)
 ```
 
-**`FluidDynamics.VectorField`**, an abbrev, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/Basic.lean#L55).
+**`FluidDynamics.VectorField`**, an abbrev, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/Basic.lean#L55).
 
 > A vector field on `d`-dimensional space, depending on time.
 
@@ -47,7 +47,7 @@ abbrev ScalarField (d : ℕ)
 abbrev VectorField (d : ℕ)
 ```
 
-**`FluidDynamics.MassDensity`**, an abbrev, [line 58](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/Basic.lean#L58).
+**`FluidDynamics.MassDensity`**, an abbrev, [line 58](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/Basic.lean#L58).
 
 > A mass density field on `d`-dimensional space.
 
@@ -55,7 +55,7 @@ abbrev VectorField (d : ℕ)
 abbrev MassDensity (d : ℕ)
 ```
 
-**`FluidDynamics.VelocityField`**, an abbrev, [line 61](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/Basic.lean#L61).
+**`FluidDynamics.VelocityField`**, an abbrev, [line 61](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/Basic.lean#L61).
 
 > A velocity field on `d`-dimensional space.
 
@@ -63,7 +63,7 @@ abbrev MassDensity (d : ℕ)
 abbrev VelocityField (d : ℕ)
 ```
 
-**`FluidDynamics.MomentumDensityField`**, an abbrev, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/Basic.lean#L64).
+**`FluidDynamics.MomentumDensityField`**, an abbrev, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/Basic.lean#L64).
 
 > A momentum density field on `d`-dimensional space.
 
@@ -71,7 +71,7 @@ abbrev VelocityField (d : ℕ)
 abbrev MomentumDensityField (d : ℕ)
 ```
 
-**`FluidDynamics.StressTensor`**, an abbrev, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/Basic.lean#L67).
+**`FluidDynamics.StressTensor`**, an abbrev, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/Basic.lean#L67).
 
 > A matrix-valued stress tensor field on `d`-dimensional space.
 
@@ -86,4 +86,4 @@ abbrev StressTensor (d : ℕ)
 
 ## Sources
 
-- [Physlib/FluidDynamics/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/FluidDynamics/Basic.lean)
+- [Physlib/FluidDynamics/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/FluidDynamics/Basic.lean)

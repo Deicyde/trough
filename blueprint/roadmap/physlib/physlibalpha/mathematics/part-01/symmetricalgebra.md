@@ -8,7 +8,7 @@ proof: formalized
 
 # Functoriality of the symmetric algebra
 
-The module `PhyslibAlpha.Mathematics.SymmetricAlgebra`, [PhyslibAlpha/Mathematics/SymmetricAlgebra.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean): 34 declarations, 22 with a docstring.
+The module `PhyslibAlpha.Mathematics.SymmetricAlgebra`, [PhyslibAlpha/Mathematics/SymmetricAlgebra.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean): 34 declarations, 22 with a docstring.
 
 > Maps, direct sums, derivations and representations of symmetric algebras.
 
@@ -56,7 +56,7 @@ The module `PhyslibAlpha.Mathematics.SymmetricAlgebra`, [PhyslibAlpha/Mathematic
 > `ℂ ⊗[ℝ] SymmetricAlgebra ℝ (SymmetricAlgebra ℝ V ⊗[ℝ] W)`.
 > The instances below select the ring path at high priority, so both sides agree syntactically.
 
-**`SymmetricAlgebra.instAddCommMonoidOfCommSemiring`**, an instance, [line 84](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L84).
+**`SymmetricAlgebra.instAddCommMonoidOfCommSemiring`**, an instance, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L84).
 
 > The additive commutative monoid of the symmetric algebra, read off its commutative
 > semiring structure.
@@ -66,7 +66,7 @@ instance (priority := high) instAddCommMonoidOfCommSemiring [CommSemiring R] [Mo
     AddCommMonoid (SymmetricAlgebra R M)
 ```
 
-**`SymmetricAlgebra.instAddCommGroupOfCommRing`**, an instance, [line 90](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L90).
+**`SymmetricAlgebra.instAddCommGroupOfCommRing`**, an instance, [line 90](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L90).
 
 > The additive commutative group of the symmetric algebra over a commutative ring, read off
 > its ring structure.
@@ -76,7 +76,7 @@ instance (priority := high) instAddCommGroupOfCommRing [CommRing R] [Module R M]
     AddCommGroup (SymmetricAlgebra R M)
 ```
 
-**`SymmetricAlgebra.instModuleOfAlgebra`**, an instance, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L95).
+**`SymmetricAlgebra.instModuleOfAlgebra`**, an instance, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L95).
 
 > The `R`-module structure of the symmetric algebra, read off its `R`-algebra structure.
 
@@ -92,7 +92,7 @@ instance (priority := high) instModuleOfAlgebra [CommSemiring R] [Module R M] :
 > identifying it with the one a `CommRing`/`AddCommGroup` statement produces is blocked by
 > the unexposed `TensorAlgebra.symRingCon`.
 
-**`SymmetricAlgebra.map`**, a def, [line 119](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L119).
+**`SymmetricAlgebra.map`**, a def, [line 119](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L119).
 
 > The algebra homomorphism between symmetric algebras induced by a linear map of the
 > underlying modules.
@@ -101,19 +101,19 @@ instance (priority := high) instModuleOfAlgebra [CommSemiring R] [Module R M] :
 def map (f : M →ₗ[R] N) : SymmetricAlgebra R M →ₐ[R] SymmetricAlgebra R N
 ```
 
-**`SymmetricAlgebra.map_apply_ι`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L123).
+**`SymmetricAlgebra.map_apply_ι`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L123).
 
 ```lean
 lemma map_apply_ι (f : M →ₗ[R] N) (x : M) : map f (ι R M x) = ι R N (f x)
 ```
 
-**`SymmetricAlgebra.map_id`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L127).
+**`SymmetricAlgebra.map_id`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L127).
 
 ```lean
 lemma map_id : map (LinearMap.id : M →ₗ[R] M) = AlgHom.id R (SymmetricAlgebra R M)
 ```
 
-**`SymmetricAlgebra.map_comp_map`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L131).
+**`SymmetricAlgebra.map_comp_map`**, a lemma, [line 131](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L131).
 
 > The induced algebra maps compose as the linear maps do.
 
@@ -122,7 +122,7 @@ lemma map_comp_map (f : N →ₗ[R] P) (g : M →ₗ[R] N) :
     (map f).comp (map g) = map (f ∘ₗ g)
 ```
 
-**`SymmetricAlgebra.congr`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L137).
+**`SymmetricAlgebra.congr`**, a def, [line 137](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L137).
 
 > The algebra equivalence between symmetric algebras induced by a linear equivalence of
 > the underlying modules.
@@ -131,7 +131,7 @@ lemma map_comp_map (f : N →ₗ[R] P) (g : M →ₗ[R] N) :
 def congr (e : M ≃ₗ[R] N) : SymmetricAlgebra R M ≃ₐ[R] SymmetricAlgebra R N
 ```
 
-**`SymmetricAlgebra.congr_apply_ι`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L143).
+**`SymmetricAlgebra.congr_apply_ι`**, a lemma, [line 143](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L143).
 
 ```lean
 lemma congr_apply_ι (e : M ≃ₗ[R] N) (x : M) : congr e (ι R M x) = ι R N (e x)
@@ -139,7 +139,7 @@ lemma congr_apply_ι (e : M ≃ₗ[R] N) (x : M) : congr e (ι R M x) = ι R N (
 
 ## C. Generation by the degree-one elements
 
-**`SymmetricAlgebra.adjoin_range_ι`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L166).
+**`SymmetricAlgebra.adjoin_range_ι`**, a lemma, [line 166](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L166).
 
 > The symmetric algebra is generated, as an `R`-algebra, by the degree-one elements.
 > Only a commutative semiring of scalars and a module are needed, so that the statement
@@ -157,7 +157,7 @@ lemma adjoin_range_ι :
 > summands. Unlike the exterior-algebra analogue this is the *ordinary* tensor product: the
 > generators of the two factors commute, as bosonic generators must.
 
-**`SymmetricAlgebra.prodToTensor`**, a def, [line 193](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L193).
+**`SymmetricAlgebra.prodToTensor`**, a def, [line 193](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L193).
 
 > The forward half of `prodEquiv`. A generator `(m, n)` is sent to
 > `ι m ⊗ 1 + 1 ⊗ ι n`.
@@ -167,7 +167,7 @@ noncomputable def prodToTensor :
     SymmetricAlgebra R (M × N) →ₐ[R] SymmetricAlgebra R M ⊗[R] SymmetricAlgebra R N
 ```
 
-**`SymmetricAlgebra.prodToTensor_ι`**, a lemma, [line 200](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L200).
+**`SymmetricAlgebra.prodToTensor_ι`**, a lemma, [line 200](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L200).
 
 ```lean
 lemma prodToTensor_ι (x : M × N) :
@@ -175,7 +175,7 @@ lemma prodToTensor_ι (x : M × N) :
       = ι R M x.1 ⊗ₜ[R] 1 + (1 : SymmetricAlgebra R M) ⊗ₜ[R] ι R N x.2
 ```
 
-**`SymmetricAlgebra.tensorToProd`**, a def, [line 207](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L207).
+**`SymmetricAlgebra.tensorToProd`**, a def, [line 207](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L207).
 
 > The backward half of `prodEquiv`, the two inclusions of the factors, multiplied
 > together.
@@ -185,14 +185,14 @@ noncomputable def tensorToProd :
     SymmetricAlgebra R M ⊗[R] SymmetricAlgebra R N →ₐ[R] SymmetricAlgebra R (M × N)
 ```
 
-**`SymmetricAlgebra.tensorToProd_tmul`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L213).
+**`SymmetricAlgebra.tensorToProd_tmul`**, a lemma, [line 213](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L213).
 
 ```lean
 lemma tensorToProd_tmul (a : SymmetricAlgebra R M) (b : SymmetricAlgebra R N) :
     tensorToProd (a ⊗ₜ[R] b) = map (LinearMap.inl R M N) a * map (LinearMap.inr R M N) b
 ```
 
-**`SymmetricAlgebra.prodEquiv`**, a def, [line 221](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L221).
+**`SymmetricAlgebra.prodEquiv`**, a def, [line 221](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L221).
 
 > The symmetric algebra of a direct sum is the tensor product of the symmetric
 > algebras. Two bosonic fields taken together are one field valued in the direct sum of
@@ -204,7 +204,7 @@ noncomputable def prodEquiv :
     SymmetricAlgebra R (M × N) ≃ₐ[R] SymmetricAlgebra R M ⊗[R] SymmetricAlgebra R N
 ```
 
-**`SymmetricAlgebra.prodEquiv_ι`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L243).
+**`SymmetricAlgebra.prodEquiv_ι`**, a lemma, [line 243](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L243).
 
 ```lean
 lemma prodEquiv_ι (x : M × N) :
@@ -219,7 +219,7 @@ lemma prodEquiv_ι (x : M × N) :
 > by lifting the generator map `ι x ↦ (ι x, ι (d x))` to an algebra homomorphism into the
 > trivial square-zero extension and taking the second component.
 
-**`SymmetricAlgebra.derivationHom`**, a def, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L266).
+**`SymmetricAlgebra.derivationHom`**, a def, [line 266](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L266).
 
 > The lift of the derivation extending `d` to the trivial square-zero extension of the
 > symmetric algebra, the algebra homomorphism `x ↦ (x, derivationOfLinear d x)`.
@@ -230,14 +230,14 @@ noncomputable def derivationHom :
       TrivSqZeroExt (SymmetricAlgebra R M) (SymmetricAlgebra R M)
 ```
 
-**`SymmetricAlgebra.derivationHom_ι`**, a lemma, [line 275](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L275).
+**`SymmetricAlgebra.derivationHom_ι`**, a lemma, [line 275](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L275).
 
 ```lean
 lemma derivationHom_ι (x : M) :
     derivationHom d (ι R M x) = (ι R M x, ι R M (d x))
 ```
 
-**`SymmetricAlgebra.derivationHom_fst`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L281).
+**`SymmetricAlgebra.derivationHom_fst`**, a lemma, [line 281](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L281).
 
 > The first component of the square-zero lift is the identity.
 
@@ -245,7 +245,7 @@ lemma derivationHom_ι (x : M) :
 lemma derivationHom_fst (x : SymmetricAlgebra R M) : (derivationHom d x).fst = x
 ```
 
-**`SymmetricAlgebra.derivationOfLinear`**, a def, [line 289](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L289).
+**`SymmetricAlgebra.derivationOfLinear`**, a def, [line 289](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L289).
 
 > The derivation of the symmetric algebra extending a linear endomorphism `d` of `M`,
 > the map obeying the Leibniz rule whose value on a generator `ι x` is `ι (d x)`.
@@ -254,27 +254,27 @@ lemma derivationHom_fst (x : SymmetricAlgebra R M) : (derivationHom d x).fst = x
 noncomputable def derivationOfLinear : SymmetricAlgebra R M →ₗ[R] SymmetricAlgebra R M
 ```
 
-**`SymmetricAlgebra.derivationOfLinear_ι`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L295).
+**`SymmetricAlgebra.derivationOfLinear_ι`**, a lemma, [line 295](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L295).
 
 ```lean
 lemma derivationOfLinear_ι (x : M) :
     derivationOfLinear d (ι R M x) = ι R M (d x)
 ```
 
-**`SymmetricAlgebra.derivationOfLinear_one`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L302).
+**`SymmetricAlgebra.derivationOfLinear_one`**, a lemma, [line 302](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L302).
 
 ```lean
 lemma derivationOfLinear_one : derivationOfLinear d (1 : SymmetricAlgebra R M) = 0
 ```
 
-**`SymmetricAlgebra.derivationOfLinear_algebraMap`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L306).
+**`SymmetricAlgebra.derivationOfLinear_algebraMap`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L306).
 
 ```lean
 lemma derivationOfLinear_algebraMap (r : R) :
     derivationOfLinear d (algebraMap R (SymmetricAlgebra R M) r) = 0
 ```
 
-**`SymmetricAlgebra.derivationOfLinear_mul`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L311).
+**`SymmetricAlgebra.derivationOfLinear_mul`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L311).
 
 > The Leibniz rule for the derivation extending `d`.
 
@@ -284,7 +284,7 @@ lemma derivationOfLinear_mul (x y : SymmetricAlgebra R M) :
       = derivationOfLinear d x * y + x * derivationOfLinear d y
 ```
 
-**`SymmetricAlgebra.derivationOfLinear_comm_apply`**, a lemma, [line 322](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L322).
+**`SymmetricAlgebra.derivationOfLinear_comm_apply`**, a lemma, [line 322](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L322).
 
 > Derivations extending commuting endomorphisms commute.
 
@@ -295,7 +295,7 @@ lemma derivationOfLinear_comm_apply {d₁ d₂ : M →ₗ[R] M} (h : d₁ ∘ₗ
       = derivationOfLinear d₂ (derivationOfLinear d₁ x)
 ```
 
-**`SymmetricAlgebra.algHom_derivationOfLinear`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L340).
+**`SymmetricAlgebra.algHom_derivationOfLinear`**, a lemma, [line 340](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L340).
 
 > An algebra map carries one derivation to the other when the linear map it is
 > determined by on the generators intertwines the two endomorphisms. The hypotheses are
@@ -312,7 +312,7 @@ lemma algHom_derivationOfLinear
 
 ## F. The representation extending a representation on the generators
 
-**`Representation.symmetricAlgebra`**, a def, [line 374](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L374).
+**`Representation.symmetricAlgebra`**, a def, [line 374](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L374).
 
 > The representation on the symmetric algebra extending a representation on the
 > generators, the substitution homomorphism determined by the action on the generators.
@@ -326,7 +326,7 @@ noncomputable def symmetricAlgebra (ρ : Representation R G M) :
     Representation R G (SymmetricAlgebra R M)
 ```
 
-**`Representation.symmetricAlgebraAlgHom`**, a def, [line 393](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L393).
+**`Representation.symmetricAlgebraAlgHom`**, a def, [line 393](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L393).
 
 > The action of a group element, as an algebra homomorphism.
 
@@ -335,7 +335,7 @@ noncomputable def symmetricAlgebraAlgHom (ρ : Representation R G M) (g : G) :
     SymmetricAlgebra R M →ₐ[R] SymmetricAlgebra R M
 ```
 
-**`Representation.symmetricAlgebra_ι`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L398).
+**`Representation.symmetricAlgebra_ι`**, a lemma, [line 398](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L398).
 
 ```lean
 lemma symmetricAlgebra_ι (ρ : Representation R G M) (g : G) (x : M) :
@@ -343,14 +343,14 @@ lemma symmetricAlgebra_ι (ρ : Representation R G M) (g : G) (x : M) :
       = SymmetricAlgebra.ι R M (ρ g x)
 ```
 
-**`Representation.symmetricAlgebra_apply_one`**, a lemma, [line 404](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L404).
+**`Representation.symmetricAlgebra_apply_one`**, a lemma, [line 404](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L404).
 
 ```lean
 lemma symmetricAlgebra_apply_one (ρ : Representation R G M) (g : G) :
     ρ.symmetricAlgebra g (1 : SymmetricAlgebra R M) = 1
 ```
 
-**`Representation.symmetricAlgebra_apply_mul`**, a lemma, [line 409](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L409).
+**`Representation.symmetricAlgebra_apply_mul`**, a lemma, [line 409](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L409).
 
 > The representation on the symmetric algebra is multiplicative.
 
@@ -361,7 +361,7 @@ lemma symmetricAlgebra_apply_mul (ρ : Representation R G M) (g : G)
       = ρ.symmetricAlgebra g x * ρ.symmetricAlgebra g y
 ```
 
-**`Representation.symmetricAlgebra_algebraMap`**, a lemma, [line 416](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L416).
+**`Representation.symmetricAlgebra_algebraMap`**, a lemma, [line 416](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L416).
 
 > The representation on the symmetric algebra fixes the scalars.
 
@@ -371,7 +371,7 @@ lemma symmetricAlgebra_algebraMap (ρ : Representation R G M) (g : G) (r : R) :
       = algebraMap R (SymmetricAlgebra R M) r
 ```
 
-**`SymmetricAlgebra.symmetricAlgebra_derivationOfLinear`**, a lemma, [line 433](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L433).
+**`SymmetricAlgebra.symmetricAlgebra_derivationOfLinear`**, a lemma, [line 433](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L433).
 
 > Covariance of the derivation under the representation. If the representation
 > carries each endomorphism of a family into a combination of the others on the generators,
@@ -388,7 +388,7 @@ lemma symmetricAlgebra_derivationOfLinear {G κ : Type*} [Monoid G] [Fintype κ]
       = ∑ a, c a • derivationOfLinear (d a) (ρ.symmetricAlgebra g y)
 ```
 
-**`SymmetricAlgebra.algHom_symmetricAlgebra`**, a lemma, [line 463](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L463).
+**`SymmetricAlgebra.algHom_symmetricAlgebra`**, a lemma, [line 463](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean#L463).
 
 > An algebra map carries one representation to the other when the linear map it is
 > determined by on the generators intertwines the two representations on them. Unlike the
@@ -411,4 +411,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [PhyslibAlpha/Mathematics/SymmetricAlgebra.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean)
+- [PhyslibAlpha/Mathematics/SymmetricAlgebra.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Mathematics/SymmetricAlgebra.lean)

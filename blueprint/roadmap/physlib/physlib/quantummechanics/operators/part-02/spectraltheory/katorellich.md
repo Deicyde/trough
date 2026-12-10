@@ -8,7 +8,7 @@ proof: formalized
 
 # The Kato–Rellich theorem
 
-The module `Physlib.QuantumMechanics.Operators.SpectralTheory.KatoRellich`, [Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean): 2 declarations, 2 with a docstring.
+The module `Physlib.QuantumMechanics.Operators.SpectralTheory.KatoRellich`, [Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean): 2 declarations, 2 with a docstring.
 
 ## i. Overview
 
@@ -37,7 +37,7 @@ The module `Physlib.QuantumMechanics.Operators.SpectralTheory.KatoRellich`, [Phy
 
 ## A. Defect numbers of relatively bounded perturbations
 
-**`LinearPMap.IsEssentiallySelfAdjoint.defectNumber_add_eq_zero`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean#L64).
+**`LinearPMap.IsEssentiallySelfAdjoint.defectNumber_add_eq_zero`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean#L64).
 
 > Key step of the Kato–Rellich theorem: a relative bound `‖B x‖ ≤ c ‖(A - z) x‖` with
 > `c < 1` forces the defect number of `A + B` at a non-real `z` to vanish.
@@ -51,7 +51,7 @@ lemma IsEssentiallySelfAdjoint.defectNumber_add_eq_zero (hA : A.IsEssentiallySel
 
 ## B. The Kato–Rellich theorem
 
-**`LinearPMap.IsEssentiallySelfAdjoint.add_of_relBound`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean#L102).
+**`LinearPMap.IsEssentiallySelfAdjoint.add_of_relBound`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean#L102).
 
 > **Kato–Rellich theorem** (essentially self-adjoint version). Let `A` be essentially
 > self-adjoint and `B` symmetric with `D(A) ⊆ D(B)` and `‖B x‖ ≤ a ‖A x‖ + b ‖x‖` for some `a < 1`.
@@ -76,4 +76,4 @@ lemma IsEssentiallySelfAdjoint.add_of_relBound (hA : A.IsEssentiallySelfAdjoint)
 
 ## Sources
 
-- [Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean)
+- [Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean)

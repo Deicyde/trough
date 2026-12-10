@@ -8,7 +8,7 @@ proof: formalized
 
 # Configuration spaces
 
-The module `Physlib.ClassicalMechanics.ConfigurationSpace.Basic`, [Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean): 2 declarations (1 instance with no name), 1 with a docstring.
+The module `Physlib.ClassicalMechanics.ConfigurationSpace.Basic`, [Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean): 2 declarations (1 instance with no name), 1 with a docstring.
 
 > Smooth manifolds without boundary.
 
@@ -26,7 +26,7 @@ The module `Physlib.ClassicalMechanics.ConfigurationSpace.Basic`, [Physlib/Class
 
 ## A. Configuration spaces
 
-**`ClassicalMechanics.ConfigurationSpace`**, a structure, [line 45](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean#L45).
+**`ClassicalMechanics.ConfigurationSpace`**, a structure, [line 45](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean#L45).
 
 > A smooth manifold without boundary.
 
@@ -40,7 +40,7 @@ structure ConfigurationSpace (I : ModelWithCorners ℝ E H) where
   [boundarylessManifold : BoundarylessManifold I carrier]
 ```
 
-**An instance with no name**, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean#L55).
+**An instance with no name**, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean#L55).
 
 ```lean
 instance : CoeSort (ConfigurationSpace I) (Type _)
@@ -52,4 +52,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean)
+- [Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean)

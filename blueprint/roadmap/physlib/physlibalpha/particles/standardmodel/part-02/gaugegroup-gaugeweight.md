@@ -8,7 +8,7 @@ proof: formalized
 
 # Gauge weight decompositions
 
-The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.GaugeWeight`, [PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean): 65 declarations, 53 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.GaugeWeight`, [PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean): 65 declarations, 53 with a docstring.
 
 ## i. Overview
 
@@ -72,7 +72,7 @@ The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.GaugeWeight`, [Physl
 > The generators are elements of the group, and the purity of a weight space is recorded by a
 > character equation `rep g x = c • x`.
 
-**`StandardModel.expI`**, a def, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L101).
+**`StandardModel.expI`**, a def, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L101).
 
 > The unitary scalar `exp i`, a point of the unit circle of infinite order.
 
@@ -80,7 +80,7 @@ The module `PhyslibAlpha.Particles.StandardModel.GaugeGroup.GaugeWeight`, [Physl
 noncomputable def expI : unitary ℂ
 ```
 
-**`StandardModel.expI_zpow_injective`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L112).
+**`StandardModel.expI_zpow_injective`**, a lemma, [line 112](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L112).
 
 > The powers of `exp i` are pairwise distinct, by the irrationality of `π`.
 
@@ -88,7 +88,7 @@ noncomputable def expI : unitary ℂ
 lemma expI_zpow_injective : Function.Injective fun n : ℤ => ((expI : ℂ) ^ n)
 ```
 
-**`StandardModel.expI_ne_zero`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L135).
+**`StandardModel.expI_ne_zero`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L135).
 
 > `exp i` is nonzero.
 
@@ -96,7 +96,7 @@ lemma expI_zpow_injective : Function.Injective fun n : ℤ => ((expI : ℂ) ^ n)
 lemma expI_ne_zero : ((expI : ℂ)) ≠ 0
 ```
 
-**`StandardModel.expI_inv_eq_star`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L141).
+**`StandardModel.expI_inv_eq_star`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L141).
 
 > The inverse of `exp i` is its star.
 
@@ -104,7 +104,7 @@ lemma expI_ne_zero : ((expI : ℂ)) ≠ 0
 lemma expI_inv_eq_star : ((expI : ℂ))⁻¹ = star (expI : ℂ)
 ```
 
-**`StandardModel.expI_mul_conj`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L145).
+**`StandardModel.expI_mul_conj`**, a lemma, [line 145](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L145).
 
 > `exp i` times its conjugate is one.
 
@@ -112,7 +112,7 @@ lemma expI_inv_eq_star : ((expI : ℂ))⁻¹ = star (expI : ℂ)
 lemma expI_mul_conj : (expI : ℂ) * (starRingEnd ℂ) (expI : ℂ) = 1
 ```
 
-**`StandardModel.conj_mul_expI`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L149).
+**`StandardModel.conj_mul_expI`**, a lemma, [line 149](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L149).
 
 > The conjugate of `exp i` times `exp i` is one.
 
@@ -120,7 +120,7 @@ lemma expI_mul_conj : (expI : ℂ) * (starRingEnd ℂ) (expI : ℂ) = 1
 lemma conj_mul_expI : (starRingEnd ℂ) (expI : ℂ) * (expI : ℂ) = 1
 ```
 
-**`Matrix.mem_specialUnitaryGroup_diagonal`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L154).
+**`Matrix.mem_specialUnitaryGroup_diagonal`**, a lemma, [line 154](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L154).
 
 > A diagonal matrix whose entries are unit scalars with product one lies in the special
 > unitary group.
@@ -131,7 +131,7 @@ lemma _root_.Matrix.mem_specialUnitaryGroup_diagonal {n : Type*} [Fintype n] [De
     Matrix.diagonal d ∈ Matrix.specialUnitaryGroup n ℂ
 ```
 
-**`StandardModel.su3ExpIOne`**, a def, [line 166](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L166).
+**`StandardModel.su3ExpIOne`**, a def, [line 166](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L166).
 
 > The first colour torus generator, `diag (exp i, exp (-i), 1)`.
 
@@ -139,7 +139,7 @@ lemma _root_.Matrix.mem_specialUnitaryGroup_diagonal {n : Type*} [Fintype n] [De
 noncomputable def su3ExpIOne : specialUnitaryGroup (Fin 3) ℂ
 ```
 
-**`StandardModel.su3ExpITwo`**, a def, [line 173](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L173).
+**`StandardModel.su3ExpITwo`**, a def, [line 173](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L173).
 
 > The second colour torus generator, `diag (1, exp i, exp (-i))`.
 
@@ -147,7 +147,7 @@ noncomputable def su3ExpIOne : specialUnitaryGroup (Fin 3) ℂ
 noncomputable def su3ExpITwo : specialUnitaryGroup (Fin 3) ℂ
 ```
 
-**`StandardModel.su2ExpI`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L180).
+**`StandardModel.su2ExpI`**, a def, [line 180](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L180).
 
 > The `SU(2)` torus element, `diag (exp i, exp (-i))`.
 
@@ -155,7 +155,7 @@ noncomputable def su3ExpITwo : specialUnitaryGroup (Fin 3) ℂ
 noncomputable def su2ExpI : specialUnitaryGroup (Fin 2) ℂ
 ```
 
-**`StandardModel.su2ExpI_coe`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L187).
+**`StandardModel.su2ExpI_coe`**, a lemma, [line 187](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L187).
 
 > The underlying matrix of the `SU(2)` torus element.
 
@@ -165,7 +165,7 @@ lemma su2ExpI_coe :
       = !![(expI : ℂ), 0; 0, star (expI : ℂ)]
 ```
 
-**`StandardModel.su2ExpI_inv_coe`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L195).
+**`StandardModel.su2ExpI_inv_coe`**, a lemma, [line 195](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L195).
 
 > The inverse torus element is `diag (exp (-i), exp i)`, so on a doublet the two components
 > are scaled by the reciprocal characters.
@@ -176,7 +176,7 @@ lemma su2ExpI_inv_coe :
       = !![star (expI : ℂ), 0; 0, (expI : ℂ)]
 ```
 
-**`StandardModel.expI_inv_coe`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L203).
+**`StandardModel.expI_inv_coe`**, a lemma, [line 203](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L203).
 
 > The inverse of the unitary `exp i` is its conjugate.
 
@@ -184,7 +184,7 @@ lemma su2ExpI_inv_coe :
 lemma expI_inv_coe : ((expI⁻¹ : unitary ℂ) : ℂ) = star (expI : ℂ)
 ```
 
-**`StandardModel.su3ExpIOne_inv_coe`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L206).
+**`StandardModel.su3ExpIOne_inv_coe`**, a lemma, [line 206](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L206).
 
 > The inverse of the first colour torus generator, `diag (exp (-i), exp i, 1)`.
 
@@ -194,7 +194,7 @@ lemma su3ExpIOne_inv_coe :
       = Matrix.diagonal ![star (expI : ℂ), (expI : ℂ), 1]
 ```
 
-**`StandardModel.su3ExpITwo_inv_coe`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L214).
+**`StandardModel.su3ExpITwo_inv_coe`**, a lemma, [line 214](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L214).
 
 > The inverse of the second colour torus generator, `diag (1, exp (-i), exp i)`.
 
@@ -219,7 +219,7 @@ lemma su3ExpITwo_inv_coe :
 > add when operators are multiplied, and injective, so a weight can be recovered from the four
 > characters by which the torus acts.
 
-**`StandardModel.gaugeTorusGen`**, a def, [line 239](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L239).
+**`StandardModel.gaugeTorusGen`**, a def, [line 239](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L239).
 
 > The four commuting generators of the maximal torus of the gauge group.
 
@@ -227,7 +227,7 @@ lemma su3ExpITwo_inv_coe :
 noncomputable def gaugeTorusGen : Fin 4 → GaugeGroupI
 ```
 
-**`StandardModel.GaugeWeight`**, an abbrev, [line 244](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L244).
+**`StandardModel.GaugeWeight`**, an abbrev, [line 244](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L244).
 
 > A gauge weight, the four exponents `(colour₁, colour₂, isospin, hypercharge)`
 > recording how a vector scales under `gaugeTorusGen`.
@@ -236,7 +236,7 @@ noncomputable def gaugeTorusGen : Fin 4 → GaugeGroupI
 abbrev GaugeWeight : Type
 ```
 
-**`StandardModel.GaugeWeight.coord`**, a def, [line 247](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L247).
+**`StandardModel.GaugeWeight.coord`**, a def, [line 247](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L247).
 
 > The exponent of a gauge weight against the `i`-th torus generator.
 
@@ -244,7 +244,7 @@ abbrev GaugeWeight : Type
 def GaugeWeight.coord (w : GaugeWeight) : Fin 4 → ℤ
 ```
 
-**`StandardModel.GaugeWeight.coord_zero`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L250).
+**`StandardModel.GaugeWeight.coord_zero`**, a lemma, [line 250](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L250).
 
 > The exponent at the first colour generator.
 
@@ -252,7 +252,7 @@ def GaugeWeight.coord (w : GaugeWeight) : Fin 4 → ℤ
 lemma GaugeWeight.coord_zero (w : GaugeWeight) : w.coord 0 = w.1
 ```
 
-**`StandardModel.GaugeWeight.coord_one`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L253).
+**`StandardModel.GaugeWeight.coord_one`**, a lemma, [line 253](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L253).
 
 > The exponent at the second colour generator.
 
@@ -260,7 +260,7 @@ lemma GaugeWeight.coord_zero (w : GaugeWeight) : w.coord 0 = w.1
 lemma GaugeWeight.coord_one (w : GaugeWeight) : w.coord 1 = w.2.1
 ```
 
-**`StandardModel.GaugeWeight.coord_two`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L256).
+**`StandardModel.GaugeWeight.coord_two`**, a lemma, [line 256](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L256).
 
 > The exponent at the isospin generator, normalized as `2T₃`.
 
@@ -268,7 +268,7 @@ lemma GaugeWeight.coord_one (w : GaugeWeight) : w.coord 1 = w.2.1
 lemma GaugeWeight.coord_two (w : GaugeWeight) : w.coord 2 = w.2.2.1
 ```
 
-**`StandardModel.GaugeWeight.coord_three`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L259).
+**`StandardModel.GaugeWeight.coord_three`**, a lemma, [line 259](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L259).
 
 > The exponent at the hypercharge generator, normalized as `6Y`.
 
@@ -276,7 +276,7 @@ lemma GaugeWeight.coord_two (w : GaugeWeight) : w.coord 2 = w.2.2.1
 lemma GaugeWeight.coord_three (w : GaugeWeight) : w.coord 3 = w.2.2.2
 ```
 
-**`StandardModel.GaugeWeight.coord_neg`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L262).
+**`StandardModel.GaugeWeight.coord_neg`**, a lemma, [line 262](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L262).
 
 > The zero gauge weight has vanishing exponent against every torus generator.
 
@@ -285,13 +285,13 @@ lemma GaugeWeight.coord_neg (w : GaugeWeight) (i : Fin 4) :
     (-w).coord i = -(w.coord i)
 ```
 
-**`StandardModel.GaugeWeight.zero_coord`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L266).
+**`StandardModel.GaugeWeight.zero_coord`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L266).
 
 ```lean
 lemma GaugeWeight.zero_coord (i : Fin 4) : (0 : GaugeWeight).coord i = 0
 ```
 
-**`StandardModel.GaugeWeight.coord_add`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L271).
+**`StandardModel.GaugeWeight.coord_add`**, a lemma, [line 271](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L271).
 
 > Weights add coordinatewise. With `zero_coord` this says `coord` is additive, which is
 > what makes gauge weights add under multiplication.
@@ -301,7 +301,7 @@ lemma GaugeWeight.coord_add (w w' : GaugeWeight) (i : Fin 4) :
     (w + w').coord i = w.coord i + w'.coord i
 ```
 
-**`StandardModel.GaugeWeight.coord_injective`**, a lemma, [line 277](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L277).
+**`StandardModel.GaugeWeight.coord_injective`**, a lemma, [line 277](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L277).
 
 > A gauge weight is determined by its four exponents. This is what lets a weight be
 > recovered from the characters by which the torus acts; see `piece_eq_inf`.
@@ -324,7 +324,7 @@ lemma GaugeWeight.coord_injective : Function.Injective GaugeWeight.coord
 > because a submodule arising in practice is usually only propositionally the one for which a
 > decomposition was recorded.
 
-**`StandardModel.IsMulRep`**, an abbrev, [line 311](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L311).
+**`StandardModel.IsMulRep`**, an abbrev, [line 311](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L311).
 
 > A representation acts by algebra maps, respecting multiplication. This is the
 > hypothesis under which charges are additive.
@@ -333,7 +333,7 @@ lemma GaugeWeight.coord_injective : Function.Injective GaugeWeight.coord
 abbrev IsMulRep (rep : Representation ℂ GaugeGroupI B) : Prop
 ```
 
-**`StandardModel.IsMulRep.map_one`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L316).
+**`StandardModel.IsMulRep.map_one`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L316).
 
 > A representation that respects multiplication respects the unit, since `g` is invertible
 > and so `rep g 1` is cancellable.
@@ -345,21 +345,21 @@ lemma IsMulRep.map_one {rep : Representation ℂ GaugeGroupI B} (hmul : IsMulRep
 
 ## D. Powers of `expI` under conjugation
 
-**`StandardModel.starRingEnd_expI_pow`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L328).
+**`StandardModel.starRingEnd_expI_pow`**, a lemma, [line 328](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L328).
 
 ```lean
 lemma starRingEnd_expI_pow (n : ℕ) :
     ((starRingEnd ℂ) (expI : ℂ)) ^ n = ((expI : ℂ) ^ n)⁻¹
 ```
 
-**`StandardModel.starRingEnd_expI_zpow`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L333).
+**`StandardModel.starRingEnd_expI_zpow`**, a lemma, [line 333](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L333).
 
 ```lean
 lemma starRingEnd_expI_zpow (z : ℤ) :
     (starRingEnd ℂ) ((expI : ℂ) ^ z) = (expI : ℂ) ^ (-z)
 ```
 
-**`StandardModel.star_expI_zpow`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L341).
+**`StandardModel.star_expI_zpow`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L341).
 
 > Conjugation inverts an integer power of `expI`.
 
@@ -367,7 +367,7 @@ lemma starRingEnd_expI_zpow (z : ℤ) :
 lemma star_expI_zpow (z : ℤ) : star ((expI : ℂ) ^ z) = (expI : ℂ) ^ (-z)
 ```
 
-**`StandardModel.expI_zpow_ne_zero`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L344).
+**`StandardModel.expI_zpow_ne_zero`**, a lemma, [line 344](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L344).
 
 ```lean
 lemma expI_zpow_ne_zero (z : ℤ) : ((expI : ℂ) ^ z) ≠ 0
@@ -379,7 +379,7 @@ lemma expI_zpow_ne_zero (z : ℤ) : ((expI : ℂ) ^ z) ≠ 0
 > `SU(2)` against the torus generators.  They are the building blocks of the gauge
 > weights of the matter representations.
 
-**`StandardModel.colourWeight`**, a def, [line 359](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L359).
+**`StandardModel.colourWeight`**, a def, [line 359](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L359).
 
 > The colour weights of the fundamental of `SU(3)` against the two colour torus
 > generators.
@@ -388,7 +388,7 @@ lemma expI_zpow_ne_zero (z : ℤ) : ((expI : ℂ) ^ z) ≠ 0
 def colourWeight (c : Fin 3) : ℤ × ℤ
 ```
 
-**`StandardModel.isoWeight`**, a def, [line 363](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L363).
+**`StandardModel.isoWeight`**, a def, [line 363](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L363).
 
 > The isospin weight of the fundamental of `SU(2)` against the isospin torus
 > generator.
@@ -403,7 +403,7 @@ def isoWeight (s : Fin 2) : ℤ
 > the negated weights, and on the conjugate basis with the negated weights as well — so
 > the conjugate-dual action carries the original weights back.
 
-**`StandardModel.dual_gaugeTorusGen_coord`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L380).
+**`StandardModel.dual_gaugeTorusGen_coord`**, a lemma, [line 380](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L380).
 
 ```lean
 lemma dual_gaugeTorusGen_coord (ρ : Representation ℂ GaugeGroupI V)
@@ -412,7 +412,7 @@ lemma dual_gaugeTorusGen_coord (ρ : Representation ℂ GaugeGroupI V)
     ρ.dual g (b.coord j) = ((expI : ℂ) ^ (-(w j))) • b.coord j
 ```
 
-**`StandardModel.conj_gaugeTorusGen_basis`**, a lemma, [line 402](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L402).
+**`StandardModel.conj_gaugeTorusGen_basis`**, a lemma, [line 402](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L402).
 
 ```lean
 lemma conj_gaugeTorusGen_basis (ρ : Representation ℂ GaugeGroupI V)
@@ -422,7 +422,7 @@ lemma conj_gaugeTorusGen_basis (ρ : Representation ℂ GaugeGroupI V)
       = ((expI : ℂ) ^ (-(w j))) • Basis.conj b j
 ```
 
-**`StandardModel.GaugeWeightDecomposition`**, a class, [line 415](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L415).
+**`StandardModel.GaugeWeightDecomposition`**, a class, [line 415](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L415).
 
 > A gauge weight decomposition of a submodule `V`, a finitely supported family of
 > subspaces of pure gauge weight whose supremum is `V`. Purity is recorded against the four
@@ -446,7 +446,7 @@ class GaugeWeightDecomposition (rep : Representation ℂ GaugeGroupI B)
   iSup_piece : (⨆ w, piece w) = V
 ```
 
-**`StandardModel.GaugeWeightDecomposition.piece_le_eigenspace`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L438).
+**`StandardModel.GaugeWeightDecomposition.piece_le_eigenspace`**, a lemma, [line 438](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L438).
 
 > The weight-`w` piece lies in the eigenspace of the `i`-th torus generator at the
 > eigenvalue `(exp i) ^ (w.coord i)`. This is `piece_le` phrased as an inequality of
@@ -457,7 +457,7 @@ lemma piece_le_eigenspace (d : GaugeWeightDecomposition rep V) (w : GaugeWeight)
     d.piece w ≤ Module.End.eigenspace (rep (gaugeTorusGen i)) ((expI : ℂ) ^ w.coord i)
 ```
 
-**`StandardModel.GaugeWeightDecomposition.piece_eq_zero_of_not_mem_supp`**, a lemma, [line 444](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L444).
+**`StandardModel.GaugeWeightDecomposition.piece_eq_zero_of_not_mem_supp`**, a lemma, [line 444](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L444).
 
 > A weight outside the support has vanishing piece. This is the `piece_eq_bot` field, in
 > the form a `simp` set can use to discard the absent weights of a computed product.
@@ -467,7 +467,7 @@ lemma piece_eq_zero_of_not_mem_supp (d : GaugeWeightDecomposition rep V) (w : Ga
     (hw : w ∉ d.supp) : d.piece w = ⊥
 ```
 
-**`StandardModel.GaugeWeightDecomposition.piece_le_self`**, a lemma, [line 448](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L448).
+**`StandardModel.GaugeWeightDecomposition.piece_le_self`**, a lemma, [line 448](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L448).
 
 > A weight piece lies inside the submodule it decomposes.
 
@@ -476,7 +476,7 @@ lemma piece_le_self (d : GaugeWeightDecomposition rep V) (w : GaugeWeight) :
     d.piece w ≤ V
 ```
 
-**`StandardModel.GaugeWeightDecomposition.copy`**, a def, [line 453](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L453).
+**`StandardModel.GaugeWeightDecomposition.copy`**, a def, [line 453](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L453).
 
 > Transport a decomposition along an equality of submodules.
 
@@ -485,7 +485,7 @@ def copy (d : GaugeWeightDecomposition rep V) (W : Submodule ℂ B) (hW : W = V)
     GaugeWeightDecomposition rep W
 ```
 
-**`StandardModel.GaugeWeightDecomposition.copy_piece`**, a lemma, [line 463](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L463).
+**`StandardModel.GaugeWeightDecomposition.copy_piece`**, a lemma, [line 463](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L463).
 
 ```lean
 lemma copy_piece (d : GaugeWeightDecomposition rep V) (W : Submodule ℂ B) (hW : W = V) :
@@ -504,7 +504,7 @@ lemma copy_piece (d : GaugeWeightDecomposition rep V) (W : Submodule ℂ B) (hW 
 > from a summand where there is one and supplied as an argument where there is not, since `bot`
 > decomposes the zero submodule and the indexed forms may range over an empty family.
 
-**`StandardModel.GaugeWeightDecomposition.sup`**, an instance, [line 483](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L483).
+**`StandardModel.GaugeWeightDecomposition.sup`**, an instance, [line 483](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L483).
 
 > The join of two gauge weight decompositions, decomposing `V ⊔ V'`. Pieces and supports
 > combine one weight at a time.
@@ -514,14 +514,14 @@ noncomputable instance sup [d : GaugeWeightDecomposition rep V]
     [d' : GaugeWeightDecomposition rep V'] : GaugeWeightDecomposition rep (V ⊔ V')
 ```
 
-**`StandardModel.GaugeWeightDecomposition.sup_piece`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L498).
+**`StandardModel.GaugeWeightDecomposition.sup_piece`**, a lemma, [line 498](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L498).
 
 ```lean
 lemma sup_piece [GaugeWeightDecomposition rep V] [GaugeWeightDecomposition rep V']
     (w : GaugeWeight) : piece rep (V ⊔ V') w = piece rep V w ⊔ piece rep V' w
 ```
 
-**`StandardModel.GaugeWeightDecomposition.bot`**, a def, [line 503](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L503).
+**`StandardModel.GaugeWeightDecomposition.bot`**, a def, [line 503](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L503).
 
 > The zero submodule carries the empty decomposition.
 
@@ -530,21 +530,21 @@ def bot (hmul : IsMulRep rep) :
     GaugeWeightDecomposition rep (⊥ : Submodule ℂ B)
 ```
 
-**`StandardModel.GaugeWeightDecomposition.bot_piece`**, a lemma, [line 516](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L516).
+**`StandardModel.GaugeWeightDecomposition.bot_piece`**, a lemma, [line 516](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L516).
 
 ```lean
 lemma bot_piece (hmul : IsMulRep rep)
     (w : GaugeWeight) : (bot hmul).piece w = ⊥
 ```
 
-**`StandardModel.GaugeWeightDecomposition.bot_supp`**, a lemma, [line 520](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L520).
+**`StandardModel.GaugeWeightDecomposition.bot_supp`**, a lemma, [line 520](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L520).
 
 ```lean
 lemma bot_supp (hmul : IsMulRep rep) :
     (bot hmul).supp = ∅
 ```
 
-**`StandardModel.GaugeWeightDecomposition.spanSingleton`**, a def, [line 527](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L527).
+**`StandardModel.GaugeWeightDecomposition.spanSingleton`**, a def, [line 527](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L527).
 
 > The span of a single simultaneous eigenvector of the gauge torus, as a
 > decomposition concentrated in its one weight. This is the base case from which the
@@ -556,7 +556,7 @@ noncomputable def spanSingleton (hmul : IsMulRep rep) (x : B) (w : GaugeWeight)
     GaugeWeightDecomposition rep (Submodule.span ℂ {x})
 ```
 
-**`StandardModel.GaugeWeightDecomposition.spanSingleton_piece`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L552).
+**`StandardModel.GaugeWeightDecomposition.spanSingleton_piece`**, a lemma, [line 552](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L552).
 
 ```lean
 lemma spanSingleton_piece (hmul : IsMulRep rep) (x : B) (w : GaugeWeight)
@@ -566,7 +566,7 @@ lemma spanSingleton_piece (hmul : IsMulRep rep) (x : B) (w : GaugeWeight)
       = if w' = w then Submodule.span ℂ {x} else ⊥
 ```
 
-**`StandardModel.GaugeWeightDecomposition.iSup`**, a def, [line 562](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L562).
+**`StandardModel.GaugeWeightDecomposition.iSup`**, a def, [line 562](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L562).
 
 > An indexed join of decompositions. A family of decompositions indexed by a finite type
 > decomposes the join, its pieces joined and its supports united one weight at a time. This is
@@ -579,7 +579,7 @@ noncomputable def iSup {ι : Type*} [Fintype ι] {V : ι → Submodule ℂ B}
     GaugeWeightDecomposition rep (⨆ a, V a)
 ```
 
-**`StandardModel.GaugeWeightDecomposition.piece_iSup`**, a lemma, [line 580](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L580).
+**`StandardModel.GaugeWeightDecomposition.piece_iSup`**, a lemma, [line 580](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L580).
 
 ```lean
 lemma piece_iSup {ι : Type*} [Fintype ι] {V : ι → Submodule ℂ B}
@@ -588,7 +588,7 @@ lemma piece_iSup {ι : Type*} [Fintype ι] {V : ι → Submodule ℂ B}
     (iSup hmul d).piece w = ⨆ a, (d a).piece w
 ```
 
-**`StandardModel.GaugeWeightDecomposition.iSup_supp`**, a lemma, [line 586](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L586).
+**`StandardModel.GaugeWeightDecomposition.iSup_supp`**, a lemma, [line 586](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L586).
 
 > The support of an indexed join is the union of the supports.
 
@@ -599,7 +599,7 @@ lemma iSup_supp {ι : Type*} [Fintype ι] {V : ι → Submodule ℂ B}
     (iSup hmul d).supp = Finset.univ.biUnion fun a => (d a).supp
 ```
 
-**`StandardModel.GaugeWeightDecomposition.iSupProp`**, a def, [line 595](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L595).
+**`StandardModel.GaugeWeightDecomposition.iSupProp`**, a def, [line 595](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L595).
 
 > A join over a proposition. `⨆ _ : p, V` is `V` when `p` holds and `⊥` otherwise, so
 > it is decomposed by the given decomposition or by `bot`. The argument is a function of the
@@ -626,7 +626,7 @@ noncomputable def iSupProp {p : Prop} [Decidable p]
 > `mul_piece_eq_sub` and `mul_piece_eq_sub'` do this against the left and the right factor. The
 > resulting finite joins are what make the weight pieces of a product computable.
 
-**`StandardModel.GaugeWeightDecomposition.mul`**, an instance, [line 619](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L619).
+**`StandardModel.GaugeWeightDecomposition.mul`**, an instance, [line 619](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L619).
 
 > The product of two gauge weight decompositions, decomposing `V * V'`.
 
@@ -636,7 +636,7 @@ noncomputable instance mul [d : GaugeWeightDecomposition rep V]
     GaugeWeightDecomposition rep (V * V')
 ```
 
-**`StandardModel.GaugeWeightDecomposition.mul_supp`**, a lemma, [line 656](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L656).
+**`StandardModel.GaugeWeightDecomposition.mul_supp`**, a lemma, [line 656](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L656).
 
 > The support of a product is the pointwise sum of the supports.
 
@@ -645,7 +645,7 @@ lemma mul_supp [GaugeWeightDecomposition rep V] [GaugeWeightDecomposition rep V'
     supp rep (V * V') = supp rep V + supp rep V'
 ```
 
-**`StandardModel.GaugeWeightDecomposition.mul_piece`**, a lemma, [line 661](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L661).
+**`StandardModel.GaugeWeightDecomposition.mul_piece`**, a lemma, [line 661](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L661).
 
 > Weights add under multiplication. The weight-`w` piece of a product is spanned by the
 > products of pieces whose weights sum to `w`.
@@ -657,7 +657,7 @@ lemma mul_piece [GaugeWeightDecomposition rep V] [GaugeWeightDecomposition rep V
       = ⨆ w₁, ⨆ w₂, ⨆ _ : w₁ + w₂ = w, piece rep V w₁ * piece rep V' w₂
 ```
 
-**`StandardModel.GaugeWeightDecomposition.mul_piece_eq_sub`**, a lemma, [line 668](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L668).
+**`StandardModel.GaugeWeightDecomposition.mul_piece_eq_sub`**, a lemma, [line 668](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L668).
 
 > The product formula with the second weight eliminated against the support of the left
 > factor, the right factor being read at the complement `w - w₁`.
@@ -668,7 +668,7 @@ lemma mul_piece_eq_sub [d : GaugeWeightDecomposition rep V]
     piece rep (V * V') w = ⨆ w₁ ∈ supp rep V, piece rep V w₁ * piece rep V' (w - w₁)
 ```
 
-**`StandardModel.GaugeWeightDecomposition.mul_piece_eq_sub'`**, a lemma, [line 682](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L682).
+**`StandardModel.GaugeWeightDecomposition.mul_piece_eq_sub'`**, a lemma, [line 682](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L682).
 
 > The mirror of `mul_piece_eq_sub`, joining over the weights of the right factor.
 
@@ -698,7 +698,7 @@ lemma mul_piece_eq_sub' [d : GaugeWeightDecomposition rep V]
 > group; no grading closes that gap, since a grading sees only the abelian subgroup generated by
 > the elements it uses. The `Invariants` files do that check representation by representation.
 
-**`StandardModel.GaugeWeightDecomposition.mem_iSup_of_eigenvector`**, a lemma, [line 720](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L720).
+**`StandardModel.GaugeWeightDecomposition.mem_iSup_of_eigenvector`**, a lemma, [line 720](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L720).
 
 > The one-generator refinement step. A vector in the span of a family graded along a
 > single operator, and an eigenvector of that operator at exponent `n`, lies in the span of
@@ -711,7 +711,7 @@ lemma mem_iSup_of_eigenvector {ι : Type*} {T : Module.End ℂ B} {p : ι → Su
     x ∈ ⨆ j, ⨆ _ : f j = n, p j
 ```
 
-**`StandardModel.GaugeWeightDecomposition.mem_iSup_of_forall_eigenvector`**, a lemma, [line 745](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L745).
+**`StandardModel.GaugeWeightDecomposition.mem_iSup_of_forall_eigenvector`**, a lemma, [line 745](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L745).
 
 > The many-generator refinement. The same for a finite family of operators. A vector in
 > the span of the family and an eigenvector of every operator lies in the span of just those
@@ -726,7 +726,7 @@ lemma mem_iSup_of_forall_eigenvector {ι κ : Type*} [Fintype κ] [DecidableEq �
     x ∈ ⨆ j, ⨆ _ : f j = n, p j
 ```
 
-**`StandardModel.GaugeWeightDecomposition.piece_eq_inf`**, a lemma, [line 776](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L776).
+**`StandardModel.GaugeWeightDecomposition.piece_eq_inf`**, a lemma, [line 776](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L776).
 
 > The pieces are canonical. The weight-`w` piece is exactly the part of `V` on which the
 > four torus generators act by the weight-`w` characters. See `piece_congr`.
@@ -737,7 +737,7 @@ lemma piece_eq_inf (d : GaugeWeightDecomposition rep V) (w : GaugeWeight) :
       = V ⊓ ⨅ i, Module.End.eigenspace (rep (gaugeTorusGen i)) ((expI : ℂ) ^ w.coord i)
 ```
 
-**`StandardModel.GaugeWeightDecomposition.piece_congr`**, a lemma, [line 796](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L796).
+**`StandardModel.GaugeWeightDecomposition.piece_congr`**, a lemma, [line 796](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L796).
 
 > The pieces depend only on the submodule. Two decompositions of equal submodules have
 > the same pieces, so a computation of `piece` may be carried along any equality of
@@ -749,7 +749,7 @@ lemma piece_congr {W : Submodule ℂ B} [d : GaugeWeightDecomposition rep V]
     d.piece w = d'.piece w
 ```
 
-**`StandardModel.GaugeWeightDecomposition.mem_zero_of_invariant`**, a lemma, [line 803](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L803).
+**`StandardModel.GaugeWeightDecomposition.mem_zero_of_invariant`**, a lemma, [line 803](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L803).
 
 > A gauge-invariant element sits in the zero-weight piece. Only invariance under the
 > four torus generators is used. The converse is false; see the warning in section F.
@@ -759,7 +759,7 @@ lemma mem_zero_of_invariant (d : GaugeWeightDecomposition rep V) {x : B} (hx : x
     (hV : ∀ g : GaugeGroupI, rep g x = x) : x ∈ d.piece 0
 ```
 
-**`StandardModel.GaugeWeightDecomposition.reducesInvariantsTo_piece_zero`**, a lemma, [line 815](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L815).
+**`StandardModel.GaugeWeightDecomposition.reducesInvariantsTo_piece_zero`**, a lemma, [line 815](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L815).
 
 > The torus sieve as a reduction for the four torus generators: modulo a torus-stable
 > submodule, their invariants in `V` lie in the weight-zero piece. Every other weight in the
@@ -772,7 +772,7 @@ lemma reducesInvariantsTo_piece_zero (dV : GaugeWeightDecomposition rep V) :
     ReducesInvariantsTo (fun i => rep (gaugeTorusGen i)) V (dV.piece 0)
 ```
 
-**`StandardModel.GaugeWeightDecomposition.mem_piece_zero_sup_of_invariant`**, a lemma, [line 848](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L848).
+**`StandardModel.GaugeWeightDecomposition.mem_piece_zero_sup_of_invariant`**, a lemma, [line 848](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean#L848).
 
 > An element of `V ⊔ S` fixed by the four torus generators, for `S` closed under them,
 > lies in the weight-zero piece joined with `S`. This is `reducesInvariantsTo_piece_zero`
@@ -796,4 +796,4 @@ lemma mem_piece_zero_sup_of_invariant {S : Submodule ℂ B}
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean)
+- [PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/GaugeGroup/GaugeWeight.lean)

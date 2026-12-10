@@ -8,7 +8,7 @@ proof: formalized
 
 # A determinant bound for positive semidefinite matrices
 
-The module `Physlib.Mathematics.ForMathlib.PosSemidef`, [Physlib/Mathematics/ForMathlib/PosSemidef.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PosSemidef.lean): 5 declarations, 5 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.PosSemidef`, [Physlib/Mathematics/ForMathlib/PosSemidef.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PosSemidef.lean): 5 declarations, 5 with a docstring.
 
 > If `-A ≤ B ≤ A`, then `‖det B‖ ≤ det A`.
 
@@ -32,7 +32,7 @@ The module `Physlib.Mathematics.ForMathlib.PosSemidef`, [Physlib/Mathematics/For
 
 ## A. Matrices between `-1` and `1`
 
-**`Matrix.norm_det_le_one`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L54).
+**`Matrix.norm_det_le_one`**, a lemma, [line 54](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L54).
 
 > A matrix `K` with `-1 ≤ K ≤ 1` has `‖det K‖ ≤ 1`.
 
@@ -42,7 +42,7 @@ lemma norm_det_le_one {K : Matrix n n 𝕜} (h₁ : -1 ≤ K) (h₂ : K ≤ 1) :
 
 ## B. Positive definite matrices
 
-**`Matrix.PosDef.inv_sqrt_mul_mul_conjTranspose`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L67).
+**`Matrix.PosDef.inv_sqrt_mul_mul_conjTranspose`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L67).
 
 > The inverse square root `T` of a positive definite `A` satisfies `T A Tᴴ = 1`.
 
@@ -51,7 +51,7 @@ lemma inv_sqrt_mul_mul_conjTranspose {A : Matrix n n 𝕜} (hA : A.PosDef) :
     (CFC.sqrt A)⁻¹ * A * ((CFC.sqrt A)⁻¹)ᴴ = 1
 ```
 
-**`Matrix.PosDef.norm_det_le_re_det`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L78).
+**`Matrix.PosDef.norm_det_le_re_det`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L78).
 
 > If `-A ≤ B ≤ A` for a positive definite `A`, then `‖det B‖ ≤ re (det A)`: conjugating by the
 > inverse square root of `A` puts `B` between `-1` and `1`.
@@ -63,7 +63,7 @@ lemma norm_det_le_re_det {A B : Matrix n n 𝕜} (hA : A.PosDef) (h₁ : -A ≤ 
 
 ## C. Positive semidefinite matrices
 
-**`Matrix.norm_det_le_re_det`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L101).
+**`Matrix.norm_det_le_re_det`**, a lemma, [line 101](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L101).
 
 > If `-A ≤ B ≤ A`, then `‖det B‖ ≤ re (det A)`.
 
@@ -74,7 +74,7 @@ lemma norm_det_le_re_det {A B : Matrix n n 𝕜} (h₁ : -A ≤ B) (h₂ : B ≤
 
 ## D. Real and imaginary parts
 
-**`Matrix.abs_det_le_det_of_posSemidef`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L120).
+**`Matrix.abs_det_le_det_of_posSemidef`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PosSemidef.lean#L120).
 
 > For real `S` and `W`, if `S + i W` is positive semidefinite then `|det W| ≤ det S`.
 
@@ -94,4 +94,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/PosSemidef.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/PosSemidef.lean)
+- [Physlib/Mathematics/ForMathlib/PosSemidef.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/PosSemidef.lean)

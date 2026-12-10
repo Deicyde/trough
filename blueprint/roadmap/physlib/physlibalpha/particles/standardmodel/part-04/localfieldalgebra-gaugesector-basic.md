@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean): 15 declarations, 15 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.Basic`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean): 15 declarations, 15 with a docstring.
 
 > The field-strength towers of the Standard Model, their laws, and the submodules they span.
 
@@ -41,7 +41,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.GaugeSector.B
 
 ## A. The field-strength towers and their laws
 
-**`StandardModel.LocalCovFieldAlgebra.gaugeFieldStrength`**, a def, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L72).
+**`StandardModel.LocalCovFieldAlgebra.gaugeFieldStrength`**, a def, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L72).
 
 > The field-strength towers of the covariant field algebra of the Standard Model, indexed by
 > functionals on the gauge algebra `GaugeAlgebra`, transported along `gaugeAlgebraEquiv` from those
@@ -52,7 +52,7 @@ noncomputable def gaugeFieldStrength {n : ℕ} (l : Fin n → (Fin 1 ⊕ Fin 3))
     (μ ν : Fin 1 ⊕ Fin 3) : Module.Dual ℝ GaugeAlgebra →ₗ[ℝ] fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.repGauge_F`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L86).
+**`StandardModel.GaugeSector.repGauge_F`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L86).
 
 > The field strength transforms under the global gauge group through the adjoint action on its
 > dual value index.
@@ -64,7 +64,7 @@ lemma repGauge_F (g : GaugeGroupI) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
       gaugeFieldStrength l μ ν ((GaugeAlgebra.adjointMap g⁻¹).dualMap φ)
 ```
 
-**`StandardModel.GaugeSector.repLorentz_F`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L97).
+**`StandardModel.GaugeSector.repLorentz_F`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L97).
 
 > The field-strength towers transform under the Lorentz group as the covariant derivatives of a
 > two-index Lorentz tensor.
@@ -79,7 +79,7 @@ lemma repLorentz_F (Λ : SL(2,ℂ)) (n : ℕ) (l : Fin n → (Fin 1 ⊕ Fin 3))
       ∑ b, (((SL2C.toLorentzGroup Λ).1 b ν : ℝ) : ℂ) • gaugeFieldStrength p a b φ
 ```
 
-**`StandardModel.GaugeSector.massWeight_F`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L108).
+**`StandardModel.GaugeSector.massWeight_F`**, a lemma, [line 108](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L108).
 
 > Each field-strength tower with `n` covariant derivatives has mass weight `2 * (2 + n)`.
 
@@ -90,7 +90,7 @@ lemma massWeight_F {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ 
       Polynomial.monomial (2 * (2 + n)) (gaugeFieldStrength l μ ν φ)
 ```
 
-**`StandardModel.GaugeSector.F_comm_F`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L115).
+**`StandardModel.GaugeSector.F_comm_F`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L115).
 
 > The gauge sector is bosonic, any two field-strength towers commute.
 
@@ -101,7 +101,7 @@ lemma F_comm_F {n m : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ Fi
     Commute (gaugeFieldStrength l μ ν ψ) (gaugeFieldStrength l' μ' ν' ψ')
 ```
 
-**`StandardModel.GaugeSector.F_antisymm`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L122).
+**`StandardModel.GaugeSector.F_antisymm`**, a lemma, [line 122](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L122).
 
 > The field strength is antisymmetric in its two covector indices.
 
@@ -111,7 +111,7 @@ lemma F_antisymm {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 1 ⊕ Fi
     gaugeFieldStrength l ν μ φ = - gaugeFieldStrength l μ ν φ
 ```
 
-**`StandardModel.GaugeSector.gaugeAlgebra`**, a def, [line 128](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L128).
+**`StandardModel.GaugeSector.gaugeAlgebra`**, a def, [line 128](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L128).
 
 > The algebra generated by the field strength and all its covariant derivatives.
 
@@ -126,7 +126,7 @@ noncomputable def gaugeAlgebra : Subalgebra ℂ fieldData.LocalCovFieldAlgebra
 > dual to a Gell-Mann direction, a Pauli direction, or the `u(1)` direction isolates the
 > gluon, `W`-boson, and hypercharge contributions individually.
 
-**`StandardModel.GaugeSector.gluonField`**, a def, [line 147](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L147).
+**`StandardModel.GaugeSector.gluonField`**, a def, [line 147](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L147).
 
 > The gluon contribution to the field strength (and its covariant derivatives), the
 > field-strength symbol evaluated on the coordinate dual to the `a`-th Gell-Mann
@@ -137,7 +137,7 @@ noncomputable def gluonField {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : 
     (a : Fin 8) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.wField`**, a def, [line 157](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L157).
+**`StandardModel.GaugeSector.wField`**, a def, [line 157](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L157).
 
 > The `W`-boson contribution to the field strength (and its covariant derivatives),
 > the field-strength symbol evaluated on the coordinate dual to the `i`-th Pauli
@@ -148,7 +148,7 @@ noncomputable def wField {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3) (μ ν : Fin 
     (i : Fin 3) : fieldData.LocalCovFieldAlgebra
 ```
 
-**`StandardModel.GaugeSector.hyperchargeField`**, a def, [line 168](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L168).
+**`StandardModel.GaugeSector.hyperchargeField`**, a def, [line 168](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L168).
 
 > The hypercharge contribution to the field strength (and its covariant derivatives),
 > i.e. the `B`-boson contribution, the field-strength symbol evaluated on the coordinate
@@ -162,7 +162,7 @@ noncomputable def hyperchargeField {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 3)
 
 ## C. The field-strength derivative submodules
 
-**`StandardModel.GaugeSector.derivSubmodule`**, a def, [line 184](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L184).
+**`StandardModel.GaugeSector.derivSubmodule`**, a def, [line 184](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L184).
 
 > The submodule of `fieldData.LocalCovFieldAlgebra` generated by the field-strength symbols
 > carrying exactly `n` covariant derivatives, the join, over the derivative slots and the two
@@ -174,7 +174,7 @@ noncomputable def derivSubmodule (n : ℕ) : Submodule ℂ fieldData.LocalCovFie
 
 ### C.1. Commutativity of the derivative submodules
 
-**`StandardModel.GaugeSector.commute_of_mem_derivSubmodule`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L197).
+**`StandardModel.GaugeSector.commute_of_mem_derivSubmodule`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L197).
 
 > The gauge sector is bosonic, so any element of a derivative-`n` submodule commutes with any
 > element of a derivative-`m` submodule. This extends `F_comm_F` from generators to the
@@ -185,7 +185,7 @@ lemma commute_of_mem_derivSubmodule {n m : ℕ} {x y : fieldData.LocalCovFieldAl
     (hx : x ∈ derivSubmodule n) (hy : y ∈ derivSubmodule m) : Commute x y
 ```
 
-**`StandardModel.GaugeSector.derivSubmodule_mul_comm`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L230).
+**`StandardModel.GaugeSector.derivSubmodule_mul_comm`**, a lemma, [line 230](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L230).
 
 > The derivative-`n` and derivative-`m` submodules commute with one another as submodules
 > of `fieldData.LocalCovFieldAlgebra`, since every pair of their elements commute.
@@ -197,7 +197,7 @@ lemma derivSubmodule_mul_comm (n m : ℕ) :
 
 ### C.2. Closure of the derivative submodules under the gauge and Lorentz groups
 
-**`StandardModel.GaugeSector.derivSubmodule_map_repGauge_le`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L249).
+**`StandardModel.GaugeSector.derivSubmodule_map_repGauge_le`**, a lemma, [line 249](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L249).
 
 > The image of a derivative-`n` submodule under a gauge transformation lies inside the
 > same submodule. Each generator `gaugeFieldStrength l μ ν φ` is sent by `repGauge_F` to another
@@ -209,7 +209,7 @@ lemma derivSubmodule_map_repGauge_le (n : ℕ) (g : GaugeGroupI) :
     (derivSubmodule n).map (repGaugeGroupI g) ≤ derivSubmodule n
 ```
 
-**`StandardModel.GaugeSector.derivSubmodule_map_repLorentz_le`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L266).
+**`StandardModel.GaugeSector.derivSubmodule_map_repLorentz_le`**, a lemma, [line 266](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean#L266).
 
 > The image of a derivative-`n` submodule under a Lorentz transformation lies inside the
 > same submodule, since `repLorentz_F` expands each generator into a finite linear combination of
@@ -228,4 +228,4 @@ lemma derivSubmodule_map_repLorentz_le (n : ℕ) (Λ : SL(2,ℂ)) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/GaugeSector/Basic.lean)

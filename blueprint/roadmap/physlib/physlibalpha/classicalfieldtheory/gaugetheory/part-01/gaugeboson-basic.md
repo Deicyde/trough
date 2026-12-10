@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge-boson field of a gauge theory
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean): 16 declarations (3 instances with no name), 8 with a docstring.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean): 16 declarations (3 instances with no name), 8 with a docstring.
 
 > The target space of the gauge bosons, a spacetime covector with values in the gauge algebra.
 
@@ -44,7 +44,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.GaugeBoson.Basic`, [Ph
 
 ## A. The target space of the gauge-boson field
 
-**`GaugeBoson`**, a structure, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L75).
+**`GaugeBoson`**, a structure, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L75).
 
 > The target vector space of the gauge-boson field, a spacetime covector
 > with values in the gauge algebra. Its components are the fields `A_μ^a`, and here the
@@ -58,7 +58,7 @@ structure GaugeBoson where
 
 ### A.1. Linear structure
 
-**`GaugeBoson.valEquiv`**, a def, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L89).
+**`GaugeBoson.valEquiv`**, a def, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L89).
 
 > Identifies a gauge boson with its underlying tensor-product value.
 
@@ -66,19 +66,19 @@ structure GaugeBoson where
 def valEquiv : (GaugeBoson G) ≃ Lorentz.CoVector ⊗[ℝ] G.lieSubalgebra
 ```
 
-**An instance with no name**, [line 93](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L93).
+**An instance with no name**, [line 93](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L93).
 
 ```lean
 noncomputable instance : AddCommGroup (GaugeBoson G)
 ```
 
-**An instance with no name**, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L95).
+**An instance with no name**, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L95).
 
 ```lean
 noncomputable instance : Module ℝ (GaugeBoson G)
 ```
 
-**`GaugeBoson.valLinEquiv`**, a def, [line 100](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L100).
+**`GaugeBoson.valLinEquiv`**, a def, [line 100](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L100).
 
 > The linear identification with the underlying tensor product.
 
@@ -86,32 +86,32 @@ noncomputable instance : Module ℝ (GaugeBoson G)
 def valLinEquiv : (GaugeBoson G) ≃ₗ[ℝ] Lorentz.CoVector ⊗[ℝ] G.lieSubalgebra
 ```
 
-**`GaugeBoson.valLinEquiv_apply`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L107).
+**`GaugeBoson.valLinEquiv_apply`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L107).
 
 ```lean
 lemma valLinEquiv_apply (v : (GaugeBoson G)) : (valLinEquiv G) v = v.val
 ```
 
-**`GaugeBoson.valLinEquiv_symm_apply`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L109).
+**`GaugeBoson.valLinEquiv_symm_apply`**, a lemma, [line 109](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L109).
 
 ```lean
 lemma valLinEquiv_symm_apply (m : Lorentz.CoVector ⊗[ℝ] G.lieSubalgebra) :
     (valLinEquiv G).symm m = ⟨m⟩
 ```
 
-**`GaugeBoson.val_add`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L113).
+**`GaugeBoson.val_add`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L113).
 
 ```lean
 lemma val_add (v₁ v₂ : (GaugeBoson G)) : (v₁ + v₂).val = v₁.val + v₂.val
 ```
 
-**`GaugeBoson.val_smul`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L116).
+**`GaugeBoson.val_smul`**, a lemma, [line 116](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L116).
 
 ```lean
 lemma val_smul (r : ℝ) (v : (GaugeBoson G)) : (r • v).val = r • v.val
 ```
 
-**An instance with no name**, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L118).
+**An instance with no name**, [line 118](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L118).
 
 ```lean
 instance : Module.Finite ℝ (GaugeBoson G)
@@ -119,7 +119,7 @@ instance : Module.Finite ℝ (GaugeBoson G)
 
 ### A.2. The Lorentz action on the target space
 
-**`GaugeBoson.repLorentzGroup`**, a def, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L132).
+**`GaugeBoson.repLorentzGroup`**, a def, [line 132](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L132).
 
 > The Lorentz action on the gauge-boson target space, the covector action on the
 > spacetime index and the trivial action on the gauge-algebra factor.
@@ -130,7 +130,7 @@ noncomputable def repLorentzGroup : Representation ℝ SL(2,ℂ) (GaugeBoson G)
 
 ### A.3. The global gauge action on the target space
 
-**`GaugeBoson.repValue`**, a def, [line 155](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L155).
+**`GaugeBoson.repValue`**, a def, [line 155](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L155).
 
 > The global gauge action on the gauge-boson target space, the given action on the
 > gauge-algebra factor and the trivial action on the spacetime index.
@@ -142,7 +142,7 @@ noncomputable def repValue {G₀ : Type} [Monoid G₀] (ρ : Representation ℝ 
 
 ## B. The field-derivative space
 
-**`GaugeBoson.FieldDerivSpace`**, an abbrev, [line 183](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L183).
+**`GaugeBoson.FieldDerivSpace`**, an abbrev, [line 183](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L183).
 
 > The field-derivative space of the gauge-boson field, the span of the component functions
 > `∂_s A_μ^φ`. The `SpaceTimeDerivAlgebraℝ` factor carries the derivative label `s`, and the
@@ -156,7 +156,7 @@ abbrev FieldDerivSpace : Type
 
 ### B.1. The component covectors
 
-**`GaugeBoson.componentDual`**, a def, [line 195](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L195).
+**`GaugeBoson.componentDual`**, a def, [line 195](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L195).
 
 > The covector on the gauge-boson target space pairing the spacetime index against a
 > covector `ω` and the adjoint index against `φ`.
@@ -167,7 +167,7 @@ noncomputable def componentDual :
       Module.Dual ℝ G.lieSubalgebra →ₗ[ℝ] Module.Dual ℝ (GaugeBoson G)
 ```
 
-**`GaugeBoson.componentDual_apply_val_tmul`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L211).
+**`GaugeBoson.componentDual_apply_val_tmul`**, a lemma, [line 211](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L211).
 
 ```lean
 lemma componentDual_apply_val_tmul (ω : Module.Dual ℝ Lorentz.CoVector)
@@ -175,7 +175,7 @@ lemma componentDual_apply_val_tmul (ω : Module.Dual ℝ Lorentz.CoVector)
     (componentDual G) ω φ ⟨v ⊗ₜ[ℝ] a⟩ = ω v * φ a
 ```
 
-**`GaugeBoson.dual_eq_sum_componentDual`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L219).
+**`GaugeBoson.dual_eq_sum_componentDual`**, a lemma, [line 219](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean#L219).
 
 > Every covector on the gauge-boson target space decomposes along the Lorentz coordinate
 > directions into component covectors. The spacetime index is expanded in the coordinate
@@ -191,9 +191,9 @@ lemma dual_eq_sum_componentDual
 
 ## Depends on
 
-- [The Lie algebra of a global gauge group](../part-02/globalgaugegroup-liealgebra-basic.md)
+- [The Lie algebra of a global gauge group](../part-03/globalgaugegroup-liealgebra-basic.md)
 - [Derivative algebras](../../../spaceandtime/spacetime/spacetimederivalgebra.md)
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/GaugeBoson/Basic.lean)

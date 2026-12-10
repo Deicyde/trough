@@ -8,11 +8,11 @@ proof: formalized
 
 # Physlib.Relativity.Tensors.ComplexTensor.Lemmas
 
-The module `Physlib.Relativity.Tensors.ComplexTensor.Lemmas`, [Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean): 1 declaration, none with a docstring.
+The module `Physlib.Relativity.Tensors.ComplexTensor.Lemmas`, [Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean): 1 declaration, none with a docstring.
 
 ## Lemmas related to complex Lorentz tensors.
 
-**`complexLorentzTensor.antiSymm_contr_symm`**, a lemma, [line 28](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean#L28).
+**`complexLorentzTensor.antiSymm_contr_symm`**, a lemma, [line 28](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean#L28).
 
 ```lean
 lemma antiSymm_contr_symm {A : ℂT[.up, .up]} {S : ℂT[.down, .down]}
@@ -26,4 +26,4 @@ lemma antiSymm_contr_symm {A : ℂT[.up, .up]} {S : ℂT[.down, .down]}
 
 ## Sources
 
-- [Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean)
+- [Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean)

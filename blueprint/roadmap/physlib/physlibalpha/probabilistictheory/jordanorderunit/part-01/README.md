@@ -16,7 +16,7 @@ navigation: transparent
 - [Projection resolutions](projectionresolution.md)
 - [Jordan derivations](structurealgebra.md)
 
-Modules in [CStarAlgebra/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/CStarAlgebra):
+Modules in [CStarAlgebra/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/CStarAlgebra):
 
 - [The self-adjoint part of a C⋆-algebra is a JB-algebra](cstaralgebra-basic.md)
 - [Continuous functional calculus of self-adjoint elements](cstaralgebra-cfc.md)
@@ -25,11 +25,11 @@ Modules in [CStarAlgebra/](https://github.com/leanprover-community/physlib/tree/
 - [Special JB-algebras](cstaralgebra-special.md)
 - [Spectral formulas for Jordan moments](cstaralgebra-statistics.md)
 
-Modules in [Examples/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Examples):
+Modules in [Examples/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Examples):
 
 - [Spin factors](examples-spinfactor.md)
 
-Modules in [JB/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB):
+Modules in [JB/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/JB):
 
 - [Normed Jordan algebras and JB-algebras](jb-basic.md)
 - [Generators of JB automorphism groups](jb-dynamics.md)

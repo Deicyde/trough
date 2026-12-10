@@ -1,0 +1,876 @@
+{
+ "schema": "trough-physlib/v1",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
+ "modules": [
+  {
+   "file": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/Basic.lean",
+   "module": "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.Basic",
+   "title": "Twisted free Dirac fermion on a circle",
+   "doc": "Input data, U(1) boundary holonomy, single-particle massless Dirac Hamiltonian, and chiral\neigenmode spectrum of a (1+1)-dimensional Dirac fermion on a spatial circle with twisted U(1)\nboundary conditions.\n\n## i. Overview\n\nA massless complex Dirac fermion on a spatial circle of circumference `L` with twisted U(1)\nboundary condition `ψ(x + L) = -exp(2π i ν) ψ(x)` has a two-component chiral spinor\nwavefunction `ψ : ℝ → Fin 2 → ℂ`. Whereas `Fermion.Dirac` in `Physlib.Relativity.Fermions.Dirac`\nmodels four-component (3+1)-dimensional Dirac spinors under `SL(2, ℂ)`, a (1+1)-dimensional\nDirac spinor has two chiral components on which the single-particle massless Dirac Hamiltonian\nacts as `H = c σ₃ p`, built from `SpeedOfLight`, the Pauli matrix `PauliMatrix.σ3`, and\n`QuantumMechanics.OneDimension.momentumOperator` (carrying `Constants.ℏ`).\n\nThe boundary monodromy `exp(2π i ν)` defines an element of the global gauge group\n`GlobalGaugeGroup.U1`. Integer shifts `ν ↦ ν + m` (large U(1) gauge transformations, or spectral\nflow) leave this holonomy and the twisted boundary condition invariant. The case `ν = 0` is the\nantiperiodic Neveu-Schwarz sector (`ψ(x + L) = -ψ(x)`), while `ν = 1/2` is the periodic Ramond\nsector (`ψ(x + L) = ψ(x)`).\n\nWe prove that the chiral plane-wave spinors `chiralMode` with wavevectors\n`k_m = (2π / L)(m + 1/2 + ν)` (`m ∈ ℤ`) satisfy the twisted boundary condition and are exact\neigenfunctions of the Dirac Hamiltonian with energies `± ℏ ω_m`, where\n`ω_m = (2π c / L)(m + 1/2 + ν)` and `ℏ ω_m = (h c / L)(m + 1/2 + ν)`. Relative to the filled\nDirac sea on the open vacuum branch `|ν| < 1/2`, the positive particle and hole excitation\nfrequencies are `(2π c / L)(n + 1/2 + ν)` and `(2π c / L)(n + 1/2 - ν)` (`n ∈ ℕ`). The\nfermionic exchange statistics are recorded via `FieldStatistic.fermionic`, and the frequency\ndispersion relation is verified to be dimensionally correct using `WithDim`.\n\n## ii. Key results\n\n- `TwistedFermion` : input data `(circumference, twist)` for a massless (1+1)-dimensional Dirac\n  fermion on a circle.\n- `TwistedFermion.statistic`, `TwistedFermion.statistic_exchangeSign` : fermionic statistics via\n  `FieldStatistic.fermionic`, giving exchange sign `-1`.\n- `TwistedFermion.holonomy`, `TwistedFermion.holonomy_shiftTwist` : the boundary holonomy in\n  `GlobalGaugeGroup.U1`, invariant under integer spectral-flow shifts.\n- `TwistedFermion.diracHamiltonian` : single-particle massless (1+1)-dimensional Dirac\n  Hamiltonian `c σ₃ p`.\n- `TwistedFermion.chiralMode_satisfiesTwistedBoundaryCondition` : every chiral plane-wave spinor\n  obeys the twisted boundary condition.\n- `TwistedFermion.diracHamiltonian_chiralMode_zero`,\n  `TwistedFermion.diracHamiltonian_chiralMode_one` : exact Dirac Hamiltonian eigenvalue equations\n  for both chiralities.\n- `TwistedFermion.particleFrequency`, `TwistedFermion.holeFrequency`,\n  `TwistedFermion.particleEnergy`, `TwistedFermion.holeEnergy` : positive particle and hole\n  excitations relative to the filled Dirac sea on `|ν| < 1/2`.\n- `TwistedFermion.modeFrequencyRelation_isDimensionallyCorrect` : dimensional correctness of the\n  mode frequency relation `ω = (2π q) c / L`.\n\n## iii. Table of contents\n\n- A. The twisted fermion on a circle\n- B. Fermionic statistics, U(1) holonomy, and twisted boundary conditions\n- C. The single-particle Dirac Hamiltonian and chiral eigenmodes\n- D. Particle and hole excitations on the vacuum branch\n- E. Dimensional correctness of the mode frequencies\n\n## iv. References\n\n* P. Ginsparg, *Applied Conformal Field Theory*, Les Houches Summer School 1988,\n  Section 6 (https://arxiv.org/pdf/hep-th/9108028#page=71) and Section 7\n  (https://arxiv.org/pdf/hep-th/9108028#page=80). [ref: ginsparg_1988_cft]",
+   "copyright": "2026 Mirco Milletari",
+   "sections": [
+    {
+     "line": 95,
+     "text": "## A. The twisted fermion on a circle\n\nWe specify a massless (1+1)-dimensional Dirac fermion on a spatial circle by its positive\ncircumference and dimensionless U(1) boundary twist parameter, corresponding to the boundary\ncondition `ψ(x + L) = -exp(2π i ν) ψ(x)`."
+    },
+    {
+     "line": 191,
+     "text": "## B. Fermionic statistics, U(1) holonomy, and twisted boundary conditions\n\nA twisted Dirac fermion obeys fermionic statistics (`FieldStatistic.fermionic`), which supplies\nthe minus sign in its zero-point vacuum energy. Its boundary monodromy `exp(2π i ν)` is a phase\nin `GlobalGaugeGroup.U1`, invariant under integer spectral-flow shifts `ν ↦ ν + m`."
+    },
+    {
+     "line": 321,
+     "text": "## C. The single-particle Dirac Hamiltonian and chiral eigenmodes\n\nThe single-particle massless (1+1)-dimensional Dirac Hamiltonian is `H = c σ₃ p`, where `c` is\nthe speed of light, `σ₃` is the third Pauli matrix (chirality operator), and `p = -i ℏ ∂_x` is\nthe one-dimensional momentum operator. Its chiral plane-wave eigenmodes have wavevectors\n`k_m = (2π / L)(m + 1/2 + ν)` for `m ∈ ℤ`, with angular frequencies `ω_m = c k_m` and\nsingle-particle energies `± ℏ ω_m`."
+    },
+    {
+     "line": 481,
+     "text": "## D. Particle and hole excitations on the vacuum branch\n\nRelative to the filled Dirac sea on the open vacuum branch `|ν| < 1/2`, the positive-energy\nexcitations of the right-moving (`σ₃ = +1`) chirality split into particle modes (`m = n ≥ 0`,\nfrequency `(2π c / L)(n + 1/2 + ν)`) and hole modes (`m = -(n + 1) < 0`, frequency\n`(2π c / L)(n + 1/2 - ν)`). For the left-moving (`σ₃ = -1`) chirality the Hamiltonian eigenvalue\nchanges sign, exchanging particle and hole branches (`ν ↦ -ν`)."
+    },
+    {
+     "line": 595,
+     "text": "## E. Dimensional correctness of the mode frequencies\n\nUsing `WithDim`, we verify that the dispersion relation `ω = (2π q) c / L` connecting the speed\nof light `c` (dimension `L T⁻¹`), the circle circumference `L` (dimension `L`), and an angular\nfrequency `ω` (dimension `T⁻¹`) is invariant under every change of units."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ConformalFieldTheory.TwistedFermion",
+     "kind": "structure",
+     "line": 107,
+     "doc": "A massless (1+1)-dimensional Dirac fermion on a spatial circle of positive circumference `L`\nwith twisted U(1) boundary condition `ψ(x + L) = -exp(2π i ν) ψ(x)`.",
+     "statement": "structure TwistedFermion where\n  /-- Circumference `L` of the spatial circle. -/\n  circumference : ℝ\n  /-- Dimensionless U(1) boundary twist parameter `ν`. -/\n  twist : ℝ\n  /-- Positivity of the circle circumference. -/\n  circumference_pos : 0 < circumference",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.circumference_ne_zero",
+     "kind": "lemma",
+     "line": 120,
+     "doc": "",
+     "statement": "lemma circumference_ne_zero : F.circumference ≠ 0",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.neveuSchwarz",
+     "kind": "def",
+     "line": 124,
+     "doc": "The antiperiodic (Neveu-Schwarz) sector with zero boundary twist on a circle of given\npositive circumference.",
+     "statement": "def neveuSchwarz (circumference : ℝ) (hL : 0 < circumference) : TwistedFermion",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.neveuSchwarz_circumference",
+     "kind": "lemma",
+     "line": 130,
+     "doc": "",
+     "statement": "lemma neveuSchwarz_circumference (circumference : ℝ) (hL : 0 < circumference) :\n    (neveuSchwarz circumference hL).circumference = circumference",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.neveuSchwarz_twist",
+     "kind": "lemma",
+     "line": 134,
+     "doc": "",
+     "statement": "lemma neveuSchwarz_twist (circumference : ℝ) (hL : 0 < circumference) :\n    (neveuSchwarz circumference hL).twist = 0",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.ramond",
+     "kind": "def",
+     "line": 139,
+     "doc": "The periodic (Ramond) sector with half-integer boundary twist (`twist = 1/2`) on a circle of\ngiven positive circumference.",
+     "statement": "def ramond (circumference : ℝ) (hL : 0 < circumference) : TwistedFermion",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.ramond_circumference",
+     "kind": "lemma",
+     "line": 145,
+     "doc": "",
+     "statement": "lemma ramond_circumference (circumference : ℝ) (hL : 0 < circumference) :\n    (ramond circumference hL).circumference = circumference",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.ramond_twist",
+     "kind": "lemma",
+     "line": 149,
+     "doc": "",
+     "statement": "lemma ramond_twist (circumference : ℝ) (hL : 0 < circumference) :\n    (ramond circumference hL).twist = 1 / 2",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chargeConjugate",
+     "kind": "def",
+     "line": 154,
+     "doc": "Charge conjugation of a twisted fermion, negating the boundary twist at fixed\ncircumference.",
+     "statement": "def chargeConjugate : TwistedFermion",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chargeConjugate_circumference",
+     "kind": "lemma",
+     "line": 160,
+     "doc": "",
+     "statement": "lemma chargeConjugate_circumference : F.chargeConjugate.circumference = F.circumference",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chargeConjugate_twist",
+     "kind": "lemma",
+     "line": 163,
+     "doc": "",
+     "statement": "lemma chargeConjugate_twist : F.chargeConjugate.twist = -F.twist",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.shiftTwist",
+     "kind": "def",
+     "line": 166,
+     "doc": "Large U(1) gauge transformation (spectral flow) shifting the boundary twist by an integer.",
+     "statement": "def shiftTwist (m : ℤ) : TwistedFermion",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.shiftTwist_circumference",
+     "kind": "lemma",
+     "line": 172,
+     "doc": "",
+     "statement": "lemma shiftTwist_circumference (m : ℤ) : (F.shiftTwist m).circumference = F.circumference",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.shiftTwist_twist",
+     "kind": "lemma",
+     "line": 175,
+     "doc": "",
+     "statement": "lemma shiftTwist_twist (m : ℤ) : (F.shiftTwist m).twist = F.twist + m",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.scaleCircumference",
+     "kind": "def",
+     "line": 178,
+     "doc": "Rescaling the circle circumference by a positive scale factor at fixed boundary twist.",
+     "statement": "def scaleCircumference (scale : ℝ) (hscale : 0 < scale) : TwistedFermion",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.scaleCircumference_circumference",
+     "kind": "lemma",
+     "line": 184,
+     "doc": "",
+     "statement": "lemma scaleCircumference_circumference (scale : ℝ) (hscale : 0 < scale) :\n    (F.scaleCircumference scale hscale).circumference = scale * F.circumference",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.scaleCircumference_twist",
+     "kind": "lemma",
+     "line": 188,
+     "doc": "",
+     "statement": "lemma scaleCircumference_twist (scale : ℝ) (hscale : 0 < scale) :\n    (F.scaleCircumference scale hscale).twist = F.twist",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.statistic",
+     "kind": "def",
+     "line": 202,
+     "doc": "The field statistics of the twisted Dirac fermion.",
+     "statement": "def statistic : FieldStatistic",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.statistic_exchangeSign",
+     "kind": "lemma",
+     "line": 206,
+     "doc": "Exchanging two identical twisted Dirac fermion operators gives the fermionic sign `-1`.",
+     "statement": "lemma statistic_exchangeSign : FieldStatistic.exchangeSign statistic statistic = -1",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomyPhase",
+     "kind": "def",
+     "line": 211,
+     "doc": "The complex U(1) phase `exp(2π i ν)` entering the twisted boundary condition, as a unit\ncomplex number.",
+     "statement": "def holonomyPhase : unitary ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomyPhase_val",
+     "kind": "lemma",
+     "line": 225,
+     "doc": "",
+     "statement": "lemma holonomyPhase_val :\n    (F.holonomyPhase : ℂ) = Complex.exp (2 * Real.pi * I * F.twist)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomyPhase_neveuSchwarz",
+     "kind": "lemma",
+     "line": 230,
+     "doc": "The Neveu-Schwarz sector has trivial U(1) holonomy phase `1`.",
+     "statement": "lemma holonomyPhase_neveuSchwarz (circumference : ℝ) (hL : 0 < circumference) :\n    (neveuSchwarz circumference hL).holonomyPhase = 1",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomyPhase_ramond",
+     "kind": "lemma",
+     "line": 236,
+     "doc": "The Ramond sector has U(1) holonomy phase `-1`.",
+     "statement": "lemma holonomyPhase_ramond (circumference : ℝ) (hL : 0 < circumference) :\n    ((ramond circumference hL).holonomyPhase : ℂ) = -1",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomyPhase_chargeConjugate",
+     "kind": "lemma",
+     "line": 246,
+     "doc": "Charge conjugation inverts the U(1) holonomy phase.",
+     "statement": "lemma holonomyPhase_chargeConjugate : F.chargeConjugate.holonomyPhase = F.holonomyPhase⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomyPhase_shiftTwist",
+     "kind": "lemma",
+     "line": 263,
+     "doc": "Shifting the boundary twist by an integer leaves the U(1) holonomy phase unchanged.",
+     "statement": "lemma holonomyPhase_shiftTwist (m : ℤ) : (F.shiftTwist m).holonomyPhase = F.holonomyPhase",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomy",
+     "kind": "def",
+     "line": 273,
+     "doc": "The U(1) boundary holonomy as an element of `GlobalGaugeGroup.U1`.",
+     "statement": "def holonomy : GlobalGaugeGroup.U1.toSubgroup",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomy_neveuSchwarz",
+     "kind": "lemma",
+     "line": 278,
+     "doc": "The Neveu-Schwarz sector has identity holonomy in `GlobalGaugeGroup.U1`.",
+     "statement": "lemma holonomy_neveuSchwarz (circumference : ℝ) (hL : 0 < circumference) :\n    (neveuSchwarz circumference hL).holonomy = 1",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomy_chargeConjugate",
+     "kind": "lemma",
+     "line": 284,
+     "doc": "Charge conjugation inverts the U(1) holonomy in `GlobalGaugeGroup.U1`.",
+     "statement": "lemma holonomy_chargeConjugate : F.chargeConjugate.holonomy = F.holonomy⁻¹",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holonomy_shiftTwist",
+     "kind": "lemma",
+     "line": 289,
+     "doc": "Large U(1) gauge transformations (integer twist shifts) preserve the boundary holonomy.",
+     "statement": "lemma holonomy_shiftTwist (m : ℤ) : (F.shiftTwist m).holonomy = F.holonomy",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.SatisfiesTwistedBoundaryCondition",
+     "kind": "def",
+     "line": 295,
+     "doc": "A two-component Dirac spinor wavefunction on the real line satisfies the twisted U(1)\nboundary condition of the circle if translating by the circumference multiplies it by\n`-exp(2π i ν)`.",
+     "statement": "def SatisfiesTwistedBoundaryCondition (ψ : ℝ → Fin 2 → ℂ) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.satisfiesTwistedBoundaryCondition_shiftTwist_iff",
+     "kind": "lemma",
+     "line": 299,
+     "doc": "Shifting the boundary twist by an integer leaves the twisted boundary condition unchanged.",
+     "statement": "lemma satisfiesTwistedBoundaryCondition_shiftTwist_iff (m : ℤ) (ψ : ℝ → Fin 2 → ℂ) :\n    (F.shiftTwist m).SatisfiesTwistedBoundaryCondition ψ ↔\n      F.SatisfiesTwistedBoundaryCondition ψ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.satisfiesTwistedBoundaryCondition_neveuSchwarz_iff",
+     "kind": "lemma",
+     "line": 306,
+     "doc": "In the Neveu-Schwarz sector, the twisted boundary condition is antiperiodicity\n`ψ(x + L) = -ψ(x)`.",
+     "statement": "lemma satisfiesTwistedBoundaryCondition_neveuSchwarz_iff (circumference : ℝ)\n    (hL : 0 < circumference) (ψ : ℝ → Fin 2 → ℂ) :\n    (neveuSchwarz circumference hL).SatisfiesTwistedBoundaryCondition ψ ↔\n      ∀ x : ℝ, ψ (x + circumference) = -ψ x",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.satisfiesTwistedBoundaryCondition_ramond_iff",
+     "kind": "lemma",
+     "line": 314,
+     "doc": "In the Ramond sector, the twisted boundary condition is periodicity `ψ(x + L) = ψ(x)`.",
+     "statement": "lemma satisfiesTwistedBoundaryCondition_ramond_iff (circumference : ℝ)\n    (hL : 0 < circumference) (ψ : ℝ → Fin 2 → ℂ) :\n    (ramond circumference hL).SatisfiesTwistedBoundaryCondition ψ ↔\n      ∀ x : ℝ, ψ (x + circumference) = ψ x",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracHamiltonian",
+     "kind": "def",
+     "line": 336,
+     "doc": "The single-particle massless (1+1)-dimensional Dirac Hamiltonian `H = c σ₃ p`, acting on\ntwo-component chiral spinors via the third Pauli matrix `σ3` and the one-dimensional momentum\noperator `p = -i ℏ ∂_x`.",
+     "statement": "def diracHamiltonian (c : SpeedOfLight) (ψ : ℝ → Fin 2 → ℂ) : ℝ → Fin 2 → ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.modeWavevector",
+     "kind": "def",
+     "line": 341,
+     "doc": "The `m`-th quantized wavevector `(2π / L)(m + 1/2 + ν)` allowed by the twisted boundary\ncondition on the circle.",
+     "statement": "def modeWavevector (m : ℤ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.modeFrequency",
+     "kind": "def",
+     "line": 346,
+     "doc": "The `m`-th signed angular frequency `(2π c / L)(m + 1/2 + ν)` of a chiral mode propagating\nat the given speed of light.",
+     "statement": "def modeFrequency (c : SpeedOfLight) (m : ℤ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.modeFrequency_eq",
+     "kind": "lemma",
+     "line": 349,
+     "doc": "",
+     "statement": "lemma modeFrequency_eq (c : SpeedOfLight) (m : ℤ) :\n    F.modeFrequency c m =\n      (2 * Real.pi * (c : ℝ) / F.circumference) * ((m : ℝ) + 1 / 2 + F.twist)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.fundamentalEnergy",
+     "kind": "def",
+     "line": 357,
+     "doc": "The fundamental energy quantum `h c / L = 2π ℏ c / L` of a massless particle on a circle of\ncircumference `L`.",
+     "statement": "def fundamentalEnergy (c : SpeedOfLight) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.fundamentalEnergy_pos",
+     "kind": "lemma",
+     "line": 361,
+     "doc": "The fundamental energy quantum is strictly positive.",
+     "statement": "lemma fundamentalEnergy_pos (c : SpeedOfLight) : 0 < F.fundamentalEnergy c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.fundamentalEnergy_ne_zero",
+     "kind": "lemma",
+     "line": 366,
+     "doc": "The fundamental energy quantum is nonzero.",
+     "statement": "lemma fundamentalEnergy_ne_zero (c : SpeedOfLight) : F.fundamentalEnergy c ≠ 0",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.fundamentalEnergy_eq_two_pi_hbar",
+     "kind": "lemma",
+     "line": 371,
+     "doc": "Expressed in terms of reduced Planck's constant `ℏ`, the fundamental energy quantum equals\n`2π ℏ c / L`.",
+     "statement": "lemma fundamentalEnergy_eq_two_pi_hbar (c : SpeedOfLight) :\n    F.fundamentalEnergy c = 2 * Real.pi * (ℏ : ℝ) * (c : ℝ) / F.circumference",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.modeEnergy",
+     "kind": "def",
+     "line": 376,
+     "doc": "The `m`-th signed single-particle energy `ℏ ω_m` of a right-moving chiral mode.",
+     "statement": "def modeEnergy (c : SpeedOfLight) (m : ℤ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.modeEnergy_eq_fundamentalEnergy_mul",
+     "kind": "lemma",
+     "line": 381,
+     "doc": "Expressed in terms of the fundamental energy quantum `h c / L`, the `m`-th chiral mode energy\nequals `(h c / L)(m + 1/2 + ν)`.",
+     "statement": "lemma modeEnergy_eq_fundamentalEnergy_mul (c : SpeedOfLight) (m : ℤ) :\n    F.modeEnergy c m = F.fundamentalEnergy c * ((m : ℝ) + 1 / 2 + F.twist)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralMode",
+     "kind": "def",
+     "line": 388,
+     "doc": "The chiral plane-wave spinor eigenmode of chirality index `s` (`0` for `σ₃ = +1`, `1` for\n`σ₃ = -1`) and integer mode number `m`.",
+     "statement": "def chiralMode (s : Fin 2) (m : ℤ) : ℝ → Fin 2 → ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralMode_satisfiesTwistedBoundaryCondition",
+     "kind": "lemma",
+     "line": 392,
+     "doc": "Every chiral plane-wave spinor satisfies the twisted U(1) boundary condition on the circle.",
+     "statement": "lemma chiralMode_satisfiesTwistedBoundaryCondition (s : Fin 2) (m : ℤ) :\n    F.SatisfiesTwistedBoundaryCondition (F.chiralMode s m)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracHamiltonian_chiralMode",
+     "kind": "lemma",
+     "line": 413,
+     "doc": "Each chiral plane-wave spinor is an eigenfunction of the massless Dirac Hamiltonian, with\neigenvalue `+ℏ ω_m` for the upper component (`σ₃ = +1`) and `-ℏ ω_m` for the lower component\n(`σ₃ = -1`).",
+     "statement": "lemma diracHamiltonian_chiralMode (c : SpeedOfLight) (s : Fin 2) (m : ℤ) :\n    diracHamiltonian c (F.chiralMode s m) =\n      fun x => (if s = 0 then (F.modeEnergy c m : ℂ) else -(F.modeEnergy c m : ℂ)) •\n        F.chiralMode s m x",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracHamiltonian_chiralMode_zero",
+     "kind": "lemma",
+     "line": 469,
+     "doc": "The upper-component chiral mode (`σ₃ = +1`) is an eigenfunction of the massless Dirac\nHamiltonian with eigenvalue `+ℏ ω_m`.",
+     "statement": "lemma diracHamiltonian_chiralMode_zero (c : SpeedOfLight) (m : ℤ) :\n    diracHamiltonian c (F.chiralMode 0 m) =\n      fun x => (F.modeEnergy c m : ℂ) • F.chiralMode 0 m x",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracHamiltonian_chiralMode_one",
+     "kind": "lemma",
+     "line": 476,
+     "doc": "The lower-component chiral mode (`σ₃ = -1`) is an eigenfunction of the massless Dirac\nHamiltonian with eigenvalue `-ℏ ω_m`.",
+     "statement": "lemma diracHamiltonian_chiralMode_one (c : SpeedOfLight) (m : ℤ) :\n    diracHamiltonian c (F.chiralMode 1 m) =\n      fun x => (-(F.modeEnergy c m : ℂ)) • F.chiralMode 1 m x",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.particleFrequency",
+     "kind": "def",
+     "line": 495,
+     "doc": "The positive particle excitation angular frequency `(2π c / L)(n + 1/2 + ν)` of the\nright-moving chirality at nonnegative mode index `n`.",
+     "statement": "def particleFrequency (c : SpeedOfLight) (n : ℕ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.particleFrequency_eq",
+     "kind": "lemma",
+     "line": 499,
+     "doc": "Closed form for the `n`-th particle excitation angular frequency.",
+     "statement": "lemma particleFrequency_eq (c : SpeedOfLight) (n : ℕ) :\n    F.particleFrequency c n =\n      (2 * Real.pi * (c : ℝ) / F.circumference) * ((n : ℝ) + 1 / 2 + F.twist)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.particleFrequency_pos",
+     "kind": "lemma",
+     "line": 506,
+     "doc": "On the open vacuum branch `|ν| < 1/2`, every particle angular frequency is strictly\npositive.",
+     "statement": "lemma particleFrequency_pos (c : SpeedOfLight) (hν : |F.twist| < 1 / 2) (n : ℕ) :\n    0 < F.particleFrequency c n",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holeFrequency",
+     "kind": "def",
+     "line": 520,
+     "doc": "The positive hole excitation angular frequency `(2π c / L)(n + 1/2 - ν)` of the right-moving\nchirality at nonnegative mode index `n`, corresponding to removing a negative-energy Dirac-sea\nstate with mode number `m = -(n + 1)`.",
+     "statement": "def holeFrequency (c : SpeedOfLight) (n : ℕ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holeFrequency_eq",
+     "kind": "lemma",
+     "line": 524,
+     "doc": "Closed form for the `n`-th hole excitation angular frequency.",
+     "statement": "lemma holeFrequency_eq (c : SpeedOfLight) (n : ℕ) :\n    F.holeFrequency c n =\n      (2 * Real.pi * (c : ℝ) / F.circumference) * ((n : ℝ) + 1 / 2 - F.twist)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holeFrequency_pos",
+     "kind": "lemma",
+     "line": 532,
+     "doc": "On the open vacuum branch `|ν| < 1/2`, every hole angular frequency is strictly positive.",
+     "statement": "lemma holeFrequency_pos (c : SpeedOfLight) (hν : |F.twist| < 1 / 2) (n : ℕ) :\n    0 < F.holeFrequency c n",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.particleFrequency_chargeConjugate",
+     "kind": "lemma",
+     "line": 544,
+     "doc": "Charge conjugation exchanges particle and hole angular frequencies.",
+     "statement": "lemma particleFrequency_chargeConjugate (c : SpeedOfLight) (n : ℕ) :\n    F.chargeConjugate.particleFrequency c n = F.holeFrequency c n",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holeFrequency_chargeConjugate",
+     "kind": "lemma",
+     "line": 550,
+     "doc": "Charge conjugation exchanges hole and particle angular frequencies.",
+     "statement": "lemma holeFrequency_chargeConjugate (c : SpeedOfLight) (n : ℕ) :\n    F.chargeConjugate.holeFrequency c n = F.particleFrequency c n",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.particleEnergy",
+     "kind": "def",
+     "line": 556,
+     "doc": "The positive particle excitation energy `ℏ ω_n^p` at nonnegative mode index `n`.",
+     "statement": "def particleEnergy (c : SpeedOfLight) (n : ℕ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.particleEnergy_eq_modeEnergy",
+     "kind": "lemma",
+     "line": 559,
+     "doc": "",
+     "statement": "lemma particleEnergy_eq_modeEnergy (c : SpeedOfLight) (n : ℕ) :\n    F.particleEnergy c n = F.modeEnergy c n",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.particleEnergy_eq_fundamentalEnergy_mul",
+     "kind": "lemma",
+     "line": 564,
+     "doc": "Expressed in terms of the fundamental energy quantum `h c / L`, the `n`-th particle\nexcitation energy is `(h c / L)(n + 1/2 + ν)`.",
+     "statement": "lemma particleEnergy_eq_fundamentalEnergy_mul (c : SpeedOfLight) (n : ℕ) :\n    F.particleEnergy c n = F.fundamentalEnergy c * ((n : ℝ) + 1 / 2 + F.twist)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.particleEnergy_pos",
+     "kind": "lemma",
+     "line": 571,
+     "doc": "On the open vacuum branch `|ν| < 1/2`, every particle excitation energy is strictly\npositive.",
+     "statement": "lemma particleEnergy_pos (c : SpeedOfLight) (hν : |F.twist| < 1 / 2) (n : ℕ) :\n    0 < F.particleEnergy c n",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holeEnergy",
+     "kind": "def",
+     "line": 576,
+     "doc": "The positive hole excitation energy `ℏ ω_n^h` at nonnegative mode index `n`.",
+     "statement": "def holeEnergy (c : SpeedOfLight) (n : ℕ) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holeEnergy_eq_neg_modeEnergy",
+     "kind": "lemma",
+     "line": 579,
+     "doc": "",
+     "statement": "lemma holeEnergy_eq_neg_modeEnergy (c : SpeedOfLight) (n : ℕ) :\n    F.holeEnergy c n = -F.modeEnergy c (-(n : ℤ) - 1)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holeEnergy_eq_fundamentalEnergy_mul",
+     "kind": "lemma",
+     "line": 585,
+     "doc": "Expressed in terms of the fundamental energy quantum `h c / L`, the `n`-th hole excitation\nenergy is `(h c / L)(n + 1/2 - ν)`.",
+     "statement": "lemma holeEnergy_eq_fundamentalEnergy_mul (c : SpeedOfLight) (n : ℕ) :\n    F.holeEnergy c n = F.fundamentalEnergy c * ((n : ℝ) + 1 / 2 - F.twist)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.holeEnergy_pos",
+     "kind": "lemma",
+     "line": 591,
+     "doc": "On the open vacuum branch `|ν| < 1/2`, every hole excitation energy is strictly positive.",
+     "statement": "lemma holeEnergy_pos (c : SpeedOfLight) (hν : |F.twist| < 1 / 2) (n : ℕ) :\n    0 < F.holeEnergy c n",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.ModeFrequencyRelation",
+     "kind": "def",
+     "line": 607,
+     "doc": "The dispersion relation `ω = (2π q) c / L` for a dimensionless shifted mode number `q`,\nstated on dimension-tagged speed, length, and inverse-time quantities.",
+     "statement": "def ModeFrequencyRelation (q : ℝ) (c : WithDim (L𝓭 * T𝓭⁻¹) ℝ) (circumference : WithDim L𝓭 ℝ)\n    (frequency : WithDim T𝓭⁻¹ ℝ) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.modeFrequencyRelation_isDimensionallyCorrect",
+     "kind": "lemma",
+     "line": 613,
+     "doc": "The mode frequency dispersion relation `ω = (2π q) c / L` is dimensionally correct: it holds\nin one system of units if and only if it holds in every system of units.",
+     "statement": "lemma modeFrequencyRelation_isDimensionallyCorrect (q : ℝ) :\n    IsDimensionallyCorrect (ModeFrequencyRelation q)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/CasimirEnergy.lean",
+   "module": "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.CasimirEnergy",
+   "title": "Casimir energy of a twisted free Dirac fermion on a circle",
+   "doc": "Hurwitz-zeta regularized Casimir ground-state energy, exact symmetries, and twist-field scaling\ndimension of a massless (1+1)-dimensional Dirac fermion on a spatial circle.\n\n## i. Overview\n\nEvaluating the analytically continued chiral spectral zeta function `chiralSpectralZeta` (defined\nin `SpectralZeta.lean`) at `s = -1`, weighted by the fermionic zero-point sign from\n`FieldStatistic.exchangeSign` (`-1`) and reduced Planck's constant `Constants.ℏ`, defines the\nchiral Casimir energy `E_ch(c) = -(1/2) ℏ Re ζ_ch(c, -1)`. Because the opposite chirality swaps\nparticle and hole branches (`ν ↦ -ν`) and carries the same vacuum energy, the full Dirac Casimir\nenergy is `E_Dirac(c) = 2 E_ch(c)`.\n\nFor `|ν| ≤ 1/2`, evaluating `ζ(-1, 1/2 ± ν)` gives\n`E_Dirac(c) = (2π ℏ c / L)(-1/12 + ν²) = (h c / L)(-1/12 + ν²)`. This reproduces the standard\ncentral-charge `c_CFT = 1` Casimir energies `-π ℏ c / (6 L)` in the antiperiodic Neveu-Schwarz\nsector (`ν = 0`) and `π ℏ c / (3 L)` in the periodic Ramond sector (`ν = 1/2`). Subtracting the\nNeveu-Schwarz vacuum energy yields the shift `ΔE_Dirac(c) = (h c / L) ν²`, so the dimensionless\ntwist-field scaling dimension `Δ_ν = ΔE_Dirac(c) / (h c / L)` equals `ν²`, independently of the\ncircumference, the speed of light, and Planck's constant.\n\n## ii. Key results\n\n- `TwistedFermion.chiralCasimirEnergy`, `TwistedFermion.chiralCasimirEnergy_eq` : zeta-regularized\n  chiral Casimir energy `(2π ℏ c / L)(-1/24 + ν² / 2)` on `|ν| ≤ 1/2`, with charge-conjugation\n  symmetry, integer spectral-flow periodicity, and inverse-circumference scaling.\n- `TwistedFermion.diracCasimirEnergy`, `TwistedFermion.diracCasimirEnergy_eq` : full Dirac\n  Casimir energy `(2π ℏ c / L)(-1/12 + ν²)` on `|ν| ≤ 1/2`, with Neveu-Schwarz\n  (`-π ℏ c / (6 L)`) and Ramond (`π ℏ c / (3 L)`) special cases.\n- `TwistedFermion.casimirEnergyShift`, `TwistedFermion.casimirEnergyShift_eq` : Casimir energy\n  shift `(h c / L) ν²` relative to the Neveu-Schwarz vacuum.\n- `TwistedFermion.twistScalingDimension`, `TwistedFermion.twistScalingDimension_eq` : the\n  dimensionless twist-field scaling dimension equals `ν²` for every circumference and speed of\n  light.\n\n## iii. Table of contents\n\n- A. Chiral Casimir energy\n- B. Dirac Casimir energy\n- C. Twist-field Casimir energy shift and scaling dimension\n\n## iv. References\n\n* P. Ginsparg, *Applied Conformal Field Theory*, Les Houches Summer School 1988,\n  Section 6 (https://arxiv.org/pdf/hep-th/9108028#page=71) and Section 7\n  (https://arxiv.org/pdf/hep-th/9108028#page=80). [ref: ginsparg_1988_cft]",
+   "copyright": "2026 Mirco Milletari",
+   "sections": [
+    {
+     "line": 70,
+     "text": "## A. Chiral Casimir energy\n\nEvaluating the spectral zeta function at `s = -1`, weighted by the fermionic zero-point sign\nfrom `FieldStatistic.exchangeSign` (`-1`) and reduced Planck's constant `ℏ`, defines the\nsymmetrically ordered Casimir ground-state energy `E_ch(c) = -(1/2) ℏ Re ζ_ch(c, -1)` of one\nchiral component."
+    },
+    {
+     "line": 188,
+     "text": "## B. Dirac Casimir energy\n\nCombining the right-moving (`σ₃ = +1`) and left-moving (`σ₃ = -1`) chiralities gives the Casimir\nground-state energy `E_Dirac(c) = 2 E_ch(c)` of the full two-component massless Dirac fermion."
+    },
+    {
+     "line": 252,
+     "text": "## C. Twist-field Casimir energy shift and scaling dimension\n\nSubtracting the untwisted Neveu-Schwarz vacuum energy isolates the energy cost of the boundary\ntwist. Dividing by the fundamental energy quantum `h c / L = 2π ℏ c / L` yields the\ndimensionless U(1) twist-field scaling dimension `Δ_ν = ν²`, independent of the circle\ncircumference, the speed of light, and Planck's constant."
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy",
+     "kind": "def",
+     "line": 84,
+     "doc": "The Hurwitz-zeta regularized Casimir energy of one chiral component, with zero-point sign\ndetermined by the fermionic field statistics `FieldStatistic.exchangeSign`:\n`E_ch(c) = -(1/2) ℏ Re ζ_ch(c, -1)`.",
+     "statement": "def chiralCasimirEnergy (c : SpeedOfLight) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_eq_neg_half",
+     "kind": "lemma",
+     "line": 89,
+     "doc": "Expanding the fermionic exchange sign gives `E_ch(c) = -(1/2) ℏ Re ζ_ch(c, -1)`.",
+     "statement": "lemma chiralCasimirEnergy_eq_neg_half (c : SpeedOfLight) :\n    F.chiralCasimirEnergy c = -(1 / 2) * (ℏ : ℝ) * (F.chiralSpectralZeta c (-1)).re",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_chargeConjugate",
+     "kind": "lemma",
+     "line": 95,
+     "doc": "The chiral Casimir energy is invariant under charge conjugation.",
+     "statement": "lemma chiralCasimirEnergy_chargeConjugate (c : SpeedOfLight) :\n    F.chargeConjugate.chiralCasimirEnergy c = F.chiralCasimirEnergy c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_shiftTwist",
+     "kind": "lemma",
+     "line": 100,
+     "doc": "The chiral Casimir energy is periodic under integer spectral-flow shifts of the twist.",
+     "statement": "lemma chiralCasimirEnergy_shiftTwist (c : SpeedOfLight) (m : ℤ) :\n    (F.shiftTwist m).chiralCasimirEnergy c = F.chiralCasimirEnergy c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_scaleCircumference",
+     "kind": "lemma",
+     "line": 106,
+     "doc": "Rescaling the circle circumference by a positive scale factor scales the chiral Casimir\nenergy by the inverse of that factor.",
+     "statement": "lemma chiralCasimirEnergy_scaleCircumference (c : SpeedOfLight) (scale : ℝ) (hscale : 0 < scale) :\n    (F.scaleCircumference scale hscale).chiralCasimirEnergy c =\n      scale⁻¹ * F.chiralCasimirEnergy c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_eq",
+     "kind": "lemma",
+     "line": 121,
+     "doc": "On the vacuum branch `|ν| ≤ 1/2`, the chiral Casimir energy evaluates to\n`(2π ℏ c / L)(-1/24 + ν² / 2)`.",
+     "statement": "lemma chiralCasimirEnergy_eq (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :\n    F.chiralCasimirEnergy c =\n      (2 * Real.pi * (ℏ : ℝ) * (c : ℝ) / F.circumference) * (-(1 / 24) + F.twist ^ 2 / 2)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_eq_fundamentalEnergy_mul",
+     "kind": "lemma",
+     "line": 161,
+     "doc": "Expressed in terms of the fundamental energy quantum `h c / L`, the chiral Casimir energy on\n`|ν| ≤ 1/2` equals `(h c / L)(-1/24 + ν² / 2)`.",
+     "statement": "lemma chiralCasimirEnergy_eq_fundamentalEnergy_mul (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :\n    F.chiralCasimirEnergy c = F.fundamentalEnergy c * (-(1 / 24) + F.twist ^ 2 / 2)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_neveuSchwarz",
+     "kind": "lemma",
+     "line": 167,
+     "doc": "In the Neveu-Schwarz (antiperiodic) sector, one chiral fermion has Casimir energy\n`-π ℏ c / (12 L)`.",
+     "statement": "lemma chiralCasimirEnergy_neveuSchwarz (c : SpeedOfLight) (circumference : ℝ)\n    (hL : 0 < circumference) :\n    (neveuSchwarz circumference hL).chiralCasimirEnergy c =\n      -(Real.pi * (ℏ : ℝ) * (c : ℝ) / (12 * circumference))",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralCasimirEnergy_ramond",
+     "kind": "lemma",
+     "line": 178,
+     "doc": "In the Ramond (periodic) sector, one chiral fermion has Casimir energy `π ℏ c / (6 L)`.",
+     "statement": "lemma chiralCasimirEnergy_ramond (c : SpeedOfLight) (circumference : ℝ)\n    (hL : 0 < circumference) :\n    (ramond circumference hL).chiralCasimirEnergy c =\n      Real.pi * (ℏ : ℝ) * (c : ℝ) / (6 * circumference)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracCasimirEnergy",
+     "kind": "def",
+     "line": 199,
+     "doc": "The Casimir ground-state energy of the full two-component massless Dirac fermion, combining\nboth chiralities: `E_Dirac(c) = 2 E_ch(c)`.",
+     "statement": "def diracCasimirEnergy (c : SpeedOfLight) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_chargeConjugate",
+     "kind": "lemma",
+     "line": 203,
+     "doc": "The full Dirac Casimir energy is invariant under charge conjugation.",
+     "statement": "lemma diracCasimirEnergy_chargeConjugate (c : SpeedOfLight) :\n    F.chargeConjugate.diracCasimirEnergy c = F.diracCasimirEnergy c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_shiftTwist",
+     "kind": "lemma",
+     "line": 208,
+     "doc": "The Dirac Casimir energy is periodic under integer spectral-flow shifts of the twist.",
+     "statement": "lemma diracCasimirEnergy_shiftTwist (c : SpeedOfLight) (m : ℤ) :\n    (F.shiftTwist m).diracCasimirEnergy c = F.diracCasimirEnergy c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_scaleCircumference",
+     "kind": "lemma",
+     "line": 214,
+     "doc": "Rescaling the circle circumference by a positive scale factor scales the Dirac Casimir energy\nby the inverse of that factor.",
+     "statement": "lemma diracCasimirEnergy_scaleCircumference (c : SpeedOfLight) (scale : ℝ) (hscale : 0 < scale) :\n    (F.scaleCircumference scale hscale).diracCasimirEnergy c =\n      scale⁻¹ * F.diracCasimirEnergy c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_eq",
+     "kind": "lemma",
+     "line": 222,
+     "doc": "On the vacuum branch `|ν| ≤ 1/2`, the full Dirac Casimir energy evaluates to\n`(2π ℏ c / L)(-1/12 + ν²)`.",
+     "statement": "lemma diracCasimirEnergy_eq (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :\n    F.diracCasimirEnergy c =\n      (2 * Real.pi * (ℏ : ℝ) * (c : ℝ) / F.circumference) * (-(1 / 12) + F.twist ^ 2)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_eq_fundamentalEnergy_mul",
+     "kind": "lemma",
+     "line": 230,
+     "doc": "Expressed in terms of the fundamental energy quantum `h c / L`, the Dirac Casimir energy on\n`|ν| ≤ 1/2` equals `(h c / L)(-1/12 + ν²)`.",
+     "statement": "lemma diracCasimirEnergy_eq_fundamentalEnergy_mul (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :\n    F.diracCasimirEnergy c = F.fundamentalEnergy c * (-(1 / 12) + F.twist ^ 2)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_neveuSchwarz",
+     "kind": "lemma",
+     "line": 236,
+     "doc": "In the Neveu-Schwarz (antiperiodic) sector, the massless Dirac fermion (central charge `1`)\nhas Casimir energy `-π ℏ c / (6 L)`.",
+     "statement": "lemma diracCasimirEnergy_neveuSchwarz (c : SpeedOfLight) (circumference : ℝ)\n    (hL : 0 < circumference) :\n    (neveuSchwarz circumference hL).diracCasimirEnergy c =\n      -(Real.pi * (ℏ : ℝ) * (c : ℝ) / (6 * circumference))",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.diracCasimirEnergy_ramond",
+     "kind": "lemma",
+     "line": 245,
+     "doc": "In the Ramond (periodic) sector, the massless Dirac fermion has Casimir energy\n`π ℏ c / (3 L)`.",
+     "statement": "lemma diracCasimirEnergy_ramond (c : SpeedOfLight) (circumference : ℝ)\n    (hL : 0 < circumference) :\n    (ramond circumference hL).diracCasimirEnergy c =\n      Real.pi * (ℏ : ℝ) * (c : ℝ) / (3 * circumference)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.casimirEnergyShift",
+     "kind": "def",
+     "line": 265,
+     "doc": "The Dirac Casimir energy shift relative to the untwisted Neveu-Schwarz vacuum on the same\ncircle.",
+     "statement": "def casimirEnergyShift (c : SpeedOfLight) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.casimirEnergyShift_chargeConjugate",
+     "kind": "lemma",
+     "line": 270,
+     "doc": "The Casimir energy shift is invariant under charge conjugation.",
+     "statement": "lemma casimirEnergyShift_chargeConjugate (c : SpeedOfLight) :\n    F.chargeConjugate.casimirEnergyShift c = F.casimirEnergyShift c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.casimirEnergyShift_shiftTwist",
+     "kind": "lemma",
+     "line": 275,
+     "doc": "The Casimir energy shift is periodic under integer spectral-flow shifts of the twist.",
+     "statement": "lemma casimirEnergyShift_shiftTwist (c : SpeedOfLight) (m : ℤ) :\n    (F.shiftTwist m).casimirEnergyShift c = F.casimirEnergyShift c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.casimirEnergyShift_scaleCircumference",
+     "kind": "lemma",
+     "line": 281,
+     "doc": "Rescaling the circle circumference by a positive scale factor scales the Casimir energy shift\nby the inverse of that factor.",
+     "statement": "lemma casimirEnergyShift_scaleCircumference (c : SpeedOfLight) (scale : ℝ) (hscale : 0 < scale) :\n    (F.scaleCircumference scale hscale).casimirEnergyShift c =\n      scale⁻¹ * F.casimirEnergyShift c",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.casimirEnergyShift_eq",
+     "kind": "lemma",
+     "line": 293,
+     "doc": "On the vacuum branch `|ν| ≤ 1/2`, the Dirac Casimir energy shift relative to the\nNeveu-Schwarz vacuum is `(2π ℏ c / L) ν²`.",
+     "statement": "lemma casimirEnergyShift_eq (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :\n    F.casimirEnergyShift c =\n      (2 * Real.pi * (ℏ : ℝ) * (c : ℝ) / F.circumference) * F.twist ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.casimirEnergyShift_eq_fundamentalEnergy_mul",
+     "kind": "lemma",
+     "line": 301,
+     "doc": "Expressed in terms of the fundamental energy quantum `h c / L`, the Casimir energy shift on\n`|ν| ≤ 1/2` equals `(h c / L) ν²`.",
+     "statement": "lemma casimirEnergyShift_eq_fundamentalEnergy_mul (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :\n    F.casimirEnergyShift c = F.fundamentalEnergy c * F.twist ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.twistScalingDimension",
+     "kind": "def",
+     "line": 307,
+     "doc": "The dimensionless U(1) twist-field scaling dimension extracted from the Casimir energy shift\nvia the state-operator correspondence: `Δ_ν = ΔE_Dirac(c) / (h c / L)`.",
+     "statement": "def twistScalingDimension (c : SpeedOfLight) : ℝ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.twistScalingDimension_eq",
+     "kind": "lemma",
+     "line": 312,
+     "doc": "On the vacuum branch `|ν| ≤ 1/2`, the dimensionless twist-field scaling dimension equals\n`ν²`, independent of the circle circumference, the speed of light, and Planck's constant.",
+     "statement": "lemma twistScalingDimension_eq (c : SpeedOfLight) (hν : |F.twist| ≤ 1 / 2) :\n    F.twistScalingDimension c = F.twist ^ 2",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.twistScalingDimension_neveuSchwarz",
+     "kind": "lemma",
+     "line": 318,
+     "doc": "The Neveu-Schwarz vacuum has twist-field scaling dimension `0`.",
+     "statement": "lemma twistScalingDimension_neveuSchwarz (c : SpeedOfLight) (circumference : ℝ)\n    (hL : 0 < circumference) :\n    (neveuSchwarz circumference hL).twistScalingDimension c = 0",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.twistScalingDimension_ramond",
+     "kind": "lemma",
+     "line": 329,
+     "doc": "The Ramond twist field (`ν = 1/2`) has scaling dimension `1/4` (sum of holomorphic and\nantiholomorphic weights `1/8 + 1/8`).",
+     "statement": "lemma twistScalingDimension_ramond (c : SpeedOfLight) (circumference : ℝ)\n    (hL : 0 < circumference) :\n    (ramond circumference hL).twistScalingDimension c = 1 / 4",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "PhyslibAlpha/QFT/ConformalFieldTheory/TwistedFermion/SpectralZeta.lean",
+   "module": "PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.SpectralZeta",
+   "title": "Spectral zeta function of a twisted free Dirac fermion on a circle",
+   "doc": "The analytically continued spectral zeta function of one chiral component of a massless\n(1+1)-dimensional Dirac fermion on a spatial circle with twisted U(1) boundary conditions.\n\n## i. Overview\n\nOn the open vacuum branch `|ν| < 1/2`, the positive particle and hole angular frequencies of one\nchiral component of a `TwistedFermion` on a circle of circumference `L` are\n`ω_n^p = (2π c / L)(n + 1/2 + ν)` and `ω_n^h = (2π c / L)(n + 1/2 - ν)` for `n ∈ ℕ`. Their\nspectral zeta function is defined via the Hurwitz zeta function as\n\n  `ζ_ch(c, s) = (L / (2π c))^s [ζ(s, 1/2 + ν) + ζ(s, 1/2 - ν)]`.\n\nIn the half-plane `Re(s) > 1`, this agrees with the convergent mode sum\n`∑_n [(ω_n^p)^{-s} + (ω_n^h)^{-s}]` (`hasSum_chiralSpectralZeta`). It is invariant under charge\nconjugation (`ν ↦ -ν`) and periodic under integer spectral-flow shifts (`ν ↦ ν + m`), and its\nanalytic continuation to `s = -1` defines the zeta-regularized Casimir energy in\n`CasimirEnergy.lean`.\n\n## ii. Key results\n\n- `TwistedFermion.chiralSpectralZeta` : analytically continued spectral zeta function of one\n  chiral component.\n- `TwistedFermion.hasSum_chiralSpectralZeta` : for `|ν| < 1/2` and `Re(s) > 1`, the mode\n  frequency sum `∑_n [(ω_n^p)^{-s} + (ω_n^h)^{-s}]` converges to `chiralSpectralZeta`.\n- `TwistedFermion.chiralSpectralZeta_neg_one` : prefactor simplification at `s = -1`.\n- `TwistedFermion.chiralSpectralZeta_chargeConjugate`,\n  `TwistedFermion.chiralSpectralZeta_shiftTwist` : charge-conjugation symmetry and integer\n  spectral-flow periodicity.\n\n## iii. Table of contents\n\n- A. The chiral spectral zeta function\n- B. Convergence to the mode frequency sum\n- C. Evaluation at s = -1 and symmetries\n\n## iv. References\n\n* P. Ginsparg, *Applied Conformal Field Theory*, Les Houches Summer School 1988,\n  Section 6 (https://arxiv.org/pdf/hep-th/9108028#page=71) and Section 7\n  (https://arxiv.org/pdf/hep-th/9108028#page=80). [ref: ginsparg_1988_cft]",
+   "copyright": "2026 Mirco Milletari",
+   "sections": [
+    {
+     "line": 68,
+     "text": "## A. The chiral spectral zeta function"
+    },
+    {
+     "line": 82,
+     "text": "## B. Convergence to the mode frequency sum"
+    },
+    {
+     "line": 146,
+     "text": "## C. Evaluation at s = -1 and symmetries"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralSpectralZeta",
+     "kind": "def",
+     "line": 77,
+     "doc": "The analytically continued spectral zeta function of a single chiral component evaluated at\nthe given speed of light and complex spectral exponent `s`:\n`ζ_ch(c, s) = (L / (2π c))^s [ζ(s, 1/2 + ν) + ζ(s, 1/2 - ν)]`.",
+     "statement": "def chiralSpectralZeta (c : SpeedOfLight) (s : ℂ) : ℂ",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.hasSum_chiralSpectralZeta",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "On the open vacuum branch `|ν| < 1/2` and in the convergence half-plane `Re(s) > 1`, the sum\nof inverse `s`-th powers of the particle and hole angular frequencies converges to the chiral\nspectral zeta function.",
+     "statement": "lemma hasSum_chiralSpectralZeta (c : SpeedOfLight) (hν : |F.twist| < 1 / 2) {s : ℂ}\n    (hs : 1 < s.re) :\n    HasSum (fun n : ℕ =>\n        ((F.particleFrequency c n : ℝ) : ℂ) ^ (-s) + ((F.holeFrequency c n : ℝ) : ℂ) ^ (-s))\n      (F.chiralSpectralZeta c s)",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralSpectralZeta_neg_one",
+     "kind": "lemma",
+     "line": 154,
+     "doc": "At spectral exponent `s = -1`, the prefactor of the chiral spectral zeta function simplifies\nto the fundamental circle angular frequency `2π c / L`.",
+     "statement": "lemma chiralSpectralZeta_neg_one (c : SpeedOfLight) :\n    F.chiralSpectralZeta c (-1) =\n      ((2 * Real.pi * (c : ℝ) / F.circumference : ℝ) : ℂ) *\n        (HurwitzZeta.hurwitzZeta ((1 / 2 + F.twist : ℝ) : UnitAddCircle) (-1) +\n          HurwitzZeta.hurwitzZeta ((1 / 2 - F.twist : ℝ) : UnitAddCircle) (-1))",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralSpectralZeta_chargeConjugate",
+     "kind": "lemma",
+     "line": 163,
+     "doc": "The chiral spectral zeta function is invariant under charge conjugation, which exchanges\nparticle and hole sectors.",
+     "statement": "lemma chiralSpectralZeta_chargeConjugate (c : SpeedOfLight) (s : ℂ) :\n    F.chargeConjugate.chiralSpectralZeta c s = F.chiralSpectralZeta c s",
+     "sorry": false
+    },
+    {
+     "name": "ConformalFieldTheory.TwistedFermion.chiralSpectralZeta_shiftTwist",
+     "kind": "lemma",
+     "line": 172,
+     "doc": "The chiral spectral zeta function is periodic under integer spectral-flow shifts of the\nboundary twist.",
+     "statement": "lemma chiralSpectralZeta_shiftTwist (c : SpeedOfLight) (m : ℤ) (s : ℂ) :\n    (F.shiftTwist m).chiralSpectralZeta c s = F.chiralSpectralZeta c s",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  }
+ ]
+}

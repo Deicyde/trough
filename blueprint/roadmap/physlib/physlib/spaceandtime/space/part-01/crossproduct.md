@@ -8,7 +8,7 @@ proof: formalized
 
 # The cross product on Euclidean vectors in three dimensions
 
-The module `Physlib.SpaceAndTime.Space.CrossProduct`, [Physlib/SpaceAndTime/Space/CrossProduct.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean): 5 declarations, 3 with a docstring.
+The module `Physlib.SpaceAndTime.Space.CrossProduct`, [Physlib/SpaceAndTime/Space/CrossProduct.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/CrossProduct.lean): 5 declarations, 3 with a docstring.
 
 ## i. Overview
 
@@ -33,7 +33,7 @@ The module `Physlib.SpaceAndTime.Space.CrossProduct`, [Physlib/SpaceAndTime/Spac
 
 ## B. Time derivatives move out of cross products
 
-**`Space.fderiv_cross_commute`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L65).
+**`Space.fderiv_cross_commute`**, a lemma, [line 65](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/CrossProduct.lean#L65).
 
 > Cross product and fderiv commute.
 
@@ -44,7 +44,7 @@ lemma fderiv_cross_commute {t : Time} {s : EuclideanSpace ℝ (Fin 3)}
     = fderiv ℝ (fun t' => s ⨯ₑ₃ (f t')) t 1
 ```
 
-**`Space.time_deriv_cross_commute`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L104).
+**`Space.time_deriv_cross_commute`**, a lemma, [line 104](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/CrossProduct.lean#L104).
 
 > Cross product and time derivative commute.
 
@@ -56,14 +56,14 @@ lemma time_deriv_cross_commute {s : EuclideanSpace ℝ (Fin 3)} {f : Time → Eu
 
 ## C. Inner product of vectors with cross products involving themselves
 
-**`Space.inner_cross_self`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L117).
+**`Space.inner_cross_self`**, a lemma, [line 117](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/CrossProduct.lean#L117).
 
 ```lean
 lemma inner_cross_self (v w : EuclideanSpace ℝ (Fin 3)) :
     inner ℝ v (w ⨯ₑ₃ v) = 0
 ```
 
-**`Space.inner_self_cross`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L125).
+**`Space.inner_self_cross`**, a lemma, [line 125](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/CrossProduct.lean#L125).
 
 ```lean
 lemma inner_self_cross (v w : EuclideanSpace ℝ (Fin 3)) :
@@ -72,7 +72,7 @@ lemma inner_self_cross (v w : EuclideanSpace ℝ (Fin 3)) :
 
 ## D. Continuous differentiability of cross products
 
-**`Space.contDiff_cross`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean#L141).
+**`Space.contDiff_cross`**, a lemma, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/CrossProduct.lean#L141).
 
 > The pointwise cross product of two `Cⁿ` vector fields is `Cⁿ`.
 
@@ -89,4 +89,4 @@ lemma contDiff_cross {X : Type*} [NormedAddCommGroup X] [NormedSpace ℝ X]
 
 ## Sources
 
-- [Physlib/SpaceAndTime/Space/CrossProduct.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/SpaceAndTime/Space/CrossProduct.lean)
+- [Physlib/SpaceAndTime/Space/CrossProduct.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/SpaceAndTime/Space/CrossProduct.lean)

@@ -18,13 +18,13 @@ navigation: transparent
 - [The unitary group of a spectral measure](unbounded-stoneunitarygroup.md)
 - [The vector-measure integral against a scalar matrix coefficient](unbounded-weakintegral.md)
 
-Modules in [Unbounded/AnalyticVector/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/Unbounded/AnalyticVector):
+Modules in [Unbounded/AnalyticVector/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/Unbounded/AnalyticVector):
 
 - [Analytic vectors](unbounded-analyticvector-basic.md)
 - [Local and global analytic orbits](unbounded-analyticvector-local.md)
 - [Nelson's analytic-vector theorem](unbounded-analyticvector-nelson.md)
 
-Modules in [Unbounded/Cayley/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/Unbounded/Cayley):
+Modules in [Unbounded/Cayley/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ProbabilisticTheory/HilbertSpace/Unbounded/Cayley):
 
 - [The Cayley transform](unbounded-cayley-basic.md)
 - [Spectral data of bounded normal and unitary operators](unbounded-cayley-certificate.md)

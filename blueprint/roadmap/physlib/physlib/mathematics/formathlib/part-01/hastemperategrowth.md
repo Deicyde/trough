@@ -8,12 +8,12 @@ proof: formalized
 
 # Functions of temperate growth
 
-The module `Physlib.Mathematics.ForMathlib.HasTemperateGrowth`, [Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean): 4 declarations, 4 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.HasTemperateGrowth`, [Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean): 4 declarations, 4 with a docstring.
 
 > This file is intended to collect useful general properties of `HasTemperateGrowth` which are not
 > (yet) in Mathlib.
 
-**`Function.HasTemperateGrowth.prod`**, a lemma, [line 26](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean#L26).
+**`Function.HasTemperateGrowth.prod`**, a lemma, [line 26](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean#L26).
 
 > The finite product of functions of temperate growth is again of temperate growth.
 
@@ -23,7 +23,7 @@ lemma prod {ι : Type*} {s : Finset ι} {E F : Type*} [NormedAddCommGroup E]
     (hf : ∀ i ∈ s, HasTemperateGrowth (f i)) : HasTemperateGrowth (∏ i ∈ s, f i)
 ```
 
-**`Function.HasTemperateGrowth.fderiv`**, a lemma, [line 37](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean#L37).
+**`Function.HasTemperateGrowth.fderiv`**, a lemma, [line 37](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean#L37).
 
 > The derivative of a function of temperate growth is again of temperate growth.
 
@@ -33,7 +33,7 @@ lemma fderiv {E F : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAdd
     HasTemperateGrowth (fderiv ℝ f)
 ```
 
-**`Function.HasTemperateGrowth.polynomial_eval`**, a lemma, [line 45](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean#L45).
+**`Function.HasTemperateGrowth.polynomial_eval`**, a lemma, [line 45](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean#L45).
 
 > A polynomial evaluated on a function of temperate growth is again of temperate growth.
 
@@ -43,7 +43,7 @@ lemma polynomial_eval {E F : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [
     HasTemperateGrowth (fun x => p.eval (f x))
 ```
 
-**`Function.HasTemperateGrowth.integrable_mul_schwartzMap`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean#L57).
+**`Function.HasTemperateGrowth.integrable_mul_schwartzMap`**, a lemma, [line 57](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean#L57).
 
 > The product of a function of temperate growth and a Schwartz map is integrable.
 
@@ -60,4 +60,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean)
+- [Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean)

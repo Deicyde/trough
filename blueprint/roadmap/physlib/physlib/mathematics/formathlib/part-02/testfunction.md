@@ -8,7 +8,7 @@ proof: formalized
 
 # TestFunction
 
-The module `Physlib.Mathematics.ForMathlib.TestFunction`, [Physlib/Mathematics/ForMathlib/TestFunction.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/TestFunction.lean): 2 declarations, 1 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.TestFunction`, [Physlib/Mathematics/ForMathlib/TestFunction.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/TestFunction.lean): 2 declarations, 1 with a docstring.
 
 ## i. Overview
 
@@ -26,7 +26,7 @@ The module `Physlib.Mathematics.ForMathlib.TestFunction`, [Physlib/Mathematics/F
 
 ## A. Continuous linear maps
 
-**`TestFunction.compCLMofContinuousLinearEquiv`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/TestFunction.lean#L45).
+**`TestFunction.compCLMofContinuousLinearEquiv`**, a def, [line 45](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/TestFunction.lean#L45).
 
 > Given normed spaces `E` and `E'` and open subsets `Ω ⊆ E` and `Ω' ⊆ E'` and a map between
 > them `g : E → E'`, define a continuous linear map between the spaces of test functions
@@ -41,7 +41,7 @@ noncomputable def compCLMofContinuousLinearEquiv {E E'} [NormedAddCommGroup E]
     TestFunction Ω' F ⊤ →L[ℝ] TestFunction Ω F ⊤
 ```
 
-**`TestFunction.compCLMofContinuousLinearEquiv_apply`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/TestFunction.lean#L120).
+**`TestFunction.compCLMofContinuousLinearEquiv_apply`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/TestFunction.lean#L120).
 
 ```lean
 lemma compCLMofContinuousLinearEquiv_apply {E E'} [NormedAddCommGroup E]
@@ -58,4 +58,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/TestFunction.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/TestFunction.lean)
+- [Physlib/Mathematics/ForMathlib/TestFunction.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/TestFunction.lean)

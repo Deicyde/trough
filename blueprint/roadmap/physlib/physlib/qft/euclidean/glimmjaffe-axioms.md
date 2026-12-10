@@ -8,7 +8,7 @@ proof: formalized
 
 # Glimm–Jaffe axioms
 
-The module `Physlib.QFT.Euclidean.GlimmJaffe.Axioms`, [Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean): 7 declarations, 7 with a docstring.
+The module `Physlib.QFT.Euclidean.GlimmJaffe.Axioms`, [Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean): 7 declarations, 7 with a docstring.
 
 > The measure and generating-functional formulation of the Euclidean field axioms.
 
@@ -45,7 +45,7 @@ The module `Physlib.QFT.Euclidean.GlimmJaffe.Axioms`, [Physlib/QFT/Euclidean/Gli
 
 ## A. Analyticity and regularity
 
-**`GlimmJaffe.FieldMeasure.OS0Analyticity`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L75).
+**`GlimmJaffe.FieldMeasure.OS0Analyticity`**, a def, [line 75](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L75).
 
 > OS0: the characteristic functional is entire on every finite-dimensional complex
 > family of Schwartz tests.
@@ -54,7 +54,7 @@ The module `Physlib.QFT.Euclidean.GlimmJaffe.Axioms`, [Physlib/QFT/Euclidean/Gli
 def OS0Analyticity (μ : FieldMeasure d) : Prop
 ```
 
-**`GlimmJaffe.FieldMeasure.TwoPointIntegrable`**, a def, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L81).
+**`GlimmJaffe.FieldMeasure.TwoPointIntegrable`**, a def, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L81).
 
 > The endpoint condition for OS1: mollified second moments converge at every nonzero
 > separation to a locally integrable function. No limit is required at coincidence.
@@ -63,7 +63,7 @@ def OS0Analyticity (μ : FieldMeasure d) : Prop
 def TwoPointIntegrable (μ : FieldMeasure d) : Prop
 ```
 
-**`GlimmJaffe.FieldMeasure.OS1Regularity`**, a def, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L89).
+**`GlimmJaffe.FieldMeasure.OS1Regularity`**, a def, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L89).
 
 > OS1: exponential growth controlled by the integrals of `‖f‖` and `‖f‖^p`,
 > for some `1 ≤ p ≤ 2`, with the additional two-point condition when `p = 2`.
@@ -74,7 +74,7 @@ def OS1Regularity (μ : FieldMeasure d) : Prop
 
 ## B. Euclidean invariance and reflection positivity
 
-**`GlimmJaffe.FieldMeasure.OS2EuclideanInvariance`**, a def, [line 99](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L99).
+**`GlimmJaffe.FieldMeasure.OS2EuclideanInvariance`**, a def, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L99).
 
 > OS2: invariance of the characteristic functional under the full Euclidean group.
 
@@ -82,7 +82,7 @@ def OS1Regularity (μ : FieldMeasure d) : Prop
 def OS2EuclideanInvariance (μ : FieldMeasure d) : Prop
 ```
 
-**`GlimmJaffe.FieldMeasure.OS3ReflectionPositivity`**, a def, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L107).
+**`GlimmJaffe.FieldMeasure.OS3ReflectionPositivity`**, a def, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L107).
 
 > OS3 in the source's complex formulation: the real part of every reflected
 > quadratic form is nonnegative. Reflection includes complex conjugation of the test.
@@ -94,7 +94,7 @@ def OS3ReflectionPositivity [Fact (1 ≤ d)] (μ : FieldMeasure d) : Prop
 
 ## C. Ergodicity
 
-**`GlimmJaffe.FieldMeasure.OS4Ergodicity`**, a def, [line 118](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L118).
+**`GlimmJaffe.FieldMeasure.OS4Ergodicity`**, a def, [line 118](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L118).
 
 > OS4 ergodicity: centered time averages of finite linear combinations of
 > `exp(⟨ω, f⟩)` converge to zero in mean square. This retains the source's integral
@@ -107,7 +107,7 @@ def OS4Ergodicity [Fact (1 ≤ d)] (μ : FieldMeasure d) : Prop
 
 ## D. Bundled axioms
 
-**`GlimmJaffe.FieldMeasure.GlimmJaffeAxioms`**, a structure, [line 131](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L131).
+**`GlimmJaffe.FieldMeasure.GlimmJaffeAxioms`**, a structure, [line 131](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean#L131).
 
 > The Glimm–Jaffe axioms OS0–OS4, with ergodicity as the OS4 condition.
 
@@ -132,4 +132,4 @@ structure GlimmJaffeAxioms [Fact (1 ≤ d)] (μ : FieldMeasure d) : Prop where
 
 ## Sources
 
-- [Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean)
+- [Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean)

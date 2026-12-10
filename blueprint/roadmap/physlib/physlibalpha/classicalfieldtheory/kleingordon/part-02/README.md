@@ -4,7 +4,7 @@ navigation: transparent
 
 # The causal propagator kernel to A Schwartz bound for the…
 
-Modules in [Covariance/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/Covariance):
+Modules in [Covariance/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/Covariance):
 
 - [The causal propagator kernel](covariance-causalkernel.md)
 - [Poincaré covariance for distributional sources](covariance-distributions.md)
@@ -12,7 +12,7 @@ Modules in [Covariance/](https://github.com/leanprover-community/physlib/tree/ac
 - [Poincaré covariance of the Klein–Gordon Green operators](covariance-operators.md)
 - [The solution space as a Poincaré representation](covariance-solutionspace.md)
 
-Modules in [DimensionRaising/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising):
+Modules in [DimensionRaising/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/DimensionRaising):
 
 - [Descent from `d + k` to `d` space dimensions](dimensionraising-descent.md)
 - [Smooth radial lifts](dimensionraising-radiallift.md)
@@ -21,7 +21,7 @@ Modules in [DimensionRaising/](https://github.com/leanprover-community/physlib/t
 - [Dimension raising for the sine evolution](dimensionraising-sineevolution.md)
 - [Splitting off two space dimensions](dimensionraising-spacesplit.md)
 
-Modules in [RetardedKernel/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/RetardedKernel):
+Modules in [RetardedKernel/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/KleinGordon/RetardedKernel):
 
 - [The retarded kernel as a boundary value in the spacetime Fourier variables](retardedkernel-boundaryvalue.md)
 - [The retarded solution as a convolution with the retarded kernel](retardedkernel-convolution.md)

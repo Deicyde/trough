@@ -8,7 +8,7 @@ proof: formalized
 
 # Tracial functionals
 
-The module `Physlib.ProbabilisticTheory.CStarAlgebra.Traciality`, [Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.ProbabilisticTheory.CStarAlgebra.Traciality`, [Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean): 1 declaration, 1 with a docstring.
 
 > A functional on an algebra is tracial if the order of a product does not change its value.
 
@@ -29,7 +29,7 @@ The module `Physlib.ProbabilisticTheory.CStarAlgebra.Traciality`, [Physlib/Proba
 
 ## A. Checking cyclicity on `x⋆ x`
 
-**`LinearMap.map_mul_comm_iff_star_mul_self_eq_mul_star_self`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean#L51).
+**`LinearMap.map_mul_comm_iff_star_mul_self_eq_mul_star_self`**, a lemma, [line 51](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean#L51).
 
 > A functional is tracial if and only if `f (x⋆ x) = f (x x⋆)` for all `x`.
 
@@ -45,4 +45,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean)
+- [Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean)

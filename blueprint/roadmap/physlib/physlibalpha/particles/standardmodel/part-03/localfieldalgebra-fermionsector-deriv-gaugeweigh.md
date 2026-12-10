@@ -8,7 +8,7 @@ proof: formalized
 
 # The gauge weight decomposition of the fermion sector
 
-The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.Deriv.GaugeWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean): 33 declarations, 33 with a docstring.
+The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector.Deriv.GaugeWeight`, [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean): 33 declarations, 33 with a docstring.
 
 > The fermion derivative submodules decompose by gauge weight, with the weights of the ten species.
 
@@ -33,7 +33,7 @@ The module `PhyslibAlpha.Particles.StandardModel.LocalFieldAlgebra.FermionSector
 
 ## A. The gauge weight decomposition of the derivative submodules
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_d`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L55).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_d`**, a lemma, [line 55](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L55).
 
 > The gauge torus acts diagonally on the `d` symbol components.
 
@@ -45,7 +45,7 @@ lemma repGauge_gaugeTorusGen_d (i : Fin 4) (f : Fin 3) {n : ℕ}
         ((DownSinglet.basis).coord j)
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_bard`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L64).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_bard`**, a lemma, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L64).
 
 > The gauge torus acts diagonally on the `bard` symbol components.
 
@@ -57,7 +57,7 @@ lemma repGauge_gaugeTorusGen_bard (i : Fin 4) (f : Fin 3) {n : ℕ}
         (((Basis.conj DownSinglet.basis)).coord j)
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_u`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L72).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_u`**, a lemma, [line 72](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L72).
 
 > The gauge torus acts diagonally on the `u` symbol components.
 
@@ -69,7 +69,7 @@ lemma repGauge_gaugeTorusGen_u (i : Fin 4) (f : Fin 3) {n : ℕ}
         ((UpSinglet.basis).coord j)
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_baru`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L81).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_baru`**, a lemma, [line 81](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L81).
 
 > The gauge torus acts diagonally on the `baru` symbol components.
 
@@ -81,7 +81,7 @@ lemma repGauge_gaugeTorusGen_baru (i : Fin 4) (f : Fin 3) {n : ℕ}
         (((Basis.conj UpSinglet.basis)).coord j)
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_Q`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L89).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_Q`**, a lemma, [line 89](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L89).
 
 > The gauge torus acts diagonally on the `Q` symbol components.
 
@@ -93,7 +93,7 @@ lemma repGauge_gaugeTorusGen_Q (i : Fin 4) (f : Fin 3) {n : ℕ}
         ((QuarkDoublet.basis).coord j)
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_barQ`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L98).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_barQ`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L98).
 
 > The gauge torus acts diagonally on the `barQ` symbol components.
 
@@ -105,7 +105,7 @@ lemma repGauge_gaugeTorusGen_barQ (i : Fin 4) (f : Fin 3) {n : ℕ}
         (((Basis.conj QuarkDoublet.basis)).coord j)
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_L`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L106).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_L`**, a lemma, [line 106](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L106).
 
 > The gauge torus acts diagonally on the `L` symbol components.
 
@@ -117,7 +117,7 @@ lemma repGauge_gaugeTorusGen_L (i : Fin 4) (f : Fin 3) {n : ℕ}
         ((LeptonDoubletV.basis).coord j)
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_barL`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L115).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_barL`**, a lemma, [line 115](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L115).
 
 > The gauge torus acts diagonally on the `barL` symbol components.
 
@@ -129,7 +129,7 @@ lemma repGauge_gaugeTorusGen_barL (i : Fin 4) (f : Fin 3) {n : ℕ}
         (((Basis.conj LeptonDoubletV.basis)).coord j)
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_e`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L123).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_e`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L123).
 
 > The gauge torus acts diagonally on the `e` symbol components.
 
@@ -141,7 +141,7 @@ lemma repGauge_gaugeTorusGen_e (i : Fin 4) (f : Fin 3) {n : ℕ}
         ((LeptonSinglet.basis).coord j)
 ```
 
-**`StandardModel.FermionSector.repGauge_gaugeTorusGen_bare`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L132).
+**`StandardModel.FermionSector.repGauge_gaugeTorusGen_bare`**, a lemma, [line 132](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L132).
 
 > The gauge torus acts diagonally on the `bare` symbol components.
 
@@ -153,7 +153,7 @@ lemma repGauge_gaugeTorusGen_bare (i : Fin 4) (f : Fin 3) {n : ℕ}
         (((Basis.conj LeptonSinglet.basis)).coord j)
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightD`**, a def, [line 141](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L141).
+**`StandardModel.FermionSector.rangeGaugeWeightD`**, a def, [line 141](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L141).
 
 > The gauge weight decomposition of the range of the `d` symbols.
 
@@ -163,7 +163,7 @@ noncomputable def rangeGaugeWeightD (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (d f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarD`**, a def, [line 152](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L152).
+**`StandardModel.FermionSector.rangeGaugeWeightBarD`**, a def, [line 152](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L152).
 
 > The gauge weight decomposition of the range of the `bard` symbols.
 
@@ -173,7 +173,7 @@ noncomputable def rangeGaugeWeightBarD (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (bard f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightU`**, a def, [line 163](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L163).
+**`StandardModel.FermionSector.rangeGaugeWeightU`**, a def, [line 163](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L163).
 
 > The gauge weight decomposition of the range of the `u` symbols.
 
@@ -183,7 +183,7 @@ noncomputable def rangeGaugeWeightU (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (u f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarU`**, a def, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L174).
+**`StandardModel.FermionSector.rangeGaugeWeightBarU`**, a def, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L174).
 
 > The gauge weight decomposition of the range of the `baru` symbols.
 
@@ -193,7 +193,7 @@ noncomputable def rangeGaugeWeightBarU (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (baru f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightQ`**, a def, [line 185](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L185).
+**`StandardModel.FermionSector.rangeGaugeWeightQ`**, a def, [line 185](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L185).
 
 > The gauge weight decomposition of the range of the `Q` symbols.
 
@@ -203,7 +203,7 @@ noncomputable def rangeGaugeWeightQ (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (Q f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarQ`**, a def, [line 196](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L196).
+**`StandardModel.FermionSector.rangeGaugeWeightBarQ`**, a def, [line 196](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L196).
 
 > The gauge weight decomposition of the range of the `barQ` symbols.
 
@@ -213,7 +213,7 @@ noncomputable def rangeGaugeWeightBarQ (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (barQ f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightL`**, a def, [line 207](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L207).
+**`StandardModel.FermionSector.rangeGaugeWeightL`**, a def, [line 207](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L207).
 
 > The gauge weight decomposition of the range of the `L` symbols.
 
@@ -223,7 +223,7 @@ noncomputable def rangeGaugeWeightL (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (L f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarL`**, a def, [line 218](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L218).
+**`StandardModel.FermionSector.rangeGaugeWeightBarL`**, a def, [line 218](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L218).
 
 > The gauge weight decomposition of the range of the `barL` symbols.
 
@@ -233,7 +233,7 @@ noncomputable def rangeGaugeWeightBarL (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (barL f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightE`**, a def, [line 229](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L229).
+**`StandardModel.FermionSector.rangeGaugeWeightE`**, a def, [line 229](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L229).
 
 > The gauge weight decomposition of the range of the `e` symbols.
 
@@ -243,7 +243,7 @@ noncomputable def rangeGaugeWeightE (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (e f l))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarE`**, a def, [line 240](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L240).
+**`StandardModel.FermionSector.rangeGaugeWeightBarE`**, a def, [line 240](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L240).
 
 > The gauge weight decomposition of the range of the `bare` symbols.
 
@@ -253,7 +253,7 @@ noncomputable def rangeGaugeWeightBarE (f : Fin 3) {n : ℕ}
     GaugeWeightDecomposition repGauge (LinearMap.range (bare f l))
 ```
 
-**`StandardModel.FermionSector.derivSubmoduleGaugeWeight`**, an instance, [line 257](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L257).
+**`StandardModel.FermionSector.derivSubmoduleGaugeWeight`**, an instance, [line 257](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L257).
 
 > The gauge weight decomposition of the fermion derivative submodules, for any
 > number of covariant derivatives. It is the join, over families, derivative slots and the
@@ -270,7 +270,7 @@ noncomputable instance derivSubmoduleGaugeWeight (n : ℕ) :
 
 ## B. The support of the decomposition
 
-**`StandardModel.FermionSector.fermionGaugeWeights`**, a def, [line 293](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L293).
+**`StandardModel.FermionSector.fermionGaugeWeights`**, a def, [line 293](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L293).
 
 > The gauge weights carried by the fermion symbols, for each species the image of
 > its value weights, negated for the unbarred species (the symbols pair with the dual
@@ -280,7 +280,7 @@ noncomputable instance derivSubmoduleGaugeWeight (n : ℕ) :
 def fermionGaugeWeights : Finset GaugeWeight
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightD_supp`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L306).
+**`StandardModel.FermionSector.rangeGaugeWeightD_supp`**, a lemma, [line 306](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L306).
 
 > The support of the `d` range decomposition.
 
@@ -290,7 +290,7 @@ lemma rangeGaugeWeightD_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
       = Finset.univ.image (fun j : Fin 2 × Fin 3 => -(DownSinglet.valueGaugeWeight j))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarD_supp`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L311).
+**`StandardModel.FermionSector.rangeGaugeWeightBarD_supp`**, a lemma, [line 311](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L311).
 
 > The support of the `bard` range decomposition.
 
@@ -300,7 +300,7 @@ lemma rangeGaugeWeightBarD_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
       = Finset.univ.image (fun j : Fin 2 × Fin 3 => DownSinglet.valueGaugeWeight j)
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightU_supp`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L316).
+**`StandardModel.FermionSector.rangeGaugeWeightU_supp`**, a lemma, [line 316](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L316).
 
 > The support of the `u` range decomposition.
 
@@ -310,7 +310,7 @@ lemma rangeGaugeWeightU_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
       = Finset.univ.image (fun j : Fin 2 × Fin 3 => -(UpSinglet.valueGaugeWeight j))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarU_supp`**, a lemma, [line 321](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L321).
+**`StandardModel.FermionSector.rangeGaugeWeightBarU_supp`**, a lemma, [line 321](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L321).
 
 > The support of the `baru` range decomposition.
 
@@ -320,7 +320,7 @@ lemma rangeGaugeWeightBarU_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
       = Finset.univ.image (fun j : Fin 2 × Fin 3 => UpSinglet.valueGaugeWeight j)
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightQ_supp`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L326).
+**`StandardModel.FermionSector.rangeGaugeWeightQ_supp`**, a lemma, [line 326](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L326).
 
 > The support of the `Q` range decomposition.
 
@@ -330,7 +330,7 @@ lemma rangeGaugeWeightQ_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
       = Finset.univ.image (fun j : Fin 2 × Fin 3 × Fin 2 => -(QuarkDoublet.valueGaugeWeight j))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarQ_supp`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L331).
+**`StandardModel.FermionSector.rangeGaugeWeightBarQ_supp`**, a lemma, [line 331](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L331).
 
 > The support of the `barQ` range decomposition.
 
@@ -340,7 +340,7 @@ lemma rangeGaugeWeightBarQ_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
       = Finset.univ.image (fun j : Fin 2 × Fin 3 × Fin 2 => QuarkDoublet.valueGaugeWeight j)
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightL_supp`**, a lemma, [line 336](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L336).
+**`StandardModel.FermionSector.rangeGaugeWeightL_supp`**, a lemma, [line 336](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L336).
 
 > The support of the `L` range decomposition.
 
@@ -350,7 +350,7 @@ lemma rangeGaugeWeightL_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
       = Finset.univ.image (fun j : Fin 2 × Fin 2 => -(LeptonDoubletV.valueGaugeWeight j))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarL_supp`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L341).
+**`StandardModel.FermionSector.rangeGaugeWeightBarL_supp`**, a lemma, [line 341](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L341).
 
 > The support of the `barL` range decomposition.
 
@@ -360,7 +360,7 @@ lemma rangeGaugeWeightBarL_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
       = Finset.univ.image (fun j : Fin 2 × Fin 2 => LeptonDoubletV.valueGaugeWeight j)
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightE_supp`**, a lemma, [line 346](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L346).
+**`StandardModel.FermionSector.rangeGaugeWeightE_supp`**, a lemma, [line 346](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L346).
 
 > The support of the `e` range decomposition.
 
@@ -370,7 +370,7 @@ lemma rangeGaugeWeightE_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ Fin 
       = Finset.univ.image (fun j : Fin 2 => -(LeptonSinglet.valueGaugeWeight j))
 ```
 
-**`StandardModel.FermionSector.rangeGaugeWeightBarE_supp`**, a lemma, [line 351](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L351).
+**`StandardModel.FermionSector.rangeGaugeWeightBarE_supp`**, a lemma, [line 351](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L351).
 
 > The support of the `bare` range decomposition.
 
@@ -380,7 +380,7 @@ lemma rangeGaugeWeightBarE_supp (f : Fin 3) {n : ℕ} (l : Fin n → Fin 1 ⊕ F
       = Finset.univ.image (fun j : Fin 2 => LeptonSinglet.valueGaugeWeight j)
 ```
 
-**`StandardModel.FermionSector.derivSubmoduleGaugeWeight_supp`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L359).
+**`StandardModel.FermionSector.derivSubmoduleGaugeWeight_supp`**, a lemma, [line 359](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean#L359).
 
 > The support of the gauge weight decomposition of the fermion derivative
 > submodules is the set of gauge weights of the ten species, independent of the number of
@@ -397,4 +397,4 @@ lemma derivSubmoduleGaugeWeight_supp (n : ℕ) :
 
 ## Sources
 
-- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean)
+- [PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/Deriv/GaugeWeight.lean)

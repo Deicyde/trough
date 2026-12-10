@@ -8,7 +8,7 @@ proof: formalized
 
 # Trace-class operators (Physlib)
 
-The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic`, [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean): 11 declarations, 11 with a docstring.
+The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic`, [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean): 11 declarations, 11 with a docstring.
 
 > The sums of rank-one operators that have a trace.
 
@@ -35,7 +35,7 @@ The module `Physlib.Mathematics.ForMathlib.HilbertSpace.TraceClass.Basic`, [Phys
 
 ## A. Trace-class operators
 
-**`ContinuousLinearMap.HasRankOneSum`**, a structure, [line 59](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L59).
+**`ContinuousLinearMap.HasRankOneSum`**, a structure, [line 59](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L59).
 
 > The operator `T` is the sum `∑ |xₙ⟩⟨yₙ|` and both `∑ ‖xₙ‖²` and `∑ ‖yₙ‖²` are finite.
 
@@ -49,7 +49,7 @@ structure HasRankOneSum (x y : ℕ → H) (T : H →L[ℂ] H) : Prop where
   hasSum : HasSum (fun n ↦ rankOne ℂ (x n) (y n)) T
 ```
 
-**`ContinuousLinearMap.IsTraceClass`**, a def, [line 69](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L69).
+**`ContinuousLinearMap.IsTraceClass`**, a def, [line 69](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L69).
 
 > An operator is trace class if it is a sum `∑ |xₙ⟩⟨yₙ|` with finite `∑ ‖xₙ‖²` and
 > `∑ ‖yₙ‖²`.
@@ -60,7 +60,7 @@ def IsTraceClass (T : H →L[ℂ] H) : Prop
 
 ## B. The diagonal sum does not depend on the basis
 
-**`ContinuousLinearMap.HasRankOneSum.summable_inner_mul_inner`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L78).
+**`ContinuousLinearMap.HasRankOneSum.summable_inner_mul_inner`**, a lemma, [line 78](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L78).
 
 > The double series of the diagonal entries converges absolutely.
 
@@ -69,7 +69,7 @@ lemma summable_inner_mul_inner (h : HasRankOneSum x y T) (b : HilbertBasis ι �
     Summable fun p : ℕ × ι ↦ ⟪y p.1, b p.2⟫_ℂ * ⟪b p.2, x p.1⟫_ℂ
 ```
 
-**`ContinuousLinearMap.HasRankOneSum.hasSum_inner`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L86).
+**`ContinuousLinearMap.HasRankOneSum.hasSum_inner`**, a lemma, [line 86](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L86).
 
 > The sum of the diagonal entries `⟪bᵢ, T bᵢ⟫` is `∑ ⟪yₙ, xₙ⟫` in every Hilbert basis.
 
@@ -80,7 +80,7 @@ lemma hasSum_inner (h : HasRankOneSum x y T) (b : HilbertBasis ι ℂ H) :
 
 ## C. Products with bounded operators and adjoints
 
-**`ContinuousLinearMap.HasRankOneSum.mul_left`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L96).
+**`ContinuousLinearMap.HasRankOneSum.mul_left`**, a lemma, [line 96](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L96).
 
 > The product `A T` is the sum of the rank-one operators `|A xₙ⟩⟨yₙ|`.
 
@@ -88,7 +88,7 @@ lemma hasSum_inner (h : HasRankOneSum x y T) (b : HilbertBasis ι ℂ H) :
 lemma mul_left (h : HasRankOneSum x y T) (A : H →L[ℂ] H) : HasRankOneSum (A ∘ x) y (A * T)
 ```
 
-**`ContinuousLinearMap.HasRankOneSum.star`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L107).
+**`ContinuousLinearMap.HasRankOneSum.star`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L107).
 
 > The adjoint `T⋆` is the sum of the rank-one operators `|yₙ⟩⟨xₙ|`.
 
@@ -96,7 +96,7 @@ lemma mul_left (h : HasRankOneSum x y T) (A : H →L[ℂ] H) : HasRankOneSum (A 
 lemma star (h : HasRankOneSum x y T) : HasRankOneSum y x (star T)
 ```
 
-**`ContinuousLinearMap.HasRankOneSum.mul_right`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L113).
+**`ContinuousLinearMap.HasRankOneSum.mul_right`**, a lemma, [line 113](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L113).
 
 > The product `T A` is the sum of the rank-one operators `|xₙ⟩⟨A⋆ yₙ|`.
 
@@ -107,7 +107,7 @@ lemma mul_right (h : HasRankOneSum x y T) (A : H →L[ℂ] H) :
 
 ## D. The diagonal of a trace-class operator
 
-**`ContinuousLinearMap.IsTraceClass.summable_inner`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L126).
+**`ContinuousLinearMap.IsTraceClass.summable_inner`**, a lemma, [line 126](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L126).
 
 > The diagonal of a trace-class operator is summable in every Hilbert basis.
 
@@ -118,7 +118,7 @@ lemma summable_inner (hT : T.IsTraceClass) (b : HilbertBasis ι ℂ H) :
 
 ## E. Constructing trace-class operators
 
-**`ContinuousLinearMap.IsTraceClass.of_hasSum`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L135).
+**`ContinuousLinearMap.IsTraceClass.of_hasSum`**, a lemma, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L135).
 
 > A sum `∑ |xₖ⟩⟨yₖ|` with finite `∑ ‖xₖ‖²` and `∑ ‖yₖ‖²` is trace class, even if there are
 > uncountably many `k`. Only countably many `xₖ` are nonzero.
@@ -129,7 +129,7 @@ lemma of_hasSum {x y : κ → H} (hx : Summable fun k ↦ ‖x k‖ ^ 2)
     T.IsTraceClass
 ```
 
-**`ContinuousLinearMap.IsTraceClass.add`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L151).
+**`ContinuousLinearMap.IsTraceClass.add`**, a lemma, [line 151](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L151).
 
 > The sum of two trace-class operators is trace class.
 
@@ -137,7 +137,7 @@ lemma of_hasSum {x y : κ → H} (hx : Summable fun k ↦ ‖x k‖ ^ 2)
 lemma add (hS : S.IsTraceClass) (hT : T.IsTraceClass) : (S + T).IsTraceClass
 ```
 
-**`ContinuousLinearMap.IsTraceClass.mul`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L162).
+**`ContinuousLinearMap.IsTraceClass.mul`**, a lemma, [line 162](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean#L162).
 
 > The product `R S` is trace class if `∑ ‖R bᵢ‖²` and `∑ ‖S⋆ bᵢ‖²` are finite for a Hilbert
 > basis `bᵢ`. It is the sum of the rank-one operators `|R bᵢ⟩⟨S⋆ bᵢ|`.
@@ -158,4 +158,4 @@ Its declarations' statements use no declaration of another module with an articl
 
 ## Sources
 
-- [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean)
+- [Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean)

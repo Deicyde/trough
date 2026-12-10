@@ -8,7 +8,7 @@ proof: formalized
 
 # The Magnetic Field (TemperedDistributional/MagneticField)
 
-The module `Physlib.Electromagnetism.TemperedDistributional.MagneticField`, [Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean): 6 declarations, 1 with a docstring.
+The module `Physlib.Electromagnetism.TemperedDistributional.MagneticField`, [Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean): 6 declarations, 1 with a docstring.
 
 ## i. Overview
 
@@ -27,7 +27,7 @@ The module `Physlib.Electromagnetism.TemperedDistributional.MagneticField`, [Phy
 
 ## A. Magnetic field matrix for distributions
 
-**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L60).
+**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix`**, a def, [line 60](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L60).
 
 > The magnetic field matrix of an electromagnetic potential which is a distribution.
 
@@ -39,7 +39,7 @@ noncomputable def magneticFieldMatrix {d} (c : SpeedOfLight) :
 
 ### A.1. Magnetic field matrix in terms of vector potentials
 
-**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_eq_vectorPotential`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L80).
+**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_eq_vectorPotential`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L80).
 
 ```lean
 lemma magneticFieldMatrix_eq_vectorPotential {c : SpeedOfLight}
@@ -51,7 +51,7 @@ lemma magneticFieldMatrix_eq_vectorPotential {c : SpeedOfLight}
     EuclideanSpace.basisFun (Fin d) ℝ i ⊗ₜ[ℝ] EuclideanSpace.basisFun (Fin d) ℝ j
 ```
 
-**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_basis_repr_eq_vector_potential`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L98).
+**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_basis_repr_eq_vector_potential`**, a lemma, [line 98](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L98).
 
 ```lean
 lemma magneticFieldMatrix_basis_repr_eq_vector_potential {c : SpeedOfLight}
@@ -63,7 +63,7 @@ lemma magneticFieldMatrix_basis_repr_eq_vector_potential {c : SpeedOfLight}
       Space.distSpaceDeriv i (A.vectorPotential c) ε j
 ```
 
-**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_distSpaceDeriv_basis_repr_eq_vector_potential`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L107).
+**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_distSpaceDeriv_basis_repr_eq_vector_potential`**, a lemma, [line 107](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L107).
 
 ```lean
 lemma magneticFieldMatrix_distSpaceDeriv_basis_repr_eq_vector_potential {c : SpeedOfLight}
@@ -77,7 +77,7 @@ lemma magneticFieldMatrix_distSpaceDeriv_basis_repr_eq_vector_potential {c : Spe
 
 ### A.2. The magnetic field matrix in terms of the field strength
 
-**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_basis_repr_eq_fieldStrength`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L123).
+**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_basis_repr_eq_fieldStrength`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L123).
 
 ```lean
 lemma magneticFieldMatrix_basis_repr_eq_fieldStrength {c : SpeedOfLight}
@@ -91,7 +91,7 @@ lemma magneticFieldMatrix_basis_repr_eq_fieldStrength {c : SpeedOfLight}
 
 ### A.3. Magnetic field matrix in 1d
 
-**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_one_dim_eq_zero`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L148).
+**`Electromagnetism.TempDistElectromagneticPotential.magneticFieldMatrix_one_dim_eq_zero`**, a lemma, [line 148](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean#L148).
 
 ```lean
 lemma magneticFieldMatrix_one_dim_eq_zero {c : SpeedOfLight}
@@ -106,4 +106,4 @@ lemma magneticFieldMatrix_one_dim_eq_zero {c : SpeedOfLight}
 
 ## Sources
 
-- [Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean)
+- [Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean)

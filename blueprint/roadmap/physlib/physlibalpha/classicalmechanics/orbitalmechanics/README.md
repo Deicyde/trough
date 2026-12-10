@@ -1,6 +1,6 @@
 # OrbitalMechanics
 
-The folder [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/](https://github.com/leanprover-community/physlib/tree/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics): 27 modules, an article each, in path order.
+The folder [PhyslibAlpha/ClassicalMechanics/OrbitalMechanics/](https://github.com/leanprover-community/physlib/tree/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalMechanics/OrbitalMechanics): 27 modules, an article each, in path order.
 
 ## [The Newtonian two-body reduction to Optimality over normalized…](part-01/README.md)
 

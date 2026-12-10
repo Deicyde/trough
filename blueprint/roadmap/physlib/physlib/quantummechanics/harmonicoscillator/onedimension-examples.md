@@ -8,7 +8,7 @@ proof: formalized
 
 # Examples: 1d Quantum Harmonic Oscillator
 
-The module `Physlib.QuantumMechanics.HarmonicOscillator.OneDimension.Examples`, [Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean): 1 declaration, 1 with a docstring.
+The module `Physlib.QuantumMechanics.HarmonicOscillator.OneDimension.Examples`, [Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean): 1 declaration, 1 with a docstring.
 
 > This module gives simple examples of how to use the
 > `QuantumMechanics.OneDimension.HarmonicOscillator` API.
@@ -21,7 +21,7 @@ The module `Physlib.QuantumMechanics.HarmonicOscillator.OneDimension.Examples`, 
 > lake env lean Physlib/QuantumMechanics/OneDimension/HarmonicOscillator/Examples.lean
 > ```
 
-**`QuantumMechanics.OneDimension.HarmonicOscillator.Examples.Q`**, a def, [line 34](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean#L34).
+**`QuantumMechanics.OneDimension.HarmonicOscillator.Examples.Q`**, a def, [line 34](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean#L34).
 
 > A concrete harmonic oscillator with `m = 1`, `ω = 1`.
 
@@ -35,4 +35,4 @@ noncomputable def Q : HarmonicOscillator
 
 ## Sources
 
-- [Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean)
+- [Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean)

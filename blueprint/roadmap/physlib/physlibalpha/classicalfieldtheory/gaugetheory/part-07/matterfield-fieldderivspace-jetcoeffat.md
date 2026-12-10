@@ -8,7 +8,7 @@ proof: formalized
 
 # The transformation law of a derivative symbol
 
-The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.JetCoeffAt`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean): 6 declarations, 6 with a docstring; 3 private, not shown.
+The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDerivSpace.JetCoeffAt`, [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean): 6 declarations, 6 with a docstring; 3 private, not shown.
 
 > The gauge action on a derivative symbol as a Leibniz convolution of base-point Taylor
 > coefficients.
@@ -54,7 +54,7 @@ The module `PhyslibAlpha.ClassicalFieldTheory.GaugeTheory.MatterField.FieldDeriv
 
 ### A.1. The coefficient at a multiset of directions
 
-**`FieldDerivSpace.jetCoeffAt`**, a def, [line 88](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L88).
+**`FieldDerivSpace.jetCoeffAt`**, a def, [line 88](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L88).
 
 > The base-point Taylor coefficient at `x` derivatives of a jet of endomorphisms of `V`,
 > obtained by differentiating `x` times and evaluating at the base point. It is the `V`-valued
@@ -66,7 +66,7 @@ noncomputable def jetCoeffAt (x : Multiset (Fin 1 ⊕ Fin 3)) :
     SpaceTimeAlgebra ⊗[ℂ] Module.End ℂ V →ₗ[ℂ] Module.End ℂ V
 ```
 
-**`FieldDerivSpace.jetCoeffAt_tmul`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L95).
+**`FieldDerivSpace.jetCoeffAt_tmul`**, a lemma, [line 95](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L95).
 
 > On a pure coefficient `f ⊗ T` the Taylor coefficient is the base-point Taylor
 > coefficient of `f` times `T`.
@@ -77,7 +77,7 @@ lemma jetCoeffAt_tmul (x : Multiset (Fin 1 ⊕ Fin 3)) (f : SpaceTimeAlgebra) (T
       = constantCoeff (SpaceTimeAlgebra.iteratedPDeriv x f) • T
 ```
 
-**`FieldDerivSpace.jetCoeffAt_apply`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L102).
+**`FieldDerivSpace.jetCoeffAt_apply`**, a lemma, [line 102](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L102).
 
 > The Taylor coefficient of a jet of endomorphisms, evaluated at a vector, is the Taylor
 > coefficient of the `V`-valued jet obtained by feeding that vector to the coefficient.
@@ -90,7 +90,7 @@ lemma jetCoeffAt_apply (x : Multiset (Fin 1 ⊕ Fin 3))
         (TensorProduct.mk ℂ SpaceTimeAlgebra V)) c v))
 ```
 
-**`FieldDerivSpace.jetCoeffAt_jetCoeff`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L120).
+**`FieldDerivSpace.jetCoeffAt_jetCoeff`**, a lemma, [line 120](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L120).
 
 > The Taylor coefficients of the gauge coefficient are the Taylor coefficients of the
 > representation. `jetCoeff rep U` reproduces `rep U` on constant jets, and both sides of
@@ -109,7 +109,7 @@ lemma jetCoeffAt_jetCoeff [Module.Free ℂ V] [Module.Finite ℂ V]
 
 ### B.2. The action of a coefficient on a derivative monomial
 
-**`FieldDerivSpace.symbolAction_basis_tmul`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L174).
+**`FieldDerivSpace.symbolAction_basis_tmul`**, a lemma, [line 174](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L174).
 
 > A coefficient acts on the derivative symbol `∂_s ψ_φ` by the all-orders Leibniz
 > convolution of its base-point Taylor coefficients. Each splitting `s = s₁ + s₂` of the
@@ -130,7 +130,7 @@ lemma symbolAction_basis_tmul (c : SpaceTimeAlgebra ⊗[ℂ] Module.End ℂ V)
 
 ### B.3. The gauge action on a derivative symbol
 
-**`FieldDerivSpace.repDual_basis_tmul`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L204).
+**`FieldDerivSpace.repDual_basis_tmul`**, a lemma, [line 204](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean#L204).
 
 > The transformation law of the derivative symbol `∂_s ψ_φ` under the jet gauge group,
 > the all-orders Leibniz convolution of the dual representation coefficients
@@ -163,4 +163,4 @@ lemma repDual_basis_tmul [Module.Free ℂ V] [Module.Finite ℂ V]
 
 ## Sources
 
-- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean)
+- [PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/PhyslibAlpha/ClassicalFieldTheory/GaugeTheory/MatterField/FieldDerivSpace/JetCoeffAt.lean)

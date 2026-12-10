@@ -1,6 +1,6 @@
 {
  "schema": "trough-physlib/v1",
- "rev": "aca50c2edfa07de64dd422beacd8e35d683a9228",
+ "rev": "7e0bd142f6b8a8cb93a262a176659e99affa052e",
  "modules": [
   {
    "file": "Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean",
@@ -2090,21 +2090,65 @@
    "file": "Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean",
    "module": "Physlib.QuantumMechanics.HilbertSpaces.DensityOperator",
    "title": "Density operators",
-   "doc": "The positive trace-class operators of trace one on the Hilbert space of a quantum system.\n\n## i. Overview\n\nA density operator of a quantum system is a positive trace-class operator of trace one on its\nHilbert space. The Hilbert space can have any dimension.\n\n## ii. Key results\n\n- `QuantumMechanics.DensityOperator` : the density operators.\n\n## iii. Table of contents\n\n- A. Density operators\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis, Section\n  VI.6. [ref: Reed1972]",
+   "doc": "The positive trace-class operators of trace one on the Hilbert space of a quantum system.\n\n## i. Overview\n\nA density operator of a quantum system is a positive trace-class operator of trace one on its\nHilbert space. The Hilbert space can have any dimension.\n\nThe state of a density operator `ρ` assigns the value `tr (ρ A)` to a bounded operator `A`.\nDifferent density operators give different states.\n\n## ii. Key results\n\n- `QuantumMechanics.DensityOperator` : the density operators.\n- `QuantumMechanics.DensityOperator.ofOperator` : a positive operator whose diagonal entries sum to\n  one is a density operator.\n- `QuantumMechanics.DensityOperator.toState` : the state of a density operator.\n- `QuantumMechanics.DensityOperator.toState_injective` : different density operators give\n  different states.\n\n## iii. Table of contents\n\n- A. Density operators\n- B. The state of a density operator\n\n## iv. References\n\n* Reed and Simon, Methods of Modern Mathematical Physics, Vol. I: Functional Analysis, Section\n  VI.6. [ref: Reed1972]",
    "copyright": "2026 Tom Ole Diem",
    "sections": [
     {
-     "line": 45,
+     "line": 58,
      "text": "## A. Density operators"
+    },
+    {
+     "line": 73,
+     "text": "## B. The state of a density operator"
     }
    ],
    "declarations": [
     {
      "name": "QuantumMechanics.DensityOperator",
      "kind": "abbrev",
-     "line": 49,
+     "line": 62,
      "doc": "A density operator is a positive trace-class operator of trace one.",
      "statement": "abbrev DensityOperator",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.DensityOperator.ofOperator",
+     "kind": "def",
+     "line": 68,
+     "doc": "A positive operator is a density operator if its diagonal entries in a Hilbert basis sum to\none.",
+     "statement": "def ofOperator {ρ : 𝓑(H)} (hρ : 0 ≤ ρ) (b : HilbertBasis ι ℂ H)\n    (h : HasSum (fun i ↦ ⟪b i, ρ (b i)⟫_ℂ) 1) : DensityOperator H",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.DensityOperator.toState",
+     "kind": "def",
+     "line": 76,
+     "doc": "The state of a density operator `ρ` assigns the value `tr (ρ A)` to the operator `A`.",
+     "statement": "noncomputable def toState (ρ : DensityOperator H) : (quantum H).State",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.DensityOperator.extend_toState",
+     "kind": "lemma",
+     "line": 84,
+     "doc": "The state of `ρ` sends `A` to `tr (ρ A)`.",
+     "statement": "lemma extend_toState (ρ : DensityOperator H) (A : 𝓑(H)) :\n    ρ.toState.extend A = (ρ.val.mulRight A).trace",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.DensityOperator.toState_apply",
+     "kind": "lemma",
+     "line": 91,
+     "doc": "The expectation of `A` in the state of `ρ` is the real part of `tr (ρ A)`.",
+     "statement": "lemma toState_apply (ρ : DensityOperator H) (A : (quantum H).Observables) :\n    ρ.toState A = (ρ.val.mulRight A).trace.re",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.DensityOperator.toState_injective",
+     "kind": "lemma",
+     "line": 97,
+     "doc": "Different density operators give different states.",
+     "statement": "lemma toState_injective : Function.Injective (toState (H := H))",
      "sorry": false
     }
    ],
@@ -2356,21 +2400,57 @@
    "file": "Physlib/QuantumMechanics/HilbertSpaces/FiniteTarget/Operators.lean",
    "module": "Physlib.QuantumMechanics.HilbertSpaces.FiniteTarget.Operators",
    "title": "Matrices as operators on a finite target Hilbert space",
-   "doc": "## i. Overview\n\nA square matrix indexed by `d` acts on `𝓗[d]` through the standard basis. `toOperator` packages\nthis as a star algebra equivalence between `Matrix d d ℂ` and the bounded operators `𝓑(𝓗[d])`, so\nthat products, adjoints and unitaries of matrices correspond to those of operators. Identities\nbetween operators can then be proved by computing with matrices, and general results such as\n`IsSelfAdjoint.map` and `Unitary.map_mem` transfer self-adjointness and unitarity.\n\n## ii. Key results\n\n- `FiniteHilbertSpace.toOperator` : square matrices as operators on `𝓗[d]`.\n\n## iii. Table of contents\n\n- A. Matrices as operators\n\n## iv. References\n\n* None.",
+   "doc": "## i. Overview\n\nA square matrix indexed by `d` acts on `𝓗[d]` through the standard basis. `toOperator` packages\nthis as a star algebra equivalence between `Matrix d d ℂ` and the bounded operators `𝓑(𝓗[d])`, so\nthat products, adjoints and unitaries of matrices correspond to those of operators. Identities\nbetween operators can then be proved by computing with matrices, and general results such as\n`IsSelfAdjoint.map` and `Unitary.map_mem` transfer self-adjointness and unitarity.\n\n`cstarToOperator` lifts this identification to the C⋆-algebra `CStarMatrix d d ℂ` of square\nmatrices with the operator norm. We also record that the canonical block matrix of standard\nmatrix units `(i, j) ↦ toOperator (Matrix.single i j 1)` is positive in `CStarMatrix d d 𝓑(𝓗[d])`.\n\n## ii. Key results\n\n- `FiniteHilbertSpace.toOperator` : square matrices as operators on `𝓗[d]`.\n- `FiniteHilbertSpace.cstarToOperator` : C⋆-matrices as operators on `𝓗[d]`.\n- `FiniteHilbertSpace.cstarMatrix_toOperator_single_nonneg` : positivity of the canonical block\n  matrix of standard matrix units on `𝓗[d]`.\n\n## iii. Table of contents\n\n- A. Matrices as operators\n- B. C⋆-matrices as operators\n\n## iv. References\n\n* None.",
    "copyright": "2026 Daniel Leonforte",
    "sections": [
     {
-     "line": 46,
+     "line": 56,
      "text": "## A. Matrices as operators"
+    },
+    {
+     "line": 100,
+     "text": "## B. C⋆-matrices as operators"
     }
    ],
    "declarations": [
     {
      "name": "QuantumMechanics.FiniteHilbertSpace.toOperator",
      "kind": "def",
-     "line": 54,
+     "line": 64,
      "doc": "Square matrices as operators on `𝓗[d]`, via the standard basis. This is a star algebra\nequivalence, so products, adjoints and unitaries correspond.",
      "statement": "noncomputable def toOperator : Matrix d d ℂ ≃⋆ₐ[ℂ] 𝓑(FiniteHilbertSpace d)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.FiniteHilbertSpace.cstarMatrix_toOperator_single_nonneg",
+     "kind": "lemma",
+     "line": 69,
+     "doc": "The block matrix of standard matrix units `(i, j) ↦ toOperator (Matrix.single i j 1)` is a\npositive element of `CStarMatrix d d 𝓑(𝓗[d])`.",
+     "statement": "lemma cstarMatrix_toOperator_single_nonneg :\n    (0 : CStarMatrix d d 𝓑(FiniteHilbertSpace d)) ≤\n      CStarMatrix.ofMatrix (Matrix.of fun i j => toOperator (Matrix.single i j 1))",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.FiniteHilbertSpace.cstarToOperator",
+     "kind": "def",
+     "line": 108,
+     "doc": "C⋆-matrices as operators on `𝓗[d]`, via the standard basis. This is a star algebra\nequivalence between `CStarMatrix d d ℂ` and `𝓑(𝓗[d])`.",
+     "statement": "noncomputable def cstarToOperator : CStarMatrix d d ℂ ≃⋆ₐ[ℂ] 𝓑(FiniteHilbertSpace d)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.FiniteHilbertSpace.cstarToOperator_ofMatrix",
+     "kind": "lemma",
+     "line": 114,
+     "doc": "Applying `cstarToOperator` to a matrix wrapped with `CStarMatrix.ofMatrix` agrees with\n`toOperator`.",
+     "statement": "lemma cstarToOperator_ofMatrix (M : Matrix d d ℂ) :\n    cstarToOperator (CStarMatrix.ofMatrix M) = toOperator M",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.FiniteHilbertSpace.cstarToOperator_symm_apply",
+     "kind": "lemma",
+     "line": 120,
+     "doc": "The matrix entries of an operator under `cstarToOperator.symm` agree with those under\n`toOperator.symm`.",
+     "statement": "lemma cstarToOperator_symm_apply (A : 𝓑(FiniteHilbertSpace d)) (i j : d) :\n    cstarToOperator.symm A i j = toOperator.symm A i j",
      "sorry": false
     }
    ],
@@ -3146,6 +3226,328 @@
      "line": 99,
      "doc": "",
      "statement": "lemma phaseT_mem_unitary : phaseT ∈ unitary 𝓑(Qubit)",
+     "sorry": false
+    }
+   ],
+   "private": 0,
+   "aliases": 0,
+   "informal": 0
+  },
+  {
+   "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean",
+   "module": "Physlib.QuantumMechanics.HilbertSpaces.Qubit.PauliChannel",
+   "title": "Qubit Pauli channels",
+   "doc": "The Fujiwara–Algoet tetrahedron, qubit Pauli maps on `𝓑(Qubit)`, their complete positivity\ncharacterization, and the induced `QuantumChannel Qubit Qubit` channels.\n\n## i. Overview\n\nBounded linear operators on the single-qubit Hilbert space `Qubit` form the C⋆-algebra `𝓑(Qubit)`,\nwhich is star-algebra isomorphic to `Matrix (Fin 2) (Fin 2) ℂ` via `FiniteHilbertSpace.toOperator`\nand to `CStarMatrix (Fin 2) (Fin 2) ℂ` via `FiniteHilbertSpace.cstarToOperator`.\n\nThe file is organized around four definitions:\n\n1. `QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron`: the predicate on three real parameters\n   `(lx, ly, lz)` cutting out the closed tetrahedron `0 ≤ 1 + lx + ly + lz`,\n   `0 ≤ 1 + lx - ly - lz`, `0 ≤ 1 - lx + ly - lz`, `0 ≤ 1 - lx - ly + lz`. It contains the\n   identity vertex `(1, 1, 1)`, the depolarizing segment `[-1/3, 1]`, is contained in `[-1, 1]³`,\n   is convex, and is closed under componentwise multiplication.\n2. `QuantumMechanics.Qubit.pauliConj`: conjugation by a Pauli gate `Qubit.pauli μ` (`μ : Fin 4`)\n   as a unital star-algebra automorphism of `𝓑(Qubit)`, which is completely positive and\n   trace-preserving.\n3. `QuantumMechanics.Qubit.pauliMap`: the unital, trace-preserving qubit Pauli map on `𝓑(Qubit)`,\n   defined as an affine combination of the four Pauli conjugations scaling `pauli 1`, `pauli 2`,\n   and `pauli 3` by `lx`, `ly`, and `lz`. It is completely positive if and only if\n   `IsFujiwaraAlgoetTetrahedron lx ly lz` (`pauliMap_isCompletelyPositive_iff`): sufficiency\n   follows from complete positivity of the four Pauli conjugations, and necessity follows by\n   evaluating `pauliMap` on the canonical positive Choi input\n   `cstarMatrix_toOperator_single_nonneg`, transporting to `CStarMatrix` along\n   `cstarToOperator.symm`, and conjugating by four Bell witnesses.\n4. `QuantumMechanics.Qubit.pauliChannel`: the bundled `QuantumChannel Qubit Qubit` built via\n   `Channel.completelyPositiveEquiv.symm`, whose composition multiplies the three Pauli eigenvalues\n   componentwise.\n\n## ii. Key results\n\n- `QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron` : the Fujiwara–Algoet tetrahedron\n  predicate, with closure under multiplication (`IsFujiwaraAlgoetTetrahedron.mul`) and convex\n  combinations (`IsFujiwaraAlgoetTetrahedron.convex`).\n- `QuantumMechanics.Qubit.pauliConj` : conjugation by a Pauli gate as a unital `ℂ`-star-algebra\n  homomorphism on `𝓑(Qubit)`.\n- `QuantumMechanics.Qubit.pauliMap` : the unital trace-preserving qubit Pauli map on `𝓑(Qubit)`.\n- `QuantumMechanics.Qubit.pauliMap_trace` : every qubit Pauli map preserves `LinearMap.trace`.\n- `QuantumMechanics.Qubit.pauliMap_comp` : composition multiplies Pauli eigenvalues componentwise.\n- `QuantumMechanics.Qubit.pauliMap_isCompletelyPositive_iff` : the Fujiwara–Algoet complete\n  positivity characterization of qubit Pauli maps on `𝓑(Qubit)`.\n- `QuantumMechanics.Qubit.pauliChannel` : the bundled `QuantumChannel Qubit Qubit`, with identity\n  `pauliChannel_id` and composition `pauliChannel_comp`.\n\n## iii. Table of contents\n\n- A. The Fujiwara–Algoet tetrahedron\n- B. Pauli conjugations\n- C. Qubit Pauli maps\n  - C.1. Matrix entries and algebraic properties\n  - C.2. Complete positivity\n- D. Qubit Pauli quantum channels\n\n## iv. References\n\n* A. Fujiwara and P. Algoet, One-to-one parametrization of quantum channels, Phys. Rev. A 59,\n  3290–3294 (1999). [ref: fujiwara_algoet_1999]\n* M. A. Nielsen and I. L. Chuang, Quantum Computation and Quantum Information, Cambridge\n  University Press (2010). [ref: nielsen_chuang_qci]",
+   "copyright": "2026 Mehardeep Singh",
+   "sections": [
+    {
+     "line": 87,
+     "text": "## A. The Fujiwara–Algoet tetrahedron"
+    },
+    {
+     "line": 156,
+     "text": "## B. Pauli conjugations"
+    },
+    {
+     "line": 219,
+     "text": "## C. Qubit Pauli maps\n\n### C.1. Matrix entries and algebraic properties"
+    },
+    {
+     "line": 418,
+     "text": "### C.2. Complete positivity"
+    },
+    {
+     "line": 497,
+     "text": "## D. Qubit Pauli quantum channels"
+    }
+   ],
+   "declarations": [
+    {
+     "name": "QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron",
+     "kind": "def",
+     "line": 95,
+     "doc": "The Fujiwara–Algoet tetrahedron condition on the three real Pauli eigenvalues of a qubit\nPauli map.",
+     "statement": "def IsFujiwaraAlgoetTetrahedron (lx ly lz : ℝ) : Prop",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.one",
+     "kind": "lemma",
+     "line": 102,
+     "doc": "The identity Pauli parameters `(1, 1, 1)` lie in the Fujiwara–Algoet tetrahedron.",
+     "statement": "lemma one : IsFujiwaraAlgoetTetrahedron 1 1 1",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.zero",
+     "kind": "lemma",
+     "line": 106,
+     "doc": "The completely depolarizing parameters `(0, 0, 0)` lie in the Fujiwara–Algoet tetrahedron.",
+     "statement": "lemma zero : IsFujiwaraAlgoetTetrahedron 0 0 0",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.depolarizing",
+     "kind": "lemma",
+     "line": 111,
+     "doc": "Isotropic depolarizing parameters `(p, p, p)` lie in the Fujiwara–Algoet tetrahedron whenever\n`-1 / 3 ≤ p ≤ 1`.",
+     "statement": "lemma depolarizing {p : ℝ} (hlo : -(1 / 3 : ℝ) ≤ p) (hhi : p ≤ 1) :\n    IsFujiwaraAlgoetTetrahedron p p p",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.abs_le_one",
+     "kind": "lemma",
+     "line": 117,
+     "doc": "Every parameter triple in the Fujiwara–Algoet tetrahedron lies in the closed unit cube\n`[-1, 1]³`.",
+     "statement": "lemma abs_le_one {lx ly lz : ℝ} (h : IsFujiwaraAlgoetTetrahedron lx ly lz) :\n    |lx| ≤ 1 ∧ |ly| ≤ 1 ∧ |lz| ≤ 1",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.mul",
+     "kind": "lemma",
+     "line": 124,
+     "doc": "The Fujiwara–Algoet tetrahedron is closed under componentwise multiplication.",
+     "statement": "lemma mul {lx₁ ly₁ lz₁ lx₂ ly₂ lz₂ : ℝ}\n    (h₁ : IsFujiwaraAlgoetTetrahedron lx₁ ly₁ lz₁)\n    (h₂ : IsFujiwaraAlgoetTetrahedron lx₂ ly₂ lz₂) :\n    IsFujiwaraAlgoetTetrahedron (lx₁ * lx₂) (ly₁ * ly₂) (lz₁ * lz₂)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.IsFujiwaraAlgoetTetrahedron.convex",
+     "kind": "lemma",
+     "line": 137,
+     "doc": "The Fujiwara–Algoet tetrahedron is convex.",
+     "statement": "lemma convex {lx₁ ly₁ lz₁ lx₂ ly₂ lz₂ t : ℝ}\n    (h₁ : IsFujiwaraAlgoetTetrahedron lx₁ ly₁ lz₁)\n    (h₂ : IsFujiwaraAlgoetTetrahedron lx₂ ly₂ lz₂)\n    (ht0 : 0 ≤ t) (ht1 : t ≤ 1) :\n    IsFujiwaraAlgoetTetrahedron\n      ((1 - t) * lx₁ + t * lx₂)\n      ((1 - t) * ly₁ + t * ly₂)\n      ((1 - t) * lz₁ + t * lz₂)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliConj",
+     "kind": "def",
+     "line": 163,
+     "doc": "Conjugation by a Pauli gate as a unital star-algebra homomorphism on `𝓑(Qubit)`.",
+     "statement": "def pauliConj (μ : Fin 4) : 𝓑(Qubit) →⋆ₐ[ℂ] 𝓑(Qubit)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliConj_apply",
+     "kind": "lemma",
+     "line": 180,
+     "doc": "Action of Pauli conjugation on a bounded operator on `Qubit`.",
+     "statement": "lemma pauliConj_apply (μ : Fin 4) (A : 𝓑(Qubit)) :\n    pauliConj μ A = pauli μ * A * pauli μ",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliConj_zero",
+     "kind": "lemma",
+     "line": 185,
+     "doc": "Conjugation by the identity Pauli gate `pauli 0` is the identity on `𝓑(Qubit)`.",
+     "statement": "lemma pauliConj_zero (A : 𝓑(Qubit)) : pauliConj 0 A = A",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.toOperator_symm_pauliConj_one",
+     "kind": "lemma",
+     "line": 189,
+     "doc": "Matrix representation of Pauli conjugation by `pauli 1` under `toOperator.symm`.",
+     "statement": "lemma toOperator_symm_pauliConj_one (A : 𝓑(Qubit)) :\n    toOperator.symm (pauliConj 1 A) =\n      !![0, 1; 1, 0] * toOperator.symm A * !![0, 1; 1, 0]",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.toOperator_symm_pauliConj_two",
+     "kind": "lemma",
+     "line": 196,
+     "doc": "Matrix representation of Pauli conjugation by `pauli 2` under `toOperator.symm`.",
+     "statement": "lemma toOperator_symm_pauliConj_two (A : 𝓑(Qubit)) :\n    toOperator.symm (pauliConj 2 A) =\n      !![0, -Complex.I; Complex.I, 0] * toOperator.symm A * !![0, -Complex.I; Complex.I, 0]",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.toOperator_symm_pauliConj_three",
+     "kind": "lemma",
+     "line": 203,
+     "doc": "Matrix representation of Pauli conjugation by `pauli 3` under `toOperator.symm`.",
+     "statement": "lemma toOperator_symm_pauliConj_three (A : 𝓑(Qubit)) :\n    toOperator.symm (pauliConj 3 A) =\n      !![1, 0; 0, -1] * toOperator.symm A * !![1, 0; 0, -1]",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliConj_trace",
+     "kind": "lemma",
+     "line": 210,
+     "doc": "Conjugation by any Pauli gate preserves the operator trace on `Qubit`.",
+     "statement": "lemma pauliConj_trace (μ : Fin 4) (A : 𝓑(Qubit)) :\n    LinearMap.trace ℂ Qubit (pauliConj μ A).toLinearMap =\n      LinearMap.trace ℂ Qubit A.toLinearMap",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap",
+     "kind": "def",
+     "line": 229,
+     "doc": "The unital, trace-preserving qubit Pauli map on `𝓑(Qubit)` scaling `pauli 1`, `pauli 2`, and\n`pauli 3` by three real eigenvalues.",
+     "statement": "def pauliMap (lx ly lz : ℝ) : 𝓑(Qubit) →ₗ[ℂ] 𝓑(Qubit)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_apply",
+     "kind": "lemma",
+     "line": 236,
+     "doc": "Action of a qubit Pauli map as an affine combination of the four Pauli conjugations.",
+     "statement": "lemma pauliMap_apply (lx ly lz : ℝ) (A : 𝓑(Qubit)) :\n    pauliMap lx ly lz A =\n      (((1 + lx + ly + lz) / 4 : ℝ) : ℂ) • pauliConj 0 A +\n      (((1 + lx - ly - lz) / 4 : ℝ) : ℂ) • pauliConj 1 A +\n      (((1 - lx + ly - lz) / 4 : ℝ) : ℂ) • pauliConj 2 A +\n      (((1 - lx - ly + lz) / 4 : ℝ) : ℂ) • pauliConj 3 A",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_matrix_00",
+     "kind": "lemma",
+     "line": 244,
+     "doc": "The `(0, 0)` matrix entry of a qubit Pauli map under `toOperator.symm`.",
+     "statement": "lemma pauliMap_matrix_00 (lx ly lz : ℝ) (A : 𝓑(Qubit)) :\n    toOperator.symm (pauliMap lx ly lz A) 0 0 =\n      ((1 + lz : ℝ) : ℂ) / 2 * toOperator.symm A 0 0 +\n        ((1 - lz : ℝ) : ℂ) / 2 * toOperator.symm A 1 1",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_matrix_01",
+     "kind": "lemma",
+     "line": 258,
+     "doc": "The `(0, 1)` matrix entry of a qubit Pauli map under `toOperator.symm`.",
+     "statement": "lemma pauliMap_matrix_01 (lx ly lz : ℝ) (A : 𝓑(Qubit)) :\n    toOperator.symm (pauliMap lx ly lz A) 0 1 =\n      ((lx + ly : ℝ) : ℂ) / 2 * toOperator.symm A 0 1 +\n        ((lx - ly : ℝ) : ℂ) / 2 * toOperator.symm A 1 0",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_matrix_10",
+     "kind": "lemma",
+     "line": 272,
+     "doc": "The `(1, 0)` matrix entry of a qubit Pauli map under `toOperator.symm`.",
+     "statement": "lemma pauliMap_matrix_10 (lx ly lz : ℝ) (A : 𝓑(Qubit)) :\n    toOperator.symm (pauliMap lx ly lz A) 1 0 =\n      ((lx - ly : ℝ) : ℂ) / 2 * toOperator.symm A 0 1 +\n        ((lx + ly : ℝ) : ℂ) / 2 * toOperator.symm A 1 0",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_matrix_11",
+     "kind": "lemma",
+     "line": 286,
+     "doc": "The `(1, 1)` matrix entry of a qubit Pauli map under `toOperator.symm`.",
+     "statement": "lemma pauliMap_matrix_11 (lx ly lz : ℝ) (A : 𝓑(Qubit)) :\n    toOperator.symm (pauliMap lx ly lz A) 1 1 =\n      ((1 - lz : ℝ) : ℂ) / 2 * toOperator.symm A 0 0 +\n        ((1 + lz : ℝ) : ℂ) / 2 * toOperator.symm A 1 1",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.toOperator_symm_pauliMap_single",
+     "kind": "lemma",
+     "line": 300,
+     "doc": "Matrix entries of a qubit Pauli map applied to a standard matrix unit.",
+     "statement": "lemma toOperator_symm_pauliMap_single (lx ly lz : ℝ) (p q a b : Fin 2) :\n    toOperator.symm (pauliMap lx ly lz (toOperator (Matrix.single p q 1))) a b =\n      match p, q, a, b with\n      | 0, 0, 0, 0 => ((1 + lz : ℝ) : ℂ) / 2\n      | 0, 0, 1, 1 => ((1 - lz : ℝ) : ℂ) / 2\n      | 0, 1, 0, 1 => ((lx + ly : ℝ) : ℂ) / 2\n      | 0, 1, 1, 0 => ((lx - ly : ℝ) : ℂ) / 2\n      | 1, 0, 0, 1 => ((lx - ly : ℝ) : ℂ) / 2\n      | 1, 0, 1, 0 => ((lx + ly : ℝ) : ℂ) / 2\n      | 1, 1, 0, 0 => ((1 - lz : ℝ) : ℂ) / 2\n      | 1, 1, 1, 1 => ((1 + lz : ℝ) : ℂ) / 2\n      | _, _, _, _ => 0",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_one",
+     "kind": "lemma",
+     "line": 318,
+     "doc": "Every qubit Pauli map is unital.",
+     "statement": "lemma pauliMap_one (lx ly lz : ℝ) : pauliMap lx ly lz 1 = 1",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_pauli_zero",
+     "kind": "lemma",
+     "line": 326,
+     "doc": "Every qubit Pauli map fixes `pauli 0`.",
+     "statement": "lemma pauliMap_pauli_zero (lx ly lz : ℝ) : pauliMap lx ly lz (pauli 0) = pauli 0",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_pauli_one",
+     "kind": "lemma",
+     "line": 331,
+     "doc": "A qubit Pauli map scales `pauli 1` by its first real eigenvalue.",
+     "statement": "lemma pauliMap_pauli_one (lx ly lz : ℝ) :\n    pauliMap lx ly lz (pauli 1) = (lx : ℂ) • pauli 1",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_pauli_two",
+     "kind": "lemma",
+     "line": 345,
+     "doc": "A qubit Pauli map scales `pauli 2` by its second real eigenvalue.",
+     "statement": "lemma pauliMap_pauli_two (lx ly lz : ℝ) :\n    pauliMap lx ly lz (pauli 2) = (ly : ℂ) • pauli 2",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_pauli_three",
+     "kind": "lemma",
+     "line": 361,
+     "doc": "A qubit Pauli map scales `pauli 3` by its third real eigenvalue.",
+     "statement": "lemma pauliMap_pauli_three (lx ly lz : ℝ) :\n    pauliMap lx ly lz (pauli 3) = (lz : ℂ) • pauli 3",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_trace",
+     "kind": "lemma",
+     "line": 378,
+     "doc": "Every qubit Pauli map preserves the operator trace on `Qubit`.",
+     "statement": "lemma pauliMap_trace (lx ly lz : ℝ) (A : 𝓑(Qubit)) :\n    LinearMap.trace ℂ Qubit (pauliMap lx ly lz A).toLinearMap =\n      LinearMap.trace ℂ Qubit A.toLinearMap",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_id",
+     "kind": "lemma",
+     "line": 395,
+     "doc": "The qubit Pauli map with eigenvalues `(1, 1, 1)` is the identity map.",
+     "statement": "lemma pauliMap_id : pauliMap 1 1 1 = LinearMap.id",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_comp",
+     "kind": "lemma",
+     "line": 406,
+     "doc": "Composition of two qubit Pauli maps multiplies their Pauli eigenvalues componentwise.",
+     "statement": "lemma pauliMap_comp (lx₁ ly₁ lz₁ lx₂ ly₂ lz₂ : ℝ) :\n    (pauliMap lx₁ ly₁ lz₁).comp (pauliMap lx₂ ly₂ lz₂) =\n      pauliMap (lx₁ * lx₂) (ly₁ * ly₂) (lz₁ * lz₂)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.map_pauliMap_eq_sum",
+     "kind": "lemma",
+     "line": 426,
+     "doc": "Entrywise application of a qubit Pauli map to a block matrix of qubit operators decomposes as\na linear combination of the four Pauli conjugations.",
+     "statement": "lemma map_pauliMap_eq_sum {k : ℕ} (lx ly lz : ℝ)\n    (M : CStarMatrix (Fin k) (Fin k) 𝓑(Qubit)) :\n    M.map (pauliMap lx ly lz) =\n      (((1 + lx + ly + lz) / 4 : ℝ) : ℂ) • M.map (pauliConj 0) +\n      (((1 + lx - ly - lz) / 4 : ℝ) : ℂ) • M.map (pauliConj 1) +\n      (((1 - lx + ly - lz) / 4 : ℝ) : ℂ) • M.map (pauliConj 2) +\n      (((1 - lx - ly + lz) / 4 : ℝ) : ℂ) • M.map (pauliConj 3)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_isFujiwaraAlgoetTetrahedron_of_choi_nonneg",
+     "kind": "lemma",
+     "line": 439,
+     "doc": "If the Choi matrix of a qubit Pauli map is positive, then its three Pauli eigenvalues lie in\nthe Fujiwara–Algoet tetrahedron.",
+     "statement": "lemma pauliMap_isFujiwaraAlgoetTetrahedron_of_choi_nonneg (lx ly lz : ℝ)\n    (hChoi : 0 ≤ (CStarMatrix.ofMatrix (Matrix.of fun i j : Fin 2 =>\n      toOperator (Matrix.single i j (1 : ℂ)))).map (pauliMap lx ly lz)) :\n    IsFujiwaraAlgoetTetrahedron lx ly lz",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliMap_isCompletelyPositive_iff",
+     "kind": "lemma",
+     "line": 477,
+     "doc": "A qubit Pauli map is completely positive on `𝓑(Qubit)` if and only if its three real Pauli\neigenvalues satisfy `IsFujiwaraAlgoetTetrahedron`.",
+     "statement": "lemma pauliMap_isCompletelyPositive_iff (lx ly lz : ℝ) :\n    (∀ (k : ℕ) (M : CStarMatrix (Fin k) (Fin k) 𝓑(Qubit)),\n      0 ≤ M → 0 ≤ M.map (pauliMap lx ly lz)) ↔\n      IsFujiwaraAlgoetTetrahedron lx ly lz",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliChannel",
+     "kind": "def",
+     "line": 504,
+     "doc": "The qubit Pauli channel bundled as a `QuantumChannel Qubit Qubit`.",
+     "statement": "def pauliChannel (lx ly lz : ℝ) (h : IsFujiwaraAlgoetTetrahedron lx ly lz) :\n    QuantumChannel Qubit Qubit",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliChannel_extend_apply",
+     "kind": "lemma",
+     "line": 515,
+     "doc": "Extending a qubit Pauli quantum channel back to all bounded operators on `Qubit` recovers its\nPauli map.",
+     "statement": "lemma pauliChannel_extend_apply (lx ly lz : ℝ) (h : IsFujiwaraAlgoetTetrahedron lx ly lz)\n    (A : 𝓑(Qubit)) :\n    (pauliChannel lx ly lz h).1.extend A = pauliMap lx ly lz A",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliChannel_id",
+     "kind": "lemma",
+     "line": 527,
+     "doc": "The qubit Pauli channel with parameters `(1, 1, 1)` is the identity channel on `Qubit`.",
+     "statement": "lemma pauliChannel_id :\n    (pauliChannel 1 1 1 IsFujiwaraAlgoetTetrahedron.one).1 =\n      Channel.id (quantum Qubit)",
+     "sorry": false
+    },
+    {
+     "name": "QuantumMechanics.Qubit.pauliChannel_comp",
+     "kind": "lemma",
+     "line": 537,
+     "doc": "Composing two qubit Pauli quantum channels multiplies their Pauli parameters componentwise.",
+     "statement": "lemma pauliChannel_comp {lx₁ ly₁ lz₁ lx₂ ly₂ lz₂ : ℝ}\n    (h₁ : IsFujiwaraAlgoetTetrahedron lx₁ ly₁ lz₁)\n    (h₂ : IsFujiwaraAlgoetTetrahedron lx₂ ly₂ lz₂) :\n    (pauliChannel lx₁ ly₁ lz₁ h₁).1.comp (pauliChannel lx₂ ly₂ lz₂ h₂).1 =\n      (pauliChannel (lx₁ * lx₂) (ly₁ * ly₂) (lz₁ * lz₂) (h₁.mul h₂)).1",
      "sorry": false
     }
    ],
@@ -10226,79 +10628,223 @@
    "file": "Physlib/QuantumMechanics/Operators/UnitaryConj.lean",
    "module": "Physlib.QuantumMechanics.Operators.UnitaryConj",
    "title": "Unitary conjugation",
-   "doc": "## i. Overview\n\nThis module defines the conjugation of partially-defined operators by a unitary operator\n(*i.e.* linear isometry equivalence).\n\n## ii. Key results\n\n- `unitaryConj u` : For `u : H ≃ₗᵢ[ℂ] H'`, the map from `H →ₗ.[ℂ] H` to `H' →ₗ.[ℂ] H'` which sends\n  `A` to the conjugated operator \"`u A u⁻¹`\".\n- `IsFormalAdjoint.unitaryConj` : Conjugation by `u` preserves formal adjoints.\n- `HasDenseDomain.unitaryConj` : Conjugation by `u` preserves dense domains.\n- `unitaryConj_sub_smul_surjective` : For a partially-defined operator `A`,\n  if `A - z • 1` is surjective then so too is `u.unitaryConj A - z • 1`.\n\n## iii. Table of contents\n\n- A. Definition of unitary conjugation\n  - A.1. Domain\n  - A.2. Linear map\n- B. Miscellanea\n\n## iv. References",
+   "doc": "## i. Overview\n\nThis module defines the conjugation of partially-defined operators by a unitary operator\n(*i.e.* linear isometry equivalence).\n\n## ii. Key results\n\nDefinitions\n- `unitaryConj u` : For `u : H ≃ₗᵢ[ℂ] H'`, the map from `H →ₗ.[ℂ] H` to `H' →ₗ.[ℂ] H'` which sends\n  `A` to the conjugated operator \"`u A u⁻¹`\".\n- `unitaryConjAddHom u` : `unitaryConj u` bundled as an additive monoid homomorphism.\n- `unitaryConjMulHom u` : `unitaryConj u` bundled as a multiplicative monoid homomorphism.\n\nResults\n- `unitaryConj_comp_unitaryConj` / `unitaryConj_map_unitaryConj` :\n  The identity `v (u A u⁻¹) v⁻¹ = (v u) A (v u)⁻¹`.\n- `unitaryConj_map_mul` : The identity `(A * B) u⁻¹ = (u A u⁻¹) * (u B u⁻¹)`.\n- `IsFormalAdjoint.unitaryConj` : Conjugation by `u` preserves formal adjoints.\n- `HasDenseDomain.unitaryConj` : Conjugation by `u` preserves dense domains.\n- `unitaryConj_sub_smul_surjective` : For a partially-defined operator `A`,\n  if `A - z • 1` is surjective then so too is `(u A u⁻¹) - z • 1`.\n\n## iii. Table of contents\n\n- A. Definition of unitary conjugation\n  - A.1. Domain\n  - A.2. Linear map\n- B. Basic properties\n- C. As monoid homomorphisms\n- D. Miscellanea\n\n## iv. References",
    "copyright": "2026 Adam Bornemann",
    "sections": [
     {
-     "line": 46,
+     "line": 56,
      "text": "## A. Definition of unitary conjugation"
     },
     {
-     "line": 60,
+     "line": 68,
      "text": "### A.1. Domain"
     },
     {
-     "line": 73,
+     "line": 91,
      "text": "### A.2. Linear map"
     },
     {
-     "line": 89,
-     "text": "## B. Miscellanea"
+     "line": 106,
+     "text": "## B. Basic properties"
+    },
+    {
+     "line": 166,
+     "text": "## C. As monoid homomorphisms\n\n`u.unitaryConj` is both an additive and multiplicative homomorphism.\nIt cannot be upgraded to a ring homomorphism because `H →ₗ.[ℂ] H` is not a `Module`\n(*e.g.* because `0 * A ≤ 0`, not `0 * A = 0`: in general the domains do not match)."
+    },
+    {
+     "line": 190,
+     "text": "## D. Miscellanea"
     }
    ],
    "declarations": [
     {
      "name": "LinearIsometryEquiv.unitaryConj",
      "kind": "def",
-     "line": 53,
+     "line": 63,
      "doc": "For a unitary operator `u : H ≃ₗᵢ[ℂ] H'`, the map which sends a partially-defined\noperator `A : H →ₗ.[ℂ] H` to the conjugated operator `u A u⁻¹ : H' →ₗ.[ℂ] H'`\nthat has domain `u (A.domain) = u⁻¹ ⁻¹' (A.domain)` and acts as `y ↦ u (A (u⁻¹ y)) `.",
      "statement": "def unitaryConj : H' →ₗ.[ℂ] H'",
      "sorry": false
     },
     {
+     "name": "LinearIsometryEquiv.unitaryConj_domain",
+     "kind": "lemma",
+     "line": 73,
+     "doc": "The domain of `u A u⁻¹` is the pull-back of `D(A)` by `u⁻¹`.",
+     "statement": "lemma unitaryConj_domain : (u.unitaryConj A).domain = A.domain.comap u.symm.toLinearMap",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_domain'",
+     "kind": "lemma",
+     "line": 76,
+     "doc": "The domain of `u A u⁻¹` is the push-forward of `D(A)` by `u`.",
+     "statement": "lemma unitaryConj_domain' : (u.unitaryConj A).domain = A.domain.map u.toLinearMap",
+     "sorry": false
+    },
+    {
      "name": "LinearIsometryEquiv.mem_unitaryConj_domain_iff",
      "kind": "lemma",
-     "line": 65,
+     "line": 84,
      "doc": "Membership in the conjugated domain: `x ∈ D(u A u⁻¹) ↔ u⁻¹ x ∈ D(A)`.",
-     "statement": "lemma mem_unitaryConj_domain_iff {x : H'} : x ∈ (unitaryConj u A).domain ↔ u.symm x ∈ A.domain",
+     "statement": "lemma mem_unitaryConj_domain_iff {x : H'} : x ∈ (u.unitaryConj A).domain ↔ u.symm x ∈ A.domain",
      "sorry": false
     },
     {
      "name": "LinearIsometryEquiv.map_mem_unitaryConj_domain",
      "kind": "lemma",
-     "line": 70,
+     "line": 89,
      "doc": "`u` maps `D(A)` into `D(u A u⁻¹)`.",
-     "statement": "lemma map_mem_unitaryConj_domain (y : A.domain) : u (y : H) ∈ (unitaryConj u A).domain",
+     "statement": "lemma map_mem_unitaryConj_domain (y : A.domain) : u y ∈ (u.unitaryConj A).domain",
      "sorry": false
     },
     {
-     "name": "LinearIsometryEquiv.unitaryConj_apply",
+     "name": "LinearIsometryEquiv.unitaryConj_map_apply",
      "kind": "lemma",
-     "line": 78,
+     "line": 96,
      "doc": "The defining formula `(u A u⁻¹) x = u (A (u⁻¹ x))`.",
-     "statement": "lemma unitaryConj_apply (x : (u.unitaryConj A).domain) :\n    u.unitaryConj A x = u (A ⟨u.symm x, mem_unitaryConj_domain_iff.mp x.2⟩)",
+     "statement": "lemma unitaryConj_map_apply (x : (u.unitaryConj A).domain) :\n    u.unitaryConj A x = u (A ⟨u.symm x, mem_unitaryConj_domain_iff.mp x.2⟩)",
      "sorry": false
     },
     {
-     "name": "LinearIsometryEquiv.unitaryConj_apply_map",
+     "name": "LinearIsometryEquiv.unitaryConj_map_apply'",
      "kind": "lemma",
-     "line": 83,
+     "line": 102,
      "doc": "The action on the image domain: `(u A u⁻¹)(u y) = u (A y)` for `y ∈ D(A)`.",
-     "statement": "lemma unitaryConj_apply_map (y : A.domain) :\n    u.unitaryConj A ⟨u y, u.map_mem_unitaryConj_domain y⟩ = u (A y)",
+     "statement": "lemma unitaryConj_map_apply' (y : A.domain) :\n    u.unitaryConj A ⟨u y, u.map_mem_unitaryConj_domain y⟩ = u (A y)",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.refl_unitaryConj",
+     "kind": "lemma",
+     "line": 113,
+     "doc": "",
+     "statement": "lemma refl_unitaryConj : (refl ℂ H).unitaryConj = id",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.neg_unitaryConj",
+     "kind": "lemma",
+     "line": 116,
+     "doc": "",
+     "statement": "lemma neg_unitaryConj : (neg _ : H ≃ₗᵢ[ℂ] H).unitaryConj = id",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_comp_unitaryConj",
+     "kind": "lemma",
+     "line": 124,
+     "doc": "",
+     "statement": "lemma unitaryConj_comp_unitaryConj\n    {H'' : Type*} [NormedAddCommGroup H''] [InnerProductSpace ℂ H''] (u' : H' ≃ₗᵢ[ℂ] H'') :\n    u'.unitaryConj ∘ u.unitaryConj = (u.trans u').unitaryConj",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_map_unitaryConj",
+     "kind": "lemma",
+     "line": 130,
+     "doc": "The identity `u' (u A u⁻¹) u'⁻¹ = (u' u) A (u' u)⁻¹`.",
+     "statement": "lemma unitaryConj_map_unitaryConj\n    {H'' : Type*} [NormedAddCommGroup H''] [InnerProductSpace ℂ H''] (u' : H' ≃ₗᵢ[ℂ] H'') :\n    u'.unitaryConj (u.unitaryConj A) = (u.trans u').unitaryConj A",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.symm_unitaryConj_map_unitaryConj",
+     "kind": "lemma",
+     "line": 136,
+     "doc": "",
+     "statement": "lemma symm_unitaryConj_map_unitaryConj : u.symm.unitaryConj (u.unitaryConj A) = A",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_map_symm_unitaryConj",
+     "kind": "lemma",
+     "line": 140,
+     "doc": "",
+     "statement": "lemma unitaryConj_map_symm_unitaryConj (A' : H' →ₗ.[ℂ] H') :\n    u.unitaryConj (u.symm.unitaryConj A') = A'",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_map_zero",
+     "kind": "lemma",
+     "line": 145,
+     "doc": "",
+     "statement": "lemma unitaryConj_map_zero : u.unitaryConj 0 = 0",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_map_one",
+     "kind": "lemma",
+     "line": 148,
+     "doc": "",
+     "statement": "lemma unitaryConj_map_one : u.unitaryConj 1 = 1",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_map_neg",
+     "kind": "lemma",
+     "line": 150,
+     "doc": "",
+     "statement": "lemma unitaryConj_map_neg : u.unitaryConj (-A) = -u.unitaryConj A",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_map_smul",
+     "kind": "lemma",
+     "line": 153,
+     "doc": "",
+     "statement": "lemma unitaryConj_map_smul (c : ℂ) : u.unitaryConj (c • A) = c • u.unitaryConj A",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_map_add",
+     "kind": "lemma",
+     "line": 156,
+     "doc": "",
+     "statement": "lemma unitaryConj_map_add : u.unitaryConj (A + B) = u.unitaryConj A + u.unitaryConj B",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_map_sub",
+     "kind": "lemma",
+     "line": 159,
+     "doc": "",
+     "statement": "lemma unitaryConj_map_sub : u.unitaryConj (A - B) = u.unitaryConj A - u.unitaryConj B",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConj_map_mul",
+     "kind": "lemma",
+     "line": 163,
+     "doc": "The identity `u (A * B) u⁻¹ = (u A u⁻¹) * (u B u⁻¹)`.",
+     "statement": "lemma unitaryConj_map_mul : u.unitaryConj (A * B) = u.unitaryConj A * u.unitaryConj B",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConjAddHom",
+     "kind": "def",
+     "line": 176,
+     "doc": "`u.unitaryConj` bundled as an additive monoid homomorphism.",
+     "statement": "def unitaryConjAddHom : (H →ₗ.[ℂ] H) →+ H' →ₗ.[ℂ] H'",
+     "sorry": false
+    },
+    {
+     "name": "LinearIsometryEquiv.unitaryConjMulHom",
+     "kind": "def",
+     "line": 183,
+     "doc": "`u.unitaryConj` bundled as a multiplicative monoid homomorphism.",
+     "statement": "def unitaryConjMulHom : (H →ₗ.[ℂ] H) →* H' →ₗ.[ℂ] H'",
      "sorry": false
     },
     {
      "name": "LinearPMap.IsFormalAdjoint.unitaryConj",
      "kind": "lemma",
-     "line": 100,
+     "line": 201,
      "doc": "Unitary conjugation preserves formal adjointness. If `A` is a formal adjoint of `B`, then\n`u A u⁻¹` is a formal adjoint of `u B u⁻¹`. Unitary conjugation preserves symmetry when `A = B`.",
-     "statement": "lemma IsFormalAdjoint.unitaryConj {B : H →ₗ.[ℂ] H} (h : A.IsFormalAdjoint B) :\n    (u.unitaryConj A).IsFormalAdjoint (u.unitaryConj B)",
+     "statement": "lemma IsFormalAdjoint.unitaryConj (h : A.IsFormalAdjoint B) :\n    (u.unitaryConj A).IsFormalAdjoint (u.unitaryConj B)",
      "sorry": false
     },
     {
      "name": "LinearPMap.HasDenseDomain.unitaryConj",
      "kind": "lemma",
-     "line": 112,
+     "line": 213,
      "doc": "If `A` has dense domain, then so does `u A u⁻¹`: the domain `u⁻¹ ⁻¹' (A.domain)` is the\npreimage of a dense set under a homeomorphism.",
      "statement": "lemma HasDenseDomain.unitaryConj (hdense : A.HasDenseDomain) : (u.unitaryConj A).HasDenseDomain",
      "sorry": false
@@ -10306,7 +10852,7 @@
     {
      "name": "LinearPMap.unitaryConj_sub_smul_surjective",
      "kind": "lemma",
-     "line": 116,
+     "line": 217,
      "doc": "If `A - z` is surjective for a scalar `z : ℂ`, then so is `u A u⁻¹ - z`.",
      "statement": "lemma unitaryConj_sub_smul_surjective {z : ℂ} (h : Function.Surjective (A - z • 1).toFun) :\n    Function.Surjective (u.unitaryConj A - z • 1).toFun",
      "sorry": false

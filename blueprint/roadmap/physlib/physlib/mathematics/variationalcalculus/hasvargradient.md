@@ -8,12 +8,12 @@ proof: formalized
 
 # Variational gradient
 
-The module `Physlib.Mathematics.VariationalCalculus.HasVarGradient`, [Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean): 7 declarations, 2 with a docstring.
+The module `Physlib.Mathematics.VariationalCalculus.HasVarGradient`, [Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean): 7 declarations, 2 with a docstring.
 
 > Definition of variational gradient that allows for formal treatment of variational calculus
 > as used in physics textbooks.
 
-**`HasVarGradientAt`**, an inductive, [line 64](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L64).
+**`HasVarGradientAt`**, an inductive, [line 64](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L64).
 
 > Function `grad` is variational gradient of functional `S` at point `u`.
 >
@@ -59,7 +59,7 @@ inductive HasVarGradientAt (F : (X → U) → (X → ℝ)) (grad : X → U) (u :
   | intro (F') (hF' : HasVarAdjDerivAt F F' u) (hgrad : grad = F' (fun _ => 1))
 ```
 
-**`HasVarGradientAt.add`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L67).
+**`HasVarGradientAt.add`**, a lemma, [line 67](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L67).
 
 ```lean
 lemma HasVarGradientAt.add (F F' : (X → U) → (X → ℝ))
@@ -69,7 +69,7 @@ lemma HasVarGradientAt.add (F F' : (X → U) → (X → ℝ))
     HasVarGradientAt (F + F') (grad + grad') u
 ```
 
-**`HasVarGradientAt.sum`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L80).
+**`HasVarGradientAt.sum`**, a lemma, [line 80](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L80).
 
 ```lean
 lemma HasVarGradientAt.sum {ι : Type} [Fintype ι] (F : ι → (X → U) → (X → ℝ))
@@ -79,7 +79,7 @@ lemma HasVarGradientAt.sum {ι : Type} [Fintype ι] (F : ι → (X → U) → (X
     HasVarGradientAt (fun v x => ∑ i, F i v x) (∑ i, grad i) u
 ```
 
-**`HasVarGradientAt.neg`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L111).
+**`HasVarGradientAt.neg`**, a lemma, [line 111](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L111).
 
 ```lean
 lemma HasVarGradientAt.neg {F : (X → U) → (X → ℝ)}
@@ -88,7 +88,7 @@ lemma HasVarGradientAt.neg {F : (X → U) → (X → ℝ)}
     HasVarGradientAt (-F) (-grad) u
 ```
 
-**`varGradient`**, a def, [line 135](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L135).
+**`varGradient`**, a def, [line 135](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L135).
 
 > The variational gradient of a function `F : (X → U) → (X → ℝ)` evaluated
 > at a function `u : X → U`.
@@ -105,7 +105,7 @@ lemma HasVarGradientAt.neg {F : (X → U) → (X → ℝ)}
 noncomputable def varGradient (F : (X → U) → (X → ℝ)) (u : X → U) : X → U
 ```
 
-**`HasVarGradientAt.unique`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L156).
+**`HasVarGradientAt.unique`**, a lemma, [line 156](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L156).
 
 ```lean
 lemma unique
@@ -114,7 +114,7 @@ lemma unique
     grad = grad'
 ```
 
-**`HasVarGradientAt.varGradient`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L165).
+**`HasVarGradientAt.varGradient`**, a lemma, [line 165](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean#L165).
 
 ```lean
 protected lemma varGradient
@@ -129,4 +129,4 @@ protected lemma varGradient
 
 ## Sources
 
-- [Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean)
+- [Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean)

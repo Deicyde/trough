@@ -1,14 +1,14 @@
 ---
 declaration: module
 origin: cited
-lean: Cosmology.FLRW.FriedmannEquation.reducedHubble, Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter, Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda, Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter_spec, Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda_spec, Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters, Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble, Cosmology.FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble
+lean: Cosmology.FLRW.FriedmannEquation.reducedHubble, Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter, Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda, Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter_spec, Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda_spec, Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add, Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters, Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble
 statement: formalized
 proof: formalized
 ---
 
 # The reduced Hubble function of the standard cosmological model
 
-The module `Physlib.Cosmology.FLRW.ReducedHubble`, [Physlib/Cosmology/FLRW/ReducedHubble.lean](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean): 8 declarations, 8 with a docstring.
+The module `Physlib.Cosmology.FLRW.ReducedHubble`, [Physlib/Cosmology/FLRW/ReducedHubble.lean](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean): 9 declarations, 9 with a docstring.
 
 ## i. Overview
 
@@ -28,6 +28,8 @@ The module `Physlib.Cosmology.FLRW.ReducedHubble`, [Physlib/Cosmology/FLRW/Reduc
 > - `reducedHubble`: the reduced Hubble function of the standard model.
 > - `FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters`: the normalised Friedmann
 >   equation `H² = H₀² (Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` with `x = a / a₀`.
+> - `FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add`: the same with a further
+>   fluid, such as dark energy, whose density has diluted by a factor `g`, adding the term `Ω_x g`.
 > - `FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble`,
 >   `FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble`: `H² = H₀² E(a / a₀)²` and
 >   `H = H₀ E(a / a₀)`.
@@ -40,7 +42,7 @@ The module `Physlib.Cosmology.FLRW.ReducedHubble`, [Physlib/Cosmology/FLRW/Reduc
 
 ## A. The reduced Hubble function
 
-**`Cosmology.FLRW.FriedmannEquation.reducedHubble`**, a def, [line 66](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean#L66).
+**`Cosmology.FLRW.FriedmannEquation.reducedHubble`**, a def, [line 68](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean#L68).
 
 > The reduced Hubble function `E(x) = √(Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻²)` of the standard
 > cosmological model: the Hubble parameter in units of its value `H₀` at the reference time,
@@ -54,7 +56,7 @@ noncomputable def reducedHubble (ΩΛ Ωm Ωr ΩK x : ℝ) : ℝ
 
 ## B. The equality scale factors
 
-**`Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter`**, a def, [line 77](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean#L77).
+**`Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter`**, a def, [line 79](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean#L79).
 
 > The radiation-matter equality scale factor `a_eq = Ω_r / Ω_m`: the value of `x = a / a₀`
 > at which the matter and radiation terms of `E²` are equal; radiation dominates before it.
@@ -63,7 +65,7 @@ noncomputable def reducedHubble (ΩΛ Ωm Ωr ΩK x : ℝ) : ℝ
 noncomputable def equalityScaleFactorRadiationMatter (Ωr Ωm : ℝ) : ℝ
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda`**, a def, [line 82](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean#L82).
+**`Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda`**, a def, [line 84](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean#L84).
 
 > The matter-Λ equality scale factor `a_Λ = (Ω_m / Ω_Λ)^(1/3)`: the value of `x = a / a₀`
 > at which the matter term of `E²` equals `Ω_Λ`; the cosmological constant dominates after
@@ -73,7 +75,7 @@ noncomputable def equalityScaleFactorRadiationMatter (Ωr Ωm : ℝ) : ℝ
 noncomputable def equalityScaleFactorMatterLambda (Ωm ΩΛ : ℝ) : ℝ
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter_spec`**, a lemma, [line 85](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean#L85).
+**`Cosmology.FLRW.FriedmannEquation.equalityScaleFactorRadiationMatter_spec`**, a lemma, [line 87](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean#L87).
 
 > At `a_eq`, the matter and radiation terms of `E²` are equal.
 
@@ -83,7 +85,7 @@ lemma equalityScaleFactorRadiationMatter_spec {Ωr Ωm : ℝ} (hr : 0 < Ωr) (hm
       = Ωr * equalityScaleFactorRadiationMatter Ωr Ωm ^ (-4 : ℝ)
 ```
 
-**`Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda_spec`**, a lemma, [line 97](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean#L97).
+**`Cosmology.FLRW.FriedmannEquation.equalityScaleFactorMatterLambda_spec`**, a lemma, [line 99](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean#L99).
 
 > At `a_Λ`, the matter term of `E²` equals `Ω_Λ`.
 
@@ -94,7 +96,30 @@ lemma equalityScaleFactorMatterLambda_spec {Ωm ΩΛ : ℝ} (hm : 0 < Ωm) (hL :
 
 ## C. The Hubble parameter of a solution of the Friedmann equations
 
-**`Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters`**, a lemma, [line 123](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean#L123).
+**`Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters_add`**, a lemma, [line 127](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean#L127).
+
+> For a solution of the Friedmann equations whose density is that of matter, radiation and one
+> further fluid `F_x`, take two times `t` and `t₀` of the interval of the model with `H(t₀) ≠ 0`
+> at which `ρ_m(t) = ρ_m(t₀) (a(t₀) / a(t))³`, `ρ_r(t) = ρ_r(t₀) (a(t₀) / a(t))⁴` and
+> `ρ_x(t) = ρ_x(t₀) g`, where `g` is the factor by which the further fluid has diluted (for
+> example `g = x^(-3(1 + w))` for a constant equation of state `w`). Then
+> `H² = H₀² (Ω_Λ + Ω_m x⁻³ + Ω_r x⁻⁴ + Ω_K x⁻² + Ω_x g)` with `x = a(t) / a(t₀)` and the density
+> parameters taken at `t₀`.
+
+```lean
+lemma sq_hubbleConstant_eq_mul_densityParameters_add {Fx : CosmicFluid} {g : ℝ}
+    (h : U.FriedmannSolution F Λ G c) (hρ : ∀ s, F.ρ s = Fm.ρ s + Fr.ρ s + Fx.ρ s)
+    {t t₀ : Time} (ht : t ∈ U.I) (ht₀ : t₀ ∈ U.I) (hH₀ : hubbleConstant U.a t₀ ≠ 0)
+    (hm : Fm.ρ t = Fm.ρ t₀ * (U.a t₀ / U.a t) ^ 3) (hr : Fr.ρ t = Fr.ρ t₀ * (U.a t₀ / U.a t) ^ 4)
+    (hx : Fx.ρ t = Fx.ρ t₀ * g) :
+    hubbleConstant U.a t ^ 2 = hubbleConstant U.a t₀ ^ 2
+      * (U.lambdaDensityParameter Λ c t₀ + U.densityParameter Fm G t₀ * (U.a t / U.a t₀) ^ (-3 : ℝ)
+        + U.densityParameter Fr G t₀ * (U.a t / U.a t₀) ^ (-4 : ℝ)
+        + U.curvatureDensityParameter c t₀ * (U.a t / U.a t₀) ^ (-2 : ℝ)
+        + U.densityParameter Fx G t₀ * g)
+```
+
+**`Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_mul_densityParameters`**, a lemma, [line 161](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean#L161).
 
 > For a solution of the Friedmann equations whose density is that of matter plus that of
 > radiation, take two times `t` and `t₀` of the interval of the model with `H(t₀) ≠ 0` at which
@@ -113,7 +138,7 @@ lemma sq_hubbleConstant_eq_mul_densityParameters (h : U.FriedmannSolution F Λ G
         + U.curvatureDensityParameter c t₀ * (U.a t / U.a t₀) ^ (-2 : ℝ))
 ```
 
-**`Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble`**, a lemma, [line 153](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean#L153).
+**`Cosmology.FLRW.FriedmannSolution.sq_hubbleConstant_eq_reducedHubble`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean#L175).
 
 > `H² = H₀² E(a / a₀)²`, under the hypotheses of
 > `sq_hubbleConstant_eq_mul_densityParameters`.
@@ -128,7 +153,7 @@ lemma sq_hubbleConstant_eq_reducedHubble (h : U.FriedmannSolution F Λ G c)
         (U.densityParameter Fr G t₀) (U.curvatureDensityParameter c t₀) (U.a t / U.a t₀) ^ 2
 ```
 
-**`Cosmology.FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble`**, a lemma, [line 175](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean#L175).
+**`Cosmology.FLRW.FriedmannSolution.hubbleConstant_eq_reducedHubble`**, a lemma, [line 197](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean#L197).
 
 > `H = H₀ E(a / a₀)` for `0 < H₀` and `0 ≤ H`, under the hypotheses of
 > `sq_hubbleConstant_eq_reducedHubble`.
@@ -149,4 +174,4 @@ lemma hubbleConstant_eq_reducedHubble (h : U.FriedmannSolution F Λ G c)
 
 ## Sources
 
-- [Physlib/Cosmology/FLRW/ReducedHubble.lean at aca50c2e](https://github.com/leanprover-community/physlib/blob/aca50c2edfa07de64dd422beacd8e35d683a9228/Physlib/Cosmology/FLRW/ReducedHubble.lean)
+- [Physlib/Cosmology/FLRW/ReducedHubble.lean at 7e0bd142](https://github.com/leanprover-community/physlib/blob/7e0bd142f6b8a8cb93a262a176659e99affa052e/Physlib/Cosmology/FLRW/ReducedHubble.lean)
