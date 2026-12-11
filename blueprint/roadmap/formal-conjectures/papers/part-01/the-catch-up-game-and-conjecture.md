@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: CatchUp.value_of_even_mul_succ_self_div_two
+lean: CatchUp.value_of_even_mul_succ_self_div_two, CatchUp.fourth_from_top_nonloss, CatchUp.fifth_from_top_nonloss
 statement: formalized
 ---
 
@@ -34,9 +34,9 @@ statement: formalized
 > A. Isaksen, M. Ismail, S. J. Brams, A. Nealen,
 > *Catch-Up: A Game in Which the Lead Alternates,* Game & Puzzle Design 1(2), 38–49 (2015).
 
-*Quoted from [FormalConjectures/Paper/CatchUpConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/CatchUpConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/CatchUpConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CatchUpConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 1 research or textbook statement: 1 open.
+The file states 3 research or textbook statements: 1 open and 2 solved.
 
 ## `CatchUp.value_of_even_mul_succ_self_div_two`
 
@@ -52,7 +52,37 @@ theorem value_of_even_mul_succ_self_div_two
     value (.Icc 1 N) = .draw
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Paper/CatchUpConjecture.lean, line 182](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/CatchUpConjecture.lean#L182).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Paper/CatchUpConjecture.lean, line 182](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CatchUpConjecture.lean#L182).
+
+## `CatchUp.fourth_from_top_nonloss`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000083&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000083&version=1).
+
+> For $N \ge 15$, the first player can avoid losing in Catch-Up on $\{1, \ldots, N\}$
+> after opening with $1$ and receiving the fourth-largest reply $N - 3$.
+
+```lean
+theorem fourth_from_top_nonloss (N : ℕ) (hN : 15 ≤ N) :
+    valueAux (((Finset.Icc 1 N).erase 1).erase (N - 3)) 0
+      (N - 3 - 1) false ≠ .loss
+```
+
+Category `research solved`; AMS [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Paper/CatchUpConjecture.lean, line 193](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CatchUpConjecture.lean#L193).
+
+## `CatchUp.fifth_from_top_nonloss`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000083&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000083&version=1).
+
+> For $N \ge 23$, the first player can avoid losing in Catch-Up on $\{1, \ldots, N\}$
+> after opening with $1$ and receiving the fifth-largest reply $N - 4$.
+
+```lean
+theorem fifth_from_top_nonloss (N : ℕ) (hN : 23 ≤ N) :
+    valueAux (((Finset.Icc 1 N).erase 1).erase (N - 4)) 0
+      (N - 4 - 1) false ≠ .loss
+```
+
+Category `research solved`; AMS [91 Game theory, economics, social and behavioral sciences](../../by-subject/part-03/91-game-theory-economics-social-and-behavioral-scie/README.md). Declared in [FormalConjectures/Paper/CatchUpConjecture.lean, line 204](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CatchUpConjecture.lean#L204).
 
 ## Depends on
 
@@ -60,4 +90,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/CatchUpConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/CatchUpConjecture.lean)
+- [FormalConjectures/Paper/CatchUpConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/CatchUpConjecture.lean)

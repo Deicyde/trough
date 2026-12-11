@@ -1,10 +1,10 @@
 # Papers
 
-The 55 problem files in [FormalConjectures/Paper](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper) that state a research or textbook statement, at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), one article each.
+The 59 problem files in [FormalConjectures/Paper](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper) that state a research or textbook statement, at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
-## [Fanelli–Moscardelli conjecture… to Main conjecture on fusible…](part-01/README.md)
+## [Fanelli–Moscardelli conjecture… to Is a finite locally free group…](part-01/README.md)
 
 - [Fanelli–Moscardelli conjecture on approximate roommates stability](part-01/fanelli-moscardelli-conjecture-on-approximate-ro.md)
 - [The Auslander-Reiten conjecture](part-01/the-auslander-reiten-conjecture.md)
@@ -23,20 +23,24 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Complete disjoint NP pairs](part-01/complete-disjoint-np-pairs.md)
 - [Dubner's conjecture](part-01/dubners-conjecture.md)
 - [The Eisenbud-Green-Harris conjecture](part-01/the-eisenbud-green-harris-conjecture.md)
+- [Uniform energy–independence separation for imperfect graphs](part-01/uniform-energy-independence-separation-for-imper.md)
 - [Euclidean Ramsey configurations on a circle](part-01/euclidean-ramsey-configurations-on-a-circle.md)
 - [Is a finite locally free group scheme killed by its order?](part-01/is-a-finite-locally-free-group-scheme-killed-by.md)
-- [Main conjecture on fusible numbers](part-01/main-conjecture-on-fusible-numbers.md)
 
-## [Gourevitch's series identity to Reed's omega, delta, and chi…](part-02/README.md)
+## [Main conjecture on fusible… to Parities of partition numbers](part-02/README.md)
 
+- [Main conjecture on fusible numbers](part-02/main-conjecture-on-fusible-numbers.md)
+- [Open problems on Giuga sequences](part-02/open-problems-on-giuga-sequences.md)
 - [Gourevitch's series identity](part-02/gourevitchs-series-identity.md)
 - [The Hall ratio conjecture (Harris 2019) — disproved](part-02/the-hall-ratio-conjecture-harris-2019-disproved.md)
 - [Hartshorne's conjecture on Vector Bundles](part-02/hartshornes-conjecture-on-vector-bundles.md)
 - [Conjectures around homogeneous topological spaces](part-02/conjectures-around-homogeneous-topological-space.md)
 - [The Irving–Leather conjecture on stable matchings](part-02/the-irving-leather-conjecture-on-stable-matching.md)
 - [Kaplansky's problem on the values of the $u$-invariant](part-02/kaplanskys-problem-on-the-values-of-the-u-invari.md)
+- [Knuth's extremal conjectures for stable marriage](part-02/knuths-extremal-conjectures-for-stable-marriage.md)
 - [Kotzig's Conjecture](part-02/kotzigs-conjecture.md)
 - [Kurepa's conjecture](part-02/kurepas-conjecture.md)
+- [Lagarias–Odlyzko: sharpness of the low-density subset-sum attack](part-02/lagarias-odlyzko-sharpness-of-the-low-density-su.md)
 - [Conjectures about Latin Squares](part-02/conjectures-about-latin-squares.md)
 - [Latin Tableau Conjecture](part-02/latin-tableau-conjecture.md)
 - [Lennon–Pittel conjecture on random stable matchings](part-02/lennon-pittel-conjecture-on-random-stable-matchi.md)
@@ -45,13 +49,13 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Energy-critical NLS in three dimensions.](part-02/energy-critical-nls-in-three-dimensions.md)
 - [The 1-2-3 conjecture (Karoński–Łuczak–Thomason 2004; proved by Keusch 2024)](part-02/the-1-2-3-conjecture-karonski-uczak-thomason-200.md)
 - [Parities of partition numbers](part-02/parities-of-partition-numbers.md)
-- [Pfister's problem on the Pythagoras number of $\mathbb{R}(X_1, \dots, X_n)$](part-02/pfisters-problem-on-the-pythagoras-number-of-r-x.md)
-- [Prime Tuples Conjecture](part-02/prime-tuples-conjecture.md)
-- [Pudlák's conjectures on incompleteness in the finite domain](part-02/pudlaks-conjectures-on-incompleteness-in-the-fin.md)
-- [Reed's omega, delta, and chi conjecture](part-02/reeds-omega-delta-and-chi-conjecture.md)
 
-## [Equivalents to the Riemann… to Zagier's Conjecture on Multiple…](part-03/README.md)
+## [Pfister's problem on the… to Zagier's Conjecture on Multiple…](part-03/README.md)
 
+- [Pfister's problem on the Pythagoras number of $\mathbb{R}(X_1, \dots, X_n)$](part-03/pfisters-problem-on-the-pythagoras-number-of-r-x.md)
+- [Prime Tuples Conjecture](part-03/prime-tuples-conjecture.md)
+- [Pudlák's conjectures on incompleteness in the finite domain](part-03/pudlaks-conjectures-on-incompleteness-in-the-fin.md)
+- [Reed's omega, delta, and chi conjecture](part-03/reeds-omega-delta-and-chi-conjecture.md)
 - [Equivalents to the Riemann Hypothesis](part-03/equivalents-to-the-riemann-hypothesis.md)
 - [Moments of the Riemann zeta function on the critical line](part-03/moments-of-the-riemann-zeta-function-on-the-crit.md)
 - [Simple zeros of the Riemann zeta function on the critical line](part-03/simple-zeros-of-the-riemann-zeta-function-on-the.md)

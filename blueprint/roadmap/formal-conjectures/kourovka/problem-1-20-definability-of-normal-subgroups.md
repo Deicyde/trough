@@ -20,7 +20,7 @@ statement: formalized
 > - R. Schmidt, [*Subgroup Lattices of Groups*](https://doi.org/10.1515/9783110868647), 1994,
 >   §2.2, on groups with the subgroup lattice of an elementary abelian group.
 
-*Quoted from [FormalConjectures/Kourovka/1_20.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka/1_20.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Kourovka/1_20.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Kourovka/1_20.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 7 research or textbook statements: 2 open and 5 textbook results. It also has 1 test statement and 4 API statements, counted here but not shown.
 
@@ -36,7 +36,7 @@ theorem kourovka_1_20 : ∀ (G : Type) [Group G],
     IsNormalLatticeDefinable G ↔ kourovka_1_20.answer G
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka/1_20.lean#L62).
+Category `research open`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Kourovka/1_20.lean#L62).
 
 ## `Kourovka.«1.20».kourovka_1_20.variants.classes`
 
@@ -50,7 +50,7 @@ theorem kourovka_1_20.variants.classes : ∀ C : (G : Type) → [Group G] → Pr
     IsUniformlyNormalLatticeDefinable C ↔ kourovka_1_20.variants.classes.answer C
 ```
 
-Category `research open`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 71](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka/1_20.lean#L71).
+Category `research open`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 71](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Kourovka/1_20.lean#L71).
 
 ## `Kourovka.«1.20».kourovka_1_20.variants.dedekind`
 
@@ -63,7 +63,7 @@ theorem kourovka_1_20.variants.dedekind (G : Type*) [Group G] (h : ∀ H : Subgr
     IsNormalLatticeDefinable G
 ```
 
-Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka/1_20.lean#L115).
+Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 115](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Kourovka/1_20.lean#L115).
 
 ## `Kourovka.«1.20».kourovka_1_20.variants.simple`
 
@@ -76,7 +76,7 @@ theorem kourovka_1_20.variants.simple (G : Type*) [Group G] [IsSimpleGroup G] :
     IsNormalLatticeDefinable G
 ```
 
-Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka/1_20.lean#L121).
+Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Kourovka/1_20.lean#L121).
 
 ## `Kourovka.«1.20».kourovka_1_20.variants.uniform_dedekind`
 
@@ -89,7 +89,7 @@ theorem kourovka_1_20.variants.uniform_dedekind :
     IsUniformlyNormalLatticeDefinable (fun G _ ↦ ∀ H : Subgroup G, H.Normal)
 ```
 
-Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka/1_20.lean#L127).
+Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Kourovka/1_20.lean#L127).
 
 ## `Kourovka.«1.20».kourovka_1_20.variants.uniform_simple`
 
@@ -102,7 +102,7 @@ theorem kourovka_1_20.variants.uniform_simple :
     IsUniformlyNormalLatticeDefinable (fun G _ ↦ IsSimpleGroup G)
 ```
 
-Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka/1_20.lean#L133).
+Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Kourovka/1_20.lean#L133).
 
 ## `Kourovka.«1.20».kourovka_1_20.variants.prime_mul`
 
@@ -118,7 +118,7 @@ theorem kourovka_1_20.variants.prime_mul (G : Type*) [Group G] {p q : ℕ}
     IsNormalLatticeDefinable G ↔ ∀ H : Subgroup G, H.Normal
 ```
 
-Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 189](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka/1_20.lean#L189).
+Category `textbook`; AMS [20 Group theory and generalizations](../by-subject/part-01/20-group-theory-and-generalizations/README.md). Declared in [FormalConjectures/Kourovka/1_20.lean, line 189](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Kourovka/1_20.lean#L189).
 
 ## Depends on
 
@@ -126,5 +126,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Kourovka/1_20.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Kourovka/1_20.lean)
+- [FormalConjectures/Kourovka/1_20.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Kourovka/1_20.lean)
 - [The Kourovka Notebook](https://arxiv.org/abs/1401.0300v51)

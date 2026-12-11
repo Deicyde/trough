@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Decimal encoding of the prime… to $a(n) = \sum_{k=0}^n…
+# Conjectures associated with… to Smallest $m > 0$ such that $n…
 
+- [Conjectures associated with A063880](../../../../../oeis/part-03/conjectures-associated-with-a063880.md)
+- [Numerator - denominator in $n$-th harmonic number](../../../../../oeis/part-04/numerator-denominator-in-n-th-harmonic-number.md)
 - [Decimal encoding of the prime factorization of $n$](../../../../../oeis/part-04/decimal-encoding-of-the-prime-factorization-of-n.md)
 - [Conjectures associated with A067720](../../../../../oeis/part-04/conjectures-associated-with-a067720.md)
 - [Euclid–Fortunate prime coverage](../../../../../oeis/part-04/euclid-fortunate-prime-coverage.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Trajectory of 103 under the Reverse and Add! operation in base 3](../../../../../oeis/part-04/trajectory-of-103-under-the-reverse-and-add-oper.md)
 - [$a(1)=1, a(2)=1, a(n)=(2^{a(n-1)} + 1)/a(n-2)$](../../../../../oeis/part-04/a-1-1-a-2-1-a-n-2-a-n-1-1-a-n-2.md)
 - [Smallest $m > 0$ such that $n \cdot 2^m + 1$ is prime](../../../../../oeis/part-04/smallest-m-0-such-that-n-cdot-2-m-1-is-prime.md)
-- [Least $k > 0$ such that $(k+1)(k+2)\cdots(k+n) + 1$ is prime](../../../../../oeis/part-04/least-k-0-such-that-k-1-k-2-cdots-k-n-1-is-prime.md)
-- [$a(n) = \sum_{k=0}^n \binom{2k}{k}^3$](../../../../../oeis/part-05/a-n-sum-k-0-n-binom-2k-k-3.md)

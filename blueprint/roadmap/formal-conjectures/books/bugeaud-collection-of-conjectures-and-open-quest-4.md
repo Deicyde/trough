@@ -25,18 +25,21 @@ statement: formalized
 > counting function of [Kat16, Cor. 4.10]. Consequently `problem_10_6_variant_2`, which asks only
 > for intermediate growth, is not open.
 >
-> The third reading is `IsGenuinelySublacunary`, and it is the only one with content: it implies
-> the first (`hasIntermediateGrowth_of_isGenuinelySublacunary`), and it is not answered by runs,
-> since inside a run $m_{n+1} - m_n = 1$. That reading is `problem_10_6_variant_1`, which remains
-> open; [Kat16, Cor. 4.9] gives a universally densifying sequence of multiplicative shape
-> $\{2^n 3^e\}$ whose ratio behaviour reduces the question to a Diophantine statement about
-> $\log_2 3$.
+> The third reading is `IsGenuinelySublacunary`. It implies the first
+> (`hasIntermediateGrowth_of_isGenuinelySublacunary`), and it is not answered by runs, since inside
+> a run $m_{n+1} - m_n = 1$. That reading is `problem_10_6_variant_1`. It is not open either:
+> [Bos83, Thm. 1.5] puts one term in each of a prescribed sequence of intervals, and the intervals
+> can be chosen so that consecutive terms have ratio at least $1 + 1/\log n$. The proof in [Bos83]
+> is not constructive. [Kat16, Cor. 4.9] gives a universally densifying sequence of multiplicative
+> shape $\{2^n 3^e\}$ whose ratio behaviour reduces to a Diophantine statement about $\log_2 3$.
 >
 > The three statements that need a long proof carry a `formal_proof` link to the version of this
 > file that contains it: the construction by runs, its counting function, and the growth estimate
 > behind `hasIntermediateGrowth_of_isGenuinelySublacunary`.
 >
 > *References:*
+>   - [AHK83] Ajtai, M., Havas, I. and Komlós, J. "Every group admits a bad topology." Studies in
+>     Pure Mathematics, Birkhäuser, Basel (1983): 21-34.
 >   - [Bos83] Boshernitzan, Michael D. "Homogeneously distributed sequences and Poincaré sequences
 >     of integers of sublacunary growth." Monatshefte für Mathematik 96.3 (1983): 173-181.
 >   - [Bos94] Boshernitzan, Michael D. "Density modulo 1 of dilations of sublacunary sequences."
@@ -45,6 +48,8 @@ statement: formalized
 >     Vol. 193. Cambridge University Press, 2012. Chapter 10.
 >   - [Fur67] Furstenberg, H. "Disjointness in ergodic theory, minimal sets, and a problem
 >     in diophantine approximation". Math. Systems Theory 1, 1–49 (1967).
+>   - [GMY25] Gao, Xiang, Mooroogen, Yuveshen and Yip, Chi Hoi. "On an Erdős similarity problem in
+>     the large." Bull. Lond. Math. Soc. 57.6 (2025): 1801-1818. arXiv:2311.06727.
 >   - [Kat16] Katz, Asaf. "Generalizations of Furstenberg's Diophantine result."
 >     arXiv:1607.00670 (2016).
 >   - [Mat80] de Mathan, Bernard. "Numbers contravening a condition in density modulo 1."
@@ -52,9 +57,9 @@ statement: formalized
 >   - [Pol79] Pollington, Andrew Douglas. "On the density of sequence $\{n_ {k}\xi\} $."
 >     Illinois Journal of Mathematics 23.4 (1979): 511-515.
 
-*Quoted from [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 7 research or textbook statements: 1 open and 6 solved. It also has 3 test statements and 2 API statements, counted here but not shown.
+The file states 7 research or textbook statements: 7 solved. It also has 3 test statements and 2 API statements, counted here but not shown.
 
 ## `Bugeaud06.pollington_de_mathan`
 
@@ -69,7 +74,7 @@ theorem pollington_de_mathan (m : ℕ → ℕ) (hm : ∀ n, 0 < m n) (hlac : IsL
     dimH {ξ : ℝ | ¬ Dense (Set.range fun n => (↑(ξ * m n) : AddCircle (1 : ℝ)))} = 1
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L81).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 86](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L86).
 
 ## `Bugeaud06.furstenberg_two_three`
 
@@ -85,7 +90,7 @@ theorem furstenberg_two_three (ξ : ℝ) (hξ : Irrational ξ) :
       ∃ m n : ℕ, 0 < m ∧ 0 < n ∧ x = ↑(ξ * (2 ^ m * 3 ^ n : ℕ))}
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L89).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L94).
 
 ## `Bugeaud06.boshernitzan`
 
@@ -101,7 +106,7 @@ theorem boshernitzan (r : ℕ → ℝ) (hr : ∀ n, 0 < r n) (hunb : ¬ BddAbove
     dimH {ξ : ℝ | ¬ Dense (Set.range fun n => (↑(ξ * r n) : AddCircle (1 : ℝ)))} = 0
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 98](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L98).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L103).
 
 ## `Bugeaud06.exists_dense_of_growth`
 
@@ -113,7 +118,7 @@ Solved: stated here; a Lean proof is at [https://github.com/rwst/formal-conjectu
 >
 > In the subexponential range this is a special case of [Bos83, Thm. 1.5], which produces such a
 > sequence inside any prescribed corridor $[n_k, m_k)$ with $m_k - n_k \to \infty$ and
-> $m_k / n_k \to 1$, and in the stronger form of uniform distribution; the elementary
+> $m_k^{1/k} \to 1$, and in the stronger form of uniform distribution; the elementary
 > construction of the linked proof is uniform in `f` and has no growth ceiling.
 
 ```lean
@@ -123,7 +128,7 @@ theorem exists_dense_of_growth (f : ℕ → ℕ) :
         Dense (Set.range fun n => (↑(ξ * m n) : AddCircle (1 : ℝ)))
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 123](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L123).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 128](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L128).
 
 ## `Bugeaud06.exists_dense_of_growth_and_sparsity`
 
@@ -144,23 +149,29 @@ theorem exists_dense_of_growth_and_sparsity (f : ℕ → ℕ) :
         Dense (Set.range fun n => (↑(ξ * m n) : AddCircle (1 : ℝ)))
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L138).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 143](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L143).
 
 ## `Bugeaud06.problem_10_6_variant_1`
 
-Open: stated without proof.
+Solved: stated here without proof.
 
 > Problem 10.6. Find a very rapidly increasing sequence $(m_n)_{n \ge 1}$ of positive
 > integers such that $(\{\xi m_n\})_{n \ge 1}$ is dense modulo one for every irrational
 > number $\xi$. Note: Furstenberg's $2^m3^n$ is sublacunary but requires two parameters.
 >
-> This is the reading of "very rapidly increasing" as a lower bound on the consecutive ratios,
-> and it is the one that remains open. It is not answered by runs of consecutive integers, since
-> inside a run $m_{n+1} - m_n = 1$; and by `not_isLacunary_of_dense` any answer is pinched
-> between a decaying ratio floor and the failure of lacunarity. [Kat16, Cor. 4.9] gives a
-> universally densifying sequence of the multiplicative shape $\{2^n 3^e\}$, for which the
-> ratio condition reduces to a Diophantine statement about the differences of the exponents
-> $e$ times $\log_2 3$ modulo one.
+> This is the reading of "very rapidly increasing" as a lower bound on the consecutive ratios.
+> It is not answered by runs of consecutive integers, since inside a run $m_{n+1} - m_n = 1$; and
+> by `not_isLacunary_of_dense` any answer is pinched between a decaying ratio floor and the
+> failure of lacunarity. [Kat16, Cor. 4.9] gives a universally densifying sequence of the
+> multiplicative shape $\{2^n 3^e\}$, for which the ratio condition reduces to a Diophantine
+> statement about the differences of the exponents $e$ times $\log_2 3$ modulo one.
+>
+> Such a sequence exists by [Bos83, Thm. 1.5]: if $m_k > n_k > 0$ are integers with
+> $m_k - n_k \to \infty$ and $m_k^{1/k} \to 1$, then there are integers $n_k \le p_k < m_k$ such
+> that $(\xi p_k)_{k \ge 1}$ is uniformly distributed modulo one for every irrational $\xi$. Take
+> $n_1 = 1$, $m_k = n_k + k$ and $n_{k+1} = \lceil (1 + 2/\log(k+1)) m_k \rceil$. Then $(p_k)$ is
+> strictly increasing and $p_{k+1}/p_k \ge 1 + 2/\log(k+1)$. Ajtai, Havas and Komlós [AHK83] have a
+> similar theorem, see [GMY25, Example 2.4(d)].
 
 ```lean
 theorem problem_10_6_variant_1 :
@@ -171,7 +182,7 @@ theorem problem_10_6_variant_1 :
       Dense (Set.range fun n => (↑(ξ * m n) : AddCircle (1 : ℝ)))
 ```
 
-Category `research open`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 250](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L250).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 261](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L261).
 
 ## `Bugeaud06.problem_10_6_variant_2`
 
@@ -196,7 +207,7 @@ theorem problem_10_6_variant_2 :
       Dense (Set.range fun n => (↑(ξ * m n) : AddCircle (1 : ℝ)))
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 268](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L268).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean, line 279](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean#L279).
 
 ## Depends on
 
@@ -204,4 +215,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean)
+- [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean)

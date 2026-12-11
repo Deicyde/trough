@@ -30,7 +30,7 @@ statement: formalized
 >   Leipzig, 1909, §157.
 > - [Wikipedia: Nilsequence](https://en.wikipedia.org/wiki/Nilsequence#Equivalent_form_for_averaged_Chowla_and_Sarnak_conjectures)
 
-*Quoted from [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 1 open, 3 solved and 1 textbook result.
 
@@ -54,7 +54,7 @@ theorem chowla_liouville_conjecture (k : ℕ) (hk : 1 ≤ k) (h : Fin k → ℕ)
       Filter.atTop (nhds 0)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L57).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 57](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L57).
 
 ## `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.one_point`
 
@@ -70,7 +70,7 @@ theorem chowla_liouville_conjecture.variants.one_point :
       Filter.atTop (nhds 0)
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L69).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L69).
 
 ## `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point`
 
@@ -91,7 +91,7 @@ theorem chowla_liouville_conjecture.variants.averaged_two_point (ε : ℝ) (hε 
             (N : ℝ)) / (H : ℝ) < ε
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L81).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L81).
 
 ## `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform`
 
@@ -115,7 +115,7 @@ theorem chowla_liouville_conjecture.variants.averaged_two_point_uniform
       Filter.atTop (nhds 0)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L94).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L94).
 
 ## `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point`
 
@@ -134,7 +134,7 @@ theorem chowla_liouville_conjecture.variants.logarithmic_two_point (a : ℕ) (ha
       Filter.atTop (nhds 0)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L109).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L109).
 
 ## Depends on
 
@@ -142,5 +142,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean)
+- [FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean)
 - [Wikipedia: Nilsequence](https://en.wikipedia.org/wiki/Nilsequence#Equivalent_form_for_averaged_Chowla_and_Sarnak_conjectures)

@@ -2,7 +2,7 @@
 
 The Erdős problems numbered 900 to 999 that Formal Conjectures states, one article each.
 
-## [Erdős Problem 900 to Erdős Problem 923](part-01/README.md)
+## [Erdős Problem 900 to Erdős Problem 922](part-01/README.md)
 
 - [Erdős Problem 900](part-01/erdos-problem-900.md)
 - [Erdős Problem 901](part-01/erdos-problem-901.md)
@@ -20,13 +20,14 @@ The Erdős problems numbered 900 to 999 that Formal Conjectures states, one arti
 - [Erdős Problem 915](part-01/erdos-problem-915.md)
 - [Erdős Problem 917](part-01/erdos-problem-917.md)
 - [Erdős Problem 918](part-01/erdos-problem-918.md)
+- [Erdős Problem 919](part-01/erdos-problem-919.md)
 - [Erdős Problem 920](part-01/erdos-problem-920.md)
 - [Erdős Problem 921](part-01/erdos-problem-921.md)
 - [Erdős Problem 922](part-01/erdos-problem-922.md)
-- [Erdős Problem 923](part-01/erdos-problem-923.md)
 
-## [Erdős Problem 926 to Erdős Problem 947](part-02/README.md)
+## [Erdős Problem 923 to Erdős Problem 946](part-02/README.md)
 
+- [Erdős Problem 923](part-02/erdos-problem-923.md)
 - [Erdős Problem 926](part-02/erdos-problem-926.md)
 - [Erdős Problem 927](part-02/erdos-problem-927.md)
 - [Erdős Problem 929](part-02/erdos-problem-929.md)
@@ -46,10 +47,10 @@ The Erdős problems numbered 900 to 999 that Formal Conjectures states, one arti
 - [Erdős Problem 944](part-02/erdos-problem-944.md)
 - [Erdős Problem 945](part-02/erdos-problem-945.md)
 - [Erdős Problem 946](part-02/erdos-problem-946.md)
-- [Erdős Problem 947](part-02/erdos-problem-947.md)
 
-## [Erdős Problem 948 to Erdős Problem 970](part-03/README.md)
+## [Erdős Problem 947 to Erdős Problem 969](part-03/README.md)
 
+- [Erdős Problem 947](part-03/erdos-problem-947.md)
 - [Erdős Problem 948](part-03/erdos-problem-948.md)
 - [Erdős Problem 949](part-03/erdos-problem-949.md)
 - [Erdős Problem 950](part-03/erdos-problem-950.md)
@@ -69,10 +70,10 @@ The Erdős problems numbered 900 to 999 that Formal Conjectures states, one arti
 - [Erdős Problem 967](part-03/erdos-problem-967.md)
 - [Erdős Problem 968](part-03/erdos-problem-968.md)
 - [Erdős Problem 969](part-03/erdos-problem-969.md)
-- [Erdős Problem 970](part-03/erdos-problem-970.md)
 
-## [Erdős Problem 971 to Erdős Problem 996](part-04/README.md)
+## [Erdős Problem 970 to Erdős Problem 995](part-04/README.md)
 
+- [Erdős Problem 970](part-04/erdos-problem-970.md)
 - [Erdős Problem 971](part-04/erdos-problem-971.md)
 - [Erdős Problem 972](part-04/erdos-problem-972.md)
 - [Erdős Problem 973](part-04/erdos-problem-973.md)
@@ -92,9 +93,9 @@ The Erdős problems numbered 900 to 999 that Formal Conjectures states, one arti
 - [Erdős Problem 990](part-04/erdos-problem-990.md)
 - [Erdős Problem 994](part-04/erdos-problem-994.md)
 - [Erdős Problem 995](part-04/erdos-problem-995.md)
-- [Erdős Problem 996](part-04/erdos-problem-996.md)
 
-## [Erdős Problem 997 to Erdős Problem 999](part-05/README.md)
+## [Erdős Problem 996 to Erdős Problem 999](part-05/README.md)
 
+- [Erdős Problem 996](part-05/erdos-problem-996.md)
 - [Erdős Problem 997](part-05/erdos-problem-997.md)
 - [Erdős Problem 999](part-05/erdos-problem-999.md)

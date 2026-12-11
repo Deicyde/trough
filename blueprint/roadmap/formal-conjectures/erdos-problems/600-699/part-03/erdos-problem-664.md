@@ -13,12 +13,14 @@ statement: formalized
 >   Combinatorica (1981), 25-42.
 > - [Er97f] Erdős, Paul, _Some unsolved problems_. Combinatorics, geometry and probability
 >   (Cambridge, 1993) (1997), 1-10.
+> - [Ni26] Nie, Jiaxi, _Block Designs with Large Transversal–Block Intersections_.
+>   arXiv:2609.07736 (2026).
 
-*Quoted from [FormalConjectures/ErdosProblems/664.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/664.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/664.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/664.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/664](https://www.erdosproblems.com/664).
 
-The file states 3 research or textbook statements: 1 open and 2 solved.
+The file states 3 research or textbook statements: 3 solved.
 
 ## `Erdos664.erdos_664`
 
@@ -44,7 +46,7 @@ theorem erdos_664 :
           ∀ i, (B ∩ A i).card ≤ K
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/664.lean, line 53](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/664.lean#L53).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/664.lean, line 55](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/664.lean#L55).
 
 ## `Erdos664.erdos_664.variants.two_fifths`
 
@@ -60,27 +62,26 @@ theorem erdos_664.variants.two_fifths :
           ∀ i, (B ∩ A i).card ≤ K
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/664.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/664.lean#L64).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/664.lean, line 66](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/664.lean#L66).
 
 ## `Erdos664.erdos_664.variants.block_design`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000060&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000060&version=1).
 
 > In [Er81] the condition $\lvert A_i\cap A_j\rvert\leq 1$ for all $i\neq j$ is replaced by every
 > two points in $\{1,\ldots,n\}$ being contained in exactly one $A_i$, that is,
 > $A_1,\ldots,A_m$ is a pairwise balanced block design. The bound $\lvert A_i\rvert>c\sqrt{n}$ is
-> kept, only the condition $c<1$ is omitted. This weaker version remains open, although Alon
-> conjectures the answer there to also be no.
+> kept, only the condition $c<1$ is omitted. The answer is no, disproved by Jiaxi Nie [Ni26].
 
 ```lean
 theorem erdos_664.variants.block_design :
-    ∀ c : ℝ, 0 < c → ∃ K : ℕ, ∀ (n m : ℕ) (A : Fin m → Finset (Fin n)),
+    ¬ (∀ c : ℝ, 0 < c → ∃ K : ℕ, ∀ (n m : ℕ) (A : Fin m → Finset (Fin n)),
       (∀ i, c * √n < (A i).card) → (∀ x y : Fin n, x ≠ y → ∃! i, x ∈ A i ∧ y ∈ A i) →
         ∃ B : Finset (Fin n), (∀ i, (B ∩ A i).Nonempty) ∧
-          ∀ i, (B ∩ A i).card ≤ K
+          ∀ i, (B ∩ A i).card ≤ K)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/664.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/664.lean#L79).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/664.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/664.lean#L81).
 
 ## Depends on
 
@@ -88,5 +89,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/664.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/664.lean)
+- [FormalConjectures/ErdosProblems/664.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/664.lean)
 - [erdosproblems.com/664](https://www.erdosproblems.com/664)

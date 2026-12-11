@@ -19,7 +19,7 @@ statement: formalized
 >   - [EK07] Einsiedler, Manfred, and Dmitry Kleinbock. "Measure rigidity and $p$-adic
 >     Littlewood-type problems." Compositio Mathematica 143.3 (2007): 689-702.
 
-*Quoted from [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 1 open and 2 solved.
 
@@ -42,7 +42,7 @@ theorem problem_10_8 (ξ : ℝ) (p : ℕ) (hp : p.Prime) :
       x = q * padicNorm p q * distToNearestInt (q * ξ)} = 0
 ```
 
-Category `research open`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean#L49).
+Category `research open`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean, line 49](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean#L49).
 
 ## `Bugeaud08.problem_10_8.variants.quadratic`
 
@@ -58,7 +58,7 @@ theorem problem_10_8.variants.quadratic (ξ : ℝ) (p : ℕ) (hp : p.Prime)
       x = q * padicNorm p q * distToNearestInt (q * ξ)} = 0
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean#L59).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean, line 59](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean#L59).
 
 ## `Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero`
 
@@ -73,7 +73,7 @@ theorem problem_10_8.variants.exceptional_set_dimH_zero (p : ℕ) (hp : p.Prime)
       (fun q : ℕ ↦ q * padicNorm p q * distToNearestInt (q * ξ)) ≠ 0} = 0
 ```
 
-Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean#L70).
+Category `research solved`; AMS [11 Number theory](../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean, line 70](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean#L70).
 
 ## Depends on
 
@@ -81,4 +81,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean)
+- [FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean)

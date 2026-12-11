@@ -24,7 +24,7 @@ statement: formalized
 > - [Lin26] Y.-c. Lin, *A Solution to the Gerstenhaber Problem for Three Commuting Matrices*.
 >   Preprint (2026). https://doi.org/10.5281/zenodo.24346423
 
-*Quoted from [FormalConjectures/Other/GerstenhaberThreeMatrices.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Other/GerstenhaberThreeMatrices.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Other/GerstenhaberThreeMatrices.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/GerstenhaberThreeMatrices.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 3 solved.
 
@@ -41,7 +41,7 @@ theorem finrank_adjoin_pair_le (A B : Matrix (Fin n) (Fin n) K) (hAB : Commute A
     Module.finrank K (Algebra.adjoin K {A, B}) ≤ n
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Other/GerstenhaberThreeMatrices.lean, line 54](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L54).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Other/GerstenhaberThreeMatrices.lean, line 54](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L54).
 
 ## `Gerstenhaber.finrank_adjoin_triple_le`
 
@@ -60,7 +60,7 @@ theorem finrank_adjoin_triple_le :
         Module.finrank K (Algebra.adjoin K {A, B, C}) ≤ n
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Other/GerstenhaberThreeMatrices.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L67).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Other/GerstenhaberThreeMatrices.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L67).
 
 ## `Gerstenhaber.exists_finrank_adjoin_quadruple_gt`
 
@@ -79,7 +79,7 @@ theorem exists_finrank_adjoin_quadruple_gt (K : Type*) [Field K] :
       4 < Module.finrank K (Algebra.adjoin K {A, B, C, D})
 ```
 
-Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Other/GerstenhaberThreeMatrices.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L81).
+Category `research solved`; AMS [15 Linear and multilinear algebra; matrix theory](../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [16 Associative rings and algebras](../by-subject/part-01/16-associative-rings-and-algebras/README.md). Declared in [FormalConjectures/Other/GerstenhaberThreeMatrices.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L81).
 
 ## Depends on
 
@@ -87,5 +87,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Other/GerstenhaberThreeMatrices.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Other/GerstenhaberThreeMatrices.lean)
+- [FormalConjectures/Other/GerstenhaberThreeMatrices.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Other/GerstenhaberThreeMatrices.lean)
 - [https://doi.org/10.2307/1970336](https://doi.org/10.2307/1970336)

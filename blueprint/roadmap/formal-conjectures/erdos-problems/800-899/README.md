@@ -2,7 +2,7 @@
 
 The Erdős problems numbered 800 to 899 that Formal Conjectures states, one article each.
 
-## [Erdős Problem 800 to Erdős Problem 823](part-01/README.md)
+## [Erdős Problem 800 to Erdős Problem 822](part-01/README.md)
 
 - [Erdős Problem 800](part-01/erdos-problem-800.md)
 - [Erdős Problem 801](part-01/erdos-problem-801.md)
@@ -12,6 +12,7 @@ The Erdős problems numbered 800 to 899 that Formal Conjectures states, one arti
 - [Erdős Problem 805](part-01/erdos-problem-805.md)
 - [Erdős Problem 806](part-01/erdos-problem-806.md)
 - [Erdős Problem 808](part-01/erdos-problem-808.md)
+- [Erdős Problem 809](part-01/erdos-problem-809.md)
 - [Erdős Problem 810](part-01/erdos-problem-810.md)
 - [Erdős Problem 812](part-01/erdos-problem-812.md)
 - [Erdős Problem 813](part-01/erdos-problem-813.md)
@@ -23,10 +24,10 @@ The Erdős problems numbered 800 to 899 that Formal Conjectures states, one arti
 - [Erdős Problem 820](part-01/erdos-problem-820.md)
 - [Erdős Problem 821](part-01/erdos-problem-821.md)
 - [Erdős Problem 822](part-01/erdos-problem-822.md)
-- [Erdős Problem 823](part-01/erdos-problem-823.md)
 
-## [Erdős Problem 824 to Erdős Problem 844](part-02/README.md)
+## [Erdős Problem 823 to Erdős Problem 842](part-02/README.md)
 
+- [Erdős Problem 823](part-02/erdos-problem-823.md)
 - [Erdős Problem 824](part-02/erdos-problem-824.md)
 - [Erdős Problem 825](part-02/erdos-problem-825.md)
 - [Erdős Problem 826](part-02/erdos-problem-826.md)
@@ -46,10 +47,10 @@ The Erdős problems numbered 800 to 899 that Formal Conjectures states, one arti
 - [Erdős Problem 840](part-02/erdos-problem-840.md)
 - [Erdős Problem 841](part-02/erdos-problem-841.md)
 - [Erdős Problem 842](part-02/erdos-problem-842.md)
-- [Erdős Problem 844](part-02/erdos-problem-844.md)
 
-## [Erdős Problem 845 to Erdős Problem 867](part-03/README.md)
+## [Erdős Problem 844 to Erdős Problem 865](part-03/README.md)
 
+- [Erdős Problem 844](part-03/erdos-problem-844.md)
 - [Erdős Problem 845](part-03/erdos-problem-845.md)
 - [Erdős Problem 846](part-03/erdos-problem-846.md)
 - [Erdős Problem 847](part-03/erdos-problem-847.md)
@@ -69,10 +70,10 @@ The Erdős problems numbered 800 to 899 that Formal Conjectures states, one arti
 - [Erdős Problem 862](part-03/erdos-problem-862.md)
 - [Erdős Problem 864](part-03/erdos-problem-864.md)
 - [Erdős Problem 865](part-03/erdos-problem-865.md)
-- [Erdős Problem 867](part-03/erdos-problem-867.md)
 
-## [Erdős Problem 868 to Erdős Problem 891](part-04/README.md)
+## [Erdős Problem 867 to Erdős Problem 890](part-04/README.md)
 
+- [Erdős Problem 867](part-04/erdos-problem-867.md)
 - [Erdős Problem 868](part-04/erdos-problem-868.md)
 - [Erdős Problem 869](part-04/erdos-problem-869.md)
 - [Erdős Problem 871](part-04/erdos-problem-871.md)
@@ -92,10 +93,10 @@ The Erdős problems numbered 800 to 899 that Formal Conjectures states, one arti
 - [Erdős Problem 888](part-04/erdos-problem-888.md)
 - [Erdős Problem 889](part-04/erdos-problem-889.md)
 - [Erdős Problem 890](part-04/erdos-problem-890.md)
-- [Erdős Problem 891](part-04/erdos-problem-891.md)
 
-## [Erdős Problem 893 to Erdős Problem 899](part-05/README.md)
+## [Erdős Problem 891 to Erdős Problem 899](part-05/README.md)
 
+- [Erdős Problem 891](part-05/erdos-problem-891.md)
 - [Erdős Problem 893](part-05/erdos-problem-893.md)
 - [Erdős Problem 894](part-05/erdos-problem-894.md)
 - [Erdős Problem 895](part-05/erdos-problem-895.md)

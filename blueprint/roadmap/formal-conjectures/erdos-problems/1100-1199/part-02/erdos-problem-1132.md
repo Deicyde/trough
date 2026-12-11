@@ -17,6 +17,8 @@ statement: formalized
 > - [Er67] Erdős, P., *Problems and results on the convergence and divergence properties of the
 >   Lagrange interpolation polynomials and some extremal problems*. Mathematica (Cluj) 10 (1968),
 >   65-73. [PDF](https://www.renyi.hu/~p_erdos/1967-20.pdf)
+> - [Gu26] Gu, Q., *Sharp pointwise bounds for Lebesgue functions and Erdős Problem 1132*.
+>   [hexagon:2612.00152](https://hexagonmath.org/abs/2612.00152) (2026).
 > - [Pe26] Pettry, R., *Erdős Problem 1132: nested interpolation nodes*.
 >   [plasma-ai/erdos-1132](https://github.com/plasma-ai/erdos-1132) (2026).
 > - [Ta26b] Tao, T., *Local Bernstein theory, and lower bounds for Lebesgue constants*.
@@ -24,11 +26,11 @@ statement: formalized
 > - [Va99] Various, *Some of Paul's favorite problems*. Booklet produced for the conference
 >   "Paul Erdős and his mathematics", Budapest, July 1999 (1999).
 
-*Quoted from [FormalConjectures/ErdosProblems/1132.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1132.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1132.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1132.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1132](https://www.erdosproblems.com/1132).
 
-The file states 4 research or textbook statements: 1 open and 3 solved. It also has 1 API statement, counted here but not shown.
+The file states 4 research or textbook statements: 4 solved. It also has 1 API statement, counted here but not shown.
 
 ## `Erdos1132.erdos_1132.parts.i`
 
@@ -69,11 +71,11 @@ theorem erdos_1132.parts.i :
         2 / Real.pi * Real.log n - C < lebesgueFunction n x t
 ```
 
-Category `research solved`; AMS [41 Approximations and expansions](../../../by-subject/part-02/41-approximations-and-expansions/README.md). Declared in [FormalConjectures/ErdosProblems/1132.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1132.lean#L95).
+Category `research solved`; AMS [41 Approximations and expansions](../../../by-subject/part-02/41-approximations-and-expansions/README.md). Declared in [FormalConjectures/ErdosProblems/1132.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1132.lean#L97).
 
 ## `Erdos1132.erdos_1132.parts.ii`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000063&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000063&version=1).
 
 > For $x_1,\ldots,x_n\in [-1,1]$ let
 >
@@ -105,6 +107,8 @@ Open: stated without proof.
 > everywhere dense. In [Er67, p. 68] Erdős derives this from his own unpublished bound (6), which
 > sharpens a result of Bernstein. It also follows from `erdos_1132.variants.tao` with
 > $\omega(n)=\log\log n$.
+>
+> The answer is yes, proved by Qiyuan Gu [Gu26].
 
 ```lean
 theorem erdos_1132.parts.ii :
@@ -114,7 +118,7 @@ theorem erdos_1132.parts.ii :
           (2 / Real.pi - ε) * Real.log n ≤ lebesgueFunction n x t
 ```
 
-Category `research open`; AMS [41 Approximations and expansions](../../../by-subject/part-02/41-approximations-and-expansions/README.md). Declared in [FormalConjectures/ErdosProblems/1132.lean, line 126](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1132.lean#L126).
+Category `research solved`; AMS [41 Approximations and expansions](../../../by-subject/part-02/41-approximations-and-expansions/README.md). Declared in [FormalConjectures/ErdosProblems/1132.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1132.lean#L131).
 
 ## `Erdos1132.erdos_1132.variants.erdos_max`
 
@@ -134,7 +138,7 @@ theorem erdos_1132.variants.erdos_max :
         ∃ t ∈ Set.Icc (-1 : ℝ) 1, 2 / Real.pi * Real.log n - C < lebesgueFunction n x t
 ```
 
-Category `research solved`; AMS [41 Approximations and expansions](../../../by-subject/part-02/41-approximations-and-expansions/README.md). Declared in [FormalConjectures/ErdosProblems/1132.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1132.lean#L140).
+Category `research solved`; AMS [41 Approximations and expansions](../../../by-subject/part-02/41-approximations-and-expansions/README.md). Declared in [FormalConjectures/ErdosProblems/1132.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1132.lean#L145).
 
 ## `Erdos1132.erdos_1132.variants.tao`
 
@@ -161,7 +165,7 @@ theorem erdos_1132.variants.tao :
           ∃ᶠ n : ℕ in atTop, 2 / Real.pi * Real.log n - ω n ≤ lebesgueFunction n (x n) t}
 ```
 
-Category `research solved`; AMS [41 Approximations and expansions](../../../by-subject/part-02/41-approximations-and-expansions/README.md). Declared in [FormalConjectures/ErdosProblems/1132.lean, line 158](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1132.lean#L158).
+Category `research solved`; AMS [41 Approximations and expansions](../../../by-subject/part-02/41-approximations-and-expansions/README.md). Declared in [FormalConjectures/ErdosProblems/1132.lean, line 163](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1132.lean#L163).
 
 ## Depends on
 
@@ -169,5 +173,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1132.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1132.lean)
+- [FormalConjectures/ErdosProblems/1132.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1132.lean)
 - [erdosproblems.com/1132](https://www.erdosproblems.com/1132)

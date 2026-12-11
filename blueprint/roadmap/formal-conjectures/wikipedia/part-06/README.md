@@ -2,8 +2,16 @@
 navigation: transparent
 ---
 
-# Köthe conjecture to Shanks's asymptotic conjecture…
+# Inverse Galois problem to Local uniformization
 
+- [Inverse Galois problem](inverse-galois-problem.md)
+- [Open questions on irrationality of numbers](open-questions-on-irrationality-of-numbers.md)
+- [Jacobian conjecture](jacobian-conjecture.md)
+- [Jacobson Conjecture](jacobson-conjecture.md)
+- [Juggler conjecture](juggler-conjecture.md)
+- [Kakeya problem](kakeya-problem.md)
+- [Kaplansky's Conjectures](kaplanskys-conjectures.md)
+- [Keith numbers](keith-numbers.md)
 - [Köthe conjecture](kothe-conjecture.md)
 - [Komlós conjecture](komlos-conjecture.md)
 - [Kummer–Vandiver conjecture](kummer-vandiver-conjecture.md)
@@ -16,11 +24,3 @@ navigation: transparent
 - [The linear arboricity conjecture](the-linear-arboricity-conjecture.md)
 - [Littlewood conjectures](littlewood-conjectures.md)
 - [Local uniformization](local-uniformization.md)
-- [Lonely runner conjecture](lonely-runner-conjecture.md)
-- [Lovász's conjecture on Hamiltonian paths in vertex-transitive graphs (1970)](lovaszs-conjecture-on-hamiltonian-paths-in-verte.md)
-- [The Lovász–Plummer conjecture (proved 2011) and Sheehan's conjecture](the-lovasz-plummer-conjecture-proved-2011-and-sh.md)
-- [Lychrel numbers in base 10](lychrel-numbers-in-base-10.md)
-- [Magic Squares](magic-squares.md)
-- [Mahler's 3/2 Problem](mahlers-3-2-problem.md)
-- [Conjectures about the Mandelbrot and Multibrot sets](conjectures-about-the-mandelbrot-and-multibrot-s.md)
-- [Shanks's asymptotic conjecture for maximal prime gaps](shankss-asymptotic-conjecture-for-maximal-prime.md)

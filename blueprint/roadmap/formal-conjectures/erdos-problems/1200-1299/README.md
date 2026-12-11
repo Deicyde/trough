@@ -18,4 +18,5 @@ The Erdős problems numbered 1200 to 1299 that Formal Conjectures states, one ar
 - [Erdős Problem 1217](erdos-problem-1217.md)
 - [Erdős Problem 1218](erdos-problem-1218.md)
 - [Erdős Problem 1219](erdos-problem-1219.md)
+- [Erdős Problem 1220](erdos-problem-1220.md)
 - [Erdős Problem 1221](erdos-problem-1221.md)

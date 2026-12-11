@@ -22,28 +22,26 @@ statement: formalized
 > - [Wo13] Wolfovitz, G., *$K_4$-free graphs without large induced triangle-free subgraphs*.
 >   Combinatorica (2013), 623-631.
 
-*Quoted from [FormalConjectures/ErdosProblems/620.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/620.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/620.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/620.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/620](https://www.erdosproblems.com/620).
 
-The file states 4 research or textbook statements: 1 open and 3 solved. It also has 3 test statements and 3 API statements, counted here but not shown.
+The file states 4 research or textbook statements: 4 solved. It also has 3 test statements and 3 API statements, counted here but not shown.
 
 ## `Erdos620.erdos_620`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000002&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000002&version=1).
 
 > How large must the largest induced triangle-free subgraph of a $K_4$-free graph on $n$
 > vertices be? Determine the order of growth of $f(n)$.
 >
-> Morris, Sahasrabudhe and Verstraëte [MSV26] claim $f(n) = \Theta(\sqrt{n \log n})$. This is a
-> preprint and erdosproblems.com still lists the problem as open, so it is recorded as
-> open here.
+> Morris, Sahasrabudhe, and Verstraëte [MSV26] proved $f(n) = \Theta(\sqrt{n \log n})$.
 
 ```lean
 theorem erdos_620 : (fun n : ℕ => (f n : ℝ)) =Θ[atTop] erdos_620.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/620.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/620.lean#L125).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/620.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/620.lean#L124).
 
 ## `Erdos620.erdos_620.variants.lower_shearer`
 
@@ -59,7 +57,7 @@ theorem erdos_620.variants.lower_shearer :
       (fun n : ℕ => (f n : ℝ))
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/620.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/620.lean#L134).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/620.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/620.lean#L133).
 
 ## `Erdos620.erdos_620.variants.upper_mubayi_verstraete`
 
@@ -75,7 +73,7 @@ theorem erdos_620.variants.upper_mubayi_verstraete :
     (fun n : ℕ => (f n : ℝ)) ≪ (fun n : ℕ => Real.sqrt n * Real.log n)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/620.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/620.lean#L146).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/620.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/620.lean#L145).
 
 ## `Erdos620.erdos_620.variants.exponent_half`
 
@@ -91,7 +89,7 @@ theorem erdos_620.variants.exponent_half :
       (n : ℝ) ^ ((1 : ℝ) / 2 - ε) ≤ (f n : ℝ) ∧ (f n : ℝ) ≤ (n : ℝ) ^ ((1 : ℝ) / 2 + ε)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/620.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/620.lean#L156).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/620.lean, line 155](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/620.lean#L155).
 
 ## Depends on
 
@@ -99,5 +97,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/620.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/620.lean)
+- [FormalConjectures/ErdosProblems/620.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/620.lean)
 - [erdosproblems.com/620](https://www.erdosproblems.com/620)

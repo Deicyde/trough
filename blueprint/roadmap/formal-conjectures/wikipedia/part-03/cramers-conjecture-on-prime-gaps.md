@@ -29,7 +29,7 @@ statement: formalized
 > - [BHP01] R. C. Baker, G. Harman, and J. Pintz (2001), Proc. London Math. Soc. (3) **83**, no. 3,
 >   532–562.
 
-*Quoted from [FormalConjectures/Wikipedia/CramerConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CramerConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/CramerConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/CramerConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 7 research or textbook statements: 4 open and 3 solved. It also has 1 test statement, counted here but not shown.
 
@@ -46,7 +46,7 @@ theorem cramer_conjecture :
       (fun n : ℕ => (Real.log (Nat.nth Nat.Prime n)) ^ 2)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CramerConjecture.lean#L92).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/CramerConjecture.lean#L92).
 
 ## `CramerConjecture.cramer_conjecture.variants.limsup_eq_one`
 
@@ -63,7 +63,7 @@ theorem cramer_conjecture.variants.limsup_eq_one :
       (∀ ε : ℝ, 0 < ε → ∃ᶠ n in Filter.atTop, 1 - ε ≤ cramerRatio n)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CramerConjecture.lean#L102).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/CramerConjecture.lean#L102).
 
 ## `CramerConjecture.cramer_conjecture.variants.strict_bound`
 
@@ -79,7 +79,7 @@ theorem cramer_conjecture.variants.strict_bound (n : ℕ) (hn : 4 ≤ n) :
     cramerRatio n < 1
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CramerConjecture.lean#L112).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/CramerConjecture.lean#L112).
 
 ## `CramerConjecture.cramer_conjecture.variants.granville`
 
@@ -96,11 +96,11 @@ theorem cramer_conjecture.variants.granville (c : ℝ)
     ∃ᶠ n : ℕ in Filter.atTop, c ≤ cramerRatio n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CramerConjecture.lean#L121).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/CramerConjecture.lean#L121).
 
 ## `CramerConjecture.cramer_conjecture.variants.conditional_rh`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000052](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000052).
 
 > **Cramér's Conditional Prime Gap Bound** [Cr36]: under `RiemannHypothesis`,
 > $p_{n+1} - p_n = O(\sqrt{p_n} \log p_n)$.
@@ -111,7 +111,7 @@ theorem cramer_conjecture.variants.conditional_rh (hRH : RiemannHypothesis) :
       (fun n : ℕ => Real.sqrt (Nat.nth Nat.Prime n) * Real.log (Nat.nth Nat.Prime n))
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 129](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CramerConjecture.lean#L129).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 130](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/CramerConjecture.lean#L130).
 
 ## `CramerConjecture.cramer_conjecture.variants.westzynthius`
 
@@ -126,7 +126,7 @@ theorem cramer_conjecture.variants.westzynthius (M : ℝ) :
       M * Real.log (Nat.nth Nat.Prime n : ℝ) ≤ (primeGap n : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CramerConjecture.lean#L137).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 138](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/CramerConjecture.lean#L138).
 
 ## `CramerConjecture.cramer_conjecture.variants.baker_harman_pintz`
 
@@ -140,7 +140,7 @@ theorem cramer_conjecture.variants.baker_harman_pintz :
       (fun n : ℕ => (Nat.nth Nat.Prime n : ℝ) ^ (0.525 : ℝ))
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CramerConjecture.lean#L144).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/CramerConjecture.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/CramerConjecture.lean#L145).
 
 ## Depends on
 
@@ -148,5 +148,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/CramerConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/CramerConjecture.lean)
+- [FormalConjectures/Wikipedia/CramerConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/CramerConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_conjecture)

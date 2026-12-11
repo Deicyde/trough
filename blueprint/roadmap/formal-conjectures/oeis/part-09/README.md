@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# $a(n)$ = the number of values… to Number of ways to express $n$…
+# Each term is previous term plus… to Exponentials of $\sum_{n \ge 1}…
 
+- [Each term is previous term plus floor of harmonic mean of two previous terms.](each-term-is-previous-term-plus-floor-of-harmoni.md)
+- [Partial sums of $\binom{2n}{n}^2$](partial-sums-of-binom-2n-n-2.md)
 - [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
 - [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](a-n-sum-j-1-n-3-j-2-j.md)
 - [Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes](determinants-of-2-x-2-matrices-of-non-overlappin.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Representations as $p + 2^x + 7 \cdot 2^y$ with $p \equiv 5 \pmod 6$](representations-as-p-2-x-7-cdot-2-y-with-p-equiv.md)
 - [Representations as $p + 2^x + 11 \cdot 2^y$ with $p \equiv 1 \pmod 6$](representations-as-p-2-x-11-cdot-2-y-with-p-equi.md)
 - [Exponentials of $\sum_{n \ge 1} q^{n^m} x^n / n$](exponentials-of-sum-n-ge-1-q-n-m-x-n-n.md)
-- [Smallest $m$ such that $n^3 + m^3 + 1$ is prime](smallest-m-such-that-n-3-m-3-1-is-prime.md)
-- [Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers](number-of-ways-to-express-n-as-sum-of-square-pen.md)

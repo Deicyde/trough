@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos687.erdos_687.parts.i, Erdos687.erdos_687.parts.ii, Erdos687.erdos_687.parts.iii, Erdos687.erdos_687.variants.iwaniec, Erdos687.erdos_687.variants.fgkmt, Erdos687.erdos_687.variants.maier_pomerance
+lean: Erdos687.erdos_687.parts.i, Erdos687.erdos_687.parts.ii, Erdos687.erdos_687.parts.iii, Erdos687.erdos_687.variants.iwaniec, Erdos687.erdos_687.variants.logarithmic_gain, Erdos687.erdos_687.variants.fgkmt, Erdos687.erdos_687.variants.maier_pomerance
 statement: formalized
 ---
 
@@ -30,12 +30,14 @@ statement: formalized
 > - [OAI26a] OpenAI, *A quadratic bound for Jacobsthal's function*. OpenAI Math Release preprint
 >   (2026).
 >   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf
+> - [Ban26] Rahil Banthia, *A logarithmic gain for unrestricted prime coverings* (2026).
+>   https://github.com/anotb/erdos-687-log-gain/releases/tag/v0.2.1
 
-*Quoted from [FormalConjectures/ErdosProblems/687.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/687.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/687.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/687.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/687](https://www.erdosproblems.com/687).
 
-The file states 6 research or textbook statements: 3 open and 3 solved. It also has 4 test statements, counted here but not shown.
+The file states 7 research or textbook statements: 3 open and 4 solved. It also has 4 test statements, counted here but not shown.
 
 ## `Erdos687.erdos_687.parts.i`
 
@@ -52,7 +54,7 @@ theorem erdos_687.parts.i :
     (fun x : ℕ ↦ (Y x : ℝ)) =Θ[atTop] erdos_687.parts.i.answer
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 164](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/687.lean#L164).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 166](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/687.lean#L166).
 
 ## `Erdos687.erdos_687.parts.ii`
 
@@ -70,7 +72,7 @@ theorem erdos_687.parts.ii :
     (fun x : ℕ ↦ (Y x : ℝ)) =o[atTop] (fun x : ℕ ↦ (x : ℝ) ^ 2)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 179](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/687.lean#L179).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 181](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/687.lean#L181).
 
 ## `Erdos687.erdos_687.parts.iii`
 
@@ -86,7 +88,7 @@ theorem erdos_687.parts.iii :
     ∀ ε > (0 : ℝ), (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop] (fun x : ℕ ↦ (x : ℝ) ^ (1 + ε))
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 190](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/687.lean#L190).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/687.lean#L192).
 
 ## `Erdos687.erdos_687.variants.iwaniec`
 
@@ -99,7 +101,22 @@ theorem erdos_687.variants.iwaniec :
     (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop] (fun x : ℕ ↦ (x : ℝ) ^ 2)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 198](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/687.lean#L198).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 200](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/687.lean#L200).
+
+## `Erdos687.erdos_687.variants.logarithmic_gain`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000091](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000091).
+
+> Banthia [Ban26] proved $Y(x) \ll x^2 / (\log x)^{2+1/8}$ by combining a survivor
+> estimate with an upper bound for the contribution of each additional prime.
+
+```lean
+theorem erdos_687.variants.logarithmic_gain :
+    (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop]
+      (fun x : ℕ ↦ (x : ℝ) ^ 2 / (Real.log x) ^ (2 + (1 / 8 : ℝ)))
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 208](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/687.lean#L208).
 
 ## `Erdos687.erdos_687.variants.fgkmt`
 
@@ -115,7 +132,7 @@ theorem erdos_687.variants.fgkmt :
       Real.log (Real.log x)) =O[atTop] (fun x : ℕ ↦ (Y x : ℝ))
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 207](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/687.lean#L207).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 218](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/687.lean#L218).
 
 ## `Erdos687.erdos_687.variants.maier_pomerance`
 
@@ -132,7 +149,7 @@ theorem erdos_687.variants.maier_pomerance :
       (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 + ε))
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 219](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/687.lean#L219).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/687.lean, line 230](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/687.lean#L230).
 
 ## Depends on
 
@@ -140,5 +157,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/687.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/687.lean)
+- [FormalConjectures/ErdosProblems/687.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/687.lean)
 - [erdosproblems.com/687](https://www.erdosproblems.com/687)

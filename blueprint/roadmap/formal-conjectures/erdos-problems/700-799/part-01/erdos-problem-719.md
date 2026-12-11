@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos719.erdos_719
+lean: Erdos719.erdos_719, Erdos719.erdos_719.variants.two, Erdos719.erdos_719.variants.codim_le_two
 statement: formalized
 ---
 
@@ -9,12 +9,21 @@ statement: formalized
 
 > *References:*
 > - [erdosproblems.com/719](https://www.erdosproblems.com/719)
+> - [EGP66] P. Erdős, A. W. Goodman, and L. Pósa, *The representation of a graph by set
+>   intersections*, Canad. J. Math. **18** (1966), 106–112.
+> - [Bo76] B. Bollobás, *On complete subgraphs of different orders*, Math. Proc. Cambridge Philos.
+>   Soc. **79** (1976), 19–24.
+> - [Ch26] Y. Chen, *Formalized Results on Written on the Wall II, Erdős Problems 561 and 719,
+>   Tree Hitting-Time Asymmetry, and OEIS A217785 in Lean 4*,
+>   [yingchen066/lhd-extremal-graphs-lean](https://github.com/yingchen066/lhd-extremal-graphs-lean)
+>   (2026), registered as
+>   [PALOMAR-2026-12-04-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016).
 
-*Quoted from [FormalConjectures/ErdosProblems/719.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/719.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/719.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/719.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/719](https://www.erdosproblems.com/719).
 
-The file states 1 research or textbook statement: 1 open.
+The file states 3 research or textbook statements: 1 open and 2 solved.
 
 ## `Erdos719.erdos_719`
 
@@ -34,7 +43,42 @@ theorem erdos_719 :
         D.card ≤ Hypergraph.cliqueExtremalNumber n r (r + 1)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/719.lean, line 41](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/719.lean#L41).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/719.lean, line 50](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/719.lean#L50).
+
+## `Erdos719.erdos_719.variants.two`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1).
+
+> The graph case ($r = 2$) of Erdős Problem 719 holds unconditionally: every finite $2$-uniform
+> hypergraph on $n$ vertices decomposes into at most $\mathrm{ex}_2(n; K_3) = \lfloor n^2 / 4 \rfloor$
+> edge-disjoint edges and triangles [EGP66], [Bo76], [Ch26].
+
+```lean
+theorem erdos_719.variants.two (n : ℕ) (H : Finset (Finset (Fin n)))
+    (hH : H.IsUniform 2) :
+    ∃ D : Finset (Finset (Fin n)),
+      H.IsCompleteHypergraphDecomposition 2 D ∧
+        D.card ≤ Hypergraph.cliqueExtremalNumber n 2 3
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/719.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/719.lean#L64).
+
+## `Erdos719.erdos_719.variants.codim_le_two`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1).
+
+> Erdős Problem 719 holds unconditionally across all uniformities $r \ge 2$ in the low-codimension
+> regime $n \le r + 2$ [Ch26].
+
+```lean
+theorem erdos_719.variants.codim_le_two (r : ℕ) (hr : 2 ≤ r) (n : ℕ) (hn : n ≤ r + 2)
+    (H : Finset (Finset (Fin n))) (hH : H.IsUniform r) :
+    ∃ D : Finset (Finset (Fin n)),
+      H.IsCompleteHypergraphDecomposition r D ∧
+        D.card ≤ Hypergraph.cliqueExtremalNumber n r (r + 1)
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/719.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/719.lean#L77).
 
 ## Depends on
 
@@ -42,5 +86,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/719.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/719.lean)
+- [FormalConjectures/ErdosProblems/719.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/719.lean)
 - [erdosproblems.com/719](https://www.erdosproblems.com/719)

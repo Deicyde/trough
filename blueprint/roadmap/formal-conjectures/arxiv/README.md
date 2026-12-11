@@ -1,35 +1,40 @@
 # arXiv
 
-The 51 problem files in [FormalConjectures/Arxiv](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv) that state a research or textbook statement, at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), one article each.
+The 57 problem files in [FormalConjectures/Arxiv](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv) that state a research or textbook statement, at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
-## [Generic and maximal rank of… to Primes of the form $F_n+L_{n+1}$](part-01/README.md)
+## [Generic and maximal rank of… to Multiplicative persistence](part-01/README.md)
 
 - [Generic and maximal rank of 3-tensors](part-01/generic-and-maximal-rank-of-3-tensors.md)
 - [Central Binomial Tail Bounds, Conjecture 6.3](part-01/central-binomial-tail-bounds-conjecture-6-3.md)
 - [The Curling Number Conjecture](part-01/the-curling-number-conjecture.md)
 - [The first Atiyah--Sutcliffe conjecture](part-01/the-first-atiyah-sutcliffe-conjecture.md)
+- [A Costas array of order 32](part-01/a-costas-array-of-order-32.md)
 - [Cunningham chains — Jones's conjecture](part-01/cunningham-chains-joness-conjecture.md)
 - [Conway's subprime Fibonacci sequences](part-01/conways-subprime-fibonacci-sequences.md)
 - [Boxdot Conjecture](part-01/boxdot-conjecture.md)
 - [Disjoint Golomb rulers](part-01/disjoint-golomb-rulers.md)
 - [Unique Crystal Components](part-01/unique-crystal-components.md)
 - [The length of an $s$-increasing sequence of $r$-tuples](part-01/the-length-of-an-s-increasing-sequence-of-r-tupl.md)
+- [Naslund's crossing problem](part-01/naslunds-crossing-problem.md)
 - [Pittel's second-moment conjecture for nearly balanced markets](part-01/pittels-second-moment-conjecture-for-nearly-bala.md)
+- [The smallest nonrational four-polytope](part-01/the-smallest-nonrational-four-polytope.md)
 - [Ringel's Conjecture and Kotzig's Conjecture for large $n$](part-01/ringels-conjecture-and-kotzigs-conjecture-for-la.md)
 - [Barker sequences](part-01/barker-sequences.md)
 - [Stabilizer rank of magic-state tensor powers](part-01/stabilizer-rank-of-magic-state-tensor-powers.md)
 - [Independent Domination of Regular Graphs, Conjecture 1.6](part-01/independent-domination-of-regular-graphs-conject.md)
 - [Digit $2$ in base $3$ representation of $2^n$](part-01/digit-2-in-base-3-representation-of-2-n.md)
 - [Multiplicative persistence](part-01/multiplicative-persistence.md)
-- [Zariski Cancellation](part-01/zariski-cancellation.md)
-- [Spectral sets and weak tiling](part-01/spectral-sets-and-weak-tiling.md)
-- [Primes of the form $F_n+L_{n+1}$](part-01/primes-of-the-form-f-n-l-n-1.md)
 
-## [Furstenberg's \`times p, times… to The microscopic weighting on a…](part-02/README.md)
+## [Zariski Cancellation to Visibly pushdown sets in groups](part-02/README.md)
 
+- [Zariski Cancellation](part-02/zariski-cancellation.md)
+- [Spectral sets and weak tiling](part-02/spectral-sets-and-weak-tiling.md)
+- [Primes of the form $F_n+L_{n+1}$](part-02/primes-of-the-form-f-n-l-n-1.md)
+- [The continuous periodic tiling conjecture in the plane, and the periodic tiling conjecture](part-02/the-continuous-periodic-tiling-conjecture-in-the.md)
 - [Furstenberg's \`times p, times q\` conjectures](part-02/furstenbergs-times-p-times-q-conjectures.md)
+- [Dittert conjecture](part-02/dittert-conjecture.md)
 - [The circulant Hadamard conjecture](part-02/the-circulant-hadamard-conjecture.md)
 - [Pittel's stable-matching hyperbola threshold conjecture](part-02/pittels-stable-matching-hyperbola-threshold-conj.md)
 - [Periodic Golay pairs of length 106](part-02/periodic-golay-pairs-of-length-106.md)
@@ -43,15 +48,16 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [First Proof, Theorem 4](part-02/first-proof-theorem-4.md)
 - [First Proof, Theorem 6](part-02/first-proof-theorem-6.md)
 - [Group structure via subgroup counts](part-02/group-structure-via-subgroup-counts.md)
-- [Dean's conjecture on cycles of length divisible by \`k\`](part-02/deans-conjecture-on-cycles-of-length-divisible-b.md)
-- [Fernandes' conjecture on the 2-generation of even direct product permutation groups](part-02/fernandes-conjecture-on-the-2-generation-of-even.md)
-- [Convexity of Fisher information along the heat flow](part-02/convexity-of-fisher-information-along-the-heat-f.md)
-- [Bondy's conjecture on longest cycles in highly connected graphs](part-02/bondys-conjecture-on-longest-cycles-in-highly-co.md)
-- [Planar $L_p$-Rogers-Shephard, the equality case](part-02/planar-l-p-rogers-shephard-the-equality-case.md)
-- [The microscopic weighting on a metric space](part-02/the-microscopic-weighting-on-a-metric-space.md)
+- [Visibly pushdown sets in groups](part-02/visibly-pushdown-sets-in-groups.md)
 
-## [Integer values of $\tan(\arctan… to Algebraic consequences of the…](part-03/README.md)
+## [Dean's conjecture on cycles of… to Algebraic consequences of the…](part-03/README.md)
 
+- [Dean's conjecture on cycles of length divisible by \`k\`](part-03/deans-conjecture-on-cycles-of-length-divisible-b.md)
+- [Fernandes' conjecture on the 2-generation of even direct product permutation groups](part-03/fernandes-conjecture-on-the-2-generation-of-even.md)
+- [Convexity of Fisher information along the heat flow](part-03/convexity-of-fisher-information-along-the-heat-f.md)
+- [Bondy's conjecture on longest cycles in highly connected graphs](part-03/bondys-conjecture-on-longest-cycles-in-highly-co.md)
+- [Planar $L_p$-Rogers-Shephard, the equality case](part-03/planar-l-p-rogers-shephard-the-equality-case.md)
+- [The microscopic weighting on a metric space](part-03/the-microscopic-weighting-on-a-metric-space.md)
 - [Integer values of $\tan(\arctan 1 + \arctan 2 + \cdots + \arctan n)$](part-03/integer-values-of-tan-arctan-1-arctan-2-cdots-ar.md)
 - [The Alon-Tarsi short cycle cover conjecture](part-03/the-alon-tarsi-short-cycle-cover-conjecture.md)
 - [Minimum modulus for the unique multiset-sum problem](part-03/minimum-modulus-for-the-unique-multiset-sum-prob.md)

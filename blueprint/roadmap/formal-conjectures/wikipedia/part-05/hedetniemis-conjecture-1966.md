@@ -20,7 +20,7 @@ statement: formalized
 > * [Zh21] Zhu, X. (2021). "Relatively small counterexamples to Hedetniemi's conjecture."
 >   *J. Combin. Theory Ser. B* 146, pp. 141--150.
 
-*Quoted from [FormalConjectures/Wikipedia/HedetniemiConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/HedetniemiConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/HedetniemiConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/HedetniemiConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 3 solved. It also has 1 API statement, counted here but not shown.
 
@@ -43,7 +43,7 @@ theorem hedetniemi_conjecture : ¬
       (tensorProd G H).chromaticNumber = min G.chromaticNumber H.chromaticNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/HedetniemiConjecture.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/HedetniemiConjecture.lean#L74).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/HedetniemiConjecture.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/HedetniemiConjecture.lean#L74).
 
 ## `HedetniemiConjecture.hedetniemi_conjecture.variants.el_zahar_sauer`
 
@@ -64,7 +64,7 @@ theorem hedetniemi_conjecture.variants.el_zahar_sauer
     (tensorProd G H).chromaticNumber = min G.chromaticNumber H.chromaticNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/HedetniemiConjecture.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/HedetniemiConjecture.lean#L103).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/HedetniemiConjecture.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/HedetniemiConjecture.lean#L103).
 
 ## `HedetniemiConjecture.hedetniemi_conjecture.variants.shitov`
 
@@ -84,7 +84,7 @@ theorem hedetniemi_conjecture.variants.shitov :
       (tensorProd G H).chromaticNumber < min G.chromaticNumber H.chromaticNumber
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/HedetniemiConjecture.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/HedetniemiConjecture.lean#L121).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Wikipedia/HedetniemiConjecture.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/HedetniemiConjecture.lean#L121).
 
 ## Depends on
 
@@ -92,5 +92,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/HedetniemiConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/HedetniemiConjecture.lean)
+- [FormalConjectures/Wikipedia/HedetniemiConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/HedetniemiConjecture.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Hedetniemi%27s_conjecture)

@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Green21.green_21, Green21.green_21.variants.fox_kleitman, Green21.green_21.variants.fox_kleitman_sharp, Green21.green_21.variants.fox_kleitman_modular, Green21.green_21.variants.milicevic
+lean: Green21.green_21, Green21.green_21.variants.fox_kleitman, Green21.green_21.variants.fox_kleitman_sharp, Green21.green_21.variants.twelve_colours, Green21.green_21.variants.lower_bound_five, Green21.green_21.variants.fox_kleitman_modular, Green21.green_21.variants.milicevic
 statement: formalized
 ---
 
@@ -15,9 +15,9 @@ statement: formalized
 > - [ElJo23] Ellis, David and Johnson, Robert (editors), *A collection of open problems in
 >   celebration of Imre Leader's 60th birthday*. arXiv preprint arXiv:2310.18163 (2023).
 
-*Quoted from [FormalConjectures/GreensOpenProblems/21.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/21.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/GreensOpenProblems/21.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/21.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 5 research or textbook statements: 4 open and 1 solved. It also has 4 test statements, counted here but not shown.
+The file states 7 research or textbook statements: 3 open and 4 solved. It also has 4 test statements, counted here but not shown.
 
 ## `Green21.green_21`
 
@@ -38,11 +38,11 @@ theorem green_21 : ∃ B : ℕ → ℕ, ∀ (k : ℕ) (a : Fin k → ℤ),
     ¬ RadoCondition a → minColours a ≤ B k
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 78](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/21.lean#L78).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 78](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/21.lean#L78).
 
 ## `Green21.green_21.variants.fox_kleitman`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000031&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000031&version=1).
 
 > The answer was shown to be affirmative for $k = 3$ by Fox and Kleitman [FoKl06], who showed that
 > $c(a_1, a_2, a_3) \leq 24$.
@@ -52,7 +52,7 @@ theorem green_21.variants.fox_kleitman (a : Fin 3 → ℤ) (ha : ¬ RadoConditio
     minColours a ≤ 24
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/21.lean#L87).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/21.lean#L88).
 
 ## `Green21.green_21.variants.fox_kleitman_sharp`
 
@@ -70,7 +70,37 @@ theorem green_21.variants.fox_kleitman_sharp :
       green_21.variants.fox_kleitman_sharp.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/21.lean#L101).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/21.lean#L102).
+
+## `Green21.green_21.variants.twelve_colours`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000044&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000044&version=1).
+
+> Every homogeneous three-variable equation $a_1 x_1 + a_2 x_2 + a_3 x_3 = 0$ failing Rado's
+> condition satisfies $c(a_1, a_2, a_3) \leq 12$, halving the $24$-colour bound of [FoKl06] in
+> `green_21.variants.fox_kleitman`.
+
+```lean
+theorem green_21.variants.twelve_colours (a : Fin 3 → ℤ) (ha : ¬ RadoCondition a) :
+    minColours a ≤ 12
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/21.lean#L114).
+
+## `Green21.green_21.variants.lower_bound_five`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000044&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000044&version=1).
+
+> The equation $x_1 + 14 x_2 - 2 x_3 = 0$ fails Rado's condition and satisfies
+> $c(1, 14, -2) \geq 5$. Together with `green_21.variants.twelve_colours`, this narrows the
+> sharp constant `green_21.variants.fox_kleitman_sharp.answer` to $[5, 12]$.
+
+```lean
+theorem green_21.variants.lower_bound_five :
+    ¬ RadoCondition ![(1 : ℤ), 14, -2] ∧ 5 ≤ minColours ![(1 : ℤ), 14, -2]
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/21.lean#L125).
 
 ## `Green21.green_21.variants.fox_kleitman_modular`
 
@@ -97,11 +127,11 @@ theorem green_21.variants.fox_kleitman_modular : ∃ f : ℕ → ℕ,
         (∀ i j, col (x i) = col (x j)) → ∑ i, (a i : ZMod p) * (x i : ZMod p) ≠ 0
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 121](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/21.lean#L121).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/21.lean#L144).
 
 ## `Green21.green_21.variants.milicevic`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000030&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000030&version=1).
 
 > Milićević [ElJo23, Conjecture 11.1] conjectures the following 2-adic variant. For any
 > $k \in \mathbb{N}$, there exists $K = K(k)$ such that the following is true. Let $r$ be a
@@ -115,13 +145,13 @@ Open: stated without proof.
 > compactness argument.
 
 ```lean
-theorem green_21.variants.milicevic : ∀ k : ℕ, ∃ K : ℕ, ∀ r : ℕ, 0 < r →
+theorem green_21.variants.milicevic : ¬ (∀ k : ℕ, ∃ K : ℕ, ∀ r : ℕ, 0 < r →
     ∀ a : Fin k → ZMod (2 ^ r), ∃ col : ZMod (2 ^ r) → Fin K,
       ∀ x : Fin k → ZMod (2 ^ r), (∀ i j, col (x i) = col (x j)) →
-        ∑ i, a i * x i = 0 → ∀ i, 2 ^ (r - maxDepth a) ∣ (x i).val
+        ∑ i, a i * x i = 0 → ∀ i, 2 ^ (r - maxDepth a) ∣ (x i).val)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 151](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/21.lean#L151).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/21.lean, line 175](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/21.lean#L175).
 
 ## Depends on
 
@@ -129,5 +159,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/GreensOpenProblems/21.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/21.lean)
+- [FormalConjectures/GreensOpenProblems/21.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/21.lean)
 - [Green, Ben. "100 open problems." (2024).](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.21)

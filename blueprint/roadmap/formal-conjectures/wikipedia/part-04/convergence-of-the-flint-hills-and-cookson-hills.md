@@ -18,7 +18,7 @@ statement: formalized
 > - [OAI26] OpenAI, *The irrationality exponent of $\pi$ is 2*. OpenAI Math Release preprint (2026).
 >   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf
 
-*Quoted from [FormalConjectures/Wikipedia/FlintCooksonHills.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/FlintCooksonHills.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/FlintCooksonHills.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/FlintCooksonHills.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 1 open and 1 solved. It also has 1 test statement, counted here but not shown.
 
@@ -39,7 +39,7 @@ theorem flint_hills_series_converges :
       1 / ((((n + 1) : ℝ)^3) * (Real.sin (n + 1)^2)))
 ```
 
-Category `research solved`; AMS [40 Sequences, series, summability](../../by-subject/part-02/40-sequences-series-summability/README.md). Declared in [FormalConjectures/Wikipedia/FlintCooksonHills.lean, line 48](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/FlintCooksonHills.lean#L48).
+Category `research solved`; AMS [40 Sequences, series, summability](../../by-subject/part-02/40-sequences-series-summability/README.md). Declared in [FormalConjectures/Wikipedia/FlintCooksonHills.lean, line 48](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/FlintCooksonHills.lean#L48).
 
 ## `FlintCooksonHills.cookson_hills_series_converges`
 
@@ -53,7 +53,7 @@ theorem cookson_hills_series_converges :
       1 / ((((n + 1) : ℝ)^3) * (Real.cos (n + 1)^2)))
 ```
 
-Category `research open`; AMS [40 Sequences, series, summability](../../by-subject/part-02/40-sequences-series-summability/README.md). Declared in [FormalConjectures/Wikipedia/FlintCooksonHills.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/FlintCooksonHills.lean#L65).
+Category `research open`; AMS [40 Sequences, series, summability](../../by-subject/part-02/40-sequences-series-summability/README.md). Declared in [FormalConjectures/Wikipedia/FlintCooksonHills.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/FlintCooksonHills.lean#L65).
 
 ## Depends on
 
@@ -61,5 +61,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/FlintCooksonHills.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/FlintCooksonHills.lean)
+- [FormalConjectures/Wikipedia/FlintCooksonHills.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/FlintCooksonHills.lean)
 - [Wikipedia: Examples of numerical series](https://en.wikipedia.org/wiki/Series_%28mathematics%29#Examples_of_numerical_series)

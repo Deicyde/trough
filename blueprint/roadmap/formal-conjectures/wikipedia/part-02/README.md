@@ -2,9 +2,14 @@
 navigation: transparent
 ---
 
-# Bounded Burnside problem to Conway's 99-graph problem
+# Bloch and Landau constants to Collatz conjecture
 
+- [Bloch and Landau constants](bloch-and-landau-constants.md)
+- [Bochner-Riesz conjecture](bochner-riesz-conjecture.md)
+- [The Boone–Higman Conjecture](the-boone-higman-conjecture.md)
+- [Borsuk's conjecture](borsuks-conjecture.md)
 - [Bounded Burnside problem](bounded-burnside-problem.md)
+- [Brauer's $k(B)$ Conjecture](brauers-k-b-conjecture.md)
 - [Brennan's Conjecture](brennans-conjecture.md)
 - [Brocard's Conjecture](brocards-conjecture.md)
 - [Büchi's problem](buchis-problem.md)
@@ -19,8 +24,3 @@ navigation: transparent
 - [Class number problem for real quadratic fields](class-number-problem-for-real-quadratic-fields.md)
 - [Cohen–Lenstra Heuristics for Quadratic Class Groups](cohen-lenstra-heuristics-for-quadratic-class-gro.md)
 - [Collatz conjecture](collatz-conjecture.md)
-- [Alaoglu–Erdős Conjectures on Colossally Abundant Numbers](alaoglu-erdos-conjectures-on-colossally-abundant.md)
-- [Relations between complexity classes](relations-between-complexity-classes.md)
-- [Congruent Number](congruent-number.md)
-- [The $\frac 1 3$–$\frac 2 3$ conjecture](the-frac-1-3-frac-2-3-conjecture.md)
-- [Conway's 99-graph problem](conways-99-graph-problem.md)

@@ -17,30 +17,32 @@ statement: formalized
 > - [Mu02] Mubayi, Dhruv. "Some exact results and new asymptotics for hypergraph Turán numbers." Combinatorics, Probability and Computing 11.3 (2002): 299-309 Conjecture 1.4.
 > - [CPZ20] Conlon, David, Cosmin Pohoata, and Dmitriy Zakharov. "Random multilinear maps and the Erd\H {o} s box problem." arXiv preprint arXiv:2011.09024 (2020).
 
-*Quoted from [FormalConjectures/GreensOpenProblems/85.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/85.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/GreensOpenProblems/85.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/85.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 2 research or textbook statements: 1 open and 1 solved.
+The file states 2 research or textbook statements: 2 solved.
 
 ## `Green85.green_85`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000001&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000001&version=1).
 
-> Suppose that $A$ is an open subset of $[0, 1]^2$ with measure $\alpha$. Are there four points in
-> $A$ determining an axis-parallel rectangle with area $\gt c \alpha^2$?
+> Suppose that $A$ is an open subset of $[0, 1]^2$ with measure $\alpha$. Must there be four points
+> in $A$ determining an axis-parallel rectangle with area $\ge c \alpha^2$?
+>
+> This claim was disproved by Kovač ([Kovač, 2026](https://hexagonmath.org/2611.01444v1)).
 
 ```lean
 theorem green_85 :
-  ∃ c > 0, ∀ A : Set (ℝ × ℝ),
+  ¬ (∃ c > 0, ∀ A : Set (ℝ × ℝ),
     IsOpen A →
     A ⊆ Icc 0 1 ×ˢ Icc 0 1 →
     A.Nonempty →
     let α := (volume A).toReal
     ∃ x₁ x₂ y₁ y₂,
       {(x₁, y₁), (x₂, y₁), (x₂, y₂), (x₁, y₂)} ⊆ A ∧
-      c * α ^ 2 ≤ |x₁ - x₂| * |y₁ - y₂|
+      c * α ^ 2 ≤ |x₁ - x₂| * |y₁ - y₂|)
 ```
 
-Category `research open`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/GreensOpenProblems/85.lean, line 45](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/85.lean#L45).
+Category `research solved`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/GreensOpenProblems/85.lean, line 48](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/85.lean#L48).
 
 ## `Green85.green_85_loose`
 
@@ -62,7 +64,7 @@ theorem green_85_loose :
       c * α ^ 2 * (Real.log (1/α))⁻¹ ≤ |x₁ - x₂| * |y₁ - y₂|
 ```
 
-Category `research solved`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/GreensOpenProblems/85.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/85.lean#L61).
+Category `research solved`; AMS [28 Measure and integration](../../by-subject/part-01/28-measure-and-integration/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/GreensOpenProblems/85.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/85.lean#L64).
 
 ## Depends on
 
@@ -70,5 +72,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/GreensOpenProblems/85.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/85.lean)
+- [FormalConjectures/GreensOpenProblems/85.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/85.lean)
 - [Green, Ben. "100 open problems." (2024).](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.85)

@@ -1,6 +1,6 @@
 # Green's open problems
 
-The 77 problem files in [FormalConjectures/GreensOpenProblems](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems) that state a research or textbook statement, at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), one article each.
+The 78 problem files in [FormalConjectures/GreensOpenProblems](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems) that state a research or textbook statement, at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), one article each.
 
 Their docstrings and Lean statements are quoted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at that commit, under its Apache-2.0 license.
 
@@ -50,7 +50,7 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Green's Open Problem 47](part-02/greens-open-problem-47.md)
 - [Green's Open Problem 49](part-02/greens-open-problem-49.md)
 
-## [Ben Green's Open Problem 50 to Ben Green's Open Problem 74](part-03/README.md)
+## [Ben Green's Open Problem 50 to Ben Green's Open Problem 73](part-03/README.md)
 
 - [Ben Green's Open Problem 50](part-03/ben-greens-open-problem-50.md)
 - [Green's Open Problem 51](part-03/greens-open-problem-51.md)
@@ -71,10 +71,11 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Ben Green's Open Problem 69](part-03/ben-greens-open-problem-69.md)
 - [Ben Green's Open Problem 70](part-03/ben-greens-open-problem-70.md)
 - [Ben Green's Open Problem 72](part-03/ben-greens-open-problem-72.md)
-- [Ben Green's Open Problem 74](part-03/ben-greens-open-problem-74.md)
+- [Ben Green's Open Problem 73](part-03/ben-greens-open-problem-73.md)
 
-## [Ben Green's Open Problem 75 to Ben Green's Open Problem 100](part-04/README.md)
+## [Ben Green's Open Problem 74 to Ben Green's Open Problem 100](part-04/README.md)
 
+- [Ben Green's Open Problem 74](part-04/ben-greens-open-problem-74.md)
 - [Ben Green's Open Problem 75](part-04/ben-greens-open-problem-75.md)
 - [Ben Green's Open Problem 76](part-04/ben-greens-open-problem-76.md)
 - [Ben Green's Open Problem 77](part-04/ben-greens-open-problem-77.md)
@@ -93,4 +94,4 @@ Their docstrings and Lean statements are quoted from [Formal Conjectures](https:
 - [Ben Green's Open Problem 98](part-04/ben-greens-open-problem-98.md)
 - [Ben Green's Open Problem 100](part-04/ben-greens-open-problem-100.md)
 
-No article: 2 files here state no research or textbook statement: [Ben Green's Open Problem 63](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/63.lean), [Ben Green's Open Problem 81](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/81.lean).
+No article: 2 files here state no research or textbook statement: [Ben Green's Open Problem 63](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/63.lean), [Ben Green's Open Problem 81](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/81.lean).

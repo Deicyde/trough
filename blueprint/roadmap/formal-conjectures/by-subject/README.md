@@ -51,5 +51,6 @@ The problems by subject: a page per top-level class of the Mathematics Subject C
 ## [Quantum theory to Information and communication…](part-03/README.md)
 
 - [Quantum theory](part-03/81-quantum-theory/README.md)
+- [Operations research, mathematical programming](part-03/90-operations-research-mathematical-programming/README.md)
 - [Game theory, economics, social and behavioral sciences](part-03/91-game-theory-economics-social-and-behavioral-scie/README.md)
 - [Information and communication, circuits](part-03/94-information-and-communication-circuits/README.md)

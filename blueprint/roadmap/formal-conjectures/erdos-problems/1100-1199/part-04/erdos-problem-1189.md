@@ -22,7 +22,7 @@ statement: formalized
 > See also [erdosproblems.com/1188](https://www.erdosproblems.com/1188), which counts minimal
 > covering systems with bounded moduli.
 
-*Quoted from [FormalConjectures/ErdosProblems/1189.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1189.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1189.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1189.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1189](https://www.erdosproblems.com/1189).
 
@@ -47,7 +47,7 @@ theorem erdos_1189.parts.i :
     (fun k : ℕ ↦ Real.log (irreducibleCount k : ℝ)) ~[atTop] erdos_1189.parts.i.answer
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1189.lean#L93).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1189.lean#L93).
 
 ## `Erdos1189.erdos_1189.parts.ii`
 
@@ -70,7 +70,7 @@ theorem erdos_1189.parts.ii (k : ℕ)
       IsGreatest (largestModulus k) (erdos_1189.parts.ii.answer k).2
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1189.lean#L111).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1189.lean#L111).
 
 ## `Erdos1189.erdos_1189.parts.iii`
 
@@ -93,11 +93,11 @@ theorem erdos_1189.parts.iii :
     maxReciprocalSum =Θ[atTop] erdos_1189.parts.iii.answer
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1189.lean#L133).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1189.lean#L133).
 
 ## `Erdos1189.erdos_1189.parts.iv`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053).
 
 > Call a set of distinct integers $1\lt n_1\lt \cdots\lt n_k$ a covering set if there is a choice of
 > $a_i\pmod{n_i}$ for $1\leq i\leq k$ such that every integer satisfies at least one of these
@@ -114,11 +114,11 @@ theorem erdos_1189.parts.iv :
     {n : ℕ | IsIrreducibleCoveringSet (n.divisors.filter (1 < ·))}.Infinite
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1189.lean#L149).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 151](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1189.lean#L151).
 
 ## `Erdos1189.erdos_1189.variants.sun`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053).
 
 > The divisors of $12$ (which are $>1$) are an example of an irreducible covering set. Sun [Su07]
 > proved more generally that, for any odd prime $p$, the divisors (which are $>1$) of $2^{p-1}p$
@@ -131,7 +131,7 @@ theorem erdos_1189.variants.sun (p : ℕ) (hp : p.Prime) (hodd : Odd p) :
     IsIrreducibleCoveringSet ((2 ^ (p - 1) * p).divisors.filter (1 < ·))
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1189.lean#L161).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 165](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1189.lean#L165).
 
 ## `Erdos1189.erdos_1189.variants.simpson`
 
@@ -147,7 +147,7 @@ theorem erdos_1189.variants.simpson (M : Finset ℕ) (hM : IsIrreducibleCovering
     ∀ n ∈ M, n ≤ 2 ^ (M.card - 1)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 172](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1189.lean#L172).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 176](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1189.lean#L176).
 
 ## `Erdos1189.erdos_1189.variants.bbmst`
 
@@ -172,7 +172,7 @@ theorem erdos_1189.variants.bbmst (ε : ℝ) (hε : 0 < ε) :
         ((k : ℝ) ^ (3 / 2 : ℝ) / Real.sqrt (Real.log k)))
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 192](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1189.lean#L192).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1189.lean, line 196](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1189.lean#L196).
 
 ## Depends on
 
@@ -180,5 +180,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1189.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1189.lean)
+- [FormalConjectures/ErdosProblems/1189.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1189.lean)
 - [erdosproblems.com/1189](https://www.erdosproblems.com/1189)

@@ -19,7 +19,7 @@ statement: formalized
 > - P. Sinha and B. Lovitz,
 >   [Improved bounds on stabilizer extent and Clifford rank](https://arxiv.org/abs/2610.06819).
 
-*Quoted from [FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open. It also has 11 test statements and 1 API statement, counted here but not shown.
 
@@ -37,7 +37,7 @@ theorem superpolynomial_stabilizer_rank :
       HasStabilizerDecomposition r (magicState n) → C * n ^ d < r
 ```
 
-Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean, line 205](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L205).
+Category `research open`; AMS [15 Linear and multilinear algebra; matrix theory](../../by-subject/part-01/15-linear-and-multilinear-algebra-matrix-theory/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean, line 205](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean#L205).
 
 ## Depends on
 
@@ -45,5 +45,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean)
+- [FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean)
 - [Lower Bounds on Stabilizer Rank](https://arxiv.org/abs/2106.03214)

@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos507.erdos_507.equivalent, Erdos507.erdos_507.lower, Erdos507.erdos_507.upper, Erdos507.erdos_507.variants.upper_trivial, Erdos507.erdos_507.variants.lower_erdos, Erdos507.erdos_507.variants.lower_kps82, Erdos507.erdos_507.variants.upper_cpz24
+lean: Erdos507.erdos_507.equivalent, Erdos507.erdos_507.lower, Erdos507.erdos_507.upper, Erdos507.erdos_507.variants.upper_trivial, Erdos507.erdos_507.variants.lower_erdos, Erdos507.erdos_507.variants.lower_kps82, Erdos507.erdos_507.variants.lower_power, Erdos507.erdos_507.variants.upper_cpz24
 statement: formalized
 ---
 
@@ -17,12 +17,15 @@ statement: formalized
 >   Journal of the London Mathematical Society 2.1 (1982): 13-24.
 > - [KPS81] Komlós, János, János Pintz, and Endre Szemerédi. "On Heilbronn's triangle problem."
 >   Journal of the London Mathematical Society 2.3 (1981): 385-396.
+> - [OAI26] OpenAI, *A power improvement in the Heilbronn triangle lower bound*. OpenAI Math Release
+>   preprint (2026).
+>   https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-power-improvement-in-the-Heilbronn-triangle-lower-bound-September-25-2026/main.pdf
 
-*Quoted from [FormalConjectures/ErdosProblems/507.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/507.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/507.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/507](https://www.erdosproblems.com/507).
 
-The file states 7 research or textbook statements: 3 open and 4 solved.
+The file states 8 research or textbook statements: 4 open and 4 solved.
 
 ## `Erdos507.erdos_507.equivalent`
 
@@ -36,20 +39,23 @@ theorem erdos_507.equivalent:
     α ~[atTop] erdos_507.equivalent.answer
 ```
 
-Category `research open`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/507.lean#L75).
+Category `research open`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 78](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean#L78).
 
 ## `Erdos507.erdos_507.lower`
 
 Open: stated without proof.
 
 > Estimate a lower bound for$\alpha(n)$.
+>
+> OpenAI [OAI26, Theorem 1.1] claims the answer $n \mapsto n^{-2+\eta}$ for some $\eta > 0$, in an
+> unrefereed preprint (`erdos_507.variants.lower_power`).
 
 ```lean
 theorem erdos_507.lower:
     (lowerBest =o[atTop] erdos_507.lower.answer) ∧ (erdos_507.lower.answer ≪ α)
 ```
 
-Category `research open`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/507.lean#L85).
+Category `research open`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean#L91).
 
 ## `Erdos507.erdos_507.upper`
 
@@ -62,11 +68,11 @@ theorem erdos_507.upper:
     (α ≪ erdos_507.upper.answer) ∧ (erdos_507.upper.answer =o[atTop] upperBarrier)
 ```
 
-Category `research open`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/507.lean#L95).
+Category `research open`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean#L101).
 
 ## `Erdos507.erdos_507.variants.upper_trivial`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088).
 
 > It is trivial that $\alpha(n) \ll 1/n$.
 
@@ -74,11 +80,11 @@ Solved: stated here without proof.
 theorem erdos_507.variants.upper_trivial : α ≪ (fun n ↦ 1 / (n : ℝ))
 ```
 
-Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/507.lean#L103).
+Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 111](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean#L111).
 
 ## `Erdos507.erdos_507.variants.lower_erdos`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088).
 
 > Erdős observed that $\alpha(n) \gg 1/n^2$.
 
@@ -86,19 +92,35 @@ Solved: stated here without proof.
 theorem erdos_507.variants.lower_erdos : α ≫ (fun n ↦ 1 / (n : ℝ) ^ 2)
 ```
 
-Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 110](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/507.lean#L110).
+Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean#L120).
 
 ## `Erdos507.erdos_507.variants.lower_kps82`
 
 Solved: stated here without proof.
 
-> Current best lower bound [KPS82].
+> Lower bound of [KPS82].
 
 ```lean
 theorem erdos_507.variants.lower_kps82 : lowerBest ≪ α
 ```
 
-Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/507.lean#L117).
+Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean#L127).
+
+## `Erdos507.erdos_507.variants.lower_power`
+
+Open: stated without proof.
+
+> There is $\eta > 0$ with $\alpha(n) \gg n^{-2+\eta}$. OpenAI states this as [OAI26, Theorem 1.1]
+> in an unrefereed preprint. The theorem places $n$ points in the unit square, and a translate of
+> the unit square lies in the unit disk. This would improve `erdos_507.variants.lower_kps82` by a
+> power of $n$.
+
+```lean
+theorem erdos_507.variants.lower_power :
+    ∃ η > (0 : ℝ), α ≫ (fun n ↦ (n : ℝ) ^ (-2 + η))
+```
+
+Category `research open`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 137](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean#L137).
 
 ## `Erdos507.erdos_507.variants.upper_cpz24`
 
@@ -112,7 +134,7 @@ theorem erdos_507.variants.upper_cpz24 :
     α ≪ (fun n ↦ upperBarrier n * (n : ℝ) ^ o n)
 ```
 
-Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 124](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/507.lean#L124).
+Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/507.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean#L145).
 
 ## Depends on
 
@@ -120,5 +142,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/507.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/507.lean)
+- [FormalConjectures/ErdosProblems/507.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/507.lean)
 - [erdosproblems.com/507](https://www.erdosproblems.com/507)

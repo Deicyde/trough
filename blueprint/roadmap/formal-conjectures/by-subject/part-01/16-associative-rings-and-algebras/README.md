@@ -1,9 +1,10 @@
 # Associative rings and algebras
 
-The 11 problems with a statement whose `AMS` attribute names 16, Associative rings and algebras, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 12 problems with a statement whose `AMS` attribute names 16, Associative rings and algebras, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
-- [Jacobson Conjecture](../../../wikipedia/part-05/jacobson-conjecture.md)
-- [Kaplansky's Conjectures](../../../wikipedia/part-05/kaplanskys-conjectures.md)
+- [Albert's cyclicity problem for prime-degree division algebras](../../../wikipedia/part-01/alberts-cyclicity-problem-for-prime-degree-divis.md)
+- [Jacobson Conjecture](../../../wikipedia/part-06/jacobson-conjecture.md)
+- [Kaplansky's Conjectures](../../../wikipedia/part-06/kaplanskys-conjectures.md)
 - [Köthe conjecture](../../../wikipedia/part-06/kothe-conjecture.md)
 - [The Auslander-Reiten conjecture](../../../papers/part-01/the-auslander-reiten-conjecture.md)
 - [Is a finite locally free group scheme killed by its order?](../../../papers/part-01/is-a-finite-locally-free-group-scheme-killed-by.md)

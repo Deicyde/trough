@@ -29,7 +29,7 @@ statement: formalized
 >   [arXiv:2609.02327](https://arxiv.org/abs/2609.02327) (2026).
 > - [Al26] Alpöge, L., [Note on the Riemann Hypothesis](https://alpo.ge/remark.pdf) (2026).
 
-*Quoted from [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 3 solved.
 
@@ -49,7 +49,7 @@ theorem asymptotic_erdos_szekeres :
       fun x => x ^ ((1 : ℝ) / 3)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L64).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean, line 64](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L64).
 
 ## `PowerfulNumbersDensity.asymptotic_bateman_grosswald`
 
@@ -65,11 +65,11 @@ theorem asymptotic_bateman_grosswald :
       fun x => x ^ ((1 : ℝ) / 6)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L74).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L74).
 
 ## `PowerfulNumbersDensity.error_term_improvement`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000032&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000032&version=1).
 
 > Can the exponent $1/6$ in the error term of the Bateman–Grosswald asymptotic be improved
 > unconditionally? That is, is there $\delta > 0$ such that
@@ -87,7 +87,7 @@ theorem error_term_improvement :
         fun x => x ^ ((1 : ℝ) / 6 - δ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean, line 88](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L88).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean, line 89](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L89).
 
 ## Depends on
 
@@ -95,5 +95,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean)
+- [FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Powerful_number)

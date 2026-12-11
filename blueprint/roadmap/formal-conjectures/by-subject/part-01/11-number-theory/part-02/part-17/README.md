@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Sequence related to NOR… to $a(n) = \sum_{j=1}^{n} (3^j +…
+# Conjectures associated with… to Each term is previous term plus…
 
+- [Conjectures associated with A110854](../../../../../oeis/part-08/conjectures-associated-with-a110854.md)
+- [Integer part of $\mathrm{prime}(n)/\pi(n)$](../../../../../oeis/part-08/integer-part-of-prime-n-pi-n.md)
+- [Number of refactorable numbers (A033950) $\le 10^n$](../../../../../oeis/part-08/number-of-refactorable-numbers-a033950-le-10-n.md)
 - [Sequence related to NOR bracketings](../../../../../oeis/part-08/sequence-related-to-nor-bracketings.md)
 - [A generalized Stern sequence](../../../../../oeis/part-08/a-generalized-stern-sequence.md)
 - [Number of digits of n raised to the power of the sum of the digits of n](../../../../../oeis/part-08/number-of-digits-of-n-raised-to-the-power-of-the.md)
@@ -20,7 +23,4 @@ navigation: transparent
 - [Difference between first odd semiprime $> 2^n$ and $2^n$](../../../../../oeis/part-08/difference-between-first-odd-semiprime-2-n-and-2.md)
 - [Largest odd divisor of $a(n-1) + \textrm{prime}(n)$](../../../../../oeis/part-08/largest-odd-divisor-of-a-n-1-textrm-prime-n.md)
 - [Numerator of $\zeta(4n)/\zeta(2n)^2$ (with $a(0)=2$ instead of $-2$)](../../../../../oeis/part-08/numerator-of-zeta-4n-zeta-2n-2-with-a-0-2-instea.md)
-- [Each term is previous term plus floor of harmonic mean of two previous terms.](../../../../../oeis/part-08/each-term-is-previous-term-plus-floor-of-harmoni.md)
-- [Partial sums of $\binom{2n}{n}^2$](../../../../../oeis/part-08/partial-sums-of-binom-2n-n-2.md)
-- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](../../../../../oeis/part-09/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
-- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](../../../../../oeis/part-09/a-n-sum-j-1-n-3-j-2-j.md)
+- [Each term is previous term plus floor of harmonic mean of two previous terms.](../../../../../oeis/part-09/each-term-is-previous-term-plus-floor-of-harmoni.md)

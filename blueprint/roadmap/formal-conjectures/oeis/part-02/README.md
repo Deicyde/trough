@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Primes congruent to $\{3, 5… to Number of primes $< n^3$
+# A binomial coefficient summation to Home primes (OEIS A037274)
 
+- [A binomial coefficient summation](a-binomial-coefficient-summation.md)
 - [Primes congruent to $\{3, 5, 6\} \pmod 7$](primes-congruent-to-3-5-6-pmod-7.md)
 - [Least positive multiple of $n$ in base 10 with digits 0 and 1](least-positive-multiple-of-n-in-base-10-with-dig.md)
 - [Recamán's sequence](recamans-sequence.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Smallest number $k$ such that $kn + 1$ is prime](smallest-number-k-such-that-kn-1-is-prime.md)
 - [Smallest prime $\equiv 1 \pmod n$](smallest-prime-equiv-1-pmod-n.md)
 - [Home primes (OEIS A037274)](home-primes-oeis-a037274.md)
-- [Number of primes $< n^3$](number-of-primes-n-3.md)

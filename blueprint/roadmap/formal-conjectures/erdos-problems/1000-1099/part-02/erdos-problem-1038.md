@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos1038.erdos_1038.parts.i, Erdos1038.erdos_1038.parts.ii, Erdos1038.erdos_1038.variants.inf_upperBound, Erdos1038.erdos_1038.variants.inf_lowerBound, Erdos1038.erdos_1038.variants.quadratic_sublevel_formula, Erdos1038.erdos_1038.variants.quadratic_upperBound, Erdos1038.erdos_1038.variants.quadratic_extremizer, Erdos1038.erdos_1038.variants.sup_lowerBound, Erdos1038.erdos_1038.variants.inf_lt_two
+lean: Erdos1038.erdos_1038.parts.i, Erdos1038.erdos_1038.parts.ii, Erdos1038.erdos_1038.variants.inf_upperBound, Erdos1038.erdos_1038.variants.inf_lowerBound, Erdos1038.erdos_1038.variants.inf_lowerBound_229_125, Erdos1038.erdos_1038.variants.quadratic_sublevel_formula, Erdos1038.erdos_1038.variants.quadratic_upperBound, Erdos1038.erdos_1038.variants.quadratic_extremizer, Erdos1038.erdos_1038.variants.sup_lowerBound, Erdos1038.erdos_1038.variants.inf_lt_two
 statement: formalized
 ---
 
@@ -13,12 +13,14 @@ statement: formalized
 >   (https://terrytao.wordpress.com/wp-content/uploads/2025/12/erdos-1038-1.pdf)
 >  - [EHP58] Erdős, P., Herzog, F., Piranian, G. Metric properties of polynomials.
 >   J. Analyse Math. 6 (1958), 125--148.
+>  - [Palomar] [PALOMAR-2026-12-05-000054](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000054&version=1),
+>   *A Certified Lower Bound of 229/125 = 1.832 for Erdős Problem #1038* (2026).
 
-*Quoted from [FormalConjectures/ErdosProblems/1038.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1038.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1038](https://www.erdosproblems.com/1038).
 
-The file states 9 research or textbook statements: 1 open, 3 solved and 5 textbook results.
+The file states 10 research or textbook statements: 1 open, 4 solved and 5 textbook results.
 
 ## `Erdos1038.erdos_1038.parts.i`
 
@@ -34,7 +36,7 @@ theorem erdos_1038.parts.i : erdos_1038.parts.i.answer =
     volume {x | |f.1.eval x| < 1}
 ```
 
-Category `research open`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 44](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean#L44).
+Category `research open`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 46](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L46).
 
 ## `Erdos1038.erdos_1038.parts.ii`
 
@@ -51,7 +53,7 @@ theorem erdos_1038.parts.ii : 2 * 2 ^ (1 / 2 : ℝ) =
     volume {x | |f.1.eval x| < 1}
 ```
 
-Category `research solved`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 54](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean#L54).
+Category `research solved`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L56).
 
 ## `Erdos1038.erdos_1038.variants.inf_upperBound`
 
@@ -66,14 +68,15 @@ theorem erdos_1038.variants.inf_upperBound : ⨅ f : {f : Polynomial ℝ // f.Mo
     volume {x | |f.1.eval x| < 1} < 1.835
 ```
 
-Category `research solved`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean#L63).
+Category `research solved`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L65).
 
 ## `Erdos1038.erdos_1038.variants.inf_lowerBound`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000054&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000054&version=1).
 
 > The infimum of `|{x ∈ ℝ : |f x| < 1}|` over all nonconstant monic polynomials `f` such that
-> all of its roots are real and contained in `[-1,1]` is `≥ 2 ^ (4 / 3) - 1`.
+> all of its roots are real and contained in `[-1,1]` is `≥ 2 ^ (4 / 3) - 1`. Proved in [Tao25], and
+> strengthened to `≥ 229 / 125 = 1.832` in [Palomar].
 
 ```lean
 theorem erdos_1038.variants.inf_lowerBound : 2 ^ (4 / 3 : ℝ) - 1 ≤
@@ -82,7 +85,23 @@ theorem erdos_1038.variants.inf_lowerBound : 2 ^ (4 / 3 : ℝ) - 1 ≤
     volume {x | |f.1.eval x| < 1}
 ```
 
-Category `research solved`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 71](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean#L71).
+Category `research solved`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 75](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L75).
+
+## `Erdos1038.erdos_1038.variants.inf_lowerBound_229_125`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000054&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000054&version=1).
+
+> Quantitative lower bound `229 / 125 = 1.832` for the infimum of `|{x ∈ ℝ : |f x| < 1}|` over
+> all admissible monic polynomials `f`, proved and formally verified in [Palomar].
+
+```lean
+theorem erdos_1038.variants.inf_lowerBound_229_125 : ((229 : ℝ≥0∞) / 125) ≤
+    ⨅ f : {f : Polynomial ℝ // f.Monic ∧ f ≠ 1 ∧
+    (f.roots.filter fun x => x ∈ Set.Icc (-1 : ℝ) 1).card = f.natDegree},
+    volume {x | |f.1.eval x| < 1}
+```
+
+Category `research solved`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L85).
 
 ## `Erdos1038.erdos_1038.variants.quadratic_sublevel_formula`
 
@@ -98,7 +117,7 @@ theorem erdos_1038.variants.quadratic_sublevel_formula (m d : ℝ) (hd : |d| ≤
       ENNReal.ofReal (2 * Real.sqrt (1 + d ^ 2))
 ```
 
-Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 82](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean#L82).
+Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L96).
 
 ## `Erdos1038.erdos_1038.variants.quadratic_upperBound`
 
@@ -112,7 +131,7 @@ theorem erdos_1038.variants.quadratic_upperBound (a b : ℝ) (ha : |a| ≤ 1) (h
     volume {x : ℝ | |(x-a)*(x-b)| < 1} ≤ ENNReal.ofReal (2 * Real.sqrt 2)
 ```
 
-Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean#L118).
+Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L132).
 
 ## `Erdos1038.erdos_1038.variants.quadratic_extremizer`
 
@@ -126,7 +145,7 @@ theorem erdos_1038.variants.quadratic_extremizer :
     volume {x : ℝ | |x ^ 2 - 1| < 1} = ENNReal.ofReal (2 * Real.sqrt 2)
 ```
 
-Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 136](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean#L136).
+Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 150](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L150).
 
 ## `Erdos1038.erdos_1038.variants.sup_lowerBound`
 
@@ -143,7 +162,7 @@ theorem erdos_1038.variants.sup_lowerBound : 2 * 2 ^ (1 / 2 : ℝ) ≤
     volume {x | |f.1.eval x| < 1}
 ```
 
-Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean#L146).
+Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 160](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L160).
 
 ## `Erdos1038.erdos_1038.variants.inf_lt_two`
 
@@ -159,7 +178,7 @@ theorem erdos_1038.variants.inf_lt_two : ⨅ f : {f : Polynomial ℝ // f.Monic 
     volume {x | |f.1.eval x| < 1} < 2
 ```
 
-Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 164](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean#L164).
+Category `textbook`; AMS [28 Measure and integration](../../../by-subject/part-01/28-measure-and-integration/README.md). Declared in [FormalConjectures/ErdosProblems/1038.lean, line 178](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean#L178).
 
 ## Depends on
 
@@ -167,5 +186,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1038.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1038.lean)
+- [FormalConjectures/ErdosProblems/1038.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1038.lean)
 - [erdosproblems.com/1038](https://www.erdosproblems.com/1038)

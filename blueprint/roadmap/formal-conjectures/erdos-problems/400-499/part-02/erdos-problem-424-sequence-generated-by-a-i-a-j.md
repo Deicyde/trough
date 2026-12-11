@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos424.erdos_424, Erdos424.erdos_424.variants.exact_density
+lean: Erdos424.erdos_424, Erdos424.erdos_424.variants.exact_density, Erdos424.erdos_424.variants.density_two_thirds
 statement: formalized
 ---
 
@@ -14,11 +14,11 @@ statement: formalized
 >  - [Ko26] Korsky, S., *A problem of Erdős on the sequence $a_ia_j - 1$*,
 >    [arXiv:2608.07910](https://arxiv.org/abs/2608.07910)
 
-*Quoted from [FormalConjectures/ErdosProblems/424.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/424.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/424.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/424.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/424](https://www.erdosproblems.com/424).
 
-The file states 2 research or textbook statements: 1 open and 1 solved.
+The file states 3 research or textbook statements: 3 solved.
 
 ## `Erdos424.erdos_424`
 
@@ -42,20 +42,37 @@ Solved: stated here; a Lean proof is at [https://github.com/plby/lean-proofs/blo
 theorem erdos_424 : 0 < generatedSet.lowerDensity
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/424.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/424.lean#L73).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/424.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/424.lean#L73).
 
 ## `Erdos424.erdos_424.variants.exact_density`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000051&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000051&version=1).
 
 > A literal interpretation of "positive density": the natural density of `generatedSet` exists
 > (i.e. the lower and upper density agree) and is positive.
+>
+> The answer is yes: the density is `2 / 3`, see `erdos_424.variants.density_two_thirds`.
 
 ```lean
 theorem erdos_424.variants.exact_density : generatedSet.HasPosDensity
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/424.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/424.lean#L81).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/424.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/424.lean#L84).
+
+## `Erdos424.erdos_424.variants.density_two_thirds`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000051&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000051&version=1).
+
+> The set of integers which eventually appear has natural density `2 / 3`. No larger value is
+> possible, since none of them is congruent to `1` modulo `3`.
+>
+> The linked formal proof is by Opwis and Claude.
+
+```lean
+theorem erdos_424.variants.density_two_thirds : generatedSet.HasDensity (2 / 3)
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/424.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/424.lean#L95).
 
 ## Depends on
 
@@ -63,5 +80,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/424.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/424.lean)
+- [FormalConjectures/ErdosProblems/424.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/424.lean)
 - [erdosproblems.com/424](https://www.erdosproblems.com/424)

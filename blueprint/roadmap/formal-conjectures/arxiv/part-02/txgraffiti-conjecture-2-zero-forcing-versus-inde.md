@@ -18,13 +18,13 @@ statement: formalized
 >
 > where $Z(G)$ is the zero forcing number and $\alpha(G)$ the independence number.
 
-*Quoted from [FormalConjectures/Arxiv/2507.17780/2.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2507.17780/2.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2507.17780/2.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2507.17780/2.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 solved.
 
 ## `Arxiv.«2507.17780».tx_graffiti_conjecture_2`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-13-000014](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-13-000014).
 
 > TxGraffiti [Conjecture 2](https://arxiv.org/abs/2507.17780):
 > for every connected graph $G$ with $\Delta(G) \le 3$ and $G \ne K_4$,
@@ -34,6 +34,8 @@ Solved: stated here without proof.
 > This conjecture is **false**. Fischer gives a connected 24-vertex
 > counterexample with maximum degree $3$; see
 > [arXiv:2607.23664](https://arxiv.org/abs/2607.23664).
+> Wentao Li formalized Fischer's counterexample in Lean, proving $Z(G) \ge 11$
+> and $\alpha(G) \le 9$.
 
 ```lean
 theorem tx_graffiti_conjecture_2 :
@@ -44,7 +46,7 @@ theorem tx_graffiti_conjecture_2 :
       zeroForcingNumber G ≤ G.indepNum + 1
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2507.17780/2.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2507.17780/2.lean#L73).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Arxiv/2507.17780/2.lean, line 76](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2507.17780/2.lean#L76).
 
 ## Depends on
 
@@ -52,5 +54,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2507.17780/2.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2507.17780/2.lean)
+- [FormalConjectures/Arxiv/2507.17780/2.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2507.17780/2.lean)
 - [arxiv/2507.17780](https://arxiv.org/abs/2507.17780)

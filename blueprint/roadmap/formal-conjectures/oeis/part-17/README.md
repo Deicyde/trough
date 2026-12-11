@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Sum of a triangular number, a… to Numerator of a sum involving…
+# The cup-of-coffee sequence to Bounds on fractional parts $n…
 
+- [The cup-of-coffee sequence](the-cup-of-coffee-sequence.md)
+- [Sum of four squares with square conditions](sum-of-four-squares-with-square-conditions.md)
+- [Period of $p$-th powers modulo $n$](period-of-p-th-powers-modulo-n.md)
 - [Sum of a triangular number, a generalized pentagonal number, and a generalized heptagonal number](sum-of-a-triangular-number-a-generalized-pentago.md)
 - [Symmetry of digit sum differences $\operatorname{sign}(S_5(k) - S_1(k))$](symmetry-of-digit-sum-differences-sign-s-5-k-s-1.md)
 - [Step difference bound $a(n+1) - a(n) \in \{1, 2\}$ in mass-redistribution cellular automata](step-difference-bound-a-n-1-a-n-in-1-2-in-mass-r.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Tripling until the seed's digits reappear](tripling-until-the-seeds-digits-reappear.md)
 - [Convergence of fraction numerators $a(n)/b(n)$ to $e$](convergence-of-fraction-numerators-a-n-b-n-to-e.md)
 - [Bounds on fractional parts $n r^2 - a(n)$ for $r = (2+\sqrt{5})/2$](bounds-on-fractional-parts-n-r-2-a-n-for-r-2-sqr.md)
-- [$\det[(i-j)^2 + \delta_{ij}]_{1 \le i,j \le n}$](det-i-j-2-delta-ij-1-le-i-j-le-n.md)
-- [$\det[(i-j)^3 + \delta_{ij}]_{1 \le i,j \le n}$](det-i-j-3-delta-ij-1-le-i-j-le-n.md)
-- [Numerator of a sum involving binomial coefficients](numerator-of-a-sum-involving-binomial-coefficien.md)

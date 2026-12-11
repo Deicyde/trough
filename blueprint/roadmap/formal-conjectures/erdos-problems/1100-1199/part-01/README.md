@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Erdős Problem 1100 to Erdős Problem 1126
+# Erdős Problem 1100 to Erdős Problem 1125
 
 - [Erdős Problem 1100](erdos-problem-1100.md)
 - [Erdős Problem 1101](erdos-problem-1101.md)
@@ -19,8 +19,8 @@ navigation: transparent
 - [Erdős Problem 1114](erdos-problem-1114.md)
 - [Erdős Problem 1115](erdos-problem-1115.md)
 - [Erdős Problem 1116](erdos-problem-1116.md)
+- [Erdős Problem 1118](erdos-problem-1118.md)
 - [Erdős Problem 1119](erdos-problem-1119.md)
 - [Erdős Problem 1121](erdos-problem-1121.md)
 - [Erdős Problem 1122](erdos-problem-1122.md)
 - [Erdős Problem 1125](erdos-problem-1125.md)
-- [Erdős Problem 1126](erdos-problem-1126.md)

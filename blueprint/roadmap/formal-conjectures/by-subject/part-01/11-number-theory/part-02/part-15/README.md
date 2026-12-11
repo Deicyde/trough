@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Prime-th recurrence with… to Sum of squares of nonacci…
+# Coefficients in a simultaneous… to Triangular matchstick numbers…
 
+- [Coefficients in a simultaneous approximation to two polylogarithms](../../../../../oeis/part-06/coefficients-in-a-simultaneous-approximation-to.md)
+- [Expansion of g.f. $(1+x)(3+x)/(1+6x^2+x^4)$](../../../../../oeis/part-06/expansion-of-g-f-1-x-3-x-1-6x-2-x-4.md)
+- [Conjectures associated with A100474](../../../../../oeis/part-06/conjectures-associated-with-a100474.md)
 - [Prime-th recurrence with reversal at each step](../../../../../oeis/part-06/prime-th-recurrence-with-reversal-at-each-step.md)
 - [Pentanacci $\pi$ sequence](../../../../../oeis/part-06/pentanacci-pi-sequence.md)
 - [Conjectures associated with A100800](../../../../../oeis/part-06/conjectures-associated-with-a100800.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [Conjectures associated with A105210](../../../../../oeis/part-06/conjectures-associated-with-a105210.md)
 - [Indicator sequence for 5 Fibonacci numbers with n digits](../../../../../oeis/part-06/indicator-sequence-for-5-fibonacci-numbers-with.md)
 - [Triangular matchstick numbers in the class of prime numbers](../../../../../oeis/part-06/triangular-matchstick-numbers-in-the-class-of-pr.md)
-- [Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$](../../../../../oeis/part-06/imaginary-part-of-prod-k-0-n-1-k-cdot-i-i-sqrt-1.md)
-- [Fibonacci-Collatz sequence](../../../../../oeis/part-06/fibonacci-collatz-sequence.md)
-- [Sum of squares of nonacci numbers](../../../../../oeis/part-07/sum-of-squares-of-nonacci-numbers.md)

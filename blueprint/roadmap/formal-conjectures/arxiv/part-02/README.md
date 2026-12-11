@@ -2,9 +2,14 @@
 navigation: transparent
 ---
 
-# Furstenberg's \`times p, times… to The microscopic weighting on a…
+# Zariski Cancellation to Visibly pushdown sets in groups
 
+- [Zariski Cancellation](zariski-cancellation.md)
+- [Spectral sets and weak tiling](spectral-sets-and-weak-tiling.md)
+- [Primes of the form $F_n+L_{n+1}$](primes-of-the-form-f-n-l-n-1.md)
+- [The continuous periodic tiling conjecture in the plane, and the periodic tiling conjecture](the-continuous-periodic-tiling-conjecture-in-the.md)
 - [Furstenberg's \`times p, times q\` conjectures](furstenbergs-times-p-times-q-conjectures.md)
+- [Dittert conjecture](dittert-conjecture.md)
 - [The circulant Hadamard conjecture](the-circulant-hadamard-conjecture.md)
 - [Pittel's stable-matching hyperbola threshold conjecture](pittels-stable-matching-hyperbola-threshold-conj.md)
 - [Periodic Golay pairs of length 106](periodic-golay-pairs-of-length-106.md)
@@ -18,9 +23,4 @@ navigation: transparent
 - [First Proof, Theorem 4](first-proof-theorem-4.md)
 - [First Proof, Theorem 6](first-proof-theorem-6.md)
 - [Group structure via subgroup counts](group-structure-via-subgroup-counts.md)
-- [Dean's conjecture on cycles of length divisible by \`k\`](deans-conjecture-on-cycles-of-length-divisible-b.md)
-- [Fernandes' conjecture on the 2-generation of even direct product permutation groups](fernandes-conjecture-on-the-2-generation-of-even.md)
-- [Convexity of Fisher information along the heat flow](convexity-of-fisher-information-along-the-heat-f.md)
-- [Bondy's conjecture on longest cycles in highly connected graphs](bondys-conjecture-on-longest-cycles-in-highly-co.md)
-- [Planar $L_p$-Rogers-Shephard, the equality case](planar-l-p-rogers-shephard-the-equality-case.md)
-- [The microscopic weighting on a metric space](the-microscopic-weighting-on-a-metric-space.md)
+- [Visibly pushdown sets in groups](visibly-pushdown-sets-in-groups.md)

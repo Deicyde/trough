@@ -6,7 +6,7 @@ navigation: transparent
 
 - [2. `WrittenOnTheWallII.GraphConjecture13.conjecture13` (research solved), in Written on the Wall II - Conjecture 13](../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-13.md)
 - [3. `OpenQuantumProblem35.ame_3_exists` (research solved), in Open Quantum Problem 35: existence of absolutely maximally entangled pure states](../../../open-quantum-problems/open-quantum-problem-35-existence-of-absolutely.md)
-- [4. `LychrelNumbers.eventually_palindrome_base10` (API), in Lychrel numbers in base 10](../../../wikipedia/part-06/lychrel-numbers-in-base-10.md)
+- [4. `LychrelNumbers.eventually_palindrome_base10` (API), in Lychrel numbers in base 10](../../../wikipedia/part-07/lychrel-numbers-in-base-10.md)
 - [5. `Erdos42.example_maximal_sidon` (textbook), in Erdős Problem 42: Maximal Sidon Sets and Disjoint Difference Sets](../../../erdos-problems/1-99/part-02/erdos-problem-42-maximal-sidon-sets-and-disjoint.md)
 - [6. `Mathoverflow75792.Reachable.complexity` (test), in Mathoverflow 75792](../../../mathoverflow/mathoverflow-75792.md)
 - [7. `OeisA280831.a_0` (test), in The 1680-Conjecture](../../../oeis/part-16/the-1680-conjecture.md)
@@ -22,5 +22,5 @@ navigation: transparent
 - [18. `Gourevitch.gourevitch_series_identity` (research solved), in Gourevitch's series identity](../../../papers/part-02/gourevitchs-series-identity.md)
 - [19. `WrittenOnTheWallII.GraphConjecture16.conjecture16` (research solved), in Written on the Wall II - Conjecture 16](../../../written-on-the-wall-ii/part-01/written-on-the-wall-ii-conjecture-16.md)
 - [20. `Erdos12.erdos_12.variants.erdos_sarkozy` (research solved), in Erdős Problem 12](../../../erdos-problems/1-99/part-01/erdos-problem-12.md)
-- [21. `Mahler32.mahler_conjecture.variants.consequence` (textbook), in Mahler's 3/2 Problem](../../../wikipedia/part-06/mahlers-3-2-problem.md)
+- [21. `Mahler32.mahler_conjecture.variants.consequence` (textbook), in Mahler's 3/2 Problem](../../../wikipedia/part-07/mahlers-3-2-problem.md)
 - [22. `DegreeSequencesTriangleFree.lemma2_d` (API), in Degree sequences in triangle-free graphs](../../../papers/part-01/degree-sequences-in-triangle-free-graphs.md)

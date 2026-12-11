@@ -10,7 +10,7 @@ statement: formalized
 > Authors: P. Erdős, S. Fajtlowicz and W. Staton,
 > Published in Discrete Mathematics 92 (1991) 85–88.
 
-*Quoted from [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 5 research or textbook statements: 5 solved. A definition with a category attribute is not counted among them. It also has 8 API statements, counted here but not shown.
 
@@ -28,7 +28,7 @@ theorem theorem1 (G : SimpleGraph α) (h_conn: G.Connected) [DecidableRel G.Adj]
     G.IsBipartite ∧ G.minDegree = 1 ∧ HasCompactdegreeSequence G
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 254](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L254).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 254](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L254).
 
 ## `SimpleGraph.theorem2`
 
@@ -44,7 +44,7 @@ theorem theorem2 (G : SimpleGraph α) [DecidableRel G.Adj] (h_conn: G.Connected)
       H.CliqueFree 3 ∧ degreeSequenceMultiplicity H = 3
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 288](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L288).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 288](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L288).
 
 ## `SimpleGraph.F`
 
@@ -57,7 +57,7 @@ A definition (`def`), not a statement; its category attribute says research solv
 noncomputable def F (n : ℕ) : ℕ
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 297](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L297).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 297](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L297).
 
 ## `SimpleGraph.F_three`
 
@@ -69,7 +69,7 @@ Solved: stated here; a Lean proof is at [https://github.com/anatoliiohorodnyk/le
 theorem F_three : F 3 = 7
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 304](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L304).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 304](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L304).
 
 ## `SimpleGraph.F_four_le`
 
@@ -81,7 +81,7 @@ Solved: stated here; a Lean proof is at [https://github.com/anatoliiohorodnyk/le
 theorem F_four_le : F 4 ≤ 19
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 310](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L310).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 310](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L310).
 
 ## `SimpleGraph.F_four_le_fifteen`
 
@@ -96,7 +96,7 @@ Solved: stated here; a Lean proof is at [https://github.com/anatoliiohorodnyk/le
 theorem F_four_le_fifteen : F 4 ≤ 15
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 319](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L319).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean, line 319](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean#L319).
 
 ## Depends on
 
@@ -104,4 +104,4 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean)
+- [FormalConjectures/Paper/DegreeSequencesTriangleFree.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean)

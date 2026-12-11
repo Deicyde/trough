@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos1063.erdos_1063.better_upper, Erdos1063.erdos_1063.variants.subexponential_upper_bound, Erdos1063.erdos_1063.variants.exists_exception, Erdos1063.erdos_1063.variants.small_values, Erdos1063.erdos_1063.variants.monier_upper_bound, Erdos1063.erdos_1063.variants.cambie_upper_bound, Erdos1063.erdos_1063.variants.exp_upper_bound
+lean: Erdos1063.erdos_1063.better_upper, Erdos1063.erdos_1063.variants.subexponential_upper_bound, Erdos1063.erdos_1063.variants.exists_exception, Erdos1063.erdos_1063.variants.small_values, Erdos1063.erdos_1063.variants.monier_upper_bound, Erdos1063.erdos_1063.variants.cambie_upper_bound, Erdos1063.erdos_1063.variants.exp_upper_bound, Erdos1063.erdos_1063.variants.lower_bound, Erdos1063.erdos_1063.variants.exception_dvd
 statement: formalized
 ---
 
@@ -17,12 +17,13 @@ statement: formalized
 >    Lockhart, E., Le, Q. V., Gokturk, B., Luong, T., Pfister, T., & Peng, N. (2026). _LEAP:
 >    Supercharging LLMs for Formal Mathematics with Agentic Frameworks_.
 >    [arXiv:2606.03303](https://arxiv.org/abs/2606.03303).
+>  * [PALOMAR-2026-10-23-000014](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-23-000014&version=1)
 
-*Quoted from [FormalConjectures/ErdosProblems/1063.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1063.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1063.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1063](https://www.erdosproblems.com/1063).
 
-The file states 7 research or textbook statements: 1 open and 6 solved.
+The file states 9 research or textbook statements: 1 open and 8 solved.
 
 ## `Erdos1063.erdos_1063.better_upper`
 
@@ -43,7 +44,7 @@ theorem erdos_1063.better_upper :
       (k : ℝ) * (((Finset.Icc 1 (k - 1)).lcm id : ℕ) : ℝ)
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 61](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1063.lean#L61).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 62](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean#L62).
 
 ## `Erdos1063.erdos_1063.variants.subexponential_upper_bound`
 
@@ -65,7 +66,7 @@ theorem erdos_1063.variants.subexponential_upper_bound :
       (k : ℝ) * (((Finset.Icc 1 (k - 1)).lcm id : ℕ) : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 78](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1063.lean#L78).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 79](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean#L79).
 
 ## `Erdos1063.erdos_1063.variants.exists_exception`
 
@@ -79,7 +80,7 @@ theorem erdos_1063.variants.exists_exception {n k : ℕ} (hk : 2 ≤ k) (h : 2 *
     ∃ i < k, ¬ (n - i) ∣ n.choose k
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1063.lean#L95).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean#L96).
 
 ## `Erdos1063.erdos_1063.variants.small_values`
 
@@ -92,7 +93,7 @@ theorem erdos_1063.variants.small_values :
     n 2 = 4 ∧ n 3 = 6 ∧ n 4 = 9 ∧ n 5 = 12
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1063.lean#L101).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean#L102).
 
 ## `Erdos1063.erdos_1063.variants.monier_upper_bound`
 
@@ -108,7 +109,7 @@ theorem erdos_1063.variants.monier_upper_bound {k : ℕ} (hk : 3 ≤ k) :
     n k ≤ k !
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1063.lean#L146).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 147](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean#L147).
 
 ## `Erdos1063.erdos_1063.variants.cambie_upper_bound`
 
@@ -128,7 +129,7 @@ theorem erdos_1063.variants.cambie_upper_bound {k : ℕ} (hk : 3 ≤ k) :
     n k ≤ k * (Finset.Icc 1 (k - 1)).lcm id
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 162](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1063.lean#L162).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 163](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean#L163).
 
 ## `Erdos1063.erdos_1063.variants.exp_upper_bound`
 
@@ -142,7 +143,50 @@ theorem erdos_1063.variants.exp_upper_bound :
       ∀ k, (n k : ℝ) ≤ exp ((1 + f k) * k)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1063.lean#L171).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 172](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean#L172).
+
+## `Erdos1063.erdos_1063.variants.lower_bound`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-23-000014](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-23-000014).
+
+> Lower bound: for $k \ge 2$,
+>
+> $$n_k \ge \prod_{p^a \| k} p^{a + \lfloor \log_p (k - 1) \rfloor}.$$
+>
+> The user rickyc proved this in the comments at
+> [erdosproblems.com/1063](https://www.erdosproblems.com/forum/thread/1063), first with
+> $\lfloor \log_p (k/2) \rfloor$ in the exponent and then with $\lfloor \log_p (k - 1) \rfloor$.
+
+```lean
+theorem erdos_1063.variants.lower_bound {k : ℕ} (hk : 2 ≤ k) :
+    ∏ p ∈ k.primeFactors, p ^ (padicValNat p k + Nat.log p (k - 1)) ≤ n k
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 187](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean#L187).
+
+## `Erdos1063.erdos_1063.variants.exception_dvd`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-23-000014](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-23-000014).
+
+> Let $n \ge 2k$ and $k \ge 2$. If $n - i$ divides $\binom{n}{k}$ for every $0 \le i < k$ with
+> $i \ne e$, then $e = n \bmod k$ and
+>
+> $$\prod_{p^a \| k} p^{a + v_p\left(\binom{k-1}{e}\right)
+>   + \lfloor \log_p \max(e, k - 1 - e) \rfloor} \mid n - e.$$
+>
+> The user rickyc proved this in the comments at
+> [erdosproblems.com/1063](https://www.erdosproblems.com/forum/thread/1063).
+
+```lean
+theorem erdos_1063.variants.exception_dvd {n k e : ℕ} (hk : 2 ≤ k) (h : 2 * k ≤ n) (he : e < k)
+    (hgood : ∀ i < k, i ≠ e → (n - i) ∣ n.choose k) :
+    e = n % k ∧
+      ∏ p ∈ k.primeFactors,
+        p ^ (padicValNat p k + padicValNat p ((k - 1).choose e) + Nat.log p (max e (k - 1 - e)))
+        ∣ n - e
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1063.lean, line 202](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean#L202).
 
 ## Depends on
 
@@ -150,5 +194,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1063.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1063.lean)
+- [FormalConjectures/ErdosProblems/1063.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1063.lean)
 - [erdosproblems.com/1063](https://www.erdosproblems.com/1063)

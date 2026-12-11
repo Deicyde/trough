@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos561.erdos_561
+lean: Erdos561.erdos_561, Erdos561.erdos_561.variants.upper
 statement: formalized
 ---
 
@@ -11,12 +11,17 @@ statement: formalized
 > - [erdosproblems.com/561](https://www.erdosproblems.com/561)
 > - [BEFRS78] Burr, S. A. and Erdős, P. and Faudree, R. J. and Rousseau, C. C. and Schelp, R. H.,
 >   Ramsey-minimal graphs for multiple copies. Nederl. Akad. Wetensch. Indag. Math. (1978), 187-195.
+> - [Ch26] Y. Chen, *Formalized Results on Written on the Wall II, Erdős Problems 561 and 719,
+>   Tree Hitting-Time Asymmetry, and OEIS A217785 in Lean 4*,
+>   [yingchen066/lhd-extremal-graphs-lean](https://github.com/yingchen066/lhd-extremal-graphs-lean)
+>   (2026), registered as
+>   [PALOMAR-2026-12-04-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016).
 
-*Quoted from [FormalConjectures/ErdosProblems/561.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/561.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/561.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/561.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/561](https://www.erdosproblems.com/561).
 
-The file states 1 research or textbook statement: 1 open.
+The file states 2 research or textbook statements: 1 open and 1 solved.
 
 ## `Erdos561.erdos_561`
 
@@ -51,7 +56,30 @@ theorem erdos_561 :
               (fun p ↦ n p.1 + m p.2 - 1)
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/561.lean, line 58](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/561.lean#L58).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/561.lean, line 63](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/561.lean#L63).
+
+## `Erdos561.erdos_561.variants.upper`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1).
+
+> Universal constructive upper bound for the two-colour size Ramsey number of arbitrary pairs of
+> star forests: taking the host star forest $H = \bigsqcup_{k=2}^{s+t} K_{1, l_k}$ with
+> $l_k = \max_{(i+1)+(j+1)=k}(n_i + m_j - 1)$ forces either $F_1 \sqsubseteq R$ or
+> $F_2 \sqsubseteq H \setminus R$ in every $2$-edge-colouring [BEFRS78, Ch26].
+
+```lean
+theorem erdos_561.variants.upper :
+    ∀ (s t : ℕ), 1 ≤ s → 1 ≤ t →
+    ∀ (n : Fin s → ℕ) (m : Fin t → ℕ),
+      Antitone n → Antitone m → (∀ i, 1 ≤ n i) → (∀ j, 1 ≤ m j) →
+      sizeRamsey F(s, n) F(t, m) ≤
+        ∑ k ∈ Finset.Icc 2 (s + t),
+          ((Finset.univ : Finset (Fin s × Fin t)).filter
+            (fun p ↦ (p.1.val + 1) + (p.2.val + 1) = k)).sup
+              (fun p ↦ n p.1 + m p.2 - 1)
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/561.lean, line 82](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/561.lean#L82).
 
 ## Depends on
 
@@ -59,5 +87,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/561.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/561.lean)
+- [FormalConjectures/ErdosProblems/561.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/561.lean)
 - [erdosproblems.com/561](https://www.erdosproblems.com/561)

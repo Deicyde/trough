@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos831.erdos_831, Erdos831.erdos_831.variants.szekeres
+lean: Erdos831.erdos_831, Erdos831.erdos_831.variants.szekeres, Erdos831.erdos_831.variants.h_five
 statement: formalized
 ---
 
@@ -14,11 +14,11 @@ statement: formalized
 > - [Er92e] Erdős, Pál, *Some Unsolved problems in Geometry, Number Theory and Combinatorics*. Eureka
 >   (1992), 44-48.
 
-*Quoted from [FormalConjectures/ErdosProblems/831.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/831.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/831.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/831.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/831](https://www.erdosproblems.com/831).
 
-The file states 2 research or textbook statements: 1 open and 1 solved. It also has 1 API statement, counted here but not shown.
+The file states 3 research or textbook statements: 1 open and 2 solved. It also has 1 API statement, counted here but not shown.
 
 ## `Erdos831.erdos_831`
 
@@ -37,7 +37,7 @@ theorem erdos_831 :
     (fun n : ℕ ↦ (h n : ℝ)) =Θ[atTop] erdos_831.answer
 ```
 
-Category `research open`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/831.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/831.lean#L80).
+Category `research open`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/831.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/831.lean#L80).
 
 ## `Erdos831.erdos_831.variants.szekeres`
 
@@ -61,7 +61,21 @@ theorem erdos_831.variants.szekeres (x₁ x₂ x₃ : ℝ²)
       (circleRadii ({x₁, x₂, x₃, x₄} : Set ℝ²)).ncard = 1
 ```
 
-Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/831.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/831.lean#L97).
+Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/831.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/831.lean#L97).
+
+## `Erdos831.erdos_831.variants.h_five`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000030](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000030).
+
+> Among sets of five points in the Euclidean plane with no three collinear and no four
+> concyclic, the minimum number of distinct circumradii is four.
+> See [the preprint](https://doi.org/10.5281/zenodo.24939293).
+
+```lean
+theorem erdos_831.variants.h_five : h 5 = 4
+```
+
+Category `research solved`; AMS [51 Geometry](../../../by-subject/part-02/51-geometry/README.md), [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/831.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/831.lean#L109).
 
 ## Depends on
 
@@ -69,5 +83,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/831.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/831.lean)
+- [FormalConjectures/ErdosProblems/831.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/831.lean)
 - [erdosproblems.com/831](https://www.erdosproblems.com/831)

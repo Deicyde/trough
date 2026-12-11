@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Number of primes $< n^2$ to Numerator - denominator in…
+# Number of primes $< n^3$ to Conjectures associated with…
 
+- [Number of primes $< n^3$](number-of-primes-n-3.md)
 - [Number of primes $< n^2$](number-of-primes-n-2.md)
 - [Conjectures associated with A038552](conjectures-associated-with-a038552.md)
 - [Smallest composite $c$ such that $\textrm{primorial}(n) + c$ is prime](smallest-composite-c-such-that-textrm-primorial.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Number of different products of subsets of $\{1, 2, \dots, n\}$](number-of-different-products-of-subsets-of-1-2-d.md)
 - [Reversible multiples $a(3^n) = 10^{3^{n-2}} - 1$ for powers of $3$](reversible-multiples-a-3-n-10-3-n-2-1-for-powers.md)
 - [Conjectures associated with A063880](conjectures-associated-with-a063880.md)
-- [Numerator - denominator in $n$-th harmonic number](numerator-denominator-in-n-th-harmonic-number.md)

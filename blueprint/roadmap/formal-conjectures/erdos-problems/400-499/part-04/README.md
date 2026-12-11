@@ -2,11 +2,12 @@
 navigation: transparent
 ---
 
-# Erdős Problem 470 to Erdős Problem 493
+# Erdős Problem 470 to Erdős Problem 491
 
 - [Erdős Problem 470](erdos-problem-470.md)
 - [Erdős Problem 472](erdos-problem-472.md)
 - [Erdős Problem 473](erdos-problem-473.md)
+- [Erdős Problem 475](erdos-problem-475.md)
 - [Erdős Problem 476](erdos-problem-476.md)
 - [Erdős Problem 477](erdos-problem-477.md)
 - [Erdős Problem 478](erdos-problem-478.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 489](erdos-problem-489.md)
 - [Erdős Problem 490](erdos-problem-490.md)
 - [Erdős Problem 491](erdos-problem-491.md)
-- [Erdős Problem 493](erdos-problem-493.md)

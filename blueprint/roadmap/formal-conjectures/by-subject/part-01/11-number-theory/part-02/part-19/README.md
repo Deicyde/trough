@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Smallest index $k > n$ such… to Normalized convolution of…
+# Number of ways to express $n$… to Number of odd primes between…
 
+- [Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers](../../../../../oeis/part-10/number-of-ways-to-express-n-as-sum-of-square-pen.md)
+- [Rowland-style prime-generating recurrence](../../../../../oeis/part-10/rowland-style-prime-generating-recurrence.md)
+- [Chua's Euclidean prime sequence](../../../../../oeis/part-10/chuas-euclidean-prime-sequence.md)
 - [Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\ge 2$](../../../../../oeis/part-10/smallest-index-k-n-such-that-p-k-p-k-1-p-n-p-n-1.md)
 - [Denominators of $\sum_{k=1}^n \frac{1}{k 2^k}$](../../../../../oeis/part-10/denominators-of-sum-k-1-n-frac-1-k-2-k.md)
 - [Recurrence with fourth powers of binomial coefficients](../../../../../oeis/part-10/recurrence-with-fourth-powers-of-binomial-coeffi.md)
@@ -20,7 +23,4 @@ navigation: transparent
 - [Recurrence with bitwise XOR](../../../../../oeis/part-10/recurrence-with-bitwise-xor.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+1}$](../../../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-k-2.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+k}$](../../../../../oeis/part-10/hannas-exponential-series-for-binom-n-k-1-k-k-2-2.md)
-- [Number of odd primes between $n^2$ and $(n+1)^2$ with $(n/p) = 1$](../../../../../oeis/part-10/number-of-odd-primes-between-n-2-and-n-1-2-with.md)
-- [Coefficients of $\prod_{k>0} (1 - x^k/k!)$](../../../../../oeis/part-10/coefficients-of-prod-k-0-1-x-k-k.md)
-- [Number of ways to write $n = x + y$ ($0 < x < y < n$) with $6x \pm 1$ and $6y \pm 1$ prime](../../../../../oeis/part-11/number-of-ways-to-write-n-x-y-0-x-y-n-with-6x-pm.md)
-- [Normalized convolution of $\binom{6k}{3k}\binom{3k}{k}$](../../../../../oeis/part-11/normalized-convolution-of-binom-6k-3k-binom-3k-k.md)
+- [Number of odd primes between $n^2$ and $(n+1)^2$ with $(n/p) = 1$](../../../../../oeis/part-11/number-of-odd-primes-between-n-2-and-n-1-2-with.md)

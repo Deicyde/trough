@@ -24,13 +24,13 @@ statement: formalized
 > - C. Bright, R. Devillers, and J. Shallit, *Minimal elements for the prime numbers*, Exp. Math.
 >   **25** (2016), 321–331.
 
-*Quoted from [FormalConjectures/Wikipedia/MinimalPrime.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MinimalPrime.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/MinimalPrime.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/MinimalPrime.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open, 2 solved and 1 textbook result. It also has 3 test statements, counted here but not shown.
 
 ## `MinimalPrime.minimal_primes_finite_in_every_base`
 
-Textbook result, stated without proof.
+Textbook result, proved here.
 
 > Finiteness of minimal primes (empty for $b < 2$, and finite by Higman's lemma for $b \ge 2$):
 > for every $b \in \mathbb{N}$, the set of primes satisfying `IsMinimalPrimeInBase b p` is finite.
@@ -40,11 +40,11 @@ theorem minimal_primes_finite_in_every_base (b : ℕ) :
     {p : ℕ | IsMinimalPrimeInBase b p}.Finite
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/MinimalPrime.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MinimalPrime.lean#L120).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/MinimalPrime.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/MinimalPrime.lean#L120).
 
 ## `MinimalPrime.base_ten_minimal_primes_card`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053).
 
 > Base-$10$ classification (Shallit 2000): exactly $26$ primes satisfy
 > `IsMinimalPrimeInBase 10 p`.
@@ -54,11 +54,11 @@ theorem base_ten_minimal_primes_card :
     {p : ℕ | IsMinimalPrimeInBase 10 p}.ncard = 26
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/MinimalPrime.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MinimalPrime.lean#L127).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/MinimalPrime.lean, line 151](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/MinimalPrime.lean#L151).
 
 ## `MinimalPrime.base_ten_minimal_primes_eq`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053).
 
 > Explicit base-$10$ minimal prime set (Shallit 2000, `OEIS A071062`): the primes satisfying
 > `IsMinimalPrimeInBase 10 p` are precisely the $26$ integers listed below.
@@ -70,7 +70,7 @@ theorem base_ten_minimal_primes_eq :
         9949, 60649, 666649, 946669, 60000049, 66000049, 66600049}
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/MinimalPrime.lean, line 134](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MinimalPrime.lean#L134).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/MinimalPrime.lean, line 160](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/MinimalPrime.lean#L160).
 
 ## `MinimalPrime.base_seventeen_f19_family_minimal_prime_question`
 
@@ -87,7 +87,7 @@ theorem base_seventeen_f19_family_minimal_prime_question :
       (15 * 17 ^ (k + 1) + 17 ^ k + ∑ i ∈ Finset.range k, 9 * 17 ^ i)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/MinimalPrime.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MinimalPrime.lean#L145).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/MinimalPrime.lean, line 171](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/MinimalPrime.lean#L171).
 
 ## Depends on
 
@@ -95,5 +95,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/MinimalPrime.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/MinimalPrime.lean)
+- [FormalConjectures/Wikipedia/MinimalPrime.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/MinimalPrime.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Minimal_prime_%28recreational_mathematics%29)

@@ -1,8 +1,8 @@
 # Group theory and generalizations
 
-The 36 problems with a statement whose `AMS` attribute names 20, Group theory and generalizations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 47 problems with a statement whose `AMS` attribute names 20, Group theory and generalizations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
-## [Erdős Problem 274 to Green's Open Problem 87](part-01/README.md)
+## [Erdős Problem 274 to Vanishing of the Whitehead…](part-01/README.md)
 
 - [Erdős Problem 274](../../../erdos-problems/200-299/part-04/erdos-problem-274.md)
 - [Erdős Problem 1098](../../../erdos-problems/1000-1099/part-05/erdos-problem-1098.md)
@@ -10,27 +10,35 @@ The 36 problems with a statement whose `AMS` attribute names 20, Group theory an
 - [Erdős Problem 1161](../../../erdos-problems/1100-1199/part-03/erdos-problem-1161.md)
 - [Erdős Problem 1162](../../../erdos-problems/1100-1199/part-03/erdos-problem-1162.md)
 - [The Andrews-Curtis conjecture](../../../wikipedia/part-01/the-andrews-curtis-conjecture.md)
+- [Torsion-Freeness of Artin–Tits Groups](../../../wikipedia/part-01/torsion-freeness-of-artin-tits-groups.md)
+- [The Boone–Higman Conjecture](../../../wikipedia/part-02/the-boone-higman-conjecture.md)
 - [Bounded Burnside problem](../../../wikipedia/part-02/bounded-burnside-problem.md)
+- [Brauer's $k(B)$ Conjecture](../../../wikipedia/part-02/brauers-k-b-conjecture.md)
 - [Babai–Seress Conjectures on the Diameter of Finite Groups](../../../wikipedia/part-03/babai-seress-conjectures-on-the-diameter-of-fini.md)
+- [Finite lattice representation problem](../../../wikipedia/part-04/finite-lattice-representation-problem.md)
 - [Gap conjecture](../../../wikipedia/part-04/gap-conjecture.md)
-- [Gromov's theorem on groups of polynomial growth](../../../wikipedia/part-04/gromovs-theorem-on-groups-of-polynomial-growth.md)
-- [Kaplansky's Conjectures](../../../wikipedia/part-05/kaplanskys-conjectures.md)
+- [Gromov's theorem on groups of polynomial growth](../../../wikipedia/part-05/gromovs-theorem-on-groups-of-polynomial-growth.md)
+- [Kaplansky's Conjectures](../../../wikipedia/part-06/kaplanskys-conjectures.md)
 - [Leinster Groups](../../../wikipedia/part-06/leinster-groups.md)
-- [Gottschalk's surjunctivity conjecture](../../../wikipedia/part-10/gottschalks-surjunctivity-conjecture.md)
-- [Wilf's Conjecture on Numerical Semigroups](../../../wikipedia/part-11/wilfs-conjecture-on-numerical-semigroups.md)
+- [Niemenmaa's Conjecture on Inner Mapping Groups of Loops](../../../wikipedia/part-08/niemenmaas-conjecture-on-inner-mapping-groups-of.md)
+- [Finite $p$-Group Non-Inner Automorphisms](../../../wikipedia/part-08/finite-p-group-non-inner-automorphisms.md)
+- [Gottschalk's surjunctivity conjecture](../../../wikipedia/part-11/gottschalks-surjunctivity-conjecture.md)
+- [Vanishing of the Whitehead group for torsion-free groups](../../../wikipedia/part-11/vanishing-of-the-whitehead-group-for-torsion-fre.md)
+
+## [Wilf's Conjecture on Numerical… to Conjecture 8.8](part-02/README.md)
+
+- [Wilf's Conjecture on Numerical Semigroups](../../../wikipedia/part-12/wilfs-conjecture-on-numerical-semigroups.md)
 - [Ben Green's Open Problem 4](../../../greens-open-problems/part-01/ben-greens-open-problem-4.md)
 - [Ben Green's Open Problem 5](../../../greens-open-problems/part-01/ben-greens-open-problem-5.md)
 - [Ben Green's Open Problem 18](../../../greens-open-problems/part-01/ben-greens-open-problem-18.md)
 - [Ben Green's Open Problem 29](../../../greens-open-problems/part-02/ben-greens-open-problem-29.md)
 - [Green's Open Problem 36](../../../greens-open-problems/part-02/greens-open-problem-36.md)
 - [Green's Open Problem 87](../../../greens-open-problems/part-04/greens-open-problem-87.md)
-
-## [Ben Green's Open Problem 100 to Conjecture 21.149](part-02/README.md)
-
 - [Ben Green's Open Problem 100](../../../greens-open-problems/part-04/ben-greens-open-problem-100.md)
 - [The $S_3$-conjecture (conjugacy classes of distinct sizes)](../../../papers/part-01/the-s-3-conjecture-conjugacy-classes-of-distinct.md)
 - [Group structure via subgroup counts](../../../arxiv/part-02/group-structure-via-subgroup-counts.md)
-- [Fernandes' conjecture on the 2-generation of even direct product permutation groups](../../../arxiv/part-02/fernandes-conjecture-on-the-2-generation-of-even.md)
+- [Visibly pushdown sets in groups](../../../arxiv/part-02/visibly-pushdown-sets-in-groups.md)
+- [Fernandes' conjecture on the 2-generation of even direct product permutation groups](../../../arxiv/part-03/fernandes-conjecture-on-the-2-generation-of-even.md)
 - [Finite generation of the cohomology of finite-dimensional Hopf algebras](../../../arxiv/part-03/finite-generation-of-the-cohomology-of-finite-di.md)
 - [Algebraic consequences of the Farrell–Jones conjecture](../../../arxiv/part-03/algebraic-consequences-of-the-farrell-jones-conj.md)
 - [Residual finiteness of hyperbolic groups](../../../other/residual-finiteness-of-hyperbolic-groups.md)
@@ -39,7 +47,13 @@ The 36 problems with a statement whose `AMS` attribute names 20, Group theory an
 - [Conjecture 1.40](../../../kourovka/conjecture-1-40.md)
 - [Conjecture 1.74 (Minimal topological groups)](../../../kourovka/conjecture-1-74-minimal-topological-groups.md)
 - [Conjecture 8.8](../../../kourovka/conjecture-8-8.md)
+
+## [Conjecture 19.25 to Conjecture 21.149](part-03/README.md)
+
 - [Conjecture 19.25](../../../kourovka/conjecture-19-25.md)
+- [Conjecture 20.37](../../../kourovka/conjecture-20-37.md)
+- [Conjecture 20.49](../../../kourovka/conjecture-20-49.md)
 - [Conjecture 20.51](../../../kourovka/conjecture-20-51.md)
+- [Conjecture 20.52](../../../kourovka/conjecture-20-52.md)
 - [Conjecture 20.76](../../../kourovka/conjecture-20-76.md)
 - [Conjecture 21.149](../../../kourovka/conjecture-21-149.md)

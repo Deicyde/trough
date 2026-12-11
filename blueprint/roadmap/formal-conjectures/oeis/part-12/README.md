@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Twin primes of the form $(3^n -… to Eighth root of the generating…
+# Partial sums of $(-1)^{k -… to Representation of sequence…
 
+- [Partial sums of $(-1)^{k - \Omega(k)}$](partial-sums-of-1-k-omega-k.md)
+- [Remainder of $2^{n+2}$ modulo $n$](remainder-of-2-n-2-modulo-n.md)
 - [Twin primes of the form $(3^n - k) 2^n \pm 1$](twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
 - [Number of $0$'s in the binary expansion of $n^2$](number-of-0-s-in-the-binary-expansion-of-n-2.md)
 - [Smallest deficient multiplier for non-deficiency](smallest-deficient-multiplier-for-non-deficiency.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Existence of integers $k$ with $k^2 \operatorname{XOR} (k+1)^2 = (2n+1)^2$](existence-of-integers-k-with-k-2-xor-k-1-2-2n-1.md)
 - [Determinant of Legendre symbol matrix with factorial shifts](determinant-of-legendre-symbol-matrix-with-facto.md)
 - [Representation of sequence terms by harmonic numbers $\lfloor \frac{1}{2H(n) - H(n^2+n-1) - \gamma} \rfloor$](representation-of-sequence-terms-by-harmonic-num.md)
-- [Representations using Sophie Germain primes and twin prime pairs](representations-using-sophie-germain-primes-and.md)
-- [Eighth root of the generating function of an Apéry-like sequence](eighth-root-of-the-generating-function-of-an-ape.md)

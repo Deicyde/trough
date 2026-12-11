@@ -16,7 +16,7 @@ statement: formalized
 >   https://arxiv.org/abs/2110.04263)
 > * [OEIS A003001](https://oeis.org/A003001)
 
-*Quoted from [FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open. It also has 8 test statements, counted here but not shown.
 
@@ -36,7 +36,7 @@ theorem multiplicative_persistence_conjecture :
     ∀ n : ℕ, ∃ k ≤ 11, (digitProduct^[k]) n < 10
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean#L99).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean#L99).
 
 ## Depends on
 
@@ -44,5 +44,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean)
+- [FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean)
 - [https://arxiv.org/abs/2110.04263](https://arxiv.org/abs/2110.04263)

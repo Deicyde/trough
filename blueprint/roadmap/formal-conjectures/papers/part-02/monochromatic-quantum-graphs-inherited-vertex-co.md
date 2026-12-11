@@ -71,13 +71,13 @@ statement: formalized
 >   $\mathbb{C}$ for every even $N \geq 6$ and every $D \geq 3$](https://github.com/rrajasek95/krenn-conjecture/tree/56f495ae11cf4729e6173477cb25afff7342c8cf),
 >   commit `56f495ae`.
 
-*Quoted from [FormalConjectures/Paper/MonochromaticQuantumGraph.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/MonochromaticQuantumGraph.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 45 research or textbook statements: 45 solved. It also has 3 test statements and 2 API statements, counted here but not shown.
 
 ## `MonochromaticQuantumGraph.eqSystem4_no_solution_nnreal_ge4`
 
-Solved: stated here without proof.
+Proved here.
 
 > Bogdanov: for $N = 4$ and all $D \geq 4$, no solution exists over $\mathbb{R}_{\geq 0}$.
 
@@ -87,7 +87,7 @@ theorem eqSystem4_no_solution_nnreal_ge4 :
       ¬ ∃ W : WeightsN 4 D ℝ≥0, EqSystemN 4 D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 377](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L377).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 377](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L377).
 
 ## `MonochromaticQuantumGraph.eqSystem_no_solution_nnreal_even_ge6_ge3`
 
@@ -102,7 +102,7 @@ theorem eqSystem_no_solution_nnreal_even_ge6_ge3 :
         ¬ ∃ W : WeightsN N D ℝ≥0, EqSystemN N D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 384](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L384).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 427](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L427).
 
 ## `MonochromaticQuantumGraph.eqSystem_no_solution_even_ge4_d_eq_n_explicit`
 
@@ -119,7 +119,7 @@ theorem eqSystem_no_solution_even_ge4_d_eq_n_explicit :
       ¬ ∃ W : WeightsN N N ℂ, EqSystemN N N W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 414](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L414).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 457](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L457).
 
 ## `MonochromaticQuantumGraph.eqSystem4_no_solution_d4`
 
@@ -135,7 +135,7 @@ theorem eqSystem4_no_solution_d4 :
     ¬ ∃ W : WeightsN 4 4 ℂ, EqSystemN 4 4 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 426](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L426).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 469](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L469).
 
 ## `MonochromaticQuantumGraph.eqSystem4_no_solution_ge4`
 
@@ -152,7 +152,7 @@ theorem eqSystem4_no_solution_ge4 :
       ¬ ∃ W : WeightsN 4 D ℂ, EqSystemN 4 D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 439](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L439).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 482](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L482).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d3`
 
@@ -168,7 +168,7 @@ theorem eqSystem6_no_solution_d3 :
     ¬ ∃ W : WeightsN 6 3 ℂ, EqSystemN 6 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 453](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L453).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 496](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L496).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d4`
 
@@ -182,7 +182,7 @@ theorem eqSystem6_no_solution_d4 :
     ¬ ∃ W : WeightsN 6 4 ℂ, EqSystemN 6 4 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 464](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L464).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 507](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L507).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d5`
 
@@ -198,7 +198,7 @@ theorem eqSystem6_no_solution_d5 :
     ¬ ∃ W : WeightsN 6 5 ℂ, EqSystemN 6 5 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 476](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L476).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 519](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L519).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d6`
 
@@ -214,7 +214,7 @@ theorem eqSystem6_no_solution_d6 :
     ¬ ∃ W : WeightsN 6 6 ℂ, EqSystemN 6 6 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 488](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L488).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 531](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L531).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_ge3`
 
@@ -232,7 +232,7 @@ theorem eqSystem6_no_solution_ge3 :
       ¬ ∃ W : WeightsN 6 D ℂ, EqSystemN 6 D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 498](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L498).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 541](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L541).
 
 ## `MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3`
 
@@ -249,7 +249,7 @@ theorem eqSystem_no_solution_ge6_ge3 :
       ¬ ∃ W : WeightsN N D ℂ, EqSystemN N D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 510](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L510).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 553](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L553).
 
 ## `MonochromaticQuantumGraph.eqSystem8_no_solution_d3`
 
@@ -265,7 +265,7 @@ theorem eqSystem8_no_solution_d3 :
     ¬ ∃ W : WeightsN 8 3 ℂ, EqSystemN 8 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 520](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L520).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 563](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L563).
 
 ## `MonochromaticQuantumGraph.eqSystem8_no_solution_d10`
 
@@ -281,7 +281,7 @@ theorem eqSystem8_no_solution_d10 :
     ¬ ∃ W : WeightsN 8 10 ℂ, EqSystemN 8 10 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 532](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L532).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 575](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L575).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d3`
 
@@ -297,7 +297,7 @@ theorem eqSystem10_no_solution_d3 :
     ¬ ∃ W : WeightsN 10 3 ℂ, EqSystemN 10 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 541](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L541).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 584](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L584).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d4`
 
@@ -313,7 +313,7 @@ theorem eqSystem10_no_solution_d4 :
     ¬ ∃ W : WeightsN 10 4 ℂ, EqSystemN 10 4 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 550](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L550).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 593](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L593).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d5`
 
@@ -329,7 +329,7 @@ theorem eqSystem10_no_solution_d5 :
     ¬ ∃ W : WeightsN 10 5 ℂ, EqSystemN 10 5 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 559](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L559).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 602](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L602).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d6`
 
@@ -345,7 +345,7 @@ theorem eqSystem10_no_solution_d6 :
     ¬ ∃ W : WeightsN 10 6 ℂ, EqSystemN 10 6 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 568](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L568).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 611](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L611).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d7`
 
@@ -361,7 +361,7 @@ theorem eqSystem10_no_solution_d7 :
     ¬ ∃ W : WeightsN 10 7 ℂ, EqSystemN 10 7 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 577](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L577).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 620](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L620).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d8`
 
@@ -378,7 +378,7 @@ theorem eqSystem10_no_solution_d8 :
     ¬ ∃ W : WeightsN 10 8 ℂ, EqSystemN 10 8 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 590](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L590).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 633](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L633).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d9`
 
@@ -394,7 +394,7 @@ theorem eqSystem10_no_solution_d9 :
     ¬ ∃ W : WeightsN 10 9 ℂ, EqSystemN 10 9 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 601](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L601).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 644](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L644).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d10`
 
@@ -410,7 +410,7 @@ theorem eqSystem10_no_solution_d10 :
     ¬ ∃ W : WeightsN 10 10 ℂ, EqSystemN 10 10 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 612](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L612).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 655](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L655).
 
 ## `MonochromaticQuantumGraph.eqSystem12_no_solution_d3`
 
@@ -426,7 +426,7 @@ theorem eqSystem12_no_solution_d3 :
     ¬ ∃ W : WeightsN 12 3 ℂ, EqSystemN 12 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 621](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L621).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 664](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L664).
 
 ## `MonochromaticQuantumGraph.eqSystem14_no_solution_d3`
 
@@ -442,7 +442,7 @@ theorem eqSystem14_no_solution_d3 :
     ¬ ∃ W : WeightsN 14 3 ℂ, EqSystemN 14 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 630](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L630).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 673](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L673).
 
 ## `MonochromaticQuantumGraph.eqSystem16_no_solution_d3`
 
@@ -458,7 +458,7 @@ theorem eqSystem16_no_solution_d3 :
     ¬ ∃ W : WeightsN 16 3 ℂ, EqSystemN 16 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 639](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L639).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 682](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L682).
 
 ## `MonochromaticQuantumGraph.eqSystem4_no_solution_ge4_real`
 
@@ -476,7 +476,7 @@ theorem eqSystem4_no_solution_ge4_real :
       ¬ ∃ W : WeightsN 4 D ℝ, EqSystemN 4 D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 657](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L657).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 700](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L700).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d3_real`
 
@@ -492,7 +492,7 @@ theorem eqSystem6_no_solution_d3_real :
     ¬ ∃ W : WeightsN 6 3 ℝ, EqSystemN 6 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 667](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L667).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 710](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L710).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d5_real`
 
@@ -508,7 +508,7 @@ theorem eqSystem6_no_solution_d5_real :
     ¬ ∃ W : WeightsN 6 5 ℝ, EqSystemN 6 5 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 679](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L679).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 722](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L722).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_ge3_real`
 
@@ -525,7 +525,7 @@ theorem eqSystem6_no_solution_ge3_real :
       ¬ ∃ W : WeightsN 6 D ℝ, EqSystemN 6 D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 688](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L688).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 731](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L731).
 
 ## `MonochromaticQuantumGraph.eqSystem8_no_solution_d3_real`
 
@@ -541,7 +541,7 @@ theorem eqSystem8_no_solution_d3_real :
     ¬ ∃ W : WeightsN 8 3 ℝ, EqSystemN 8 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 699](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L699).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 742](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L742).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d3_real`
 
@@ -557,7 +557,7 @@ theorem eqSystem10_no_solution_d3_real :
     ¬ ∃ W : WeightsN 10 3 ℝ, EqSystemN 10 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 711](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L711).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 754](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L754).
 
 ## `MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real`
 
@@ -574,7 +574,7 @@ theorem eqSystem_no_solution_ge6_ge3_real :
       ¬ ∃ W : WeightsN N D ℝ, EqSystemN N D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 721](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L721).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 764](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L764).
 
 ## `MonochromaticQuantumGraph.eqSystem4_no_solution_ge4_int`
 
@@ -592,7 +592,7 @@ theorem eqSystem4_no_solution_ge4_int :
       ¬ ∃ W : WeightsN 4 D ℤ, EqSystemN 4 D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 739](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L739).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 782](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L782).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d3_int`
 
@@ -606,7 +606,7 @@ theorem eqSystem6_no_solution_d3_int :
     ¬ ∃ W : WeightsN 6 3 ℤ, EqSystemN 6 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 750](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L750).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 793](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L793).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d5_int`
 
@@ -620,7 +620,7 @@ theorem eqSystem6_no_solution_d5_int :
     ¬ ∃ W : WeightsN 6 5 ℤ, EqSystemN 6 5 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 760](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L760).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 803](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L803).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_ge3_int`
 
@@ -635,7 +635,7 @@ theorem eqSystem6_no_solution_ge3_int :
       ¬ ∃ W : WeightsN 6 D ℤ, EqSystemN 6 D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 770](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L770).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 813](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L813).
 
 ## `MonochromaticQuantumGraph.eqSystem8_no_solution_d3_int`
 
@@ -649,7 +649,7 @@ theorem eqSystem8_no_solution_d3_int :
     ¬ ∃ W : WeightsN 8 3 ℤ, EqSystemN 8 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 781](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L781).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 824](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L824).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d3_int`
 
@@ -663,7 +663,7 @@ theorem eqSystem10_no_solution_d3_int :
     ¬ ∃ W : WeightsN 10 3 ℤ, EqSystemN 10 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 792](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L792).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 835](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L835).
 
 ## `MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_int`
 
@@ -678,7 +678,7 @@ theorem eqSystem_no_solution_ge6_ge3_int :
       ¬ ∃ W : WeightsN N D ℤ, EqSystemN N D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 802](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L802).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 845](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L845).
 
 ## `MonochromaticQuantumGraph.eqSystem4_no_solution_ge4_trinary_int`
 
@@ -697,7 +697,7 @@ theorem eqSystem4_no_solution_ge4_trinary_int :
             EqSystemN 4 D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 818](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L818).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 861](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L861).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d3_trinary_int`
 
@@ -713,7 +713,7 @@ theorem eqSystem6_no_solution_d3_trinary_int :
           EqSystemN 6 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 831](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L831).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 874](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L874).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_d5_trinary_int`
 
@@ -729,7 +729,7 @@ theorem eqSystem6_no_solution_d5_trinary_int :
           EqSystemN 6 5 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 843](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L843).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 886](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L886).
 
 ## `MonochromaticQuantumGraph.eqSystem6_no_solution_ge3_trinary_int`
 
@@ -746,7 +746,7 @@ theorem eqSystem6_no_solution_ge3_trinary_int :
             EqSystemN 6 D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 855](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L855).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 898](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L898).
 
 ## `MonochromaticQuantumGraph.eqSystem8_no_solution_d3_trinary_int`
 
@@ -762,7 +762,7 @@ theorem eqSystem8_no_solution_d3_trinary_int :
           EqSystemN 8 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 868](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L868).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 911](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L911).
 
 ## `MonochromaticQuantumGraph.eqSystem10_no_solution_d3_trinary_int`
 
@@ -778,7 +778,7 @@ theorem eqSystem10_no_solution_d3_trinary_int :
           EqSystemN 10 3 W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 881](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L881).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 924](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L924).
 
 ## `MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_trinary_int`
 
@@ -795,7 +795,7 @@ theorem eqSystem_no_solution_ge6_ge3_trinary_int :
             EqSystemN N D W
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 893](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L893).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [14 Algebraic geometry](../../by-subject/part-01/14-algebraic-geometry/README.md), [81 Quantum theory](../../by-subject/part-03/81-quantum-theory/README.md). Declared in [FormalConjectures/Paper/MonochromaticQuantumGraph.lean, line 936](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean#L936).
 
 ## Depends on
 
@@ -803,5 +803,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/MonochromaticQuantumGraph.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/MonochromaticQuantumGraph.lean)
+- [FormalConjectures/Paper/MonochromaticQuantumGraph.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/MonochromaticQuantumGraph.lean)
 - [Vertex coloring inherited from perfect matchings (motivated by quantum physics)](https://mathoverflow.net/questions/311325)

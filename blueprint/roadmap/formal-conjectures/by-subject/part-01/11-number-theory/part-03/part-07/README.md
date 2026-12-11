@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Primality of continued fraction… to Cestnik's nested recurrence
+# $\det[(i-j)^3 + \delta_{ij}]_{1… to Lengths of the 2-dense sublists…
 
+- [$\det[(i-j)^3 + \delta_{ij}]_{1 \le i,j \le n}$](../../../../../oeis/part-18/det-i-j-3-delta-ij-1-le-i-j-le-n.md)
+- [Numerator of a sum involving binomial coefficients](../../../../../oeis/part-18/numerator-of-a-sum-involving-binomial-coefficien.md)
+- [Factor bounds for Fermat numbers](../../../../../oeis/part-18/factor-bounds-for-fermat-numbers.md)
+- [A factorial ratio analogous to the Catalan numbers](../../../../../oeis/part-18/a-factorial-ratio-analogous-to-the-catalan-numbe.md)
 - [Primality of continued fraction denominators $a(n)$ for $n \ge 3$](../../../../../oeis/part-18/primality-of-continued-fraction-denominators-a-n.md)
 - [Realization of primes $p \equiv \pm 1 \pmod{10}$ by continued fraction denominators](../../../../../oeis/part-18/realization-of-primes-p-equiv-pm-1-pmod-10-by-co.md)
 - [$\sum_{k=0}^{n} \binom{n+k-1}{k}^2 \binom{2n-2k}{n-k} \binom{2k}{k}$](../../../../../oeis/part-18/sum-k-0-n-binom-n-k-1-k-2-binom-2n-2k-n-k-binom.md)
@@ -19,8 +23,4 @@ navigation: transparent
 - [A cubic generating function with ternary substitution](../../../../../oeis/part-18/a-cubic-generating-function-with-ternary-substit.md)
 - [A logarithmic derivative with prime-divisible coefficients](../../../../../oeis/part-18/a-logarithmic-derivative-with-prime-divisible-co.md)
 - [Periodicity of $k$-th prime factors in coupled nonlinear recurrence $a(n)$](../../../../../oeis/part-18/periodicity-of-k-th-prime-factors-in-coupled-non.md)
-- [Lengths of the 2-dense sublists of divisors of $n$](../../../../../oeis/part-18/lengths-of-the-2-dense-sublists-of-divisors-of-n.md)
-- [A compositional generating function](../../../../../oeis/part-18/a-compositional-generating-function.md)
-- [A differential generating function](../../../../../oeis/part-18/a-differential-generating-function.md)
-- [Weinstein's earlier-pair-counting sequence](../../../../../oeis/part-19/weinsteins-earlier-pair-counting-sequence.md)
-- [Cestnik's nested recurrence](../../../../../oeis/part-19/cestniks-nested-recurrence.md)
+- [Lengths of the 2-dense sublists of divisors of $n$](../../../../../oeis/part-19/lengths-of-the-2-dense-sublists-of-divisors-of-n.md)

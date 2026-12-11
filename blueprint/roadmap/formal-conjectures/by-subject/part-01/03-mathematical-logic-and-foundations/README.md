@@ -1,8 +1,8 @@
 # Mathematical logic and foundations
 
-The 32 problems with a statement whose `AMS` attribute names 03, Mathematical logic and foundations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 38 problems with a statement whose `AMS` attribute names 03, Mathematical logic and foundations, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
-## [Erdős Problem 70 to Erdős Problem 1176](part-01/README.md)
+## [Erdős Problem 70 to Erdős Problem 1173](part-01/README.md)
 
 - [Erdős Problem 70](../../../erdos-problems/1-99/part-04/erdos-problem-70.md)
 - [Erdős Problem 110](../../../erdos-problems/100-199/part-01/erdos-problem-110.md)
@@ -17,25 +17,31 @@ The 32 problems with a statement whose `AMS` attribute names 03, Mathematical lo
 - [Erdős Problem 603](../../../erdos-problems/600-699/part-01/erdos-problem-603.md)
 - [Erdős Problem 623](../../../erdos-problems/600-699/part-01/erdos-problem-623.md)
 - [Erdős Problem 739](../../../erdos-problems/700-799/part-02/erdos-problem-739.md)
+- [Erdős Problem 919](../../../erdos-problems/900-999/part-01/erdos-problem-919.md)
 - [Erdős Problem 965](../../../erdos-problems/900-999/part-03/erdos-problem-965.md)
 - [Erdős Problem 1119](../../../erdos-problems/1100-1199/part-01/erdos-problem-1119.md)
+- [Erdős Problem 1127](../../../erdos-problems/1100-1199/part-02/erdos-problem-1127.md)
 - [Erdős Problem 1128](../../../erdos-problems/1100-1199/part-02/erdos-problem-1128.md)
 - [Erdős Problem 1169](../../../erdos-problems/1100-1199/part-03/erdos-problem-1169.md)
 - [Erdős Problem 1173](../../../erdos-problems/1100-1199/part-03/erdos-problem-1173.md)
+
+## [Erdős Problem 1174 to Tao's Optimization Constant 14…](part-02/README.md)
+
 - [Erdős Problem 1174](../../../erdos-problems/1100-1199/part-03/erdos-problem-1174.md)
-- [Erdős Problem 1176](../../../erdos-problems/1100-1199/part-03/erdos-problem-1176.md)
-
-## [Erdős Problem 1177 to Tao's Optimization Constant 14…](part-02/README.md)
-
-- [Erdős Problem 1177](../../../erdos-problems/1100-1199/part-03/erdos-problem-1177.md)
+- [Erdős Problem 1176](../../../erdos-problems/1100-1199/part-04/erdos-problem-1176.md)
+- [Erdős Problem 1177](../../../erdos-problems/1100-1199/part-04/erdos-problem-1177.md)
 - [Erdős Problem 1218](../../../erdos-problems/1200-1299/erdos-problem-1218.md)
 - [Erdős Problem 1219](../../../erdos-problems/1200-1299/erdos-problem-1219.md)
+- [Erdős Problem 1220](../../../erdos-problems/1200-1299/erdos-problem-1220.md)
+- [The Boone–Higman Conjecture](../../../wikipedia/part-02/the-boone-higman-conjecture.md)
 - [Busy Beaver](../../../wikipedia/part-02/busy-beaver.md)
-- [Tarski's exponential function problem](../../../wikipedia/part-10/tarskis-exponential-function-problem.md)
-- [Vaught conjecture](../../../wikipedia/part-10/vaught-conjecture.md)
+- [Post correspondence problem for a fixed number of word pairs](../../../wikipedia/part-08/post-correspondence-problem-for-a-fixed-number-o.md)
+- [Stable field conjecture](../../../wikipedia/part-10/stable-field-conjecture.md)
+- [Tarski's exponential function problem](../../../wikipedia/part-11/tarskis-exponential-function-problem.md)
+- [Vaught conjecture](../../../wikipedia/part-11/vaught-conjecture.md)
 - [Decidability of reachability for branching vector addition systems](../../../papers/part-01/decidability-of-reachability-for-branching-vecto.md)
 - [Complete disjoint NP pairs](../../../papers/part-01/complete-disjoint-np-pairs.md)
-- [Pudlák's conjectures on incompleteness in the finite domain](../../../papers/part-02/pudlaks-conjectures-on-incompleteness-in-the-fin.md)
+- [Pudlák's conjectures on incompleteness in the finite domain](../../../papers/part-03/pudlaks-conjectures-on-incompleteness-in-the-fin.md)
 - [Shelah-Spencer's Zero-One Law for Sparse Random Graphs](../../../papers/part-03/shelah-spencers-zero-one-law-for-sparse-random-g.md)
 - [Boxdot Conjecture](../../../arxiv/part-01/boxdot-conjecture.md)
 - [Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable](../../../optimization-constants/taos-optimization-constant-14-smallest-n-for-whi.md)

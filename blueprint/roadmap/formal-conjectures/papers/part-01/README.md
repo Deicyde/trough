@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Fanelli–Moscardelli conjecture… to Main conjecture on fusible…
+# Fanelli–Moscardelli conjecture… to Is a finite locally free group…
 
 - [Fanelli–Moscardelli conjecture on approximate roommates stability](fanelli-moscardelli-conjecture-on-approximate-ro.md)
 - [The Auslander-Reiten conjecture](the-auslander-reiten-conjecture.md)
@@ -21,6 +21,6 @@ navigation: transparent
 - [Complete disjoint NP pairs](complete-disjoint-np-pairs.md)
 - [Dubner's conjecture](dubners-conjecture.md)
 - [The Eisenbud-Green-Harris conjecture](the-eisenbud-green-harris-conjecture.md)
+- [Uniform energy–independence separation for imperfect graphs](uniform-energy-independence-separation-for-imper.md)
 - [Euclidean Ramsey configurations on a circle](euclidean-ramsey-configurations-on-a-circle.md)
 - [Is a finite locally free group scheme killed by its order?](is-a-finite-locally-free-group-scheme-killed-by.md)
-- [Main conjecture on fusible numbers](main-conjecture-on-fusible-numbers.md)

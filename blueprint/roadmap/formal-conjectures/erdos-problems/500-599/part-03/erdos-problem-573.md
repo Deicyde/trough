@@ -19,16 +19,20 @@ statement: formalized
 >   Quaestiones Math. (1993), 333-350.
 > - [KST54] Kővári, T. and Sós, V. T. and Turán, P., *On a problem of K. Zarankiewicz*.
 >   Colloq. Math. (1954), 50-57.
+> - [LLF22] Lv, Z., Lu, M., and Fang, C., *Density of Balanced 3-Partite Graphs without 3-Cycles or
+>   4-Cycles*. Electronic Journal of Combinatorics 29(4) (2022), #P4.44.
+> - [HHKK26] Howe, W., Huffman, G., Kohlmeyer, J., and Kruer, L., *A counterexample to the Erdős
+>   triangle–four-cycle asymptotic* ([hexagon:2611.00749v1](https://hexagonmath.org/2611.00749v1), 2026).
 
-*Quoted from [FormalConjectures/ErdosProblems/573.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/573.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/573.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/573.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/573](https://www.erdosproblems.com/573).
 
-The file states 3 research or textbook statements: 1 open and 2 solved.
+The file states 3 research or textbook statements: 3 solved.
 
 ## `Erdos573.erdos_573`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000010&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000010&version=1).
 
 > Is it true that
 >
@@ -39,14 +43,16 @@ Open: stated without proof.
 > cycle of length $3$. See also [574] for the general case, and [765] for $\mathrm{ex}(n;C_4)$.
 >
 > This problem is #48 in Extremal Graph Theory in the graphs problem collection.
+>
+> Disproved by Howe, Huffman, Kohlmeyer, and Kruer [HHKK26].
 
 ```lean
 theorem erdos_573 :
-    (fun n : ℕ ↦ (cycleExtremalNumber {3, 4} n : ℝ)) ~[atTop]
-      fun n : ℕ ↦ ((n : ℝ) / 2) ^ (3 / 2 : ℝ)
+    ¬ ((fun n : ℕ ↦ (cycleExtremalNumber {3, 4} n : ℝ)) ~[atTop]
+      fun n : ℕ ↦ ((n : ℝ) / 2) ^ (3 / 2 : ℝ))
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/573.lean, line 65](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/573.lean#L65).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/573.lean, line 73](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/573.lean#L73).
 
 ## `Erdos573.erdos_573.variants.c4_c5`
 
@@ -64,7 +70,7 @@ theorem erdos_573.variants.c4_c5 :
       (cycleExtremalNumber {4, 5} n : ℝ) ≤ ((n : ℝ) / 2) ^ (3 / 2 : ℝ) + C * n
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/573.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/573.lean#L77).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/573.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/573.lean#L85).
 
 ## `Erdos573.erdos_573.variants.kst`
 
@@ -85,7 +91,7 @@ theorem erdos_573.variants.kst :
       fun n : ℕ ↦ ((n : ℝ) / 2) ^ (3 / 2 : ℝ)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/573.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/573.lean#L91).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/ErdosProblems/573.lean, line 99](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/573.lean#L99).
 
 ## Depends on
 
@@ -93,5 +99,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/573.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/573.lean)
+- [FormalConjectures/ErdosProblems/573.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/573.lean)
 - [erdosproblems.com/573](https://www.erdosproblems.com/573)

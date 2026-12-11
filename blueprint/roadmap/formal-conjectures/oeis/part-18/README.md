@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Factor bounds for Fermat numbers to A differential generating…
+# $\det[(i-j)^2 + \delta_{ij}]_{1… to Periodicity of $k$-th prime…
 
+- [$\det[(i-j)^2 + \delta_{ij}]_{1 \le i,j \le n}$](det-i-j-2-delta-ij-1-le-i-j-le-n.md)
+- [$\det[(i-j)^3 + \delta_{ij}]_{1 \le i,j \le n}$](det-i-j-3-delta-ij-1-le-i-j-le-n.md)
+- [Numerator of a sum involving binomial coefficients](numerator-of-a-sum-involving-binomial-coefficien.md)
 - [Factor bounds for Fermat numbers](factor-bounds-for-fermat-numbers.md)
 - [A factorial ratio analogous to the Catalan numbers](a-factorial-ratio-analogous-to-the-catalan-numbe.md)
 - [Primality of continued fraction denominators $a(n)$ for $n \ge 3$](primality-of-continued-fraction-denominators-a-n.md)
@@ -21,6 +24,3 @@ navigation: transparent
 - [A cubic generating function with ternary substitution](a-cubic-generating-function-with-ternary-substit.md)
 - [A logarithmic derivative with prime-divisible coefficients](a-logarithmic-derivative-with-prime-divisible-co.md)
 - [Periodicity of $k$-th prime factors in coupled nonlinear recurrence $a(n)$](periodicity-of-k-th-prime-factors-in-coupled-non.md)
-- [Lengths of the 2-dense sublists of divisors of $n$](lengths-of-the-2-dense-sublists-of-divisors-of-n.md)
-- [A compositional generating function](a-compositional-generating-function.md)
-- [A differential generating function](a-differential-generating-function.md)

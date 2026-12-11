@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Rowland-style prime-generating… to Coefficients of $\prod_{k>0} (1…
+# Smallest $m$ such that $n^3 +… to Hanna's exponential series for…
 
+- [Smallest $m$ such that $n^3 + m^3 + 1$ is prime](smallest-m-such-that-n-3-m-3-1-is-prime.md)
+- [Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers](number-of-ways-to-express-n-as-sum-of-square-pen.md)
 - [Rowland-style prime-generating recurrence](rowland-style-prime-generating-recurrence.md)
 - [Chua's Euclidean prime sequence](chuas-euclidean-prime-sequence.md)
 - [Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\ge 2$](smallest-index-k-n-such-that-p-k-p-k-1-p-n-p-n-1.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Recurrence with bitwise XOR](recurrence-with-bitwise-xor.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+1}$](hannas-exponential-series-for-binom-n-k-1-k-k-2.md)
 - [Hanna's exponential series for $\binom{n+k-1}{k}^{k^2+k}$](hannas-exponential-series-for-binom-n-k-1-k-k-2-2.md)
-- [Number of odd primes between $n^2$ and $(n+1)^2$ with $(n/p) = 1$](number-of-odd-primes-between-n-2-and-n-1-2-with.md)
-- [Coefficients of $\prod_{k>0} (1 - x^k/k!)$](coefficients-of-prod-k-0-1-x-k-k.md)

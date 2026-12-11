@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Number of ways to write $n = x… to Remainder of $2^{n+2}$ modulo…
+# Number of odd primes between… to Balanced walks on a…
 
+- [Number of odd primes between $n^2$ and $(n+1)^2$ with $(n/p) = 1$](number-of-odd-primes-between-n-2-and-n-1-2-with.md)
+- [Coefficients of $\prod_{k>0} (1 - x^k/k!)$](coefficients-of-prod-k-0-1-x-k-k.md)
 - [Number of ways to write $n = x + y$ ($0 < x < y < n$) with $6x \pm 1$ and $6y \pm 1$ prime](number-of-ways-to-write-n-x-y-0-x-y-n-with-6x-pm.md)
 - [Normalized convolution of $\binom{6k}{3k}\binom{3k}{k}$](normalized-convolution-of-binom-6k-3k-binom-3k-k.md)
 - [Primorial squared plus one](primorial-squared-plus-one.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Integrality and supercongruences of the factorial ratio $\frac{(6n)! n!}{(3n)! (2n)!^2}$](integrality-and-supercongruences-of-the-factoria.md)
 - [Sequence $\frac{(8n)! n!}{(4n)! (3n)! (2n)!}$](sequence-frac-8n-n-4n-3n-2n.md)
 - [Balanced walks on a 4-dimensional cubic lattice with neighbor steps](balanced-walks-on-a-4-dimensional-cubic-lattice.md)
-- [Partial sums of $(-1)^{k - \Omega(k)}$](partial-sums-of-1-k-omega-k.md)
-- [Remainder of $2^{n+2}$ modulo $n$](remainder-of-2-n-2-modulo-n.md)

@@ -1,6 +1,6 @@
 # Convex and discrete geometry
 
-The 99 problems with a statement whose `AMS` attribute names 52, Convex and discrete geometry, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
+The 107 problems with a statement whose `AMS` attribute names 52, Convex and discrete geometry, in the Mathematics Subject Classification. A problem with statements in several subjects is listed under each; its article sits in its source folder's part.
 
 ## [Erdős Problem 89 to Erdős Problem 209](part-01/README.md)
 
@@ -25,7 +25,7 @@ The 99 problems with a statement whose `AMS` attribute names 52, Convex and disc
 - [Erdős Problem 174](../../../erdos-problems/100-199/part-04/erdos-problem-174.md)
 - [Erdős Problem 209](../../../erdos-problems/200-299/part-01/erdos-problem-209.md)
 
-## [Erdős Problem 211 to Erdős Problem 654](part-02/README.md)
+## [Erdős Problem 211 to Erdős Problem 652](part-02/README.md)
 
 - [Erdős Problem 211](../../../erdos-problems/200-299/part-01/erdos-problem-211.md)
 - [Erdős Problem 212](../../../erdos-problems/200-299/part-01/erdos-problem-212.md)
@@ -42,14 +42,16 @@ The 99 problems with a statement whose `AMS` attribute names 52, Convex and disc
 - [Erdős Problem 506](../../../erdos-problems/500-599/part-01/erdos-problem-506.md)
 - [Erdős Problem 508](../../../erdos-problems/500-599/part-01/erdos-problem-508.md)
 - [Erdős Problem 588](../../../erdos-problems/500-599/part-04/erdos-problem-588.md)
+- [Erdős Problem 589](../../../erdos-problems/500-599/part-04/erdos-problem-589.md)
 - [Erdős Problem 604](../../../erdos-problems/600-699/part-01/erdos-problem-604.md)
+- [634](../../../erdos-problems/600-699/part-02/634.md)
 - [Erdős Problem 651](../../../erdos-problems/600-699/part-02/erdos-problem-651.md)
 - [Erdős Problem 652](../../../erdos-problems/600-699/part-02/erdos-problem-652.md)
-- [Erdős Problem 653](../../../erdos-problems/600-699/part-02/erdos-problem-653.md)
+
+## [Erdős Problem 653 to Erdős Problem 831](part-03/README.md)
+
+- [Erdős Problem 653](../../../erdos-problems/600-699/part-03/erdos-problem-653.md)
 - [Erdős Problem 654](../../../erdos-problems/600-699/part-03/erdos-problem-654.md)
-
-## [Erdős Problem 655 to Erdős Problem 957](part-03/README.md)
-
 - [Erdős Problem 655](../../../erdos-problems/600-699/part-03/erdos-problem-655.md)
 - [Erdős Problem 657](../../../erdos-problems/600-699/part-03/erdos-problem-657.md)
 - [Erdős Problem 659](../../../erdos-problems/600-699/part-03/erdos-problem-659.md)
@@ -68,11 +70,11 @@ The 99 problems with a statement whose `AMS` attribute names 52, Convex and disc
 - [Erdős Problem 798](../../../erdos-problems/700-799/part-04/erdos-problem-798.md)
 - [Erdős Problem 827](../../../erdos-problems/800-899/part-02/erdos-problem-827.md)
 - [Erdős Problem 831](../../../erdos-problems/800-899/part-02/erdos-problem-831.md)
+
+## [Erdős Problem 838 to Erdős Problem 1207](part-04/README.md)
+
 - [Erdős Problem 838](../../../erdos-problems/800-899/part-02/erdos-problem-838.md)
 - [Erdős Problem 957](../../../erdos-problems/900-999/part-03/erdos-problem-957.md)
-
-## [Erdős Problem 958 to Kakeya problem](part-04/README.md)
-
 - [Erdős Problem 958](../../../erdos-problems/900-999/part-03/erdos-problem-958.md)
 - [Erdős Problem 959](../../../erdos-problems/900-999/part-03/erdos-problem-959.md)
 - [Erdős Problem 982](../../../erdos-problems/900-999/part-04/erdos-problem-982.md)
@@ -80,7 +82,7 @@ The 99 problems with a statement whose `AMS` attribute names 52, Convex and disc
 - [Erdős Problem 1047](../../../erdos-problems/1000-1099/part-02/erdos-problem-1047.md)
 - [Erdős Problem 1066](../../../erdos-problems/1000-1099/part-03/erdos-problem-1066.md)
 - [Erdős Problem 1069](../../../erdos-problems/1000-1099/part-03/erdos-problem-1069.md)
-- [Erdős Problem 1070](../../../erdos-problems/1000-1099/part-03/erdos-problem-1070.md)
+- [Erdős Problem 1070](../../../erdos-problems/1000-1099/part-04/erdos-problem-1070.md)
 - [Erdős Problem 1071](../../../erdos-problems/1000-1099/part-04/erdos-problem-1071.md)
 - [Erdős Problem 1083](../../../erdos-problems/1000-1099/part-04/erdos-problem-1083.md)
 - [Erdős Problem 1084](../../../erdos-problems/1000-1099/part-04/erdos-problem-1084.md)
@@ -89,29 +91,38 @@ The 99 problems with a statement whose `AMS` attribute names 52, Convex and disc
 - [Erdős Problem 1087](../../../erdos-problems/1000-1099/part-04/erdos-problem-1087.md)
 - [Erdős Problem 1089](../../../erdos-problems/1000-1099/part-04/erdos-problem-1089.md)
 - [Erdős Problem 1121](../../../erdos-problems/1100-1199/part-01/erdos-problem-1121.md)
+- [Erdős Problem 1127](../../../erdos-problems/1100-1199/part-02/erdos-problem-1127.md)
 - [Erdős Problem 1207](../../../erdos-problems/1200-1299/erdos-problem-1207.md)
-- [Borsuk's conjecture](../../../wikipedia/part-01/borsuks-conjecture.md)
-- [The Erdős–Ulam problem](../../../wikipedia/part-03/the-erdos-ulam-problem.md)
-- [Kakeya problem](../../../wikipedia/part-05/kakeya-problem.md)
 
-## [Moser's Worm to VCₙ dimension of convex sets in…](part-05/README.md)
+## [Borsuk's conjecture to Lagarias–Odlyzko: sharpness of…](part-05/README.md)
 
+- [Borsuk's conjecture](../../../wikipedia/part-02/borsuks-conjecture.md)
+- [The Erdős–Ulam problem](../../../wikipedia/part-04/the-erdos-ulam-problem.md)
+- [Kakeya problem](../../../wikipedia/part-06/kakeya-problem.md)
 - [Moser's Worm](../../../wikipedia/part-07/mosers-worm.md)
-- [Sendov's conjecture](../../../wikipedia/part-09/sendovs-conjecture.md)
+- [The Reinhardt conjecture](../../../wikipedia/part-09/the-reinhardt-conjecture.md)
+- [Sendov's conjecture](../../../wikipedia/part-10/sendovs-conjecture.md)
 - [Ben Green's Open Problem 41](../../../greens-open-problems/part-02/ben-greens-open-problem-41.md)
 - [Green's Open Problem 42](../../../greens-open-problems/part-02/greens-open-problem-42.md)
 - [Ben Green's Open Problem 54](../../../greens-open-problems/part-03/ben-greens-open-problem-54.md)
 - [Ben Green's Open Problem 69](../../../greens-open-problems/part-03/ben-greens-open-problem-69.md)
 - [Ben Green's Open Problem 70](../../../greens-open-problems/part-03/ben-greens-open-problem-70.md)
 - [Ben Green's Open Problem 72](../../../greens-open-problems/part-03/ben-greens-open-problem-72.md)
-- [Ben Green's Open Problem 74](../../../greens-open-problems/part-03/ben-greens-open-problem-74.md)
+- [Ben Green's Open Problem 74](../../../greens-open-problems/part-04/ben-greens-open-problem-74.md)
 - [Ben Green's Open Problem 75](../../../greens-open-problems/part-04/ben-greens-open-problem-75.md)
 - [Ben Green's Open Problem 76](../../../greens-open-problems/part-04/ben-greens-open-problem-76.md)
 - [Ben Green's Open Problem 77](../../../greens-open-problems/part-04/ben-greens-open-problem-77.md)
 - [Green's Open Problem 85](../../../greens-open-problems/part-04/greens-open-problem-85.md)
 - [Ben Green's Open Problem 88](../../../greens-open-problems/part-04/ben-greens-open-problem-88.md)
 - [Euclidean Ramsey configurations on a circle](../../../papers/part-01/euclidean-ramsey-configurations-on-a-circle.md)
+- [Lagarias–Odlyzko: sharpness of the low-density subset-sum attack](../../../papers/part-02/lagarias-odlyzko-sharpness-of-the-low-density-su.md)
+
+## [Is Every Convex Polyhedron… to The Kannan--Lovász--Simonovits…](part-06/README.md)
+
 - [Is Every Convex Polyhedron Rupert?](../../../papers/part-03/is-every-convex-polyhedron-rupert.md)
+- [The smallest nonrational four-polytope](../../../arxiv/part-01/the-smallest-nonrational-four-polytope.md)
+- [The continuous periodic tiling conjecture in the plane, and the periodic tiling conjecture](../../../arxiv/part-02/the-continuous-periodic-tiling-conjecture-in-the.md)
 - [Uniqueness of minimum-surface integral boxes](../../../arxiv/part-02/uniqueness-of-minimum-surface-integral-boxes.md)
-- [Planar $L_p$-Rogers-Shephard, the equality case](../../../arxiv/part-02/planar-l-p-rogers-shephard-the-equality-case.md)
+- [Planar $L_p$-Rogers-Shephard, the equality case](../../../arxiv/part-03/planar-l-p-rogers-shephard-the-equality-case.md)
 - [VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺²](../../../other/vcn-dimension-of-convex-sets-in-rn-rn-1-rn-2.md)
+- [The Kannan--Lovász--Simonovits inequality](../../../randomstrasse/the-kannan-lovasz-simonovits-inequality.md)

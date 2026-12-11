@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Alternating sum of fourth… to Number of ways to write $n = p…
+# Representations using Sophie… to Least $m > 0$ such that $\{2^k…
 
+- [Representations using Sophie Germain primes and twin prime pairs](representations-using-sophie-germain-primes-and.md)
+- [Eighth root of the generating function of an Apéry-like sequence](eighth-root-of-the-generating-function-of-an-ape.md)
 - [Alternating sum of fourth powers of binomial coefficients](alternating-sum-of-fourth-powers-of-binomial-coe.md)
 - [Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime](partitions-of-n-into-x-y-with-x-x-1-2-y-2-prime.md)
 - [Square root of the absolute value of the determinant of the prime sum indicator matrix](square-root-of-the-absolute-value-of-the-determi.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Representations with prime conditions](representations-with-prime-conditions.md)
 - [Ways to write $n = x + y$ with $nx + y$ and $ny - x$ both prime](ways-to-write-n-x-y-with-nx-y-and-ny-x-both-prim.md)
 - [Least $m > 0$ such that $\{2^k - k : k = 1, \dots, m\}$ covers all residues modulo $n$](least-m-0-such-that-2-k-k-k-1-dots-m-covers-all.md)
-- [Representations $n = k^2 + m$ ($0 < k^2 \le m$) with $\sigma(k^2) + \phi(m)$ prime](representations-n-k-2-m-0-k-2-le-m-with-sigma-k.md)
-- [Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\phi(p)\phi(q))^4 + 1$ prime](number-of-ways-to-write-n-p-q-q-0-with-p-and-phi.md)

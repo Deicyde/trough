@@ -2,7 +2,7 @@
 navigation: transparent
 ---
 
-# Ben Green's Open Problem 50 to Ben Green's Open Problem 74
+# Ben Green's Open Problem 50 to Ben Green's Open Problem 73
 
 - [Ben Green's Open Problem 50](ben-greens-open-problem-50.md)
 - [Green's Open Problem 51](greens-open-problem-51.md)
@@ -23,4 +23,4 @@ navigation: transparent
 - [Ben Green's Open Problem 69](ben-greens-open-problem-69.md)
 - [Ben Green's Open Problem 70](ben-greens-open-problem-70.md)
 - [Ben Green's Open Problem 72](ben-greens-open-problem-72.md)
-- [Ben Green's Open Problem 74](ben-greens-open-problem-74.md)
+- [Ben Green's Open Problem 73](ben-greens-open-problem-73.md)

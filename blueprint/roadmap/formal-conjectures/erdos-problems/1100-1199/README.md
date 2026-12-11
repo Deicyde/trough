@@ -2,7 +2,7 @@
 
 The Erdős problems numbered 1100 to 1199 that Formal Conjectures states, one article each.
 
-## [Erdős Problem 1100 to Erdős Problem 1126](part-01/README.md)
+## [Erdős Problem 1100 to Erdős Problem 1125](part-01/README.md)
 
 - [Erdős Problem 1100](part-01/erdos-problem-1100.md)
 - [Erdős Problem 1101](part-01/erdos-problem-1101.md)
@@ -19,14 +19,16 @@ The Erdős problems numbered 1100 to 1199 that Formal Conjectures states, one ar
 - [Erdős Problem 1114](part-01/erdos-problem-1114.md)
 - [Erdős Problem 1115](part-01/erdos-problem-1115.md)
 - [Erdős Problem 1116](part-01/erdos-problem-1116.md)
+- [Erdős Problem 1118](part-01/erdos-problem-1118.md)
 - [Erdős Problem 1119](part-01/erdos-problem-1119.md)
 - [Erdős Problem 1121](part-01/erdos-problem-1121.md)
 - [Erdős Problem 1122](part-01/erdos-problem-1122.md)
 - [Erdős Problem 1125](part-01/erdos-problem-1125.md)
-- [Erdős Problem 1126](part-01/erdos-problem-1126.md)
 
-## [Erdős Problem 1128 to Erdős Problem 1150](part-02/README.md)
+## [Erdős Problem 1126 to Erdős Problem 1148](part-02/README.md)
 
+- [Erdős Problem 1126](part-02/erdos-problem-1126.md)
+- [Erdős Problem 1127](part-02/erdos-problem-1127.md)
 - [Erdős Problem 1128](part-02/erdos-problem-1128.md)
 - [Erdős Problem 1129](part-02/erdos-problem-1129.md)
 - [Erdős Problem 1130](part-02/erdos-problem-1130.md)
@@ -45,11 +47,11 @@ The Erdős problems numbered 1100 to 1199 that Formal Conjectures states, one ar
 - [Erdős Problem 1146](part-02/erdos-problem-1146.md)
 - [Erdős Problem 1147](part-02/erdos-problem-1147.md)
 - [Erdős Problem 1148](part-02/erdos-problem-1148.md)
-- [Erdős Problem 1149](part-02/erdos-problem-1149.md)
-- [Erdős Problem 1150](part-02/erdos-problem-1150.md)
 
-## [Erdős Problem 1152 to Erdős Problem 1177](part-03/README.md)
+## [Erdős Problem 1149 to Erdős Problem 1175](part-03/README.md)
 
+- [Erdős Problem 1149](part-03/erdos-problem-1149.md)
+- [Erdős Problem 1150](part-03/erdos-problem-1150.md)
 - [Erdős Problem 1152](part-03/erdos-problem-1152.md)
 - [Erdős Problem 1154](part-03/erdos-problem-1154.md)
 - [Erdős Problem 1157](part-03/erdos-problem-1157.md)
@@ -68,11 +70,11 @@ The Erdős problems numbered 1100 to 1199 that Formal Conjectures states, one ar
 - [Erdős Problem 1173](part-03/erdos-problem-1173.md)
 - [Erdős Problem 1174](part-03/erdos-problem-1174.md)
 - [Erdős Problem 1175](part-03/erdos-problem-1175.md)
-- [Erdős Problem 1176](part-03/erdos-problem-1176.md)
-- [Erdős Problem 1177](part-03/erdos-problem-1177.md)
 
-## [Erdős Problem 1178 to Erdős Problem 1198](part-04/README.md)
+## [Erdős Problem 1176 to Erdős Problem 1196](part-04/README.md)
 
+- [Erdős Problem 1176](part-04/erdos-problem-1176.md)
+- [Erdős Problem 1177](part-04/erdos-problem-1177.md)
 - [Erdős Problem 1178](part-04/erdos-problem-1178.md)
 - [Erdős Problem 1179](part-04/erdos-problem-1179.md)
 - [Erdős Problem 1180](part-04/erdos-problem-1180.md)
@@ -91,9 +93,9 @@ The Erdős problems numbered 1100 to 1199 that Formal Conjectures states, one ar
 - [Erdős Problem 1194](part-04/erdos-problem-1194.md)
 - [Erdős Problem 1195](part-04/erdos-problem-1195.md)
 - [Erdős Problem 1196](part-04/erdos-problem-1196.md)
-- [Erdős Problem 1197](part-04/erdos-problem-1197.md)
-- [Erdős Problem 1198](part-04/erdos-problem-1198.md)
 
-## [Erdős Problem 1199](part-05/README.md)
+## [Erdős Problem 1197 to Erdős Problem 1199](part-05/README.md)
 
+- [Erdős Problem 1197](part-05/erdos-problem-1197.md)
+- [Erdős Problem 1198](part-05/erdos-problem-1198.md)
 - [Erdős Problem 1199](part-05/erdos-problem-1199.md)

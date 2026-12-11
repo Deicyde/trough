@@ -5,9 +5,9 @@ navigation: transparent
 # Entries 61 to 80
 
 - [61. `Arxiv.«0805.3777».isGenericRank_cube` (research solved), in Generic and maximal rank of 3-tensors](../../../arxiv/part-01/generic-and-maximal-rank-of-3-tensors.md)
-- [62. `Arxiv.«2606.03696».bondy_conjecture.variants.large_explicit` (research solved), in Bondy's conjecture on longest cycles in highly connected graphs](../../../arxiv/part-02/bondys-conjecture-on-longest-cycles-in-highly-co.md)
+- [62. `Arxiv.«2606.03696».bondy_conjecture.variants.large_explicit` (research solved), in Bondy's conjecture on longest cycles in highly connected graphs](../../../arxiv/part-03/bondys-conjecture-on-longest-cycles-in-highly-co.md)
 - [63. `Green2.green_2_lower_bound_sanders` (research solved), in Ben Green's Open Problem 2](../../../greens-open-problems/part-01/ben-greens-open-problem-2.md)
-- [64. `RiemannZetaValues.infinite_irrational_at_odd` (research solved), in Particular values of the Riemann zeta function](../../../wikipedia/part-08/particular-values-of-the-riemann-zeta-function.md)
+- [64. `RiemannZetaValues.infinite_irrational_at_odd` (research solved), in Particular values of the Riemann zeta function](../../../wikipedia/part-09/particular-values-of-the-riemann-zeta-function.md)
 - [65. `CarmichaelTotient.carchimaelTotient_bound` (research solved), in Carmichael's totient function conjecture](../../../wikipedia/part-02/carmichaels-totient-function-conjecture.md)
 - [66. `HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top` (research solved), in Residual finiteness of hyperbolic groups](../../../other/residual-finiteness-of-hyperbolic-groups.md)
 - [67. `Kourovka.«8.8».kourovka_8_8a` (research solved), in Conjecture 8.8](../../../kourovka/conjecture-8-8.md)
@@ -22,5 +22,5 @@ navigation: transparent
 - [76. `DirichletDivisorProblem.divisor_error_hardy` (research solved), in Dirichlet divisor problem](../../../wikipedia/part-03/dirichlet-divisor-problem.md)
 - [77. `Green16.green_16_upper_bound` (research solved), in Ben Green's Open Problem 16](../../../greens-open-problems/part-01/ben-greens-open-problem-16.md)
 - [78. `PowerfulNumbersDensity.asymptotic_bateman_grosswald` (research solved), in Asymptotic density of powerful numbers](../../../wikipedia/part-08/asymptotic-density-of-powerful-numbers.md)
-- [79. `NoetherProblem.noether_problem.variants.forty_seven` (research solved), in Rational_variety](../../../wikipedia/part-07/rational-variety.md)
-- [80. `UnionClosed.union_closed.variants.yu` (research solved), in Union-closed sets conjecture](../../../wikipedia/part-10/union-closed-sets-conjecture.md)
+- [79. `NoetherProblem.noether_problem.variants.forty_seven` (research solved), in Rational_variety](../../../wikipedia/part-08/rational-variety.md)
+- [80. `UnionClosed.union_closed.variants.yu` (research solved), in Union-closed sets conjecture](../../../wikipedia/part-11/union-closed-sets-conjecture.md)

@@ -25,7 +25,7 @@ statement: formalized
 > $\log |A_n| \approx n \log n$, so a polylogarithmic bound in $|G|$ implies a polynomial
 > bound in $n$.
 
-*Quoted from [FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 2 research or textbook statements: 2 open. It also has 3 test statements, counted here but not shown.
 
@@ -47,7 +47,7 @@ theorem babai_seress_conjecture_alternating :
     (groupDiam (alternatingGroup (Fin n)) : ℝ) ≤ (n : ℝ) ^ C
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L156).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean, line 156](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L156).
 
 ## `BabaiSeressConjectures.babai_seress_conjecture`
 
@@ -69,7 +69,7 @@ theorem babai_seress_conjecture :
     (groupDiam G : ℝ) ≤ (Real.log (Fintype.card G : ℝ)) ^ C
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L168).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md), [20 Group theory and generalizations](../../by-subject/part-01/20-group-theory-and-generalizations/README.md), [68 Computer science](../../by-subject/part-02/68-computer-science/README.md). Declared in [FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L168).
 
 ## Depends on
 
@@ -77,5 +77,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean)
+- [FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean)
 - [Wikipedia, *Diameter (group theory)*](https://en.wikipedia.org/wiki/Diameter_%28group_theory%29)

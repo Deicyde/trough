@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos827.erdos_827, Erdos827.erdos_827.variants.martinez_roldan_pensado, Erdos827.erdos_827.variants.n_four_le, Erdos827.erdos_827.variants.n_five_le
+lean: Erdos827.erdos_827, Erdos827.erdos_827.variants.martinez_roldan_pensado, Erdos827.erdos_827.variants.n_four_le, Erdos827.erdos_827.variants.n_five_le, Erdos827.erdos_827.variants.rectangular_hyperbola_sharp
 statement: formalized
 ---
 
@@ -17,11 +17,11 @@ statement: formalized
 >   circumradii*. Acta Math. Hungar. 145 (2015), 136-141.
 >   [arXiv:1402.6276](https://arxiv.org/abs/1402.6276)
 
-*Quoted from [FormalConjectures/ErdosProblems/827.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/827.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/827.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/827.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/827](https://www.erdosproblems.com/827).
 
-The file states 4 research or textbook statements: 1 open and 3 solved. It also has 1 API statement, counted here but not shown.
+The file states 5 research or textbook statements: 1 open and 4 solved. It also has 1 API statement, counted here but not shown.
 
 ## `Erdos827.erdos_827`
 
@@ -40,7 +40,7 @@ Open: stated without proof.
 theorem erdos_827 : n = erdos_827.answer
 ```
 
-Category `research open`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/827.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/827.lean#L81).
+Category `research open`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/827.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/827.lean#L81).
 
 ## `Erdos827.erdos_827.variants.martinez_roldan_pensado`
 
@@ -58,7 +58,7 @@ theorem erdos_827.variants.martinez_roldan_pensado :
     (fun k : ℕ ↦ (n k : ℝ)) =O[atTop] fun k : ℕ ↦ (k : ℝ) ^ 9
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/827.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/827.lean#L93).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/827.lean, line 93](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/827.lean#L93).
 
 ## `Erdos827.erdos_827.variants.n_four_le`
 
@@ -70,7 +70,7 @@ Solved: stated here without proof.
 theorem erdos_827.variants.n_four_le : n 4 ≤ 9
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/827.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/827.lean#L101).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/827.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/827.lean#L101).
 
 ## `Erdos827.erdos_827.variants.n_five_le`
 
@@ -82,7 +82,26 @@ Solved: stated here without proof.
 theorem erdos_827.variants.n_five_le : n 5 ≤ 37
 ```
 
-Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/827.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/827.lean#L108).
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/827.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/827.lean#L108).
+
+## `Erdos827.erdos_827.variants.rectangular_hyperbola_sharp`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000003&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000003&version=1).
+
+> For points in general position on the rectangular hyperbola $xy=1$, the least size
+> guaranteeing five points with ten pairwise distinct triangle circumradii is $13$.
+>
+> evstki [announced the same bound](https://lefttosolve.com/api/desk/board?problem=Erdos827.erdos_827.variants.n_five_le&since=1019934)
+> before the independent Lean proof linked below. The unrestricted planar case remains open.
+
+```lean
+theorem erdos_827.variants.rectangular_hyperbola_sharp :
+    IsLeast
+      {m : ℕ | ∀ S : Finset ℝ², S.card = m → InGeneralPosition (S : Set ℝ²) →
+        (∀ p ∈ S, p 0 * p 1 = 1) → ∃ T ⊆ S, T.card = 5 ∧ HasDistinctCircumradii T} 13
+```
+
+Category `research solved`; AMS [52 Convex and discrete geometry](../../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/ErdosProblems/827.lean, line 120](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/827.lean#L120).
 
 ## Depends on
 
@@ -90,5 +109,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/827.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/827.lean)
+- [FormalConjectures/ErdosProblems/827.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/827.lean)
 - [erdosproblems.com/827](https://www.erdosproblems.com/827)

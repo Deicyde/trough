@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos1180.erdos_1180, Erdos1180.erdos_1180.variants.shparlinski, Erdos1180.erdos_1180.variants.glibichuk, Erdos1180.erdos_1180.variants.lower_bound, Erdos1180.erdos_1180.variants.optimal
+lean: Erdos1180.erdos_1180, Erdos1180.erdos_1180.variants.shparlinski, Erdos1180.erdos_1180.variants.glibichuk, Erdos1180.erdos_1180.variants.lower_bound, Erdos1180.erdos_1180.variants.lower_bound_large_primes, Erdos1180.erdos_1180.variants.optimal
 statement: formalized
 ---
 
@@ -15,13 +15,13 @@ statement: formalized
 >   445-448.
 > - [Gl06] Glibichuk, A. A., *Combinatorial properties of sets of residues modulo a prime and the
 >   Erdős-Graham problem*. Mat. Zametki (2006), 384-395.
-> - [PALOMAR-2026-10-12-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000005&version=1)
+> - Linmiao Xu, [Lean proofs of the quantitative bounds](https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1180/Solution.lean#L83-L103).
 
-*Quoted from [FormalConjectures/ErdosProblems/1180.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1180.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1180.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1180.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1180](https://www.erdosproblems.com/1180).
 
-The file states 5 research or textbook statements: 1 open and 4 solved.
+The file states 6 research or textbook statements: 1 open and 5 solved.
 
 ## `Erdos1180.erdos_1180`
 
@@ -46,11 +46,11 @@ theorem erdos_1180 : ∀ ε : ℝ, 0 < ε → ∃ C : ℕ, ∀ p : ℕ, p.Prime 
     ∃ s : Multiset ℕ, s.card ≤ C ∧ Represents ε p a s
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 71](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1180.lean#L71).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 71](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1180.lean#L71).
 
 ## `Erdos1180.erdos_1180.variants.shparlinski`
 
-Solved: stated here; a Lean proof is at [https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1180/Solution.lean#L89](https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1180/Solution.lean#L89).
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000005&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000005&version=1).
 
 > Shparlinski [Sh02] proved that $\ll \epsilon^{-3}$ summands suffice for every residue modulo
 > every sufficiently large prime, where the threshold on $p$ may depend on $\epsilon$. No bound
@@ -63,11 +63,11 @@ theorem erdos_1180.variants.shparlinski : ∃ K : ℝ, ∀ ε : ℝ, 0 < ε → 
       ∃ s : Multiset ℕ, (s.card : ℝ) ≤ K * ε⁻¹ ^ 3 ∧ Represents ε p a s
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1180.lean#L84).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 83](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1180.lean#L83).
 
 ## `Erdos1180.erdos_1180.variants.glibichuk`
 
-Solved: stated here; a Lean proof is at [https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1180/Solution.lean#L83](https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1180/Solution.lean#L83).
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000005&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000005&version=1).
 
 > Glibichuk [Gl06] improved the bound to $\ll \epsilon^{-2}$ summands, again for every
 > sufficiently large prime.
@@ -78,20 +78,36 @@ theorem erdos_1180.variants.glibichuk : ∃ K : ℝ, ∀ ε : ℝ, 0 < ε → ε
       ∃ s : Multiset ℕ, (s.card : ℝ) ≤ K * ε⁻¹ ^ 2 ∧ Represents ε p a s
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 96](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1180.lean#L96).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1180.lean#L94).
 
 ## `Erdos1180.erdos_1180.variants.lower_bound`
 
-Solved: stated here; a Lean proof is at [https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1180/Solution.lean#L95](https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1180/Solution.lean#L95).
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000005&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000005&version=1).
 
-> It is trivial that at least $\gg \epsilon^{-1}$ summands are required.
+> The least summand bound valid for every prime is $\gg \epsilon^{-1}$.
 
 ```lean
 theorem erdos_1180.variants.lower_bound : ∃ K : ℝ, 0 < K ∧ ∀ ε : ℝ, 0 < ε → ε ≤ 1 →
     K * ε⁻¹ ≤ C ε
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1180.lean#L105).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1180.lean#L102).
+
+## `Erdos1180.erdos_1180.variants.lower_bound_large_primes`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000005&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000005&version=1).
+
+> For each $0 < \epsilon \le 1$ and every sufficiently large prime $p$, some residue modulo $p$
+> requires $\gg \epsilon^{-1}$ summands. For $B\in\mathbb N$ with $B\epsilon < 1$, sums of at most
+> $B$ admissible inverses take at most $(\lfloor p^\epsilon\rfloor+1)^B < p$ values for large $p$.
+
+```lean
+theorem erdos_1180.variants.lower_bound_large_primes : ∃ K : ℝ, 0 < K ∧ ∀ ε : ℝ, 0 < ε → ε ≤ 1 →
+    ∃ P : ℕ, ∀ p : ℕ, P ≤ p → p.Prime → ∃ a : ZMod p,
+      ∀ s : Multiset ℕ, Represents ε p a s → K * ε⁻¹ ≤ s.card
+```
+
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 113](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1180.lean#L113).
 
 ## `Erdos1180.erdos_1180.variants.optimal`
 
@@ -108,7 +124,7 @@ theorem erdos_1180.variants.optimal : ∀ δ : ℝ, 0 < δ →
       ∃ s : Multiset ℕ, (s.card : ℝ) ≤ ε⁻¹ ^ (1 + δ) ∧ Represents ε p a s
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 116](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1180.lean#L116).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1180.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1180.lean#L125).
 
 ## Depends on
 
@@ -116,5 +132,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1180.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1180.lean)
+- [FormalConjectures/ErdosProblems/1180.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1180.lean)
 - [erdosproblems.com/1180](https://www.erdosproblems.com/1180)

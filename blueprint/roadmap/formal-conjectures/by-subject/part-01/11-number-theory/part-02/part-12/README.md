@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Number of primes $< n^2$ to Numerator - denominator in…
+# Home primes (OEIS A037274) to Reversible multiples $a(3^n) =…
 
+- [Home primes (OEIS A037274)](../../../../../oeis/part-02/home-primes-oeis-a037274.md)
+- [Number of primes $< n^3$](../../../../../oeis/part-03/number-of-primes-n-3.md)
 - [Number of primes $< n^2$](../../../../../oeis/part-03/number-of-primes-n-2.md)
 - [Conjectures associated with A038552](../../../../../oeis/part-03/conjectures-associated-with-a038552.md)
 - [Smallest composite $c$ such that $\textrm{primorial}(n) + c$ is prime](../../../../../oeis/part-03/smallest-composite-c-such-that-textrm-primorial.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Numerator of $1/\det(M)$ for $M[i,j] = 1/\operatorname{lcm}(i,j)$](../../../../../oeis/part-03/numerator-of-1-det-m-for-m-i-j-1-lcm-i-j.md)
 - [Number of different products of subsets of $\{1, 2, \dots, n\}$](../../../../../oeis/part-03/number-of-different-products-of-subsets-of-1-2-d.md)
 - [Reversible multiples $a(3^n) = 10^{3^{n-2}} - 1$ for powers of $3$](../../../../../oeis/part-03/reversible-multiples-a-3-n-10-3-n-2-1-for-powers.md)
-- [Conjectures associated with A063880](../../../../../oeis/part-03/conjectures-associated-with-a063880.md)
-- [Numerator - denominator in $n$-th harmonic number](../../../../../oeis/part-03/numerator-denominator-in-n-th-harmonic-number.md)

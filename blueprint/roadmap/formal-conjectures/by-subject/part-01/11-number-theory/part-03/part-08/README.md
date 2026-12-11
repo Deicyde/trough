@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Maximum number of terms in a… to Chebyshev's bias
+# A compositional generating… to Büchi's problem
 
+- [A compositional generating function](../../../../../oeis/part-19/a-compositional-generating-function.md)
+- [A differential generating function](../../../../../oeis/part-19/a-differential-generating-function.md)
+- [Weinstein's earlier-pair-counting sequence](../../../../../oeis/part-19/weinsteins-earlier-pair-counting-sequence.md)
+- [Cestnik's nested recurrence](../../../../../oeis/part-19/cestniks-nested-recurrence.md)
 - [Maximum number of terms in a 2-dense sublist of divisors of $n$](../../../../../oeis/part-19/maximum-number-of-terms-in-a-2-dense-sublist-of.md)
 - [Decimal concatenation of a cofactor and the largest prime factor](../../../../../oeis/part-19/decimal-concatenation-of-a-cofactor-and-the-larg.md)
 - [\*abc\* conjecture](../../../../../wikipedia/part-01/abc-conjecture.md)
@@ -20,7 +24,3 @@ navigation: transparent
 - [Betrothed numbers](../../../../../wikipedia/part-01/betrothed-numbers.md)
 - [Brocard's Conjecture](../../../../../wikipedia/part-02/brocards-conjecture.md)
 - [Büchi's problem](../../../../../wikipedia/part-02/buchis-problem.md)
-- [Bunyakovsky conjecture](../../../../../wikipedia/part-02/bunyakovsky-conjecture.md)
-- [Carmichael's totient function conjecture](../../../../../wikipedia/part-02/carmichaels-totient-function-conjecture.md)
-- [Catalan's conjecture and related Diophantine equations](../../../../../wikipedia/part-02/catalans-conjecture-and-related-diophantine-equa.md)
-- [Chebyshev's bias](../../../../../wikipedia/part-02/chebyshevs-bias.md)

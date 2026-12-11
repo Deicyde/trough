@@ -29,7 +29,7 @@ statement: formalized
 > with two small charges placed symmetrically on the axis of the triangle — whose potential has at
 > least $24$ non-degenerate critical points, whereas $(5-1)^2 = 16$.
 
-*Quoted from [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 9 research or textbook statements: 2 open, 6 solved and 1 textbook result. It also has 2 test statements, counted here but not shown.
 
@@ -51,7 +51,7 @@ theorem maxwell_conjecture.counterexample_morse :
       (equilibria q a).Finite ∧ 24 ≤ (equilibria q a).encard
 ```
 
-Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L94).
+Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 94](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L94).
 
 ## `Arxiv.«2607.27197».maxwell_conjecture`
 
@@ -66,7 +66,7 @@ Proved here.
 theorem maxwell_conjecture : ¬ Conjecture
 ```
 
-Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L108).
+Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 108](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L108).
 
 ## `Arxiv.«2607.27197».maxwell_conjecture.counterexample`
 
@@ -87,7 +87,7 @@ theorem maxwell_conjecture.counterexample :
         (counterexamplePositions ε)).encard
 ```
 
-Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 159](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L159).
+Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 159](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L159).
 
 ## `Arxiv.«2607.27197».maxwell_conjecture.phiZero_critical_points`
 
@@ -105,7 +105,7 @@ theorem maxwell_conjecture.phiZero_critical_points :
       ∀ p, ∇ phiZero p = 0 → HasNondegenerateHessianAt phiZero p
 ```
 
-Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 187](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L187).
+Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 187](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L187).
 
 ## `Arxiv.«2607.27197».maxwell_conjecture.iterated`
 
@@ -126,7 +126,7 @@ theorem maxwell_conjecture.iterated (m : ℕ) :
       (equilibria q a).Finite ∧ 4 + 20 * m ≤ (equilibria q a).encard
 ```
 
-Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 201](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L201).
+Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 201](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L201).
 
 ## `Arxiv.«2607.27197».maxwell_conjecture.variants.two_charges`
 
@@ -143,7 +143,7 @@ theorem maxwell_conjecture.variants.two_charges (q : Fin 2 → ℝ)
     (equilibria q a).encard ≤ 1
 ```
 
-Category `textbook`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 217](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L217).
+Category `textbook`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 217](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L217).
 
 ## `Arxiv.«2607.27197».maxwell_conjecture.variants.three_equal_magnitudes`
 
@@ -164,7 +164,7 @@ theorem maxwell_conjecture.variants.three_equal_magnitudes (q : Fin 3 → ℝ)
     (equilibria q a).encard ≤ 4
 ```
 
-Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 232](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L232).
+Category `research solved`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 232](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L232).
 
 ## `Arxiv.«2607.27197».maxwell_conjecture.variants.three_charges`
 
@@ -184,7 +184,7 @@ theorem maxwell_conjecture.variants.three_charges :
       (equilibria q a).encard ≤ 4
 ```
 
-Category `research open`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 247](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L247).
+Category `research open`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 247](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L247).
 
 ## `Arxiv.«2607.27197».maxwell_conjecture.variants.polynomial_bound`
 
@@ -209,7 +209,7 @@ theorem maxwell_conjecture.variants.polynomial_bound :
       (equilibria q a).encard ≤ (C * n ^ d : ℕ)
 ```
 
-Category `research open`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 267](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L267).
+Category `research open`; AMS [31 Potential theory](../../by-subject/part-01/31-potential-theory/README.md), [78 Optics, electromagnetic theory](../../by-subject/part-02/78-optics-electromagnetic-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean, line 267](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L267).
 
 ## Depends on
 
@@ -217,5 +217,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean)
+- [FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean)
 - [arXiv:2607.27197](https://arxiv.org/abs/2607.27197)

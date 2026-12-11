@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Integer part of area of a… to Least $k > 0$ such that…
+# Numerator - denominator in… to Smallest $m > 0$ such that $n…
 
+- [Numerator - denominator in $n$-th harmonic number](numerator-denominator-in-n-th-harmonic-number.md)
 - [Integer part of area of a regular polygon with $n$ sides each of length 1](integer-part-of-area-of-a-regular-polygon-with-n.md)
 - [Decimal encoding of the prime factorization of $n$](decimal-encoding-of-the-prime-factorization-of-n.md)
 - [Conjectures associated with A067720](conjectures-associated-with-a067720.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Trajectory of 103 under the Reverse and Add! operation in base 3](trajectory-of-103-under-the-reverse-and-add-oper.md)
 - [$a(1)=1, a(2)=1, a(n)=(2^{a(n-1)} + 1)/a(n-2)$](a-1-1-a-2-1-a-n-2-a-n-1-1-a-n-2.md)
 - [Smallest $m > 0$ such that $n \cdot 2^m + 1$ is prime](smallest-m-0-such-that-n-cdot-2-m-1-is-prime.md)
-- [Least $k > 0$ such that $(k+1)(k+2)\cdots(k+n) + 1$ is prime](least-k-0-such-that-k-1-k-2-cdots-k-n-1-is-prime.md)

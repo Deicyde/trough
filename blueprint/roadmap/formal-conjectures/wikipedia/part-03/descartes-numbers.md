@@ -26,7 +26,7 @@ statement: formalized
 >   **46**, Amer. Math. Soc., 167–173.
 > - [To21] L. Tóth (2021), Comput. Methods Sci. Technol. **27**, no. 1, 25–31.
 
-*Quoted from [FormalConjectures/Wikipedia/DescartesNumber.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DescartesNumber.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/DescartesNumber.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DescartesNumber.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 4 research or textbook statements: 1 open and 3 solved. It also has 2 test statements and 2 API statements, counted here but not shown.
 
@@ -43,7 +43,7 @@ theorem descartes_cubeFree_not_dvd_three_primeFactors_gt_million (n : ℕ)
     10 ^ 6 < n.primeFactors.card
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/DescartesNumber.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DescartesNumber.lean#L144).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/DescartesNumber.lean, line 144](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DescartesNumber.lean#L144).
 
 ## `DescartesNumber.descartes_non_example_factor_gt_ten_pow_twelve`
 
@@ -58,7 +58,7 @@ theorem descartes_non_example_factor_gt_ten_pow_twelve (m w : ℕ)
     10 ^ 12 < m
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/DescartesNumber.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DescartesNumber.lean#L152).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/DescartesNumber.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DescartesNumber.lean#L152).
 
 ## `DescartesNumber.descartes_cubeFree_lt_seven_primeFactors_unique`
 
@@ -74,7 +74,7 @@ theorem descartes_cubeFree_lt_seven_primeFactors_unique (n : ℕ)
     n = descartesExample
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/DescartesNumber.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DescartesNumber.lean#L161).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/DescartesNumber.lean, line 161](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DescartesNumber.lean#L161).
 
 ## `DescartesNumber.descartes_number_unique`
 
@@ -87,7 +87,7 @@ theorem descartes_number_unique :
     ∀ n : ℕ, IsDescartesNumber n → n = descartesExample
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/DescartesNumber.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DescartesNumber.lean#L168).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/DescartesNumber.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DescartesNumber.lean#L168).
 
 ## Depends on
 
@@ -95,5 +95,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/DescartesNumber.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/DescartesNumber.lean)
+- [FormalConjectures/Wikipedia/DescartesNumber.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/DescartesNumber.lean)
 - [Wikipedia](https://en.wikipedia.org/wiki/Descartes_number)

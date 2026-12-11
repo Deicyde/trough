@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos1194.erdos_1194, Erdos1194.erdos_1194.variants.exists_perfect_difference_set, Erdos1194.erdos_1194.variants.greedy_upper_bound, Erdos1194.erdos_1194.variants.limsup_eq_top
+lean: Erdos1194.erdos_1194, Erdos1194.erdos_1194.variants.exists_perfect_difference_set, Erdos1194.erdos_1194.variants.greedy_upper_bound, Erdos1194.erdos_1194.variants.upper_bound_log, Erdos1194.erdos_1194.variants.limsup_eq_top
 statement: formalized
 ---
 
@@ -16,12 +16,14 @@ statement: formalized
 > - [Le04] Lev, Vsevolod F., *Reconstructing integer sets from their representation functions*.
 >   Electron. J. Combin. 11 (2004), Research Paper 78, 6 pp.
 >   [Link](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v11i1r78)
+> - [CiNa08] Cilleruelo, Javier and Nathanson, Melvyn B., *Perfect difference sets constructed from
+>   Sidon sets*. Combinatorica 28 (2008), 401-414. [arXiv](https://arxiv.org/abs/math/0609244)
 
-*Quoted from [FormalConjectures/ErdosProblems/1194.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1194.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/1194.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1194.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/1194](https://www.erdosproblems.com/1194).
 
-The file states 4 research or textbook statements: 1 open and 3 solved. It also has 3 API statements, counted here but not shown.
+The file states 5 research or textbook statements: 1 open and 4 solved. It also has 3 API statements, counted here but not shown.
 
 ## `Erdos1194.erdos_1194`
 
@@ -41,7 +43,7 @@ theorem erdos_1194 :
       ∃ c > (0 : ℝ), HasLargeElement A (fun n ↦ c * G n * n)} = erdos_1194.answer
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1194.lean, line 100](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1194.lean#L100).
+Category `research open`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1194.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1194.lean#L102).
 
 ## `Erdos1194.erdos_1194.variants.exists_perfect_difference_set`
 
@@ -58,7 +60,7 @@ theorem erdos_1194.variants.exists_perfect_difference_set :
     ∃ A : Set ℕ, IsPerfectDifferenceSetInt A
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1194.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1194.lean#L114).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1194.lean, line 116](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1194.lean#L116).
 
 ## `Erdos1194.erdos_1194.variants.greedy_upper_bound`
 
@@ -78,7 +80,32 @@ theorem erdos_1194.variants.greedy_upper_bound :
       ∀ a, IsLargerElement A n a → (a : ℝ) ≤ C * (n : ℝ) ^ 3
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1194.lean, line 129](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1194.lean#L129).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1194.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1194.lean#L131).
+
+## `Erdos1194.erdos_1194.variants.upper_bound_log`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000073](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000073).
+
+> There is a perfect difference set with $a_n\ll n^3/\log n$.
+>
+> This improves the bound $a_n\ll n^3$ of the greedy construction by a factor $\log n$. In
+> particular $a_n=o(n^3)$. This answers Problem 1 of Cilleruelo and Nathanson [CiNa08]: "Does there
+> exist a perfect difference set such that $t_n=o(n^3)$?", where $t_n=a_n-n$ is the smaller element
+> of the representation of $n$.
+>
+> The statement is for $n\geq 2$, because $\log 1=0$.
+>
+> The proof is AI-generated and formally verified in Lean. The written proof and the Lean sources are
+> in [schulzee/erdos1194-upper-bound](https://github.com/schulzee/erdos1194-upper-bound). The written
+> proof is not peer reviewed.
+
+```lean
+theorem erdos_1194.variants.upper_bound_log :
+    ∃ A : Set ℕ, IsPerfectDifferenceSetInt A ∧ ∃ C : ℝ, ∀ n : ℕ, 2 ≤ n →
+      ∀ a, IsLargerElement A n a → (a : ℝ) ≤ C * (n : ℝ) ^ 3 / Real.log n
+```
+
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1194.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1194.lean#L152).
 
 ## `Erdos1194.erdos_1194.variants.limsup_eq_top`
 
@@ -102,7 +129,7 @@ theorem erdos_1194.variants.limsup_eq_top :
     ∀ A : Set ℕ, IsPerfectDifferenceSetInt A → ∀ C : ℝ, HasLargeElement A (fun n ↦ C * n)
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1194.lean, line 147](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1194.lean#L147).
+Category `research solved`; AMS [05 Combinatorics](../../../by-subject/part-01/05-combinatorics/README.md), [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/1194.lean, line 170](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1194.lean#L170).
 
 ## Depends on
 
@@ -110,5 +137,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/1194.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/1194.lean)
+- [FormalConjectures/ErdosProblems/1194.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/1194.lean)
 - [erdosproblems.com/1194](https://www.erdosproblems.com/1194)

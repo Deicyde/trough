@@ -12,13 +12,15 @@ statement: formalized
 >   **Integer values of $\tan(\arctan 1+\arctan 2+\cdots+\arctan n)$ are rare** by *Ken Ono*
 > - [AMM08] T. Amdeberhan, L. A. Medina, and V. H. Moll, *Arithmetical properties of a sequence
 >   arising from an arctangent sum*, J. Number Theory 128 (2008), no. 6, 1807-1846.
+> - [Ci08] J. Cilleruelo, *Squares in $(1^2+1)\cdots(n^2+1)$*, J. Number Theory 128 (2008),
+>   no. 8, 2488-2491.
 > - [TanArctan](https://github.com/AxiomMath/TanArctan), a Lean formalisation of the three
 >   results of [Ono26], MIT licensed. Its `P`, `A`, `B` and `x` are the definitions used
 >   here.
 
-*Quoted from [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 6 research or textbook statements: 1 open, 3 solved and 2 textbook results. It also has 3 test statements, counted here but not shown.
+The file states 6 research or textbook statements: 1 open, 3 solved and 2 textbook results. It also has 3 test statements and 5 API statements, counted here but not shown.
 
 ## `Arxiv.«2607.05739».tan_arctan_sum_not_integer`
 
@@ -35,7 +37,7 @@ theorem tan_arctan_sum_not_integer :
     ∀ n : ℕ, 5 ≤ n → ¬ IsIntegerValue n
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 67](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L67).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L105).
 
 ## `Arxiv.«2607.05739».x_succ`
 
@@ -43,13 +45,17 @@ Textbook result, stated without proof.
 
 > $x_n$ satisfies $x_1 = 1$ and $x_n = \dfrac{x_{n-1} + n}{1 - n x_{n-1}}$, which is the
 > tangent addition formula.
+>
+> This follows from `x_succ_of_A_ne_zero` once $A_n \neq 0$ is known. If $A_n = 0$, then
+> $\prod_{k=1}^n (1 + k^2) = B_n^2$ would be a square. Cilleruelo [Ci08] proved this happens only
+> for $n = 3$, and $A_3 = -10$.
 
 ```lean
 theorem x_succ (n : ℕ) (hn : 1 ≤ n) :
     x (n + 1) = (x n + (n + 1)) / (1 - (n + 1) * x n)
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 74](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L74).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L140).
 
 ## `Arxiv.«2607.05739».x_eq_tan_sum_arctan`
 
@@ -62,7 +68,7 @@ theorem x_eq_tan_sum_arctan (n : ℕ) (hn : 1 ≤ n) :
     (x n : ℝ) = Real.tan (∑ k ∈ Finset.Icc 1 n, Real.arctan k)
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L80).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 146](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L146).
 
 ## `Arxiv.«2607.05739».kernel_dvd_of_eq_intCast`
 
@@ -78,7 +84,7 @@ theorem kernel_dvd_of_eq_intCast {n : ℕ} (hn : 1 ≤ n) (hA : A n ≠ 0) {m : 
       (1 < kernel n → Real.sqrt ((kernel n : ℝ) - 1) ≤ |(m : ℝ)|)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L106).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 172](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L172).
 
 ## `Arxiv.«2607.05739».exists_near_half_pi`
 
@@ -91,7 +97,7 @@ theorem exists_near_half_pi {n : ℕ} (hn : n ∈ exceptional) :
     ∃ j : ℤ, |angleSum n - (j : ℝ) * (Real.pi / 2)| < 2 / (n : ℝ)
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 116](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L116).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 182](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L182).
 
 ## `Arxiv.«2607.05739».exceptional_ncard_le`
 
@@ -105,7 +111,7 @@ theorem exceptional_ncard_le : ∃ (C : ℝ) (N₀ : ℕ), 0 < C ∧ ∀ N : ℕ
     ((exceptional ∩ Set.Icc 1 N).ncard : ℝ) ≤ C * Real.log N
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 125](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L125).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean, line 191](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean#L191).
 
 ## Depends on
 
@@ -113,5 +119,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean)
+- [FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean)
 - [arxiv/2607.05739](https://arxiv.org/abs/2607.05739)

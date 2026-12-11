@@ -17,14 +17,17 @@ statement: formalized
 >   [arXiv:2512.00697](https://arxiv.org/abs/2512.00697) (2025).
 > - [BBGW26] Bonolis, D., Browning, T., Glas, J. and Wang, V. Y., *The Artin-Davenport conjecture on
 >   cubic forms*. [arXiv:2610.08226](https://arxiv.org/abs/2610.08226) (2026).
+> - [Palomar] [PALOMAR-2026-12-04-000070](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000070),
+>   *Artin Quintic Counterexample ($d = 5$ over $\mathbb{Q}_2$) and Disproof of Ben Green's Open
+>   Problem #98* (2026).
 
-*Quoted from [FormalConjectures/GreensOpenProblems/98.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/98.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/GreensOpenProblems/98.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/98.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 6 research or textbook statements: 2 open and 4 solved.
+The file states 6 research or textbook statements: 1 open and 5 solved.
 
 ## `Green98.green_98`
 
-Open: stated without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000070](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000070).
 
 > Let $d \ge 3$ be an odd integer. Give bounds on $\nu(d)$ such that if $n > \nu(d)$ the following is
 > true: given any homogeneous polynomial $F(x) = F(x_1, \dots, x_n) \in \mathbb{Z}[x_1, \dots, x_n]$
@@ -39,27 +42,32 @@ Open: stated without proof.
 >
 > For $d = 3$ the equality $\nu(3) = 9$ follows from the 2026 preprint [BBGW26]
 > (`green_98.variants.cubic_ten`) and the lower bound recalled in [LSZ25] ("it is known that at
-> least 10 variables are required"). The question is open for $d \ge 5$.
+> least 10 variables are required"). For $d = 5$ the answer is no [Palomar]: an explicit
+> $27$-variable homogeneous quintic $F(X, Y, Z) = H(X) + 4 H(Y) + 16 Q(Z)$ (with $H$ an $11$-variable
+> $C_3 \wr C_3$-invariant mod-$4$ anisotropic quintic and $Q$ a $5$-variable mod-$2$ anisotropic
+> quintic) is anisotropic over $\mathbb{Q}_2$ (hence over $\mathbb{Z}$), refuting `nu d = d ^ 2`
+> unconditionally and yielding $\nu(5) \ge 27 > 5^2$ conditional on `green_98.variants.birch`.
 
 ```lean
-theorem green_98 : ∀ d : ℕ, Odd d → 3 ≤ d → nu d = d ^ 2
+theorem green_98 : ¬ ∀ d : ℕ, Odd d → 3 ≤ d → nu d = d ^ 2
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 95](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/98.lean#L95).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 103](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/98.lean#L103).
 
 ## `Green98.green_98.variants.order`
 
 Open: stated without proof.
 
 > The order of growth of the least threshold $\nu(d)$ (`nu`) along the odd degrees $d = 2k + 3$, up
-> to constant factors. If the answer to `green_98` is yes, this is $k^2$.
+> to constant factors. Although `green_98` fails at $d = 5$ ($\nu(5) \ge 27$), the asymptotic order
+> of growth of $\nu(d)$ remains open.
 
 ```lean
 theorem green_98.variants.order :
     (fun k : ℕ ↦ (nu (2 * k + 3) : ℝ)) =Θ[atTop] green_98.variants.order.answer
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 105](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/98.lean#L105).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/98.lean#L114).
 
 ## `Green98.green_98.variants.birch`
 
@@ -77,7 +85,7 @@ theorem green_98.variants.birch :
     ∀ d : ℕ, Odd d → ∃ ν : ℕ, ∀ n : ℕ, ν < n → HasNontrivialZero d n
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/98.lean#L118).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/98.lean#L127).
 
 ## `Green98.green_98.variants.wooley`
 
@@ -95,7 +103,7 @@ theorem green_98.variants.wooley :
     ∀ d : ℕ, Odd d → 7 ≤ d → ∀ n : ℕ, wooleyBound d ≤ (n : ℝ) → HasNontrivialZero d n
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/98.lean#L131).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/98.lean#L140).
 
 ## `Green98.green_98.variants.heath_brown`
 
@@ -111,7 +119,7 @@ Solved: stated here without proof.
 theorem green_98.variants.heath_brown : ∀ n : ℕ, 14 ≤ n → HasNontrivialZero 3 n
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 143](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/98.lean#L143).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 152](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/98.lean#L152).
 
 ## `Green98.green_98.variants.cubic_ten`
 
@@ -126,7 +134,7 @@ Solved: stated here without proof.
 theorem green_98.variants.cubic_ten : ∀ n : ℕ, 10 ≤ n → HasNontrivialZero 3 n
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 153](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/98.lean#L153).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/GreensOpenProblems/98.lean, line 162](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/98.lean#L162).
 
 ## Depends on
 
@@ -134,5 +142,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/GreensOpenProblems/98.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/GreensOpenProblems/98.lean)
+- [FormalConjectures/GreensOpenProblems/98.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/GreensOpenProblems/98.lean)
 - [Green, Ben. "100 open problems." (2024).](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.98)

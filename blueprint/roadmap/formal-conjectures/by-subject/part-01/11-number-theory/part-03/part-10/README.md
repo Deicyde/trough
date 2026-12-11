@@ -2,10 +2,14 @@
 navigation: transparent
 ---
 
-# Euler's sum of powers conjecture to Open questions on irrationality…
+# The Erdős–Moser equation to First Hardy–Littlewood…
 
-- [Euler's sum of powers conjecture](../../../../../wikipedia/part-03/eulers-sum-of-powers-conjecture.md)
-- [Exponentials conjectures and theorems](../../../../../wikipedia/part-03/exponentials-conjectures-and-theorems.md)
+- [The Erdős–Moser equation](../../../../../wikipedia/part-03/the-erdos-moser-equation.md)
+- [Eswarathasan–Levine conjectures on harmonic numerators](../../../../../wikipedia/part-04/eswarathasan-levine-conjectures-on-harmonic-nume.md)
+- [Euclid Numbers conjecture](../../../../../wikipedia/part-04/euclid-numbers-conjecture.md)
+- [Open questions regarding the existence of Euler bricks](../../../../../wikipedia/part-04/open-questions-regarding-the-existence-of-euler.md)
+- [Euler's sum of powers conjecture](../../../../../wikipedia/part-04/eulers-sum-of-powers-conjecture.md)
+- [Exponentials conjectures and theorems](../../../../../wikipedia/part-04/exponentials-conjectures-and-theorems.md)
 - [Factorial primes](../../../../../wikipedia/part-04/factorial-primes.md)
 - [Feit-Thompson conjecture on primes](../../../../../wikipedia/part-04/feit-thompson-conjecture-on-primes.md)
 - [Open questions about Fermat numbers](../../../../../wikipedia/part-04/open-questions-about-fermat-numbers.md)
@@ -14,13 +18,9 @@ navigation: transparent
 - [Firoozbakht's conjecture](../../../../../wikipedia/part-04/firoozbakhts-conjecture.md)
 - [Fortune's Conjecture](../../../../../wikipedia/part-04/fortunes-conjecture.md)
 - [Gauss circle problem](../../../../../wikipedia/part-04/gauss-circle-problem.md)
-- [Gilbreath's conjecture](../../../../../wikipedia/part-04/gilbreaths-conjecture.md)
-- [Goldbach's conjecture](../../../../../wikipedia/part-04/goldbachs-conjecture.md)
-- [The Goormaghtigh conjecture](../../../../../wikipedia/part-04/the-goormaghtigh-conjecture.md)
-- [Grimm's conjecture](../../../../../wikipedia/part-04/grimms-conjecture.md)
+- [Gilbreath's conjecture](../../../../../wikipedia/part-05/gilbreaths-conjecture.md)
+- [Goldbach's conjecture](../../../../../wikipedia/part-05/goldbachs-conjecture.md)
+- [The Goormaghtigh conjecture](../../../../../wikipedia/part-05/the-goormaghtigh-conjecture.md)
+- [Grimm's conjecture](../../../../../wikipedia/part-05/grimms-conjecture.md)
 - [Hall's conjecture](../../../../../wikipedia/part-05/halls-conjecture.md)
 - [First Hardy–Littlewood conjecture](../../../../../wikipedia/part-05/first-hardy-littlewood-conjecture.md)
-- [The Hasse--Weil conjecture for elliptic curves](../../../../../wikipedia/part-05/the-hasse-weil-conjecture-for-elliptic-curves.md)
-- [Hyperperfect numbers](../../../../../wikipedia/part-05/hyperperfect-numbers.md)
-- [Idoneal numbers completeness conjecture](../../../../../wikipedia/part-05/idoneal-numbers-completeness-conjecture.md)
-- [Open questions on irrationality of numbers](../../../../../wikipedia/part-05/open-questions-on-irrationality-of-numbers.md)

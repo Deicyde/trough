@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Erdos436.erdos_436.parts.i, Erdos436.erdos_436.parts.ii, Erdos436.erdos_436.variants.two_two, Erdos436.erdos_436.variants.three_two, Erdos436.erdos_436.variants.four_two, Erdos436.erdos_436.variants.five_two, Erdos436.erdos_436.variants.six_two, Erdos436.erdos_436.variants.seven_two, Erdos436.erdos_436.variants.three_three, Erdos436.erdos_436.variants.even_three, Erdos436.erdos_436.variants.ge_four
+lean: Erdos436.erdos_436.parts.i, Erdos436.erdos_436.parts.ii, Erdos436.erdos_436.variants.two_two, Erdos436.erdos_436.variants.three_two, Erdos436.erdos_436.variants.four_two, Erdos436.erdos_436.variants.five_two, Erdos436.erdos_436.variants.six_two, Erdos436.erdos_436.variants.seven_two, Erdos436.erdos_436.variants.three_three, Erdos436.erdos_436.variants.even_three, Erdos436.erdos_436.variants.ge_four, Erdos436.erdos_436.parts.iii
 statement: formalized
 ---
 
@@ -28,11 +28,11 @@ statement: formalized
 > - [Hi91] Hildebrand, Adolf, *On consecutive $k$th power residues. II*. Michigan Math. J. (1991),
 >   241-253.
 
-*Quoted from [FormalConjectures/ErdosProblems/436.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/ErdosProblems/436.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The problem's page on erdosproblems.com: [https://www.erdosproblems.com/436](https://www.erdosproblems.com/436).
 
-The file states 11 research or textbook statements: 1 open and 10 solved. It also has 1 test statement, counted here but not shown.
+The file states 12 research or textbook statements: 2 open and 10 solved. It also has 1 test statement, counted here but not shown.
 
 ## `Erdos436.erdos_436.parts.i`
 
@@ -49,7 +49,7 @@ Solved: stated here without proof.
 theorem erdos_436.parts.i : ∀ k ≥ 2, Λ k 2 < ⊤
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L77).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 77](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L77).
 
 ## `Erdos436.erdos_436.parts.ii`
 
@@ -64,7 +64,7 @@ Open: stated without proof.
 theorem erdos_436.parts.ii : ∀ k ≥ 3, Odd k → Λ k 3 < ⊤
 ```
 
-Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L87).
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 87](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L87).
 
 ## `Erdos436.erdos_436.variants.two_two`
 
@@ -76,7 +76,7 @@ Solved: stated here without proof.
 theorem erdos_436.variants.two_two : Λ 2 2 = 9
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L92).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L92).
 
 ## `Erdos436.erdos_436.variants.three_two`
 
@@ -88,7 +88,7 @@ Solved: stated here without proof.
 theorem erdos_436.variants.three_two : Λ 3 2 = 77
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L97).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 97](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L97).
 
 ## `Erdos436.erdos_436.variants.four_two`
 
@@ -100,7 +100,7 @@ Solved: stated here without proof.
 theorem erdos_436.variants.four_two : Λ 4 2 = 1224
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L102).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 102](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L102).
 
 ## `Erdos436.erdos_436.variants.five_two`
 
@@ -112,7 +112,7 @@ Solved: stated here without proof.
 theorem erdos_436.variants.five_two : Λ 5 2 = 7888
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L107).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 107](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L107).
 
 ## `Erdos436.erdos_436.variants.six_two`
 
@@ -124,7 +124,7 @@ Solved: stated here without proof.
 theorem erdos_436.variants.six_two : Λ 6 2 = 202124
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L112).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 112](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L112).
 
 ## `Erdos436.erdos_436.variants.seven_two`
 
@@ -136,7 +136,7 @@ Solved: stated here without proof.
 theorem erdos_436.variants.seven_two : Λ 7 2 = 1649375
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L117).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 117](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L117).
 
 ## `Erdos436.erdos_436.variants.three_three`
 
@@ -148,7 +148,7 @@ Solved: stated here without proof.
 theorem erdos_436.variants.three_three : Λ 3 3 = 23532
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L122).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 122](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L122).
 
 ## `Erdos436.erdos_436.variants.even_three`
 
@@ -160,7 +160,7 @@ Solved: stated here without proof.
 theorem erdos_436.variants.even_three : ∀ k ≥ 2, Even k → Λ k 3 = ⊤
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L127).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 127](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L127).
 
 ## `Erdos436.erdos_436.variants.ge_four`
 
@@ -172,7 +172,28 @@ Solved: stated here without proof.
 theorem erdos_436.variants.ge_four : ∀ k ≥ 2, ∀ l ≥ 4, Λ k l = ⊤
 ```
 
-Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 132](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean#L132).
+Category `research solved`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L132).
+
+## `Erdos436.erdos_436.parts.iii`
+
+Open: stated without proof.
+
+> How large are they? Determine the growth rate of $\Lambda(k, 2)$ and $\Lambda(k, 3)$ as
+> functions of $k$.
+>
+> Here growth is specified up to positive constant factors, with the second function
+> restricted to odd $k$. The comparison takes place in $\mathbb{N}\cup\{\infty\}$, so it
+> also records infinite values without assuming an answer to the finiteness question.
+
+```lean
+theorem erdos_436.parts.iii :
+    let f : (ℕ → ℕ∞) × (ℕ → ℕ∞) := erdos_436.parts.iii.answer
+    ∃ C D : ℕ, 0 < C ∧ 0 < D ∧ ∀ᶠ k : ℕ in atTop,
+      runLimsup k 2 ≤ C * f.1 k ∧ f.1 k ≤ D * runLimsup k 2 ∧
+        (Odd k → runLimsup k 3 ≤ C * f.2 k ∧ f.2 k ≤ D * runLimsup k 3)
+```
+
+Category `research open`; AMS [11 Number theory](../../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/ErdosProblems/436.lean, line 168](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean#L168).
 
 ## Depends on
 
@@ -180,5 +201,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/ErdosProblems/436.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/ErdosProblems/436.lean)
+- [FormalConjectures/ErdosProblems/436.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/ErdosProblems/436.lean)
 - [erdosproblems.com/436](https://www.erdosproblems.com/436)

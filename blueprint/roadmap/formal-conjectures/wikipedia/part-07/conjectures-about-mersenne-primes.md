@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: Mersenne.new_mersenne_conjecture, Mersenne.new_mersenne_conjecture_of_prime, Mersenne.new_mersenne_conjecture.variants.prime, Mersenne.infinitely_many_mersenne_primes, Mersenne.catalans_mersenne_conjecture, Mersenne.squarefree_mersenne_of_prime, Mersenne.sq_dvd_mersenne_iff_isWieferichPrime, Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne
+lean: Mersenne.new_mersenne_conjecture, Mersenne.new_mersenne_conjecture_of_prime, Mersenne.new_mersenne_conjecture.variants.prime, Mersenne.infinitely_many_mersenne_primes, Mersenne.lenstra_pomerance_wagstaff_conjecture, Mersenne.catalans_mersenne_conjecture, Mersenne.squarefree_mersenne_of_prime, Mersenne.sq_dvd_mersenne_iff_isWieferichPrime, Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne
 statement: formalized
 ---
 
@@ -13,12 +13,13 @@ statement: formalized
 > - [Wikipedia: List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics#Prime_numbers)
 > - [Wikipedia: Wieferich prime](https://en.wikipedia.org/wiki/Wieferich_prime)
 > - [MathWorld: Catalan-Mersenne Number](https://mathworld.wolfram.com/Catalan-MersenneNumber.html)
+> - S. S. Wagstaff Jr., *Divisors of Mersenne numbers*, Math. Comp. 40 (1983), 385–397.
 > - A. Rotkiewicz, *Sur les nombres de Mersenne dépourvus de diviseurs carrés et sur les nombres
 >   naturels $n$, tels que $n^2 \mid 2^n - 2$*, Mat. Vesnik **2** (17) (1965), 78–80.
 
-*Quoted from [FormalConjectures/Wikipedia/Mersenne.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Wikipedia/Mersenne.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 8 research or textbook statements: 5 open, 1 solved and 2 textbook results. It also has 3 test statements, counted here but not shown.
+The file states 9 research or textbook statements: 6 open, 1 solved and 2 textbook results. It also has 3 test statements, counted here but not shown.
 
 ## `Mersenne.new_mersenne_conjecture`
 
@@ -35,7 +36,7 @@ theorem new_mersenne_conjecture (p : ℕ) (hp : Odd p) :
     NewMersenneConjectureStatement p
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 84](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean#L84).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 85](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean#L85).
 
 ## `Mersenne.new_mersenne_conjecture_of_prime`
 
@@ -50,7 +51,7 @@ theorem new_mersenne_conjecture_of_prime :
     ∀ p, Odd p → NewMersenneConjectureStatement p
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 91](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean#L91).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 92](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean#L92).
 
 ## `Mersenne.new_mersenne_conjecture.variants.prime`
 
@@ -63,7 +64,7 @@ theorem new_mersenne_conjecture.variants.prime (p : ℕ) (hp : p.Prime) (h : Odd
     NewMersenneConjectureStatement p
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 131](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean#L131).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean#L132).
 
 ## `Mersenne.infinitely_many_mersenne_primes`
 
@@ -76,7 +77,23 @@ theorem infinitely_many_mersenne_primes :
   Set.Infinite { p : ℕ | (mersenne p).Prime }
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 139](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean#L139).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean#L140).
+
+## `Mersenne.lenstra_pomerance_wagstaff_conjecture`
+
+Open: stated without proof.
+
+> The *Lenstra–Pomerance–Wagstaff conjecture* states that the number of exponents $p < y$
+> such that $2^p - 1$ is a Mersenne prime is asymptotic to $e^\gamma \log_2 y$ as $y \to \infty$,
+> where $\gamma$ is the Euler–Mascheroni constant.
+
+```lean
+theorem lenstra_pomerance_wagstaff_conjecture :
+    (fun y => (mersenneExponentCount y : ℝ)) ~[atTop]
+      (fun y => Real.exp Real.eulerMascheroniConstant * Real.logb 2 y)
+```
+
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 153](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean#L153).
 
 ## `Mersenne.catalans_mersenne_conjecture`
 
@@ -91,7 +108,7 @@ theorem catalans_mersenne_conjecture :
     ∀ n ≥ 5, Nat.Prime (catalanMersenne n)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 149](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean#L149).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 164](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean#L164).
 
 ## `Mersenne.squarefree_mersenne_of_prime`
 
@@ -104,11 +121,11 @@ theorem squarefree_mersenne_of_prime :
     ∀ p : ℕ, p.Prime → Squarefree (mersenne p)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 180](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean#L180).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 195](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean#L195).
 
 ## `Mersenne.sq_dvd_mersenne_iff_isWieferichPrime`
 
-Textbook result, stated without proof.
+Textbook result, proved here.
 
 > For primes $q$ and $p$ with $p \mid M_q$, the square $p^2$ divides $M_q = 2^q - 1$ precisely when
 > `IsWieferichPrime p` holds. The unsolved-problems source states the forward direction from
@@ -120,7 +137,7 @@ theorem sq_dvd_mersenne_iff_isWieferichPrime
     p ^ 2 ∣ mersenne q ↔ IsWieferichPrime p
 ```
 
-Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 190](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean#L190).
+Category `textbook`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 205](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean#L205).
 
 ## `Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne`
 
@@ -136,7 +153,7 @@ theorem rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne :
       {p : ℕ | p.Prime ∧ ¬ IsWieferichPrime p}.Infinite
 ```
 
-Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 201](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean#L201).
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/Wikipedia/Mersenne.lean, line 258](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean#L258).
 
 ## Depends on
 
@@ -144,5 +161,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Wikipedia/Mersenne.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Wikipedia/Mersenne.lean)
+- [FormalConjectures/Wikipedia/Mersenne.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Wikipedia/Mersenne.lean)
 - [Wikipedia: Mersenne conjectures](https://en.wikipedia.org/wiki/Mersenne_conjectures)

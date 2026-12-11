@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Ways of writing $n$ as an… to Catalan numbers modulo $6$
+# Number of primes $p < n$ with… to Partitions of $n$ into distinct…
 
+- [Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime](../../../../../oeis/part-15/number-of-primes-p-n-with-prime-p-2-prime-n-1-2.md)
+- [Number of integers $0 < k \le n$ such that $\pi(\pi(k n))$ is a square](../../../../../oeis/part-15/number-of-integers-0-k-le-n-such-that-pi-pi-k-n.md)
+- [Primitive roots of the form k² + 1](../../../../../oeis/part-15/primitive-roots-of-the-form-k2-1.md)
 - [Ways of writing $n$ as an ordered sum of a triangular, square, and pentagonal number](../../../../../oeis/part-15/ways-of-writing-n-as-an-ordered-sum-of-a-triangu.md)
 - [Largest smallest-base in a decomposition of $n$ into at most four squares](../../../../../oeis/part-15/largest-smallest-base-in-a-decomposition-of-n-in.md)
 - [Least primitive prime divisor of the Franel numbers of order $4$](../../../../../oeis/part-15/least-primitive-prime-divisor-of-the-franel-numb.md)
@@ -20,7 +23,4 @@ navigation: transparent
 - [Floor of $n^2$ divided by the sum of products of consecutive divisors of $n$](../../../../../oeis/part-15/floor-of-n-2-divided-by-the-sum-of-products-of-c.md)
 - [Representations of $n$ as the sum of two pentagonal and a generalized decagonal number](../../../../../oeis/part-15/representations-of-n-as-the-sum-of-two-pentagona.md)
 - [Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers](../../../../../oeis/part-15/representations-of-n-as-a-sum-of-generalized-hep.md)
-- [Partitions of $n$ into distinct non-squarefree parts for $n > 23$](../../../../../oeis/part-15/partitions-of-n-into-distinct-non-squarefree-par.md)
-- [Ways to write $n$ as the sum of three elements of $\{\lfloor T(x)/3 \rfloor : x \ge 1\}$](../../../../../oeis/part-15/ways-to-write-n-as-the-sum-of-three-elements-of.md)
-- [Asymptotics of an inner sum formula for $a(n)$](../../../../../oeis/part-16/asymptotics-of-an-inner-sum-formula-for-a-n.md)
-- [Catalan numbers modulo $6$](../../../../../oeis/part-16/catalan-numbers-modulo-6.md)
+- [Partitions of $n$ into distinct non-squarefree parts for $n > 23$](../../../../../oeis/part-16/partitions-of-n-into-distinct-non-squarefree-par.md)

@@ -8,7 +8,7 @@ navigation: transparent
 - [Erdős Problem 520](../../../../erdos-problems/500-599/part-01/erdos-problem-520.md)
 - [Erdős Problem 521](../../../../erdos-problems/500-599/part-01/erdos-problem-521.md)
 - [Erdős Problem 522](../../../../erdos-problems/500-599/part-01/erdos-problem-522.md)
-- [Erdős Problem 525](../../../../erdos-problems/500-599/part-01/erdos-problem-525.md)
+- [Erdős Problem 525](../../../../erdos-problems/500-599/part-02/erdos-problem-525.md)
 - [Erdős Problem 578](../../../../erdos-problems/500-599/part-04/erdos-problem-578.md)
 - [Erdős Problem 625](../../../../erdos-problems/600-699/part-01/erdos-problem-625.md)
 - [Erdős Problem 745: Second-largest component of a random graph](../../../../erdos-problems/700-799/part-02/erdos-problem-745-second-largest-component-of-a.md)

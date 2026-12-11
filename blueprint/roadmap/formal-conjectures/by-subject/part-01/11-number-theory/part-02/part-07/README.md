@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 1073 to Erdős Problem 1135
+# Erdős Problem 1072 to Erdős Problem 1134
 
+- [Erdős Problem 1072](../../../../../erdos-problems/1000-1099/part-04/erdos-problem-1072.md)
 - [Erdős Problem 1073](../../../../../erdos-problems/1000-1099/part-04/erdos-problem-1073.md)
 - [Erdős Problem 1074](../../../../../erdos-problems/1000-1099/part-04/erdos-problem-1074.md)
 - [Erdős Problem 1081](../../../../../erdos-problems/1000-1099/part-04/erdos-problem-1081.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 1113](../../../../../erdos-problems/1100-1199/part-01/erdos-problem-1113.md)
 - [Erdős Problem 1122](../../../../../erdos-problems/1100-1199/part-01/erdos-problem-1122.md)
 - [Erdős Problem 1134](../../../../../erdos-problems/1100-1199/part-02/erdos-problem-1134.md)
-- [Erdős Problem 1135](../../../../../erdos-problems/1100-1199/part-02/erdos-problem-1135.md)

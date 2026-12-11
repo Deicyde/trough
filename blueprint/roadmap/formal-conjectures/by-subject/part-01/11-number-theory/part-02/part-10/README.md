@@ -2,14 +2,16 @@
 navigation: transparent
 ---
 
-# Erdős Problem 1221 to A binomial coefficient sum
+# Erdős Problem 1217 to Coefficient of $(xyz)^n$ in…
 
+- [Erdős Problem 1217](../../../../../erdos-problems/1200-1299/erdos-problem-1217.md)
 - [Erdős Problem 1221](../../../../../erdos-problems/1200-1299/erdos-problem-1221.md)
 - [Density of ones in the Kolakoski sequence](../../../../../oeis/part-01/density-of-ones-in-the-kolakoski-sequence.md)
 - [The prime numbers](../../../../../oeis/part-01/the-prime-numbers.md)
 - [No powers as partition numbers](../../../../../oeis/part-01/no-powers-as-partition-numbers.md)
 - [Fractional parts of sums of reciprocals of Catalan numbers $C(n)$](../../../../../oeis/part-01/fractional-parts-of-sums-of-reciprocals-of-catal.md)
 - [Number of squares $\bmod n$](../../../../../oeis/part-01/number-of-squares-bmod-n.md)
+- [Sets of lists](../../../../../oeis/part-01/sets-of-lists.md)
 - [Euclid-Mullin sequence](../../../../../oeis/part-01/euclid-mullin-sequence.md)
 - [$a(n) = 2^(2^n)$](../../../../../oeis/part-01/a-n-2-2-n.md)
 - [Sum of squares of divisors of $n$](../../../../../oeis/part-01/sum-of-squares-of-divisors-of-n.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Central trinomial coefficients](../../../../../oeis/part-01/central-trinomial-coefficients.md)
 - [Central factorial numbers: $((2n)!!)^2$](../../../../../oeis/part-01/central-factorial-numbers-2n-2.md)
 - [Coefficient of $(xyz)^n$ in $((x+y)(y+z)(z+x))^n$ equaling $\binom{2n}{n}^3$](../../../../../oeis/part-01/coefficient-of-xyz-n-in-x-y-y-z-z-x-n-equaling-b.md)
-- [Optimal Golomb rulers (OEIS A003022)](../../../../../oeis/part-01/optimal-golomb-rulers-oeis-a003022.md)
-- [A binomial coefficient sum](../../../../../oeis/part-01/a-binomial-coefficient-sum.md)

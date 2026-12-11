@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Determinants of 2 X 2 matrices… to Chua's Euclidean prime sequence
+# Partial sums of… to Smallest $m$ such that $n^3 +…
 
+- [Partial sums of $\binom{2n}{n}^2$](../../../../../oeis/part-09/partial-sums-of-binom-2n-n-2.md)
+- [$a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime](../../../../../oeis/part-09/a-n-the-number-of-values-of-k-10-n-such-that-sqr.md)
+- [$a(n) = \sum_{j=1}^{n} (3^j + (-2)^j)$](../../../../../oeis/part-09/a-n-sum-j-1-n-3-j-2-j.md)
 - [Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes](../../../../../oeis/part-09/determinants-of-2-x-2-matrices-of-non-overlappin.md)
 - [Number of primes in $n$-th row of triangle $k^2 - k + p_n$](../../../../../oeis/part-09/number-of-primes-in-n-th-row-of-triangle-k-2-k-p.md)
 - [Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime](../../../../../oeis/part-09/least-k-such-that-cyclotomic-polynomial-phi-k-n.md)
@@ -20,7 +23,4 @@ navigation: transparent
 - [Representations as $p + 2^x + 7 \cdot 2^y$ with $p \equiv 5 \pmod 6$](../../../../../oeis/part-09/representations-as-p-2-x-7-cdot-2-y-with-p-equiv.md)
 - [Representations as $p + 2^x + 11 \cdot 2^y$ with $p \equiv 1 \pmod 6$](../../../../../oeis/part-09/representations-as-p-2-x-11-cdot-2-y-with-p-equi.md)
 - [Exponentials of $\sum_{n \ge 1} q^{n^m} x^n / n$](../../../../../oeis/part-09/exponentials-of-sum-n-ge-1-q-n-m-x-n-n.md)
-- [Smallest $m$ such that $n^3 + m^3 + 1$ is prime](../../../../../oeis/part-09/smallest-m-such-that-n-3-m-3-1-is-prime.md)
-- [Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers](../../../../../oeis/part-09/number-of-ways-to-express-n-as-sum-of-square-pen.md)
-- [Rowland-style prime-generating recurrence](../../../../../oeis/part-10/rowland-style-prime-generating-recurrence.md)
-- [Chua's Euclidean prime sequence](../../../../../oeis/part-10/chuas-euclidean-prime-sequence.md)
+- [Smallest $m$ such that $n^3 + m^3 + 1$ is prime](../../../../../oeis/part-10/smallest-m-such-that-n-3-m-3-1-is-prime.md)

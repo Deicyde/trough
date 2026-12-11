@@ -2,11 +2,12 @@
 navigation: transparent
 ---
 
-# Erdős Problem 945 to Erdős Problem 972
+# Erdős Problem 944 to Erdős Problem 971
 
+- [Erdős Problem 944](../../../../../erdos-problems/900-999/part-02/erdos-problem-944.md)
 - [Erdős Problem 945](../../../../../erdos-problems/900-999/part-02/erdos-problem-945.md)
 - [Erdős Problem 946](../../../../../erdos-problems/900-999/part-02/erdos-problem-946.md)
-- [Erdős Problem 947](../../../../../erdos-problems/900-999/part-02/erdos-problem-947.md)
+- [Erdős Problem 947](../../../../../erdos-problems/900-999/part-03/erdos-problem-947.md)
 - [Erdős Problem 948](../../../../../erdos-problems/900-999/part-03/erdos-problem-948.md)
 - [Erdős Problem 950](../../../../../erdos-problems/900-999/part-03/erdos-problem-950.md)
 - [Erdős Problem 951](../../../../../erdos-problems/900-999/part-03/erdos-problem-951.md)
@@ -21,6 +22,5 @@ navigation: transparent
 - [Erdős Problem 967](../../../../../erdos-problems/900-999/part-03/erdos-problem-967.md)
 - [Erdős Problem 968](../../../../../erdos-problems/900-999/part-03/erdos-problem-968.md)
 - [Erdős Problem 969](../../../../../erdos-problems/900-999/part-03/erdos-problem-969.md)
-- [Erdős Problem 970](../../../../../erdos-problems/900-999/part-03/erdos-problem-970.md)
+- [Erdős Problem 970](../../../../../erdos-problems/900-999/part-04/erdos-problem-970.md)
 - [Erdős Problem 971](../../../../../erdos-problems/900-999/part-04/erdos-problem-971.md)
-- [Erdős Problem 972](../../../../../erdos-problems/900-999/part-04/erdos-problem-972.md)

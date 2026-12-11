@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Number of integers $0 < k \le… to Ways to write $n$ as the sum of…
+# Number of positive integers $k… to Representations of $n$ as a sum…
 
+- [Number of positive integers $k < n$ such that $n^2 - \pi(k n)$ is prime](number-of-positive-integers-k-n-such-that-n-2-pi.md)
+- [Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime](number-of-primes-p-n-with-prime-p-2-prime-n-1-2.md)
 - [Number of integers $0 < k \le n$ such that $\pi(\pi(k n))$ is a square](number-of-integers-0-k-le-n-such-that-pi-pi-k-n.md)
 - [Primitive roots of the form k² + 1](primitive-roots-of-the-form-k2-1.md)
 - [Ways of writing $n$ as an ordered sum of a triangular, square, and pentagonal number](ways-of-writing-n-as-an-ordered-sum-of-a-triangu.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Floor of $n^2$ divided by the sum of products of consecutive divisors of $n$](floor-of-n-2-divided-by-the-sum-of-products-of-c.md)
 - [Representations of $n$ as the sum of two pentagonal and a generalized decagonal number](representations-of-n-as-the-sum-of-two-pentagona.md)
 - [Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers](representations-of-n-as-a-sum-of-generalized-hep.md)
-- [Partitions of $n$ into distinct non-squarefree parts for $n > 23$](partitions-of-n-into-distinct-non-squarefree-par.md)
-- [Ways to write $n$ as the sum of three elements of $\{\lfloor T(x)/3 \rfloor : x \ge 1\}$](ways-to-write-n-as-the-sum-of-three-elements-of.md)

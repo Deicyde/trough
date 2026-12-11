@@ -2,10 +2,11 @@
 navigation: transparent
 ---
 
-# Erdős Problem 472 to Erdős Problem 510
+# Erdős Problem 472 to Erdős Problem 495
 
 - [Erdős Problem 472](../../../../../erdos-problems/400-499/part-04/erdos-problem-472.md)
 - [Erdős Problem 473](../../../../../erdos-problems/400-499/part-04/erdos-problem-473.md)
+- [Erdős Problem 475](../../../../../erdos-problems/400-499/part-04/erdos-problem-475.md)
 - [Erdős Problem 476](../../../../../erdos-problems/400-499/part-04/erdos-problem-476.md)
 - [Erdős Problem 478](../../../../../erdos-problems/400-499/part-04/erdos-problem-478.md)
 - [Erdős Problem 479](../../../../../erdos-problems/400-499/part-04/erdos-problem-479.md)
@@ -21,6 +22,5 @@ navigation: transparent
 - [Erdős Problem 489](../../../../../erdos-problems/400-499/part-04/erdos-problem-489.md)
 - [Erdős Problem 490](../../../../../erdos-problems/400-499/part-04/erdos-problem-490.md)
 - [Erdős Problem 491](../../../../../erdos-problems/400-499/part-04/erdos-problem-491.md)
-- [Erdős Problem 493](../../../../../erdos-problems/400-499/part-04/erdos-problem-493.md)
+- [Erdős Problem 493](../../../../../erdos-problems/400-499/part-05/erdos-problem-493.md)
 - [Erdős Problem 495](../../../../../erdos-problems/400-499/part-05/erdos-problem-495.md)
-- [Erdős Problem 510](../../../../../erdos-problems/500-599/part-01/erdos-problem-510.md)

@@ -18,7 +18,7 @@ statement: formalized
 > * [Po15] Pokrovskiy, A. (2015). "A linear bound on the Manickam–Miklós–Singhi conjecture."
 >   *J. Combin. Theory Ser. A* 133, pp. 280--306. [arXiv:1308.2176](https://arxiv.org/abs/1308.2176)
 
-*Quoted from [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 3 research or textbook statements: 1 open and 2 solved. It also has 1 test statement, counted here but not shown.
 
@@ -39,7 +39,7 @@ theorem manickam_miklos_singhi_conjecture :
       (n - 1).choose (k - 1) ≤ nonnegSubsetCount n k x
 ```
 
-Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean#L56).
+Category `research open`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean, line 56](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean#L56).
 
 ## `ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy`
 
@@ -57,11 +57,11 @@ theorem manickam_miklos_singhi_conjecture.variants.pokrovskiy :
       (n - 1).choose (k - 1) ≤ nonnegSubsetCount n k x
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean#L69).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean, line 69](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean#L69).
 
 ## `ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic`
 
-Solved: stated here without proof.
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000077](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000077).
 
 > **Chowdhury–Sarkis–Shahriari (2014): the conjecture holds for $n \ge 8k^2$.**
 >
@@ -73,7 +73,7 @@ theorem manickam_miklos_singhi_conjecture.variants.quadratic (n k : ℕ) (hk : 1
     (n - 1).choose (k - 1) ≤ nonnegSubsetCount n k x
 ```
 
-Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean, line 80](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean#L80).
+Category `research solved`; AMS [05 Combinatorics](../../by-subject/part-01/05-combinatorics/README.md). Declared in [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean, line 81](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean#L81).
 
 ## Depends on
 
@@ -81,5 +81,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean)
+- [FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean)
 - [arXiv:1309.2212](https://arxiv.org/abs/1309.2212)

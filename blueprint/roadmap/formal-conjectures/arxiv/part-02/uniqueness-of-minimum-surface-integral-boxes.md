@@ -24,7 +24,7 @@ statement: formalized
 > * [OEIS A075777](https://oeis.org/A075777), the three-dimensional exact-volume surface count.
 > * [OEIS A400004](https://oeis.org/A400004), a related problem allowing volume at least $n$.
 
-*Quoted from [FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
 The file states 1 research or textbook statement: 1 open. It also has 10 test statements and 1 API statement, counted here but not shown.
 
@@ -41,7 +41,7 @@ theorem minimum_surface_box_unique :
     ∀ n : ℕ, 1 ≤ n → ∀ k : ℕ, 2 ≤ k → ∃! d : SideTuple n k, IsMinimizer d
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L140).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [52 Convex and discrete geometry](../../by-subject/part-02/52-convex-and-discrete-geometry/README.md). Declared in [FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean, line 140](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L140).
 
 ## Depends on
 
@@ -49,5 +49,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean)
+- [FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean)
 - [On integral boxes of minimal surface](https://arxiv.org/abs/2602.02349)

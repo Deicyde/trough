@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Erdős Problem 698 to Erdős Problem 724
+# Erdős Problem 666 to Erdős Problem 722
 
+- [Erdős Problem 666](../../../../../erdos-problems/600-699/part-03/erdos-problem-666.md)
+- [Erdős Problem 667](../../../../../erdos-problems/600-699/part-03/erdos-problem-667.md)
 - [Erdős Problem 698](../../../../../erdos-problems/600-699/part-05/erdos-problem-698.md)
 - [Erdős Problem 701](../../../../../erdos-problems/700-799/part-01/erdos-problem-701.md)
 - [Erdős Problem 702](../../../../../erdos-problems/700-799/part-01/erdos-problem-702.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Erdős Problem 720](../../../../../erdos-problems/700-799/part-01/erdos-problem-720.md)
 - [Erdős Problem 721](../../../../../erdos-problems/700-799/part-01/erdos-problem-721.md)
 - [Erdős Problem 722](../../../../../erdos-problems/700-799/part-01/erdos-problem-722.md)
-- [Erdős Problem 723: The prime power conjecture.](../../../../../erdos-problems/700-799/part-02/erdos-problem-723-the-prime-power-conjecture.md)
-- [Erdős Problem 724](../../../../../erdos-problems/700-799/part-02/erdos-problem-724.md)

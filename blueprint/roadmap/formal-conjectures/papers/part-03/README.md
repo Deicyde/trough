@@ -2,8 +2,12 @@
 navigation: transparent
 ---
 
-# Equivalents to the Riemann… to Zagier's Conjecture on Multiple…
+# Pfister's problem on the… to Zagier's Conjecture on Multiple…
 
+- [Pfister's problem on the Pythagoras number of $\mathbb{R}(X_1, \dots, X_n)$](pfisters-problem-on-the-pythagoras-number-of-r-x.md)
+- [Prime Tuples Conjecture](prime-tuples-conjecture.md)
+- [Pudlák's conjectures on incompleteness in the finite domain](pudlaks-conjectures-on-incompleteness-in-the-fin.md)
+- [Reed's omega, delta, and chi conjecture](reeds-omega-delta-and-chi-conjecture.md)
 - [Equivalents to the Riemann Hypothesis](equivalents-to-the-riemann-hypothesis.md)
 - [Moments of the Riemann zeta function on the critical line](moments-of-the-riemann-zeta-function-on-the-crit.md)
 - [Simple zeros of the Riemann zeta function on the critical line](simple-zeros-of-the-riemann-zeta-function-on-the.md)

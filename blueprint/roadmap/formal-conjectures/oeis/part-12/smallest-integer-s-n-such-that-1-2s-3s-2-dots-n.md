@@ -1,7 +1,7 @@
 ---
 declaration: theorem
 origin: cited
-lean: OeisA217785.conjecture_1, OeisA217785.conjecture_2, OeisA217785.conjecture_3, OeisA217785.conjecture_4
+lean: OeisA217785.conjecture_1, OeisA217785.conjecture_2, OeisA217785.conjecture_3, OeisA217785.conjecture_4, OeisA217785.conjecture_4.variants.if_dir
 statement: formalized
 ---
 
@@ -12,10 +12,15 @@ statement: formalized
 >
 > *References:*
 > - [A217785](https://oeis.org/A217785)
+> - [Ch26] Y. Chen, *Formalized Results on Written on the Wall II, Erdős Problems 561 and 719,
+>   Tree Hitting-Time Asymmetry, and OEIS A217785 in Lean 4*,
+>   [yingchen066/lhd-extremal-graphs-lean](https://github.com/yingchen066/lhd-extremal-graphs-lean)
+>   (2026), registered as
+>   [PALOMAR-2026-12-04-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016).
 
-*Quoted from [FormalConjectures/OEIS/217785.lean](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/217785.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [9eff2f0c](https://github.com/google-deepmind/formal-conjectures/tree/9eff2f0c9a99a20a3509096edee655025c1c44f1), Apache-2.0, as are the docstrings and Lean statements below.*
+*Quoted from [FormalConjectures/OEIS/217785.lean](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/OEIS/217785.lean) in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Google DeepMind) at commit [2fead132](https://github.com/google-deepmind/formal-conjectures/tree/2fead132e257716d07f4f62b78946682f05eaa25), Apache-2.0, as are the docstrings and Lean statements below.*
 
-The file states 4 research or textbook statements: 4 open. It also has 5 test statements, counted here but not shown.
+The file states 5 research or textbook statements: 4 open and 1 solved. It also has 5 test statements, counted here but not shown.
 
 ## `OeisA217785.conjecture_1`
 
@@ -29,7 +34,7 @@ theorem conjecture_1 (n : ℕ) (hn : 2 ≤ n) :
     {s : ℕ | 0 < s ∧ Nat.Prime (polyP n s)}.Infinite
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/217785.lean, line 101](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/217785.lean#L101).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/217785.lean, line 106](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/OEIS/217785.lean#L106).
 
 ## `OeisA217785.conjecture_2`
 
@@ -42,7 +47,7 @@ theorem conjecture_2 (n : ℕ) (hn : 2 ≤ n) :
     ∃ m < 12 * n ^ 2, a n = some m
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/217785.lean, line 109](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/217785.lean#L109).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md). Declared in [FormalConjectures/OEIS/217785.lean, line 114](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/OEIS/217785.lean#L114).
 
 ## `OeisA217785.conjecture_3`
 
@@ -56,7 +61,7 @@ theorem conjecture_3 (n : ℕ) (hn : 1 ≤ n) :
     Irreducible (Polynomial.map (Int.castRingHom ℚ) (polyS n))
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/OEIS/217785.lean, line 118](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/217785.lean#L118).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/OEIS/217785.lean, line 123](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/OEIS/217785.lean#L123).
 
 ## `OeisA217785.conjecture_4`
 
@@ -72,7 +77,24 @@ theorem conjecture_4 (n : ℕ) (hn : 1 ≤ n) :
       ∃ k : ℕ, 0 < k ∧ n = 8 * k * (k + 1)
 ```
 
-Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/OEIS/217785.lean, line 128](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/217785.lean#L128).
+Category `research open`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/OEIS/217785.lean, line 133](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/OEIS/217785.lean#L133).
+
+## `OeisA217785.conjecture_4.variants.if_dir`
+
+Solved: stated here; a Lean proof is at [https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000016&version=1).
+
+> The backward ("if") direction of `conjecture_4` holds unconditionally: for every integer $k > 0$
+> and $n = 8 k (k + 1)$, the polynomial $s_n(x) = \sum_{j=0}^n (j+1) x^j$ is reducible modulo every
+> prime $p$ via Frobenius--Stickelberger discriminant duality [Ch26].
+
+```lean
+theorem conjecture_4.variants.if_dir (n : ℕ) (hn : 1 ≤ n) :
+    (∃ k : ℕ, 0 < k ∧ n = 8 * k * (k + 1)) →
+      ∀ p : ℕ, p.Prime →
+        ¬ Irreducible (Polynomial.map (Int.castRingHom (ZMod p)) (polyS n))
+```
+
+Category `research solved`; AMS [11 Number theory](../../by-subject/part-01/11-number-theory/README.md), [12 Field theory and polynomials](../../by-subject/part-01/12-field-theory-and-polynomials/README.md). Declared in [FormalConjectures/OEIS/217785.lean, line 145](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/OEIS/217785.lean#L145).
 
 ## Depends on
 
@@ -80,5 +102,5 @@ No dependencies are recorded: this chapter reads Formal Conjectures' source text
 
 ## Sources
 
-- [FormalConjectures/OEIS/217785.lean at 9eff2f0c](https://github.com/google-deepmind/formal-conjectures/blob/9eff2f0c9a99a20a3509096edee655025c1c44f1/FormalConjectures/OEIS/217785.lean)
+- [FormalConjectures/OEIS/217785.lean at 2fead132](https://github.com/google-deepmind/formal-conjectures/blob/2fead132e257716d07f4f62b78946682f05eaa25/FormalConjectures/OEIS/217785.lean)
 - [A217785](https://oeis.org/A217785)

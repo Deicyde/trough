@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Number of primes $p < n$ such… to Number of primes $p < n$ with…
+# Representations $n = k^2 + m$… to Equal prime counts in adjacent…
 
+- [Representations $n = k^2 + m$ ($0 < k^2 \le m$) with $\sigma(k^2) + \phi(m)$ prime](representations-n-k-2-m-0-k-2-le-m-with-sigma-k.md)
+- [Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\phi(p)\phi(q))^4 + 1$ prime](number-of-ways-to-write-n-p-q-q-0-with-p-and-phi.md)
 - [Number of primes $p < n$ such that $p \phi(n - p) - 1$ is also prime](number-of-primes-p-n-such-that-p-phi-n-p-1-is-al.md)
 - [Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime](values-m-sigma-k-0-m-2n-with-2n-1-m-and-2n-1-m-p.md)
 - [Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square](number-of-integers-0-k-n-such-that-k-phi-n-k-1-i.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Number of primes $p \le (n+1)/2$ with $\lfloor\sqrt{n-p}\rfloor$ prime](number-of-primes-p-le-n-1-2-with-lfloor-sqrt-n-p.md)
 - [Pairs $\{j, k\}$ with $0 < j < k \le n$, $k \equiv 1 \pmod j$, and $\pi(jn) \mid \pi(kn)$](pairs-j-k-with-0-j-k-le-n-k-equiv-1-pmod-j-and-p.md)
 - [Equal prime counts in adjacent intervals $(kn, (k+1)n)$ and $((k+1)n, (k+2)n)$](equal-prime-counts-in-adjacent-intervals-kn-k-1.md)
-- [Number of positive integers $k < n$ such that $n^2 - \pi(k n)$ is prime](number-of-positive-integers-k-n-such-that-n-2-pi.md)
-- [Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime](number-of-primes-p-n-with-prime-p-2-prime-n-1-2.md)

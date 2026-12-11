@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 1027 to Erdős Problem 1050
+# Erdős Problem 1026 to Erdős Problem 1049
 
+- [Erdős Problem 1026](erdos-problem-1026.md)
 - [Erdős Problem 1027](erdos-problem-1027.md)
 - [Erdős Problem 1028](erdos-problem-1028.md)
 - [Erdős Problem 1029](erdos-problem-1029.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 1047](erdos-problem-1047.md)
 - [Erdős Problem 1048](erdos-problem-1048.md)
 - [Erdős Problem 1049](erdos-problem-1049.md)
-- [Erdős Problem 1050](erdos-problem-1050.md)

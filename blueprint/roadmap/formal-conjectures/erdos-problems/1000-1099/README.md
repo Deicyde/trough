@@ -2,7 +2,7 @@
 
 The Erdős problems numbered 1000 to 1099 that Formal Conjectures states, one article each.
 
-## [Erdős Problem 1000 to Erdős Problem 1026](part-01/README.md)
+## [Erdős Problem 1000 to Erdős Problem 1025](part-01/README.md)
 
 - [Erdős Problem 1000](part-01/erdos-problem-1000.md)
 - [Erdős Problem 1001](part-01/erdos-problem-1001.md)
@@ -14,6 +14,7 @@ The Erdős problems numbered 1000 to 1099 that Formal Conjectures states, one ar
 - [Erdős Problem 1008](part-01/erdos-problem-1008.md)
 - [Erdős Problem 1009](part-01/erdos-problem-1009.md)
 - [Erdős Problem 1010](part-01/erdos-problem-1010.md)
+- [Erdős Problem 1011](part-01/erdos-problem-1011.md)
 - [Erdős Problem 1013](part-01/erdos-problem-1013.md)
 - [Erdős Problem 1014](part-01/erdos-problem-1014.md)
 - [Erdős Problem 1017](part-01/erdos-problem-1017.md)
@@ -23,10 +24,10 @@ The Erdős problems numbered 1000 to 1099 that Formal Conjectures states, one ar
 - [Erdős Problem 1023](part-01/erdos-problem-1023.md)
 - [Erdős Problem 1024](part-01/erdos-problem-1024.md)
 - [Erdős Problem 1025](part-01/erdos-problem-1025.md)
-- [Erdős Problem 1026](part-01/erdos-problem-1026.md)
 
-## [Erdős Problem 1027 to Erdős Problem 1050](part-02/README.md)
+## [Erdős Problem 1026 to Erdős Problem 1049](part-02/README.md)
 
+- [Erdős Problem 1026](part-02/erdos-problem-1026.md)
 - [Erdős Problem 1027](part-02/erdos-problem-1027.md)
 - [Erdős Problem 1028](part-02/erdos-problem-1028.md)
 - [Erdős Problem 1029](part-02/erdos-problem-1029.md)
@@ -46,10 +47,10 @@ The Erdős problems numbered 1000 to 1099 that Formal Conjectures states, one ar
 - [Erdős Problem 1047](part-02/erdos-problem-1047.md)
 - [Erdős Problem 1048](part-02/erdos-problem-1048.md)
 - [Erdős Problem 1049](part-02/erdos-problem-1049.md)
-- [Erdős Problem 1050](part-02/erdos-problem-1050.md)
 
-## [Erdős Problem 1051 to Erdős Problem 1070](part-03/README.md)
+## [Erdős Problem 1050 to Erdős Problem 1069](part-03/README.md)
 
+- [Erdős Problem 1050](part-03/erdos-problem-1050.md)
 - [Erdős Problem 1051](part-03/erdos-problem-1051.md)
 - [Erdős Problem 1052](part-03/erdos-problem-1052.md)
 - [Erdős Problem 1053](part-03/erdos-problem-1053.md)
@@ -69,10 +70,10 @@ The Erdős problems numbered 1000 to 1099 that Formal Conjectures states, one ar
 - [Erdős Problem 1067](part-03/erdos-problem-1067.md)
 - [Erdős Problem 1068](part-03/erdos-problem-1068.md)
 - [Erdős Problem 1069](part-03/erdos-problem-1069.md)
-- [Erdős Problem 1070](part-03/erdos-problem-1070.md)
 
-## [Erdős Problem 1071 to Erdős Problem 1093](part-04/README.md)
+## [Erdős Problem 1070 to Erdős Problem 1092](part-04/README.md)
 
+- [Erdős Problem 1070](part-04/erdos-problem-1070.md)
 - [Erdős Problem 1071](part-04/erdos-problem-1071.md)
 - [Erdős Problem 1072](part-04/erdos-problem-1072.md)
 - [Erdős Problem 1073](part-04/erdos-problem-1073.md)
@@ -92,10 +93,10 @@ The Erdős problems numbered 1000 to 1099 that Formal Conjectures states, one ar
 - [Erdős Problem 1089](part-04/erdos-problem-1089.md)
 - [Erdős Problem 1090](part-04/erdos-problem-1090.md)
 - [Erdős Problem 1092](part-04/erdos-problem-1092.md)
-- [Erdős Problem 1093](part-04/erdos-problem-1093.md)
 
-## [Erdős Problem 1094 to Erdős Problem 1099](part-05/README.md)
+## [Erdős Problem 1093 to Erdős Problem 1099](part-05/README.md)
 
+- [Erdős Problem 1093](part-05/erdos-problem-1093.md)
 - [Erdős Problem 1094](part-05/erdos-problem-1094.md)
 - [Erdős Problem 1095](part-05/erdos-problem-1095.md)
 - [Erdős Problem 1096](part-05/erdos-problem-1096.md)

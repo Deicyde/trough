@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# Erdős Problem 971 to Erdős Problem 996
+# Erdős Problem 970 to Erdős Problem 995
 
+- [Erdős Problem 970](erdos-problem-970.md)
 - [Erdős Problem 971](erdos-problem-971.md)
 - [Erdős Problem 972](erdos-problem-972.md)
 - [Erdős Problem 973](erdos-problem-973.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Erdős Problem 990](erdos-problem-990.md)
 - [Erdős Problem 994](erdos-problem-994.md)
 - [Erdős Problem 995](erdos-problem-995.md)
-- [Erdős Problem 996](erdos-problem-996.md)

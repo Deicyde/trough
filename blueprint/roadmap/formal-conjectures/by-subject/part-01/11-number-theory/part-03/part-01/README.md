@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# Smallest deficient multiplier… to Partitions of $n$ into $x + y$…
+# Remainder of $2^{n+2}$ modulo… to Representations using Sophie…
 
+- [Remainder of $2^{n+2}$ modulo $n$](../../../../../oeis/part-12/remainder-of-2-n-2-modulo-n.md)
+- [Twin primes of the form $(3^n - k) 2^n \pm 1$](../../../../../oeis/part-12/twin-primes-of-the-form-3-n-k-2-n-pm-1.md)
+- [Number of $0$'s in the binary expansion of $n^2$](../../../../../oeis/part-12/number-of-0-s-in-the-binary-expansion-of-n-2.md)
 - [Smallest deficient multiplier for non-deficiency](../../../../../oeis/part-12/smallest-deficient-multiplier-for-non-deficiency.md)
 - [Number of primes between $n^3 - n$ and $n^3$](../../../../../oeis/part-12/number-of-primes-between-n-3-n-and-n-3.md)
 - [Number of primes between $n^2$ and $n^2 + (\log_2 n)^2$](../../../../../oeis/part-12/number-of-primes-between-n-2-and-n-2-log-2-n-2.md)
@@ -20,7 +23,4 @@ navigation: transparent
 - [Existence of integers $k$ with $k^2 \operatorname{XOR} (k+1)^2 = (2n+1)^2$](../../../../../oeis/part-12/existence-of-integers-k-with-k-2-xor-k-1-2-2n-1.md)
 - [Determinant of Legendre symbol matrix with factorial shifts](../../../../../oeis/part-12/determinant-of-legendre-symbol-matrix-with-facto.md)
 - [Representation of sequence terms by harmonic numbers $\lfloor \frac{1}{2H(n) - H(n^2+n-1) - \gamma} \rfloor$](../../../../../oeis/part-12/representation-of-sequence-terms-by-harmonic-num.md)
-- [Representations using Sophie Germain primes and twin prime pairs](../../../../../oeis/part-12/representations-using-sophie-germain-primes-and.md)
-- [Eighth root of the generating function of an Apéry-like sequence](../../../../../oeis/part-12/eighth-root-of-the-generating-function-of-an-ape.md)
-- [Alternating sum of fourth powers of binomial coefficients](../../../../../oeis/part-13/alternating-sum-of-fourth-powers-of-binomial-coe.md)
-- [Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime](../../../../../oeis/part-13/partitions-of-n-into-x-y-with-x-x-1-2-y-2-prime.md)
+- [Representations using Sophie Germain primes and twin prime pairs](../../../../../oeis/part-13/representations-using-sophie-germain-primes-and.md)
