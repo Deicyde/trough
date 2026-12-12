@@ -1,6 +1,6 @@
 # Computer science
 
-The Lean Pool projects whose card's first MSC2020 code is in class 68, Computer science: 31 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 68, Computer science: 32 articles, one per card.
 
 ## [2-Coloring Cycles in One Round to MRiscX](part-01/README.md)
 
@@ -32,6 +32,7 @@ The Lean Pool projects whose card's first MSC2020 code is in class 68, Computer 
 - [Passive catalytic register programs over finite fields and commutative rings](part-02/catalytic-registers.md)
 - [Polynomial lower bounds for high-dimensional Steiner spanners](part-02/high-dimensional-steiner-spanners.md)
 - [Polynomial-factor hardness of the closest vector problem](part-02/gap-cvp.md)
+- [Proof Complexity, Polynomial Orthogonality, and Complexity Meta-Barriers](part-02/complexity-barriers.md)
 - [Pumping Lemma for Context-Free Grammars](part-02/pumping-cfg.md)
 - [Pure Nock semantics, trace certificates, and polynomial fingerprints](part-02/pure-nock.md)
 - [Quartic-over-logarithmic lower bound for rational permanent formulas](part-02/permanent-formula-lower-bound.md)

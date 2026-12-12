@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes an asymptotic theorem about partial regularity of primes via Bernoulli-number irregularity.
 
-*Quoted from the card [LeanPool/projects/partial-regularity.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/partial-regularity.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/partial-regularity.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/partial-regularity.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`LeanPool.PartialRegularity.Extension.irregularPrimes_isBigO`](https://leanpool.github.io/lean-pool/LeanPool/PartialRegularity/Extension.html#LeanPool.PartialRegularity.Extension.irregularPrimes_isBigO) (theorem; a main declaration), declared in [LeanPool/PartialRegularity/Extension.lean, line 637](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/PartialRegularity/Extension.lean#L637): “Proves the asymptotic big-O bound behind the partial-regularity theorem.”
+- [`LeanPool.PartialRegularity.Extension.irregularPrimes_isBigO`](https://leanpool.github.io/lean-pool/LeanPool/PartialRegularity/Extension.html#LeanPool.PartialRegularity.Extension.irregularPrimes_isBigO) (theorem; a main declaration), declared in [LeanPool/PartialRegularity/Extension.lean, line 637](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/PartialRegularity/Extension.lean#L637): “Proves the asymptotic big-O bound behind the partial-regularity theorem.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: MIT, under which the project was published; Lean Pool redistributes it under Apache-2.0, keeping its copyright line: “Copyright (c) 2026 Axiom Math”.
 - MSC2020: 11B68, 11N05.
-- In Lean Pool: [LeanPool/PartialRegularity](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/PartialRegularity), from the card [LeanPool/projects/partial-regularity.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/partial-regularity.yaml).
+- In Lean Pool: [LeanPool/PartialRegularity](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/PartialRegularity), from the card [LeanPool/projects/partial-regularity.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/partial-regularity.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/partial-regularity.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/partial-regularity.yaml)
-- [Lean Pool at babbe95b: LeanPool/PartialRegularity](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/PartialRegularity)
+- [Lean Pool at 96955412: LeanPool/projects/partial-regularity.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/partial-regularity.yaml)
+- [Lean Pool at 96955412: LeanPool/PartialRegularity](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/PartialRegularity)

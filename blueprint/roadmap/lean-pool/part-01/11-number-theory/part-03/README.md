@@ -2,8 +2,17 @@
 navigation: transparent
 ---
 
-# Leo Moser's finite… to The Ramanujan-Nagell theorem
+# Infinitely many consecutive… to On the paucity of lattice…
 
+- [Infinitely many consecutive refactorable numbers](refactorable-pairs.md)
+- [Integer Moore determinants and iterated Fermat quotients](granville-moore.md)
+- [Irrationality of the Riemann zeta function at five](zeta-five-irrational.md)
+- [Irrationality of ζ(3)](zeta_3_irrational.md)
+- [Iwaniec's linear sieve and Jacobsthal's bound](iwaniec-linear-sieve.md)
+- [Kloosterman–Weil bounds via Carlitz and Stepanov](kloosterman-weil.md)
+- [The Komlós and Beck–Fiala bounds with constant 36](komlos.md)
+- [Large prime factors of consecutive integers](large-prime-factors-in-blocks.md)
+- [Lehmer's Polynomial and the E10 Coxeter Element](lehmer-e10.md)
 - [Leo Moser's finite distinct-subset-sums inequality](erdos-moser-distinct-subset-sums.md)
 - [Li's criterion for the Riemann Hypothesis](li-criterion-rh-equivalence-lean.md)
 - [Linear independence of 1, zeta(2), and zeta(3)](zeta2-zeta3-linear-independence.md)
@@ -13,14 +22,5 @@ navigation: transparent
 - [Nair–Tenenbaum short sums of arithmetic functions](nair-tenenbaum-short-sums.md)
 - [Neukirch's Algebraic Number Theory: Hilbert ramification theory](neukirch.md)
 - [Newman normalizer bounds for congruence subgroups](congruence-normalizers.md)
+- [Normal sequences and finite-state dimension](finite-state-normality.md)
 - [On the paucity of lattice triangles](lattice-triangle.md)
-- [The optimal exponent relating sumsets and difference sets](sum-difference-exponent.md)
-- [Poitou's Explicit Odlyzko Bound for Root Discriminants](odlyzko-bound.md)
-- [Polynomial ABC (Mason–Stothers) and its corollaries](lean-poly-abc.md)
-- [Polynomial degree bounds for rational points on varieties](ccdn-dimension-growth.md)
-- [The polynomial Freiman–Ruzsa conjecture](polynomial-freiman-ruzsa.md)
-- [The polynomial method and restricted sums of congruence classes](polynomial-method-restricted-sums.md)
-- [Polynomial parametrizations of Pythagorean triples](pythagorean-polynomial-parametrization.md)
-- [Primitive Sets Above x (Erdos Problem 1196)](erdos1196.md)
-- [Quadratic-order prime classification](singular-moduli.md)
-- [The Ramanujan-Nagell theorem](ramanujan-nagell.md)

@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes reductions and optimization bounds for a power-saving estimate on exceptional triples in the abc conjecture.
 
-*Quoted from the card [LeanPool/projects/abc-exceptions.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/abc-exceptions.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/abc-exceptions.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/abc-exceptions.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`abcConjecture_iff_countTriples`](https://leanpool.github.io/lean-pool/LeanPool/ABCExceptions/Section2.html#abcConjecture_iff_countTriples) (lemma; a main declaration), declared in [LeanPool/ABCExceptions/Section2.lean, line 188](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ABCExceptions/Section2.lean#L188): “Recasts the abc conjecture as a uniform big-O bound for bounded exceptional triples.”
-- [`refinedCountTriplesStar_isBigO_B`](https://leanpool.github.io/lean-pool/LeanPool/ABCExceptions/Section2.html#refinedCountTriplesStar_isBigO_B) (theorem), declared in [LeanPool/ABCExceptions/Section2.lean, line 1569](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ABCExceptions/Section2.lean#L1569): “Bounds the refined exceptional-triple count by the dyadic structured-box supremum.”
-- [`thm_4_point_3`](https://leanpool.github.io/lean-pool/LeanPool/ABCExceptions/Section4.html#thm_4_point_3) (theorem; a main declaration), declared in [LeanPool/ABCExceptions/Section4.lean, line 1574](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ABCExceptions/Section4.lean#L1574): “Derives the Section 4 optimization bound from the determinant, geometry, and Fourier hypotheses.”
+- [`abcConjecture_iff_countTriples`](https://leanpool.github.io/lean-pool/LeanPool/ABCExceptions/Section2.html#abcConjecture_iff_countTriples) (lemma; a main declaration), declared in [LeanPool/ABCExceptions/Section2.lean, line 188](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ABCExceptions/Section2.lean#L188): “Recasts the abc conjecture as a uniform big-O bound for bounded exceptional triples.”
+- [`refinedCountTriplesStar_isBigO_B`](https://leanpool.github.io/lean-pool/LeanPool/ABCExceptions/Section2.html#refinedCountTriplesStar_isBigO_B) (theorem), declared in [LeanPool/ABCExceptions/Section2.lean, line 1569](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ABCExceptions/Section2.lean#L1569): “Bounds the refined exceptional-triple count by the dyadic structured-box supremum.”
+- [`thm_4_point_3`](https://leanpool.github.io/lean-pool/LeanPool/ABCExceptions/Section4.html#thm_4_point_3) (theorem; a main declaration), declared in [LeanPool/ABCExceptions/Section4.lean, line 1574](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ABCExceptions/Section4.lean#L1574): “Derives the Section 4 optimization bound from the determinant, geometry, and Fourier hypotheses.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 11D75, 11N37.
-- In Lean Pool: [LeanPool/ABCExceptions](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ABCExceptions), from the card [LeanPool/projects/abc-exceptions.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/abc-exceptions.yaml).
+- In Lean Pool: [LeanPool/ABCExceptions](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ABCExceptions), from the card [LeanPool/projects/abc-exceptions.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/abc-exceptions.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/abc-exceptions.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/abc-exceptions.yaml)
-- [Lean Pool at babbe95b: LeanPool/ABCExceptions](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ABCExceptions)
+- [Lean Pool at 96955412: LeanPool/projects/abc-exceptions.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/abc-exceptions.yaml)
+- [Lean Pool at 96955412: LeanPool/ABCExceptions](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ABCExceptions)

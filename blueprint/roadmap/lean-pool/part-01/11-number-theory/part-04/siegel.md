@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves the ineffective uniform lower bound for the value at one of every non-principal real Dirichlet character, including imprimitive characters. Preserves bounded-character-sum and Mellin integral infrastructure, positivity of the auxiliary Dirichlet coefficients, and Goldfeld's exceptional-zero argument.
 
-*Quoted from the card [LeanPool/projects/siegel.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/siegel.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/siegel.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/siegel.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`SiegelThmLib.siegel`](https://leanpool.github.io/lean-pool/LeanPool/Siegel/Main.html#SiegelThmLib.siegel) (theorem; a main declaration), declared in [LeanPool/Siegel/Main.lean, line 268](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Siegel/Main.lean#L268): “For every positive epsilon there is a positive constant depending only on epsilon such that the absolute value of L(1, chi) is at least that constant times the modulus to the power minus epsilon, for every non-principal character whose square is principal.”
+- [`SiegelThmLib.siegel`](https://leanpool.github.io/lean-pool/LeanPool/Siegel/Main.html#SiegelThmLib.siegel) (theorem; a main declaration), declared in [LeanPool/Siegel/Main.lean, line 268](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Siegel/Main.lean#L268): “For every positive epsilon there is a positive constant depending only on epsilon such that the absolute value of L(1, chi) is at least that constant times the modulus to the power minus epsilon, for every non-principal character whose square is principal.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 11M20, 11M06.
-- In Lean Pool: [LeanPool/Siegel](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Siegel), from the card [LeanPool/projects/siegel.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/siegel.yaml).
+- In Lean Pool: [LeanPool/Siegel](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Siegel), from the card [LeanPool/projects/siegel.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/siegel.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/siegel.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/siegel.yaml)
-- [Lean Pool at babbe95b: LeanPool/Siegel](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Siegel)
+- [Lean Pool at 96955412: LeanPool/projects/siegel.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/siegel.yaml)
+- [Lean Pool at 96955412: LeanPool/Siegel](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Siegel)

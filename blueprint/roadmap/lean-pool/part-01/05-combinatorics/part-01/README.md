@@ -2,8 +2,9 @@
 navigation: transparent
 ---
 
-# A proof of the Regts–Sevenster… to Counting Critical Portraits
+# A finite lower bound for… to Counterexamples to graph…
 
+- [A finite lower bound for Erdős’s minimum-overlap problem](erdos36-minimum-overlap-lower.md)
 - [A proof of the Regts–Sevenster conjecture, formalized](regts-sevenster.md)
 - [An exponential improvement for diagonal Ramsey](cgms.md)
 - [Asymptotically attaining the Moore bound](asymptotic-moore-bound.md)
@@ -23,4 +24,3 @@ navigation: transparent
 - [Clique trees, subtree representations and chordal treewidth](paper-iv-clique-trees.md)
 - [Connected cographs with distance eigenvalues approaching −2 from below](cograph-distance.md)
 - [Counterexamples to graph compactness and two-degenerate extremal bounds](compactness-and-degeneracy.md)
-- [Counting Critical Portraits](critical-portraits.md)

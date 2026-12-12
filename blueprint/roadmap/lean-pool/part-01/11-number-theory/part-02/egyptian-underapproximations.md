@@ -10,7 +10,7 @@ proof: formalized
 
 > For every positive rational target, best strict Egyptian underapproximations with denominators at least two can be constructed from a common optimal prefix followed by a uniquely optimal greedy tail. Among nondecreasing reciprocal expansions with denominators at least two, matching the extremal asymptotic growth forces eventual agreement with an optimizing sequence.
 
-*Quoted from the card [LeanPool/projects/egyptian-underapproximations.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/egyptian-underapproximations.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/egyptian-underapproximations.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/egyptian-underapproximations.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`Egyptian.eventuallyGreedy`](https://leanpool.github.io/lean-pool/LeanPool/Egyptian.html#Egyptian.eventuallyGreedy) (theorem; a main declaration), declared in [LeanPool/Egyptian.lean, line 28](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Egyptian.lean#L28): “For each positive rational target and either the nondecreasing or strictly increasing convention, among strict reciprocal underapproximations with denominators at least two, a single maximizing prefix extends optimally at every later length with the uniquely maximizing greedy tail of its remainder.” Its source, as the card gives it: “Theorem 1”
-- [`Egyptian.asymptoticRigidity`](https://leanpool.github.io/lean-pool/LeanPool/Egyptian.html#Egyptian.asymptoticRigidity) (theorem; a main declaration), declared in [LeanPool/Egyptian.lean, line 32](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Egyptian.lean#L32): “For every positive rational target a benchmark nondecreasing reciprocal expansion with denominators at least two exists. Each benchmark has a finite positive limit of the normalized denominator growth. Every nondecreasing reciprocal expansion of the same target with denominators at least two has a strictly smaller growth liminf or eventually agrees with that benchmark term by term.” Its source, as the card gives it: “Theorem 4”
+- [`Egyptian.eventuallyGreedy`](https://leanpool.github.io/lean-pool/LeanPool/Egyptian.html#Egyptian.eventuallyGreedy) (theorem; a main declaration), declared in [LeanPool/Egyptian.lean, line 28](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Egyptian.lean#L28): “For each positive rational target and either the nondecreasing or strictly increasing convention, among strict reciprocal underapproximations with denominators at least two, a single maximizing prefix extends optimally at every later length with the uniquely maximizing greedy tail of its remainder.” Its source, as the card gives it: “Theorem 1”
+- [`Egyptian.asymptoticRigidity`](https://leanpool.github.io/lean-pool/LeanPool/Egyptian.html#Egyptian.asymptoticRigidity) (theorem; a main declaration), declared in [LeanPool/Egyptian.lean, line 32](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Egyptian.lean#L32): “For every positive rational target a benchmark nondecreasing reciprocal expansion with denominators at least two exists. Each benchmark has a finite positive limit of the normalized denominator growth. Every nondecreasing reciprocal expansion of the same target with denominators at least two has a strictly smaller growth liminf or eventually agrees with that benchmark term by term.” Its source, as the card gives it: “Theorem 4”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 11D68, 49N90.
-- In Lean Pool: [LeanPool/Egyptian](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Egyptian), from the card [LeanPool/projects/egyptian-underapproximations.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/egyptian-underapproximations.yaml).
+- In Lean Pool: [LeanPool/Egyptian](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Egyptian), from the card [LeanPool/projects/egyptian-underapproximations.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/egyptian-underapproximations.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/egyptian-underapproximations.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/egyptian-underapproximations.yaml)
-- [Lean Pool at babbe95b: LeanPool/Egyptian](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Egyptian)
+- [Lean Pool at 96955412: LeanPool/projects/egyptian-underapproximations.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/egyptian-underapproximations.yaml)
+- [Lean Pool at 96955412: LeanPool/Egyptian](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Egyptian)

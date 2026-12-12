@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# The Hajnal–Szemerédi theorem on… to Reservoir and book calculus for…
+# Goodman's formula and clique… to Planar separators and nested…
 
+- [Goodman's formula and clique supersaturation for two-colourings](goodman-supersaturation.md)
+- [Graph removal and extremal stability](graph-removal-extremal-stability.md)
 - [The Hajnal–Szemerédi theorem on equitable vertex colourings](hajnal-szemeredi.md)
 - [Hard-sphere Mayer NBC identity and fork-packing volume bound](hs-virial-nbc-identity.md)
 - [Häggkvist–Janssen list edge colouring of complete graphs](list-edge-coloring-complete.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Non-word-representability of tensor products of Mycielski graphs](word-rep-tensor.md)
 - [Optimal Pebbling Number of the Hypercube](pebbling-hypercube.md)
 - [Planar separators and nested dissection](planar-separator.md)
-- [Pólya's enumeration theorem](polya-enumeration-theorem.md)
-- [Reservoir and book calculus for greedy Ramsey arguments](ramsey-reservoir.md)

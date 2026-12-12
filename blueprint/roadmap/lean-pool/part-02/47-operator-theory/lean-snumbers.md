@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes the five classical s-number sequences, their comparison inequalities, the maximal difference theorem, compact-operator singular value decomposition, John ellipsoids, entropy numbers, and compactness characterizations.
 
-*Quoted from the card [LeanPool/projects/lean-snumbers.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/lean-snumbers.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/lean-snumbers.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/lean-snumbers.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`SNumbers.approximationNumber_le_e_mul_hilbertNumber`](https://leanpool.github.io/lean-pool/LeanPool/SNumbers/SNumbers/MaxDifference.html#SNumbers.approximationNumber_le_e_mul_hilbertNumber) (theorem; a main declaration), declared in [LeanPool/SNumbers/SNumbers/MaxDifference.lean, line 900](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/SNumbers/SNumbers/MaxDifference.lean#L900): “For a bounded operator, its nth approximation number is at most e times (n+1) times its nth Hilbert number.”
-- [`SNumbers.allSNumbers_eq_on_HilbertSpace`](https://leanpool.github.io/lean-pool/LeanPool/SNumbers/SNumbers/Uniqueness.html#SNumbers.allSNumbers_eq_on_HilbertSpace) (theorem), declared in [LeanPool/SNumbers/SNumbers/Uniqueness.lean, line 132](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/SNumbers/SNumbers/Uniqueness.lean#L132): “Every s-number sequence agrees with the approximation numbers on operators between Hilbert spaces.”
-- [`John.john_decomposition`](https://leanpool.github.io/lean-pool/LeanPool/SNumbers/BasicResults/John.html#John.john_decomposition) (theorem), declared in [LeanPool/SNumbers/BasicResults/John.lean, line 852](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/SNumbers/BasicResults/John.lean#L852): “In John position, the identity decomposes into a positive weighted sum of rank-one operators from contact points.”
+- [`SNumbers.approximationNumber_le_e_mul_hilbertNumber`](https://leanpool.github.io/lean-pool/LeanPool/SNumbers/SNumbers/MaxDifference.html#SNumbers.approximationNumber_le_e_mul_hilbertNumber) (theorem; a main declaration), declared in [LeanPool/SNumbers/SNumbers/MaxDifference.lean, line 900](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/SNumbers/SNumbers/MaxDifference.lean#L900): “For a bounded operator, its nth approximation number is at most e times (n+1) times its nth Hilbert number.”
+- [`SNumbers.allSNumbers_eq_on_HilbertSpace`](https://leanpool.github.io/lean-pool/LeanPool/SNumbers/SNumbers/Uniqueness.html#SNumbers.allSNumbers_eq_on_HilbertSpace) (theorem), declared in [LeanPool/SNumbers/SNumbers/Uniqueness.lean, line 132](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/SNumbers/SNumbers/Uniqueness.lean#L132): “Every s-number sequence agrees with the approximation numbers on operators between Hilbert spaces.”
+- [`John.john_decomposition`](https://leanpool.github.io/lean-pool/LeanPool/SNumbers/BasicResults/John.html#John.john_decomposition) (theorem), declared in [LeanPool/SNumbers/BasicResults/John.lean, line 852](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/SNumbers/BasicResults/John.lean#L852): “In John position, the identity decomposes into a positive weighted sum of rank-one operators from contact points.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 47B06, 46B20.
-- In Lean Pool: [LeanPool/SNumbers](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/SNumbers), from the card [LeanPool/projects/lean-snumbers.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/lean-snumbers.yaml).
+- In Lean Pool: [LeanPool/SNumbers](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/SNumbers), from the card [LeanPool/projects/lean-snumbers.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/lean-snumbers.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/lean-snumbers.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/lean-snumbers.yaml)
-- [Lean Pool at babbe95b: LeanPool/SNumbers](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/SNumbers)
+- [Lean Pool at 96955412: LeanPool/projects/lean-snumbers.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/lean-snumbers.yaml)
+- [Lean Pool at 96955412: LeanPool/SNumbers](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/SNumbers)

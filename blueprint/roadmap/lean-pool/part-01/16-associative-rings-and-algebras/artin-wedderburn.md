@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes the Artin-Wedderburn theorem for prime and simple Artinian rings.
 
-*Quoted from the card [LeanPool/projects/artin-wedderburn.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/artin-wedderburn.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/artin-wedderburn.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/artin-wedderburn.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`LeanPool.ArtinWedderburn.ArtinWedderburnForPrime`](https://leanpool.github.io/lean-pool/LeanPool/ArtinWedderburn/ArtinWedderburnTheorem.html#LeanPool.ArtinWedderburn.ArtinWedderburnForPrime) (theorem; a main declaration), declared in [LeanPool/ArtinWedderburn/ArtinWedderburnTheorem.lean, line 36](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ArtinWedderburn/ArtinWedderburnTheorem.lean#L36): “A nontrivial prime Artinian ring is isomorphic to a matrix ring over a division ring.”
+- [`LeanPool.ArtinWedderburn.ArtinWedderburnForPrime`](https://leanpool.github.io/lean-pool/LeanPool/ArtinWedderburn/ArtinWedderburnTheorem.html#LeanPool.ArtinWedderburn.ArtinWedderburnForPrime) (theorem; a main declaration), declared in [LeanPool/ArtinWedderburn/ArtinWedderburnTheorem.lean, line 36](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ArtinWedderburn/ArtinWedderburnTheorem.lean#L36): “A nontrivial prime Artinian ring is isomorphic to a matrix ring over a division ring.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: MIT, under which the project was published; Lean Pool redistributes it under Apache-2.0, keeping its copyright line: “Copyright (c) 2024 Job Petrovčič”.
 - MSC2020: 16K20, 16P20.
-- In Lean Pool: [LeanPool/ArtinWedderburn](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ArtinWedderburn), from the card [LeanPool/projects/artin-wedderburn.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/artin-wedderburn.yaml).
+- In Lean Pool: [LeanPool/ArtinWedderburn](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ArtinWedderburn), from the card [LeanPool/projects/artin-wedderburn.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/artin-wedderburn.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/artin-wedderburn.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/artin-wedderburn.yaml)
-- [Lean Pool at babbe95b: LeanPool/ArtinWedderburn](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ArtinWedderburn)
+- [Lean Pool at 96955412: LeanPool/projects/artin-wedderburn.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/artin-wedderburn.yaml)
+- [Lean Pool at 96955412: LeanPool/ArtinWedderburn](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ArtinWedderburn)

@@ -1,7 +1,7 @@
 {
  "repo": "LeanPool/lean-pool",
- "rev": "babbe95b04ae2cbf4d160ff0345690cd64832e20",
- "date": "2026-12-04T14:02:25Z",
+ "rev": "96955412ac2930de8a5250bc25bc1147a141f2dc",
+ "date": "2026-12-11T22:05:28Z",
  "toolchain": "v4.36.0",
  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 }

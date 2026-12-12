@@ -1,0 +1,44 @@
+---
+declaration: theorem
+origin: cited
+lean: C113.physical_ising_sharp_jump_width_minima, C113.physical_forward_tail_injective, C113.JW.exists_physical_ising_primitive_boundary, C113.JW.exists_physical_ising_primitive_right_boundary, C113AppendixF.physical_restriction_bound, C113AppendixF.single_jump_common_time_lower_bound, C113Pilot.exists_base_bridge_scalar_kernel_and_gap_of_sector_i16
+statement: formalized
+proof: formalized
+---
+
+# Sharp jump support for strict-KMS Ising thermalization
+
+> For an open Ising chain with n ≥ 2, positive fields and bonds and positive inverse temperature, the attained minimum maximal jump width is ⌊n/2⌋ + 1 for positive centered noise and primitive strict-KMS thermalization. Includes a conditional two-sector BR12 result and two finite Appendix F bounds.
+
+*Quoted from the card [LeanPool/projects/finite-strict-kms-locality.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/finite-strict-kms-locality.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
+
+## Depends on
+
+No dependencies are recorded: edges between declarations need Lean, and this chapter reads the source text without running it.
+
+## Main results
+
+The card lists 7 main results, each with its informal statement quoted from the card. The scan finds 7 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+
+- [`C113.physical_ising_sharp_jump_width_minima`](https://leanpool.github.io/lean-pool/LeanPool/FiniteStrictKMSLocality/C113IsingTheoremOne.html#C113.physical_ising_sharp_jump_width_minima) (theorem; a main declaration), declared in [LeanPool/FiniteStrictKMSLocality/C113IsingTheoremOne.lean, line 79](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/FiniteStrictKMSLocality/C113IsingTheoremOne.lean#L79): “For every open Ising chain with n ≥ 2, positive fields and bonds and β > 0, the minimum maximum physical interval-hull jump width is ⌊n/2⌋ + 1 both for positive centered noise and for full-spin Gibbs convergence.” Its source, as the card gives it: “C113 v0.5, Theorem 1, Eqs. (11)–(14).”
+- [`C113.physical_forward_tail_injective`](https://leanpool.github.io/lean-pool/LeanPool/FiniteStrictKMSLocality/C113PhysicalWidthInjectivity.html#C113.physical_forward_tail_injective) (theorem; a main declaration), declared in [LeanPool/FiniteStrictKMSLocality/C113PhysicalWidthInjectivity.lean, line 118](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/FiniteStrictKMSLocality/C113PhysicalWidthInjectivity.lean#L118): “At or below half-chain width, forward thermal conjugation followed by the forbidden Pauli coordinate map is injective on trace-zero operators supported on any physical interval.” Its source, as the card gives it: “C113 v0.5, Theorem 1, Eq. (13), and Appendix A.”
+- [`C113.JW.exists_physical_ising_primitive_boundary`](https://leanpool.github.io/lean-pool/LeanPool/FiniteStrictKMSLocality/C113PhysicalIsingUpper.html#C113.JW.exists_physical_ising_primitive_boundary) (theorem; a main declaration), declared in [LeanPool/FiniteStrictKMSLocality/C113PhysicalIsingUpper.lean, line 26](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/FiniteStrictKMSLocality/C113PhysicalIsingUpper.lean#L26): “Above the half-chain threshold, one normalized left-boundary Majorana jump has a primitive canonical strict-KMS completion.” Its source, as the card gives it: “C113 v0.5, Theorem 1 and Appendix B, left-boundary construction.”
+- [`C113.JW.exists_physical_ising_primitive_right_boundary`](https://leanpool.github.io/lean-pool/LeanPool/FiniteStrictKMSLocality/C113PhysicalIsingRightUpper.html#C113.JW.exists_physical_ising_primitive_right_boundary) (theorem; a main declaration), declared in [LeanPool/FiniteStrictKMSLocality/C113PhysicalIsingRightUpper.lean, line 56](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/FiniteStrictKMSLocality/C113PhysicalIsingRightUpper.lean#L56): “Above the half-chain threshold, one normalized right-boundary Majorana jump has a primitive canonical strict-KMS completion.” Its source, as the card gives it: “C113 v0.5, Theorem 1 and Appendix B, reflected construction.”
+- [`C113AppendixF.physical_restriction_bound`](https://leanpool.github.io/lean-pool/LeanPool/FiniteStrictKMSLocality/SolutionAppendixF.html#C113AppendixF.physical_restriction_bound) (theorem; a main declaration), declared in [LeanPool/FiniteStrictKMSLocality/SolutionAppendixF.lean, line 136](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/FiniteStrictKMSLocality/SolutionAppendixF.lean#L136): “Appendix F Eq. (F.1), a thermal-completion locality bound for a supported operator on a finite chain with a positive bond-norm bound, positive inverse temperature and cutoff radius at least one.”
+- [`C113AppendixF.single_jump_common_time_lower_bound`](https://leanpool.github.io/lean-pool/LeanPool/FiniteStrictKMSLocality/SolutionAppendixF.html#C113AppendixF.single_jump_common_time_lower_bound) (theorem; a main declaration), declared in [LeanPool/FiniteStrictKMSLocality/SolutionAppendixF.lean, line 209](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/FiniteStrictKMSLocality/SolutionAppendixF.lean#L209): “Finite-site extension of Appendix F Eq. (F.4). A centered single jump supported on a nonempty proper prefix has the stated common-output time lower bound under strict KMS, a positive bond-norm bound and positive inverse temperature, for tolerance in (0,1). The last site is nontrivial, automatic in the manuscript’s qubit model.” Its source, as the card gives it: “C113 v0.5, Appendix F, Eq. (F.4), and the finite-site companion scope at https://github.com/VanGogh7777/c113-lean/blob/cde9dc18e7e75488195db907f95e9fde6ce7be2a/appendix-f/SCOPE.md”
+- [`C113Pilot.exists_base_bridge_scalar_kernel_and_gap_of_sector_i16`](https://leanpool.github.io/lean-pool/LeanPool/FiniteStrictKMSLocality/SolutionBR12.html#C113Pilot.exists_base_bridge_scalar_kernel_and_gap_of_sector_i16) (theorem; a main declaration), declared in [LeanPool/FiniteStrictKMSLocality/SolutionBR12.lean, line 108](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/FiniteStrictKMSLocality/SolutionBR12.lean#L108): “Reproducibility supplement §1. The scalar kernel and positive gap follow in the two-sector model given positive-definite blocks, the two modular relations, a nonzero bridge parameter and the stated CAR normalization. Each sector i16 package supplies a Hermitian solution of its Sylvester equation for which the one-jump Heisenberg generator has only scalar fixed points.” Its source, as the card gives it: “Reproducibility supplement §1, https://github.com/VanGogh7777/c113-lean/blob/cde9dc18e7e75488195db907f95e9fde6ce7be2a/br12/paper/reproducibility.pdf”
+
+## Project
+
+- Authors: Mark Gladden.
+- Source: *Exact jump support and mixing in KMS-symmetric spin-chain thermalization*, [https://github.com/VanGogh7777/c113-lean/tree/cde9dc18e7e75488195db907f95e9fde6ce7be2a/headline](https://github.com/VanGogh7777/c113-lean/tree/cde9dc18e7e75488195db907f95e9fde6ce7be2a/headline), [paper](https://github.com/VanGogh7777/c113-lean/blob/cde9dc18e7e75488195db907f95e9fde6ce7be2a/headline/paper/c113_manuscript_v0_5_finaldraft.pdf).
+- Project repository: [VanGogh7777/c113-lean](https://github.com/VanGogh7777/c113-lean), at commit [cde9dc18](https://github.com/VanGogh7777/c113-lean/tree/cde9dc18e7e75488195db907f95e9fde6ce7be2a).
+- Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
+- License: Apache-2.0.
+- MSC2020: 81S22, 47D06, 81Q10.
+- In Lean Pool: [LeanPool/FiniteStrictKMSLocality](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/FiniteStrictKMSLocality), from the card [LeanPool/projects/finite-strict-kms-locality.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/finite-strict-kms-locality.yaml).
+
+## Sources
+
+- [Lean Pool at 96955412: LeanPool/projects/finite-strict-kms-locality.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/finite-strict-kms-locality.yaml)
+- [Lean Pool at 96955412: LeanPool/FiniteStrictKMSLocality](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/FiniteStrictKMSLocality)

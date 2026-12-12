@@ -10,7 +10,7 @@ proof: formalized
 
 > A Lean 4 proof of the Regts–Sevenster conjecture. A complex-valued graph parameter, normalized at the empty graph and invariant under isomorphism, has exponentially bounded edge-connection rank if and only if it is a mixed partition function. For a natural rank base R, a representing model can be chosen with k even and 2ℓ odd colours satisfying k + 2ℓ ≤ R. The development also proves the even connection-rank growth limit, minimum total colour dimension, minimal parity formulas and prescribed-dimension criterion. Schrijver's factorial argument supplies nilpotent-trace vanishing; semisimplicity and Deligne's fibre-functor theorem give the model; a polynomial commutant estimate gives the sharp colour budget. Deligne's theorem and the required symmetric-group character theory are proved within the development. The appendix's trace-zeta results give rationality and degree bounds, with an independent proof of nilpotent-trace vanishing. The theorems of record use only propext, Classical.choice and Quot.sound, checked by pinned audits.
 
-*Quoted from the card [LeanPool/projects/regts-sevenster.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/regts-sevenster.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/regts-sevenster.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/regts-sevenster.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`RS.regts_sevenster_characterisation`](https://leanpool.github.io/lean-pool/LeanPool/RegtsSevenster/RS/Summit.html#RS.regts_sevenster_characterisation) (theorem; a main declaration), declared in [LeanPool/RegtsSevenster/RS/Summit.lean, line 86](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/RegtsSevenster/RS/Summit.lean#L86): “Normalized isomorphism-invariant complex graph parameters with exponentially bounded edge-connection ranks are precisely mixed partition functions.”
-- [`RS.regts_sevenster_total`](https://leanpool.github.io/lean-pool/LeanPool/RegtsSevenster/RS/Summit.html#RS.regts_sevenster_total) (theorem), declared in [LeanPool/RegtsSevenster/RS/Summit.lean, line 53](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/RegtsSevenster/RS/Summit.lean#L53): “A natural rank bound R admits a representing mixed model with total color dimension at most R.”
-- [`RS.deligne_theorem`](https://leanpool.github.io/lean-pool/LeanPool/RegtsSevenster/RS/Classical/Deligne/DeligneAssembly.html#RS.deligne_theorem) (theorem), declared in [LeanPool/RegtsSevenster/RS/Classical/Deligne/DeligneAssembly.lean, line 324](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/RegtsSevenster/RS/Classical/Deligne/DeligneAssembly.lean#L324): “The development proves its stated Deligne fiber-functor theorem for the symmetric tensor categories used in the representation.”
+- [`RS.regts_sevenster_characterisation`](https://leanpool.github.io/lean-pool/LeanPool/RegtsSevenster/RS/Summit.html#RS.regts_sevenster_characterisation) (theorem; a main declaration), declared in [LeanPool/RegtsSevenster/RS/Summit.lean, line 86](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/RegtsSevenster/RS/Summit.lean#L86): “Normalized isomorphism-invariant complex graph parameters with exponentially bounded edge-connection ranks are precisely mixed partition functions.”
+- [`RS.regts_sevenster_total`](https://leanpool.github.io/lean-pool/LeanPool/RegtsSevenster/RS/Summit.html#RS.regts_sevenster_total) (theorem), declared in [LeanPool/RegtsSevenster/RS/Summit.lean, line 53](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/RegtsSevenster/RS/Summit.lean#L53): “A natural rank bound R admits a representing mixed model with total color dimension at most R.”
+- [`RS.deligne_theorem`](https://leanpool.github.io/lean-pool/LeanPool/RegtsSevenster/RS/Classical/Deligne/DeligneAssembly.html#RS.deligne_theorem) (theorem), declared in [LeanPool/RegtsSevenster/RS/Classical/Deligne/DeligneAssembly.lean, line 324](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/RegtsSevenster/RS/Classical/Deligne/DeligneAssembly.lean#L324): “The development proves its stated Deligne fiber-functor theorem for the symmetric tensor categories used in the representation.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 05C50, 18M20.
-- In Lean Pool: [LeanPool/RegtsSevenster](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/RegtsSevenster), from the card [LeanPool/projects/regts-sevenster.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/regts-sevenster.yaml).
+- In Lean Pool: [LeanPool/RegtsSevenster](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/RegtsSevenster), from the card [LeanPool/projects/regts-sevenster.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/regts-sevenster.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/regts-sevenster.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/regts-sevenster.yaml)
-- [Lean Pool at babbe95b: LeanPool/RegtsSevenster](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/RegtsSevenster)
+- [Lean Pool at 96955412: LeanPool/projects/regts-sevenster.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/regts-sevenster.yaml)
+- [Lean Pool at 96955412: LeanPool/RegtsSevenster](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/RegtsSevenster)

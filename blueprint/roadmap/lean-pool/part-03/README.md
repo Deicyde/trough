@@ -2,8 +2,11 @@
 navigation: transparent
 ---
 
-# MSC2020 classes 90 to 94
+# MSC2020 classes 70 to 94
 
+- [Mechanics of particles and systems](70-mechanics-of-particles-and-systems/README.md)
+- [Quantum theory](81-quantum-theory/README.md)
+- [Statistical mechanics, structure of matter](82-statistical-mechanics/README.md)
 - [Operations research, mathematical programming](90-operations-research/README.md)
 - [Game theory, economics, finance, and other social and behavioral sciences](91-game-theory/README.md)
 - [Systems theory; control](93-systems-theory/README.md)

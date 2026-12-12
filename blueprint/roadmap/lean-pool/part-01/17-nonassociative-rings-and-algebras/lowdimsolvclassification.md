@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalises the classification of solvable Lie algebras up to dimension three.
 
-*Quoted from the card [LeanPool/projects/lowdimsolvclassification.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/lowdimsolvclassification.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/lowdimsolvclassification.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/lowdimsolvclassification.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`LieAlgebra.Dim3.classification`](https://leanpool.github.io/lean-pool/LeanPool/LowDimSolvClassification/Classification3.html#LieAlgebra.Dim3.classification) (theorem; a main declaration), declared in [LeanPool/LowDimSolvClassification/Classification3.lean, line 293](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/LowDimSolvClassification/Classification3.lean#L293): “Classifies three-dimensional solvable Lie algebras over arbitrary fields.”
+- [`LieAlgebra.Dim3.classification`](https://leanpool.github.io/lean-pool/LeanPool/LowDimSolvClassification/Classification3.html#LieAlgebra.Dim3.classification) (theorem; a main declaration), declared in [LeanPool/LowDimSolvClassification/Classification3.lean, line 293](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/LowDimSolvClassification/Classification3.lean#L293): “Classifies three-dimensional solvable Lie algebras over arbitrary fields.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 17B30.
-- In Lean Pool: [LeanPool/LowDimSolvClassification](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/LowDimSolvClassification), from the card [LeanPool/projects/lowdimsolvclassification.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/lowdimsolvclassification.yaml).
+- In Lean Pool: [LeanPool/LowDimSolvClassification](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/LowDimSolvClassification), from the card [LeanPool/projects/lowdimsolvclassification.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/lowdimsolvclassification.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/lowdimsolvclassification.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/lowdimsolvclassification.yaml)
-- [Lean Pool at babbe95b: LeanPool/LowDimSolvClassification](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/LowDimSolvClassification)
+- [Lean Pool at 96955412: LeanPool/projects/lowdimsolvclassification.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/lowdimsolvclassification.yaml)
+- [Lean Pool at 96955412: LeanPool/LowDimSolvClassification](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/LowDimSolvClassification)

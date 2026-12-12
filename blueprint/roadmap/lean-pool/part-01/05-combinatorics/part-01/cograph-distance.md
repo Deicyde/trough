@@ -10,7 +10,7 @@ proof: formalized
 
 > Constructs connected cographs with a distance eigenvalue arbitrarily close to −2 from below. For each positive m, the join of a singleton with the disjoint union of a singleton and m edges has a distance eigenvalue between −2 − 1/(2m) and −2. The proof lifts a root of a cubic to an explicit eigenvector.
 
-*Quoted from the card [LeanPool/projects/cograph-distance.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/cograph-distance.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/cograph-distance.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/cograph-distance.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`CographDist.family_theorem`](https://leanpool.github.io/lean-pool/LeanPool/CographDistance/Main.html#CographDist.family_theorem) (theorem; a main declaration), declared in [LeanPool/CographDistance/Main.lean, line 22](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/CographDistance/Main.lean#L22): “For each positive m, the stated family is connected and P4-free and has a distance eigenvalue in (−2 − 1/(2m), −2).”
-- [`CographDist.openProblemI_negative`](https://leanpool.github.io/lean-pool/LeanPool/CographDistance/Main.html#CographDist.openProblemI_negative) (theorem; a main declaration), declared in [LeanPool/CographDistance/Main.lean, line 28](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/CographDistance/Main.lean#L28): “Every open interval with right endpoint −2 contains a distance eigenvalue of a finite connected cograph.”
+- [`CographDist.family_theorem`](https://leanpool.github.io/lean-pool/LeanPool/CographDistance/Main.html#CographDist.family_theorem) (theorem; a main declaration), declared in [LeanPool/CographDistance/Main.lean, line 22](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/CographDistance/Main.lean#L22): “For each positive m, the stated family is connected and P4-free and has a distance eigenvalue in (−2 − 1/(2m), −2).”
+- [`CographDist.openProblemI_negative`](https://leanpool.github.io/lean-pool/LeanPool/CographDistance/Main.html#CographDist.openProblemI_negative) (theorem; a main declaration), declared in [LeanPool/CographDistance/Main.lean, line 28](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/CographDistance/Main.lean#L28): “Every open interval with right endpoint −2 contains a distance eigenvalue of a finite connected cograph.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 05C50, 05C75.
-- In Lean Pool: [LeanPool/CographDistance](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/CographDistance), from the card [LeanPool/projects/cograph-distance.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/cograph-distance.yaml).
+- In Lean Pool: [LeanPool/CographDistance](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/CographDistance), from the card [LeanPool/projects/cograph-distance.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/cograph-distance.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/cograph-distance.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/cograph-distance.yaml)
-- [Lean Pool at babbe95b: LeanPool/CographDistance](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/CographDistance)
+- [Lean Pool at 96955412: LeanPool/projects/cograph-distance.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/cograph-distance.yaml)
+- [Lean Pool at 96955412: LeanPool/CographDistance](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/CographDistance)

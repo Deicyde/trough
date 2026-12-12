@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes the Hungerbühler-Wasem generalized residue theorem for Cauchy principal value integrals through poles and applies it to the valence formula for modular forms on the modular group.
 
-*Quoted from the card [LeanPool/projects/leanmodularforms.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/leanmodularforms.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/leanmodularforms.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/leanmodularforms.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`generalizedResidueTheorem`](https://leanpool.github.io/lean-pool/LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.html#generalizedResidueTheorem) (theorem; a main declaration), declared in [LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.lean, line 60](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.lean#L60): “Proves the Hungerbühler-Wasem generalized residue theorem for piecewise-C1 curves through poles.”
-- [`generalizedResidueTheorem_simplePoles`](https://leanpool.github.io/lean-pool/LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.html#generalizedResidueTheorem_simplePoles) (theorem), declared in [LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.lean, line 201](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.lean#L201): “Specializes the generalized residue theorem to the simple-pole case.”
-- [`valence_formula_textbook_orbit_finsum`](https://leanpool.github.io/lean-pool/LeanPool/LeanModularForms/ValenceFormula/TextbookForm.html#valence_formula_textbook_orbit_finsum) (theorem; a main declaration), declared in [LeanPool/LeanModularForms/ValenceFormula/TextbookForm.lean, line 525](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/LeanModularForms/ValenceFormula/TextbookForm.lean#L525): “Proves the valence formula for modular forms on the modular group.”
+- [`generalizedResidueTheorem`](https://leanpool.github.io/lean-pool/LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.html#generalizedResidueTheorem) (theorem; a main declaration), declared in [LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.lean, line 60](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.lean#L60): “Proves the Hungerbühler-Wasem generalized residue theorem for piecewise-C1 curves through poles.”
+- [`generalizedResidueTheorem_simplePoles`](https://leanpool.github.io/lean-pool/LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.html#generalizedResidueTheorem_simplePoles) (theorem), declared in [LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.lean, line 201](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/LeanModularForms/GeneralizedResidueTheory/GeneralizedResidueTheorem.lean#L201): “Specializes the generalized residue theorem to the simple-pole case.”
+- [`valence_formula_textbook_orbit_finsum`](https://leanpool.github.io/lean-pool/LeanPool/LeanModularForms/ValenceFormula/TextbookForm.html#valence_formula_textbook_orbit_finsum) (theorem; a main declaration), declared in [LeanPool/LeanModularForms/ValenceFormula/TextbookForm.lean, line 525](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/LeanModularForms/ValenceFormula/TextbookForm.lean#L525): “Proves the valence formula for modular forms on the modular group.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: mix, which in Lean Pool's terms means people and AI “both contributed substantially” to its Lean proofs.
 - License: Apache-2.0.
 - MSC2020: 11F11, 30E20.
-- In Lean Pool: [LeanPool/LeanModularForms](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/LeanModularForms), from the card [LeanPool/projects/leanmodularforms.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/leanmodularforms.yaml).
+- In Lean Pool: [LeanPool/LeanModularForms](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/LeanModularForms), from the card [LeanPool/projects/leanmodularforms.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/leanmodularforms.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/leanmodularforms.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/leanmodularforms.yaml)
-- [Lean Pool at babbe95b: LeanPool/LeanModularForms](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/LeanModularForms)
+- [Lean Pool at 96955412: LeanPool/projects/leanmodularforms.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/leanmodularforms.yaml)
+- [Lean Pool at 96955412: LeanPool/LeanModularForms](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/LeanModularForms)

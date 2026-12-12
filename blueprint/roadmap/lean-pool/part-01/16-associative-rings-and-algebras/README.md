@@ -1,6 +1,6 @@
 # Associative rings and algebras
 
-The Lean Pool projects whose card's first MSC2020 code is in class 16, Associative rings and algebras: 7 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 16, Associative rings and algebras: 8 articles, one per card.
 
 - [Artin-Wedderburn Theorem](artin-wedderburn.md)
 - [Brauer Group Core](brauergroup_new.md)
@@ -8,4 +8,5 @@ The Lean Pool projects whose card's first MSC2020 code is in class 16, Associati
 - [Disproof of the Köthe conjecture (Krempa's matrix form)](koethe-conjecture-disproof.md)
 - [Herstein–Smiley theorems on Jordan homomorphisms of prime rings](herstein-jordan.md)
 - [Polylean Unit Conjecture Counterexample](polylean.md)
+- [Ring implications from the Database of Ring Theory](database-of-ring-theory.md)
 - [Stafford 3.8](stafford38-formal.md)

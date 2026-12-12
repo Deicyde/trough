@@ -10,7 +10,7 @@ proof: formalized
 
 > Proves that ten congruent closed equilateral triangles covering a filled equilateral triangle of side three have common side at least one, with arbitrary positions, rotations and overlaps. Consequently ten unit triangles cannot cover a triangle of side 3 + ε for ε > 0. Includes reusable finite halfspace and ray-endpoint geometry, orientation-independent support and area bounds, and verified Bernstein polynomial interval checkers. Four derived contact cases and 100 kernel-checked certificates close the proof without a certificate hypothesis.
 
-*Quoted from the card [LeanPool/projects/conway-soifer-three.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/conway-soifer-three.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/conway-soifer-three.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/conway-soifer-three.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,10 +18,10 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 2 main results, each with its informal statement quoted from the card. The scan finds 2 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`ConwaySoifer.ten_triangle_cover_lower_bound`](https://leanpool.github.io/lean-pool/LeanPool/ConwaySoifer.html#ConwaySoifer.ten_triangle_cover_lower_bound) (theorem; a main declaration), declared in [LeanPool/ConwaySoifer.lean, line 842](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ConwaySoifer.lean#L842): “Any ten congruent closed equilateral triangles covering the filled equilateral target of side three have common side at least one. Positions, rotations and overlaps are unrestricted.” Its source, as the card gives it: “Public v1.0.0 release, 2026-09-11T17:12:25Z; upstream README and Geometry/Basic.lean.”
-- [`ConwaySoifer.no_ten_unit_triangle_cover`](https://leanpool.github.io/lean-pool/LeanPool/ConwaySoifer.html#ConwaySoifer.no_ten_unit_triangle_cover) (theorem), declared in [LeanPool/ConwaySoifer.lean, line 845](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ConwaySoifer.lean#L845): “For every ε > 0, ten closed equilateral triangles of side one cannot cover the filled equilateral target of side 3 + ε, regardless of position or rotation.” Its source, as the card gives it: “Upstream public theorem and its proved scaling corollary.”
+- [`ConwaySoifer.ten_triangle_cover_lower_bound`](https://leanpool.github.io/lean-pool/LeanPool/ConwaySoifer.html#ConwaySoifer.ten_triangle_cover_lower_bound) (theorem; a main declaration), declared in [LeanPool/ConwaySoifer.lean, line 849](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ConwaySoifer.lean#L849): “Any ten congruent closed equilateral triangles covering the filled equilateral target of side three have common side at least one. Positions, rotations and overlaps are unrestricted.” Its source, as the card gives it: “Public v1.0.0 release, 2026-09-11T17:12:25Z; upstream README and Geometry/Basic.lean.”
+- [`ConwaySoifer.no_ten_unit_triangle_cover`](https://leanpool.github.io/lean-pool/LeanPool/ConwaySoifer.html#ConwaySoifer.no_ten_unit_triangle_cover) (theorem), declared in [LeanPool/ConwaySoifer.lean, line 852](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ConwaySoifer.lean#L852): “For every ε > 0, ten closed equilateral triangles of side one cannot cover the filled equilateral target of side 3 + ε, regardless of position or rotation.” Its source, as the card gives it: “Upstream public theorem and its proved scaling corollary.”
 
 ## Project
 
@@ -31,9 +31,9 @@ The card lists 2 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: MIT, under which the project was published; Lean Pool redistributes it under Apache-2.0.
 - MSC2020: 52C15, 51M16.
-- In Lean Pool: [LeanPool/ConwaySoifer](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ConwaySoifer), from the card [LeanPool/projects/conway-soifer-three.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/conway-soifer-three.yaml).
+- In Lean Pool: [LeanPool/ConwaySoifer](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ConwaySoifer), from the card [LeanPool/projects/conway-soifer-three.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/conway-soifer-three.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/conway-soifer-three.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/conway-soifer-three.yaml)
-- [Lean Pool at babbe95b: LeanPool/ConwaySoifer](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/ConwaySoifer)
+- [Lean Pool at 96955412: LeanPool/projects/conway-soifer-three.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/conway-soifer-three.yaml)
+- [Lean Pool at 96955412: LeanPool/ConwaySoifer](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/ConwaySoifer)

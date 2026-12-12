@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes apportionment rules and proves the Balinski-Young impossibility theorem: no anonymous quota rule can be population-monotone.
 
-*Quoted from the card [LeanPool/projects/apportionment.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/apportionment.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/apportionment.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/apportionment.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`Apportionment.balinski_young`](https://leanpool.github.io/lean-pool/LeanPool/Apportionment/Basic.html#Apportionment.balinski_young) (theorem; a main declaration), declared in [LeanPool/Apportionment/Basic.lean, line 221](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Apportionment/Basic.lean#L221): “Proves that no anonymous quota apportionment rule can satisfy population monotonicity.”
+- [`Apportionment.balinski_young`](https://leanpool.github.io/lean-pool/LeanPool/Apportionment/Basic.html#Apportionment.balinski_young) (theorem; a main declaration), declared in [LeanPool/Apportionment/Basic.lean, line 221](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Apportionment/Basic.lean#L221): “Proves that no anonymous quota apportionment rule can satisfy population monotonicity.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: human, which in Lean Pool's terms means its Lean proofs were “written by people”.
 - License: Apache-2.0.
 - MSC2020: 91B12, 91B14.
-- In Lean Pool: [LeanPool/Apportionment](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Apportionment), from the card [LeanPool/projects/apportionment.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/apportionment.yaml).
+- In Lean Pool: [LeanPool/Apportionment](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Apportionment), from the card [LeanPool/projects/apportionment.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/apportionment.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/apportionment.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/apportionment.yaml)
-- [Lean Pool at babbe95b: LeanPool/Apportionment](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Apportionment)
+- [Lean Pool at 96955412: LeanPool/projects/apportionment.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/apportionment.yaml)
+- [Lean Pool at 96955412: LeanPool/Apportionment](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Apportionment)

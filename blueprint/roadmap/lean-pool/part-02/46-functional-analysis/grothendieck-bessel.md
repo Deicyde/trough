@@ -10,7 +10,7 @@ proof: formalized
 
 > Every Bessel sequence with bound one in a complex Hilbert space has its Gram kernel represented by correlations of measurable functions bounded by one on the unit interval. The proof includes real and complex finite matrix decompositions, a Ball--Prodromou argument, and a countable moment-measure construction followed by standard Borel realization.
 
-*Quoted from the card [LeanPool/projects/grothendieck-bessel.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/grothendieck-bessel.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/grothendieck-bessel.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/grothendieck-bessel.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,11 +18,11 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists 3 main results, each with its informal statement quoted from the card. The scan finds 3 of their declarations in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`GrothendieckBessel.main`](https://leanpool.github.io/lean-pool/LeanPool/GrothendieckBessel.html#GrothendieckBessel.main) (theorem; a main declaration), declared in [LeanPool/GrothendieckBessel.lean, line 57](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GrothendieckBessel.lean#L57): “Every countable Bessel sequence with bound one in a complex Hilbert space admits measurable functions on the unit interval, pointwise bounded by one, whose Lebesgue correlations equal its Gram kernel.”
-- [`GrothendieckBessel.countable_unit_interval_realization`](https://leanpool.github.io/lean-pool/LeanPool/GrothendieckBessel/UnitIntervalRealization.html#GrothendieckBessel.countable_unit_interval_realization) (theorem), declared in [LeanPool/GrothendieckBessel/UnitIntervalRealization.lean, line 117](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GrothendieckBessel/UnitIntervalRealization.lean#L117): “Every complex kernel on a countable index type whose finite quadratic forms are Hermitian positive contractions has a bounded measurable realization on the unit interval with exactly the prescribed correlations.”
-- [`OlevskiiGram.hasRealConvexDecomposition`](https://leanpool.github.io/lean-pool/LeanPool/GrothendieckBessel/BallProdromou.html#OlevskiiGram.hasRealConvexDecomposition) (theorem), declared in [LeanPool/GrothendieckBessel/BallProdromou.lean, line 1716](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GrothendieckBessel/BallProdromou.lean#L1716): “Every finite real symmetric matrix between zero and the identity is a finite convex combination of rank-one matrices formed from vectors in the coordinate unit cube.”
+- [`GrothendieckBessel.main`](https://leanpool.github.io/lean-pool/LeanPool/GrothendieckBessel.html#GrothendieckBessel.main) (theorem; a main declaration), declared in [LeanPool/GrothendieckBessel.lean, line 57](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/GrothendieckBessel.lean#L57): “Every countable Bessel sequence with bound one in a complex Hilbert space admits measurable functions on the unit interval, pointwise bounded by one, whose Lebesgue correlations equal its Gram kernel.”
+- [`GrothendieckBessel.countable_unit_interval_realization`](https://leanpool.github.io/lean-pool/LeanPool/GrothendieckBessel/UnitIntervalRealization.html#GrothendieckBessel.countable_unit_interval_realization) (theorem), declared in [LeanPool/GrothendieckBessel/UnitIntervalRealization.lean, line 117](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/GrothendieckBessel/UnitIntervalRealization.lean#L117): “Every complex kernel on a countable index type whose finite quadratic forms are Hermitian positive contractions has a bounded measurable realization on the unit interval with exactly the prescribed correlations.”
+- [`OlevskiiGram.hasRealConvexDecomposition`](https://leanpool.github.io/lean-pool/LeanPool/GrothendieckBessel/BallProdromou.html#OlevskiiGram.hasRealConvexDecomposition) (theorem), declared in [LeanPool/GrothendieckBessel/BallProdromou.lean, line 1716](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/GrothendieckBessel/BallProdromou.lean#L1716): “Every finite real symmetric matrix between zero and the identity is a finite convex combination of rank-one matrices formed from vectors in the coordinate unit cube.”
 
 ## Project
 
@@ -32,9 +32,9 @@ The card lists 3 main results, each with its informal statement quoted from the 
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 46B15, 46B25, 46C05.
-- In Lean Pool: [LeanPool/GrothendieckBessel](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GrothendieckBessel), from the card [LeanPool/projects/grothendieck-bessel.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/grothendieck-bessel.yaml).
+- In Lean Pool: [LeanPool/GrothendieckBessel](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/GrothendieckBessel), from the card [LeanPool/projects/grothendieck-bessel.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/grothendieck-bessel.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/grothendieck-bessel.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/grothendieck-bessel.yaml)
-- [Lean Pool at babbe95b: LeanPool/GrothendieckBessel](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GrothendieckBessel)
+- [Lean Pool at 96955412: LeanPool/projects/grothendieck-bessel.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/grothendieck-bessel.yaml)
+- [Lean Pool at 96955412: LeanPool/GrothendieckBessel](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/GrothendieckBessel)

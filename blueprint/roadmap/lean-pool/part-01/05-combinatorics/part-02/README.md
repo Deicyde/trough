@@ -2,12 +2,14 @@
 navigation: transparent
 ---
 
-# Demazure Operators and Lean to Graph removal and extremal…
+# Counting Critical Portraits to The Goldberg–Seymour…
 
+- [Counting Critical Portraits](critical-portraits.md)
 - [Demazure Operators and Lean](demazureoperatorslean.md)
 - [The density Hales–Jewett theorem and Szemerédi's theorem](densityhalesjewett.md)
 - [Dross's fractional triangle decomposition theorem](dross-fractional-triangle-decomposition.md)
 - [Dynamic maximum cardinality search](dynamic-mcs.md)
+- [The Erdős matching conjecture for families with no three pairwise disjoint sets](erdos-matching-three.md)
 - [The Erdős–Sós conjecture (Erdős Problem 548)](erdos548.md)
 - [Even graphs are edge-disjoint unions of cycles](even-graph-cycle-decomposition.md)
 - [Extended Demazure Product on ASP Permutations](demazure-product.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Geometric Four-Colorings of the Moser Lattice and Ring](moser-lattice-colorings.md)
 - [Giambelli's identity for Schur polynomials](giambelli.md)
 - [The Goldberg–Seymour edge-coloring theorem](goldberg-seymour.md)
-- [Goodman's formula and clique supersaturation for two-colourings](goodman-supersaturation.md)
-- [Graph removal and extremal stability](graph-removal-extremal-stability.md)

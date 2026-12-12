@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes a counterexample to Anderson's question, constructing a weakly quasi-complete Noetherian local ring that is not quasi-complete via the Jensen-Heitmann-Loepp transfinite construction.
 
-*Quoted from the card [LeanPool/projects/anderson-conjecture.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/anderson-conjecture.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/anderson-conjecture.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/anderson-conjecture.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`anderson_main_theorem`](https://leanpool.github.io/lean-pool/LeanPool/AndersonConjecture/Main.html#anderson_main_theorem) (theorem; a main declaration), declared in [LeanPool/AndersonConjecture/Main.lean, line 781](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/AndersonConjecture/Main.lean#L781): “Proves that there exists a weakly quasi-complete Noetherian local ring that is not quasi-complete.”
+- [`anderson_main_theorem`](https://leanpool.github.io/lean-pool/LeanPool/AndersonConjecture/Main.html#anderson_main_theorem) (theorem; a main declaration), declared in [LeanPool/AndersonConjecture/Main.lean, line 781](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/AndersonConjecture/Main.lean#L781): “Proves that there exists a weakly quasi-complete Noetherian local ring that is not quasi-complete.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 13B35, 13H10.
-- In Lean Pool: [LeanPool/AndersonConjecture](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/AndersonConjecture), from the card [LeanPool/projects/anderson-conjecture.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/anderson-conjecture.yaml).
+- In Lean Pool: [LeanPool/AndersonConjecture](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/AndersonConjecture), from the card [LeanPool/projects/anderson-conjecture.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/anderson-conjecture.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/anderson-conjecture.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/anderson-conjecture.yaml)
-- [Lean Pool at babbe95b: LeanPool/AndersonConjecture](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/AndersonConjecture)
+- [Lean Pool at 96955412: LeanPool/projects/anderson-conjecture.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/anderson-conjecture.yaml)
+- [Lean Pool at 96955412: LeanPool/AndersonConjecture](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/AndersonConjecture)

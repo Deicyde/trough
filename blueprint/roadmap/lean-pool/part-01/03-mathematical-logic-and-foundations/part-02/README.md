@@ -2,8 +2,10 @@
 navigation: transparent
 ---
 
-# Ordered resource algebras and… to ZFLean
+# The nonmeagre lower bound for… to ZFLean
 
+- [The nonmeagre lower bound for the rearrangement number](rr-equals-nonmeager-paper.md)
+- [Oracle Computability and Turing Degrees](computability.md)
 - [Ordered resource algebras and the Iris recursive domain model](iris-algebra.md)
 - [Pairwise rigidity of principal upper cones of the Turing degrees](turing-cone-rigidity.md)
 - [Partial Combinatory Algebras](partial-combinatory-algebras.md)

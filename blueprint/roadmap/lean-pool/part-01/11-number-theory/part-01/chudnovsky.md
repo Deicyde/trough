@@ -10,7 +10,7 @@ proof: formalized
 
 > Formalizes the Chudnovsky brothers' rapidly convergent series for 1/π, proving Mathlib's `chudnovskySum = π⁻¹`. Follows Milla's elementary complex-analytic proof: Weierstrass and Eisenstein theory, Liouville and parallelogram-residue calculus, the Kummer hypergeometric bridge and the main modular identity relating the j-invariant to the lattice periods, Baker's division-value machinery, and the singular-moduli inputs at the CM point τ = (1 + √-163)/2 — integrality of j(τ) via modular polynomials and Kronecker's congruence, and rationality of the Weierstrass s₂ invariant via Masser's Appendix A.1.
 
-*Quoted from the card [LeanPool/projects/chudnovsky.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/chudnovsky.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/chudnovsky.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/chudnovsky.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`Chudnovsky.chudnovskySum_eq_pi_inv`](https://leanpool.github.io/lean-pool/LeanPool/Chudnovsky/Chudnovsky.html#Chudnovsky.chudnovskySum_eq_pi_inv) (theorem; a main declaration), declared in [LeanPool/Chudnovsky/Chudnovsky.lean, line 140](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Chudnovsky/Chudnovsky.lean#L140): “Proves the Chudnovsky series identity, i.e. Mathlib's `chudnovskySum = π⁻¹`: the series (12 / 640320^(3/2)) · ∑ₙ (-1)ⁿ (6n)! (545140134 n + 13591409) / ((3n)! (n!)³ 640320^(3n)) sums to 1/π.”
+- [`Chudnovsky.chudnovskySum_eq_pi_inv`](https://leanpool.github.io/lean-pool/LeanPool/Chudnovsky/Chudnovsky.html#Chudnovsky.chudnovskySum_eq_pi_inv) (theorem; a main declaration), declared in [LeanPool/Chudnovsky/Chudnovsky.lean, line 140](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Chudnovsky/Chudnovsky.lean#L140): “Proves the Chudnovsky series identity, i.e. Mathlib's `chudnovskySum = π⁻¹`: the series (12 / 640320^(3/2)) · ∑ₙ (-1)ⁿ (6n)! (545140134 n + 13591409) / ((3n)! (n!)³ 640320^(3n)) sums to 1/π.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 11Y60, 11F03, 33C05.
-- In Lean Pool: [LeanPool/Chudnovsky](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Chudnovsky), from the card [LeanPool/projects/chudnovsky.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/chudnovsky.yaml).
+- In Lean Pool: [LeanPool/Chudnovsky](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Chudnovsky), from the card [LeanPool/projects/chudnovsky.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/chudnovsky.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/chudnovsky.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/chudnovsky.yaml)
-- [Lean Pool at babbe95b: LeanPool/Chudnovsky](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/Chudnovsky)
+- [Lean Pool at 96955412: LeanPool/projects/chudnovsky.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/chudnovsky.yaml)
+- [Lean Pool at 96955412: LeanPool/Chudnovsky](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/Chudnovsky)

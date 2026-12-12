@@ -2,9 +2,10 @@
 navigation: transparent
 ---
 
-# A Conditional Fourteen-Point… to Rupert passages for convex…
+# A Conditional Fourteen-Point… to Planar Point Sets Whose…
 
 - [A Conditional Fourteen-Point Case of Erdős Problem 132](erdos132-n14.md)
+- [A strict volume bound for bodies of constant width in three dimensions](constant-width-volume.md)
 - [An explicit improvement to the planar distinct-distance bound in general position](distinct-distances-general-position.md)
 - [The Bannai-Bannai-Stanton Bound on Distance Sets](bannai-bannai-stanton.md)
 - [Chen–Engel–Glotzer periodic tetrahedron packing](tetrahedron-packing.md)
@@ -19,8 +20,7 @@ navigation: transparent
 - [Fractional illumination and the exponential rate of Hadwiger covering](fractional-illumination.md)
 - [The main theorem of polytopes](main-theorem-of-polytopes.md)
 - [Monsky's Theorem](monsky.md)
+- [The number of rare distances tends to infinity](rare-distances.md)
 - [Optimality of Gerver's sofa](moving-sofa.md)
 - [Period Lengths of Rational Cut-and-Project Gap Sequences](cut-and-project.md)
 - [Planar Point Sets Whose Non-Diameter Distances Form a Geometric 3-Chain](erdos132-three-chain.md)
-- [The Reinhardt conjecture and its equality case](reinhardt-smoothed-octagon.md)
-- [Rupert passages for convex solids with at most six vertices](rupert-minimality.md)

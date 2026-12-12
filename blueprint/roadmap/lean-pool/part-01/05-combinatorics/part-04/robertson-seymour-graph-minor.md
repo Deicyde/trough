@@ -10,7 +10,7 @@ proof: formalized
 
 > In every infinite sequence of finite multigraphs, an earlier graph is isomorphic to a minor of a later one. The proof uses Mathlib multigraphs and develops supporting theory for graph drawings on surfaces, tangles and well-quasi-ordering.
 
-*Quoted from the card [LeanPool/projects/robertson-seymour-graph-minor.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/robertson-seymour-graph-minor.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20), Apache-2.0.*
+*Quoted from the card [LeanPool/projects/robertson-seymour-graph-minor.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/robertson-seymour-graph-minor.yaml) of [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc), Apache-2.0.*
 
 ## Depends on
 
@@ -18,9 +18,9 @@ No dependencies are recorded: edges between declarations need Lean, and this cha
 
 ## Main results
 
-The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [babbe95b](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
+The card lists one main result, with its informal statement quoted from the card. The scan finds its declaration in the project's files at commit [96955412](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc). A found declaration links its page in Lean Pool's documentation, which Lean Pool rebuilds daily from its main branch, and its line at this commit.
 
-- [`GraphMinor.graph_minor_theorem`](https://leanpool.github.io/lean-pool/LeanPool/GraphMinor.html#GraphMinor.graph_minor_theorem) (theorem; a main declaration), declared in [LeanPool/GraphMinor.lean, line 38](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GraphMinor.lean#L38): “In any infinite sequence of multigraphs with finite vertex and edge sets, there are indices i < j such that graph i is isomorphic to a subgraph of graph j after contracting a subset of that subgraph's edges.”
+- [`GraphMinor.graph_minor_theorem`](https://leanpool.github.io/lean-pool/LeanPool/GraphMinor.html#GraphMinor.graph_minor_theorem) (theorem; a main declaration), declared in [LeanPool/GraphMinor.lean, line 38](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/GraphMinor.lean#L38): “In any infinite sequence of multigraphs with finite vertex and edge sets, there are indices i < j such that graph i is isomorphic to a subgraph of graph j after contracting a subset of that subgraph's edges.”
 
 ## Project
 
@@ -30,9 +30,9 @@ The card lists one main result, with its informal statement quoted from the card
 - Provenance: AI, which in Lean Pool's terms means its Lean proofs were “mostly produced by an AI system”.
 - License: Apache-2.0.
 - MSC2020: 05C83, 05C10.
-- In Lean Pool: [LeanPool/GraphMinor](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GraphMinor), from the card [LeanPool/projects/robertson-seymour-graph-minor.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/robertson-seymour-graph-minor.yaml).
+- In Lean Pool: [LeanPool/GraphMinor](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/GraphMinor), from the card [LeanPool/projects/robertson-seymour-graph-minor.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/robertson-seymour-graph-minor.yaml).
 
 ## Sources
 
-- [Lean Pool at babbe95b: LeanPool/projects/robertson-seymour-graph-minor.yaml](https://github.com/LeanPool/lean-pool/blob/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/projects/robertson-seymour-graph-minor.yaml)
-- [Lean Pool at babbe95b: LeanPool/GraphMinor](https://github.com/LeanPool/lean-pool/tree/babbe95b04ae2cbf4d160ff0345690cd64832e20/LeanPool/GraphMinor)
+- [Lean Pool at 96955412: LeanPool/projects/robertson-seymour-graph-minor.yaml](https://github.com/LeanPool/lean-pool/blob/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/projects/robertson-seymour-graph-minor.yaml)
+- [Lean Pool at 96955412: LeanPool/GraphMinor](https://github.com/LeanPool/lean-pool/tree/96955412ac2930de8a5250bc25bc1147a141f2dc/LeanPool/GraphMinor)

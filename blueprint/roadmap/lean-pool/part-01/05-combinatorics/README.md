@@ -1,9 +1,10 @@
 # Combinatorics
 
-The Lean Pool projects whose card's first MSC2020 code is in class 05, Combinatorics: 76 articles, one per card.
+The Lean Pool projects whose card's first MSC2020 code is in class 05, Combinatorics: 81 articles, one per card.
 
-## [A proof of the Regts–Sevenster… to Counting Critical Portraits](part-01/README.md)
+## [A finite lower bound for… to Counterexamples to graph…](part-01/README.md)
 
+- [A finite lower bound for Erdős’s minimum-overlap problem](part-01/erdos36-minimum-overlap-lower.md)
 - [A proof of the Regts–Sevenster conjecture, formalized](part-01/regts-sevenster.md)
 - [An exponential improvement for diagonal Ramsey](part-01/cgms.md)
 - [Asymptotically attaining the Moore bound](part-01/asymptotic-moore-bound.md)
@@ -23,14 +24,15 @@ The Lean Pool projects whose card's first MSC2020 code is in class 05, Combinato
 - [Clique trees, subtree representations and chordal treewidth](part-01/paper-iv-clique-trees.md)
 - [Connected cographs with distance eigenvalues approaching −2 from below](part-01/cograph-distance.md)
 - [Counterexamples to graph compactness and two-degenerate extremal bounds](part-01/compactness-and-degeneracy.md)
-- [Counting Critical Portraits](part-01/critical-portraits.md)
 
-## [Demazure Operators and Lean to Graph removal and extremal…](part-02/README.md)
+## [Counting Critical Portraits to The Goldberg–Seymour…](part-02/README.md)
 
+- [Counting Critical Portraits](part-02/critical-portraits.md)
 - [Demazure Operators and Lean](part-02/demazureoperatorslean.md)
 - [The density Hales–Jewett theorem and Szemerédi's theorem](part-02/densityhalesjewett.md)
 - [Dross's fractional triangle decomposition theorem](part-02/dross-fractional-triangle-decomposition.md)
 - [Dynamic maximum cardinality search](part-02/dynamic-mcs.md)
+- [The Erdős matching conjecture for families with no three pairwise disjoint sets](part-02/erdos-matching-three.md)
 - [The Erdős–Sós conjecture (Erdős Problem 548)](part-02/erdos548.md)
 - [Even graphs are edge-disjoint unions of cycles](part-02/even-graph-cycle-decomposition.md)
 - [Extended Demazure Product on ASP Permutations](part-02/demazure-product.md)
@@ -45,11 +47,11 @@ The Lean Pool projects whose card's first MSC2020 code is in class 05, Combinato
 - [Geometric Four-Colorings of the Moser Lattice and Ring](part-02/moser-lattice-colorings.md)
 - [Giambelli's identity for Schur polynomials](part-02/giambelli.md)
 - [The Goldberg–Seymour edge-coloring theorem](part-02/goldberg-seymour.md)
-- [Goodman's formula and clique supersaturation for two-colourings](part-02/goodman-supersaturation.md)
-- [Graph removal and extremal stability](part-02/graph-removal-extremal-stability.md)
 
-## [The Hajnal–Szemerédi theorem on… to Reservoir and book calculus for…](part-03/README.md)
+## [Goodman's formula and clique… to Planar separators and nested…](part-03/README.md)
 
+- [Goodman's formula and clique supersaturation for two-colourings](part-03/goodman-supersaturation.md)
+- [Graph removal and extremal stability](part-03/graph-removal-extremal-stability.md)
 - [The Hajnal–Szemerédi theorem on equitable vertex colourings](part-03/hajnal-szemeredi.md)
 - [Hard-sphere Mayer NBC identity and fork-packing volume bound](part-03/hs-virial-nbc-identity.md)
 - [Häggkvist–Janssen list edge colouring of complete graphs](part-03/list-edge-coloring-complete.md)
@@ -68,16 +70,18 @@ The Lean Pool projects whose card's first MSC2020 code is in class 05, Combinato
 - [Non-word-representability of tensor products of Mycielski graphs](part-03/word-rep-tensor.md)
 - [Optimal Pebbling Number of the Hypercube](part-03/pebbling-hypercube.md)
 - [Planar separators and nested dissection](part-03/planar-separator.md)
-- [Pólya's enumeration theorem](part-03/polya-enumeration-theorem.md)
-- [Reservoir and book calculus for greedy Ramsey arguments](part-03/ramsey-reservoir.md)
 
-## [The Robertson–Seymour graph… to Weight shifting and extremal…](part-04/README.md)
+## [Pólya's enumeration theorem to Vizing's theorem and equitable…](part-04/README.md)
 
+- [Pólya's enumeration theorem](part-04/polya-enumeration-theorem.md)
+- [Reservoir and book calculus for greedy Ramsey arguments](part-04/ramsey-reservoir.md)
 - [The Robertson–Seymour graph minor theorem](part-04/robertson-seymour-graph-minor.md)
 - [Roman's Zarankiewicz bound and extremal incidence designs](part-04/zarankiewicz.md)
+- [Root identification of Bose–Hubbard graphs](part-04/bose-hubbard-root-identification.md)
 - [Sabidussi's compatibility conjecture for Eulerian multigraphs](part-04/sabidussi.md)
 - [The sharp finite-field Nikodym exponent](part-04/nikodym.md)
 - [Shelah's bound for the Hales–Jewett numbers](part-04/shelah-hales-jewett.md)
+- [The singularity probability of a random cubic graph](part-04/cubic-graph-singularity.md)
 - [The smallest critical set in a Latin square](part-04/latin-quarter.md)
 - [Split, cograph and threshold graph structures](part-04/structural-graph-classes.md)
 - [Strict Beck–Fiala rounding for incidence matrices](part-04/beck-fiala-matrix.md)
@@ -86,6 +90,10 @@ The Lean Pool projects whose card's first MSC2020 code is in class 05, Combinato
 - [The ten minimum universal collections of MacMahon cubes](part-04/macmahon-min-universal-sets.md)
 - [Turán's theorem (the "Book" weighting proof)](part-04/turan3.md)
 - [Tutte’s path theorem for matroids](part-04/tutte-path.md)
+- [Verified blocking phases for maximum matching](part-04/maximum-matching.md)
 - [Verified canonical labelling of finite graphs](part-04/isograph-canonical-labelling.md)
 - [Vizing's theorem and equitable edge colourings](part-04/vizing-equitable-edge-colouring.md)
-- [Weight shifting and extremal graph theory](part-04/graph-extremal.md)
+
+## [Weight shifting and extremal…](part-05/README.md)
+
+- [Weight shifting and extremal graph theory](part-05/graph-extremal.md)

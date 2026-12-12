@@ -2,11 +2,12 @@
 navigation: transparent
 ---
 
-# MSC2020 classes 34 to 81
+# MSC2020 classes 34 to 68
 
 - [Ordinary differential equations](34-ordinary-differential-equations/README.md)
 - [Partial differential equations](35-partial-differential-equations/README.md)
 - [Dynamical systems and ergodic theory](37-dynamical-systems-and-ergodic-theory/README.md)
+- [Difference and functional equations](39-difference-and-functional-equations/README.md)
 - [Sequences, series, summability](40-sequences/README.md)
 - [Harmonic analysis on Euclidean spaces](42-harmonic-analysis-on-euclidean-spaces/README.md)
 - [Functional analysis](46-functional-analysis/README.md)
@@ -15,6 +16,7 @@ navigation: transparent
 - [Geometry](51-geometry/README.md)
 - [Convex and discrete geometry](52-convex-and-discrete-geometry/README.md)
 - [Differential geometry](53-differential-geometry/README.md)
+- [General topology](54-general-topology/README.md)
 - [Algebraic topology](55-algebraic-topology/README.md)
 - [Manifolds and cell complexes](57-manifolds-and-cell-complexes/README.md)
 - [Global analysis, analysis on manifolds](58-global-analysis/README.md)
@@ -22,5 +24,3 @@ navigation: transparent
 - [Statistics](62-statistics/README.md)
 - [Numerical analysis](65-numerical-analysis/README.md)
 - [Computer science](68-computer-science/README.md)
-- [Mechanics of particles and systems](70-mechanics-of-particles-and-systems/README.md)
-- [Quantum theory](81-quantum-theory/README.md)
